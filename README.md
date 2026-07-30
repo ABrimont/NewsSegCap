@@ -2,7 +2,7 @@
 
 ![NewsSegCap Architecture](assets/architecture.jpg)
 
-This repository contains the code and resources for the NewsSegCap project—an efficient two-stage approach for dense video captioning on TV news broadcasts.
+This repository contains the code and resources for the NewsSegCap project, an efficient two-stage approach for dense video captioning on TV news broadcasts.
 
 ## 📝 Overview
 NewsSegCap comprises two complementary modules:
