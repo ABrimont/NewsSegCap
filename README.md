@@ -17,7 +17,8 @@ The approach is pre-trained and evaluated using two datasets:
 A weakly supervised dataset containing 489 French news broadcasts with segmentations distilled from an external model.
 
 - Videos: To respect copyright, videos are not hosted in this repository. Scripts and YouTube IDs are provided to download the source videos directly from YouTube.
-
+- Speech diarization and segmentation labels distilled via Gemini are available.
+  
 ### 2. MediaEval2015-2 (Training & Evaluation)
 A refined dataset of 140 French TV news videos with dense human annotations.
 
