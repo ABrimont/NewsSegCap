@@ -17,11 +17,8 @@ The approach is pre-trained and evaluated using two datasets:
 A weakly supervised dataset containing 489 French news broadcasts with segmentations distilled from an external model.
 
 - Videos: To respect copyright, videos are not hosted in this repository. Scripts and YouTube IDs are provided to download the source videos directly from YouTube.
-- Speech diarization and segmentation labels: there is no single publicly hosted official archive for these labels. Useful pointers and curated lists that reference TV5News and related diarization resources can be found here:
-  - Awesome Speaker Diarization (curated list): https://github.com/wq2012/awesome-diarization
-  - Voice / speech datasets list: https://github.com/jim-schwoebel/voice_datasets
+- Speech diarization and segmentation labels: there is no single publicly hosted official archive for these labels. Useful pointers and curated lists that reference TV5News and related diarization resources can be found [here](./TV5NEWS/)
 
-  Note: Access to the original labels or curated label sets may require contacting dataset authors or following instructions in papers that used TV5News.
 
 ### 2. MediaEval2015-2 (Training & Evaluation)
 A refined dataset of 140 French TV news videos with dense human annotations.
@@ -48,8 +45,4 @@ If this work helps you, please consider citing us:
 }
 
 ## Acknowledgements
-We thank the Institut National de l'Audiovisuel (INA) for providing access to the MediaEval2015-2 corpus and for their continued support.
-
-Merci à l'INA pour leur aide et leur collaboration.
-
-We also thank all collaborators and contributors to this project.
+We thank the Institut National de l'Audiovisuel (INA) for providing access to the MediaEval2015 corpus.
