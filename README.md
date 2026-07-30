@@ -2,21 +2,24 @@
 
 ![NewsSegCap Architecture](assets/architecture.jpg)
 
-This repository contains the code and resources for the paper **"NewsSegCap: Efficient Dense Video Captioning for TV News"**[cite: 1].
+This repository contains the code and resources for the NewsSegCap project—an efficient two-step approach for dense video captioning on TV news broadcasts.
 
 ## 📝 Overview
-**NewsSegCap** is an efficient two-step approach for automatic dense video captioning of TV news[cite: 1]:
-* **NewsSeg**: A segmentation module that leverages presenter speech diarization and a fine-tuned Qwen2.5-7B-Instruct model[cite: 1]. By focusing on the presenter, it reduces the processed speech tokens from roughly 10,000 to 2,600 for a 38-minute program[cite: 1].
-* **NewsCap**: A segment-level captioning module based on a fine-tuned Qwen2.5-VL-7B[cite: 1]. It generates context-aware captions by integrating visual features, speech transcripts, and OCR-derived cues[cite: 1].
+NewsSegCap is composed of two complementary modules:
+
+- NewsSeg: a segmentation module that leverages presenter speech diarization and a fine-tuned Qwen2.5-7B-Instruct model. By focusing on the presenter, it reduces the amount of transcript text to process.
+- NewsCap: a segment-level captioning module based on a fine-tuned Qwen2.5-VL-7B. It produces context-aware captions by combining visual features, speech transcripts, and OCR outputs.
 
 ## 🗄️ Datasets
-Our approach is trained and evaluated on two datasets[cite: 1]:
+The approach is pre-trained and evaluated using two datasets:
 
 ### 1. TV5News (Pre-training)
-A weakly supervised dataset containing 489 French news broadcasts diarization, with segmentations distilled from Gemini[cite: 1].
-* **Videos**: To respect copyright, videos are not hosted here. We provide scripts and YouTube IDs to download the source videos directly from **YouTube**.
+A weakly supervised dataset containing 489 French news broadcasts with segmentations distilled from an external model.
+
+- Videos: To respect copyright, videos are not hosted in this repository. Scripts and YouTube IDs are provided to download the source videos directly from YouTube.
 
 ### 2. MediaEval2015-2 (Training & Evaluation)
-A refined dataset of 140 French TV news videos with human dense annotations[cite: 1].
-* **Access**: This dataset is the property of the Institut National de l'Audiovisuel (INA)[cite: 1]. 
-* **Link**: You must register on the [INA Dataset Project page](https://www.ina.fr/institut-national-audiovisuel/equipe-recherche/projet-dataset) to get FTP access to the corpus[cite: 1].
+A refined dataset of 140 French TV news videos with dense human annotations.
+
+- Access: This corpus is the property of the Institut National de l'Audiovisuel (INA).
+- Link: You must register on the INA dataset project page to obtain FTP access to the corpus: https://www.ina.fr/institut-national-audiovisuel/equipe-recherche/projet-dataset
