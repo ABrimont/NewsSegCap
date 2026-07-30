@@ -1,0 +1,322 @@
+INTERVALLE           | LOCUTEUR     | TEXTE
+----------------------------------------------------------------------------------------------------
+[000.00s - 003.02s] | SPEAKER_21   | Bienvenue dans 64 minutes, merci d'avoir choisi TV5MONDE.
+[003.44s - 009.18s] | SPEAKER_21   | Il a passé 19 ans au sein des forces spéciales françaises dans le commando parachutiste de l'air numéro 10.
+[009.30s - 014.02s] | SPEAKER_21   | Pour la première fois, un opérateur du CPA10 raconte son unité de l'intérieur.
+[014.20s - 017.38s] | SPEAKER_21   | Nicolas S. alias Stan sera avec nous dans le grand angle.
+[017.84s - 021.72s] | SPEAKER_21   | Au sommaire également, rencontre avec la chanteuse et musicienne française Sarah Lenka.
+[022.10s - 025.60s] | SPEAKER_21   | Son cinquième album s'appelle Isha, ça veut dire femme en hébreu.
+[025.60s - 030.50s] | SPEAKER_21   | Un disque teinté de blues et de folk est sans doute le plus personnel de son oeuvre.
+[030.70s - 035.76s] | SPEAKER_21   | Issue d'une famille juive algérienne, elle rend hommage à ses aïeuls qui ont connu l'exil et le déracinement.
+[036.26s - 037.56s] | SPEAKER_21   | 64 minutes, c'est parti.
+[046.87s - 053.01s] | SPEAKER_21   | À la une de l'actualité, la guerre en Ukraine avec une attaque aérienne russe massive contre les infrastructures énergétiques.
+[053.13s - 059.11s] | SPEAKER_21   | Un million de personnes sont privées d'électricité, notamment à Kiev, alors que les températures avoisinent les 0°C.
+[059.69s - 066.13s] | SPEAKER_21   | En Norvège, le gouvernement sommeil d'expliquer devant la justice sa décision d'ouvrir ses fonds sous-marins à la prospection minière.
+[066.61s - 071.29s] | SPEAKER_21   | Le gouvernement a été assigné par l'organisation écologiste WWF.
+[072.07s - 075.87s] | SPEAKER_21   | Et puis nous irons à Cuba où l'industrie sucrière n'est plus que l'ombre d'elle-même.
+[076.09s - 080.43s] | SPEAKER_21   | Le sucre de canne représentait 80% des exportations de l'île à l'époque soviétique.
+[080.89s - 082.99s] | SPEAKER_21   | Nous verrons quelles sont les raisons de cet effondrement.
+[083.59s - 091.18s] | SPEAKER_21   | La Russie revendique une attaque de grande envergure sur l'Ukraine avec des centaines de missiles et de drones.
+[091.38s - 096.62s] | SPEAKER_21   | Moscou parle d'une réponse au ressentir de missiles américains à longue portée par l'armée ukrainienne.
+[096.78s - 098.12s] | SPEAKER_21   | Le récit de Mevalo.
+[099.37s - 102.67s] | SPEAKER_17   | Traverser la rue ce jeudi à Lviv pouvait s'avérer dangereux.
+[103.39s - 104.77s] | SPEAKER_17   | Faute de feux de signalisation.
+[105.65s - 110.53s] | SPEAKER_17   | Partout dans la principale ville de l'ouest de l'Ukraine, les générateurs ont pris le relais du réseau public.
+[111.09s - 114.01s] | SPEAKER_17   | Sans ça, ce pub aurait dû rester porte-close.
+[114.37s - 116.63s] | SPEAKER_23   | La vie est compliquée, tout peut arriver.
+[116.63s - 122.21s] | SPEAKER_23   | J'espère qu'il n'y aura pas une situation comme les années précédentes où l'électricité était coupée pendant très longtemps.
+[122.31s - 126.61s] | SPEAKER_17   | Au moins un million d'Ukrainiens se sont trouvés privés d'électricité.
+[127.21s - 134.43s] | SPEAKER_17   | Les autorités ont procédé à des coupures d'urgence après une nouvelle attaque aérienne massive lancée par Moscou dans la nuit et tôt ce jeudi.
+[135.13s - 142.51s] | SPEAKER_17   | Des infrastructures énergétiques ont été touchées dans plusieurs régions, comme celle d'Odessa ou encore à Mykolaiv, dans le sud du pays.
+[143.19s - 147.87s] | SPEAKER_17   | Le magasin de Tetiana restera plongé dans le noir. Elle ne possède pas de générateur.
+[147.87s - 162.89s] | SPEAKER_07   | « Je ne peux pas accueillir les clients. Vous ne pouvez pas voir les articles exposés ici. Vous ne pouvez pas les essayer car il fait très froid. Mais nous nous en remettrons, grâce à Dieu. Nous sommes vivants. Gloire à l'Ukraine ! »
+[162.89s - 168.89s] | SPEAKER_17   | Les températures en Ukraine avoisinent les 0 degrés. L'offensive russe vise aussi à saper le moral de la population.
+[169.53s - 174.97s] | SPEAKER_17   | Le président Zelensky accuse Moscou d'avoir frappé avec des bombes à sous-munitions, compliquant les réparations.
+[174.97s - 179.47s] | SPEAKER_17   | et demandent encore à ses alliés des systèmes de défense aérienne dès maintenant.
+[180.37s - 184.43s] | SPEAKER_17   | En visite au Kazakhstan, Vladimir Poutine a précisé que près de 200 drones et missiles
+[184.43s - 186.93s] | SPEAKER_17   | avaient été utilisés dans cette nouvelle série de frappes.
+[187.17s - 189.11s] | SPEAKER_20   | Nous avons touché 17 cibles.
+[190.76s - 194.88s] | SPEAKER_20   | Il s'agit d'installations militaires, d'installations de l'industrie de la défense
+[194.88s - 196.92s] | SPEAKER_20   | et de leurs systèmes de soutien.
+[198.10s - 202.12s] | SPEAKER_20   | Je le répète une fois de plus, ces frappes de notre part étaient une réponse
+[202.12s - 207.10s] | SPEAKER_20   | aux attaques continues sur notre territoire par des missiles ATA-CMS américains.
+[208.14s - 211.76s] | SPEAKER_17   | La Russie avait annoncé mardi une réponse à deux nouvelles frappes ukrainiennes
+[211.76s - 215.06s] | SPEAKER_17   | réalisées à l'aide de missiles américains longue portée contre son territoire.
+[215.54s - 220.18s] | SPEAKER_17   | Le chef du Kremlin menace aussi de tester une fois encore le missile balistique Oreshnik,
+[220.50s - 226.22s] | SPEAKER_17   | comme la semaine dernière, un missile hypersonique capable de frapper partout en Europe et même au-delà.
+[227.74s - 232.00s] | SPEAKER_21   | Et près de trois ans après le début de cette guerre, la Russie multiplie les campagnes de recrutement
+[232.00s - 237.22s] | SPEAKER_21   | Pour convaincre ceux qui hésitent encore, l'état-major a décidé de doubler le salaire des soldats.
+[237.46s - 242.88s] | SPEAKER_21   | Au total, un nouvel engagé se voit promettre pour un an au moins l'équivalent de 52 000 euros.
+[243.04s - 245.26s] | SPEAKER_21   | C'est six fois plus que le salaire moyen en Russie.
+[245.64s - 246.84s] | SPEAKER_21   | Reportage d'Anne Poncinet.
+[247.71s - 250.53s] | SPEAKER_16   | Dans ce bus, l'armée recrute des combattants.
+[251.05s - 253.59s] | SPEAKER_16   | La maire Patrite Appel proclame cette inscription.
+[254.47s - 256.81s] | SPEAKER_16   | Nous allons pouvoir assister aux entretiens.
+[257.53s - 260.49s] | SPEAKER_16   | Le bus va de village en village dans la région de Belgorod.
+[260.49s - 265.37s] | SPEAKER_16   | Le premier candidat travaille à l'école voisine de Krugloyer, 1000 habitants.
+[266.13s - 272.06s] | SPEAKER_04   | Chaque jour, Belgorod est frappé. Qu'est-ce qu'il faut de plus ?
+[273.54s - 276.19s] | SPEAKER_16   | Mais d'autres arguments lui sont aussi présentés.
+[278.49s - 283.13s] | SPEAKER_03   | Pour vos enfants, c'est un bon futur. Ils pourront aller dans les meilleures écoles et dans les meilleures facs gratuitement.
+[283.87s - 285.43s] | SPEAKER_16   | Vous gagnez combien ?
+[285.43s - 285.97s] | SPEAKER_03   | 200 euros.
+[286.79s - 292.97s] | SPEAKER_16   | Avec ce contrat, il gagnera chaque mois 10 fois plus pour un engagement d'un an dans la zone de conflit.
+[293.99s - 295.01s] | SPEAKER_08   | C'est pour les enfants.
+[296.27s - 300.91s] | SPEAKER_16   | Les sommes ont de quoi faire tourner la tête, mais pas celle du livreur au magasin voisin.
+[301.07s - 303.21s] | SPEAKER_16   | Lui vient de finir son service militaire.
+[304.03s - 304.89s] | SPEAKER_20   | Même pour 5 millions.
+[305.59s - 306.15s] | SPEAKER_16   | Pourquoi ?
+[306.15s - 308.67s] | SPEAKER_20   | Je ne veux pas, j'aspire à une vie civile, à la paix.
+[310.18s - 315.50s] | SPEAKER_16   | En plus de ses salaires attractifs, Belgorod offre une prime d'engagement de 30 000 euros,
+[315.50s - 317.00s] | SPEAKER_16   | affichés partout en ville.
+[317.88s - 320.74s] | SPEAKER_16   | Le militaire de service, dans ce deuxième point de recrutement,
+[321.22s - 322.80s] | SPEAKER_16   | affirme lui que l'argent ne fait pas tout.
+[324.58s - 326.48s] | SPEAKER_05   | Ces temps-ci, les gens viennent en masse
+[326.48s - 329.54s] | SPEAKER_05   | parce qu'ils voient la situation tactique sur le terrain
+[329.54s - 330.90s] | SPEAKER_05   | et que nos gars avancent.
+[331.90s - 332.48s] | SPEAKER_05   | Ils progressent bien.
+[334.56s - 337.40s] | SPEAKER_16   | Malgré tout, les régions russes rivalisent d'incitation.
+[337.98s - 339.14s] | SPEAKER_16   | A Moscou, dans le métro,
+[339.14s - 342.82s] | SPEAKER_16   | ces publicités annoncent 50 000 euros pour un an de contrat,
+[342.82s - 346.92s] | SPEAKER_16   | près de 10 ans de salaire moyen des régions les plus pauvres de Russie.
+[349.46s - 355.26s] | SPEAKER_16   | Pour attirer les recrues, certaines unités militaires proposent non pas des primes, mais des engagements courts.
+[356.69s - 359.83s] | SPEAKER_16   | C'est le cas ici à l'université des forces spéciales russes.
+[360.05s - 363.75s] | SPEAKER_16   | Les candidats viennent de partout, de Sibérie, de Moscou ou d'Extrême-Orient.
+[364.13s - 366.05s] | SPEAKER_03   | C'est l'élite ici, les spécnazes.
+[366.05s - 373.99s] | SPEAKER_03   | En avant, talons pointes, marge de combat, ne vous dépêchez pas, cible.
+[375.19s - 379.09s] | SPEAKER_16   | Ce centre de formation est situé en Tchétchénie, une république russe.
+[379.55s - 386.65s] | SPEAKER_16   | 15 jours de formation ici, puis 15 jours dans le Donbass avant de servir dans le bataillon Ahmad au sein de l'armée russe.
+[387.13s - 392.99s] | SPEAKER_16   | 20 000 personnes sont passées ici depuis le début de l'offensive en Ukraine, de tous âges et de toutes professions.
+[393.77s - 394.19s] | SPEAKER_21   | C'est dur ?
+[394.83s - 396.21s] | SPEAKER_05   | Plus maintenant, mais au début, oui.
+[397.62s - 403.14s] | SPEAKER_05   | L'entraînement, c'est pas compliqué. L'important, c'est la force physique et morale. C'est la troisième fois que je passe ici.
+[404.02s - 409.08s] | SPEAKER_16   | Car ceux qui s'engagent ici signent pour 4 mois, contre un an avec l'armée directement.
+[409.62s - 413.26s] | SPEAKER_16   | Des contrats renouvelables qui aident à franchir le pas plus facilement.
+[414.83s - 421.77s] | SPEAKER_20   | Tu fais tes 4 mois, tu remplis ta mission, après tu reviens, tu te reposes, tu reprends des forces, et après si tu veux, tu repars à nouveau.
+[424.77s - 433.00s] | SPEAKER_16   | Avant le début d'éventuelles négociations avec la nouvelle administration Trump, qui pourrait geler la ligne de front,
+[433.00s - 437.02s] | SPEAKER_16   | La Russie a besoin d'hommes pour pousser son avantage sur le terrain.
+[437.60s - 443.36s] | SPEAKER_21   | Au Liban, le retour des déplacés se poursuit au deuxième jour du cessez-le-feu entre le Hezbollah et Israël.
+[443.84s - 449.50s] | SPEAKER_21   | Des dizaines de milliers de familles retournent progressivement dans les quartiers ou les villages dévastés par les bombardements.
+[449.92s - 453.74s] | SPEAKER_21   | De Beyrouth à Baalbek, dans l'Abeka, en passant par le sud du Liban.
+[454.48s - 460.46s] | SPEAKER_21   | En Syrie, pays voisin du Liban, des combats entre l'armée et des djihadistes montrent que le pays est loin d'être apaisé,
+[460.46s - 462.08s] | SPEAKER_21   | que la guerre civile n'est pas terminée.
+[462.50s - 465.24s] | SPEAKER_21   | Plus de 200 soldats syriens et combattants islamistes
+[465.24s - 468.16s] | SPEAKER_21   | ont été tués dans de violents affrontements dans la région d'Alep.
+[468.38s - 471.48s] | SPEAKER_21   | Le groupe djihadiste Hayat Tahrir al-Sham et ses alliés
+[471.48s - 476.14s] | SPEAKER_21   | auraient coupé la route vitale reliant la capitale d'Amas à Alep.
+[476.76s - 480.00s] | SPEAKER_21   | Les États-Unis annoncent une nouvelle série de mesures
+[480.00s - 484.06s] | SPEAKER_21   | à l'encontre de dignitaires vénézuéliens accusés d'avoir participé à la répression
+[484.06s - 487.62s] | SPEAKER_21   | qui avait suivi la réélection contestée en juillet dernier de Nicolas Maduro.
+[487.62s - 495.76s] | SPEAKER_21   | Le président vénézuélien dénonce des sanctions ridicules. On va voir quelles sont ces sanctions avec Fanny Chauvin, notre correspondante en direct de New York.
+[495.82s - 500.62s] | SPEAKER_21   | Bonjour Fanny. Quelles sont donc ces mesures de rétorsion et qui visent-elles au juste ?
+[503.66s - 512.98s] | SPEAKER_09   | Eh bien ces sanctions visent principalement la garde rapprochée de Nicolas Maduro et plus exactement les chefs des services de police, de la garde nationale
+[512.98s - 522.34s] | SPEAKER_09   | ou encore des services de renseignement, ceux qui sont responsables des arrestations massives des opposants politiques au président vénézuélien.
+[522.42s - 528.68s] | SPEAKER_09   | Alors la Maison-Blanche impose des sanctions financières, notamment le gel des avoirs aux Etats-Unis
+[528.68s - 533.68s] | SPEAKER_09   | et leur impose aussi des restrictions de visa pour les empêcher de voyager.
+[533.84s - 542.40s] | SPEAKER_09   | Mais Joe Biden ne touche pas aux exportations de pétrole vénézuélien, la principale ressource économique du pays et du pouvoir.
+[542.40s - 546.70s] | SPEAKER_09   | Il faut dire que des entreprises américaines continuent d'en acheter.
+[546.90s - 556.16s] | SPEAKER_09   | Alors ce sont des mesures ciblées qui visent notamment à briser les rangs autour du président vénézuélien pour qu'il se retrouve isolé.
+[556.26s - 563.40s] | SPEAKER_09   | Washington qui a reconnu son opposant politique, Edmundo González, comme le vainqueur de la dernière élection présidentielle.
+[564.30s - 567.40s] | SPEAKER_09   | Mais pas de quoi faire trembler Nicolas Maduro pour Caracas.
+[567.40s - 576.18s] | SPEAKER_09   | Caracas, je cite ces mesures, sont un acte désespéré d'un gouvernement qui cherche à cacher son échec électoral.
+[576.50s - 581.54s] | SPEAKER_09   | Une référence à la victoire de Donald Trump à la dernière élection présidentielle américaine.
+[581.74s - 586.26s] | SPEAKER_09   | Mais Nicolas Maduro ne pourra pas plus compter sur le républicain.
+[586.26s - 593.72s] | SPEAKER_09   | Pendant son premier mandat, Donald Trump avait mené une campagne de pression maximale contre le Venezuela
+[593.72s - 598.80s] | SPEAKER_09   | avec des sanctions radicales et déjà la reconnaissance d'un gouvernement parallèle.
+[599.28s - 601.54s] | SPEAKER_21   | Fanny Chauvin en direct de New York pour TV5Monde.
+[601.60s - 603.00s] | SPEAKER_21   | Merci Fanny pour ces précisions.
+[603.64s - 607.36s] | SPEAKER_21   | En Ouganda, les pluies torrentielles ont provoqué des glissements de terrain meurtris
+[607.36s - 609.38s] | SPEAKER_21   | dans plusieurs villages de l'est du pays.
+[609.96s - 611.50s] | SPEAKER_21   | Il y a au moins 15 morts.
+[611.70s - 613.98s] | SPEAKER_21   | Un bilan qui risque de s'alourdir ces prochaines heures.
+[614.22s - 617.98s] | SPEAKER_21   | 113 personnes sont portées disparues selon la police ougandaise.
+[618.32s - 623.70s] | SPEAKER_21   | L'annonce du projet avait provoqué il y a quelques mois l'indignation des défenseurs de l'environnement.
+[623.72s - 629.72s] | SPEAKER_21   | La Norvège est sommée d'expliquer devant la justice sa décision d'ouvrir ses fonds sous-marins à la prospection minière.
+[630.02s - 632.02s] | SPEAKER_21   | La première journée d'audience vient de se terminer.
+[633.08s - 636.62s] | SPEAKER_21   | WWF qui a initié les poursuites se dit très optimiste pour la suite.
+[637.02s - 638.12s] | SPEAKER_21   | Le récit de Luna Guepado.
+[639.36s - 643.50s] | SPEAKER_11   | C'est un trésor de la nature qu'on ne se lasse pas de regarder.
+[644.84s - 647.56s] | SPEAKER_11   | Mais comme tous les trésors, il est très convoité.
+[648.22s - 653.58s] | SPEAKER_11   | L'objet de tous les désirs se trouve précisément ici, dans les profondeurs inexplorées de l'Arctique.
+[653.58s - 656.92s] | SPEAKER_11   | et il intéresse particulièrement le gouvernement norvégien.
+[657.28s - 662.22s] | SPEAKER_15   | Le gouvernement norvégien veut extraire du minerai de ses fonds marins
+[662.22s - 665.14s] | SPEAKER_15   | qui pourraient être utilisés dans la fabrication de batteries
+[665.14s - 667.90s] | SPEAKER_15   | et d'autres énergies renouvelables qui en sont dépendantes.
+[668.60s - 671.68s] | SPEAKER_15   | Il est vrai que nous avons besoin de ces minerais pour la transition écologique,
+[672.22s - 673.56s] | SPEAKER_15   | mais nous en avons besoin maintenant.
+[673.94s - 676.82s] | SPEAKER_15   | Or, leur extraction dans les projections les plus optimistes
+[676.82s - 680.42s] | SPEAKER_15   | ne serait possible que dans 25 à 30 ans.
+[681.42s - 685.72s] | SPEAKER_11   | En janvier dernier, le Parlement norvégien a en effet donné son feu vert préalable
+[685.72s - 689.58s] | SPEAKER_11   | à l'ouverture d'une partie de ses fonds marins à la prospection minière.
+[690.66s - 697.92s] | SPEAKER_11   | Une partie de plus de 280 000 km2 au total, située entre la mer de Barents et l'archipel du Svalbard.
+[697.92s - 701.74s] | SPEAKER_11   | C'est l'équivalent de 70% de la superficie de la Norvège.
+[702.22s - 705.92s] | SPEAKER_11   | Scientifiques, Etats et ONG dénoncent un scandale sans précédent.
+[705.92s - 712.92s] | SPEAKER_15   | « Cela aurait des conséquences irréversibles et dévastatrices parce que ces espèces sous-marines
+[712.92s - 717.78s] | SPEAKER_15   | vivent dans des conditions extrêmes, n'ont jamais été exposées à une activité humaine. Elles
+[717.78s - 722.90s] | SPEAKER_15   | vivent, par exemple, dans l'obscurité la plus totale. Or, cette exploitation provoquera du
+[722.90s - 730.04s] | SPEAKER_11   | bruit et de la lumière et cela détruira leur habitat naturel. » Fait rare, le Royaume
+[730.04s - 737.28s] | SPEAKER_11   | Scandinave était assigné ce jeudi par l'ONG WWF devant le tribunal d'Oslo. Sans discuter du bien
+[737.28s - 742.34s] | SPEAKER_11   | fondé du projet, ce procès vise à évaluer la légalité de l'étude d'impact environnemental
+[742.34s - 749.00s] | SPEAKER_11   | menée par le gouvernement norvégien. Selon WWF, elle ne répond pas aux critères fixés par la loi.
+[749.00s - 755.16s] | SPEAKER_15   | Lorsque vous ouvrez un nouveau site d'exploitation, la loi norvégienne exige
+[755.16s - 760.32s] | SPEAKER_15   | qu'une étude de l'impact environnemental soit faite au préalable. Or, nous n'avons
+[760.32s - 767.40s] | SPEAKER_15   | aucune connaissance de l'écosystème de ces grands fonds marins. Tantôt championne de la protection
+[767.40s - 772.20s] | SPEAKER_11   | environnementale, tantôt pointée du doigt pour le développement de ses activités fossiles offshore,
+[772.20s - 776.96s] | SPEAKER_11   | la Norvège semble jouer sur deux tableaux. Avec cette prospection minière, en effet,
+[776.96s - 782.10s] | SPEAKER_11   | la Norvège pourrait devenir à terme l'un des premiers États au monde à explorer les fonds
+[782.10s - 787.98s] | SPEAKER_11   | marins un comble pour le pays qui aime se présenter comme le bon élève en matière de sauvegarde de la
+[787.98s - 793.70s] | SPEAKER_21   | planète la colère des agriculteurs français à présent avec des nouvelles opérations coup de
+[793.70s - 798.20s] | SPEAKER_21   | poing des tonnes de fumier ont été déposés ce matin devant la préfecture de nice et à paris
+[798.20s - 804.50s] | SPEAKER_21   | un mur a été érigé devant l'institut national de la recherche agronomique reportage de johan van
+[804.50s - 810.78s] | SPEAKER_14   | hove ils sont arrivés avec des parpaings très tôt ce matin en plein centre de paris plus d'une
+[810.78s - 814.80s] | SPEAKER_14   | Une centaine d'agriculteurs ont érigé un mur pour bloquer l'entrée de l'INRAE,
+[815.16s - 819.72s] | SPEAKER_14   | l'Institut National de la Recherche pour l'Agriculture, l'Alimentation et l'Environnement.
+[820.34s - 824.24s] | SPEAKER_21   | Je vois rien venir depuis 20 ans ! Elle sert à rien l'INRAE !
+[824.24s - 828.90s] | SPEAKER_19   | S'il y a quelqu'un qui pond des règles et des règles et des sur-règles et qui les sur-transpose,
+[829.36s - 832.90s] | SPEAKER_19   | c'est bien l'initiative de chercheurs et de chercheurs qui trahissent pour le gouvernement comme l'INRAE.
+[832.90s - 844.60s] | SPEAKER_14   | À quelques kilomètres de là, un autre mur, mais cette fois-ci de carton, a été monté symboliquement devant l'ANSES, à Maison Alfort, l'Agence nationale de sécurité sanitaire.
+[845.46s - 850.56s] | SPEAKER_05   | On invite l'ANSES à déménager à Bruxelles pour qu'ils nous fassent les mêmes normes que les autres pays européens.
+[850.96s - 854.98s] | SPEAKER_14   | Car les agriculteurs réclament une égalité de traitement pour tous les pays européens.
+[855.50s - 862.18s] | SPEAKER_18   | Pourquoi nous, on applique des normes plus restrictives que nos voisins, nos propres voisins italiens ? C'est incompréhensible pour nous.
+[862.70s - 867.38s] | SPEAKER_14   | Aujourd'hui, ils ciblent les établissements publics, mais ils n'ont pas l'intention de s'arrêter là.
+[867.88s - 870.12s] | SPEAKER_12   | On est prêt à aller beaucoup plus loin qu'aujourd'hui,
+[870.22s - 872.42s] | SPEAKER_12   | parce qu'il y a déjà des ordres de mobilisation qui sont lancés
+[872.42s - 874.56s] | SPEAKER_12   | et des actions qui vont être menées dans les jours à venir.
+[874.82s - 876.62s] | SPEAKER_00   | Là, aujourd'hui, on est à l'acte 2.
+[877.68s - 881.06s] | SPEAKER_00   | Il y aura vraisemblablement un acte 3 dans les prochaines semaines à venir,
+[881.46s - 882.90s] | SPEAKER_00   | aussi bien en région que sur le plan national.
+[883.72s - 886.34s] | SPEAKER_14   | Ailleurs en France, d'autres manifestations ont eu lieu,
+[886.78s - 888.44s] | SPEAKER_14   | comme à Nice, devant la préfecture.
+[888.86s - 891.66s] | SPEAKER_14   | Plus d'une centaine d'agriculteurs se sont aussi mobilisés.
+[892.18s - 898.14s] | SPEAKER_14   | Ils ont déversé de la laine et du fumier pour protester contre le projet de libre-échange avec l'Amérique du Sud.
+[899.20s - 901.72s] | SPEAKER_21   | Vous regardez 64 minutes, place à la ligne francophone.
+[906.83s - 909.91s] | SPEAKER_21   | L'eau en bouteille coûtera-t-elle bientôt plus cher aux Français ?
+[909.91s - 915.93s] | SPEAKER_21   | Les sénateurs ont en tout cas voté une forte augmentation de 5,5% de la TVA qui passerait donc à 20%.
+[915.93s - 919.79s] | SPEAKER_21   | Objectif affiché, inciter les consommateurs à boire de l'eau du robinet.
+[920.21s - 924.29s] | SPEAKER_21   | Quel impact sur les prix ? On essaie de voir cela avec ce reportage de Victor Frédéric.
+[924.95s - 930.07s] | SPEAKER_04   | Le prix des bouteilles d'eau en plastique bientôt plus cher, alourdi par une augmentation de TVA.
+[930.81s - 935.19s] | SPEAKER_04   | La mesure votée au Sénat cette nuit divise ses consommateurs rencontrés ce matin.
+[936.19s - 941.91s] | SPEAKER_06   | Oui, c'est toujours le même problème. On subit les augmentations sans pouvoir rien faire.
+[942.11s - 945.75s] | SPEAKER_08   | Je m'arrêterai. Non, je vais boire de l'eau du robinet.
+[946.01s - 948.81s] | SPEAKER_08   | Il y a autant de risques à boire de l'eau du robinet que de l'eau en bouteille.
+[949.21s - 953.21s] | SPEAKER_08   | Donc l'eau du robinet, au moins, je ne la paye pas aussi cher.
+[953.21s - 961.19s] | SPEAKER_04   | En passant la TVA de 5,5% à 20%, le prix d'une bouteille à 60 centimes par exemple coûtera 68 centimes d'euros.
+[961.81s - 966.01s] | SPEAKER_04   | Une hausse légère, mais peut-être suffisante pour détourner une partie des clients.
+[967.45s - 970.45s] | SPEAKER_03   | Le premier réflexe du consommateur, ça va être de regarder les prix.
+[971.01s - 975.69s] | SPEAKER_03   | Donc tout ce qui est entrée de gamme et cœur de gamme, ce sera plus difficile pour ces marques
+[975.69s - 980.41s] | SPEAKER_03   | parce que les consommateurs pourraient s'en détourner et changer leur comportement d'achat.
+[980.41s - 984.85s] | SPEAKER_04   | Avec cette mesure, le Sénat espère encourager les Français à préférer l'eau du robinet,
+[985.33s - 988.49s] | SPEAKER_04   | après plusieurs scandales ayant touché les producteurs d'eau en bouteille.
+[988.99s - 994.39s] | SPEAKER_04   | Cette année, Nestlé Waters, par exemple, a dû détruire des lots d'eau contaminés aux matières fécales
+[994.39s - 998.21s] | SPEAKER_04   | et a même écopé d'une amende de 2 millions d'euros pour des traitements interdits.
+[999.53s - 1004.83s] | SPEAKER_04   | Cette hausse de TVA doit aussi permettre de diminuer l'utilisation de plastique à usage unique,
+[1005.33s - 1008.19s] | SPEAKER_04   | une démarche indispensable pour les défenseurs de l'environnement.
+[1009.71s - 1014.09s] | SPEAKER_08   | Le plastique cause une pollution beaucoup trop importante
+[1014.09s - 1020.53s] | SPEAKER_08   | qui a des impacts sur le climat, sur les écosystèmes et aussi sur le corps humain.
+[1020.99s - 1025.81s] | SPEAKER_04   | Si cette mesure est validée, elle pourrait rapporter à l'État jusqu'à 300 millions d'euros par an.
+[1027.41s - 1031.67s] | SPEAKER_21   | Partons à présent à Cuba, dans les Caraïbes, pour évoquer l'industrie sucrière
+[1031.67s - 1033.01s] | SPEAKER_21   | qui n'est plus que l'ombre d'elle-même.
+[1033.01s - 1038.89s] | SPEAKER_21   | Le sucre de canne représentait 80% des exportations de l'île cubaine à l'époque soviétique.
+[1038.89s - 1043.39s] | SPEAKER_21   | Alors pourquoi un tel effondrement des précisions signées ou mises à l'eau ?
+[1043.39s - 1048.41s] | SPEAKER_00   | On se tourne les pouces, comme on dit vulgairement.
+[1049.83s - 1052.45s] | SPEAKER_02   | On n'a pas de travail, on est comme paralysés.
+[1053.97s - 1058.05s] | SPEAKER_13   | Ils symbolisaient l'indépendance, la révolution et le productivisme.
+[1058.55s - 1062.57s] | SPEAKER_13   | Les Guarijos, coupeurs de cannes, ne sont aujourd'hui plus que l'ombre d'eux-mêmes.
+[1063.21s - 1065.73s] | SPEAKER_13   | Dans cette coopérative, le sucre a un goût amer.
+[1068.95s - 1076.78s] | SPEAKER_03   | C'est la pire période de l'histoire. On se sacrifie pour produire du sucre.
+[1077.46s - 1083.20s] | SPEAKER_13   | À Cuba, l'or blanc a longtemps coulé à flot. Des millions de tonnes étaient produites chaque année.
+[1083.80s - 1087.18s] | SPEAKER_13   | En 2025, le pays s'attend à n'en produire que 300 000.
+[1087.54s - 1091.84s] | SPEAKER_13   | Face à ce déclin sans précédent, le vice-président avoue son impuissance.
+[1095.15s - 1099.25s] | SPEAKER_22   | Nous avons de moins en moins de cannes. De plus en plus de sucreries sont à l'arrêt.
+[1099.25s - 1103.55s] | SPEAKER_22   | Et même cette récolte que nous allons produire pour la consommation est insuffisante.
+[1104.51s - 1106.67s] | SPEAKER_22   | Nous ne satisfaisons pas la demande du pays.
+[1108.60s - 1113.88s] | SPEAKER_13   | Des 156 usines existantes en 2002, seule une quarantaine est encore en activité.
+[1114.32s - 1117.54s] | SPEAKER_13   | Quand elles n'ont pas été démantelées, les installations tournent à peine.
+[1117.98s - 1122.42s] | SPEAKER_13   | Les usines en ruine hantent les campagnes cubaines comme les fantômes d'un passé glorieux.
+[1124.84s - 1126.86s] | SPEAKER_02   | Après la fermeture, tout s'est arrêté.
+[1126.86s - 1131.14s] | SPEAKER_02   | Avant, la vie était différente. Il y avait du sucre, il y avait tout.
+[1135.18s - 1139.62s] | SPEAKER_13   | Jusqu'en 1960, les États-Unis étaient le principal client de l'île.
+[1139.86s - 1144.64s] | SPEAKER_13   | Mais en 1961, Fidel Castro inaugure lui-même la première récolte du peuple.
+[1145.08s - 1147.52s] | SPEAKER_13   | Il décide de nationaliser l'industrie sucrière.
+[1147.96s - 1153.10s] | SPEAKER_13   | John F. Kennedy cesse toute importation, objectif mettre à genoux l'économie cubaine.
+[1153.48s - 1157.08s] | SPEAKER_13   | Les Soviétiques offrent alors d'acheter des millions de tonnes de sucre
+[1157.08s - 1160.68s] | SPEAKER_13   | en échange de pétrole et d'une présence stratégique dans l'île.
+[1161.14s - 1163.08s] | SPEAKER_13   | C'est le début de l'âge d'or de la Cagna.
+[1163.44s - 1167.06s] | SPEAKER_13   | Le sucre de canne représente 80% des exportations de l'île.
+[1167.48s - 1171.88s] | SPEAKER_13   | Durant des décennies, Cuba est le principal exportateur de sucre dans le monde.
+[1173.28s - 1177.30s] | SPEAKER_13   | Mais le rêve tourne au cauchemar à la chute de l'URSS en 1991.
+[1177.82s - 1181.24s] | SPEAKER_13   | Pénurie de carburant, d'engrais, de machines et de main-d'oeuvre,
+[1181.58s - 1184.96s] | SPEAKER_13   | aujourd'hui le sucre pèserait à peine 10% des exportations,
+[1184.96s - 1187.90s] | SPEAKER_13   | devenu si rare qu'il s'échange sur le marché noir
+[1187.90s - 1190.10s] | SPEAKER_13   | et que Cuba en importe même de France.
+[1190.50s - 1192.10s] | SPEAKER_13   | L'ancien grenier du monde est vide.
+[1193.44s - 1197.92s] | SPEAKER_21   | Le fabuleux destin de Jalifa, c'est le titre du film de la réalisatrice Michelle Dian,
+[1198.38s - 1201.58s] | SPEAKER_21   | une fiction qui s'empare d'une réalité toujours présente au Togo,
+[1201.72s - 1203.38s] | SPEAKER_21   | le mariage forcé des jeunes femmes.
+[1203.82s - 1204.26s] | SPEAKER_21   | Reportage.
+[1207.21s - 1210.11s] | SPEAKER_06   | Dans ses yeux se lit encore une amertume.
+[1210.75s - 1214.57s] | SPEAKER_06   | Fridos, jeune femme de 24 ans, vit aujourd'hui au milieu de sa famille,
+[1214.97s - 1217.29s] | SPEAKER_06   | dans la ville de Sokode, dans le centre du Togo.
+[1217.87s - 1220.89s] | SPEAKER_06   | Il y a deux ans, elle a été mariée par ses parents à un homme.
+[1221.63s - 1225.81s] | SPEAKER_06   | Aujourd'hui, elle est célibataire, mais avec un enfant qu'elle dit assumer toute seule.
+[1226.53s - 1230.85s] | SPEAKER_24   | Aujourd'hui, c'est tout mon père. Il m'insulte à cause de ça.
+[1231.15s - 1238.11s] | SPEAKER_24   | Mais je n'ai pas le choix parce qu'aujourd'hui, aucune femme ne veut pas se marier ou se divorcer.
+[1238.49s - 1242.47s] | SPEAKER_24   | Donc c'est la situation et le mariage qui a mené tout ça.
+[1242.69s - 1246.53s] | SPEAKER_24   | Si j'étais chez l'homme que moi-même, j'ai choisi pour moi,
+[1246.53s - 1252.69s] | SPEAKER_24   | Même tout allait mal. Je ne sais pas comment jurer tout ça. C'est un grand plaisir pour moi.
+[1254.94s - 1262.30s] | SPEAKER_06   | Esther et Carlos sont deux jeunes acteurs d'un film togolais de fiction de la réalisatrice Michelle Diane qui dénonce le mariage forcé.
+[1262.82s - 1267.04s] | SPEAKER_06   | L'actrice principale, Esther, 19 ans, reste marquée par son personnage.
+[1267.99s - 1274.01s] | SPEAKER_10   | Je sens vraiment de la douleur pour toi parce qu'en incarnant ce rôle, moi-même je n'étais pas...
+[1274.01s - 1279.66s] | SPEAKER_00   | Toi, la personne la plus heureuse.
+[1279.66s - 1282.00s] | SPEAKER_10   | Vous devez bien vous occuper de votre mari.
+[1285.47s - 1292.29s] | SPEAKER_10   | J'ai connu des amis qui étaient forcés à se marier à des hommes sans leur consentement.
+[1292.69s - 1301.43s] | SPEAKER_10   | Ce film redonne espoir à des jeunes filles comme toi à continuer à se battre pour leur liberté et pour leur avenir.
+[1302.01s - 1307.07s] | SPEAKER_06   | Au Togo, le mariage forcé est interdit par la loi, tout comme le mariage de mineurs de moins de 18 ans.
+[1308.08s - 1314.52s] | SPEAKER_06   | Au cœur de l'OME, le centre Kékéli, une association d'aide aux enfants et aux jeunes femmes victimes de violences ou de traites,
+[1314.90s - 1320.32s] | SPEAKER_06   | accueille parfois des jeunes filles qui ont subi le mariage forcé, même si en ce moment, le centre n'en héberge pas.
+[1320.32s - 1329.18s] | SPEAKER_01   | Pour nous, quand on parle de mariage forcé, de mariage précoce, c'est le fait de donner une personne un mariage contre son consentement.
+[1329.18s - 1338.20s] | SPEAKER_01   | Il peut s'agir d'un enfant ou d'une personne adulte. Elles sont dans un environnement où elles ont été forcées à prendre pour époux un mari.
+[1338.72s - 1346.40s] | SPEAKER_01   | Et en même temps, cet environnement la constitue le danger. La famille peut lui dire « si tu ne le maries pas, tu seras réunie de la famille ».
+[1346.40s - 1351.48s] | SPEAKER_06   | Selon le centre Kekeli, les phénomènes du mariage précoce et du mariage forcé ont diminué au Togo.
+[1351.76s - 1354.78s] | SPEAKER_06   | Mais il reste une réalité pour de nombreuses jeunes filles et jeunes femmes.
+[1355.92s - 1358.04s] | SPEAKER_21   | L'actualité économique avec Florent Krapseg.
+[1371.94s - 1375.04s] | SPEAKER_22   | Le journal de l'économie sur TV5Monde, bienvenue à tous.
+[1375.44s - 1377.14s] | SPEAKER_22   | C'est une visite d'Etat.
+[1377.46s - 1382.52s] | SPEAKER_22   | Le président du pays le plus peuplé d'Afrique est donc reçu avec tous les honneurs ce jeudi à Paris.
+[1382.92s - 1388.30s] | SPEAKER_22   | Après une cérémonie dans la cour de l'hôtel Les Invalides, le président du Nigeria s'est rendu au palais de l'Elysée.
+[1388.88s - 1393.16s] | SPEAKER_22   | C'est la première visite d'un président nigérian depuis 24 ans.
+[1393.40s - 1399.92s] | SPEAKER_22   | Bola Tinubu et Emmanuel Macron ont coprésidé une réunion regroupant des entrepreneurs des deux pays.
+[1399.92s - 1412.54s] | SPEAKER_22   | Des gros contrats devraient être annoncés. Outre le pétrole, Paris et Abuja comptent développer la coopération dans d'autres secteurs comme l'agroalimentaire et les nouvelles technologies notamment.
+[1414.14s - 1422.98s] | SPEAKER_22   | Quel est l'état de l'économie russe ? Même si Moscou partage de moins en moins de données sur ses finances, certains signaux laissent passer quelques indices.
+[1422.98s - 1426.30s] | SPEAKER_22   | comme par exemple, il y a quelques heures, l'effondrement du rouble.
+[1426.62s - 1429.94s] | SPEAKER_22   | Suite à l'imposition par les États-Unis de nouvelles sanctions,
+[1430.58s - 1435.64s] | SPEAKER_22   | la monnaie russe a perdu plus de la moitié de sa valeur par rapport au dollar américain.
+[1435.78s - 1439.90s] | SPEAKER_22   | Un rouble s'échange aujourd'hui contre 0,009 dollars.
+[1440.66s - 1444.98s] | SPEAKER_22   | Les autorités russes affirment que l'économie résiste plutôt bien aux sanctions occidentales
+[1444.98s - 1448.98s] | SPEAKER_22   | depuis le début du conflit en Ukraine, mais dans les supermarchés, par exemple,
+[1449.44s - 1452.14s] | SPEAKER_22   | lorsque l'on observe de près les prix et leur progression,
+[1452.14s - 1460.60s] | SPEAKER_22   | On peut se dire que l'inflation devient un sujet. Selon les chiffres officiels, la hausse des prix serait de 9%.
+[1460.60s - 1465.34s] | SPEAKER_22   | Mais d'après plusieurs médias et instituts indépendants, la réalité serait tout autre.
+[1465.82s - 1472.40s] | SPEAKER_22   | Deux exemples concrets. Le prix d'un kilo de pommes de terre a augmenté de 73% depuis le début de l'année.
+[1472.90s - 1476.16s] | SPEAKER_22   | Grosse augmentation également pour le beurre, dont le prix a doublé.
+[1476.64s - 1480.26s] | SPEAKER_22   | Et il en va de même pour le pain, la viande et le poisson.
+[1480.76s - 1491.82s] | SPEAKER_22   | Outre les sanctions, la limitation des importations, explique CEOS, ainsi que l'économie de guerre, 40% du budget de la Russie est consacré au secteur de l'armement.
+[1493.06s - 1495.04s] | SPEAKER_22   | Nous terminons avec une nouvelle tendance.
+[1495.34s - 1499.28s] | SPEAKER_22   | Les groupes de luxe se lancent à fond dans le sport.
+[1499.28s - 1504.66s] | SPEAKER_22   | On croise depuis des années des grands noms de l'horlogerie sur des compétitions de tennis, de golf ou de voile.
+[1505.26s - 1508.20s] | SPEAKER_22   | Mais cette fois, le luxe semble investir tous les terrains.
+[1508.20s - 1517.28s] | SPEAKER_22   | Le leader mondial du secteur, LVMH, après avoir affiché son nom durant les Jeux Olympiques de Paris, a misé 150 millions sur la Formule 1
+[1517.28s - 1525.38s] | SPEAKER_22   | et vient d'entrer largement dans le capital d'un club de foot parisien, évoluant actuellement en deuxième division, le Paris FC.
+[1526.00s - 1530.52s] | SPEAKER_22   | Autre exemple frappant, Chanel va poser son logo sur une course d'aviron.
+[1530.98s - 1534.90s] | SPEAKER_22   | Pas n'importe laquelle, la classique rencontre annuelle entre Oxford et Cambridge.
+[1534.90s - 1538.50s] | SPEAKER_22   | Pourquoi cet intérêt du luxe pour le sport ?
+[1538.50s - 1539.28s] | SPEAKER_22   | Élément de réponse.
+[1539.76s - 1541.88s] | SPEAKER_07   | C'est une accélération dans le domaine du sport
+[1541.88s - 1546.00s] | SPEAKER_07   | qui permet au luxe, assez étrangement,
+[1546.48s - 1548.62s] | SPEAKER_07   | de retrouver une forme d'élitisme.
+[1549.22s - 1551.00s] | SPEAKER_07   | Non pas dans le type de sport,
+[1551.22s - 1556.92s] | SPEAKER_07   | mais c'est aussi parce que ça permet de faire venir les clients VIP dans les coulisses.
+[1557.34s - 1559.42s] | SPEAKER_07   | Les riches ne se ressemblent plus tous.
+[1560.16s - 1565.04s] | SPEAKER_07   | On avait affaire autrefois à une niche de personnes qui se ressemblaient un petit peu tous.
+[1565.98s - 1574.38s] | SPEAKER_07   | Aujourd'hui, le luxe s'étant globalisé, leur démographie, leur segmentation, comme on dit en marketing, a évolué également.
+[1575.18s - 1578.12s] | SPEAKER_07   | Et on n'a pas que des riches qui font de l'équitation et du polo.
+[1578.78s - 1582.06s] | SPEAKER_22   | C'est la fin de ce journal de l'économie. Merci de l'avoir suivi.

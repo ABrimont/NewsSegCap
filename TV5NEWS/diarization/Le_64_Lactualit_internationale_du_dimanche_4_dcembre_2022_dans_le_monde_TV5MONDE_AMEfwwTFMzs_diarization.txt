@@ -1,0 +1,330 @@
+INTERVALLE           | LOCUTEUR     | TEXTE
+----------------------------------------------------------------------------------------------------
+[000.00s - 003.78s] | SPEAKER_03   | Vous êtes bien sûr TV5MONDE, ravie de vous retrouver pour votre grand journal.
+[004.24s - 009.08s] | SPEAKER_03   | Un dimanche politique dans 64 minutes, qui sera le nouveau chef des Républicains ?
+[009.08s - 010.68s] | SPEAKER_03   | Le vote vient de s'achever.
+[011.20s - 014.54s] | SPEAKER_03   | Il y a aussi les déclarations rassurantes d'Emmanuel Macron sur l'électricité.
+[014.98s - 017.34s] | SPEAKER_03   | La réforme des retraites, c'est notre grand angle.
+[017.84s - 023.44s] | SPEAKER_03   | Du cinéma avec Les Pires, un premier film multi-récompensé à Cannes, au Festival d'Angoulême.
+[023.68s - 027.16s] | SPEAKER_03   | Il sort ce mercredi en salle, rencontre avec les réalisateurs.
+[027.70s - 029.22s] | SPEAKER_03   | Et enfin, la Coupe du monde de football.
+[029.60s - 031.94s] | SPEAKER_03   | La France se qualifie pour les quarts de finale.
+[032.30s - 034.38s] | SPEAKER_03   | Trois buts à un face à la Pologne.
+[034.74s - 038.28s] | SPEAKER_03   | Deux buts signés Kylian Mbappé et un but d'Olivier Giroud.
+[038.50s - 040.88s] | SPEAKER_03   | Sacré meilleur buteur de l'histoire des Bleus.
+[041.24s - 043.50s] | SPEAKER_03   | On y revient avec Lise Loretia, bien sûr.
+[053.32s - 055.40s] | SPEAKER_03   | Diversion tactique ou gestes politiques.
+[055.58s - 057.32s] | SPEAKER_03   | La police des mœurs est abolie en Iran.
+[057.52s - 060.70s] | SPEAKER_03   | La loi sur le port obligatoire du voile pourrait être modifiée.
+[060.70s - 064.06s] | SPEAKER_03   | Des annonces qui surviennent après trois mois de contestation.
+[064.06s - 067.82s] | SPEAKER_03   | À suivre la réaction de la réalisatrice iranienne, c'est Pide Farsi.
+[069.12s - 072.92s] | SPEAKER_03   | La guerre contre les gangs au Salvador, le président avait promis la manière forte.
+[073.08s - 076.32s] | SPEAKER_03   | Aujourd'hui, 10 000 soldats et policiers sont mobilisés.
+[076.74s - 078.56s] | SPEAKER_03   | Ils encerclent une ville entière.
+[079.30s - 081.04s] | SPEAKER_03   | Enfin, connaissez-vous les Bichnoï ?
+[081.04s - 085.44s] | SPEAKER_03   | Cette communauté indienne vit en communion avec la nature depuis le 15e siècle.
+[085.72s - 087.32s] | SPEAKER_03   | Et ça peut aller très loin, vous verrez.
+[087.70s - 093.24s] | SPEAKER_03   | La police des mœurs dissoute en Iran.
+[093.40s - 097.34s] | SPEAKER_03   | Après trois mois de contestation, voilà qui apparaît comme un geste envers les manifestants.
+[097.34s - 103.36s] | SPEAKER_03   | Le premier du genre, alors que la répression est féroce, est-ce que cela suffira à calmer la situation ?
+[103.36s - 105.64s] | SPEAKER_03   | Rien n'est moins sûr. Les précisions de Loubureau.
+[107.10s - 111.16s] | SPEAKER_14   | Une Iranienne embarquée manu militari dans un véhicule de police.
+[111.78s - 115.50s] | SPEAKER_14   | En Iran, tout le monde connaît ces brigades directement liées au régime.
+[116.02s - 120.06s] | SPEAKER_14   | On les appelle la police des mœurs, les sinistres Gajté Sherad.
+[120.62s - 127.72s] | SPEAKER_14   | Ces patrouilles, fondées en 2005 aux méthodes brutales, sont chargées de faire respecter le code de conduite islamique dans le pays.
+[128.46s - 132.62s] | SPEAKER_14   | Mettre trop de maquillage, découvrir ses cheveux, porter un pantalon serré,
+[133.06s - 137.40s] | SPEAKER_14   | pour les 40 millions de femmes d'Iran, ces pratiques sont passibles d'une peine de prison,
+[137.86s - 143.66s] | SPEAKER_14   | d'amende ou de coup de fouet depuis 1979 et l'instauration de la République islamique.
+[144.22s - 147.60s] | SPEAKER_14   | Mais officiellement, cette police n'existera bientôt plus.
+[148.24s - 151.64s] | SPEAKER_14   | C'est ce qui a été annoncé par le procureur général iranien ce dimanche,
+[151.64s - 153.98s] | SPEAKER_14   | sans en expliquer vraiment les contours.
+[154.52s - 157.10s] | SPEAKER_14   | L'annonce n'a pas été confirmée par le gouvernement,
+[157.10s - 163.88s] | SPEAKER_14   | mais le président el brahim rasi s'exprimait hier à la télévision les fondements républicains
+[163.88s - 170.44s] | SPEAKER_06   | et islamiques de l'iran sont ancrés dans la constitution mais il existe des méthodes de
+[170.44s - 178.34s] | SPEAKER_14   | mise en oeuvre de la constitution qui peuvent être infléchies ces déclarations arrive trois
+[178.34s - 183.48s] | SPEAKER_14   | mois après le début d'un mouvement de contestation inédit dans le pays ayant fait plus de 400 morts
+[183.48s - 188.82s] | SPEAKER_14   | selon les ONG iraniennes. Des manifestations débutaient justement après la mort de Massa
+[188.82s - 194.82s] | SPEAKER_14   | Amini, jeune kurde de 22 ans, arrêté par la police des mœurs pour n'avoir pas porté correctement son
+[194.82s - 203.18s] | SPEAKER_14   | hijab, puis passé à tabac. Dans le même temps, le procureur général a annoncé que le Parlement
+[203.18s - 208.22s] | SPEAKER_14   | et une autre instance dirigée par le président Ebrahim Raisi, travaillaient sur une modification
+[208.22s - 214.76s] | SPEAKER_14   | de la loi sur le port obligatoire du voile islamique de 1984. Là aussi, sans apporter
+[214.76s - 220.28s] | SPEAKER_14   | d'autres développements une manière de calmer la rue ou un réel infléchissement du régime des
+[220.28s - 227.55s] | SPEAKER_03   | mollins avec nous sur ce plateau c'est pidé farci bonsoir vous êtes réalisatrice iranienne alors vous
+[227.55s - 231.31s] | SPEAKER_03   | suivez de près ces événements est ce que vous avez été surprise par ces annonces est ce que
+[231.31s - 237.51s] | SPEAKER_04   | vous y croyez bonsoir surprise oui un petit peu mais est-ce que j'y crois non pas du tout parce
+[237.51s - 245.51s] | SPEAKER_04   | qu'en fait c'est une espèce de leur is ce que monsieur montazelli donc annoncé ce matin c'était
+[245.51s - 254.33s] | SPEAKER_04   | que je le cite en général le procureur général je le cite il dit la police des mœurs sera a été
+[254.33s - 259.85s] | SPEAKER_04   | enlevée par l'instance même qu'il avait instauré ce que ce qui en soit est un donc en fait ça
+[259.85s - 264.33s] | SPEAKER_04   | voulait dire que c'était pas l'appareil judiciaire qui était à l'origine de la création de cette de
+[264.33s - 269.39s] | SPEAKER_04   | cette police des mœurs ce qui en soit est une anomalie puisque si ça n'était pas eux qui l'avait
+[269.39s - 274.31s] | SPEAKER_04   | créé qui d'autres l'avait créé c'était complètement c'est pas pour vous il n'y a pas de dissolution
+[274.31s - 279.55s] | SPEAKER_04   | c'est juste une manoeuvre il ya une dissolution mais puis puis je finis sa phrase il dit de toutes
+[279.55s - 284.45s] | SPEAKER_04   | les manières nous allons veiller sur le port du hijab par d'autres moyens donc de toute manière
+[284.45s - 289.67s] | SPEAKER_04   | il va y avoir un autre une autre organe ou un autre ou d'autres patrouilles où il parle même
+[289.67s - 295.01s] | SPEAKER_04   | aussi d'instauration de plus de caméras de surveillance voilà donc moi je pense que c'est
+[295.01s - 300.29s] | SPEAKER_04   | vraiment un leurre pour calmer le jeu parce que à partir de demain et pour trois jours et un grand
+[300.29s - 305.93s] | SPEAKER_04   | grand appel à manifester et ça va je pense explosé donc en fait ils ont fait juste à temps pour
+[305.93s - 310.31s] | SPEAKER_04   | donner l'impression que bon voilà nous sommes en train de réfléchir puis deux semaines dans
+[310.31s - 317.05s] | SPEAKER_03   | deux semaines on va dire comment on va mais parce que c'est le premier geste semble-t-il des
+[317.05s - 321.65s] | SPEAKER_03   | autorités depuis cette contestation vous vous dites c'est parce qu'ils veulent anticiper ce
+[321.65s - 325.93s] | SPEAKER_04   | grand mouvement qui va commencer demain il ya ça et puis ils sont aux abois ils peuvent pas
+[325.93s - 330.11s] | SPEAKER_04   | donc c'est quand même très difficile pour eux de tenir de faire face mais je veux dire quand les
+[330.11s - 332.69s] | SPEAKER_04   | Les jeunes sont condamnés à mort.
+[333.19s - 335.17s] | SPEAKER_04   | Hier, ils ont quand même annoncé 15 condamnations à mort.
+[335.25s - 336.83s] | SPEAKER_04   | Il y a des peines de mort qui sont annoncées tous les jours.
+[336.91s - 337.71s] | SPEAKER_04   | Les procès continuent.
+[337.81s - 339.63s] | SPEAKER_04   | Comment est-ce que vous voulez que les gens croient que,
+[340.11s - 342.59s] | SPEAKER_04   | juste par la dissolution des morts, vous savez, les réactions sur les Twitter,
+[342.71s - 344.57s] | SPEAKER_04   | ils disaient « Ressuscitez les morts ! »
+[344.57s - 345.49s] | SPEAKER_03   | Si vous êtes capable de le faire.
+[345.49s - 347.41s] | SPEAKER_03   | Comment on réagit sur Twitter ?
+[347.41s - 349.91s] | SPEAKER_03   | Est-ce que vous avez réussi à joindre des personnes en Iran ?
+[349.91s - 352.49s] | SPEAKER_03   | Comment ils ont reçu ces annonces ?
+[352.49s - 355.43s] | SPEAKER_04   | Avec beaucoup de moqueries, avec de...
+[355.43s - 356.01s] | SPEAKER_04   | Ils n'y croient pas.
+[356.23s - 357.95s] | SPEAKER_04   | Non, parce qu'en fait, ça ne veut rien dire.
+[358.03s - 359.09s] | SPEAKER_04   | Qu'est-ce que ça veut dire ?
+[359.09s - 363.21s] | SPEAKER_04   | C'est-à-dire que les employés, les étudiantes, les collégiennes,
+[363.29s - 366.45s] | SPEAKER_04   | tout ce monde-là, toutes ces femmes-là sont obligées de porter le voile.
+[366.75s - 367.21s] | SPEAKER_04   | D'accord ?
+[367.21s - 369.95s] | SPEAKER_04   | Donc après, on enlève la police des mœurs, ça veut dire quoi ?
+[369.95s - 371.21s] | SPEAKER_04   | Vous le portez au...
+[371.21s - 375.07s] | SPEAKER_04   | C'est pas précis du tout, c'est très vague comme déclaration
+[375.07s - 378.89s] | SPEAKER_04   | et c'est pour moi, en fait, une espèce de manœuvre
+[378.89s - 382.41s] | SPEAKER_04   | pour calmer la situation à la veille de ce grand appel
+[382.41s - 383.63s] | SPEAKER_04   | qui risque d'être très suivi.
+[383.87s - 386.61s] | SPEAKER_03   | Alors une image nous est parvenue d'Iran, on va la regarder ensemble.
+[386.61s - 394.19s] | SPEAKER_03   | Des milliers de manifestants sont descendus dans la rue à Bandar Abbas, c'est dans le sud du pays, une manifestation de soutien à la République islamique.
+[394.51s - 403.05s] | SPEAKER_03   | Est-ce que l'Iran est un pays aujourd'hui divisé ? Est-ce que ces personnes sont acquises à la République islamique ? Qu'en pensez-vous ?
+[403.05s - 406.79s] | SPEAKER_04   | Je ne connaissais pas ces images, je regarde aussi pour les découvrir avec vous.
+[407.75s - 414.25s] | SPEAKER_04   | Certes, il y a quand même une base, mais je pense que le régime a une base, mais elle se réduit de jour en jour.
+[414.77s - 418.41s] | SPEAKER_04   | En fait, on entend même, vous devez avoir entendu de la nouvelle aussi,
+[418.51s - 426.91s] | SPEAKER_04   | il y a quand même 115 militaires qui ont été arrêtés pour désobéissance et pour sympathie avec le mouvement.
+[427.09s - 430.45s] | SPEAKER_04   | Ça c'est quand même aussi très révélateur des failles qu'il y a à l'intérieur du régime.
+[430.45s - 436.27s] | SPEAKER_04   | Donc là c'est aussi pour montrer une sorte d'union, pour vous ça serait une manœuvre aussi de montrer qu'ils sont quand même soutenus ?
+[436.27s - 438.25s] | SPEAKER_04   | Ils le font, ils le font tout le temps, ça c'est régulier.
+[438.41s - 443.47s] | SPEAKER_04   | C'est-à-dire qu'en 2009 aussi, à chaque fois qu'il y avait une grande manif contre le régime,
+[443.47s - 450.35s] | SPEAKER_04   | Le régime organisé, ils emmènent les familles des militaires, les employés du gouvernement,
+[450.47s - 453.77s] | SPEAKER_04   | pour pouvoir montrer qu'ils ont une base.
+[453.99s - 456.65s] | SPEAKER_04   | Mais ce sont des manœuvres, en fait, c'est de la com pour moi.
+[457.15s - 461.17s] | SPEAKER_03   | Merci, merci infiniment Sépidé Farsi d'avoir accepté notre invitation.
+[461.33s - 466.45s] | SPEAKER_03   | Et l'Iran, qui par ailleurs fait partie de l'OPEP+, cette organisation des pays producteurs de pétrole,
+[466.79s - 473.07s] | SPEAKER_03   | a décidé de maintenir ses quotas de production, à savoir la réduction de 2 millions de barils par jour jusqu'à fin 2023.
+[473.61s - 479.43s] | SPEAKER_03   | Cette annonce était très attendue à la veille de l'entrée en vigueur de nouvelles sanctions visant le brut russe.
+[480.98s - 483.38s] | SPEAKER_03   | Jusqu'où ira la guerre contre les gangs au Salvador ?
+[483.38s - 488.06s] | SPEAKER_03   | Une guerre lancée en mars dernier avec des moyens impressionnants et des mesures parfois contestées.
+[488.06s - 492.90s] | SPEAKER_03   | Le président Bukele avait annoncé que des villes entières pourraient être bouclées, fouillées.
+[493.20s - 494.66s] | SPEAKER_03   | Une première opération est en cours.
+[495.06s - 497.04s] | SPEAKER_03   | 10 000 soldats et policiers sont mobilisés.
+[497.38s - 499.38s] | SPEAKER_03   | La suite avec Alexandre Malessant.
+[499.38s - 504.36s] | SPEAKER_13   | Fouille et vérification d'identité, personne n'échappe au contrôle de ces soldats.
+[505.06s - 509.86s] | SPEAKER_13   | Ils font partie des 10 000 militaires et policiers qui ont arpenté samedi soir les rues de Soyapango,
+[510.42s - 512.88s] | SPEAKER_13   | une ville salvadorienne gangrénée par les gangs.
+[513.36s - 518.18s] | SPEAKER_13   | Des véhicules militaires dans les rues, des drones dans les airs, des dizaines de points de contrôle.
+[518.74s - 522.12s] | SPEAKER_13   | Rarement une opération d'une telle ampleur avait été mise en place par le gouvernement.
+[523.12s - 527.44s] | SPEAKER_13   | Interdiction à quiconque de rentrer ou sortir de la commune sans contrôle d'identité.
+[527.44s - 536.44s] | SPEAKER_14   | L'opération consiste à extraire tous les criminels qui pourraient se cacher ici, dans la commune de Soyapango.
+[537.06s - 545.00s] | SPEAKER_14   | Nous sommes ici pour garantir la sécurité de la population honnête et travailleuse.
+[546.54s - 550.54s] | SPEAKER_13   | Quelques heures après l'opération, au moins 12 membres de gang avaient été arrêtés.
+[552.74s - 556.24s] | SPEAKER_12   | Nous avons planifié ce siège militaire très soigneusement ici à Soyapango.
+[557.44s - 561.20s] | SPEAKER_01   | pour affecter le moins possible les zones de gens.
+[566.66s - 570.76s] | SPEAKER_12   | Il y a 40 points stratégiques où nous travaillons avec les informations du renseignement
+[570.76s - 575.98s] | SPEAKER_12   | pour arrêter les membres de gangs qui se trouvent dans les communautés.
+[579.56s - 584.54s] | SPEAKER_13   | Depuis la fin du mois de mars, le Salvador vit sous l'état d'urgence instauré pour lutter contre les gangs.
+[585.18s - 590.72s] | SPEAKER_13   | Il permet des arrestations sans mandat, de quoi soulever les critiques d'organisations de défense des droits de l'homme.
+[591.46s - 594.52s] | SPEAKER_13   | 58 000 membres présumés de bandes criminelles ont été arrêtés depuis.
+[595.14s - 598.48s] | SPEAKER_13   | Le régime a été prolongé par le Congrès jusqu'à la mi-décembre.
+[599.41s - 602.61s] | SPEAKER_03   | Le procès des attentats de Bruxelles a ouvert mercredi dernier.
+[603.03s - 606.77s] | SPEAKER_03   | Un procès hors normes comme celui des attentats du 13 novembre de Paris.
+[607.15s - 608.23s] | SPEAKER_03   | C'est notre une francophone.
+[608.71s - 618.08s] | SPEAKER_03   | Deux procès intimement liés, plusieurs inculpés sont les mêmes, à commencer par Salah Abdel-Slam.
+[618.08s - 621.68s] | SPEAKER_03   | Les débats commencent donc ce lundi avec beaucoup d'attentes.
+[622.06s - 623.60s] | SPEAKER_03   | 32 personnes avaient perdu la vie.
+[623.98s - 628.24s] | SPEAKER_03   | Retour sur ce 22 mars 2016 avec Guillaume Villadier et Olivier Marquis.
+[628.68s - 632.58s] | SPEAKER_07   | Le chaos et la panique.
+[633.90s - 636.84s] | SPEAKER_07   | Une scène de guerre en pleine heure de pointe.
+[637.56s - 641.14s] | SPEAKER_07   | Dans le hall des départs de Zaventem, deux bombes viennent d'exploser.
+[642.40s - 647.46s] | SPEAKER_07   | Ce 22 mars 2016, Bruxelles est attaquée.
+[652.48s - 655.28s] | SPEAKER_07   | Plan catastrophe, trafic aérien suspendu.
+[655.28s - 659.36s] | SPEAKER_07   | les autorités belges remontent aussitôt le niveau d'alerte terroriste.
+[661.10s - 666.52s] | SPEAKER_07   | Une heure plus tard, une autre explosion, dans le métro cette fois-ci,
+[666.98s - 669.52s] | SPEAKER_07   | dans cette rame qui quittait la station Malbec.
+[671.75s - 675.88s] | SPEAKER_08   | Nous savons qu'il y a en toute hypothèse de nombreux morts,
+[677.52s - 681.52s] | SPEAKER_08   | de nombreuses personnes blessées, parfois gravement.
+[683.10s - 685.82s] | SPEAKER_07   | 32 morts et plus de 300 blessés.
+[686.54s - 690.04s] | SPEAKER_07   | Dans la journée, l'État islamique revendique les attaques.
+[690.70s - 694.70s] | SPEAKER_07   | Très vite, le parquet fédéral confirme qu'il s'agit d'attentats suicides
+[694.70s - 698.64s] | SPEAKER_07   | et diffuse cette photo issue de la vidéosurveillance de l'aéroport.
+[699.12s - 702.44s] | SPEAKER_07   | Trois suspects, deux sont identifiés en moins de 24 heures.
+[702.98s - 706.18s] | SPEAKER_07   | Le premier kamikaze de Zaventem s'appelle Najim Lachraoui,
+[706.64s - 708.80s] | SPEAKER_07   | le second Ibrahim El-Bakraoui.
+[709.22s - 714.00s] | SPEAKER_10   | En ce qui concerne l'attentat dans la station de métro Malbec à Bruxelles,
+[714.00s - 726.64s] | SPEAKER_10   | Le kamikaze a été identifié par ses empreintes. Il s'agit de Khalid el-Bakraoui, frère d'Ibrahim, né à Bruxelles le 12 janvier 1989 de nationalité belge.
+[727.55s - 733.95s] | SPEAKER_07   | Khalid el-Bakraoui, un nom qui à lui seul relie les attentats de Bruxelles à ceux de Paris quatre mois plus tôt.
+[734.39s - 744.21s] | SPEAKER_07   | Bakraoui a en effet aidé le commando du 13 novembre, dont le seul survivant, Salah Abdeslam, a justement été arrêté à Bruxelles quatre jours avant ces nouvelles attaques.
+[744.35s - 753.07s] | SPEAKER_07   | Les enquêteurs en sont vite persuadés. L'arrestation d'Abdeslam a poussé les terroristes à agir plus vite que prévu.
+[753.59s - 758.57s] | SPEAKER_07   | Ce 22 mars, ils ont visé Bruxelles, mais leur objectif initial était la France.
+[761.09s - 768.41s] | SPEAKER_07   | La Belgique est sous le choc. Pendant que des milliers de Bruxellois convergent vers la place de la Bourse, une vraie chasse à l'homme est lancée.
+[768.89s - 775.11s] | SPEAKER_07   | Il faut retrouver l'homme au chapeau, le troisième suspect de l'aéroport, celui dont la bombe n'a pas explosé.
+[775.11s - 782.15s] | SPEAKER_07   | À Scarbeck, à Anderlecht, les perquisitions confirment que les cellules des attentats de Paris et de Bruxelles ne font qu'une.
+[783.58s - 787.20s] | SPEAKER_07   | Arrêté le 8 avril, l'homme au chapeau n'est autre que Mohamed Abrini.
+[787.56s - 791.20s] | SPEAKER_07   | Le 13 novembre, à Paris, il conduisait la voiture du commando Abdeslam.
+[791.66s - 795.46s] | SPEAKER_07   | Le 22 mars à Zaventem, il s'est enfui sans faire sauter ses bagages.
+[797.65s - 802.97s] | SPEAKER_07   | Ce lundi, Mohamed Abrini se retrouve donc dans le box des accusés aux côtés d'Abdeslam
+[802.97s - 806.25s] | SPEAKER_07   | et de quatre autres prévenus déjà lourdement condamnés en France
+[806.25s - 807.83s] | SPEAKER_07   | pour les attentats de Paris.
+[808.84s - 812.64s] | SPEAKER_07   | 10 accusés au total, 36 jurés, un procès-fleuve,
+[812.92s - 816.32s] | SPEAKER_07   | le plus important jamais organisé par une cour d'assises à Bruxelles,
+[816.96s - 820.74s] | SPEAKER_07   | pour la plus grave attaque jamais perpétrée en Belgique en temps de paix.
+[821.18s - 826.44s] | SPEAKER_03   | Chaos, c'est le titre du dernier essai de Stéphane Rosès.
+[826.52s - 826.86s] | SPEAKER_03   | Bienvenue.
+[827.26s - 830.36s] | SPEAKER_11   | Bienvenue. Merci, merci pour cette bienvenue.
+[830.70s - 833.00s] | SPEAKER_11   | C'est ce que j'allais dire, mais c'est la fin de journée.
+[833.00s - 835.58s] | SPEAKER_03   | Voilà, vous êtes politologue, spécialiste de l'opinion,
+[835.80s - 838.12s] | SPEAKER_03   | ancien patron de l'Institut de sondage CSA.
+[838.12s - 844.18s] | SPEAKER_03   | D'ailleurs, vous nourrissez de ce travail sur le terrain pour cet essai, K.O. Essai sur les imaginaires des peuples aux éditions du Cerf.
+[844.52s - 848.46s] | SPEAKER_03   | C'est un dialogue, je le signale, avec votre confrère Arnaud Benetetti.
+[848.76s - 852.90s] | SPEAKER_03   | Quand vous parlez de K.O., on vient de parler des attentats de Bruxelles, il y a eu les attentats de Paris.
+[853.32s - 857.12s] | SPEAKER_03   | Ce K.O., c'est ces menaces qui pèsent sur la société ?
+[857.12s - 864.18s] | SPEAKER_11   | Oui, ce sont des peuples qui se disloquent à la fois de l'intérieur, entre eux,
+[864.58s - 871.80s] | SPEAKER_11   | avec une montée de forme régressive de la religion, là par exemple le terrorisme islamiste,
+[871.80s - 877.96s] | SPEAKER_11   | mais d'autres éléments comme évidemment la guerre à nos portes en Ukraine,
+[878.28s - 884.92s] | SPEAKER_11   | mais aussi le fait qu'en Égypte, la COP21 se soit soldée par un échec,
+[884.92s - 900.08s] | SPEAKER_11   | alors que du point de vue climatique, des choses en pire, la crise migratoire, le fait que la crise sanitaire, la pandémie n'ait pas vu véritablement les nations s'unifier de façon très cohérente.
+[900.34s - 906.90s] | SPEAKER_11   | Enfin bref, le cours des choses néolibérales percuit toutes les sociétés différemment.
+[906.90s - 914.66s] | SPEAKER_11   | selon l'Orient, l'Occident, et à l'intérieur de l'Occident, en Europe, la France est dans l'œil du cyclone
+[914.66s - 921.78s] | SPEAKER_11   | parce que la façon d'être et de faire des Français est absolument l'inverse de l'idée
+[921.78s - 927.80s] | SPEAKER_11   | qu'il ne faudrait pas construire un avenir politique, mais s'adapter à des règles du moment.
+[928.00s - 931.00s] | SPEAKER_03   | Alors Stéphane Rosès, vous rappelez que les Français sont les plus pessimistes,
+[931.40s - 934.14s] | SPEAKER_03   | vous nous parlez aussi de la notion d'imaginaire.
+[934.14s - 941.32s] | SPEAKER_03   | Alors est-ce que c'est la culture, est-ce que c'est l'identité, est-ce que c'est ce qui fait qu'on est un tout, un peuple ?
+[941.32s - 949.50s] | SPEAKER_11   | Oui, au fond, vous l'avez dit, nous sommes les plus pessimistes au monde alors que notre situation économique et sociale,
+[949.70s - 955.62s] | SPEAKER_11   | quoique dégradée, est pour nos amis étrangers enviable et donc enviée.
+[956.14s - 959.92s] | SPEAKER_11   | Et donc comment expliquer ça ? Comment expliquer que nous soyons les plus pessimistes ?
+[959.92s - 967.78s] | SPEAKER_11   | Eh bien, justement, parce que chaque peuple a une façon d'être et de faire, ce que j'appelle un imaginaire,
+[967.92s - 972.34s] | SPEAKER_11   | c'est-à-dire il construit un rapport au réel qui est singulier.
+[972.84s - 979.62s] | SPEAKER_11   | C'est le professionnel de l'opinion et puis conseil de gouvernants et de grandes entreprises
+[979.62s - 987.72s] | SPEAKER_11   | qui a constaté des constantes, par exemple en France, sur la façon dont le citoyen noue un rapport à la nation,
+[987.72s - 999.00s] | SPEAKER_11   | le salarié à son entreprise, le consommateur quand il acquiert des biens et services ou le français quand il voit l'Europe, le monde et ça depuis des siècles.
+[999.26s - 1009.26s] | SPEAKER_11   | En un mot, ma thèse historique, c'est que chaque peuple a une façon d'être et de faire qui perdure sur le temps long
+[1009.26s - 1017.16s] | SPEAKER_11   | et ils trouvent des formes politiques, religieuses, institutionnelles de rapports sociaux
+[1017.16s - 1019.66s] | SPEAKER_11   | qui varient dans le temps, évidemment.
+[1019.96s - 1023.64s] | SPEAKER_03   | – Est-ce que je peux vous demander, la baguette qui vient de rentrer au patrimoine de l'UNESCO,
+[1023.76s - 1028.88s] | SPEAKER_03   | le football, on en parlait, la France vient de se qualifier pour les quarts de finale du football,
+[1028.88s - 1032.94s] | SPEAKER_03   | est-ce que ça fait partie de l'imaginaire, est-ce que ça crée ça ?
+[1032.94s - 1036.26s] | SPEAKER_11   | – Il y a un génie singulier à chaque peuple.
+[1036.26s - 1056.10s] | SPEAKER_11   | Et donc, si nous avons en matière de gastronomie, de soucis, je dirais du bon pain, qui nous distingue d'autres modes de consommation, c'est que depuis des siècles, dans nos façons de manger, par exemple, j'ai travaillé pour McDo dans le passé,
+[1056.10s - 1063.20s] | SPEAKER_11   | La façon dont les gens mangent dans un magoudeau en France, c'est toujours à heure fixe et à plusieurs.
+[1063.52s - 1067.62s] | SPEAKER_11   | Dans les autres pays, c'est chacun qui va individuellement pour bouffer.
+[1068.08s - 1069.84s] | SPEAKER_11   | Chez nous, c'est un rite social.
+[1070.32s - 1075.28s] | SPEAKER_11   | Donc chaque pays génère un génie, une façon singulière d'être.
+[1075.72s - 1080.98s] | SPEAKER_11   | Et si la France s'affaisse aujourd'hui, c'est parce que nos gouvernants,
+[1080.98s - 1086.66s] | SPEAKER_11   | voyant tout que par l'économie ou l'expertise ou la technostructure,
+[1087.32s - 1089.38s] | SPEAKER_11   | on méconnut le génie français.
+[1090.04s - 1091.86s] | SPEAKER_03   | – Ils n'ont pas pris en compte notre singularité.
+[1092.12s - 1094.26s] | SPEAKER_03   | Justement, vous évoquez l'Union européenne, vous en parlez,
+[1094.36s - 1096.36s] | SPEAKER_03   | et vous dites qu'il y a une différence de vie,
+[1096.42s - 1099.22s] | SPEAKER_03   | enfin qu'elle a été presque créée, pas sur un malentendu,
+[1099.22s - 1102.42s] | SPEAKER_03   | mais que les Français ne sont pas en adéquation avec cette Union européenne
+[1102.42s - 1106.04s] | SPEAKER_03   | parce qu'elle n'a pas été construite selon leur singularité ?
+[1106.04s - 1110.66s] | SPEAKER_11   | – Oui, spontanément, nous sommes avec les Italiens les plus pro-européens,
+[1110.66s - 1121.56s] | SPEAKER_11   | Sauf que la façon dont on voit l'Europe, c'est la France en grand, c'est-à-dire une puissance qui se construit politiquement, économiquement, socialement dans le monde.
+[1121.82s - 1132.24s] | SPEAKER_11   | Et donc, nous avons été, dès le départ, avec l'Italien Casperi, Schumann, Monet, nous avons été au départ à la Fondation.
+[1132.24s - 1156.90s] | SPEAKER_11   | Et puis quand il y a eu la réunification allemande, Mitterrand et Kohl ont mis en place des institutions que nous avons portées par universalisme, parce qu'on a besoin d'embrasser le monde et les autres, sans voir que les mécanismes que nous mettions en place correspondaient à l'image générale allemande qui vise à respecter des normes et règles économiques,
+[1156.90s - 1163.28s] | SPEAKER_11   | Alors que nous, on a besoin, pour tenir ensemble les Français, de construire des projets politiques.
+[1163.64s - 1164.82s] | SPEAKER_11   | – Donc, un désamour.
+[1165.38s - 1169.78s] | SPEAKER_11   | – Voilà, c'est cette contradiction qui fait l'affaissement français
+[1169.78s - 1176.46s] | SPEAKER_11   | et qui fait que maintenant, avec la dureté des temps, le couple franco-allemand,
+[1176.98s - 1182.44s] | SPEAKER_11   | nous voyons que les Allemands ont une conception très carrée, légitime,
+[1182.56s - 1185.38s] | SPEAKER_11   | de leur intérêt national qu'ils font prévaloir.
+[1185.38s - 1191.60s] | SPEAKER_11   | Et nous, on a tendance à courir après notre romantisme, nos utopies.
+[1192.06s - 1200.54s] | SPEAKER_11   | Et on s'aperçoit que l'Europe qu'on croyait acteur de la mondialisation est devenue un relais de la mondialisation chez nous.
+[1200.94s - 1204.26s] | SPEAKER_03   | Merci Stéphane Rosès d'avoir été en direct dans 64 minutes.
+[1204.28s - 1204.68s] | SPEAKER_11   | Merci à vous.
+[1204.78s - 1207.26s] | SPEAKER_03   | Beaucoup de sujets sont abordés dans cet essai.
+[1207.36s - 1212.30s] | SPEAKER_03   | J'en rappelle le titre, chaos essai sur les imaginaires des peuples aux éditions du Cerf avec beaucoup d'exemples concrets.
+[1212.60s - 1213.10s] | SPEAKER_11   | Merci encore.
+[1213.18s - 1213.52s] | SPEAKER_11   | Merci à vous.
+[1213.52s - 1220.62s] | SPEAKER_03   | L'image est saisissante. Un nuage de cendres gigantesque a été craché par le volcan Semeru, c'est en Indonésie.
+[1221.06s - 1226.16s] | SPEAKER_03   | D'un coup d'un seul, le ciel s'est obscurci. Les villageois ont rapidement quitté les lieux en portant ce qu'ils pouvaient.
+[1226.46s - 1232.86s] | SPEAKER_03   | Près de 2000 personnes auraient été évacuées. Il y a un an, jour pour jour, une éruption avait fait des dizaines de morts.
+[1234.08s - 1236.96s] | SPEAKER_03   | Et nous partons maintenant en Inde à la rencontre des Bishnoï.
+[1236.96s - 1242.82s] | SPEAKER_03   | Cette communauté vit dans le désert de Rajasthan, au nord du pays. Une vie en communion totale avec la nature.
+[1242.82s - 1246.72s] | SPEAKER_03   | à l'heure du réchauffement climatique, leur façon de vivre donne à réfléchir.
+[1246.98s - 1247.56s] | SPEAKER_03   | Mylène Girardot.
+[1248.84s - 1251.42s] | SPEAKER_05   | Des antilopes, des gazelles, des fangs.
+[1252.32s - 1254.96s] | SPEAKER_05   | Guevaram a créé ce refuge pour animaux il y a 4 ans.
+[1255.68s - 1260.32s] | SPEAKER_05   | Ce membre de la communauté bichnoï consacre sa vie à recueillir des bêtes blessées.
+[1261.02s - 1263.96s] | SPEAKER_05   | Il s'en occupe comme s'il s'agissait de ses propres enfants.
+[1264.96s - 1267.20s] | SPEAKER_06   | Nous prenons soin des animaux de la forêt jour et nuit.
+[1267.84s - 1271.84s] | SPEAKER_06   | Nous secourons les animaux blessés dans un rayon de 50 km et les soignons.
+[1272.82s - 1279.90s] | SPEAKER_05   | Quand c'est nécessaire, comme toutes les femmes bichnoï, son épouse, Sita Devi, n'hésite pas à les allaiter.
+[1282.14s - 1286.48s] | SPEAKER_15   | Je travaillais dans les champs quand j'ai vu ce fang se faire attaquer par des chiens sauvages.
+[1287.06s - 1294.28s] | SPEAKER_15   | Je l'ai sauvé et recueilli à la maison. Je l'ai nourri avec mon propre lait et lorsqu'il a repris des forces, je l'ai relâché dans la nature.
+[1296.73s - 1300.31s] | SPEAKER_05   | Les bichnoï sont sans doute les plus anciens défenseurs de la nature.
+[1300.31s - 1305.83s] | SPEAKER_05   | Ce courant hindouiste né au 15e siècle compte aujourd'hui un million et demi d'adeptes.
+[1306.55s - 1309.17s] | SPEAKER_05   | Les Bichnois ont fait de l'écologie une religion.
+[1309.71s - 1311.33s] | SPEAKER_05   | Leur dieu réside dans toute vie.
+[1311.77s - 1316.59s] | SPEAKER_05   | Alors ils sont prêts à sacrifier leur existence pour sauver un animal ou un arbre en danger.
+[1317.59s - 1320.65s] | SPEAKER_05   | Ici, on n'incinère pas les morts, on les enterre.
+[1321.03s - 1327.25s] | SPEAKER_05   | Et pour chauffer les repas végétariens, Sita Devi utilise des galettes de bousses de vache comme combustible.
+[1327.47s - 1330.07s] | SPEAKER_05   | Car les Bichnois ne coupent pas les arbres.
+[1330.31s - 1336.23s] | SPEAKER_05   | Selon l'histoire locale, au XVIIIe siècle, un roi ordonne de raser toute une forêt pour construire un palais.
+[1336.77s - 1341.45s] | SPEAKER_05   | Une femme, Amrita Devi, s'y oppose, faisant rempart de son propre corps.
+[1342.95s - 1347.27s] | SPEAKER_09   | Amrita Devi, son époux et ses trois enfants ont été les premiers à sacrifier leur vie.
+[1348.03s - 1350.03s] | SPEAKER_09   | Ils essayaient de sauver des arbres en les enlaçant.
+[1350.37s - 1355.35s] | SPEAKER_09   | De nombreuses personnes les ont rejoints, mais les hommes du roi ont coupé les arbres en même temps que leur tête.
+[1357.13s - 1360.19s] | SPEAKER_05   | Ce temple commémore les 363 victimes.
+[1360.31s - 1366.11s] | SPEAKER_05   | La chaîne humaine qu'elles ont formée ce jour-là a inspiré les militants écologistes partout dans le monde.
+[1366.67s - 1369.19s] | SPEAKER_05   | Un acte fondateur, presque un message.
+[1369.69s - 1374.59s] | SPEAKER_05   | A l'heure du changement climatique, les Bichnois appellent à planter de plus en plus d'arbres.
+[1375.88s - 1378.40s] | SPEAKER_03   | Et place à la culture avec Pascal Bourgault. Bonsoir.
+[1378.76s - 1379.74s] | SPEAKER_03   | Bonsoir, Estelle.
+[1379.84s - 1386.96s] | SPEAKER_03   | Nous ouvrions ce journal avec l'Iran et parmi les nombreuses personnes arrêtées, il y a bien sûr des actrices, des acteurs, des artistes.
+[1386.96s - 1394.04s] | SPEAKER_02   | Et bien sûr, regardez cette photo. Mitra Hadjar, qui est une actrice iranienne, elle a été arrêtée hier, samedi 3 décembre.
+[1394.18s - 1400.84s] | SPEAKER_02   | Pourquoi ? Parce que sur son compte Instagram, tout simplement, elle avait posté des vidéos, notamment de cette manifestation en Allemagne,
+[1400.90s - 1403.92s] | SPEAKER_02   | comme il y en a eu beaucoup, en soutien à Massa Amini.
+[1404.28s - 1411.30s] | SPEAKER_02   | Donc on a un peu l'impression que cette annonce de l'abolition de la loi de la police des mœurs, c'est peut-être un effet d'annonce.
+[1411.30s - 1415.26s] | SPEAKER_02   | On verra, c'est preuve en tout cas qu'au sommet de l'État, il y a des fractures.
+[1415.54s - 1421.16s] | SPEAKER_02   | Mais on verra que sur le terrain, on verra si c'est suivi d'effets,
+[1421.28s - 1424.66s] | SPEAKER_02   | parce que les gens continuent et les artistes payent un prix assez lourd,
+[1424.74s - 1426.66s] | SPEAKER_02   | puisque cette actrice vient d'être arrêtée.
+[1427.04s - 1430.50s] | SPEAKER_02   | Il y a une nouvelle vidéo d'actrices et d'acteurs qui se sont mobilisées.
+[1430.66s - 1432.00s] | SPEAKER_02   | Vous allez le voir.
+[1432.32s - 1434.20s] | SPEAKER_02   | Elle pose sans foulard.
+[1434.86s - 1436.80s] | SPEAKER_02   | C'est une vidéo...
+[1436.80s - 1438.00s] | SPEAKER_02   | Alors, il y a une petite...
+[1438.00s - 1442.94s] | SPEAKER_02   | Oui, alors là, c'est effectivement la vidéo de la manifestation qui a valu l'arrestation à cet artiste.
+[1442.94s - 1449.06s] | SPEAKER_02   | Mais une autre artiste, Soleha Golestani, a posté cette vidéo d'acteurs, d'actrices, de réalisatrices,
+[1449.38s - 1452.04s] | SPEAKER_02   | qui posent sans foulard et sans voile.
+[1452.52s - 1455.20s] | SPEAKER_02   | La mobilisation continue.
+[1455.62s - 1459.44s] | SPEAKER_02   | Et on verra sur le terrain ce que donne cette nouvelle annonce du régime iranien,
+[1459.48s - 1463.08s] | SPEAKER_02   | puisqu'il y a des grandes manifestations, vous en parliez avec votre invité juste à l'heure.
+[1463.08s - 1468.46s] | SPEAKER_03   | Beaucoup d'artistes, des hommes, des femmes, pour justement dire non à la contestation.
+[1468.68s - 1472.20s] | SPEAKER_03   | On passe maintenant à l'Ukraine avec une œuvre d'art qui a bien failli disparaître.
+[1472.54s - 1474.82s] | SPEAKER_02   | Alors regardez, c'est dans la banlieue de Kiev.
+[1475.26s - 1479.76s] | SPEAKER_02   | Il y a un graphe de Banksy sur un mur qui représente une habitante
+[1479.76s - 1483.66s] | SPEAKER_02   | qui manifestement essaye d'éteindre le feu, peut-être dans son bâtiment,
+[1483.84s - 1485.04s] | SPEAKER_02   | causé par des bombardements.
+[1485.40s - 1487.20s] | SPEAKER_02   | Eh bien, des voleurs ont découpé le mur.
+[1487.42s - 1490.42s] | SPEAKER_02   | Regardez, ils l'avaient emballé, pré-emmené.
+[1490.42s - 1493.54s] | SPEAKER_02   | Et heureusement, la police ukrainienne est arrivée à temps.
+[1493.96s - 1499.84s] | SPEAKER_02   | Ils ont arrêté huit personnes et l'œuvre de Banksy est désormais en sécurité au poste de police.
+[1500.40s - 1505.36s] | SPEAKER_03   | C'est vrai que ça peut se revendre très très cher finalement.
+[1505.50s - 1508.42s] | SPEAKER_02   | Oui, en pleine guerre, on se dit qu'ils ont quand même autre chose à faire.
+[1508.56s - 1511.02s] | SPEAKER_02   | Mais voilà, c'est de l'argent, vous avez raison, Banksy.
+[1511.62s - 1514.44s] | SPEAKER_02   | Ça rapporte. On reste en Ukraine avec une exposition de photographie.
+[1514.44s - 1518.90s] | SPEAKER_02   | Oui, on part en Suisse, cette magnifique exposition au musée de la photographie de Lausanne,
+[1518.90s - 1521.24s] | SPEAKER_02   | consacrée intégralement à l'Ukraine.
+[1521.36s - 1526.34s] | SPEAKER_02   | Alors ce ne sont pas des photos de reporters comme on a l'habitude de les voir.
+[1526.66s - 1531.54s] | SPEAKER_02   | Plutôt, ce sont des photos d'artistes ou des photos d'habitants, de civils
+[1531.54s - 1534.62s] | SPEAKER_02   | qui se photographient eux-mêmes dans leurs appartements, dans leurs abris,
+[1535.02s - 1536.20s] | SPEAKER_02   | à l'abri des bombes.
+[1536.26s - 1538.96s] | SPEAKER_02   | Et je vous propose de regarder cette sélection en musique.
+[1539.50s - 1558.71s] | SPEAKER_03   | – Merci Pascale, merci beaucoup pour cette chronique.
+[1558.71s - 1561.79s] | SPEAKER_03   | – Eh bien non, ce ne sera pas moi, ce sera Mohamed, mais vous en serez ravis.
+[1562.01s - 1564.43s] | SPEAKER_03   | Un mot du Téléthon 2022, les Français très généreux.
+[1564.43s - 1568.69s] | SPEAKER_03   | Cette édition s'est achevée sur un compteur de plus de 78 millions d'euros.
+[1569.35s - 1570.31s] | SPEAKER_03   | C'est plus qu'en 2021.
+[1570.51s - 1574.31s] | SPEAKER_03   | Les dons peuvent encore être faits jusqu'au vendredi 9 décembre par téléphone.
+[1574.47s - 1575.19s] | SPEAKER_03   | On se retrouve tout de suite.

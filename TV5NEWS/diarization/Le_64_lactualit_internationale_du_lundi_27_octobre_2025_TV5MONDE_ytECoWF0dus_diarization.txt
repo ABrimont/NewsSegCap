@@ -1,0 +1,312 @@
+INTERVALLE           | LOCUTEUR     | TEXTE
+----------------------------------------------------------------------------------------------------
+[000.00s - 001.72s] | SPEAKER_10   | 64 minutes, on est très heureux.
+[014.26s - 017.76s] | SPEAKER_13   | Soyez les bienvenus dans 64 minutes, merci d'avoir choisi TV5MONDE.
+[017.86s - 024.54s] | SPEAKER_13   | A la une de l'actualité, Paul Biya, 92 ans, officiellement réélu à la tête du Cameroun pour la huitième fois.
+[025.00s - 031.60s] | SPEAKER_13   | Le président sortant au pouvoir depuis 43 ans a obtenu 53,66% des voix selon le Conseil constitutionnel.
+[031.98s - 035.02s] | SPEAKER_13   | Son adversaire, Issa Chiroma Bakary, conteste ces résultats.
+[035.12s - 041.16s] | SPEAKER_13   | Il dénonce une mascarade et il affirme que deux de ses partisans ont été tués à Garoua au cours d'une manifestation.
+[041.86s - 044.78s] | SPEAKER_13   | En Côte d'Ivoire, la proclamation des résultats est imminente.
+[045.00s - 048.14s] | SPEAKER_13   | La commission électorale indépendante s'apprête à les dévoiler.
+[048.32s - 052.84s] | SPEAKER_13   | Nous serons en direct d'Abidjan dans quelques instants avec notre correspondante Christelle Pire.
+[053.58s - 055.48s] | SPEAKER_13   | Un triomphe électoral inattendu.
+[055.60s - 059.64s] | SPEAKER_13   | En Argentine, le parti du président Javier Milay remporte les élections de mi-mandat
+[059.64s - 063.62s] | SPEAKER_13   | avec 41% des voix, très loin devant l'opposition péroniste.
+[063.70s - 066.22s] | SPEAKER_13   | Un résultat qui pourrait rassurer les investisseurs
+[066.22s - 070.90s] | SPEAKER_13   | et qui redonne déjà des couleurs au PSO argentin qui gagne plus de 4% face au dollar.
+[071.16s - 074.00s] | SPEAKER_13   | C'est l'un des grands rendez-vous dédiés à l'art contemporain.
+[074.12s - 076.26s] | SPEAKER_13   | Art Basseul, Paris a refermé ses portières.
+[076.42s - 080.04s] | SPEAKER_13   | Plus de 200 galeries internationales venaient d'une quarantaine de pays.
+[080.34s - 081.54s] | SPEAKER_13   | Elles étaient au Grand Palais.
+[081.98s - 084.98s] | SPEAKER_13   | Nicolas Georges nous dira que les pays francophones étaient bien représentés.
+[085.16s - 086.70s] | SPEAKER_13   | Rendez-vous dans la chronique culture.
+[087.66s - 092.56s] | SPEAKER_13   | 64 débats, la démocratie américaine à l'épreuve du populisme ou plutôt du trumpisme.
+[092.78s - 095.24s] | SPEAKER_13   | Le président des États-Unis malmène les institutions.
+[095.94s - 097.82s] | SPEAKER_13   | Il impose ses volontés au détriment du droit.
+[097.82s - 104.60s] | SPEAKER_13   | Peut-on pour autant parler de dérive autoritaire ? On en parle avec nos invités. 64 minutes, c'est parti.
+[108.05s - 112.75s] | SPEAKER_13   | On commence donc avec la présidentielle au Cameroun et l'extrême tension qui règne dans plusieurs villes du pays.
+[112.95s - 117.59s] | SPEAKER_13   | Paul Biya a donc officiellement été réélu président de la République.
+[117.75s - 121.51s] | SPEAKER_13   | Son adversaire, Chiroma Bakary, est persuadé d'avoir gagné.
+[121.63s - 124.47s] | SPEAKER_13   | Quatre manifestants sont morts hier à Douala lors de manifestations.
+[124.47s - 130.29s] | SPEAKER_13   | Deux autres aujourd'hui à Garoua, c'est cette ville où se trouve actuellement Issa Chiroma Bakary.
+[130.49s - 131.51s] | SPEAKER_13   | Le récit de Simon Rodier.
+[133.44s - 138.50s] | SPEAKER_03   | Ces images sont tournées juste devant la maison de l'opposant Bakary Chiroma à Garoua, dans le nord du pays.
+[140.19s - 144.37s] | SPEAKER_03   | Nous sommes à la mi-journée, juste après la proclamation des résultats de l'élection présidentielle.
+[144.85s - 149.99s] | SPEAKER_03   | Des militaires sont positionnés sur un toit, les armes sont clairement visibles et les tirs nourris.
+[151.64s - 157.28s] | SPEAKER_03   | Cette maison où les snipers se mettent en place est à quelques mètres seulement de l'enceinte de la villa de l'opposant,
+[157.82s - 159.98s] | SPEAKER_03   | dans le quartier Marouaré, au centre de Garoua.
+[160.70s - 163.62s] | SPEAKER_03   | C'est un lieu où des dizaines de personnes, des civils, des soutiens de Chiroma,
+[164.40s - 166.98s] | SPEAKER_03   | se tiennent devant l'entrée avec un dispositif de sécurité.
+[167.12s - 168.92s] | SPEAKER_03   | Ces images ont été tournées ce matin même.
+[169.56s - 172.96s] | SPEAKER_03   | La tension monte au fur et à mesure de la proclamation des résultats à la télévision.
+[173.80s - 177.38s] | SPEAKER_03   | Et quand Bia est proclamée vainqueur, des jeunes s'approchent de la maison où stationnent les soldats
+[177.38s - 179.30s] | SPEAKER_03   | et commencent à jeter des pierres.
+[180.22s - 180.94s] | SPEAKER_03   | Les tirs vont suivre.
+[183.76s - 187.76s] | SPEAKER_03   | A l'intérieur de l'enceinte, le candidat de l'opposition réagit sur ses propres réseaux sociaux.
+[188.64s - 191.08s] | SPEAKER_04   | Urgent, actuellement à mon domicile à Garoua,
+[191.30s - 193.56s] | SPEAKER_04   | ils tirent sur des civils qui campent devant chez moi.
+[193.98s - 194.88s] | SPEAKER_04   | L'assaut est lancé.
+[195.46s - 197.58s] | SPEAKER_04   | L'opposant annonce la mort de deux personnes et un blessé,
+[197.70s - 199.66s] | SPEAKER_04   | bilan que nous n'avons pas pu vérifier encore.
+[200.00s - 201.70s] | SPEAKER_04   | Bilan de leur attaque, deux morts.
+[202.00s - 204.10s] | SPEAKER_04   | Tirez à bout portant sur vos propres frères.
+[204.10s - 206.70s] | SPEAKER_04   | Je me demande bien si vous n'êtes pas des mercenaires.
+[207.14s - 210.30s] | SPEAKER_04   | Tuez-moi si vous voulez, mais je libérerai ce pays par tous les moyens.
+[211.12s - 213.12s] | SPEAKER_03   | Garoua est restée vide toute la journée.
+[213.34s - 216.40s] | SPEAKER_03   | Une ville morte, les magasins n'ont pas ouvert par crainte des violences.
+[216.78s - 220.22s] | SPEAKER_03   | Et à cette heure, Issa Chiroma Bakary est toujours retranché dans sa maison.
+[221.89s - 224.23s] | SPEAKER_13   | Il y a quelques instants, les Nations Unies ont réagi.
+[224.33s - 228.99s] | SPEAKER_13   | L'ONU appelle, je cite, à la retenue après ces violences et demande des enquêtes.
+[229.55s - 233.17s] | SPEAKER_13   | En Côte d'Ivoire, la proclamation des résultats est imminente.
+[233.29s - 234.87s] | SPEAKER_13   | Elle semble en tout cas imminente.
+[234.95s - 239.45s] | SPEAKER_13   | La commission électorale indépendante s'apprête à les dévoiler deux jours après le vote.
+[239.45s - 244.37s] | SPEAKER_13   | Le premier tour de la présidentielle. On retrouve en direct d'Abidjan notre correspondante Christelle Pire.
+[244.75s - 254.08s] | SPEAKER_13   | Bonsoir Christelle, vous êtes précisément au quartier général du parti d'Alassane Ouattara. Où en est-on ?
+[254.08s - 262.28s] | SPEAKER_01   | Oui, au RHDP, où on attend impatiemment ces résultats globaux que la commission électorale indépendante devrait donner d'ici quelques minutes.
+[262.70s - 269.26s] | SPEAKER_01   | Mais il y a peu de surprises. Depuis deux jours, la CEI égrène les résultats partiels, circonscription par circonscription.
+[269.26s - 275.38s] | SPEAKER_01   | et Alassane Ouattara est en tête dans toutes les circonscriptions
+[275.38s - 278.56s] | SPEAKER_01   | et à chaque fois avec plus de 50% des voix.
+[279.00s - 282.60s] | SPEAKER_01   | Alassane Ouattara qui, je vous rappelle, brigue à 83 ans, un quatrième mandat.
+[283.34s - 288.18s] | SPEAKER_01   | Il fait figure de favori dans ce scrutin, surtout que les deux leaders de l'opposition...
+[288.18s - 294.40s] | SPEAKER_13   | Petite coupure de liaison avec Christelle Piran, directe d'Abidjan,
+[294.40s - 297.74s] | SPEAKER_13   | devant le QG d'Alassane Ouattara, président sortant,
+[297.74s - 300.96s] | SPEAKER_13   | qui, Christelle nous le disait, brigue un quatrième mandat.
+[301.50s - 304.20s] | SPEAKER_13   | On reviendra un peu plus tard si l'on retrouve la liaison.
+[304.48s - 309.18s] | SPEAKER_13   | En tout cas, résultat, vous l'avez compris, imminent, deux jours après le vote de la présidentielle.
+[309.30s - 311.74s] | SPEAKER_13   | Une actualité décidément riche en élections.
+[312.22s - 318.36s] | SPEAKER_13   | Direction l'Amérique du Sud et précisément l'Argentine avec une victoire éclatante du parti de Javier Millet,
+[318.50s - 320.02s] | SPEAKER_13   | le leader ultraconservateur.
+[320.34s - 322.52s] | SPEAKER_13   | 41% des voix aux élections de mi-mandat.
+[322.52s - 327.72s] | SPEAKER_13   | Un résultat qui pourrait rassurer les investisseurs, mais aussi renforcer les relations économiques
+[327.72s - 330.24s] | SPEAKER_13   | avec les Etats-Unis, comme nous le précise Antoine Joubeau.
+[330.74s - 332.64s] | SPEAKER_02   | C'est le bain de foule de la victoire.
+[333.00s - 337.40s] | SPEAKER_02   | Ravier Milei célèbre les plus de 40% obtenus par son parti aux législatives.
+[338.04s - 341.18s] | SPEAKER_02   | Inattendu, aucun sondage n'avait prédit un tel résultat.
+[342.86s - 346.28s] | SPEAKER_05   | Le peuple argentin a décidé de laisser derrière lui 100 ans de déclin
+[346.28s - 350.12s] | SPEAKER_05   | et de persévérer sur la voie de la liberté, du progrès et de la croissance.
+[350.82s - 352.96s] | SPEAKER_05   | Aujourd'hui, nous avons atteint un point de bascule.
+[353.44s - 356.16s] | SPEAKER_05   | Aujourd'hui commence la construction d'une Argentine forte.
+[358.55s - 360.45s] | SPEAKER_02   | Un soutien venu aussi de Washington.
+[361.17s - 364.05s] | SPEAKER_02   | Donald Trump avait promis 40 milliards d'aides en cas de victoire.
+[364.57s - 368.33s] | SPEAKER_02   | Il n'a pas manqué de féliciter le président argentin sur son réseau social.
+[368.99s - 372.33s] | SPEAKER_05   | Félicitations au président Javier Milei pour sa victoire écrasante en Argentine.
+[372.69s - 373.99s] | SPEAKER_05   | Il fait un travail formidable.
+[374.49s - 377.21s] | SPEAKER_05   | Notre confiance en lui a été justifiée par le peuple argentin.
+[377.67s - 381.15s] | SPEAKER_02   | Le succès de Javier Milei est en partie lié à sa politique économique.
+[381.69s - 383.71s] | SPEAKER_02   | Entre autres, sa lutte contre l'inflation.
+[383.71s - 389.55s] | SPEAKER_02   | En un an et demi, il l'a fait passer de près de 300 % à un peu moins de 32 %.
+[389.55s - 393.69s] | SPEAKER_02   | Autre résultat, un équilibre budgétaire inédit depuis 14 ans.
+[394.09s - 397.99s] | SPEAKER_00   | La victoire d'aujourd'hui de Ravier Milei et de Libertad Aventza est importante,
+[398.41s - 400.89s] | SPEAKER_00   | car elle nous donne une certaine indication sur l'avenir du pays.
+[401.39s - 406.53s] | SPEAKER_02   | Comme il aime le répéter, Ravier Milei mène son plus grand ajustement budgétaire de l'histoire.
+[407.21s - 408.49s] | SPEAKER_02   | Mais le coût social est lourd.
+[408.91s - 413.27s] | SPEAKER_02   | 200 000 emplois perdus, une activité en baisse et un pays à deux vitesses.
+[413.71s - 421.43s] | SPEAKER_02   | Les coupes dans les subventions publiques, les retraites et l'éducation ont provoqué depuis 2024 une série de manifestations dans tout le pays.
+[422.07s - 432.47s] | SPEAKER_02   | Victoire franche aux législatives mais pas de majorité absolue au Parlement, le président argentin devra toutefois composer avec l'opposition hostile à sa politique ultra-libérale.
+[433.92s - 438.62s] | SPEAKER_13   | Les États-Unis poursuivent les tractations en vue de la mise en place d'une force internationale à Gaza.
+[438.62s - 445.30s] | SPEAKER_13   | La Turquie figure parmi les candidats potentiels, mais Israël s'oppose au déploiement de troupes turques dans l'enclave palestinienne.
+[445.68s - 451.28s] | SPEAKER_13   | Le Premier ministre israélien Benyamin Netanyahou affirme son droit de veto sur cette force internationale.
+[451.46s - 452.62s] | SPEAKER_13   | Le récit de Sophie Goldstein.
+[454.14s - 461.80s] | SPEAKER_07   | Un convoi de la Croix-Rouge internationale entre à Hanounais, sud de Gaza, avec la Val d'Israël qui en contrôle tous les accès.
+[462.46s - 466.82s] | SPEAKER_07   | Les véhicules sont escortés par des hommes du Hamas, cagoulés et armés jusqu'aux dents.
+[467.34s - 471.46s] | SPEAKER_07   | Toujours maître à bord, et il le montre, dans cette partie de l'enclave palestinienne
+[471.46s - 476.94s] | SPEAKER_07   | dont s'est retirée l'armée israélienne conformément à l'accord de Sharm el-Sher, phase 1.
+[477.48s - 482.32s] | SPEAKER_07   | Une étape qui prévoit le retour de tous les otages en échange de détenus palestiniens.
+[482.84s - 488.52s] | SPEAKER_07   | Or, 13 des 28 captifs décédés en deux ans de guerre à Gaza n'ont toujours pas été restitués.
+[488.52s - 492.00s] | SPEAKER_07   | Le CICR est officiellement venu aider à les retrouver.
+[492.66s - 496.48s] | SPEAKER_07   | Les dépouilles sont difficiles à localiser selon le mouvement palestinien.
+[496.82s - 498.46s] | SPEAKER_07   | Israël n'en croit pas un mot.
+[499.22s - 501.92s] | SPEAKER_07   | Le Hamas sait où se trouvent nos otages décédés.
+[502.24s - 506.02s] | SPEAKER_01   | En fait, si le Hamas faisait plus d'efforts, il pourrait récupérer leurs dépouilles.
+[506.54s - 511.90s] | SPEAKER_01   | Gaza sera démilitarisé et le Hamas n'aura aucun rôle dans le gouvernement du peuple palestinien.
+[512.56s - 517.88s] | SPEAKER_07   | La démilitarisation du Hamas rejetée par le mouvement islamiste est un impératif pour Israël.
+[518.36s - 520.82s] | SPEAKER_07   | Question de sécurité, martèle le Premier ministre,
+[520.82s - 528.40s] | SPEAKER_07   | qui avance par ailleurs un droit de veto sur la composition de la future force de stabilisation internationale prévue à Gaza.
+[529.66s - 535.46s] | SPEAKER_02   | Israël déterminera quelles forces sont inacceptables pour nous et c'est ainsi que nous opérons et continuerons d'opérer.
+[536.70s - 542.42s] | SPEAKER_02   | Israël est un État indépendant, nous nous défendrons par nous-mêmes et nous continuerons à contrôler notre destin.
+[543.10s - 547.90s] | SPEAKER_07   | La Turquie n'en fera pas partie, affirme le ministre des Affaires étrangères israélien,
+[547.90s - 551.14s] | SPEAKER_07   | confirmant une information ébruitée ce week-end.
+[551.46s - 555.64s] | SPEAKER_14   | Pourquoi sommes-nous contre la participation de la Turquie ?
+[555.64s - 558.70s] | SPEAKER_14   | Je dirais que les pays qui veulent envoyer des forces armées à Gaza
+[558.70s - 561.04s] | SPEAKER_14   | doivent à minima être juste envers Israël.
+[561.42s - 563.00s] | SPEAKER_07   | Ils ne devraient pas lui être hostiles.
+[564.60s - 568.10s] | SPEAKER_07   | Washington connaît notre point de vue, ajoute Gideon Saar.
+[568.56s - 573.36s] | SPEAKER_07   | Voilà où en est la situation deux semaines après l'accord triomphalement annoncé sur Gaza.
+[573.36s - 575.70s] | SPEAKER_07   | Quoi qu'en dise le président américain, il paraît de plus
+[575.76s - 576.90s] | SPEAKER_07   | en plus sujet à caution.
+[576.96s - 579.00s] | SPEAKER_07   | Et pour aller plus loin, le décryptage de Slimane Zeguidour.
+[579.06s - 580.84s] | SPEAKER_13   | Bonsoir, Slimane.
+[580.90s - 582.94s] | SPEAKER_13   | Bénéamine Netanyahou, en disant qu'il veut garder la main,
+[583.00s - 584.10s] | SPEAKER_13   | le dit de manière indirecte.
+[584.16s - 586.10s] | SPEAKER_13   | Il est sous la pression des États-Unis. Alors, qui décide?
+[586.18s - 588.30s] | SPEAKER_13   | Est-ce que c'est Donald Trump ou est-ce que c'est Bénéamine
+[588.38s - 589.34s] | SPEAKER_13   | Netanyahou?
+[589.40s - 591.28s] | SPEAKER_13   | BÉNÉAMINE NETANYAHOU, président américain
+[591.34s - 593.34s] | SPEAKER_13   | du Canada
+[593.34s - 595.44s] | SPEAKER_13   | Benjamin Netanyahou.
+[595.50s - 598.44s] | SPEAKER_09   | Donald Trump, clairement, en vertu de la vieille
+[598.52s - 601.48s] | SPEAKER_09   | maxime classique selon laquelle celui qui paye décide
+[601.54s - 603.52s] | SPEAKER_09   | et celui qui décide paye.
+[603.58s - 606.52s] | SPEAKER_09   | Et Benjamin Netanyahou est très bien placé pour le savoir.
+[606.58s - 609.52s] | SPEAKER_09   | Tenez, la guerre de Gaza n'aurait pas pu avoir lieu
+[609.58s - 612.52s] | SPEAKER_09   | sur une telle durée, avec une telle ampleur,
+[612.60s - 615.56s] | SPEAKER_09   | sans la fourniture à jet continu par les États-Unis
+[615.62s - 618.56s] | SPEAKER_09   | de munitions, de munitions, de bombes, de missiles,
+[618.64s - 621.60s] | SPEAKER_09   | de missiles antiaériens.
+[621.60s - 631.02s] | SPEAKER_09   | Elle n'aurait pas pu durer aussi longtemps sans la fourniture d'argent à hauteur de 30 milliards de dollars à peu près, soit plus d'un milliard par mois.
+[631.40s - 642.86s] | SPEAKER_09   | Et enfin, elle n'aurait pas pu durer sans un soutien politico-diplomatique constant des États-Unis qui, en deux ans de guerre à Gaza, auront opposé leur veto à cinq reprises,
+[642.86s - 652.60s] | SPEAKER_09   | même à des cessez-le-feu ou des trêves humanitaires, tout cela pour laisser la main libre à l'armée israélienne dans son entreprise de destruction de Gaza.
+[653.04s - 661.64s] | SPEAKER_09   | Donc tout ce soutien a donné la force à Donald Trump pour dire à un moment donné, ça va, ça suffit, tu vas accepter la fin des hostilités.
+[661.64s - 673.84s] | SPEAKER_09   | Et Netanyahou a dû contraindre et obliger, a dû accepter, même si après il continue de torpiller le processus en bombardant Gaza continuellement.
+[673.84s - 682.76s] | SPEAKER_13   | Alors c'est très rare pour autant de voir un président, même si comme vous le dites, c'est celui qui le paie, un président américain avoir autant la main sur la politique d'un gouvernement israélien, même s'il y a un précédent, Slimane.
+[682.76s - 712.58s] | SPEAKER_09   | Ah oui, un président spectaculaire. On va le voir sur des images. En 1991, dans la foulée de la guerre du Golfe contre l'Irak, le président Bush père avait sommé Israël Shamir, premier ministre israélien, de se rendre à Madrid pour s'asseoir autour de la même table face à face avec des ennemis aussi irréductibles que les Libanais, les Syriens et les Palestiniens pour un processus de paix.
+[712.58s - 716.00s] | SPEAKER_09   | et qui avait été enclenché à l'époque, qui avait débouché sur les accords d'Oslo,
+[716.32s - 720.14s] | SPEAKER_09   | même si après les manœuvres des uns et des autres l'ont complètement torpillé.
+[720.32s - 722.84s] | SPEAKER_13   | – Merci beaucoup, Slimane, pour ce décryptage.
+[723.40s - 726.46s] | SPEAKER_13   | Dans l'actualité également, la Russie qui se dit fière,
+[726.72s - 731.04s] | SPEAKER_13   | elle annonce avoir testé avec succès son missile de croisière à propulsion nucléaire.
+[731.04s - 734.64s] | SPEAKER_13   | Il est baptisé « Burevestnik », ça veut dire « oiseau de tempête » en russe.
+[735.06s - 737.38s] | SPEAKER_13   | Vladimir Poutine affirme qu'il s'agit d'une création unique,
+[737.46s - 740.14s] | SPEAKER_13   | que personne d'autre, selon lui, ne possède à travers le monde,
+[740.20s - 741.80s] | SPEAKER_13   | les précisions de Timothée Marouset.
+[744.37s - 751.27s] | SPEAKER_06   | Son nom, oiseau de tempête. Trajectoire imprévisible, portée illimitée, système capable d'esquiver les radars et de voler pendant des heures.
+[751.69s - 755.63s] | SPEAKER_06   | Ce nouveau missile bourré Vestnik est capable d'emporter avec lui l'arme nucléaire.
+[756.11s - 760.65s] | SPEAKER_06   | Lors du test dimanche, l'engin a parcouru en 15 heures environ 14 000 kilomètres.
+[761.11s - 765.85s] | SPEAKER_06   | Une arme invincible d'après le chef du Kremlin qui a pour l'occasion revêtu son trier militaire.
+[768.17s - 771.51s] | SPEAKER_05   | Il s'agit d'une création unique que personne au monde ne possède.
+[771.51s - 776.15s] | SPEAKER_05   | A travers cette démonstration de force, le signal est clair.
+[776.37s - 781.73s] | SPEAKER_06   | Moscou veut rappeler sa puissance militaire au moment où les pourparlers de paix avec les Etats-Unis sont au point mort.
+[782.19s - 784.11s] | SPEAKER_06   | La réaction américaine ne s'est pas faite attendre.
+[784.29s - 788.31s] | SPEAKER_06   | À bord du Air Force One en route vers le Japon, Donald Trump a fait part de son agacement.
+[790.06s - 792.52s] | SPEAKER_11   | Je ne pense pas que ce soit une déclaration appropriée.
+[792.94s - 794.08s] | SPEAKER_11   | Vous devriez mettre fin à la guerre.
+[794.48s - 797.86s] | SPEAKER_11   | Une guerre qui aurait dû durer une semaine en est maintenant à sa quatrième année.
+[797.86s - 800.34s] | SPEAKER_11   | C'est ce que vous devriez faire au lieu de tester des missiles.
+[801.60s - 807.20s] | SPEAKER_06   | Mais si les Russes vantent avec ce missile un bouleversement de l'équilibre stratégique mondial,
+[807.34s - 809.90s] | SPEAKER_06   | son efficacité reste limitée, d'après cet expert.
+[810.82s - 814.36s] | SPEAKER_05   | Ce missile est conçu pour contourner les défenses antimissiles.
+[814.44s - 817.82s] | SPEAKER_05   | Mais on pourrait renforcer les défenses ou utiliser des avions pour les intercepter.
+[818.40s - 820.40s] | SPEAKER_05   | Je ne pense donc pas que ce système soit invincible.
+[820.40s - 825.24s] | SPEAKER_05   | Il s'inscrit simplement dans la course à l'armement toujours plus intense dans laquelle nous nous sommes engagés.
+[826.34s - 829.98s] | SPEAKER_06   | Sur le terrain, Vladimir Poutine continue, lui, de frapper son voisin ukrainien.
+[830.20s - 834.16s] | SPEAKER_06   | 66 drones russes ont été interceptés dans la nuit de dimanche à lundi dans le ciel ukrainien
+[834.16s - 839.00s] | SPEAKER_06   | quand le ministère de la Défense russe annonce avoir conquis trois nouveaux villages dans le sud de l'Ukraine.
+[841.08s - 845.66s] | SPEAKER_13   | Après la Malaisie, Donald Trump est arrivé à Tokyo pour la deuxième étape de sa tournée asiatique.
+[845.80s - 848.34s] | SPEAKER_13   | Le président américain a été reçu par l'empereur du Japon.
+[848.88s - 852.48s] | SPEAKER_13   | Il va aussi s'entretenir avec la nouvelle première ministre, Sanae Takeishi.
+[853.02s - 856.94s] | SPEAKER_13   | Une visite qui survient au moment où le Japon est plutôt inquiet, en plein doute.
+[856.94s - 866.86s] | SPEAKER_13   | Quant à son alliance avec Washington, Tokyo redoute un grand compromis entre Donald Trump et le président chinois Xi Jinping qui se rencontre au sommet jeudi à Séoul, en Corée du Sud.
+[867.04s - 872.14s] | SPEAKER_13   | Justement, un compromis qui semble se préciser dans cette guerre commerciale qui oppose Washington et Pékin.
+[872.54s - 879.88s] | SPEAKER_13   | Le ministre chinois des Affaires étrangères annonce un consensus avec les États-Unis, information rapportée par les médias d'État chinois.
+[880.84s - 885.90s] | SPEAKER_13   | En visite à Kuala Lumpur, en Malaisie, le Premier ministre McCartney, lui, réitère sa main tendue à Donald Trump
+[885.90s - 888.34s] | SPEAKER_13   | pour reprendre les négociations sur les droits de douane.
+[888.34s - 892.34s] | SPEAKER_13   | Mais le chef de la Maison-Blanche a refusé toute rencontre avec le Premier ministre canadien
+[892.86s - 896.40s] | SPEAKER_13   | en marge du sommet des pays d'Asie du Sud-Est.
+[896.52s - 901.66s] | SPEAKER_13   | On voit que Donald Trump est plus conciliant avec la Chine pour l'instant, en tout cas qu'avec le Canada voisin.
+[902.14s - 906.64s] | SPEAKER_13   | Et toujours à propos de cette guerre commerciale, que rapportent vraiment ces tarifs douaniers massifs
+[906.64s - 908.80s] | SPEAKER_13   | imposés au monde entier par Donald Trump ?
+[908.80s - 910.68s] | SPEAKER_13   | Démetre Korkmaz s'est penché sur la question.
+[915.74s - 918.06s] | SPEAKER_13   | Bonsoir Démetre, on va donc se poser cette question.
+[918.18s - 921.68s] | SPEAKER_13   | Que rapportent au juste ces droits de douane massifs dont on parle tant depuis plusieurs mois,
+[921.78s - 923.96s] | SPEAKER_13   | depuis le retour au pouvoir de Donald Trump ?
+[923.96s - 926.50s] | SPEAKER_13   | Combien ça rapporte au juste aux États-Unis ?
+[926.50s - 929.76s] | SPEAKER_08   | Pour le moins qu'on puisse dire, la surenchère tarifaire de Donald Trump,
+[930.16s - 933.34s] | SPEAKER_08   | ça ne marche jamais depuis la Seconde Guerre mondiale.
+[933.34s - 938.94s] | SPEAKER_08   | Les douanes américaines ont engrangé autant d'argent, 202 milliards de dollars.
+[939.12s - 942.50s] | SPEAKER_08   | C'est le montant des recettes collectées entre octobre 2024
+[942.50s - 946.92s] | SPEAKER_08   | et septembre 2025, c'est une hausse de 142% tout de même,
+[947.34s - 952.90s] | SPEAKER_08   | de quoi faire passer le déficit public de 6,3% à 5,9% du PIB.
+[953.54s - 956.68s] | SPEAKER_08   | Avant l'arrivée de Donald Trump à la Maison-Blanche,
+[956.76s - 960.22s] | SPEAKER_08   | les taxes douanières représentaient environ 5%.
+[960.22s - 964.16s] | SPEAKER_08   | Elles sont passées à 18% en moyenne aujourd'hui.
+[964.72s - 968.76s] | SPEAKER_08   | 18%, c'est le plus haut niveau de taxation pratiqué depuis 1945.
+[968.76s - 973.98s] | SPEAKER_08   | C'est très simple, en trois mois, les droits de douane rapportent plus qu'une année entière.
+[974.74s - 978.52s] | SPEAKER_13   | Et justement, trois mois d'émettre, ça représente combien exactement ?
+[978.52s - 984.56s] | SPEAKER_08   | Alors aujourd'hui, un mois de taxes douanières rapporte l'équivalent de 30 milliards de dollars
+[984.56s - 987.74s] | SPEAKER_08   | contre 8 milliards autrefois.
+[988.28s - 991.98s] | SPEAKER_08   | Les recettes douanières rapportaient avant l'arrivée de Donald Trump
+[991.98s - 995.96s] | SPEAKER_08   | l'équivalent de 80 milliards de dollars pour une année entière.
+[995.96s - 1000.32s] | SPEAKER_08   | Vous vous rendez compte ? Cette somme, désormais, est dépassée en moins de trois mois.
+[1000.92s - 1008.60s] | SPEAKER_08   | Si le rythme actuel est maintenu, les taxes de Donald Trump devraient rapporter l'équivalent de 300 milliards d'ici la fin de l'année.
+[1009.04s - 1014.28s] | SPEAKER_08   | Et c'est presque l'équivalent de ce que prélève le gouvernement américain pour l'impôt sur les sociétés.
+[1014.44s - 1018.90s] | SPEAKER_13   | Il reste une question cruciale, des maîtres. Qui paie la facture ?
+[1018.90s - 1023.38s] | SPEAKER_08   | Alors, ce n'est ni l'Europe, ni l'Inde, ni la Chine, ni même le Canada, vous en parliez.
+[1023.38s - 1030.32s] | SPEAKER_08   | Les droits de douane sont collectés directement auprès des entreprises américaines qui importent les produits de l'étranger.
+[1030.86s - 1035.20s] | SPEAKER_08   | Il y a d'ailleurs trois façons de faire négocier les prix avec les entreprises exportatrices.
+[1035.66s - 1039.30s] | SPEAKER_08   | Réduire ses propres marges ou répercuter sur les consommateurs.
+[1039.76s - 1042.68s] | SPEAKER_08   | C'est ce qui est en train de se passer d'après une étude de Goldman Sachs.
+[1043.28s - 1048.38s] | SPEAKER_08   | Seuls 18% des taxes sont supportées par les entreprises étrangères.
+[1048.38s - 1055.40s] | SPEAKER_08   | 22 le sont par les sociétés américaines et vous voyez le plus gros est payé par les consommateurs
+[1055.40s - 1060.74s] | SPEAKER_13   | américains à plus de la moitié tient donc les plus petits qui payent c'est pas vraiment une
+[1060.74s - 1064.32s] | SPEAKER_13   | surprise des maîtres en tout cas ça va faire monter l'inflation ça l'a fait d'ailleurs déjà
+[1064.32s - 1070.38s] | SPEAKER_08   | monté absolument c'est ce qui est constaté aux états unis l'inflation repart à la hausse il est
+[1070.38s - 1079.26s] | SPEAKER_08   | de 3% en septembre il était de 2,4% il y a tout juste un an à la même période les produits qui
+[1079.26s - 1085.20s] | SPEAKER_08   | sont les plus impactés sont l'acier importé les composants électroniques en provenance
+[1085.20s - 1089.40s] | SPEAKER_08   | essentiellement de chine et enfin l'automobile donc ce qu'on peut dire c'est que les taxes
+[1089.40s - 1095.94s] | SPEAKER_08   | douanières n'ont pas réellement d'effet sur l'économie américaine on constate juste une
+[1095.94s - 1101.58s] | SPEAKER_08   | transfert fiscal en interne merci beaucoup des maîtres pour ce point complet donc sur ce que
+[1101.58s - 1113.38s] | SPEAKER_13   | rapportent ces droits massifs de douane aux états unis et direction la jamaïque à présent les
+[1113.38s - 1118.18s] | SPEAKER_13   | habitants de lille retiennent leur souffle il se prépare à l'approche du redoutable ouragan
+[1118.18s - 1123.68s] | SPEAKER_13   | mélissa qui poursuit sa course meurtrière et dévastatrice dans les caraïbes à kingston les
+[1123.68s - 1130.90s] | SPEAKER_13   | habitants se préparent au pire images commentées par antoine joubaud avec christina molehova dernier
+[1130.90s - 1136.36s] | SPEAKER_02   | préparatifs avant la catastrophe. Après avoir fait quatre morts au cours de la semaine sur
+[1136.36s - 1141.78s] | SPEAKER_02   | l'île d'Hispaniola, trois en Haïti et un en République dominicaine, l'ouragan Mélissa
+[1141.78s - 1147.52s] | SPEAKER_02   | continue de prendre de l'ampleur dans les Caraïbes et se rapproche des côtes jamaïcaines. Sacs de
+[1147.52s - 1152.92s] | SPEAKER_02   | sable, provisions et plein d'essence, les habitants de Kingston se barricadent et se
+[1152.92s - 1158.46s] | SPEAKER_02   | préparent à une longue période d'isolation. Nous utilisons du contreplaqué pour barricader
+[1158.46s - 1162.06s] | SPEAKER_06   | les zones et des sacs de sable pour éviter que des débris ne pénètrent à l'intérieur.
+[1162.06s - 1170.22s] | SPEAKER_02   | J'ai déjà fait mes courses, alors je suis là pour faire le plein. Et j'essaie de
+[1170.22s - 1175.02s] | SPEAKER_02   | trouver un générateur, car l'année dernière, après l'ouragan, on n'en avait pas.
+[1175.02s - 1180.36s] | SPEAKER_02   | Selon le Centre national des ouragans des États-Unis, basé à Miami en Floride,
+[1180.36s - 1184.74s] | SPEAKER_02   | Mellissa s'est intensifiée ce lundi pour devenir un ouragan de catégorie 5,
+[1184.74s - 1188.34s] | SPEAKER_02   | avec des vents d'environ 260 km par heure.
+[1189.06s - 1194.66s] | SPEAKER_02   | Et sa vélocité relativement faible, environ 6 km heure, risque d'être encore plus destructrice.
+[1195.26s - 1199.20s] | SPEAKER_02   | Un fait dont sont bien conscients les Jamaïcains habitués aux fortes tempêtes.
+[1202.04s - 1205.12s] | SPEAKER_12   | Les mouvements lents causent toujours des dégâts.
+[1205.94s - 1209.76s] | SPEAKER_12   | Contrairement à la tempête Beryl qui est arrivée rapidement et n'est pas restée très longtemps,
+[1209.76s - 1214.80s] | SPEAKER_12   | elle est passée à toute vitesse. Mais cette fois, elle va rester ici pendant trois jours.
+[1215.12s - 1217.70s] | SPEAKER_12   | Ça va ralentir les affaires, mais c'est de la nature.
+[1219.02s - 1223.86s] | SPEAKER_02   | 13e tempête tropicale de la saison dans l'Atlantique, qui s'étend de début juin à fin novembre.
+[1224.32s - 1227.54s] | SPEAKER_02   | Mélissa pourrait provoquer des précipitations allant jusqu'à 1 mètre.
+[1228.16s - 1234.06s] | SPEAKER_02   | L'aéroport international Norman Manley, qui dessert Kingston, a annoncé sa fermeture samedi soir.
+[1234.48s - 1236.68s] | SPEAKER_02   | Tous les ports maritimes sont également fermés.
+[1238.83s - 1244.17s] | SPEAKER_13   | Et puis aux Antilles, un séisme d'une magnitude de 6,5 a été ressenti ces dernières heures dans plusieurs îles.
+[1244.17s - 1246.93s] | SPEAKER_13   | L'épicentre a été localisé à l'est de la Guadeloupe.
+[1247.11s - 1249.31s] | SPEAKER_13   | Il se trouvait à une dizaine de kilomètres de profondeur.
+[1249.41s - 1250.49s] | SPEAKER_13   | Plusieurs répliques ont suivi.
+[1250.93s - 1254.39s] | SPEAKER_13   | Pas de dégâts ni de blessés signalés à l'heure qu'il y a une alerte au tsunami
+[1254.39s - 1258.09s] | SPEAKER_13   | a brièvement été émise avant d'être rapidement levée.
+[1258.91s - 1263.99s] | SPEAKER_13   | Comme promis maintenant, direction Abidjan où l'on retrouve à nouveau notre correspondante Christelle Pire.
+[1264.41s - 1268.69s] | SPEAKER_13   | Christelle, on le disait, les résultats du premier tour de la présidentielle ivoirienne sont imminents.
+[1268.77s - 1269.75s] | SPEAKER_13   | Trois lettres derrière vous.
+[1269.75s - 1275.41s] | SPEAKER_13   | Adéo Alassane Draman Ouattara, vous êtes devant le quartier général du parti du président sortant.
+[1278.49s - 1283.63s] | SPEAKER_01   | Oui, on s'avance vers un coup KO, comme le disent ici les partisans du président sortant,
+[1283.73s - 1285.91s] | SPEAKER_01   | c'est-à-dire une élection dès le premier tour.
+[1286.07s - 1291.09s] | SPEAKER_01   | Depuis deux jours, la commission électorale indépendante égrène les résultats circonscription par circonscription.
+[1291.55s - 1294.85s] | SPEAKER_01   | Et Alassane Ouattara est en tête dans chacune des circonscriptions,
+[1294.85s - 1303.25s] | SPEAKER_01   | et avec à chaque fois plus de 50% des voix, avec même des scores à plus de 99% dans certains départements du Nord.
+[1304.05s - 1309.11s] | SPEAKER_01   | Son bastion, il faut le dire, Lassane Ouattara, qui a 83 ans, brigue un quatrième mandat,
+[1309.29s - 1314.65s] | SPEAKER_01   | était donné favori pour ce scrutin, surtout après l'absence de deux leaders de l'opposition,
+[1314.77s - 1318.01s] | SPEAKER_01   | Laurent Gbagbo et Tidiane Thiam, dont les candidatures ont été rejetées.
+[1318.53s - 1323.13s] | SPEAKER_01   | Du côté des quatre autres candidats, Jean-Louis Billon, hier soir, a déjà reconnu sa défaite.
+[1323.71s - 1327.17s] | SPEAKER_01   | Simone Evie, Aix-Bagbo, Awa Domelo et Henriette Lagou sont eux dans leur QG
+[1327.17s - 1331.37s] | SPEAKER_01   | en train de scruter ces résultats qui devraient tomber d'ici quelques minutes.
+[1332.21s - 1337.53s] | SPEAKER_01   | Et puis ce scrutin, il faut le dire, c'est globalement bien déroulé samedi.
+[1338.33s - 1344.31s] | SPEAKER_01   | Depuis deux semaines, il y a des tensions ici en Côte d'Ivoire dans certaines zones assez isolées.
+[1344.31s - 1348.01s] | SPEAKER_01   | Mais tout de même, on a vu des violences, des barrages, des heurts.
+[1348.23s - 1351.53s] | SPEAKER_01   | Le bilan des victimes depuis deux semaines selon l'AFP est de 10 morts.
+[1351.53s - 1355.23s] | SPEAKER_01   | Le procureur a dénoncé des atteintes à la Sûreté nationale.
+[1355.39s - 1359.81s] | SPEAKER_01   | Il y a eu samedi soir des violences intercommunautaires après le scrutin, notamment dans l'Ouest, à Naïo.
+[1360.27s - 1366.81s] | SPEAKER_01   | Je vous propose de faire le bilan de ce scrutin avec la présidente du Conseil national des droits de l'homme, Namizata Sangaré.
+[1367.53s - 1377.26s] | SPEAKER_10   | Le CMDH confirme que globalement, ces élections se sont bien déroulées dans l'ensemble.
+[1377.26s - 1387.81s] | SPEAKER_10   | Et le CNDH a également dit que sur 25 000 bureaux de vote, seuls 711 ont été saccagés.
+[1389.11s - 1391.61s] | SPEAKER_13   | Voilà donc pour ce point en direct d'Abidjan.
+[1391.69s - 1392.87s] | SPEAKER_13   | Merci beaucoup Christelle Piron.
+[1393.07s - 1397.53s] | SPEAKER_13   | On suit évidemment la suite avec vous dans le journal Afrique de TV5MONDE.
+[1397.65s - 1398.91s] | SPEAKER_13   | Ce soir, merci à vous.
+[1399.53s - 1400.89s] | SPEAKER_13   | Vous regardez 64 minutes.
+[1401.03s - 1406.01s] | SPEAKER_13   | On se retrouve après une courte pause pour 64 débats consacrés à la démocratie américaine,
+[1406.01s - 1409.23s] | SPEAKER_13   | à l'épreuve du populisme ou pour être plus précis, du trumpisme.
+[1409.73s - 1413.27s] | SPEAKER_13   | Nous verrons ce qu'est au juste cette politique qu'incarne le chef de la Maison-Blanche.
+[1413.65s - 1415.47s] | SPEAKER_13   | Nos invités s'apprêtent à nous rejoindre.
+[1415.71s - 1417.37s] | SPEAKER_13   | Restez avec nous sur TV5MONDE.

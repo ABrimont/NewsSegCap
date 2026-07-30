@@ -1,0 +1,311 @@
+INTERVALLE           | LOCUTEUR     | TEXTE
+----------------------------------------------------------------------------------------------------
+[001.20s - 005.42s] | SPEAKER_09   | Et sur TV5MONDE, nous sommes ensemble pour 64 minutes.
+[005.98s - 010.34s] | SPEAKER_09   | Attaque massive de drones russes en Ukraine, nouvelle frappe meurtrière à Gaza.
+[010.82s - 013.82s] | SPEAKER_09   | La France veut faire entendre sa voix sur ces conflits.
+[014.20s - 018.20s] | SPEAKER_09   | Christophe Lemoyne, porte-parole du Quai d'Orsay, est l'invité du Grand Angle.
+[018.72s - 023.74s] | SPEAKER_09   | Qui décrochera la palme d'or à Cannes ? Ce palmarès sera-t-il politique ?
+[023.74s - 025.08s] | SPEAKER_09   | On le saura dans quelques instants.
+[025.18s - 027.80s] | SPEAKER_09   | Patrick Simonin est notre envoyé spécial sur la croisette.
+[028.16s - 029.72s] | SPEAKER_09   | Il est au pied des marches, ou presque.
+[029.72s - 031.74s] | SPEAKER_09   | 64 minutes, c'est parti !
+[031.74s - 044.82s] | SPEAKER_09   | Vladimir Zelensky appelle à faire pression sur la Russie et réclame des sanctions.
+[045.04s - 049.08s] | SPEAKER_09   | Le président ukrainien réagissait à cette attaque massive survenue dans la nuit.
+[049.58s - 052.88s] | SPEAKER_09   | Des centaines de drones et de missiles se sont abattus sur Kiev.
+[053.98s - 056.98s] | SPEAKER_09   | La réponse très mesurée de Bruxelles à Donald Trump.
+[057.08s - 061.46s] | SPEAKER_09   | L'Union européenne prône le respect pour trouver un accord commercial avec les Etats-Unis.
+[061.86s - 067.54s] | SPEAKER_09   | Le président américain menace d'imposer 50% de droits de douane aux produits européens.
+[068.50s - 073.44s] | SPEAKER_09   | Des agriculteurs français déterminés à se faire entendre à la veille de l'examen d'une proposition de loi,
+[073.82s - 080.16s] | SPEAKER_09   | ils appellent à manifester lundi devant l'Assemblée nationale, à suivre notre focus sur l'élevage industriel.
+[080.58s - 084.82s] | SPEAKER_09   | Caroline Dussin dénonce un déni français. La journaliste est notre invitée.
+[085.48s - 093.03s] | SPEAKER_09   | L'espoir d'une trêve en Ukraine semble loin au vu de la nuit dernière.
+[093.03s - 096.31s] | SPEAKER_09   | Une pluie de drones et de missiles russes s'est abattue sur le pays.
+[096.69s - 098.71s] | SPEAKER_09   | Au moins 15 personnes ont été blessées.
+[099.25s - 102.65s] | SPEAKER_09   | Malgré cela, les échanges de prisonniers se poursuivent entre les deux pays.
+[102.95s - 104.19s] | SPEAKER_09   | Les précisions de Loubureau.
+[105.86s - 111.50s] | SPEAKER_04   | Au cœur de la nuit à Kiev, une explosion retentit, puis une autre.
+[112.28s - 119.18s] | SPEAKER_04   | Dans le ciel, la défense antiaérienne tente d'intercepter une pluie de drones et missiles russes lancés sur la capitale ukrainienne.
+[119.90s - 123.36s] | SPEAKER_04   | L'attaque a duré de 22 heures jusqu'à 4 heures du matin.
+[124.32s - 128.37s] | SPEAKER_04   | Une nuit d'enfer pour les pompiers mobilisés et les habitants.
+[128.97s - 134.17s] | SPEAKER_04   | Ce bâtiment résidentiel a subi d'importants dégâts, touchés par des fragments de drones abattus.
+[135.11s - 142.13s] | SPEAKER_18   | Je n'étais pas chez moi. Les enfants m'ont appelé à 3h du matin en criant « Maman, on a été touchés, le balcon est en feu ».
+[142.13s - 145.97s] | SPEAKER_18   | Je leur ai dit de prendre les documents et les deux chats que nous avons et de partir.
+[145.97s - 149.79s] | SPEAKER_04   | Un peu plus loin, les vitres de l'appartement d'Alina ont été soufflées.
+[150.31s - 156.35s] | SPEAKER_04   | La sixagénaire ne cache pas sa colère, dirigée à l'encontre de Vladimir Poutine, mais aussi de Donald Trump.
+[156.35s - 162.03s] | SPEAKER_04   | Ces dernières semaines, les Etats-Unis poursuivent leur tractation avec le Kremlin en vue d'un cessez-le-feu.
+[162.41s - 166.45s] | SPEAKER_08   | Les Russes sont des bêtes. J'aimerais que Trump voit ça.
+[167.93s - 171.41s] | SPEAKER_08   | Je ne sais pas quel genre d'homme il est pour ne pas arriver à voir ça.
+[172.03s - 174.57s] | SPEAKER_08   | Les pays ne comprennent-ils pas ce que fait Poutine ?
+[174.57s - 178.59s] | SPEAKER_08   | Ce n'est pas la guerre, c'est la destruction d'un peuple. Ils nous détruisent tout simplement.
+[179.19s - 184.33s] | SPEAKER_04   | Comme Alina, de nombreux Ukrainiens dénoncent un double jeu du Kremlin, destiné à tromper Washington.
+[184.33s - 190.59s] | SPEAKER_04   | D'un côté, la Russie affirme vouloir négocier un cessez-le-feu. De l'autre, elle continue de frapper l'Ukraine.
+[191.17s - 202.03s] | SPEAKER_05   | « Poutine ne veut pas mettre fin à la guerre. J'aimerais qu'ils acceptent un cessez-le-feu, mais bombarder des gens comme ça, pauvres enfants. Ma petite-fille de 3 ans hurlait de peur. »
+[202.03s - 206.53s] | SPEAKER_04   | Une dizaine de personnes au total ont été blessées dans les bombardements, d'après les autorités ukrainiennes.
+[207.11s - 212.07s] | SPEAKER_04   | Seul signe positif ces derniers jours, la libération de centaines de civils et soldats ukrainiens.
+[212.63s - 215.77s] | SPEAKER_04   | Des échanges entre Moscou et Kiev qui se poursuivent encore aujourd'hui.
+[217.29s - 220.17s] | SPEAKER_09   | L'aide humanitaire arrive enfin dans la bande de Gaza.
+[220.31s - 222.95s] | SPEAKER_09   | Une pincée d'aide martèle le patron de l'ONU.
+[223.35s - 224.49s] | SPEAKER_09   | Les besoins sont immenses.
+[224.49s - 230.87s] | SPEAKER_09   | C'est la cohue, comme le montre cette image postée par un journaliste palestinien sur les réseaux sociaux.
+[231.41s - 234.25s] | SPEAKER_09   | Les Gazaouis qui manquent de tout, de pain mais aussi d'eau.
+[234.25s - 240.27s] | SPEAKER_09   | Et des frappes israéliennes ont fait au moins 15 morts, dont des enfants, selon les secours.
+[241.89s - 246.81s] | SPEAKER_09   | Revenons à présent sur ce coup de pression, ou coup de bluff de Donald Trump sur l'Union européenne.
+[246.89s - 249.39s] | SPEAKER_09   | Le président américain est revenu à la charge.
+[249.57s - 254.85s] | SPEAKER_09   | Il menace d'appliquer 50% de droits de douane aux produits européens importés aux Etats-Unis.
+[255.37s - 258.69s] | SPEAKER_09   | Bruxelles refuse de surenchérir, comme nous l'explique Grégory Fontana.
+[260.01s - 263.43s] | SPEAKER_11   | C'était le double coup de menton du jour façon Donald Trump.
+[263.43s - 269.25s] | SPEAKER_11   | A deux reprises dans la même journée, le locataire de la Maison-Blanche brandit à nouveau la menace des taxes douanières
+[269.25s - 276.61s] | SPEAKER_11   | parce que, comme il le dit dans son langage fleuri, l'Union européenne a été créée, je cite, pour emmerder les États-Unis.
+[277.07s - 285.07s] | SPEAKER_11   | Les négociations en cours ne mènent à rien et cette fois-ci, les produits européens qui arrivent aux États-Unis seront taxés à hauteur de 50%.
+[285.07s - 291.33s] | SPEAKER_11   | Donald Trump enfonce donc de nouveau le clou tout en signant des décrets sur le nucléaire civil américain.
+[293.08s - 297.18s] | SPEAKER_01   | Je ne cherche pas d'accord. Nous avons établi les termes. C'est 50%.
+[297.18s - 302.34s] | SPEAKER_01   | Mais encore une fois, il n'y a pas de droit de douane si les entreprises européennes construisent leur usine ici.
+[303.38s - 309.82s] | SPEAKER_19   | Maintenant, si quelqu'un vient et veut construire une usine ici, je peux discuter avec eux d'un petit délai pendant qu'ils construisent leur usine.
+[310.48s - 312.08s] | SPEAKER_11   | C'est quelque chose qui me semble approprié.
+[312.64s - 317.38s] | SPEAKER_11   | Et il fixe même une date, ce sera à partir du 1er juin, dans quelques jours.
+[317.38s - 327.12s] | SPEAKER_11   | Donc 50% qui viendraient donc s'ajouter aux 25 déjà imposés sur l'acier et l'automobile et les 10% que Donald Trump a déjà appliqués au monde entier.
+[327.64s - 332.32s] | SPEAKER_11   | Simple effet d'annonce pour mieux négocier autrement, si possible en bilatéral avec les pays de l'Union,
+[332.82s - 338.26s] | SPEAKER_11   | ou bien cette fois-ci ces mesures seront véritablement appliquées en attendant l'Union européenne,
+[338.50s - 345.12s] | SPEAKER_11   | comme la dernière fois, se dit prête à répliquer alors que les 27 ont suspendu leurs propres mesures de rétorsion.
+[345.76s - 353.36s] | SPEAKER_11   | Les principaux responsables européens aiment également à rappeler qu'un accord doit être fondé sur le respect et non sur les menaces.
+[354.58s - 360.88s] | SPEAKER_11   | Je pense que de tels droits de douane n'aident personne et qu'ils ne font que nuire au développement économique des deux marchés.
+[361.48s - 367.84s] | SPEAKER_01   | C'est pourquoi nous continuons à miser sur les négociations et à aider la Commission européenne à défendre l'Europe et le marché européen,
+[368.14s - 370.42s] | SPEAKER_01   | tout en faisant preuve de persuasion envers l'Amérique.
+[370.42s - 377.58s] | SPEAKER_11   | Et comme lors du précédent épisode, en cette veille de week-end, les bourses européennes ont terminé en forte baisse.
+[377.74s - 387.22s] | SPEAKER_11   | La dernière fois, il avait suffi d'une volte-face dont seul Donald Trump a le secret pour que la tendance s'inverse de façon tout aussi spectaculaire sur les marchés financiers.
+[388.90s - 395.92s] | SPEAKER_09   | Les étudiants étrangers d'Harvard sont en sursis. L'administration Trump leur interdit d'étudier dans cette prestigieuse université.
+[395.92s - 405.38s] | SPEAKER_09   | Une décision bloquée par la justice. Hong Kong annonce qu'elle ouvre les portes de ses universités à tous ceux, toutes celles qui devront quitter Harvard.
+[406.66s - 413.46s] | SPEAKER_09   | Un opposant vénézuélien proche de Maria Corino Machado, figure emblématique de l'opposition, a été arrêté ce vendredi.
+[413.80s - 419.94s] | SPEAKER_09   | Juan Pablo Guanipa est accusé de conspiration contre les élections législatives et régionales de dimanche.
+[419.94s - 427.02s] | SPEAKER_09   | Un scrutin boycotté par l'opposition, il s'insurge contre la dictature de l'actuel président Nicolas Maduro.
+[428.54s - 430.92s] | SPEAKER_09   | Dictature, c'est aussi ce que dénonce Joseph Kabila.
+[431.08s - 437.46s] | SPEAKER_09   | L'ex-président de la République démocratique du Congo a pris la parole après la levée de son immunité parlementaire.
+[437.86s - 444.80s] | SPEAKER_09   | Il fustige le gouvernement de Kinshasa et se dit prêt à rallier Goma, une ville tenue par le groupe armé M23.
+[445.24s - 449.40s] | SPEAKER_09   | Voilà qui fait réagir les précisions de Fanny Noirau-Cabré avec nos correspondants.
+[449.40s - 458.88s] | SPEAKER_08   | 6 ans que Joseph Kabila ne s'était pas exprimé publiquement depuis qu'il avait quitté le pouvoir en 2019.
+[459.58s - 464.76s] | SPEAKER_08   | Et dès le début de son allocution, l'ancien président justifie cette prise de parole inédite.
+[464.76s - 475.98s] | SPEAKER_19   | Au vu de la situation que traverse notre pays, continuer à mes terres m'aurait rendu poursuivable devant le tribunal de l'histoire.
+[475.98s - 481.38s] | SPEAKER_19   | pour non-assistance à plus de 100 millions de compatriotes en danger.
+[482.23s - 485.79s] | SPEAKER_08   | Pendant près de 45 minutes, Joseph Kabila règle ses comptes.
+[486.17s - 489.47s] | SPEAKER_08   | Il dresse un bilan très critique de la gouvernance actuelle,
+[489.79s - 493.37s] | SPEAKER_08   | sans jamais citer le nom de son successeur, Félix Tshisekedi.
+[493.37s - 498.66s] | SPEAKER_19   | A peine six ans après, ce bel héritage en indivision,
+[499.69s - 505.66s] | SPEAKER_19   | légué à l'ensemble de notre peuple, a été complètement dilapidé
+[505.66s - 509.80s] | SPEAKER_19   | par celui qui en avait reçu la garde.
+[511.06s - 515.30s] | SPEAKER_19   | La dictature doit prendre fin et la démocratie,
+[515.64s - 521.25s] | SPEAKER_19   | tout comme la bonne gouvernance économique et sociale,
+[521.95s - 523.05s] | SPEAKER_19   | doivent être restaurées.
+[523.63s - 525.97s] | SPEAKER_08   | Cette allocution intervient au lendemain de la levée
+[525.97s - 528.51s] | SPEAKER_08   | de son immunité parlementaire par le Sénat,
+[528.51s - 532.47s] | SPEAKER_08   | que Joseph Kabila qualifie de « décisions arbitraires ».
+[532.47s - 535.55s] | SPEAKER_08   | L'ancien président risque des poursuites judiciaires.
+[535.55s - 539.31s] | SPEAKER_08   | Kinshasa l'accuse de complicité avec le groupe armé M23.
+[540.23s - 545.37s] | SPEAKER_08   | Ce samedi, dans l'aise de la RDC, le discours de Joseph Kabila suscite des réactions mitigées.
+[545.95s - 548.97s] | SPEAKER_14   | C'était un discours apaisé de la part de Kabila,
+[549.13s - 553.41s] | SPEAKER_14   | vu les agitations après la levée de ses immunités.
+[553.69s - 556.63s] | SPEAKER_14   | Joseph Kabila a montré qu'il est tout à fait d'accord,
+[556.79s - 558.85s] | SPEAKER_14   | il est prêt à travailler pour ce pays.
+[558.85s - 564.03s] | SPEAKER_15   | Quand il nous vient, il nous renseigne qu'il est là pour maintenir la paix,
+[564.03s - 568.41s] | SPEAKER_15   | pour le retour de la paix, mais attaquer le président de la République démocratique du Congo.
+[568.73s - 571.03s] | SPEAKER_15   | Tout ce qu'il a promis, il n'a pas réalisé.
+[571.35s - 575.77s] | SPEAKER_08   | Parmi les autres annonces de Joseph Kabila, celle de son déplacement à Goma,
+[576.15s - 580.51s] | SPEAKER_08   | ville tenue par le M23, une annonce qui irrite ce sénateur,
+[580.77s - 583.01s] | SPEAKER_08   | membre de l'UDPS, le parti au pouvoir.
+[583.01s - 590.35s] | SPEAKER_02   | Donc personne ne peut plus dire que Kabila n'est pas en connivence avec Nanga.
+[590.35s - 597.77s] | SPEAKER_02   | Parce que dans son discours, il vient de préciser, il avait annoncé avant, mais cette fois-ci, il va se rendre à Goma.
+[598.15s - 599.97s] | SPEAKER_02   | À Goma, faire quoi ?
+[599.97s - 605.73s] | SPEAKER_08   | Joseph Kabila n'a pas précisé la date de ce déplacement, mais est annoncé dans les prochains jours.
+[607.25s - 609.37s] | SPEAKER_09   | Les îles Chagos ne sont plus britanniques.
+[609.55s - 613.01s] | SPEAKER_09   | Le Royaume-Uni a signé un accord pour les rétrocéder à l'île Maurice.
+[613.15s - 615.43s] | SPEAKER_09   | Une victoire historique pour les Chagossiens.
+[615.43s - 622.41s] | SPEAKER_09   | Ils avaient été chassés de cet archipel situé dans l'océan Indien pour permettre l'installation d'une base militaire américaine.
+[622.79s - 626.11s] | SPEAKER_09   | C'est la fin d'un combat amorcé en 1965.
+[626.47s - 629.19s] | SPEAKER_09   | Reportage de notre correspondant Abdullah Erali.
+[630.10s - 633.40s] | SPEAKER_03   | La place d'armes à Port-Louis a servi de décor à un moment rare.
+[633.94s - 639.36s] | SPEAKER_03   | Sous le regard de la reine-mère, le siège du gouvernement séparé de ses plus beaux atours, comme un jour historique.
+[639.36s - 643.02s] | SPEAKER_12   | La dernière fois que nous avons célébré, c'était pour l'indépendance.
+[643.02s - 646.80s] | SPEAKER_12   | Et je dois vous dire que je n'étais même pas là, je n'étais même pas née.
+[647.38s - 651.10s] | SPEAKER_12   | Mais vivre ce moment pour moi, c'est vraiment extraordinaire.
+[651.70s - 655.80s] | SPEAKER_03   | Le premier ministre mauricien a voulu une célébration à la fois populaire et solennelle.
+[656.38s - 663.66s] | SPEAKER_03   | Navin Ramgoulam a salué une souveraineté enfin retrouvée et remercié le reste de l'Afrique pour son soutien constant dans ce long combat.
+[664.18s - 668.50s] | SPEAKER_03   | Un engagement qu'a incarné ce diplomate mauricien, ancien commissaire de l'Union africaine.
+[668.50s - 677.10s] | SPEAKER_17   | Le continent africain a toujours soutenu la revendication juste et légitime de Maurice concernant sa souveraineté.
+[677.34s - 687.58s] | SPEAKER_17   | Une des premières résolutions de l'OUA à l'époque, en 1980 déjà, c'était une résolution soutenant la souveraineté de Maurice sur les Chagosses.
+[687.66s - 694.92s] | SPEAKER_17   | Et avait demandé à ce que la Grande-Bretagne s'assoie avec Maurice pour résoudre ce problème.
+[694.92s - 700.42s] | SPEAKER_03   | L'homme le plus heureux du moment, c'est Olivier Bancoult, une des figures qui symbolisent la lutte des Chagossiens.
+[700.96s - 704.84s] | SPEAKER_03   | Natif de l'archipel, il a été expulsé en 1968 à l'âge de 4 ans.
+[705.10s - 709.80s] | SPEAKER_03   | Vous considérez vraiment la possibilité d'aller vous installer, d'aller vivre au Chagos ?
+[709.80s - 711.68s] | SPEAKER_13   | Absolument, absolument, c'est que ne croyez-vous.
+[712.04s - 720.32s] | SPEAKER_13   | Je suis né sur Péros-Bainos, je n'ai jamais eu l'occasion de donner la chance à mes enfants de pouvoir voir comment est l'île.
+[720.32s - 731.44s] | SPEAKER_13   | C'est l'occasion qu'il va me donner, et surtout pas seulement moi, mais les autres camarades, les autres Chagossiens, et en même temps lui donner la chance aux enfants et aux petits-enfants aussi.
+[731.68s - 735.70s] | SPEAKER_03   | La question de la réinstallation des Chagossiens reste à être discutée avec Londres et Washington.
+[736.24s - 745.96s] | SPEAKER_03   | L'accès à Diego Garcia, où se trouve la base américaine, restera interdit, mais les deux autres îles habitées avant l'expulsion, Péros-Banos et Salomon, seront accessibles.
+[746.26s - 750.08s] | SPEAKER_03   | Suzelle, née à Diego Garcia en 1965, veut y retourner.
+[750.32s - 758.62s] | SPEAKER_00   | Je suis née là-bas, je n'ai pas eu la chance de grandir, de profiter de mon enfance, mais je peux aller profiter de ma vieillesse.
+[759.00s - 762.36s] | SPEAKER_03   | Le traité accorde un bail de 99 ans aux Etats-Unis sur Diego Garcia.
+[762.70s - 768.46s] | SPEAKER_03   | En échange, le Royaume-Uni versera un loyer annuel de près de 200 millions d'euros à Maurice pendant 28 ans.
+[771.84s - 776.80s] | SPEAKER_09   | Les agriculteurs français se mobilisent. Ils vont manifester lundi devant l'Assemblée nationale.
+[777.18s - 779.94s] | SPEAKER_09   | Les députés se penchent sur la proposition de loi Duplon.
+[779.94s - 787.16s] | SPEAKER_09   | Elle vise à alléger les contraintes. La FNSEA et les jeunes agriculteurs protestent contre les centaines d'amendements déjà déposés.
+[787.56s - 792.64s] | SPEAKER_09   | Plusieurs dizaines de députés ont été victimes ces dernières semaines de menaces, de dégradations de leur permanence.
+[792.96s - 794.20s] | SPEAKER_09   | C'est notre une francophone.
+[798.64s - 804.40s] | SPEAKER_09   | Et oui, parmi les nombreux points de cette proposition de loi, il y a des mesures sur l'agrandissement des élevages en France.
+[804.60s - 805.58s] | SPEAKER_09   | Bonsoir Caroline Dussin.
+[805.62s - 806.00s] | SPEAKER_09   | Bonsoir.
+[806.44s - 811.80s] | SPEAKER_09   | Vous signez ce livre, un déni français, enquête sur l'élevage industriel, paru aux éditions Récamier.
+[811.80s - 816.12s] | SPEAKER_09   | Alors vous mettez à mal une image d'épinal, c'est-à-dire celle d'un élevage artisanal,
+[816.18s - 819.50s] | SPEAKER_09   | au grand air, où on prend soin des vaches notamment qui pèsent tranquillement.
+[819.90s - 823.46s] | SPEAKER_09   | Ça rassure les Français. Mais en fait, vous nous expliquez que c'est complètement faux.
+[823.92s - 827.00s] | SPEAKER_07   | Voilà, en tout cas, c'est une représentation très, très ancrée en France.
+[827.08s - 831.36s] | SPEAKER_07   | Un imaginaire qui est vraiment très puissant et qui est martelé par, évidemment, la publicité,
+[831.50s - 835.18s] | SPEAKER_07   | qu'on retrouve au Salon de l'agriculture, mais qui est aussi surtout martelé par nos représentants politiques.
+[835.56s - 840.54s] | SPEAKER_07   | On a un ministre de l'Agriculture, Marc Fesneau, qui à l'Assemblée nationale en mai 2024 a senné
+[840.54s - 842.48s] | SPEAKER_07   | mais il n'y a pas d'élevage industriel en France.
+[842.78s - 844.94s] | SPEAKER_07   | Donc on est vraiment dans une représentation complètement mythifiée
+[844.94s - 848.40s] | SPEAKER_07   | de la petite ferme avec la fermière et la fourche aux pieds.
+[848.40s - 851.48s] | SPEAKER_07   | Alors qu'en réalité, la France, c'est un leader de l'élevage intensif.
+[851.80s - 856.04s] | SPEAKER_07   | On tue en France 3 millions d'animaux par jour, 1 milliard d'animaux par an.
+[856.40s - 858.22s] | SPEAKER_07   | C'est énorme en fait, c'est des chiffres absolument énormes.
+[858.30s - 863.56s] | SPEAKER_07   | Et on a un élevage complètement intensif, aussi industriel que absolument tous les pays occidentaux.
+[863.80s - 867.10s] | SPEAKER_07   | Il n'y a absolument aucune raison que la France n'ait pas suivi ce chemin commun.
+[867.44s - 869.62s] | SPEAKER_07   | Donc oui, on a un imaginaire qui est très très loin de la réalité.
+[869.62s - 879.52s] | SPEAKER_09   | Donc très loin de la réalité, c'est-à-dire qu'on se rapproche des méthodes aux Etats-Unis, en Chine, qui sont souvent décriées en France, et en fait on fait la même chose ?
+[879.52s - 887.76s] | SPEAKER_07   | Oui c'est ça, on se fait souvent plaisir en montrant les immeubles chinois, genre ah là là mon dieu ces immeubles de 26 étages, ou effectivement les élevages porcins dans l'Iowa ou au Brésil.
+[888.04s - 890.46s] | SPEAKER_07   | En réalité on a absolument exactement les mêmes types d'élevages.
+[890.54s - 896.56s] | SPEAKER_07   | Moi j'ai beaucoup voyagé pour visiter tous ces élevages dans le monde, qu'on laisse beaucoup plus visiter aux Etats-Unis, au Vietnam, etc.
+[896.56s - 904.76s] | SPEAKER_07   | Parce qu'on est très fiers de ce modèle-là, c'est impossible de distinguer l'intérieur d'un élevage européen, d'un élevage américain ou d'un élevage vietnamien.
+[904.88s - 906.64s] | SPEAKER_07   | C'est-à-dire que c'est vraiment absolument à chaque fois le même modèle.
+[907.06s - 914.64s] | SPEAKER_07   | C'est-à-dire, c'est ce que vous voyez, c'est-à-dire des cages de gestation, du hors-sol, qui est en gros le critère, un des critères très importants des pratiques de l'élevage intensif.
+[914.96s - 917.22s] | SPEAKER_07   | Une nourriture qui vient d'ailleurs, du soja, du maïs.
+[917.54s - 924.14s] | SPEAKER_07   | Enfin voilà, il y a quelques pratiques qui sont absolument communes à tous les élevages intensifs dans le monde et qui sont communes aux élevages intensifs français.
+[924.14s - 928.74s] | SPEAKER_07   | c'est 96% des cochons français sont élevés dans des bâtiments hors sol.
+[928.86s - 930.38s] | SPEAKER_07   | Et vous dites que c'est une race bien précise,
+[930.44s - 932.98s] | SPEAKER_09   | qui n'a rien à voir avec les races que l'on peut voir
+[932.98s - 934.78s] | SPEAKER_09   | ou qui sont mises en avant au salon de l'agriculture.
+[934.88s - 936.42s] | SPEAKER_09   | On rappelle que c'est quand même la vitrine en France.
+[936.50s - 939.78s] | SPEAKER_07   | Et voilà, ça, ça fait partie du grand discours sur la ferme France
+[939.78s - 941.30s] | SPEAKER_07   | et sur nos petites fermes familiales.
+[941.38s - 943.12s] | SPEAKER_07   | Ce cochon que vous voyez là, c'est un large white.
+[943.38s - 945.92s] | SPEAKER_07   | Les large whites, c'est 60% des cochons qu'on mange en France
+[945.92s - 947.82s] | SPEAKER_07   | et qu'on produit aussi dans le monde.
+[948.12s - 951.18s] | SPEAKER_07   | Et quand on va au salon de l'agriculture, on voit des petites races locales, diverses,
+[951.18s - 953.16s] | SPEAKER_07   | mais en réalité, toutes ces races-là, elles ont complètement disparu.
+[953.16s - 955.54s] | SPEAKER_07   | C'est valable aussi pour les poulets et pour les vaches.
+[955.66s - 959.04s] | SPEAKER_07   | C'est des Primolstein qui sont la race, la souche dominante pour les vaches laitières en France,
+[959.12s - 961.30s] | SPEAKER_07   | les vaches noires et blanches qu'on voit dans les prés.
+[961.68s - 963.88s] | SPEAKER_07   | Et c'est des Ross 308 qui sont les poulets de viande.
+[964.28s - 968.32s] | SPEAKER_07   | Et ces poulets de viande sont aussi, eux aussi, tout le temps enfermés en bâtiment.
+[968.84s - 973.92s] | SPEAKER_07   | Et donc ça, avec cette proposition de loi qui arrive, qui veut donc lever certaines mesures,
+[974.04s - 976.22s] | SPEAKER_07   | est-ce qu'on va aller de plus en plus loin ?
+[976.22s - 979.40s] | SPEAKER_07   | Mais cette loi, la loi du plomb qui va être examinée lundi à l'Assemblée nationale,
+[979.40s - 983.66s] | SPEAKER_07   | elle est complètement ahurissante et elle est extrêmement significative du double discours du gouvernement français
+[983.66s - 992.38s] | SPEAKER_07   | qui est à la fois dans la glorification des terroirs, de la petite ferme familiale, des fermiers qui justement travaillent avec la fourche à la main et les bottes aux pieds,
+[992.44s - 999.52s] | SPEAKER_07   | alors qu'en réalité cette loi, elle va vers une accélération de l'intensification des pratiques, de la concentration des élevages.
+[999.88s - 1002.84s] | SPEAKER_07   | Il va y avoir absolument toutes les autorisations environnementales qui vont sauter.
+[1003.46s - 1008.18s] | SPEAKER_07   | Jusqu'ici, il fallait avoir, sur un élevage de 40 000 poulets, il fallait une autorisation environnementale.
+[1008.18s - 1012.20s] | SPEAKER_07   | Maintenant, il ne faudra pas d'autorisation environnementale avant 80 000 poulets.
+[1012.36s - 1016.06s] | SPEAKER_07   | Est-ce qu'on imagine ce que c'est qu'un élevage de 80 000 poulets, quand on parle de nos petites fermes ?
+[1016.06s - 1017.68s] | SPEAKER_07   | 80 000 poulets, c'est complètement incroyable.
+[1018.18s - 1020.02s] | SPEAKER_07   | Et ça va être aussi le cas pour les consultations publiques,
+[1020.30s - 1023.44s] | SPEAKER_07   | donc avec toute la question démocratique qui est posée pour les extensions d'élevage industriel.
+[1024.04s - 1026.50s] | SPEAKER_07   | Et ça pose beaucoup de problèmes, et ça, vous nous l'expliquez.
+[1026.80s - 1029.04s] | SPEAKER_09   | Et pourtant, il y a ce paradoxe, ou alors ce déni.
+[1029.58s - 1033.96s] | SPEAKER_09   | 83% des Français se déclarent favorables à l'interdiction de l'élevage intensif.
+[1033.96s - 1038.48s] | SPEAKER_09   | C'est un sondage qui est paru en février 2025 pour la fondation 30 millions d'amis.
+[1038.88s - 1040.26s] | SPEAKER_09   | C'était pour l'IFOP.
+[1040.38s - 1043.86s] | SPEAKER_09   | Alors comment expliquer ? Les Français ne veulent pas d'élevage intensif.
+[1043.94s - 1049.18s] | SPEAKER_09   | Mais alors c'est quoi ? Ils ne veulent pas payer pour de la viande plus chère ?
+[1049.18s - 1051.40s] | SPEAKER_07   | Mais je crois que ça aussi, ça fait partie du déni complet.
+[1051.54s - 1055.84s] | SPEAKER_07   | C'est-à-dire qu'en réalité, oui, la majorité des Français ne veut pas d'élevage intensif.
+[1055.92s - 1060.68s] | SPEAKER_07   | Parce qu'en réalité, je pense que personne, et c'est la raison pour laquelle d'ailleurs on nous vante tellement cet élevage familial,
+[1060.68s - 1065.22s] | SPEAKER_07   | qui a intérêt à ce qu'on croit qu'en France, les poules sont encore dans des petites granges,
+[1065.50s - 1068.26s] | SPEAKER_07   | les cochons grattent la terre et tout le monde va bien.
+[1068.58s - 1072.44s] | SPEAKER_07   | C'est l'élevage industriel parce qu'en fait, en réalité, les gens n'ont pas envie de manger de la viande
+[1072.44s - 1074.92s] | SPEAKER_07   | dont on verrait les conditions dans lesquelles elle est produite.
+[1074.94s - 1077.94s] | SPEAKER_07   | Mais il y a aussi le problème du pouvoir d'achat et de la concurrence internationale.
+[1078.28s - 1080.90s] | SPEAKER_07   | Oui, mais ça fait partie, en fait, si vous voulez, le déni français.
+[1081.02s - 1083.66s] | SPEAKER_07   | Ce qui est intéressant, c'est qu'il y a plein de petites briques, en fait.
+[1083.72s - 1085.76s] | SPEAKER_07   | Il y a plein de petits mythes qui se mettent les uns à côté des autres.
+[1085.88s - 1088.74s] | SPEAKER_07   | Donc il y a le mythe de nourrir le monde, il y a le mythe de la souveraineté alimentaire
+[1088.74s - 1090.80s] | SPEAKER_07   | et puis il y a le mythe de la viande pas chère.
+[1090.94s - 1093.02s] | SPEAKER_07   | Ah bah oui, mais maintenant, on peut manger de la viande pour pas chère.
+[1093.10s - 1095.06s] | SPEAKER_07   | Mais cette viande pas chère, elle a un coût terrible.
+[1095.32s - 1096.76s] | SPEAKER_07   | En fait, on la paye très cher, cette viande.
+[1097.04s - 1099.32s] | SPEAKER_07   | À partir du moment où cette viande, elle détruit l'environnement,
+[1099.56s - 1101.44s] | SPEAKER_07   | où il y a des émanations de méthane épouvantables,
+[1101.52s - 1103.10s] | SPEAKER_07   | où ça a une cause première de déforestation,
+[1103.26s - 1104.92s] | SPEAKER_07   | où on a des algues vertes en Bretagne, etc.
+[1105.46s - 1107.46s] | SPEAKER_07   | Est-ce qu'elle est vraiment si peu chère, cette viande ?
+[1107.46s - 1109.48s] | SPEAKER_09   | C'est la question que vous posez dans cet ouvrage.
+[1110.02s - 1113.58s] | SPEAKER_09   | Un déni français, enquête sur l'élevage industriel aux éditions Récamier.
+[1113.86s - 1117.38s] | SPEAKER_09   | Merci Caroline Dussin d'être venue dans 64 minutes.
+[1117.38s - 1117.98s] | SPEAKER_09   | Merci à vous.
+[1117.98s - 1123.82s] | SPEAKER_09   | Le palmarès du Festival de Cannes, 78e édition, il sera dévoilé dans quelques minutes.
+[1123.98s - 1126.86s] | SPEAKER_09   | Direction la Croisette, on retrouve Patrick Simonin.
+[1127.28s - 1144.84s] | SPEAKER_09   | Patrick Simonin, en direct de la Croisette, vous êtes sur les marches,
+[1144.88s - 1147.84s] | SPEAKER_09   | dernière marche de cette 78e édition.
+[1148.18s - 1151.58s] | SPEAKER_09   | Petite frayeur, on le rappelle, en fin de matinée, une coupure de courant dans la région
+[1151.58s - 1155.60s] | SPEAKER_09   | perturbait le festival, un acte malveillant semble-t-il.
+[1155.86s - 1160.58s] | SPEAKER_09   | Tout est rentré dans l'ordre, tout se passe correctement ?
+[1160.58s - 1169.70s] | SPEAKER_10   | Ah ben, écoutez Estelle, en tous les cas, vous l'entendez peut-être derrière moi, c'est la montée des marches et donc la cérémonie de clôture qui va être dirigée par Laurent Laffitte,
+[1169.70s - 1176.04s] | SPEAKER_10   | eh bien, promet de se dérouler normalement. Vous l'avez dit, on a quand même eu très peur. Heureusement que ce n'est pas arrivé tard le soir.
+[1176.12s - 1182.22s] | SPEAKER_10   | Mais ce qui était absolument incroyable dans Cannes, c'est que tout était éteint, les magasins fermés, les restaurants qui ne prenaient plus la carte bleue.
+[1182.40s - 1190.54s] | SPEAKER_10   | Mais, mais, mais, le cinéma était plus fort que tout puisque seul le palais des festivals continue de fonctionner grâce à trois groupes électrogènes, Estelle.
+[1190.58s - 1203.50s] | SPEAKER_09   | Donc nous voilà rassurés. Qui décrochera la palme d'or ? Alors on sait qu'on a des informations sur les équipes de films qui montent les marches ce soir. Alors qu'est-ce que vous pouvez nous dire Patrick ?
+[1203.50s - 1212.38s] | SPEAKER_10   | Écoutez Estelle, vous savez que là les pronostics deviennent beaucoup plus faciles. Il suffit de regarder qui monte les marches. Alors il y aura du glamour puisqu'on a vu arriver Kate Blanchett et Jane Fonda.
+[1212.38s - 1219.52s] | SPEAKER_10   | Donc ils vont certainement remettre des prix. Mais sachez qu'on s'attend à quelque chose pour, par exemple, Joachim Trier, le Norvégien, avec Valeurs sentimentales,
+[1219.58s - 1227.34s] | SPEAKER_10   | qui est arrivé avec toute son équipe. L'Ukrainien Sergeï Losdina, qui raconte l'URSS des années 30.
+[1227.84s - 1234.20s] | SPEAKER_10   | Et puis une bonne nouvelle pour la Belgique. Les frères Luc et Jean-Pierre Dardenne sont arrivés ici pour leur film Jeune mère.
+[1234.30s - 1240.88s] | SPEAKER_10   | Ils sont arrivés sur le tapis rouge tout à l'heure. Le film chinois Résurrection de Bigane devrait avoir quelque chose,
+[1240.88s - 1245.86s] | SPEAKER_10   | puisque lui aussi est arrivé. C'est un film qui nous parle de cinéma, qui traverse le siècle.
+[1246.30s - 1251.66s] | SPEAKER_10   | Oliver Lacks, qui a réalisé « Sirat » dans le désert marocain au son de la techno, sera là.
+[1252.02s - 1256.68s] | SPEAKER_10   | Et puis surtout, Jafar Panaï, vous savez, le réalisateur iranien qui a réussi à venir,
+[1256.78s - 1261.60s] | SPEAKER_10   | alors que ça faisait 15 ans qu'il n'avait pas pu venir ici à Cannes, avec son film « Un simple accident ».
+[1261.60s - 1264.20s] | SPEAKER_10   | Eh bien, il est là, il a foulé le tapis rouge.
+[1264.32s - 1268.96s] | SPEAKER_10   | Enfin, « L'agent secret » de Kleber Mendoza-Filo, qui est un film brésilien,
+[1268.96s - 1274.28s] | SPEAKER_10   | qui nous ramène au temps de la dictature militaire devrait lui aussi avoir un prix important, Estelle.
+[1274.64s - 1277.96s] | SPEAKER_09   | Nous allons suivre cela avec attention. Et vous, quel est votre coup de cœur ?
+[1280.62s - 1283.02s] | SPEAKER_10   | Écoutez Estelle, beaucoup de coups de cœur, peut-être un regret.
+[1283.22s - 1288.98s] | SPEAKER_10   | Moi j'aurais beaucoup aimé qu'Azia Herzi avec La Petite Dernière, son film, en tant que réalisatrice, obtienne quelque chose.
+[1289.02s - 1292.78s] | SPEAKER_10   | Ça ne sera pas le cas mais c'est un très beau film. Il a obtenu la Queer Palm hier.
+[1293.22s - 1297.52s] | SPEAKER_10   | Et puis Nouvelle Vague de Richard Linklaker, j'ai trouvé ça formidable de nous faire revivre la Nouvelle Vague.
+[1297.52s - 1301.74s] | SPEAKER_10   | Jean-Luc Godard en noir et blanc qui nous raconte comment à bout de souffle a été filmé.
+[1301.88s - 1309.78s] | SPEAKER_10   | Et puis on n'oubliera pas le sourire de Fatima Assouna qui était au tout début de ce festival.
+[1309.90s - 1317.04s] | SPEAKER_10   | Le visage de Gaza avec le film de Cépidé Farci qui nous rappelait que le monde et les guerres aussi frappent parfois à la porte du cinéma.
+[1317.36s - 1324.70s] | SPEAKER_10   | Qui en rencontre ici puisque cette jeune reporter photographe n'a pas pu venir à Cannes puisqu'elle est morte dans un bombardement israélien il y a quelques semaines.
+[1324.70s - 1333.56s] | SPEAKER_10   | Mais là, c'est évidemment Juliette Binoche tout à l'heure qui va nous annoncer la suite et la fête du cinéma ce soir promet d'être complète, Estelle.
+[1333.92s - 1342.22s] | SPEAKER_09   | Patrick Simonnet en direct de La Croisette et pour plus d'informations et pour retrouver les invités, notre QR code, bien sûr, vous pouvez y aller sans problème.
+[1342.62s - 1346.28s] | SPEAKER_09   | Et on continue avec Cannes et La Croisette avec votre rendez-vous terrienne.
+[1362.86s - 1366.42s] | SPEAKER_06   | Bienvenue dans Terrienne, l'actualité sur la condition des femmes dans le monde.
+[1366.42s - 1379.28s] | SPEAKER_06   | Condamnée pour collusion et propagande, l'anthropologue franco-iranienne Fariba Adelka a passé près de trois ans et demi en détention à la prison d'Evin à Téhéran, avant d'être libérée en 2023.
+[1379.84s - 1387.36s] | SPEAKER_06   | Dans un ouvrage publié l'an dernier, elle raconte sa détention et comment elle a vécu de l'intérieur le mouvement Femmes, Vie, Liberté.
+[1387.86s - 1389.22s] | SPEAKER_06   | Thérienne l'a rencontrée.
+[1389.22s - 1396.94s] | SPEAKER_16   | On n'a accès qu'à la télévision, aux chaînes officielles. Donc on l'avait appris par ces
+[1396.94s - 1403.18s] | SPEAKER_16   | chaînes. Ensuite, bien sûr, le brouhaha constant à l'intérieur de prison et les coups de fil que
+[1403.18s - 1410.20s] | SPEAKER_16   | les gens passent de façon quotidienne, d'ailleurs quotidienne. Et puis par les visites que les gens
+[1410.20s - 1415.96s] | SPEAKER_16   | avaient avec leur famille une fois par semaine. Donc on avait un ensemble de nouvelles qui était
+[1415.96s - 1421.12s] | SPEAKER_16   | quelquefois très contradictoires. Il y avait des moments de solidarité entre les prisonnières,
+[1421.12s - 1426.76s] | SPEAKER_16   | c'est quand même des moments importants de réunion entre les prisonnières enchantées,
+[1426.76s - 1432.40s] | SPEAKER_16   | en solidarité avec une cause ou une autre. Aujourd'hui, directrice de recherche à Sciences
+[1432.40s - 1437.50s] | SPEAKER_06   | Po Paris, elle nous livre sa vision du mouvement Femmes, Vie, Liberté dans la société iranienne.
+[1437.50s - 1444.07s] | SPEAKER_16   | Ce mouvement est très important par le courage de ces femmes. Elles ont beaucoup de mérite parce
+[1444.07s - 1448.57s] | SPEAKER_16   | parce que c'est une situation quand même assez difficile, elles peuvent risquer leur liberté de toute façon.
+[1448.57s - 1454.87s] | SPEAKER_16   | On n'a pas le droit de transformer l'être des femmes, le physique des femmes en objet politique.
+[1456.25s - 1461.45s] | SPEAKER_16   | La contestation a sa raison d'être et c'est sur une longue période de toute façon.
+[1461.75s - 1464.69s] | SPEAKER_16   | C'est ce mouvement qui n'était pas un mouvement réservé à une classe,
+[1464.91s - 1468.77s] | SPEAKER_16   | c'est devenu petit à petit avec l'OTAN et avec sans doute la répression,
+[1469.27s - 1471.51s] | SPEAKER_16   | c'est devenu un mouvement réservé dans certains quartiers,
+[1471.51s - 1476.35s] | SPEAKER_16   | par exemple le quartier des Quotans, qui est un quartier pas très loin de l'ancien aéroport de Téhéran.
+[1476.73s - 1480.79s] | SPEAKER_16   | Du coup, les femmes qui faisaient partie des milieux un peu défavorisés de Téhéran
+[1480.79s - 1486.79s] | SPEAKER_16   | ne sont pas allées ni vers ces quartiers très bien situés, ni vers ces militants
+[1486.79s - 1492.39s] | SPEAKER_16   | qui effectivement mettaient souvent en avant, aussi de par leur revendication, leur classe sociale.
+[1493.15s - 1498.51s] | SPEAKER_06   | Fariba Adelka soutient ce mouvement des femmes tout en émettant donc des réserves sur son impact à long terme.
+[1498.77s - 1501.51s] | SPEAKER_06   | Elle ne se revendique pas féministe pour autant.
+[1502.17s - 1504.37s] | SPEAKER_16   | Je ne suis pas du tout féministe, moi je suis chercheure.
+[1505.11s - 1508.35s] | SPEAKER_16   | Alors vous savez, il y a des politiques qui veulent défendre un État,
+[1508.73s - 1512.87s] | SPEAKER_16   | il y a des opposants qui veulent le transformer ou le réformer.
+[1513.07s - 1517.55s] | SPEAKER_16   | Moi je suis tout simplement un intellectuel, un chercheur,
+[1518.09s - 1524.19s] | SPEAKER_16   | qui ne fait rien d'autre qu'analyser les démarches des uns et des autres,
+[1524.19s - 1528.19s] | SPEAKER_16   | ou le cours de l'histoire tel qu'il se déroule.
+[1528.19s - 1533.29s] | SPEAKER_06   | – Voilà, vous pouvez lire l'intégralité de cet entretien sur notre site terrien.
+[1533.59s - 1534.49s] | SPEAKER_06   | À la semaine prochaine.

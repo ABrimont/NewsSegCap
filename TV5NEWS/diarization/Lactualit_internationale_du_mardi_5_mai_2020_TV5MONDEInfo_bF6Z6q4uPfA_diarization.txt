@@ -1,0 +1,139 @@
+INTERVALLE           | LOCUTEUR     | TEXTE
+----------------------------------------------------------------------------------------------------
+[009.61s - 014.01s] | SPEAKER_11   | Bonjour et bienvenue, nous sommes le 6 mai, voici le 12 minutes de TV5MONDE.
+[014.65s - 019.55s] | SPEAKER_11   | La progression la plus rapide de la pandémie en Europe est à présent en Russie.
+[019.89s - 024.79s] | SPEAKER_11   | Alors qu'un début de déconfinement est toujours prévu pour le 12 mai, selon les chiffres officiels,
+[025.21s - 029.51s] | SPEAKER_11   | plus de 10 500 cas ont été enregistrés dans les dernières 24 heures.
+[030.01s - 036.41s] | SPEAKER_11   | Même si le nombre de décès est encore loin des Etats-Unis ou de l'Italie, la situation en Russie est préoccupante.
+[036.41s - 043.35s] | SPEAKER_11   | Les mesures de déconfinement ne semblent pas être toujours respectées, comme ici à Moscou, l'épicentre de la pandémie.
+[043.71s - 047.45s] | SPEAKER_11   | Le pouvoir n'y a pas échappé, le Premier ministre russe a été déclaré positif.
+[047.81s - 054.81s] | SPEAKER_11   | Il y a quatre jours, le président Poutine a assuré à Mireille Michouskine que ce qui lui arrivait pouvait arriver à n'importe qui.
+[056.58s - 061.00s] | SPEAKER_11   | Israël, Shanghai, Norvège, un peu partout dans le monde, les élèves font leur retour dans les classes.
+[061.18s - 063.94s] | SPEAKER_11   | En France, la rentrée se prépare dans la confusion.
+[063.94s - 072.34s] | SPEAKER_11   | A une semaine de l'échéance, comment rassurer parents, enseignants et mères confrontés aux casse-têtes des risques d'infection ?
+[072.34s - 078.80s] | SPEAKER_11   | Ce mardi, Emmanuel Macron a effectué une sortie scolaire. Discussion dans une classe avec les élèves et les élus.
+[079.08s - 081.50s] | SPEAKER_11   | Vous avez compris un peu ce qui se passe ?
+[081.50s - 085.50s] | SPEAKER_11   | Le mot d'ordre se veut rassurant. Une bonne rentrée plutôt qu'une rentrée en nombre.
+[086.98s - 091.48s] | SPEAKER_08   | Le 11, dans la plupart des écoles, ce sera une journée de pré-rentrée.
+[092.12s - 099.78s] | SPEAKER_08   | Et le 12 ou le 14, et là il faut laisser sur le terrain les choix, peut-être chez certains un peu plus tard,
+[100.20s - 103.92s] | SPEAKER_08   | on va accueillir progressivement les enfants avec des classes qui seront beaucoup plus réduites.
+[104.04s - 108.44s] | SPEAKER_08   | Vous voyez, on met moins de tables, on ne peut pas organiser la cantine de la même manière, on ne peut pas organiser.
+[108.44s - 114.04s] | SPEAKER_08   | Et donc on va devoir collectivement, au plus près du terrain, avec beaucoup de pragmatisme, organiser les choses.
+[114.92s - 121.38s] | SPEAKER_04   | C'est pour l'instant le seul département français qui n'a pas le droit de se déconfiner le 11 mai.
+[122.02s - 125.08s] | SPEAKER_04   | Mayotte et ses 270 000 habitants devront patienter.
+[125.42s - 129.06s] | SPEAKER_04   | Le virus circule trop sur l'île, le pic de l'épidémie n'est pas encore atteint.
+[129.34s - 131.88s] | SPEAKER_04   | Et le confinement n'est pas assez efficace selon les autorités.
+[132.70s - 135.07s] | SPEAKER_10   | Pourquoi marche-t-il moins bien le confinement ?
+[135.07s - 135.99s] | SPEAKER_10   | Nous le savons.
+[136.86s - 139.64s] | SPEAKER_10   | Parce que la moitié de la population a moins de 18 ans.
+[140.22s - 144.16s] | SPEAKER_10   | Donc c'est quand même un petit peu plus compliqué de confiner une population à Mayotte qu'ailleurs.
+[144.16s - 146.06s] | SPEAKER_10   | Si on vit effectivement dans des binos-villes.
+[146.26s - 148.88s] | SPEAKER_07   | Je vais vous montrer, là je suis sur une rue principale.
+[149.38s - 151.66s] | SPEAKER_04   | Un confinement difficilement respecté.
+[151.74s - 154.64s] | SPEAKER_04   | C'est ce que constate encore ce matin cet habitant de Mamoudzou.
+[155.79s - 159.47s] | SPEAKER_07   | Voilà, il y a quand même pas mal de circulation, pas mal de gens dehors.
+[160.87s - 163.83s] | SPEAKER_04   | Pour lui, poursuivre les mesures de confinement est indispensable.
+[164.78s - 166.90s] | SPEAKER_07   | Moi je suis content, honnêtement je vous dis je suis content.
+[167.74s - 171.26s] | SPEAKER_07   | Malgré que je ne puisse aller à la plage profiter des tortues et du lagon qui est magnifique,
+[171.46s - 176.64s] | SPEAKER_07   | je suis content dans le sens où c'est un virus qui se transmet très rapidement
+[176.64s - 180.80s] | SPEAKER_07   | et malheureusement à Mayette, ils n'ont pas encore pris conscience de ça.
+[180.80s - 185.72s] | SPEAKER_04   | Dans ce département le plus pauvre de France, le virus a déjà contaminé plus de 700 personnes
+[185.72s - 189.98s] | SPEAKER_04   | et fait neuf morts. Avec très peu de lits de réanimation, le seul hôpital de Lille craint
+[189.98s - 194.32s] | SPEAKER_04   | d'être submergé. La situation doit être réévaluée dans dix jours pour voir si le
+[194.32s - 203.49s] | SPEAKER_03   | déconfinement pourrait avoir lieu le 18 mai. La file d'attente s'étire, objectif prendre le bus.
+[203.49s - 208.35s] | SPEAKER_03   | Mais en ce premier jour de déconfinement partiel, ces Rwandais devaient faire preuve de patience et
+[208.35s - 213.47s] | SPEAKER_03   | de prudence. A Kigali, les transports en commun circulaient enfin, mais masques obligatoires
+[213.47s - 218.33s] | SPEAKER_03   | et un siège sur deux. Sur les marchés, même rigueur. Seule la moitié des vendeurs ont pu
+[218.33s - 224.33s] | SPEAKER_03   | dresser leur étal. Le Rwanda sortait ce lundi de plus de 40 jours de confinement strict. Alors dans
+[224.33s - 230.03s] | SPEAKER_03   | ce salon de coiffure de la capitale, la réouverture est venue comme un soulagement. Six semaines sans
+[230.03s - 236.88s] | SPEAKER_13   | travail, les temps étaient durs. Le travail reprend timidement. En temps normal, on travaille
+[236.88s - 241.92s] | SPEAKER_13   | en équipe de huit personnes. Mais aujourd'hui, on est trois seulement pour respecter la distanciation
+[241.92s - 247.74s] | SPEAKER_13   | social dans trois heures je vais alterner avec un collègue on ne gagne pas beaucoup mais c'est
+[247.74s - 253.30s] | SPEAKER_03   | mieux que de rester à la maison les grilles des écoles elles doivent rester fermées comme les
+[253.30s - 259.12s] | SPEAKER_03   | églises et les bars à 20 heures couvre-feu jusqu'à 5 heures du matin alors toute la journée les
+[259.12s - 265.79s] | SPEAKER_03   | rwandais en ont profité pour sortir un peu faire de l'exercice parfois cela fait 40 jours que nous
+[265.79s - 270.81s] | SPEAKER_09   | ne pouvons pas faire du sport ou toucher un ballon la plupart des jeunes du coin font du sport tous
+[270.81s - 275.73s] | SPEAKER_09   | les jours. Je suis vraiment heureux même si l'on n'est pas autorisé à aller faire du basket dans
+[275.73s - 279.87s] | SPEAKER_09   | les endroits publics. Mais au moins je peux pratiquer dans la rue et rentrer chez moi.
+[279.87s - 288.21s] | SPEAKER_03   | Le Rwanda n'a enregistré à ce jour aucun décès mais 259 cas de coronavirus. La pandémie a aussi
+[288.21s - 292.65s] | SPEAKER_03   | des conséquences économiques importantes à la fois sur l'emploi et le coût de la vie.
+[292.65s - 300.25s] | SPEAKER_11   | Dans le reste de l'actualité, une nouvelle victime dans les rangs de l'opération anti-terroriste
+[300.25s - 306.01s] | SPEAKER_11   | terroriste Barkhane. Un légionnaire français de 21 ans a été tué lors d'une fusillade hier.
+[306.01s - 312.01s] | SPEAKER_11   | C'est le 43ème militaire français tué au Sahel depuis le début de l'opération en 2013.
+[312.01s - 321.52s] | SPEAKER_13   | Une barque gardée par l'armée comme pièce à conviction, des hommes arrêtés et surveillés
+[321.52s - 327.00s] | SPEAKER_13   | de près. Ils sont accusés par le gouvernement vénézuélien de tentative d'invasion ou de coup
+[327.00s - 332.75s] | SPEAKER_13   | d'état. Les faits se seraient passés dimanche à Makouto, une ville côtière à une trentaine de
+[332.75s - 336.63s] | SPEAKER_13   | kilomètres de Caracas il y aurait huit morts parmi les assaillants arrivés par
+[336.63s - 341.12s] | SPEAKER_13   | la mer. Le ministre de l'intérieur a d'abord annoncé la nouvelle puis le
+[341.12s - 344.90s] | SPEAKER_13   | président vénézuélien dans un exercice qu'il affectionne a pris lui même la
+[344.90s - 349.36s] | SPEAKER_13   | parole à la télévision publique. Nicolas Maduro dénonce une opération de
+[349.36s - 354.60s] | SPEAKER_13   | mercenaires fomentée par les présidents des Etats-Unis et de Colombie. Le passeport
+[354.60s - 357.56s] | SPEAKER_13   | est permis de conduire à l'appui il affirme qu'il y aurait deux citoyens
+[357.56s - 360.32s] | SPEAKER_13   | citoyen américain, parmi les 15 personnes interpellées.
+[363.24s - 366.10s] | SPEAKER_00   | Ont été capturés lors de ce raid l'américain Aaron Sett,
+[366.26s - 368.22s] | SPEAKER_00   | un mercenaire professionnel des Etats-Unis
+[368.22s - 371.62s] | SPEAKER_00   | et qui a déclaré être membre de la sécurité de Donald Trump.
+[372.52s - 377.72s] | SPEAKER_00   | Et M. Luke Alexander Denman, également membre de la sécurité de Donald Trump.
+[380.88s - 382.78s] | SPEAKER_13   | Exposant diverses pièces à conviction,
+[383.22s - 386.86s] | SPEAKER_13   | Nicolas Maduro accuse surtout son ennemi numéro un, Juan Guaido,
+[386.86s - 389.24s] | SPEAKER_13   | d'être l'instigateur de cette opération.
+[389.84s - 391.60s] | SPEAKER_13   | Juan Guaido est le chef de l'opposition,
+[392.06s - 395.10s] | SPEAKER_13   | reconnu président par intérim par près d'une soixantaine de pays.
+[395.70s - 399.38s] | SPEAKER_13   | Ce dernier aurait signé lui-même un contrat avec une société de sécurité
+[399.38s - 400.94s] | SPEAKER_13   | pour organiser l'attaque.
+[401.62s - 403.46s] | SPEAKER_13   | Juan Guaido nie en bloc ses accusations.
+[404.06s - 406.26s] | SPEAKER_13   | Il est régulièrement accusé d'être impliqué dans des complots
+[406.26s - 407.84s] | SPEAKER_13   | contre le président Chaviste.
+[412.02s - 414.40s] | SPEAKER_03   | Alors que les chercheurs du monde entier s'activent
+[414.40s - 416.90s] | SPEAKER_03   | pour trouver un vaccin contre le Covid-19,
+[417.46s - 419.24s] | SPEAKER_03   | d'autres maladies continuent de menacer.
+[419.24s - 424.68s] | SPEAKER_03   | La rougeole, la poliomyélite, la diphtérie, des maladies qui, elles, ont leur vaccin.
+[425.18s - 430.10s] | SPEAKER_03   | Mais dans le contexte de pandémie mondiale, les campagnes de vaccination ralentissent, voire sont stoppées.
+[430.62s - 433.88s] | SPEAKER_03   | 25 pays ont déjà reporté les injections contre la rougeole.
+[434.32s - 438.86s] | SPEAKER_03   | Plus de 117 millions d'enfants pourraient ainsi ne pas être protégés contre cette infection.
+[439.52s - 443.22s] | SPEAKER_03   | Quant à la polio, des États ont suspendu les campagnes d'immunisation de masse.
+[443.22s - 452.70s] | SPEAKER_13   | « L'OMS est profondément préoccupée par l'impact que la pandémie aura sur d'autres services de santé, en particulier pour les enfants.
+[453.42s - 460.16s] | SPEAKER_13   | Les enfants peuvent présenter un risque relativement faible d'être atteints de maladies graves ou de décès en raison du Covid-19,
+[460.42s - 466.78s] | SPEAKER_13   | mais ils peuvent présenter un risque élevé en contractant d'autres maladies qui peuvent être prévenues au moyen de vaccins. »
+[466.78s - 469.08s] | SPEAKER_03   | Tchikapa en République démocratique du Congo.
+[469.52s - 472.26s] | SPEAKER_03   | Ici, la vaccination contre la rougeole se poursuit.
+[472.26s - 478.00s] | SPEAKER_03   | L'année dernière, le pays a dû affronter une importante épidémie, 6 000 décès dont de nombreux enfants.
+[478.50s - 481.94s] | SPEAKER_03   | Or, la maladie sévit toujours. Vacciner est donc essentiel.
+[482.34s - 488.52s] | SPEAKER_03   | La crainte de l'UNICEF, l'agence de l'ONU, est que les parents se montrent réticents à venir au centre de santé en raison du Covid.
+[489.04s - 491.78s] | SPEAKER_03   | Il faut donc protéger les soignants et informer.
+[492.78s - 501.75s] | SPEAKER_01   | Un enfant qui est bien vacciné, il est bien protégé. Même si l'épidémie peut surgir, il sera toujours protégé.
+[502.64s - 507.96s] | SPEAKER_03   | La pandémie de Covid-19 a également un impact sur l'approvisionnement en vaccins en Asie du Sud.
+[508.46s - 512.64s] | SPEAKER_03   | Les stocks s'amenuisent en raison des difficultés de fabrication ou de transport.
+[512.64s - 523.46s] | SPEAKER_03   | L'agence pour l'enfance onusienne encourage les pays qui ont stoppé les campagnes à planifier une accélération des vaccinations pour être prêts quand le Covid sera sous contrôle.
+[523.46s - 535.88s] | SPEAKER_02   | Bruno Boulian et la petite Lila plantent des graines de fines herbes
+[535.88s - 539.52s] | SPEAKER_02   | La famille cultive un potager dans sa cour depuis plusieurs années
+[539.52s - 543.12s] | SPEAKER_02   | Mais c'est la première fois qu'elle expérimente les semis intérieurs
+[543.12s - 545.62s] | SPEAKER_14   | Confinement oblige, j'avais du temps pour travailler à la maison
+[545.62s - 547.80s] | SPEAKER_14   | Pour faire des semis à la maison avec les enfants
+[547.80s - 553.78s] | SPEAKER_14   | Je me suis concentré sur les pousses rapides, laitue, kale, chou kale, chou frisé
+[553.78s - 557.26s] | SPEAKER_02   | En ce printemps de confinement, les Québécois ont été nombreux
+[557.26s - 561.46s] | SPEAKER_02   | à se ruer sur les semis, par crainte que les serres ne restent fermées.
+[562.10s - 565.58s] | SPEAKER_02   | Les entreprises qui en vendent ont été littéralement dévalisées,
+[566.08s - 569.80s] | SPEAKER_02   | avec notamment explosion des commandes par téléphone et en ligne.
+[569.92s - 571.64s] | SPEAKER_12   | Ça a décuplé, c'est l'explosion.
+[572.14s - 574.08s] | SPEAKER_12   | On s'est fait vider au niveau des semences.
+[574.20s - 577.56s] | SPEAKER_12   | Les grenetiers, les grands grenetiers québécois n'ont plus de stock
+[577.56s - 580.22s] | SPEAKER_12   | et donc l'approvisionnement est rendu difficile.
+[580.22s - 585.06s] | SPEAKER_12   | On a reçu autant de commandes en un mois que toute l'année complète l'année passée.
+[585.06s - 594.62s] | SPEAKER_02   | L'engouement pour les potagers s'inscrit dans le mouvement du développement de l'autonomie alimentaire, un mouvement accentué par cette crise du coronavirus.
+[595.08s - 600.46s] | SPEAKER_12   | Le retour aux sources, les gens veulent faire leur potager, ils veulent partir leurs propres légumes, ils veulent choisir lesquels.
+[600.66s - 608.24s] | SPEAKER_12   | Et là, le phénomène va vraiment être là pour durer et se prolonger pour les prochaines années.
+[608.24s - 616.79s] | SPEAKER_14   | Il y a une ruée vers « devenons un peu plus indépendants, moins dépendants des magasins, de l'importation, des grandes surfaces ».
+[616.79s - 622.59s] | SPEAKER_14   | Donc, une espèce de retour au savoir-faire artisan un peu de nos enfants, de nos parents, de nos grands-parents.
+[623.23s - 627.41s] | SPEAKER_02   | La petite famille va mettre en terre les plans dès que la météo le permettra.
+[627.77s - 633.49s] | SPEAKER_02   | Et pour ceux qui n'ont pas cultivé de semis, il sera possible d'aller acheter tomates et autres légumes.
+[633.49s - 642.93s] | SPEAKER_02   | Les serres ont pris toutes les mesures nécessaires pour que le magasinage se fasse dans le respect des consignes, avec lavage des mains et les deux mètres de distanciation.
+[665.89s - 672.23s] | SPEAKER_06   | J'ai besoin de fantasy dans ma vie, j'ai besoin d'imaginaire aussi pour oublier un peu tout ce qui se passe en ce moment.
+[672.23s - 678.79s] | SPEAKER_06   | Si je dois te conseiller une série ou un film, là je pense à la série Bates Modell, je ne sais pas si vous connaissez.
+[678.79s - 685.13s] | SPEAKER_06   | Mais si vous aimez bien les thrillers et les histoires psychologiques et un peu morbides quand même, faut le dire,
+[685.13s - 687.79s] | SPEAKER_06   | je pense que Bates Modell est un super bon choix.
+[687.79s - 694.29s] | SPEAKER_06   | En termes de musique, je réécoute beaucoup Aretha Franklin, Richard, Queen aussi.
+[694.29s - 700.79s] | SPEAKER_06   | Je ressens une petite nostalgie pour le moment et j'avais besoin d'écouter le répertoire de ces artistes-là.
+[700.79s - 710.29s] | SPEAKER_06   | Alors puisqu'on parle de musique, j'ai envie de t'interpréter un titre de mon propre répertoire, si je peux dire ça comme ça.
+[710.29s - 715.05s] | SPEAKER_06   | Je vais t'interpréter ça tranquille, au calme, depuis ma chambre, ici, à la maison.
+[715.05s - 719.53s] | SPEAKER_06   | Je vous fais plein plein plein de bisous et n'oubliez pas, restez chez vous !

@@ -1,0 +1,300 @@
+INTERVALLE           | LOCUTEUR     | TEXTE
+----------------------------------------------------------------------------------------------------
+[000.00s - 003.02s] | SPEAKER_02   | Rendez-vous d'info le 64 minutes sur TV5MONDE.
+[003.64s - 006.20s] | SPEAKER_02   | Et si le sport était une histoire de femmes ?
+[006.20s - 008.72s] | SPEAKER_02   | Alice Milia, Suzanne Langlène, Billie Jean King,
+[008.94s - 013.14s] | SPEAKER_02   | certaines sportives de haut niveau restent aujourd'hui largement méconnues.
+[013.34s - 016.74s] | SPEAKER_02   | Et pourtant, elles ont bataillé pour l'émancipation des femmes dans le sport.
+[017.24s - 020.38s] | SPEAKER_02   | Camille Andrieux, ancienne basketteuse devenue haut fonctionnaire,
+[020.78s - 022.18s] | SPEAKER_02   | leur rend hommage dans un livre.
+[022.30s - 024.36s] | SPEAKER_02   | Elle sera l'invité de notre Grand Angle.
+[024.98s - 028.34s] | SPEAKER_02   | Nous irons ensuite à la rencontre de l'artiste brésilienne Flavia Coelho.
+[028.34s - 034.26s] | SPEAKER_02   | Elle sort son cinquième album et nous montrera les lieux parisiens qui ont façonné sa carrière artistique en France.
+[034.76s - 039.42s] | SPEAKER_02   | Et puis à suivre l'invité de Patrick Simonin, il reçoit aujourd'hui le chanteur Patrick Bruel.
+[039.58s - 043.98s] | SPEAKER_02   | Interview à découvrir dans 50 minutes, mais d'abord les principaux titres de l'actualité.
+[045.36s - 059.64s] | SPEAKER_02   | A moitié réussi pour Joe Biden, pas de catastrophe hier soir lors de sa conférence de presse très attendue.
+[060.08s - 066.16s] | SPEAKER_02   | L'exercice était relativement maîtrisé malgré plusieurs confusions et lapsus qui posent question sur sa santé mentale.
+[066.16s - 071.28s] | SPEAKER_02   | à 4 mois de la présidentielle. Nous serons en direct de New York avec Elisabeth Guedel.
+[072.32s - 081.58s] | SPEAKER_02   | Le bilan s'alourdit dans la ville de Gaza. La défense civile palestinienne dit avoir retrouvé une quarantaine de corps dans deux quartiers après le retrait de l'armée israélienne.
+[082.14s - 086.82s] | SPEAKER_02   | Hier déjà, l'organisation annonçait avoir exhumé 60 autres corps des décombres.
+[087.76s - 091.74s] | SPEAKER_02   | Et puis, reportage au Rwanda, le pays organise lundi sa présidentielle,
+[091.86s - 095.34s] | SPEAKER_02   | l'occasion de revenir sur une tendance de plus en plus marquée,
+[095.74s - 098.78s] | SPEAKER_02   | le retour au pays de nombreux Rwandais de la diaspora,
+[099.22s - 101.84s] | SPEAKER_02   | 30 ans après le génocide contre les Tutsis.
+[104.58s - 108.88s] | SPEAKER_02   | Un Joe Biden combatif, mais gaffeur, le président des Etats-Unis
+[108.88s - 112.56s] | SPEAKER_02   | a tenu hier soir une conférence de presse, une allocution très suivie,
+[112.56s - 115.74s] | SPEAKER_02   | alors que de plus en plus de voix s'élèvent pour lui demander
+[115.74s - 119.12s] | SPEAKER_02   | de renoncer à sa candidature à la présidentielle de novembre.
+[119.72s - 123.78s] | SPEAKER_02   | Joe Biden a donc tenté de rassurer un Paris à moitié réussi.
+[123.92s - 124.26s] | SPEAKER_02   | Lou Bureau.
+[125.00s - 128.64s] | SPEAKER_04   | Le président des Etats-Unis, Joe Biden.
+[129.36s - 132.30s] | SPEAKER_04   | Hier soir, il était particulièrement attendu.
+[132.80s - 136.18s] | SPEAKER_04   | Joe Biden voulait faire taire les critiques sur son état de santé
+[136.18s - 141.04s] | SPEAKER_04   | lors d'une grande conférence de presse marquant la fin du sommet de l'OTAN à Washington.
+[141.04s - 150.04s] | SPEAKER_04   | Mais avant même de commencer l'exercice, le président américain fait un énorme lapsus en confondant Vladimir Zelensky avec Vladimir Poutine.
+[150.54s - 156.04s] | SPEAKER_14   | Et maintenant, je passe la parole au président de l'Ukraine qui a autant de courage qu'il a de détermination.
+[156.74s - 165.57s] | SPEAKER_14   | Mesdames et messieurs, le président Poutine. Le président Poutine, il va battre le président Poutine. Le président Zelensky.
+[165.57s - 176.29s] | SPEAKER_04   | « Le leader démocrate s'est rapidement repris, mais il était déjà trop tard. Sa bourde a fait le tour du monde en quelques minutes, au grand désespoir de ses soutiens déjà sous pression.
+[176.73s - 183.47s] | SPEAKER_04   | Et la situation ne s'est pas améliorée pendant la conférence de presse. Joe Biden a réitéré avec un nouveau lapus.
+[184.47s - 191.51s] | SPEAKER_14   | « Je n'aurais pas choisi la vice-présidente Trump si je pensais qu'elle n'était pas qualifiée pour être présidente.
+[192.23s - 200.29s] | SPEAKER_04   | Cette fois, c'est sa vice-présidente Kamala Harris qu'il confond avec son adversaire Donald Trump sous les regards lourds des ténors de son gouvernement.
+[200.91s - 204.19s] | SPEAKER_04   | Son adversaire s'est tout de suite fendu d'un commentaire bien joué Joe.
+[204.71s - 210.49s] | SPEAKER_04   | Malgré tout, le président américain s'est montré plus assuré pendant cette conférence que lors du dernier débat.
+[211.91s - 218.33s] | SPEAKER_14   | Je n'entends aucun de mes alliés européens venir me voir pour me dire Joe ne te présente pas.
+[218.93s - 221.41s] | SPEAKER_14   | Ce que je les entends dire c'est tu dois gagner.
+[221.51s - 230.34s] | SPEAKER_04   | Joe Biden peut effectivement compter sur de nombreux soutiens à l'international, comme Emmanuel Macron qui l'a déclaré hier.
+[230.84s - 234.10s] | SPEAKER_04   | Mais pas sûr que cela suffise à rassurer son propre camp.
+[234.62s - 240.34s] | SPEAKER_04   | D'après le New York Times, l'équipe de campagne de Joe Biden aurait discrètement commencé à mener des sondages
+[240.34s - 244.98s] | SPEAKER_04   | sur les chances de victoire de la vice-présidente Kamala Harris face à Donald Trump.
+[245.38s - 250.14s] | SPEAKER_04   | Et les regards se tournent aussi vers Hollywood, véritable pilier financier des démocrates,
+[250.14s - 255.72s] | SPEAKER_04   | dont certains riches donateurs pourraient envisager l'arrêt du financement de la campagne en cas de non-retrait.
+[256.20s - 261.18s] | SPEAKER_04   | Un scénario noir qui mettrait le président américain dans une position encore plus délicate.
+[263.70s - 267.76s] | SPEAKER_02   | Et nous sommes à présent en direct de New York où l'on retrouve Elisabeth Guedel.
+[268.12s - 271.66s] | SPEAKER_02   | Elisabeth, Joe Biden perd de plus en plus de soutien.
+[275.12s - 279.50s] | SPEAKER_18   | Et oui, preuve de cette défiance de plus en plus exprimée dans les rangs démocrates.
+[279.50s - 285.56s] | SPEAKER_18   | 18 élus du parti au Congrès ont déjà appelé le président américain à retirer sa candidature.
+[286.14s - 289.62s] | SPEAKER_18   | Beaucoup ne l'ont pas encore dit ouvertement, mais le pensent.
+[289.82s - 293.26s] | SPEAKER_18   | Et c'est ce que le chef des démocrates à la Chambre des représentants,
+[293.60s - 297.70s] | SPEAKER_18   | Hakeem Jeffries, a confié à Joe Biden lors d'un entretien privé.
+[297.84s - 301.50s] | SPEAKER_18   | Même les grandes figures du parti démocrate, comme l'ancien président américain,
+[302.12s - 306.40s] | SPEAKER_18   | Barack Obama, l'ex-speaker Nancy Pelosi, très populaire au sein du parti,
+[306.40s - 313.30s] | SPEAKER_18   | ne défendent plus coûte que coûte Joe Biden ouvertement, laissent monter ses critiques sans chercher vraiment à les faire taire.
+[313.66s - 318.84s] | SPEAKER_18   | Plus menaçant pour la survie de la campagne de Joe Biden, la défection de gros donateurs.
+[319.02s - 325.56s] | SPEAKER_18   | Le New York Times rapporte que certains ont suspendu leurs dons, 90 millions de dollars gelés,
+[325.86s - 328.96s] | SPEAKER_18   | en attendant que le parti choisisse quelqu'un d'autre.
+[329.40s - 335.32s] | SPEAKER_18   | Des célébrités comme l'acteur George Clooney, qui a levé beaucoup d'argent à Hollywood pour Joe Biden,
+[335.32s - 339.06s] | SPEAKER_18   | a appelé ouvertement le président à abandonner sa campagne.
+[339.18s - 344.60s] | SPEAKER_18   | Alors Joe Biden a clairement fermé la porte pour le moment à cette idée d'abandonner sa campagne.
+[345.02s - 350.56s] | SPEAKER_18   | Le Parti démocrate se trouve très divisé à seulement cinq semaines de sa convention nationale
+[350.56s - 354.18s] | SPEAKER_18   | qui doit investir son candidat pour le scrutin présidentiel du mois de novembre
+[354.18s - 357.44s] | SPEAKER_18   | et puis à quelques jours de la convention républicaine
+[357.44s - 361.94s] | SPEAKER_18   | où Donald Trump va occuper vraiment le devant de la scène
+[361.94s - 367.06s] | SPEAKER_18   | et puis sera officiellement investi, lui, investi par le parti républicain.
+[367.32s - 372.22s] | SPEAKER_02   | La convention républicaine que l'on suivra avec vous, Elisabeth Guedel, sur TV5MONDE.
+[372.72s - 377.56s] | SPEAKER_02   | Et pour aller encore plus loin, nous retrouvons maintenant Jean-Éric Branat, spécialiste des États-Unis,
+[378.18s - 382.90s] | SPEAKER_02   | maître de conférences à l'université Paris II, assas et chercheur au centre Thucydide.
+[383.40s - 390.02s] | SPEAKER_02   | Jean-Éric Branat, la position de Joe Biden est-elle, avec tout ce qu'on vient d'entendre, encore tenable ?
+[390.02s - 397.72s] | SPEAKER_13   | Oui, bien sûr qu'elle est tenable, tout simplement parce qu'il a accepté le processus d'élection qui, aux États-Unis, est passé par des primaires.
+[398.22s - 401.54s] | SPEAKER_13   | Il s'est donc présenté dans ces primaires, ce qu'un président n'est pas obligé de faire.
+[401.64s - 408.26s] | SPEAKER_13   | On se souvient qu'en 2020, Donald Trump avait largement fait sauter les primaires dans les États américains.
+[408.70s - 414.28s] | SPEAKER_13   | Il s'est présenté et donc a donné la possibilité à n'importe qui au sein du parti de pouvoir le défier,
+[414.44s - 418.32s] | SPEAKER_13   | de pouvoir présenter sa candidature contre lui devant les électeurs.
+[418.32s - 424.94s] | SPEAKER_13   | Et c'est fort de cette légitimité qu'il dit aujourd'hui que c'est à lui de repartir pour cette élection,
+[425.08s - 428.46s] | SPEAKER_13   | puisque personne ne s'est présenté et qu'il a gagné très largement,
+[428.74s - 432.44s] | SPEAKER_13   | avec plus de 80% des suffrages au cours de ses primaires.
+[433.04s - 434.52s] | SPEAKER_13   | Sur le plan du droit, il a raison.
+[435.00s - 439.58s] | SPEAKER_13   | Seulement, il n'y a pas que le droit, il y a désormais aussi la petite musique
+[439.58s - 443.82s] | SPEAKER_13   | qui s'est inscrite dans cette campagne, qui est désastreuse parce qu'elle est feuilletonnée,
+[443.82s - 449.58s] | SPEAKER_13   | et que tous les jours, on nous rajoute un ou deux noms qui font qu'il a de moins en moins de soutien,
+[449.78s - 451.34s] | SPEAKER_13   | comme vient de le dire Elisabeth Guenel.
+[451.70s - 459.62s] | SPEAKER_02   | Et justement, cette perte de soutien au jour le jour, est-ce qu'elle s'est déjà produite dans l'histoire des États-Unis, Jean-Éric Branat ?
+[459.62s - 467.06s] | SPEAKER_13   | Non, on a eu un retrait en 1968, celui de Johnson, qui était largement poussé vers la sortie aussi.
+[467.20s - 471.40s] | SPEAKER_13   | Mais là, sa femme lui avait demandé de partir et c'était bien en avant.
+[471.40s - 479.30s] | SPEAKER_13   | Donc le jour où il a annoncé son retrait, c'était un grand soulagement dans le parti et il a largement été plébiscité pour cela.
+[479.54s - 484.56s] | SPEAKER_13   | Mais on n'a pas eu de candidats poussés vers la sortie comme on l'a actuellement.
+[485.16s - 491.00s] | SPEAKER_13   | Ça donne encore une fois une impression désastreuse avec un monde qui s'écroule, celui des démocrates.
+[491.10s - 496.36s] | SPEAKER_13   | Ça ne donne pas une impression de stabilité ou de solidité, même si, et on l'a vu avec cette conférence de presse,
+[496.36s - 501.70s] | SPEAKER_13   | On sent que Joe Biden est bien capable de continuer encore quelques temps,
+[502.02s - 505.96s] | SPEAKER_13   | mais seulement il y aura 86 ans si jamais il est réélu au jour où il sortira.
+[506.42s - 510.32s] | SPEAKER_13   | Et là, l'âge fait réellement peur désormais aux électeurs américains.
+[510.62s - 516.46s] | SPEAKER_02   | Et en tout cas, les démocrates, on l'a entendu, réfléchissent aux différentes options possibles pour la suite.
+[516.94s - 520.90s] | SPEAKER_02   | Est-ce que pour l'instant, ils n'envisagent que l'option Kamala Harris, l'actuelle vice-présidente,
+[521.26s - 524.22s] | SPEAKER_02   | ou est-ce qu'ils pensent à d'autres profils ?
+[524.22s - 531.36s] | SPEAKER_13   | Non, on entend d'autres noms. On entend Gretchen Whitmer, qui est la gouverneure du Michigan dans le nord des États-Unis,
+[531.54s - 536.34s] | SPEAKER_13   | ou de Gavin Newsom, qui est le gouverneur de Californie à l'ouest.
+[536.42s - 542.66s] | SPEAKER_13   | En réalité, ces deux-là n'ont pas assez de notoriété pour pouvoir espérer pouvoir rentrer dans la campagne aussi tard.
+[543.06s - 546.02s] | SPEAKER_13   | Et ça aurait été possible bien plus tôt, mais plus maintenant.
+[546.54s - 549.74s] | SPEAKER_13   | Et puis Kamala Harris a été choisie, je vous rappelle, par tous les démocrates.
+[549.74s - 556.92s] | SPEAKER_13   | C'était il y a quatre ans. Elle a été aussi choisie par le peuple américain avec les 80 millions de voix qu'elle partage avec Joe Biden,
+[557.32s - 559.90s] | SPEAKER_13   | puisque c'est un ticket aux États-Unis avec deux colistiers.
+[560.40s - 563.38s] | SPEAKER_13   | Et puis ici, elle partait en campagne à la place de Joe Biden.
+[563.54s - 570.08s] | SPEAKER_13   | Elle récupère aussi la cassette. Les 240 millions dont dispose déjà Joe Biden lui reviendraient de droit.
+[570.22s - 575.96s] | SPEAKER_13   | Et donc, elle pourrait continuer cette campagne dans laquelle elle est largement investie depuis le début de l'année.
+[575.96s - 579.42s] | SPEAKER_13   | Et donc, ça ne serait pas surprenant qu'elle continue derrière.
+[579.74s - 586.12s] | SPEAKER_02   | Merci beaucoup Jean-Éric Brana, spécialiste des États-Unis, maître de conférences à Assas et chercheur au centre Thucydide.
+[586.46s - 590.08s] | SPEAKER_02   | Merci à vous pour cet éclairage et à bientôt sur le plateau du 64.
+[590.76s - 597.80s] | SPEAKER_02   | À Washington, fin du sommet des 75 ans de l'OTAN, les dirigeants des 32 pays de l'Alliance se sont réunis pendant trois jours,
+[598.22s - 600.66s] | SPEAKER_02   | l'occasion de renforcer leur soutien à l'Ukraine.
+[601.14s - 606.12s] | SPEAKER_02   | L'OTAN s'engage notamment à fournir au moins 40 milliards d'euros d'aides militaires à Kiev
+[606.12s - 610.12s] | SPEAKER_02   | et au transfert imminent de plusieurs avions de combat F-16.
+[610.64s - 614.60s] | SPEAKER_02   | L'Ukraine est aussi sur la bonne voie pour adhérer un jour à l'OTAN.
+[614.70s - 617.36s] | SPEAKER_02   | C'est ce qu'affirme le secrétaire général de l'Alliance. On l'écoute.
+[617.82s - 623.24s] | SPEAKER_15   | Lors de la réunion que nous venons de tenir, vous et moi avons convenu que tous ces éléments,
+[623.60s - 629.38s] | SPEAKER_15   | plus de financement, plus de soutien militaire, plus d'accords de sécurité et plus d'interopérabilité,
+[629.94s - 635.68s] | SPEAKER_15   | constituent une passerelle vers l'adhésion à l'OTAN et un ensemble de mesures très solides pour l'Ukraine.
+[636.12s - 653.56s] | SPEAKER_15   | « L'avenir de l'Ukraine est dans l'OTAN. Je salue vos progrès en matière de réformes et tandis que vous poursuivez ce travail important, nous vous soutiendrons sur la voie irréversible de l'adhésion à l'OTAN. »
+[653.56s - 659.14s] | SPEAKER_02   | Et pendant ce temps sur le front ukrainien, ils sont des milliers à avoir troqué leur tenue de prisonniers contre un treillis.
+[659.34s - 668.82s] | SPEAKER_02   | Plusieurs milliers de détenus qui ont rejoint l'armée ukrainienne pour combattre la Russie avec un espoir, rentrer chez eux en héros une fois la guerre terminée.
+[669.26s - 671.54s] | SPEAKER_02   | Leur histoire nous est racontée par Jules-Alain Larrieux.
+[673.38s - 680.92s] | SPEAKER_05   | Le front comme rédemption. Dans cette colonie pénitentiaire ukrainienne, tous ou presque souhaitent participer à l'effort de guerre.
+[681.88s - 686.62s] | SPEAKER_05   | Entré dans sa troisième année de conflit, l'Ukraine multiplie les efforts pour regarnir ses troupes.
+[687.28s - 693.64s] | SPEAKER_05   | A l'image de la Russie, Kiev vient de créer un mécanisme permettant d'envoyer des condamnés sur le front en échange d'une amnistie.
+[694.18s - 696.54s] | SPEAKER_05   | Plus de 5000 détenus ont déjà demandé à s'engager.
+[697.58s - 699.76s] | SPEAKER_05   | Oleg avait fait sa demande avant de se rétracter.
+[700.22s - 702.98s] | SPEAKER_05   | Il sait que même là-bas, il restera prisonnier dans l'âme.
+[704.20s - 705.92s] | SPEAKER_01   | Vous êtes un condamné avant tout.
+[706.50s - 708.18s] | SPEAKER_01   | Et ensuite, vous êtes un être humain.
+[709.00s - 711.56s] | SPEAKER_01   | Quoi qu'il en soit, c'est comme ça en prison.
+[712.68s - 714.52s] | SPEAKER_01   | Et ce sera exactement la même chose sur le front.
+[716.09s - 716.89s] | SPEAKER_01   | C'est ce qui m'arrête.
+[719.88s - 722.50s] | SPEAKER_05   | Dans cette unité, tous sont surmotivés.
+[723.10s - 725.62s] | SPEAKER_05   | Pourtant, ils ne profitent pas de la clémence du Kremlin
+[725.62s - 728.78s] | SPEAKER_05   | qui offre une remise en liberté à ses détenus au bout de six mois seulement.
+[729.42s - 731.44s] | SPEAKER_05   | Eux sont là jusqu'à ce que la guerre se termine.
+[732.32s - 735.68s] | SPEAKER_05   | Pour le commandant du bataillon, c'est une chance d'avoir des hommes frais physiquement,
+[736.04s - 737.32s] | SPEAKER_05   | prêts à tout pour servir le pays.
+[738.92s - 746.06s] | SPEAKER_00   | Il s'agit d'une unité spéciale formée, l'unité spéciale Zvral, composée des hommes les plus jeunes et les plus développés physiquement.
+[746.78s - 749.58s] | SPEAKER_00   | Elle remplira des fonctions spécialisées dans les zones les plus dangereuses.
+[752.14s - 756.94s] | SPEAKER_05   | Plus qu'une expiation, partir au front, c'est pour un prisonnier une seconde chance, un nouveau départ.
+[757.48s - 761.86s] | SPEAKER_05   | C'est aussi le moyen de se faire pardonner, d'être réhabilité par la société, selon Mihola.
+[761.86s - 770.04s] | SPEAKER_04   | Tout le monde attendait que la loi soit signée. Les prisonniers comme moi pourraient rejoindre le GAI et aider à défendre l'Ukraine.
+[770.76s - 776.78s] | SPEAKER_04   | Deuxièmement, mon père était soldat et il est déjà mort. Il a servi 30 ans à Mirohod. J'aurais aimé suivre ses traces.
+[777.28s - 779.84s] | SPEAKER_04   | Et troisième point, de nombreuses connaissances se battent déjà.
+[780.08s - 785.34s] | SPEAKER_04   | Et de toute façon, tout le monde a appris l'existence de cette loi et il ne comprendrait pas si je décidais de rester assis sans rien faire.
+[785.34s - 791.70s] | SPEAKER_05   | Depuis la mise en place de cette réforme, 3400 détenus ont déjà été déployés
+[791.70s - 794.10s] | SPEAKER_05   | et près de 3000 ont rejoint des centres d'entraînement.
+[794.76s - 797.32s] | SPEAKER_05   | En Ukraine, la rédemption se fait par le front.
+[799.46s - 803.08s] | SPEAKER_02   | Et on en vient à cette nouvelle découverte macabre dans la ville de Gaza.
+[803.40s - 808.68s] | SPEAKER_02   | Une quarantaine de corps ont été retrouvés dans deux quartiers par la défense civile palestinienne.
+[808.68s - 816.30s] | SPEAKER_02   | L'organisation avait déjà annoncé hier la découverte de 60 corps dans un autre quartier, celui de Choujaïa.
+[816.30s - 817.96s] | SPEAKER_02   | Voilà le récit de Marie Poupinel.
+[819.90s - 821.16s] | SPEAKER_11   | Une ville fantôme.
+[821.60s - 825.38s] | SPEAKER_11   | Ces Palestiniens reviennent pour constater la destruction massive de leur quartier.
+[826.08s - 828.64s] | SPEAKER_11   | Parmi les décombres, ils récupèrent tout ce qu'ils trouvent.
+[829.36s - 831.52s] | SPEAKER_11   | Les charrettes transportent des biens et des vivres.
+[832.16s - 833.96s] | SPEAKER_11   | D'autres évacuent des corps sans vie.
+[835.28s - 838.82s] | SPEAKER_11   | Ici, la défense civile de la bande de Gaza décompte près de 60 morts.
+[840.50s - 842.32s] | SPEAKER_00   | Il y a des corps de civils.
+[842.94s - 844.70s] | SPEAKER_00   | Quelle est la culpabilité des civils ?
+[844.70s - 845.94s] | SPEAKER_00   | Contre qui vous battez-vous ?
+[845.94s - 847.62s] | SPEAKER_01   | Le peuple ou qui d'autre.
+[849.04s - 849.92s] | SPEAKER_01   | Vous détruisez tout.
+[852.86s - 857.76s] | SPEAKER_11   | Bâtiment calciné, immeuble rasé, 85% des infrastructures sont en ruine.
+[858.44s - 859.88s] | SPEAKER_11   | Le quartier est inhabitable.
+[862.76s - 864.46s] | SPEAKER_01   | Regardez cette destruction autour de vous.
+[865.26s - 867.30s] | SPEAKER_01   | Il n'y a plus de maison, il n'y a plus rien pour nous.
+[867.74s - 869.46s] | SPEAKER_01   | Où devons-nous aller ?
+[869.46s - 872.94s] | SPEAKER_01   | Nous sommes jetés dans les rues, nous n'avons plus de maison, plus rien.
+[876.08s - 877.36s] | SPEAKER_11   | Partir où ?
+[877.36s - 878.64s] | SPEAKER_11   | Tous les Gazaouis se le demandent.
+[879.16s - 883.28s] | SPEAKER_11   | Si les combats ont pris fin dans les quartiers est, Israël élargit son offensive
+[883.28s - 886.28s] | SPEAKER_11   | et pilonne nuit et jour le nord de Gaza ville.
+[886.84s - 891.98s] | SPEAKER_11   | Depuis trois jours, 300 000 Palestiniens appelés à évacuer fuient sans savoir où se réfugier.
+[892.76s - 898.20s] | SPEAKER_17   | L'armée israélienne a également distribué des tracts disant que toute personne restant à Gaza ville
+[898.20s - 900.70s] | SPEAKER_17   | est soit un terroriste, soit un membre de Daesh.
+[901.28s - 905.26s] | SPEAKER_17   | Nous avons eu très peur et avons décidé de nous diriger vers ma famille qui vit dans le sud.
+[906.34s - 910.82s] | SPEAKER_11   | Ce vendredi, 40 autres corps ont été exhumés dans les quartiers du sud-ouest de la métropole.
+[911.44s - 919.44s] | SPEAKER_11   | Depuis 10 mois, l'offensive israélienne a fait 38 345 morts, selon le ministère de la Santé de Gaza, dirigé par le Hamas.
+[921.62s - 925.66s] | SPEAKER_02   | Et parallèlement à cette guerre, Israël poursuit son grignotage de la Cisjordanie.
+[925.66s - 933.00s] | SPEAKER_02   | Le gouvernement souhaite légaliser 5 avant-postes de colonies et se saisir de 1270 nouveaux hectares.
+[933.00s - 937.74s] | SPEAKER_02   | Une annonce condamnée hier par les chefs de la diplomatie du G7 au Midiallo.
+[939.35s - 948.97s] | SPEAKER_08   | Réunis à Washington ce jeudi, les ministres canadiens, français, allemands, italiens, japonais, britanniques et américains des affaires étrangères dénoncent.
+[949.35s - 953.85s] | SPEAKER_08   | Dans un communiqué, le groupe des sept s'associe aux Nations Unies et à l'Union européenne
+[953.85s - 959.73s] | SPEAKER_08   | et condamne l'intention du gouvernement israélien de saisir 1270 hectares de terre
+[959.73s - 964.23s] | SPEAKER_08   | et de légaliser cinq avant-postes de colonies en Cisjordanie occupée.
+[964.79s - 970.11s] | SPEAKER_08   | Ces avant-postes sont des colonies dites « sauvages », construites sans autorisation d'Israël,
+[970.41s - 973.01s] | SPEAKER_08   | qui occupent la Cisjordanie depuis 1967.
+[973.67s - 978.57s] | SPEAKER_08   | Il en existe quelques dizaines, en plus des colonies autorisées par les autorités israéliennes.
+[978.99s - 984.91s] | SPEAKER_08   | Début juillet, les Israéliens réalisent la saisie record de la plus vaste étendue de terre depuis trois décennies.
+[985.35s - 992.25s] | SPEAKER_08   | Devant les caméras de France Télévisions, le maire palestinien de la commune voisine d'Akraba explique que la zone est stratégique.
+[993.73s - 1000.03s] | SPEAKER_06   | Leur but est de repousser tous les Palestiniens qui vivent à côté de cette zone, les pousser vers Akraba.
+[1001.47s - 1012.29s] | SPEAKER_08   | Dans leur communiqué, les ministres du G7 soulignent que le programme de colonie du gouvernement israélien n'est pas conforme aux droits internationaux et contre-productif à la cause de la paix.
+[1012.29s - 1018.22s] | SPEAKER_02   | En bref, au moins 63 personnes portées disparues au Népal.
+[1018.38s - 1022.08s] | SPEAKER_02   | D'après les autorités, deux autobus ont été emportés dans une rivière.
+[1022.20s - 1025.44s] | SPEAKER_02   | Conséquence d'un glissement de terrain provoqué par la mousson.
+[1025.54s - 1030.10s] | SPEAKER_02   | Des dizaines de sauveteurs s'activaient aujourd'hui pour tenter de retrouver des survivants.
+[1030.50s - 1033.24s] | SPEAKER_02   | Le drame s'est produit dans le centre du pays.
+[1034.42s - 1037.40s] | SPEAKER_02   | Au Kenya, le chef de la police a dû démissionner.
+[1037.40s - 1041.72s] | SPEAKER_02   | Hier, le président William Routo a limogé la quasi-totalité du gouvernement.
+[1042.36s - 1046.46s] | SPEAKER_02   | Claudia Lacave, vous êtes en direct de Nairobi et ces annonces, elles interviennent.
+[1046.68s - 1050.28s] | SPEAKER_02   | Claudia, après plusieurs semaines de manifestations meurtrières.
+[1051.98s - 1056.60s] | SPEAKER_19   | Oui, le mouvement de contestation qui soulève le Kenya depuis mi-juin était d'abord pacifique
+[1056.60s - 1061.16s] | SPEAKER_19   | et principalement animé par des jeunes de la génération Z, donc nés dans les années 2000.
+[1061.16s - 1067.80s] | SPEAKER_19   | Mais la tension est montée avec en apogée le mardi 25 juin, tragique à Nairobi où le Parlement a été envahi.
+[1067.80s - 1072.54s] | SPEAKER_19   | La police a tiré à balles réelles sur la foule et une trentaine de personnes sont mortes ce jour-là.
+[1072.90s - 1077.70s] | SPEAKER_19   | Depuis, quelques manifestations ont eu lieu et le président William Roto tente de satisfaire les jeunes.
+[1078.08s - 1081.80s] | SPEAKER_19   | Après avoir annulé une nouvelle taxe, avoir démantelé plusieurs positions administratives,
+[1082.70s - 1087.82s] | SPEAKER_19   | avoir tenté d'engager la conversation sur Twitter, il a dissous hier la quasi-totalité de son gouvernement.
+[1088.38s - 1095.60s] | SPEAKER_19   | Seul le vice-président Rigati Gachagua et le ministre des Affaires étrangères Moussalia Moudavadi ont été épargnés.
+[1095.60s - 1103.94s] | SPEAKER_19   | Aujourd'hui, c'est la police qui est sous les projecteurs. Accusé de brutalité et d'enlèvement extrajudiciaire, son chef Jafet Koum a démissionné dans l'après-midi.
+[1104.56s - 1111.78s] | SPEAKER_02   | Et de nombreux jeunes maintiennent toujours la pression, Claudia, et demandent la démission encore et toujours de William Routaud, le chef de l'État.
+[1113.43s - 1118.55s] | SPEAKER_19   | Alors sur les réseaux sociaux, on peut voir un des posters du mouvement où la dissolution est bien cochée maintenant.
+[1118.95s - 1121.23s] | SPEAKER_19   | Mais il s'agit seulement d'une petite victoire pour les jeunes.
+[1121.23s - 1125.51s] | SPEAKER_19   | En interview ou sur les différentes plateformes, leur principal mode de communication,
+[1126.01s - 1130.61s] | SPEAKER_19   | ils expriment un espoir d'être enfin écoutés, mais aussi une méfiance envers le chef de l'État.
+[1130.93s - 1134.59s] | SPEAKER_19   | Les promesses de campagne rompues et les scandales du passé les poussent à l'extrême.
+[1134.93s - 1137.21s] | SPEAKER_19   | Le mot d'ordre reste la démission de Routaud.
+[1137.53s - 1139.87s] | SPEAKER_19   | Les Kenyans veulent un gouvernement propre et transparent.
+[1140.13s - 1142.99s] | SPEAKER_19   | Ils s'organisent déjà pour la manifestation de mardi prochain,
+[1143.39s - 1145.85s] | SPEAKER_19   | même s'il est difficile d'estimer quelle sera son ampleur.
+[1146.11s - 1148.89s] | SPEAKER_02   | Merci beaucoup, Claudia Lacave, en direct de Nairobi.
+[1149.81s - 1152.67s] | SPEAKER_02   | Dernière ligne droite avant la présidentielle au Rwanda.
+[1152.87s - 1154.31s] | SPEAKER_02   | Le scrutin a lieu lundi.
+[1154.39s - 1157.59s] | SPEAKER_02   | Le président sortant, Paul Kegamé, brigue un quatrième mandat.
+[1158.15s - 1162.61s] | SPEAKER_02   | Et cette année, le nombre de Rwandais de la diaspora a triplé sur la liste électorale.
+[1163.09s - 1166.03s] | SPEAKER_02   | Ils sont de plus en plus nombreux à tenter un retour au pays,
+[1166.45s - 1168.63s] | SPEAKER_02   | malgré le traumatisme du génocide.
+[1168.83s - 1170.29s] | SPEAKER_02   | C'est un reportage de Mariam Kone.
+[1171.98s - 1176.32s] | SPEAKER_09   | Il y a trois ans, Yvon a décidé de quitter la Belgique pour le Rwanda,
+[1176.84s - 1178.96s] | SPEAKER_09   | un pays où il n'a pourtant pas grandi.
+[1178.96s - 1183.76s] | SPEAKER_12   | Une fois que tu as fait ça, là après tu peux aller vers le coin de l'œil.
+[1186.95s - 1196.97s] | SPEAKER_09   | Alors qu'il revenait uniquement lors de ses vacances, en 2020, il a décidé de s'installer à Kigali pour ouvrir son salon de maquillage où il forme aussi des apprentis.
+[1197.75s - 1203.49s] | SPEAKER_09   | Du haut de ses 36 ans, l'auto-entrepreneur vante la facilité des démarches administratives dans le pays.
+[1203.49s - 1208.55s] | SPEAKER_12   | « Trois mois après avoir pris la décision, j'avais déjà trouvé un local.
+[1208.99s - 1213.05s] | SPEAKER_12   | En fait, moi, je n'ai jamais grandi avec l'idée que j'allais revenir un jour m'installer ici.
+[1213.29s - 1216.85s] | SPEAKER_12   | J'ai toujours été très citadin. Moi, c'était une capitale, sinon rien.
+[1217.35s - 1223.85s] | SPEAKER_12   | Et en fait, le Rwanda, ça a été vraiment une surprise pour moi parce que je me suis vraiment senti non seulement chez moi,
+[1223.99s - 1229.09s] | SPEAKER_12   | je me suis senti accueilli et c'est le rythme de vie qui m'a séduit. »
+[1229.09s - 1234.83s] | SPEAKER_09   | À l'image de Yvan, la grande majorité des Rwandais qui reviennent se lancent dans l'entrepreneuriat.
+[1235.37s - 1241.11s] | SPEAKER_09   | Mais ces dernières années, le pays du miracle économique attire de plus en plus d'investisseurs étrangers
+[1241.11s - 1244.35s] | SPEAKER_09   | qui sont à la recherche de main-d'oeuvre qualifiée.
+[1244.35s - 1248.27s] | SPEAKER_09   | Dont 70% ont au moins un diplôme de l'enseignement supérieur.
+[1248.75s - 1254.35s] | SPEAKER_07   | Je cherchais du travail sur LinkedIn et par chance j'ai trouvé Kepler.
+[1255.07s - 1257.13s] | SPEAKER_09   | Il y avait une opportunité en communication.
+[1257.13s - 1265.35s] | SPEAKER_09   | Après avoir vécu sur plusieurs continents, Stéphanie se réjouit d'avoir déniché une opportunité d'emploi dans son pays d'origine.
+[1265.79s - 1277.51s] | SPEAKER_07   | Je vivais à Toronto à l'époque. Ayant vécu dans plusieurs pays en tant qu'immigrante, réfugiée, etc., je ne sais pas comment vous décrire le sentiment d'être chez soi
+[1277.51s - 1285.31s] | SPEAKER_07   | et de ne pas avoir à penser à ton permis de séjour ou de devoir peut-être considérer une autre citoyenneté, etc.
+[1285.31s - 1289.63s] | SPEAKER_09   | À 4 heures des bureaux de Stéphanie, sur les rives du lac Kivu,
+[1290.19s - 1295.33s] | SPEAKER_09   | Joséphine a décidé de revenir dans ce pays qu'elle avait quitté il y a 24 ans,
+[1295.59s - 1297.15s] | SPEAKER_09   | avec peu d'espoir d'un retour.
+[1307.19s - 1312.55s] | SPEAKER_09   | Ancienne aide-soignante en Belgique, la femme de 59 ans a décidé de rentrer
+[1312.55s - 1314.93s] | SPEAKER_09   | pour y couler ses beaux jours avec son mari.
+[1315.45s - 1317.35s] | SPEAKER_09   | Et ce, malgré les souvenirs douloureux.
+[1317.57s - 1319.05s] | SPEAKER_03   | Je suis rescapée du génocide.
+[1320.05s - 1321.47s] | SPEAKER_03   | On a été mes membres de famille.
+[1321.73s - 1325.31s] | SPEAKER_03   | En fait, ce qui me peine, c'est parce que je n'ai plus de famille ici.
+[1325.31s - 1330.27s] | SPEAKER_03   | Mais il fallait rentrer au pays, justement, parce que c'est notre pays.
+[1330.67s - 1332.09s] | SPEAKER_03   | On doit vivre dans notre pays.
+[1332.61s - 1333.99s] | SPEAKER_03   | On doit faire avancer notre pays.
+[1334.45s - 1338.37s] | SPEAKER_09   | En 2009, le gouvernement a mis en place une politique de la diaspora
+[1338.37s - 1341.55s] | SPEAKER_09   | pour soutenir ce mouvement de retour des Rwandais de l'étranger.
+[1341.55s - 1349.59s] | SPEAKER_09   | Le but, faciliter l'installation de ces Rwandais qui en une décennie ont multiplié par 7 leur investissement dans leur pays d'origine.
+[1351.34s - 1353.72s] | SPEAKER_02   | Et place à présent à notre Une francophone.
+[1359.50s - 1362.02s] | SPEAKER_02   | Situation politique toujours confuse en France.
+[1362.22s - 1368.54s] | SPEAKER_02   | A gauche, les négociations pour proposer un nom de Premier ministre patinent sur fond de désaccord entre insoumis et socialistes.
+[1369.68s - 1374.94s] | SPEAKER_02   | De son côté, le président Emmanuel Macron a reçu aujourd'hui à l'Elysée plusieurs ténors du groupe Renaissance.
+[1374.94s - 1385.62s] | SPEAKER_02   | Car une échéance approche à grands pas le 17 juillet, jour où la nouvelle Assemblée nationale, issue du second tour des législatives, doit se mettre en ordre de marche.
+[1385.78s - 1391.28s] | SPEAKER_02   | En attendant, plusieurs questions politiques restent en suspens. Explication de Louise Andelone pour France Télévisions.
+[1392.12s - 1398.76s] | SPEAKER_10   | Réussir à organiser la vie politique française, c'est le défi que devront relever les partis et l'exécutif dans les prochains jours.
+[1399.42s - 1403.48s] | SPEAKER_10   | Le 17 juillet d'abord, dernier jour pour acter la démission du gouvernement
+[1403.48s - 1408.12s] | SPEAKER_10   | afin que Gabriel Attal et ses autres ministres puissent siéger à l'Assemblée nationale.
+[1408.52s - 1413.80s] | SPEAKER_10   | En effet, ceux-ci ne peuvent pas être à la fois ministres de plein exercice et députés
+[1413.80s - 1418.64s] | SPEAKER_10   | dans un contexte où le camp présidentiel aura plus que jamais besoin de toutes ces forces.
+[1419.18s - 1422.78s] | SPEAKER_10   | Le 18 juillet s'ouvre la première séance de la nouvelle Assemblée.
+[1422.78s - 1427.38s] | SPEAKER_10   | Les députés éliront notamment la personne qui devra succéder à Yael Brunpivet
+[1427.38s - 1429.34s] | SPEAKER_10   | à la présidence de l'hémicycle.
+[1429.82s - 1433.78s] | SPEAKER_10   | Une journée cruciale car si une majorité politique s'entend sur la présidence,
+[1434.44s - 1438.98s] | SPEAKER_10   | Emmanuel Macron pourrait travailler avec elle pour nommer un ou une première ministre.
+[1439.36s - 1441.94s] | SPEAKER_10   | Mais constitutionnellement, rien ne l'y oblige.
+[1441.94s - 1446.36s] | SPEAKER_16   | Le président de la République juridiquement a une relative latitude pour nommer le premier ministre.
+[1447.10s - 1451.46s] | SPEAKER_16   | Mais dans les faits, il doit prendre en considération, comme dans tout régime parlementaire,
+[1451.78s - 1453.56s] | SPEAKER_16   | est-ce qu'il y a un accord de coalition ou pas.
+[1453.56s - 1458.92s] | SPEAKER_16   | Et s'il n'y en a pas, est-ce qu'il ne faut pas laisser sa chance à un gouvernement minoritaire ?
+[1458.92s - 1466.68s] | SPEAKER_10   | Après les votes à l'Assemblée, il ne restera au président qu'une semaine pour tenter de lever l'incertitude avant l'ouverture des Jeux Olympiques.
+[1468.00s - 1474.54s] | SPEAKER_02   | Dans l'actualité en bref, deux joueurs de l'équipe de France de rugby accusés de viol avec violence en Argentine,
+[1474.98s - 1478.02s] | SPEAKER_02   | Hugo Horadou, 20 ans, et Oscar Gégou, 21 ans,
+[1478.02s - 1483.64s] | SPEAKER_02   | ils ont été présentés aujourd'hui devant le parquet de Mendoza et inculpés pour viol aggravé.
+[1484.26s - 1492.50s] | SPEAKER_02   | Enfin, en France, sachez que quatre athlètes ont été désignés porte-drapeau français pour la cérémonie d'ouverture des Jeux de Paris 2024.
+[1493.26s - 1497.38s] | SPEAKER_02   | Pour les Jeux olympiques, ce sera donc Mélina Robert-Michon et Florent Manoudou.
+[1497.78s - 1502.44s] | SPEAKER_02   | Et pour les Jeux paralympiques, ce sera Nantin Keita et Alexis Akincan.
+[1502.90s - 1510.66s] | SPEAKER_02   | On marque tout de suite une courte pause sur TV5Monde et on se retrouve dans un instant pour notre grand angle consacré à la place des femmes dans le sport.

@@ -1,0 +1,338 @@
+INTERVALLE           | LOCUTEUR     | TEXTE
+----------------------------------------------------------------------------------------------------
+[000.00s - 014.03s] | SPEAKER_06   | Vous êtes bien sur TV5MONDE, merci d'être avec nous, ravie de vous retrouver.
+[014.23s - 021.15s] | SPEAKER_06   | A la une de 64 minutes, cette opération américaine menée au Venezuela avec ses frappes sur Caracas la nuit dernière
+[021.15s - 024.13s] | SPEAKER_06   | et la capture du président Nicolas Maduro.
+[024.53s - 027.35s] | SPEAKER_06   | Il est en route vers les Etats-Unis où il devrait être jugé.
+[027.85s - 033.77s] | SPEAKER_06   | Donald Trump salue une opération extraordinaire et assure que les Etats-Unis vont faire la transition
+[033.77s - 035.47s] | SPEAKER_06   | et donc diriger le pays.
+[035.47s - 038.45s] | SPEAKER_06   | Nous serons en direct de Washington, de Caracas.
+[038.83s - 040.27s] | SPEAKER_06   | Page spéciale à suivre.
+[041.11s - 044.47s] | SPEAKER_06   | Les gérants du Constellation sous le coup d'une inculpation pénale.
+[044.57s - 047.05s] | SPEAKER_06   | Ils sont prévenus d'homicide par négligence.
+[047.23s - 052.29s] | SPEAKER_06   | L'incendie qui a ravagé ce bar de Grand Montana a fait au moins 40 morts et 119 blessés.
+[052.75s - 055.81s] | SPEAKER_06   | Quatre premiers corps ont été identifiés et rendus à leur famille.
+[056.35s - 058.27s] | SPEAKER_06   | Deux des victimes étaient mineures.
+[059.09s - 064.13s] | SPEAKER_06   | Notre page Maroc 2025 avec le coup d'envoi des quarts de finale de la Cannes.
+[064.29s - 067.35s] | SPEAKER_06   | Le Sénégal affronte en ce moment le Soudan à Tangier.
+[067.35s - 071.11s] | SPEAKER_06   | Ce soir, ce sera Tunisie-Mali. Ce sont bien les huitièmes de finale.
+[071.49s - 074.07s] | SPEAKER_06   | À la clé, une qualification directe pour les quarts.
+[074.41s - 078.11s] | SPEAKER_06   | Toute l'actualité de la Coupe d'Afrique des Nations, c'est avec Amal Laoui.
+[079.59s - 082.85s] | SPEAKER_06   | Plus d'une personne sur cinq souffre de la faim en Afrique.
+[083.13s - 086.23s] | SPEAKER_06   | Comment expliquer une telle insécurité alimentaire ?
+[086.23s - 087.93s] | SPEAKER_06   | Comment inverser la donne ?
+[087.93s - 090.75s] | SPEAKER_06   | Les agriculteurs sont-ils l'avenir du continent ?
+[090.75s - 092.87s] | SPEAKER_06   | C'est le débat de 64 minutes ce soir.
+[096.42s - 099.32s] | SPEAKER_06   | Nicolas Maduro, les yeux bandés, menottés.
+[099.32s - 104.54s] | SPEAKER_06   | Et Donald Trump vient de dévoiler ce cliché du président vénézuélien sur son réseau social.
+[104.98s - 109.10s] | SPEAKER_06   | Il est emmené aux Etats-Unis après avoir été capturé et exfiltré.
+[109.50s - 113.02s] | SPEAKER_06   | Clara de Antony revient sur cette opération militaire menée dans la nuit.
+[114.81s - 121.20s] | SPEAKER_04   | Des détonations qui retentissent dans Caracas et des infrastructures militaires en feu.
+[121.20s - 127.20s] | SPEAKER_04   | Il est 2h du matin, heure locale, quand les Etats-Unis frappent la capitale vénézuélienne et ses environs.
+[127.20s - 134.13s] | SPEAKER_04   | Ici, des panaches de fumée s'élèvent au-dessus de la base aérienne de la Carlota.
+[134.13s - 140.37s] | SPEAKER_04   | Là, des explosions à proximité de l'aéroport d'Iguerroté, à une centaine de kilomètres de la capitale.
+[140.37s - 145.65s] | SPEAKER_04   | Parmi les lieux touchés également, le complexe de Fuertetuna,
+[145.65s - 149.85s] | SPEAKER_04   | plus grande installation militaire du pays. Très vite, le président vénézuélien
+[149.85s - 153.91s] | SPEAKER_04   | Nicolás Maduro décrète l'état d'urgence sur tout le territoire.
+[153.91s - 157.97s] | SPEAKER_04   | Mais une heure plus tard, Donald Trump annonce la capture de ce dernier.
+[157.97s - 162.05s] | SPEAKER_10   | dernier les états unis d'amérique ont mené avec succès une opération militaire
+[162.05s - 165.89s] | SPEAKER_10   | de grande envergure contre le venezuela et son dirigeant le président nicolas
+[165.89s - 171.35s] | SPEAKER_10   | maduro qui a été capturé avec son épouse et exilés hors du pays très vite le
+[171.35s - 177.48s] | SPEAKER_04   | ministre de l'intérieur apparaît aux côtés d'hommes en armes après avoir
+[177.48s - 181.32s] | SPEAKER_11   | évalué les dégâts causés par l'attaqué criminelle et terroriste contre notre
+[181.32s - 184.64s] | SPEAKER_11   | peuple notre sol national nos installations électriques
+[184.64s - 189.30s] | SPEAKER_11   | Il s'agit d'une attaque contre le Venezuela, la république bolivarienne du Venezuela.
+[191.89s - 194.83s] | SPEAKER_04   | Selon la procureure générale américaine Pamela Bondi,
+[195.25s - 200.35s] | SPEAKER_04   | le président vénézuélien et la première dame ont été inculpés dans le district sud de New York.
+[200.77s - 203.97s] | SPEAKER_04   | Elle les qualifie de trafiquants de drogues internationaux présumés
+[203.97s - 208.55s] | SPEAKER_04   | et assure qu'ils devront répondre d'accusations liées à la drogue et au terrorisme.
+[209.99s - 213.85s] | SPEAKER_06   | Et nous retrouvons en direct de Caracas notre correspondante Alice Campagnol.
+[213.85s - 218.91s] | SPEAKER_06   | Alice, quelle est l'atmosphère sur place ? Est-ce que l'armée est déployée ?
+[218.91s - 223.33s] | SPEAKER_02   | Écoutez, moi je me suis rendue dans les rues de la ville aujourd'hui.
+[223.73s - 232.39s] | SPEAKER_02   | Je me suis dirigée vers le centre historique et l'atmosphère à Caracas, c'est une ville complètement vide, des rues désertes.
+[232.59s - 236.93s] | SPEAKER_02   | L'autoroute qui d'habitude est bondée est complètement déserte.
+[237.43s - 242.23s] | SPEAKER_02   | Donc l'ambiance est un peu spéciale, il semblerait comme une ville un peu zombie.
+[242.23s - 254.01s] | SPEAKER_02   | La seule chose que l'on voit, ce sont les files devant les supermarchés, car les gens sont inquiets, donc ils préfèrent faire des réserves de nourriture.
+[254.13s - 262.23s] | SPEAKER_02   | Ils ont l'habitude des crises, les Vénézuéliens, et ils savent que dans ces cas-là, il faut avoir de l'eau, avoir à manger, avoir le frigo rempli.
+[263.11s - 266.65s] | SPEAKER_02   | Donc l'armée n'est pas tellement déployée, si vous voulez mon avis.
+[266.65s - 272.29s] | SPEAKER_02   | de ce que j'ai pu voir, oui, il y a des militaires dans la ville, mais c'est une habitude ici.
+[272.55s - 277.93s] | SPEAKER_02   | N'oubliez pas, ce pays est un pays militarisé, dirigé habituellement par des militaires,
+[278.03s - 280.53s] | SPEAKER_02   | donc c'est normal qu'il y ait des militaires dans la rue.
+[280.93s - 285.57s] | SPEAKER_02   | Et pour ma part, je n'ai pas eu la sensation qu'il y en avait beaucoup plus que d'habitude.
+[286.51s - 292.87s] | SPEAKER_02   | Cependant, j'ai vu des membres de Collectivos, ces groupes armés pro-gouvernement,
+[292.87s - 296.75s] | SPEAKER_02   | Et eux, par contre, étaient déployés dans la ville.
+[296.99s - 301.35s] | SPEAKER_06   | On vient de voir ce cliché de Nicolas Maduro, menotté, les yeux bandés.
+[301.65s - 308.44s] | SPEAKER_06   | Est-ce que ces images, elles sont déjà sur les réseaux sociaux, est-ce qu'elles sont commentées ?
+[308.44s - 310.24s] | SPEAKER_02   | Évidemment qu'elles sont commentées.
+[310.60s - 318.34s] | SPEAKER_02   | Les gens sont ou désespérés ou bien très joyeux, très contents de ce qui se passe.
+[318.34s - 325.24s] | SPEAKER_02   | Ils sont nombreux à vouloir, à avoir demandé à ce que Nicolas Maduro quitte le pouvoir.
+[325.46s - 327.50s] | SPEAKER_02   | C'est un homme très impopulaire dans le pays.
+[327.70s - 332.38s] | SPEAKER_02   | Alors cependant, il faut rappeler qu'ici, les médias publics sont complètement muselés.
+[332.58s - 336.88s] | SPEAKER_02   | Donc c'est une image que vous ne verrez évidemment pas à la télévision,
+[337.34s - 344.62s] | SPEAKER_02   | mais c'est une image qui est diffusée sur les portails de médias indépendants
+[344.62s - 347.60s] | SPEAKER_02   | qui sont difficiles d'accès ici au Venezuela.
+[347.60s - 353.72s] | SPEAKER_02   | mais évidemment sur les réseaux c'est une image que l'on voit partout partout merci alice campagnol
+[353.72s - 358.88s] | SPEAKER_06   | donc en direct de caracas et c'est donald trump qui a donc dévoilé cette image donald trump qui
+[358.88s - 363.60s] | SPEAKER_06   | vient de donner une conférence de presse et là le président américain l'a dit ce sont les états
+[363.60s - 370.96s] | SPEAKER_06   | unis qui vont donc assurer la transition du venezuela on écoute nous allons diriger le
+[370.96s - 375.82s] | SPEAKER_13   | pays jusqu'à ce que nous puissions assurer une transition sur approprié judicieuse
+[375.82s - 384.50s] | SPEAKER_01   | nous voulons la paix la liberté et la justice pour le peuple vénézuélien y compris pour les
+[384.50s - 388.12s] | SPEAKER_13   | nombreux vénézuéliens vivant actuellement aux états unis et qui souhaitent retourner dans
+[388.12s - 392.50s] | SPEAKER_13   | leur pays leur patrie nous ne pouvons pas prendre le risque de laisser le venezuela
+[392.50s - 397.06s] | SPEAKER_13   | tomber entre les mains d'une autre puissance qui n'a pas à coeur le bien du pays et son peuple
+[397.06s - 405.34s] | SPEAKER_06   | déclaration il ya quelques minutes du président américain on retrouve en direct de washington
+[405.34s - 411.40s] | SPEAKER_06   | tristan dessert bonsoir vous êtes le correspondant de la rts à washington quelle réaction aux états
+[411.40s - 419.15s] | SPEAKER_08   | unis notamment au sein de la classe politique eh bien la classe politique est évidemment divisé
+[419.15s - 427.03s] | SPEAKER_08   | selon le camp et le parti du côté républicain du côté trumpiste on a des réactions triomphales on
+[427.03s - 431.77s] | SPEAKER_08   | salue le succès d'une opération audacieuse qui est à la fois le symbole de la puissance
+[431.77s - 438.73s] | SPEAKER_08   | américaine et un coup porté contre celui qui est présenté comme un dirigeant hostile aux
+[438.73s - 443.77s] | SPEAKER_08   | états unis depuis de nombreuses années et la plupart des élus républicains soutiennent cette
+[443.77s - 450.09s] | SPEAKER_08   | opération d'autres réactions sont plus critiques notamment bien sûr chez les démocrates ou des élus
+[450.09s - 454.81s] | SPEAKER_08   | interrogent la légalité d'une telle action puisque officiellement c'est le congrès qui doit déclarer
+[454.81s - 459.31s] | SPEAKER_08   | la guerre l'administration trump est il estime elle que tu ne s'agit pas d'une guerre mais d'une
+[459.31s - 464.59s] | SPEAKER_08   | opération légale contre un dirigeant accusé de narcoterrorisme alors avec les déclarations de
+[464.59s - 469.51s] | SPEAKER_08   | trump il ya quelques minutes sur sa volonté de de diriger le pays pourra pour assurer la transition
+[469.51s - 474.61s] | SPEAKER_08   | il faudra voir les réactions aussi parce que ça pose tout un tas de questions à la fois légale
+[474.61s - 481.33s] | SPEAKER_08   | et politique et pour les démocrates évidemment il s'agit d'une opération illégale les démocrates
+[481.33s - 486.57s] | SPEAKER_08   | qui souligne le risque de déstabilisation du vla mais doivent aussi reconnaître que nicolas
+[486.57s - 491.35s] | SPEAKER_08   | Maduro était un dirigeant autoritaire, un dirigeant à la tête d'un régime corrompu,
+[491.43s - 495.21s] | SPEAKER_08   | et ils ne veulent pas sembler prendre sa défense, ce qui les met dans une position plus compliquée.
+[495.83s - 498.79s] | SPEAKER_06   | Merci Tristan Desserre, en direct de Washington.
+[499.15s - 502.99s] | SPEAKER_06   | Et pour mieux comprendre ce qui se joue, nous sommes avec Jean-Jacques Koulansky.
+[503.13s - 503.57s] | SPEAKER_06   | Bonsoir.
+[503.83s - 504.21s] | SPEAKER_09   | Bonsoir.
+[504.35s - 508.65s] | SPEAKER_06   | Vous êtes le directeur de l'Observatoire de l'Amérique latine et des Caraïbes, chercheur à l'IRIS.
+[508.79s - 510.69s] | SPEAKER_09   | Non, non, Fondation Jean Jaurès.
+[510.81s - 512.03s] | SPEAKER_06   | Voilà, Fondation Jean Jaurès.
+[512.03s - 513.07s] | SPEAKER_06   | Merci pour la rectification.
+[513.07s - 515.35s] | SPEAKER_06   | et Slimane Zeguido, notre éditorialiste.
+[515.75s - 519.05s] | SPEAKER_06   | Georges Akouriansky, je voulais revenir sur ce cliché quand même saisissant
+[519.05s - 519.99s] | SPEAKER_06   | qui va rentrer dans l'histoire.
+[520.49s - 525.21s] | SPEAKER_06   | Nicolas Maduro, les yeux bandés, menottés, accusés de narcoterrorisme.
+[525.99s - 528.47s] | SPEAKER_06   | Là, Donald Trump, il veut marquer un coup, un grand coup
+[528.47s - 531.61s] | SPEAKER_06   | et montrer que c'est lui, le gendarme de l'Amérique latine ?
+[531.61s - 534.53s] | SPEAKER_09   | – Bon, alors effectivement, il y a un problème de droit international
+[534.53s - 538.45s] | SPEAKER_09   | qui est extrêmement grave et porteur de déstabilisations
+[538.45s - 542.01s] | SPEAKER_09   | qui vont bien au-delà du Venezuela dans l'avenir.
+[542.01s - 553.39s] | SPEAKER_09   | Est-ce que ce qu'a fait Donald Trump ici, qui est tout à fait dans la même ligne que ce qu'a fait Vladimir Poutine en Ukraine, va apparaître comme un précédent ?
+[553.39s - 560.31s] | SPEAKER_09   | Est-ce que la Chine va sur les mêmes bases envahir Taïwan ? Est-ce que le Pakistan va envahir le Cachemire ?
+[560.31s - 568.57s] | SPEAKER_09   | Netanyahou se sent conforté envers ce qu'il fait au Proche-Orient et ça a été l'un des premiers à féliciter Donald Trump.
+[568.57s - 573.13s] | SPEAKER_06   | – On va y revenir dans un instant, mais est-ce que vous êtes surpris par cette opération militaire ?
+[573.13s - 577.21s] | SPEAKER_06   | C'est vrai que la pression s'accentuait, on en avait déjà discuté sur ce plateau,
+[577.63s - 579.83s] | SPEAKER_06   | vous aviez l'air de dire que ce n'était pas possible.
+[580.37s - 581.35s] | SPEAKER_06   | Là, Donald Trump…
+[581.35s - 585.09s] | SPEAKER_09   | – Rien n'est impossible pour Donald Trump, il ne respecte pas le droit international.
+[585.39s - 590.75s] | SPEAKER_09   | Le droit des États-Unis et le droit international, pour lui, sont la même chose.
+[591.75s - 596.93s] | SPEAKER_09   | Il avait, d'ailleurs on pouvait déduire que ces choses-là allaient arriver
+[596.93s - 604.19s] | SPEAKER_09   | après le déploiement au mois de septembre d'une armada aérienne et maritime dans la mer des Caraïbes,
+[604.37s - 608.35s] | SPEAKER_09   | et après également la publication de sa feuille de route en matière internationale,
+[608.79s - 619.14s] | SPEAKER_09   | dans ce document, il était écrit noir sur blanc que les intérêts des États-Unis doivent primer sur tous les autres en Amérique.
+[619.60s - 625.16s] | SPEAKER_09   | En Amérique, c'est-à-dire du Canada à l'Argentine, en passant par le Venezuela.
+[625.16s - 632.06s] | SPEAKER_09   | Donc il est intervenu dans les élections argentines, dans les élections du Honduras.
+[632.56s - 633.46s] | SPEAKER_02   | Et au Chili aussi.
+[634.10s - 638.08s] | SPEAKER_09   | On pouvait penser qu'il allait faire quelque chose, il en était même contraint.
+[638.58s - 645.24s] | SPEAKER_09   | Au Venezuela, il ne pouvait pas laisser sa flotte sans mouvement, sans bouger, sans rien faire.
+[645.48s - 648.54s] | SPEAKER_05   | Donc pour vous, c'était prévisible tellement Donald Trump est imprévisible.
+[648.68s - 650.86s] | SPEAKER_06   | On va revenir, on va continuer effectivement.
+[650.86s - 656.88s] | SPEAKER_06   | Mais Slimane, déjà, on peut dire qu'il y a eu un précédent, une opération similaire, c'était en 1989.
+[657.68s - 664.78s] | SPEAKER_07   | Ah oui, oui. Bien que Donald Trump ne soit pas féru d'histoire, on a l'impression qu'il réactualise la doctrine,
+[664.86s - 670.00s] | SPEAKER_07   | la bonne vieille doctrine du gros bâton, le big stick, qu'ils appellent comme ça.
+[670.36s - 675.70s] | SPEAKER_07   | C'est-à-dire ce qui a été mis en branle par Theodore Roosevelt au début du XXe siècle
+[675.70s - 682.94s] | SPEAKER_07   | et selon laquelle tout ce qui est latino-américain ne saurait rester étranger aux États-Unis.
+[682.94s - 692.14s] | SPEAKER_07   | Et donc les plus récents précédents de cela, c'est 1983, lorsque l'armée américaine envahit l'île de la Grenade dans les Caraïbes
+[692.14s - 696.56s] | SPEAKER_07   | pour abattre un régime issu d'un coup d'État soutenu par les Cubains.
+[697.32s - 701.42s] | SPEAKER_07   | Et cette opération déjà avait alerté les Nations unies parce qu'elle s'était déroulée.
+[701.72s - 705.16s] | SPEAKER_07   | C'était quand même l'invasion d'un pays souverain sans aucun mandat de l'ONU
+[705.16s - 708.52s] | SPEAKER_07   | et qui avait été officiellement condamné par l'Assemblée générale.
+[709.22s - 717.94s] | SPEAKER_07   | Six ans plus tard, le président Bush père demande à l'armée américaine d'envahir cette fois-ci le canal de Panama,
+[718.16s - 725.68s] | SPEAKER_07   | l'état de Panama, pour aller capturer le général Noriega, qui était pourtant un ancien des services secrets américains,
+[725.68s - 731.58s] | SPEAKER_07   | c'était un informateur, pour le traduire devant la justice américaine pour trafic de drogue.
+[731.58s - 740.92s] | SPEAKER_07   | Et là aussi, on avait eu affaire avec Maduro aujourd'hui à des photos d'identité dégradantes pour leur humanité.
+[741.80s - 749.92s] | SPEAKER_07   | Donc 1989, c'est la dernière en date des interventions américaines au sud des États-Unis.
+[750.06s - 751.68s] | SPEAKER_06   | Et voilà qu'elles reprennent aujourd'hui.
+[751.84s - 755.34s] | SPEAKER_06   | Alors cette opération américaine, bien sûr, elle provoque beaucoup de réactions à l'international.
+[755.42s - 757.58s] | SPEAKER_06   | On va faire le point avec vous, Lola Colomba. Bonsoir Lola.
+[757.72s - 758.08s] | SPEAKER_06   | Bonsoir.
+[758.20s - 759.58s] | SPEAKER_06   | Et on commence avec l'Amérique latine.
+[759.58s - 766.18s] | SPEAKER_14   | Oui, tout à fait. La Colombie a été l'un des premiers pays à réagir. C'est un voisin du Venezuela, bien sûr.
+[766.68s - 769.18s] | SPEAKER_14   | Et les autorités ont fortement condamné cette attaque.
+[769.36s - 776.38s] | SPEAKER_14   | Bogota a annoncé le déploiement de ses troupes à la frontière, la mobilisation de ressources aussi en cas d'afflux de réfugiés.
+[776.74s - 780.88s] | SPEAKER_14   | Le président Gustavo Petro demande lui aussi une réunion du Conseil de l'ONU.
+[781.40s - 785.58s] | SPEAKER_14   | Toujours sur le continent américain, le ministère des Affaires étrangères du Mexique
+[785.58s - 790.68s] | SPEAKER_14   | condamne et rejette les actions militaires exécutées unilatéralement par les États-Unis
+[790.68s - 795.64s] | SPEAKER_14   | et met en garde toute action militaire mais gravement en péril la stabilité régionale.
+[795.70s - 800.50s] | SPEAKER_14   | De son côté, le président brésilien dénonce une grave atteinte à la souveraineté du Venezuela.
+[800.78s - 802.34s] | SPEAKER_14   | Et dans le reste du monde ?
+[802.34s - 807.34s] | SPEAKER_14   | La chef de la diplomatie de l'Union européenne s'est entretenue avec le secrétaire d'État américain.
+[807.34s - 812.66s] | SPEAKER_14   | Elle rappelle que Bruxelles a déclaré à plusieurs reprises que Nicolas Maduro manquait de légitimité
+[812.66s - 819.52s] | SPEAKER_14   | et s'est prononcé en faveur d'une transition pacifique, tout en appelant au respect du droit international.
+[820.04s - 824.00s] | SPEAKER_14   | Même son cloche du côté de la diplomatie française sur le réseau social X.
+[824.42s - 830.94s] | SPEAKER_14   | Le ministre des Affaires étrangères écrit qu'aucune solution politique durable ne saurait être imposée de l'extérieur.
+[830.94s - 837.74s] | SPEAKER_14   | A l'inverse, la présidente du Conseil italien, Giorgia Meloni, juge légitime l'intervention défensive des États-Unis.
+[838.26s - 841.74s] | SPEAKER_14   | Les alliés du Venezuela dans le monde ont en revanche fermement condamné cette attaque.
+[842.08s - 847.90s] | SPEAKER_14   | A l'image de Téhéran mais aussi de Moscou, dans un communiqué, le ministère des Affaires étrangères déclare que
+[847.90s - 851.70s] | SPEAKER_14   | l'hostilité idéologique a triomphé du pragmatisme économique.
+[851.94s - 858.32s] | SPEAKER_06   | Merci Lola. Et on pourrait ajouter aussi Pékin qui s'est dit profondément choqué par ces frappes militaires américaines.
+[858.32s - 862.22s] | SPEAKER_06   | Alors Slimane Zeguido, on l'évoquait il y a un instant avec vous, Jean-Jacques Kourliansky,
+[862.62s - 867.06s] | SPEAKER_06   | le droit international est une nouvelle fois, finalement, bafoué ?
+[867.06s - 870.06s] | SPEAKER_07   | Une nouvelle fois, mais avec Donald Trump, dès le premier mandat,
+[870.14s - 873.68s] | SPEAKER_07   | il avait commencé à prendre des largesses avec le droit international.
+[874.98s - 880.42s] | SPEAKER_07   | Regardez, déjà, les États-Unis se sont désinsérés de la plupart des instances internationales.
+[880.74s - 887.58s] | SPEAKER_07   | Ils sont sortis de l'UNESCO, ils ne financent plus l'OMS, l'USAID, le traité de Paris.
+[887.58s - 896.58s] | SPEAKER_07   | Donc ce n'est qu'un palier supplémentaire de la part de Donald Trump dans l'ignorance totale et dans le mépris et le dédain du droit international.
+[897.30s - 903.48s] | SPEAKER_06   | Mais comment dire à Vladimir Poutine qu'il ne faut pas envahir l'Ukraine alors que lui-même se permet une telle opération militaire ?
+[903.48s - 905.50s] | SPEAKER_06   | Est-ce qu'on n'est pas en plein paradoxe là ?
+[905.50s - 907.68s] | SPEAKER_09   | Non, la cohérence c'est America first.
+[908.46s - 916.06s] | SPEAKER_09   | Donc on bombarde le Nigeria pour défendre les chrétiens, on bombarde le Nigeria pays pétrolier,
+[916.06s - 924.96s] | SPEAKER_09   | On bombarde le Venezuela, le pays qui a les premières réserves pétrolières du monde, au nom de la lutte contre le narcoterrorisme,
+[925.36s - 930.32s] | SPEAKER_09   | qui est un concept qui a été inventé par Donald Trump. Le narcoterrorisme n'existe pas.
+[931.18s - 936.68s] | SPEAKER_09   | Les cartels de la drogue n'ont pas d'objectif politique. Ils ont des objectifs financiers.
+[936.68s - 941.44s] | SPEAKER_09   | Donc c'est un terme qui a été forgé pour la circonstance et qui n'a aucun sens,
+[941.94s - 949.08s] | SPEAKER_09   | sinon celui de valider le récit du président des États-Unis qui essaie de l'imposer au monde entier.
+[949.28s - 954.82s] | SPEAKER_09   | On a vu d'ailleurs comment il avait justifié le bombardement des petits bateaux
+[954.82s - 959.72s] | SPEAKER_09   | depuis le mois de septembre qui vont des côtes vénézuéliennes, selon lui, vers les États-Unis,
+[959.88s - 963.34s] | SPEAKER_09   | sans apporter de preuves, sinon sa propre parole.
+[963.34s - 969.20s] | SPEAKER_06   | Et là, Nicolas Spadoro doit être jugé aux États-Unis. Il est accusé de narcoterrorisme.
+[969.52s - 978.42s] | SPEAKER_09   | C'est ce que vous disiez au sujet de Panama. Le président de Panama a été pris manu militari, envoyé aux États-Unis, incarcéré, jugé et condamné.
+[978.56s - 983.62s] | SPEAKER_09   | Donc c'est ce scénario-là que veut appliquer Donald Trump, avec quand même une différence.
+[984.18s - 986.50s] | SPEAKER_09   | Le Venezuela, ce n'est pas Panama, c'est beaucoup plus grand.
+[987.00s - 989.76s] | SPEAKER_09   | Et à l'époque, à Panama, les États-Unis avaient des bases militaires.
+[989.84s - 994.48s] | SPEAKER_09   | Ils avaient pu introniser très rapidement un nouveau président sur une base militaire américaine.
+[994.62s - 995.66s] | SPEAKER_09   | Ce n'est pas le cas au Venezuela.
+[996.12s - 997.18s] | SPEAKER_09   | Il y aura des résistances.
+[997.40s - 1001.58s] | SPEAKER_09   | Et comme le président Trump ne veut absolument pas engager des troupes au sol,
+[1001.98s - 1005.14s] | SPEAKER_09   | on ne voit pas très bien comment il va contrôler ce qu'il appelle la transition.
+[1005.54s - 1007.14s] | SPEAKER_06   | Oui, on va y revenir dans un instant.
+[1007.14s - 1010.92s] | SPEAKER_06   | Mais sur les réactions, on a vu que la France a tardé avant de réagir.
+[1012.02s - 1014.60s] | SPEAKER_06   | Effectivement, on sent qu'il y a quand même une sorte de flottement.
+[1014.72s - 1015.46s] | SPEAKER_06   | Alors, comment on l'explique ?
+[1015.46s - 1020.30s] | SPEAKER_06   | Parce que Nicolas Maduro n'est pas une figure de la démocratie.
+[1021.00s - 1027.08s] | SPEAKER_09   | Il faut séparer ce qui est régime, ce qu'est le régime de Maduro, on peut en penser ce qu'on en veut,
+[1027.82s - 1034.20s] | SPEAKER_09   | et les règlements des conflits au niveau international qui reposent sur les constructions des Nations Unies,
+[1034.20s - 1041.38s] | SPEAKER_09   | l'ONU qui a été construite après la Deuxième Guerre mondiale et avec beaucoup de difficultés,
+[1041.46s - 1043.02s] | SPEAKER_09   | qui est en train de démolir Donald Trump.
+[1043.02s - 1046.78s] | SPEAKER_09   | Des régimes avec des présidents mal élus dans le monde, il y en a beaucoup.
+[1046.78s - 1047.38s] | SPEAKER_09   | Il y en a quelques-uns.
+[1047.64s - 1053.46s] | SPEAKER_09   | Bon, il y a beaucoup de régimes non démocratiques qui restent, je pense à l'Arabie saoudite, pour exemple,
+[1053.82s - 1056.98s] | SPEAKER_09   | qui restent des amis très proches des États-Unis.
+[1057.36s - 1065.26s] | SPEAKER_09   | Donc il s'agit d'une classification des pays qui, en fonction des intérêts tels que les entendent le président Donald Trump,
+[1065.34s - 1066.56s] | SPEAKER_09   | les intérêts des États-Unis.
+[1066.56s - 1073.06s] | SPEAKER_07   | Et dans l'esprit de Donald Trump, ces agressions militaires, ces invasions ne sont pas militaires.
+[1073.18s - 1077.52s] | SPEAKER_07   | Pour lui, ce sont des opérations de police internationale, comme si...
+[1077.52s - 1078.86s] | SPEAKER_07   | C'est comme ça qu'il les présente, en tout cas.
+[1079.04s - 1080.02s] | SPEAKER_07   | C'est comme ça qu'il les présente.
+[1080.10s - 1085.28s] | SPEAKER_07   | Il faut dire aussi que pour les États-Unis, les États-Unis, peut-être, je parle sous le contrôle du professeur,
+[1085.48s - 1091.92s] | SPEAKER_07   | est peut-être le seul pays au monde où la loi américaine est supérieure au traité international.
+[1092.58s - 1093.70s] | SPEAKER_07   | Donc, ce qu'il pourrait expliquer...
+[1093.70s - 1094.46s] | SPEAKER_07   | C'est le seul pays au monde.
+[1094.46s - 1099.76s] | SPEAKER_09   | – Cela dit, votre correspondante aux États-Unis a bien signalé
+[1099.76s - 1101.46s] | SPEAKER_09   | qu'il y a beaucoup de démocrates qui ont dit,
+[1101.54s - 1104.96s] | SPEAKER_05   | attention, la déclaration de guerre doit passer par le Congrès.
+[1105.18s - 1108.28s] | SPEAKER_05   | – Oui, après avoir, effectivement, ça va être suivi, ça va être forcément débattu.
+[1108.48s - 1111.32s] | SPEAKER_06   | On va revenir sur le parcours de Nicolas Maduro, si vous le voulez bien.
+[1111.60s - 1114.34s] | SPEAKER_06   | C'était un fidèle parmi les fidèles de l'emblématique Hugo Chavez.
+[1114.76s - 1117.06s] | SPEAKER_06   | Cet ancien chauffeur de bus a été réélu plusieurs fois,
+[1117.22s - 1119.44s] | SPEAKER_06   | avec des résultats souvent contestés.
+[1119.56s - 1122.88s] | SPEAKER_06   | Il est accusé de museler l'opposition, il était accusé d'autoritarisme.
+[1122.88s - 1125.70s] | SPEAKER_06   | son parcours avec Hugo Barvieux et Philippe Lachambe.
+[1128.36s - 1133.04s] | SPEAKER_13   | Mars 2013, à la mort d'Hugo Chavez, son compagnon de lutte Nicolas Maduro
+[1133.04s - 1136.06s] | SPEAKER_13   | promet de marcher dans les pas du révolutionnaire vénézuélien.
+[1137.52s - 1140.28s] | SPEAKER_12   | Nous allons appliquer cette constitution bolivarienne
+[1140.28s - 1143.52s] | SPEAKER_12   | de la main forte d'un peuple aspirant à être libre.
+[1145.72s - 1149.66s] | SPEAKER_13   | Cet ancien chauffeur de bus se met en scène comme l'héritier des classes populaires.
+[1149.66s - 1152.94s] | SPEAKER_13   | A peine élu, il fait déjà face à une opposition tenace.
+[1153.46s - 1157.00s] | SPEAKER_13   | L'inflation et la chute du Bolivar font descendre la population dans la rue.
+[1157.54s - 1161.72s] | SPEAKER_13   | Et déjà Maduro réprime. En réponse, de premières sanctions américaines.
+[1163.99s - 1172.37s] | SPEAKER_12   | Le président Barack Obama a fait le pas le plus agressif, injuste et néfaste des États-Unis contre le Venezuela, terre de Bolivar.
+[1172.99s - 1176.49s] | SPEAKER_13   | En perte de soutien politique, Maduro admet une première défaite.
+[1176.49s - 1178.81s] | SPEAKER_13   | l'opposition remporte les législatives.
+[1179.19s - 1181.49s] | SPEAKER_13   | A la crise économique s'ajoute une crise politique.
+[1182.35s - 1184.61s] | SPEAKER_12   | Au milieu d'une démocratie pleine de liberté,
+[1185.21s - 1191.23s] | SPEAKER_12   | l'opposition à la révolution bolivarienne a conquis la majorité et est aujourd'hui ici.
+[1192.11s - 1194.77s] | SPEAKER_13   | Pourtant dans les faits, Maduro tient l'opposition à distance.
+[1195.37s - 1197.99s] | SPEAKER_13   | Il entretient un climat de guerre qui trouve son paroxysme
+[1197.99s - 1200.11s] | SPEAKER_13   | lorsque deux drones explosent près de la tribune
+[1200.11s - 1202.25s] | SPEAKER_13   | où il préside une parade militaire à Caracas.
+[1202.25s - 1207.81s] | SPEAKER_13   | Enfin, il fait face à un coup d'État raté mené par l'opposant Juan Guaido.
+[1207.81s - 1212.33s] | SPEAKER_13   | Ce dernier peut toutefois compter sur un nouveau président américain très hostile à Maduro,
+[1212.33s - 1213.33s] | SPEAKER_13   | Donald Trump.
+[1213.33s - 1216.07s] | SPEAKER_13   | En 2022, pourtant, le vent tourne en sa faveur.
+[1216.07s - 1219.69s] | SPEAKER_13   | Avec la guerre en Ukraine, les Européens se détournent du pétrole russe.
+[1219.69s - 1224.27s] | SPEAKER_13   | Maduro, assis sur les plus grandes réserves de brut au monde, apparaît en homme providentiel.
+[1224.27s - 1238.37s] | SPEAKER_00   | Mais la main tendue par les Occidentaux ne dure pas.
+[1238.57s - 1242.53s] | SPEAKER_13   | De retour au pouvoir, Donald Trump accuse Maduro d'entretenir le narcotrafic.
+[1243.23s - 1247.27s] | SPEAKER_13   | En quelques mois, des navires de guerre américains interceptent des trafiquants présumés.
+[1247.81s - 1249.49s] | SPEAKER_13   | Des pétroliers sont arraisonnés.
+[1249.49s - 1253.43s] | SPEAKER_13   | Hier encore, le président vénézuélien tentait une négociation avec Washington.
+[1253.43s - 1259.75s] | SPEAKER_06   | trop tard oui tout est allé très vite mais le chef d'état-major américain vient de tenir un
+[1259.75s - 1265.53s] | SPEAKER_06   | point presse et il explique plus de vingt basses 150 aéronefs étaient mobilisés que ça fait des
+[1265.53s - 1270.43s] | SPEAKER_06   | mois que cette opération intitulée absolute réserve c'est-à-dire détermination absolue
+[1270.43s - 1276.77s] | SPEAKER_06   | et bien est menée et préparée par les américains donc on va en savoir un peu plus au fil des heures
+[1276.77s - 1283.03s] | SPEAKER_06   | sur cette opération qui voit donc nicolas maduro qui est en train d'être emmené vers les états
+[1283.03s - 1289.05s] | SPEAKER_06   | Je voulais revenir sur l'après, puisque effectivement, les États-Unis ont dit qu'ils allaient assurer la transition.
+[1289.31s - 1291.95s] | SPEAKER_06   | Vous nous avez dit, Jean-Jacques Kourliansky, que ça allait être compliqué.
+[1292.41s - 1296.07s] | SPEAKER_06   | Alors l'opposition vénézuélienne, est-ce qu'elle va jouer un rôle ?
+[1296.07s - 1302.13s] | SPEAKER_06   | L'heure de la liberté est arrivée, je cite la chef de l'opposition vénézuélienne, prix Nobel, Maria Corina Machado.
+[1303.16s - 1308.14s] | SPEAKER_09   | – Bon, les choses sont, comme je le disais tout à l'heure, beaucoup plus compliquées qu'à Panama.
+[1308.14s - 1323.06s] | SPEAKER_09   | Il y a un noyau de la population, plus les forces armées, qui restent derrière le régime. Bon, 20% en gros, selon les estimations. Il n'y a pas de sondage. Et les élections de l'année dernière ont été truquées.
+[1323.06s - 1328.68s] | SPEAKER_09   | Dans l'opposition, il y a beaucoup de divisions qui sont masquées
+[1328.68s - 1334.06s] | SPEAKER_09   | et qui ont été masquées par l'attribution du prix Nobel à Maria Corina Machado,
+[1334.34s - 1338.42s] | SPEAKER_09   | qui est l'une des opposantes la plus d'extrême, à l'extrême droite,
+[1338.64s - 1343.30s] | SPEAKER_09   | qui est membre du réseau créé par le parti d'extrême droite Vox,
+[1343.30s - 1349.08s] | SPEAKER_09   | où on trouve l'actuel président du Chili, l'actuel président de l'Argentine
+[1349.08s - 1352.62s] | SPEAKER_09   | et l'actuel Premier ministre d'Italie.
+[1352.62s - 1357.84s] | SPEAKER_09   | celle de Hongrie, donc elle est là, mais il y a d'autres opposants qui ne sont pas du tout sur sa position,
+[1358.06s - 1363.76s] | SPEAKER_09   | en particulier Enrique Capriles, qui a été candidat au présidentiel contre Hugo Chavez,
+[1364.34s - 1369.22s] | SPEAKER_09   | une deuxième fois contre Nicolas Maduro, qui a été interdit de droit civique en 2017,
+[1369.50s - 1376.58s] | SPEAKER_09   | et qui lui, sa position est claire, je suis absolument et à 100% contre Maduro et contre son régime,
+[1376.98s - 1380.22s] | SPEAKER_09   | mais je refuse un changement de régime venu de l'étranger.
+[1380.22s - 1384.62s] | SPEAKER_06   | – Donc là, il pourrait donc contester cette opération militaire.
+[1384.92s - 1387.50s] | SPEAKER_06   | Mais en revanche, là, Donald Trump vient d'affirmer qu'il est capable,
+[1387.82s - 1390.22s] | SPEAKER_06   | enfin qu'il pourrait envoyer des troupes terrestres,
+[1390.88s - 1393.04s] | SPEAKER_06   | donc pour, on le rappelle, il veut quand même contrôler le pays.
+[1393.26s - 1395.98s] | SPEAKER_09   | – De toute façon, ce qu'a déclaré Madame Machado,
+[1396.56s - 1398.42s] | SPEAKER_09   | ce n'est pas du tout la position de Donald Trump.
+[1398.90s - 1402.52s] | SPEAKER_09   | Si vous vous rappelez, après l'attribution du prix Nobel de la paix
+[1402.52s - 1406.60s] | SPEAKER_09   | à Maria Corina Machado, Donald Trump a fait part de sa surprise,
+[1406.60s - 1411.28s] | SPEAKER_09   | et même en termes assez désagréables, en disant que le comité Nobel fait de la politique.
+[1412.66s - 1414.58s] | SPEAKER_06   | – En même temps, elle lui avait attribué ce prix Nobel.
+[1415.10s - 1418.94s] | SPEAKER_06   | C'est les Américains qui ont exfiltré Madame Machado pour qu'elle soit…
+[1418.94s - 1422.24s] | SPEAKER_09   | – Ce qui l'intéresse au Venezuela, ce n'est pas le rétablissement de la démocratie.
+[1422.72s - 1424.30s] | SPEAKER_09   | Il l'a dit d'ailleurs dans sa déclaration,
+[1424.42s - 1427.48s] | SPEAKER_09   | il ne faut pas que le Venezuela tombe dans des mains étrangères.
+[1427.98s - 1431.40s] | SPEAKER_09   | Quelle est la situation économique actuelle du Venezuela ?
+[1431.40s - 1433.98s] | SPEAKER_09   | 80% de son pétrole part vers la Chine.
+[1434.52s - 1440.48s] | SPEAKER_09   | Donc derrière tout ça, il y a aussi le problème de la rivalité entre les États-Unis et la Chine.
+[1440.90s - 1446.42s] | SPEAKER_09   | Rappelez-vous que la première décision concernant l'Amérique latine prise par Donald Trump a concerné Panama,
+[1446.92s - 1449.02s] | SPEAKER_09   | qui est un enjeu important pour les États-Unis.
+[1449.02s - 1455.76s] | SPEAKER_09   | Il y avait eu l'intervention en 1989 et Trump a dit que ça suffit, les Chinois doivent partir de Panama.
+[1455.92s - 1459.26s] | SPEAKER_06   | – Alors, juste très brièvement, là le président américain vient de dire à la Colombie,
+[1459.34s - 1463.14s] | SPEAKER_06   | attention à vous, il pourrait aller jusqu'où selon vous ?
+[1463.14s - 1466.92s] | SPEAKER_06   | C'est-à-dire la Colombie après le Venezuela ? La Colombie, il a l'air déterminé, Donald Trump.
+[1467.32s - 1474.82s] | SPEAKER_09   | Oui, l'argument qu'il a utilisé pour le Venezuela peut être utilisé contre le président colombien
+[1474.82s - 1477.48s] | SPEAKER_09   | qu'il a qualifié de complice des narco-terroristes.
+[1477.78s - 1483.00s] | SPEAKER_09   | Ce qui explique que le président colombien soit monté au créneau tout de suite
+[1483.00s - 1486.80s] | SPEAKER_09   | et demander une réunion extraordinaire du Conseil de sécurité des Nations Unies
+[1486.80s - 1488.32s] | SPEAKER_09   | et déployer des troupes à la frontière.
+[1488.32s - 1492.54s] | SPEAKER_06   | Voilà, on suivra ça avec attention puisque tout est en train de se faire en ce moment.
+[1492.54s - 1496.68s] | SPEAKER_06   | On va suivre avec beaucoup d'attention ce qui se passe, notamment avec vous Slimane.
+[1496.96s - 1498.84s] | SPEAKER_06   | Merci infiniment d'avoir accepté notre invitation.
+[1499.34s - 1501.78s] | SPEAKER_06   | Et l'Iran sera-t-il le prochain pays sur la liste ?
+[1501.78s - 1503.16s] | SPEAKER_06   | Donald Trump l'a suggéré hier.
+[1503.56s - 1506.00s] | SPEAKER_06   | Les États-Unis pourraient soutenir les protestataires.
+[1506.26s - 1508.62s] | SPEAKER_06   | Aujourd'hui, c'est le guide suprême iranien qui s'est exprimé.
+[1509.10s - 1515.48s] | SPEAKER_06   | Ali Khamenei estime que les revendications sont justes, mais appelle à réprimer les émeutiers.
+[1516.31s - 1520.71s] | SPEAKER_06   | Je vous le disais en titre, les autorités suisses ont annoncé l'ouverture d'une instruction pénale
+[1520.71s - 1523.07s] | SPEAKER_06   | contre les deux gérants français du Constellation.
+[1523.53s - 1527.63s] | SPEAKER_06   | Ce bar de Grand-Montana en Suisse avait été ravagé la nuit du réveillon par un incendie.
+[1528.01s - 1530.73s] | SPEAKER_06   | Drame qui a fait au moins 40 morts et 119 blessés.
+[1531.15s - 1534.11s] | SPEAKER_06   | Les quatre premiers corps ont été identifiés et rendus aux familles.
+[1534.45s - 1535.45s] | SPEAKER_06   | Les victimes sont suisses.
+[1536.62s - 1540.54s] | SPEAKER_03   | Je vous confirme qu'hier, en fin de journée, en toute fin de journée,
+[1541.26s - 1545.76s] | SPEAKER_03   | il y a une instruction pénale qui a été ouverte à l'encontre des deux gérants.
+[1545.76s - 1554.48s] | SPEAKER_03   | Cette instruction pénale va permettre, en collaboration également avec toutes les parties qui sont concernées,
+[1555.08s - 1557.80s] | SPEAKER_03   | de mettre en avant et d'explorer toutes les pistes.
+[1558.48s - 1560.92s] | SPEAKER_03   | J'aimerais vraiment souligner deux éléments.
+[1561.60s - 1563.94s] | SPEAKER_03   | Ça a été ouvert parce que nous avons des soupçons,
+[1564.54s - 1569.30s] | SPEAKER_03   | mais tant qu'il n'y a pas une condamnation, il y a une présomption d'innocence qui prévaut.
+[1570.36s - 1572.10s] | SPEAKER_03   | A tout de suite pour notre débat.

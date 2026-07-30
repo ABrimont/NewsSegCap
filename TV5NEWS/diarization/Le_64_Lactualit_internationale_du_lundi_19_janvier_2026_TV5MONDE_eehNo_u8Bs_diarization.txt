@@ -1,0 +1,286 @@
+INTERVALLE           | LOCUTEUR     | TEXTE
+----------------------------------------------------------------------------------------------------
+[010.93s - 015.65s] | SPEAKER_19   | Soyez les bienvenus dans 64 minutes. Merci d'avoir choisi TV5 Monde à la une de l'actualité.
+[015.65s - 021.77s] | SPEAKER_19   | Le choc et le deuil en Espagne. Un accident de train dans le sud du pays a fait 39 morts et plus de 120 blessés.
+[021.89s - 027.87s] | SPEAKER_19   | Bilan provisoire qui risque encore de s'alourdir. Nous serons sur place dans un instant avec Henri Delaguerrie.
+[028.61s - 034.37s] | SPEAKER_19   | Donald Trump est-il allé trop loin avec ses menaces de surtaxe douanière aux pays soutenant le Groenland et le Danemark ?
+[034.37s - 040.17s] | SPEAKER_19   | L'Union européenne se réunira en tout cas en sommet extraordinaire jeudi à Bruxelles pour élaborer la riposte.
+[040.17s - 048.53s] | SPEAKER_19   | Le premier ministre britannique a quant à lui haussé le ton de manière inhabituelle, mais ces dernières heures, il a exclu toute mesure de rétorsion contre Washington.
+[049.13s - 051.33s] | SPEAKER_19   | Nous serons en direct de Londres avec Marie Billon.
+[051.93s - 058.71s] | SPEAKER_19   | En Syrie, après plusieurs jours de violents combats, le chef des forces kurdes, Mazloum Abdi, a signé un cessez-le-feu avec le président Ahmed El-Shara.
+[059.21s - 064.27s] | SPEAKER_19   | Le texte acte la restauration de l'autorité de Damas sur les provinces de Raqqa et de Deir ez-Zor.
+[064.27s - 067.57s] | SPEAKER_19   | Mais sur le terrain, des affrontements ont encore eu lieu aujourd'hui.
+[067.97s - 071.71s] | SPEAKER_19   | Les précisions à Raqqa de notre correspondante en Syrie, Héloïse Blondel.
+[072.35s - 079.55s] | SPEAKER_19   | 64 débats, l'alias à Dakar, la tristesse à Rabat, le Sénégal a remporté la Coupe d'Afrique des Nations de football
+[079.55s - 084.19s] | SPEAKER_19   | pour la deuxième fois de son histoire dans une finale électrique avec plusieurs incidents.
+[084.85s - 086.83s] | SPEAKER_19   | 64 débats à suivre dans la deuxième partie.
+[090.79s - 093.07s] | SPEAKER_19   | Le choc a été d'une violence inouïe.
+[093.07s - 099.21s] | SPEAKER_19   | Un train à grande vitesse a déraillé hier soir près d'Adamuz, en Andalousie, avant de percuter un autre train.
+[099.35s - 102.37s] | SPEAKER_19   | 39 personnes ont perdu la vie selon un bilan toujours provisoire.
+[102.73s - 105.27s] | SPEAKER_19   | Le travail d'identification des corps s'annonce très difficile.
+[105.47s - 108.19s] | SPEAKER_19   | On ignore ce soir les causes exactes de cet accident.
+[108.65s - 109.45s] | SPEAKER_19   | Le récit de Mavalo.
+[111.22s - 116.74s] | SPEAKER_16   | Ces images publiées par la Guardia Civile témoignent de l'extrême violence du choc.
+[117.66s - 122.28s] | SPEAKER_16   | Tandis que les opérations de secours se poursuivent et que le bilan des victimes ne cesse d'augmenter,
+[122.82s - 126.28s] | SPEAKER_16   | Le chef du gouvernement espagnol, arrivé sur les lieux du drame dans la matinée,
+[126.78s - 129.06s] | SPEAKER_16   | s'exprime pour la première fois devant la presse.
+[130.29s - 135.05s] | SPEAKER_06   | Nous découvrirons la vérité, nous trouverons les réponses.
+[135.25s - 138.45s] | SPEAKER_06   | Et lorsque nous connaîtrons l'origine et la cause de cette tragédie,
+[138.89s - 141.67s] | SPEAKER_06   | nous en informerons le public par le biais des médias,
+[142.07s - 144.01s] | SPEAKER_06   | avec une transparence et une clarté absolue.
+[145.51s - 147.39s] | SPEAKER_16   | Trois jours de deuil national sont décrétés.
+[147.39s - 150.93s] | SPEAKER_16   | L'Espagne n'a pas connu un tel accident ferroviaire depuis plus de dix ans.
+[150.93s - 159.37s] | SPEAKER_16   | La collision entre les deux trains à grande vitesse a eu lieu dimanche soir vers 19h45 près d'Adamus, à environ 200 km au nord de Malaga.
+[159.95s - 167.71s] | SPEAKER_16   | Celui de l'opérateur de transport ferroviaire privé, Irio, à destination de Madrid, a déraillé en pleine ligne droite et s'est déporté sur la voie parallèle,
+[168.09s - 173.15s] | SPEAKER_16   | heurtant un autre train de la Renfe, la compagnie nationale espagnole, circulant dans l'autre sens.
+[173.75s - 176.47s] | SPEAKER_16   | Les deux convois transportaient près de 500 passagers.
+[177.15s - 182.11s] | SPEAKER_16   | Sur ces images, tournées par l'un d'eux, un membre du personnel donne des instructions d'évacuation.
+[182.89s - 185.19s] | SPEAKER_10   | Nous sortirons quand nous considérons que c'est possible.
+[185.35s - 187.63s] | SPEAKER_10   | Pour le moment, il est plus sûr de rester à l'intérieur du train.
+[188.68s - 190.72s] | SPEAKER_16   | Ceux qui s'en sont sortis sont sous le choc.
+[191.28s - 193.78s] | SPEAKER_16   | Cette personne, blessée, voyageait avec sa soeur.
+[195.55s - 198.99s] | SPEAKER_15   | Certaines personnes allaient bien, d'autres étaient très mal en point.
+[199.49s - 201.77s] | SPEAKER_15   | On les voyait mourir devant nous, impuissants.
+[202.13s - 205.47s] | SPEAKER_15   | Les pompiers ont sorti ma soeur du train et nous sommes partis en ambulance.
+[205.47s - 208.63s] | SPEAKER_15   | Elle est actuellement sous observation et nous attendons.
+[209.09s - 211.59s] | SPEAKER_16   | Le train qui a déraillé avait été contrôlé jeudi dernier.
+[212.09s - 214.57s] | SPEAKER_16   | Les autorités locales assurent que les voies étaient en bon état.
+[215.03s - 218.45s] | SPEAKER_16   | Une commission d'enquête indépendante est chargée de faire la lumière sur cet accident,
+[219.01s - 222.45s] | SPEAKER_16   | qualifié d'extrêmement étrange par le ministre des Transports.
+[223.89s - 228.45s] | SPEAKER_19   | Et justement, on retrouve sur place en direct d'Adam Mouz, Henri de Laguerrie, notre correspondant en Espagne.
+[228.53s - 233.17s] | SPEAKER_19   | Bonsoir Henri. Les circonstances de cette tragédie ferroviaire restent donc mystérieuses.
+[235.70s - 240.28s] | SPEAKER_04   | Oui, effectivement. Il y a beaucoup, beaucoup de questions ce soir, extrêmement peu de réponses.
+[240.76s - 243.18s] | SPEAKER_04   | C'est d'ailleurs le ministre des Transports espagnol qui l'a dit.
+[243.30s - 247.52s] | SPEAKER_04   | Cet accident est très étrange. Voilà ce qu'il a dit dès hier soir.
+[248.00s - 252.34s] | SPEAKER_04   | Alors, c'est vrai, cet accident a eu lieu sur une voie, sur une ligne droite.
+[252.48s - 255.62s] | SPEAKER_04   | Ce n'était pas un tournant. Il n'y avait aucune difficulté particulière.
+[255.76s - 261.58s] | SPEAKER_04   | Les deux trains, le train Irio et le train espagnol, ne faisaient pas d'excès de vitesse.
+[261.72s - 263.74s] | SPEAKER_04   | Ils circulaient à peu près 210 km heure.
+[263.74s - 269.66s] | SPEAKER_04   | C'est 40 km heure de moins que la vitesse autorisée sur cette portion de voie.
+[270.04s - 273.98s] | SPEAKER_04   | Et puis on l'a dit, le train Irio avait été contrôlé il y a 4 jours seulement.
+[274.40s - 277.30s] | SPEAKER_04   | Un train relativement neuf puisqu'il n'avait que 3 ans seulement.
+[277.78s - 281.46s] | SPEAKER_04   | Et puis la voie ferrée avait été remplacée ici au mois de mai dernier.
+[281.88s - 285.12s] | SPEAKER_04   | Donc vraiment il y a beaucoup de mystères autour de cet accident.
+[285.62s - 290.34s] | SPEAKER_04   | Ce que l'on sait aussi c'est que le conducteur du train espagnol lui est décédé dans cet accident.
+[290.34s - 297.50s] | SPEAKER_04   | Mais il y a quelques éléments troublants qui nous sont rapportés ce soir et notamment Adif, le gestionnaire du réseau,
+[297.58s - 305.04s] | SPEAKER_04   | qui rappelle que l'an dernier, par huit fois, il avait indiqué qu'il y avait eu des petits incidents sur cette portion de voie.
+[305.44s - 309.06s] | SPEAKER_04   | Et puis des questions se posent aussi autour du modèle économique ferroviaire en Espagne.
+[309.38s - 317.38s] | SPEAKER_04   | L'Espagne qui dispose du plus grand réseau de grande vitesse en Europe, qui a ouvert largement son marché avec trois opérateurs en concurrence ici.
+[317.38s - 321.76s] | SPEAKER_04   | et un trafic ferroviaire qui a explosé ces cinq dernières années.
+[321.96s - 325.10s] | SPEAKER_04   | Est-ce que le réseau a-t-il suivi cette explosion du trafic ?
+[325.10s - 329.76s] | SPEAKER_04   | C'est la question qui se pose ce soir alors que trois jours de deuil vont commencer ici jusqu'à jeudi.
+[330.66s - 334.36s] | SPEAKER_19   | Henri Delaguerrie en direct d'Adamus en Andalousie pour TV5.
+[334.42s - 336.24s] | SPEAKER_19   | Merci Henri pour toutes ces précisions.
+[337.00s - 340.94s] | SPEAKER_19   | L'Europe menace de dégainer son bazooka commercial contre les États-Unis
+[340.94s - 343.56s] | SPEAKER_19   | en réponse aux menaces de surtaxe douanière de Donald Trump
+[343.56s - 345.64s] | SPEAKER_19   | aux pays soutenant le Groenland et le Danemark.
+[346.16s - 350.76s] | SPEAKER_19   | Ce bazooka, c'est en fait son instrument commercial anti-coercition, jamais utilisé à ce jour.
+[351.18s - 353.22s] | SPEAKER_19   | Les 27 hésitent, mais une fois n'est pas coutume.
+[353.28s - 357.04s] | SPEAKER_19   | La fermeté est au rendez-vous et un sommet extraordinaire se tiendra jeudi.
+[357.48s - 358.76s] | SPEAKER_19   | Les précisions de Sophie Goldstein.
+[360.12s - 365.58s] | SPEAKER_12   | C'est le moment de vérité pour les Européens, engagés dans un bras de fer sans précédent avec Washington,
+[366.18s - 367.72s] | SPEAKER_12   | qui veut s'emparer du Groenland.
+[368.24s - 371.16s] | SPEAKER_09   | La priorité ici est le dialogue, pas l'escalade.
+[371.30s - 374.06s] | SPEAKER_09   | Et aussi d'éviter l'imposition des droits de douane.
+[374.06s - 381.10s] | SPEAKER_09   | Pourquoi ? Parce que cela nuirait automatiquement aux consommateurs et aux entreprises des deux côtés de l'Atlantique.
+[381.83s - 388.25s] | SPEAKER_12   | Sans attendre le sommet extraordinaire des dirigeants de l'Union prévu jeudi, Berlin et Paris font bloc.
+[388.85s - 398.63s] | SPEAKER_10   | Nous n'acceptons pas le chantage. Nous préparons des contre-mesures avec nos partenaires européens dans le cas où le président Trump maintiendrait ses menaces tarifaires.
+[398.63s - 404.47s] | SPEAKER_12   | Washington met en garde contre des mesures de rétorsion douanière, alors que la France,
+[404.47s - 409.87s] | SPEAKER_12   | qui assume la présidence du G7 Finance, annonce inscrire le Groenland à l'ordre du jour
+[409.87s - 410.87s] | SPEAKER_12   | mercredi.
+[410.87s - 416.39s] | SPEAKER_12   | La diplomatie est la position européenne privilégiée, précise le chancelier allemand.
+[416.39s - 420.39s] | SPEAKER_07   | « Je vais essayer de rencontrer à nouveau le président Trump mercredi.
+[420.39s - 423.63s] | SPEAKER_07   | Je lui ai parlé longuement au téléphone.
+[423.63s - 430.09s] | SPEAKER_12   | Trump est en principe attendu au sommet de Davos qui s'ouvre mercredi.
+[430.67s - 442.83s] | SPEAKER_12   | Mais comment gérer un président américain qui ne se sent plus obligé de penser exclusivement à la paix, faute d'avoir reçu le prix Nobel, rapporte le premier ministre norvégien, qui dit avoir reçu un texto de Trump.
+[442.83s - 447.63s] | SPEAKER_06   | « Je ne vais pas commenter chaque phrase, mais il est très préoccupé par le prix Nobel.
+[448.05s - 454.80s] | SPEAKER_06   | Je lui ai expliqué plusieurs fois que cette distinction est attribuée par le comité, pas par le gouvernement norvégien. »
+[454.80s - 459.08s] | SPEAKER_12   | La diplomatie danoise semble s'être fait une raison à son sujet.
+[459.64s - 464.18s] | SPEAKER_03   | « Le président américain n'est pas conventionnel pour dire les choses de façon diplomatique.
+[465.00s - 467.48s] | SPEAKER_03   | Mais l'Amérique, ce n'est pas seulement le président américain.
+[467.48s - 473.34s] | SPEAKER_03   | Nous restons sur la voie du dialogue constructif, sauf si les États-Unis en décident autrement.
+[474.62s - 483.26s] | SPEAKER_12   | Dans le chaos ambiant entre alliés de l'OTAN, Moscou note des informations préoccupantes et dit observer la situation avec attention.
+[484.54s - 489.22s] | SPEAKER_19   | Le Royaume-Uni, justement, on y vient. Londres a haussé le ton de manière, disons-le, plutôt rare.
+[489.70s - 495.60s] | SPEAKER_19   | Selon le gouvernement britannique, imposer des droits de douane à des alliés qui défendent la sécurité collective des membres de l'OTAN,
+[495.60s - 497.26s] | SPEAKER_19   | eh bien ce serait totalement inadmissible.
+[497.64s - 501.28s] | SPEAKER_19   | Mais ce matin, le Premier ministre Keir Starmer a tendu la main à Donald Trump.
+[503.93s - 507.15s] | SPEAKER_08   | Les alliances matures ne consistent pas à ignorer les divergences.
+[507.95s - 511.45s] | SPEAKER_08   | Il s'agit de les aborder de front avec respect et en privilégiant les résultats.
+[514.39s - 520.29s] | SPEAKER_08   | Concernant le Groenland, la meilleure façon d'aborder une question d'une telle gravité
+[520.29s - 522.33s] | SPEAKER_19   | est par un dialogue serein entre alliés.
+[527.30s - 531.70s] | SPEAKER_19   | Et pour aller plus loin sur ce dossier, direction Londres, où nous attend notre correspondante Marie Billon.
+[531.76s - 539.98s] | SPEAKER_19   | Bonsoir Marie. Après avoir haussé le ton, Keir Starmer calme le jeu ?
+[539.98s - 546.98s] | SPEAKER_14   | Oui, en fait, une des priorités, si ce n'est la priorité diplomatique du Premier ministre britannique, c'est la bonne entente avec Donald Trump.
+[547.10s - 554.76s] | SPEAKER_14   | Ce matin, lors de sa conférence de presse qui a été organisée un petit peu en urgence, il a réinsisté à nouveau sur les intérêts économiques,
+[555.38s - 559.12s] | SPEAKER_14   | l'importance économique de bien s'entendre avec Donald Trump.
+[559.12s - 564.02s] | SPEAKER_14   | Donc finalement pour lui, pour Keir Starmer, la priorité c'est de ne surtout pas envenimer les choses.
+[564.14s - 567.26s] | SPEAKER_14   | Une guerre commerciale n'est dans l'intérêt de personne, c'est ce qu'il a dit.
+[567.64s - 571.10s] | SPEAKER_14   | Et surtout au nom de la paix, au nom de la coopération internationale.
+[571.14s - 573.08s] | SPEAKER_14   | Et bien sûr il pense notamment au dossier ukrainien.
+[573.48s - 579.10s] | SPEAKER_14   | Il est important que la question du Groenland soit discutée et résolue, a-t-il dit avec calme.
+[579.28s - 587.74s] | SPEAKER_14   | En même temps, Keir Starmer prend très fermement position aux côtés des Européens sur le principe de l'autodétermination du Groenland.
+[587.74s - 596.22s] | SPEAKER_14   | Et il a dit aussi de manière très claire qu'imposer des tarifs, des droits de douane à l'Union européenne et à d'autres pays, ce n'est pas la solution.
+[596.70s - 599.42s] | SPEAKER_14   | Kerser meurt pour l'instant. Il tient encore une position qui est très fragile.
+[599.56s - 603.74s] | SPEAKER_14   | Il est à la fois du côté des Européens sans être opposé à Donald Trump.
+[603.84s - 611.04s] | SPEAKER_14   | Il a redit aujourd'hui qu'il ne voulait pas avoir à choisir entre l'Union européenne et les Etats-Unis et qu'il n'y avait pas de raison de devoir choisir.
+[611.34s - 615.62s] | SPEAKER_14   | Mais si le dialogue ne suffit pas, sa position va devenir de plus en plus intenable.
+[615.62s - 621.80s] | SPEAKER_14   | C'est pour ça qu'il va continuer à avoir des contacts avec les Européens d'un côté et avec Donald Trump, espère-t-il, de l'autre.
+[622.14s - 624.40s] | SPEAKER_19   | Marie Billon, en direct de Londres pour TV5MONDE.
+[624.44s - 626.46s] | SPEAKER_19   | Merci beaucoup, Marie, pour toutes ces précisions.
+[626.92s - 634.94s] | SPEAKER_19   | Et en pleine crise ouverte avec l'Europe sur le Groenland, Donald Trump prépare avec sa délégation une démonstration de force mercredi en Suisse.
+[635.56s - 641.00s] | SPEAKER_19   | Devant l'élite mondiale des affaires et de la politique, le Forum économique mondial de Davos a ouvert ses portes.
+[641.00s - 644.28s] | SPEAKER_19   | Aujourd'hui, un ancien cadre du Forum déclare, je cite,
+[644.36s - 647.36s] | SPEAKER_19   | « Trump va venir avec sa famille, son gang, ses entreprises.
+[647.46s - 650.64s] | SPEAKER_19   | Je connais beaucoup d'Indiens et de Chinois qui sont furieux. »
+[650.64s - 651.96s] | SPEAKER_19   | Voilà pour l'ambiance.
+[652.36s - 653.34s] | SPEAKER_19   | Personne à Nangrata.
+[653.52s - 657.72s] | SPEAKER_19   | En revanche, à ce même Forum de Davos, le ministre iranien des Affaires étrangères,
+[658.14s - 662.68s] | SPEAKER_19   | le Forum mondial, a finalement retiré son invitation à Abbas Harakshi
+[662.68s - 665.90s] | SPEAKER_19   | et justifie sa décision par les nombreuses victimes civiles
+[665.90s - 668.32s] | SPEAKER_19   | depuis la violente répression des manifestations en Iran.
+[668.32s - 682.12s] | SPEAKER_19   | Ce lundi à Téhéran, le chef de la police a donné au maximum trois jours aux personnes involontairement impliquées, dit-il dans les émeutes, pour se livrer aux autorités en leur promettant qu'elles seraient traitées, je cite, avec plus de clémence.
+[683.59s - 689.01s] | SPEAKER_19   | Est-ce la fin du rêve d'autonomie kurde au Rojava, cette région du nord-est de la Syrie ?
+[689.01s - 693.07s] | SPEAKER_19   | Après plusieurs jours de combat, l'armée syrienne s'est emparée de la ville stratégique de Tabqa.
+[693.07s - 698.47s] | SPEAKER_19   | dimanche et le chef des forces démocratiques syriennes fds masloum abdi a signé un cessez
+[698.47s - 703.27s] | SPEAKER_19   | le feu avec le président ahmed el shahra le texte acte la restauration de l'autorité de
+[703.27s - 709.33s] | SPEAKER_19   | damas sur les provinces de raca et de déraiseur mais ces dernières heures loin de ce fameux
+[709.33s - 714.25s] | SPEAKER_19   | document et bien il ya eu des affrontements sur place dans cette même région les précisions sur
+[714.25s - 720.13s] | SPEAKER_19   | place de notre correspondante en syrie à raca donc héloïse blondel oui je me trouve dans le
+[720.13s - 723.91s] | SPEAKER_00   | centre-ville de Raqqa où la situation est plus que fragile. Malgré les
+[723.91s - 727.57s] | SPEAKER_00   | destructions du pont qui séparait les deux rives de l'Euphrate, les forces
+[727.57s - 732.31s] | SPEAKER_00   | gouvernementales ont réussi à repousser les Kurdes et à reprendre le contrôle
+[732.31s - 736.69s] | SPEAKER_00   | d'une partie de Raqqa, une ville hautement symbolique, ancienne capitale
+[736.69s - 740.53s] | SPEAKER_00   | de l'Etat islamique tombée en 2017 grâce aux Kurdes.
+[740.53s - 745.09s] | SPEAKER_00   | Alors après l'entrée de l'armée syrienne, des scènes de liesse ont résonné cette
+[745.09s - 749.59s] | SPEAKER_00   | nuit dans les rues avec une population qui en quelques années est passée sous
+[749.59s - 753.73s] | SPEAKER_00   | sous le joug de l'État islamique, du régime d'Assad et de l'administration kurde.
+[754.11s - 756.17s] | SPEAKER_00   | Mais la situation reste très instable.
+[756.61s - 759.61s] | SPEAKER_00   | Malgré un cessez-le-feu annoncé par le président Ahmed Al-Shara
+[759.61s - 763.87s] | SPEAKER_00   | et une reconnaissance historique des droits des Kurdes en Syrie,
+[764.29s - 766.85s] | SPEAKER_00   | les combats se poursuivent dans la campagne de Raqqa,
+[767.45s - 769.97s] | SPEAKER_00   | notamment autour de la prison d'Al-Haktan
+[769.97s - 772.99s] | SPEAKER_00   | où sont enfermés plus de 5000 hommes de l'État islamique.
+[773.61s - 778.17s] | SPEAKER_00   | Le retrait progressif des forces kurdes soulève aussi une question majeure,
+[778.17s - 781.99s] | SPEAKER_00   | l'avenir des camps de djihadistes qu'elles administrent jusqu'ici
+[781.99s - 785.45s] | SPEAKER_00   | et où se trouvent encore de nombreux ressortissants français.
+[786.98s - 789.58s] | SPEAKER_19   | L'actualité politique au Portugal maintenant,
+[789.88s - 792.02s] | SPEAKER_19   | où le candidat de l'extrême droite André Ventura
+[792.02s - 796.74s] | SPEAKER_19   | s'est qualifié pour le second tour de la présidentielle avec 23,5% des voix.
+[796.94s - 801.60s] | SPEAKER_19   | Il affrontera le 8 février prochain le candidat socialiste Antonio José Seguro
+[801.60s - 804.86s] | SPEAKER_19   | qui est arrivé en tête du scrutin avec 31% des suffrages.
+[805.34s - 806.46s] | SPEAKER_19   | Le récit de Florent Krebseg.
+[806.46s - 812.24s] | SPEAKER_02   | « Je serai le président de tous les Portugais. »
+[812.24s - 818.04s] | SPEAKER_02   | Avant de réaliser ce souhait, le socialiste Antonio José Seguro devra d'abord passer par un second tour.
+[818.48s - 820.98s] | SPEAKER_02   | Une première au Portugal depuis 40 ans.
+[821.56s - 828.02s] | SPEAKER_02   | Avec 31% des suffrages, le candidat socialiste à la présidence est donc loin de la barre des 50%
+[828.02s - 830.54s] | SPEAKER_02   | à cause du nombre record de candidats.
+[830.88s - 834.10s] | SPEAKER_02   | 11 au total, dont 7 hommes.
+[834.10s - 842.10s] | SPEAKER_02   | André Ventura, autoproclamé candidat du peuple, il dirige une formation qui se nomme Chega, qui veut dire « assez ».
+[843.93s - 849.53s] | SPEAKER_02   | Son ambition, remettre de l'ordre dans le pays en éliminant la gauche du paysage politique.
+[851.75s - 859.89s] | SPEAKER_06   | Le socialisme détruit, le socialisme tue, le socialisme corrompt et je ne veux pas de socialisme au Portugal.
+[859.89s - 867.79s] | SPEAKER_02   | Pour cela, il appelle de ses voeux une union des droites qui, au Portugal, ne devrait toujours pas se faire autour d'un candidat d'extrême droite.
+[869.00s - 873.36s] | SPEAKER_02   | André Ventura, sauf surprise, ne devrait donc pas accéder au poste suprême.
+[873.46s - 884.62s] | SPEAKER_02   | Mais il a confirmé la fin du bipartisme qui structurait la vie politique portugaise en augmentant son score à chaque scrutin pour arriver au second tour de cette présidentielle.
+[885.34s - 891.26s] | SPEAKER_02   | Le président portugais ne dispose que d'un pouvoir, mais il est conséquent celui de dissoudre le Parlement
+[891.26s - 894.70s] | SPEAKER_02   | et donc de mettre fin au gouvernement de centre droit actuellement en place.
+[895.30s - 898.14s] | SPEAKER_02   | Pour le second tour, rendez-vous le 8 février.
+[900.79s - 908.79s] | SPEAKER_19   | Avec regret et amertume, dit-il, le Premier ministre français Sébastien Lecornu opte pour le 49-3 pour faire adopter le budget,
+[909.23s - 914.27s] | SPEAKER_19   | le projet de loi de finances donc. Ce choix vient d'être enterriné il y a quelques minutes lors d'un conseil des ministres à l'Elysée.
+[914.81s - 919.79s] | SPEAKER_19   | Cet article de la Constitution permet au gouvernement d'engager sa responsabilité sur un texte de loi
+[919.79s - 925.01s] | SPEAKER_19   | et d'obtenir son adoption par l'Assemblée nationale, sauf si une motion de censure est adoptée.
+[925.37s - 930.37s] | SPEAKER_19   | La France Insoumise et le Rassemblement National lui promettent d'ores et déjà justement la censure.
+[930.47s - 935.61s] | SPEAKER_19   | Les socialistes de leur côté semblent pour l'instant enclins à lui accorder leur clémence.
+[936.33s - 939.84s] | SPEAKER_19   | C'est un nouveau scandale qui touche l'un des géants mondiaux de l'agroalimentaire.
+[940.62s - 944.48s] | SPEAKER_19   | Début janvier, il y a trois semaines, le groupe suisse Nestlé a procédé à un rappel massif.
+[944.50s - 948.52s] | SPEAKER_19   | à travers le monde de lait infantile, notamment des marques Guigoz et Nidal.
+[949.08s - 951.20s] | SPEAKER_19   | Pascal Wesset nous a rejoint pour en parler.
+[951.34s - 952.14s] | SPEAKER_19   | Bonsoir Pascal.
+[952.40s - 952.92s] | SPEAKER_13   | Bonsoir Mohamed.
+[952.92s - 957.18s] | SPEAKER_19   | Pour commencer, pourquoi au juste ce rappel de l'eau de lait pour bébé par Nestlé ?
+[957.18s - 961.04s] | SPEAKER_13   | En raison Mohamed de la présence potentielle de céréolides.
+[961.18s - 966.32s] | SPEAKER_13   | Il s'agit d'une substance d'origine bactérienne issue du micro-organisme Bacillus cereus.
+[966.74s - 971.36s] | SPEAKER_13   | Cette toxine peut provoquer, pour être clair, des troubles digestifs
+[971.36s - 976.92s] | SPEAKER_13   | comme des diarrhées et des vomissements, des symptômes particulièrement dangereux chez les nourrissons.
+[977.30s - 981.58s] | SPEAKER_13   | Des investigations sont notamment en cours après le décès d'un nourrisson en France.
+[981.76s - 983.62s] | SPEAKER_19   | Et ça semble donc massif, ça l'est.
+[983.68s - 987.76s] | SPEAKER_19   | Pascal, combien de pays sont touchés par ce rappel de lait infantile ?
+[987.76s - 991.14s] | SPEAKER_13   | À ce jour, plus d'une soixantaine à travers le monde,
+[991.22s - 996.52s] | SPEAKER_13   | ce qui en fait l'un des rappels les plus importants de ces dernières années dans le secteur du lait infantile.
+[996.94s - 1000.74s] | SPEAKER_13   | Ce rappel concerne plusieurs pays d'Europe, dont la France, la Suisse et la Belgique,
+[1000.74s - 1008.82s] | SPEAKER_13   | des pays d'Afrique comme l'Afrique du Sud, la Namibie, mais aussi des pays d'Asie comme la Chine et le Vietnam et certaines régions d'Amérique latine.
+[1009.14s - 1014.06s] | SPEAKER_13   | Tout cela a déclenché de vives critiques, notamment de l'ONG Foodwatch qui a clairement dénoncé, je cite,
+[1014.12s - 1018.00s] | SPEAKER_13   | « une communication au compte-gouttes sur un produit sensible ».
+[1018.00s - 1023.28s] | SPEAKER_13   | Enfin, sachez que ces laits infantiles sont commercialisés sous des noms différents selon les pays
+[1023.28s - 1027.84s] | SPEAKER_13   | et que sur le site de chaque pays touché, Nestlé a publié les détails des numéros de l'eau
+[1027.84s - 1031.64s] | SPEAKER_13   | et fournit un numéro de téléphone pour répondre aux questions des consommateurs.
+[1031.82s - 1033.64s] | SPEAKER_19   | Voilà qui est complet. On poursuit.
+[1033.80s - 1038.04s] | SPEAKER_19   | Pascal, comment Nestlé réagit face aux critiques mais aussi face aux inquiétudes ?
+[1038.04s - 1042.30s] | SPEAKER_13   | Le patron de Nestlé a présenté ses sincères excuses pour l'inquiétude
+[1042.30s - 1045.26s] | SPEAKER_13   | et les perturbations que ceci a pu causer aux parents en fermant
+[1045.26s - 1049.90s] | SPEAKER_13   | qu'aucun cas de maladie liée aux produits touchés n'a été confirmé jusqu'à présent.
+[1050.32s - 1053.12s] | SPEAKER_13   | Il insiste sur le fait qu'il s'agissait d'une mesure de précaution.
+[1053.12s - 1062.66s] | SPEAKER_13   | Enfin, il faut le rappeler, Mohamed Nesle a connu deux dernières années très agitées, déjà secouées en 2024 par un scandale autour de ses eaux en bouteille.
+[1062.96s - 1069.44s] | SPEAKER_13   | A l'époque, le groupe Nesle Waters avait admis avoir utilisé par le passé des traitements interdits pour ses eaux.
+[1069.68s - 1076.24s] | SPEAKER_19   | Merci beaucoup, Pascale, pour ce point complet et toutes ces précisions sur cette question de santé publique qui touche, on l'a compris, les nourrissons.
+[1077.43s - 1083.53s] | SPEAKER_19   | Le football maintenant avec évidemment le Sénégal, champion d'Afrique pour la deuxième fois de son histoire.
+[1083.63s - 1090.13s] | SPEAKER_19   | Les Lyons de la Terre en guerre ont brisé les rêves du Maroc de conquérir un titre continental à domicile devant son public.
+[1090.27s - 1093.01s] | SPEAKER_19   | Une finale très tendue, Simon Rodier nous a rejoint.
+[1093.09s - 1093.59s] | SPEAKER_19   | Bonsoir Simon.
+[1094.01s - 1098.41s] | SPEAKER_19   | Très tendu, c'est un euphémisme, des polémiques, des incidents, un scénario complètement fou.
+[1098.73s - 1099.75s] | SPEAKER_05   | Oui mais on aime Mohamed.
+[1099.87s - 1101.55s] | SPEAKER_05   | C'est mieux qu'un 0-0 sans occasion.
+[1101.55s - 1103.81s] | SPEAKER_05   | On ne s'est pas ennuyé du tout sur ce match.
+[1103.81s - 1108.25s] | SPEAKER_05   | effectivement le sénégal vainqueur 1-0 grâce à papa alassane gaille tout au bout de la tout au
+[1108.25s - 1111.97s] | SPEAKER_05   | début de la prolongation mais alors auparavant ça a été des dizaines de minutes recambolesque
+[1111.97s - 1116.49s] | SPEAKER_05   | qui a eu un but refusé d'abord aux sénégalais puis un pénalty sifflé pour les marocains il
+[1116.49s - 1120.31s] | SPEAKER_05   | restait alors quelques secondes les sénégalais sont furieux certains quittent le vestiaire
+[1120.31s - 1125.53s] | SPEAKER_05   | alors que sadio manet leur star les rappel disent ne quittez pas le terrain joué il arrive finalement
+[1125.53s - 1131.35s] | SPEAKER_05   | à les remettre sur le terrain le pénalty est tiré et manqué par brahim diaz de façon incroyable et
+[1131.35s - 1136.69s] | SPEAKER_05   | Et puis, évidemment, le destin peut-être, mais en tout cas, la victoire 1 à 0 du Sénégal,
+[1137.03s - 1140.57s] | SPEAKER_05   | qui donc va marquer la deuxième étoile finalement sur son maillot.
+[1140.59s - 1141.43s] | SPEAKER_05   | C'est l'Aliès, on imagine.
+[1141.69s - 1143.91s] | SPEAKER_05   | C'est l'Aliès, il faut avoir le cœur bien accroché.
+[1144.01s - 1147.29s] | SPEAKER_05   | Évidemment qu'on est fan de football au Sénégal, on va aller justement là-bas au Sénégal,
+[1147.35s - 1151.87s] | SPEAKER_05   | parce qu'Alisson Fernandez, figurez-vous qu'elle arpente Dakar depuis pratiquement 24 heures maintenant.
+[1152.41s - 1155.87s] | SPEAKER_05   | C'est un jour férié au Sénégal, qui a été décrété par le président Bassiroudi Obafai.
+[1156.31s - 1157.07s] | SPEAKER_05   | Regardez ces images.
+[1157.79s - 1164.48s] | SPEAKER_01   | Comme vous pouvez vous en douter, c'est jour de fête aujourd'hui au Sénégal, en ce jour décrété férié.
+[1164.98s - 1170.48s] | SPEAKER_01   | Et de nombreux supporters, comme vous pouvez le voir derrière moi, sont venus pour acclamer leurs héros,
+[1170.48s - 1178.16s] | SPEAKER_01   | les joueurs de l'équipe nationale, qui arriveront à 21h30, hors de Dakar, à l'aéroport international Bleszdiagne.
+[1178.70s - 1183.24s] | SPEAKER_01   | Des supporters, comme vous pouvez le voir, vêtus de t-shirts, qui portent leurs drapeaux.
+[1183.74s - 1186.14s] | SPEAKER_01   | Hier soir, la fête a duré très tard dans la nuit.
+[1186.14s - 1199.04s] | SPEAKER_01   | On a entendu jubiler, klaxonner, chanter et donc la fête va continuer puisque les Lyons de la Teranga effectueront une grande parade à Dakar demain à partir de 11h.
+[1200.10s - 1210.08s] | SPEAKER_19   | Voilà donc qu'ils sont attendus les joueurs sénégalais. Simon, dans un instant vous allez nous montrer ce fameux but qui est entré dans l'histoire, le but qui a offert la victoire au Sénégal.
+[1210.08s - 1214.16s] | SPEAKER_19   | Mais d'abord, on va voir comment les supporters des Lyon de la Terre en Gare ont vécu cette soirée.
+[1214.50s - 1217.12s] | SPEAKER_19   | On le disait, complètement folle. Récit signé Grégory Fontana.
+[1219.59s - 1222.33s] | SPEAKER_11   | La confusion, le but tant espéré.
+[1223.37s - 1225.97s] | SPEAKER_11   | Et puis, enfin, le coup de sifflet fini.
+[1229.92s - 1232.32s] | SPEAKER_06   | Dieu seul sait ce que je ressens en ce moment.
+[1232.66s - 1233.90s] | SPEAKER_06   | C'est une émotion incroyable.
+[1234.92s - 1236.28s] | SPEAKER_06   | Je suis complètement déboussolé.
+[1239.06s - 1243.00s] | SPEAKER_11   | L'ivrance après le yo-yo émotionnel, passé de la colère à la joie.
+[1243.78s - 1246.04s] | SPEAKER_11   | Nul doute que la nuit va être encore très longue.
+[1248.10s - 1249.20s] | SPEAKER_10   | La victoire est magnifique.
+[1249.64s - 1254.16s] | SPEAKER_10   | Ils ont essayé de ne la voler, mais grâce à Dieu, le Sénégal sera toujours victorieux.
+[1256.08s - 1262.04s] | SPEAKER_11   | Une victoire vécue à l'unisson par les centaines de milliers de personnes réunies dans les rues de Dakar.
+[1263.02s - 1271.14s] | SPEAKER_11   | Et au milieu de la foule en liesse, le chef de l'État qui a laissé son costume au vestiaire au profit du survêtement des Lyons du Sénégal.
+[1271.14s - 1275.01s] | SPEAKER_17   | Vous imaginez que la joie, elle est indescriptible.
+[1275.01s - 1283.48s] | SPEAKER_17   | Nous sommes passés par toutes les émotions. L'équipe a montré une pugnacité extraordinaire.
+[1284.47s - 1290.43s] | SPEAKER_11   | L'occasion d'annoncer que pour mieux fêter la victoire, ce lundi est un jour férié, chômé et payé.
+[1291.09s - 1297.23s] | SPEAKER_11   | Comme lors du premier sacre il y a 4 ans, tout est donc réuni pour venir accueillir à l'aéroport le 11 sénégalais.
+[1297.79s - 1302.93s] | SPEAKER_18   | Je n'ai pas dormi. J'ai quitté à la place de l'indépendance vers 4 du matin. Je suis rentré et je n'ai même pas dormi.
+[1302.93s - 1305.51s] | SPEAKER_18   | Je me suis réveillé à 6h30 pour revenir ici.
+[1306.11s - 1306.81s] | SPEAKER_18   | Voilà, on est là.
+[1307.85s - 1309.85s] | SPEAKER_18   | Voilà, c'est la fierté des Sénégalais.
+[1311.39s - 1313.21s] | SPEAKER_11   | Le deuxième sacre des lions.
+[1313.89s - 1317.39s] | SPEAKER_11   | Et si pour certains, ce n'était que le début d'un rêve immense.
+[1320.20s - 1322.12s] | SPEAKER_04   | La Coupe du monde va bientôt arriver.
+[1322.54s - 1324.66s] | SPEAKER_04   | Maintenant, on a deux étoiles, prochainement trois.
+[1325.02s - 1327.18s] | SPEAKER_04   | Et la Coupe du monde viendra un jour au Sénégal.
+[1327.18s - 1338.15s] | SPEAKER_11   | le reste plus qu'à leur dire de vive voix par centaines de milliers le sénégal champion d'afrique
+[1338.15s - 1349.37s] | SPEAKER_19   | de football pour la deuxième fois de son histoire après le sacre de 2021 donc la coupe d'afrique des
+[1349.37s - 1353.99s] | SPEAKER_19   | nations de football on y revient après une courte pause avec simon rodier et tous nos invités un
+[1353.99s - 1358.07s] | SPEAKER_19   | ministre marocain sera avec nous également pour faire le bilan économique de cette compétition
+[1358.07s - 1364.13s] | SPEAKER_19   | sportive qui est évidemment et regarder sur le continent mais aussi partout dans le monde même
+[1364.13s - 1367.27s] | SPEAKER_19   | Même CNN a parlé de cette finale, la grande chaîne américaine.
+[1367.75s - 1371.09s] | SPEAKER_19   | Cannes 2025, l'heure du bilan. Restez avec nous sur TV5 Monde.

@@ -1,0 +1,300 @@
+INTERVALLE           | LOCUTEUR     | TEXTE
+----------------------------------------------------------------------------------------------------
+[000.00s - 002.52s] | SPEAKER_14   | 24 minutes, merci d'avoir choisi TV5MONDE.
+[002.88s - 007.04s] | SPEAKER_14   | Elle est l'une des grandes figures de la scène culturelle française depuis plus de 50 ans.
+[007.24s - 013.90s] | SPEAKER_14   | Agnès B est une créatrice inclassable qui aime multiplier les projets stylistes, galeristes, collectionneuses et mécènes.
+[014.00s - 017.80s] | SPEAKER_14   | Engagée notamment en faveur de la défense de la planète et de l'environnement,
+[018.20s - 022.70s] | SPEAKER_14   | Agnès B sera avec nous dans le Grand Angle avec à ses côtés, dans la page culture,
+[022.86s - 026.56s] | SPEAKER_14   | Aurélien Léman, claquettiste, un des plus grands claquettistes du moment,
+[026.56s - 032.08s] | SPEAKER_14   | Le Fred Astaire de notre temps, c'est lui qui lancera après demain vendredi la première saison musicale de La FAB.
+[032.48s - 037.56s] | SPEAKER_14   | La FAB, c'est à Paris, dans le 13e arrondissement, un lieu artistique fondé il y a 4 ans par Agnès B.
+[037.74s - 039.00s] | SPEAKER_14   | 64 minutes, c'est parti.
+[048.22s - 053.80s] | SPEAKER_14   | À la une de l'actualité, la ville de Tyr, dans le sud du Liban, visée par des bombardements de l'armée israélienne.
+[053.98s - 059.38s] | SPEAKER_14   | Le Hezbollah affirme de son côté avoir tiré des roquettes sur une base militaire israélienne au nord de Haïfa.
+[059.70s - 064.88s] | SPEAKER_14   | La Corée du Nord a-t-elle dépêché des soldats en Russie en vue d'une mobilisation en Ukraine ?
+[064.88s - 069.88s] | SPEAKER_14   | Hier, Pyongyang démentait formellement. Aujourd'hui, les Etats-Unis et l'OTAN disent avoir des preuves.
+[070.68s - 078.88s] | SPEAKER_14   | Trois migrants sont morts au large de Calais, dans le nord de la France, ce qui porte à 54 le nombre de personnes décédées depuis le début de l'année en tentant de traverser la Manche.
+[078.96s - 082.88s] | SPEAKER_14   | Alors pourquoi la Grande-Bretagne attire-t-elle autant de personnes malgré les risques ?
+[082.88s - 085.98s] | SPEAKER_14   | Reportage auprès de migrants qui ont réussi à rallier l'Angleterre.
+[086.42s - 094.96s] | SPEAKER_14   | Le Hezbollah vient de confirmer la mort du successeur pressenti d'Assad Nasrallah, comme l'affirmait hier soir Israël.
+[095.40s - 100.08s] | SPEAKER_14   | Hacham Safieddine a été tué par un raid israélien sur Beyrouth il y a trois semaines, début octobre.
+[100.60s - 106.20s] | SPEAKER_14   | Ce mercredi, de nombreuses familles libanaises ont quitté la ville de Tyr pour échapper au bombardement de l'armée israélienne.
+[106.28s - 108.02s] | SPEAKER_14   | Le récit de Séraphine Charpentier.
+[109.09s - 111.73s] | SPEAKER_06   | Un bruit sourd, puis vient l'impact.
+[112.27s - 118.81s] | SPEAKER_06   | Le drone israélien a visé un immeuble de la ville libanaise de Tyr, mercredi.
+[119.47s - 125.71s] | SPEAKER_06   | Trois autres frappes ont également touché la cité côtière, selon l'ANI, l'Agence nationale d'information au Liban.
+[126.23s - 129.93s] | SPEAKER_06   | Tire, au sud du pays, est une cité phénicienne millénaire.
+[130.49s - 133.63s] | SPEAKER_06   | Elle abrite des sites antiques inscrits au patrimoine mondial de l'UNESCO.
+[134.60s - 139.70s] | SPEAKER_06   | Trois heures avant les frappes, l'armée israélienne avait lancé un appel à évacuer certains quartiers de la ville.
+[139.88s - 146.46s] | SPEAKER_04   | « Vous devez immédiatement vous éloigner de la zone marquée en rouge et vous diriger vers le nord du fleuve Nahr el-Awali.
+[147.02s - 154.50s] | SPEAKER_04   | Quiconque se trouve à proximité de membres, d'installations et de moyens de combat du Hezbollah met sa vie en danger. »
+[154.50s - 160.24s] | SPEAKER_06   | 14 500 habitants vivent encore à Tire, parmi lesquels 4 500 déplacés venus des villages voisins,
+[160.70s - 163.38s] | SPEAKER_06   | selon des statistiques du centre de gestion de crise locale.
+[164.02s - 166.74s] | SPEAKER_06   | De nombreux habitants se seraient rendus dans les banlieues de la ville.
+[167.42s - 171.00s] | SPEAKER_06   | Des secours risqueraient à l'évacuation des personnes âgées, selon la NI.
+[172.12s - 175.04s] | SPEAKER_06   | A Beyrouth aussi, les frappes israéliennes continuent.
+[175.56s - 179.00s] | SPEAKER_06   | Au moins 7 bombardements ont visé la banlieue sud de la capitale mardi soir
+[179.00s - 182.64s] | SPEAKER_06   | et dans la nuit de mardi à mercredi, toujours selon la NI.
+[183.53s - 186.59s] | SPEAKER_06   | Le Hezbollah a confirmé la mort de Hachem Safieddine,
+[187.01s - 189.17s] | SPEAKER_06   | tué dans une frappe israélienne début octobre,
+[189.57s - 192.89s] | SPEAKER_06   | et successeur pressenti de Hassan Nasrallah à la tête de l'organisation.
+[194.12s - 198.28s] | SPEAKER_08   | Le monde ne s'arrête pas à une personne, aucun parti ne s'arrête à une personne
+[198.28s - 200.70s] | SPEAKER_08   | et aucune armée ne s'arrête à un seul dirigeant.
+[201.20s - 203.04s] | SPEAKER_08   | Quand quelqu'un meurt, un autre prend sa place.
+[204.64s - 208.04s] | SPEAKER_06   | Ce mercredi, des maires et des chefs de municipalités au Liban
+[208.04s - 210.02s] | SPEAKER_06   | se sont rassemblés dans le centre de Beyrouth.
+[210.02s - 215.54s] | SPEAKER_06   | Ils ont observé une minute de silence en hommage à la mort de plusieurs de leurs pères et des civils.
+[216.28s - 224.40s] | SPEAKER_06   | Au moins 1552 personnes ont été tuées au Liban depuis le 23 septembre et les premières frappes israéliennes, selon un décompte de l'agence France Presse.
+[226.02s - 229.68s] | SPEAKER_14   | Et après Tel Aviv, Antony Blinken est arrivé à Riyad en Arabie Saoudite.
+[229.78s - 233.98s] | SPEAKER_14   | Le chef de la diplomatie américaine a été reçu par le prince héritier Mohamed Ben Salman.
+[234.46s - 238.96s] | SPEAKER_14   | Il veut pousser en faveur d'une normalisation des relations entre Israël et l'Arabie Saoudite
+[238.96s - 241.56s] | SPEAKER_14   | alors que la guerre fait donc rage à Gaza et au Liban.
+[242.04s - 246.12s] | SPEAKER_14   | Antony Blinken est attendu demain au Qatar où il tentera de relancer les négociations
+[246.12s - 250.26s] | SPEAKER_14   | en vue de la libération des otages israéliens en échange d'un cessez-le-feu à Gaza
+[250.26s - 252.46s] | SPEAKER_14   | et de la libération de prisonniers palestiniens.
+[254.77s - 259.63s] | SPEAKER_03   | Depuis le 7 octobre de l'année dernière, Israël a atteint la plupart de ses objectifs stratégiques
+[260.29s - 265.65s] | SPEAKER_03   | en ce qui concerne Gaza, avec l'idée de s'assurer que le 7 octobre ne se reproduise plus jamais.
+[265.65s - 283.11s] | SPEAKER_03   | « Maintenant, c'est le moment de les transformer en succès stratégique durable. Il ne reste plus que deux choses à faire, ramener les otages à la maison et mettre fin à la guerre en comprenant ce qui va suivre. »
+[283.11s - 292.53s] | SPEAKER_14   | Et les Nations unies s'alarment depuis longtemps qu'il faudra des décennies pour reconstruire la bande de Gaza après l'offensive israélienne consécutive aux attaques du 7 octobre du Hamas.
+[292.53s - 299.39s] | SPEAKER_14   | Plus d'un an après le début de ce conflit, un nouveau rapport de l'ONU parle désormais de 350 ans.
+[299.51s - 305.75s] | SPEAKER_14   | Notre éditorialiste Slimane Zeguidour est avec nous. Slimane, des siècles pour reconstruire un tout petit territoire.
+[306.17s - 311.97s] | SPEAKER_01   | Oui, 40 km de longueur, 4 km de large au nord, 12 km au sud.
+[312.77s - 318.59s] | SPEAKER_01   | C'est une destruction qui rappelle les destructions de la Deuxième Guerre mondiale.
+[318.59s - 322.09s] | SPEAKER_01   | Oui, on les voit sur la carte et encore et encore, on n'est pas...
+[322.09s - 324.27s] | SPEAKER_01   | Ça, c'est des reconstitutions d'après des vues de satellite.
+[324.85s - 330.45s] | SPEAKER_01   | Le jour où on entrera à Gaza, c'est là où on va découvrir l'ampleur des destructions.
+[330.79s - 334.33s] | SPEAKER_01   | Car il n'y a pas seulement que ce qui émerge de la terre qui a été détruit,
+[334.63s - 338.43s] | SPEAKER_01   | c'est-à-dire immeubles, hôpitaux, universités, écoles, collèges, crèches, supermarchés,
+[338.97s - 342.31s] | SPEAKER_01   | tout a été détruit, mais c'est ce qu'il y a aussi sous le sol,
+[342.69s - 345.63s] | SPEAKER_01   | c'est-à-dire le système d'adduction d'eau, les câbles électriques,
+[345.63s - 350.73s] | SPEAKER_01   | le système d'égout, d'évacuation d'eau, tout cela a été systématiquement détruit.
+[350.81s - 353.39s] | SPEAKER_01   | Vous avez vu que dans les rues de Gaza, il n'y a plus d'asphalte.
+[353.67s - 357.67s] | SPEAKER_01   | Il y a des excavatrices qui viennent, qui arrachent l'asphalte, détruisent ce qu'il y a en dessous.
+[358.13s - 368.27s] | SPEAKER_01   | En plus, autre le cadre urbain habitable qui a été détruit, 90% de la population a été déplacée, balottée, on l'a vu plus souvent.
+[368.67s - 373.39s] | SPEAKER_01   | Les cimetières, c'est-à-dire les repères sociaux, anthropologiques des gens ont été détruits.
+[373.39s - 383.65s] | SPEAKER_01   | Et enfin, ce dont on parle peu, c'est les terres agricoles de Beit Hanin, Hanina par exemple, qui ont été détruites.
+[384.03s - 391.03s] | SPEAKER_01   | Et dans certaines régions, on pense, certaines ONG israéliennes pensent qu'il y aurait des produits comme des désherbants qui auraient été lâchés.
+[391.57s - 398.97s] | SPEAKER_01   | Autrement dit, reconstruire quoi ? Reconstruire sous quel cadre ? Dans quel cadre ? Sous un cadre israélien.
+[398.97s - 406.93s] | SPEAKER_01   | d'où viendraient les produits pour reconstruire le ciment, les briques, les vitres, d'où cela viendra-t-il ?
+[406.93s - 411.13s] | SPEAKER_01   | Qui va gérer la construction ? Car la population aujourd'hui n'a plus rien.
+[411.47s - 415.45s] | SPEAKER_01   | Même le cadastre a été détruit, l'état civil a été détruit.
+[416.27s - 423.97s] | SPEAKER_01   | Il faudrait donc refaire toute la vie, c'est ce que veut dire l'ONU avec le chiffre faramineux de 350 ans
+[423.97s - 427.67s] | SPEAKER_01   | pour recréer en fait pas seulement la ville mais carrément la vie.
+[427.67s - 441.59s] | SPEAKER_14   | Merci Slimane, reconstruire et recréer la vie. Pendant ce temps à Kazan, en Russie, le président iranien Massoud Pazeshkian a exhorté les pays membres du groupe des BRICS à mettre fin à la guerre à Gaza et au Liban.
+[442.03s - 446.97s] | SPEAKER_14   | Un sommet qui se poursuit donc avec l'arrivée du numéro un de l'ONU, Antonio Guterres, qui n'est pas passé inaperçu.
+[447.39s - 453.75s] | SPEAKER_14   | Une manière pour Vladimir Poutine de montrer encore un peu plus à l'Occident qu'il est loin d'être isolé. Le récit de Fanny Noharo-Cabré.
+[455.22s - 457.74s] | SPEAKER_08   | Une photo de famille aux airs de revanche.
+[458.18s - 461.40s] | SPEAKER_08   | Aux côtés d'une dizaine de dirigeants, dont ceux de la Chine ou de l'Inde,
+[461.76s - 465.22s] | SPEAKER_08   | le président russe Vladimir Poutine veut montrer qu'il est tout sauf isolé.
+[465.58s - 469.84s] | SPEAKER_08   | Et surtout, il entend concurrencer ce qu'il appelle l'hégémonie occidentale.
+[472.16s - 475.22s] | SPEAKER_13   | C'est l'essence même de la voix des BRICS sur la scène mondiale,
+[475.50s - 478.50s] | SPEAKER_13   | répondant aux aspirations de la majeure partie de la société mondiale,
+[478.74s - 480.52s] | SPEAKER_13   | ce qu'on appelle la majorité mondiale.
+[480.52s - 486.86s] | SPEAKER_08   | Ce sommet est le premier depuis l'intégration de nouveaux pays comme l'Iran ou l'Egypte.
+[487.12s - 491.36s] | SPEAKER_08   | Les membres des BRICS représentent désormais près de la moitié de la population mondiale.
+[492.06s - 498.22s] | SPEAKER_17   | L'élargissement des BRICS au début de cette année reflète l'intention des pays du bloc de renforcer la coopération multilatérale,
+[498.58s - 504.66s] | SPEAKER_17   | de faire entendre la voix des pays en développement et de promouvoir leurs intérêts dans divers forums internationaux et régionaux.
+[505.50s - 509.52s] | SPEAKER_08   | Des intérêts en matière d'économie, de climat et bien évidemment de relations internationales.
+[509.52s - 516.22s] | SPEAKER_08   | Les dirigeants ont appelé à l'arrêt des combats et à l'ouverture de négociations au Proche-Orient et en Ukraine.
+[518.22s - 530.58s] | SPEAKER_19   | La crise ukrainienne s'éternise. La Chine et le Brésil ainsi que des pays du Sud concernés ont lancé le groupe d'amis pour la paix sur la crise ukrainienne afin de rassembler davantage de voix engagées en faveur de la paix.
+[530.58s - 539.36s] | SPEAKER_19   | Nous devons respecter les trois principes suivants. Pas d'extension du champ de bataille, pas d'escalade des combats et pas de provocation de la part de l'une ou l'autre partie.
+[539.52s - 542.62s] | SPEAKER_19   | afin d'apaiser la situation le plus rapidement possible.
+[544.46s - 548.84s] | SPEAKER_08   | La guerre en Ukraine, il en sera question entre Vladimir Poutine et Antonio Guterres.
+[549.24s - 552.60s] | SPEAKER_08   | Le secrétaire général de l'ONU est arrivé ce mercredi en Russie.
+[553.08s - 556.06s] | SPEAKER_08   | Les deux hommes devraient s'entretenir demain, selon le Kremlin.
+[556.60s - 560.14s] | SPEAKER_08   | Cette rencontre serait une première en Russie depuis plus de deux ans.
+[561.52s - 564.98s] | SPEAKER_14   | En Turquie, une explosion et des coups de feu ont retenti cet après-midi
+[564.98s - 568.72s] | SPEAKER_14   | devant le siège des industries de défense turques à Ankara.
+[568.72s - 578.38s] | SPEAKER_14   | Il s'agit d'une attaque terroriste selon le ministre turc de l'Intérieur Ali Yerlikaya qui annonce un bilan provisoire de 3 morts et 14 blessés.
+[579.28s - 584.84s] | SPEAKER_14   | La Corée du Nord a-t-elle vraiment envoyé des soldats en Russie en vue d'une mobilisation en Ukraine ?
+[584.84s - 586.86s] | SPEAKER_14   | Hier Pyongyang démentait catégoriquement.
+[587.20s - 593.30s] | SPEAKER_14   | Aujourd'hui les États-Unis et l'Alliance Atlantique affirment avoir des preuves de la présence de militaires nord-coréens sur le sol russe.
+[593.60s - 595.12s] | SPEAKER_14   | Les précisions de Jules-Alain Larieux.
+[595.12s - 608.22s] | SPEAKER_19   | « Nous avons des informations sur la préparation de deux unités de personnel militaire en provenance de Corée du Nord, peut-être même deux brigades de 6 000 personnes chacune. »
+[608.22s - 616.00s] | SPEAKER_13   | À en croire ces images, Volodymyr Zelensky dit vrai. Cette vidéo, tournée par un soldat russe, a été authentifiée par des chercheurs en Auxinthe.
+[616.44s - 621.96s] | SPEAKER_13   | On y voit des soldats nord-coréens s'entraîner sur le sol russe, sur le terrain d'entraînement de Sergeyevka précisément.
+[622.46s - 625.34s] | SPEAKER_13   | En arrière-plan, on entend même des soldats parler en coréen.
+[628.88s - 634.44s] | SPEAKER_19   | Il est clair que Pyongyang, comme Moscou, ne compte pas les gens et ne valorise pas les vies humaines.
+[634.66s - 639.28s] | SPEAKER_19   | Mais nous sommes tous également intéressés par la fin de la guerre et non par sa prolongation.
+[642.24s - 646.20s] | SPEAKER_19   | C'est pourquoi nous devons arrêter la Russie et ses alliés ensemble.
+[646.20s - 653.50s] | SPEAKER_19   | Si la Corée du Nord peut interférer dans la guerre en Europe, alors la pression exercée sur ce régime n'est certainement pas suffisante.
+[654.60s - 663.88s] | SPEAKER_13   | Le chef de la direction générale des renseignements de la défense ukrainienne a même annoncé s'attendre à ce que les soldats nord-coréens soient déployés dès aujourd'hui dans l'oblast de Kursk.
+[664.28s - 674.64s] | SPEAKER_13   | De son côté, Washington, qui soupçonne depuis longtemps, aux côtés des services de renseignement sud-coréens, les envois d'armes nord-coréennes vers la Russie, a confirmé la présence des soldats sur le sol russe.
+[676.20s - 679.24s] | SPEAKER_11   | Nous avons des preuves que des troupes nord-coréennes se sont rendues en Afrique.
+[679.68s - 681.36s] | SPEAKER_11   | Excusez-moi, pas l'Afrique mais la Russie.
+[681.80s - 683.70s] | SPEAKER_11   | Que font-ils exactement ? Cela reste à voir.
+[684.14s - 685.98s] | SPEAKER_11   | Ce sont des choses que nous devons éclaircir.
+[686.50s - 688.36s] | SPEAKER_11   | Nous vous en dirons plus à ce sujet plus tard.
+[688.82s - 691.18s] | SPEAKER_11   | Mais oui, il y a des preuves qu'il y ait des troupes en Russie.
+[691.74s - 694.46s] | SPEAKER_13   | Pour Marc Ruteux, le secrétaire général de l'OTAN,
+[694.88s - 698.68s] | SPEAKER_13   | il s'agit là de l'escalade la plus significative depuis février 2022.
+[699.24s - 701.78s] | SPEAKER_13   | La Corée du Nord est en effet, depuis le début du conflit,
+[701.78s - 704.78s] | SPEAKER_13   | le premier pays à envoyer des hommes côté russe.
+[704.78s - 714.26s] | SPEAKER_14   | – Quatre ans après la défaite de Donald Trump, de nombreux Américains sont toujours persuadés que leur candidat a gagné et qu'il y a eu des fraudes massives.
+[714.70s - 722.34s] | SPEAKER_14   | Alors à 13 jours de la présidentielle, nous nous intéressons à un État qui veut à tout prix éviter une polémique autour d'accusations éventuelles de tricherie.
+[722.44s - 725.74s] | SPEAKER_14   | Il s'agit de l'Arizona, une histoire que nous raconte Ndari Kalinglopi.
+[726.69s - 731.97s] | SPEAKER_05   | – Murs vitrés et vidéosurveillance, bienvenue au royaume de l'ultra-transparence.
+[732.21s - 736.07s] | SPEAKER_05   | La ville de Florence s'équipe en prévision de la présidentielle américaine.
+[736.61s - 742.71s] | SPEAKER_05   | Durant l'élection du 5 novembre, toutes les opérations de dépouillement seront visibles grâce à ces 10 caméras.
+[743.31s - 745.51s] | SPEAKER_05   | Elles retransmettront en direct les opérations.
+[746.33s - 752.09s] | SPEAKER_05   | Un projet mené par les républicains du comté de Pinal après la défaite contestée de Donald Trump.
+[752.61s - 757.59s] | SPEAKER_17   | En 2020, il m'a semblé évident que nous perdions largement la confiance de nos habitants.
+[757.59s - 760.69s] | SPEAKER_17   | En fait, certains ne votent pas parce qu'ils pensent que c'est déjà truqué.
+[761.13s - 763.41s] | SPEAKER_17   | Et ils ont publié ce type de commentaire.
+[763.67s - 766.21s] | SPEAKER_17   | C'est ce qui nous a incités à construire ce bâtiment.
+[766.21s - 768.67s] | SPEAKER_17   | et à le rendre le plus transparent possible.
+[770.05s - 774.13s] | SPEAKER_05   | 32 millions de dollars ont été investis pour repenser le centre électoral.
+[774.85s - 777.63s] | SPEAKER_05   | Les machines de comptage sont désormais réputées inviolables
+[777.63s - 780.39s] | SPEAKER_05   | et les urnes seront scellées par ces cadenas GPS.
+[781.31s - 783.45s] | SPEAKER_18   | Je peux vous montrer cette pièce de plus près.
+[786.34s - 788.46s] | SPEAKER_18   | Ils récupèrent les bulletins de vote par courrier,
+[789.24s - 791.32s] | SPEAKER_18   | ils les sortent de l'enveloppe de renvoi
+[791.32s - 794.36s] | SPEAKER_18   | et les préparent pour la vérification des signatures.
+[794.36s - 799.46s] | SPEAKER_05   | Des mesures pour garantir un processus électoral équitable.
+[800.08s - 805.62s] | SPEAKER_05   | Car en Arizona, état-clé, seulement 10 500 voix séparées de Joe Biden de Donald Trump.
+[806.08s - 808.62s] | SPEAKER_05   | Un faible écart propice aux rumeurs les plus folles.
+[809.12s - 814.40s] | SPEAKER_05   | Je pense que beaucoup de choses illégales ont été commises lors des dernières élections.
+[815.60s - 818.50s] | SPEAKER_05   | Et j'ai l'impression que cette fois, ce ne sera pas le cas.
+[820.12s - 824.20s] | SPEAKER_05   | La méfiance face aux résultats des élections ronge la démocratie américaine.
+[824.36s - 829.96s] | SPEAKER_05   | Seulement 47% des électeurs républicains estiment que la prochaine présidentielle sera équitable.
+[830.92s - 834.78s] | SPEAKER_16   | Ils découvrent les coulisses de la tenue des élections.
+[836.97s - 840.89s] | SPEAKER_16   | Est-ce que cela a un impact sur les complotistes ? Probablement pas.
+[841.31s - 844.85s] | SPEAKER_16   | Mais une grande partie d'entre eux sont des sceptiques. Ils ont simplement des inquiétudes.
+[845.53s - 850.99s] | SPEAKER_05   | L'extrême transparence du centre électoral du comté de Pinal lui vaut déjà le surnom d'aquarium.
+[851.49s - 856.03s] | SPEAKER_05   | En Arizona, des visites pour démystifier le processus de vote sont organisées.
+[858.35s - 862.65s] | SPEAKER_14   | Autre image de la campagne américaine, Eminem et Barack Obama côte à côte.
+[862.79s - 869.29s] | SPEAKER_14   | Le rappeur et l'ex-président démocrate ont enflammé les partisans de la démocrate Kamala Harris lors d'un rassemblement à Détroit dans le Michigan.
+[869.81s - 883.19s] | SPEAKER_12   | L'ex-président a même entonné le tube de rap « Lose Yourself ».
+[883.19s - 886.47s] | SPEAKER_14   | Reste à savoir si ça apportera des voix à Kamala Harris.
+[886.57s - 890.71s] | SPEAKER_14   | En attendant, on va s'intéresser à cette nouvelle polémique autour de Donald Trump.
+[891.15s - 894.51s] | SPEAKER_14   | On va retrouver en direct de New York notre correspondante Elisabeth Guedel.
+[894.65s - 895.47s] | SPEAKER_14   | Bonjour Elisabeth.
+[895.87s - 899.59s] | SPEAKER_14   | À l'origine de cette nouvelle controverse, des révélations parues le même jour
+[899.59s - 902.77s] | SPEAKER_14   | dans deux médias américains, The Atlantic et le New York Times.
+[906.42s - 911.98s] | SPEAKER_15   | Et oui, des révélations choquantes de l'ancien chef de cabinet de Donald Trump à la Maison-Blanche,
+[911.98s - 917.54s] | SPEAKER_15   | John Kelly, qui est un général à la retraite très respecté aux États-Unis.
+[918.04s - 924.06s] | SPEAKER_15   | John Kelly raconte que Donald Trump, alors commandant-chef des Américains en tant que président du pays,
+[924.64s - 929.80s] | SPEAKER_15   | lui aurait dit un jour avoir besoin de généraux à la tête des armées américaines,
+[929.90s - 932.92s] | SPEAKER_15   | de généraux comme ceux qu'avait Hitler.
+[933.20s - 937.94s] | SPEAKER_15   | Devant la surprise de John Kelly, Donald Trump a parlé de leur loyauté.
+[937.94s - 942.14s] | SPEAKER_15   | Ce n'est pas la première fois que Donald Trump parle plutôt en bien d'Hitler.
+[942.30s - 945.30s] | SPEAKER_15   | Il a déjà dit en public plusieurs fois qu'Hitler avait fait des bonnes choses.
+[945.44s - 951.04s] | SPEAKER_15   | Et là, dans ses interviews, John Kelly confirme que Donald Trump le répète, même en privé.
+[951.58s - 954.80s] | SPEAKER_15   | Il va plus loin dans ses deux interviews, John Kelly.
+[955.08s - 960.60s] | SPEAKER_15   | Il estime que l'ex-président républicain est maintenant d'extrême droite,
+[960.92s - 966.42s] | SPEAKER_15   | qu'il a vraiment une affection particulière pour les dictateurs, c'est vrai que Donald Trump l'a montré,
+[966.42s - 971.42s] | SPEAKER_15   | et qu'il est désormais, on peut dire, dans la définition générale, de fasciste.
+[972.04s - 974.52s] | SPEAKER_15   | C'est un fasciste, Donald Trump, pour John Kelly.
+[974.66s - 978.46s] | SPEAKER_15   | C'est un mot très fort dans la bouche de l'ancien général.
+[978.74s - 981.70s] | SPEAKER_15   | Ce n'est pas le premier militaire d'ailleurs à l'employer.
+[981.86s - 986.00s] | SPEAKER_15   | Il y a aussi l'ancien chef des armées de Donald Trump, Mike Milley,
+[986.08s - 990.56s] | SPEAKER_15   | qui avait aussi parlé de fasciste pour qualifier Donald Trump.
+[990.56s - 1000.62s] | SPEAKER_15   | Donc ça montre un petit peu ce besoin de ces anciens militaires d'avertir les électeurs américains à moins de 15 jours des élections.
+[1001.22s - 1004.86s] | SPEAKER_14   | Elisabeth Guedel en direct de New York. Merci Elisabeth pour ces précisions.
+[1005.12s - 1011.10s] | SPEAKER_14   | On poursuit ce journal avec ce nouveau drame de l'immigration au large de Calais dans le nord de la France.
+[1011.20s - 1017.96s] | SPEAKER_14   | Trois migrants retrouvés morts la nuit dernière. Leur canot a fait naufrage alors qu'ils tentaient de rejoindre l'Angleterre.
+[1017.96s - 1020.54s] | SPEAKER_14   | Une cinquantaine de personnes ont été secourues.
+[1020.66s - 1026.38s] | SPEAKER_14   | Ce drame porte à 54 le nombre de personnes ayant perdu la vie en tentant de traverser la Manche.
+[1026.50s - 1030.78s] | SPEAKER_14   | Au total, ce sont plus de 26 000 personnes qui ont déjà tenté cette traversée.
+[1031.14s - 1034.14s] | SPEAKER_14   | C'est 4% de plus que l'an dernier à la même époque.
+[1034.50s - 1039.06s] | SPEAKER_14   | Alors pourquoi la Grande-Bretagne a-t-elle autant de personnes malgré les risques et les obstacles ?
+[1039.06s - 1042.82s] | SPEAKER_14   | Laura Calmus et Marie Billon ont rencontré des migrants qui ont réussi à passer.
+[1043.30s - 1044.24s] | SPEAKER_14   | Voici leur reportage.
+[1045.13s - 1048.93s] | SPEAKER_07   | Il a touché le sol britannique il y a quatre semaines pour demander l'asile.
+[1049.03s - 1052.89s] | SPEAKER_07   | Et aujourd'hui, Salmane se remet à peine de son périple depuis l'Afghanistan.
+[1053.45s - 1056.95s] | SPEAKER_07   | Il regarde souvent les images de sa traversée de la Manche.
+[1060.31s - 1063.47s] | SPEAKER_04   | C'était très effrayant de se retrouver dans cette mer immense.
+[1063.99s - 1065.47s] | SPEAKER_04   | On ne voyait ni le début ni la fin.
+[1066.03s - 1070.33s] | SPEAKER_04   | On était sur le bateau pendant six heures depuis Dunkerque jusqu'à l'entrée des eaux britanniques,
+[1070.33s - 1072.53s] | SPEAKER_04   | où la police nous a arrêtés.
+[1074.33s - 1082.27s] | SPEAKER_07   | Il a payé 1200 euros à des passeurs à Calais pour ce trajet dans un bateau pneumatique
+[1082.27s - 1086.33s] | SPEAKER_07   | surchargé où seuls quelques passagers portent un gilet de sauvetage.
+[1086.33s - 1091.09s] | SPEAKER_20   | Il y a quelques semaines, un bateau a coulé, plusieurs personnes sont mortes.
+[1091.09s - 1095.33s] | SPEAKER_04   | Mais Dieu merci, nous, on était sains et saufs.
+[1095.33s - 1102.29s] | SPEAKER_07   | À 20 ans, ce jeune Afghan rêve aujourd'hui de reprendre ses études pour devenir pilote.
+[1102.29s - 1105.41s] | SPEAKER_07   | Il aimait son pays, mais n'avait pas d'autre choix que de le quitter.
+[1106.65s - 1109.57s] | SPEAKER_04   | En Afghanistan, ma communauté est persécutée par les talibans.
+[1109.83s - 1111.57s] | SPEAKER_04   | On est tués ou forcés de quitter nos maisons.
+[1112.05s - 1115.41s] | SPEAKER_04   | Si ma vie n'avait pas été en danger, je n'aurais jamais fait un voyage aussi dangereux.
+[1117.70s - 1121.02s] | SPEAKER_07   | Fuir vers la Grande-Bretagne, c'est aussi l'histoire d'Imad,
+[1121.14s - 1124.40s] | SPEAKER_07   | arrivé du Soudan après avoir séjourné plus d'un an en France.
+[1124.88s - 1128.28s] | SPEAKER_07   | Hébergé dans cette ancienne caserne militaire réaménagée près de Douvres,
+[1128.28s - 1132.90s] | SPEAKER_07   | il bénéficie de trois repas par jour et d'une allocation de 10 euros par semaine.
+[1132.96s - 1138.76s] | SPEAKER_02   | La politique France, c'est pas aider l'asile. C'est ça le problème.
+[1139.44s - 1140.40s] | SPEAKER_07   | Et ici ?
+[1140.40s - 1142.94s] | SPEAKER_02   | Ici, c'est bien. C'est le premier jour de rentrer ici.
+[1144.14s - 1151.68s] | SPEAKER_02   | Au home office, c'est aider toi, c'est la police aider toi. On l'aide. Il faut aider pour personne. Pour ça.
+[1151.86s - 1156.44s] | SPEAKER_07   | Les conditions d'accueil sont pourtant comparables à celles de la France, mais un chiffre diffère.
+[1156.98s - 1161.34s] | SPEAKER_07   | Plus de 60% des demandeurs d'asile obtiennent une réponse favorable au Royaume-Uni,
+[1161.34s - 1164.04s] | SPEAKER_07   | contre seulement 25% en France.
+[1164.70s - 1169.08s] | SPEAKER_07   | Mo a fui l'Afghanistan il y a deux ans et a déjà obtenu son asile.
+[1169.46s - 1172.82s] | SPEAKER_07   | Il a ouvert un stand dans ce marché à l'ouest de Londres.
+[1172.82s - 1182.18s] | SPEAKER_03   | Ça, c'est du riz traditionnel afghan avec de l'agneau, des raisins secs, des carottes, du cumin, des clous de girofle et de la cannelle.
+[1184.52s - 1187.82s] | SPEAKER_07   | Et si les migrants perçoivent parfois le Royaume-Uni comme un Eldorado,
+[1187.82s - 1195.10s] | SPEAKER_07   | C'est aussi dû à la langue anglaise, généralement mieux maîtrisée, et au communautarisme très présent dans le pays.
+[1195.68s - 1200.94s] | SPEAKER_03   | « À l'ouest de Londres, vous trouvez par exemple la communauté afghane, la communauté indienne aussi.
+[1201.36s - 1205.98s] | SPEAKER_03   | À l'est, ce sont plutôt les communautés africaines. C'est réparti comme ça. »
+[1205.98s - 1212.10s] | SPEAKER_07   | Le Premier ministre britannique Keir Starmer a promis de s'attaquer à l'immigration illégale en luttant contre les passeurs.
+[1212.54s - 1215.24s] | SPEAKER_07   | Il a abandonné le projet Rwanda des conservateurs.
+[1215.24s - 1227.50s] | SPEAKER_07   | Mais lors d'une récente visite en Italie, il a manifesté de l'intérêt pour l'accord que la première ministre italienne a signé avec l'Albanie, peut-être le signe d'un changement de cap dans sa politique migratoire.
+[1228.30s - 1229.66s] | SPEAKER_14   | La Une francophone à présent.
+[1234.97s - 1237.83s] | SPEAKER_14   | En Martinique, la mobilisation contre la vie chère se poursuit.
+[1237.99s - 1242.05s] | SPEAKER_14   | Des émeutes ont éclaté après l'annonce du prolongement du couvre-feu jusqu'à lundi prochain.
+[1242.59s - 1243.97s] | SPEAKER_14   | Reportage d'Alexandre Porte.
+[1244.55s - 1248.25s] | SPEAKER_10   | Des voitures couchées en travers de la route et incendiées.
+[1248.91s - 1251.29s] | SPEAKER_10   | Cette nuit, les tensions sont montées d'un cran en Martinique.
+[1251.89s - 1256.31s] | SPEAKER_10   | Malgré le couvre-feu toute une partie de la soirée, des manifestants ont dressé des barrages.
+[1257.25s - 1262.03s] | SPEAKER_10   | Notamment au nord de Fort-de-France, dans la commune de Casse-Pilote.
+[1262.89s - 1269.05s] | SPEAKER_10   | Hier, les émeutiers ont tenté de bloquer 7 axes stratégiques pour protester contre la prolongation du couvre-feu
+[1269.05s - 1272.65s] | SPEAKER_10   | et continuer le mouvement qui dénonce la vie chère sur l'île depuis un mois.
+[1272.95s - 1276.81s] | SPEAKER_10   | Les forces de l'ordre interviennent et très vite, la situation dégénère.
+[1277.41s - 1280.07s] | SPEAKER_10   | Les images de leur intervention font très vite polémique.
+[1280.59s - 1284.53s] | SPEAKER_10   | On y voit les gendarmes interpeller deux personnes avant de les plaquer au sol.
+[1285.11s - 1295.06s] | SPEAKER_12   | Un gendarme pose son pied sur l'homme en rouge, présenté comme ayant une santé fragile.
+[1295.62s - 1298.90s] | SPEAKER_10   | Dans la soirée, la préfecture tentait d'apaiser la situation dans un communiqué.
+[1300.06s - 1303.50s] | SPEAKER_09   | Deux d'entre eux, particulièrement virulents, ont été maîtrisés par les gendarmes.
+[1303.68s - 1309.90s] | SPEAKER_09   | L'un s'est avéré être un individu à la santé fragile, connu pour avoir des malaises réguliers, qui aurait fait un malaise léger.
+[1312.51s - 1315.43s] | SPEAKER_10   | Une réponse loin d'être suffisante pour les manifestants,
+[1316.29s - 1321.17s] | SPEAKER_10   | malgré les discussions entre la commandante de gendarmerie et le leader du mouvement contre la vie chère.
+[1321.25s - 1323.75s] | SPEAKER_12   | Elle nous a dit qu'il a posé le pied accidentellement.
+[1324.82s - 1327.14s] | SPEAKER_12   | Sauf que nous, la vidéo, on la voit, on sait que ce n'est pas accidentel.
+[1328.35s - 1333.35s] | SPEAKER_12   | Une telle mauvaise foi, quand on sait, quand c'est avéré que c'est un handicapé,
+[1333.35s - 1337.63s] | SPEAKER_12   | je pense que la moindre des choses, c'est de dire qu'on ne pouvait pas imaginer, on s'en excuse.
+[1338.25s - 1342.03s] | SPEAKER_10   | La semaine dernière, un accord avait été signé entre l'État et la grande distribution
+[1342.03s - 1344.55s] | SPEAKER_10   | pour faire baisser les prix de 20% sur l'île.
+[1344.83s - 1346.73s] | SPEAKER_10   | Toujours insuffisant selon les manifestants.
+[1347.35s - 1349.89s] | SPEAKER_14   | Le journal de l'économie avec Démet Korkmaz maintenant.
+[1366.05s - 1368.67s] | SPEAKER_00   | Le journal de l'éco sur TV5 Monde, bienvenue à tous.
+[1369.29s - 1372.51s] | SPEAKER_00   | Le sommet des briques repose la question de la dédollarisation.
+[1372.91s - 1375.07s] | SPEAKER_00   | Le déclin du billet vert est-il inévitable ?
+[1375.07s - 1376.77s] | SPEAKER_00   | C'est la question économique du jour.
+[1376.89s - 1381.19s] | SPEAKER_00   | C'est aussi l'un des objectifs affichés des pays membres, à commencer par Vladimir Poutine.
+[1381.19s - 1388.01s] | SPEAKER_00   | Mais dans les faits, c'est plus compliqué. Il suffit de jeter un oeil sur le site officiel du sommet des BRICS pour comprendre l'ironie de la situation.
+[1388.55s - 1395.75s] | SPEAKER_00   | Dans son onglet dédié aux transactions, Moscou conseille aux participants de venir avec des devises, si possible en dollars et en euros,
+[1396.15s - 1403.55s] | SPEAKER_00   | car les banques russes débranchées du système SWIFT ne peuvent plus réaliser des transactions avec des cartes bancaires internationales.
+[1404.15s - 1408.67s] | SPEAKER_00   | Sur le marché des monnaies, le dollar reste la devise la plus active et la plus liquide.
+[1408.67s - 1411.81s] | SPEAKER_00   | 50% du commerce mondial se fait en dollars.
+[1412.31s - 1415.73s] | SPEAKER_00   | Il n'y a pas le moindre signe de dédollarisation pour le moment.
+[1415.87s - 1418.91s] | SPEAKER_00   | Au contraire, le billet vert se renforce sur le marché d'échange.
+[1418.99s - 1422.75s] | SPEAKER_00   | Le dollar représente aussi 45% des volumes quotidiens.
+[1422.99s - 1429.03s] | SPEAKER_00   | Et puis surtout, dans les banques centrales du monde entier, le dollar représente 58% des réserves.
+[1429.29s - 1435.17s] | SPEAKER_00   | Je dis encore, car il y a 25 ans, ce pourcentage représentait 72% des réserves mondiales.
+[1435.17s - 1438.41s] | SPEAKER_00   | Quant à l'euro, la part reste stable, autour de 20%.
+[1438.41s - 1443.25s] | SPEAKER_00   | Pareil pour la monnaie chinoise qui plafonne à 9%.
+[1443.25s - 1451.49s] | SPEAKER_00   | Boeing annonce une perte nette de 6 milliards de dollars, pas seulement à cause des conséquences de la grève de ses 33 000 salariés,
+[1451.91s - 1458.21s] | SPEAKER_00   | mais aussi en raison des lourdes charges qui pèsent sur ses branches aviation commerciales et défense espace.
+[1459.33s - 1463.71s] | SPEAKER_00   | En France, les députés examinent le budget le plus difficile de la Ve République.
+[1464.03s - 1467.97s] | SPEAKER_00   | Le gouvernement veut faire d'importantes économies, autour de 60 milliards d'euros.
+[1467.97s - 1475.33s] | SPEAKER_00   | Pour cela, le gouvernement a prévu notamment de surtaxer les plus hauts revenus à partir de 500 000 euros par an.
+[1475.77s - 1482.17s] | SPEAKER_00   | Cette catégorie concerne 25 000 foyers en France. Cela permettrait de dégager 19 milliards, soit un tiers de l'effort.
+[1482.55s - 1489.01s] | SPEAKER_00   | Cette mesure, qui devait être une contribution exceptionnelle de trois ans, a été étendue et pérennisée par les députés.
+[1490.30s - 1493.56s] | SPEAKER_00   | Bonne nouvelle, il y aura suffisamment de gaz cet hiver.
+[1493.56s - 1498.64s] | SPEAKER_00   | Sauf quoi que d'approvisionnement, les réserves européennes sont remplies à 95%.
+[1498.64s - 1503.92s] | SPEAKER_00   | Depuis le début de la guerre en Ukraine, les infrastructures européennes se sont considérablement développées
+[1503.92s - 1509.02s] | SPEAKER_00   | et adaptées pour se réorienter vers l'approvisionnement en gaz naturel liquéfié.
+[1509.42s - 1513.48s] | SPEAKER_00   | L'essentiel des importations européennes se fait désormais grâce aux terminaux métaniers,
+[1513.58s - 1518.56s] | SPEAKER_00   | qu'ils soient terrestres ou flottants, en provenance des États-Unis ou du Qatar.
+[1519.34s - 1530.22s] | SPEAKER_00   | Les approvisionnements depuis la Russie ont plongé pour ne représenter aujourd'hui que 17% de leur niveau d'avant-guerre pour le niveau européen et 12% pour la France.
+[1530.46s - 1534.00s] | SPEAKER_00   | Et le prix de gros s'est stabilisé autour de 40 euros du mégawatt.
+[1534.00s - 1541.76s] | SPEAKER_00   | C'est certes presque quatre fois plus qu'avant la guerre, mais c'est aussi huit fois en dessous des pics connus en pleine crise.
+[1542.44s - 1545.36s] | SPEAKER_00   | Voilà, c'est la fin de ce journal de l'écho. Merci de votre fidélité.

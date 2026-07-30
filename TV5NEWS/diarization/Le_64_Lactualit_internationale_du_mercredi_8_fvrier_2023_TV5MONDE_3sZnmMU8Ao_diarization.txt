@@ -1,0 +1,336 @@
+INTERVALLE           | LOCUTEUR     | TEXTE
+----------------------------------------------------------------------------------------------------
+[000.00s - 002.82s] | SPEAKER_02   | 64 minutes, merci d'avoir choisi TV5MONDE.
+[003.38s - 009.06s] | SPEAKER_02   | Y a-t-il un risque de réplique trois jours quasiment après les séismes qui ont ravagé une partie de la Turquie et de la Syrie ?
+[009.06s - 015.72s] | SPEAKER_02   | Comment expliquer l'ampleur de ces tremblements de terre et pourquoi cette région est-elle l'une des plus sismiques de la planète ?
+[015.72s - 018.26s] | SPEAKER_02   | Décryptage dans le grand angle avec deux sismologues.
+[018.82s - 021.68s] | SPEAKER_02   | Coup d'envoi ce soir de Lima Comedy Club à Paris.
+[021.86s - 029.24s] | SPEAKER_02   | Pascal Bourgo sera en direct de l'Institut du Monde Arabe avec à ses côtés l'humoriste Patrick Timsic, parrain de cette quatrième édition.
+[029.24s - 034.64s] | SPEAKER_02   | C'est une facette méconnue de Nikos Aliagas. L'animateur de télévision est aussi un photographe reconnu.
+[035.02s - 041.04s] | SPEAKER_02   | Sa nouvelle exposition, « Regards vénitiens », est à voir à Venise au prestigieux Palazzo Vendramine Grimani.
+[041.54s - 044.30s] | SPEAKER_02   | Il est l'invité de Patrick Simonin. 64 minutes, c'est parti.
+[054.19s - 057.33s] | SPEAKER_02   | À l'œil de l'actualité, la visite de Volodymyr Zelensky à Londres.
+[057.47s - 064.53s] | SPEAKER_02   | Le président ukrainien a été reçu par le premier ministre britannique, Rishi Sunak, et puis par le Charles III, le souverain.
+[064.53s - 069.27s] | SPEAKER_02   | Avant de s'adresser au Parlement, il exhorte les alliés de l'Ukraine à livrer des avions de combat.
+[069.77s - 076.71s] | SPEAKER_02   | Volodymyr Zelensky sera reçu ce soir à Paris par le président français Emmanuel Macron avec le chancelier allemand Olaf Scholz.
+[077.35s - 084.27s] | SPEAKER_02   | Le bilan des séismes en Turquie et en Syrie dépasse désormais les 11 200 morts et le temps presse pour tenter de retrouver d'éventuels survivants.
+[084.63s - 090.19s] | SPEAKER_02   | Le froid glacial complique les opérations de secours. L'aide internationale commence à arriver dans les régions sinistrées.
+[090.19s - 094.51s] | SPEAKER_02   | Le président Erdogan reconnaît des lacunes dans la réponse des autorités turques.
+[095.25s - 098.45s] | SPEAKER_02   | Et puis Lebron James entre encore un peu plus dans l'histoire du basket mondial.
+[098.83s - 101.59s] | SPEAKER_02   | Le joueur des Lakers vient de détrôner Karim Abdul-Jabbar.
+[101.77s - 104.03s] | SPEAKER_02   | Il s'empare du record de points marqués en NBA.
+[104.57s - 108.25s] | SPEAKER_02   | Un accomplissement qui relance le débat éternel pour savoir qui de lui,
+[108.47s - 111.55s] | SPEAKER_02   | Michael Jordan, voire Jabbar, est le meilleur joueur de l'histoire.
+[114.92s - 117.56s] | SPEAKER_02   | Volodymyr Zelensky attendu ce soir à Paris.
+[117.56s - 121.00s] | SPEAKER_02   | Mais c'est donc d'abord l'étape londonienne qui a privilégié le président ukrainien.
+[121.32s - 122.56s] | SPEAKER_02   | Le récit de Guillaume Villadier.
+[128.40s - 137.99s] | SPEAKER_05   | La visite n'a été annoncée que dans la matinée, mais elle n'a rien d'improvisé.
+[138.65s - 140.99s] | SPEAKER_05   | Devant la foule des parlementaires réunis à Westminster,
+[141.73s - 146.05s] | SPEAKER_05   | Volodymyr Zelensky offre un casque au président de la Chambre des communes.
+[146.49s - 152.94s] | SPEAKER_15   | Je vais vous expliquer.
+[154.02s - 156.64s] | SPEAKER_15   | C'est le casque d'un vrai pilote ukrainien.
+[156.64s - 161.02s] | SPEAKER_15   | Un de nos as les plus performants, un de nos rois.
+[161.02s - 169.40s] | SPEAKER_15   | Et l'écriture sur le casque dit « Nous avons la liberté, donnez-nous des ailes pour la protéger ».
+[169.40s - 172.99s] | SPEAKER_05   | Salut appuyé à l'ancien Premier ministre Boris Johnson.
+[174.79s - 181.61s] | SPEAKER_05   | Témoignage de gratitude éternelle à l'ensemble du peuple britannique, le président ukrainien est là pour convaincre.
+[182.35s - 185.03s] | SPEAKER_05   | Et si d'aventure le message n'était pas assez clair.
+[185.03s - 192.81s] | SPEAKER_06   | « Il y a deux ans, je vous avais remercié pour ce délicieux thé anglais.
+[202.00s - 211.05s] | SPEAKER_06   | Aujourd'hui, je vais vous quitter en vous remerciant par avance pour vos super avions britanniques. »
+[211.05s - 216.31s] | SPEAKER_05   | Ce n'est que la deuxième fois que Volodymyr Zelensky quitte le territoire ukrainien depuis le début de la guerre.
+[216.71s - 218.25s] | SPEAKER_05   | Selon lui, il y a urgence.
+[218.59s - 222.09s] | SPEAKER_05   | Les Russes prépareraient une nouvelle offensive de très grande ampleur.
+[222.57s - 225.27s] | SPEAKER_05   | Après les munitions, les missiles et les chars,
+[225.71s - 228.59s] | SPEAKER_05   | voilà donc les Ukrainiens en quête d'avions de chasse.
+[229.21s - 232.67s] | SPEAKER_05   | Soutien de la première heure, le Royaume-Uni aurait fourni à Kiev l'année dernière
+[232.67s - 234.87s] | SPEAKER_05   | 2,5 milliards d'euros d'aides militaires.
+[235.11s - 237.89s] | SPEAKER_05   | Et cela va continuer à Sur-Ishisunak.
+[239.09s - 240.99s] | SPEAKER_08   | Aujourd'hui, nous allons encore plus loin.
+[240.99s - 243.93s] | SPEAKER_08   | Non seulement parce que nous avons fourni des chars Challenger
+[243.93s - 246.05s] | SPEAKER_08   | et en étant l'un des premiers pays à le faire,
+[246.31s - 248.99s] | SPEAKER_08   | mais aussi en formant leurs pilotes sur des avions de combat avancés.
+[249.21s - 255.03s] | SPEAKER_08   | Nous continuerons à soutenir l'Ukraine pour assurer une victoire militaire décisive sur le champ de bataille cette année.
+[257.21s - 263.01s] | SPEAKER_05   | Aucune promesse ferme pour le moment, mais selon l'armée britannique, de possibles livraisons d'avions seraient à l'étude.
+[263.53s - 270.11s] | SPEAKER_05   | Après Londres, Volodymyr Zelensky est attendu dans la soirée à Paris, puis à Bruxelles demain pour un sommet avec les dirigeants européens.
+[270.11s - 275.05s] | SPEAKER_05   | Le slogan du président ukrainien sera le même, des ailes pour la liberté.
+[278.46s - 286.10s] | SPEAKER_02   | En Turquie et en Syrie, le bilan provisoire des tremblements de terre dépasse désormais les 11 200 morts et le temps presse pour retrouver d'éventuels survivants.
+[286.10s - 294.22s] | SPEAKER_02   | Le froid glacial complique les opérations de secours, mais les efforts des sauveteurs finissent parfois par payer, comme nous le montrent ces images commentées par Karine Henry.
+[295.00s - 301.24s] | SPEAKER_10   | Un nouveau-né est sorti des décombres. La température avoisine 0 degré, un homme lance une couverture.
+[302.02s - 304.06s] | SPEAKER_10   | Elle est la petite miraculée de Jean Derris.
+[304.86s - 309.44s] | SPEAKER_10   | Elle venait de naître quand les secouristes l'ont découverte dans les ruines de l'immeuble de 4 étages,
+[309.90s - 315.86s] | SPEAKER_10   | encore reliée par le cordon ombilical à sa mère, décédée, comme son père, son frère, ses trois soeurs.
+[316.42s - 320.34s] | SPEAKER_10   | Elle est la seule survivante de la famille. Son état est stable, selon les médecins.
+[321.58s - 327.12s] | SPEAKER_10   | Jean Derris, Idlib, Alep, les recherches se poursuivent nuit et jour.
+[327.58s - 330.16s] | SPEAKER_10   | Les habitants n'hésitent pas à rejoindre les équipes de sauveteurs.
+[330.68s - 332.56s] | SPEAKER_10   | Certains grattent les gravats à main nue.
+[332.96s - 335.98s] | SPEAKER_10   | Plusieurs personnes ont pu être dégagées des bâtiments effondrés.
+[336.42s - 340.30s] | SPEAKER_04   | Avec des voisins, on a participé aux opérations de sauvetage toute la nuit.
+[340.82s - 343.48s] | SPEAKER_04   | On a sorti des décombres autant de personnes que possible.
+[345.11s - 348.75s] | SPEAKER_10   | Une course contre la montre, dans des conditions hivernales difficiles.
+[349.39s - 353.89s] | SPEAKER_10   | Deux jours après le séisme, Youssef garde les yeux rivés sur cet amas de béton.
+[354.53s - 357.37s] | SPEAKER_10   | Il attend des nouvelles de sa famille, coincée là-dessous.
+[358.37s - 360.91s] | SPEAKER_10   | Je leur ai parlé et j'ai entendu leur voix.
+[361.03s - 365.11s] | SPEAKER_10   | Mais malheureusement, comme vous pouvez le voir, les secours sont lents et ils n'ont pas assez d'équipement.
+[367.00s - 371.42s] | SPEAKER_10   | Au fil des heures, les voies se font plus faibles. Certaines s'éteignent.
+[372.26s - 378.40s] | SPEAKER_10   | De l'aide humanitaire est arrivée d'Iran. Mais en Syrie, les zones tenues par les rebelles sont difficilement accessibles.
+[379.08s - 384.64s] | SPEAKER_10   | Des dizaines de milliers de sinistrés, désormais sans abri, risquent d'être laissés seuls face à l'hiver.
+[384.64s - 390.69s] | SPEAKER_02   | – Et avec nous en direct de Damas en Syrie, Myriam Alori.
+[390.83s - 393.87s] | SPEAKER_02   | Bonsoir, merci d'être avec nous dans 64 minutes sur TV5MONDE.
+[393.93s - 397.17s] | SPEAKER_02   | Vous êtes la coordinatrice des programmes du Secours islamique France en Syrie.
+[397.65s - 400.27s] | SPEAKER_02   | D'abord, une première question sur ces informations qui nous parviennent.
+[400.37s - 403.49s] | SPEAKER_02   | Les Nations Unies appellent, je cite, à mettre la politique de côté
+[403.49s - 405.77s] | SPEAKER_02   | et faciliter l'accès au nord-ouest de la Syrie.
+[406.03s - 409.83s] | SPEAKER_02   | Les casques blancs syriens pressent la communauté internationale d'aider les zones rebelles.
+[410.25s - 413.39s] | SPEAKER_02   | Vous, au Secours islamique, est-ce que vous allez porter assistance
+[413.39s - 415.99s] | SPEAKER_02   | et est-ce que vous portez assistance à travers tout le territoire syrien ?
+[415.99s - 421.80s] | SPEAKER_19   | – Bonjour, alors au Secours islamique, nos activités sont principalement
+[421.80s - 426.30s] | SPEAKER_19   | dirigées vers les régions gouvernementales,
+[426.82s - 431.60s] | SPEAKER_19   | bien qu'évidemment nos actions sont guidées par les principes humanitaires
+[431.60s - 434.44s] | SPEAKER_19   | qui sont principalement l'impartialité, l'neutralité,
+[434.56s - 437.34s] | SPEAKER_19   | mais en tout cas pour nous on est basé dans la région,
+[438.02s - 442.98s] | SPEAKER_19   | dans 10 gouverneurats qui sont contrôlés par le gouvernement et ce depuis 2008.
+[442.98s - 446.66s] | SPEAKER_02   | – Concrètement alors, comment allez-vous opérer ?
+[446.66s - 452.75s] | SPEAKER_02   | Quelles actions menez-vous d'ailleurs depuis maintenant quasiment 72 heures après ces secousses ?
+[452.75s - 456.75s] | SPEAKER_19   | Alors évidemment, au début, il y a eu tout un processus de collecte de données
+[456.75s - 461.09s] | SPEAKER_19   | parce qu'il y avait énormément de… comment on peut l'imaginer, c'est une catastrophe.
+[461.57s - 462.97s] | SPEAKER_19   | Beaucoup de choses s'allaitaient très vite.
+[464.05s - 468.75s] | SPEAKER_19   | Au fur et à mesure des heures qui les ont passées, c'était les…
+[471.14s - 472.38s] | SPEAKER_19   | tout s'aggravait.
+[472.78s - 475.32s] | SPEAKER_19   | Du coup, c'était… voilà, ça allait très très vite.
+[475.32s - 480.04s] | SPEAKER_19   | au secours islamique france on a trois heures d'opération du coup bien sûr au
+[480.04s - 483.18s] | SPEAKER_19   | début ça va être ce qu'on est en train de faire dès maintenant on fait des
+[483.18s - 487.00s] | SPEAKER_19   | distributions de d'articles non alimentaires et des distributions de
+[487.00s - 492.66s] | SPEAKER_19   | kits hygiéniques c'est à dire on parle du coup pour pour les kits hygiéniques de
+[492.66s - 496.98s] | SPEAKER_19   | brosses tout ce qui est brosse à dents de savon et de serviettes ou de
+[496.98s - 501.18s] | SPEAKER_19   | serviettes hygiéniques pour les pour les femmes on va faire des distributions pour
+[501.18s - 504.78s] | SPEAKER_19   | les winter ce qu'on appelle les kits liquides et verneau du coup de de
+[504.78s - 507.92s] | SPEAKER_19   | de couverture, de matelas et d'oreillers.
+[508.54s - 511.08s] | SPEAKER_19   | Et bien sûr, ça va être complété avec de l'eau.
+[511.64s - 513.72s] | SPEAKER_19   | Parce qu'évidemment, le problème, c'est qu'il y a énormément...
+[513.72s - 516.98s] | SPEAKER_19   | L'accès à l'eau est très limité, l'accès à l'électricité est très limité.
+[518.16s - 520.46s] | SPEAKER_19   | Donc, ça va être laissé...
+[520.46s - 524.54s] | SPEAKER_19   | Des solutions vont avoir lieu dans six centres communautaires,
+[525.10s - 526.16s] | SPEAKER_19   | qui sont en fait...
+[526.16s - 529.28s] | SPEAKER_19   | Ou six écoles aussi, qui ont été réquisitionnées, en fait,
+[529.28s - 533.76s] | SPEAKER_19   | pour pouvoir héberger les personnes qui se sont retrouvées sans abri.
+[533.76s - 538.72s] | SPEAKER_02   | – Est-ce que vous avez des équipes qui sont, à l'heure où l'on se parle, sur place dans les zones sinistrées ?
+[538.72s - 546.24s] | SPEAKER_19   | – Bien sûr, oui bien sûr, on a une équipe, en fait on intervient à l'EPO depuis plusieurs années,
+[546.32s - 550.80s] | SPEAKER_19   | on a des équipes qui sont là-bas, des équipes nationales et des équipes internationales aussi en ce moment.
+[551.12s - 557.40s] | SPEAKER_02   | – Ce qui est terrible pour la Syrie, c'est aussi que c'est une catastrophe qui se double à un conflit
+[557.40s - 560.06s] | SPEAKER_02   | qui est loin d'être réglé avec notamment beaucoup de réfugiés.
+[561.04s - 567.86s] | SPEAKER_02   | Les prochains jours pour vous, quelle va être l'urgence au-delà des articles de première nécessité d'hygiène que vous avez cités ?
+[567.86s - 576.68s] | SPEAKER_19   | Alors l'urgence va aussi être lorsque les parties vont être terminées d'être vérifiées.
+[576.80s - 583.82s] | SPEAKER_19   | Ça va être de faire un nettoyage. Il y a énormément de débris parce qu'évidemment, on parle de 175 immeubles qui ont été détruits.
+[584.34s - 587.82s] | SPEAKER_19   | 75 à Alep, 102 à Latakie, sur la côte.
+[587.82s - 590.20s] | SPEAKER_19   | donc la première chose ça va être aussi
+[590.20s - 592.08s] | SPEAKER_19   | de pouvoir redonner l'accès
+[592.08s - 594.24s] | SPEAKER_19   | à la circulation
+[594.24s - 595.82s] | SPEAKER_19   | c'est une des difficultés
+[595.82s - 597.80s] | SPEAKER_19   | que rencontrent les personnes qui sont sur
+[597.80s - 599.62s] | SPEAKER_19   | les secours parce que
+[599.62s - 602.10s] | SPEAKER_19   | évidemment avec tous les débris
+[602.10s - 604.40s] | SPEAKER_19   | les bâtiments qui se sont effondrés
+[604.40s - 606.38s] | SPEAKER_19   | la circulation est très très difficile
+[606.38s - 607.86s] | SPEAKER_19   | donc c'est une des choses à faire
+[607.86s - 609.44s] | SPEAKER_19   | que le secours islamique va aussi
+[609.44s - 613.26s] | SPEAKER_19   | se concentrer dans les prochains jours
+[613.26s - 615.32s] | SPEAKER_19   | une fois que la
+[615.32s - 616.86s] | SPEAKER_19   | destruction va être terminée
+[616.86s - 629.58s] | SPEAKER_19   | L'autre axe d'intervention, ça va être de permettre l'accès aussi aux latrines et à des points d'eau au sein des centres communautaires
+[629.58s - 632.98s] | SPEAKER_19   | où sont réfugiés les personnes sans-abri.
+[633.64s - 643.14s] | SPEAKER_19   | Et aussi d'assurer des réparations au niveau plus structurel sur les points d'eau, sur les réservoirs d'eau, etc.
+[643.14s - 650.26s] | SPEAKER_19   | Parce qu'on est dans un contexte où l'accès à l'eau potable devient de plus en plus compliqué.
+[650.88s - 653.04s] | SPEAKER_19   | Il y a quelques mois, on a eu une épidémie de choléra.
+[653.86s - 656.96s] | SPEAKER_19   | Donc ça va être des urgences qui vont être faites aussi dans les prochains mois.
+[656.96s - 660.00s] | SPEAKER_02   | – Myriam Alori, juste une dernière question pour celles et ceux qui nous regardent.
+[660.12s - 662.12s] | SPEAKER_02   | Beaucoup vont venir en aide et sont déjà venus en aide d'ailleurs
+[662.12s - 665.74s] | SPEAKER_02   | via des organisations non gouvernementales comme la vôtre, aux Syriens et aux Turcs touchés.
+[666.16s - 669.70s] | SPEAKER_02   | Pour celles et ceux qui veulent aider à travers votre association de secours islamique,
+[670.08s - 670.88s] | SPEAKER_02   | comment ça peut se passer ?
+[670.88s - 675.50s] | SPEAKER_02   | Des dons alimentaires, médicaux, en France par exemple, des dons d'argent sur Internet ?
+[675.50s - 681.02s] | SPEAKER_19   | Oui, on a la possibilité de faire des dons d'argent sur notre site, c'est Internet, secours-islamique.org.
+[681.54s - 688.92s] | SPEAKER_19   | Il y a aussi l'accès sur nos réseaux sociaux, Instagram, Facebook et principalement.
+[689.28s - 692.48s] | SPEAKER_02   | Merci beaucoup Myriam Mallory d'avoir été avec nous en direct de Damas.
+[692.48s - 697.48s] | SPEAKER_02   | Je rappelle que vous êtes la coordinatrice des programmes du Secours Islamique France en Syrie.
+[698.16s - 699.28s] | SPEAKER_02   | Merci d'avoir été avec nous.
+[700.35s - 703.39s] | SPEAKER_02   | Twitter, on l'a d'ailleurs appris, est inaccessible en Turquie.
+[703.79s - 711.87s] | SPEAKER_02   | Pourquoi ? Sans doute parce que les critiques montent contre les autorités accusées de ne pas avoir fait le nécessaire après les premières secousses.
+[712.23s - 717.87s] | SPEAKER_02   | Le président turc Recep Tayyip Erdogan s'est d'ailleurs rendu à Kramanmaras, épicentre du tremblement de terre.
+[717.87s - 724.93s] | SPEAKER_02   | Il promet de reloger les sinistrés et il y a quelques minutes, il a reconnu des lacunes dans la gestion de cette catastrophe.
+[725.47s - 728.43s] | SPEAKER_02   | La diaspora turque, elle, se mobilise un peu partout dans le monde.
+[728.43s - 731.43s] | SPEAKER_02   | C'est le cas notamment au Canada, comme nous le précise Mevalo.
+[733.36s - 735.52s] | SPEAKER_18   | L'aide arrive des quatre coins de l'Ontario.
+[736.40s - 741.68s] | SPEAKER_18   | Dans ce hangar, des bénévoles, tous membres de la communauté turque du Canada, rassemblent les dons.
+[742.68s - 746.98s] | SPEAKER_20   | Je n'ai pas de mots. C'est vraiment horrible.
+[747.60s - 751.84s] | SPEAKER_20   | Voir ces enfants, voir ces familles, voir des gens quitter leur maison, c'est comme...
+[753.48s - 756.94s] | SPEAKER_20   | Je ne peux pas dire. C'est très triste.
+[756.94s - 759.32s] | SPEAKER_20   | C'est dur de manger, c'est dur de dormir.
+[759.32s - 761.42s] | SPEAKER_20   | Vous voulez juste être là et les aider.
+[765.40s - 766.70s] | SPEAKER_18   | Et il faut faire vite.
+[767.42s - 769.42s] | SPEAKER_18   | Tout est empaqueté après avoir été trié.
+[770.06s - 774.20s] | SPEAKER_18   | Vêtements, nourriture, ici on trouve de tout, mais cela reste insuffisant.
+[776.18s - 780.16s] | SPEAKER_14   | Nous avons besoin de vêtements d'hiver, nous avons besoin de dons pour les enfants,
+[780.54s - 783.66s] | SPEAKER_14   | des vêtements de la nourriture pour bébés, des couches, etc.
+[783.66s - 789.42s] | SPEAKER_14   | « Encore des milliers de personnes sont sous les ruines et nous ne connaissons pas leur destin.
+[790.12s - 794.46s] | SPEAKER_14   | Et si les blocs de béton ne les tuent pas, les conditions hivernales le feront. »
+[794.46s - 796.84s] | SPEAKER_18   | L'hiver est rude dans les zones frappées par les séismes.
+[797.36s - 801.04s] | SPEAKER_18   | Les dons collectés doivent être acheminés par la compagnie aérienne nationale turque.
+[801.62s - 805.78s] | SPEAKER_18   | L'aide de la diaspora de l'Ontario rejoindra donc celle de la communauté internationale
+[805.78s - 809.96s] | SPEAKER_18   | qui se presse au chevet de la Turquie et que la Syrie appelle au secours.
+[812.69s - 816.65s] | SPEAKER_02   | Applaudi par les démocrates, eu et par les républicains, ce n'est pas une surprise.
+[816.79s - 821.85s] | SPEAKER_02   | Le président des États-Unis, Joe Biden, a tenté d'injecter une dose d'optimisme dans les esprits des Américains
+[821.85s - 827.05s] | SPEAKER_02   | lors de son traditionnel discours sur l'état de l'Union, les précisions de Karine Henry.
+[828.26s - 831.96s] | SPEAKER_10   | Son entrée est, à quelques exceptions près, ovationnée.
+[832.52s - 838.92s] | SPEAKER_10   | Celui qui envisage de se représenter l'année prochaine sait qu'il va devoir convaincre des élus, mais aussi un pays divisé.
+[839.54s - 843.88s] | SPEAKER_10   | Dans son adresse au Congrès, Joe Biden tente d'insuffler une dose d'optimisme.
+[844.32s - 848.72s] | SPEAKER_10   | Le président américain l'assure, malgré le Covid et l'inflation, l'économie du pays va mieux.
+[849.02s - 852.32s] | SPEAKER_10   | La preuve, dit-il, c'est 12 millions d'emplois créés. Un record.
+[852.70s - 857.44s] | SPEAKER_10   | Il promet de rendre à la classe moyenne sa prospérité et de réclamer leur part aux plus riches.
+[858.64s - 861.32s] | SPEAKER_04   | Vous savez, il y a un millier de milliardaires en Amérique.
+[861.32s - 864.58s] | SPEAKER_04   | Ils sont plus nombreux, ils étaient environ 600 au début du mandat.
+[864.58s - 870.96s] | SPEAKER_04   | aucun milliardaire ne devrait payer un taux d'imposition inférieur à celui d'un enseignant ou d'un pompier.
+[872.45s - 874.43s] | SPEAKER_10   | Le président a su choisir ses invités.
+[874.95s - 880.29s] | SPEAKER_10   | Bono, le chanteur du groupe irlandais U2, salué pour son travail de lutte contre le sida et la pauvreté.
+[880.75s - 884.47s] | SPEAKER_10   | Les parents de Tyer Nichols, morts après avoir été frappés par la police.
+[884.85s - 888.67s] | SPEAKER_10   | Et le jeune Brandon, héros qui a désarmé un homme lors d'une fusillade.
+[890.01s - 891.79s] | SPEAKER_04   | Interdisez les fusils d'assaut maintenant.
+[892.99s - 894.17s] | SPEAKER_04   | Interdisez-les maintenant.
+[895.13s - 903.29s] | SPEAKER_10   | Depuis le perchoir, Joe Biden est combatif, orateur souvent maladroit, il ne commet aucun
+[903.29s - 907.69s] | SPEAKER_10   | faux pas et s'offre même le luxe de s'amuser des républicains, le rappelant qu'il aime
+[907.69s - 909.29s] | SPEAKER_10   | convertir les gens à ses idées.
+[909.29s - 913.89s] | SPEAKER_10   | Joe Biden sait qu'il ne sera jamais suivi par les parlementaires les plus radicaux.
+[913.89s - 917.57s] | SPEAKER_10   | L'ancienne porte-parole de Donald Trump n'a d'ailleurs pas tardé à dénoncer une
+[917.57s - 921.37s] | SPEAKER_10   | gauche radicale, dangereuse pour la liberté des Américains.
+[921.37s - 931.26s] | SPEAKER_11   | Le président Biden et les démocrates vous ont laissé tomber. Le temps du changement est arrivé. Une nouvelle génération de dirigeants républicains se lèvent.
+[932.88s - 944.72s] | SPEAKER_10   | Joe Biden, 80 ans, se présente comme le seul capable de sauver l'Amérique d'un déclin. Scandant une dizaine de fois, finissons le travail. C'est peut-être là le slogan de sa prochaine campagne.
+[947.46s - 950.46s] | SPEAKER_02   | Voilà pour Joe Biden et les Etats-Unis.
+[951.32s - 955.48s] | SPEAKER_02   | C'est maintenant l'heure de la Une francophone de ce journal.
+[961.57s - 964.23s] | SPEAKER_02   | Et à la Une ce soir, la crise au Sahel.
+[964.29s - 968.93s] | SPEAKER_02   | Et d'abord, une image, l'idylle qui se renforce entre Bamako et Moscou en visite au Mali.
+[969.01s - 974.37s] | SPEAKER_02   | Sergei Lavrov a pris pour cible les Occidentaux et de manière subliminale la France.
+[974.37s - 976.89s] | SPEAKER_02   | Écoutez plutôt le ministre russe des Affaires étrangères.
+[976.89s - 988.30s] | SPEAKER_09   | « Nous et nos amis maliens, ainsi que l'écrasante majorité des autres pays africains, considérons qu'il est nécessaire d'oublier cette approche de l'Afrique comme une métropole coloniale.
+[989.96s - 999.00s] | SPEAKER_09   | Vu comment ils ont annexé et exploité ces territoires, ce continent, ils devraient s'habituer au fait que le monde a changé. »
+[999.00s - 1005.66s] | SPEAKER_02   | Voilà, on poursuit cette page consacrée au Sahel. Pourquoi ? Parce que depuis la visite d'Emmanuel Macron en Algérie fin août dernier,
+[1005.66s - 1008.44s] | SPEAKER_02   | On assiste à un rapprochement entre la France et l'Algérie.
+[1008.96s - 1011.42s] | SPEAKER_02   | Ça ne passe pas inaperçu à Bamako.
+[1011.58s - 1012.50s] | SPEAKER_02   | Bonsoir Slimane.
+[1012.74s - 1019.56s] | SPEAKER_02   | On va voir quelles conséquences peut avoir ce rapprochement pour le Sahel dans la lutte contre les groupes djihadistes et notamment pour le Mali.
+[1019.64s - 1020.42s] | SPEAKER_02   | Mais d'abord quelques mots.
+[1020.92s - 1024.52s] | SPEAKER_02   | Le Mali a suivi de très près la visite du chef d'état-major des armées algériennes en France.
+[1024.74s - 1028.94s] | SPEAKER_01   | Oui, fin janvier dernier, Saïd Chengriha est venu à Paris.
+[1029.04s - 1032.34s] | SPEAKER_01   | Il a été reçu par son homologue français et ensuite par Emmanuel Macron.
+[1032.34s - 1045.28s] | SPEAKER_01   | Au cours de cette visite, une feuille de route conjointe a été signée entre les deux armées pour des contacts, une coopération, un partenariat pour la sécurité de façon générale.
+[1045.62s - 1055.12s] | SPEAKER_01   | Les clauses de cette feuille de route sont pour la plupart confidentielles, mais il est évident que le Mali et le Sahel doivent être au centre de cette coopération.
+[1055.12s - 1059.32s] | SPEAKER_02   | L'Algérie et le Mali, Slimane, on le sait, ce sont deux grands alliés historiques, disons-le, deux pays frères.
+[1060.60s - 1065.92s] | SPEAKER_02   | Est-ce qu'il y a une gêne à Bamako par ce rapprochement ?
+[1065.92s - 1069.12s] | SPEAKER_01   | On ne peut pas sonder les reins du régime de Bamako.
+[1069.26s - 1076.26s] | SPEAKER_01   | Néanmoins, une partie des officiers maliens sont formés à l'Académie militaire algérienne de Cherchel.
+[1076.26s - 1080.10s] | SPEAKER_01   | De même d'ailleurs que des officiers du Niger et d'autres pays africains.
+[1080.48s - 1086.56s] | SPEAKER_01   | Donc tout cela donne à l'armée algérienne une sorte d'ascendant sur l'armée malienne
+[1086.56s - 1090.00s] | SPEAKER_01   | qui peut être aussi perçue comme quelque chose de rassurant.
+[1090.02s - 1093.04s] | SPEAKER_02   | – Et le 16 janvier, le chef de la diplomatie malienne était à Alger, Abdoulaye Diop.
+[1093.38s - 1095.58s] | SPEAKER_01   | – Tout à fait. Donc les relations sont très denses.
+[1095.72s - 1098.44s] | SPEAKER_01   | Elles remontent à l'époque de l'indépendance où d'ailleurs l'armée malienne,
+[1098.44s - 1103.94s] | SPEAKER_01   | comme l'armée algérienne à la même époque, étaient équipées et formées par l'Union soviétique.
+[1103.94s - 1111.32s] | SPEAKER_01   | De ce côté-là, la visite d'hier de Sergeï Lavrov pourrait peut-être inquiéter Paris.
+[1111.72s - 1120.70s] | SPEAKER_01   | Mais là-dessus, le rôle d'intermédiaire de l'Algérie auprès des partenaires russes pourrait jouer un rôle modérateur.
+[1121.06s - 1124.00s] | SPEAKER_01   | Dans tous les cas, ce qui importe à l'Algérie, ce sont deux choses.
+[1124.16s - 1133.62s] | SPEAKER_01   | Un, l'Algérie, par un tas d'actions et d'omissions très subtiles, a montré qu'elle voulait qu'on reconnaisse son primat géopolitique dans la région.
+[1133.62s - 1152.02s] | SPEAKER_01   | Et elle veut appliquer les accords d'Alger entre le gouvernement signé en juin 2015 entre le gouvernement de Bamako et une coalition de mouvements rebelles du Nord pour établir une paix et en même temps garantir l'intégrité territoriale du Mali.
+[1152.24s - 1155.48s] | SPEAKER_01   | Et là, Paris et Alger sont absolument d'accord sur cela.
+[1155.74s - 1157.60s] | SPEAKER_02   | Merci Slimane pour cet éclairage.
+[1158.02s - 1162.26s] | SPEAKER_02   | Cette information qui nous est parvenue il y a quelques minutes, maintenant un drame au Canada.
+[1162.76s - 1166.62s] | SPEAKER_02   | Justin Trudeau se dit dévasté après qu'un bus a percuté une garderie près de Montréal.
+[1166.74s - 1171.48s] | SPEAKER_02   | Pour en savoir plus, on rejoint Catherine François en direct de Montréal.
+[1171.58s - 1173.38s] | SPEAKER_02   | Catherine, que sait-on sur ce drame ?
+[1173.38s - 1182.93s] | SPEAKER_17   | Alors en fait, ce qu'on sait, l'effet, c'est que ce matin à 8h30, donc heure de Montréal,
+[1183.43s - 1187.53s] | SPEAKER_17   | un autobus de la STL, la STL c'est la Société de transport de Laval,
+[1187.61s - 1190.71s] | SPEAKER_17   | Laval c'est une ville de banlieue au nord de Montréal,
+[1190.71s - 1194.79s] | SPEAKER_17   | a foncé sur une garderie, l'équivalent d'une crèche ici.
+[1195.99s - 1200.51s] | SPEAKER_17   | Donc les parents qui emmenaient leurs enfants à cette heure-là,
+[1200.87s - 1203.37s] | SPEAKER_17   | parlent d'un geste délibéré.
+[1203.67s - 1206.91s] | SPEAKER_17   | Ils sont intervenus pour dégager les enfants qui étaient sous véhicule
+[1206.91s - 1211.51s] | SPEAKER_17   | et pour mépriser l'homme qui était au volant de cet autobus.
+[1211.99s - 1215.29s] | SPEAKER_17   | On sait que huit enfants ont été transportés à l'hôpital.
+[1215.45s - 1216.77s] | SPEAKER_17   | Plusieurs sont dans un état grave.
+[1216.77s - 1221.31s] | SPEAKER_17   | et la police vient de confirmer que deux d'entre eux sont morts malheureusement.
+[1221.81s - 1227.65s] | SPEAKER_17   | Le chauffeur de l'autobus, la police vient aussi de confirmer qu'il s'agit d'un homme de 51 ans
+[1227.65s - 1232.91s] | SPEAKER_17   | qui était à l'emploi de la société Transports de Laval depuis une dizaine d'années.
+[1233.05s - 1236.93s] | SPEAKER_17   | Il a été arrêté pour conduite dangereuse et pour homicide.
+[1237.21s - 1241.91s] | SPEAKER_17   | Par contre, on ignore encore pourquoi il a posé ce geste terrible.
+[1242.47s - 1245.89s] | SPEAKER_17   | Et évidemment, vous vous doutez bien qu'ici, c'est un véritable choc.
+[1245.89s - 1249.13s] | SPEAKER_17   | Tout le monde est absolument bouleversé par cette histoire.
+[1250.33s - 1256.59s] | SPEAKER_17   | On se demande pourquoi faire une telle horreur, causer un tel drame.
+[1256.83s - 1260.95s] | SPEAKER_17   | C'est une histoire qui est en développement ici au Canada et à Montréal.
+[1261.90s - 1264.58s] | SPEAKER_02   | Merci Catherine. Catherine François en direct de Montréal.
+[1264.96s - 1269.76s] | SPEAKER_02   | Plus d'informations bien entendu sur nos réseaux sociaux et sur le site internet de TV5MONDE.
+[1269.76s - 1275.36s] | SPEAKER_02   | Sur ce drame qui secoue le Canada, 12 blessés, 8 transportés à l'hôpital.
+[1275.98s - 1282.48s] | SPEAKER_02   | Lebron James, maintenant, peut-il encore détrôner Michael Jordan ?
+[1282.48s - 1285.68s] | SPEAKER_02   | Ce qu'on sait, c'est qu'il vient de battre un record, celui de Karim Abdul-Jabbar.
+[1285.80s - 1287.34s] | SPEAKER_02   | Et c'est Louisa Abrit qui nous raconte cette histoire.
+[1289.04s - 1291.00s] | SPEAKER_13   | Des supporters survoltés.
+[1291.84s - 1293.22s] | SPEAKER_13   | Un compteur suspendu dans le temps.
+[1293.84s - 1297.24s] | SPEAKER_13   | 10 secondes à jouer dans le troisième quart temps face à Oklahoma City.
+[1298.24s - 1301.60s] | SPEAKER_13   | Lebron James, shoot en rupture pour un panier record.
+[1302.52s - 1304.32s] | SPEAKER_13   | Supporters et stars envahissent le terrain.
+[1305.26s - 1311.46s] | SPEAKER_13   | Ça y est, l'étoile des Lakers est devenue le meilleur marqueur de l'histoire de la NBA.
+[1312.74s - 1313.60s] | SPEAKER_06   | Incroyable !
+[1313.60s - 1315.28s] | SPEAKER_16   | C'était vraiment beau.
+[1316.48s - 1319.06s] | SPEAKER_16   | C'est à ça que ressemble l'histoire des Noirs américains.
+[1319.28s - 1322.64s] | SPEAKER_16   | Ouais, on était là, on est venus, on a vu, il a conquis.
+[1322.88s - 1325.28s] | SPEAKER_13   | Vous étiez sûr qu'il allait battre le record ce soir ?
+[1325.28s - 1327.36s] | SPEAKER_16   | C'était sûr et certain qu'il allait réussir.
+[1327.50s - 1330.14s] | SPEAKER_16   | Dès qu'il a quitté Brooklyn, je savais que ça allait arriver.
+[1330.14s - 1334.48s] | SPEAKER_13   | La célébration aura interrompu le match pendant une vingtaine de minutes.
+[1335.34s - 1339.16s] | SPEAKER_13   | Une pause nécessaire pour saluer une passation de pouvoir historique.
+[1340.08s - 1342.04s] | SPEAKER_13   | Le record tenait depuis près de 40 ans.
+[1342.56s - 1346.74s] | SPEAKER_13   | Karim Abdul-Jabbar, l'ancien détenteur, est venu transmettre le flambeau en personne.
+[1347.60s - 1349.56s] | SPEAKER_13   | Pour LeBron James, c'est la consécration.
+[1351.67s - 1359.19s] | SPEAKER_05   | Quand le tir est entré et que la foule a rugi, j'avais l'impression d'être assis au sommet de l'arène.
+[1360.01s - 1362.73s] | SPEAKER_05   | Je ne sais pas si je pourrais ressentir ce sentiment à nouveau,
+[1363.29s - 1365.75s] | SPEAKER_05   | à moins que ce soit comme un tir gagnant en finale.
+[1366.73s - 1370.37s] | SPEAKER_05   | Tout s'est arrêté, ça m'a donné l'opportunité de savourer ce moment
+[1370.37s - 1375.79s] | SPEAKER_05   | et de regarder autour de moi et de voir ma famille, les fans et mes amis.
+[1376.97s - 1378.51s] | SPEAKER_05   | C'était plutôt cool.
+[1378.95s - 1381.97s] | SPEAKER_05   | Je peux probablement compter sur les doigts de mes mains le nombre de fois
+[1381.97s - 1385.05s] | SPEAKER_05   | où j'ai pleuré en 20 ans de joie ou de tristesse.
+[1385.75s - 1387.15s] | SPEAKER_05   | Et là, j'ai un peu pleuré.
+[1387.39s - 1388.81s] | SPEAKER_05   | Je ne peux pas croire ce qui se passe.
+[1389.19s - 1393.84s] | SPEAKER_13   | À 38 ans, le joueur des Lakers a encore de belles années devant lui.
+[1394.62s - 1400.26s] | SPEAKER_13   | Et avec 38 390 points au compteur, la barre des 40 000 n'est plus très lourde.
+[1400.66s - 1404.17s] | SPEAKER_02   | L'économie avec Démet Korkmaz.
+[1404.65s - 1421.56s] | SPEAKER_12   | C'est l'heure du journal de l'éco sur TV5MONDE. Merci d'être avec nous.
+[1422.26s - 1428.40s] | SPEAKER_12   | 2022 aura été l'année de tous les records pour les compagnies pétrolières et de toutes les indécences pour ces militants
+[1428.40s - 1432.66s] | SPEAKER_12   | qui ont déversé tôt ce matin de la peinture sur la façade de Total Energy.
+[1432.66s - 1437.80s] | SPEAKER_12   | Le groupe a engrangé l'année dernière un bénéfice net annuel de 20,5 milliards de dollars.
+[1438.26s - 1440.26s] | SPEAKER_12   | Son précédent record était de 16 milliards.
+[1440.42s - 1443.72s] | SPEAKER_12   | C'est une augmentation de 28% en un an seulement.
+[1444.22s - 1446.78s] | SPEAKER_12   | Des résultats jugés inacceptables pour ces activistes.
+[1447.40s - 1454.10s] | SPEAKER_03   | Notre devoir est aussi de montrer aujourd'hui que c'est inacceptable d'avoir une entreprise qui fait autant de bénéfices,
+[1454.38s - 1456.72s] | SPEAKER_03   | qui fait autant de mal à la planète et qui reste impunie.
+[1457.66s - 1460.06s] | SPEAKER_12   | Les compagnies ont profité pleinement des cours.
+[1460.06s - 1463.96s] | SPEAKER_12   | L'année dernière, la référence de l'or noir, le Brent, a frôlé 140 dollars.
+[1464.14s - 1469.22s] | SPEAKER_12   | Le gaz est monté à 350 euros en août dernier, ce qui est 15 fois son prix habituel.
+[1469.64s - 1474.44s] | SPEAKER_12   | Les bénéfices réalisés par l'ensemble des majors en tout s'élèvent à 200 milliards de dollars.
+[1474.72s - 1478.00s] | SPEAKER_12   | Toute cette manne devient un véritable casse-tête pour les dirigeants
+[1478.00s - 1482.10s] | SPEAKER_12   | lorsque dans le même temps les populations sont confrontées à une crise du coût de la vie.
+[1482.56s - 1487.20s] | SPEAKER_12   | Total Energy par exemple n'a payé aucun impôt sur les sociétés entre 2017 et 2021
+[1487.20s - 1492.70s] | SPEAKER_12   | parce que son activité en France dégage très peu de marge dès lors que sa production se fait hors du territoire.
+[1493.20s - 1501.18s] | SPEAKER_12   | Le groupe verse entre 1,6 et 1,9 milliard d'euros par an au titre des charges et cotisations pour ses 30 000 salariés en France.
+[1501.60s - 1510.46s] | SPEAKER_12   | Si Total ne paye que très peu d'impôts sur les sociétés, en revanche, le groupe perçoit une aide d'État via le crédit d'impôt recherche de l'ordre de 70 millions d'euros annuels.
+[1510.46s - 1517.36s] | SPEAKER_12   | De son côté, Patrick Pouyanné fait valoir que le groupe a versé l'année dernière 30 milliards de dollars à l'échelle mondiale.
+[1517.80s - 1522.92s] | SPEAKER_12   | Cet argent est allé essentiellement dans les pays producteurs en Norvège, au Nigeria ou en Angola.
+[1524.24s - 1528.70s] | SPEAKER_12   | Joe Biden lui aussi juge scandaleux les bénéfices réalisés par les compagnies pétrolières.
+[1528.88s - 1534.44s] | SPEAKER_12   | Lors de son discours sur l'état de la nation, le président américain a plaidé pour une réforme du système fiscal
+[1534.44s - 1537.62s] | SPEAKER_12   | afin d'imposer une taxe minimale sur les milliardaires.
+[1537.62s - 1545.48s] | SPEAKER_12   | Une proposition copieusement huée qui par ailleurs a très peu de chances d'aboutir avec une Chambre des représentants contrôlée par les Républicains.
+[1546.55s - 1549.85s] | SPEAKER_12   | Bruno Le Maire et Robert Abeck étaient eux aussi à Washington.
+[1550.05s - 1553.81s] | SPEAKER_12   | Ils ont rencontré Janet Yellen pour discuter des règles de concurrence.
+[1554.15s - 1559.17s] | SPEAKER_12   | L'Europe demande des garanties afin que son industrie ne soit pas pénalisée par les subventions américaines,
+[1559.47s - 1562.91s] | SPEAKER_12   | en élargissant notamment les soutiens aux composants européens.
+[1563.25s - 1566.93s] | SPEAKER_12   | Les Européens réclament aussi une plus grande transparence sur les aides publiques.
+[1566.93s - 1580.06s] | SPEAKER_07   | « La clause d'équivalence permet à chaque État membre, sur une question très spécifique, d'atteindre le même niveau d'aide publique que celui qui a été adopté par les États-Unis.
+[1580.96s - 1588.02s] | SPEAKER_07   | Cela signifie que vous devez connaître le niveau des aides publiques accordées par les États-Unis, sinon la clause de correspondance ne peut pas fonctionner.
+[1588.70s - 1593.68s] | SPEAKER_07   | C'est là que la transparence est tellement nécessaire. »
+[1594.20s - 1601.64s] | SPEAKER_12   | Américains et Européens ont également convenu de la mise en place d'un canal de communication particulièrement concernant les investissements stratégiques.
+[1602.10s - 1604.64s] | SPEAKER_12   | C'est la fin de ce journal de l'écho. Merci de votre fidélité.

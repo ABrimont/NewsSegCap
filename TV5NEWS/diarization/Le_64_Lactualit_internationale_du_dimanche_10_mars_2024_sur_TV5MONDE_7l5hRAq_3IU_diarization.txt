@@ -1,0 +1,301 @@
+INTERVALLE           | LOCUTEUR     | TEXTE
+----------------------------------------------------------------------------------------------------
+[000.32s - 004.86s] | SPEAKER_07   | Bienvenue dans votre grand rendez-vous d'info le 64 minutes sur TV5MONDE.
+[005.28s - 007.84s] | SPEAKER_07   | Au sommaire, les élections européennes de juin prochain.
+[008.08s - 011.08s] | SPEAKER_07   | En France, premier meeting test pour le camp présidentiel.
+[011.18s - 016.00s] | SPEAKER_07   | Valérie Ayer, tête de liste du parti Renaissance, a réuni ses sympathisants à Lille.
+[016.18s - 019.70s] | SPEAKER_07   | Parviendra-t-elle à créer le sursaut qu'elle appelle de ses voeux ?
+[019.70s - 026.30s] | SPEAKER_07   | Et à contrer la popularité grandissante de Jordan Bardella, tête de liste du Rassemblement National ?
+[026.30s - 028.62s] | SPEAKER_07   | Décryptage dans notre grand angle politique.
+[028.62s - 036.58s] | SPEAKER_07   | Du cinéma également à la une avec la 13e cérémonie des Magritte en Belgique et le triomphe du film d'Alva qui remporte cette récompense.
+[037.06s - 039.94s] | SPEAKER_07   | Et puis le 7e art encore avec l'invité de Patrick Simonin.
+[040.04s - 044.20s] | SPEAKER_07   | Il reçoit aujourd'hui Nicolas Seydoux pour son livre Le cinéma, 50 ans de passion.
+[044.60s - 046.56s] | SPEAKER_07   | Mais d'abord les principaux titres de l'actualité.
+[047.84s - 062.49s] | SPEAKER_07   | Sous le feu des critiques, hier encore des milliers d'Israéliens ont manifesté contre le Premier ministre.
+[062.67s - 064.61s] | SPEAKER_07   | Les Etats-Unis haussent également le ton.
+[064.61s - 071.55s] | SPEAKER_07   | Pour le président américain Joe Biden, Benyamin Netanyahou doit faire plus attention aux vies innocentes perdues à Gaza.
+[072.53s - 079.05s] | SPEAKER_07   | Du jamais vu depuis la fin de la guerre froide, les pays de l'OTAN mobilisent actuellement plus de 90 000 hommes de 32 pays.
+[079.59s - 088.17s] | SPEAKER_07   | Exercice militaire grandeur nature en Europe. Objectif affiché, se préparer à d'éventuels futurs conflits armés, notamment face à la menace russe.
+[088.93s - 094.55s] | SPEAKER_07   | Et puis ces images rares, une équipe de journalistes français a pu entrer clandestinement en Birmanie.
+[094.99s - 101.85s] | SPEAKER_07   | Le pays est en guerre civile depuis 2021, un conflit qui se joue habituellement à huis clos, loin des caméras internationales.
+[102.25s - 105.69s] | SPEAKER_07   | Ce reportage nous plongera au cœur de la rébellion pro-démocratie.
+[106.17s - 107.97s] | SPEAKER_07   | Rendez-vous dans une vingtaine de minutes.
+[108.53s - 115.63s] | SPEAKER_07   | L'espoir d'un couloir maritime pour acheminer l'aide humanitaire dans la bande de Gaza.
+[115.63s - 120.49s] | SPEAKER_07   | Un premier bateau se tient prêt à quitter l'île de Chypre, direction l'enclave palestinienne.
+[120.99s - 123.31s] | SPEAKER_07   | A son bord, près de 200 tonnes de nourriture.
+[123.71s - 129.67s] | SPEAKER_07   | L'ONG Open Arms dit attendre le feu vert des autorités israéliennes après inspection du navire.
+[130.11s - 133.43s] | SPEAKER_07   | Israël qui n'offre aucun répit aux habitants de la bande de Gaza.
+[133.95s - 137.91s] | SPEAKER_07   | A la veille du ramadan, plusieurs dizaines de personnes sont encore mortes sous les bombes.
+[138.39s - 142.19s] | SPEAKER_07   | Une inflexion qui isole le Premier ministre Benyamin Netanyahou.
+[142.19s - 146.45s] | SPEAKER_07   | Même l'allié américain se met à critiquer sa gestion politique de la guerre.
+[146.83s - 148.59s] | SPEAKER_07   | C'est le président Joe Biden qui l'affirme.
+[148.97s - 152.53s] | SPEAKER_07   | Benyamin Netanyahou fait plus de mal que de bien à Israël.
+[152.59s - 153.27s] | SPEAKER_07   | Louisa Abrit.
+[154.96s - 157.46s] | SPEAKER_13   | Benyamin Netanyahou est sous le feu des critiques.
+[158.10s - 163.12s] | SPEAKER_13   | Sa gestion du conflit Israël-Hamas est de plus en plus décriée, même par son principal allié.
+[165.48s - 169.62s] | SPEAKER_01   | Il a le droit de défendre Israël, le droit de continuer à attaquer le Hamas.
+[169.62s - 175.76s] | SPEAKER_01   | Mais il faut qu'ils fassent plus attention aux victimes innocentes perdues à cause des actions entreprises.
+[176.02s - 179.40s] | SPEAKER_01   | À mon avis, il fait plus de mal que de bien à Israël.
+[180.82s - 184.94s] | SPEAKER_13   | Le président américain affirme toutefois ne jamais vouloir abandonner Israël.
+[185.44s - 190.92s] | SPEAKER_13   | Mais cette prise d'opposition aura suffi pour renforcer les critiques des Israéliens à l'égard de leur premier ministre.
+[191.81s - 195.35s] | SPEAKER_13   | Ce samedi à Tel Aviv, des centaines de manifestants réclamaient son départ.
+[195.35s - 200.49s] | SPEAKER_19   | « Il est maintenant en train de se battre contre le monde entier.
+[201.19s - 204.59s] | SPEAKER_12   | Il n'a plus le soutien de Biden, il n'a plus le soutien de la Grande-Bretagne,
+[205.01s - 206.57s] | SPEAKER_12   | il n'a plus non plus le soutien des Français.
+[207.33s - 208.79s] | SPEAKER_12   | Nous avons besoin de changer de gouvernement.
+[209.37s - 213.23s] | SPEAKER_13   | Nous avons besoin du soutien du reste du monde. »
+[213.23s - 215.39s] | SPEAKER_13   | Pendant la manifestation, des heures éclatent.
+[215.61s - 218.71s] | SPEAKER_13   | La police tente de disperser les manifestants à coups de canons à eau.
+[219.49s - 222.81s] | SPEAKER_10   | « Notre principale requête, c'est que notre Premier ministre
+[222.81s - 225.25s] | SPEAKER_10   | prenne ses responsabilités et démissionne.
+[225.35s - 227.97s] | SPEAKER_10   | Il faut qu'il s'en aille. On ne peut plus le supporter.
+[228.55s - 232.69s] | SPEAKER_10   | Les dommages qu'il a causés à Israël ces deux dernières années, c'est impensable.
+[233.63s - 236.61s] | SPEAKER_13   | Ils sont également nombreux à demander un accord sur le cessez-le-feu,
+[236.97s - 239.45s] | SPEAKER_13   | qui permettrait selon eux de la libération des otages.
+[239.89s - 243.41s] | SPEAKER_13   | Le gouvernement, lui, accuse le Hamas d'empêcher la conclusion de cet accord.
+[244.53s - 249.13s] | SPEAKER_19   | Peu avant le début du mois du Ramadan, le Hamas empêche la conclusion d'un accord
+[249.13s - 253.11s] | SPEAKER_19   | et agit à l'encontre de ce qui a été proposé par les médiateurs.
+[253.77s - 259.95s] | SPEAKER_19   | Les dirigeants du Hamas continuent à ne s'occuper que d'une chose, leur survie et les conditions de ceux qu'ils reçoivent.
+[262.01s - 266.09s] | SPEAKER_13   | Et le gouvernement israélien pourrait bien provoquer la colère d'un autre groupe.
+[266.59s - 273.97s] | SPEAKER_13   | Le renouvellement des visas de 57 humanitaires travaillant à l'acheminement d'aide dans la bande de Gaza reste sans réponse depuis plusieurs jours.
+[274.39s - 279.89s] | SPEAKER_07   | Les recherches s'intensifient dans le sud-est de la France.
+[280.03s - 282.33s] | SPEAKER_07   | Trois corps ont été retrouvés cet après-midi.
+[282.81s - 286.45s] | SPEAKER_07   | Quatre personnes sont toujours portées disparues dans le Gard et en Ardèche.
+[286.93s - 290.11s] | SPEAKER_07   | Ces deux départements ont été frappés par de violentes intempéries.
+[290.57s - 293.59s] | SPEAKER_07   | La plupart des victimes ont été emportées par les inondations.
+[294.05s - 296.47s] | SPEAKER_07   | Reportage de Claire Vérove pour France Télévisions.
+[298.00s - 303.32s] | SPEAKER_05   | Poincée sous un barrage, cette voiture a été emportée par la violence de la crue.
+[304.48s - 306.60s] | SPEAKER_05   | Les pompiers tentent d'accéder à l'habitacle.
+[307.18s - 310.12s] | SPEAKER_05   | Le conducteur d'une soixantaine d'années est toujours porté disparu.
+[312.04s - 316.60s] | SPEAKER_05   | Hier soir vers 19h, il avait tenté de traverser ce pont submersible,
+[317.14s - 320.92s] | SPEAKER_05   | fermé à la circulation, malgré les avertissements des autorités.
+[322.34s - 324.92s] | SPEAKER_00   | Le garde qui était présent lui a fait signe de reculer,
+[325.70s - 327.36s] | SPEAKER_00   | ce qu'il a semblé faire dans un premier temps,
+[327.48s - 330.38s] | SPEAKER_00   | et puis donc il s'est ravisé, il a accéléré.
+[331.22s - 332.92s] | SPEAKER_05   | Le véhicule est emporté par le courant.
+[333.74s - 337.06s] | SPEAKER_05   | Le passager de 42 ans, lui, parvient à s'extraire par le toit
+[337.06s - 338.90s] | SPEAKER_05   | en s'accrochant à des branches.
+[339.54s - 341.44s] | SPEAKER_05   | Pendant deux heures, il reste suspendu.
+[341.78s - 344.76s] | SPEAKER_05   | alors que les secours s'activent dans des eaux agitées.
+[345.71s - 348.33s] | SPEAKER_05   | 4 heures plus tard, à 60 km de la Hadionce,
+[348.75s - 351.69s] | SPEAKER_05   | c'est une famille qui s'est retrouvée piégée par les eaux au milieu de la nuit
+[351.69s - 353.05s] | SPEAKER_05   | en traversant cet autre pont.
+[353.91s - 355.51s] | SPEAKER_05   | La mère de famille a été secourue,
+[356.03s - 359.99s] | SPEAKER_05   | mais le père et ses enfants de 4 et 13 ans sont toujours portés disparus.
+[360.93s - 363.97s] | SPEAKER_24   | C'est terrible, il y en a une quatrième qui a été sauvée.
+[363.97s - 366.93s] | SPEAKER_24   | On peut imaginer que c'est la maman.
+[367.61s - 370.99s] | SPEAKER_24   | On se met à la place de la quatrième personne qui a été sauvée.
+[372.85s - 377.19s] | SPEAKER_05   | Deux drones sont à leur recherche, ainsi qu'une équipe synophile et un hélicoptère.
+[378.80s - 382.28s] | SPEAKER_20   | On essayait de mettre le maximum de ressources pour les récupérer,
+[382.36s - 385.36s] | SPEAKER_20   | mais la nuit a rendu l'action des secours un peu difficile,
+[385.58s - 388.08s] | SPEAKER_20   | malgré le treuillage qui a pu être fait.
+[388.20s - 390.24s] | SPEAKER_20   | Mais là, maintenant, oui, effectivement, il faut qu'on aille assez vite.
+[391.10s - 395.56s] | SPEAKER_05   | Une nuit de crue particulièrement violente dans le Gard avec 176 interventions
+[395.56s - 398.50s] | SPEAKER_05   | et trois accidents distincts qui ont fait si disparu,
+[398.50s - 400.66s] | SPEAKER_05   | la préfecture pointe l'imprudence.
+[401.38s - 405.78s] | SPEAKER_21   | Les premiers éléments laissent à croire que pour chacune de ces affaires, il y a deux points communs.
+[405.90s - 408.58s] | SPEAKER_21   | Le premier, c'est le franchissement d'un pont submersible.
+[408.86s - 413.04s] | SPEAKER_21   | Les gardoises et les gardois savent ce que sont les ponts submersibles, le danger qu'ils peuvent occasionner.
+[413.64s - 421.78s] | SPEAKER_21   | Et le deuxième élément, c'est peut-être un manque de prudence dans un contexte où ces ponts étaient déjà soit sous l'eau, soit en voie de lettre.
+[422.00s - 427.74s] | SPEAKER_05   | Les gendarmes s'apprêtent à sonder la rivière de l'Aiguillon à la recherche de deux femmes de 47 et 50 ans,
+[427.74s - 429.56s] | SPEAKER_05   | emportés dans leur voiture au petit matin.
+[430.16s - 434.14s] | SPEAKER_05   | Dans le même secteur en Ardèche, cette fois, un homme est également porté disparu.
+[435.65s - 438.11s] | SPEAKER_07   | Situation sécuritaire toujours très précaire.
+[438.17s - 442.03s] | SPEAKER_07   | En Haïti, les Etats-Unis annoncent avoir évacué une partie du personnel
+[442.03s - 445.87s] | SPEAKER_07   | de l'ambassade américaine à Port-au-Prince, la capitale haïtienne
+[445.87s - 448.67s] | SPEAKER_07   | qui vit depuis plusieurs jours au rythme des affrontements
+[448.67s - 450.25s] | SPEAKER_07   | entre gangs armés et policiers.
+[450.75s - 454.11s] | SPEAKER_07   | Une insécurité qui menace l'acheminement de l'aide humanitaire.
+[454.25s - 455.69s] | SPEAKER_07   | Explication de Louisa Abrit.
+[455.69s - 462.93s] | SPEAKER_13   | Après une nouvelle soirée d'affrontements, un calme provisoire s'est installé dans les rues de Port-au-Prince.
+[463.79s - 468.15s] | SPEAKER_13   | La capitale haïtienne fait face à une situation humanitaire de plus en plus précaire.
+[469.21s - 471.87s] | SPEAKER_13   | Filienne n'a pas pu dormir depuis plus de 24 heures.
+[472.67s - 478.39s] | SPEAKER_06   | Nous sommes en train de fuir, moi avec mes effets personnels, posés sur la tête.
+[480.70s - 484.50s] | SPEAKER_06   | J'ai été employée plus de 20 ans au service du ministère des Affaires sociales.
+[484.50s - 492.20s] | SPEAKER_06   | J'ai pu construire ma propre maison. Mais maintenant, me voilà à la rue. Je suis en train de fuir sans savoir où aller. C'est un abus.
+[493.84s - 500.38s] | SPEAKER_13   | Hôpitaux attaqués, arrivés de nourriture menacée, infrastructures bloquées. Survivre dans la capitale est un calvaire.
+[501.56s - 508.36s] | SPEAKER_13   | Face aux violences, ils sont des dizaines à avoir investi samedi les locaux d'une administration publique, espérant y trouver refuge.
+[508.36s - 521.20s] | SPEAKER_04   | « Nous n'en pouvons plus. Nous avons perdu tous nos biens, tout ce que nous possédions. Nous perdons nos familles. Nous sommes dans la rue aujourd'hui pour nous réfugier dans d'autres abris plus sûrs. Mais ils ne veulent pas nous y donner accès.
+[522.66s - 535.52s] | SPEAKER_04   | Pourtant, c'est une question de vie ou de mort. Il n'est pas question du public ou du privé concernant les biens de l'État. Parce que ce bâtiment, imaginez si on nous tue tous à Port-au-Prince. Ce bâtiment, il sera utile à quoi ? On fera quoi avec ? »
+[535.52s - 541.60s] | SPEAKER_13   | L'aéroport international est désormais fermé. Le peu d'aide humanitaire fournie à l'île pourrait ne pas arriver.
+[542.34s - 546.54s] | SPEAKER_13   | Pour les ONG présentes sur le terrain, la capitale haïtienne est en état de siège.
+[546.92s - 555.16s] | SPEAKER_07   | Plus de 90 000 hommes mobilisés et pas moins d'un millier de véhicules blindés.
+[555.28s - 561.36s] | SPEAKER_07   | Les pays de l'OTAN mènent actuellement de grandes manœuvres militaires en Europe, du jamais vu depuis la fin de la guerre froide.
+[561.48s - 567.78s] | SPEAKER_07   | Il s'agit en fait d'un exercice grandeur nature, mais avec des objectifs très sérieux, comme nous l'explique Luna Guépadoua.
+[568.08s - 576.21s] | SPEAKER_06   | Après des décennies plutôt discrètes en matière militaire, l'OTAN semble décider à doper ses moyens et à montrer les muscles.
+[577.26s - 584.54s] | SPEAKER_06   | Le 24 janvier dernier, l'Alliance Atlantique lançait ainsi State Fast Defender 24, défenseur inébranlable en français.
+[585.10s - 586.10s] | SPEAKER_06   | Voilà qui donne le ton.
+[586.88s - 592.42s] | SPEAKER_06   | Composé de plusieurs manœuvres multidomaines réalisées entre l'Atlantique Nord et le flanc Est de l'Europe,
+[592.42s - 598.94s] | SPEAKER_06   | Cette phase Defender 24 est le plus important exercice militaire de l'Alliance depuis la fin de la guerre froide.
+[599.36s - 602.30s] | SPEAKER_06   | Et pour le mener à bien, l'OTAN a vu les choses en grand.
+[603.62s - 607.46s] | SPEAKER_06   | L'exercice mobilise en effet 90 000 soldats sur tout le continent.
+[607.78s - 612.22s] | SPEAKER_06   | Sont engagés les 31 pays membres ainsi que la Suède, dernière adhérente.
+[612.72s - 615.92s] | SPEAKER_06   | Les moyens techniques, eux, sont à la hauteur de cette mobilisation.
+[615.92s - 622.32s] | SPEAKER_06   | Au total, 1100 véhicules, plus de 50 navires et 80 avions viennent appuyer les actions militaires.
+[622.32s - 631.56s] | SPEAKER_06   | But de la manœuvre, se préparer à une diversité de conflits aussi large que possible, car s'il s'agit bien d'entraînement, les scénarios, eux, sont toujours vraisemblables.
+[631.96s - 642.48s] | SPEAKER_06   | Exemple, le 4 mars dernier, lors de l'exercice Dragon 24, durant lequel les 4500 soldats participants ont dû traverser la vistule à Corde de Névo en Pologne.
+[642.96s - 650.62s] | SPEAKER_25   | C'est effectivement dans la connaissance mutuelle déjà, entre armées, qui nous permet de connaître déjà quels sont le format de nos unités,
+[650.62s - 652.94s] | SPEAKER_25   | qu'est-ce qu'on peut demander à une autre unité,
+[653.02s - 654.20s] | SPEAKER_25   | typiquement dans le domaine de la cavalerie,
+[654.28s - 656.82s] | SPEAKER_25   | quelle est la puissance de feu des autres engins blindés avec lesquels on est engagé,
+[657.20s - 659.46s] | SPEAKER_25   | quelles sont leurs particularités techniques, qu'est-ce qu'on peut leur demander.
+[660.44s - 661.80s] | SPEAKER_25   | Ensuite, c'est d'apprendre à se connaître,
+[662.12s - 666.84s] | SPEAKER_25   | de savoir dans quels termes on peut s'employer pour se comprendre efficacement et rapidement.
+[667.78s - 670.40s] | SPEAKER_06   | Si l'adversaire de l'OTAN n'était jusqu'ici pas nommé,
+[670.66s - 673.88s] | SPEAKER_06   | il semble que depuis son invasion de l'Ukraine en février 2022,
+[674.30s - 676.62s] | SPEAKER_06   | la Russie inquiète, surtout la Suède,
+[676.94s - 678.94s] | SPEAKER_06   | qui quelques jours avant son adhésion à l'Alliance,
+[678.94s - 684.64s] | SPEAKER_06   | participait à la manœuvre Nordic Response 2024 dans le froid de l'Arctique norvégien cette fois.
+[685.48s - 688.92s] | SPEAKER_23   | En tant que Suédois sur le point d'adhérer à l'OTAN, je me sens bien.
+[689.58s - 695.14s] | SPEAKER_23   | Nous aurons 31 nouveaux partenaires et nous ferons ensemble de la Suède et de l'Europe un endroit plus sûr.
+[695.14s - 698.92s] | SPEAKER_23   | Et la Suède contribuera également à l'OTAN avec ses capacités.
+[699.56s - 706.46s] | SPEAKER_06   | Au-delà d'une meilleure préparation de ses forces sur le terrain, l'OTAN envoie ainsi un message fort à ses adversaires.
+[706.46s - 714.94s] | SPEAKER_06   | Un message d'autant plus essentiel qu'un certain Donald Trump fait planer la menace du retrait américain et donc de l'affaiblissement de l'Alliance.
+[716.46s - 721.20s] | SPEAKER_07   | Jour de vote au Portugal. Le pays a organisé aujourd'hui ses élections législatives.
+[721.36s - 725.74s] | SPEAKER_07   | Alors le pays va-t-il basculer à droite après 8 ans de socialisme ?
+[725.74s - 729.00s] | SPEAKER_07   | Les premières tendances seront dévoilées à 20h, temps universel.
+[729.10s - 733.86s] | SPEAKER_07   | Les résultats officiels seront quant à eux annoncés un peu plus tard dans la soirée.
+[734.48s - 739.28s] | SPEAKER_07   | Autre appel aux urnes en Irlande, cette fois le pays a organisé avant-hier un référendum
+[739.28s - 743.50s] | SPEAKER_07   | visant à moderniser les questions liées aux femmes et à la famille dans la Constitution.
+[744.10s - 748.54s] | SPEAKER_07   | Et c'est le non qui l'a emporté avec un taux de participation d'à peine 50%,
+[748.54s - 752.40s] | SPEAKER_07   | un coup dur symbolique pour les femmes et à rebours d'une classe politique
+[752.40s - 754.80s] | SPEAKER_07   | dont les principaux partis défendaient le oui.
+[755.02s - 755.94s] | SPEAKER_07   | C'est Raphine Charpentier.
+[756.87s - 761.87s] | SPEAKER_11   | Un référendum, deux questions et une seule réponse, non.
+[761.87s - 769.73s] | SPEAKER_11   | Non à l'élargissement de la définition de la famille aux relations durables, des couples en concubinage avec enfants.
+[770.67s - 780.13s] | SPEAKER_11   | Non également à la modification de la référence constitutionnelle selon laquelle les mères doivent assurer en priorité les devoirs domestiques de leur foyer.
+[781.05s - 786.27s] | SPEAKER_11   | Le gouvernement souhaitait moderniser la constitution. Il doit plutôt encaisser l'échec.
+[786.27s - 795.21s] | SPEAKER_18   | « Il est clair que nous nous sommes trompés. Je crois qu'Enda Kenny, l'ancien Premier ministre irlandais, a dit un jour que l'électorat donnait souvent une claque au gouvernement.
+[795.77s - 797.91s] | SPEAKER_18   | Ici, il s'agit de deux claques. »
+[797.91s - 808.83s] | SPEAKER_11   | Deux claques, peut-être même trois. Pour ce double référendum, la participation n'a pas dépassé 50% dans la plupart des 39 circonscriptions d'Irlande.
+[809.25s - 815.11s] | SPEAKER_11   | Les sondages annonçaient initialement la victoire du oui, un oui soutenu par la majorité de la classe politique.
+[815.71s - 818.71s] | SPEAKER_11   | Mais à quelques jours du vote, les cartes ont été rebattues.
+[819.47s - 822.47s] | SPEAKER_11   | Notamment concernant la deuxième question du référendum,
+[822.85s - 825.23s] | SPEAKER_11   | celle qui porte sur le rôle des femmes au sein du foyer.
+[826.17s - 828.77s] | SPEAKER_11   | Le gouvernement proposait d'imputer non plus aux mères,
+[829.21s - 830.89s] | SPEAKER_11   | mais à tous les membres de la famille,
+[831.35s - 833.87s] | SPEAKER_11   | la responsabilité de prendre soin les uns des autres.
+[834.73s - 838.87s] | SPEAKER_11   | Pour les partisans du non, cela revenait à rayer les femmes de la Constitution.
+[839.47s - 842.23s] | SPEAKER_11   | Pour les militants des droits des personnes handicapées,
+[842.23s - 847.63s] | SPEAKER_11   | il ne s'agissait ni plus ni moins que d'une tentative de déresponsabiliser l'Etat.
+[848.79s - 852.57s] | SPEAKER_08   | Les familles ne peuvent pas se contenter de s'occuper des malades à domicile.
+[852.73s - 856.81s] | SPEAKER_08   | Nous avons besoin de soutien. Ces malades ont besoin du soutien du gouvernement.
+[857.15s - 864.43s] | SPEAKER_11   | L'Irlande porte encore l'empreinte de l'église catholique dans ses institutions et dans sa constitution qui date de 1937.
+[864.97s - 871.61s] | SPEAKER_11   | Le pays légalisait en 2015 le mariage pour les couples de même sexe et l'avortement en 2018.
+[872.23s - 879.76s] | SPEAKER_07   | En Côte d'Ivoire, le parti de l'ancien président Laurent Gbagbo a choisi son candidat pour la présidentielle 2025.
+[879.98s - 885.52s] | SPEAKER_07   | Il s'agit de Laurent Gbagbo lui-même, l'ancien dirigeant et pourtant aujourd'hui inéligible.
+[885.66s - 891.96s] | SPEAKER_07   | Laurent Gbagbo est radié des listes électorales depuis sa condamnation dans l'affaire dite de la BCE à eau.
+[892.78s - 895.76s] | SPEAKER_07   | Un nouveau kidnapping d'élèves dans le nord-ouest du Nigeria.
+[896.04s - 900.04s] | SPEAKER_07   | Des hommes armés ont enlevé hier 15 enfants d'une école de l'état de Sokoto.
+[900.04s - 907.02s] | SPEAKER_07   | Un drame qui intervient quelques jours après un autre enlèvement de masse, celui de 280 élèves dans l'état de Kadouna.
+[907.24s - 909.30s] | SPEAKER_07   | Il nous est raconté par Alexandre Malesson.
+[910.55s - 912.97s] | SPEAKER_04   | Une salle de classe vide.
+[913.73s - 917.19s] | SPEAKER_04   | Impossible de savoir où se trouvent de nombreux élèves de cette école.
+[917.77s - 923.13s] | SPEAKER_04   | Ils ont été enlevés ce jeudi par des hommes armés, laissant des parents désemparés.
+[923.76s - 925.48s] | SPEAKER_16   | Les enfants ont également été enlevés.
+[925.68s - 928.50s] | SPEAKER_16   | Nous ne savons pas ce qu'ils vivent dans le repère de leur ravisseur.
+[928.50s - 938.14s] | SPEAKER_16   | Nous implorons le gouvernement de nous aider. Nous n'avons aucune sécurité dans cette communauté, aucun poste de police, aucune présence militaire et aucun groupe de vigilance locale.
+[938.38s - 943.42s] | SPEAKER_16   | Nous sommes responsables de notre propre sécurité, alors quand ils le veulent, ils envahissent la communauté.
+[944.04s - 950.74s] | SPEAKER_04   | Difficile de connaître le nombre d'enfants enlevés, mais le bilan se compte en centaines, jusqu'à 280 selon certains habitants.
+[951.46s - 956.88s] | SPEAKER_04   | Moustapha Aboubakar fait partie des rares élèves à avoir réussi à s'échapper des mains de ces ravisseurs.
+[958.54s - 964.54s] | SPEAKER_24   | Après notre enlèvement et sur notre chemin dans la brousse, j'ai vu un sentier discret et je me suis caché.
+[965.42s - 968.12s] | SPEAKER_24   | Je suis resté là et j'ai dormi parce que j'étais fatigué.
+[969.06s - 974.22s] | SPEAKER_04   | Le gouvernement nigérian se retrouve une nouvelle fois face à une situation presque inextricable.
+[974.72s - 978.79s] | SPEAKER_04   | Comment sauver ses enfants sans renforcer les bandes criminelles ?
+[978.79s - 980.83s] | SPEAKER_02   | « Le gouvernement a deux options.
+[981.19s - 990.13s] | SPEAKER_26   | Une est d'user de la force militaire contre ces bandits et porter secours aux enfants.
+[990.93s - 995.55s] | SPEAKER_02   | La deuxième est de négocier et voir comment ils peuvent obtenir leur libération.
+[997.75s - 1000.25s] | SPEAKER_02   | Le plus sûr à faire, c'est de négocier.
+[1000.63s - 1004.99s] | SPEAKER_02   | Mais la négociation, c'est un gros prix financier. »
+[1004.99s - 1010.79s] | SPEAKER_04   | Au cours des dernières années, des centaines d'enfants et d'étudiants ont été kidnappés dans le nord-ouest et le centre du Nigeria.
+[1011.53s - 1017.29s] | SPEAKER_04   | La plupart ont été relâchés après le versement d'une rançon au bout de plusieurs semaines ou mois de captivité.
+[1017.85s - 1020.23s] | SPEAKER_04   | Le quotidien des habitants en est bouleversé.
+[1021.10s - 1024.70s] | SPEAKER_22   | Depuis le début de ce problème de banditisme, nous passons des nuits blanches.
+[1024.70s - 1029.08s] | SPEAKER_22   | Nous ne pouvons pas nous rendre sur les marchés voisins ni dans notre ferme qui est loin du village.
+[1029.38s - 1032.68s] | SPEAKER_22   | Même dans les fermes proches de la communauté, les bandits nous empêchent d'y aller.
+[1032.68s - 1036.48s] | SPEAKER_22   | Il est très difficile de se procurer de la nourriture sans même parler de la vente.
+[1036.68s - 1040.44s] | SPEAKER_22   | Cette année est la pire jusqu'à présent et nous avons peur. Nous ne savons pas quoi faire.
+[1041.46s - 1051.78s] | SPEAKER_04   | Entre juillet 2022 et juin 2023, selon une société nigériane de conseil, 3620 personnes ont été kidnappées lors de 582 attaques au Nigeria.
+[1054.12s - 1060.94s] | SPEAKER_07   | Et à noter qu'une centaine de femmes et de jeunes filles ont également été kidnappées cette semaine dans la région nigériane du Borno.
+[1060.94s - 1070.78s] | SPEAKER_07   | Il avait 5 millions d'abonnés sur Instagram. Le guide suprême iranien, l'ayatollah Ali Khamenei, a été banni de la plateforme, banni également de Facebook.
+[1071.32s - 1079.18s] | SPEAKER_07   | Décision de Meta, la maison mère de ces deux réseaux sociaux. Le pouvoir iranien dénonce de son côté une violation de la liberté d'expression.
+[1079.96s - 1085.42s] | SPEAKER_07   | Nous partons à présent en Birmanie. Le pays est en guerre civile depuis le coup d'état militaire de 2021.
+[1085.42s - 1091.66s] | SPEAKER_07   | Un conflit très peu couvert par les médias internationaux et pour cause, les journalistes n'ont pas accès au pays.
+[1092.16s - 1095.36s] | SPEAKER_07   | Une équipe de France Télévisions a toutefois réussi à y entrer.
+[1095.92s - 1098.94s] | SPEAKER_07   | Reportage au cœur de la rébellion armée avec Angélique Forger.
+[1099.58s - 1107.93s] | SPEAKER_09   | C'est un pays en guerre dans lequel nous sommes entrés clandestinement.
+[1109.50s - 1114.84s] | SPEAKER_09   | Dans le sud-est de l'Asie, la Birmanie est aujourd'hui fermée aux journalistes étrangers.
+[1114.84s - 1126.61s] | SPEAKER_09   | Pour nous y rendre, nous avons traversé illégalement la frontière, roulé des heures sur des chemins détournés.
+[1129.22s - 1135.60s] | SPEAKER_09   | Un voyage interdit, car depuis trois ans, l'armée au pouvoir y combat sans relâche des civils
+[1135.60s - 1143.06s] | SPEAKER_09   | qui ont rejoint une rébellion armée, alors que nous accompagnons des membres de la résistance.
+[1144.01s - 1147.87s] | SPEAKER_09   | Dans cette ville fantôme, théâtre d'intenses combats depuis plusieurs mois,
+[1147.87s - 1150.51s] | SPEAKER_09   | Notre groupe est pris pour cible.
+[1151.15s - 1155.96s] | SPEAKER_09   | Un sniper ennemi vient de tirer.
+[1156.40s - 1158.12s] | SPEAKER_09   | Attendez ici, je vous couvre.
+[1159.14s - 1161.60s] | SPEAKER_09   | Les rebelles couvrent notre retraite.
+[1165.08s - 1166.24s] | SPEAKER_03   | Vas-y, vas-y vite.
+[1169.72s - 1176.40s] | SPEAKER_09   | Les combats contre l'armée birmane ont lieu quartier par quartier.
+[1177.93s - 1183.95s] | SPEAKER_09   | Une guerre de position.
+[1186.56s - 1188.26s] | SPEAKER_09   | À l'autre bout de la ville,
+[1188.26s - 1196.28s] | SPEAKER_09   | les militaires occupent un point stratégique, une colline depuis laquelle ils visent les rebelles.
+[1196.28s - 1206.30s] | SPEAKER_03   | « Regardez-là, nos ennemis sont juste ici, là sur la colline. C'est là que ces chiens sont
+[1206.30s - 1213.74s] | SPEAKER_03   | positionnés. Ils peuvent nous viser avec leurs snipers. » L'armée au pouvoir, soutenue notamment
+[1213.74s - 1218.14s] | SPEAKER_09   | notamment par la Chine et la Russie, attaquent chaque jour les rebelles.
+[1220.71s - 1221.67s] | SPEAKER_03   | Regardez l'intérieur.
+[1222.43s - 1226.29s] | SPEAKER_09   | Avec l'un de ses drones, elle vient de pulvériser ce petit commerce.
+[1228.19s - 1230.41s] | SPEAKER_03   | On ne peut plus tolérer ce que fait l'armée.
+[1231.37s - 1234.71s] | SPEAKER_03   | Je veux que les gens puissent rentrer chez eux et aient à nouveau une vie normale.
+[1234.71s - 1238.49s] | SPEAKER_03   | Je suis si triste de voir ça.
+[1239.27s - 1242.91s] | SPEAKER_03   | Les propriétaires n'ont même pas eu la possibilité de venir sauver leurs affaires.
+[1244.63s - 1258.66s] | SPEAKER_09   | En Birmanie, la guerre civile dure depuis le coup d'État de 2021 qui a chassé du pouvoir la prix Nobel de la paix Aung San Suu Kyi alors qu'elle venait de remporter les élections.
+[1260.40s - 1270.86s] | SPEAKER_09   | Depuis, des dizaines de milliers de civils se sont alliés à des groupes ethniques armés pour combattre un régime qui a repris le contrôle total du pouvoir par la force.
+[1270.86s - 1277.93s] | SPEAKER_09   | Au nom de la démocratie, ils sont entrés en guerre.
+[1278.15s - 1285.08s] | SPEAKER_09   | Malgré les moyens de l'armée, les rebelles en rouge sur la carte
+[1285.08s - 1289.38s] | SPEAKER_09   | assurent avoir repris ces derniers mois 50% du territoire.
+[1290.52s - 1294.34s] | SPEAKER_09   | Mais la junte conserve les grandes villes et le contrôle du ciel.
+[1297.64s - 1304.74s] | SPEAKER_09   | Leurs avions de combat bombardent chaque jour les territoires contestés
+[1304.74s - 1306.82s] | SPEAKER_09   | et n'épargnent pas les civils.
+[1307.94s - 1316.01s] | SPEAKER_09   | Dans l'est du pays, à 200 kilomètres de la capitale Népido,
+[1316.57s - 1319.57s] | SPEAKER_09   | Nous nous sommes rendus dans une école bombardée le mois dernier.
+[1322.11s - 1323.33s] | SPEAKER_15   | Ils ont tout détruit.
+[1325.10s - 1328.76s] | SPEAKER_09   | Ces deux pères ont perdu leur fils de 12 et 14 ans.
+[1331.95s - 1336.59s] | SPEAKER_14   | Mon fils était un bon garçon, sage, qui travaillait dur.
+[1338.17s - 1339.91s] | SPEAKER_15   | Il avait des rêves pour son avenir.
+[1340.85s - 1343.25s] | SPEAKER_15   | Il aimait l'art, il voulait être chanteur.
+[1345.45s - 1349.17s] | SPEAKER_09   | C'est la première fois qu'ils reviennent dans leur salle de classe.
+[1349.61s - 1354.04s] | SPEAKER_17   | Comment tu te sens, toi ?
+[1354.04s - 1355.02s] | SPEAKER_17   | Je ne me sens pas bien.
+[1358.32s - 1359.82s] | SPEAKER_17   | Je suis exténué et triste.
+[1360.84s - 1363.06s] | SPEAKER_17   | Mais un jour, la jeune ressentira la même peine.
+[1363.40s - 1367.04s] | SPEAKER_17   | Je les déteste, je les hais à un point, vous ne pouvez même pas imaginer.
+[1371.54s - 1375.42s] | SPEAKER_09   | Depuis le coup d'Etat, l'intensité des bombardements est telle
+[1375.42s - 1379.14s] | SPEAKER_09   | que 2 millions de civils ont déjà dû fuir leur domicile
+[1379.14s - 1383.06s] | SPEAKER_09   | pour trouver refuge dans des camps de fortune comme celui-ci.
+[1386.48s - 1388.32s] | SPEAKER_09   | Tu veux boire quelque chose, ma chérie ?
+[1388.32s - 1392.78s] | SPEAKER_09   | Cette famille a tout quitté du jour au lendemain, il y a deux ans,
+[1393.20s - 1395.30s] | SPEAKER_09   | quand son village a été attaqué par l'armée.
+[1399.00s - 1401.08s] | SPEAKER_08   | Voilà où nous faisons la cuisine désormais.
+[1403.32s - 1404.66s] | SPEAKER_08   | Et là, c'est notre chambre.
+[1405.76s - 1409.52s] | SPEAKER_08   | Nos conditions de vie ne sont pas bonnes, mais ce serait une folie de rentrer chez nous.
+[1409.52s - 1414.68s] | SPEAKER_08   | Nous étions victimes de bombardements aériens et des tirs d'artillerie régulièrement.
+[1415.06s - 1415.88s] | SPEAKER_08   | C'était terrifiant.
+[1417.87s - 1421.99s] | SPEAKER_09   | Une guerre totale ? Pour combien de temps encore ?
+[1421.99s - 1426.23s] | SPEAKER_09   | Les rebelles qui assurent gagner du terrain croient en la victoire.
+[1427.03s - 1430.43s] | SPEAKER_09   | Ces derniers mois, ils ont remporté des batailles et capturé des prisonniers.
+[1431.55s - 1435.15s] | SPEAKER_09   | Dans un lieu tenu secret, nous avons été autorisés à en rencontrer.
+[1437.17s - 1440.51s] | SPEAKER_17   | Certains de ces hommes ont été pris alors qu'ils tentaient de s'enfuir.
+[1440.61s - 1441.87s] | SPEAKER_17   | à la nage par une rivière.
+[1442.43s - 1443.91s] | SPEAKER_17   | Ce sont nos camarades qui les ont arrêtés.
+[1445.77s - 1449.09s] | SPEAKER_09   | Devant notre caméra et sous le regard de ces geôliers,
+[1449.97s - 1453.23s] | SPEAKER_09   | ce détenu qui dit avoir été enrôlé de force par l'armée
+[1453.23s - 1457.06s] | SPEAKER_09   | affirme que la jeinte serait aujourd'hui à bout de souffle,
+[1457.74s - 1458.72s] | SPEAKER_09   | qu'elle manque de moyens.
+[1461.78s - 1465.56s] | SPEAKER_14   | Dans la ville que nous occupions, même quand nous étions blessés,
+[1465.94s - 1468.16s] | SPEAKER_14   | nous recevions pas assez d'eau ou de nourriture.
+[1470.74s - 1474.30s] | SPEAKER_14   | Le riz, nous devions le partager en petite ration avec le régiment.
+[1477.58s - 1483.43s] | SPEAKER_09   | D'après certaines estimations, depuis le début de la guerre civile en Birmanie,
+[1483.97s - 1487.75s] | SPEAKER_09   | 50 000 personnes auraient perdu la vie, dont 8 000 civils.
+[1495.40s - 1498.18s] | SPEAKER_07   | Affronté cet après-midi, le pays de Galles, le 15 de France,
+[1498.24s - 1502.90s] | SPEAKER_07   | s'est un peu rassuré en s'imposant face aux Gallois 45 à 24.
+[1503.14s - 1506.04s] | SPEAKER_07   | Prochain match, la semaine prochaine, face aux Anglais.
+[1506.04s - 1511.62s] | SPEAKER_07   | On marque une courte pause sur TV5Monde et on se retrouve dans un instant pour le décryptage de l'actualité politique.

@@ -1,0 +1,343 @@
+INTERVALLE           | LOCUTEUR     | TEXTE
+----------------------------------------------------------------------------------------------------
+[012.62s - 024.92s] | SPEAKER_05   | Soyez les bienvenus dans 64 minutes. Merci d'avoir choisi TV5Monde à la une de l'actualité de violents affrontements en cours en ce moment entre manifestants et policiers à Minneapolis aux Etats-Unis après la mort d'une femme de 37 ans.
+[025.36s - 035.58s] | SPEAKER_05   | Elle a été tuée à bout portant par la police de l'immigration. Donald Trump parle d'un acte de légitime défense. Les responsables politiques locaux, eux, sont vent debout. Ils contestent cette version.
+[036.30s - 040.88s] | SPEAKER_05   | La tension reste vive au lendemain de la saisie d'un pétrolier russe par les Etats-Unis dans l'Atlantique Nord.
+[041.26s - 045.26s] | SPEAKER_05   | Moscou accuse Washington d'accentuer les tensions militaires et politiques.
+[046.20s - 050.32s] | SPEAKER_05   | Quand la politique s'immisce dans la Coupe d'Afrique des Nations, on en parle ce soir,
+[050.80s - 053.94s] | SPEAKER_05   | notamment de l'éviction du sélectionneur de la Tunisie, Samy Trabelsi.
+[053.94s - 058.30s] | SPEAKER_05   | On parlera aussi de la décision du gouvernement gabonais de remercier tout le staff technique.
+[058.78s - 064.44s] | SPEAKER_05   | Vous entendrez l'analyse de Eddy Emel, ex-conseiller à la FIFA et à la Confédération africaine de football.
+[064.44s - 066.74s] | SPEAKER_05   | Ce sera dans la chronique Cannes d'Amal Laoui.
+[067.22s - 071.36s] | SPEAKER_05   | Cap sur Las Vegas dans la page culture de ce journal avec une tendance cette année au CES,
+[071.50s - 073.66s] | SPEAKER_05   | le salon incontournable des nouvelles technologies.
+[074.10s - 078.62s] | SPEAKER_05   | Le rétro gaming fait des émules alors que les jeux vidéo modernes coûtent de plus en plus cher.
+[078.70s - 081.46s] | SPEAKER_05   | Les anciens modèles font un retour en force.
+[082.06s - 087.46s] | SPEAKER_05   | 64 débats, que reste-t-il de François Mitterrand en France et dans le monde ?
+[087.46s - 090.22s] | SPEAKER_05   | Il y a tout juste 30 ans, disparaissait le président français.
+[090.36s - 092.70s] | SPEAKER_05   | Après 14 années passées au pouvoir.
+[092.70s - 104.27s] | SPEAKER_05   | Mais avant la fin du calvaire pour Laurent Vinatier, le chercheur français a été libéré par la Russie en échange d'un basketteur russe détenu en France.
+[104.79s - 107.79s] | SPEAKER_05   | Il était emprisonné depuis un an et demi. Les précisions de Mévalo.
+[111.00s - 119.06s] | SPEAKER_18   | En vertu du décret du président de la Fédération de Russie daté d'aujourd'hui, vous êtes remis en liberté. Ce décret prend effet immédiatement.
+[119.06s - 124.06s] | SPEAKER_07   | Le français ne montre aucune émotion.
+[125.12s - 128.54s] | SPEAKER_19   | Les images du FSB le montrent ensuite sortant d'un centre de détention,
+[129.82s - 133.78s] | SPEAKER_19   | puis à l'arrière d'une voiture, toujours escortée par des hommes aux visages floutés.
+[134.74s - 137.04s] | SPEAKER_19   | Laurent Vinatier apparaît au pied d'un petit avion.
+[138.20s - 139.98s] | SPEAKER_19   | Daniel Kasatkine en sort.
+[140.76s - 144.50s] | SPEAKER_19   | Le basketteur professionnel russe avait été arrêté en France en juin 2025
+[144.50s - 146.76s] | SPEAKER_19   | à la demande de la justice américaine.
+[147.30s - 152.12s] | SPEAKER_19   | Il est la monnaie d'échange à la libération du chercheur français détenu en Russie depuis un an et demi.
+[153.17s - 159.65s] | SPEAKER_19   | Juin 2024, Laurent Vinati est attabli en terrasse d'un café du centre de Moscou lorsque son interpellation a lieu.
+[160.57s - 168.23s] | SPEAKER_19   | Emmené au comité d'enquête russe, Laurent Vinati est soupçonné d'avoir collecté illégalement des informations sur les activités militaires de la Russie.
+[169.11s - 175.23s] | SPEAKER_19   | Chercheur, spécialiste de l'espace post-soviétique, il travaille alors depuis 10 ans pour le Centre pour le dialogue humanitaire,
+[175.23s - 179.71s] | SPEAKER_19   | humanitaire, une ONG suisse, comme conseiller pour la Russie et l'Eurasie.
+[180.21s - 184.43s] | SPEAKER_19   | Mais la justice russe l'accuse de s'être rendu à plusieurs reprises en Russie, sans
+[184.43s - 188.81s] | SPEAKER_19   | s'être déclaré aux autorités en tant qu'agent étranger, comme exigé de la part
+[188.81s - 193.47s] | SPEAKER_19   | de toute personne participant à des activités politiques ou à la collecte d'informations
+[193.47s - 196.13s] | SPEAKER_19   | militaires et bénéficiant d'un soutien étranger.
+[196.55s - 199.27s] | SPEAKER_19   | Il plaide coupable et présente même des excuses.
+[199.81s - 202.41s] | SPEAKER_19   | En vain, il est condamné à trois ans de détention.
+[203.27s - 206.99s] | SPEAKER_19   | En août dernier, il comparaît cette fois dans le cadre d'une affaire pour espionnage,
+[207.51s - 209.83s] | SPEAKER_19   | un crime passible de 20 ans de prison en Russie.
+[210.55s - 211.55s] | SPEAKER_19   | Une audience à huis clos.
+[212.55s - 217.49s] | SPEAKER_19   | Interrogé par un journaliste de TF1 sur le sort du chercheur français lors de sa conférence de presse annuelle,
+[217.95s - 222.39s] | SPEAKER_19   | au mois de décembre, Vladimir Poutine avait assuré ne rien savoir de cette affaire.
+[222.87s - 224.63s] | SPEAKER_10   | Je vous promets que je vais me renseigner.
+[224.63s - 228.27s] | SPEAKER_10   | Et s'il y a la moindre chance de résoudre cette question de manière positive,
+[228.43s - 231.25s] | SPEAKER_10   | si la loi russe le permet, nous ferons tout notre possible.
+[232.21s - 236.19s] | SPEAKER_19   | Le Kremlin avait déclaré quelques jours plus tard avoir fait une proposition à la France.
+[236.87s - 239.95s] | SPEAKER_19   | Laurent Vinatier, de retour, se réjouit Emmanuel Macron.
+[242.44s - 244.44s] | SPEAKER_05   | Colère et indignation aux États-Unis.
+[244.56s - 247.44s] | SPEAKER_05   | Regardez ces images, ça se déroule quasiment en ce moment.
+[247.90s - 252.18s] | SPEAKER_05   | Des affrontements entre policiers et manifestants à Minneapolis, dans le Minnesota,
+[252.18s - 254.44s] | SPEAKER_05   | après la mort d'une femme de 37 ans.
+[254.92s - 259.52s] | SPEAKER_05   | Elle était dans sa voiture alors que la police de l'immigration menait une de ses opérations controversées.
+[259.52s - 264.34s] | SPEAKER_05   | Un agent lui a tiré à bout portant le récit de Grégory Fontana.
+[265.16s - 271.94s] | SPEAKER_09   | Un quartier résidentiel d'ordinaire paisible où la police de l'immigration a décidé d'y mener une opération d'emmerde.
+[274.80s - 279.00s] | SPEAKER_09   | Sous le regard d'habitants complètement sidérés.
+[279.12s - 284.70s] | SPEAKER_15   | Oh mon Dieu, c'est quoi ce bordel ? C'est quoi ce bordel ? Et qu'est-ce que vous avez foutu ?
+[284.70s - 290.44s] | SPEAKER_09   | À bord de la voiture, une mère de famille de 37 ans abattue par l'un des agents fédéraux.
+[290.44s - 301.30s] | SPEAKER_09   | La colère éclate et l'administration Trump multiplie les interventions médiatiques pour défendre sa version des faits.
+[303.20s - 305.74s] | SPEAKER_16   | Il s'agissait d'un acte de terrorisme intérieur.
+[306.22s - 307.90s] | SPEAKER_16   | Nos agents étaient en mission de contrôle.
+[308.38s - 311.66s] | SPEAKER_16   | Alors qu'ils tentaient de dégager leurs véhicules, une femme les a attaqués,
+[311.98s - 315.26s] | SPEAKER_16   | ainsi que les personnes présentes et a tenté de les renverser avec sa voiture.
+[315.72s - 320.82s] | SPEAKER_09   | Version contredite par plusieurs témoins qui, dans les médias américains, accusent même la police de l'immigration
+[320.82s - 326.48s] | SPEAKER_09   | d'avoir empêché un médecin de porter les premiers secours et d'avoir entravé l'arrivée d'une ambulance
+[326.48s - 330.34s] | SPEAKER_09   | avant que le corps de la victime ne soit transporté au bout de là.
+[330.62s - 336.56s] | SPEAKER_09   | Les élus locaux s'en prennent à l'administration de Trump et ses méthodes dont il fallait redouter les conséquences.
+[336.64s - 342.26s] | SPEAKER_13   | Ils essaient de présenter cela comme un acte de légitime défense.
+[343.55s - 348.57s] | SPEAKER_13   | Ayant vu la vidéo de moi-même, je veux le dire directement à tout le monde, c'est n'importe quoi.
+[349.39s - 353.33s] | SPEAKER_13   | Foutez le camp de Minneapolis. Nous ne voulons pas de vous ici.
+[353.89s - 360.15s] | SPEAKER_09   | Le conseil municipal de Minneapolis demande à une large majorité l'arrestation du policier qui a ouvert le feu.
+[360.31s - 365.47s] | SPEAKER_09   | Pendant ce temps, des centaines de personnes rendaient hommage à la victime sur les lieux du drame.
+[366.19s - 374.97s] | SPEAKER_09   | C'est difficile pour beaucoup de gens. Ils ont peur et ne savent pas s'ils vont pouvoir aller travailler et rentrer chez eux sans être arrêtés.
+[374.97s - 382.41s] | SPEAKER_09   | C'est le cinquième décès de ce type depuis le lancement par Donald Trump de ses opérations de lutte contre l'immigration.
+[384.58s - 387.36s] | SPEAKER_05   | Un début d'année très compliqué entre Washington et Moscou.
+[387.56s - 391.76s] | SPEAKER_05   | La Russie accuse aujourd'hui les États-Unis d'accentuer les tensions militaires et politiques.
+[391.76s - 395.10s] | SPEAKER_05   | Et ce, après la saisie d'un de ses pétroliers dans l'Atlantique Nord.
+[395.52s - 396.90s] | SPEAKER_05   | Le récit de Grégory Fontana.
+[397.56s - 400.46s] | SPEAKER_09   | C'est l'épilogue d'une traque qui aura duré plusieurs semaines.
+[400.62s - 406.16s] | SPEAKER_09   | Une course-poursuite à travers les océans pour intercepter ce pétrolier fantôme accusé par Washington
+[406.16s - 408.82s] | SPEAKER_09   | de faire partie d'une flotte clandestine.
+[409.46s - 411.64s] | SPEAKER_09   | Il était sous sanction américaine depuis deux ans.
+[412.04s - 414.92s] | SPEAKER_00   | Le navire a été arraisonné dans l'Atlantique Nord
+[414.92s - 418.28s] | SPEAKER_00   | en vertu d'un mandat délivré par un tribunal fédéral américain.
+[418.70s - 421.36s] | SPEAKER_00   | Il s'agissait d'un navire de la flotte parallèle vénézuélienne
+[421.36s - 423.10s] | SPEAKER_00   | transportant du pétrole sous sanction.
+[423.62s - 427.06s] | SPEAKER_00   | Les États-Unis d'Amérique, sous cette présidence, ne tolèreront pas cela.
+[427.82s - 431.40s] | SPEAKER_09   | Un navire fantôme au parcours tout aussi énigmatique.
+[431.58s - 433.86s] | SPEAKER_09   | Parti d'Iran, il est passé par le Venezuela
+[433.86s - 438.40s] | SPEAKER_09   | où une première tentative de saisie par Washington a dû être avortée.
+[439.08s - 444.62s] | SPEAKER_09   | Il disparaît alors des radars, puis réapparaît en Atlantique Nord où il fait route vers la Russie.
+[445.20s - 451.36s] | SPEAKER_09   | Entre temps, il ne s'appelle plus le Bela-1, mais le Marinera, et il est passé sous pavillon russe.
+[451.48s - 457.54s] | SPEAKER_09   | Selon la presse américaine, le pétrolier était escorté par plusieurs bâtiments de la marine russe, dont un sous-marin.
+[458.14s - 462.58s] | SPEAKER_09   | Il a été intercepté juste avant son entrée dans l'espace maritime russe.
+[463.12s - 467.72s] | SPEAKER_09   | Moscou condamne, demande la libération immédiate de l'équipage russe.
+[468.38s - 472.58s] | SPEAKER_09   | Pour cet expert militaire russe, nul doute qu'un nouveau pas vient d'être franchi
+[472.58s - 475.00s] | SPEAKER_09   | dans les tensions entre les États-Unis et la Russie.
+[475.00s - 478.92s] | SPEAKER_13   | Je crois qu'il s'agit d'un acte de piraterie, de piraterie d'État.
+[479.58s - 482.92s] | SPEAKER_13   | Ce sont des navires, des gardes-côtes américains qui suivaient le marinera.
+[484.30s - 486.00s] | SPEAKER_13   | Et où se trouvaient les côtes américaines ?
+[486.00s - 488.20s] | SPEAKER_13   | à des milliers de miles nautiques.
+[489.06s - 491.92s] | SPEAKER_13   | Ils ont suivi le pétrolier pendant plus de deux semaines.
+[492.46s - 494.66s] | SPEAKER_13   | Je pense que cela a ouvert la boîte de Pandore.
+[496.90s - 500.72s] | SPEAKER_09   | Pour mener à bien cette opération, Washington a mobilisé d'énormes moyens
+[500.72s - 502.84s] | SPEAKER_09   | pour ne pas perdre la trace du navire,
+[503.46s - 506.02s] | SPEAKER_09   | utilisant notamment des bases aériennes britanniques
+[506.02s - 508.20s] | SPEAKER_09   | pour y faire décoller des avions de surveillance.
+[508.82s - 512.76s] | SPEAKER_09   | Aucune information n'a filtré concernant la nature exacte
+[512.76s - 515.08s] | SPEAKER_09   | de la cargaison que transporte le navire.
+[516.82s - 523.78s] | SPEAKER_05   | Après l'invasion russe de l'Ukraine, l'Union européenne s'était engagée à interdire totalement le gaz naturel liquéfié d'ici 2027.
+[523.90s - 530.22s] | SPEAKER_05   | Gaz liquéfié russe, mais des données publiées aujourd'hui par une organisation non gouvernementale montrent une toute autre réalité.
+[530.48s - 533.46s] | SPEAKER_05   | On en parle avec Hugo Barbieux, chiffre à l'appui dans 64 Échos.
+[538.77s - 539.43s] | SPEAKER_05   | Bonsoir Hugo.
+[539.77s - 540.07s] | SPEAKER_05   | Bonsoir.
+[540.07s - 545.75s] | SPEAKER_05   | Le terme de manne financière pour la Russie n'est pas exagéré quand on parle de GNL, gaz naturel liquéfié.
+[546.01s - 547.61s] | SPEAKER_06   | Non, effectivement Mohamed.
+[547.61s - 555.33s] | SPEAKER_06   | L'ONG allemande Urgevald a fait les comptes et en 2025, les Européens ont acheté 15 millions de tonnes de gaz naturel liquéfié à la Russie.
+[555.87s - 560.33s] | SPEAKER_06   | Le Kremlin a ainsi engrangé 7,2 milliards d'euros l'année dernière.
+[560.51s - 564.09s] | SPEAKER_06   | Et ce qu'on retient surtout, c'est que l'Europe est toujours très dépendante du gaz russe.
+[564.21s - 569.27s] | SPEAKER_06   | Eh bien oui, l'année dernière, justement, l'Union européenne a importé plus de gaz naturel liquéfié.
+[569.27s - 578.61s] | SPEAKER_06   | Ses importations russes passent de 75,4% en 2024 à 76,1% en 2025.
+[578.97s - 583.15s] | SPEAKER_06   | Et ce gaz vient principalement de Sibérie, de la péninsule du Yamal très exactement.
+[583.91s - 588.03s] | SPEAKER_06   | Il est d'abord extrait dans ses usines puis refroidi à très basse température.
+[588.27s - 591.69s] | SPEAKER_06   | Il devient alors liquide et transportable par bateau.
+[591.85s - 595.83s] | SPEAKER_06   | C'est donc par la mer que le gaz est très largement acheminé en Europe
+[595.83s - 599.19s] | SPEAKER_06   | depuis que les gazoducs ont été quasiment fermés avec la guerre en Ukraine.
+[599.27s - 603.23s] | SPEAKER_06   | Et c'est un commerce juteux et florissant pour un très petit nombre d'acteurs.
+[603.57s - 607.41s] | SPEAKER_06   | Oui Mohamed, car pour acheminer ce gaz liquéfié depuis la Sibérie,
+[607.67s - 611.53s] | SPEAKER_06   | en hiver notamment, il faut traverser la banquise avec des métaniers brise-glace.
+[611.77s - 613.61s] | SPEAKER_06   | Et c'est un domaine que peu d'entreprises maîtrisent.
+[614.11s - 618.41s] | SPEAKER_06   | Seulement 14 métaniers de ce type font la liaison avec les usines du Yamal
+[618.41s - 620.57s] | SPEAKER_06   | et 11 d'entre eux sont européens.
+[621.01s - 625.67s] | SPEAKER_06   | Deux compagnies maritimes en Europe se partagent ainsi l'essentiel des importations de GNL.
+[625.67s - 630.79s] | SPEAKER_06   | Il y a d'un côté la britannique Seapeak et de l'autre une compagnie grecque, Dinagas.
+[631.35s - 637.79s] | SPEAKER_06   | À elles deux, elles ont transporté près de trois quarts du gaz naturel liquéfié importé en Europe depuis la Russie.
+[638.76s - 643.50s] | SPEAKER_06   | Et ce malgré un accord européen qui prévoit d'interdire le gaz russe d'ici un an ?
+[643.50s - 650.04s] | SPEAKER_06   | Les cargaisons de GNL d'origine russe seront interdites en Europe à partir du 1er janvier 2027.
+[650.48s - 654.34s] | SPEAKER_06   | Les entreprises qui enfreindront l'interdiction s'exposeront à de lourdes sanctions.
+[654.34s - 659.60s] | SPEAKER_06   | Ce sera donc la fin de 57 ans de relations énergétiques entre l'Union européenne et Moscou.
+[659.80s - 661.46s] | SPEAKER_05   | Merci beaucoup pour ce point complégo.
+[661.56s - 665.44s] | SPEAKER_05   | On verra si d'ici 2027 ou ces prochains mois, il y a du changement en la matière.
+[666.88s - 669.54s] | SPEAKER_05   | C'est plutôt rare, disons-le par les temps qui courent,
+[669.64s - 673.76s] | SPEAKER_05   | une amorce de désescalade se dessine entre les États-Unis et la Colombie.
+[674.20s - 677.82s] | SPEAKER_05   | Après avoir menacé de s'en prendre au dirigeant colombien Gustavo Petro,
+[677.98s - 680.68s] | SPEAKER_05   | Donald Trump l'invite finalement à la Maison-Blanche.
+[681.04s - 682.74s] | SPEAKER_05   | La suite nous est racontée par Pascal Achar.
+[684.50s - 691.06s] | SPEAKER_02   | De Medellín jusqu'à Cucuta, près de la frontière avec le Venezuela.
+[691.80s - 695.82s] | SPEAKER_02   | Les Colombiens ont répondu en masse à l'appel de leur président.
+[696.42s - 699.68s] | SPEAKER_19   | La Colombie marche pour établir un précédent politique.
+[699.68s - 707.46s] | SPEAKER_19   | Nous n'avons besoin ni en Colombie ni en Amérique latine d'aucune intervention des Etats-Unis pour la transformation et la liberté qu'on nous vend.
+[708.56s - 711.64s] | SPEAKER_03   | Il arrive un moment où l'on sent qu'on touche à la fibre de la patrie.
+[711.64s - 714.72s] | SPEAKER_03   | Ce qui se passe avec les Etats-Unis est inconcevable.
+[715.38s - 721.64s] | SPEAKER_03   | De toute ma vie, je n'ai jamais vu autant d'insultes d'un président des Etats-Unis à l'égard d'un président de la Colombie.
+[723.34s - 730.58s] | SPEAKER_02   | Point levé aussi dans la capitale colombienne, autour du président qui débute son discours par un coup de théâtre.
+[731.96s - 736.50s] | SPEAKER_13   | Aujourd'hui, nous nous sommes parlé au téléphone pour la première fois depuis qu'il est devenu président.
+[736.50s - 749.75s] | SPEAKER_02   | Après des mois de joutes verbales par médias interposés qui sont allés crescendo suite à l'intervention militaire américaine chez le voisin vénézuélien, un contact direct semble maintenant rétabli.
+[750.39s - 756.05s] | SPEAKER_02   | Il y a quelques jours à peine, Donald Trump avertissait son homologue colombien de faire gaffe à ses fesses.
+[756.55s - 763.75s] | SPEAKER_02   | Le voici aujourd'hui visiblement satisfait de renouer le dialogue, a-t-il indiqué via son réseau Truth Social.
+[764.49s - 768.35s] | SPEAKER_10   | C'était un grand honneur de parler avec le président de la Colombie, Gustavo Petro,
+[768.51s - 772.79s] | SPEAKER_10   | qui a appelé pour expliquer la situation des drogues et d'autres désaccords que nous avons eus.
+[773.33s - 778.01s] | SPEAKER_10   | J'ai apprécié son appel et son ton et j'ai hâte de le rencontrer dans un avenir proche.
+[778.67s - 783.97s] | SPEAKER_02   | Le président colombien de gauche, qui accuse les États-Unis d'avoir enlevé le président vénézuélien,
+[783.97s - 787.55s] | SPEAKER_02   | a déclaré qu'il prévoyait de se rendre à la Maison-Blanche.
+[788.15s - 792.55s] | SPEAKER_02   | Gustavo Petro, qui a également informé s'être entretenu il y a deux jours
+[792.55s - 796.93s] | SPEAKER_02   | avec la présidente vénézuélienne par intérim, Delcy Rodríguez,
+[797.41s - 799.31s] | SPEAKER_02   | et l'avoir invitée en Colombie.
+[802.34s - 804.56s] | SPEAKER_05   | 12e jour de contestation en Iran.
+[805.06s - 807.06s] | SPEAKER_05   | Sur ces images publiées sur les réseaux sociaux,
+[807.18s - 810.38s] | SPEAKER_05   | on voit des manifestants scander des slogans hostiles au pouvoir.
+[810.38s - 813.28s] | SPEAKER_05   | Cela se passe à Abolnour, dans le nord-est du pays.
+[813.80s - 816.08s] | SPEAKER_05   | Certains rassemblements sont marqués par des violences
+[816.08s - 818.82s] | SPEAKER_05   | qui auraient coûté la vie à 45 manifestants,
+[818.82s - 823.20s] | SPEAKER_05   | Selon une ONG basée en Norvège et selon les autorités, trois policiers ont été tués.
+[823.62s - 829.00s] | SPEAKER_05   | Tout cela en dépit des tentatives d'apaisement du président iranien Massoud Pazeshkian.
+[829.76s - 835.94s] | SPEAKER_05   | L'armée libanaise annonce aujourd'hui avoir achevé la première phase du désarmement du Hezbollah dans la partie sud du pays,
+[836.10s - 837.82s] | SPEAKER_05   | c'est-à-dire près de la frontière avec Israël.
+[838.20s - 841.18s] | SPEAKER_05   | On retrouve en direct de Beyrouth notre correspondante Clotilde Bigaud.
+[841.26s - 847.99s] | SPEAKER_05   | Bonsoir Clotilde, où en est-on au juste et que va-t-il se passer désormais ? Qu'est-ce qui est prévu ?
+[847.99s - 853.79s] | SPEAKER_17   | Pour l'instant, l'armée libanaise dit avoir le contrôle opérationnel dans la zone
+[853.79s - 857.79s] | SPEAKER_17   | et d'avoir terminé le démantèlement des infrastructures militaires.
+[858.21s - 860.41s] | SPEAKER_17   | Lorsqu'on parle d'infrastructures militaires du Hezbollah,
+[860.59s - 864.19s] | SPEAKER_17   | ce sont notamment ces caches d'armes construites via des tunnels
+[864.19s - 866.61s] | SPEAKER_17   | dans les montagnes libanaises du sud du pays.
+[867.15s - 870.57s] | SPEAKER_17   | Ensuite, ces armes ont été confisquées par l'armée libanaise.
+[871.17s - 874.13s] | SPEAKER_17   | Il y a aussi une plus forte présence de l'armée dans ces zones
+[874.13s - 880.31s] | SPEAKER_17   | qui avait été délaissée ces dernières années au profit du Hezbollah qui, elle, était très présente dans la zone.
+[880.77s - 885.57s] | SPEAKER_17   | La seconde phase maintenant s'annonce plus complexe parce qu'on parle de zones plus densément peuplées,
+[886.03s - 890.51s] | SPEAKER_17   | plus au nord de la frontière avec Israël, avec des grandes villes, notamment Tyre,
+[890.85s - 893.97s] | SPEAKER_17   | et une population qui est plutôt favorable au Hezbollah.
+[894.33s - 900.49s] | SPEAKER_17   | C'est un véritable test politique pour le gouvernement libanais qui est sous pression des États-Unis tout d'abord,
+[900.49s - 908.59s] | SPEAKER_17   | mais aussi d'Israël, car il faut le rappeler, le Liban est bombardé quotidiennement par ce qu'on appelle les voisins du Sud, Israël.
+[909.03s - 913.17s] | SPEAKER_05   | Merci beaucoup Clotilde, Clotilde Bigou en direct de Beyrouth pour TV5MONDE.
+[913.63s - 919.03s] | SPEAKER_05   | Dans l'actualité également, une décision de l'administration Trump qui fait grand bruit aux États-Unis.
+[919.15s - 927.43s] | SPEAKER_05   | Sophie Goldstein nous a rejoint pour en parler. Bonsoir Sophie, on parle de santé publique, une décision qui ne passe pas inaperçue, en particulier dans les milieux médicaux.
+[928.07s - 929.91s] | SPEAKER_20   | Maa, ça vous dit quelque chose ?
+[929.91s - 932.03s] | SPEAKER_05   | Ça ressemble un peu à un slogan comme MAGA ?
+[932.03s - 936.97s] | SPEAKER_20   | Eh bien tout à fait, c'est le slogan de Robert Kennedy Jr., ardent défenseur de Trump.
+[937.43s - 940.13s] | SPEAKER_20   | Pendant la campagne présidentielle, il allait tout réparer, comme on sait,
+[940.55s - 942.81s] | SPEAKER_20   | et récompenser avec le portefeuille de la santé.
+[943.37s - 948.57s] | SPEAKER_20   | « Make America healthy again », en d'autres termes, « rendez sa santé à l'Amérique ».
+[948.57s - 951.43s] | SPEAKER_05   | Alors concrètement, Sophie, quel est son bilan en un an ?
+[951.43s - 954.05s] | SPEAKER_20   | Eh bien le ministre préconise de faire de l'exercice.
+[954.05s - 955.39s] | SPEAKER_20   | Ici, il montre l'exemple.
+[955.39s - 959.85s] | SPEAKER_20   | aux côtés du ministre des Transports à l'aéroport Darlington en Virginie.
+[960.27s - 962.09s] | SPEAKER_20   | Il recommande de manger des protéines.
+[962.25s - 964.89s] | SPEAKER_20   | Il a déclaré la guerre contre l'obésité.
+[965.41s - 969.77s] | SPEAKER_20   | En parallèle, il a fait le ménage au sein de la principale agence sanitaire du pays.
+[970.17s - 973.41s] | SPEAKER_20   | Des dizaines de scientifiques limogés pour avoir échoué, selon lui,
+[973.41s - 976.87s] | SPEAKER_20   | à protéger les Américains contre les maladies infectieuses.
+[977.35s - 981.17s] | SPEAKER_20   | Des centaines de postes supprimés aussi, c'était absolument nécessaire.
+[981.63s - 984.83s] | SPEAKER_20   | Se justifiait-il devant le Sénat américain ?
+[984.83s - 988.79s] | SPEAKER_20   | Voilà pour le portrait rapide de cette ancienne héroïnomane devenue ministre,
+[989.07s - 992.57s] | SPEAKER_20   | malgré les mises en garde de plusieurs membres de la famille Kennedy.
+[992.95s - 995.79s] | SPEAKER_05   | Et sa décision la plus récente, elle concerne les vaccins.
+[996.27s - 999.03s] | SPEAKER_20   | Eh bien, qu'attendre d'un antivax déclaré ?
+[999.03s - 1000.75s] | SPEAKER_20   | Ici, on le voit en 2019.
+[1001.31s - 1006.37s] | SPEAKER_20   | Robert Kennedy Jr. vient d'alléger la liste des vaccins recommandés aux États-Unis.
+[1006.37s - 1013.53s] | SPEAKER_20   | 600 moins que voici, dont la grippe, les hépatites AIB et bien entendu le Covid-19.
+[1013.53s - 1020.95s] | SPEAKER_20   | Bref, à titre de comparaison, 12 vaccins sont obligatoires en France, notamment l'hépatite B et la méningite, entre autres.
+[1021.21s - 1026.85s] | SPEAKER_05   | Et le nouveau calendrier vaccinal américain est entré en vigueur il y a quelques jours, en début janvier, avec de nombreuses réactions.
+[1027.55s - 1030.21s] | SPEAKER_20   | Réactions effarées de pédiatres et de médecins.
+[1030.65s - 1036.75s] | SPEAKER_20   | Ils regrettent que les Américains, confrontés à des désinformations et à des données publiques contradictoires,
+[1036.75s - 1042.99s] | SPEAKER_20   | ne comprennent pas pleinement à quoi ils exposent leurs enfants s'ils suivent les recommandations officielles.
+[1042.99s - 1054.51s] | SPEAKER_07   | écoutez les vaccins ont joué un rôle si important dans l'amélioration de la santé des américains et
+[1054.51s - 1060.27s] | SPEAKER_07   | je crains que nous voyons une résurgence de certaines de ces maladies avec des conséquences
+[1060.27s - 1068.11s] | SPEAKER_07   | dramatiques et ça veut dire quoi concrètement et bien concrètement ça veut dire un regain
+[1068.11s - 1073.15s] | SPEAKER_20   | de mortalité anticipée malheureusement dans les mois et les années à venir aux états unis la
+[1073.15s - 1079.65s] | SPEAKER_20   | La santé de millions d'Américains est entre les mains de dirigeants qui n'ont pas hésité à lier vaccins et autisme.
+[1080.15s - 1082.79s] | SPEAKER_20   | L'Organisation mondiale de la santé, elle, est formelle.
+[1083.17s - 1085.75s] | SPEAKER_20   | Plus d'une trentaine d'études dans plusieurs pays sur 15 ans.
+[1086.25s - 1093.07s] | SPEAKER_20   | Aucun lien de causalité démontré, y compris pour les vaccins contenant des adjuvants comme l'aluminium ou le thio-mersal.
+[1093.57s - 1094.21s] | SPEAKER_20   | Un conservateur.
+[1094.49s - 1099.23s] | SPEAKER_05   | Merci beaucoup Sophie pour ce point complet sur cette question de santé publique aux Etats-Unis.
+[1099.95s - 1105.19s] | SPEAKER_05   | Hier, ces derniers jours, c'est la neige qui a fait la curiosité des Parisiens pour la beauté.
+[1105.37s - 1111.45s] | SPEAKER_05   | Et regardez cette image. Ce matin, c'était autour des tracteurs d'investir le cœur de la capitale au pied de l'Arc de Triomphe.
+[1111.89s - 1115.75s] | SPEAKER_05   | L'image en dilance sur la colère des agriculteurs qui ont manifesté à travers tout le pays.
+[1116.21s - 1118.25s] | SPEAKER_05   | Des blocages sont toujours en cours ce soir.
+[1118.83s - 1122.41s] | SPEAKER_05   | Ils dénoncent l'accord de libre-échange entre l'Union européenne et quatre pays sud-américains.
+[1122.41s - 1125.49s] | SPEAKER_05   | Le fameux Mercosur qui pourrait être signé ces prochaines heures.
+[1125.49s - 1130.95s] | SPEAKER_05   | Il proteste aussi contre la gestion par le gouvernement de l'épizootie de dermatose nodulaire bovine.
+[1131.49s - 1136.91s] | SPEAKER_05   | Le ministère de l'Agriculture reçoit depuis cet après-midi les différents syndicats agricoles.
+[1137.67s - 1143.27s] | SPEAKER_05   | On ouvre à présent notre page football avec sans doute les quarts de finale les plus relevés de l'histoire de la Cannes.
+[1143.59s - 1146.45s] | SPEAKER_05   | Les plus grandes nations du football africain sont en effet au rendez-vous.
+[1146.93s - 1148.89s] | SPEAKER_05   | Maroc 2025, c'est avec Amal Laoui.
+[1154.76s - 1157.28s] | SPEAKER_05   | Bonsoir Amal, c'est Relâche aujourd'hui.
+[1157.28s - 1161.34s] | SPEAKER_05   | Repos pour les joueurs de la Cannes. Le coup d'envoi de ces quarts de finale, c'est demain vendredi ?
+[1161.34s - 1167.76s] | SPEAKER_01   | Oui, premier gros choc. Mali-Sénégal à 16h, temps universel, ce sera à Tangier, suivi du Cameroun qui affronte le Maroc.
+[1168.14s - 1170.62s] | SPEAKER_01   | Pays haute sous pression, ce sera à 19h à Rabat.
+[1171.10s - 1177.48s] | SPEAKER_01   | Et samedi, la suite, l'Algérie de Riyad Mahrez joue contre le Nigeria de Victor Osimène, samedi 16h à Marrakech.
+[1177.82s - 1180.56s] | SPEAKER_01   | Et puis, Égypte-Côte d'Ivoire, ce sera à 19h à Agadir.
+[1180.56s - 1188.14s] | SPEAKER_05   | Alors sur le plan sportif, c'est une très belle compétition cette année à Mâle, mais il y a cette face sombre.
+[1188.64s - 1191.74s] | SPEAKER_05   | Ce soir, on s'intéresse aux liens entre la politique et le football sur le continent.
+[1191.94s - 1200.52s] | SPEAKER_01   | Oui, souvenez-vous, il y a quelques jours après l'élimination du Gabon, le ministre des Sports gabonais a décidé de suspendre son équipe nationale et de dissoudre le SAF technique.
+[1200.96s - 1205.52s] | SPEAKER_01   | Ces liens étroits entre politique et football ne datent pas d'hier, comme nous l'explique Antoine Elpierre.
+[1206.52s - 1210.26s] | SPEAKER_08   | Le Gabon a-t-il encore une équipe nationale ?
+[1210.26s - 1212.70s] | SPEAKER_08   | Non, tout du moins d'après le gouvernement.
+[1213.12s - 1218.10s] | SPEAKER_08   | Le parcours des Panthères, trois défaites en trois matchs et une élimination au premier tour de la Cannes 2025,
+[1218.70s - 1222.22s] | SPEAKER_08   | a été visiblement mal vécu au plus haut sommet de l'État.
+[1222.54s - 1229.14s] | SPEAKER_08   | À tel point que les autorités politiques du pays ont décidé de sanctionner l'équipe technique et les joueurs.
+[1229.14s - 1233.02s] | SPEAKER_14   | Compte tenu de la prestation déshonorante des Panthères,
+[1233.02s - 1250.20s] | SPEAKER_14   | Le gouvernement décide de la dissolution du staff technique, de la suspension de l'équipe nationale jusqu'à nouvel ordre, de la mise à l'écart des joueurs Bruno Ekweli Manga et Thierry-Éric Aubameyang.
+[1250.97s - 1262.11s] | SPEAKER_08   | Une intervention directe du gouvernement gabonais qui rappelle combien le sort des sélections nationales peuvent contrarier les plus hautes sphères du pouvoir et devenir un enjeu politique.
+[1262.11s - 1267.84s] | SPEAKER_08   | 1974, Allemagne, celle de l'Ouest, la RFA.
+[1268.22s - 1275.60s] | SPEAKER_08   | Cette année-là, le Zahir de Joseph-Désiré Mobutu est la première nation d'Afrique subsaharienne à participer à un mondial.
+[1275.98s - 1282.18s] | SPEAKER_08   | Pour celui qui a pris le pouvoir près de 10 ans plus tôt, après un coup d'État, l'histoire qu'il entend écrire commence bien.
+[1282.18s - 1288.88s] | SPEAKER_08   | Les Léopards sont alors champions d'Afrique pour la deuxième fois et il s'en sert de vitrine pour afficher sa réussite.
+[1288.88s - 1294.94s] | SPEAKER_11   | Pour le dictateur Mobutu, d'avoir ses Léopards au Mondial, pour lui, c'est l'extase totale.
+[1295.06s - 1301.92s] | SPEAKER_11   | Enfin, il va pouvoir montrer à son peuple asservi qu'il est un grand dirigeant parce qu'il a une très belle équipe.
+[1302.60s - 1307.20s] | SPEAKER_08   | Problème, à l'époque, les joueurs qui ne touchent pas de salaire fixe sont révoltés.
+[1307.64s - 1311.48s] | SPEAKER_08   | Une fois de plus, les primes qui leur étaient promises ne leur sont pas versées.
+[1312.26s - 1314.68s] | SPEAKER_11   | Les Léopards vont décider de faire la grève du jeu.
+[1314.68s - 1319.60s] | SPEAKER_11   | Le gardien va faire la grève des arrêts et ils vont jouer le plus lentement possible.
+[1319.82s - 1322.90s] | SPEAKER_11   | Ce qui fait qu'ils vont prendre l'une des plus belles tôles de l'histoire mondiale
+[1322.90s - 1325.54s] | SPEAKER_11   | avec un beau 9-0 contre la Yougoslavie.
+[1325.80s - 1329.36s] | SPEAKER_11   | Lorsqu'ils vont rentrer au pays, ils seront victimes d'une répression redoutable
+[1329.36s - 1331.82s] | SPEAKER_11   | de la part de Mobutu et de ses sbires.
+[1332.38s - 1335.88s] | SPEAKER_11   | Si bien qu'il y a Molumba qui finira, après avoir échappé à un meurtre
+[1335.88s - 1339.28s] | SPEAKER_11   | et avoir perdu son fils tué par les hommes de Mobutu,
+[1339.62s - 1343.70s] | SPEAKER_11   | qui finira par s'exiler en Afrique du Sud comme un SDF.
+[1343.70s - 1345.34s] | SPEAKER_11   | mais au moins, il aura sauvé sa peau.
+[1346.55s - 1351.55s] | SPEAKER_08   | En 2000, le retour au pays ne sera pas moins traumatisant pour les éléphants ivoiriens,
+[1351.73s - 1353.73s] | SPEAKER_08   | éliminés dès le premier tour de la Cannes.
+[1354.13s - 1359.39s] | SPEAKER_08   | À ceux qui ont osé le décevoir, Robert Gueye, le poutchiste au pouvoir depuis son coup d'État
+[1359.39s - 1361.73s] | SPEAKER_08   | quelques semaines plus tôt, réserve une surprise.
+[1362.35s - 1366.55s] | SPEAKER_08   | Il fait envoyer les joueurs dans un camp militaire pour leur inculquer la discipline
+[1366.55s - 1368.65s] | SPEAKER_08   | et l'honneur de défendre les couleurs.
+[1368.65s - 1373.85s] | SPEAKER_08   | Une séquence que Gislain Akassou analyse à l'aune de l'actualité gabonaise.
+[1374.11s - 1389.71s] | SPEAKER_12   | On a fait le président Gueye-Robet qui s'occupait de la transaction avec son idée militaire et il a voulu prendre des sanctions contre nous, mais le football, il y a l'ingérence aussi de la politique dans le football que la FIFA ne tolère pas.
+[1389.71s - 1399.65s] | SPEAKER_12   | Je pense que les différents gouvernements doivent plutôt aider au développement du sport pour le bien-être de la jeunesse au lieu de s'ingérer dans certaines décisions.
+[1400.13s - 1411.51s] | SPEAKER_12   | Parce que chaque pays a une fédération avec laquelle elle peut prendre quand même des décisions ou un ministère qui travaille en harmonie avec la fédération pour prendre des décisions adéquates.
+[1412.19s - 1417.09s] | SPEAKER_08   | Les lois de la FIFA sont pourtant claires concernant les associations de football de chaque pays
+[1417.09s - 1423.25s] | SPEAKER_08   | qui doivent diriger leurs affaires en toute indépendance afin d'éviter toute forme d'interférence politique.
+[1424.58s - 1428.04s] | SPEAKER_05   | Voilà, et pour être précis, l'Egypte a participé à une Coupe du Monde en 1934,
+[1428.34s - 1431.66s] | SPEAKER_05   | puis le Maroc en 1970 et donc le Zaire en 1974.
+[1431.90s - 1435.50s] | SPEAKER_05   | Voilà ce que nous signale l'incollable Eddy Hamel qui est notre invité.
+[1435.58s - 1435.96s] | SPEAKER_05   | Bonsoir.
+[1436.20s - 1436.50s] | SPEAKER_05   | Bonsoir.
+[1436.50s - 1441.54s] | SPEAKER_05   | Bienvenue sur TV5, mon journaliste spécialiste du football, ancien conseiller FIFA et CAF,
+[1441.54s - 1444.72s] | SPEAKER_05   | la Fédération africaine de football, et vous publiez ce livre.
+[1445.54s - 1449.84s] | SPEAKER_05   | Il était une fois à la Cannes, 70 ans d'histoire, c'est aux éditions Solar.
+[1450.44s - 1453.44s] | SPEAKER_05   | Eddie Hamel, le football, on le sait, a souvent été politique.
+[1453.54s - 1455.64s] | SPEAKER_05   | On se souvient de l'Argentine en 1970 notamment.
+[1456.00s - 1458.38s] | SPEAKER_05   | Il l'est en particulier aussi sur le continent africain ?
+[1458.38s - 1460.36s] | SPEAKER_04   | Oui, il est partout. Il est partout.
+[1460.76s - 1464.82s] | SPEAKER_04   | La politique s'immisce dans le sport le plus populaire du monde.
+[1464.96s - 1467.86s] | SPEAKER_04   | Vous savez, il y a 35 millions de matchs chaque année.
+[1468.14s - 1470.68s] | SPEAKER_04   | Il est impossible de ne pas faire avec les politiques.
+[1470.68s - 1473.56s] | SPEAKER_04   | Il est impossible de ne pas impliquer les politiques.
+[1473.62s - 1475.74s] | SPEAKER_05   | – Pas que quand ça ne va pas d'ailleurs, il compte que quand ça va bien.
+[1475.80s - 1479.90s] | SPEAKER_04   | – Non mais même quand ça va bien, c'est d'ailleurs surtout quand ça va bien
+[1479.90s - 1482.76s] | SPEAKER_04   | qu'on s'immisce pour se faire voir, pour se faire élire,
+[1483.20s - 1487.56s] | SPEAKER_04   | pour gagner l'estime des populations immenses de partout,
+[1487.98s - 1490.06s] | SPEAKER_04   | sur tous les continents, pas seulement l'Afrique.
+[1490.20s - 1492.94s] | SPEAKER_05   | – Mais ça vous choque quand même ce qui se passe en Tunisie et au Gabon ?
+[1492.94s - 1496.72s] | SPEAKER_04   | – Non du tout, parce que c'est récurrent, c'est du tout, du tout.
+[1496.72s - 1501.54s] | SPEAKER_04   | En revanche, ce n'est pas l'affaire de la FIFA, comme je l'ai entendu ici ou là.
+[1501.84s - 1505.02s] | SPEAKER_04   | La FIFA n'intervient que si la fédération est dissoute.
+[1505.34s - 1509.72s] | SPEAKER_04   | Là, en revanche, c'est arrivé en 2004 en Tunisie.
+[1510.08s - 1510.86s] | SPEAKER_04   | Là, ce n'est pas possible.
+[1511.42s - 1512.48s] | SPEAKER_04   | La FIFA était là.
+[1513.00s - 1515.08s] | SPEAKER_04   | Le gouvernement a dissout la fédération.
+[1515.58s - 1516.48s] | SPEAKER_04   | Donc ça, ça ne marche pas, ça.
+[1516.66s - 1520.16s] | SPEAKER_04   | Parce qu'il y a les statuts de la FIFA, les statuts qui régissent le football.
+[1520.52s - 1521.20s] | SPEAKER_04   | Ce n'est pas possible.
+[1521.52s - 1525.44s] | SPEAKER_01   | Et Diamel, votre bilan de cette canne jusqu'ici, est-ce que vous avez des favoris ?
+[1525.44s - 1526.54s] | SPEAKER_01   | Qui va la gagner ?
+[1526.54s - 1533.80s] | SPEAKER_04   | Alors, je suis très mauvais en pronostics. Néanmoins, ce que j'ai vu après 44 matchs me désole et me rassure en même temps.
+[1533.92s - 1539.96s] | SPEAKER_04   | Alors, me désole parce que la Cannes, en plein hiver, ça, c'est du jamais vu. C'est inacceptable, inacceptable.
+[1540.16s - 1548.54s] | SPEAKER_04   | Ce n'est pas une saison pour pratiquer le football sur le continent africain. Sous la pluie, des trompes d'eau, sous des vents glaciaux.
+[1549.16s - 1550.54s] | SPEAKER_04   | Mais sur le plan sportif ?
+[1550.54s - 1557.86s] | SPEAKER_04   | Sur le plan sportif, oui, il y a des équipes comme le Nigeria qui paraissent extraordinairement intouchables quasiment.
+[1558.24s - 1559.86s] | SPEAKER_04   | C'est la meilleure attaque avec 8 buts.
+[1560.16s - 1562.98s] | SPEAKER_04   | La meilleure défense, c'est l'Algérie avec 1 but.
+[1563.62s - 1566.70s] | SPEAKER_04   | Avec un Zidane, gardien de but, qui a encaissé 0.
+[1566.86s - 1567.76s] | SPEAKER_04   | Et ces deux équipes seront encore.
+[1567.76s - 1568.66s] | SPEAKER_04   | Donc pour moi, c'est le Nigeria.
+[1569.10s - 1575.08s] | SPEAKER_04   | Mais vous savez, quand on arrive au dernier tronçon avec les 8 meilleures équipes qui vont jouer les quarts,
+[1575.08s - 1576.56s] | SPEAKER_04   | ce sont les meilleurs joueurs.
+[1576.90s - 1579.32s] | SPEAKER_04   | Et le football n'est pas pronosticable, malheureusement.
+[1579.32s - 1582.18s] | SPEAKER_05   | – Merci beaucoup Edi Amal, on a cité votre livre, on est vraiment pris par le temps,
+[1582.24s - 1584.84s] | SPEAKER_05   | on aurait aimé vous entendre plus, on vous a déjà entendu et vous reviendrez bien évidemment.
+[1584.96s - 1587.90s] | SPEAKER_05   | Merci Amal pour ces précisions, on se retrouve après une courte pause.

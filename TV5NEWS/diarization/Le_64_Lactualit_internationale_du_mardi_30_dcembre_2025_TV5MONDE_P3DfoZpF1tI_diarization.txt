@@ -1,0 +1,357 @@
+INTERVALLE           | LOCUTEUR     | TEXTE
+----------------------------------------------------------------------------------------------------
+[009.42s - 013.90s] | SPEAKER_09   | Soyez les bienvenus dans 64 minutes. Merci d'avoir choisi TV5 Monde à la une de l'actualité.
+[014.08s - 017.00s] | SPEAKER_09   | Un coup dur pour les négociations de paix entre la Russie et l'Ukraine.
+[017.46s - 022.60s] | SPEAKER_09   | Moscou va durcir sa position après l'attaque présumée contre une résidence de Vladimir Poutine.
+[023.10s - 027.74s] | SPEAKER_09   | Volodymyr Zelensky dénonce un mensonge destiné à préparer un nouvel assaut.
+[028.16s - 031.46s] | SPEAKER_09   | En Iran, troisième jour de contestation des commerçants à Téhéran.
+[031.62s - 033.36s] | SPEAKER_09   | Ils protestent notamment contre la vie chère.
+[033.36s - 038.42s] | SPEAKER_09   | Un mouvement qui s'étend à plusieurs autres villes et universités de la capitale iranienne.
+[038.56s - 042.04s] | SPEAKER_09   | Nous le verrons en direct de Téhéran avec notre correspondance Yavosh Ghazi.
+[042.54s - 046.28s] | SPEAKER_09   | La Coupe d'Afrique des Nations de football avec deux matchs qui se jouent en ce moment même.
+[046.70s - 048.66s] | SPEAKER_09   | Ouganda, Nigeria et Tanzanie-Tunisie.
+[048.76s - 052.62s] | SPEAKER_09   | Hier soir, le Maroc s'est largement qualifié en battant la Zambie 3-0.
+[052.88s - 056.22s] | SPEAKER_09   | Le tableau des huitièmes de finale se précise, nous dira Simon Rodier.
+[056.80s - 061.66s] | SPEAKER_09   | Du cinéma dans la chronique culture de Pascal Bourgault avec le film Une enfance allemande.
+[061.66s - 068.30s] | SPEAKER_09   | Le réalisateur Fatih Akin nous dresse un film qui raconte l'éveil d'un garçon de 12 ans à la fin du Troisième Reich.
+[068.98s - 073.28s] | SPEAKER_09   | 64 débats, actualité, mieux vaut-il en rire ?
+[073.28s - 076.92s] | SPEAKER_09   | Les sites satiriques et les réseaux sociaux parodiques connaissent un franc succès, nous le verrons.
+[077.02s - 080.14s] | SPEAKER_09   | Par exemple, le Gorafi en France, mais aussi au Québec où nous irons.
+[080.22s - 081.28s] | SPEAKER_09   | 64 minutes, c'est parti.
+[086.93s - 092.11s] | SPEAKER_09   | Une résidence de Vladimir Poutine a-t-elle subi une attaque ukrainienne dans la région de Novgorod ?
+[092.11s - 098.43s] | SPEAKER_09   | L'Ukraine pointe l'absence de preuves ce soir et Moscou dénonce un prétexte pour poursuivre la guerre.
+[098.51s - 099.29s] | SPEAKER_09   | Le récit de Loubureau.
+[100.77s - 104.19s] | SPEAKER_13   | Il n'y a pour l'instant aucune image, ni aucune preuve.
+[104.67s - 108.75s] | SPEAKER_13   | Mais à la télévision russe, l'accusation tourne en boucle et prend de l'ampleur.
+[109.13s - 114.63s] | SPEAKER_13   | D'après Moscou, Kiev aurait tenté d'attaquer la résidence personnelle de Vladimir Poutine.
+[114.63s - 121.45s] | SPEAKER_13   | Une allégation relayée par l'ensemble du gouvernement russe, du ministre des Affaires étrangères au conseiller du Kremlin.
+[122.21s - 129.01s] | SPEAKER_16   | « Le régime de Kiev a mené une attaque terroriste impliquant l'utilisation à grande échelle de drones à longue portée.
+[130.71s - 137.41s] | SPEAKER_04   | Une attaque contre la résidence officielle du président russe dans la région de Novgorod. »
+[137.41s - 139.81s] | SPEAKER_13   | Le Kremlin qualifie cette attaque de terroriste.
+[139.81s - 149.67s] | SPEAKER_13   | Il affirme que les 91 drones ukrainiens utilisés dans cette mission auraient tous été interceptés et abattus avant d'atteindre la résidence du président russe.
+[149.67s - 157.91s] | SPEAKER_13   | L'accusation, gravissime, est aussitôt démentie par Vladimir Zelensky, qui quelques heures plus tôt, échangeait avec Donald Trump en Floride.
+[158.88s - 162.62s] | SPEAKER_15   | Encore un mensonge de la Fédération de Russie.
+[164.32s - 166.48s] | SPEAKER_15   | Oui, nous avons eu une rencontre avec Trump hier.
+[168.10s - 175.42s] | SPEAKER_15   | Et il est évident que pour les Russes, s'il n'y a pas de nouveau scandale et que nous faisons des progrès avec les Etats-Unis, c'est un échec.
+[175.42s - 183.20s] | SPEAKER_13   | Pour Kiev, il ne s'agit que d'une énième manipulation, destinée à torpiller les négociations de paix.
+[183.70s - 189.68s] | SPEAKER_13   | Dans la foulée, le Kremlin a d'ailleurs prévenu que sa position dans les tractations en cours serait réexaminée.
+[190.24s - 194.54s] | SPEAKER_13   | De quoi semer le doute, d'autant que Donald Trump, médiateur entre les deux pays,
+[194.92s - 200.44s] | SPEAKER_13   | a réagi en marge de sa rencontre avec Benjamin Netanyahou, donnant du crédit à l'accusation russe.
+[200.44s - 206.20s] | SPEAKER_04   | C'est une chose d'attaquer dans le cadre d'une guerre, c'en est une autre de s'en prendre à son domicile.
+[206.96s - 209.94s] | SPEAKER_04   | Ce n'est pas le moment de faire ce genre de choses et cela ne devrait pas se produire.
+[210.72s - 215.32s] | SPEAKER_04   | J'ai appris cela aujourd'hui de la part du président Poutine et j'étais très en colère sur ce sujet.
+[216.93s - 222.85s] | SPEAKER_13   | Le gouvernement ukrainien a demandé à sa population de se préparer à de nouvelles frappes russes en représailles,
+[223.43s - 227.91s] | SPEAKER_13   | des attaques qui pourraient selon eux cibler des bâtiments officiels dans la capitale Kiev.
+[227.91s - 232.74s] | SPEAKER_09   | L'armée chinoise poursuit sa démonstration de force autour de Taïwan.
+[232.92s - 237.82s] | SPEAKER_09   | Pékin a mené une deuxième journée de manœuvre militaire en simulant un blocus des ports de l'île
+[237.82s - 240.86s] | SPEAKER_09   | qu'elle considère comme une partie intégrante de son territoire.
+[241.28s - 244.94s] | SPEAKER_09   | Le président taïwanais, Lai Xingte, exprime sa plus ferme condamnation.
+[245.40s - 246.64s] | SPEAKER_09   | Les précisions de Sophie Goldstein.
+[249.06s - 253.44s] | SPEAKER_00   | Nouvelle salve de roquettes tirées en direction de Taïwan ce mardi matin.
+[254.04s - 257.18s] | SPEAKER_00   | Pékin poursuit son opération Mission Justice 2025.
+[257.90s - 260.62s] | SPEAKER_00   | Deuxième jour de manœuvres militaires à balles réelles.
+[261.08s - 266.34s] | SPEAKER_00   | Une démonstration de puissance associant destroyers, frégates, avions de combat et bombardiers,
+[266.92s - 271.74s] | SPEAKER_00   | dépêchés dans les eaux au nord et au sud de l'île pour simuler le blocus de Taïwan.
+[272.18s - 276.78s] | SPEAKER_00   | Le pays indépendant est considéré comme sécessionniste par la Chine populaire
+[276.78s - 283.54s] | SPEAKER_00   | qui ne jure que par l'unification et qui menace depuis des années d'en prendre le contrôle de gré ou de force.
+[283.54s - 287.40s] | SPEAKER_16   | 3, 2, 1, tirer !
+[287.40s - 291.94s] | SPEAKER_00   | Sur terre et en mer, les forces taïwanaises sont en alerte.
+[292.26s - 299.38s] | SPEAKER_00   | L'armée chinoise opère, selon l'administration de l'aviation civile, à moins de 12 000 nautiques, une vingtaine de kilomètres des côtes.
+[300.38s - 303.28s] | SPEAKER_17   | Appel au navire 2204 des gardes-côtes chinois.
+[303.78s - 307.86s] | SPEAKER_17   | Changez immédiatement de cap et quittez nos eaux immédiatement.
+[309.13s - 316.71s] | SPEAKER_00   | Lundi déjà, les autorités chinoises affirmaient avoir encerclé l'île, entraînant des protestations de Taipei.
+[317.53s - 323.79s] | SPEAKER_16   | La Chine persiste à user de provocations militaires et de manœuvres pour intimider Taïwan et les pays voisins.
+[325.05s - 328.67s] | SPEAKER_00   | Mais la Chine n'a pas réussi son blocus, affirme Taïwan.
+[329.11s - 332.33s] | SPEAKER_00   | Sur ce marché, les commerçants ne croient pas à une guerre.
+[334.03s - 336.43s] | SPEAKER_02   | Impossible, ce ne sont que des gesticulations.
+[337.07s - 339.91s] | SPEAKER_02   | S'ils attaquaient vraiment Taïwan, ils devraient en payer le prix.
+[341.25s - 345.27s] | SPEAKER_00   | Le contexte récent, c'est une vente d'armes des États-Unis à leur allié.
+[345.27s - 350.29s] | SPEAKER_00   | Et mi-décembre, plus de 11 milliards de dollars, la plus importante en plus de 20 ans.
+[350.77s - 354.49s] | SPEAKER_00   | Pékin mettant d'avant une action de représailles légitime et nécessaire.
+[354.99s - 362.19s] | SPEAKER_00   | Pas inquiet, réagissait de son côté Donald Trump lundi, si Xi Jinping ne donnerait pas, dit-il, l'ordre d'envahir Taïwan.
+[364.02s - 367.30s] | SPEAKER_09   | En Iran, troisième jour de contestation des commerçants à Téhéran.
+[367.30s - 374.12s] | SPEAKER_09   | Ils protestent notamment contre la vie chère, un mouvement qui s'est étendu à plusieurs autres villes et universités ce mardi.
+[374.12s - 383.86s] | SPEAKER_09   | Avec nous en direct de Téhéran, notre correspondant Siavosh Ghazi. Bonsoir Siavosh. Pour commencer, comment s'est passée cette nouvelle journée de contestation ?
+[383.86s - 393.78s] | SPEAKER_03   | La grève dans le bazar de Téhéran a été donc partiellement suivie, un peu peut-être moins que par exemple hier où la grève était très fortement suivie.
+[394.12s - 402.10s] | SPEAKER_03   | En revanche, il y a eu des manifestations dans plusieurs quartiers commerçants de Téhéran et surtout dans plusieurs universités de la capitale iranienne.
+[402.10s - 410.50s] | SPEAKER_03   | des espions qui sont descendus dans la rue dans l'enceinte même des universités en lançant des slogans contre le pouvoir, contre la dictature.
+[410.92s - 418.42s] | SPEAKER_03   | Et puis aussi des manifestations dans plusieurs villes, au moins une dizaine de villes de province, des petites villes, des villes moyennes,
+[418.54s - 425.44s] | SPEAKER_03   | aussi des grandes villes de province où on a vu des manifestations avec toujours le même slogan contre le pouvoir,
+[425.62s - 430.50s] | SPEAKER_03   | ce qui montre la colère de cette partie de la population qui est descendue dans la rue.
+[431.10s - 438.18s] | SPEAKER_03   | Le gouvernement a annoncé que la journée de demain sera un jour férié pour cause de grands francs.
+[438.70s - 444.00s] | SPEAKER_03   | Alors il faut savoir que le week-end en Iran c'est jeudi et vendredi et samedi est déjà un jour férié.
+[444.00s - 450.40s] | SPEAKER_03   | Donc ça veut dire qu'à partir de demain, pendant quatre jours, on sera donc dans un week-end prolongé.
+[450.80s - 455.84s] | SPEAKER_03   | Une manière pour le gouvernement d'essayer de calmer la situation et de reprendre la situation en moins.
+[455.94s - 460.26s] | SPEAKER_09   | Justement à propos des réactions, juste peut-être un mot sur cette déclaration du président Massoud Pazeshkian.
+[460.26s - 464.12s] | SPEAKER_09   | Il appelle à écouter les revendications légitimes, dit-il, de ces commerçants.
+[464.40s - 467.44s] | SPEAKER_09   | À qui s'adresse-t-il, Siavoche ?
+[467.44s - 469.68s] | SPEAKER_03   | – Je pense qu'il s'adresse d'abord à son propre gouvernement,
+[469.80s - 471.92s] | SPEAKER_03   | mais aussi à l'ensemble du pouvoir.
+[472.10s - 477.32s] | SPEAKER_03   | Il a d'ailleurs reçu les représentants des différents métiers du bazar de Téhéran.
+[478.48s - 482.38s] | SPEAKER_03   | Plusieurs décisions ont été prises, notamment la suspension des impôts
+[482.38s - 485.42s] | SPEAKER_03   | et des taxes très importants qui avaient été décidées dans le budget,
+[486.14s - 488.14s] | SPEAKER_03   | donc qui ont été rejetées d'abord par le Parlement
+[488.14s - 491.38s] | SPEAKER_03   | et ensuite le gouvernement s'y est joint.
+[491.90s - 496.58s] | SPEAKER_03   | Autre mesure, le Parlement lui-même a rejeté le projet de budget
+[496.58s - 501.72s] | SPEAKER_03   | qui prévoyait seulement une augmentation de 20% des salaires pour l'année prochaine,
+[502.16s - 505.38s] | SPEAKER_03   | alors que l'inflation dépasse largement les 50%,
+[505.38s - 513.46s] | SPEAKER_03   | donc pour des mesures qui tentent d'apaiser la situation et de calmer l'esprit des manifestants.
+[513.62s - 516.76s] | SPEAKER_09   | Merci beaucoup, Siavosh. Siavosh Ghazi en direct de Téhéran pour TV5.
+[516.76s - 520.44s] | SPEAKER_09   | Nous suivrons évidemment ces prochains jours la situation avec vous.
+[521.24s - 525.78s] | SPEAKER_09   | La Syrie tourne une page de son histoire avec le remplacement de sa monnaie.
+[525.90s - 532.62s] | SPEAKER_09   | Le président de Transition, Ahmad El-Shara, a présenté les nouveaux billets de banque d'une valeur qui va de 10 à 500 livres syriennes.
+[533.08s - 535.82s] | SPEAKER_09   | Ils commenceront à entrer en circulation à partir du 1er janvier.
+[535.94s - 539.86s] | SPEAKER_09   | Après-demain donc, deux zéros vont être supprimés pour juguler l'inflation.
+[540.38s - 545.96s] | SPEAKER_09   | Objectif affiché, faciliter les transactions du quotidien et restaurer la confiance d'une population exsangue.
+[545.96s - 551.88s] | SPEAKER_09   | après plus de 10 ans de guerre civile et de dépréciation monétaire avec nous sur ce plateau,
+[552.04s - 553.24s] | SPEAKER_09   | Slimane Zeguidour, notre éditorialiste.
+[553.28s - 553.88s] | SPEAKER_09   | Bonsoir Slimane.
+[554.06s - 554.36s] | SPEAKER_09   | Bonsoir.
+[554.36s - 556.02s] | SPEAKER_09   | Pour commencer, à quoi ressemblent ces nouveaux billets ?
+[556.02s - 557.96s] | SPEAKER_09   | Qu'est-ce qui disparaît ? Qu'est-ce qui apparaît ?
+[557.96s - 562.28s] | SPEAKER_05   | Alors, tout disparaît parce que les billets d'avant étaient surchargés de détails historiques
+[562.28s - 563.64s] | SPEAKER_05   | qui incarnaient la Syrie.
+[564.04s - 567.84s] | SPEAKER_05   | Aujourd'hui, on a des billets, il y a six billets, qui n'est pas plus simple.
+[567.94s - 569.54s] | SPEAKER_05   | Ça fait penser à des billets de Monopoly.
+[569.96s - 572.46s] | SPEAKER_05   | Ils sont tous à la gloire de l'agriculture syrienne.
+[572.48s - 573.38s] | SPEAKER_05   | Avec des fruits ?
+[573.38s - 583.26s] | SPEAKER_05   | Des fruits, oranges, légumes, mûres, olives, fleurs de coton, roses et olives.
+[583.36s - 584.60s] | SPEAKER_05   | Et puis de blé.
+[584.78s - 585.98s] | SPEAKER_05   | Et puis de blé. Exit les Assad.
+[586.64s - 594.30s] | SPEAKER_05   | Alors, exit Assad, le père et le fils étaient omniprésents sur les billets de banque et d'ailleurs même sur les timbres.
+[594.30s - 595.56s] | SPEAKER_05   | Un an après son départ donc.
+[595.98s - 601.10s] | SPEAKER_05   | Un an après son départ et c'est le billet de 2000 lire, c'est-à-dire c'est le plus fort.
+[601.10s - 603.84s] | SPEAKER_05   | Donc tout cela, c'est fini, c'est de l'histoire ancienne.
+[603.86s - 605.76s] | SPEAKER_05   | Il y a autre chose qui vous a interpellé, Slimane.
+[606.26s - 610.02s] | SPEAKER_05   | Alors ce qui m'a interpellé, c'est que la dictature de Bachar el-Assad
+[610.02s - 612.14s] | SPEAKER_05   | insistait sur le passé préislamique.
+[612.44s - 617.36s] | SPEAKER_05   | Par exemple, l'empereur romain d'origine syrienne qui s'appelait Philippe l'Arabe,
+[617.44s - 620.74s] | SPEAKER_05   | qui a régné de 245 à 249.
+[621.16s - 624.00s] | SPEAKER_05   | Ensuite, il y a la reine Zénobie, reine de Palmyre,
+[624.28s - 627.34s] | SPEAKER_05   | qui avait combattu l'empereur romain Aurélien.
+[627.78s - 629.72s] | SPEAKER_05   | On la voit sur ce billet.
+[629.72s - 639.40s] | SPEAKER_05   | Il y avait aussi Salah al-Din, dit Saladin en français, qui est le héros kurde qui avait vaincu les croisades et libéré Jérusalem en 1187.
+[639.92s - 648.02s] | SPEAKER_05   | Plus, enfin, une des grandes fiertés des Syriens, c'est que cette tablette qu'on voit sur le billet, c'est le plus ancien alphabet jamais découvert.
+[648.14s - 654.74s] | SPEAKER_05   | Il remonte au 15e siècle qui a été découvert par une équipe française en 1929 dans la ville d'Ougarit.
+[654.82s - 656.52s] | SPEAKER_05   | Donc tout cela a disparu.
+[656.52s - 658.24s] | SPEAKER_09   | – Un mot pour finir justement, quel enseignement ?
+[658.24s - 660.16s] | SPEAKER_09   | C'est volontaire de la part du nouveau régime ?
+[660.16s - 662.64s] | SPEAKER_05   | – Certainement volontaire, peut-être même idéologique.
+[663.02s - 667.18s] | SPEAKER_05   | Parce qu'avant, le régime insistait sur le passé pré-islamique,
+[667.50s - 671.26s] | SPEAKER_05   | parce que le passé pré-islamique ignore les chrétiens, les juifs, les drus,
+[671.64s - 675.02s] | SPEAKER_05   | ça donnait un substrat commun à tous les Syriens.
+[675.40s - 679.22s] | SPEAKER_05   | Aujourd'hui, on est seulement dans deux fruits, deux fleurs,
+[679.50s - 683.94s] | SPEAKER_05   | plus des épis de blé et une olive, c'est-à-dire l'agriculture syrienne,
+[683.94s - 690.70s] | SPEAKER_05   | quelque chose de très simple, de très monochrome, et donc le plus neutre possible.
+[690.84s - 694.08s] | SPEAKER_09   | – Merci Slimane pour ce décryptage sur cette nouvelle monnaie syrienne
+[694.08s - 697.38s] | SPEAKER_09   | qui entre en vigueur donc après-demain, 1er janvier 2026.
+[698.22s - 701.56s] | SPEAKER_09   | Donald Trump a obtenu 250 millions de dollars du Congrès
+[701.56s - 704.86s] | SPEAKER_09   | afin de moderniser le théâtre de Washington, le Kennedy Center,
+[705.40s - 707.94s] | SPEAKER_09   | et le Républicain compte bien y mettre sa patte.
+[708.28s - 711.90s] | SPEAKER_09   | Mais un ex-auteur de la série à succès, South Park, a décidé de répliquer
+[711.90s - 714.18s] | SPEAKER_09   | en argant le chef de la Maison Blanche.
+[714.54s - 716.24s] | SPEAKER_09   | La suite nous est racontée par Florent Krebseg.
+[716.70s - 722.22s] | SPEAKER_04   | Le Kennedy Center est une institution de la culture américaine
+[722.22s - 725.22s] | SPEAKER_04   | installée en plein cœur de Washington depuis 1971.
+[726.72s - 731.66s] | SPEAKER_04   | Il contient notamment deux grandes salles de concerts de 2500 places chacune.
+[732.18s - 735.64s] | SPEAKER_04   | Dans ces murs, outre le théâtre, les concerts classiques et les ballets,
+[736.12s - 739.40s] | SPEAKER_04   | sont organisés tous les ans les Kennedy Center Honors,
+[739.58s - 742.58s] | SPEAKER_04   | une soirée pour rendre hommage aux artistes américains ou étrangers
+[742.58s - 745.24s] | SPEAKER_04   | qui ont contribué au rayonnement de la culture.
+[749.45s - 751.93s] | SPEAKER_04   | Ce qui a parfois donné lieu, comme ici en 2015,
+[752.35s - 755.13s] | SPEAKER_04   | à de grands moments comme cette performance d'Aretha Franklin
+[755.13s - 757.71s] | SPEAKER_04   | provoquant les larmes du président Obama.
+[760.68s - 764.84s] | SPEAKER_04   | La semaine dernière, des ouvriers ont rajouté sur la façade de ce bâtiment
+[764.84s - 766.62s] | SPEAKER_04   | un nom associé à Kennedy.
+[767.12s - 769.86s] | SPEAKER_04   | Il faut désormais parler du Trump, Kennedy Center,
+[770.50s - 772.98s] | SPEAKER_04   | une décision qui a provoqué la colère d'élus démocrates,
+[773.10s - 775.60s] | SPEAKER_04   | de la famille Kennedy et de quelques voisins.
+[775.60s - 782.74s] | SPEAKER_08   | C'est un sacrilège. Je suis né à Washington. Je ne vivrai pas ici avec le nom de cet homme sur ce bâtiment.
+[784.74s - 793.22s] | SPEAKER_04   | Désormais, Donald Trump a donc son nom sur le bâtiment et anime lui-même à l'intérieur la soirée des honneurs rendus aux artistes.
+[795.34s - 800.90s] | SPEAKER_04   | Ses proches sont les administrateurs du centre, des administrateurs qui ont décidé ce changement de nom.
+[800.90s - 810.78s] | SPEAKER_07   | J'ai été honoré par le conseil d'administration. C'est un conseil qui est très distingué. Ce sont même les personnes les plus distinguées du pays. Et j'ai été très surpris par cela.
+[811.42s - 819.00s] | SPEAKER_04   | Donald Trump a beau jouer la surprise, cette prise de contrôle d'une institution américaine a provoqué également des remous chez les artistes eux-mêmes.
+[820.18s - 827.20s] | SPEAKER_04   | Certains musiciens comme The Cookers, célèbre formation de jazz, ont annulé leur concert au Trump Kennedy Center.
+[827.20s - 832.56s] | SPEAKER_04   | La compagnie de danse new-yorkaise Doug Varon, une institution, a annulé ses dates en avril.
+[832.88s - 836.86s] | SPEAKER_04   | Et puis il y a cet ancien scénariste de la série animée South Park.
+[838.53s - 843.27s] | SPEAKER_04   | Toby Morton avait anticipé l'arrivée du nom Trump sur le Kennedy Center.
+[843.71s - 848.39s] | SPEAKER_04   | Il a pris l'adresse du site officiel, a rajouté les lettres Trump et a déposé le nom.
+[848.77s - 857.51s] | SPEAKER_04   | Résultat, le site trumpkennedysenter.org est une parodie où l'on peut lire que la compagnie de danse Epstein sera bientôt à l'affiche.
+[858.11s - 861.31s] | SPEAKER_04   | Du côté de la Maison-Blanche, on affirme que le nom de Trump est associé
+[861.31s - 865.09s] | SPEAKER_04   | parce que le président a œuvré pour les travaux de restauration du bâtiment.
+[867.21s - 870.01s] | SPEAKER_09   | – Et place au monde de Linda, Linda Giger qui s'apprête à nous rejoindre.
+[874.44s - 875.64s] | SPEAKER_09   | Bonsoir Linda. – Bonsoir.
+[875.64s - 877.60s] | SPEAKER_09   | – Ravi de vous retrouver. Alors vous allez nous raconter une histoire,
+[877.70s - 881.26s] | SPEAKER_09   | je crois que l'on peut oser le mot, un peu absurde.
+[881.30s - 882.86s] | SPEAKER_10   | – Oui, complètement absurde Mohamed.
+[883.16s - 885.72s] | SPEAKER_10   | Mais ce qui est intéressant, c'est que c'est une histoire qui est vraie.
+[886.16s - 889.62s] | SPEAKER_10   | Alors j'imagine qu'en tant que journaliste, vous fréquentez les réseaux sociaux,
+[889.98s - 891.54s] | SPEAKER_10   | à moins que vous ayez des adolescents à la maison.
+[891.54s - 893.54s] | SPEAKER_09   | Je les fréquente avec parcimonie, avec mesure.
+[893.72s - 898.66s] | SPEAKER_10   | Bon, alors peut-être que vous connaissez la dernière expression qui fait fureur,
+[898.70s - 901.76s] | SPEAKER_10   | mais fureur chez les jeunes Américains et chez les jeunes Anglais.
+[902.18s - 904.82s] | SPEAKER_10   | Cette expression, c'est 6-7.
+[904.98s - 905.52s] | SPEAKER_10   | Non, pas trop.
+[905.52s - 906.90s] | SPEAKER_10   | 6-7 en français.
+[907.34s - 912.20s] | SPEAKER_10   | Alors 6-7, c'est ce qu'on appelle un mème qui fait en ce moment le buzz sur Internet.
+[912.36s - 917.88s] | SPEAKER_10   | C'est un mot qui est apparu durant l'année 2025 sur TikTok aux États-Unis, au Royaume-Uni.
+[917.88s - 922.50s] | SPEAKER_10   | Le phénomène est devenu viral chez les jeunes de la génération Alpha,
+[922.68s - 925.34s] | SPEAKER_10   | c'est-à-dire ceux qui ont moins de 15 ans actuellement.
+[926.00s - 927.08s] | SPEAKER_09   | Et d'où vient l'expression alors ?
+[927.08s - 929.38s] | SPEAKER_10   | Alors ça vient d'un morceau de rap américain,
+[929.94s - 932.80s] | SPEAKER_10   | «Doute, doute, 6-7» du rappeur Skrilla.
+[933.22s - 934.40s] | SPEAKER_10   | On écoute un extrait.
+[934.82s - 954.60s] | SPEAKER_10   | «6-7», vous l'avez entendu Mohamed ?
+[954.60s - 955.52s] | SPEAKER_10   | Ça veut dire quoi donc vous disiez ?
+[955.52s - 958.80s] | SPEAKER_10   | Alors rien du tout, c'est comme le «quacoubé» d'il y a deux ans en France.
+[958.82s - 960.06s] | SPEAKER_10   | Ah je m'en souviens, «quacoubé».
+[960.06s - 962.88s] | SPEAKER_10   | C'est une formule tellement plate et tellement pas drôle,
+[962.88s - 964.46s] | SPEAKER_10   | qu'elle en devient drôle.
+[964.46s - 972.16s] | SPEAKER_10   | En classe, à l'école, par exemple, quand on passe à la page 67 du livre, il y a un élève qui s'écrit 6-7.
+[972.60s - 979.82s] | SPEAKER_10   | 6-7 s'il est 6h07 de l'après-midi ou du matin, 6-7 si j'obtiens 67 % à mon examen.
+[980.14s - 986.16s] | SPEAKER_10   | Ce qui a accéléré la popularité de cette tendance, c'est qu'elle s'est très vite répandue dans le monde du basketball.
+[986.16s - 997.30s] | SPEAKER_10   | On a vu énormément de montages vidéo qui mettent en scène des joueurs professionnels comme la mélo qui mesure six pieds, sept pouces, c'est un peu plus de deux mètres.
+[997.74s - 1004.94s] | SPEAKER_10   | Il y a aussi une vidéo qui a fait des millions de vues, celle d'un gamin s'exclamant « six, seven » devant un match.
+[1015.46s - 1019.84s] | SPEAKER_10   | Voilà, par la suite, on a assisté, on a associé un geste à l'expression, Mohamed.
+[1019.84s - 1025.94s] | SPEAKER_10   | Si vous dites 6-7, il faut faire ceci, comme si vous pesiez le pour et le contre ou comme si vous jongliez.
+[1025.96s - 1028.36s] | SPEAKER_09   | Vous voyez sympa quand même, parce qu'on s'ennuie ça.
+[1028.82s - 1035.86s] | SPEAKER_10   | Alors l'Université américaine de Georgetown aux États-Unis a enquêté sur le phénomène pour essayer de comprendre l'ampleur de ce phénomène.
+[1036.30s - 1047.06s] | SPEAKER_10   | Elle a conclu que 6-7 est une sorte de cri de ralliement de la génération alpha, une sorte de marqueur social qui crée une distance par rapport au monde adulte.
+[1047.06s - 1050.18s] | SPEAKER_10   | C'est aussi une façon de bâtir une solidarité entre jeunes.
+[1050.62s - 1055.12s] | SPEAKER_10   | Six Sevens a été repris par les entreprises de restauration rapide.
+[1055.96s - 1061.74s] | SPEAKER_10   | Début novembre, Pizza Hut aux États-Unis a vendu des ailes de poulet 67 cents chacune.
+[1062.42s - 1066.06s] | SPEAKER_10   | McDonald's lui a proposé des nuggets gratuits entre 6h et 7h.
+[1066.70s - 1070.12s] | SPEAKER_10   | Domino's a vendu une pizza 6,70 $.
+[1070.28s - 1071.24s] | SPEAKER_09   | C'est un sentiment.
+[1071.54s - 1074.66s] | SPEAKER_10   | Voilà. Le phénomène est en train de se propager dans le monde entier en ce moment.
+[1074.66s - 1077.30s] | SPEAKER_10   | Il est arrivé au Canada et même en France.
+[1077.74s - 1082.44s] | SPEAKER_10   | On ne sait pas jusqu'où ça ira, mais la fin de 6-7 approcherait.
+[1082.84s - 1088.62s] | SPEAKER_10   | En tout cas, elle sonnera sans doute quand les adultes commenceront à s'approprier l'expression qui sera alors devenue ringarde.
+[1089.10s - 1091.96s] | SPEAKER_10   | Ce sera alors la mort de l'inoubliable 6-7.
+[1092.18s - 1094.82s] | SPEAKER_09   | Nous, 64, 6-4, on ne peut pas trop, si, non ?
+[1094.82s - 1099.22s] | SPEAKER_10   | 64, écoutez, sur les horaires de Paris, on est entre 6 et 7.
+[1099.26s - 1102.64s] | SPEAKER_09   | Voilà, c'est pour ça que ça marche aussi, c'est que ça marche à tous les coups.
+[1102.70s - 1103.48s] | SPEAKER_09   | Merci beaucoup, Linda.
+[1103.48s - 1104.06s] | SPEAKER_10   | Avec plaisir.
+[1104.06s - 1111.40s] | SPEAKER_09   | Direction Shanghai à présent avec une histoire qui va sans doute plaire aux seigneurs du monde francophone et pas seulement.
+[1111.88s - 1119.54s] | SPEAKER_09   | On va partir à Shanghai où la mégapole chinoise connaît qu'un phénomène grandissant, les dancing rétro des seigneurs qui s'y pressent à l'heure du déjeuner pour danser.
+[1120.00s - 1127.24s] | SPEAKER_09   | La rumba par exemple, la valse ou encore la polka, de quoi aussi combler évidemment la solitude grandissant tout en profitant d'un moment de détente.
+[1127.68s - 1129.70s] | SPEAKER_09   | Une histoire que nous raconte Timothée Marouzé.
+[1129.70s - 1142.52s] | SPEAKER_07   | Dans la mythique salle de balle Old Dreams of Shanghai, tenue correcte, exigée, les dames se partent de leur plus belle robe vintage pour les messieurs, bretelles et chemises de rigueur.
+[1143.04s - 1147.66s] | SPEAKER_07   | Car ici, on vient pour parfaire ses pas de danse au rythme de la polka ou de la valse.
+[1149.76s - 1157.32s] | SPEAKER_08   | Je n'ai pas dansé depuis des décennies. Je dansais quand j'étais jeune et maintenant que je suis à la retraite, venir danser, ça me fait sentir jeune à nouveau.
+[1157.32s - 1160.54s] | SPEAKER_07   | Et il n'y a pas que les seniors qui viennent danser.
+[1160.86s - 1165.24s] | SPEAKER_07   | L'établissement parvient également à attirer une clientèle plus jeune et plus athlétique.
+[1166.90s - 1170.62s] | SPEAKER_01   | Il ne s'agit pas seulement de patrimoine culturel ou de souvenirs des personnes âgées.
+[1171.18s - 1175.26s] | SPEAKER_01   | Il semble que la tendance rétro séduise la jeunesse qui commence à l'apprécier également.
+[1176.20s - 1180.44s] | SPEAKER_07   | Un peu plus loin, le Paramount est lui aussi un passage obligé pour ses clients nostalgiques.
+[1180.44s - 1185.96s] | SPEAKER_07   | Ses lourdes portes en laiton s'ouvrent chaque jour et son ascenseur transporte pour l'équivalent de 22 euros
+[1185.96s - 1187.94s] | SPEAKER_07   | les visiteurs près d'un siècle en arrière.
+[1188.44s - 1191.98s] | SPEAKER_07   | Pour certains habitués, le Paramount, c'est un peu leur deuxième maison.
+[1192.76s - 1196.48s] | SPEAKER_11   | Je viens ici cinq fois par semaine et cela depuis de nombreuses années.
+[1196.82s - 1198.26s] | SPEAKER_11   | Cela fait maintenant 50 ans.
+[1198.78s - 1200.38s] | SPEAKER_07   | Car l'endroit est mythique, à Shanghai,
+[1200.64s - 1204.12s] | SPEAKER_07   | tous les clients parviennent à rattacher ce lieu à leur histoire familiale.
+[1205.88s - 1209.32s] | SPEAKER_11   | Beaucoup d'amis me disent que leurs parents et leurs grands-parents venaient ici danser.
+[1209.80s - 1213.24s] | SPEAKER_11   | Je pense donc qu'ils portent les beaux souvenirs de plusieurs générations.
+[1213.24s - 1218.36s] | SPEAKER_07   | Shanghai compte environ une vingtaine d'établissements de ce type,
+[1218.50s - 1221.04s] | SPEAKER_07   | de quoi occuper une population de plus en plus vieillissante.
+[1221.46s - 1224.86s] | SPEAKER_07   | Car en Chine, 310 millions d'habitants sont âgés de plus de 60 ans.
+[1225.42s - 1227.90s] | SPEAKER_07   | Cela représente un quart de la population nationale.
+[1228.28s - 1230.40s] | SPEAKER_07   | Ce sera un tiers d'ici 2035.
+[1233.06s - 1235.16s] | SPEAKER_09   | Et on ouvre à présent notre page football.
+[1235.34s - 1237.76s] | SPEAKER_09   | Les résultats, les matchs du jour et les classements,
+[1237.88s - 1239.28s] | SPEAKER_09   | évidemment, c'est avec Simon Rodier.
+[1239.48s - 1240.80s] | SPEAKER_09   | Maroc 2025, c'est parti.
+[1246.38s - 1248.70s] | SPEAKER_09   | Et deux matchs te jouent en ce moment même, Simon.
+[1248.70s - 1251.34s] | SPEAKER_09   | Il s'agit de l'ultime journée du groupe C.
+[1251.84s - 1255.00s] | SPEAKER_16   | C'est le groupe où le suspect est le plus grand pour la qualification.
+[1255.22s - 1257.06s] | SPEAKER_16   | Huitième de finale, on va regarder le tableau.
+[1257.16s - 1260.40s] | SPEAKER_16   | En ce moment même, le Nigeria mène contre l'Ouganda 1-0.
+[1260.50s - 1262.40s] | SPEAKER_16   | C'est normal, le Nigeria qui était déjà qualifié.
+[1262.78s - 1264.30s] | SPEAKER_16   | Deux victoires en deux matchs, peut-être la troisième.
+[1264.76s - 1267.80s] | SPEAKER_16   | Mais surtout, ce qu'on attend, c'est le match Tunisie-Tanzanie.
+[1267.92s - 1269.40s] | SPEAKER_16   | Un but partout pour l'instant.
+[1270.16s - 1273.28s] | SPEAKER_16   | C'est très chaud parce que si la Tanzanie gagne, ce sera elle qui sera qualifiée.
+[1273.52s - 1277.36s] | SPEAKER_16   | Pour l'instant, la Tunisie tient le score, mais ce sera compliqué jusqu'au bout.
+[1277.36s - 1279.34s] | SPEAKER_09   | C'est Rick Rack, le suspense reste entier comme vous le dites.
+[1279.42s - 1283.72s] | SPEAKER_09   | Simon va avoir aussi de belles affiches un peu plus tard dans la soirée avec le Bénin contre le Sénégal.
+[1283.80s - 1288.02s] | SPEAKER_16   | Oui, c'est le groupe D effectivement avec également un joli RD Congo contre Botswana.
+[1288.20s - 1292.12s] | SPEAKER_16   | Alors Bénin-Sénégal, les deux sont qualifiés à la faveur des résultats d'hier soir.
+[1292.44s - 1294.40s] | SPEAKER_16   | Il y a beaucoup de calculs en ce moment.
+[1294.40s - 1297.18s] | SPEAKER_16   | Mais pour le Bénin, jouer contre le Sénégal, c'est un test.
+[1297.30s - 1302.44s] | SPEAKER_16   | Le Bénin qui a gagné son premier match dans son histoire dans une canne, c'était le match précédent.
+[1303.18s - 1305.00s] | SPEAKER_16   | Il est entraîné par Gernot Rohr.
+[1305.00s - 1307.74s] | SPEAKER_16   | Est-ce qu'ils ont les moyens, ces Béninois, de viser plus haut ?
+[1307.74s - 1311.34s] | SPEAKER_16   | Certains spécialistes le disent parce que l'équipe, elle progresse au fur et à mesure.
+[1311.58s - 1313.84s] | SPEAKER_16   | Là, contre Sénégal, c'est donc un grand test.
+[1314.04s - 1316.04s] | SPEAKER_16   | Les enjeux avec Jules Lallade-Larieux.
+[1317.45s - 1319.83s] | SPEAKER_14   | Une joie pour la postérité, pour l'histoire.
+[1320.37s - 1324.75s] | SPEAKER_14   | En battant le Botswana dimanche, le Bénin a remporté le premier match de son histoire à la Cannes
+[1324.75s - 1327.23s] | SPEAKER_14   | et emplit de fierté un peuple passionné.
+[1330.82s - 1332.32s] | SPEAKER_14   | Malheureusement, pas le temps de savourer.
+[1332.78s - 1336.52s] | SPEAKER_14   | Ce soir, retour au terrain déjà avec un défi encore plus grand.
+[1337.30s - 1340.68s] | SPEAKER_06   | Évidemment, on est content d'avoir gagné ce match contre le Botswana,
+[1341.06s - 1342.76s] | SPEAKER_06   | mais ceci dit, c'est déjà le passé.
+[1343.46s - 1347.68s] | SPEAKER_06   | Ça va tellement vite dans le football qu'il faut déjà se projeter sur le prochain match.
+[1347.94s - 1351.12s] | SPEAKER_14   | Le Sénégal, champion d'Afrique 2021, son effectif de star,
+[1351.56s - 1353.10s] | SPEAKER_14   | un des grands favoris de la compétition.
+[1353.78s - 1357.02s] | SPEAKER_14   | Mais depuis dimanche, on découvre qu'un guépard, ça ne court pas seulement très vite,
+[1357.70s - 1359.68s] | SPEAKER_14   | ça a aussi un gros appétit.
+[1359.82s - 1364.90s] | SPEAKER_12   | Le type de scénario qu'on privilégie, c'est forcément une victoire du Bénin, tout simplement.
+[1364.90s - 1368.74s] | SPEAKER_12   | et ça serait beau et là on a l'occasion de pouvoir finir comme il se joue, pourquoi pas.
+[1369.74s - 1370.86s] | SPEAKER_12   | On va aller chercher ça.
+[1371.04s - 1374.34s] | SPEAKER_12   | Si on n'a pas d'ambition, on peut arrêter la compétition de suite.
+[1374.82s - 1377.46s] | SPEAKER_14   | Le coach, Gernot Rohr, 35 ans passé sur le banc,
+[1377.56s - 1381.00s] | SPEAKER_14   | deux Cannes et une Coupe du Monde au compteur, est lui plus mesuré.
+[1381.18s - 1383.40s] | SPEAKER_06   | C'est bien que les joueurs viennent gagner.
+[1383.56s - 1386.34s] | SPEAKER_06   | On va sur le terrain pour gagner un match, toujours.
+[1387.76s - 1389.98s] | SPEAKER_06   | Ceci dit, il faut aussi être réaliste.
+[1390.54s - 1393.18s] | SPEAKER_06   | Et ce n'est pas parce qu'on a gagné un premier match à la Cannes
+[1393.18s - 1395.56s] | SPEAKER_06   | que maintenant, on va battre tout le monde.
+[1396.18s - 1397.82s] | SPEAKER_14   | Alors, quelle serait la bonne stratégie ?
+[1397.82s - 1398.56s] | SPEAKER_14   | Chacun a son avis.
+[1398.80s - 1401.28s] | SPEAKER_06   | On marque un but dans les 15 premières minutes
+[1401.28s - 1403.62s] | SPEAKER_06   | et on garde notre bus devant notre camp.
+[1403.92s - 1407.54s] | SPEAKER_06   | On jouera notre jeu avec la même rigueur défensive,
+[1407.68s - 1411.34s] | SPEAKER_06   | mais aussi avec des contre-attaques tranchantes.
+[1411.70s - 1413.46s] | SPEAKER_06   | Sur le papier, il n'y a pas photo.
+[1414.08s - 1417.32s] | SPEAKER_06   | Je dis, on peut souvent faire mentir les pronostics
+[1417.32s - 1418.66s] | SPEAKER_06   | et créer une surprise.
+[1419.40s - 1422.00s] | SPEAKER_14   | Une victoire béninoise serait en effet une surprise immense.
+[1422.00s - 1424.24s] | SPEAKER_14   | en 10 oppositions entre les deux nations
+[1424.24s - 1425.82s] | SPEAKER_14   | cela ne s'est produit qu'une seule fois
+[1425.82s - 1428.04s] | SPEAKER_14   | la première en 1961
+[1428.04s - 1430.30s] | SPEAKER_14   | mais dans cette canne on l'aura compris
+[1430.30s - 1431.90s] | SPEAKER_14   | le Bénin est venu en conquérant
+[1431.90s - 1433.16s] | SPEAKER_14   | pour écrire l'histoire
+[1433.16s - 1436.97s] | SPEAKER_16   | Bénin-Sénégal à suivre, très joli match
+[1436.97s - 1438.91s] | SPEAKER_16   | en perspective, très rapide retour tout de même
+[1438.91s - 1440.63s] | SPEAKER_16   | sur les matchs d'hier parce que
+[1440.63s - 1442.97s] | SPEAKER_16   | Mohamed il y avait le Maroc qui s'est baladé
+[1442.97s - 1444.91s] | SPEAKER_16   | 3 à 0 contre la Zambie
+[1444.91s - 1446.39s] | SPEAKER_16   | le Maroc qui termine premier de son groupe
+[1446.39s - 1448.21s] | SPEAKER_16   | et devant les Maliens, le Mali
+[1448.21s - 1450.71s] | SPEAKER_16   | sans brio, 3 matchs
+[1450.71s - 1453.49s] | SPEAKER_16   | 3-0, mais qualifiés tout de même pour les huitièmes de finale.
+[1453.83s - 1454.29s] | SPEAKER_16   | C'est fini.
+[1454.43s - 1455.75s] | SPEAKER_16   | En revanche, pour les Comores.
+[1455.85s - 1459.07s] | SPEAKER_16   | Et puis, on va jeter un coup d'œil quand même au match du 31 décembre.
+[1459.33s - 1464.37s] | SPEAKER_16   | Le voici, ce programme du groupe E, avec un alléchant Soudan-Burkina Faso à suivre.
+[1464.47s - 1465.99s] | SPEAKER_16   | Les deux équipes qui ont trois points, ce sera chaud.
+[1466.47s - 1469.27s] | SPEAKER_16   | Et puis, le groupe F, là, on va se distribuer les trois premières places
+[1469.27s - 1472.29s] | SPEAKER_16   | entre la Côte d'Ivoire, le Cameroun et le Mozambique.
+[1472.41s - 1474.07s] | SPEAKER_16   | Le Gabon qui est déjà éliminé.
+[1474.31s - 1475.83s] | SPEAKER_16   | Voilà, ça, ce sera pour le 31 décembre.
+[1476.19s - 1477.79s] | SPEAKER_09   | Merci beaucoup, Simon Rodi.
+[1477.79s - 1480.15s] | SPEAKER_09   | On vous laisse aller retourner regarder ces matchs passionnants
+[1480.15s - 1483.47s] | SPEAKER_09   | avec beaucoup de suspense à demain, à même endroit, même heure.
+[1483.99s - 1485.31s] | SPEAKER_09   | Voilà pour cette première partie.
+[1485.47s - 1488.03s] | SPEAKER_09   | On se retrouve après une courte pause pour 64 débats.
+[1488.81s - 1490.57s] | SPEAKER_09   | Actualité, mieux vaut-il en rire ?
+[1490.57s - 1493.13s] | SPEAKER_09   | Les sites satiriques et les réseaux sociaux parodiques
+[1493.13s - 1496.01s] | SPEAKER_09   | qui tournent l'information en dérision connaissent un franc succès,
+[1496.11s - 1498.73s] | SPEAKER_09   | à l'instar du Gorafi et de grands Pamini en France,
+[1498.79s - 1500.93s] | SPEAKER_09   | mais aussi du Revoir au Québec.
+[1501.07s - 1502.31s] | SPEAKER_09   | Nos invités s'apprêtent à nous rejoindre.
+[1502.43s - 1503.91s] | SPEAKER_09   | Restez avec nous sur TV5.

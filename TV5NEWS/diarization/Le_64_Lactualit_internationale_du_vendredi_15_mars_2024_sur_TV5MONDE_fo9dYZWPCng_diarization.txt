@@ -1,0 +1,333 @@
+INTERVALLE           | LOCUTEUR     | TEXTE
+----------------------------------------------------------------------------------------------------
+[000.00s - 004.64s] | SPEAKER_04   | Bienvenue dans 64 minutes, très heureux de vous retrouver pour votre grand rendez-vous d'informations.
+[005.46s - 012.06s] | SPEAKER_04   | Ce rapport encourageant de l'ONU, jamais le taux de mortalité infantile n'a été aussi bas dans le monde.
+[012.54s - 018.92s] | SPEAKER_04   | Un taux qui diminue constamment, année après année, même s'il reste encore beaucoup à faire.
+[019.14s - 024.70s] | SPEAKER_04   | Comment l'expliquer et quels sont les prochains défis à relever ? On y répond dans notre Grand Angle.
+[024.70s - 028.46s] | SPEAKER_04   | C'est l'un des plus beaux instruments de musique de tous les temps.
+[028.70s - 034.04s] | SPEAKER_04   | Le violon mythique de Paganini a dévoilé ses derniers secrets grâce aux nouvelles technologies.
+[034.80s - 036.98s] | SPEAKER_04   | Explication dans notre page culture.
+[037.36s - 040.76s] | SPEAKER_04   | Et puis lui est l'auteur francophone le plus lu au monde.
+[041.24s - 047.60s] | SPEAKER_04   | Guillaume Musso est l'invité de Patrick Simonin à l'occasion de la sortie de son nouveau roman « Quelqu'un d'autre ».
+[047.60s - 059.03s] | SPEAKER_04   | 64 minutes, c'est parti !
+[059.03s - 067.01s] | SPEAKER_04   | Et à la une de l'actualité de ce vendredi 15 mars, la libération au Sénégal des deux opposants au pouvoir, Ousmane Sondo et Bassirou Diomayfaye,
+[067.51s - 071.53s] | SPEAKER_04   | ferveur et foule en liesse à Dakar hier dès leur sortie de prison.
+[072.01s - 076.23s] | SPEAKER_04   | Une décision qui fait suite au projet de loi d'amnistie voulu par Macky Sall.
+[076.73s - 081.63s] | SPEAKER_04   | Ces libérations pourraient donner un nouvel élan à la campagne de la présidentielle du 24 mars.
+[083.24s - 086.66s] | SPEAKER_04   | Les Russes appelaient aux urnes pour choisir leur prochain président.
+[086.66s - 089.50s] | SPEAKER_04   | Un scrutin sur trois jours sans grand suspense.
+[089.80s - 093.88s] | SPEAKER_04   | Faute d'opposants, Vladimir Poutine est le grand favori à sa propre succession.
+[094.48s - 098.24s] | SPEAKER_04   | Une première journée de vote perturbée et marquée par des incidents isolés.
+[098.70s - 102.50s] | SPEAKER_04   | Nous rejoindrons à Moscou notre correspondant Julien Colling dans un instant.
+[104.34s - 109.48s] | SPEAKER_04   | France-Angleterre, ce sera le match de clôture du tournoi destination de rugby demain samedi.
+[110.00s - 112.38s] | SPEAKER_04   | France-Angleterre, le crunch comme on l'appelle.
+[112.88s - 117.28s] | SPEAKER_04   | Alors d'où vient la rivalité entre les deux meilleurs ennemis du ballon ovale ?
+[117.28s - 119.62s] | SPEAKER_04   | Reportage dans la ville de Rugby en Angleterre.
+[119.62s - 121.48s] | SPEAKER_04   | Ça ne s'invente pas à la fin de ce journal.
+[124.31s - 125.71s] | SPEAKER_04   | Mais direction le Sénégal.
+[125.79s - 130.25s] | SPEAKER_04   | Donc pour commencer, le Sénégal où la loi d'amnistie a donc été appliquée rapidement.
+[130.69s - 134.13s] | SPEAKER_04   | C'était une demande du président Macky Sall hier soir.
+[134.13s - 140.67s] | SPEAKER_04   | Peu après minuit, les opposants au chef de l'État, Ousmane Sonko et Bassirou Diomanfaye, ont été libérés.
+[140.95s - 147.43s] | SPEAKER_04   | Voilà qui pourrait donner un nouvel élan à la campagne de la présidentielle qui a lieu le 24 mars prochain.
+[147.53s - 149.29s] | SPEAKER_04   | On voit cela avec Philippine de Clermont-Tonnerre.
+[149.29s - 154.25s] | SPEAKER_19   | Des partisans fous de joie venus accueillir leur héros.
+[155.82s - 163.68s] | SPEAKER_19   | L'opposant sénégalais Ousmane Sonko, libéré jeudi soir de cette prison de Dakar avec son bras droit, Bassirou Diomayfei.
+[164.30s - 168.30s] | SPEAKER_19   | Un 4x4 noir fend la foule, escorté par une foule survoltée.
+[168.78s - 174.22s] | SPEAKER_05   | C'est l'un des plus beaux moments. C'est juste magique, on ne pouvait pas rater ça.
+[174.64s - 180.74s] | SPEAKER_05   | Nous étions en train de travailler mais on était obligés d'arrêter tout ce qu'on avait à faire pour venir vivre ce moment.
+[180.74s - 191.29s] | SPEAKER_19   | L'épilogue d'une longue séquence marquée par un bras de fer entre le président sur le départ, Makissal, et Ousmane Sonko, l'opposant le plus populaire du Sénégal.
+[191.89s - 199.41s] | SPEAKER_19   | Emprisonné l'été dernier pour appel à l'insurrection, le leader du parti dissous du PASTEF a toujours refusé de s'avouer vaincu.
+[199.41s - 206.78s] | SPEAKER_09   | C'est historique, je n'ai jamais vu un convoi aussi monstre. C'est un convoi monstre, impossible de le suivre. La file, elle est trop longue.
+[207.80s - 211.36s] | SPEAKER_19   | Rendus possibles par une loi d'amnistie votée il y a 10 jours,
+[211.78s - 215.90s] | SPEAKER_19   | leur libération intervient 9 jours avant la présidentielle le 24 mars prochain.
+[216.46s - 221.54s] | SPEAKER_19   | Déclaré inéligible, Ousmane Sonko a désigné à sa place Bassirou Diomanfei.
+[222.04s - 223.84s] | SPEAKER_19   | Ce dernier s'est montré à la foule.
+[224.78s - 228.80s] | SPEAKER_10   | On ne sentait aucune faveur autour de la campagne parce que Sonko était en prison.
+[229.04s - 232.50s] | SPEAKER_10   | Mais à partir d'aujourd'hui, tout le monde va savoir que la campagne électorale a débuté.
+[234.32s - 236.40s] | SPEAKER_19   | Majoritairement acquis à Sonko et son équipe,
+[236.40s - 241.82s] | SPEAKER_19   | Les jeunes devraient se mobiliser massivement dans cette course où 19 candidats sont en lice.
+[244.00s - 251.14s] | SPEAKER_04   | Et dans un instant, il va y avoir une conférence de presse qui va être donnée justement par Ousmane Sonko et Bassou Roy, Bassirou Diomanfaye.
+[251.42s - 262.12s] | SPEAKER_04   | Voilà les premières images qui nous parviennent du lieu où va avoir lieu cette conférence de presse qui ont donc été libérées de prison du 10 jours avant le scrutin présidentiel.
+[262.18s - 266.66s] | SPEAKER_04   | On en reparlera bien entendu dans le Journal Afrique ce soir sur TV5Monde.
+[267.46s - 271.80s] | SPEAKER_04   | Ce nouveau revers pour Karim Ouad et son parti, le Parti démocratique sénégalais,
+[271.90s - 278.28s] | SPEAKER_04   | il les espérait faire annuler le décret du président Macky Sall fixant la date de l'élection présidentielle au 24 mars.
+[278.28s - 282.38s] | SPEAKER_04   | Mais leur recours a été déclaré irrecevable par la Cour suprême.
+[282.80s - 285.20s] | SPEAKER_04   | Les précisions de notre correspondant Clément Bonnero.
+[286.50s - 294.20s] | SPEAKER_25   | Ils étaient plusieurs dizaines de militants du Parti démocratique sénégalais à être venus pour assister à l'audience qui a duré un peu moins de trois heures.
+[294.20s - 298.14s] | SPEAKER_25   | À la sortie, beaucoup ont exprimé leur déception, leur colère.
+[298.30s - 305.48s] | SPEAKER_25   | Certains ont même dénoncé un acharnement contre leur candidat Karim Ouad, disqualifié de l'élection présidentielle.
+[305.66s - 314.60s] | SPEAKER_25   | Pour rappel, le PDS avait déposé un recours contre le décret du président Makissal, fixant la date du scrutin présidentiel au 24 mars.
+[314.90s - 322.20s] | SPEAKER_25   | Le PDS avait en effet estimé que les délais impartis à la campagne présidentielle étaient trop courts et en violation du code électoral.
+[322.20s - 331.34s] | SPEAKER_25   | Ce qu'espérait surtout le Parti démocratique sénégalais, c'était de faire suspendre le processus électoral, voire d'obtenir son annulation.
+[331.90s - 337.84s] | SPEAKER_25   | Ce que réclament en effet les soutiens de Karim Ouad depuis maintenant deux mois, c'est une reprise à zéro du processus électoral,
+[338.34s - 343.34s] | SPEAKER_25   | ainsi que la réouverture de la liste des candidats à l'élection présidentielle.
+[343.74s - 349.68s] | SPEAKER_25   | Cette requête a donc finalement été jugée irrecevable par le président de la Cour suprême,
+[349.68s - 354.16s] | SPEAKER_25   | qui a estimé que le décret présidentiel était conforme à la Constitution.
+[354.78s - 358.70s] | SPEAKER_25   | L'élection présidentielle devrait donc avoir lieu comme prévu le 24 mars,
+[359.14s - 362.14s] | SPEAKER_25   | avec encore une semaine de campagne pour les 19 candidats.
+[363.28s - 368.34s] | SPEAKER_04   | Et avant les Sénégalais, les Russes sont appelés aux urnes à partir d'aujourd'hui et jusque dimanche.
+[368.84s - 371.42s] | SPEAKER_04   | Scrutin présidentiel sans grande surprise, il faut le dire.
+[371.82s - 376.52s] | SPEAKER_04   | En l'absence de réelle opposition, Vladimir Poutine devrait se succéder à lui-même.
+[376.52s - 379.34s] | SPEAKER_04   | Un scrutin perturbé par des protestations isolées.
+[379.34s - 382.92s] | SPEAKER_04   | et de nouvelles attaques venues d'Ukraine ont fait le point avec Mévalo.
+[383.83s - 389.05s] | SPEAKER_14   | La vidéo dure une douzaine de secondes et la scène se déroule dans un bureau de vote à Moscou.
+[389.77s - 396.01s] | SPEAKER_14   | Avec calme, une jeune femme vient de déverser une substance dans une urne remplie de bulletins avant d'être interpellée.
+[396.86s - 399.58s] | SPEAKER_14   | Là, une électrice incendie un isoloir.
+[400.56s - 405.84s] | SPEAKER_14   | Des actes de protestation un peu partout dans le pays en guise d'inauguration de cette première journée de vote.
+[406.56s - 412.22s] | SPEAKER_14   | Autant de fausses notes dans la partition composée par le Kremlin pour une présidentielle, jouée d'avance.
+[413.19s - 415.35s] | SPEAKER_14   | Pour la première fois depuis le début de la guerre en Ukraine,
+[415.77s - 419.11s] | SPEAKER_14   | près de 115 millions d'électeurs sont appelés à choisir leur chef d'État
+[419.11s - 424.99s] | SPEAKER_14   | ou plutôt à offrir au maître du Kremlin un cinquième mandat, le troisième consécutif.
+[424.99s - 430.99s] | SPEAKER_19   | Nous aimons notre président, il nous convient, surtout dans la situation actuelle.
+[430.99s - 444.61s] | SPEAKER_03   | « De jeunes hommes politiques sont apparus. J'ai voté pour Vladislav Davankov. Je veux juste que d'autres personnes commencent à trouver une solution à quelque chose dans nos vies. »
+[444.61s - 449.45s] | SPEAKER_14   | Pour cette présidentielle, Vladimir Poutine fait face à trois candidats qui n'ont d'opposant que le nom.
+[450.27s - 460.21s] | SPEAKER_14   | Assuré de l'emporter, le président russe vise le plébiscite et mise sur la participation de nouveaux électeurs, notamment ceux des territoires ukrainiens annexés.
+[460.21s - 465.31s] | SPEAKER_22   | « Il était crucial que les habitants du Donbass participent désormais à cet événement,
+[465.53s - 468.63s] | SPEAKER_22   | qui est important non seulement pour notre pays, mais pour le monde entier.
+[469.13s - 473.11s] | SPEAKER_22   | Cela montre la continuité du chemin que nous parcourons depuis 2014. »
+[473.11s - 477.07s] | SPEAKER_14   | La Russie a imposé ses passeports à presque toute la population de ses territoires.
+[477.69s - 482.31s] | SPEAKER_14   | 2,8 millions de résidents seraient aujourd'hui détenteurs, selon le ministère russe de l'Intérieur.
+[482.97s - 487.09s] | SPEAKER_14   | Ceux qui ne l'ont pas seront passibles d'une peine d'emprisonnement à partir du 1er juillet.
+[487.09s - 493.05s] | SPEAKER_13   | Merci à Poutine d'avoir payé nos retraites pour la tranquillité que nous avons désormais à Donetsk.
+[493.71s - 500.95s] | SPEAKER_14   | Kiev appelle les Ukrainiens restés dans les zones désormais sous contrôle russe à ne pas aller voter et poursuit ses attaques.
+[501.57s - 507.47s] | SPEAKER_14   | A Belgorod, ville russe frontalière, une personne a été tuée dans un nouveau bombardement ce vendredi.
+[508.09s - 511.99s] | SPEAKER_14   | Vladimir Poutine dénonce une tentative de perturber la présidentielle.
+[511.99s - 516.93s] | SPEAKER_04   | – Bonsoir Julien Colling, vous êtes en direct depuis Moscou.
+[517.05s - 525.85s] | SPEAKER_04   | Julien, est-ce que l'on sent un engouement dans le pays pour ce scrutin présidentiel ?
+[525.85s - 529.27s] | SPEAKER_00   | – Non, alors pour rappel, bien sûr, c'est la première journée uniquement de vote,
+[529.35s - 531.67s] | SPEAKER_00   | qui dure tout le week-end, mais c'est clair que pour l'instant,
+[531.73s - 535.03s] | SPEAKER_00   | c'est difficile de percevoir une effervescence autour de ce vote,
+[535.47s - 540.71s] | SPEAKER_00   | car vous le disiez précédemment, il n'y a aucun suspense évidemment sur l'issue de ce scrutin.
+[541.51s - 544.47s] | SPEAKER_00   | Vladimir Poutine qui se dirige donc vers un nouveau mandat jusqu'en 2030,
+[544.47s - 549.07s] | SPEAKER_00   | désormais donc pour six ans de plus et alors effectivement c'est pas un symbole
+[549.07s - 551.71s] | SPEAKER_00   | c'est le plus petit nombre de candidats présentés lors d'une élection
+[551.71s - 554.87s] | SPEAKER_00   | présidentielle depuis la russie indépendante depuis 1991 selon quatre
+[554.87s - 558.63s] | SPEAKER_00   | candidats dans trois opposants seulement à vladimir putin qui vous disiez non
+[558.63s - 563.09s] | SPEAKER_00   | opposant que le nom et qui sont placés voilà de manière très claire et très
+[563.09s - 566.87s] | SPEAKER_00   | très ouverte par par le kremlin et donc désormais ce qui est important c'est de
+[566.87s - 569.43s] | SPEAKER_00   | voir peut-être effectivement la participation est ce que les gens vont
+[569.43s - 573.21s] | SPEAKER_00   | se déplacer pour voter pour cette élection courue d'avancé pour l'instant
+[573.21s - 576.81s] | SPEAKER_00   | les files d'attente ne sont pas énormes, mais on sait que c'est important pour le Kremlin et pour
+[576.81s - 580.37s] | SPEAKER_00   | Vladimir Poutine lui-même de conserver effectivement une sorte de plébiscite populaire,
+[580.37s - 585.39s] | SPEAKER_00   | d'avoir la sensation et l'impression que le peuple russe est toujours derrière lui. Et donc on verra,
+[585.39s - 590.65s] | SPEAKER_00   | mais ce qui est sûr c'est qu'on peut finir en disant que le Kremlin a encore une fois appelé
+[590.65s - 594.39s] | SPEAKER_00   | les gens à voter surtout numériquement, donc en ligne depuis chez eux. Donc c'est aussi ce qui
+[594.39s - 598.97s] | SPEAKER_00   | explique que les files d'attente pour l'instant ne sont pas énormes dans les bureaux physiques
+[598.97s - 602.61s] | SPEAKER_00   | dans les villes et c'est possible que beaucoup de gens aient voté chez eux, mais on peut aussi
+[602.61s - 608.35s] | SPEAKER_00   | Il faut aussi dire que beaucoup de salariés russes du secteur public sont fortement incités, voire même forcés parfois, à voter.
+[608.77s - 614.61s] | SPEAKER_00   | Et donc on sait que les résultats qu'on aura dimanche soir ne seront sans doute pas extrêmement conformes à la réalité du terrain ici.
+[616.23s - 619.43s] | SPEAKER_04   | Merci beaucoup, Juliane Colling, depuis Moscou.
+[619.93s - 624.11s] | SPEAKER_04   | Juliane Colling qui suit, bien entendu, ces élections présidentielles pour TV5Monde.
+[624.53s - 630.03s] | SPEAKER_04   | Et dans le pays, certains jeunes électeurs n'ont connu que Vladimir Poutine à la tête de la Russie.
+[630.15s - 632.69s] | SPEAKER_04   | Lui qui est dans les plus hautes sphères du pouvoir depuis 1999.
+[632.69s - 636.95s] | SPEAKER_04   | comme président du gouvernement ou comme président de la nation russe.
+[637.03s - 640.41s] | SPEAKER_04   | Génération Poutine, c'est un sujet signé Isabelle Hussein.
+[641.47s - 646.17s] | SPEAKER_16   | Ils sont jeunes et ils chantent aux côtés de Vladimir Poutine.
+[647.57s - 652.08s] | SPEAKER_16   | Tous font partie du mouvement de jeunesse créé il y a deux ans par les autorités
+[652.08s - 654.74s] | SPEAKER_16   | pour promouvoir les valeurs patriotiques.
+[655.48s - 659.26s] | SPEAKER_16   | Et celui qui supervise ce mouvement n'est autre que le président lui-même.
+[660.26s - 662.96s] | SPEAKER_17   | Nous essayons de nous développer pour le bien du pays.
+[663.10s - 664.56s] | SPEAKER_17   | pour donner de la chaleur aux gens.
+[665.62s - 669.66s] | SPEAKER_16   | Ceux qui sont nés après 1999 n'ont connu qu'un seul homme au pouvoir,
+[669.84s - 673.30s] | SPEAKER_16   | pas étonnant dès lors qu'on les appelle la génération Poutine.
+[673.84s - 677.34s] | SPEAKER_16   | Une génération qui a été biberonnée au patriotisme.
+[677.98s - 681.98s] | SPEAKER_16   | En septembre dernier, un nouveau manuel scolaire d'histoire a été édité.
+[682.58s - 685.06s] | SPEAKER_16   | Il justifie notamment les événements en Ukraine.
+[685.92s - 691.58s] | SPEAKER_16   | Pour Amnesty International, c'est une tentative dangereuse d'endoctriner les futures générations.
+[691.98s - 695.32s] | SPEAKER_16   | Mais les familles interviewées ne voient pas les choses de la même façon.
+[696.18s - 698.50s] | SPEAKER_09   | Ce sont des changements qui se produisent dans notre pays.
+[699.08s - 704.46s] | SPEAKER_09   | Les enfants ne devraient pas connaître l'histoire tordue, mais la vraie histoire qui existe aujourd'hui.
+[704.46s - 708.46s] | SPEAKER_09   | Parce qu'il y a des exemples dans certains pays où l'histoire a été déformée.
+[709.40s - 712.66s] | SPEAKER_09   | Mais notre histoire, elle doit être présentée telle qu'elle est vraiment.
+[714.32s - 718.60s] | SPEAKER_16   | A cette occasion, Vladimir Poutine s'était même mis dans la peau d'un professeur.
+[718.60s - 724.98s] | SPEAKER_16   | Alors, l'endoctrinement a-t-il fonctionné ? Tous les jeunes sont-ils acquis à la cause Poutine ?
+[724.98s - 743.88s] | SPEAKER_21   | Et ce n'est certainement pas demain que ces jeunes devraient connaître un autre homme à la tête de leur pays.
+[745.11s - 749.13s] | SPEAKER_04   | Et pendant ce temps, les bombardements russes se poursuivent sur la ville ukrainienne d'Odessa.
+[749.37s - 754.25s] | SPEAKER_04   | Au moins 16 personnes sont mortes et près d'une soixantaine blessées ce vendredi dans de nouvelles attaques.
+[754.65s - 758.45s] | SPEAKER_04   | Parmi les plus meurtrières depuis le début de la guerre, attaques ignobles.
+[758.45s - 768.25s] | SPEAKER_04   | Ce sont les mots de Volodymyr Zelensky, le président ukrainien Odessa, grande ville portuaire du sud de l'Ukraine qui avait déjà été visée à deux reprises ces derniers jours.
+[769.11s - 771.95s] | SPEAKER_04   | Emmanuel Macron, lui, était à Berlin en Allemagne.
+[771.95s - 776.73s] | SPEAKER_04   | Il s'est entretenu avec le chancelier allemand Olaf Scholz et le président polonais Donald Tusk.
+[777.29s - 782.31s] | SPEAKER_04   | Ils ont affirmé être unis contre Moscou et déterminés à ne pas laisser gagner la Russie
+[782.31s - 786.11s] | SPEAKER_04   | sans jamais pour autant prendre l'initiative de l'escalade.
+[786.57s - 788.13s] | SPEAKER_04   | Voici les mots d'Emmanuel Macron.
+[788.37s - 792.71s] | SPEAKER_04   | Emmanuel Macron qui affiche donc un soutien total à l'Ukraine.
+[793.21s - 796.79s] | SPEAKER_04   | Il était l'invité du 20h hier sur TF1 et France 2
+[796.79s - 800.89s] | SPEAKER_04   | où il a surtout été question de ce conflit entre la Russie et l'Ukraine
+[800.89s - 805.47s] | SPEAKER_04   | et selon le président français, la menace est existentielle pour l'Europe.
+[805.73s - 806.59s] | SPEAKER_04   | Léonis Calaf.
+[807.42s - 808.40s] | SPEAKER_04   | Bonsoir Monsieur le Président.
+[808.58s - 809.02s] | SPEAKER_04   | Bonsoir.
+[809.24s - 812.48s] | SPEAKER_08   | Dès les premières minutes de son interview, le président avertit.
+[813.12s - 815.44s] | SPEAKER_08   | L'avenir de l'Ukraine est l'affaire de tous en Europe.
+[815.82s - 817.62s] | SPEAKER_23   | Qu'est-ce qui se joue en Ukraine ?
+[817.62s - 820.84s] | SPEAKER_23   | Une guerre qui est existentielle pour notre Europe et pour la France.
+[821.16s - 827.87s] | SPEAKER_23   | Parce que si la Russie venait à gagner, la vie des Français changerait.
+[828.59s - 829.63s] | SPEAKER_23   | De quelle manière ?
+[829.63s - 831.41s] | SPEAKER_23   | Nous n'aurons plus de sécurité en Europe.
+[831.75s - 835.39s] | SPEAKER_08   | Sur l'envoi possible de troupes en Ukraine, Emmanuel Macron précise
+[835.39s - 839.85s] | SPEAKER_08   | « La France n'est pas en guerre contre la Russie, mais aucun scénario n'est à exclure ».
+[839.85s - 844.25s] | SPEAKER_23   | Jamais nous ne mènerons d'offensive, jamais nous ne prendrons l'initiative.
+[844.57s - 845.81s] | SPEAKER_23   | La France est une force de paix.
+[846.43s - 850.45s] | SPEAKER_23   | Simplement aujourd'hui, pour avoir la paix en Ukraine, il ne faut pas être faible.
+[850.67s - 854.33s] | SPEAKER_23   | Nous sommes prêts à mettre les moyens pour atteindre notre objectif
+[854.33s - 855.45s] | SPEAKER_23   | qui est que la Russie ne gagne pas.
+[855.79s - 858.85s] | SPEAKER_08   | En pleine campagne des européennes, le chef de l'État tacle également
+[858.85s - 861.17s] | SPEAKER_08   | ses adversaires de la gauche et du Rassemblement national.
+[861.41s - 864.73s] | SPEAKER_08   | qui, cette semaine, n'ont pas voté en faveur de l'aide à l'Ukraine au Parlement.
+[865.03s - 868.25s] | SPEAKER_23   | Choisir de s'abstenir ou de voter contre un soutien à l'Ukraine,
+[869.90s - 873.48s] | SPEAKER_23   | ce n'est pas choisir la paix, c'est choisir la défaite.
+[873.82s - 877.62s] | SPEAKER_08   | 40 minutes d'interview où le président a réaffirmé un soutien total à Kiev
+[877.62s - 879.56s] | SPEAKER_08   | sur le plan militaire et financier.
+[881.31s - 884.97s] | SPEAKER_04   | Autre front, celui entre Israël et le Hamas, avec cette image.
+[884.97s - 890.59s] | SPEAKER_04   | Regardez, image de ce premier bateau humanitaire chargé de vivre en direction de Gaza
+[890.59s - 894.13s] | SPEAKER_04   | et qui vient d'arriver il y a un petit peu plus d'une heure avec à son bord
+[894.13s - 898.53s] | SPEAKER_04   | quelques 200 tonnes de denrées alimentaires pour venir en aide à la population.
+[899.13s - 903.33s] | SPEAKER_04   | Le navire de l'ONG espagnol Open Arms était parti de Chypre ce mardi.
+[904.21s - 908.23s] | SPEAKER_04   | Gaza, où la nuit dernière au moins 20 personnes ont été tuées par des tirs
+[908.23s - 910.07s] | SPEAKER_04   | à un point de distribution d'aide.
+[910.61s - 913.79s] | SPEAKER_04   | Israël dément être impliqué, 20 morts donc,
+[913.97s - 917.43s] | SPEAKER_04   | et plus de 150 blessés transportés à l'hôpital.
+[917.67s - 919.23s] | SPEAKER_04   | Les précisions de Sophie Goldstein.
+[920.78s - 925.10s] | SPEAKER_15   | Des murs criblés de projectiles dans un centre de distribution d'aide.
+[925.68s - 928.54s] | SPEAKER_15   | Ici, c'est le camp d'Al-Nusayrat, près de la ville de Gaza.
+[929.18s - 931.40s] | SPEAKER_15   | Chaos indescriptible et tâches de sang,
+[931.92s - 934.82s] | SPEAKER_15   | le ministère de la Santé sous contrôle du Hamas dans l'enclave
+[934.82s - 937.72s] | SPEAKER_15   | affirme que l'armée israélienne a frappé.
+[940.46s - 944.38s] | SPEAKER_10   | On était en train de distribuer des couches de la farine, des spaghettis
+[944.38s - 947.60s] | SPEAKER_10   | et d'autres choses quand soudain, on a vu des missiles tirés vers nous.
+[948.22s - 950.40s] | SPEAKER_10   | De jeunes hommes ont été tués, certains blessés.
+[951.06s - 953.72s] | SPEAKER_10   | Il n'y a pas de stockage d'armes ici, ce n'est pas un lieu de résistance.
+[954.24s - 957.72s] | SPEAKER_10   | Mais ils ont tiré dans les sacs de farine et frappé les gens qui venaient s'approvisionner.
+[960.02s - 962.62s] | SPEAKER_15   | Les blessés ont été conduits à l'hôpital El Shifa.
+[963.50s - 966.84s] | SPEAKER_15   | Israël démente une autre attaque meurtrière que lui impute le Hamas,
+[967.28s - 972.40s] | SPEAKER_15   | sur une foule rassemblée qui attendait de l'aide au passage d'un convoi à Gaza ville.
+[972.68s - 978.02s] | SPEAKER_15   | Aucun tir de char, aucune frappe aérienne ou coup de feu n'a été effectué en direction des civils,
+[978.02s - 981.90s] | SPEAKER_15   | insiste l'armée israélienne, qui met en cause des palestiniens armés
+[981.90s - 987.28s] | SPEAKER_15   | et qui poursuit par ailleurs ses opérations anti-Hamas dans l'enclave, notamment à Rafah.
+[988.28s - 994.60s] | SPEAKER_15   | Toujours pas de trêve entre Israël et le mouvement islamiste palestinien au 161e jour de guerre.
+[995.04s - 1000.22s] | SPEAKER_15   | Mais une crise humanitaire majeure sur place selon l'ONU, la fin se lit sur ses visages.
+[1001.22s - 1005.84s] | SPEAKER_15   | Les parachutages d'aide s'enchaînent, mais restent insuffisants par rapport aux besoins.
+[1005.84s - 1015.45s] | SPEAKER_04   | Allez, toute autre chose à présent. Les marques de vêtements à prix cassé dans le viseur des parlementaires français, c'est notre Une francophone aujourd'hui.
+[1020.10s - 1025.04s] | SPEAKER_04   | On les appelle les marques de fast fashion et elles sont très très populaires en ce moment.
+[1025.36s - 1031.66s] | SPEAKER_04   | Mais les députés français pointent du doigt les dérives de ces marques, notamment en matière environnementale.
+[1032.16s - 1039.12s] | SPEAKER_04   | Ils ont adopté une proposition de loi pour pénaliser les géants du secteur avec interdiction de la publicité par exemple.
+[1039.58s - 1041.32s] | SPEAKER_04   | On voit cela avec Lorraine Gubelin.
+[1042.27s - 1044.83s] | SPEAKER_20   | C'est surtout sur les réseaux sociaux que cela se passe.
+[1045.19s - 1048.73s] | SPEAKER_20   | Des influenceurs qui font la promotion des marques de fast fashion.
+[1049.51s - 1050.19s] | SPEAKER_20   | Coucou mes stars.
+[1050.73s - 1055.25s] | SPEAKER_20   | Comme Anta Maré, cette jeune femme est payée pour s'afficher plusieurs fois par mois sur ses réseaux
+[1055.25s - 1057.87s] | SPEAKER_20   | avec des vêtements de la marque chinoise SHEIN.
+[1058.19s - 1060.05s] | SPEAKER_20   | Moi je vais choisir pour 200 euros de vêtements
+[1060.05s - 1064.57s] | SPEAKER_06   | que je vais ensuite recevoir et toucher une rémunération pour pouvoir les promouvoir sur les réseaux sociaux.
+[1064.57s - 1069.87s] | SPEAKER_20   | Mais ce type de publicité pourrait bientôt être interdit en France pour réduire l'achat de ses vêtements.
+[1070.15s - 1074.45s] | SPEAKER_20   | Les consommateurs le concèdent, ces pubs, ils les voient tous les jours et c'est tentant.
+[1075.01s - 1083.03s] | SPEAKER_27   | Qu'on en veuille ou pas, on en voit sur TikTok, sur le site d'actualité, ça passe forcément.
+[1083.03s - 1085.75s] | SPEAKER_06   | C'est la plupart des choses qu'ils me proposent.
+[1086.65s - 1093.51s] | SPEAKER_06   | Les vêtements, ça me propose les nouvelles collections et tout pour m'inciter à acheter.
+[1093.51s - 1097.71s] | SPEAKER_01   | Je pense qu'il faudrait faire peut-être d'autres choses, mais en tout cas, la publicité, c'est un petit peu tard,
+[1097.79s - 1101.75s] | SPEAKER_01   | puisque maintenant, c'est déjà ancré. Donc en soi, qu'on fasse de la publicité ou pas, les gens connaissent.
+[1102.93s - 1108.09s] | SPEAKER_20   | Mais quelles marques précisément seront interdites de publicité ? Un seuil doit encore être fixé.
+[1108.63s - 1114.37s] | SPEAKER_20   | Pour les ONG, il ne faut pas que seules les marques qui fabriquent le plus, comme Shein ou Temu, soient concernées,
+[1114.71s - 1118.81s] | SPEAKER_20   | mais toute la fast fashion, y compris Zara ou encore H&M.
+[1118.81s - 1123.10s] | SPEAKER_11   | Ce sont les marques qui produisent et vendent le plus en France.
+[1123.84s - 1130.78s] | SPEAKER_11   | Pour autant, il faut quand même nuancer, elles n'ont pas les pratiques aussi néfastes que Chine et Temu, mais elles vendent énormément.
+[1131.06s - 1135.00s] | SPEAKER_11   | Donc elles contribuent énormément à l'impact environnemental de la mode aujourd'hui.
+[1135.52s - 1140.44s] | SPEAKER_20   | Aujourd'hui, l'industrie textile est responsable de 10% des émissions de gaz à effet de serre.
+[1141.52s - 1145.38s] | SPEAKER_04   | Voilà, cette proposition de loi doit désormais être examinée par le Sénat.
+[1145.38s - 1150.26s] | SPEAKER_04   | C'est une rivalité si spéciale qu'elle a son propre nom, le crunch.
+[1150.84s - 1155.10s] | SPEAKER_04   | C'est par ce terme que l'on désigne les rencontres entre la France et l'Angleterre au rugby.
+[1155.54s - 1158.84s] | SPEAKER_04   | Les deux nations qui concluent le tournoi des six nations ce samedi.
+[1159.54s - 1165.84s] | SPEAKER_04   | Reportage là où est né l'Ovalie et d'où le sport tire son nom, la ville de rugby dans le centre de l'Angleterre.
+[1166.28s - 1167.76s] | SPEAKER_04   | Marie Billon et Laura Calmus.
+[1170.16s - 1173.34s] | SPEAKER_18   | Dans le monde, personne n'habite à tennis ou football city.
+[1173.34s - 1179.36s] | SPEAKER_18   | Mais à une centaine de kilomètres au nord-ouest de Londres, environ 115 000 personnes résident à rugby.
+[1180.22s - 1185.92s] | SPEAKER_18   | Ville berceau de ce sport, la statue de son inventeur William Webelis trône sur la place centrale.
+[1186.30s - 1189.50s] | SPEAKER_18   | Et son école qui a plus de 500 ans est restée intacte.
+[1190.79s - 1196.79s] | SPEAKER_18   | Les élèves s'entraînent toujours sur le terrain historique, là où en 1823, en pleine partie de football,
+[1197.35s - 1201.51s] | SPEAKER_18   | Webelis décide de prendre le ballon entre les mains et de courir avec vers le but.
+[1202.51s - 1206.75s] | SPEAKER_18   | Encore plus que le reste de l'Angleterre, le crunch anime les esprits.
+[1207.57s - 1211.47s] | SPEAKER_24   | Ce sera toujours une affaire passionnée, ce sera impitoyable, grandiose.
+[1211.93s - 1214.61s] | SPEAKER_24   | Angleterre-France, le crunch, c'est une occasion énorme.
+[1215.23s - 1217.29s] | SPEAKER_24   | Le crunch incarne vraiment le rugby.
+[1217.57s - 1221.17s] | SPEAKER_02   | Vous vous battez pendant 80 minutes et ensuite, vous êtes de nouveau amis à la fin.
+[1222.03s - 1225.35s] | SPEAKER_18   | Vivre et enseigner à rugby sans pour autant renier ses origines,
+[1225.35s - 1229.09s] | SPEAKER_18   | c'est le cas de ce professeur de français qui nous livre son analyse.
+[1229.09s - 1233.07s] | SPEAKER_02   | On a tous entendu parler de cette expression, le French Flair.
+[1233.31s - 1235.71s] | SPEAKER_02   | On va jouer avec les mains, on va passer le ballon.
+[1235.91s - 1240.83s] | SPEAKER_02   | Les Anglais aiment beaucoup taper au pied, prendre les points quand ils sont disponibles.
+[1241.37s - 1247.23s] | SPEAKER_18   | Une rencontre symbole d'une rivalité historique racontée au rugby muséum tenu par le fils de Rod Webb,
+[1247.67s - 1251.77s] | SPEAKER_18   | un joueur international des années 70 qui aimait affronter la France.
+[1253.19s - 1256.39s] | SPEAKER_26   | Mon père prend le ballon à environ 10 mètres du but.
+[1256.39s - 1260.67s] | SPEAKER_26   | La défense française arrive, il est déterminé à marquer coûte que coûte.
+[1261.19s - 1262.93s] | SPEAKER_26   | Ils sont à deux doigts de lui arracher la tête.
+[1263.61s - 1265.99s] | SPEAKER_26   | De nos jours, cela aurait entraîné un carton rouge.
+[1266.17s - 1268.55s] | SPEAKER_26   | Les règles sont beaucoup plus strictes désormais.
+[1269.67s - 1272.55s] | SPEAKER_18   | Plus qu'un sport, le rugby est devenu un produit marketing.
+[1272.83s - 1277.01s] | SPEAKER_18   | Dans sa distillerie, Richard Wilson produit des milliers de bouteilles de gin par an.
+[1277.23s - 1278.51s] | SPEAKER_18   | Chaque arôme a son histoire.
+[1278.75s - 1282.23s] | SPEAKER_18   | Le citron est cueilli à menton où repose William Webb Ellis.
+[1282.23s - 1286.31s] | SPEAKER_18   | La forme de la bouteille représente tout type de rugbyman.
+[1286.39s - 1288.85s] | SPEAKER_03   | Ça représente les épaules d'un joueur professionnel.
+[1289.11s - 1291.53s] | SPEAKER_03   | Les amateurs, eux, ont plutôt cette forme de corps.
+[1292.25s - 1295.83s] | SPEAKER_18   | Richard a bien l'intention de trinquer en l'honneur du 15 de la Rose.
+[1296.93s - 1299.87s] | SPEAKER_03   | Si vous aviez Dupont, Ntamak et Danty, oui.
+[1300.31s - 1302.49s] | SPEAKER_23   | Sinon, je dirais que l'Angleterre va l'emporter de peu.
+[1304.81s - 1307.23s] | SPEAKER_18   | Un débat qui continue au pub de la ville.
+[1307.23s - 1313.37s] | SPEAKER_18   | Pour cette Française de rugby, regarder le match aux côtés de son fils supporter de l'Angleterre s'annonce mouvementé.
+[1313.37s - 1316.75s] | SPEAKER_17   | S'il te plaît Louis, soutiens la France.
+[1317.53s - 1322.67s] | SPEAKER_17   | On espère qu'ils vont pouvoir remettre du panache, surtout contre l'Angleterre.
+[1322.89s - 1328.11s] | SPEAKER_17   | Il y a toujours cette animosité entre les deux, c'est le je t'aime moi non plus.
+[1329.45s - 1335.19s] | SPEAKER_18   | Un siècle de combat, sur les 110 rencontres jouées, l'Angleterre en a remporté 60.
+[1335.53s - 1338.89s] | SPEAKER_18   | Mais à Lyon, les Français auront une chance de réduire cet écart.
+[1339.77s - 1344.15s] | SPEAKER_04   | Et la réponse donc demain samedi pour France-Angleterre en clôture du tournoi des 6 nations.
+[1344.79s - 1347.97s] | SPEAKER_04   | A suivre, le Focus Entreprises présenté par Démetre Korkmaz.
+[1348.09s - 1351.35s] | SPEAKER_04   | Quant à nous, on se retrouve juste après pour la deuxième partie de ce 64 minutes.
+[1364.64s - 1365.76s] | SPEAKER_07   | Bonjour et bienvenue à tous.
+[1365.88s - 1370.32s] | SPEAKER_07   | Cette semaine dans Focus, nous allons aborder la question du recyclage des panneaux solaires.
+[1371.00s - 1375.48s] | SPEAKER_07   | En France, l'éco-organisme Soren se charge de structurer la filière
+[1375.48s - 1379.78s] | SPEAKER_07   | avec d'une part le réemploi des composants stratégiques tels que le lithium et l'argent
+[1379.78s - 1383.64s] | SPEAKER_07   | et d'autre part, favoriser le réemploi des panneaux de seconde main.
+[1384.00s - 1385.92s] | SPEAKER_07   | Ce marché encore naissant est en plein boom.
+[1386.12s - 1389.20s] | SPEAKER_07   | Les raccordements ont connu une hausse de 30% en 2023.
+[1389.84s - 1392.88s] | SPEAKER_07   | Mais la part des ménages ne représente encore que 10%.
+[1392.88s - 1394.60s] | SPEAKER_07   | C'est deux fois moins qu'en Italie.
+[1394.78s - 1398.08s] | SPEAKER_07   | On écoute Nicolas Defrenne, directeur général de Soren.
+[1398.60s - 1406.06s] | SPEAKER_12   | Pour le recyclage du photovoltaïque, la France est un des leaders mondiaux.
+[1406.26s - 1408.78s] | SPEAKER_12   | Dans tous les rapports, notamment de l'Agence internationale de l'énergie,
+[1409.10s - 1411.58s] | SPEAKER_12   | notre écosystème est montré en exemple.
+[1411.58s - 1416.80s] | SPEAKER_12   | On a la chance d'avoir à la fois des industriels du recyclage qui sont implantés depuis un certain temps
+[1416.80s - 1421.34s] | SPEAKER_12   | et qui ont pu se faire les dents sur d'autres typologies de produits qui existaient depuis plus longtemps.
+[1421.54s - 1424.12s] | SPEAKER_12   | Et puis aussi un écosystème innovant avec des start-up.
+[1424.34s - 1427.82s] | SPEAKER_12   | Je pense notamment à Rosy Solar qui est basée en Isère,
+[1428.16s - 1431.60s] | SPEAKER_12   | qui a développé un procédé très innovant pour valoriser le silicium et l'argent
+[1431.60s - 1435.00s] | SPEAKER_12   | qui sont des matériaux critiques au sens de la Commission européenne
+[1435.00s - 1437.44s] | SPEAKER_12   | et qui sont des enjeux pour la transition énergétique.
+[1437.44s - 1443.02s] | SPEAKER_12   | Et en fait, ce qu'il faut bien considérer dans le recyclage, c'est que si on veut générer de la valeur,
+[1443.20s - 1446.92s] | SPEAKER_12   | c'est-à-dire créer des fractions qui soient réutilisables, ce que je mentionnais précédemment,
+[1447.12s - 1450.78s] | SPEAKER_12   | il faut travailler justement sur la récupération des matériaux qui ont la plus forte valeur.
+[1450.98s - 1453.36s] | SPEAKER_12   | Je pense que l'argent est un bon exemple.
+[1453.48s - 1456.28s] | SPEAKER_12   | C'est 0,08% du poids, c'est 20% de la valeur.
+[1456.82s - 1460.00s] | SPEAKER_12   | Le silicium, c'est 3% du poids, c'est 40% de la valeur.
+[1460.44s - 1462.64s] | SPEAKER_12   | Donc cette partie-là, c'est la plus technique, la plus dure à recycler.
+[1462.74s - 1463.32s] | SPEAKER_12   | Il faut investir.
+[1463.32s - 1473.30s] | SPEAKER_12   | Nous, on a plutôt tendance à travailler avec des PME parce que, historiquement, c'est celles qui se sont montrées, je vais dire, le plus innovantes vis-à-vis de ce nouveau produit à recycler.
+[1473.88s - 1482.34s] | SPEAKER_12   | Mais on voit que tous les acteurs s'y intéressent. L'année dernière, les mises sur le marché de panneaux photovoltaïques, c'était plus de 300 000 tonnes, donc c'est absolument considérable.
+[1482.82s - 1488.56s] | SPEAKER_12   | Donc aujourd'hui, ça reste un petit flux en termes de traitement. L'année dernière, on n'a collecté que 5 000 tonnes, pour vous donner un point de comparaison.
+[1489.04s - 1492.04s] | SPEAKER_12   | Mais on sait qu'à l'horizon 2030, c'est plus de 30 000 tonnes par an.
+[1492.36s - 1495.46s] | SPEAKER_12   | C'est un peu un tsunami qui arrive, mais on a la chance, on voit la vague de très loin.
+[1495.64s - 1499.98s] | SPEAKER_12   | Donc on sera prêt et on y travaille avec l'ensemble des parties prenantes.
+[1500.14s - 1505.68s] | SPEAKER_12   | Nous, chez Soren, on va créer cette année un fonds de 3 millions d'euros pour soutenir les acteurs du réemploi,
+[1505.88s - 1509.52s] | SPEAKER_12   | pour avoir trois ou quatre lignes de seconde vie d'ici la fin de l'année.
+[1509.52s - 1514.62s] | SPEAKER_12   | On peut imaginer demain que les abribus en zone rurale, qui ne sont pas forcément du connecté électricité,
+[1515.18s - 1517.86s] | SPEAKER_12   | aient un panneau de seconde vie, pourquoi pas une batterie de seconde vie,
+[1517.86s - 1522.32s] | SPEAKER_12   | et que les élèves qui attendent le bus le matin en hiver et un petit peu de lumière,
+[1522.66s - 1525.68s] | SPEAKER_12   | ils puissent recharger avec une prise USB leur smartphone.
+[1525.96s - 1530.08s] | SPEAKER_12   | Et puis enfin, créer un label pour justement apporter de la confiance.
+[1530.32s - 1531.70s] | SPEAKER_12   | C'est un petit peu comme une voiture, si vous voulez.
+[1531.80s - 1534.30s] | SPEAKER_12   | Vous n'achèteriez pas une voiture qui n'a pas passé un premier contrôle technique.
+[1534.60s - 1536.08s] | SPEAKER_12   | Pour un panneau photovoltaïque, c'est pareil.
+[1536.20s - 1539.76s] | SPEAKER_12   | Le label va être là pour apporter finalement ce cadre avec ses critères techniques.
+[1540.58s - 1544.16s] | SPEAKER_07   | Et en attendant, les gigausines de modules photovoltaïques en Europe,
+[1544.16s - 1547.80s] | SPEAKER_07   | 90% des panneaux solaires proviennent d'Asie.
+[1547.98s - 1550.42s] | SPEAKER_07   | – C'est la fin de ce Focus, merci de l'avoir suivi.

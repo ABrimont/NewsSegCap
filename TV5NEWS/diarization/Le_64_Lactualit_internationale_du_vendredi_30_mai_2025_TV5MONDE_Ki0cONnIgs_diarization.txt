@@ -1,0 +1,324 @@
+INTERVALLE           | LOCUTEUR     | TEXTE
+----------------------------------------------------------------------------------------------------
+[000.12s - 003.42s] | SPEAKER_07   | Bienvenue sur TV5MONDE, ravie de vous retrouver.
+[003.76s - 008.10s] | SPEAKER_07   | La conquête de l'espace, les Européens sont-ils toujours dans la course ?
+[008.10s - 011.36s] | SPEAKER_07   | L'ESA, l'agence spatiale européenne, célèbre aujourd'hui son demi-siècle.
+[011.84s - 015.90s] | SPEAKER_07   | Beaucoup de réussites et de nouveaux défis à relever, c'est notre grand angle.
+[016.26s - 020.88s] | SPEAKER_07   | La culture, Nicolas Georges nous fait découvrir l'univers de la chanteuse Gabi Hartmann.
+[021.22s - 024.98s] | SPEAKER_07   | Un voyage jazzy aux sonorités africaines et sud-américaines.
+[025.06s - 026.34s] | SPEAKER_07   | 64 minutes, c'est parti.
+[026.34s - 039.54s] | SPEAKER_07   | Il y a eu cette décision de la Cour suprême américaine.
+[039.70s - 042.10s] | SPEAKER_07   | Elle concerne un demi-million d'immigrants.
+[042.26s - 046.74s] | SPEAKER_07   | La plus haute juridiction du pays autorise la révocation de leur statut légal.
+[047.18s - 049.56s] | SPEAKER_07   | Est-ce qu'ils peuvent être expulsés ?
+[049.56s - 051.64s] | SPEAKER_07   | Elisabeth Guedel est en direct de New York.
+[052.75s - 054.45s] | SPEAKER_07   | Emmanuel Macron offensif.
+[054.55s - 057.63s] | SPEAKER_07   | Le président français dénonce les pays révisionnistes.
+[057.79s - 059.35s] | SPEAKER_07   | Il appelle à de nouvelles coalitions.
+[059.87s - 063.55s] | SPEAKER_07   | C'était lors de ce discours d'ouverture du Shangri-La Dialogue à Singapour.
+[063.55s - 068.77s] | SPEAKER_07   | C'est le plus grand forum asiatique sur la défense et la sécurité des critères à suivre.
+[070.24s - 074.32s] | SPEAKER_07   | Et demain, samedi, c'est le jour J, la finale de la Ligue des champions de football.
+[074.50s - 076.88s] | SPEAKER_07   | Le PSG affronte l'Inter de Milan à Munich.
+[077.42s - 079.54s] | SPEAKER_07   | Les supporters parisiens sont euphoriques.
+[079.66s - 081.26s] | SPEAKER_07   | Ils rêvent d'une victoire historique.
+[081.42s - 082.00s] | SPEAKER_07   | Vous les entendrez.
+[085.31s - 086.31s] | SPEAKER_07   | Direction New York.
+[086.61s - 087.79s] | SPEAKER_07   | Bonsoir, Elisabeth Guedel.
+[088.03s - 089.91s] | SPEAKER_07   | La décision est tombée il y a moins d'une heure.
+[089.91s - 097.57s] | SPEAKER_07   | La Cour suprême américaine autorise l'administration Trump à supprimer le statut légal d'un demi-million d'immigrants.
+[097.91s - 104.75s] | SPEAKER_07   | Alors qu'est-ce que cela implique ? Ces immigrants vont-ils être expulsés ?
+[104.75s - 111.67s] | SPEAKER_05   | C'est la deuxième fois que la Cour suprême donne à l'administration Trump le droit de révoquer,
+[111.75s - 115.71s] | SPEAKER_05   | de supprimer le statut légal de certains groupes de migrants.
+[115.85s - 119.51s] | SPEAKER_05   | La première fois, ça concernait plusieurs milliers de Vénézuéliens.
+[119.51s - 129.77s] | SPEAKER_05   | La décision d'aujourd'hui concerne plus de 500 000 migrants venus du Venezuela encore, mais aussi de Cuba, d'Haïti et du Nicaragua.
+[130.23s - 137.85s] | SPEAKER_05   | Concrètement, c'est un feu vert donné à l'administration de supprimer le droit de ces migrants de travailler et de rester sur le territoire américain.
+[137.95s - 145.19s] | SPEAKER_05   | Ils sont pourtant venus de façon légale dans le cadre d'un programme instauré par la précédente administration, celle de Joe Biden.
+[145.19s - 153.81s] | SPEAKER_05   | un programme intitulé « Liberté conditionnelle humanitaire », c'est un droit de venir aux États-Unis pour des raisons humanitaires
+[153.81s - 163.25s] | SPEAKER_05   | à des personnes qui fuyaient les violences ou la situation des droits de l'homme ou des conditions économiques catastrophiques de leur pays.
+[163.35s - 171.95s] | SPEAKER_05   | Donc ces migrants risquent l'expulsion. Pour répondre à votre question, à tout moment, la Cour suprême n'a pas motivé, n'a pas donné d'explication
+[171.95s - 173.37s] | SPEAKER_05   | à cette décision.
+[173.77s - 175.99s] | SPEAKER_05   | Deux sur neuf des juges avaient dit non,
+[176.53s - 178.21s] | SPEAKER_05   | ne voulaient pas prendre cette décision.
+[178.55s - 181.13s] | SPEAKER_05   | Mais c'est donc une décision prise à la majorité.
+[181.67s - 183.35s] | SPEAKER_05   | Ces migrants risquent l'expulsion,
+[183.63s - 186.51s] | SPEAKER_05   | même si on s'attend à ce que beaucoup d'entre eux
+[186.51s - 189.11s] | SPEAKER_05   | se tournent vers l'asile politique ou économique.
+[189.27s - 191.97s] | SPEAKER_05   | C'est un autre statut pour éviter l'expulsion
+[191.97s - 194.91s] | SPEAKER_05   | ou encore d'autres protections similaires.
+[195.05s - 197.51s] | SPEAKER_05   | En tout cas, ils vont chercher à rester d'une façon ou d'une autre
+[197.51s - 198.37s] | SPEAKER_05   | avec un autre statut.
+[198.81s - 200.93s] | SPEAKER_07   | Elisabeth Guedel, en direct de New York.
+[200.93s - 202.33s] | SPEAKER_07   | Merci pour ces explications.
+[202.93s - 206.53s] | SPEAKER_07   | Et nous partons à présent à Singapour où se tient le dialogue de Shangri-La.
+[206.93s - 210.27s] | SPEAKER_07   | C'est la grand-messe sur les questions de défense et de sécurité en Asie.
+[210.77s - 214.63s] | SPEAKER_07   | C'est Emmanuel Macron qui a lancé les débats, un discours d'ouverture.
+[214.95s - 216.65s] | SPEAKER_07   | Un président européen, c'est une première.
+[216.79s - 218.59s] | SPEAKER_07   | Il a évoqué Gaza, l'Ukraine aussi.
+[219.13s - 220.93s] | SPEAKER_07   | Décryptage avec notre éditorialiste.
+[221.09s - 222.15s] | SPEAKER_07   | Bonsoir Slimane Zeguidou.
+[222.35s - 222.73s] | SPEAKER_01   | Bonsoir.
+[222.87s - 223.67s] | SPEAKER_07   | Merci d'être avec nous.
+[223.79s - 225.55s] | SPEAKER_07   | Et nous sommes en direct avec Emmanuel Vérot.
+[225.97s - 226.41s] | SPEAKER_07   | Bienvenue.
+[226.41s - 231.23s] | SPEAKER_07   | Vous êtes spécialiste de la Chine contemporaine et de relations internationales.
+[231.43s - 235.03s] | SPEAKER_07   | Emmanuel Macron a lancé un vibrant appel pour Gaza. On l'écoute.
+[236.26s - 242.36s] | SPEAKER_02   | Si nous abandonnons Gaza, si nous considérons que la voie est libre pour Israël,
+[242.78s - 247.68s] | SPEAKER_02   | même si nous condamnons les attaques terroristes, nous perdons notre propre crédibilité dans le reste du monde.
+[248.24s - 251.24s] | SPEAKER_02   | C'est pourquoi nous rejetons la politique des deux poids, deux mesures.
+[251.72s - 256.12s] | SPEAKER_02   | Et c'est pourquoi je pense qu'il est très important, dans le contexte actuel, d'être cohérent.
+[256.12s - 261.72s] | SPEAKER_02   | de suivre nos principes et nos règles et de considérer que ce qui est en jeu, c'est clairement l'ordre mondial.
+[262.12s - 265.26s] | SPEAKER_02   | C'est notre crédibilité dans la protection de cet ordre mondial.
+[269.24s - 272.68s] | SPEAKER_07   | Alors Slimane, la réponse d'Israël a été immédiate et cinglante.
+[273.73s - 277.65s] | SPEAKER_01   | Oui, vous reconnaissez l'état de Palestine sur le papier.
+[279.21s - 286.13s] | SPEAKER_01   | Nous établissons un état juif en Cisjordanie, c'est-à-dire l'annexion, mécaniquement, juste après la reconnaissance.
+[286.13s - 295.91s] | SPEAKER_01   | Et il a ajouté de façon fort aimable que cet accord, cette reconnaissance sur le papier serait jetée dans les poubelles de l'histoire.
+[296.97s - 300.17s] | SPEAKER_07   | Parce que la France doit s'exprimer sur ce sujet à la fin du mois de juin ?
+[300.17s - 305.67s] | SPEAKER_01   | C'est ça. Dans une conférence internationale à New York, en duo avec l'Arabie saoudite,
+[305.75s - 311.23s] | SPEAKER_01   | où il devrait donc en principe annoncer la reconnaissance par la France de l'état de Palestine,
+[311.23s - 316.91s] | SPEAKER_01   | tandis que l'Arabie saoudite abattrait un peu ses cartes quant à sa normalisation avec Israël
+[316.91s - 322.55s] | SPEAKER_01   | sans qu'il y ait une corrélation automatique entre la reconnaissance par l'Arabie saoudite d'Israël
+[322.55s - 325.67s] | SPEAKER_01   | et la reconnaissance par la France de l'État de Palestine.
+[325.81s - 330.05s] | SPEAKER_01   | Car la reconnaissance de l'État de Palestine est une conséquence logique,
+[330.15s - 332.13s] | SPEAKER_01   | ça fait partie des obligations des grandes puissances,
+[332.53s - 335.47s] | SPEAKER_01   | puisque si on est pour la solution des deux États,
+[336.27s - 338.93s] | SPEAKER_01   | actuellement il y a un seul de ces deux États qui existe,
+[338.93s - 342.67s] | SPEAKER_01   | C'est l'État d'Israël qui essaie d'étouffer la naissance de l'autre.
+[343.17s - 344.39s] | SPEAKER_01   | Donc il faut reconnaître le deuxième.
+[345.13s - 350.39s] | SPEAKER_07   | – Et Slimane, on sent que les tensions sont de plus en plus fortes entre la France et Israël.
+[350.77s - 359.85s] | SPEAKER_07   | Le ministre des Affaires étrangères, le ministère, a communiqué en parlant de croisade contre l'État israélien, en parlant de la France.
+[360.15s - 361.45s] | SPEAKER_01   | – Oui, ça c'est un nouvel argument.
+[361.65s - 363.03s] | SPEAKER_01   | Avant, c'était l'antisémitisme.
+[363.69s - 367.75s] | SPEAKER_01   | Toute l'Europe est antisémite, tout le monde est contre nous, ce sont les vieux relents d'antisémitisme.
+[367.75s - 396.42s] | SPEAKER_01   | Ça, c'est une nouvelle métaphore. C'est la croisade, les croisades. Mais tout cela fait qu'aujourd'hui, on peut dire vraiment que sur les 193 États membres des Nations unies, un seul refuse le principe de la solution des deux États qui fait consensus sur le plan international, à commencer par les États-Unis, qui n'arrêtent pas de rappeler comme les Européens, comme l'ensemble de la communauté internationale.
+[396.42s - 403.32s] | SPEAKER_01   | Ce qui fait que l'actuel gouvernement israélien est vraiment tout seul contre la communauté internationale.
+[403.52s - 411.70s] | SPEAKER_07   | Et ce serait un camouflet pour Israël, pour le gouvernement Benyamin Netanyahou, que la France reconnaisse un État palestinien ?
+[411.70s - 415.98s] | SPEAKER_01   | Pour eux, ce ne sera pas un camouflet. Pour eux, ce serait le signal d'annexer la Cisjordanie.
+[416.58s - 424.88s] | SPEAKER_01   | Néanmoins, si la France reconnaît, ça veut dire que dans les pays qui sont les cinq pays membres du Conseil de sécurité permanent,
+[424.88s - 430.52s] | SPEAKER_01   | sur les cinq qui aura la Chine, la Russie et la France qui va reconnaître l'État de Palestine.
+[430.70s - 437.12s] | SPEAKER_01   | Ce serait un pas symboliquement énorme et d'autre part, la France aurait un effet d'entraînement
+[437.12s - 442.46s] | SPEAKER_01   | sur les 15 pays européens qui n'ont pas encore reconnu l'État de Palestine,
+[442.74s - 446.08s] | SPEAKER_01   | non pas par refus de principe, mais ils attendent le moment opportun.
+[446.56s - 450.26s] | SPEAKER_01   | Et dans ce cas-là, la reconnaissance de la France serait ce moment opportun.
+[450.96s - 453.46s] | SPEAKER_07   | Merci Slimane pour cet éclairage.
+[453.46s - 457.28s] | SPEAKER_07   | Et maintenant, on va revenir à ce discours d'ouverture donné par Emmanuel Macron.
+[457.60s - 463.46s] | SPEAKER_07   | Le président français dénonce les pays révisionnistes qui veulent s'imposer par la force. On l'écoute.
+[464.14s - 470.90s] | SPEAKER_02   | Je crois vraiment que l'Europe et l'Asie, et c'est mon deuxième point, ont un intérêt commun en ce moment même.
+[471.14s - 474.58s] | SPEAKER_02   | Et un intérêt commun à suivre cette ligne d'autonomie stratégique.
+[476.93s - 479.61s] | SPEAKER_02   | Tout d'abord, parce que nous vivons les mêmes défis.
+[479.61s - 489.91s] | SPEAKER_02   | Nous avons un défi avec des pays révisionnistes qui veulent imposer, sous le nom de sphères d'influence en réalité, des sphères de coercition.
+[491.44s - 497.02s] | SPEAKER_02   | Des pays qui veulent contrôler des zones allant de la périphérie de l'Europe aux archipels de la mer de Chine méridionale,
+[497.44s - 500.88s] | SPEAKER_02   | à l'exclusion des partenaires régionaux, ignorant le droit international.
+[501.60s - 507.96s] | SPEAKER_02   | Des pays qui veulent s'approprier des ressources, qu'elles soient halieutiques ou minérales, ayant privé d'autres de leurs bénéfices.
+[507.96s - 513.68s] | SPEAKER_02   | Des pays qui veulent imposer à des pays libres leur choix de politique étrangère ou nuire à leur alliance.
+[514.80s - 516.46s] | SPEAKER_02   | Pas question pour ces sphères de coercition.
+[520.30s - 522.54s] | SPEAKER_07   | Et nous sommes en direct avec Emmanuel Véran.
+[522.62s - 525.72s] | SPEAKER_07   | Je rappelle que vous êtes spécialiste de la Chine contemporaine et des relations internationales.
+[526.50s - 535.48s] | SPEAKER_07   | Emmanuel Macron, en parlant de ces pays révisionnistes, il commence par la Chine sans le dire explicitement ?
+[535.48s - 540.08s] | SPEAKER_11   | Absolument. On a bien entendu, effectivement, il y a un descriptif qui est assez clair
+[540.08s - 543.16s] | SPEAKER_11   | de la part du président Macron sur des logiques coercitives,
+[543.32s - 546.64s] | SPEAKER_11   | sur des logiques de viol du droit international au quotidien
+[546.64s - 551.76s] | SPEAKER_11   | concernant la mer, les ressources, les comportements agressifs vis-à-vis des voisinages,
+[552.12s - 555.82s] | SPEAKER_11   | sans nommer précisément les pays, mais il les fait bien référents dans sa description,
+[556.36s - 560.66s] | SPEAKER_11   | avec d'un côté la Chine pour son débordement, si je puis dire, sur l'Asie,
+[560.96s - 564.28s] | SPEAKER_11   | et il se trouve ici au Shangri-La à Singapour,
+[564.28s - 569.78s] | SPEAKER_11   | donc les sujets chinois et de voisinage sont directement concernés et explicites,
+[570.08s - 575.14s] | SPEAKER_11   | Et puis pour la partie européenne, bien évidemment, la Russie dans sa guerre en Ukraine
+[575.14s - 579.62s] | SPEAKER_11   | et ses velléités en direction de la Géorgie, en direction des pays de la Baltique, etc.
+[579.80s - 585.18s] | SPEAKER_11   | Bref, ce que la Russie appelle son étranger proche en direction de l'Europe.
+[585.54s - 588.68s] | SPEAKER_11   | Et ce qui est important dans ce discours, c'est, et vous l'avez rappelé,
+[588.76s - 592.16s] | SPEAKER_11   | la première fois pour le chef d'État d'être présent à Shangri-La,
+[592.16s - 597.88s] | SPEAKER_11   | qui est le grand sommet des questions stratégiques et sécuritaires en Asie
+[597.88s - 599.64s] | SPEAKER_11   | et plus largement dans le monde.
+[599.64s - 608.28s] | SPEAKER_11   | donc sa participation est significative, c'est le sujet du droit international, c'est le sujet des règles du multilatéralisme,
+[608.46s - 619.02s] | SPEAKER_11   | c'est le sujet que, aujourd'hui, la scène internationale est complètement grippée par des activités étatiques post-impériales, la Russie, la Chine.
+[619.28s - 622.42s] | SPEAKER_07   | – Emmanuel Véran, quand il appelle à bâtir de nouvelles coalitions,
+[622.58s - 627.68s] | SPEAKER_07   | donc là il s'exprime devant des ministres de la Défense, notamment asiatiques, mais pas seulement,
+[627.68s - 630.72s] | SPEAKER_07   | puisqu'il y a aussi le ministre de la Défense américain.
+[631.82s - 633.68s] | SPEAKER_07   | Qu'est-ce qu'il demande Emmanuel Macron ?
+[635.85s - 640.53s] | SPEAKER_11   | Clairement le respect des règles, clairement le fait qu'on ait une scène internationale
+[640.53s - 645.61s] | SPEAKER_11   | qui soit beaucoup plus respectueuse des accords internationaux
+[645.61s - 650.03s] | SPEAKER_11   | et non d'un viol des accords internationaux systématiques
+[650.03s - 653.65s] | SPEAKER_11   | et d'une forme d'agressivité structurelle, quels que soient les sujets,
+[653.83s - 656.03s] | SPEAKER_11   | que ce soit sur des sujets commerciaux, financiers
+[656.03s - 659.65s] | SPEAKER_11   | ou en direction des ressources naturelles et matières premières.
+[660.13s - 663.43s] | SPEAKER_07   | Mais la Chine n'est pas là, ce n'est certainement pas un hasard.
+[663.57s - 668.19s] | SPEAKER_07   | La Chine d'habitude participe à ce sommet, on le rappelle, à ce forum, c'est un forum très important.
+[668.59s - 670.99s] | SPEAKER_07   | Elle n'est pas là, est-ce qu'elle va répondre à Emmanuel Macron ?
+[670.99s - 673.23s] | SPEAKER_07   | Et expliquez-nous pourquoi elle a décidé de ne pas venir.
+[675.69s - 682.43s] | SPEAKER_11   | En effet, la Chine de manière officielle est absente, absente des caméras, absente de cette participation.
+[682.43s - 686.27s] | SPEAKER_11   | En revanche, on voit bien que dans l'arène de ce sommet qui est important,
+[686.27s - 692.45s] | SPEAKER_11   | Il y a des représentants discrets de la Chine, mais officiellement, on ne la voit pas, elle n'est pas affichée.
+[692.69s - 697.05s] | SPEAKER_11   | Ce qui est intéressant, c'est qu'elle va naturellement réagir de manière indirecte.
+[697.43s - 702.11s] | SPEAKER_11   | Il est question aujourd'hui de tensions sur le commerce, notamment sur des produits, je pense au cognac,
+[702.43s - 709.19s] | SPEAKER_11   | je pense à des réglementations européennes sur la taxation et la protection vis-à-vis des voitures électriques chinoises.
+[709.53s - 714.37s] | SPEAKER_11   | Bref, on va avoir la poursuite de ce bras de fer dans les prochaines semaines, les prochains mois,
+[714.37s - 721.73s] | SPEAKER_11   | D'abord et avant tout sur des questions économiques, commerciales et peut-être dans un deuxième temps sur des sujets stratégico-militaires purs,
+[722.07s - 729.35s] | SPEAKER_11   | si jamais un navire circule en Asie et notamment à l'approche de ce que la Chine revendique comme étant ses territoires maritimes.
+[729.67s - 735.69s] | SPEAKER_07   | Emmanuel Véran, justement, en cette guerre commerciale, il y a eu cette déclaration de Donald Trump aujourd'hui sur son réseau social.
+[736.19s - 739.73s] | SPEAKER_07   | Sans grande surprise, la Chine a totalement violé son accord avec nous.
+[739.73s - 743.85s] | SPEAKER_07   | où on va voir effectivement cette dénonciation de Donald Trump.
+[744.27s - 748.73s] | SPEAKER_07   | Vraiment, c'est l'économie qui va cristalliser ces tensions géopolitiques ?
+[750.40s - 755.44s] | SPEAKER_11   | C'est fondamentalement le domaine économique et financier, en plus de la technologie,
+[755.70s - 759.20s] | SPEAKER_11   | et qui est intimement liée, intrinsèquement liée aux questions économiques,
+[759.56s - 763.26s] | SPEAKER_11   | qui est au cœur des rivalités, notamment de la rivalité sino-américaine.
+[763.52s - 767.02s] | SPEAKER_11   | Et on le voit bien en fait dans les choix et les arbitrages de l'administration américaine
+[767.02s - 770.66s] | SPEAKER_11   | à travers les questions tarifaires, à travers les questions douanières.
+[770.78s - 779.46s] | SPEAKER_11   | Donc fondamentalement, le sujet du commerce est au cœur de l'ensemble des frictions et de l'ensemble de l'articulation de la marche du monde d'aujourd'hui.
+[779.56s - 787.60s] | SPEAKER_11   | D'où l'intérêt pour l'Europe de, quelque part, se rendre beaucoup plus autonome, se rendre beaucoup plus maître de la situation,
+[788.16s - 791.68s] | SPEAKER_11   | en maîtrise de la situation par rapport à des géants comme les États-Unis ou la Chine,
+[792.06s - 796.68s] | SPEAKER_11   | qui ont cette force et ces capacités de levier précisément en direction de pays européens.
+[797.06s - 802.28s] | SPEAKER_07   | Emmanuel Veyron, merci d'avoir accepté l'invitation de 64 minutes.
+[803.10s - 808.10s] | SPEAKER_07   | Et toujours à Singapour, Emmanuel Macron a rencontré les parents d'un Français détenu en Malaisie.
+[808.46s - 814.20s] | SPEAKER_07   | Tom Félix a été arrêté en 2023. Il est poursuivi pour détention et trafic de stupéfiants.
+[814.52s - 819.24s] | SPEAKER_07   | Ce qu'il dément, ses parents espèrent un tournant. Envoyé spécial à Singapour, Christelle Méral.
+[819.94s - 825.74s] | SPEAKER_04   | L'émotion après avoir rencontré Emmanuel Macron à Singapour, où ils sont enseignants.
+[826.10s - 832.32s] | SPEAKER_04   | Sylvie et Jean-Luc Félix espèrent son aide pour aider à la libération de leur fils Tom, incarcéré en Malaisie.
+[832.70s - 835.10s] | SPEAKER_04   | Ils attendent beaucoup du chef de l'État.
+[835.10s - 845.79s] | SPEAKER_09   | Il a dit que cette situation était effectivement inacceptable et qu'ils allaient tout mettre en place pour que Tom soit libéré.
+[845.95s - 852.13s] | SPEAKER_00   | En tout cas, il avait l'air très déterminé à intervenir auprès de son homologue.
+[852.87s - 857.05s] | SPEAKER_04   | Tom Félix, ce Français de 33 ans, est détenu depuis près de deux ans.
+[857.53s - 862.59s] | SPEAKER_04   | La police malaisienne a trouvé du cannabis dans l'appartement où il logeait avec son associé.
+[863.11s - 864.59s] | SPEAKER_04   | Il clame son innocence.
+[865.09s - 869.37s] | SPEAKER_04   | Aucune trace de stupéfiant dans ses cheveux et son associé l'a disculpé.
+[869.93s - 873.53s] | SPEAKER_04   | Mais son dossier est bloqué dans ce pays très sévère en matière de drogue.
+[874.07s - 877.11s] | SPEAKER_04   | Ses parents dénoncent ses conditions de détention.
+[877.35s - 880.75s] | SPEAKER_09   | Nous avons appris qu'il était dans une cellule de 37 personnes.
+[881.66s - 882.86s] | SPEAKER_09   | Toujours sur un tapis de yoga.
+[883.06s - 885.62s] | SPEAKER_09   | Il a été battu sous la plante des pieds avec un tuyau.
+[886.36s - 889.06s] | SPEAKER_09   | Donc c'est des conditions qui sont inhumaines.
+[889.34s - 892.96s] | SPEAKER_04   | Des parents épaulés dans leur combat par un comité de soutien,
+[893.48s - 896.36s] | SPEAKER_04   | animé notamment par une amie d'enfance de Tom Félix.
+[896.94s - 900.22s] | SPEAKER_04   | Le comité organise pétitions et rassemblements.
+[901.74s - 904.40s] | SPEAKER_06   | Le but c'est de faire parler au maximum de l'histoire de Tom
+[904.40s - 908.50s] | SPEAKER_06   | pour que les gens connaissent sa situation, connaissent l'injustice de sa situation
+[908.50s - 910.60s] | SPEAKER_06   | et qu'il ne soit pas juste un dossier parmi tant d'autres.
+[911.20s - 914.42s] | SPEAKER_04   | Le procès de Tom Félix est prévu le 16 juin prochain.
+[914.90s - 918.86s] | SPEAKER_04   | Il encourt la peine de mort ou bien 104 années de détention cumulée
+[918.86s - 923.58s] | SPEAKER_04   | et 54 coups de bâton pour détention et trafic de stupéfiants.
+[924.31s - 927.73s] | SPEAKER_07   | Un glacier qui s'effondre en Suisse, un village englouti.
+[927.83s - 929.21s] | SPEAKER_07   | Ces images ont fait le tour du monde.
+[929.65s - 934.97s] | SPEAKER_07   | Le lac artificiel formé par ce gigantesque éboulement menaçait la vallée de Le Tchenstal.
+[935.33s - 938.37s] | SPEAKER_07   | Mais les autorités suisses se veulent rassurantes aujourd'hui.
+[938.63s - 940.49s] | SPEAKER_07   | On fait le point avec Clara De Antony.
+[941.72s - 946.22s] | SPEAKER_06   | Soulagement dans la vallée du Lot-Chantal, la rivière Lonza a retrouvé son chemin.
+[947.00s - 950.92s] | SPEAKER_06   | Après l'effondrement du glacier du Birch qui a rayé de la carte le village de Blatön,
+[951.42s - 956.00s] | SPEAKER_06   | on craignait que le flux de la rivière ne fasse céder un barrage et inonde la vallée.
+[956.76s - 961.60s] | SPEAKER_06   | Un scénario catastrophe qui s'éloigne, mais les autorités restent extrêmement vigilantes.
+[961.60s - 965.66s] | SPEAKER_15   | Les boulis sont très dangereux, il y a un connu, on parle d'un nouveau monde, même les experts.
+[966.24s - 969.78s] | SPEAKER_15   | Donc on ne prend pas le risque, évidemment, on ne peut pas toucher, on ne peut pas approcher cette masse.
+[969.78s - 974.42s] | SPEAKER_15   | Alors on est là effectivement avec une cinquantaine d'hommes qui pourraient travailler, ils ont observé toute la nuit.
+[974.94s - 979.92s] | SPEAKER_15   | Et puis aussi les forces aériennes, il ne faut pas les oublier, qui sont en haut, qui font du transport, qui font de l'observation aussi avec des drones.
+[980.42s - 981.74s] | SPEAKER_15   | Donc ça c'est ce qu'on peut faire pour le moment.
+[982.44s - 988.74s] | SPEAKER_06   | Les évacuations ont pour le moment été stoppées, mais à Gampalsteg, les habitants se tiennent prêts à toute éventualité.
+[988.86s - 994.31s] | SPEAKER_06   | Je n'ai pas dormi beaucoup non plus cette nuit. On attendait tout le temps qu'arrive quelque chose, il faut partir.
+[994.31s - 1003.03s] | SPEAKER_06   | Karine Keller-Sutter, la présidente de la Confédération suisse, s'est rendue ce vendredi à Blatten et a exprimé sa solidarité avec les habitants.
+[1003.03s - 1009.61s] | SPEAKER_08   | « C'est terrible de perdre sa maison. En ces heures, je compatis avec les habitants de Blatten. »
+[1009.61s - 1015.77s] | SPEAKER_06   | Pour l'instant, seule une personne est portée disparue. Il s'agit d'un éleveur de moutons qui s'occupait de ses animaux.
+[1017.05s - 1023.89s] | SPEAKER_07   | Michel Tcherouti, bonsoir. Vous êtes notre correspondant en Suisse. Le scénario du pire semble écarté. Vous nous le confirmez ?
+[1023.89s - 1026.93s] | SPEAKER_07   | Bonsoir, Estelle.
+[1027.37s - 1032.75s] | SPEAKER_10   | Oui, alors, on va dire qu'il doit être catégorique avec la nature.
+[1032.87s - 1035.31s] | SPEAKER_10   | On l'a vu récemment, le pire est toujours possible.
+[1035.31s - 1044.37s] | SPEAKER_10   | Ce qui peut se produire, évidemment, c'est que la masse de gravats dans laquelle se trouve de la glace et de l'eau,
+[1044.47s - 1050.45s] | SPEAKER_10   | plus la lomza qui pince, tout de même continue d'avancer et tombe dans la vallée avec une lave torrentielle.
+[1050.45s - 1056.65s] | SPEAKER_10   | C'est un scénario qui n'est pas totalement écarté, même si avec le fait que la Lonza, aujourd'hui, réussisse à passer par-dessus les gravats,
+[1056.81s - 1060.03s] | SPEAKER_10   | ce scénario semble s'écarter, ou en tout cas les dangers s'amenuiser.
+[1060.15s - 1065.87s] | SPEAKER_10   | Le problème, c'est qu'aujourd'hui, les secours ne peuvent toujours pas intervenir parce qu'au-dessus de ces gravats, la montagne est toujours instable
+[1065.87s - 1071.89s] | SPEAKER_10   | et on ne veut pas prendre le risque de mettre des secouristes sous cette masse qui pourrait éventuellement tomber.
+[1072.03s - 1078.59s] | SPEAKER_10   | Donc les autorités, les secours, l'armée, la protection civile en sont réduits à regarder, à observer et attendre.
+[1078.59s - 1084.37s] | SPEAKER_10   | Et puis, les habitants des villages en contrebas de Blatenn sont prêts, eux, à éventuellement évacuer.
+[1084.47s - 1089.79s] | SPEAKER_10   | Leurs valises sont prêtes. Ils ont été avisés par les autorités qu'ils devaient évacuer extrêmement rapidement si le danger se présentait.
+[1089.79s - 1094.41s] | SPEAKER_10   | Donc, ça va mieux. Le pire n'est pas arrivé durant la nuit passée. C'était le danger.
+[1094.97s - 1098.25s] | SPEAKER_10   | Mais on n'est pas encore sortis d'affaires. J'ai envie de vous dire cela ce soir.
+[1098.77s - 1101.89s] | SPEAKER_07   | Michel Tchirouti, en direct du Valais. Merci.
+[1103.02s - 1108.58s] | SPEAKER_07   | Au Canada, ce sont les incendies qui menacent. 17 000 personnes ont dû plier bagage dans le Manitoba.
+[1108.62s - 1111.54s] | SPEAKER_07   | Cette province est en proie de violents feux de forêt.
+[1111.72s - 1115.54s] | SPEAKER_07   | La situation est tout aussi alarmante dans la Saskatchewan.
+[1115.58s - 1117.08s] | SPEAKER_07   | Les précisions de Marie Poupinel.
+[1118.56s - 1122.08s] | SPEAKER_08   | Le feu gagne du terrain, embrase tout sur son passage.
+[1123.30s - 1128.24s] | SPEAKER_13   | En ce qui concerne les pertes, nous confirmons que 44 structures ont été détruites par les incendies.
+[1128.70s - 1130.88s] | SPEAKER_13   | Mais nous continuons à évaluer notre zone.
+[1132.04s - 1135.46s] | SPEAKER_08   | La Saskatchewan est la deuxième province à déclarer l'état d'urgence.
+[1136.00s - 1142.04s] | SPEAKER_08   | Cet appel à l'aide en vigueur pendant 30 jours permettra de débloquer plus de ressources et faciliter leur coordination.
+[1142.94s - 1147.38s] | SPEAKER_08   | Cette année, la province fait face à une saison des feux de forêt particulièrement intense.
+[1148.49s - 1155.23s] | SPEAKER_18   | Nous avons fait face à 200 incendies ce printemps avec un manque d'humidité important dans les régions du nord de notre province.
+[1155.51s - 1161.39s] | SPEAKER_18   | 17 d'entre eux sont actifs et nous avons dû évacuer et aider à l'évacuation d'environ 15 communautés.
+[1161.89s - 1165.17s] | SPEAKER_18   | Si l'on regarde les prévisions météorologiques, elles ne sont pas bonnes.
+[1165.47s - 1169.37s] | SPEAKER_18   | Il semble qu'elles vont encore se détériorer. Il n'y a pas de pluie dans les prévisions.
+[1170.39s - 1174.07s] | SPEAKER_08   | Plus à l'est, dans la province du Manitoba, même scénario.
+[1174.69s - 1177.69s] | SPEAKER_08   | Aucune précipitation et le mercure qui grimpe.
+[1178.49s - 1180.63s] | SPEAKER_08   | Deux jours plus tôt, l'état d'urgence est annoncé.
+[1181.35s - 1183.29s] | SPEAKER_08   | Ciel orange, rue déserte.
+[1183.87s - 1187.43s] | SPEAKER_08   | À l'approche des incendies, les habitants filment l'ambiance apocalyptique.
+[1187.65s - 1190.51s] | SPEAKER_08   | Avant d'être évacués vers la ville de Winnipeg.
+[1191.65s - 1194.01s] | SPEAKER_08   | Aidé par les autorités locales et les forces armées,
+[1194.43s - 1197.03s] | SPEAKER_08   | ce sont 17 000 habitants qui ont dû tout quitter.
+[1197.81s - 1201.79s] | SPEAKER_08   | C'est l'une des opérations d'évacuation les plus importantes que la province ait connue.
+[1202.55s - 1203.67s] | SPEAKER_08   | Les déplacés sont déroutés.
+[1204.63s - 1209.01s] | SPEAKER_17   | Nous logeons dans un appartement, mais bien sûr, nous sommes tous inquiets
+[1209.01s - 1211.73s] | SPEAKER_17   | parce que nous n'avons pas emporté beaucoup de choses,
+[1212.09s - 1213.97s] | SPEAKER_17   | nous avons travaillé dur pour tout ça,
+[1213.97s - 1218.51s] | SPEAKER_17   | et tout d'un coup, il y a un incendie et nous devons tout recommencer à zéro.
+[1218.93s - 1220.27s] | SPEAKER_17   | C'est vraiment difficile pour nous.
+[1220.73s - 1228.12s] | SPEAKER_08   | Au cours du dernier mois, près de 200 000 hectares de forêts ont été brûlés, soit le triple de la moyenne annuelle dans cette région.
+[1228.96s - 1237.00s] | SPEAKER_08   | Selon les autorités canadiennes, la sécheresse grave ou extrême dans plusieurs endroits présage une saison des feux particulièrement éprouvante.
+[1239.40s - 1244.78s] | SPEAKER_07   | L'événement sportif du week-end, c'est bien sûr la finale de la Ligue des champions du football.
+[1244.94s - 1247.40s] | SPEAKER_07   | Le PSG affronte l'Inter de Milan demain à Munich.
+[1247.40s - 1254.22s] | SPEAKER_07   | Les joueurs parisiens sont arrivés à leur hôtel, vous voyez leur bus, au programme entraînement public, conférence de presse.
+[1254.58s - 1260.16s] | SPEAKER_07   | Le match c'est demain soir à 21h heure de Paris avec plus de 150 clubs de supporters dans le monde.
+[1260.58s - 1264.80s] | SPEAKER_07   | La PSG Mania se propage, image commentée par Jules Lalanne-Larif.
+[1265.56s - 1270.26s] | SPEAKER_02   | Tous n'attendent que ça, la finale samedi soir de la Ligue des champions.
+[1271.02s - 1275.06s] | SPEAKER_02   | Pour la deuxième fois de son histoire, le PSG est convié au dernier tour d'une compétition
+[1275.06s - 1278.84s] | SPEAKER_02   | qui a souvent rimé avec déception depuis l'arrivée des Qatari en 2011.
+[1279.42s - 1281.54s] | SPEAKER_19   | L'impatience règne chez les fans du club.
+[1282.34s - 1283.52s] | SPEAKER_19   | On se prépare pour cette finale.
+[1283.76s - 1289.54s] | SPEAKER_19   | On s'attend à un match intéressant, une finale qui est ouverte.
+[1290.10s - 1293.36s] | SPEAKER_19   | On sait que c'est un match difficile, mais tout est possible.
+[1293.82s - 1296.38s] | SPEAKER_02   | Les souvenirs de la défaite face aux Bayens de Munich sont là,
+[1296.62s - 1297.98s] | SPEAKER_02   | dans un coin de la tête des supporters.
+[1298.54s - 1300.44s] | SPEAKER_02   | Mais cette année, la donne est différente.
+[1300.66s - 1304.82s] | SPEAKER_14   | Là, on est vraiment une meilleure équipe, plus homogène.
+[1305.06s - 1310.70s] | SPEAKER_14   | collective et pour moi ça va ça va bien se passer en fait alors que par rapport en 2020 c'était
+[1310.70s - 1315.22s] | SPEAKER_14   | assez compliqué le bayern en face ils étaient très forts témoins de l'engouement de la capitale
+[1315.22s - 1319.68s] | SPEAKER_02   | française pour cette rencontre les places pour assister au match depuis le parc des princes les
+[1319.68s - 1324.52s] | SPEAKER_02   | craintes du psg se sont vendus en quelques minutes à peine tout comme les fans zone installée ici et
+[1324.52s - 1329.84s] | SPEAKER_02   | là dans la ville les patrons de bar se prépare donc à une soirée d'anthologie à la dernière finale
+[1329.84s - 1335.78s] | SPEAKER_16   | c'était pendant qu'ovide mais j'avais ouvert j'étais archi blindé il y avait des gens sur
+[1335.78s - 1341.36s] | SPEAKER_16   | la terrasse même de l'autre côté du trottoir il ya même eu des fumigènes c'était c'était vraiment
+[1341.36s - 1346.22s] | SPEAKER_02   | la folie qu'importe le résultat pour paris l'engouement populaire est là et c'est déjà
+[1346.22s - 1352.76s] | SPEAKER_07   | une victoire et bien sûr nous serons en direct demain de munich avec notre envoyé spécial karim
+[1352.76s - 1358.60s] | SPEAKER_07   | baldey et comme tous les vendredis votre focus est avec des maîtres corp maz on se retrouve en
+[1358.60s - 1375.09s] | SPEAKER_03   | quelques minutes dans focus cette semaine on parle du bénin qui ambitionne de devenir le
+[1375.09s - 1380.89s] | SPEAKER_03   | nouvel atelier textile du monde pour y parvenir le bénin a deux atouts le coton d'abord les
+[1380.89s - 1386.53s] | SPEAKER_03   | agriculteurs béninois produisent à eux seuls 30% de la production mondiale et dans un contexte
+[1386.53s - 1391.21s] | SPEAKER_03   | géopolitique il lui est plutôt favorable puisque les pays asiatiques qui lui font de la concurrence
+[1391.21s - 1396.13s] | SPEAKER_03   | sont eux plus exposés aux droits réciproques de donald trump grâce à la zone économique de
+[1396.13s - 1399.29s] | SPEAKER_03   | de Glogic Bay, à une quarantaine de kilomètres de la capitale,
+[1399.69s - 1402.09s] | SPEAKER_03   | Cotonou fait le pari de la transformation textile.
+[1403.39s - 1411.92s] | SPEAKER_12   | Depuis quelques années, le Bénin a décidé de passer à la transformation structurelle de son économie
+[1411.92s - 1417.22s] | SPEAKER_12   | en agitant sur un certain nombre de leviers, notamment l'agriculture, l'industrie et le tourisme.
+[1418.26s - 1424.72s] | SPEAKER_12   | Alors en ce qui concerne l'industrie, le Bénin a opté pour la transformation de ses matières premières agricoles
+[1424.72s - 1427.52s] | SPEAKER_12   | et à la substitution des produits d'importation.
+[1428.26s - 1435.54s] | SPEAKER_12   | Donc très tôt, à partir de 2017, le Bénin a pris un certain nombre de lois pour favoriser la création d'une zone économique spéciale,
+[1435.64s - 1439.42s] | SPEAKER_12   | notamment la zone économique spéciale de Glodiglé, que je dirige.
+[1439.92s - 1446.24s] | SPEAKER_12   | Donc dans cette zone qui couvre une superficie de 1640 hectares, nous avons aujourd'hui développé la première phase
+[1446.24s - 1452.14s] | SPEAKER_12   | et nous avons à peu près 36 investisseurs qui sont soit installés ou dans le processus de s'installer dans la zone.
+[1452.72s - 1458.62s] | SPEAKER_12   | Dans cette zone, nous transformons nos matières premières agricoles et nos ressources minières, notamment le coton.
+[1458.78s - 1461.54s] | SPEAKER_12   | Vous savez, le Bénin est aujourd'hui le premier producteur de coton en Afrique.
+[1461.96s - 1466.88s] | SPEAKER_12   | Donc dans cette zone, nous avons trois unités intégrées de testiles qui transforment 40 000 tonnes de fibres,
+[1467.24s - 1471.52s] | SPEAKER_12   | qui représentent à peu près 12,7% de notre production de fibres.
+[1471.60s - 1473.88s] | SPEAKER_12   | Nous avons également des unités de confection de vêtements.
+[1474.02s - 1478.50s] | SPEAKER_12   | Aujourd'hui, nous sommes à à peu près 20 millions de pièces de vêtements de capacité.
+[1479.14s - 1481.98s] | SPEAKER_12   | Et l'idée, c'est que le Bénin devienne le hub des testiles.
+[1482.14s - 1487.26s] | SPEAKER_12   | Vous savez, en 1980, le Bangladesh était le pays le plus pauvre du monde.
+[1487.38s - 1489.24s] | SPEAKER_12   | Le Bangladesh ne produit pas du coton.
+[1489.74s - 1493.82s] | SPEAKER_12   | Tout le coton qui est transformé au Bangladesh provient d'autres pays, dont le Bénin.
+[1493.96s - 1498.74s] | SPEAKER_12   | En 2022, le Bénin a vendu pour plus de 400 millions de dollars de fibres au Bangladesh.
+[1499.18s - 1500.66s] | SPEAKER_12   | Donc nous voulons changer cette donne.
+[1501.02s - 1504.24s] | SPEAKER_12   | Nous allons transformer notre coton chez nous.
+[1504.98s - 1507.06s] | SPEAKER_12   | Nous avons une main-d'oeuvre qualifiée.
+[1507.06s - 1520.30s] | SPEAKER_12   | Et aujourd'hui, avec la guerre tarifaire qu'il y a entre les États-Unis et notamment les pays qui produisent le testil, la Chine, le Bangladesh, le Sri Lanka,
+[1520.90s - 1527.74s] | SPEAKER_12   | nous pensons que nous sommes bien positionnés pour tirer avantage de cette situation.
+[1527.74s - 1534.14s] | SPEAKER_12   | Donc les investisseurs américains, les investisseurs européens ont beaucoup plus intérêt à produire en Afrique.
+[1534.14s - 1550.22s] | SPEAKER_12   | Avec tout ça, les infrastructures, l'écosystème, la main-d'oeuvre qualifiée, la disponibilité de la matière première, nous pensons que d'ici quelques années, nous allons pouvoir devenir le hub du textile, non seulement en Afrique, mais dans le monde.
+[1551.25s - 1560.21s] | SPEAKER_03   | Et le Bénin a même un troisième avantage, sa proximité géographique pour atteindre les marchés européens et américains, nettement moins loin que le parcours pour l'Asie.
+[1560.43s - 1562.33s] | SPEAKER_03   | Voilà, c'est la fin de ce Focus Entreprise.

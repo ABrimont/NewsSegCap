@@ -1,0 +1,339 @@
+INTERVALLE           | LOCUTEUR     | TEXTE
+----------------------------------------------------------------------------------------------------
+[000.28s - 015.05s] | SPEAKER_10   | Vous êtes sur TV5MONDE, bienvenue, merci de regarder 64 minutes à la une de l'actualité.
+[015.67s - 021.07s] | SPEAKER_10   | Cet homme, Alex Prétty, a été abattu par les agents de la police de l'immigration américaine à Minneapolis.
+[021.83s - 024.09s] | SPEAKER_10   | Voilà qui ravive les tensions dans cette ville.
+[024.55s - 027.01s] | SPEAKER_10   | Vidéo contre vidéo, les versions s'opposent.
+[027.41s - 032.61s] | SPEAKER_10   | Quelle réaction aux Etats-Unis ? Nous serons en direct avec Elisabeth Guedel, notre correspondante.
+[033.39s - 039.09s] | SPEAKER_10   | La réouverture annoncée du point de passage de Rafah, c'est le poste frontière qui sépare l'Egypte et Gaza.
+[039.09s - 043.37s] | SPEAKER_10   | Une délégation américaine emmenée par Steve Witkoff est en Israël.
+[043.77s - 045.51s] | SPEAKER_10   | Les discussions seraient houleuses.
+[045.87s - 051.37s] | SPEAKER_10   | Stéphane Amard, vous êtes notre correspondant à Jérusalem et vous allez nous expliquer ce qui se passe.
+[052.09s - 057.17s] | SPEAKER_10   | L'exploit de Thomas Coville et de son équipage, ils ont battu le record du Tour du Monde à la voile,
+[057.31s - 058.73s] | SPEAKER_10   | sans escale et sans assistance.
+[059.25s - 065.55s] | SPEAKER_10   | Ils décrochent donc le trophée Jules Verne en 40 jours, 10 heures, 45 minutes et 50 secondes.
+[065.55s - 068.75s] | SPEAKER_10   | On sera en direct avec les héros du jour.
+[069.47s - 073.43s] | SPEAKER_10   | Marzia Midi est une combattante sur les tatamis et dans la vie.
+[073.81s - 077.75s] | SPEAKER_10   | Cette championne de taekwondo a dû fuir son pays, l'Afghanistan pour la France.
+[078.11s - 082.53s] | SPEAKER_10   | Elle se bat pour le droit des femmes, pour le droit des afghanes, à ses risques et périls.
+[082.89s - 084.65s] | SPEAKER_10   | C'est l'invité de rebond.
+[085.25s - 089.15s] | SPEAKER_10   | Que vont devenir les Kurdes de Syrie, acculés par l'armée syrienne ?
+[089.15s - 091.45s] | SPEAKER_10   | Ils se sont repliés sur leur fief, le Rojava.
+[091.93s - 094.17s] | SPEAKER_10   | Ils ont 15 jours pour rentrer dans le rang.
+[094.35s - 096.15s] | SPEAKER_10   | Est-ce possible et à quel prix ?
+[096.15s - 097.99s] | SPEAKER_10   | C'est le débat de 64 minutes.
+[102.64s - 108.18s] | SPEAKER_10   | Il s'appelait Alex Preti, cet infirmier américain a été tué par la police de l'immigration américaine.
+[108.32s - 110.02s] | SPEAKER_10   | Ça s'est passé hier à Minneapolis.
+[110.66s - 116.02s] | SPEAKER_10   | Et comme pour René Goud, cette mère de famille victime d'un tir mortel d'un agent de l'ICE,
+[116.46s - 118.42s] | SPEAKER_10   | les versions des faits s'opposent.
+[118.64s - 121.06s] | SPEAKER_10   | Vidéo à l'appui, on fait le point avec Luc Hortel.
+[124.30s - 126.90s] | SPEAKER_05   | La scène a déjà fait le tour du monde.
+[127.38s - 132.32s] | SPEAKER_05   | Un homme à terre, entouré de cinq agents fédéraux, reçoit plusieurs balles à bout portant.
+[132.32s - 140.60s] | SPEAKER_05   | L'homme s'appelle Alex Pretty, 37 ans, infirmier en soins intensifs dans un hôpital pour anciens combattants.
+[142.76s - 148.44s] | SPEAKER_05   | Citoyen américain, il n'avait aucun antécédent judiciaire et possédait un permis de port d'armes légal.
+[149.04s - 159.72s] | SPEAKER_05   | Le département de la sécurité intérieure fournit immédiatement la version officielle, relayée par le commandant de ICE, Grégory Bovino, l'agent attiré en situation de légitime défense.
+[162.35s - 169.71s] | SPEAKER_07   | Au cours de cette opération, un individu s'est approché d'un agent de la patrouille des frontières des Etats-Unis avec un pistolet semi-automatique de 9 mm.
+[170.49s - 175.23s] | SPEAKER_07   | Les agents ont tenté de le désarmer mais il a opposé une violente résistance.
+[177.06s - 183.78s] | SPEAKER_07   | Craignant pour sa vie ainsi que pour la vie et la sécurité de ses collègues, un agent de la patrouille des frontières a tiré des coups de feu en légitime défense.
+[186.06s - 195.56s] | SPEAKER_05   | Pourtant, les vidéos de la mort d'Alex Prétty montrent distinctement des agents le plaquant au sol, le frappant, puis un tir isolé suivi de plusieurs autres alors qu'il est déjà à terre.
+[197.87s - 203.29s] | SPEAKER_05   | Lors d'une conférence de presse tendue, le chef de la police, Brian O'Hara, a appelé au calme.
+[203.29s - 222.75s] | SPEAKER_03   | « Notre exigence aujourd'hui est que les agences fédérales qui opèrent dans notre ville le fassent avec la même discipline, la même humanité et la même intégrité que requiert une police efficace dans ce pays. Nous appelons tout le monde à rester pacifiques. »
+[222.75s - 228.97s] | SPEAKER_05   | Le maire de Minneapolis, Jacob Frey, va plus loin et accuse l'administration de Donald Trump d'être responsable.
+[228.97s - 242.18s] | SPEAKER_05   | « Combien de résidents, combien d'Américains doivent encore mourir ou être grièvement blessés pour que cette opération prenne fin ? »
+[242.18s - 248.92s] | SPEAKER_05   | Dans la soirée, des centaines de personnes se sont rassemblées dans un froid glacial près du lieu du drame pour rendre hommage à Alex Preti.
+[249.58s - 253.44s] | SPEAKER_05   | Plusieurs affrontements ont eu lieu avec les agents fédéraux présents en nombre sur place.
+[254.00s - 257.16s] | SPEAKER_05   | Ce dimanche, l'hommage pour l'infirmier décédé continue à Minneapolis.
+[257.16s - 262.20s] | SPEAKER_05   | alex pretty et le deuxième mort en trois semaines aux mains des agents de la police aux frontières
+[262.20s - 269.58s] | SPEAKER_05   | après celle de rené goud le 7 janvier dernier nous sommes en direct de new york bonjour elizabeth
+[269.58s - 278.66s] | SPEAKER_10   | quelles sont les réactions après ce nouveau drame côté deux américains morts sous les balles des
+[278.66s - 284.70s] | SPEAKER_09   | forces fédérales en moins de trois semaines même si le sujet l'immigration est très politisé divise
+[284.70s - 290.30s] | SPEAKER_09   | et bien la majorité des américains n'aiment pas ce qu'ils voient toutes ces vidéos avec cet excès
+[290.30s - 292.08s] | SPEAKER_09   | C'est de force, a priori.
+[292.16s - 295.08s] | SPEAKER_09   | Et puis toujours, beaucoup de questionnements sur les enquêtes.
+[295.30s - 299.76s] | SPEAKER_09   | Est-ce qu'il y a vraiment des enquêtes ouvertes de façon indépendante ?
+[299.76s - 303.10s] | SPEAKER_09   | Est-ce que le FBI a cette possibilité ?
+[303.10s - 306.08s] | SPEAKER_09   | Alors, l'opposition démocrate au Congrès cherche des leviers,
+[306.32s - 311.54s] | SPEAKER_09   | et notamment le prochain projet de budget de loi de finances,
+[311.54s - 313.12s] | SPEAKER_09   | qui doit être examiné la semaine prochaine,
+[313.24s - 318.00s] | SPEAKER_09   | avec ce risque de paralysie budgétaire, de shutdown, dans les prochains jours,
+[318.00s - 325.34s] | SPEAKER_09   | puisque ces sénateurs démocrates refusent a priori de voter ce texte.
+[325.46s - 330.02s] | SPEAKER_09   | Dans ce texte, il y a le budget du département de la sécurité intérieure
+[330.02s - 333.86s] | SPEAKER_09   | et donc de cette force de l'immigration, Aïs, qui dépend de ce département.
+[334.02s - 336.22s] | SPEAKER_09   | Donc c'est le levier qu'ont trouvé les démocrates.
+[336.64s - 339.94s] | SPEAKER_09   | Et donc il faut cette voix démocrate pour que ce texte soit adopté.
+[340.40s - 342.18s] | SPEAKER_09   | Et pour le moment, ces voix manquent.
+[342.18s - 347.18s] | SPEAKER_09   | Donc voilà, on en est vraiment à cette crispation de plus en plus dans le pays.
+[347.18s - 352.12s] | SPEAKER_09   | et avec ces démocrates qui cherchent à forcer ICE de partir des villes américaines.
+[352.70s - 355.26s] | SPEAKER_10   | Elisabeth Guedel en direct de New York, merci.
+[356.24s - 360.76s] | SPEAKER_10   | La réouverture du poste frontière de Rafah qui sépare Gaza et l'Égypte,
+[360.80s - 362.40s] | SPEAKER_10   | elle est prévue la semaine prochaine.
+[362.56s - 363.84s] | SPEAKER_10   | Mais sous quelles conditions ?
+[363.84s - 368.96s] | SPEAKER_10   | Une délégation américaine emmenée par Steve Whitcoff, émissaire spécial de Donald Trump,
+[369.08s - 374.68s] | SPEAKER_10   | et Jared Kushner, gendre du président, est arrivé en Israël pour finaliser cette étape
+[374.68s - 376.74s] | SPEAKER_10   | prévus dans le plan de paix américain.
+[377.26s - 380.36s] | SPEAKER_10   | Bonsoir Stéphane Amard, vous êtes notre correspondant à Jérusalem.
+[380.84s - 385.52s] | SPEAKER_10   | Stéphane, les discussions seraient houleuses, pourquoi ?
+[385.52s - 389.38s] | SPEAKER_17   | Oui, c'est en tout cas ce qu'a dit un officiel du gouvernement israélien
+[389.38s - 390.72s] | SPEAKER_17   | sous couvert d'anonymat.
+[390.80s - 394.56s] | SPEAKER_17   | Il y a eu une réunion hier soir ici à Jérusalem avec Benyamin Netanyahou
+[394.56s - 397.28s] | SPEAKER_17   | et les deux émissaires américains que vous venez d'évoquer.
+[397.80s - 401.78s] | SPEAKER_17   | Et ils ont exigé de Benyamin Netanyahou la réouverture de Rafah.
+[401.78s - 411.78s] | SPEAKER_17   | Or, selon les Israéliens, la phase 2 du plan de paix ne doit s'appliquer que quand tous les otages auront été restitués.
+[412.48s - 417.10s] | SPEAKER_17   | Or, il reste encore le corps d'un otage entre les mains du Hamas à Gaza.
+[417.22s - 421.56s] | SPEAKER_17   | Donald Trump, la semaine dernière, a affirmé que le Hamas savait où ce corps se trouvait.
+[421.70s - 425.84s] | SPEAKER_17   | Et donc, les Israéliens ne comprennent pas pourquoi ce corps n'est pas restitué.
+[425.84s - 431.16s] | SPEAKER_17   | et surtout pourquoi cette réouverture de Rafah est à l'ordre du jour,
+[431.36s - 434.36s] | SPEAKER_17   | tant que tous les otages ne sont pas revenus en Israël, morts ou vivants.
+[434.56s - 439.82s] | SPEAKER_10   | Et si Israël s'exécute et s'il y a cette réouverture, ça se passe à comment ?
+[439.82s - 443.80s] | SPEAKER_17   | Alors c'est encore assez flou car il y a des désaccords sur les modalités de cette réouverture.
+[443.90s - 447.78s] | SPEAKER_17   | D'abord quand ? On a parlé de la semaine prochaine, sans donner de date exacte.
+[447.82s - 452.98s] | SPEAKER_17   | Et ensuite comment ? Les Israéliens exigent de garder le contrôle sur Rafah,
+[452.98s - 459.02s] | SPEAKER_17   | d'installer un poste militaire devant lequel devront se présenter tous les Palestiniens
+[459.02s - 464.20s] | SPEAKER_17   | qui entrent ou qui sortent de la bande de Gaza vers l'Égypte, et ce, afin de les contrôler.
+[464.28s - 469.16s] | SPEAKER_17   | Les officiels israéliens ne cachent pas, et c'est un des arguments qui a été avancé par Benjamin Netanyahou
+[469.16s - 472.16s] | SPEAKER_17   | pour convaincre sa majorité, notamment ses ministres d'extrême droite,
+[472.50s - 477.52s] | SPEAKER_17   | qu'ils souhaitent que davantage de Palestiniens sortent par Rafah plutôt que n'entrent,
+[477.60s - 481.92s] | SPEAKER_17   | car les Israéliens souhaitent une émigration massive de Palestiniens de la bande de Gaza.
+[481.92s - 484.60s] | SPEAKER_10   | – Merci Stéphane pour ces précisions.
+[485.72s - 489.00s] | SPEAKER_10   | Le président chinois veut-il prendre le contrôle de son armée ?
+[489.00s - 490.92s] | SPEAKER_10   | Le plus haut général en place a été Limogé.
+[491.58s - 495.04s] | SPEAKER_10   | Il est accusé de graves violations de la discipline et de la loi.
+[495.56s - 498.66s] | SPEAKER_10   | C'est le dernier exemple en date des purges lancées par Xi Jinping.
+[499.22s - 503.16s] | SPEAKER_10   | Et c'est peut-être une bonne nouvelle pour Taïwan, comme nous l'explique Pascal Bancrof.
+[504.36s - 508.59s] | SPEAKER_12   | – Zhang Yousha était le général le plus gradé de Chine.
+[509.13s - 514.49s] | SPEAKER_12   | Numéro 2 de la puissante commission militaire centrale et membre de l'exécutif du parti communiste,
+[515.01s - 521.41s] | SPEAKER_12   | cet officier supérieur représentait régulièrement son pays dans les négociations de haut vol avec les Américains
+[521.41s - 525.37s] | SPEAKER_12   | et ici en tête à tête avec le président russe Vladimir Poutine.
+[526.95s - 533.51s] | SPEAKER_12   | Malgré sa proximité et son amitié historique avec le président Xi Jinping, ce dernier n'a pas hésité à le limoger.
+[533.51s - 540.01s] | SPEAKER_12   | Officiellement, Chang You-sha et son bras droit Liu Zhenli sont accusés de corruption et devront
+[540.01s - 545.27s] | SPEAKER_12   | en répondre devant la justice. En réalité, ils seraient les victimes de la suite des purges
+[545.27s - 550.61s] | SPEAKER_12   | organisées depuis quelques temps par le numéro un chinois pour s'assurer le pouvoir absolu.
+[550.61s - 556.76s] | SPEAKER_02   | Probablement que cette nouvelle arrestation renvoie à la volonté de pouvoir totalement
+[556.76s - 563.06s] | SPEAKER_02   | assumer et délibérer de Xi Jinping et pour une durée moyenne et longue. C'est-à-dire
+[563.06s - 567.24s] | SPEAKER_02   | C'est-à-dire qu'en fait, il y aura un nouveau congrès du Parti communiste chinois en 2027.
+[567.72s - 572.62s] | SPEAKER_02   | Et dans cette trajectoire de purge, Xi Jinping, quelque part, s'assure un nouveau mandat.
+[573.24s - 578.92s] | SPEAKER_12   | En décapitant le haut commandement militaire, le président Xi Jinping prend le risque de désorganiser son armée.
+[579.44s - 584.06s] | SPEAKER_12   | Ce qui, pour les spécialistes de la région, pourrait être une bonne nouvelle pour Taïwan,
+[584.48s - 586.44s] | SPEAKER_12   | toujours dans la ligne de mire de la Chine.
+[586.44s - 590.82s] | SPEAKER_02   | La purge amène la désorganisation. La purge va induire une peur.
+[590.82s - 596.80s] | SPEAKER_02   | La purge va induire une forme non pas de réflexion professionnelle dans le fait de commander,
+[597.26s - 601.44s] | SPEAKER_02   | mais va être la logique d'obéir quelque part aveuglément à un chef,
+[601.68s - 604.76s] | SPEAKER_02   | qui n'est pas un chef militaire mais qui est un chef politique qui commande les armées.
+[605.12s - 609.46s] | SPEAKER_02   | Cela n'engage pas une forme de confiance dans le combat, dans les opérations,
+[609.58s - 611.98s] | SPEAKER_02   | et encore moins dans des opérations extrêmement compliquées,
+[612.38s - 615.20s] | SPEAKER_02   | qui seraient celles de prendre militairement Taïwan.
+[615.52s - 617.40s] | SPEAKER_02   | Donc effectivement, c'est une bonne nouvelle pour Taïwan.
+[617.64s - 619.94s] | SPEAKER_12   | Bonne nouvelle également pour les voisins de la région.
+[619.94s - 627.82s] | SPEAKER_12   | Le Japon et la Corée du Sud regardent avec circonspection les luttes de pouvoir à la tête de la République populaire de Chine.
+[630.28s - 634.68s] | SPEAKER_10   | Si depuis la guerre en Ukraine, les relations entre la France et la Russie sont au plus bas,
+[635.00s - 637.66s] | SPEAKER_10   | certains ne renoncent pas à leurs habitudes.
+[638.10s - 644.62s] | SPEAKER_10   | Des personnalités russes ont partagé sur les réseaux sociaux leur séjour doré à Courchevel, une station de ski huppée.
+[644.92s - 645.76s] | SPEAKER_10   | Bonsoir Philippine.
+[645.84s - 646.38s] | SPEAKER_10   | Bonsoir Estelle.
+[646.58s - 648.36s] | SPEAKER_10   | Des images qui font scandale en Russie.
+[648.36s - 650.90s] | SPEAKER_08   | Oui Estelle, ces images les voici.
+[650.90s - 662.28s] | SPEAKER_08   | Vous avez à gauche l'influenceuse russe Oksana Lamoilova et à droite la journaliste Xenia Sobchak ou encore le styliste Alexander Rogoff.
+[662.44s - 663.86s] | SPEAKER_08   | Alors que font-ils à Courchevel ?
+[663.86s - 670.24s] | SPEAKER_08   | Eh bien ils répondaient à l'invitation d'une marque russe de chaussures à l'occasion de son 25e anniversaire.
+[670.42s - 675.64s] | SPEAKER_08   | Cette chaîne de magasins a tenu à organiser un voyage dans la station UP des Alpes françaises.
+[675.64s - 680.48s] | SPEAKER_08   | Et pas un petit voyage puisque les invités ont été transportés en jet privé jusqu'à leur hôtel.
+[680.90s - 684.80s] | SPEAKER_08   | Une célébrité française, la chanteuse Patricia Cass, a même donné un concert.
+[685.26s - 690.82s] | SPEAKER_08   | Coût total du séjour, avance des médias russes, 30 millions de roubles, soit près de 335 000 euros.
+[691.06s - 693.20s] | SPEAKER_08   | Un étalage de luxe qui a choqué en Russie.
+[693.58s - 698.72s] | SPEAKER_08   | Oui, dès la publication des photos sur les réseaux sociaux, de nombreuses critiques sont apparues.
+[698.72s - 704.80s] | SPEAKER_08   | Y compris de la part des employés de la marque, qui selon les médias russes, ont vu récemment leur salaire divisé par deux.
+[705.24s - 710.08s] | SPEAKER_08   | Il faut rappeler que la Russie est sous sanction, le pouvoir d'achat de la population a beaucoup diminué
+[710.08s - 713.46s] | SPEAKER_08   | et la guerre prend de plus en plus de place dans le quotidien.
+[713.84s - 716.42s] | SPEAKER_08   | Ces images ont fait réagir jusque dans les tranchées.
+[716.72s - 717.12s] | SPEAKER_08   | Regardez.
+[726.60s - 730.38s] | SPEAKER_08   | Alors, difficile d'évaluer l'ampleur exacte du scandale en Russie,
+[730.68s - 732.48s] | SPEAKER_08   | mais ce qui est certain, c'est que le pouvoir, lui,
+[732.58s - 734.62s] | SPEAKER_08   | n'a pas hésité à récupérer l'événement.
+[734.62s - 737.56s] | SPEAKER_08   | Un député accuse les participants de trahison.
+[740.88s - 745.48s] | SPEAKER_06   | Préviser de telles soirées signifie soutenir le pays qui mène une guerre hybride contre la Russie.
+[746.46s - 748.36s] | SPEAKER_06   | Que cherchent-ils à montrer ?
+[748.36s - 757.16s] | SPEAKER_06   | Ils veulent montrer qu'ils sont prêts à payer des missiles et des armes financées par la France pour qu'ils les fournissent aux Ukrainiens ?
+[757.16s - 760.40s] | SPEAKER_06   | Je suis sûr que tous les vrais patriotes n'iront plus dans ce magasin.
+[761.52s - 764.00s] | SPEAKER_08   | Voilà, et la marque a finalement réagi à ces attaques.
+[764.00s - 771.38s] | SPEAKER_08   | Sa directrice estime qu'elle n'a aucune excuse à présenter et que ce voyage a été financé par sa boutique de Courchevel.
+[771.82s - 776.22s] | SPEAKER_08   | De son côté, la Douma d'Etat a demandé l'ouverture d'une enquête sur la chaîne de magasins.
+[776.56s - 779.00s] | SPEAKER_10   | Merci Philippine pour ces précisions.
+[779.74s - 782.18s] | SPEAKER_10   | Et on va garder les combinaisons de ski.
+[782.38s - 790.20s] | SPEAKER_10   | Une tempête hivernale touche le nord-est du continent américain avec des chutes de neige impressionnantes comme ici à Washington.
+[790.20s - 800.32s] | SPEAKER_10   | Les pannes de courant ont explosé. Plus de 600 000 foyers sont sans électricité, suite donc à d'importants dégâts causés par le verglas et le froid extrême.
+[800.90s - 807.76s] | SPEAKER_10   | Cette vague de froid polaire touche aussi le Canada avec des températures glaciales, comptez moins 36 degrés à Montréal.
+[808.24s - 810.74s] | SPEAKER_10   | Pas de quoi impressionner les Montréalais, bien au contraire.
+[810.86s - 814.26s] | SPEAKER_10   | Reportage de notre consoeur de Radio-Canada, Raphaël Droin.
+[815.48s - 820.40s] | SPEAKER_01   | Samedi matin, les Montréalais se sont réveillés avec un moins 36 bien ressenti.
+[820.78s - 823.10s] | SPEAKER_01   | Ce qui n'a pas empêché certains d'aller patiner.
+[823.52s - 827.28s] | SPEAKER_03   | On est fortement canadiens, on aime l'hiver, donc il faut sortir.
+[827.48s - 828.80s] | SPEAKER_01   | Maintenant, on a plus froid, on a chaud.
+[829.90s - 832.48s] | SPEAKER_01   | De faire du vélo et même...
+[832.48s - 837.38s] | SPEAKER_15   | On déménage aujourd'hui, en plein milieu de l'hiver, à moins 25, écoute, faire changement un peu.
+[837.66s - 840.00s] | SPEAKER_15   | Je suis pas si pire que ça. On est actifs et on répondait bien à la vie.
+[841.07s - 844.59s] | SPEAKER_01   | Au massif de Charlevoix, fermé depuis 10 semaines en raison d'une grève,
+[844.97s - 847.87s] | SPEAKER_01   | les skieurs étaient au rendez-vous en cette journée de réouverture.
+[847.87s - 850.85s] | SPEAKER_16   | On avait hâte de revenir. On va rentrer plus souvent au café.
+[851.09s - 854.51s] | SPEAKER_16   | Le ciel bleu, la neige blanche, le sol fait de temps à travers le dessus.
+[855.68s - 858.60s] | SPEAKER_16   | Mais si on a de l'équipement chauffant, il fait chaud.
+[859.08s - 861.36s] | SPEAKER_01   | Ce vortex polaire touche une bonne partie du pays.
+[861.78s - 864.24s] | SPEAKER_01   | Et c'est dans les prairies que les températures sont les plus froides.
+[865.74s - 870.04s] | SPEAKER_01   | En Saskatchewan, le froid complique le travail des intervenants de première ligne.
+[871.96s - 874.84s] | SPEAKER_01   | Au Québec, pas de panique pour le moment chez Urgence Santé,
+[875.20s - 878.54s] | SPEAKER_01   | qui a reçu dans la nuit de vendredi à samedi un volume d'appels normal.
+[878.54s - 880.88s] | SPEAKER_04   | de rouges, de picotements, de douleurs.
+[880.94s - 883.44s] | SPEAKER_01   | Mais qui rappellent quand même qu'avec des températures
+[883.52s - 886.22s] | SPEAKER_01   | aussi glaciales, les engelures peuvent survenir rapidement.
+[886.28s - 888.78s] | SPEAKER_01   | Attention aussi à l'utilisation de chauffage d'appoint
+[888.86s - 890.06s] | SPEAKER_01   | à l'intérieur.
+[890.12s - 893.06s] | SPEAKER_04   | Lorsqu'on parle de combustion, on parle de monoxyde de carbone.
+[893.12s - 896.06s] | SPEAKER_04   | Et lorsqu'on parle de monoxyde de carbone dans un endroit
+[896.12s - 899.06s] | SPEAKER_04   | non ventilé, ça peut avoir des conséquences graves.
+[899.12s - 902.06s] | SPEAKER_01   | La température donne aussi du fil à retordre au navire.
+[902.14s - 905.06s] | SPEAKER_01   | Il faudra trois jours pour déglacer celui-ci, coincé
+[905.14s - 906.30s] | SPEAKER_01   | au port de Trois-Rivières.
+[906.30s - 908.80s] | SPEAKER_01   | Le froid polaire a aussi entraîné des retards et des annulations
+[908.86s - 911.30s] | SPEAKER_01   | de vols dans les grands aéroports du pays.
+[911.38s - 913.84s] | SPEAKER_01   | Des places en haute chaleur ont été ajoutées exceptionnellement
+[913.90s - 916.48s] | SPEAKER_01   | ce week-end dans la métropole et ailleurs pour garder au chaud
+[916.54s - 919.02s] | SPEAKER_01   | le plus de personnes possible en situation d'itinérance.
+[919.08s - 921.62s] | SPEAKER_01   | Si pour vous informer, vous suivez des comptes dits
+[921.68s - 924.62s] | SPEAKER_01   | d'actualité sur les réseaux sociaux, attention, certains
+[924.68s - 928.26s] | SPEAKER_10   | ont l'air très sérieux, ils diffusent d'ailleurs de vraies
+[928.32s - 931.34s] | SPEAKER_10   | infos, mais aussi des fausses, parce que les gens qui
+[931.40s - 934.36s] | SPEAKER_10   | suivent les réseaux sociaux, ils ont l'air très sérieux.
+[934.36s - 938.28s] | SPEAKER_10   | diffusent d'ailleurs de vraies infos, mais aussi des fausses, pas toujours faciles de s'y retrouver.
+[938.52s - 941.08s] | SPEAKER_10   | Heureusement, notre chronique A Vrai Dire est là.
+[945.56s - 949.60s] | SPEAKER_11   | Vous avez sûrement déjà vu passer leur contenu, et vous en suivez peut-être même quelques-uns.
+[950.64s - 955.20s] | SPEAKER_11   | Ces comptes, qui s'appellent Actu pour tous, Minute Actu, ou encore Journal.tv.
+[955.80s - 959.28s] | SPEAKER_11   | Des noms qui ressemblent à ceux de médias crédibles, et qu'on retrouve majoritairement sur TikTok.
+[960.35s - 962.51s] | SPEAKER_11   | Mais A Vrai Dire, c'est quoi le problème ?
+[962.51s - 967.29s] | SPEAKER_11   | Eh bien souvent, ces comptes, aux interfaces plutôt soignées, vous promettent de l'info, rien que de l'info.
+[967.29s - 970.17s] | SPEAKER_11   | Mais au final, on est parfois loin de la réalité.
+[970.17s - 974.67s] | SPEAKER_11   | Le procédé est toujours un peu le même. Une voix faite d'intelligence artificielle,
+[974.67s - 978.93s] | SPEAKER_11   | une musique qui laisse planer en suspense et des informations chocs que vous n'aurez
+[978.93s - 981.99s] | SPEAKER_11   | entendues nulle part ailleurs. Facile à reconnaître me direz-vous.
+[981.99s - 985.95s] | SPEAKER_11   | Mais ce qui est assez subtil, c'est que ces contes alternent souvent entre fausses
+[985.95s - 991.01s] | SPEAKER_11   | et vraies informations. Par exemple, prenons ce conte, France Actu, qui nous promet de
+[991.01s - 994.55s] | SPEAKER_11   | l'information en France et dans le reste du monde. Dans une de ses publications,
+[994.55s - 1000.16s] | SPEAKER_11   | prise au hasard, on annonce que la Russie envoie des troupes au Groenland, ce qui est faux. Par
+[1000.16s - 1003.82s] | SPEAKER_11   | contre, dans cette autre publication du même compte, on nous dit que les États-Unis ont
+[1003.82s - 1009.89s] | SPEAKER_11   | suspendu les visas pour 75 pays. Et ça, c'est vrai. Au final, l'objectif des créateurs de ces
+[1009.89s - 1014.75s] | SPEAKER_11   | vidéos n'est pas vraiment de diffuser du contenu vrai ou faux, mais que ça fasse avant tout réagir.
+[1014.75s - 1021.04s] | SPEAKER_11   | Car qui dit vue, dit monétisation, et donc rémunération. L'AFP a contacté l'un d'entre
+[1021.04s - 1024.40s] | SPEAKER_11   | qui a témoigné anonymement s'être lancé dans ce créneau sur TikTok.
+[1024.40s - 1028.96s] | SPEAKER_11   | Avec deux ou trois comptes actifs qui racontent des histoires insolites et font de l'audience,
+[1028.96s - 1032.54s] | SPEAKER_11   | il gagne entre 1500 et 4500 euros bruts par mois.
+[1032.54s - 1035.68s] | SPEAKER_11   | Toujours est-il que du côté des plateformes ou des internautes,
+[1035.68s - 1039.58s] | SPEAKER_11   | il n'est pas toujours facile de reconnaître la supercherie en raison de cette alternance
+[1039.58s - 1044.60s] | SPEAKER_11   | entre vraies et fausses informations. Raison pour laquelle le phénomène n'est probablement
+[1044.60s - 1057.55s] | SPEAKER_10   | pas près de s'arrêter. Et vous avez peut-être vu ou lu qu'une crèche pour poupées allait ouvrir
+[1057.55s - 1063.09s] | SPEAKER_10   | en france et bien pas du tout en revanche le phénomène des reborn existe bel et bien on en
+[1063.09s - 1068.03s] | SPEAKER_10   | parle avec vous caroline gosse bonsoir bonsoir estelle vous êtes notre chronique santé et pour
+[1068.03s - 1074.23s] | SPEAKER_10   | cette première vous nous parlez donc de ces bébés reborn ces poupées ultra réaliste en silicone un
+[1074.23s - 1080.15s] | SPEAKER_14   | phénomène oui effectivement c'est un phénomène ces poupées sont bluffants de réalisme confectionnés
+[1080.15s - 1085.27s] | SPEAKER_14   | donc en silicone vous l'avez dit qui imite la texture de la peau des nourrissons on s'y tromperait
+[1085.27s - 1091.21s] | SPEAKER_14   | mais non, ces reborns n'ont rien de vivant et pourtant sur les réseaux sociaux on peut voir
+[1091.21s - 1096.97s] | SPEAKER_14   | ces femmes, car ces jouets sont donc davantage adoptés par les femmes, les nourrir, les changer,
+[1096.97s - 1102.13s] | SPEAKER_14   | les cajoler et même les promener en poussette. Ces femmes sont parfois de vraies collectionneuses
+[1102.13s - 1109.57s] | SPEAKER_14   | qui partagent largement leur quotidien sur le net via des centaines de comptes qui rassemblent des
+[1109.57s - 1114.95s] | SPEAKER_14   | milliers d'abonnés. Le million de vues est atteint rien que sur TikTok. C'est devenu un marché très
+[1114.95s - 1121.49s] | SPEAKER_14   | lucratifs plus de 675 millions d'euros en 2024 et ce alors que ces poupées sont vraiment hors
+[1121.49s - 1126.35s] | SPEAKER_14   | de prix leur prix aussi entre des centaines et des voire jusqu'à des milliers d'euros jusqu'à
+[1126.35s - 1131.09s] | SPEAKER_14   | 7000 euros 7000 euros la poupée quand même oui mais ça fait un petit prix ce n'est pas un phénomène
+[1131.09s - 1136.51s] | SPEAKER_14   | nouveau pourtant et non alors ces poupées sont apparues aux états unis dans les années 90 à
+[1136.51s - 1141.83s] | SPEAKER_14   | hollywood utilisée pour contourner les restrictions liées au tournage de films avec des nourrissons
+[1141.83s - 1148.11s] | SPEAKER_14   | Mais elles ont vite quitté les plateaux pour intégrer les services de santé car elles ont de vraies vertus thérapeutiques,
+[1148.57s - 1154.17s] | SPEAKER_14   | notamment dans les services gériatriques ou les EHPAD, auprès des patients atteints de la maladie d'Alzheimer
+[1154.17s - 1158.89s] | SPEAKER_14   | ou encore dans les services de néonatalité pour apaiser la perte d'un enfant à la naissance par exemple.
+[1159.27s - 1162.37s] | SPEAKER_14   | On part au Brésil pour en savoir un peu plus. Écoutez.
+[1164.22s - 1170.56s] | SPEAKER_13   | Parfois, une personne qui a perdu un bébé utilise ses poupées comme thérapie pour pouvoir jouer et avoir ce contact.
+[1171.24s - 1177.48s] | SPEAKER_13   | Les poupées sont également très utiles pour la thérapie des enfants, en particulier ceux qui sont atteints d'autisme.
+[1177.96s - 1182.52s] | SPEAKER_13   | Une poupée riborne n'est donc pas seulement un jouet, c'est aussi un outil thérapeutique.
+[1183.74s - 1187.46s] | SPEAKER_14   | Est-ce que le corps médical est d'accord ou est-ce qu'il faut s'en inquiéter ?
+[1187.46s - 1190.14s] | SPEAKER_14   | Ces femmes sont très souvent moquées sur les réseaux sociaux.
+[1190.14s - 1191.74s] | SPEAKER_14   | Ce hobby est très étonnant.
+[1192.18s - 1198.06s] | SPEAKER_14   | Mais globalement, les médecins, spécialistes de la parentalité, les sociologues, les psychologues ne sont pas alarmistes
+[1198.06s - 1202.82s] | SPEAKER_14   | et s'accordent à dire que ce n'est pas un problème pathologique
+[1202.82s - 1205.02s] | SPEAKER_14   | et encore moins un problème de santé publique
+[1205.02s - 1208.20s] | SPEAKER_14   | que ce phénomène qui répond à des besoins de créativité,
+[1208.28s - 1209.10s] | SPEAKER_14   | finalement un jeu.
+[1209.94s - 1213.22s] | SPEAKER_14   | Donc ça répond à des problèmes d'imagination, de réassurance.
+[1213.74s - 1215.36s] | SPEAKER_14   | Un jeu très genré, certes.
+[1215.64s - 1218.30s] | SPEAKER_14   | On fait peut-être moins de bruit pour des hommes qui tirent
+[1218.30s - 1220.48s] | SPEAKER_14   | avec des fausses kalachnikovs dans les jeux d'arcade,
+[1220.58s - 1222.36s] | SPEAKER_14   | mais bon, attention aux stigmatisations.
+[1222.68s - 1223.84s] | SPEAKER_14   | Merci Caroline.
+[1224.50s - 1227.24s] | SPEAKER_10   | Et maintenant des sourires et un record bien réel,
+[1227.24s - 1230.18s] | SPEAKER_10   | ceux de Thomas Coville et de ses coéquipiers.
+[1230.40s - 1233.26s] | SPEAKER_10   | Ils ont été plus rapides que les héros de Jules Verne,
+[1233.44s - 1235.60s] | SPEAKER_10   | plus rapides surtout que Francis Joyon en 2017.
+[1236.12s - 1238.62s] | SPEAKER_10   | Ils ont pulvérisé le record du monde à la voile,
+[1238.78s - 1244.10s] | SPEAKER_10   | sans escale et sans assistance, en 40 jours, 10 heures, 45 minutes et 50 secondes.
+[1244.44s - 1245.68s] | SPEAKER_10   | Vous les voyez ici alors arriver.
+[1245.82s - 1249.00s] | SPEAKER_10   | C'était ce matin à Brest et nous restons à Brest.
+[1249.18s - 1251.54s] | SPEAKER_10   | Nous sommes en direct avec deux des héros du jour.
+[1252.04s - 1254.84s] | SPEAKER_10   | Bonsoir Benjamin Schwartz et bonsoir Nicolas Troussel.
+[1254.84s - 1257.84s] | SPEAKER_10   | Déjà, félicitations, merci beaucoup d'être avec nous.
+[1258.22s - 1262.60s] | SPEAKER_10   | Benjamin Schwartz, on se retrouve en fait, puisque la dernière fois, vous étiez toujours avec Thomas Coville,
+[1263.22s - 1266.80s] | SPEAKER_10   | mais vous aviez été deuxième de la Transat Café-Lor.
+[1267.04s - 1272.72s] | SPEAKER_10   | Votre réaction après cette victoire, ce trophée que vous avez décroché ?
+[1272.72s - 1275.38s] | SPEAKER_00   | Eh bien, bonsoir à tous, merci de nous recevoir.
+[1275.64s - 1282.00s] | SPEAKER_00   | Je pense que le premier sentiment, c'est vraiment un soulagement de boucler ce tour du monde
+[1282.00s - 1288.20s] | SPEAKER_00   | et de le boucler avec un record parce qu'on a rencontré des conditions ces dernières 72 heures
+[1288.20s - 1293.48s] | SPEAKER_00   | qui étaient vraiment chaotiques et on avait vraiment une épée de Damoclès au-dessus de la tête
+[1293.48s - 1298.58s] | SPEAKER_00   | avec la peur de casser quelque chose qui nous aurait empêché de terminer cette tentative.
+[1298.88s - 1305.08s] | SPEAKER_00   | Donc le fait de franchir cette ligne d'arrivée à Ouessant, c'est vraiment un soulagement et un accomplissement.
+[1305.42s - 1307.42s] | SPEAKER_10   | Voilà, un soulagement, un accomplissement, une grande joie.
+[1307.70s - 1309.38s] | SPEAKER_10   | Oui, c'était la fameuse tempête Ingrid.
+[1309.90s - 1315.14s] | SPEAKER_10   | Nicolas Troussel, je crois que c'est votre premier tour du monde à la voile, contrairement à Thomas Coville.
+[1315.44s - 1322.91s] | SPEAKER_10   | Vous aussi, vous avez été un petit peu inquiet que ça se termine mal au tout dernier moment ?
+[1322.91s - 1326.35s] | SPEAKER_18   | Oui, c'est sûr que c'était vraiment une tempête très forte.
+[1326.55s - 1329.73s] | SPEAKER_18   | Donc forcément, on a peur de casser quelque chose sur le bateau.
+[1330.61s - 1334.41s] | SPEAKER_18   | Après, c'est aussi pendant tout le tour, c'est un peu la même chose.
+[1334.49s - 1336.87s] | SPEAKER_18   | On a peur de casser, d'être obligé d'abandonner.
+[1337.65s - 1342.21s] | SPEAKER_18   | Mais là, sur la fin, quand on sent qu'on va battre le record, c'est encore plus dur.
+[1342.47s - 1345.69s] | SPEAKER_18   | Donc, on a fait le dos rond, on a passé cette dépression.
+[1345.91s - 1348.67s] | SPEAKER_18   | Et puis, on est arrivé à bon port à Brest.
+[1349.05s - 1351.41s] | SPEAKER_18   | Et c'est une très grande joie d'avoir battu ce record.
+[1351.73s - 1354.17s] | SPEAKER_10   | Oui, parce que c'est un record qui est quand même difficile à battre.
+[1354.33s - 1356.25s] | SPEAKER_10   | Beaucoup d'autres navigateurs ont essayé.
+[1356.73s - 1359.07s] | SPEAKER_10   | Vous avez battu le record qui datait de 2017.
+[1359.07s - 1362.07s] | SPEAKER_10   | Alors, comment vous l'expliquez, le bateau, évidemment ?
+[1362.93s - 1365.07s] | SPEAKER_10   | Quels sont les secrets de votre succès ?
+[1366.92s - 1371.70s] | SPEAKER_00   | Forcément, effectivement, Sodebo Hulking 3, c'est un bateau qui a un potentiel de vitesse supérieur
+[1371.70s - 1373.80s] | SPEAKER_00   | au bateau qui détenait le record jusque-là.
+[1375.24s - 1378.94s] | SPEAKER_00   | Ensuite, on a choisi une fenêtre météo qui a été très favorable dans l'Atlantique Nord.
+[1379.38s - 1382.54s] | SPEAKER_00   | En revanche, l'enchaînement qu'on a eu par la suite a été beaucoup plus compliqué.
+[1383.34s - 1388.72s] | SPEAKER_00   | Mais grâce au travail de toute l'équipe, à la fois à bord et à terre,
+[1389.22s - 1394.52s] | SPEAKER_00   | on a réussi à se frayer un passage, à maintenir des vitesses très élevées pendant toute cette tentative.
+[1394.52s - 1401.30s] | SPEAKER_00   | et au final à battre ce record d'une douzaine d'heures, il me semble.
+[1402.08s - 1409.20s] | SPEAKER_00   | Donc c'est une succession, une accumulation de petits éléments qui font qu'on arrive à battre ce record aujourd'hui.
+[1409.40s - 1414.38s] | SPEAKER_10   | Alors comme le fait remarquer ma rédactrice en chef, c'est aussi un peu beaucoup de talent, non ?
+[1414.38s - 1421.64s] | SPEAKER_00   | Oui, on a un équipage de sept personnes à bord qui sont toutes individuellement extrêmement talentueuses
+[1421.64s - 1425.18s] | SPEAKER_00   | et ensuite ça fait maintenant plus d'un an qu'on navigue ensemble
+[1425.18s - 1427.50s] | SPEAKER_00   | et on a vraiment une alchimie dans cet équipage
+[1427.50s - 1431.80s] | SPEAKER_00   | qui fait qu'on a extrêmement bien fonctionné tout au long de ce tour du monde.
+[1433.00s - 1435.54s] | SPEAKER_10   | Alors on voit que les bateaux sont de plus en plus performants,
+[1435.66s - 1438.30s] | SPEAKER_10   | là il y a encore de nouveaux bateaux qui sont en train d'être construits,
+[1438.58s - 1443.00s] | SPEAKER_10   | est-ce que vous pensez que ce record finalement il ne va pas tenir longtemps ?
+[1443.00s - 1446.36s] | SPEAKER_18   | Je pense qu'il peut tenir assez longtemps, c'est compliqué,
+[1446.36s - 1462.16s] | SPEAKER_18   | Là, on était dans un alignement des étoiles qu'on a eu et qui a fait qu'on n'a rien cassé de dramatique et on n'a pas touché, on n'a pas cassé d'appendice.
+[1462.98s - 1474.30s] | SPEAKER_18   | Et ça, déjà, c'est exceptionnel. Et puis, après, il faut de la météo qui soit quand même pas trop défavorable.
+[1474.70s - 1475.54s] | SPEAKER_18   | Mais vous vous connaissez bien.
+[1475.56s - 1477.14s] | SPEAKER_18   | On a mis quand même la barre encore un petit peu plus haut.
+[1477.28s - 1478.56s] | SPEAKER_10   | Voilà, mais vous vous connaissez bien entre vous.
+[1478.66s - 1484.02s] | SPEAKER_10   | Est-ce que vous savez que certains skippers sont déjà prêts à vouloir vous battre ?
+[1484.02s - 1487.04s] | SPEAKER_18   | Oui, l'année prochaine, il y a des bateaux qui vont s'élancer.
+[1489.22s - 1491.48s] | SPEAKER_18   | Mais c'est vraiment très compliqué.
+[1491.48s - 1495.54s] | SPEAKER_18   | Il faut vraiment une part de réussite assez importante.
+[1495.88s - 1499.60s] | SPEAKER_18   | Donc de toute façon, les records, c'est fait pour être battu.
+[1499.96s - 1503.80s] | SPEAKER_18   | Et voilà, mais j'espère qu'on en gardera assez longtemps.
+[1503.80s - 1507.92s] | SPEAKER_00   | Oui, exactement. La première chose pour battre le record, c'est de boucler le tour du monde.
+[1508.04s - 1511.08s] | SPEAKER_00   | Et ça, déjà, c'est un challenge qui est énorme avec ces bateaux-là.
+[1512.06s - 1515.84s] | SPEAKER_10   | Félicitations à vous encore une fois. Vous êtes les dignes héritiers de Jules Verne.
+[1515.90s - 1520.12s] | SPEAKER_10   | Et on a bien compris que vous espérez bien garder ce record le plus longtemps possible.
+[1520.28s - 1524.72s] | SPEAKER_10   | Encore bravo et merci d'avoir été avec nous en direct dans 64 minutes.
+[1525.36s - 1528.08s] | SPEAKER_10   | Et nous, on se retrouve dans un instant pour la deuxième partie de votre émission.
+[1528.26s - 1530.56s] | SPEAKER_10   | Quel avenir pour les Kurdes de Syrie ?
+[1530.56s - 1532.76s] | SPEAKER_10   | Eh bien, on va en débattre avec mes invités. À tout de suite.

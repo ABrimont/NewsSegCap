@@ -1,0 +1,335 @@
+INTERVALLE           | LOCUTEUR     | TEXTE
+----------------------------------------------------------------------------------------------------
+[001.73s - 028.82s] | SPEAKER_13   | Vous êtes sur TV5MONDE, soyez les bienvenus dans cette toute nouvelle formule de 64 minutes avec, vous le voyez, un nouveau décor, un nouveau plateau qui nous permettra de mieux vous informer encore, de vous emmener en immersion partout dans le monde avec plus de clarté grâce à ces grands murs d'images, beaucoup de couleurs, vous verrez des cartes et des graphiques notamment et donc de nombreuses images de l'actualité.
+[028.82s - 031.90s] | SPEAKER_13   | Pour inaugurer cette nouvelle grande émission, actualité très riche ce lundi,
+[032.24s - 035.98s] | SPEAKER_13   | à commencer par la crise politique en France qui atteint son paroxysme.
+[036.14s - 040.62s] | SPEAKER_13   | Sébastien Lecornu a démissionné ce matin au lendemain de la présentation de son gouvernement.
+[041.12s - 042.70s] | SPEAKER_13   | C'est du jamais vu sous la Ve République.
+[042.82s - 046.52s] | SPEAKER_13   | On y consacre une large page avec l'analyse en plateau de Perrine Tarnot
+[046.52s - 049.90s] | SPEAKER_13   | et notre nouvelle rubrique 64 échos chaque soir en direct.
+[050.32s - 055.70s] | SPEAKER_13   | Demet Korpmaz nous dira pourquoi cette crise fait plonger la bourse de Paris et les banques françaises.
+[055.70s - 063.70s] | SPEAKER_13   | Les otages d'Israéliens encore détenus à Gaza vont-ils être libérés avant les commémorations des deux ans du 7 octobre prévus demain ?
+[063.70s - 069.50s] | SPEAKER_13   | Les négociations indirectes entre le Hamas et Israël ont en tout cas débuté il y a tout juste une heure à Sharm el-Sher en Égypte
+[069.50s - 074.04s] | SPEAKER_13   | pour mettre en application le plan de Donald Trump. On fait le point dans quelques instants.
+[074.72s - 077.68s] | SPEAKER_13   | En Algérie, Christophe Gleize est en prison depuis plus de trois mois.
+[077.86s - 084.02s] | SPEAKER_13   | Le journaliste sportif français du magazine Sofut a été condamné à sept ans de prison, notamment pour apologie du terrorisme.
+[084.02s - 089.20s] | SPEAKER_13   | Ses parents sont très inquiets. Ils témoignent ce soir sur notre plateau dans cette première partie.
+[089.72s - 100.02s] | SPEAKER_13   | À suivre dans la deuxième partie de 64 minutes, notre nouveau rendez-vous 64, le débat, avec pour thème ce soir, informer à Gaza, mission, impossible, point d'interrogation.
+[100.98s - 107.94s] | SPEAKER_13   | On en parle avec tous nos invités et à travers un documentaire, vous le verrez, édifiant. Ça s'appelle Inside Gaza, à l'intérieur de Gaza.
+[110.81s - 117.21s] | SPEAKER_13   | 27 jours après avoir succédé à François Bayrou, Sébastien Lecornu a donc remis sa démission à Emmanuel Macron à la surprise générale.
+[117.31s - 121.01s] | SPEAKER_13   | Il devient ainsi le Premier ministre le plus fugace sous la Ve République.
+[121.15s - 124.53s] | SPEAKER_13   | Il avait pourtant nommé hier soir, peu avant 20h, son gouvernement.
+[124.75s - 125.91s] | SPEAKER_13   | Le récit de Florence Lozac.
+[127.84s - 134.68s] | SPEAKER_06   | Lorsque Sébastien Lecornu apparaît sur les marches de Matignon ce matin, l'éphémère Premier ministre reconnaît à demi-mot son échec.
+[134.68s - 147.09s] | SPEAKER_11   | « Il suffirait de peu pour que ça fonctionne. J'avais dit ici même, on va y arriver et je veux le redire, dans le secret des échanges que j'ai pu avoir, il suffirait de peu pour que l'on puisse y arriver. Je vous remercie. »
+[147.09s - 151.53s] | SPEAKER_06   | Voilà la France à nouveau plongée dans le flou, 15 mois après le début d'une crise insoluble.
+[152.37s - 157.41s] | SPEAKER_06   | 9 juin 2024, à la surprise générale, Emmanuel Macron dissout l'Assemblée nationale.
+[157.79s - 164.98s] | SPEAKER_03   | « J'ai décidé de vous redonner le choix de notre avenir parlementaire par le vote. »
+[164.98s - 169.20s] | SPEAKER_06   | Paris risqué. Les législatives plongent le pays dans une impasse politique inédite.
+[169.64s - 172.74s] | SPEAKER_06   | Aucune majorité claire, des blocs irréconciliables.
+[173.32s - 176.12s] | SPEAKER_06   | Chaque vote à l'Assemblée vire au bras de fer, voire au pugilat.
+[176.70s - 178.70s] | SPEAKER_06   | Le pays découvre une 5e République affaiblie.
+[180.88s - 186.49s] | SPEAKER_06   | En décembre, Michel Barnier, nommé Premier ministre à l'issue de la dissolution,
+[187.05s - 189.79s] | SPEAKER_06   | est renversé par une motion de censure, une première,
+[189.93s - 193.15s] | SPEAKER_06   | contre un gouvernement depuis 1962 dans la 5e République.
+[194.05s - 197.81s] | SPEAKER_06   | Avant Noël, François Bayrou, le centriste, lui succède à Matignon.
+[198.39s - 201.45s] | SPEAKER_06   | Mais cet été, son gouvernement subit les assauts de ses opposants.
+[202.01s - 205.71s] | SPEAKER_06   | Les critiques se cristallisent autour du projet de suppression de deux jours fériés.
+[206.49s - 212.93s] | SPEAKER_14   | Ce que dit le moment que nous vivons, c'est qu'il y a un chemin et c'est le seul pour la France.
+[213.71s - 218.69s] | SPEAKER_14   | Celui de la vérité partagée et du courage qu'on choisit ensemble. Je vous remercie.
+[219.93s - 224.39s] | SPEAKER_06   | Dans l'espoir de recoller les morceaux, François Bayrou engage un vote de confiance début septembre.
+[224.47s - 228.83s] | SPEAKER_06   | Mais sans surprise, il est désavoué par le Parlement et présente à son tour sa démission.
+[230.04s - 235.32s] | SPEAKER_06   | Après ce dernier coup de tonnerre du départ de Sébastien Lecornu, tous les regards se tournent vers Emmanuel Macron.
+[235.90s - 241.56s] | SPEAKER_06   | Les appels à la dissolution se multiplient et pour certains, la seule issue à cette crise reste la démission du chef de l'État.
+[241.56s - 245.42s] | SPEAKER_06   | Une option que l'intéressé a toujours fermement exclue jusqu'ici.
+[245.42s - 250.60s] | SPEAKER_13   | – Perrine Tarnot nous a rejoint pour analyser cette crise politique sans précédent.
+[250.84s - 252.84s] | SPEAKER_13   | Bonsoir, soyez la bienvenue sur TV5.
+[252.84s - 256.22s] | SPEAKER_13   | Vous êtes la directrice de l'information et des rédactions à Public Sénat.
+[256.64s - 259.66s] | SPEAKER_13   | Perrine Tarnot, si vous deviez qualifier en un mot cette énième crise
+[259.66s - 263.28s] | SPEAKER_13   | dans la grande crise que traverse la France depuis plus d'un an, quelle serait-il ?
+[263.28s - 267.78s] | SPEAKER_05   | – Du gâchis, j'ai envie de dire, un gâchis total de ce second quinquennat d'Emmanuel Macron.
+[268.34s - 271.48s] | SPEAKER_05   | Gâchis depuis finalement les législatives ratées de 2022,
+[271.90s - 275.18s] | SPEAKER_05   | quand Emmanuel Macron ne s'était pas engagé dans cette campagne pour les législatives.
+[275.18s - 278.34s] | SPEAKER_05   | Et donc, il avait perdu une majorité absolue à l'Assemblée nationale.
+[278.80s - 283.82s] | SPEAKER_05   | Mais l'histoire avec Sébastien Lecornu n'est pas tout à fait terminée,
+[283.92s - 289.26s] | SPEAKER_05   | puisqu'on apprend à l'instant qu'Emmanuel Macron lui demande d'essayer de trouver encore des voies de passage.
+[289.92s - 293.50s] | SPEAKER_05   | Sébastien Lecornu était, il y a quelques minutes, avec Gérard Larcher au Sénat.
+[293.70s - 298.40s] | SPEAKER_05   | Donc, il a repris des entretiens, des consultations, notamment avec les LR à droite,
+[298.76s - 302.98s] | SPEAKER_05   | pour voir si encore des voies de passage à trouver, un gouvernement informé.
+[302.98s - 305.42s] | SPEAKER_13   | – Un gouvernement informé, mais que s'est-il passé ?
+[305.42s - 308.60s] | SPEAKER_13   | Comment expliquer ce coup de cas de cette démission de Sébastien Lecornu ?
+[308.60s - 311.76s] | SPEAKER_13   | Lui déplore les appétits partisans qui ont conduit à cette démission.
+[311.86s - 313.74s] | SPEAKER_13   | On voit un Bruno Retailleau qui dit en gros,
+[313.82s - 315.82s] | SPEAKER_13   | bon ben c'est pas de ma faute, je me sens pas responsable,
+[315.86s - 317.18s] | SPEAKER_13   | mais qui a l'air un peu gêné tout de même.
+[317.32s - 318.30s] | SPEAKER_13   | Que s'est-il passé ?
+[318.30s - 323.12s] | SPEAKER_05   | – Visiblement, depuis le début, Sébastien Lecornu entretient le flou
+[323.12s - 327.14s] | SPEAKER_05   | dans chacune des consultations avec les différents groupes et partis politiques.
+[327.32s - 330.72s] | SPEAKER_05   | C'est-à-dire qu'il n'est jamais précis sur ce qu'il veut exactement faire,
+[330.72s - 336.04s] | SPEAKER_05   | sous prétexte que c'est à chaque parti politique, finalement, de faire des propositions.
+[336.52s - 340.34s] | SPEAKER_05   | Et on est arrivé ce week-end dans une espèce d'impasse
+[340.34s - 344.20s] | SPEAKER_05   | où Bruno Retailleau a essayé de savoir qui exactement allait rentrer au gouvernement.
+[344.66s - 348.22s] | SPEAKER_05   | Est-ce que notamment des lieutenants proches au sein des LR allaient rentrer,
+[348.34s - 351.02s] | SPEAKER_05   | comme Xavier Bellamy ou Haute-Mannasrou,
+[351.08s - 354.36s] | SPEAKER_05   | qui sont deux proches de Bruno Retailleau chez les LR ?
+[354.36s - 359.72s] | SPEAKER_05   | Bruno Retailleau a été même presque jusqu'à forcer la porte de Matignon ce dimanche après-midi
+[359.72s - 364.20s] | SPEAKER_05   | parce que Sébastien Lecornu ne lui répondait pas, donc un espèce de vaudeville politique.
+[364.44s - 367.78s] | SPEAKER_05   | Sébastien Lecornu ne lui a pas dit que Bruno Le Maire allait rentrer dans le gouvernement.
+[368.78s - 372.04s] | SPEAKER_05   | Tout le monde l'a appris dimanche soir sur le perron de l'Elysée
+[372.04s - 374.38s] | SPEAKER_05   | quand les noms des ministres ont été égrenés.
+[374.94s - 377.28s] | SPEAKER_05   | Et du coup, les Républicains se sont sentis trahis.
+[377.44s - 381.04s] | SPEAKER_13   | Alors, est-on à un point de bascule ? Je vous propose d'écouter Marine Le Pen
+[381.04s - 384.22s] | SPEAKER_13   | pour le Rassemblement national et Jean-Luc Mélenchon pour la France insoumise.
+[384.99s - 389.15s] | SPEAKER_01   | Je crois que vous n'avez pas compris. On est au bout du chemin.
+[389.15s - 402.66s] | SPEAKER_01   | Il faut arrêter. Il faut arrêter le ministre, le ministre, le ministre de droite, le ministre de gauche, etc. On arrête. On retourne aux urnes. Et ce sont les Français qui vont décider. C'est clair.
+[402.66s - 420.35s] | SPEAKER_10   | Il faut donc, pour répondre à cette situation, aller au cœur du problème, c'est-à-dire en revenir au peuple, c'est-à-dire mettre en cause la légitimité du président de la République
+[420.35s - 427.04s] | SPEAKER_10   | dans les formes que notre démocratie parlementaire permet.
+[428.36s - 429.96s] | SPEAKER_10   | Quelles sont-elles ? Il y en a une.
+[430.84s - 433.42s] | SPEAKER_10   | La destitution du président de la République,
+[434.24s - 436.50s] | SPEAKER_10   | telle qu'elle est prévue par la Constitution elle-même.
+[438.58s - 443.20s] | SPEAKER_13   | – Voilà ce que pensent les deux partis opposés sur l'échiquier politique,
+[443.20s - 445.38s] | SPEAKER_13   | à la gauche de la gauche et à la droite de la droite.
+[445.78s - 449.28s] | SPEAKER_13   | En clair, c'est la dissolution de l'Assemblée ou la destitution du président.
+[449.40s - 451.20s] | SPEAKER_13   | Pas de troisième voie pour Emmanuel Macron ?
+[451.20s - 455.58s] | SPEAKER_05   | – Alors si, première voie, il peut renommer Sébastien Lecornus, dont on vient de parler.
+[456.00s - 459.64s] | SPEAKER_05   | Deuxième voie, il peut choisir de nommer un Premier ministre de gauche, par exemple.
+[460.08s - 463.02s] | SPEAKER_05   | Et puis après, effectivement, troisième voie, c'est la dissolution de l'Assemblée nationale.
+[463.20s - 467.56s] | SPEAKER_05   | Et on verra quelle majorité les Français choisissent de donner à cette nouvelle Assemblée.
+[467.72s - 470.88s] | SPEAKER_05   | Et puis quatrième voie, mais pour l'instant, Emmanuel Macron l'a toujours écluse,
+[470.96s - 472.12s] | SPEAKER_05   | ce serait celle de sa démission.
+[472.12s - 475.30s] | SPEAKER_13   | – Restez avec nous, Périne Tarnot, j'aurais une toute petite question pour vous tout à l'heure.
+[475.64s - 479.84s] | SPEAKER_13   | Une crise politique qui n'est pas sans conséquence sur l'économie française et la dette du pays,
+[479.84s - 481.84s] | SPEAKER_13   | place à 64 Lécaux.
+[481.98s - 484.30s] | SPEAKER_13   | Notre nouveau rendez-vous, ce sera tous les soirs en direct.
+[484.70s - 486.10s] | SPEAKER_13   | Et c'est avec Démeth Korkmaz.
+[490.76s - 491.74s] | SPEAKER_13   | Bonsoir Démeth.
+[492.10s - 496.32s] | SPEAKER_13   | Et des conséquences, il y en a, à commencer par la bourse de Paris qui chute lourdement.
+[496.60s - 498.40s] | SPEAKER_04   | Oui, et qui chute brutalement, Mohamed.
+[498.86s - 501.74s] | SPEAKER_04   | Le CAC 40 dégringole de 2% ce matin.
+[501.98s - 504.64s] | SPEAKER_04   | Il n'y a pas, vous savez, pire environnement que l'incertitude.
+[504.74s - 508.08s] | SPEAKER_04   | Les investisseurs craignent désormais un effet domino,
+[508.26s - 511.84s] | SPEAKER_04   | un effet de contagion de la crise politique à la crise économique.
+[511.84s - 512.78s] | SPEAKER_04   | Parfois, il n'y a qu'un pas.
+[512.78s - 516.54s] | SPEAKER_04   | Et d'ailleurs, aujourd'hui, ce sont les banques françaises qui ont le plus souffert.
+[517.36s - 522.66s] | SPEAKER_04   | La Société Générale cédait plus de 6% contre 4,50% pour BNP Paribas
+[522.66s - 526.96s] | SPEAKER_04   | et moins 4,23% pour le crédit agricole.
+[527.08s - 530.94s] | SPEAKER_13   | Et pourquoi démettre les bourses françaises que vous n'êtes citées chutent-elles à ce point ?
+[530.94s - 535.04s] | SPEAKER_04   | Eh bien parce qu'elles détiennent de la dette publique via des obligations d'État.
+[535.50s - 541.86s] | SPEAKER_04   | Pour rappel, la dette française s'élève à 3 000 milliards d'euros.
+[541.86s - 549.00s] | SPEAKER_04   | C'est l'équivalent de 114% du PIB, une performance qui place la France derrière la Grèce et l'Italie.
+[549.46s - 553.72s] | SPEAKER_04   | Et 14% de cette dette sont détenues par des banques de la zone euro.
+[553.98s - 556.66s] | SPEAKER_04   | Mais les banques françaises sont bien évidemment en première ligne.
+[557.04s - 558.96s] | SPEAKER_04   | Et d'ailleurs, on retrouve ces trois mêmes banques.
+[559.32s - 565.42s] | SPEAKER_04   | Le crédit agricole en détiendrait pour 83 milliards d'euros, 45 milliards pour BNP Paribas.
+[565.42s - 571.56s] | SPEAKER_04   | et la Société Générale en détiendrait pour 38 milliards d'euros.
+[572.02s - 579.74s] | SPEAKER_04   | Alors, évidemment, qui dit dette, dit emprunt, remboursement des intérêts.
+[580.08s - 582.74s] | SPEAKER_04   | À chaque crise politique, ces intérêts montent en flèche.
+[582.88s - 585.56s] | SPEAKER_04   | Le scénario s'est confirmé aujourd'hui encore.
+[586.00s - 591.24s] | SPEAKER_04   | L'emprunt français à 10 ans est monté momentanément jusqu'à 3,61 %.
+[591.24s - 595.12s] | SPEAKER_04   | Désormais, la France emprunte plus cher que l'Italie,
+[595.12s - 597.94s] | SPEAKER_04   | dont le taux est à 3,55%.
+[597.94s - 603.88s] | SPEAKER_04   | Toujours est-il que cette année, la France devra rembourser l'équivalent de 66 milliards d'euros
+[603.88s - 607.14s] | SPEAKER_04   | simplement pour la charge de la dette.
+[608.53s - 611.17s] | SPEAKER_13   | Le constat des maîtres est donc évidemment très inquiétant.
+[611.31s - 612.97s] | SPEAKER_13   | Et d'ailleurs, on a du mal à s'y retrouver.
+[613.67s - 616.89s] | SPEAKER_13   | Qui est aujourd'hui le ministre de l'économie en France ?
+[616.89s - 620.77s] | SPEAKER_04   | Alors évidemment, on s'y perd un peu avec ces démissions successives.
+[621.01s - 624.05s] | SPEAKER_04   | D'ailleurs, j'ai appelé le ministère de l'économie et des finances.
+[624.05s - 628.77s] | SPEAKER_04   | Et bien le ministre à la barre aujourd'hui est Roland Lescure,
+[629.47s - 633.09s] | SPEAKER_04   | évidemment uniquement pour gérer les affaires courantes.
+[633.51s - 640.43s] | SPEAKER_04   | Alors il est arrivé tard en politique, il assume son orientation libérale.
+[640.53s - 647.07s] | SPEAKER_04   | Et pour la petite histoire, son père était journaliste au quotidien à l'Humanité,
+[647.45s - 650.63s] | SPEAKER_04   | qui est communiste, et sa mère était syndicaliste à la CGT.
+[650.63s - 654.97s] | SPEAKER_13   | Voilà comme quoi c'était 64 Lécaux. Merci beaucoup Démeth, on poursuit.
+[655.35s - 658.17s] | SPEAKER_13   | Peut-être tiens avec cette réaction à Périne Tarnot, puisque vous êtes toujours avec nous,
+[658.45s - 661.47s] | SPEAKER_13   | une France stable est importante pour l'Europe, voilà ce que dit l'Allemagne.
+[661.91s - 666.53s] | SPEAKER_13   | Après la démission de Sébastien Lecornu, on sent que ça commence à prendre des proportions
+[666.53s - 669.11s] | SPEAKER_13   | qui dépassent le cadre de la politique intérieure.
+[669.31s - 673.81s] | SPEAKER_05   | Oui, on voit bien que la France, avec tous les chiffres qui viennent de nous être donnés là à l'instant,
+[673.93s - 677.41s] | SPEAKER_05   | la France devient un peu le mouton noir de l'Europe en termes d'endettement.
+[677.83s - 680.81s] | SPEAKER_05   | aucune réforme structurelle n'est sur la table, faute de gouvernement.
+[681.23s - 684.67s] | SPEAKER_05   | Il va sans doute falloir attendre 2027, la campagne pour la présidentielle,
+[684.91s - 689.59s] | SPEAKER_05   | afin d'avoir un plan de désentêtement et des réformes structurelles pour faire des économies.
+[689.85s - 692.17s] | SPEAKER_13   | Merci beaucoup Périne Tarnot pour votre éclairage.
+[692.21s - 693.69s] | SPEAKER_13   | On retiendra ce que vous nous avez dit au tout début.
+[693.69s - 698.55s] | SPEAKER_13   | Donc, tractation en cours entre le président Macron et son Premier ministre démissionnaire,
+[698.63s - 699.81s] | SPEAKER_13   | donc Sébastien Lecornu. Merci.
+[700.85s - 706.85s] | SPEAKER_13   | Les otages israéliens vivants pourront-ils être libérés dès demain ou avant demain,
+[706.85s - 709.15s] | SPEAKER_13   | date des commémorations des attaques du 7 octobre.
+[709.49s - 712.63s] | SPEAKER_13   | Cette fois-ci, le Hamas, en tous les cas, que ce sera en une seule fois
+[712.63s - 715.11s] | SPEAKER_13   | et non pas de manière aigrénée comme les fois précédentes.
+[715.49s - 718.91s] | SPEAKER_13   | Les négociations ont débuté il y a à peu près une heure à Sharm el-Sher en Égypte,
+[719.01s - 722.33s] | SPEAKER_13   | sous l'égide donc de l'Égypte, mais aussi du Qatar et des États-Unis.
+[722.77s - 726.71s] | SPEAKER_13   | Malgré ces discussions, l'armée israélienne a poursuivi ce matin ses bombardements sur Gaza.
+[727.17s - 728.85s] | SPEAKER_13   | Image commentée par Grégory Fontana.
+[730.49s - 734.83s] | SPEAKER_00   | La bande de Gaza, toujours sous les frappes israéliennes, en ce lundi matin,
+[734.83s - 739.15s] | SPEAKER_00   | en dépit des injonctions de Washington qui réclament un arrêt immédiat des bombardements
+[739.15s - 742.79s] | SPEAKER_00   | pour laisser place au pourparler en cours à Sharm el-Sher en Égypte
+[742.79s - 745.73s] | SPEAKER_00   | ou comment mettre en œuvre le plan américain.
+[745.89s - 751.07s] | SPEAKER_00   | Après son acceptation par Israël, le Hamas plaide aujourd'hui en faveur d'un échange immédiat
+[751.07s - 753.05s] | SPEAKER_00   | otage-prisonnier palestinien.
+[753.69s - 757.49s] | SPEAKER_00   | Le Hamas, dont le négociateur faisait une apparition publique ce dimanche
+[757.49s - 760.25s] | SPEAKER_00   | sans jamais faire référence aux négociations en cours.
+[760.25s - 771.25s] | SPEAKER_15   | « Nous demandons à Dieu Tout-Puissant d'accorder de la patience, de la consolation et de la tranquillité à notre peuple et d'humilier notre ennemi. »
+[771.25s - 777.31s] | SPEAKER_00   | Négociation indirecte sous la pression directe de Donald Trump pour des pourparlers qualifiés de techniques
+[777.31s - 782.51s] | SPEAKER_00   | où il serait question de définir dans les moindres détails les conditions de libération des otages,
+[783.09s - 788.47s] | SPEAKER_00   | définir notamment l'heure et la durée du cessez-le-feu qui doit régner pendant ces libérations.
+[788.47s - 792.47s] | SPEAKER_00   | À la question, en combien de temps un accord pourrait être conclu ?
+[792.47s - 797.43s] | SPEAKER_02   | Je pense très bientôt. Ils sont en train de négocier en ce moment même.
+[797.91s - 801.13s] | SPEAKER_02   | Cela durera quelques jours. Nous verrons comment cela se passe.
+[801.59s - 803.27s] | SPEAKER_02   | Mais j'entends dire que cela avance très bien.
+[804.18s - 808.44s] | SPEAKER_00   | Et Donald Trump de prévenir le Hamas qu'il ne tolérerait aucun retard.
+[808.44s - 813.22s] | SPEAKER_00   | Pendant ce temps à Tel Aviv, devant la résidence du Premier ministre Benhamin Netanyahou,
+[813.36s - 817.10s] | SPEAKER_00   | c'est dans la prière et le recueillement que les familles et proches des otages
+[817.10s - 825.02s] | SPEAKER_00   | attendent la fin d'un interminable calvaire après les nombreuses désillusions, l'espoir qu'enfin tout s'arrête.
+[826.08s - 831.04s] | SPEAKER_02   | Quand nous avons entendu les nouvelles du président Trump vendredi soir,
+[831.04s - 838.34s] | SPEAKER_11   | nous avons été très émus et excités à l'idée de la possible libération de tous nos frères et sœurs détenus à Gaza.
+[838.92s - 843.96s] | SPEAKER_00   | Également au cœur de ces pourparlers, le calendrier de retrait des forces israéliennes de la bande de Gaza
+[843.96s - 849.60s] | SPEAKER_00   | et la libération de prisonniers palestiniens, dont 250 condamnés à perpétuité,
+[849.72s - 853.52s] | SPEAKER_00   | condition sine qua non, à la libération des otages israéliens.
+[855.69s - 859.69s] | SPEAKER_13   | Ils réclament des réformes urgentes dans les secteurs de la santé et de l'éducation notamment.
+[859.81s - 863.11s] | SPEAKER_13   | Ils appellent aussi désormais au départ du chef du gouvernement au Maroc
+[863.11s - 867.85s] | SPEAKER_13   | les manifestants du mouvement social baptisé Gen Z212 restent déterminés,
+[868.25s - 869.63s] | SPEAKER_13   | comme nous le précise Louisa Abrit.
+[871.33s - 873.91s] | SPEAKER_07   | Neuf jours de suite à battre le pavé.
+[874.57s - 879.63s] | SPEAKER_07   | Ici à Rabat, devant le Parlement, mais aussi à Agadir, Casablanca ou Tétouan.
+[880.21s - 882.85s] | SPEAKER_07   | La mobilisation des jeunes marocains ne faiblit pas.
+[883.29s - 887.25s] | SPEAKER_02   | Nous sommes sortis pour le peuple, pas seulement pour les jeunes, pour tout le monde.
+[887.61s - 890.19s] | SPEAKER_02   | Nos petits frères doivent pouvoir profiter d'une bonne éducation.
+[890.65s - 893.03s] | SPEAKER_02   | Les gens âgés doivent pouvoir trouver de bons hôpitaux.
+[893.55s - 897.23s] | SPEAKER_02   | Nous ne sommes pas contre le pays, ni contre la construction de stades ou de salles d'opéra.
+[897.75s - 899.95s] | SPEAKER_02   | Mais comme on veut être fiers de ce genre de réalisation,
+[899.95s - 903.93s] | SPEAKER_02   | nous voulons aussi pouvoir être fiers de nos hôpitaux et de nos universités.
+[905.03s - 910.95s] | SPEAKER_07   | À l'origine de la révolte, la mort, mi-septembre, de huit femmes enceintes à l'hôpital public d'Agadir.
+[911.69s - 915.89s] | SPEAKER_07   | C'est à l'appel du collectif Gen Z212 que ces jeunes ont pris la rue
+[915.89s - 919.93s] | SPEAKER_07   | pour réclamer des réformes des systèmes d'éducation et de santé.
+[920.87s - 925.75s] | SPEAKER_07   | Fort de 185 000 membres sur la plateforme Discord, ces fondateurs sont inconnus.
+[926.45s - 930.19s] | SPEAKER_07   | Ils se présentent comme un groupe de jeunes libres, sans affiliation politique.
+[931.13s - 934.93s] | SPEAKER_07   | Certains, moins jeunes, commencent à les rejoindre, comme ce dimanche soir à Rabat.
+[936.13s - 938.97s] | SPEAKER_09   | J'adresse un message à Sa Majesté le roi Mohamed VI.
+[939.13s - 941.91s] | SPEAKER_09   | Je lui dis, vous êtes responsable de votre peuple.
+[942.09s - 945.85s] | SPEAKER_09   | Nous sommes votre peuple et nous sommes sous votre responsabilité.
+[946.19s - 948.71s] | SPEAKER_09   | Nous vous demandons de mettre un terme à cette situation.
+[948.71s - 951.75s] | SPEAKER_09   | Nous vous demandons de sauver ces jeunes en perdition.
+[952.03s - 954.05s] | SPEAKER_09   | Nous demandons une bonne éducation.
+[955.75s - 961.85s] | SPEAKER_07   | Trois personnes ont été tuées par les forces de l'ordre mercredi soir, lors de rassemblements émaillés de violence.
+[962.51s - 967.07s] | SPEAKER_07   | Dès le lendemain, le chef du gouvernement a annoncé vouloir répondre aux revendications des jeunes.
+[967.79s - 971.93s] | SPEAKER_07   | Le roi Mohamed VI s'exprimera quant à lui devant le Parlement ce vendredi.
+[973.61s - 980.86s] | SPEAKER_13   | Vous êtes sur TV5Monde, 64 minutes continue avec maintenant l'une des grandes nouveautés de cette édition, les journalistes de la rédaction.
+[980.86s - 983.98s] | SPEAKER_13   | Nous nous rejoindrons chaque jour pour nous éclairer sur un fait majeur de l'actualité.
+[984.38s - 989.84s] | SPEAKER_13   | Et c'est Florent Crêpset qui inaugure ses chroniques, debout devant les grands murs de notre nouveau studio.
+[990.42s - 993.84s] | SPEAKER_13   | Bonsoir Florent, on va continuer à parler de ce qu'on vient d'entendre sur le Maroc.
+[994.54s - 997.18s] | SPEAKER_13   | Génération Z, d'abord, qu'est-ce que cela veut dire ?
+[997.18s - 999.30s] | SPEAKER_15   | Alors Z pour Zoomer.
+[999.80s - 1008.90s] | SPEAKER_15   | Ce terme vient du verbe anglais, to zoom, se déplacer rapidement, mais aussi s'informer, rencontrer, se divertir, communiquer, se connecter rapidement.
+[1008.90s - 1013.02s] | SPEAKER_15   | Ce terme de génération Z nous vient du Pew Research Center.
+[1013.18s - 1018.16s] | SPEAKER_15   | C'est un centre de recherche américain spécialisé dans les statistiques.
+[1018.30s - 1023.78s] | SPEAKER_15   | C'est à lui que l'on doit ce nom de génération Z, parce qu'effectivement, Mohamed, chaque génération a son nom.
+[1023.86s - 1028.28s] | SPEAKER_15   | Vous allez peut-être retrouver le vôtre en fonction de la date de naissance dans cette liste.
+[1028.80s - 1036.78s] | SPEAKER_15   | Nous avons, après la génération appelée grandiose, les silencieuses, les baby boomers, la génération X, les milléniaux.
+[1036.78s - 1044.02s] | SPEAKER_15   | Et avant les alphas, nous avons donc les Z. Les Z qui, aujourd'hui, ont entre 13 et 29 ans.
+[1044.16s - 1049.52s] | SPEAKER_15   | Donc les plus âgés et diplômés sont entrés dans le monde du travail et dans la pleine connaissance de la crise.
+[1049.78s - 1055.56s] | SPEAKER_13   | Le mouvement baptisé Gen Z, Florent, on en parle un peu partout dans le monde. Dans quel pays au juste et avec quelles revendications ?
+[1055.56s - 1059.56s] | SPEAKER_15   | Alors, ce logo Gen Z, vous l'avez dit, on l'a vu un peu partout ces dernières semaines.
+[1059.56s - 1065.62s] | SPEAKER_15   | en Asie, en Europe centrale, en Afrique et également en Amérique latine.
+[1065.68s - 1074.02s] | SPEAKER_15   | Un logo qui permet, comme ici au Maroc, de fédérer les réseaux sociaux et donc d'assurer les campagnes virales.
+[1074.24s - 1080.62s] | SPEAKER_15   | Les revendications varient dans le détail selon les pays, mais il y a de grands points communs,
+[1080.66s - 1086.28s] | SPEAKER_15   | comme par exemple la dénonciation des inégalités, de meilleurs systèmes scolaires et médicaux.
+[1086.28s - 1091.44s] | SPEAKER_15   | Pas de leader proclamé, aucune logique de conquête du pouvoir.
+[1091.58s - 1094.56s] | SPEAKER_13   | Et est-ce que l'on sait, Florent, d'où est parti ce mouvement ?
+[1094.56s - 1099.50s] | SPEAKER_15   | Oui, on le sait. La première fois que nous avons vu ici à la rédaction de TV5MONDE
+[1099.50s - 1106.40s] | SPEAKER_15   | cette inscription « Gen Z » sur un mur ou une banderole, c'était durant l'été dernier au Népal,
+[1106.68s - 1109.40s] | SPEAKER_15   | durant les manifestations des jeunes au Népal.
+[1109.50s - 1113.38s] | SPEAKER_15   | Ces manifestations qui réclamaient et ont obtenu d'ailleurs la chute du gouvernement.
+[1113.38s - 1126.28s] | SPEAKER_15   | Eh bien, ce mouvement venu du Népal a directement inspiré à 6500 kilomètres de là la jeunesse malgache, ce qui a abouti à la création du logo Gen Z Madagascar.
+[1126.38s - 1132.30s] | SPEAKER_15   | Et avec lui, ce mouvement, ces manifestations dont TV5Monde vous parle régulièrement, quasi quotidiennement.
+[1133.00s - 1141.44s] | SPEAKER_15   | En conclusion, un cliché tenace, dépeigner cette génération Z comme apathique et peu intéressée à la chose politique.
+[1141.44s - 1144.70s] | SPEAKER_15   | Il va falloir, quelque peu, revoir ce constat.
+[1144.98s - 1145.92s] | SPEAKER_13   | Merci beaucoup, Florent.
+[1146.00s - 1148.64s] | SPEAKER_13   | C'est vrai que les mots voyagent très vite et les symboles à travers les réseaux sociaux.
+[1148.74s - 1150.20s] | SPEAKER_13   | Merci pour cette chronique, Florent.
+[1151.04s - 1154.14s] | SPEAKER_13   | En Algérie, Christophe Gleize est en prison depuis plus de trois mois maintenant.
+[1154.26s - 1158.68s] | SPEAKER_13   | Le journaliste sportif français du magazine SoFoot a été condamné à sept ans de prison
+[1158.68s - 1162.84s] | SPEAKER_13   | pour apologie du terrorisme et pour possession, je cite, de publications
+[1162.84s - 1165.12s] | SPEAKER_13   | à but de propagande nuisante à l'intérêt national.
+[1165.58s - 1168.54s] | SPEAKER_13   | Il est toujours dans l'attente de son procès en appel.
+[1168.64s - 1169.86s] | SPEAKER_13   | L'attente de ce procès en appel.
+[1169.86s - 1173.30s] | SPEAKER_13   | Nous recevons ce soir ses parents qui se disent très inquiets.
+[1173.54s - 1175.68s] | SPEAKER_13   | Bonsoir Sylvie Godard et bonsoir Francis Godard.
+[1175.88s - 1176.20s] | SPEAKER_08   | Bonsoir.
+[1176.22s - 1177.54s] | SPEAKER_13   | Soyez les bienvenus sur TV5MONDE.
+[1177.60s - 1182.72s] | SPEAKER_13   | Alors Sylvie Godard, quelles sont les dernières nouvelles que vous avez pu avoir de votre fils et comment va-t-il ?
+[1182.72s - 1190.46s] | SPEAKER_08   | Alors écoutez, d'abord on a eu l'opportunité de le visiter en Algérie au courant du mois d'août, le 12 août.
+[1190.54s - 1194.94s] | SPEAKER_08   | Et on a eu une permission exceptionnelle de le revoir une deuxième fois.
+[1195.18s - 1199.70s] | SPEAKER_08   | Et donc il allait bien, c'était formidable les retrouvailles.
+[1199.86s - 1204.26s] | SPEAKER_08   | même si c'était derrière une vitre, mais nous étions très contents.
+[1204.74s - 1208.23s] | SPEAKER_13   | À ce moment précis, quelles étaient ses conditions de détention ?
+[1208.23s - 1211.11s] | SPEAKER_12   | Il partageait sa cellule avec un autre détenu,
+[1211.77s - 1214.11s] | SPEAKER_12   | mais disons qu'à ce moment précis, comme vous le dites,
+[1214.93s - 1218.21s] | SPEAKER_12   | il n'était pas dans un milieu hostile, disons, ça c'est important.
+[1219.17s - 1220.39s] | SPEAKER_12   | Maintenant, les choses changent un peu,
+[1220.49s - 1225.59s] | SPEAKER_12   | parce qu'on s'aperçoit qu'il est très coupé de tout le monde qui l'entoure.
+[1226.49s - 1229.67s] | SPEAKER_12   | Il a droit, par exemple, il aurait droit à une visite consulaire, il ne l'a pas eue.
+[1229.67s - 1234.99s] | SPEAKER_12   | Il a droit à une visite aussi pour un soutien moral, spirituel.
+[1235.41s - 1236.17s] | SPEAKER_12   | Il ne l'a pas eu.
+[1236.65s - 1239.43s] | SPEAKER_12   | On lui envoie des lettres qu'il ne reçoit pas.
+[1240.81s - 1244.83s] | SPEAKER_12   | Et donc, on lui fait parvenir des livres qu'il ne reçoit pas.
+[1245.23s - 1249.09s] | SPEAKER_12   | Donc, tout ça contribue quand même à l'enfermer doublement
+[1249.09s - 1250.67s] | SPEAKER_12   | et à l'enfermer psychologiquement aussi,
+[1250.83s - 1252.77s] | SPEAKER_12   | ce qui est une vraie violence psychologique.
+[1253.11s - 1255.07s] | SPEAKER_13   | Ce n'était pas le cas avant, lorsque vous l'avez vu au mois d'août.
+[1255.17s - 1256.97s] | SPEAKER_13   | Vous avez perçu un changement ?
+[1256.97s - 1262.47s] | SPEAKER_08   | Oui, on a perçu un changement parce qu'à ce moment-là, on a su qu'il ne recevait pas nos livres.
+[1262.97s - 1270.71s] | SPEAKER_08   | On avait amené plein de livres, qu'il n'avait eu que quatre lettres depuis le début de son incarcération, début juillet.
+[1270.89s - 1278.63s] | SPEAKER_08   | Donc on a compris que petit à petit, même si ses conditions avec le personnel de l'administration pénitentiaire,
+[1278.75s - 1284.37s] | SPEAKER_08   | il dit qu'il n'a pas à se plaindre, on sent quand même qu'il est très isolé.
+[1284.37s - 1290.29s] | SPEAKER_13   | Est-ce que vous avez demandé un autre visa, puisqu'il vous avait été accordé pour le mois d'août ? Est-ce que vous en avez fait la demande aux autorités algériennes ?
+[1290.29s - 1297.01s] | SPEAKER_08   | Alors, ce qu'on attend surtout, c'est la date du procès en appel qu'on n'a toujours pas eue. On est très inquiets.
+[1297.61s - 1307.33s] | SPEAKER_08   | Et donc, la Cour d'appel a repris ses fonctions le 15 septembre. On attendait d'avoir des informations fin septembre.
+[1307.33s - 1317.75s] | SPEAKER_08   | Maintenant, on nous dit mi-octobre. Donc on est très inquiets. On voudrait vraiment qu'on ait la date du procès en appel pour pouvoir demander nos visas et être là pour le soutenir moralement.
+[1317.79s - 1323.31s] | SPEAKER_13   | – Le soutenir moralement. Francis Godard, est-ce que vous en savez un peu plus sur ce qui lui est exactement reproché ?
+[1323.31s - 1329.07s] | SPEAKER_12   | – On sait ce qui lui reproche officiellement, ce qui est assez, je dirais presque rocambolesque.
+[1329.07s - 1332.79s] | SPEAKER_12   | parce que c'est une vraie fantasmagorie politico-judiciaire,
+[1332.87s - 1336.15s] | SPEAKER_12   | parce que vous l'avez rappelé, apologie du terrorisme,
+[1336.73s - 1339.75s] | SPEAKER_12   | détention de documents pour pouvoir mettre en cause la sécurité de l'État,
+[1340.77s - 1344.29s] | SPEAKER_12   | ça nous paraît tellement absurde, sachant que Christophe faisait son métier
+[1344.29s - 1348.91s] | SPEAKER_12   | et en gros avait engagé une enquête journalistique,
+[1348.97s - 1352.01s] | SPEAKER_12   | comme il en a fait de nombreuses dans d'autres pays africains.
+[1352.01s - 1356.03s] | SPEAKER_12   | Il s'intéresse à la vie des clubs africains, il s'intéresse à la vie des footballeurs,
+[1356.03s - 1360.99s] | SPEAKER_12   | Il fait beaucoup de biographies, d'histoires de vie sur les footballeurs.
+[1361.47s - 1362.37s] | SPEAKER_12   | C'était son sujet.
+[1362.93s - 1366.05s] | SPEAKER_13   | – Ce qu'il lui reprochait, c'est d'avoir rencontré des dirigeants du MAC,
+[1366.17s - 1369.81s] | SPEAKER_13   | un mouvement séparatiste kabyle, mouvement autonomiste kabyle.
+[1369.93s - 1373.05s] | SPEAKER_13   | Est-ce que vous pensez qu'il a pu le faire par erreur
+[1373.05s - 1375.79s] | SPEAKER_13   | ou ne pas connaître un peu tous les tenants et les aboutissants ?
+[1375.79s - 1377.63s] | SPEAKER_08   | – Non, il faisait son enquête.
+[1377.73s - 1382.79s] | SPEAKER_08   | Son enquête a commencé en 2015, où il a rencontré ses leaders
+[1382.79s - 1386.63s] | SPEAKER_08   | qui n'étaient pas encore jugés un mouvement terroriste.
+[1387.15s - 1390.85s] | SPEAKER_08   | Et il les rencontrait parce qu'ils étaient propriétaires de clubs de foot.
+[1390.93s - 1395.15s] | SPEAKER_08   | Et donc, il faisait son métier de journaliste d'investigation.
+[1395.31s - 1396.73s] | SPEAKER_13   | Mais il enquêtait sur quoi ?
+[1396.73s - 1400.83s] | SPEAKER_08   | Il enquêtait sur le club de foot de la jeunesse sportive Kabyle.
+[1400.99s - 1407.55s] | SPEAKER_08   | Il voulait faire une biographie sur un joueur Kabyle qui a été, je veux dire, tué.
+[1408.41s - 1410.71s] | SPEAKER_13   | Un journaliste camerounais qui est mort en Algérie.
+[1410.79s - 1411.21s] | SPEAKER_08   | Oui, qui est mort, voilà.
+[1411.21s - 1417.21s] | SPEAKER_13   | Qu'est-ce que vous avez à dire aujourd'hui et à qui d'ailleurs, quel est votre message, à qui l'adresseriez-vous ?
+[1418.93s - 1429.79s] | SPEAKER_12   | D'abord, on a le sentiment que Christophe a été la victime collatérale des mauvaises relations entre la France et l'Algérie
+[1429.79s - 1432.53s] | SPEAKER_12   | et qu'on lui fait payer quelque chose de ce genre.
+[1433.91s - 1439.45s] | SPEAKER_12   | On ne voudrait pas qu'il soit maintenant la victime collatérale de nos problèmes en France et qu'on oublie son sort.
+[1439.45s - 1459.41s] | SPEAKER_12   | Donc ce qu'on demande simplement, c'est qu'on traite la question d'un journaliste sportif qui enquêtait dans ce domaine-là et qu'on n'aille pas chercher, je dirais, lui faire des procès d'intention sur des intentions politiques qu'il aurait à l'égard de l'Algérie.
+[1459.91s - 1463.05s] | SPEAKER_12   | Tout ça est absurde. Revenons-en à des faits simples.
+[1463.51s - 1466.09s] | SPEAKER_13   | 30 petits secondes, un dernier mot pour vous, votre message.
+[1466.85s - 1472.67s] | SPEAKER_08   | Qu'on pense à lui, qu'on l'aime et qu'on lui envoie quelques mots d'amour.
+[1473.19s - 1475.75s] | SPEAKER_13   | Merci beaucoup d'être venu témoigner sur notre plateau.
+[1475.91s - 1478.25s] | SPEAKER_13   | Sylvie Godard et Francis Godard, merci à tous les deux.
+[1479.03s - 1485.65s] | SPEAKER_13   | Le cycliste franco-allemand Lennart Monterlo a été libéré par l'Iran après près de 4 mois de détention.
+[1486.15s - 1488.63s] | SPEAKER_13   | Le jeune homme de 19 ans avait été arrêté au mois de juin.
+[1488.83s - 1495.93s] | SPEAKER_13   | Pendant la guerre de 12 jours entre l'Iran et Israël, il serait sur le point de quitter le territoire iranien pour être rapatrié dans les prochaines heures.
+[1496.09s - 1497.77s] | SPEAKER_13   | En France, donc, son pays.
+[1498.45s - 1499.65s] | SPEAKER_13   | Voilà pour cette première partie.
+[1499.79s - 1502.57s] | SPEAKER_13   | On se retrouve après une courte pause pour la deuxième partie de 64 minutes.
+[1502.67s - 1506.25s] | SPEAKER_13   | 64 minutes, nouvelle formule dans un nouveau plateau et un nouveau décor.
+[1506.33s - 1507.57s] | SPEAKER_13   | Vous l'avez vu, à suivre.
+[1507.99s - 1511.51s] | SPEAKER_13   | 64 minutes, le débat, le thème, ce soir, informé à Gaza.
+[1511.89s - 1513.67s] | SPEAKER_13   | Mission Impossible, point d'interrogation.
+[1514.07s - 1515.33s] | SPEAKER_13   | Restez avec nous sur TV5.

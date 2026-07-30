@@ -1,0 +1,311 @@
+INTERVALLE           | LOCUTEUR     | TEXTE
+----------------------------------------------------------------------------------------------------
+[000.00s - 003.96s] | SPEAKER_19   | Bienvenue dans votre grand rendez-vous d'info, le 64 minutes sur TV5MONDE.
+[004.58s - 006.92s] | SPEAKER_19   | Au sommaire, Boeing en pleine zone de turbulence.
+[007.26s - 013.74s] | SPEAKER_19   | Le géant américain de l'aéronautique multiplie les revers après deux crashes d'avion et de nombreuses défaillances techniques.
+[013.90s - 019.12s] | SPEAKER_19   | Son vaisseau spatial Starliner échoue à ramener sur Terre les deux astronautes bloqués dans l'espace.
+[019.62s - 023.84s] | SPEAKER_19   | Alors faut-il avoir peur de voler avec Boeing ? Décryptage dans notre grand angle.
+[024.48s - 027.84s] | SPEAKER_19   | Nous irons aussi au Zimbabwe plonger dans le festival Otakuton,
+[027.84s - 030.92s] | SPEAKER_19   | à un événement qui met à l'honneur la pop culture japonaise.
+[031.40s - 033.56s] | SPEAKER_19   | Et puis à suivre Patrick Simonin et ses invités.
+[033.66s - 036.30s] | SPEAKER_19   | Il reçoit aujourd'hui Nabil Ayouch et Nisrine Eradi,
+[036.88s - 038.44s] | SPEAKER_19   | deux visages du cinéma marocain.
+[038.56s - 040.28s] | SPEAKER_19   | Interview à découvrir dans 50 minutes.
+[040.42s - 042.68s] | SPEAKER_19   | Mais d'abord, les principaux titres de l'actualité.
+[043.64s - 055.77s] | SPEAKER_19   | Le réseau social X, propriété du milliardaire Elon Musk,
+[055.95s - 056.91s] | SPEAKER_19   | bloqué au Brésil.
+[056.99s - 060.05s] | SPEAKER_19   | Un juge de la Cour suprême a ordonné sa suspension totale
+[060.05s - 062.03s] | SPEAKER_19   | en raison d'infractions judiciaires,
+[062.49s - 064.47s] | SPEAKER_19   | notamment la diffusion de fausses informations.
+[064.47s - 067.65s] | SPEAKER_19   | Elon Musk dénonce des motivations politiques.
+[068.11s - 072.97s] | SPEAKER_19   | L'armée israélienne poursuit son opération dite antiterroriste en Cisjordanie.
+[073.17s - 076.75s] | SPEAKER_19   | Le RAID se concentre désormais sur la région de Jenin.
+[076.99s - 080.79s] | SPEAKER_19   | Plusieurs chancelleries européennes appellent Israël à mettre fin aux violences.
+[081.69s - 085.11s] | SPEAKER_19   | Et si enfin le transport fluvial se démocratisait ?
+[085.11s - 091.21s] | SPEAKER_19   | Et si, au lieu de passer des heures dans les embouteillages, nous allions travailler à bord d'une navette fluviale ?
+[091.21s - 095.07s] | SPEAKER_19   | L'alternative séduit de plus en plus d'usagers à Lagos, au Nigeria.
+[095.61s - 099.01s] | SPEAKER_19   | Et les autorités entendent bien, vous le verrez, surfer sur la tendance.
+[102.09s - 105.03s] | SPEAKER_19   | La décision peut surprendre dans un pays démocratique.
+[105.27s - 107.85s] | SPEAKER_19   | Le Brésil suspend tout accès à X.
+[108.03s - 113.33s] | SPEAKER_19   | Anciennement Twitter, la justice brésilienne reproche au réseau social de multiples infractions.
+[113.33s - 118.63s] | SPEAKER_19   | Son propriétaire, le milliardaire Elon Musk, dénonce de son côté une censure, lui cortèle.
+[118.63s - 127.41s] | SPEAKER_17   | C'est le dernier épisode d'une joute qui dure entre Elon Musk et Alexandre de Moraes, juge à la Cour suprême brésilienne.
+[128.01s - 135.47s] | SPEAKER_17   | Le magistrat a ordonné vendredi la suspension immédiate du réseau social X après l'expiration d'un délai imposé par le tribunal
+[135.47s - 139.33s] | SPEAKER_17   | pour que l'entreprise identifie un représentant légal au Brésil.
+[139.81s - 143.29s] | SPEAKER_17   | Sur sa propre plateforme, le milliardaire américain a réagi.
+[143.29s - 153.17s] | SPEAKER_02   | « La liberté d'expression est le fondement de la démocratie et un pseudo-juge non élu au Brésil est en train de la détruire à des fins politiques. »
+[153.17s - 165.51s] | SPEAKER_17   | La décision de la Cour suprême brésilienne est prononcée un peu plus d'un mois avant des élections municipales qui confronteront le camp du président de gauche Lula et la droite brésilienne qui fait volontiers d'Elon Musk son champion.
+[166.35s - 175.57s] | SPEAKER_17   | Depuis avril, une enquête judiciaire cible ce dernier, accusé d'avoir réactivé des comptes suspendus sur décision de justice pour avoir disséminé des fausses informations.
+[176.53s - 179.71s] | SPEAKER_17   | Au Brésil, X compterait environ 22 millions d'usagers.
+[180.93s - 187.39s] | SPEAKER_16   | J'utilise X occasionnellement et c'est vraiment devenu un réseau social qui prône des pratiques antidémocratiques.
+[188.03s - 193.33s] | SPEAKER_16   | Et il y a beaucoup de pornographie. En d'autres termes, c'est un réseau qui n'a plus de contrôle ni de filtre.
+[194.25s - 199.37s] | SPEAKER_17   | La suspension du réseau social intervient après une autre décision de la Cour suprême brésilienne,
+[199.69s - 203.05s] | SPEAKER_17   | bloquant cette fois le compte bancaire de l'entreprise de satellite Starlink,
+[203.33s - 204.99s] | SPEAKER_17   | elle aussi dirigée par Elon Musk.
+[205.55s - 209.75s] | SPEAKER_17   | Un blocage visant à récupérer les amendes prononcées par la justice brésilienne
+[209.75s - 211.63s] | SPEAKER_17   | à l'encontre de la plateforme X.
+[212.39s - 215.43s] | SPEAKER_02   | Toutes les entreprises au Brésil doivent respecter les règles.
+[215.43s - 219.43s] | SPEAKER_02   | Je pense que peu importe ce qui se passe ou les opinions politiques personnelles,
+[220.07s - 222.67s] | SPEAKER_02   | si l'une de ces entreprises ne veut pas suivre les règles,
+[222.67s - 227.05s] | SPEAKER_02   | le système judiciaire brésilien doit être ferme.
+[227.11s - 232.47s] | SPEAKER_17   | X devrait rester suspendu au Brésil jusqu'à ce que la plateforme paie les amendes qui lui ont été infligées
+[232.47s - 234.15s] | SPEAKER_17   | et nomme un représentant légal.
+[234.77s - 239.15s] | SPEAKER_17   | Le juge Alexandre de Moraes a menacé d'amende d'environ 8000 euros par jour
+[239.15s - 242.25s] | SPEAKER_17   | les personnes qui contourneraient le blocage du réseau social.
+[243.78s - 247.86s] | SPEAKER_19   | Début de la campagne anti-polio dans le centre de la bande de Gaza.
+[247.86s - 251.12s] | SPEAKER_19   | Près de 640 000 enfants en total doivent être vaccinés.
+[251.12s - 255.98s] | SPEAKER_19   | Les autorités israéliennes ont donné leur feu vert pour des pauses humanitaires localisées.
+[256.44s - 258.92s] | SPEAKER_19   | Elles doivent débuter demain et durer trois jours.
+[259.04s - 261.28s] | SPEAKER_19   | Les combats se poursuivent en Cisjordanie.
+[261.40s - 266.78s] | SPEAKER_19   | Quatrième jour ce samedi de l'opération dite antiterroriste lancée par l'armée israélienne.
+[267.26s - 270.08s] | SPEAKER_19   | Un raid qui se concentre désormais sur la ville de Djenin.
+[270.48s - 273.06s] | SPEAKER_19   | Hier déjà, certains habitants commençaient à fuir.
+[273.16s - 274.60s] | SPEAKER_19   | Précision signée Luc Hortel.
+[275.54s - 279.82s] | SPEAKER_17   | Fuir Djenin, la décision prise par ces familles palestiniennes.
+[279.82s - 285.74s] | SPEAKER_17   | au troisième jour d'une opération militaire israélienne d'envergure en Cisjordanie occupée.
+[286.66s - 290.92s] | SPEAKER_02   | Nous avons laissé nos maisons et tout derrière nous. J'ai environ 10 à 12 enfants dans ma maison.
+[291.34s - 296.02s] | SPEAKER_02   | Je vous laisse seulement les mettre en sécurité. Quant à la maison, elle pourra être remplacée, si Dieu le veut.
+[296.68s - 302.10s] | SPEAKER_17   | Depuis mercredi, l'armée israélienne a déployé des blindés et des troupes dans les villes et camps de réfugiés de Jenin,
+[302.10s - 303.42s] | SPEAKER_17   | tout le carême et tout basse.
+[303.82s - 307.42s] | SPEAKER_17   | L'opération cible des localités où les groupes armés palestiniens
+[307.42s - 310.98s] | SPEAKER_17   | sont particulièrement actifs contre l'occupation israélienne.
+[311.64s - 314.60s] | SPEAKER_17   | Vendredi, l'armée a publié des images d'une fusillade
+[314.60s - 317.64s] | SPEAKER_17   | dans laquelle aurait été tué le chef du Hamas, Adjenin.
+[318.04s - 320.78s] | SPEAKER_17   | Le secrétaire général de l'ONU, Antonio Guterres,
+[321.04s - 324.56s] | SPEAKER_17   | a appelé sur le réseau social X à la fin immédiate de l'opération.
+[325.88s - 329.54s] | SPEAKER_02   | Il y a des tireurs d'élite sur le toit de chaque immeuble du quartier Est
+[329.54s - 331.56s] | SPEAKER_17   | qui tirent sur tous ceux qui passent dans la rue.
+[331.56s - 333.62s] | SPEAKER_17   | Si un rideau bouge, il tire.
+[334.18s - 337.12s] | SPEAKER_02   | Il n'y a pas d'Internet, ni de connexion mobile, rien.
+[337.46s - 340.80s] | SPEAKER_02   | Mon enfant porte des couches et elles sont en rupture de stock depuis deux jours.
+[341.68s - 347.26s] | SPEAKER_17   | Vendredi, les forces israéliennes n'opéraient plus qu'à Jenin, déjà régulièrement visées par ce type de raid.
+[347.88s - 355.28s] | SPEAKER_17   | Sur place, les habitants dénoncent des pénuries à répétition et la destruction de l'infrastructure et des routes par les bulldozers israéliens.
+[356.02s - 360.14s] | SPEAKER_05   | Je suis sûre que tous les foyers sont à court de provision et pas seulement le mien.
+[360.14s - 363.96s] | SPEAKER_05   | Le problème, c'est que c'est arrivé tout d'un coup. Nous n'étions pas préparés.
+[364.36s - 366.92s] | SPEAKER_05   | Nous sommes habitués aux incursions des forces israéliennes.
+[367.22s - 371.12s] | SPEAKER_05   | Elles entrent, elles sortent régulièrement, mais nous ne sommes pas habitués à ce qu'elles durent aussi longtemps.
+[372.25s - 377.47s] | SPEAKER_17   | Plusieurs chancelleries européennes ont condamné la flambée de violences en Cisjordanie depuis mercredi.
+[378.09s - 381.21s] | SPEAKER_17   | L'ONU a demandé jeudi l'arrêt immédiat de l'opération meurtrière,
+[382.15s - 385.55s] | SPEAKER_17   | condamnant fermement les pertes de vies humaines, notamment de mineurs.
+[386.72s - 393.66s] | SPEAKER_19   | Les violences qui ont tué au moins 20 Palestiniens depuis mercredi en majorité des combattants du Hamas et du djihad islamique.
+[394.32s - 399.12s] | SPEAKER_19   | En Ukraine, le président Volodymyr Zelensky limoge le commandant de l'armée de l'air,
+[399.12s - 407.74s] | SPEAKER_19   | Nicolas Oletchuk, décision annoncée au lendemain du crash d'un avion F-16, un appareil récemment livré à Kiev par les Occidentaux.
+[408.44s - 412.02s] | SPEAKER_19   | Le président russe Vladimir Poutine est lui attendu mardi en Mongolie.
+[412.20s - 415.60s] | SPEAKER_19   | C'est le premier pays membre de la Cour pénale internationale qu'il visite.
+[415.90s - 422.86s] | SPEAKER_19   | Depuis l'émission par la CPI d'un mandat d'arrêt contre lui, la Cour ainsi que l'Ukraine réclament d'ailleurs son arrestation.
+[423.12s - 427.30s] | SPEAKER_19   | Et pourtant, le Kremlin l'assure, il n'y a aucune inquiétude à avoir.
+[427.58s - 431.20s] | SPEAKER_19   | Bonsoir Slimane Zeghidour, éditorialiste à TV5MONDE.
+[431.28s - 435.20s] | SPEAKER_19   | Alors d'abord Slimane, pourquoi est-ce que Vladimir Poutine est-il aussi serein ?
+[435.20s - 437.66s] | SPEAKER_19   | A-t-il obtenu des garanties de la Mongolie ?
+[437.66s - 443.20s] | SPEAKER_00   | Certainement, puisqu'il s'agit d'une invitation du président mongol qui doit bien savoir ce qu'il fait
+[443.20s - 449.56s] | SPEAKER_00   | puisque la Mongolie fait partie des 124 États sur 193 membres de l'ONU
+[449.56s - 454.28s] | SPEAKER_00   | qui ont signé le traité de Rome et donc sont membres de la Cour pénale internationale.
+[454.72s - 460.44s] | SPEAKER_00   | Mais en acceptant d'y aller, Vladimir Poutine fait un pied de nez à la justice internationale
+[460.44s - 463.66s] | SPEAKER_00   | et particulièrement à la Cour pénale internationale
+[463.66s - 468.84s] | SPEAKER_00   | que ces médias présentent comme un simple instrument de l'Occident,
+[468.84s - 474.44s] | SPEAKER_00   | de ce qu'on appelle l'Occident et notamment des États-Unis, pour punir les Africains, les Arabes,
+[474.86s - 479.42s] | SPEAKER_00   | tous les pays qui déplaisent à l'Occident, tout en prenant la précaution de ne pas y adhérer
+[479.42s - 484.38s] | SPEAKER_00   | parce qu'ils ont peur, les Américains, que leurs citoyens puissent être un jour interpellés.
+[484.72s - 489.48s] | SPEAKER_00   | Donc il veut montrer l'inanité de la Cour pénale internationale.
+[489.92s - 495.40s] | SPEAKER_00   | Et puis aussi, il rappelle que pour lancer un mandat d'arrêt international contre Poutine,
+[495.40s - 501.24s] | SPEAKER_00   | Il n'a fallu pas plus d'un mois sous la pression des Américains pour qu'il y ait ce mandat d'arrêt.
+[501.72s - 507.64s] | SPEAKER_00   | Alors que contre, par exemple, Benyamin Netanyahou, le chef du Hamas et le ministre de la Défense israélienne,
+[507.94s - 514.18s] | SPEAKER_00   | cela fait huit mois que la Cour essaye de lancer un mandat et que les Américains font pression qu'elle ne le fasse pas.
+[514.54s - 516.94s] | SPEAKER_00   | Enfin, il y a un précédent, Clémentine.
+[517.26s - 521.92s] | SPEAKER_00   | C'est que le président du Soudan, l'ex-président du Soudan, Omar al-Bashir,
+[521.92s - 526.20s] | SPEAKER_00   | qui avait sur la tête un mandat d'arrêt international depuis 2009,
+[526.44s - 531.54s] | SPEAKER_00   | a pu voyager dans des pays membres comme la Jordanie et l'Afrique du Sud
+[531.54s - 533.92s] | SPEAKER_00   | sans être nullement inquiété.
+[534.20s - 536.60s] | SPEAKER_00   | Il y a malheureusement un précédent à cela.
+[537.59s - 540.33s] | SPEAKER_19   | Et alors concrètement, si un État membre de la CPI,
+[540.43s - 542.05s] | SPEAKER_19   | comme la Mongolie ou ceux que vous avez cités,
+[542.51s - 544.57s] | SPEAKER_19   | ne remplit pas justement ses obligations,
+[544.73s - 548.81s] | SPEAKER_19   | que peut la Cour pénale internationale pour obliger ce pays à remplir ses obligations ?
+[548.81s - 551.85s] | SPEAKER_00   | Concrètement, comme tous les organismes de l'ONU,
+[551.85s - 559.01s] | SPEAKER_00   | Il n'y a aucun moyen contraignant pour obliger les États signataires à assumer et à honorer leurs obligations.
+[559.43s - 561.49s] | SPEAKER_00   | Il reste évidemment l'opprobre morale.
+[562.03s - 567.29s] | SPEAKER_00   | Le fait d'avoir l'impunité, l'immunité politique ne veut pas dire avoir l'impunité.
+[567.67s - 569.71s] | SPEAKER_00   | Et donc l'opprobre morale durera.
+[570.03s - 574.99s] | SPEAKER_00   | Néanmoins, la Cour pénale internationale est en train de jouer son avenir et sa crédibilité.
+[575.03s - 577.85s] | SPEAKER_19   | Alors là, sa crédibilité, on imagine qu'elle est quand même sacrément bafouée.
+[577.85s - 586.99s] | SPEAKER_00   | Ah, complètement. Et qui risque de l'être encore plus si le mandat que le procureur de la Cour pénale internationale,
+[587.07s - 593.83s] | SPEAKER_00   | Karim Khan, le Britannique, a demandé encore il y a six jours au juge de lancer des mandats internationaux
+[593.83s - 599.23s] | SPEAKER_00   | contre Benjamin Netanyahou, Yoav Galant, son ministre de la Défense, et Yahya Sinoir du Hamas,
+[599.61s - 601.31s] | SPEAKER_00   | il leur a dit qu'il faut impérativement le faire.
+[601.31s - 606.93s] | SPEAKER_00   | Or, comme il y a des pressions américaines, si la Cour se désiste et ne lance pas ces mandats,
+[606.93s - 613.67s] | SPEAKER_00   | elle apparaîtra vraiment comme un organisme totalement symbolique et perdra toute crédibilité.
+[614.05s - 617.17s] | SPEAKER_00   | Et ce sera un coup terrible pour la justice internationale.
+[617.27s - 620.75s] | SPEAKER_19   | Merci beaucoup, Slimane Zeguidor, éditorialiste à TV5MONDE.
+[621.35s - 626.65s] | SPEAKER_19   | Partons maintenant au Burkina Faso, une semaine jour pour jour après l'attaque terroriste de Barçalogo.
+[627.23s - 630.07s] | SPEAKER_19   | Un massacre d'une violence inouïe pendant plusieurs heures.
+[630.21s - 633.45s] | SPEAKER_19   | Samedi dernier, des djihadistes ont tué et blessé des centaines de civils.
+[633.97s - 636.13s] | SPEAKER_19   | Des images de cette tuerie nous sont parvenues.
+[636.31s - 639.57s] | SPEAKER_19   | Attention au public sensible, elles sont commentées par Mévalo.
+[640.89s - 644.13s] | SPEAKER_07   | Les images ont été authentifiées par l'agence de presse Reuters.
+[644.89s - 648.65s] | SPEAKER_07   | On y voit des hommes armés, impossibles à identifier à moto ou à pied.
+[649.47s - 654.79s] | SPEAKER_07   | Là, deux d'entre eux tirent sur des individus dans une tranchée, jonchés de cadavres.
+[655.61s - 660.67s] | SPEAKER_07   | L'attaque, revendiquée par le groupe de soutien à l'islam et aux musulmans affiliés à Al-Qaïda,
+[660.67s - 666.97s] | SPEAKER_07   | a eu lieu samedi dernier à Barçalogo, à 130 kilomètres au nord de Ouagadougou, la capitale burkinabé.
+[667.61s - 671.67s] | SPEAKER_07   | Pas de bilan officiel, plusieurs sources évoquent au moins 400 personnes tuées.
+[672.25s - 678.79s] | SPEAKER_17   | Cette attaque indique que l'offensive des terroristes approche des portes de la capitale.
+[679.33s - 683.07s] | SPEAKER_17   | Le village de Barçalogo se trouve à proximité de la ville de Kaya.
+[683.07s - 689.73s] | SPEAKER_17   | C'est une ville stratégique du centre nord du Burkina Faso qui abrite également la dernière force militaire permanente.
+[690.67s - 693.61s] | SPEAKER_07   | Un collectif proche des victimes assure que la plupart sont des civils
+[693.61s - 697.71s] | SPEAKER_07   | et des volontaires pour la défense de la patrie, des supplétifs de l'armée.
+[698.39s - 701.25s] | SPEAKER_07   | Tués alors qu'ils creusaient sur ordre des militaires
+[701.25s - 705.43s] | SPEAKER_07   | un fossé autour de la commune en guise de tranchée de combat face aux djihadistes.
+[706.01s - 708.11s] | SPEAKER_07   | Ils ont en fait creusé leur propre tombe.
+[708.73s - 713.05s] | SPEAKER_07   | Le capitaine Ibrahim Traoré, arrivé au pouvoir par un coup d'État en septembre 2022,
+[713.05s - 716.89s] | SPEAKER_07   | avait promis de faire de la lutte contre le terrorisme sa priorité.
+[717.47s - 720.07s] | SPEAKER_07   | Avec l'aide notamment des mercenaires russes,
+[720.07s - 722.35s] | SPEAKER_07   | Cette énième tuerie est un nouvel échec.
+[724.07s - 729.93s] | SPEAKER_17   | L'approche sécuritaire du gouvernement militaire depuis l'arrivée de Traoré au pouvoir n'a pas été efficace,
+[730.33s - 733.01s] | SPEAKER_17   | car elle ne s'attaque pas aux principaux moteurs de l'insurrection,
+[733.39s - 737.45s] | SPEAKER_17   | à savoir les griefs socio-économiques, la pauvreté et la marginalisation.
+[738.09s - 743.01s] | SPEAKER_17   | Sous Traoré, le Burkina Faso s'appuie de plus en plus sur des forces volontaires
+[743.01s - 745.69s] | SPEAKER_17   | pour aider une armée sous-financée et mal équipée.
+[746.58s - 753.84s] | SPEAKER_07   | En près de 10 ans, les violences djihadistes au Burkina Faso ont fait des milliers de morts et plus de 2 millions de déplacés internes.
+[754.62s - 758.02s] | SPEAKER_19   | Un anniversaire douloureux en République démocratique du Congo.
+[758.32s - 767.38s] | SPEAKER_19   | Il y a un an, le 30 août 2023, à Goma dans l'Est, la garde républicaine réprimait violemment une manifestation de civils contre les casques bleus de l'ONU.
+[767.92s - 770.04s] | SPEAKER_19   | Plus d'une cinquantaine de personnes sont alors tuées.
+[770.04s - 778.32s] | SPEAKER_19   | Depuis, quatre militaires ont été condamnés. Mais un an après, les survivants et proches des victimes réclament toujours justice. Antoine Delpierre.
+[779.39s - 787.81s] | SPEAKER_13   | Nabintou Rougoucha est une survivante. Sa maison se trouve à proximité du temple, de la foi naturelle judaïque et messianique vers les nations.
+[788.25s - 794.01s] | SPEAKER_13   | Un mouvement mystico-religieux dont les membres étaient pris pour cible il y a un an par la garde républicaine.
+[794.01s - 801.93s] | SPEAKER_11   | « Ici, à l'intérieur de la maison, tous ceux qui avaient fui ont tous été tués.
+[802.89s - 805.07s] | SPEAKER_11   | Un petit enfant et moi, on a survécu.
+[807.52s - 809.22s] | SPEAKER_11   | Ils tiraient dans tous les sens.
+[811.83s - 813.65s] | SPEAKER_11   | Regardez les traces des balles partout.
+[816.51s - 818.55s] | SPEAKER_11   | Regardez, les traces des balles sont partout.
+[819.77s - 821.59s] | SPEAKER_11   | Certaines ont touché le ventre du garçon.
+[824.48s - 826.60s] | SPEAKER_11   | Alors ils m'ont demandé de le transporter.
+[826.76s - 831.56s] | SPEAKER_11   | C'est grâce à ça que j'ai survécu, parce qu'ils s'apprêtaient à me tirer dessus.
+[832.60s - 833.86s] | SPEAKER_11   | Beaucoup de gens sont morts ici.
+[836.80s - 843.06s] | SPEAKER_13   | Le 30 août 2023, les membres du mouvement devaient manifester pour réclamer le départ de la MONUSCO,
+[843.38s - 849.42s] | SPEAKER_13   | cette mission de l'ONU dont ils voulaient dénoncer l'incapacité à juguler la violence dans cette partie du nord Kivu.
+[849.42s - 853.72s] | SPEAKER_13   | L'arrivée de la garde républicaine sur place avait tendu la situation,
+[853.72s - 858.40s] | SPEAKER_13   | et dans la confusion, les militaires congolais avaient tiré sur les membres du groupe,
+[858.76s - 861.54s] | SPEAKER_13   | faisant selon le bilan officiel plus de 50 morts.
+[862.20s - 868.20s] | SPEAKER_13   | Un épisode qui a traumatisé Nabintou et l'a convaincu de rejoindre les rangs du mouvement mystico-religieux
+[868.20s - 872.90s] | SPEAKER_13   | et ses membres réunis ce vendredi pour un hommage aux fidèles tués ce jour-là.
+[880.50s - 883.40s] | SPEAKER_13   | Peu de temps après, en octobre, un procès avait eu lieu.
+[883.68s - 888.08s] | SPEAKER_13   | Un tribunal militaire condamnait à mort le colonel de la garde républicaine à Goma,
+[888.08s - 893.88s] | SPEAKER_13   | une peine souvent commuée en perpétuité dans le pays, ainsi que trois autres soldats à dix ans de prison.
+[894.32s - 899.36s] | SPEAKER_13   | Mais les membres du mouvement, aussi surnommés par ici Wazalendo, réclament encore justice,
+[899.66s - 905.34s] | SPEAKER_13   | en exigeant des indemnités pour les familles des victimes et la libération des fidèles emprisonnés depuis un an.
+[905.82s - 910.84s] | SPEAKER_01   | Parce que la seule faute qu'ils ont commise, c'est d'avoir échappé au carnage.
+[911.54s - 916.86s] | SPEAKER_01   | Et donc, pour les tueurs, pour les assassins, il fallait qu'on assassine tout le monde.
+[916.86s - 921.98s] | SPEAKER_01   | Et comme il y a eu des rescapés, il fallait donc les mettre en prison.
+[922.46s - 931.90s] | SPEAKER_01   | C'est pour nous une occasion de demander la libération de ces 63 wasalens qui ont été condamnés injustement et qui continuent à croupir dans la prison Mouzenze.
+[932.26s - 937.76s] | SPEAKER_13   | À Goma, la souffrance, la colère et les demandes des membres de ce groupe sont partagées.
+[938.16s - 945.86s] | SPEAKER_13   | Un collectif de mouvements citoyens s'est rassemblé à l'occasion du triste anniversaire pour annoncer le lancement de manifestations dès le 2 septembre.
+[945.86s - 955.68s] | SPEAKER_13   | Ils entendent protester contre l'accord entre le gouvernement congolais et la MONUSCO pour déployer des contingents kényans au nom de la mission onusienne dans l'est du pays.
+[957.88s - 964.40s] | SPEAKER_19   | Au Venezuela, fin du blackout, généralisé le courant électrique est de retour après une vaste panne.
+[964.46s - 969.86s] | SPEAKER_19   | De son côté, le pouvoir de Nicolas Maduro crie au sabotage et à la tentative de coup d'état.
+[969.94s - 971.68s] | SPEAKER_19   | Le récit de Christina Moleova.
+[972.20s - 976.15s] | SPEAKER_06   | C'est devenu une scène commune ces dernières 24 heures à Caracas.
+[976.85s - 985.41s] | SPEAKER_06   | Rassemblés devant leur logement, des dizaines de Vénézuéliens attendent patiemment leur tour pour brancher leur téléphone portable sur l'une des multiprises qui jonchent le trottoir.
+[985.97s - 994.07s] | SPEAKER_06   | Une recharge indispensable pour rester en contact avec ses proches alors que le pays se remet lentement d'une coupure généralisée d'électricité.
+[995.53s - 1002.35s] | SPEAKER_14   | Il n'y a pas de réseau, je n'ai pas pu communiquer avec ma famille. Il n'y a pas d'eau non plus parce qu'ils ne peuvent pas mettre en marche les pompes.
+[1002.35s - 1008.95s] | SPEAKER_06   | Survenu vendredi au petit matin, ce blackout a touché l'ensemble des 24 états du pays.
+[1009.55s - 1014.21s] | SPEAKER_06   | Transports en commun, feux de circulation, administration, tout était à l'arrêt.
+[1014.91s - 1017.43s] | SPEAKER_06   | 10 heures plus tard, le courant est enfin rétabli,
+[1017.73s - 1022.23s] | SPEAKER_06   | mais plusieurs quartiers de la capitale et des régions plus éloignées restent toujours plongés dans le noir.
+[1022.85s - 1025.45s] | SPEAKER_06   | Les raisons de cette coupure restent encore indéterminées.
+[1025.61s - 1029.33s] | SPEAKER_06   | Mais pour les habitants, le mauvais entretien du réseau en est la cause.
+[1030.07s - 1035.33s] | SPEAKER_16   | Je ne suis pas surpris par cette panne car ici nous souffrons depuis longtemps d'un manque d'entretien de nos installations électriques.
+[1036.35s - 1041.49s] | SPEAKER_16   | Depuis le début, je ne suis pas surpris car on disait déjà que le Venezuela était au bord d'une panne d'électricité nationale.
+[1042.87s - 1046.89s] | SPEAKER_11   | Nicolas Maduro est confortablement assis dans sa résidence de Miraflores.
+[1047.55s - 1051.09s] | SPEAKER_11   | Ce qui paie le prix, ce sont les entreprises, les clients, les foyers.
+[1051.65s - 1054.65s] | SPEAKER_11   | Quand le courant reviendra, tous nos appareils seront endommagés.
+[1055.45s - 1059.93s] | SPEAKER_06   | Cette panne générale intervient en pleine crise électorale et répression violente.
+[1060.49s - 1068.81s] | SPEAKER_06   | Vainqueur contesté de l'élection présidentielle du 28 juillet dernier, Nicolas Maduro y voit un acte terroriste mené par l'opposition et les Etats-Unis.
+[1068.81s - 1078.65s] | SPEAKER_02   | C'est une attaque pleine de vengeance, de haine qui vient des courants fascistes qui s'appuient sur des secteurs politiques prétendant être l'opposition.
+[1079.35s - 1083.73s] | SPEAKER_06   | Le pays connaît régulièrement des pannes de courant et des délestages localisés.
+[1083.73s - 1091.39s] | SPEAKER_06   | Les Vénézuéliens gardent encore un vif souvenir d'un blackout de grande envergure qui avait duré cinq jours en mars 2019.
+[1093.26s - 1096.68s] | SPEAKER_19   | L'Allemagne se prépare à deux élections régionales très attendues.
+[1096.90s - 1099.00s] | SPEAKER_19   | Elles se tiendront demain en Thuringe et en Saxe.
+[1099.10s - 1101.66s] | SPEAKER_19   | Les sondages prédisent une percée de l'extrême droite.
+[1102.26s - 1107.44s] | SPEAKER_19   | Et ce n'est sans doute pas un hasard si dans ce contexte, Berlin a expulsé hier 28 condamnés afghans.
+[1107.82s - 1110.72s] | SPEAKER_19   | C'est un reportage de notre consoeur d'Arte, Anne-Laure Hébert.
+[1111.44s - 1116.26s] | SPEAKER_04   | 28 ressortissants afghans, tous condamnés par la justice et dépourvus de titre de séjour.
+[1116.74s - 1119.60s] | SPEAKER_04   | Une expulsion que le gouvernement allemand préparait depuis deux mois.
+[1122.02s - 1126.30s] | SPEAKER_18   | Cette opération a été nécessaire pour que soit maintenue la confiance en notre état de droit.
+[1126.74s - 1129.94s] | SPEAKER_18   | Et je suis heureuse que nous ayons pu la mener à bien avec nos partenaires.
+[1130.40s - 1133.20s] | SPEAKER_18   | Il n'y a pas eu de contact direct entre l'Allemagne et les talibans.
+[1133.90s - 1136.80s] | SPEAKER_04   | Les Verts surtout ont longtemps hésité à franchir le pas,
+[1136.80s - 1143.52s] | SPEAKER_04   | sachant que ces Afghans seront renvoyés dans un régime islamiste où torture et exécution extrajudiciaire sont monnaie courante.
+[1144.10s - 1148.38s] | SPEAKER_04   | Si les conservateurs saluent cette décision, certains juristes émettent des réserves.
+[1150.06s - 1154.90s] | SPEAKER_12   | Les criminels eux aussi ont des droits, notamment le droit à la dignité humaine et à la protection de l'État.
+[1155.30s - 1159.02s] | SPEAKER_12   | La ministre de l'Intérieur dit que la sécurité passe toujours en premier, mais ce n'est pas vrai.
+[1159.34s - 1162.28s] | SPEAKER_12   | Dans notre constitution, c'est la dignité humaine qui est prioritaire.
+[1163.04s - 1165.14s] | SPEAKER_04   | Mais pour Berlin, tout est dans le symbole.
+[1165.14s - 1172.78s] | SPEAKER_04   | Après l'attaque au couteau de Zollingen il y a une semaine, perpétrée par un Syrien radicalisé, la coalition tricolore se devait de réagir.
+[1173.22s - 1179.08s] | SPEAKER_04   | La ministre de l'Intérieur a donc annoncé une série de mesures visant à renforcer sa politique sécuritaire et migratoire.
+[1179.34s - 1184.22s] | SPEAKER_04   | Elle comprend un durcissement de la législation sur les armes avec interdiction des couteaux lors des fêtes populaires,
+[1184.50s - 1189.02s] | SPEAKER_04   | un élargissement des compétences des services de sécurité grâce à la reconnaissance faciale et à l'IA,
+[1189.38s - 1192.54s] | SPEAKER_04   | et la suppression des prestations sociales pour certains demandeurs d'asile.
+[1193.67s - 1197.81s] | SPEAKER_04   | Ceux qui seront entrés dans un autre pays de l'Union européenne avant de venir en Allemagne,
+[1197.95s - 1199.73s] | SPEAKER_04   | comme l'auteur de l'attentat de Zollingen,
+[1200.19s - 1204.97s] | SPEAKER_04   | ceux-là ne recevront plus aucune aide, une mesure très critiquée par Amnesty International.
+[1206.42s - 1210.66s] | SPEAKER_08   | Le gouvernement allemand s'imagine que la situation sécuritaire s'améliorera
+[1210.66s - 1212.52s] | SPEAKER_08   | en poussant des gens dans la misère.
+[1213.02s - 1214.54s] | SPEAKER_08   | Comment ? Mystère.
+[1215.00s - 1218.88s] | SPEAKER_04   | Pour les conservateurs et l'extrême droite, en revanche, ces mesures sont trop timides.
+[1219.32s - 1221.88s] | SPEAKER_04   | Ils réclament un renforcement des contrôles aux frontières.
+[1223.16s - 1225.40s] | SPEAKER_19   | Classe à présent à notre Une francophone.
+[1230.95s - 1232.63s] | SPEAKER_19   | Un nouveau coup dur pour l'économie.
+[1232.87s - 1236.69s] | SPEAKER_19   | En Nouvelle-Calédonie, l'emblématique usine KNS ferme ses portes.
+[1236.87s - 1241.67s] | SPEAKER_19   | Douche froide donc pour les 1200 salariés, mais aussi pour certains indépendantistes
+[1241.67s - 1245.07s] | SPEAKER_19   | qui voyaient dans le nickel la clé de l'émancipation.
+[1245.17s - 1247.55s] | SPEAKER_19   | Reportage de Laila Zellouma pour la première.
+[1248.45s - 1252.87s] | SPEAKER_09   | Fin d'une aventure pour les 1200 salariés de l'usine de nickel de Vaud dans la province nord.
+[1252.87s - 1260.91s] | SPEAKER_09   | L'entreprise, endettée à hauteur de 13 milliards d'euros, n'a pas trouvé de repreneur après le retrait du Suisse Glencore et ferme définitivement ses portes.
+[1261.21s - 1266.33s] | SPEAKER_09   | D'ailleurs, ce projet promis par le général de Gaulle en 1966 a mis du temps à voir le jour.
+[1266.75s - 1273.11s] | SPEAKER_09   | Né d'une volonté des indépendantistes kanaks de rendre le territoire de la province nord prospère grâce à la transformation du nickel,
+[1273.53s - 1278.27s] | SPEAKER_09   | c'est en 1998 que le projet se concrétise avec la signature des accords de Bercy.
+[1278.27s - 1288.55s] | SPEAKER_15   | Le mouvement indépendantiste avait fondé beaucoup d'espoir dans le nickel et notamment dans cette usine du nord du pays qui devait financer l'indépendance.
+[1288.99s - 1298.73s] | SPEAKER_15   | Le mouvement indépendantiste souhaitait finalement s'affranchir en partie des transferts publics métropolitains et donc de trouver des ressources financières à travers le nickel.
+[1299.15s - 1305.49s] | SPEAKER_09   | Le projet est porté par le groupe canadien Falcon Bridge, puis repris par Xtrata pour une première coulée de métal en 2013.
+[1305.49s - 1313.59s] | SPEAKER_09   | En détenant un quart des ressources mondiales de nickel, la Nouvelle-Calédonie mise sur le secteur en développant la région de Vaud où l'usine KNS est installée.
+[1313.91s - 1318.83s] | SPEAKER_09   | 4000 entreprises viennent renforcer la zone et voient aujourd'hui leur avenir assombrit par cette fermeture.
+[1319.11s - 1321.03s] | SPEAKER_09   | Fermeture due à un manque de rentabilité.
+[1322.29s - 1328.29s] | SPEAKER_15   | L'énergie est chère en Nouvelle-Calédonie. On a des problèmes de productivité aussi en Nouvelle-Calédonie.
+[1328.29s - 1334.15s] | SPEAKER_15   | La main-d'oeuvre coûte cher mais elle est moins productive que son homologue coréenne notamment.
+[1334.15s - 1344.89s] | SPEAKER_15   | Et donc ces phénomènes se conjuguent pour donner en quelque sorte un mauvais avantage comparatif aux nickels calédoniens.
+[1345.23s - 1350.75s] | SPEAKER_09   | Dans un contexte de crise sociale, la fermeture du site KNS interroge sur l'avenir économique de l'archipel
+[1350.75s - 1354.31s] | SPEAKER_09   | et l'indemnisation des 1200 salariés désormais sans emploi.
+[1355.80s - 1360.78s] | SPEAKER_19   | C'est un fardeau que beaucoup connaissent au quotidien, surtout dans les grandes villes, les embouteillages.
+[1360.78s - 1365.80s] | SPEAKER_19   | A Lagos, au Nigeria, il est aujourd'hui possible d'y échapper grâce à la navette fluviale,
+[1365.86s - 1370.44s] | SPEAKER_19   | une alternative qui séduit de plus en plus dans cette mégapole aux 20 millions d'habitants.
+[1370.88s - 1374.28s] | SPEAKER_19   | Les autorités envisagent même l'ouverture de nouvelles voies navigables.
+[1374.44s - 1375.30s] | SPEAKER_19   | Ndari Kelinglopi.
+[1376.54s - 1379.62s] | SPEAKER_11   | Ils enfilent un gilet de sauvetage pour aller au travail.
+[1380.34s - 1384.52s] | SPEAKER_11   | Toute la semaine, ces Nigérians prennent le bateau pour traverser la lagune de Lagos.
+[1385.26s - 1387.30s] | SPEAKER_11   | Dans la mégalopole aux 20 millions d'habitants,
+[1387.30s - 1391.22s] | SPEAKER_11   | le transport fluvial est devenu indispensable pour désengorger les routes.
+[1392.02s - 1395.88s] | SPEAKER_11   | Yvi Jean-Neyd, employée dans les télécoms, est devenue une adepte.
+[1396.90s - 1401.44s] | SPEAKER_14   | Vous prenez votre petit déjeuner à la maison, vous venez ici, vous montez dans le bateau
+[1401.44s - 1405.48s] | SPEAKER_14   | et 30 minutes plus tard, vous êtes de l'autre côté. C'est beaucoup plus facile.
+[1405.74s - 1410.38s] | SPEAKER_10   | Le bateau privé est cher, contrairement à celui des transports publics.
+[1410.70s - 1413.32s] | SPEAKER_10   | Je fais donc au moins 80% de mes trajets comme ça.
+[1413.96s - 1417.86s] | SPEAKER_11   | Pour le moment, le transport fluvial représente 2% du trafic.
+[1417.86s - 1421.84s] | SPEAKER_11   | Mais la métropole de Lagos a pour objectif d'atteindre les 10%.
+[1421.84s - 1427.52s] | SPEAKER_11   | 15 lignes de ferries avec plus de 75 bateaux électriques doivent entrer en service.
+[1427.98s - 1429.86s] | SPEAKER_11   | Un investissement colossal.
+[1433.14s - 1438.24s] | SPEAKER_13   | 410 millions d'euros seront injectés pour financer les voies navigables de l'état de Lagos
+[1438.24s - 1441.36s] | SPEAKER_13   | et des ferries électriques seront introduites dans le secteur.
+[1441.78s - 1445.02s] | SPEAKER_13   | Les embarcadères et les terminaux existants seront modernisés.
+[1445.02s - 1453.90s] | SPEAKER_11   | Pour en finir avec les embouteillages, l'Egos tente d'inciter ses habitants à revoir leur rapport à la voiture au profit de transports alternatifs.
+[1454.68s - 1461.32s] | SPEAKER_11   | En triplant le nombre de passagers des ferries électriques, les autorités espèrent aussi réduire les émissions de dioxyde de carbone.
+[1462.00s - 1470.86s] | SPEAKER_03   | Une chose que nous devons améliorer si nous voulons aller plus loin, c'est mettre en place la voie d'accès à la lagune,
+[1470.86s - 1477.74s] | SPEAKER_03   | Le parking sur la jetée, standardiser la jetée, nettoyer les épaves et les déchets sur l'eau.
+[1478.22s - 1484.68s] | SPEAKER_11   | Grâce à sa lagune, l'Egos pourrait améliorer les conditions de vie de ses habitants et redessiner les flux la traversant.
+[1485.50s - 1491.40s] | SPEAKER_11   | D'après les projections, d'ici la fin du siècle, la mégalopole sera la ville la plus peuplée au monde.
+[1493.38s - 1497.64s] | SPEAKER_19   | Et un mot à présent de la troisième journée des Jeux paralympiques de Paris 2024,
+[1497.64s - 1506.68s] | SPEAKER_19   | Au moment où l'on se parle au tableau des médailles, la Chine reste en tête du classement avec 34 médailles, suivie de la Grande-Bretagne, 22 médailles.
+[1506.78s - 1510.26s] | SPEAKER_19   | Et puis la France, elle est en sixième position avec 15 médailles.
+[1510.78s - 1521.42s] | SPEAKER_19   | Enfin, au niveau des médaillés du jour, on retiendra la première médaille d'or pour l'Algérie en lancée de disque féminin, Nassima Saifi, qui monte donc sur la première marche du podium.
+[1521.96s - 1529.04s] | SPEAKER_19   | Première médaille d'or également pour la Belgique, c'est Maxime Carabin qui l'a décroché sur 400 mètres en chaise roulante en para-athlétisme.
+[1529.16s - 1534.58s] | SPEAKER_19   | De l'or encore pour la Suisse cette fois grâce à la performance de Catherine Debrunner sur 5000 mètres.
+[1535.02s - 1542.80s] | SPEAKER_19   | Et enfin en paracyclisme sur piste en poursuite individuelle, le Français Dorian Foulon monte lui aussi sur la première marche du podium.
+[1543.20s - 1547.60s] | SPEAKER_19   | On marque à présent une courte pause sur TV5Monde et on se retrouve dans un instant pour notre Grand Angle.

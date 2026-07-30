@@ -1,0 +1,294 @@
+INTERVALLE           | LOCUTEUR     | TEXTE
+----------------------------------------------------------------------------------------------------
+[000.36s - 013.82s] | SPEAKER_03   | Vous regardez TV5MONDE, bienvenue, ravie de vous retrouver à la une de 64 minutes.
+[014.14s - 018.52s] | SPEAKER_03   | Deux pétroliers russes attaqués en mer Noire, une attaque revendiquée par Kiev,
+[018.60s - 022.82s] | SPEAKER_03   | alors qu'une délégation se rend aux Etats-Unis pour négocier un accord de paix.
+[023.16s - 027.86s] | SPEAKER_03   | Ce sera sans Andriy Yermak, le bras droit de Vodivor Zelensky a démissionné.
+[028.06s - 031.86s] | SPEAKER_03   | Le président ukrainien lui sera reçu lundi à Paris par Emmanuel Macron.
+[032.54s - 036.00s] | SPEAKER_03   | Des perturbations en cascade dans les aéroports du monde entier.
+[036.00s - 041.08s] | SPEAKER_03   | Des vols ont été annulés ou retardés après le rappel de 6000 à 320.
+[041.42s - 045.06s] | SPEAKER_03   | Des avions clôt au sol pour un problème de logiciel de commande vulnérable.
+[045.42s - 047.94s] | SPEAKER_03   | Airbus annonce un retour progressif à la normale.
+[048.62s - 054.10s] | SPEAKER_03   | Une saison d'épris catastrophique en Asie du Sud-Est avec des inondations meurtrières.
+[054.48s - 057.54s] | SPEAKER_03   | Plus de 460 victimes selon un dernier décompte.
+[058.00s - 060.78s] | SPEAKER_03   | L'Indonésie est le pays le plus touché avec 300 morts.
+[060.78s - 065.82s] | SPEAKER_03   | La Malaisie et la Thaïlande ont également subi ce déluge d'eau.
+[066.00s - 074.92s] | SPEAKER_03   | Un artiste nomade dans 64 minutes, Thilassine a repris la route direction la Namibie pour composer dans cette caravane studio très vintage.
+[075.30s - 078.82s] | SPEAKER_03   | Le voilà donc de retour avec un nouvel album, Road, volume 3.
+[079.32s - 084.40s] | SPEAKER_03   | Le musicien vient nous dévoiler ce carnet de voyages sonores et musicals dans notre page culture.
+[085.66s - 091.36s] | SPEAKER_03   | Cacher ces zombies que l'on ne saurait voir, les accros au crack font peur en France mais aussi partout dans le monde.
+[091.36s - 094.38s] | SPEAKER_03   | Cette drogue du pauvre est l'une des plus addictives.
+[094.70s - 098.90s] | SPEAKER_03   | Peut-on changer le regard sur ces hommes et ces femmes qui sont avant tout malades ?
+[098.90s - 100.44s] | SPEAKER_03   | C'est le débat de 64 minutes.
+[101.34s - 107.94s] | SPEAKER_03   | La pression s'accentue chaque jour un peu plus sur l'Ukraine, sur le terrain déjà,
+[108.34s - 110.74s] | SPEAKER_03   | avec des attaques massives la nuit dernière.
+[110.94s - 116.66s] | SPEAKER_03   | Au moins trois morts à Kiev et plus de 600 000 personnes ont été privées d'électricité dans tout le pays.
+[117.10s - 121.66s] | SPEAKER_03   | Politiquement, Volodymyr Zelensky est fragilisé après la démission de son bras droit.
+[121.66s - 123.10s] | SPEAKER_03   | On fait le point avec l'Ouillero.
+[124.36s - 129.02s] | SPEAKER_11   | En Ukraine, l'hiver est là et comme beaucoup d'Ukrainiens s'y attendaient, il est rude.
+[129.72s - 132.92s] | SPEAKER_11   | Depuis quelques semaines, les bombardements sont presque quotidiens.
+[133.62s - 138.74s] | SPEAKER_11   | La nuit dernière, c'est Kiev qui a été la cible de plus de 600 drones et missiles russes.
+[140.64s - 144.08s] | SPEAKER_11   | Un moment de terreur dans la capitale ukrainienne parmi tant d'autres,
+[144.54s - 147.92s] | SPEAKER_11   | passés par de nombreux habitants dans les couloirs souterrains du métro.
+[148.52s - 150.96s] | SPEAKER_11   | 600 000 personnes privées d'électricité au petit matin,
+[151.46s - 154.76s] | SPEAKER_11   | des immeubles résidentiels touchés et plusieurs personnes tuées.
+[154.76s - 165.90s] | SPEAKER_09   | « C'est de l'intimidation de la part de la Russie. Les attaques ciblent la population civile pour pousser Kiev et le gouvernement à prendre la décision de signer l'accord de paix le plus rapidement possible.
+[166.24s - 171.02s] | SPEAKER_09   | C'est mon avis. Ils frappent simplement les civils pour que nous acceptions l'accord. »
+[171.02s - 179.78s] | SPEAKER_11   | La situation se complique en effet pour Kiev. Pression militaire sur le front comme à l'arrière. Pression diplomatique également et pas seulement venant de Moscou.
+[180.24s - 184.86s] | SPEAKER_11   | Selon le Wall Street Journal, les États-Unis cherchent à négocier une paix au plus vite
+[184.86s - 187.76s] | SPEAKER_11   | pour reprendre des relations commerciales avec la Russie,
+[188.20s - 190.60s] | SPEAKER_11   | quitte à ce que l'accord soit défavorable à l'Ukraine.
+[191.24s - 195.28s] | SPEAKER_11   | À cela s'ajoute une affaire de corruption touchant le bras droit de Volodymyr Zelensky,
+[195.68s - 198.20s] | SPEAKER_11   | Andrei Yermak, qui a finalement démissionné.
+[198.64s - 202.24s] | SPEAKER_11   | Une éviction qui tombe au pire moment pour la présidence ukrainienne.
+[202.80s - 205.80s] | SPEAKER_00   | J'ai été bafoué et ma dignité n'a pas été protégée.
+[205.80s - 210.32s] | SPEAKER_00   | malgré le fait que je sois resté à Kiev depuis le 24 février 2022.
+[210.88s - 215.06s] | SPEAKER_00   | Par conséquent, je ne veux pas créer de problème pour Zelensky, je pars pour le front.
+[215.68s - 219.30s] | SPEAKER_11   | André Yermak annonce partir pour le front sans donner plus de détails.
+[219.82s - 224.60s] | SPEAKER_11   | Une certitude toutefois, il ne fera pas partie de la délégation attendue à Miami ce week-end
+[224.60s - 226.34s] | SPEAKER_11   | pour avancer sur les pourparlers.
+[226.34s - 231.00s] | SPEAKER_11   | En tant qu'ancien négociateur en chef de Kiev, il devait initialement y participer.
+[231.60s - 235.32s] | SPEAKER_11   | Le président Volodymyr Zelensky n'a pour le moment pas choisi son remplaçant.
+[235.80s - 242.30s] | SPEAKER_11   | Mais la démission de son ancien bras droit pourrait entraîner un remaniement complet du gouvernement ukrainien en pleine période de crise.
+[243.56s - 247.96s] | SPEAKER_03   | L'Ukraine sous pression maximale. Bonsoir Elisabeth Shepard-Selam.
+[248.06s - 253.70s] | SPEAKER_03   | Vous êtes spécialiste défense et sécurité, maîtresse de conférences à l'université de Tours.
+[254.22s - 259.86s] | SPEAKER_03   | Des négociateurs ukrainiens sont en route vers les États-Unis avec un grand absent, vient de le dire André Yermak.
+[259.98s - 264.79s] | SPEAKER_03   | Est-ce que ça fragilise encore un peu plus Kiev ?
+[264.79s - 271.71s] | SPEAKER_15   | Je pense que ce n'est pas forcément l'absence pendant les négociations, parce qu'ils ont toujours été en équipe.
+[271.95s - 278.07s] | SPEAKER_15   | Je pense que ceux qu'ils envoient sont des grands professionnels néanmoins, qui ont le dossier entre leurs mains.
+[278.07s - 288.19s] | SPEAKER_15   | Mais les accusations de corruption, c'est par rapport aux Américains notamment, qui ont longuement accusé l'Ukraine de la corruption,
+[288.19s - 293.21s] | SPEAKER_15   | qui peut peut-être utiliser ça contre les Ukrainiens, bien évidemment en problème,
+[293.49s - 299.21s] | SPEAKER_15   | un point plus fragile si vous voulez, même si bien évidemment Zelensky fait preuve,
+[299.33s - 303.05s] | SPEAKER_15   | comme tous les Ukrainiens, d'énormément de résilience malgré tous ces problèmes.
+[303.45s - 306.99s] | SPEAKER_03   | Et pourtant il était de toutes les négociations, c'était même le négociateur en chef,
+[306.99s - 309.55s] | SPEAKER_03   | pour vous son absence n'est pas un problème ?
+[309.55s - 319.38s] | SPEAKER_15   | Il est négociateur en chef, mais les négociations ne sont pas que le fait de un seul homme,
+[319.54s - 328.80s] | SPEAKER_15   | Et toute négociation avec des enjeux diplomatiques aussi importants ne peut dépendre que d'un seul homme.
+[329.22s - 334.62s] | SPEAKER_15   | Et vu que ces problèmes se profilaient, c'était quand même un peu un secret de polichinelle,
+[335.08s - 345.06s] | SPEAKER_15   | j'imagine que les Ukrainiens qui sont très intelligents ont néanmoins eu le réflexe d'avoir plusieurs personnes qui ont la maîtrise de ces sujets.
+[345.70s - 349.40s] | SPEAKER_03   | La maîtrise de ces sujets, mais est-ce qu'aujourd'hui l'Ukraine n'est pas acculée ?
+[349.40s - 353.94s] | SPEAKER_03   | Effectivement, les États-Unis peuvent se servir de ces accusations de corruption.
+[354.24s - 359.84s] | SPEAKER_03   | On a entendu jeudi Vladimir Poutine être intraitable sur la cessation, les concessions de territoire.
+[360.18s - 365.83s] | SPEAKER_03   | Est-ce que pour vous, les Ukrainiens peuvent-ils encore peser ?
+[365.83s - 367.65s] | SPEAKER_15   | Je pense qu'ils doivent encore peser.
+[367.65s - 372.39s] | SPEAKER_15   | C'est leur souveraineté, c'est ni la souveraineté des Américains ni des Européens qui est en jeu.
+[372.39s - 377.55s] | SPEAKER_15   | et très clairement, ils doivent encore jouer.
+[378.75s - 381.11s] | SPEAKER_15   | Poutine est maximaliste dans ses demandes depuis le début,
+[381.31s - 383.39s] | SPEAKER_15   | donc ça, ça ne change absolument rien.
+[383.79s - 386.01s] | SPEAKER_15   | On l'a déjà entendu de la bouche de Marco Rubio,
+[386.17s - 388.99s] | SPEAKER_15   | donc ce n'est pas véritablement une nouveauté.
+[389.43s - 392.21s] | SPEAKER_15   | Ce qui est bien évidemment une nouveauté, c'est de dévoiler,
+[392.21s - 396.75s] | SPEAKER_15   | que ce soit les appels de Witkoff ou dans le Wall Street Journal,
+[396.75s - 409.73s] | SPEAKER_15   | Bien évidemment, l'article dont vous avez fait part sur ce côté transactionnel et commercial des Américains, évidemment, ça va faire en sorte que les Américains vont utiliser ça contre les Ukrainiens.
+[410.11s - 418.37s] | SPEAKER_15   | Mais les Ukrainiens ont beaucoup plus en jeu que simplement des contrats commerciaux. C'est leur souveraineté qui joue. Et le plan russe n'est pas acceptable.
+[418.37s - 421.49s] | SPEAKER_15   | Donc je ne peux pas voir comment ils peuvent l'accepter en État.
+[421.67s - 426.37s] | SPEAKER_15   | On sait beaucoup moins sur le plan qu'ils auraient négocié à Genève.
+[426.93s - 432.07s] | SPEAKER_15   | Mais même si on voit une augmentation, par exemple, des troupes ukrainiennes à 800 000,
+[432.51s - 436.83s] | SPEAKER_15   | les questions de territoire, pour les Russes, il faut le rappeler,
+[436.97s - 440.37s] | SPEAKER_15   | déjà annexés des territoires qu'ils n'ont pas conquis dans leur propre constitution,
+[441.19s - 446.75s] | SPEAKER_15   | on ne voit pas de toute façon les Russes se mettre d'accord avec les Ukrainiens sur un véritable plan de paix.
+[446.75s - 450.49s] | SPEAKER_03   | – Alors Emmanuel Macron recevra ce lundi Volodymyr Zelensky,
+[450.59s - 452.79s] | SPEAKER_03   | justement pour faire le point sur ces négociations.
+[453.17s - 455.41s] | SPEAKER_03   | C'est important de montrer le soutien français, européen.
+[455.89s - 460.47s] | SPEAKER_03   | Pourquoi cette venue ? Qu'est-ce que ça peut apporter ?
+[460.47s - 461.21s] | SPEAKER_15   | – Il y a deux choses.
+[461.33s - 464.59s] | SPEAKER_15   | Ce n'est pas simplement important de montrer notre soutien,
+[465.09s - 468.43s] | SPEAKER_15   | comme le président Macron l'a déjà fait à une main très prise.
+[468.87s - 471.43s] | SPEAKER_15   | Mais il faut aussi rappeler que dans ce plan,
+[471.57s - 475.23s] | SPEAKER_15   | qui est un plan russe que les Américains ont proposé aux Ukrainiens,
+[475.61s - 478.25s] | SPEAKER_15   | ça a impliqué aussi les Européens qui n'ont pas été consultés.
+[478.29s - 489.89s] | SPEAKER_15   | Donc on est aussi un peu le dindon de la farce, si je peux me permettre, parce que les Américains essaient de nous forcer de faire des choses, de proposer des garanties de sécurité,
+[490.91s - 496.25s] | SPEAKER_15   | et de, en gros, être à leur botte alors que nous n'avons pas été consultés.
+[496.35s - 505.49s] | SPEAKER_15   | Donc je pense que le président Macron doit aussi montrer que nous, non seulement nous sommes là pour soutenir les Ukrainiens, mais pour nous soutenir aussi nos propres intérêts français et européens.
+[505.99s - 511.17s] | SPEAKER_03   | Merci Elisabeth Schepard de Selam d'avoir été en direct dans 64 minutes.
+[512.70s - 516.46s] | SPEAKER_03   | Airbus annonce un retour progressif à la normale dans le trafic aérien,
+[516.58s - 523.90s] | SPEAKER_03   | mais sa décision de clouer au sol 6000 A320 a semé la pagaille dans de nombreux aéroports et ceux à travers le monde.
+[524.30s - 530.48s] | SPEAKER_03   | L'avionneur voulait faire une mise à jour d'un logiciel, logiciel qui était vulnérable aux radiations solaires.
+[530.48s - 532.42s] | SPEAKER_03   | On voit tout cela avec Clara Dehandoni.
+[532.42s - 537.98s] | SPEAKER_14   | Des avions cloués au sol et des passagers à gare.
+[538.58s - 542.70s] | SPEAKER_14   | 6 000 A320 ont été rappelés vendredi par le constructeur français Airbus.
+[543.26s - 549.58s] | SPEAKER_14   | Objectif, remplacer de toute urgence un logiciel de commande vulnérable aux radiations solaires.
+[550.22s - 554.28s] | SPEAKER_14   | Une annonce qui a provoqué retard et annulation partout dans le monde.
+[554.28s - 556.50s] | SPEAKER_14   | Comme ici, à l'aéroport de Tokyo.
+[556.50s - 563.34s] | SPEAKER_14   | Anna Holdings, la plus grande compagnie aérienne japonaise, a déclaré avoir annulé 65 vols ce samedi.
+[565.44s - 568.48s] | SPEAKER_04   | Je vais devoir prendre le train pour Kochi. Cela va prendre 7 heures.
+[570.14s - 577.18s] | SPEAKER_14   | La compagnie colombienne Avianca, de son côté, estime que 70% de sa flotte est concernée.
+[577.82s - 581.56s] | SPEAKER_14   | Air France, elle, a supprimé 35 vols dès vendredi soir.
+[581.56s - 590.30s] | SPEAKER_01   | « Il s'agit d'un problème technique très grave. Je suis heureux qu'il ait été détecté à temps, car il aurait pu entraîner une catastrophe.
+[591.00s - 594.48s] | SPEAKER_01   | Le maintien de l'altitude est assuré par ce mécanisme de commande.
+[594.76s - 602.96s] | SPEAKER_01   | Et s'il devient soudainement incontrôlable, l'avion peut se mettre en piqué et le pilote n'a parfois plus aucun contrôle sur lui. »
+[602.96s - 607.30s] | SPEAKER_14   | Selon Airbus, la plupart des avions rappelés n'ont besoin que d'une simple mise à jour.
+[607.78s - 610.42s] | SPEAKER_14   | Une procédure qui devrait durer seulement quelques heures.
+[610.42s - 617.70s] | SPEAKER_14   | Mais pour 1000 appareils, un changement de matériel informatique est nécessaire et cela pourrait prendre plusieurs semaines.
+[618.48s - 622.12s] | SPEAKER_14   | Le constructeur Airbus a annoncé un retour à la normale progressif.
+[622.72s - 625.82s] | SPEAKER_14   | Des centaines de milliers de passagers restent dans l'attente.
+[627.86s - 630.90s] | SPEAKER_03   | Cet hommage à présent, celui du gouvernement de Hong Kong.
+[631.50s - 634.50s] | SPEAKER_02   | Le silence commence.
+[634.50s - 644.74s] | SPEAKER_03   | Une minute de silence pour honorer la mémoire des victimes de l'immense incendie qui a dévasté un complexe résidentiel cette semaine.
+[644.86s - 648.88s] | SPEAKER_03   | Au moins 128 morts, des dizaines de personnes toujours portées disparues.
+[649.30s - 655.60s] | SPEAKER_03   | La Chine lance une campagne d'inspection et de rectification contre les risques de feu dans les immeubles de grande hauteur.
+[657.83s - 662.29s] | SPEAKER_03   | Autre bilan très lourd, celui des inondations qui ont dévasté l'Asie du Sud-Est ces derniers jours.
+[662.29s - 665.83s] | SPEAKER_03   | Près de 500 personnes ont perdu la vie selon un tout dernier décompte.
+[665.83s - 667.87s] | SPEAKER_03   | et parmi les pays les plus touchés, l'Indonésie.
+[668.25s - 671.89s] | SPEAKER_03   | Partout, ces mêmes images de pluies torrentielles et de glissements de terrain.
+[672.15s - 673.93s] | SPEAKER_03   | Le récit de Ndarek Aling Lopi.
+[675.23s - 677.03s] | SPEAKER_10   | Ils enterrent au plus vite leurs morts.
+[677.61s - 681.81s] | SPEAKER_10   | Ce sont les dernières victimes des terribles inondations frappant l'île indonésienne de Sumatra.
+[682.49s - 684.57s] | SPEAKER_10   | Un bilan qui ne cesse de s'alourdir.
+[685.19s - 688.43s] | SPEAKER_10   | Au fur et à mesure, les secours font des découvertes macabres.
+[689.15s - 691.69s] | SPEAKER_10   | Des foyers entiers ont été emportés avec les glissements de terrain.
+[692.86s - 694.36s] | SPEAKER_08   | Ils enterrent au plus vite leurs morts.
+[694.36s - 698.70s] | SPEAKER_08   | Ce sont les dernières victimes des terribles inondations frappant l'île indonésienne de Sumatra.
+[699.44s - 702.06s] | SPEAKER_08   | Au fur et à mesure, les secours font des découvertes macabres.
+[702.58s - 705.26s] | SPEAKER_08   | Des foyers entiers ont été emportés avec les glissements de terrain.
+[707.68s - 710.84s] | SPEAKER_10   | En Indonésie, le bilan dépasse la barre des 300 morts.
+[711.22s - 714.78s] | SPEAKER_10   | Car depuis une semaine, des plus importantes s'abattent sur l'Asie du Sud-Est.
+[715.26s - 719.68s] | SPEAKER_10   | Ce phénomène d'une rare intensité est le résultat d'une tempête tropicale.
+[720.47s - 723.49s] | SPEAKER_10   | En Thaïlande, le sud du pays est particulièrement concerné.
+[724.13s - 726.15s] | SPEAKER_10   | Au moins 162 décès sont dénombrés.
+[726.91s - 729.35s] | SPEAKER_10   | Les précipitations ont tout emporté sur leur passage.
+[729.93s - 731.69s] | SPEAKER_10   | Ce commerçant constate les dégâts.
+[732.45s - 736.81s] | SPEAKER_04   | Depuis le lancement de notre magasin, il y a plus d'un an, nous avons déjà connu des inondations.
+[737.51s - 739.79s] | SPEAKER_04   | Mais cette fois-ci, certains de nos produits ont été volés.
+[740.27s - 742.95s] | SPEAKER_04   | Et le magasin a été vandalisé par les victimes des inondations.
+[744.18s - 749.02s] | SPEAKER_10   | Au Sri Lanka, des pans entiers du territoire sont méconnaissables, submergés sous les eaux.
+[749.98s - 752.30s] | SPEAKER_10   | Alors les habitants se réfugient où ils peuvent.
+[752.98s - 757.04s] | SPEAKER_10   | Des hélicoptères participent aux opérations de secours et l'armée est déployée.
+[757.92s - 762.44s] | SPEAKER_10   | Le dernier bilan fait état d'au moins 123 morts et des dizaines de milliers de déplacés.
+[763.38s - 767.54s] | SPEAKER_08   | Nous sommes confrontés à la plus grande catastrophe naturelle de l'histoire récente,
+[767.68s - 769.84s] | SPEAKER_00   | si l'on en croit l'expérience des météorologues.
+[770.28s - 776.28s] | SPEAKER_08   | Au cours des dernières 24 heures, 22 des 24 zones ont reçu plus de 200 mm de pluie.
+[777.68s - 782.08s] | SPEAKER_10   | En Asie du Sud, pendant la saison des pluies, les phénomènes extrêmes sont courants.
+[782.30s - 786.30s] | SPEAKER_10   | Mais les scientifiques soulignent leur aggravation due au changement climatique.
+[787.52s - 792.62s] | SPEAKER_03   | Nous sommes le 29 novembre, c'est la journée internationale de solidarité avec la Palestine.
+[792.78s - 795.50s] | SPEAKER_03   | Alors pourquoi le 29 novembre ? Bonsoir Pascale.
+[795.62s - 796.44s] | SPEAKER_02   | Bonsoir Estelle.
+[796.46s - 798.08s] | SPEAKER_02   | Alors pourquoi cette date et pas une autre ?
+[798.08s - 805.86s] | SPEAKER_02   | Eh bien parce que le 29 novembre 1947, c'est à l'ONU le vote du plan de partage de la Palestine.
+[806.54s - 809.68s] | SPEAKER_02   | Dès le lendemain de ce vote, c'est la guerre civile.
+[809.68s - 814.40s] | SPEAKER_02   | et puis six mois après les britanniques partent puisqu'ils ont le mandat sur la palestine c'était
+[814.40s - 820.64s] | SPEAKER_02   | prévu par le plan et l'israël est officiellement proclamé et dès le lendemain aussi c'est la
+[820.64s - 826.60s] | SPEAKER_02   | première guerre israélo arabe premier conflit d'une longue série comme vous savez et oui et
+[826.60s - 831.46s] | SPEAKER_03   | depuis de nombreuses années et surtout après le 7 octobre et la guerre à gaza les mouvements de
+[831.46s - 837.28s] | SPEAKER_03   | solidarité avec le peuple palestinien se sont multipliés avec plusieurs symboles alors le plus
+[837.28s - 841.66s] | SPEAKER_02   | célèbre de ce symbole vous le connaissez c'est le kéfier est ce que vous saviez que ces formes
+[841.66s - 846.40s] | SPEAKER_02   | géométriques ont un sens absolument pas et bien donc sur le côté vous voyez ce sont des feuilles
+[846.40s - 851.14s] | SPEAKER_02   | d'olivier qui évidemment la culture ancestrale en palestine mais qui est aussi symbole de résistance
+[851.14s - 856.30s] | SPEAKER_02   | et de résilience puisque c'est un arbre très robuste au milieu on a le filet de pêche qui
+[856.30s - 861.70s] | SPEAKER_02   | est une autre activité ancestrale de la palestine et puis les deux bords noirs c'est le symbole des
+[861.70s - 866.34s] | SPEAKER_02   | routes puisque la palestine a toujours été un carrefour commercial mais ce n'est pas le
+[866.34s - 869.26s] | SPEAKER_02   | Le seul symbole, il y a également la pastèque.
+[869.36s - 870.52s] | SPEAKER_02   | Est-ce que vous savez pourquoi ?
+[870.52s - 871.44s] | SPEAKER_02   | Alors là, aucune idée.
+[871.54s - 872.18s] | SPEAKER_02   | Peut-être les couleurs.
+[872.76s - 873.90s] | SPEAKER_02   | Exactement, les couleurs.
+[874.22s - 875.76s] | SPEAKER_02   | Noir, rouge, vert, blanc.
+[876.32s - 882.02s] | SPEAKER_02   | Depuis 2014, la pastèque remplace parfois le drapeau
+[882.02s - 885.76s] | SPEAKER_02   | parce que depuis 2014, la police israélienne a le droit de confisquer les drapeaux
+[885.76s - 888.56s] | SPEAKER_02   | s'ils considèrent que c'est une apologie du terrorisme
+[888.56s - 890.66s] | SPEAKER_02   | ou que ça trouble l'ordre public.
+[890.66s - 894.66s] | SPEAKER_02   | Et donc on retrouve les pastèques sur des pins, des graffitis, des t-shirts
+[894.66s - 897.98s] | SPEAKER_02   | T-shirt et aussi, regardez, sur cette camionnette.
+[898.38s - 901.54s] | SPEAKER_02   | Alors là, on n'est plus en territoire palestinien, mais en Israël.
+[901.66s - 907.52s] | SPEAKER_02   | C'est un mouvement israélien de gauche, pacifiste, qui a décoré cette camionnette.
+[907.78s - 909.52s] | SPEAKER_02   | « This is not a Palestinian flag ».
+[909.52s - 915.84s] | SPEAKER_02   | Donc ce n'est pas le drapeau palestinien faisant référence, évidemment, au célèbre tableau de Maghrib.
+[915.96s - 917.68s] | SPEAKER_02   | Ceci n'est pas une pipe.
+[917.92s - 919.84s] | SPEAKER_03   | Voilà, votre compatriote Maghrib.
+[919.84s - 924.70s] | SPEAKER_03   | Est-ce qu'il y a d'autres objets comme ça qui ont été détournés, qui sont devenus finalement des symboles de la Palestine ?
+[924.70s - 927.94s] | SPEAKER_02   | Eh bien, regardez la clé. Vous savez pourquoi ?
+[927.94s - 933.02s] | SPEAKER_02   | Parce que beaucoup de Palestiniens sont partis au moment de la Nakba avec la clé de leur maison,
+[933.14s - 936.10s] | SPEAKER_02   | en pensant qu'ils allaient y retourner très rapidement.
+[936.52s - 940.38s] | SPEAKER_02   | Et donc la clé est le symbole du droit au retour, qui est inscrit, comme vous le savez,
+[940.46s - 943.32s] | SPEAKER_02   | dans la Déclaration universelle des droits de l'homme.
+[943.42s - 947.64s] | SPEAKER_02   | Alors là aussi, on retrouve la clé sur des t-shirts, des graffitis, des pins.
+[947.64s - 951.62s] | SPEAKER_02   | Regardez notamment le président de l'autorité palestinienne, Mahmoud Abbas,
+[951.72s - 955.44s] | SPEAKER_02   | l'apporter pendant son discours à l'ONU.
+[955.92s - 958.44s] | SPEAKER_02   | Et ça a beaucoup énervé la droite israélienne.
+[958.78s - 963.02s] | SPEAKER_02   | Notamment le ministre des Affaires étrangères a écrit sur son compte X
+[963.02s - 967.86s] | SPEAKER_02   | que c'était la preuve que les Palestiniens voulaient effacer Israël de la carte mondiale.
+[968.46s - 971.22s] | SPEAKER_03   | Merci Pascal pour ce décryptage.
+[971.64s - 975.90s] | SPEAKER_03   | Une visite déjà très commentée, celle de Léon XIV à la mosquée bleue d'Istanbul.
+[975.90s - 981.40s] | SPEAKER_03   | Le pape a choisi de ne pas prier alors que ses prédécesseurs, François et Benoît XVI, l'avaient fait.
+[981.80s - 988.18s] | SPEAKER_03   | Et à chaque fois qu'un pape entre dans un lieu de culte musulman, la question de la prière provoque facilement une polémique.
+[988.32s - 990.24s] | SPEAKER_03   | On verra si c'est le cas encore une fois.
+[991.91s - 995.65s] | SPEAKER_03   | Emmanuel Macron propose l'appui de la France au nouveau dirigeant malgache.
+[995.75s - 1001.01s] | SPEAKER_03   | Il a échangé par téléphone aujourd'hui avec le président de la refondation de la République de Madagascar.
+[1001.13s - 1005.79s] | SPEAKER_03   | C'était une première depuis que Michael Ranjianirine est arrivé au pouvoir.
+[1005.79s - 1012.21s] | SPEAKER_03   | tous les samedis 64 minutes vous propose un focus sur l'une des productions web de notre rédaction
+[1012.21s - 1022.52s] | SPEAKER_03   | c'est l'info en plus saviez-vous que l'afrique va se séparer en deux tout se passe dans la vallée
+[1022.52s - 1027.80s] | SPEAKER_03   | du grand rift là où se situe le volcan éthiopien et il est goût be entré en éruption le 23 novembre
+[1027.80s - 1032.30s] | SPEAKER_03   | du jamais vu depuis près de 12000 ans alors quel est le lien et bien tout de suite les explications
+[1032.30s - 1038.16s] | SPEAKER_12   | de maïs boucher le volcan ailé goût be est subitement entré en éruption le 23 novembre
+[1038.16s - 1043.24s] | SPEAKER_12   | C'était une première depuis près de 12 000 ans, selon le programme mondial du volcanisme.
+[1043.68s - 1048.46s] | SPEAKER_12   | Un événement qui a duré une seule journée, mais qui a provoqué un énorme nuage de cendres
+[1048.46s - 1050.82s] | SPEAKER_12   | qui s'est propagé jusqu'en Inde et en Chine.
+[1051.26s - 1053.96s] | SPEAKER_12   | Haïli Goubi se trouve dans la région d'Affar, en Éthiopie,
+[1054.28s - 1059.54s] | SPEAKER_12   | qui est proche de la jonction de trois plaques tectoniques, l'arabique, l'anubienne et la somalienne.
+[1059.92s - 1065.70s] | SPEAKER_12   | Et cette région est située dans la vallée du Grand Rift, une zone où se trouvent une centaine de volcans actifs.
+[1065.98s - 1070.38s] | SPEAKER_12   | Depuis des années, on observe les traces de l'activité sismo-volcanique dans cette partie du globe.
+[1070.80s - 1076.74s] | SPEAKER_12   | Elle a créé une faille qui s'agrandit progressivement et qui mènera un jour à la séparation de l'Afrique en deux.
+[1076.96s - 1080.32s] | SPEAKER_12   | Oui, mais rassurez-vous, cela n'arrivera pas avant des millions d'années.
+[1080.68s - 1082.44s] | SPEAKER_12   | Tout se passe actuellement sous nos pieds.
+[1082.84s - 1086.36s] | SPEAKER_12   | Je suis sûre que vous connaissez le Kilimanjaro, situé en Tanzanie.
+[1086.36s - 1091.92s] | SPEAKER_12   | Cette montagne, la plus haute d'Afrique, est née grâce à l'activité volcanique de la vallée du Grand Rift.
+[1092.34s - 1093.54s] | SPEAKER_12   | Même chose pour le Mont Kenya.
+[1093.54s - 1096.50s] | SPEAKER_12   | Et c'est justement dans la vallée du Grand Rift que tout se joue.
+[1096.94s - 1102.64s] | SPEAKER_12   | Les plaques tectoniques, la plaque nubienne à l'ouest et la plaque somalienne à l'est, s'écartent lentement.
+[1102.96s - 1106.36s] | SPEAKER_12   | A terme, la plaque somalienne se détachera vers l'océan Indien.
+[1106.48s - 1112.46s] | SPEAKER_12   | L'éloignement de ces deux plaques est d'environ 7 mm par an, mais parfois l'activité sismo-volcanique peut l'accélérer.
+[1112.86s - 1122.72s] | SPEAKER_12   | Par exemple, en 2005, l'Ethiopie a connu 420 tremblements de terre qui ont provoqué une fissure de 60 km de long et 8 km de large dans la région d'Afar.
+[1122.72s - 1125.32s] | SPEAKER_12   | Si vous avez encore des doutes, regardez cette carte.
+[1125.54s - 1129.86s] | SPEAKER_12   | Les lacs Victoria, Tanganyika et Malawi se sont formés grâce au rift.
+[1130.26s - 1133.08s] | SPEAKER_12   | L'apparition d'un nouvel océan a été prévue dans 10 millions d'années,
+[1133.38s - 1135.32s] | SPEAKER_12   | mais avec les événements de ces dernières années,
+[1135.72s - 1141.28s] | SPEAKER_12   | les experts ont estimé qu'il arriverait finalement plus tôt, dans moins d'un million d'années.
+[1141.30s - 1143.72s] | SPEAKER_03   | Et maintenant, je vous emmène dans un mausolée atypique
+[1143.72s - 1147.06s] | SPEAKER_03   | qui se trouve dans les sous-sols d'un supermarché abandonné de Paris.
+[1147.54s - 1151.78s] | SPEAKER_03   | Ce lieu emblématique de la scène graffiti française ouvre aujourd'hui ses portes au grand public.
+[1151.78s - 1153.68s] | SPEAKER_03   | Reportage Pascal Achard, Guillaume Bouet.
+[1154.44s - 1157.12s] | SPEAKER_16   | Est-ce que vous avez pris vos lampes torches ?
+[1157.12s - 1158.00s] | SPEAKER_16   | Allez, c'est parti !
+[1159.06s - 1162.08s] | SPEAKER_16   | Hop, suivez-moi, faites très attention aux deux petites marches à l'entrée.
+[1162.84s - 1167.76s] | SPEAKER_13   | Plongée dans la pénombre d'un lieu inaccessible au public pendant plus de dix ans.
+[1168.48s - 1171.18s] | SPEAKER_16   | Est-ce que vous avez connu le lieu quand c'était en activité ?
+[1171.18s - 1174.14s] | SPEAKER_16   | Oui ? Un supermarché en effet, supermarché casino.
+[1174.68s - 1176.02s] | SPEAKER_16   | Vous veniez faire des courses ici aussi ?
+[1176.02s - 1176.46s] | SPEAKER_13   | Exactement.
+[1176.92s - 1179.46s] | SPEAKER_13   | Un supermarché abandonné, fermé depuis 2008,
+[1179.46s - 1182.22s] | SPEAKER_13   | sous le périphérique du nord-est parisien.
+[1182.32s - 1193.26s] | SPEAKER_13   | Un décor post-apocalyptique figé dans le temps, envahi de graffiti du sol au plafond, forcément excitant pour les curieux et les amoureux de l'exploration urbaine.
+[1193.26s - 1200.26s] | SPEAKER_07   | C'est important d'avoir des lieux qui sont vraiment institués par les graffeurs, où ils sont complètement libres de pouvoir faire ce qu'ils veulent.
+[1200.92s - 1211.04s] | SPEAKER_13   | Quelques 40 000 m2 d'espace vierge, parking compris, temple révélé du graffiti pour le duo d'artistes Leck et Sowat qui investit les lieux en 2010.
+[1211.76s - 1215.94s] | SPEAKER_05   | Quand tu rentres dans un endroit comme ça, tu le vois bien, il y a un côté très cinématographique.
+[1216.14s - 1220.10s] | SPEAKER_05   | Tu rentres, tu as l'impression de voir une succession d'images tout autour de toi,
+[1220.56s - 1225.50s] | SPEAKER_05   | avec cette lumière un peu rasante, un peu horizontale qui rentre dans le lieu.
+[1226.06s - 1230.90s] | SPEAKER_05   | Et justement, dans les lieux d'Urbex, tu cherches toujours quelque chose de très particulier,
+[1230.90s - 1232.90s] | SPEAKER_05   | quelque chose qui te remonte un peu les tripes.
+[1234.66s - 1237.34s] | SPEAKER_06   | Cette architecture s'est mise à prendre le pas sur la peinture.
+[1237.46s - 1241.06s] | SPEAKER_06   | Il ne s'agissait plus de peindre des rectangles ou des murs, mais de peindre littéralement l'architecture.
+[1241.78s - 1252.94s] | SPEAKER_13   | Un vaste laboratoire créatif clandestin où Lek et Sowat expérimentent et convoquent ici pendant un an les plus belles mèmes de la culture française du graffiti.
+[1253.96s - 1258.66s] | SPEAKER_13   | Leur formule, faire fusionner les styles à la manière de musiciens.
+[1258.66s - 1264.94s] | SPEAKER_05   | Une musique graphique, on l'apparente souvent avec Mathieu à du jazz, au freestyle plutôt.
+[1265.30s - 1270.46s] | SPEAKER_06   | Les grandes typographies en très concentrique, fluorescence, c'est Siao qui les a réalisées.
+[1271.46s - 1276.08s] | SPEAKER_06   | Éric Lacan, M. Kee, lui, il a plus travaillé sur des formes organiques, naturelles.
+[1276.08s - 1282.20s] | SPEAKER_06   | Et ensuite, Fred Leck, lui, il a fait ses grands traits plutôt abstraits, architecturaux.
+[1282.44s - 1284.22s] | SPEAKER_06   | Et moi, c'est plus les calligraphies.
+[1284.32s - 1286.98s] | SPEAKER_06   | C'est comme si il y en a un qui ramenait la ligne de basse, l'autre, il ramène la percussion.
+[1288.06s - 1291.10s] | SPEAKER_06   | Leck et moi, on ramène la mélodie et puis on voit où ça nous mène.
+[1291.62s - 1295.24s] | SPEAKER_13   | Un espace dédié aussi aux mille et une vies passées par là.
+[1295.68s - 1300.20s] | SPEAKER_13   | Le duo a gardé précieusement les traces de ce qui fut après la fermeture du supermarché.
+[1300.46s - 1302.36s] | SPEAKER_13   | Un squat pour sans-abri.
+[1302.86s - 1305.44s] | SPEAKER_06   | Il y a un lit d'enfants qui reste encore derrière nous.
+[1305.56s - 1307.06s] | SPEAKER_06   | Il y avait des cartables, des affaires scolaires.
+[1307.24s - 1311.56s] | SPEAKER_06   | On s'est dit, la peinture c'est intéressant, mais quel type de vie il y a pu y avoir là-dedans ?
+[1311.56s - 1314.58s] | SPEAKER_06   | C'est comme si on commençait à avoir les clés de toutes ces vies fantomatiques.
+[1315.02s - 1320.30s] | SPEAKER_13   | Un mausolée doté d'une âme que le duo espère voir conserver, devenir un grand centre d'art.
+[1320.72s - 1325.68s] | SPEAKER_13   | Un rêve qui reste pour l'heure à la merci d'un vaste projet de réhabilitation du quartier.
+[1327.87s - 1330.77s] | SPEAKER_03   | On se retrouve dans quelques minutes pour le débat de 64 minutes.
+[1330.77s - 1333.69s] | SPEAKER_03   | comment dépasser nos clichés sur les drogués du crack,
+[1333.89s - 1336.01s] | SPEAKER_03   | ces zombies, comme on les surnomme, sont craints,
+[1336.33s - 1337.79s] | SPEAKER_03   | mais ce sont des malades avant tout.
+[1338.11s - 1339.29s] | SPEAKER_03   | Donc restez avec nous.
+[1339.59s - 1342.51s] | SPEAKER_03   | Tout de suite, vous avez rendez-vous avec Isabelle Mourger et Terrienne, bien sûr.
+[1342.61s - 1342.93s] | SPEAKER_03   | À tout de suite.

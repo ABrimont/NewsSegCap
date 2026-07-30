@@ -1,0 +1,304 @@
+INTERVALLE           | LOCUTEUR     | TEXTE
+----------------------------------------------------------------------------------------------------
+[000.00s - 003.68s] | SPEAKER_06   | Dans votre grand rendez-vous d'info, le 64 minutes sur TV5MONDE.
+[004.26s - 010.12s] | SPEAKER_06   | Au sommaire, Kamala Harris et Donald Trump toujours au coude à coude dans les sondages pour la présidentielle du 5 novembre aux Etats-Unis.
+[010.38s - 014.44s] | SPEAKER_06   | Les deux candidats sont aujourd'hui dans le Michigan, l'un des états-clés les plus disputés.
+[014.68s - 017.12s] | SPEAKER_06   | Nous ferons le point sur la campagne à 18 jours du scrutin.
+[017.50s - 021.36s] | SPEAKER_06   | Le journaliste Karim Lebourg sera l'invité de notre grand angle dans 30 minutes.
+[022.10s - 027.98s] | SPEAKER_06   | Et puis juste après, nous parlerons musique classique avec le youtuber Guillaume Benoît, pianiste passionné de chant lyrique.
+[027.98s - 032.84s] | SPEAKER_06   | Il publie un ouvrage intitulé « 49 petites histoires de la musique classique »,
+[032.84s - 038.00s] | SPEAKER_06   | un livre savoureux, truffé d'anecdotes, parfois très drôles, sur la vie des grands compositeurs.
+[038.36s - 040.24s] | SPEAKER_06   | Mais d'abord, les principaux titres de l'actualité.
+[040.90s - 055.14s] | SPEAKER_06   | Passe confirme la mort de son chef Yahya Sinoir, abattu par l'armée israélienne dans la bande de Gaza.
+[055.64s - 059.14s] | SPEAKER_06   | Le mouvement islamiste assure qu'il n'y aura pas de libération d'otages.
+[059.36s - 063.96s] | SPEAKER_06   | Sa branche armée affirme que le combat continuera jusqu'à la libération de la Palestine.
+[064.76s - 067.66s] | SPEAKER_06   | Aux Etats-Unis, la campagne pour la présidentielle bat son plein.
+[067.78s - 071.26s] | SPEAKER_06   | Les électeurs de Caroline du Nord ont commencé à voter par anticipation.
+[071.86s - 075.38s] | SPEAKER_06   | Et vous l'entendrez, certains républicains tournent le dos à Donald Trump.
+[075.56s - 078.60s] | SPEAKER_06   | Ils préfèrent donner leur voix à la démocrate Kamala Harris.
+[078.84s - 081.18s] | SPEAKER_06   | Nous serons en direct de New York avec Fanny Chauvin.
+[082.00s - 085.40s] | SPEAKER_06   | Et puis nous irons au Venezuela, reportage auprès des Comanditos,
+[085.62s - 087.80s] | SPEAKER_06   | ces petits groupes de volontaires de l'opposition.
+[087.94s - 091.26s] | SPEAKER_06   | Ils se sont constitués pour la présidentielle du 28 juillet.
+[091.26s - 096.40s] | SPEAKER_06   | mais ils vivent aujourd'hui dans la peur après la réélection controversée de Nicolas Maduro.
+[099.34s - 105.24s] | SPEAKER_06   | Le Hamas confirme donc la mort de son chef Yahya Sinoir, tué par l'armée israélienne dans le sud de la bande de Gaza.
+[105.74s - 110.92s] | SPEAKER_06   | L'annonce avait été faite hier par Israël. Le récit de cette opération est signé Luc Hortel.
+[112.36s - 118.10s] | SPEAKER_05   | À travers les décombres, ce drone inspecte un bâtiment à la recherche d'un combattant palestinien en fuite.
+[118.62s - 120.86s] | SPEAKER_05   | Un raid de routine au sud de la bande de Gaza.
+[120.86s - 129.48s] | SPEAKER_05   | L'armée israélienne ne le sait pas encore, mais elle vient de localiser son ennemi numéro un, Yaya Sinwar, le chef de la branche militaire du Hamas.
+[130.10s - 137.66s] | SPEAKER_05   | Vêtu d'un kéfier et recouvert de poussière, l'homme a la main arrachée. Dans un dernier geste, il jette un débris en direction du drone.
+[140.37s - 144.03s] | SPEAKER_04   | Yaya Sinwar s'est caché dans l'endroit où nos forces ont attaqué pendant longtemps.
+[144.37s - 148.11s] | SPEAKER_04   | Nous ne savions pas qu'il était là, mais nous avons continué à agir avec détermination.
+[148.19s - 151.75s] | SPEAKER_04   | Nos forces ont identifié trois terroristes qui fuyaient de maison en maison.
+[152.11s - 157.67s] | SPEAKER_04   | Les forces qui se trouvaient dans la zone ont attaqué les terroristes qui se sont séparés après avoir été visés par des tirs.
+[158.25s - 160.65s] | SPEAKER_05   | Une frappe de tank est ordonnée sur le bâtiment.
+[161.19s - 165.17s] | SPEAKER_05   | Des troupes sont dépêchées sur place et trouvent le corps sans vie de Yahya Simoir.
+[165.77s - 170.47s] | SPEAKER_05   | Pas d'otages dans les environs, mais l'armée israélienne dit avoir retrouvé sur lui plusieurs objets,
+[170.47s - 177.61s] | SPEAKER_05   | dont un livre de prière, un fusil d'assaut, des faux papiers d'identité et l'équivalent de 10 000 dollars en devise israélienne.
+[178.13s - 182.29s] | SPEAKER_05   | Selon les autorités israéliennes, le chef du Hamas tentait de s'échapper vers le nord.
+[183.01s - 186.57s] | SPEAKER_05   | Après analyse de plusieurs prélèvements, sa mort est officiellement confirmée.
+[188.33s - 191.19s] | SPEAKER_15   | Nous avons trouvé une correspondance avec Yaya Sinoir.
+[191.29s - 195.63s] | SPEAKER_15   | Nous avons des correspondances ADN, les empreintes digitales et les dents de Yaya Sinoir.
+[195.63s - 199.41s] | SPEAKER_15   | La police et les autorités pénitentiaires israéliennes ont toutes ces données
+[199.41s - 202.19s] | SPEAKER_15   | et nous avons utilisé des données antérieures pour comparer.
+[202.19s - 209.51s] | SPEAKER_05   | En Israël, la population est descendue dans la rue pour célébrer la mort du cerveau des attaques du 7 octobre.
+[210.07s - 214.55s] | SPEAKER_05   | En tuant Yahya Sinoir, le gouvernement israélien se retrouve en position de force,
+[214.97s - 217.01s] | SPEAKER_05   | lui qui avait juré de décapiter le Hamas.
+[217.57s - 221.41s] | SPEAKER_03   | Bien que ce ne soit pas la fin de la guerre à Gaza, c'est le début de la fin.
+[221.79s - 224.07s] | SPEAKER_03   | Pour les habitants de Gaza, j'ai un message simple.
+[224.85s - 226.69s] | SPEAKER_03   | Cette guerre peut se terminer demain.
+[226.69s - 232.37s] | SPEAKER_03   | Il peut être mis fin à cette situation si le Hamas dépose ses armes et rend nos otages.
+[232.85s - 238.17s] | SPEAKER_05   | Ce vendredi, le Hamas a confirmé la mort de son chef et affirmé que celle-ci renforcerait le mouvement.
+[238.79s - 246.97s] | SPEAKER_05   | L'organisation a également indiqué que les otages israéliens ne seraient libérés que si Israël arrêtait entièrement son opération militaire dans la bande de Gaza.
+[248.66s - 254.52s] | SPEAKER_06   | Le Hamas, qui affirme que la mort de Yaya Sinoir ne fera que renforcer la formation islamiste palestinienne.
+[254.52s - 257.88s] | SPEAKER_06   | Bonsoir Slimane Zeguidour, éditorialiste à TV5MONDE.
+[257.96s - 264.52s] | SPEAKER_06   | Slimane, la mort de Yaya Sinoir peut-elle vraiment renforcer le Hamas ou va-t-elle au contraire affaiblir le mouvement ?
+[265.24s - 267.92s] | SPEAKER_00   | Le Hamas est une milice, une milice idéologique.
+[268.10s - 270.54s] | SPEAKER_00   | Ce n'est pas une armée classique avec un quartier général.
+[271.30s - 275.30s] | SPEAKER_00   | Tout ce qui se passe, ce que l'on sait, c'est que sous la mitraille depuis un an,
+[275.86s - 280.84s] | SPEAKER_00   | ces différents bataillons se sont autonomisés par souci de cloisonnement et de sécurité
+[280.84s - 287.42s] | SPEAKER_00   | et que donc la façon dont ils peuvent vivre cette annonce de la mort, qui n'est pas la première,
+[287.82s - 293.84s] | SPEAKER_00   | c'est-à-dire en 2004, le créateur et le fondateur du Hamas, le Cheikh Yassine, avait été pulvérisé par un missile.
+[294.30s - 297.28s] | SPEAKER_00   | Ça n'a fait que galvaniser encore plus les troupes.
+[297.28s - 300.56s] | SPEAKER_00   | Et en plus, dans la guerre actuelle à Gaza, les bombardements, la famine,
+[301.12s - 306.24s] | SPEAKER_00   | tous les jeunes survivants se disent qu'il vaut mieux mourir les armes à la main tant qu'à faire
+[306.24s - 311.66s] | SPEAKER_00   | que mourir d'un débris de missiles ou de maladies.
+[312.34s - 314.62s] | SPEAKER_06   | – Alors l'élimination de Yassi Noir est une victoire,
+[314.72s - 317.76s] | SPEAKER_06   | on l'imagine, pour le Premier ministre israélien Benyamin Netanyahou.
+[318.08s - 321.50s] | SPEAKER_06   | Mais il y a toujours cette question des otages qui restent aujourd'hui en suspens.
+[321.50s - 325.00s] | SPEAKER_00   | – Oui, c'est sûr que c'est un succès tactique majeur
+[325.00s - 330.58s] | SPEAKER_00   | qui va rétablir le prestige de Benyamin Netanyahou qui est assez corné.
+[331.18s - 334.02s] | SPEAKER_00   | Donc la question des otages, effectivement, reste entière.
+[334.02s - 342.04s] | SPEAKER_00   | Combien sont-ils encore ? 60, 61, 63. Mais ils sont détenus, ils sont entre les mains du Hamas.
+[342.46s - 346.72s] | SPEAKER_00   | Maintenant, comment les libérer ? Continuer la guerre ? La guerre, de toute façon, continue.
+[347.04s - 357.10s] | SPEAKER_00   | Et encore aujourd'hui, on apprend que des soldats israéliens, cinq ou six, ont été blessés dans des accrochages avec le Hamas dans le nord de la bande de Gaza.
+[357.64s - 363.54s] | SPEAKER_00   | La question des otages, qui était un des objectifs fixés et promis par Benyamin et Danero,
+[363.80s - 368.84s] | SPEAKER_00   | le premier c'est éradiquer le Hamas, le second c'est de ramener les otages à la maison.
+[369.38s - 373.86s] | SPEAKER_00   | Pour l'instant, le Hamas, frappé en pleine tête, j'allais dire sans jeu de mots,
+[374.54s - 376.38s] | SPEAKER_00   | accuse le coup, mais continue de se battre.
+[376.72s - 379.08s] | SPEAKER_00   | Mais les otages sont encore des otages.
+[379.50s - 383.50s] | SPEAKER_06   | Et se pose enfin la question, évidemment, de la succession de Yaya Sinoir.
+[383.50s - 387.76s] | SPEAKER_06   | Est-ce que, Slimane, des noms circulent déjà au sein du Hamas ?
+[387.76s - 389.92s] | SPEAKER_00   | Alors, il y a un nom qui circule.
+[390.52s - 394.46s] | SPEAKER_00   | C'est Khalil Al-Hayah, celui qu'on a entendu tout à l'heure dire là à l'antenne,
+[395.04s - 402.56s] | SPEAKER_00   | rappeler que si les otages ne seront libérés que si l'agression, je cite, s'arrête,
+[402.94s - 405.12s] | SPEAKER_00   | eh bien Khalil Al-Hayah, il est au Qatar.
+[406.06s - 407.70s] | SPEAKER_00   | Et c'est un pragmatique.
+[408.00s - 411.58s] | SPEAKER_00   | Et quand je dis un pragmatique, ça veut dire qu'il a déclaré,
+[411.58s - 415.84s] | SPEAKER_00   | Et il y a quelques mois, et c'est vraiment presque inédit pour le Hamas,
+[415.90s - 421.38s] | SPEAKER_00   | il a déclaré qu'il était prêt à se contenter d'être un parti politique
+[421.38s - 426.40s] | SPEAKER_00   | dans un État palestinien dans les frontières de 1967.
+[426.88s - 429.74s] | SPEAKER_00   | Ce qui veut dire aux côtés de l'État d'Israël.
+[429.74s - 433.78s] | SPEAKER_00   | C'est peut-être un appel de phare et beaucoup de gens pensent à lui
+[433.78s - 437.26s] | SPEAKER_00   | comme éventuel successeur de Yahya Sinwar.
+[437.60s - 441.48s] | SPEAKER_06   | Merci beaucoup Slimane Zeyidour, éditorialiste à TV5MONDE,
+[441.48s - 446.62s] | SPEAKER_06   | La mort de Yaya Sinoir qui continue de susciter des réactions très contrastées à travers le monde.
+[447.06s - 451.04s] | SPEAKER_06   | Pour l'Iran, le chef du Hamas demeure une source d'inspiration au Moyen-Orient.
+[451.40s - 454.46s] | SPEAKER_06   | Pour les Etats-Unis, en revanche, sa disparition est une bonne nouvelle.
+[454.92s - 457.18s] | SPEAKER_06   | Tour d'horizon des différentes réactions avec Oumy Diallo.
+[458.36s - 465.34s] | SPEAKER_15   | Dès l'atterrissage de l'Air Force One à Berlin, Joe Biden affirme avoir félicité personnellement Benjamin Netanyahou
+[465.34s - 469.82s] | SPEAKER_15   | après l'annonce par Israël de la mort de Yaya Sinoir, le chef du Hamas.
+[471.64s - 478.26s] | SPEAKER_03   | « Je lui ai dit que j'étais satisfait de ses actions, mais le moment est venu d'aller de l'avant, d'aller vers un cessez-le-feu à Gaza.
+[478.96s - 484.74s] | SPEAKER_03   | Il est temps que cette guerre prenne fin et que les otages soient ramenés chez eux. »
+[484.74s - 490.76s] | SPEAKER_15   | Pour sa dernière visite officielle en Allemagne, Joe Biden doit s'entretenir avec Emmanuel Macron au sujet du Proche-Orient.
+[491.16s - 495.24s] | SPEAKER_15   | Le président français salue lui aussi une victoire et appelle au cessez-le-feu.
+[495.24s - 500.60s] | SPEAKER_19   | « Ce jour est un tournant en même temps qu'un succès militaire pour Israël.
+[500.60s - 509.73s] | SPEAKER_19   | Cette occasion doit être saisie pour que tous les otages puissent être libérés et pour que la guerre soit enfin arrêtée.
+[510.13s - 516.49s] | SPEAKER_15   | Comment mettre fin aux opérations militaires ? Une question à l'ordre du jour du sommet des dirigeants européens à Bruxelles.
+[517.01s - 523.69s] | SPEAKER_15   | A l'issue de la réunion, Ursula von der Leyen félicite elle aussi Israël et réaffirme son soutien à la solution à deux États.
+[523.69s - 544.51s] | SPEAKER_08   | « Sinoir était le chef d'une organisation terroriste. L'organisation terroriste du Hamas, et il était le cerveau des attentats du 7 octobre, avec leurs meurtres, leurs massacres, leurs viols et leurs enlèvements. Sa mort affaiblit donc considérablement le Hamas. »
+[544.51s - 548.61s] | SPEAKER_15   | Mais du côté iranien, soutien du Hamas, la mort de son chef ne passe pas.
+[549.01s - 554.29s] | SPEAKER_15   | Sur son compte X, la mission de l'Iran auprès des Nations unies érige Yahya Sinoir en martyr.
+[555.41s - 561.03s] | SPEAKER_03   | Il va devenir un modèle pour la jeunesse et les enfants qui continueront sur le chemin de la libération de la Palestine.
+[561.79s - 565.63s] | SPEAKER_03   | Tant que l'occupation et l'agression perdurent, la résistance se poursuivra.
+[566.60s - 574.24s] | SPEAKER_15   | Difficile dans ces conditions d'entrevoir un apaisement, d'autant que Benyamin Netanyahou est clair, la guerre n'est pas encore terminée.
+[574.54s - 586.07s] | SPEAKER_06   | La première ministre italienne est au Liban. Giorgia Meloni est arrivée aujourd'hui à Beyrouth. L'Italie est le deuxième plus important contributeur à la finule, la mission des Nations Unies dans le pays.
+[586.63s - 594.03s] | SPEAKER_06   | La semaine dernière, les casques bleus ont accusé Israël de viser de façon répétée et délibérée ses positions. Écoutez ce qu'en dit Giorgia Meloni.
+[594.03s - 609.47s] | SPEAKER_08   | « Je considère qu'il est inacceptable de prendre la finule pour cible et je demande une fois de plus à toutes les parties de s'efforcer de garantir à tout moment la sécurité de chacun de ces soldats.
+[610.15s - 618.31s] | SPEAKER_08   | La finule doit être renforcée. Ce n'est qu'en renforçant la finule, tout en maintenant son impartialité, que nous pourrons tourner la page.
+[618.31s - 624.25s] | SPEAKER_08   | Et je pense que nous devons revenir à la mission initiale de la finule et l'accomplir correctement.
+[626.15s - 629.65s] | SPEAKER_06   | Le président des États-Unis, Joe Biden, est lui en Allemagne.
+[629.79s - 632.93s] | SPEAKER_06   | Il a rencontré plusieurs dirigeants européens cet après-midi à Berlin.
+[633.41s - 636.13s] | SPEAKER_06   | Une visite principalement consacrée à la guerre en Ukraine.
+[636.33s - 640.23s] | SPEAKER_06   | Joe Biden en a profité pour appeler les pays de l'OTAN à ne pas lâcher Kiev.
+[640.39s - 642.07s] | SPEAKER_06   | Explication de Jule Lallan-Larieux.
+[642.75s - 648.66s] | SPEAKER_04   | C'est une visite d'adieu, un rendez-vous diplomatique emprunt de nostalgie.
+[649.79s - 656.11s] | SPEAKER_04   | Ce vendredi, Joe Biden est à Berlin pour recevoir des mains du président Steinmeier la grande croix de l'ordre du mérite.
+[656.53s - 660.41s] | SPEAKER_04   | Déplacé en raison de l'ouragan Milton qui a secoué la Floride la semaine dernière,
+[660.89s - 664.81s] | SPEAKER_04   | ce dernier voyage européen est l'occasion d'afficher la proximité entre les deux pays
+[664.81s - 668.07s] | SPEAKER_04   | qui travaillent conjointement sur les dossiers proche-orient et ukrainien.
+[668.89s - 675.75s] | SPEAKER_04   | Interrogé après la présentation hier à Bruxelles du plan pour la victoire de Volodymyr Zelensky devant les membres de l'UE et de l'OTAN,
+[676.29s - 680.01s] | SPEAKER_04   | Joe Biden a réaffirmé son soutien indéfectible au président ukrainien.
+[682.03s - 687.49s] | SPEAKER_03   | Ce travail n'a jamais été aussi urgent que de s'opposer à l'attaque vicieuse de Poutine contre l'Ukraine.
+[689.51s - 694.57s] | SPEAKER_03   | L'Allemagne et les États-Unis se sont unis pour soutenir le courageux peuple ukrainien
+[694.57s - 698.27s] | SPEAKER_03   | dans sa lutte pour la liberté, la démocratie et sa survie.
+[699.53s - 703.75s] | SPEAKER_04   | Après le président, le chef d'État américain a rencontré le chancelier Olaf Scholz
+[703.75s - 707.65s] | SPEAKER_04   | avant une réunion quadrilatérale avec Emmanuel Macron et Keir Starmer.
+[708.17s - 712.83s] | SPEAKER_04   | Au cœur des discussions, la question iranienne et notamment l'alignement des Européens
+[712.83s - 716.95s] | SPEAKER_04   | sur la politique de la Maison-Blanche concernant l'escalade des tensions avec Téhéran.
+[718.11s - 724.71s] | SPEAKER_03   | Je suis reconnaissant à l'Allemagne d'avoir coopéré pour tenir l'Iran responsable de ses politiques déstabilisatrices.
+[725.99s - 730.45s] | SPEAKER_03   | Cette semaine, l'Union européenne a suivi l'Allemagne, le Royaume-Uni et la France
+[730.45s - 734.21s] | SPEAKER_03   | en sanctionnant les principales compagnies aériennes iraniennes.
+[734.98s - 736.96s] | SPEAKER_03   | Cette coordination devra se poursuivre.
+[737.60s - 740.14s] | SPEAKER_04   | À moins de deux semaines du scrutin présidentiel américain,
+[740.52s - 746.36s] | SPEAKER_04   | cette visite était l'occasion pour Joe Biden de montrer que les liens de Washington avec ses alliés européens sont intacts.
+[748.67s - 752.25s] | SPEAKER_06   | On en vient à ces révélations des services de renseignement sud-coréens.
+[752.43s - 757.23s] | SPEAKER_06   | La Corée du Nord a déployé un contingent de 1500 soldats de ses forces spéciales en Russie.
+[757.23s - 765.13s] | SPEAKER_06   | À Vladivostok, la Corée du Sud a publié des images satellites montrant les installations militaires russes où seraient rassemblées ces soldats.
+[765.59s - 768.25s] | SPEAKER_06   | Information jugée très inquiétante par la France.
+[769.17s - 771.59s] | SPEAKER_06   | Les Européens durcissent le ton contre l'immigration.
+[771.81s - 774.33s] | SPEAKER_06   | Les 27 étaient réunis en sommet hier à Bruxelles.
+[774.45s - 779.69s] | SPEAKER_06   | Ils se disent favorables à une nouvelle loi pour accélérer les expulsions de migrants clandestins.
+[780.11s - 783.65s] | SPEAKER_06   | Mais derrière cette apparente unité, de nombreuses divisions persistent.
+[783.91s - 786.05s] | SPEAKER_06   | Explication de Philippine de Clermont-Tonnerre.
+[787.25s - 791.07s] | SPEAKER_09   | Les 27 réunis depuis jeudi en sommet à Bruxelles.
+[791.35s - 795.65s] | SPEAKER_09   | Au cœur de leur discussion, un sujet qui prend de plus en plus de place.
+[795.87s - 797.57s] | SPEAKER_09   | le contrôle de l'immigration.
+[798.59s - 802.13s] | SPEAKER_10   | Aujourd'hui, nous constatons que parmi tous ceux qui n'ont pas le droit
+[802.13s - 803.55s] | SPEAKER_10   | de rester dans l'Union européenne,
+[803.97s - 806.47s] | SPEAKER_10   | seuls 20% de ceux qui ont reçu une décision de renvoi
+[806.47s - 808.93s] | SPEAKER_10   | sont réellement retournés dans leur pays d'origine.
+[809.65s - 812.81s] | SPEAKER_10   | Nous travaillons donc à l'amélioration de ce travail opérationnel
+[812.81s - 815.77s] | SPEAKER_10   | et nous présenterons bientôt une nouvelle proposition.
+[816.25s - 818.19s] | SPEAKER_09   | Pour faire baisser l'immigration irrégulière,
+[818.61s - 822.57s] | SPEAKER_09   | la présidente de la Commission européenne met sur la table des solutions innovantes,
+[822.57s - 825.65s] | SPEAKER_09   | comme l'externalisation des centres de retour,
+[826.37s - 829.33s] | SPEAKER_09   | Des hubs déjà mis en place par l'Italie en Albanie.
+[829.81s - 831.87s] | SPEAKER_09   | Mais cette formule ne fait pas l'unanimité.
+[832.53s - 836.73s] | SPEAKER_09   | Des pays comme la France, l'Allemagne ou encore l'Espagne n'y sont pas favorables.
+[837.57s - 841.27s] | SPEAKER_17   | Je le dis clairement, nous ne sommes pas favorables à ce genre de formule.
+[842.05s - 845.43s] | SPEAKER_17   | Car elle ne règle aucun problème et en crée de nouveaux.
+[846.45s - 851.55s] | SPEAKER_09   | Adopté au printemps, le pacte Asile et Migration est décrié par les formations les plus à droite.
+[852.21s - 854.25s] | SPEAKER_09   | Celles-ci considèrent qu'il ne va pas assez loin.
+[854.93s - 860.77s] | SPEAKER_09   | Et ce, malgré la baisse de 42% des entrées irrégulières au sein de l'UE depuis le début de l'année.
+[862.20s - 866.16s] | SPEAKER_06   | Aux Etats-Unis, plus que 18 jours avant la présidentielle du 5 novembre,
+[866.36s - 868.70s] | SPEAKER_06   | certains Etats ont déjà commencé à voter par anticipation.
+[869.60s - 873.46s] | SPEAKER_06   | C'est le cas notamment de la Caroline du Nord, où le vote a débuté hier.
+[873.66s - 876.76s] | SPEAKER_06   | La Caroline du Nord, l'un des Etats clés du scrutin.
+[876.86s - 880.04s] | SPEAKER_06   | Donald Trump et Kamala Harris étaient sur place dimanche dernier.
+[880.56s - 882.42s] | SPEAKER_06   | Les deux rivaux sont aujourd'hui dans le Michigan.
+[882.70s - 884.40s] | SPEAKER_06   | La campagne bat toujours son plein.
+[884.40s - 888.28s] | SPEAKER_06   | Mais Donald Trump perd des soutiens au sein de son propre camp.
+[888.46s - 892.20s] | SPEAKER_06   | Plusieurs républicains ont fait savoir qu'ils voteraient pour la démocrate Kamala Harris.
+[892.70s - 897.40s] | SPEAKER_06   | Parmi eux, Sarah Matthews, ancienne porte-parole adjointe de la Maison Blanche sous Donald Trump.
+[897.84s - 904.89s] | SPEAKER_06   | Fanny Chauvin, vous êtes en direct de New York. Cela peut-il faire basculer l'élection ?
+[904.89s - 909.01s] | SPEAKER_07   | Les experts prédisent une élection très serrée entre les deux candidats.
+[909.77s - 915.21s] | SPEAKER_07   | Chaque voix compte et Kamala Harris veut aller chercher ses dissidents qui pourraient la faire gagner.
+[915.21s - 918.71s] | SPEAKER_07   | Mais alors, comment les identifier et sont-ils nombreux ?
+[918.71s - 924.93s] | SPEAKER_07   | Eh bien, ce sont ces républicains qui n'ont pas voté pour le milliardaire lors de la primaire républicaine.
+[925.37s - 931.85s] | SPEAKER_07   | Par exemple, ils étaient plus de 150 000 à avoir voté pour sa rivale de l'époque, Nikki Haley, en Pennsylvanie.
+[932.31s - 937.77s] | SPEAKER_07   | Et en 2020, eh bien, Joe Biden l'avait emporté en Pennsylvanie avec moitié moins de ses voix.
+[938.21s - 941.53s] | SPEAKER_07   | La Pennsylvanie qui est de nouveau un état-clé pour cette élection.
+[941.53s - 949.87s] | SPEAKER_07   | Alors, ces voix des républicains anti-Trump, elles pourraient être décisives dans des États où l'élection va se jouer à quelques milliers de voix près.
+[950.21s - 958.14s] | SPEAKER_06   | Alors justement, Fanny, comment est-ce que Kamala Harris tente de séduire ces républicains anti-Trump ?
+[958.14s - 964.78s] | SPEAKER_07   | Eh bien, la vice-présidente a accordé une interview sur la très conservatrice chaîne de télévision Fox News.
+[965.26s - 972.22s] | SPEAKER_07   | Et elle leur demande de placer l'intérêt du pays, de la Constitution américaine devant l'intérêt du parti.
+[972.22s - 979.12s] | SPEAKER_07   | Ces républicains anti-Trump qui ont été choqués par l'attaque du Capitole du 6 janvier, on s'en souvient,
+[979.48s - 983.76s] | SPEAKER_07   | et l'attitude de Donald Trump qui n'a pas appelé au calme immédiatement.
+[984.18s - 987.36s] | SPEAKER_07   | La vice-présidente qui est aussi prête à faire un geste,
+[987.80s - 991.76s] | SPEAKER_07   | elle s'est dit ouverte à la nomination de républicain dans son administration
+[991.76s - 995.24s] | SPEAKER_07   | si elle est élue présidente dans moins de trois semaines.
+[995.56s - 998.96s] | SPEAKER_06   | Merci beaucoup Fanny Chauvin, en direct de New York aux Etats-Unis.
+[999.86s - 1005.98s] | SPEAKER_06   | Direction le Venezuela, présent, reportage auprès des comanditos, ces petits groupes de volontaires de l'opposition.
+[1006.52s - 1012.22s] | SPEAKER_06   | Ils se sont constitués pour la présidentielle du 28 juillet, mais après la victoire contestée du président Nicolas Maduro,
+[1012.68s - 1017.88s] | SPEAKER_06   | de nombreux d'entre eux ont été arrêtés. Les autres vivent aujourd'hui dans la peur. Le récit, Tomi Diallo.
+[1019.04s - 1024.04s] | SPEAKER_15   | T-shirt blanc, jean et chaussures ouvertes, dress code obligatoire pour visiter leurs proches.
+[1024.56s - 1029.98s] | SPEAKER_15   | Tous les jours, ces mamans font le sitting devant la célèbre prison de Tokuyito, dans le nord du pays.
+[1032.58s - 1036.38s] | SPEAKER_11   | Mon fils a été arrêté le 29 juillet, la nuit, alors qu'il rentrait du travail.
+[1036.88s - 1040.76s] | SPEAKER_11   | Il ne manifestait pas. Il a été arrêté à un endroit où il n'y avait pas de manifestation.
+[1042.80s - 1044.54s] | SPEAKER_15   | Son fils est un comandito.
+[1044.54s - 1051.28s] | SPEAKER_15   | C'est comme ça que le gouvernement appelle les personnes descendues dans la rue à l'annonce de la victoire du président Nicolas Maduro.
+[1051.80s - 1055.94s] | SPEAKER_15   | Accusées d'être des terroristes, elles sont depuis traquées par les forces de l'ordre.
+[1056.54s - 1063.40s] | SPEAKER_15   | Depuis l'incarcération de sa fille, Mireya González s'est installée dans cette maison insalubre située aux alentours de la prison.
+[1063.80s - 1066.90s] | SPEAKER_15   | Elle décrit son arrestation comme arbitraire et brutale.
+[1067.62s - 1070.80s] | SPEAKER_14   | Les policiers l'ont fait sortir et ont battu ma fille.
+[1071.40s - 1073.76s] | SPEAKER_14   | Ils l'ont arrêtée devant sa petite fille de 8 ans.
+[1073.76s - 1076.60s] | SPEAKER_14   | Ils l'ont emmenée au centre de détention de Santa Rosa.
+[1077.56s - 1082.02s] | SPEAKER_15   | Selon les autorités, il existe plus de 70 000 comanditos au Venezuela,
+[1082.40s - 1085.82s] | SPEAKER_15   | de petits groupes d'opposants auxquels le pouvoir reproche en particulier
+[1085.82s - 1091.46s] | SPEAKER_15   | d'avoir tenté de récupérer les PV des bureaux de vote pour obtenir le décompte précis du scrutin.
+[1091.78s - 1097.14s] | SPEAKER_15   | Pour cela, ils risquent jusqu'à 30 ans de prison dans des conditions indignes selon leurs proches.
+[1098.98s - 1102.88s] | SPEAKER_01   | Mon fils n'est pas un meurtrier, mais s'il était un meurtrier, il serait mieux traité.
+[1103.54s - 1109.12s] | SPEAKER_01   | Il n'a droit qu'à une heure de visite, ce qui correspond en fait à 20 minutes, compte tenu de la durée du protocole de visite.
+[1109.74s - 1112.28s] | SPEAKER_01   | Mon fils est malade, il a un champignon qui pousse sur la tête.
+[1117.87s - 1122.75s] | SPEAKER_15   | Aux abords de la prison, les manifestations des proches de prisonniers sont quasi quotidiennes.
+[1123.41s - 1126.13s] | SPEAKER_15   | Mais la répression ne touche pas seulement les manifestants.
+[1126.13s - 1134.27s] | SPEAKER_15   | Alors que les affrontements postélectoraux ont fait 27 morts, ce vendredi, l'Assemblée nationale exige l'ouverture d'une enquête criminelle
+[1134.27s - 1137.89s] | SPEAKER_15   | contre Juan Carlos Del Pino, membre du Conseil électoral,
+[1138.27s - 1142.17s] | SPEAKER_15   | qui a dénoncé des irrégularités lors de la présidentielle du 28 juillet.
+[1142.63s - 1145.43s] | SPEAKER_20   | Je demande qu'il soit démis de ses fonctions.
+[1145.87s - 1150.55s] | SPEAKER_20   | Juan Carlos Del Pino fait partie de cette conspiration visant à influencer les résultats électoraux,
+[1151.01s - 1154.81s] | SPEAKER_20   | à semer la violence. Il est donc responsable de la mort des 27 Vénézuéliens.
+[1155.59s - 1162.75s] | SPEAKER_15   | Proclamé vainqueur avec 52% des voix, Nicolas Maduro refuse de rendre public les PV des bureaux de vote,
+[1162.75s - 1165.83s] | SPEAKER_15   | se disant victimes d'un piratage informatique.
+[1166.33s - 1171.63s] | SPEAKER_06   | En Inde, la qualité de l'air à New Delhi passe dans la catégorie très mauvaise
+[1171.63s - 1174.85s] | SPEAKER_06   | avec une couche de brouillard qui recouvre actuellement la ville.
+[1175.07s - 1179.19s] | SPEAKER_06   | Chaque année à l'automne, les habitants se préparent à affronter les conséquences sanitaires
+[1179.19s - 1183.79s] | SPEAKER_06   | de l'aggravation de la crise de l'air, conséquence du brûlage saisonnier des chômes
+[1183.79s - 1185.63s] | SPEAKER_06   | dans les états agraires voisins.
+[1186.21s - 1188.97s] | SPEAKER_06   | En bref, également ces inondations massives en Indonésie.
+[1189.15s - 1192.79s] | SPEAKER_06   | Depuis maintenant cinq jours, des villages entiers de la province d'Assé sont sous les eaux.
+[1192.79s - 1198.17s] | SPEAKER_06   | Des milliers d'habitants ont été mis à l'abri. Place à présent à notre Une francophone.
+[1203.67s - 1211.27s] | SPEAKER_06   | La France est elle aussi touchée par d'importantes inondations, conséquence des pluies exceptionnelles qui se sont abattues hier sur le centre-est et le sud-est du pays.
+[1211.83s - 1217.23s] | SPEAKER_06   | Plus aucun département ne se trouvait ce matin en vigilance rouge, mais vous allez le voir, les dégâts sont très importants.
+[1217.33s - 1221.27s] | SPEAKER_06   | C'est un reportage de Jennifer Itstas et Xavier Horacek pour la RTBF.
+[1221.27s - 1229.08s] | SPEAKER_13   | Ce matin, l'eau s'est retirée. Sur ce parking de supermarché, des véhicules ont été déplacés par le courant.
+[1229.56s - 1235.84s] | SPEAKER_13   | Des marchandises d'un magasin de chaussures sont retrouvées sur des caddies et récupérées une à une.
+[1236.48s - 1242.90s] | SPEAKER_13   | Hier, l'eau était montée si rapidement que de nombreux automobilistes avaient dû abandonner leur véhicule précipitamment.
+[1243.46s - 1246.40s] | SPEAKER_13   | Ce matin, ils le retrouvent dans un autre état.
+[1246.40s - 1249.62s] | SPEAKER_02   | L'intérieur s'est monté jusqu'ici et il y a de l'eau.
+[1251.07s - 1253.23s] | SPEAKER_02   | D'un coup, s'est montée l'eau sur tout le parking.
+[1253.99s - 1255.27s] | SPEAKER_02   | Donc on a essayé de vite évacuer.
+[1255.37s - 1256.49s] | SPEAKER_02   | Moi, j'ai essayé de partir.
+[1257.41s - 1258.65s] | SPEAKER_02   | Malheureusement, ma voiture, elle a calé.
+[1258.73s - 1259.37s] | SPEAKER_02   | Il y avait trop d'eau.
+[1259.57s - 1263.09s] | SPEAKER_02   | Donc je suis vite allée me mettre en sécurité dans une entreprise derrière.
+[1263.93s - 1269.35s] | SPEAKER_13   | Après deux jours de pluie intense, l'heure est au constat et au premier nettoyage.
+[1269.67s - 1272.97s] | SPEAKER_21   | On constate les dégâts qui sont énormes.
+[1272.97s - 1278.67s] | SPEAKER_21   | Nous, on est là pour pomper l'eau, déjà, tous les flashs, pour déjà repérer tout ce qui est gris d'égout,
+[1278.97s - 1285.21s] | SPEAKER_21   | pour pouvoir nettoyer ensuite les égouts, parce qu'il y a une emploi, là, donc les égouts devraient être pleins de terre, de cailloux.
+[1285.77s - 1287.37s] | SPEAKER_21   | Et le boulot ne fait que commencer.
+[1288.33s - 1295.65s] | SPEAKER_13   | Des centaines de pompiers ont travaillé. Plus de 2300 interventions ont été nécessaires à cause des intempéries.
+[1295.65s - 1305.19s] | SPEAKER_16   | « On doit se préparer avec le changement climatique à faire face à des risques et à des catastrophes dans tous les domaines de plus en plus souvent.
+[1305.57s - 1312.81s] | SPEAKER_16   | Et mieux on se préparera ensemble au niveau des pays qui sont ensemble dans cet ensemble européen, mieux ça vaudra. »
+[1312.81s - 1316.75s] | SPEAKER_13   | Le gouvernement français a décrété l'état de catastrophe naturelle.
+[1318.67s - 1324.09s] | SPEAKER_06   | Et dans un instant, notre grand angle consacré à la campagne pour la présidentielle américaine du 5 novembre.
+[1324.09s - 1326.37s] | SPEAKER_06   | Nous serons avec le journaliste Karim Lebourg.
+[1326.43s - 1330.05s] | SPEAKER_06   | On se retrouve juste après le Focus Entreprise de Démet Korkmaz.
+[1343.19s - 1344.45s] | SPEAKER_18   | Bonjour et bienvenue à tous.
+[1344.59s - 1347.49s] | SPEAKER_18   | Cette semaine, on s'intéresse à la rémunération des artistes.
+[1347.69s - 1349.93s] | SPEAKER_18   | Un enjeu crucial en Afrique particulièrement,
+[1350.33s - 1354.21s] | SPEAKER_18   | où la fracture numérique empêche les artistes de monétiser leurs créations en ligne.
+[1354.59s - 1357.27s] | SPEAKER_18   | Musiqueen est la seule entreprise de distribution à RDC
+[1357.27s - 1361.03s] | SPEAKER_18   | qui permet aux artistes indépendants de placer leur musique sur toutes les plateformes,
+[1361.43s - 1364.41s] | SPEAKER_18   | de suivre en temps réel les téléchargements et les écoutes en streaming.
+[1364.41s - 1369.95s] | SPEAKER_18   | Et puis aujourd'hui, la plupart des distributeurs paient via Paypal, une opération impossible en Afrique.
+[1370.37s - 1374.63s] | SPEAKER_18   | Musiquine intervient aussi sur cet aspect. On écoute son fondateur, Winnie Andromède.
+[1376.68s - 1383.26s] | SPEAKER_22   | Il s'avère que dans le monde, les distributeurs payent les artistes via Paypal.
+[1383.80s - 1389.34s] | SPEAKER_22   | Et en Afrique, dans 51 pays, sur les 54 pays que nous avons, il est impossible de faire de retrait Paypal.
+[1389.76s - 1395.70s] | SPEAKER_22   | Ce qui empêche aux artistes qui évoluent en Afrique, notamment, de pouvoir percevoir leurs revenus.
+[1395.70s - 1400.50s] | SPEAKER_22   | Et c'est à ce problème que nous, nous avons pallié, car nous avons débloqué la situation.
+[1401.06s - 1404.92s] | SPEAKER_22   | Aujourd'hui, les artistes qui évoluent en Afrique, qui passent par Musique in Distribution,
+[1405.22s - 1408.66s] | SPEAKER_22   | peuvent percevoir leurs revenus par mobile money, les monnaies locales.
+[1409.48s - 1416.00s] | SPEAKER_22   | Jusqu'à 70% de nos artistes de la RDC touchent en moyenne 500 dollars le mois en termes de revenus.
+[1416.30s - 1421.26s] | SPEAKER_22   | Après, pour le 30% restant, il y a des C qui explosent, tout comme il y a des C qui ont des chiffres un peu plus bas.
+[1421.64s - 1423.28s] | SPEAKER_22   | D'ailleurs, je vais vous raconter une petite anecdote.
+[1423.28s - 1428.74s] | SPEAKER_22   | il y a un artiste qui avait fait sa musique et il avait du mal à générer des revenus.
+[1429.26s - 1432.56s] | SPEAKER_22   | Alors, quelques temps plus tard, il a croisé les schémas de Musique in Distribution.
+[1433.28s - 1435.70s] | SPEAKER_22   | Aujourd'hui, son clip comptabilise plus d'un million de vues sur YouTube.
+[1436.24s - 1439.64s] | SPEAKER_22   | Il s'est acheté une voiture avec ses revenus de Musique in et il est venu me la présenter.
+[1439.94s - 1442.22s] | SPEAKER_22   | Nous nous retrouvons avec des artistes, des clients,
+[1442.60s - 1446.28s] | SPEAKER_22   | qui ne savent pas vraiment comment fonctionnent les outils informatiques.
+[1447.26s - 1449.70s] | SPEAKER_22   | Et des fois, nous sommes obligés de faire de l'éducation,
+[1449.70s - 1456.42s] | SPEAKER_22   | pouvoir leur apprendre la plateforme, leur apprendre même certains sujets qui cadrent avec leurs activités.
+[1457.24s - 1462.64s] | SPEAKER_22   | Aujourd'hui, par exemple, en Afrique, nous avons des artistes qui ne savent pas c'est quoi le rôle d'un manager, par exemple.
+[1462.64s - 1466.78s] | SPEAKER_22   | Nous leur avons appris c'est quoi les rouages du métier, c'est quoi le management, c'est quoi la production,
+[1467.42s - 1474.60s] | SPEAKER_22   | comment comprendre un contrat d'artiste, un contrat de production, les questions des propriétés intellectuelles,
+[1474.72s - 1478.72s] | SPEAKER_22   | les questions des droits d'auteur. Voilà, c'est un peu dans ces différents secteurs que nous touchons.
+[1478.72s - 1485.64s] | SPEAKER_22   | Cela nous a valu même une médaille de mérite en Arts, Sciences et Lettres de la République démocratique du Congo.
+[1486.30s - 1492.76s] | SPEAKER_22   | Je tiens à préciser ici que le problème que nous vivons en RDC est un problème qui touche 51 pays d'Afrique.
+[1493.38s - 1499.72s] | SPEAKER_22   | Et sans mettre de côté, bien sûr, le marché européen, qui est un grand marché à mes yeux, avec un très fort potentiel,
+[1500.36s - 1506.02s] | SPEAKER_22   | parce qu'à peu près 5 à 7 % de nos artistes sont aussi uscis de la diaspora,
+[1506.02s - 1509.54s] | SPEAKER_22   | notamment la diaspora française ou la diaspora belge et autres.
+[1510.55s - 1514.43s] | SPEAKER_18   | Et Musique In comptabilise à ce jour 10 000 artistes dans son catalogue.
+[1514.61s - 1517.77s] | SPEAKER_18   | C'est la fin de ce Focus Entreprise. Très bonne suite de programme. A vous tous.

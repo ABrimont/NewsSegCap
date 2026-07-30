@@ -1,0 +1,387 @@
+INTERVALLE           | LOCUTEUR     | TEXTE
+----------------------------------------------------------------------------------------------------
+[007.18s - 010.60s] | SPEAKER_07   | Soyez les bienvenus dans 64 minutes. Merci d'avoir choisi TV5 Monde.
+[010.68s - 018.72s] | SPEAKER_07   | À la lune de l'actualité, Nicolas Sarkozy, condamné par le tribunal judiciaire de Paris à 5 ans de prison avec mandat de dépôt à effet différé.
+[019.16s - 022.36s] | SPEAKER_07   | Il a été reconnu coupable d'association de malfaiteurs dans l'affaire libyenne.
+[022.80s - 026.66s] | SPEAKER_07   | Nicolas Sarkozy juge sa condamnation d'une gravité extrême pour l'état de droit.
+[027.10s - 031.32s] | SPEAKER_07   | Les ex-ministres Claude Guéant et Brice Hortefeux écopent eux de 6 et 2 ans de prison.
+[031.32s - 034.08s] | SPEAKER_07   | On y revient dès le début de ce journal et dans le grand angle.
+[034.08s - 047.32s] | SPEAKER_07   | Au Danemark, des drones d'origine inconnue survolent à nouveau plusieurs aéroports. La deuxième fois que ça se produit cette semaine, le ministère de la Défense juge qu'il s'agit désormais d'une menace systémique causée par un acteur professionnel.
+[048.20s - 057.60s] | SPEAKER_07   | Mahmoud Abbas appelle tous les pays à reconnaître l'état de Palestine. Gaza est l'un des chapitres les plus horribles des XXe et XXIe siècles, a aussi déclaré le président palestinien à la tribune de l'ONU.
+[057.60s - 061.76s] | SPEAKER_07   | Il affirme que le Hamas ne doit avoir aucun rôle dans la future gouvernance,
+[061.88s - 067.58s] | SPEAKER_07   | que les attaques du 7 octobre ne représentent pas le peuple palestinien qui rejette, selon lui, l'antisémitisme.
+[067.98s - 072.16s] | SPEAKER_07   | Vous entendrez la réaction de l'ambassadeur d'Israël en France, Joshua Zarka.
+[072.22s - 074.16s] | SPEAKER_07   | Bonsoir, monsieur l'ambassadeur, et à tout à l'heure.
+[074.62s - 079.76s] | SPEAKER_07   | À suivre dans la deuxième partie, une exposition inédite dédiée au peintre américain John Singer Sargent.
+[079.76s - 082.44s] | SPEAKER_07   | C'est au musée d'Orsay à Paris jusqu'au 26 janvier prochain.
+[082.90s - 086.82s] | SPEAKER_07   | Une rétrospective qui met en lumière ces années parisiennes à travers 90 œuvres.
+[086.82s - 089.06s] | SPEAKER_07   | Reportage dans la page culture
+[089.06s - 093.73s] | SPEAKER_07   | Je dormirai en prison la tête haute
+[093.73s - 096.19s] | SPEAKER_07   | C'est l'une des déclarations de Nicolas Sarkozy
+[096.19s - 099.11s] | SPEAKER_07   | Qui n'échappera pas à la détention malgré son appel
+[099.11s - 103.49s] | SPEAKER_07   | Il sera convoqué le 13 octobre pour connaître la date de son incarcération
+[103.49s - 106.05s] | SPEAKER_07   | C'est du jamais vu dans l'histoire de la Ve République
+[106.05s - 109.41s] | SPEAKER_07   | Le tribunal de Paris a évoqué des faits d'une gravité exceptionnelle
+[109.41s - 111.95s] | SPEAKER_07   | Pour justifier l'exécution provisoire de la peine
+[111.95s - 113.17s] | SPEAKER_07   | On écoute Nicolas Sarkozy
+[114.20s - 119.73s] | SPEAKER_15   | La haine n'a donc décidément aucune limite.
+[121.79s - 127.82s] | SPEAKER_15   | J'assumerai mes responsabilités, je déférerai aux convocations de la justice.
+[129.86s - 134.60s] | SPEAKER_15   | Et s'ils veulent absolument que je dorme en prison, je dormirai en prison.
+[135.80s - 139.21s] | SPEAKER_15   | Mais la tête haute, je suis innocent.
+[141.45s - 144.72s] | SPEAKER_15   | Cette injustice est un scandale.
+[145.10s - 150.80s] | SPEAKER_15   | Je ne m'écuserai pas de quelque chose que je n'ai pas fait.
+[152.62s - 153.86s] | SPEAKER_15   | Naturellement, je ferai appel.
+[155.52s - 160.36s] | SPEAKER_15   | Sans doute devrais-je comparaître les monotones aux mains devant la cour d'appel.
+[162.68s - 167.44s] | SPEAKER_15   | Ceux qui me haïssent à ce point pensent m'humilier.
+[169.01s - 172.93s] | SPEAKER_15   | Ce qu'ils ont humilié aujourd'hui, c'est la France.
+[173.92s - 178.68s] | SPEAKER_07   | Et c'est donc l'épilogue d'un long feuilleton judiciaire aux nombreux rebondissements.
+[178.92s - 182.46s] | SPEAKER_07   | Salomé Laurent remonte pour nous le fil de ce dossier tentaculaire.
+[183.93s - 186.75s] | SPEAKER_08   | C'est l'issue d'une affaire judiciaire tentaculaire.
+[186.75s - 188.99s] | SPEAKER_08   | Pour bien comprendre, il faut remonter le fil.
+[189.31s - 193.59s] | SPEAKER_08   | Nous sommes en 2007, Nicolas Sarkozy est élu président de la République française.
+[194.31s - 197.41s] | SPEAKER_08   | Pas de soupçons d'ingérence dans ses financements de campagne à ce moment-là,
+[197.75s - 201.93s] | SPEAKER_08   | mais une question, pourquoi le président français réserve-t-il un traitement de faveur
+[201.93s - 207.09s] | SPEAKER_08   | au dictateur libyen Muammar Gaddafi, entre visite et accueil, en grande pompe, comme ici,
+[207.51s - 210.39s] | SPEAKER_08   | quand le dirigeant libyen plante sa tente dans le jardin de l'Elysée.
+[210.92s - 213.48s] | SPEAKER_08   | Mais en 2011, cette relation bascule.
+[213.48s - 218.22s] | SPEAKER_08   | En plein printemps arabe, le régime libyen connaît aussi une insurrection violemment réprimée.
+[218.62s - 221.94s] | SPEAKER_08   | Et à cette occasion, Nicolas Sarkozy tourne le dos au guide libyen.
+[222.72s - 231.24s] | SPEAKER_14   | En l'absence d'un cessez-le-feu immédiat et d'un retrait des forces qui ont attaqué les populations civiles au cours des dernières semaines,
+[232.37s - 234.87s] | SPEAKER_14   | nos pays auront recours à des moyens militaires.
+[235.69s - 241.91s] | SPEAKER_08   | Vexé, le camp Kadhafi demande au président français de rendre l'argent qu'il aurait réclamé pour financer sa campagne,
+[242.39s - 245.33s] | SPEAKER_08   | affirmant que ces fonds lui ont permis de remporter les élections.
+[245.93s - 248.53s] | SPEAKER_04   | C'est nous qui avons financé sa campagne et nous en avons la preuve.
+[249.71s - 253.83s] | SPEAKER_08   | S'engage alors une guerre des récits, où Nicolas Sarkozy clame son innocence.
+[254.25s - 257.01s] | SPEAKER_08   | Au fil des ans et des déclarations, des noms s'ajoutent.
+[257.27s - 262.81s] | SPEAKER_08   | Celui de Ziad Takieddine, intermédiaire franco-libanais décédé d'une crise cardiaque il y a deux jours.
+[262.81s - 266.23s] | SPEAKER_08   | Ou encore de Claude Guéant, ancien ministre de l'Intérieur.
+[266.93s - 270.65s] | SPEAKER_08   | Au total, 13 prévenus au procès qui s'est tenu de janvier à avril dernier.
+[270.65s - 274.25s] | SPEAKER_08   | Le parquet financier a formulé sa peine après 250 heures d'audience.
+[274.79s - 278.87s] | SPEAKER_08   | Le jugement d'aujourd'hui intervient près de 20 ans après la campagne de l'ex-président.
+[279.80s - 282.96s] | SPEAKER_07   | On retrouve Florent Krebség en direct du Palais de justice de Paris.
+[283.06s - 287.06s] | SPEAKER_07   | Bonsoir Florent. Comment les magistrats ont-ils justifié ce jugement ?
+[289.27s - 295.67s] | SPEAKER_13   | Bien le plus simple Mohamed est de citer les mots utilisés par la présidente du tribunal correctionnel de Paris.
+[296.19s - 298.63s] | SPEAKER_13   | Nicolas Sarkozy est coupable d'association de malfaiteurs
+[298.63s - 305.65s] | SPEAKER_13   | pour avoir laissé ses proches collaborateurs agir en vue d'obtenir des soutiens financiers,
+[305.71s - 309.27s] | SPEAKER_13   | comprenez, des soutiens financiers en provenance de Tripoli et du régime libyen.
+[309.59s - 316.93s] | SPEAKER_13   | Les magistrats accusent par ailleurs Nicolas Sarkozy d'avoir, je cite encore, préparé une corruption active.
+[317.23s - 323.53s] | SPEAKER_13   | Les proches dont la présidente parle sont les deux ex-ministres de Nicolas Sarkozy, Claude Guéant et Brice Hortefeux,
+[323.53s - 329.17s] | SPEAKER_13   | qui tous deux ont été également lourdement condamnés pour notamment association de malfaiteurs.
+[329.49s - 333.03s] | SPEAKER_07   | Et concrètement, Florent Nicolas Sarkozy ne dormira pas dès ce soir en prison.
+[335.52s - 340.84s] | SPEAKER_13   | Effectivement, Nicolas Sarkozy est visé par un mandat de dépôt à effet différé.
+[340.98s - 347.20s] | SPEAKER_13   | Cet effet différé permet aux condamnés de ne pas être incarcérés immédiatement dès la sortie de l'audience,
+[347.36s - 351.36s] | SPEAKER_13   | comme ce fut d'ailleurs le cas aujourd'hui pour d'autres prévenus dans cette affaire.
+[351.36s - 359.32s] | SPEAKER_13   | Cet outil est utilisé pour permettre aux condamnés de s'organiser professionnellement et personnellement avant d'aller en prison.
+[359.60s - 366.94s] | SPEAKER_13   | Il sera convoqué Nicolas Sarkozy le 13 octobre par le parquet qui lui communiquera la date de l'incarcération.
+[367.64s - 373.86s] | SPEAKER_07   | Et Florent, quelle a été l'attitude ce matin de Nicolas Sarkozy ?
+[373.86s - 379.68s] | SPEAKER_13   | L'ancien président s'est présenté une minute à peine avant le début de la lecture du jugement.
+[379.68s - 390.34s] | SPEAKER_13   | Il est venu accompagner de son épouse, de ses enfants, également de ses frères. Il n'a pas bougé d'un pouce pendant l'ensemble de la lecture qui a duré deux heures et demie.
+[390.96s - 398.00s] | SPEAKER_13   | Il n'est resté stoïque même pendant le jugement, la lecture du jugement le concernant lorsque ce jugement a été prononcé.
+[398.00s - 404.28s] | SPEAKER_13   | A l'issue de cette séance, vous l'avez lu, vous l'avez vu, vous l'avez entendu, il s'est exprimé face à la presse.
+[404.74s - 411.04s] | SPEAKER_13   | Un moment d'ailleurs qui a donné lieu à une séquence qui a pas mal fait le tour des réseaux sociaux cet après-midi.
+[411.54s - 416.20s] | SPEAKER_13   | Carla Bruni-Sarkozy s'est emparée de la bonnette de Mediapart.
+[416.82s - 420.10s] | SPEAKER_13   | C'est la rédaction qui a lancé l'affaire en 2011.
+[420.58s - 423.86s] | SPEAKER_13   | Une bonnette qu'elle a jetée à terre avec un léger sourire.
+[423.86s - 425.74s] | SPEAKER_07   | – Florent Krebseg, merci beaucoup.
+[425.88s - 428.32s] | SPEAKER_07   | Florent, vous êtes accompagné à la caméra de Lola Colombat.
+[428.40s - 429.54s] | SPEAKER_07   | Merci également à Lola.
+[429.58s - 434.50s] | SPEAKER_07   | On reviendra évidemment dans le grand angle, dans la deuxième partie, sur cette condamnation.
+[435.04s - 438.84s] | SPEAKER_07   | Une première, le disait-on, dans la Ve République française.
+[439.60s - 442.74s] | SPEAKER_07   | Au Danemark, des drones d'origine inconnue survolent plusieurs aéroports
+[442.74s - 444.38s] | SPEAKER_07   | pour la deuxième fois de la semaine.
+[444.48s - 447.14s] | SPEAKER_07   | Le ministre de la Défense danois ne cache pas son inquiétude.
+[447.66s - 450.32s] | SPEAKER_07   | Trolls Lund Populsen juge qu'il s'agit désormais, je cite,
+[450.32s - 453.68s] | SPEAKER_07   | d'une menace systémique causée par un acteur professionnel.
+[453.86s - 455.50s] | SPEAKER_07   | Les précisions de Christina Moleova.
+[457.53s - 461.89s] | SPEAKER_09   | Scène inhabituelle dans le ciel d'Alborg, dans le nord du Danemark, ce mercredi.
+[462.45s - 468.13s] | SPEAKER_09   | Sur ces images amateurs, un point lumineux perce l'obscurité et survole furtivement l'aéroport local,
+[468.51s - 470.73s] | SPEAKER_09   | avant de disparaître quelques instants plus tard.
+[471.21s - 475.35s] | SPEAKER_09   | Des drones, selon les autorités, qui parlent d'ores et déjà d'un acte professionnel.
+[476.34s - 479.70s] | SPEAKER_04   | Nous ne savons pas encore avec certitude qui est derrière tout cela.
+[479.70s - 485.72s] | SPEAKER_04   | C'est ce que je qualifierais d'attaque hybride, utilisant différents types de drones.
+[486.42s - 489.30s] | SPEAKER_04   | Ces actions pourraient mettre en danger notre sécurité et notre liberté.
+[490.50s - 493.46s] | SPEAKER_04   | Il n'y a toujours pas de menace militaire directe pour le Danemark.
+[495.20s - 499.44s] | SPEAKER_09   | D'autres intrusions ont été signalées dans plusieurs aéroports et bases aériennes du pays.
+[500.08s - 504.32s] | SPEAKER_09   | Les autorités danoises ont ouvert une enquête pour clarifier les circonstances de ces vols
+[504.32s - 507.78s] | SPEAKER_09   | et affirment n'exclure aucune piste, pas même celle de la Russie,
+[507.78s - 512.42s] | SPEAKER_09   | accusé d'avoir violé l'espace aérien polonais, roumain et estonien ces dernières semaines.
+[513.04s - 515.20s] | SPEAKER_09   | Alors que Moscou rejette toute responsabilité,
+[515.64s - 519.46s] | SPEAKER_09   | le président français Emmanuel Macron réclame une réaction plus forte de l'OTAN.
+[519.64s - 522.36s] | SPEAKER_01   | Il importe d'être très clair, de réagir vite, ce que nous avons fait.
+[522.80s - 526.16s] | SPEAKER_01   | Et s'il y avait des nouvelles provocations, de monter d'un cran.
+[526.28s - 528.34s] | SPEAKER_01   | Parce que ça voudra dire que la Russie aura choisi de monter d'un cran.
+[528.88s - 530.28s] | SPEAKER_01   | Je ne pense pas que ce soit son intérêt.
+[531.25s - 535.29s] | SPEAKER_09   | Quelques jours plus tôt, des incidents similaires ont perturbé pendant plusieurs heures
+[535.29s - 537.59s] | SPEAKER_09   | le trafic aérien à l'aéroport de Copenhague.
+[537.91s - 539.79s] | SPEAKER_09   | ainsi que celui d'Oslo en Norvège.
+[540.33s - 542.83s] | SPEAKER_09   | Dans la capitale danoise, les habitants sont inquiets.
+[545.17s - 547.87s] | SPEAKER_10   | Je pense que cela montre que nous n'étions pas préparés à cela.
+[548.25s - 550.97s] | SPEAKER_10   | Je pense que la gestion de cette situation a été mauvaise.
+[551.47s - 552.91s] | SPEAKER_10   | Beaucoup de gens ne savaient pas quoi faire.
+[553.41s - 557.29s] | SPEAKER_10   | Nous devrions apporter quelques changements dans notre façon d'agir dans de telles situations.
+[558.95s - 564.23s] | SPEAKER_09   | La première ministre danoise, Mette Frederiksen, s'est entretenue avec le chef de l'OTAN, Mark Rutte,
+[564.23s - 567.55s] | SPEAKER_09   | pour renforcer sa défense contre ce qu'elle a qualifié d'attaque hybride.
+[568.01s - 572.73s] | SPEAKER_09   | Copenhague prévoit notamment d'acquérir de nouveaux moyens de détection et de neutralisation de drones.
+[574.31s - 581.49s] | SPEAKER_07   | Dans l'actualité également, la 80e Assemblée Générale des Nations Unies, les dirigeants de la planète continuent de se succéder à la tribune de l'ONU.
+[581.91s - 586.29s] | SPEAKER_07   | Le Premier ministre israélien Benyamin Netanyahou s'exprimera demain, vendredi.
+[586.67s - 594.83s] | SPEAKER_07   | Aujourd'hui, c'était au tour du président palestinien Mahmoud Abbas qui a pris la parole quelques jours après la reconnaissance d'un État de Palestine par plusieurs dirigeants occidentaux.
+[594.83s - 611.21s] | SPEAKER_05   | Nous rejetons ce que le Hamas a réalisé le 7 octobre, qui a ciblé des civils israéliens et les a pris en otage, car de telles actions ne représentent pas le peuple palestinien, ni leur juste lutte pour la liberté et l'indépendance.
+[611.21s - 630.35s] | SPEAKER_05   | Au nom du peuple palestinien, je tiens à exprimer notre profonde gratitude à tous les pays qui ont récemment reconnu l'état de Palestine et à ceux qui envisagent de le faire prochainement. Nous appelons tous ceux qui ne l'ont pas encore fait à le faire.
+[630.35s - 635.01s] | SPEAKER_07   | – Et nous recevons ce soir l'ambassadeur d'Israël en France, Joshua Zarqa, bonsoir.
+[635.17s - 635.49s] | SPEAKER_07   | – Bonsoir.
+[635.53s - 637.03s] | SPEAKER_07   | – Soyez le bienvenu sur TV5MONDE.
+[637.27s - 640.15s] | SPEAKER_07   | D'abord une réaction évidemment à ce que vient de dire Mahmoud Abbas.
+[640.27s - 644.31s] | SPEAKER_07   | Est-ce qu'il vous a rassuré ? Est-ce que ces mots vous ont rassuré ?
+[644.31s - 646.37s] | SPEAKER_12   | – Pas du tout. Nous n'avons aucune confiance en Mahmoud Abbas.
+[647.05s - 649.87s] | SPEAKER_12   | Mahmoud Abbas a essayé de faire le bon discours depuis longtemps,
+[650.07s - 653.15s] | SPEAKER_12   | mais malheureusement ne joint à ça rien, aucune action.
+[654.71s - 658.47s] | SPEAKER_12   | Vous savez, nous avons reçu énormément de promesses de Mahmoud Abbas.
+[658.47s - 667.55s] | SPEAKER_12   | Il a signé énormément de papiers. Et en fin de compte, il ne représente personne parce qu'il a été élu la dernière fois en 2006 et devait depuis être élu au moins cinq fois.
+[668.31s - 673.33s] | SPEAKER_12   | Et il a repoussé cela à chaque fois. Il représente aujourd'hui pas plus que 15% de la population.
+[673.59s - 678.87s] | SPEAKER_07   | Mais M. le Président, la coopération sécuritaire n'a jamais cessé entre Israël et l'autorité palestinienne. Elle vous aide justement ?
+[678.87s - 685.83s] | SPEAKER_12   | C'est surtout... Elle aide lui à rester en vie. C'est l'idée principale de...
+[685.83s - 687.17s] | SPEAKER_07   | À rester en vie, vous voulez dire politiquement ?
+[687.17s - 689.23s] | SPEAKER_12   | Non, non, non, physiquement, on restait en vie physiquement,
+[689.35s - 691.37s] | SPEAKER_12   | parce que le Hamas essayait de le liquider,
+[691.87s - 693.21s] | SPEAKER_12   | plus d'une fois a essayé de le liquider,
+[693.39s - 695.01s] | SPEAKER_12   | et plus d'une fois, nous lui avons sauvé la vie.
+[695.65s - 698.19s] | SPEAKER_12   | Et donc, c'est surtout à lui que ça aide,
+[698.43s - 703.19s] | SPEAKER_12   | ça maintient une certaine, disons, normalité dans la dirigeance,
+[703.27s - 705.37s] | SPEAKER_12   | dans la direction de l'autorité palestinienne,
+[705.45s - 709.55s] | SPEAKER_12   | et ce n'est pas vraiment à nous que ça aide, ça ne nous dérange pas, bien sûr.
+[709.55s - 712.27s] | SPEAKER_07   | – Monsieur, d'abord, vous avez une date concrète de ce que vous venez de dire,
+[712.33s - 714.83s] | SPEAKER_07   | le Hamas qui tente de tuer Mahmoud Hamas ?
+[714.83s - 715.55s] | SPEAKER_12   | – Plusieurs fois, plusieurs fois.
+[716.21s - 726.15s] | SPEAKER_07   | Alors on va revenir évidemment sur la situation à Gaza, mais puisqu'on est à l'ONU, vous savez qu'il y a un autre dirigeant qui s'est exprimé, qui a été très attendu, et il est de la région, c'est Ahmad El-Shara, le nouveau président syrien.
+[726.21s - 727.85s] | SPEAKER_07   | On l'écoute et j'aimerais vous faire réagir à ce qu'il dit.
+[731.32s - 736.40s] | SPEAKER_03   | Les menaces israéliennes contre notre pays n'ont pas cessé depuis le 8 décembre jusqu'à aujourd'hui.
+[736.86s - 742.02s] | SPEAKER_03   | Et les politiques israéliennes vont à l'encontre de la position internationale qui soutient la Syrie et son peuple.
+[742.74s - 746.46s] | SPEAKER_03   | Cela expose la région à un cycle de nouveaux conflits dont personne ne connaît l'issue.
+[748.64s - 752.18s] | SPEAKER_07   | Joshua Zarka, Ahmad El-Shara a plusieurs fois dit qu'il voulait un accord avec Israël.
+[752.30s - 753.16s] | SPEAKER_07   | Deux questions en une.
+[753.56s - 756.38s] | SPEAKER_07   | Si vous me permettez, d'abord, pourquoi Israël mène ses opérations,
+[756.48s - 758.64s] | SPEAKER_07   | notamment ses bombardements depuis la chute de Bachar el-Assad ?
+[758.64s - 760.72s] | SPEAKER_07   | Est-ce qu'un accord est envisageable ?
+[760.72s - 762.96s] | SPEAKER_12   | Je ne réponds pas premièrement à la deuxième question.
+[763.12s - 764.92s] | SPEAKER_12   | Oui, je pense qu'un accord est envisageable.
+[765.46s - 769.78s] | SPEAKER_12   | Les Syriens eux-mêmes ont publié qu'il y avait eu des discussions qui avaient eu lieu.
+[770.56s - 771.80s] | SPEAKER_12   | Et donc c'était faisable.
+[772.02s - 776.67s] | SPEAKER_12   | Vous savez, Achar ne contrôle pas encore tout son territoire.
+[777.37s - 778.99s] | SPEAKER_12   | Il contrôle seulement une partie de son territoire.
+[779.11s - 780.93s] | SPEAKER_12   | Il ne contrôle pas toutes les milices qui sont sur place.
+[781.07s - 785.09s] | SPEAKER_12   | Il y a encore des milices qui opèrent sans coordonner avec lui.
+[785.09s - 787.79s] | SPEAKER_12   | Et des fois, même à l'encontre de ses ordres.
+[788.61s - 794.69s] | SPEAKER_12   | Et non seulement cela, mais il y a aussi de temps à autre des milices qui sont plutôt liées à l'Iran,
+[794.81s - 799.45s] | SPEAKER_12   | qui essayent de reprendre un certain rôle.
+[799.69s - 800.43s] | SPEAKER_12   | Et il faut les arrêter.
+[800.43s - 805.87s] | SPEAKER_07   | Et pourquoi Israël a élargi la partie qu'elle occupait au-delà du plateau du Golan annexé ?
+[805.87s - 808.57s] | SPEAKER_12   | Non, ce n'est pas que c'était à l'allergie.
+[808.83s - 812.47s] | SPEAKER_12   | Ce que nous avons à l'allergie, nous sommes rentrés dans la partie qui était,
+[813.33s - 818.17s] | SPEAKER_12   | si vous connaissez les détails, l'accord de séparation de 1974.
+[818.85s - 824.89s] | SPEAKER_12   | Donc immédiatement après la guerre de Kippour, Israël contrôlait une certaine partie du Golan.
+[825.17s - 827.25s] | SPEAKER_12   | Après la Golan dans laquelle nous nous trouvons aujourd'hui,
+[827.25s - 835.65s] | SPEAKER_12   | Nous sommes entrés là pour faire en sorte justement qu'il n'y ait aucune force, que ce soit des forces d'achat ou d'autres, qui viennent s'approcher de notre frontière.
+[835.83s - 840.45s] | SPEAKER_07   | Alors voilà pour cette réaction sur la Syrie, un dossier qui sera important ces prochaines semaines pour le Proche-Orient.
+[840.89s - 847.01s] | SPEAKER_07   | Benjamin Netanyahou a dit, M. l'ambassadeur, qu'il n'y aurait jamais d'État palestinien à l'ouest du Jourdain après la reconstitution notamment par la France.
+[847.65s - 852.65s] | SPEAKER_07   | Ça va à l'encontre du droit international, des résolutions d'ONU et du consensus occidental.
+[852.65s - 860.25s] | SPEAKER_07   | La question que je vous pose, on parle souvent d'État palestinien, mais est-ce que selon vous, diplomate, ambassadeur d'Israël en France, les Palestiniens ont le droit à l'autodétermination ?
+[860.25s - 872.11s] | SPEAKER_12   | La question n'est pas... Normalement, oui, c'est pour ça, pour la raison pour laquelle Israël, nous-mêmes, nous avons proposé à quatre différentes occasions la création d'un État palestinien aux Palestiniens.
+[872.59s - 880.89s] | SPEAKER_12   | Trois fois à Arafat, une fois à Mahmoud Abbas. Et ensuite, les Américains, eux, ont aussi proposé la création d'un État palestinien à Mahmoud Abbas.
+[881.37s - 883.19s] | SPEAKER_12   | Nous avons accepté la création de cet État.
+[883.35s - 889.73s] | SPEAKER_12   | C'était quand Trump était la dernière fois président, ce qu'il avait appelé le « deal of the century », l'accord du siècle.
+[890.91s - 894.93s] | SPEAKER_12   | Nous l'avions accepté. Mahmoud Abbas, encore une fois, l'avait refusé, l'avait rejeté.
+[895.37s - 899.93s] | SPEAKER_12   | La question n'est pas si nous sommes prêts à proposer aux Palestiniens la création d'un État.
+[899.93s - 906.13s] | SPEAKER_12   | La question est est-ce que les Palestiniens sont prêts à accepter la fin du conflit avec Israël ?
+[906.13s - 907.13s] | SPEAKER_12   | Et c'est ça la grande question.
+[907.13s - 910.87s] | SPEAKER_12   | C'est pour ça, la raison pour laquelle ils ont rejeté ces offres qui avaient été faites...
+[910.87s - 917.01s] | SPEAKER_07   | Mais la contradiction, pardonnez-moi, monsieur l'ambassadeur, c'est la colonisation qui se poursuit, puis les accords d'Oslo et l'occupation.
+[917.21s - 923.35s] | SPEAKER_12   | Non, mais il faut comprendre qu'il est impossible que les Palestiniens, d'une façon régulière, rejettent chaque offre qui leur est faite,
+[923.79s - 926.11s] | SPEAKER_12   | et qu'ils continuent à penser que rien ne va se passer de l'autre côté.
+[926.53s - 928.31s] | SPEAKER_12   | Pour chaque action, il y a une réaction.
+[928.89s - 932.61s] | SPEAKER_12   | Ils ont rejeté quatre fois des offres de création d'un État palestinien.
+[932.61s - 937.03s] | SPEAKER_12   | Et non seulement cela, ils ont ensuite rejeté une cinquième fois quand c'était fait par les Américains.
+[937.13s - 946.35s] | SPEAKER_12   | Quand on s'est retiré d'une façon unilatérale de la bande de Gaza et on leur a permis de créer, de facto, leur État à Gaza,
+[946.77s - 950.53s] | SPEAKER_12   | ce qu'ils ont fait, ils ont tiré immédiatement des centaines de milliers de missiles contre Israël.
+[950.81s - 952.01s] | SPEAKER_12   | Et finalement, on a eu le 7 octobre.
+[952.01s - 958.71s] | SPEAKER_12   | Alors, penser que les choses resteraient tout le temps de la même façon, resteraient au même niveau,
+[959.03s - 962.47s] | SPEAKER_12   | et qu'il n'y ait aucune réaction, que ce soit populaire ou gouvernementale israélienne,
+[962.47s - 967.79s] | SPEAKER_12   | et vraiment être ou bien totalement naïf ou bien ne comprendre pas que ce qu'il se passe dans notre région.
+[968.01s - 970.99s] | SPEAKER_07   | Donc l'occupation va continuer, la colonisation va continuer ?
+[970.99s - 978.39s] | SPEAKER_12   | Je dis d'une façon très claire, il est impossible que les Palestiniens continuent de rejeter d'une façon régulière
+[978.39s - 982.51s] | SPEAKER_12   | toutes les offres depuis qu'il leur avait été fait, parce que c'est eux qui l'ont fait jusqu'à présent,
+[982.93s - 988.79s] | SPEAKER_12   | et qu'ils pensent que tout va bien, tout va se calmer et à chaque fois ils recevront une offre qui sera encore plus intéressante pour eux.
+[988.79s - 997.47s] | SPEAKER_07   | Alors juste sur le cessez-le-feu, il y a eu un nouveau plan américain qui est visiblement sur la table, 21 points, notamment la libération des otages et un cessez-le-feu.
+[997.97s - 1000.87s] | SPEAKER_07   | Est-ce que vous êtes favorable à ce plan américain ?
+[1000.87s - 1008.75s] | SPEAKER_12   | Je ne sais pas parce qu'il n'a pas encore été publié. Je crois comprendre que c'est un plan intéressant, mais je sais qu'il y a 21 points.
+[1009.91s - 1015.47s] | SPEAKER_12   | Et à part cela, franchement, je ne connais pas les détails. Alors c'est trop tôt pour moi de vous donner une réponse à cela.
+[1015.47s - 1020.79s] | SPEAKER_12   | et ça va être étudié par Montombaoune au gouvernement et je pense qu'une fois que ça sera étudié...
+[1020.79s - 1025.49s] | SPEAKER_07   | Quand il sera publié. Le chef d'état-major Yael Zamir a mis en garde contre une occupation totale de Gaza.
+[1025.61s - 1027.61s] | SPEAKER_07   | Il s'oppose à la conquête de cette enclave.
+[1028.01s - 1032.65s] | SPEAKER_07   | Pourquoi est-ce que le gouvernement israélien n'écoute pas le plus haut responsable militaire israélien ?
+[1032.65s - 1036.17s] | SPEAKER_12   | Ce que nous comptons faire avec Gaza, c'est rentrer, occuper Gaza,
+[1036.63s - 1040.11s] | SPEAKER_12   | nous débarrasser des capacités militaires qui sont résiduelles du Hamas,
+[1040.55s - 1043.13s] | SPEAKER_12   | libérer bien sûr nos otages et ressortir.
+[1043.13s - 1050.59s] | SPEAKER_12   | et permettre, une fois que nous serons ressortis, l'entrée de forces, que ce soit internationales, palestiniennes, etc.,
+[1050.59s - 1057.03s] | SPEAKER_12   | qui prendront la relève et donc qui géreront Gaza immédiatement après la fin de cette guerre.
+[1057.51s - 1060.49s] | SPEAKER_12   | Ce n'est pas pour y rester. Le président de l'État l'a dit de façon très claire,
+[1060.73s - 1067.53s] | SPEAKER_12   | mais pour nettoyer la bande de Gaza des capacités résiduelles du Hamas et bien sûr, avant tout, libérer nos otages.
+[1067.59s - 1070.75s] | SPEAKER_07   | Monsieur l'ambassadeur, Israël est de plus en plus isolé sur la scène internationale.
+[1070.75s - 1073.61s] | SPEAKER_07   | La Slovénie déclare aujourd'hui Benyamin Netanyahou persona non grata.
+[1073.71s - 1077.23s] | SPEAKER_07   | Giorgia Meloni, alliée d'Israël à la présidente du Conseil italien,
+[1077.37s - 1082.15s] | SPEAKER_07   | déclare à la tribune de l'ONU qu'elle est pour certaines sanctions contre Israël.
+[1082.45s - 1085.91s] | SPEAKER_07   | Il y a cet isolement et il y a aussi, vous avez sans doute le rôle le moins évident
+[1085.91s - 1088.51s] | SPEAKER_07   | parmi les ambassadeurs d'Israël dans le monde puisque vous êtes en France
+[1088.51s - 1091.17s] | SPEAKER_07   | et c'est très tendu en ce moment entre les deux pays.
+[1091.49s - 1094.86s] | SPEAKER_07   | Est-ce que c'est un bras de fer qui est amené à durer ?
+[1094.86s - 1095.54s] | SPEAKER_12   | J'espère que non.
+[1096.56s - 1099.66s] | SPEAKER_12   | Franchement, c'est un bras de fer qui a lieu pour l'instant.
+[1099.66s - 1102.26s] | SPEAKER_12   | il va falloir voir quelle sera la réaction
+[1102.26s - 1103.58s] | SPEAKER_12   | de mon gouvernement
+[1103.58s - 1106.18s] | SPEAKER_12   | à l'initiative
+[1106.18s - 1108.26s] | SPEAKER_07   | Pour l'instant c'est une menace d'annexer la ciseur d'Annie
+[1108.26s - 1110.48s] | SPEAKER_07   | Je pense qu'il y a plusieurs choses
+[1110.48s - 1111.70s] | SPEAKER_12   | qui ont été mises sur la table
+[1111.70s - 1113.66s] | SPEAKER_12   | franchement ce sont des rumeurs pour l'instant
+[1113.66s - 1115.08s] | SPEAKER_12   | je n'ai pas les détails
+[1115.08s - 1117.24s] | SPEAKER_12   | une fois que ce sera décidé par mon gouvernement
+[1117.24s - 1120.48s] | SPEAKER_12   | je ne serai pas capable de en dire plus
+[1120.48s - 1122.70s] | SPEAKER_12   | plusieurs choses ont été mises sur la table
+[1122.70s - 1124.30s] | SPEAKER_07   | Mais Emmanuel Macron dit qu'il réagira
+[1124.30s - 1126.20s] | SPEAKER_12   | Il est clair qu'il réagira
+[1126.20s - 1128.12s] | SPEAKER_12   | il y aura une réaction, une réaction à la réaction
+[1128.12s - 1131.16s] | SPEAKER_07   | – Mais c'est quoi la réaction qui pénalise le plus Israël ?
+[1131.16s - 1131.62s] | SPEAKER_07   | – Je ne sais pas.
+[1132.18s - 1134.24s] | SPEAKER_07   | – L'accord d'association entre l'Union européenne et Israël,
+[1134.34s - 1135.72s] | SPEAKER_07   | ce serait un coup dur économiquement ?
+[1135.72s - 1137.16s] | SPEAKER_12   | – Bien sûr que ce serait un coup dur, bien sûr,
+[1137.28s - 1142.00s] | SPEAKER_12   | parce que l'Europe est un partenaire central pour l'économie israélienne.
+[1142.72s - 1146.88s] | SPEAKER_12   | C'est pour ça que j'espère en tout cas que cette période de tension
+[1146.88s - 1149.70s] | SPEAKER_12   | qui est vraiment extrême, je pense que le niveau des relations
+[1149.70s - 1153.34s] | SPEAKER_12   | entre les gouvernements aujourd'hui est celui que nous avions
+[1153.34s - 1156.18s] | SPEAKER_12   | à l'époque de la fin des années 60 du dernier siècle.
+[1156.46s - 1160.38s] | SPEAKER_07   | Donc pas d'annexion de la Cisjordanie, vous dites que c'est une rumeur ?
+[1160.38s - 1161.98s] | SPEAKER_07   | Je n'ai pas dit pas d'annexion.
+[1162.00s - 1162.94s] | SPEAKER_07   | Pour l'instant, c'est une rumeur, vous avez dit ?
+[1162.94s - 1169.84s] | SPEAKER_12   | Je ne suis incapable de dire d'une façon très claire qu'il y aura une annexion, à quelle sera sa nature.
+[1169.94s - 1172.42s] | SPEAKER_07   | Juste pour finir, monsieur l'ambassadeur, à propos de la Cisjordanie,
+[1172.76s - 1176.68s] | SPEAKER_07   | il y a des colons qui mènent des campagnes, vous le savez, d'intimidation sur les paysans palestiniens.
+[1177.16s - 1179.70s] | SPEAKER_07   | C'est assez rare depuis 1967 de cette ampleur.
+[1180.04s - 1183.22s] | SPEAKER_07   | Le président israélien Herzog l'a d'ailleurs dénoncé au mois d'août 2024.
+[1183.48s - 1185.26s] | SPEAKER_07   | Il a prononcé d'ailleurs le mot de pogrom.
+[1185.60s - 1187.48s] | SPEAKER_07   | Pourquoi est-ce que l'armée israélienne n'intervient pas ?
+[1187.48s - 1190.08s] | SPEAKER_07   | Là, on n'est même pas dans la question d'un état de géopolitique.
+[1190.30s - 1191.54s] | SPEAKER_07   | Pourquoi ne pas intervenir ?
+[1191.54s - 1194.22s] | SPEAKER_12   | – En commençant par ce qu'a dit le président Herzog,
+[1194.32s - 1198.82s] | SPEAKER_12   | je pense que ces mots ont été un peu…
+[1198.82s - 1199.38s] | SPEAKER_07   | – Mal traduits.
+[1199.50s - 1200.84s] | SPEAKER_12   | – Mal traduits, oui.
+[1201.28s - 1205.02s] | SPEAKER_12   | Je n'ai pas vu le président Herzog traiter des Israéliens.
+[1205.02s - 1206.06s] | SPEAKER_06   | – Mais sur le fond ?
+[1206.06s - 1208.30s] | SPEAKER_12   | – Sur le fond, vous savez, c'est des criminels.
+[1208.44s - 1212.40s] | SPEAKER_12   | C'est des gens qui font certaines choses à travers la loi,
+[1212.40s - 1215.40s] | SPEAKER_12   | à l'encontre de la loi et que la loi va persécuter,
+[1215.50s - 1217.90s] | SPEAKER_12   | elle ne va pas persécuter, elle va poursuivre.
+[1219.56s - 1223.40s] | SPEAKER_12   | Ce sont donc des malfaiteurs dont il va falloir s'occuper,
+[1223.50s - 1226.68s] | SPEAKER_12   | mais pas plus, ce n'est pas quelque chose qui est sanctionné par le gouvernement.
+[1227.70s - 1230.96s] | SPEAKER_07   | Merci beaucoup Joshua Azarka, ambassadeur d'Israël en France.
+[1231.02s - 1234.00s] | SPEAKER_07   | Merci à vous d'être venu sur notre plateau et répondre à nos questions.
+[1234.46s - 1237.06s] | SPEAKER_07   | Juste la flottille humanitaire, on va en parler, vous êtes pris par le temps,
+[1237.10s - 1240.42s] | SPEAKER_07   | vous allez devoir y aller, mais il y a eu une attaque hier contre la flottille sans précédent.
+[1240.42s - 1244.24s] | SPEAKER_07   | Tout le regard se tourne vers Israël, oui ou non ?
+[1244.24s - 1248.88s] | SPEAKER_12   | – Non, nous savons, malheureusement, nous sommes habitués à ce genre de flottis,
+[1248.98s - 1250.34s] | SPEAKER_12   | je ne sais pas de quelle attaque il s'agit.
+[1250.66s - 1254.24s] | SPEAKER_12   | La dernière fois qu'il y avait eu une attaque sans précédent, c'était un flair…
+[1254.24s - 1257.82s] | SPEAKER_12   | – Non, c'était un flair que les gens de la flottis eux-mêmes avaient tiré,
+[1257.92s - 1259.42s] | SPEAKER_12   | qui était retombé sur un des navires.
+[1259.94s - 1262.24s] | SPEAKER_12   | Alors donc franchement, je ne les prends pas trop au sérieux,
+[1262.40s - 1268.06s] | SPEAKER_12   | c'est des politiciens de cinquième degré et des gens qui sont assez ennuyés,
+[1268.06s - 1271.40s] | SPEAKER_12   | qui cherchent à faire de la com'.
+[1271.40s - 1273.54s] | SPEAKER_12   | Nous sommes habitués à ce genre de choses.
+[1274.18s - 1278.68s] | SPEAKER_12   | S'ils rentrent dans nos eaux territoriales,
+[1279.10s - 1283.12s] | SPEAKER_12   | ils seront arrêtés et ensuite expatriés le plus rapidement possible.
+[1283.22s - 1284.82s] | SPEAKER_12   | Et en tous les cas, rapatriés dans leur pays.
+[1285.08s - 1285.96s] | SPEAKER_07   | Rapatriés dans leur pays.
+[1286.06s - 1287.06s] | SPEAKER_07   | Merci, M. l'ambassadeur.
+[1287.10s - 1287.24s] | SPEAKER_07   | Merci.
+[1288.42s - 1290.46s] | SPEAKER_07   | Cette attaque a provoqué des réactions,
+[1290.58s - 1292.26s] | SPEAKER_07   | notamment de l'Italie et de l'Espagne.
+[1292.44s - 1294.06s] | SPEAKER_07   | Le récit de Philippine de Clermont-Tonnerre.
+[1294.06s - 1301.11s] | SPEAKER_11   | quelque part en méditerranée une cinquantaine de bateaux en route pour gaza alors que les
+[1301.11s - 1305.29s] | SPEAKER_11   | voiliers chargés de vivre se rapproche chaque jour un peu plus de l'enclave palestinienne
+[1305.29s - 1311.83s] | SPEAKER_11   | l'inquiétude monte dans la nuit de mardi à mercredi les activistes assurent avoir été
+[1311.83s - 1317.51s] | SPEAKER_11   | ciblés par une nouvelle attaque à base de fusées éclairantes explosives et de grenades assourdissantes
+[1317.51s - 1318.31s] | SPEAKER_11   | assourdissante.
+[1323.44s - 1325.92s] | SPEAKER_05   | J'ai vu 5 explosions avec ses deux yeux.
+[1326.78s - 1328.88s] | SPEAKER_05   | Il y en avait 12, mais j'en ai vu 5.
+[1331.66s - 1334.20s] | SPEAKER_05   | Certains d'entre eux contenaient non seulement des explosifs,
+[1334.56s - 1335.90s] | SPEAKER_05   | mais aussi un liquide inflammable.
+[1336.38s - 1339.06s] | SPEAKER_05   | Alors oui, hier a été un cauchemar complètement fou.
+[1342.34s - 1345.58s] | SPEAKER_09   | Le plus important ici n'est pas que nous ayons été touchés
+[1345.58s - 1346.24s] | SPEAKER_09   | par des drones.
+[1346.70s - 1349.20s] | SPEAKER_09   | Les drones sont quelque chose que les Palestiniens subissent
+[1349.20s - 1351.78s] | SPEAKER_09   | 24 heures sur 24, 7 jours sur 7,
+[1352.30s - 1353.88s] | SPEAKER_09   | larguant des bombes, tuant des gens.
+[1354.12s - 1356.50s] | SPEAKER_09   | Le véritable enjeu ici, c'est Gaza.
+[1357.60s - 1361.28s] | SPEAKER_11   | Le 9 septembre déjà, deux drones avaient visé la flotte,
+[1361.52s - 1362.78s] | SPEAKER_11   | selon les organisateurs.
+[1363.64s - 1365.44s] | SPEAKER_11   | Plusieurs pays condamnent ces attaques,
+[1366.02s - 1367.32s] | SPEAKER_11   | l'Italie puis l'Espagne,
+[1367.70s - 1369.56s] | SPEAKER_11   | annonçant l'envoi de frégates militaires
+[1369.56s - 1372.70s] | SPEAKER_11   | pour assister leurs ressortissants, en cas de besoin.
+[1375.18s - 1378.42s] | SPEAKER_02   | Le gouvernement espagnol exige le respect du droit international
+[1378.42s - 1384.08s] | SPEAKER_02   | et la garantie du droit de nos citoyens à naviguer en toute sécurité en Méditerranée.
+[1386.78s - 1389.72s] | SPEAKER_11   | La position de Rome est toutefois plus équivoque.
+[1392.38s - 1395.30s] | SPEAKER_10   | Ma condamnation de ce qui s'est passé cette nuit est totale.
+[1395.92s - 1398.28s] | SPEAKER_10   | Je tiens à réaffirmer ce que je pense de cette affaire,
+[1398.68s - 1401.50s] | SPEAKER_10   | car tout cela est gratuit, dangereux et irresponsable.
+[1403.59s - 1407.23s] | SPEAKER_11   | En France, plusieurs voix exigent une protection diplomatique.
+[1407.23s - 1409.65s] | SPEAKER_11   | pour les Français participants à l'opération.
+[1410.59s - 1414.09s] | SPEAKER_11   | Les militants espèrent briser le blocus imposé aux territoires palestiniens.
+[1414.77s - 1416.99s] | SPEAKER_11   | Israël a prévenu qu'il les en empêcherait.
+[1417.53s - 1422.99s] | SPEAKER_11   | A la place, le gouvernement israélien propose de décharger dans un port israélien l'aide humanitaire
+[1422.99s - 1425.29s] | SPEAKER_11   | et s'engage à le livrer à Gaza.
+[1426.14s - 1427.74s] | SPEAKER_07   | L'économie avec Demet Korkmaz.
+[1428.22s - 1446.06s] | SPEAKER_06   | Aujourd'hui, dans le journal de l'Eco, nous consacrons notre dossier à un projet pharaonique.
+[1446.06s - 1450.18s] | SPEAKER_06   | Un parc éolien géant va voir le jour en pleine mer, en France.
+[1450.64s - 1454.06s] | SPEAKER_06   | Et c'est tout simplement le plus grand projet d'énergie renouvelable du pays.
+[1454.22s - 1458.00s] | SPEAKER_06   | Et c'est Total Energy qui a remporté l'appel d'offres conjointement avec RWE.
+[1458.64s - 1464.42s] | SPEAKER_06   | Sauf que l'énergéticien allemand souhaite désormais réduire la voilure sur le renouvelable et pourrait quitter le consortium.
+[1464.88s - 1467.56s] | SPEAKER_06   | Qu'à cela ne tienne, Total Energy pourrait bien doubler la mise.
+[1467.56s - 1474.50s] | SPEAKER_06   | Pour un investissement global de 4,5 milliards d'euros, le plus gros montant investi en France depuis 30 ans par le groupe.
+[1474.74s - 1477.74s] | SPEAKER_06   | 1,5 gigawatts seront ainsi produits par ces turbines.
+[1477.74s - 1481.32s] | SPEAKER_06   | de quoi alimenter un million de foyers français d'ici huit ans.
+[1482.32s - 1486.44s] | SPEAKER_06   | Et c'est au large des côtes normandes que les éoliennes de Total Energy vont se dresser
+[1486.44s - 1492.64s] | SPEAKER_06   | juste à côté d'un autre projet en cours d'installation et exploité, lui, par EDF et Maple Power.
+[1492.64s - 1497.62s] | SPEAKER_06   | Rien que dans cette zone, la France produira 2,5 gigawatts.
+[1497.74s - 1502.16s] | SPEAKER_06   | Le PDG de Total Energy, Patrick Pouyanné, s'est félicité de cet investissement.
+[1502.16s - 1507.20s] | SPEAKER_06   | Un projet d'envergure qui bénéficiera à l'économie locale, à l'emploi, à la formation
+[1507.20s - 1510.72s] | SPEAKER_06   | et qui mobilisera les compétences du tissu industriel normand, dit-il,
+[1511.16s - 1515.90s] | SPEAKER_06   | et qui concrétise la stratégie de transition de Total, devenu Total Énergie.
+[1516.02s - 1521.12s] | SPEAKER_06   | L'entreprise se présente ainsi comme le troisième électricien renouvelable en France.
+[1521.58s - 1526.24s] | SPEAKER_06   | Un chiffre qui ne doit pas faire oublier que Total Énergie reste une majeure pétrolière mondiale
+[1526.24s - 1530.94s] | SPEAKER_06   | et que l'écrasante majorité des revenus du groupe provient des énergies fossiles.
+[1530.94s - 1541.06s] | SPEAKER_06   | La production d'hydrocarbures a ainsi augmenté au deuxième trimestre, 2,5 millions de barils par jour, en hausse de 2,5% par rapport à 2024.
+[1542.78s - 1551.14s] | SPEAKER_06   | 20 milliards de dollars, c'est le chiffre du jour. C'est aussi ce que les États-Unis s'engagent à injecter dans l'économie argentine en pleine tourmente.
+[1551.68s - 1557.70s] | SPEAKER_06   | Il y a un an et demi, le président argentin s'était fait élire en promettant de redresser le pays avec un programme choc
+[1557.70s - 1563.02s] | SPEAKER_06   | taillée dans les dépenses publiques à la tronçonneuse, éducation, recherche, aide sociale.
+[1563.52s - 1564.56s] | SPEAKER_06   | Alors est-ce que ça marche ?
+[1564.56s - 1567.88s] | SPEAKER_06   | Eh bien même si l'inflation a été divisée par trois en quelques mois,
+[1568.44s - 1570.84s] | SPEAKER_06   | la consommation s'est effondrée, le chômage a augmenté,
+[1570.92s - 1574.56s] | SPEAKER_06   | les salaires ont reculé, le peso argentin a dégringolé.
+[1575.06s - 1578.36s] | SPEAKER_06   | Alors pour éviter la panique des marchés, Donald Trump vient à la rescousse.
+[1578.88s - 1582.06s] | SPEAKER_06   | Cette alliance entre droite radicale a pourtant de quoi surprendre
+[1582.06s - 1585.88s] | SPEAKER_06   | car elle est bien loin de l'idéologie économique du laisser-faire.
+[1585.88s - 1589.90s] | SPEAKER_06   | mais l'amicale populiste internationale peut, semble-t-il, faire une exception.
+[1590.48s - 1591.42s] | SPEAKER_06   | On écoute Donald Trump.
+[1592.52s - 1596.74s] | SPEAKER_03   | Nous sommes vraiment fans du travail qu'il a accompli.
+[1597.36s - 1601.72s] | SPEAKER_03   | Ainsi, nous apportons tout notre soutien et notre approbation au président de l'Argentine
+[1601.72s - 1604.20s] | SPEAKER_03   | et nous pensons qu'il va continuer à faire le travail.
+[1604.84s - 1609.74s] | SPEAKER_03   | S'il peut continuer à faire le travail qu'il fait, cela va vraiment être quelque chose de très spécial.
+[1609.74s - 1617.46s] | SPEAKER_06   | et puis à l'heure où le ciel européen est menacé au danemark ou des aéroports ont été survolés par
+[1617.46s - 1621.86s] | SPEAKER_06   | des drones d'origine inconnue en pologne ou en estonie où des appareils russes ont pénétré
+[1621.86s - 1627.14s] | SPEAKER_06   | l'espace aérien de l'otan elsin l'entreprise du jour championne allemande de l'intelligence
+[1627.14s - 1631.94s] | SPEAKER_06   | artificielle dégaine ce drone il s'appelle europa et doit permettre aux vieux continents
+[1631.94s - 1636.50s] | SPEAKER_06   | de répondre aux investissements américains et chinois l'engin est notamment conçu pour
+[1636.50s - 1640.92s] | SPEAKER_06   | Pour accueillir 500 kilos d'armement, il pourra parcourir 1800 kilomètres
+[1640.92s - 1644.82s] | SPEAKER_06   | tout en étant quasi invisible pour les radars ennemis.
+[1646.32s - 1648.74s] | SPEAKER_06   | C'est la fin de ce journal de l'économie. Merci à tous.

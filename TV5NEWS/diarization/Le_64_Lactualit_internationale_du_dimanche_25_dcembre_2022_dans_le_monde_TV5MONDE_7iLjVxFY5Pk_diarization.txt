@@ -1,0 +1,345 @@
+INTERVALLE           | LOCUTEUR     | TEXTE
+----------------------------------------------------------------------------------------------------
+[000.00s - 003.56s] | SPEAKER_01   | Je suis très heureux de vous retrouver pour votre grand rendez-vous d'information.
+[004.44s - 008.38s] | SPEAKER_01   | Cette année 2022 a été passionnante sur le plan politique en France,
+[008.56s - 010.46s] | SPEAKER_01   | avec les invités de notre grand angle.
+[011.10s - 015.36s] | SPEAKER_01   | Nous ferons le bilan des images marquantes et des personnalités incontournables de l'année.
+[015.82s - 020.80s] | SPEAKER_01   | Et puis on va se projeter en 2023 pour voir quels sont les grands rendez-vous à venir.
+[021.85s - 028.37s] | SPEAKER_01   | Un entretien inédit et exceptionnel à suivre les confidences de l'ancien numéro 1 mondial du tennis,
+[028.37s - 030.01s] | SPEAKER_01   | le russe Danil Medvedev.
+[030.51s - 033.01s] | SPEAKER_01   | Nos équipes sont allées à sa rencontre.
+[034.02s - 037.76s] | SPEAKER_01   | Et puis peut-être avez-vous glissé l'un de ses albums de BD,
+[037.98s - 040.72s] | SPEAKER_01   | Au pied du sapin, l'auteur du chat, Philippe Guéluc.
+[041.12s - 043.42s] | SPEAKER_01   | Et ce soir, l'invité de Patrick Simonin.
+[043.94s - 045.82s] | SPEAKER_01   | 64 minutes, c'est parti.
+[055.62s - 058.30s] | SPEAKER_01   | Et à la une de l'actualité de ce dimanche 25 décembre,
+[058.38s - 062.16s] | SPEAKER_01   | le traditionnel message de Noël du pape François depuis Rome,
+[062.36s - 063.70s] | SPEAKER_01   | devant des milliers de fidèles.
+[063.92s - 067.22s] | SPEAKER_01   | Il a appelé à la paix dans le monde et à la fin de la guerre en Ukraine,
+[067.74s - 070.24s] | SPEAKER_01   | Une guerre qu'ils jugent insensée, vous l'entendrez.
+[071.97s - 076.17s] | SPEAKER_01   | Ces nouvelles décisions des talibans pour réduire les libertés des femmes en Afghanistan
+[076.17s - 078.55s] | SPEAKER_01   | après l'interdiction d'aller à l'université.
+[079.05s - 082.71s] | SPEAKER_01   | On apprend ce dimanche qu'elles ne pourront plus travailler pour des ONG dans le pays.
+[083.23s - 085.89s] | SPEAKER_01   | Catastrophe sociale et sanitaire annoncée.
+[086.37s - 090.63s] | SPEAKER_01   | Vous entendrez le coup de gueule d'Eric Chesson, président de l'association humanitaire,
+[091.11s - 092.23s] | SPEAKER_01   | la chaîne de l'espoir.
+[092.71s - 098.03s] | SPEAKER_01   | En Chine, les cas de Covid-19 explosent depuis plusieurs jours
+[098.03s - 106.15s] | SPEAKER_01   | Et c'est une décision aussi soudaine qu'étonnante. C'est terminé. Les chiffres de nouveaux cas et de décès dus au virus ne seront plus divulgués.
+[106.57s - 110.01s] | SPEAKER_01   | Alors pourquoi cette décision ? Explication à suivre.
+[113.08s - 124.34s] | SPEAKER_01   | Mais pour commencer ce journal, une image. Regardez, 25 décembre oblige avec le Père Noël qui a bien travaillé cette année encore dans le monde entier.
+[124.34s - 128.58s] | SPEAKER_01   | Il a volé très haut au-dessus de nos têtes pour délivrer ses cadeaux.
+[129.14s - 132.54s] | SPEAKER_01   | Le Père Noël qui a terminé sa tournée sur son traîneau.
+[133.08s - 138.38s] | SPEAKER_01   | Il a un an désormais pour s'en reposer avant de remettre ça, bien entendu, l'année prochaine.
+[139.94s - 143.68s] | SPEAKER_01   | Autre tradition, la messe de minuit de Bethléem en Palestine.
+[143.94s - 149.36s] | SPEAKER_01   | De nombreux fidèles et touristes ont assisté hier soir à l'événement à la basilique de la Nativité.
+[149.46s - 151.04s] | SPEAKER_01   | Le président Mahmoud Abbas était présent.
+[151.66s - 157.24s] | SPEAKER_01   | Bethléem, je vous le rappelle, est le lieu de naissance du Christ selon la tradition chrétienne.
+[158.78s - 163.04s] | SPEAKER_01   | Et puis le pape a délivré son traditionnel message de Noël ce 25 décembre.
+[163.60s - 167.02s] | SPEAKER_01   | Depuis la place Saint-Pierre à Rome et devant des milliers de fidèles,
+[167.68s - 170.70s] | SPEAKER_01   | il a appelé à la paix et à faire taire les armes,
+[170.84s - 175.12s] | SPEAKER_01   | des armes qui sévissent notamment en Ukraine dans une guerre qu'il juge insensée.
+[175.12s - 178.52s] | SPEAKER_01   | Le pape qui a voulu délivrer un message d'espoir. Écoutez.
+[178.52s - 187.10s] | SPEAKER_08   | « Regardons vers Bethléem et contemplons le visage de l'enfant qui est né pour nous.
+[188.62s - 195.82s] | SPEAKER_08   | Et dans ce petit visage innocent, voyons les visages de tous ces enfants qui, partout dans le monde, aspirent à la paix.
+[197.20s - 206.50s] | SPEAKER_08   | Voyons aussi les visages de nos frères et sœurs ukrainiens qui vivent ce Noël dans le noir et le froid,
+[206.50s - 212.38s] | SPEAKER_08   | loin de chez eux à cause des ravages causés par dix mois de guerre.
+[215.72s - 218.70s] | SPEAKER_08   | Que le Seigneur nous inspire à offrir des gestes concrets,
+[218.82s - 221.70s] | SPEAKER_08   | de solidarité pour aider tous ceux qui souffrent
+[221.70s - 224.72s] | SPEAKER_08   | et qu'il éclaire l'esprit de ceux qui ont le pouvoir
+[224.72s - 227.30s] | SPEAKER_08   | de faire taire le tonnerre des armes
+[227.30s - 232.34s] | SPEAKER_08   | et de mettre un terme immédiat à cette guerre insensée.
+[232.34s - 234.92s] | SPEAKER_01   | à cette guerre insensate.
+[235.73s - 238.35s] | SPEAKER_01   | Et justement, en Ukraine, pas de trêve dans cette guerre
+[238.35s - 239.99s] | SPEAKER_01   | qui dure depuis maintenant dix mois,
+[240.13s - 243.45s] | SPEAKER_01   | puisque les combats et les bombardements se poursuivent.
+[243.57s - 246.49s] | SPEAKER_01   | À Noël, qui a cette année une saveur, on l'imagine,
+[246.63s - 248.83s] | SPEAKER_01   | toute particulière pour de nombreuses familles.
+[248.93s - 250.05s] | SPEAKER_01   | On voit cela avec Mathieu Cavada.
+[252.58s - 256.72s] | SPEAKER_07   | Le sapin, les décorations, le poulet qui sort du four,
+[257.22s - 260.24s] | SPEAKER_07   | le père qui habille ses petits monstres surexcités et impatients.
+[260.24s - 264.20s] | SPEAKER_07   | En apparence, c'est un réveillon comme les autres,
+[264.48s - 265.74s] | SPEAKER_07   | En apparence seulement.
+[266.20s - 268.34s] | SPEAKER_07   | Premier indice, les dessins des enfants.
+[272.68s - 273.92s] | SPEAKER_02   | C'est une voiture.
+[274.26s - 276.46s] | SPEAKER_02   | C'est pour tous ceux qui ont dû quitter leur maison.
+[278.00s - 280.00s] | SPEAKER_07   | Les évacuations, la famille connaît bien.
+[280.26s - 282.68s] | SPEAKER_07   | En ce Noël 2022, il y a beaucoup d'absents.
+[283.98s - 286.92s] | SPEAKER_02   | On a cinq enfants, mais la guerre a séparé notre famille.
+[287.72s - 290.92s] | SPEAKER_02   | Mes enfants, les aînés et ma mère ont été évacués vers le vif.
+[291.60s - 292.96s] | SPEAKER_02   | Et mon père est en train de combattre.
+[292.96s - 296.20s] | SPEAKER_02   | Il est dans la région de Donetsk, pendant que nous, on est là.
+[298.08s - 302.02s] | SPEAKER_07   | Son père, le voici, Leonid Onyshenko, 63 ans.
+[302.08s - 305.76s] | SPEAKER_07   | Il fait partie de ces civils volontaires qui combattent aux côtés de l'armée.
+[306.22s - 309.20s] | SPEAKER_07   | Noël tout seul dans le Donbass, c'est devenu une habitude.
+[309.84s - 312.52s] | SPEAKER_09   | C'est mon 9e Noël en temps de guerre.
+[313.10s - 315.28s] | SPEAKER_09   | Mon anniversaire, c'est le 22 décembre.
+[315.86s - 317.84s] | SPEAKER_09   | Avant, je le fêtais à la maison avec ma famille.
+[318.62s - 321.32s] | SPEAKER_09   | Mais quand la guerre a commencé dans le Donbass en 2014,
+[321.32s - 324.02s] | SPEAKER_09   | j'ai commencé à y aller en tant que volontaire.
+[325.16s - 327.50s] | SPEAKER_09   | Il y a des centaines de kilomètres qui nous séparent.
+[328.18s - 331.28s] | SPEAKER_09   | C'est très bizarre, mais on reste une grande et belle famille.
+[333.00s - 336.70s] | SPEAKER_07   | Une famille réunie brièvement, tant bien que mal, le temps d'un appel vidéo.
+[340.46s - 342.76s] | SPEAKER_02   | Comment ça va là-bas ?
+[342.76s - 345.56s] | SPEAKER_09   | Ça va, ça va même bien.
+[346.72s - 348.40s] | SPEAKER_02   | Est-ce que tu fêtes Noël ?
+[348.40s - 353.72s] | SPEAKER_02   | Ah, le réseau n'est pas bon.
+[354.40s - 360.10s] | SPEAKER_02   | Je veux juste te dire que le Père Noël arrive et j'ai été sage.
+[360.78s - 362.44s] | SPEAKER_07   | Ce sera tout pour ce réveillon.
+[363.12s - 368.66s] | SPEAKER_07   | Peut-être que pour Noël 2023, les enfants dessineront des voitures qui, cette fois, serviront à réunir les familles.
+[369.92s - 374.90s] | SPEAKER_01   | Et puis cette séquence à présent, ce clip publicitaire tout à fait hallucinant que nous souhaitions vous montrer.
+[374.90s - 381.52s] | SPEAKER_01   | Elle a été programmée, cette fausse publicité, et diffusée sur la chaîne Russia Today, la chaîne TV du Kremlin.
+[381.52s - 390.84s] | SPEAKER_01   | Un étrange clip qui suggère que l'avenir de l'Europe et de ses habitants serait particulièrement sombre et sordide, comme nous l'explique Dimitri Porte.
+[391.26s - 405.02s] | SPEAKER_08   | Noël 2021, l'Europe est en paix. Cette petite fille est toute à sa joie. Elle reçoit de ses parents une petite souris.
+[405.02s - 429.62s] | SPEAKER_08   | Noël 2022, la guerre en Ukraine. L'Europe manque d'énergie, c'est le système D. La souris sert de dynamo pour produire de l'électricité.
+[432.06s - 449.37s] | SPEAKER_08   | Noël 2023, la guerre en Ukraine continue. L'Europe manque de tout. La survie prime. Dans l'assiette, une soupe. La souris agrémente le liquide. Le père le comprend alors.
+[449.37s - 468.68s] | SPEAKER_08   | La vidéo se termine par le message « Joyeux Noël aux antirusses ». La chaîne Russia Today invite les Européens à se connecter sur les médias russes pour connaître la vérité.
+[469.32s - 474.48s] | SPEAKER_08   | Russia Today est interdite de diffusion en Europe. Elle est jugée propagandiste.
+[477.08s - 484.14s] | SPEAKER_01   | Dans le reste de l'actualité de ce dimanche, en Afghanistan, les talibans prennent de nouvelles mesures contre les droits des femmes dans le pays.
+[484.14s - 489.76s] | SPEAKER_01   | On va parler dans un instant de la toute dernière décision en date à l'interdiction de travailler pour des ONG.
+[490.24s - 494.22s] | SPEAKER_01   | Mais avant cela, revenons sur cette autre loi décidée cette semaine.
+[494.82s - 502.86s] | SPEAKER_01   | Les Afghans ont désormais interdiction d'accéder aux universités, ce qui bouleverse bien des destins et remet en cause des perspectives de vie.
+[503.26s - 504.34s] | SPEAKER_01   | Le récit d'Oumy Diallo.
+[506.68s - 509.88s] | SPEAKER_03   | Marwa, 19 ans, et Hamid, 20 ans, sont frères et sœurs.
+[510.40s - 513.88s] | SPEAKER_03   | Ils ont grandi dans cette maison au sein d'une famille afghane modeste.
+[514.56s - 517.32s] | SPEAKER_03   | Inséparables, ils se voyaient naturellement étudier ensemble,
+[517.74s - 521.54s] | SPEAKER_03   | faisant de Marwa la première femme de sa famille à aller à l'université.
+[522.08s - 525.88s] | SPEAKER_03   | Oui mais voilà, Marwa est une fille et les talibans l'interdisent.
+[527.29s - 528.69s] | SPEAKER_10   | J'avais le cœur brisé.
+[529.27s - 533.11s] | SPEAKER_10   | Je ne peux pas décrire avec des mots ce que j'ai ressenti le jour où j'ai appris la nouvelle.
+[533.35s - 536.11s] | SPEAKER_10   | S'ils avaient ordonné la décapitation des femmes tout de suite,
+[536.53s - 538.03s] | SPEAKER_10   | ça aurait été mieux que cette interdiction.
+[539.52s - 541.46s] | SPEAKER_10   | J'aurais préféré que Dieu n'ait pas créé de fille.
+[542.06s - 545.32s] | SPEAKER_10   | Si c'est pour être malheureuse, alors autant ne pas exister du tout.
+[546.74s - 548.34s] | SPEAKER_10   | Même les animaux peuvent aller où ils veulent.
+[548.92s - 552.08s] | SPEAKER_03   | Marwa était inscrite à l'université pour devenir sage-femme,
+[552.48s - 555.90s] | SPEAKER_03   | mais l'annonce par le régime taliban de fermer les universités aux femmes
+[555.90s - 561.14s] | SPEAKER_03   | a scellé son avenir sous le regard impuissant de son frère, étudiant en administration.
+[562.20s - 565.76s] | SPEAKER_06   | Je voulais que ma soeur atteigne ses objectifs à mes côtés,
+[565.76s - 568.24s] | SPEAKER_06   | qu'elle réussisse et aille de l'avant.
+[569.00s - 574.16s] | SPEAKER_06   | Malgré de nombreux problèmes, elle a étudié jusqu'en terminale. Que dire ?
+[574.16s - 578.18s] | SPEAKER_03   | Elles ne sont pas assez couvertes. C'est ainsi que les talibans justifient leurs décisions.
+[578.64s - 585.06s] | SPEAKER_03   | Pourtant, c'est obligatoirement voilé et masqué que les filles se rendaient à l'école quand cela était encore possible.
+[585.56s - 590.62s] | SPEAKER_03   | Pour la mère de cette famille de 8 enfants, victime du premier régime taliban, l'histoire se répète.
+[591.92s - 595.58s] | SPEAKER_03   | Pour moi, il n'y a pas de différence entre mes fils et mes filles.
+[595.58s - 598.64s] | SPEAKER_05   | J'ai le cœur brisé que ma fille ne puisse pas étudier.
+[599.34s - 603.28s] | SPEAKER_03   | Si elle n'atteint pas ses objectifs, elle aura un avenir misérable, comme le mien.
+[604.22s - 609.22s] | SPEAKER_03   | Depuis leur retour au pouvoir il y a 16 mois, les talibans interdisent aux femmes de voyager seules,
+[609.60s - 613.80s] | SPEAKER_03   | de fréquenter les parcs ou encore d'occuper de nombreux emplois dans la fonction publique.
+[614.28s - 618.30s] | SPEAKER_03   | L'interdiction aux femmes d'étudier a suscité l'indignation dans le monde entier.
+[618.78s - 621.36s] | SPEAKER_03   | Plusieurs nations musulmanes l'ont jugé contraire à l'islam.
+[623.30s - 626.38s] | SPEAKER_01   | Désormais, les femmes n'ont plus le droit de travailler pour les ONG présentes dans le pays.
+[626.60s - 630.02s] | SPEAKER_01   | Vive réaction des États-Unis et de l'Union européenne qui condamnent cette décision.
+[630.14s - 635.88s] | SPEAKER_01   | On a appris d'ailleurs que trois ONG étrangères ont déjà décidé de suspendre leurs activités en Afghanistan.
+[636.08s - 640.58s] | SPEAKER_01   | Bonsoir Éric Chesson, vous êtes président de l'association humanitaire La chaîne de l'espoir
+[640.58s - 644.20s] | SPEAKER_01   | et fondateur de l'Institut médical français pour la mère et l'enfant à Kaboul.
+[644.56s - 648.04s] | SPEAKER_01   | On imagine qu'après ces décisions, vous êtes inquiet, très en colère aujourd'hui.
+[649.60s - 653.28s] | SPEAKER_04   | Oui, si vous voulez, c'est un état de sidération.
+[653.28s - 660.94s] | SPEAKER_04   | Cette décision est un véritable cataclysme dont les conséquences vont être réellement dramatiques.
+[661.58s - 667.58s] | SPEAKER_04   | Je vous rappelle simplement que sur 38 millions d'Afghans, 28 millions dépendent de l'aide humanitaire.
+[668.04s - 670.30s] | SPEAKER_04   | Ils dépendent pour l'alimentation.
+[671.00s - 678.68s] | SPEAKER_04   | Si l'aide devait s'arrêter, on pense que 1 million d'enfants mourraient cet hiver de faim.
+[679.78s - 682.44s] | SPEAKER_04   | Je vous donne l'exemple de notre hôpital, l'hôpital français.
+[682.44s - 687.30s] | SPEAKER_04   | Nous avons 960 salariés, environ 280 femmes.
+[687.68s - 692.72s] | SPEAKER_04   | Nous ne pouvons pas fonctionner sans ces femmes qui sont infirmières, aides-soignants.
+[693.26s - 699.30s] | SPEAKER_04   | Et donc, cette décision est, je le redis, dramatique.
+[699.48s - 703.78s] | SPEAKER_04   | Et les conséquences vont être multiples, mais d'une gravité sans pareil.
+[703.94s - 708.94s] | SPEAKER_01   | Éric Chesson, quelle marche de manœuvre maintenant dans les discussions, notamment selon vous ?
+[708.94s - 711.52s] | SPEAKER_01   | Est-ce qu'il faut faire du travail de terrain ?
+[711.52s - 713.46s] | SPEAKER_01   | qu'il faut appeler la communauté internationale.
+[713.78s - 716.15s] | SPEAKER_01   | Quelle peut être la suite ?
+[716.15s - 720.83s] | SPEAKER_04   | D'abord, l'ensemble des ONG s'est déjà réunis aujourd'hui.
+[721.05s - 724.85s] | SPEAKER_04   | Nous attendons mardi les décisions des Nations unies.
+[725.93s - 727.93s] | SPEAKER_04   | Il faut à l'évidence faire pression.
+[728.09s - 732.75s] | SPEAKER_04   | Moi, je vais partir d'ici quelques jours en Afghanistan
+[732.75s - 734.43s] | SPEAKER_04   | pour rencontrer le ministre de la Santé
+[734.43s - 739.15s] | SPEAKER_04   | parce que nous ne pouvons pas fonctionner sans ces femmes.
+[739.15s - 744.91s] | SPEAKER_04   | « Nous sommes la seule réanimation d'Aganistan, la seule réanimation néonate ».
+[744.91s - 749.01s] | SPEAKER_04   | Est-ce que vous imaginez comment les femmes peuvent être soignées,
+[749.21s - 751.73s] | SPEAKER_04   | ou les enfants, s'il n'y a plus de femmes ?
+[751.73s - 760.97s] | SPEAKER_04   | Mais si vous voulez, on est dans des excès qui sont absolument effrayants.
+[761.47s - 765.45s] | SPEAKER_04   | Et je vous redis, les conséquences dans les semaines qui viennent
+[765.45s - 774.29s] | SPEAKER_04   | vont être telles qu'il va falloir que nous prenions une attitude avec l'ensemble des ONG.
+[774.75s - 776.83s] | SPEAKER_04   | Mais mon but pour l'instant est de continuer.
+[776.95s - 781.11s] | SPEAKER_04   | Nous avons des listes d'attentes de patients qui attendent pour des interventions de chirurgie cardiaque,
+[781.19s - 782.25s] | SPEAKER_04   | de chirurgie orthopédique.
+[782.75s - 784.43s] | SPEAKER_04   | Il s'agit de leur vie est en jeu.
+[784.75s - 785.69s] | SPEAKER_04   | Il faut qu'on continue.
+[786.46s - 789.40s] | SPEAKER_01   | Merci beaucoup pour ce tout premier témoignage, Éric Chesson.
+[789.52s - 792.88s] | SPEAKER_01   | Bien entendu, on suivra la situation dans les jours et les semaines à venir.
+[792.88s - 796.12s] | SPEAKER_01   | Je rappelle que vous êtes président de l'association humanitaire, la chaîne de l'espoir.
+[796.34s - 797.40s] | SPEAKER_01   | Merci beaucoup à vous.
+[798.40s - 800.72s] | SPEAKER_01   | Un mot de l'épidémie de Covid en Chine.
+[800.90s - 803.08s] | SPEAKER_01   | Vous le savez, les nouveaux cas explosent dans le pays.
+[803.60s - 806.80s] | SPEAKER_01   | Et depuis la levée brutale des restrictions au début du mois,
+[807.32s - 812.36s] | SPEAKER_01   | la commission nationale de la santé vient de l'annoncer, c'est terminé.
+[812.56s - 816.32s] | SPEAKER_01   | Elle ne publiera plus les chiffres quotidiens des cas et des décès.
+[816.92s - 822.38s] | SPEAKER_01   | Aucune explication n'a été donnée, mais les statistiques ne seraient pas si réalistes que ça.
+[822.38s - 823.92s] | SPEAKER_01   | On voit cela avec Théa Bazdarevitch.
+[825.32s - 831.54s] | SPEAKER_05   | La joie de faire ses courses de Noël, de boire un café dans la rue ou de prendre le métro.
+[832.24s - 837.54s] | SPEAKER_05   | À en croire ce reportage de la télévision chinoise, la vie a repris son cours normal en Chine.
+[838.14s - 843.50s] | SPEAKER_05   | Plus de restrictions sanitaires ou presque et des autorités plus rassurantes que jamais.
+[845.68s - 849.14s] | SPEAKER_03   | Actuellement, le taux de vaccination en Chine continue d'augmenter.
+[849.14s - 856.14s] | SPEAKER_03   | La capacité de traitement continue d'augmenter et la capacité de production de matériel médical continue d'augmenter.
+[856.52s - 860.72s] | SPEAKER_03   | La situation de l'épidémie en Chine est globalement prévisible et contrôlable.
+[861.54s - 864.94s] | SPEAKER_05   | Mais derrière ces images idylliques, une toute autre réalité.
+[865.90s - 868.76s] | SPEAKER_05   | Les services d'urgence des hôpitaux chinois sont saturés.
+[869.40s - 878.02s] | SPEAKER_05   | A Pékin, Shanghai, Chongqing, des patients sous perfusion sur des lits installés dans les couloirs, parfois allongés à même le sol.
+[879.02s - 882.22s] | SPEAKER_05   | Aucune ville n'est épargnée par l'explosion des cas de Covid.
+[882.78s - 888.82s] | SPEAKER_05   | Selon plusieurs médias américains, les statistiques officielles chinoises sont largement en deçà de la réalité.
+[889.60s - 897.12s] | SPEAKER_05   | Le Financial Times et Bloomberg rapportent le chiffre alarmant de 250 millions de contaminations en l'espace de 20 jours,
+[897.70s - 901.12s] | SPEAKER_05   | soit 18% de la population chinoise malade du Covid.
+[901.78s - 909.08s] | SPEAKER_05   | Sur les réseaux sociaux, des vidéos montrent des sacs mortuaires stockés à l'abri des regards dans une zone désaffectée d'un hôpital de Pékin.
+[910.13s - 913.01s] | SPEAKER_05   | Débordés également, les crématoriums.
+[913.17s - 917.75s] | SPEAKER_05   | Des files entières de véhicules et de personnes attendent de rentrer dans celui-ci.
+[917.85s - 925.99s] | SPEAKER_05   | Alors qu'officiellement, il n'y aurait que 7 morts depuis la levée des restrictions le 7 décembre dernier et l'abandon de la politique zéro Covid.
+[926.85s - 935.41s] | SPEAKER_05   | Une réalité passée sous silence par les médias locaux, moquée par les internautes chinois sur les réseaux sociaux et qui a contraint le gouvernement à réagir.
+[935.91s - 940.15s] | SPEAKER_05   | Pékin vient d'annoncer la fin de la publication des chiffres quotidiens sur le Covid.
+[940.75s - 953.52s] | SPEAKER_01   | Allez, pour terminer, comme promis, une rencontre exceptionnelle avec l'un des grands noms du tennis mondial, Danil Medvedev, le russe qui a été numéro un mondial durant trois mois cette saison.
+[954.06s - 958.10s] | SPEAKER_01   | Danil Medvedev vit désormais à Monaco et s'entraîne régulièrement en France.
+[958.22s - 959.22s] | SPEAKER_01   | Il parle français d'ailleurs.
+[959.78s - 965.28s] | SPEAKER_01   | En exclusivité, il nous confie ses objectifs et les grands défis pour l'année 2023.
+[965.70s - 969.40s] | SPEAKER_01   | Entretien signé Karine Henry avec Camille Balland et Christophe Brachard.
+[972.84s - 975.18s] | SPEAKER_11   | Il est russe, mais il aurait pu être français.
+[975.78s - 978.50s] | SPEAKER_11   | Ses parents avaient tout organisé pour qu'il naisse sur la côte d'Azur.
+[978.88s - 981.54s] | SPEAKER_11   | Mais le petit Danil est arrivé plus tôt que prévu.
+[982.04s - 983.24s] | SPEAKER_11   | Il voit donc le jour à Moscou.
+[983.82s - 986.56s] | SPEAKER_11   | 18 ans plus tard, le joueur de tennis arrive à Cannes.
+[987.00s - 988.98s] | SPEAKER_11   | Et puis, un soir d'hiver américain,
+[989.42s - 992.24s] | SPEAKER_11   | Nadil Medvedev remporte son premier titre en grand chelem.
+[992.70s - 995.12s] | SPEAKER_11   | Il a 25 ans. Une ascension fulgurante.
+[995.68s - 998.58s] | SPEAKER_11   | L'année d'après, il devient numéro un mondial.
+[998.94s - 1002.18s] | SPEAKER_11   | Il met fin à 18 ans et 25 jours d'un règne sans partage,
+[1002.52s - 1004.78s] | SPEAKER_11   | celui des Nadal, Federer, Djokovic, Moret.
+[1005.36s - 1007.74s] | SPEAKER_11   | S'en suivent des mois compliqués, des blessures,
+[1007.74s - 1011.04s] | SPEAKER_11   | une invasion russe en Ukraine, des doutes plein la tête.
+[1011.68s - 1015.36s] | SPEAKER_11   | Le tout jeune papa, installé à Monaco, se confie en français.
+[1016.98s - 1021.84s] | SPEAKER_00   | Tout ce qui se passe avec toi dans la vie, c'est de l'expérience et il faut le prendre en positif.
+[1021.92s - 1025.20s] | SPEAKER_00   | Même si c'est négatif, il faut rebondir là-dessus.
+[1025.50s - 1035.02s] | SPEAKER_00   | Par exemple, effectivement, presque ce qui termine l'année pour moi, c'est le master où deux fois je sers pour le match.
+[1035.02s - 1038.78s] | SPEAKER_00   | J'ai perdu trois matchs sur trois super tie-break et ça résume un peu l'année.
+[1039.48s - 1041.48s] | SPEAKER_00   | Mais qu'est-ce qu'il faut faire ?
+[1041.48s - 1044.44s] | SPEAKER_00   | Il faut regarder ça et essayer de faire mieux la prochaine fois.
+[1044.58s - 1048.18s] | SPEAKER_00   | Et c'est comme ça que je vis cette sensation de gagner un match.
+[1048.88s - 1051.88s] | SPEAKER_00   | Et il reste toujours le même, l'adrénaline de gagner, l'adrénaline de sport.
+[1052.40s - 1054.62s] | SPEAKER_00   | Et finalement, si on prend 2022,
+[1054.80s - 1060.34s] | SPEAKER_00   | ils vont avoir 1000 joueurs de tennis qui voulaient faire cette année.
+[1060.76s - 1062.56s] | SPEAKER_00   | C'était une année quand même pas si mauvaise que ça.
+[1062.96s - 1065.88s] | SPEAKER_11   | Est-ce que le contexte international a joué ?
+[1065.88s - 1069.94s] | SPEAKER_11   | Vous êtes numéro un mondial, quatre jours après le début du conflit en Ukraine.
+[1070.56s - 1073.04s] | SPEAKER_11   | Comment vous avez vécu ces moments-là ?
+[1073.04s - 1078.14s] | SPEAKER_00   | En fait, effectivement, on y pense, mais je ne peux pas, comment dire, quand je regarde mon saison,
+[1079.00s - 1084.28s] | SPEAKER_00   | on ne peut jamais savoir en tennis, je trouve tellement c'est un sport technique, tactique,
+[1084.96s - 1086.88s] | SPEAKER_00   | où chaque jour tu as des matchs contre d'autres joueurs.
+[1088.22s - 1093.08s] | SPEAKER_00   | Qu'est-ce qui a joué que l'année était un peu moins bien ?
+[1093.08s - 1094.88s] | SPEAKER_00   | parce qu'effectivement, il y avait quelques blessures.
+[1095.78s - 1098.00s] | SPEAKER_00   | Il y avait un match contre Nadal à l'Australian Open
+[1098.00s - 1099.88s] | SPEAKER_00   | qui était très dur à gérer.
+[1101.64s - 1103.68s] | SPEAKER_00   | Il y avait un conflit en Ukraine.
+[1104.94s - 1109.44s] | SPEAKER_00   | J'ai bien sûr appris beaucoup plus tôt que tout l'autre monde
+[1109.44s - 1110.38s] | SPEAKER_00   | que je vais être papa.
+[1110.60s - 1112.94s] | SPEAKER_00   | Et ça, c'est quelque chose que j'étais très heureux,
+[1113.00s - 1114.44s] | SPEAKER_00   | mais c'est quelque chose à gérer aussi.
+[1114.86s - 1117.12s] | SPEAKER_00   | Je ne peux pas savoir ce qui a fait,
+[1117.12s - 1120.06s] | SPEAKER_00   | ou c'est juste peut-être moi qui ai joué au tennis,
+[1120.40s - 1121.18s] | SPEAKER_00   | et c'est tout.
+[1122.10s - 1123.44s] | SPEAKER_00   | Donc, je ne peux pas ça.
+[1124.04s - 1127.04s] | SPEAKER_11   | On a poussé beaucoup de joueurs russes à prendre la parole.
+[1127.20s - 1132.98s] | SPEAKER_11   | Votre compatriote André Roubeff, très vite, a dit « nowhere please », « pas la guerre s'il vous plaît ».
+[1132.98s - 1135.36s] | SPEAKER_11   | Vous avez pris aussi la parole sur les réseaux sociaux.
+[1135.80s - 1141.98s] | SPEAKER_11   | Est-ce que ça a été compliqué pour vous, justement, de vous positionner en sachant qu'il y avait une pression pour le faire ?
+[1141.98s - 1145.00s] | SPEAKER_00   | Je pense que c'était compliqué pour tout le monde.
+[1145.00s - 1156.78s] | SPEAKER_00   | Et surtout, effectivement, que le plus grand joueur, le plus grand sportif, le plus grand acteur que tu aies dans la vie, le plus de pression que tu as au quotidien par rapport à différentes choses.
+[1157.44s - 1167.48s] | SPEAKER_00   | Moi, j'avais plusieurs fois dit que la seule chose que je peux faire de ma part, et la seule chose que j'aime bien faire, c'est jouer au tennis dans différents pays, mais tous les pays du monde.
+[1167.48s - 1174.06s] | SPEAKER_00   | parce que dans ma vie, j'ai joué, je ne sais pas, je ne veux pas exagérer, mais 60 pays, c'est sûr,
+[1174.42s - 1179.64s] | SPEAKER_00   | inclus en Ukraine, en Russie, en Bélorussie, en France, Espagne.
+[1179.86s - 1186.28s] | SPEAKER_00   | Bon, on va faire toute l'interview en listant ces pays s'il faut.
+[1186.28s - 1192.48s] | SPEAKER_00   | Et oui, je veux, comment dire, je veux, désolé, j'ai oublié le mot français,
+[1192.60s - 1197.14s] | SPEAKER_00   | mais promouvoir la paix dans le monde entier en jouant au tennis.
+[1197.48s - 1205.78s] | SPEAKER_00   | En faisant ce que j'aime bien faire, ce que je sais bien faire, en me battant contre les meilleurs joueurs du monde.
+[1206.86s - 1209.42s] | SPEAKER_00   | C'est ce qu'on veut tous faire, je trouve.
+[1209.78s - 1213.82s] | SPEAKER_11   | Vous êtes devenu un peu un sportif apatride, une bannière neutre.
+[1214.24s - 1216.86s] | SPEAKER_11   | Votre nationalité n'est plus mentionnée pendant les tournois.
+[1217.36s - 1222.44s] | SPEAKER_11   | On a interdit les joueurs et joueuses russes et biélorusses à participer à Wimbledon.
+[1222.86s - 1228.36s] | SPEAKER_11   | Est-ce qu'à un moment donné, vous vous êtes senti stigmatisé en tant que joueur par votre nationalité ?
+[1228.36s - 1232.33s] | SPEAKER_11   | Et est-ce que ce n'était pas lourd mentalement ?
+[1232.33s - 1234.33s] | SPEAKER_00   | En fait, je vais être honnête.
+[1236.26s - 1241.12s] | SPEAKER_00   | Je savais que ça peut être comme ça dans quelques mois, surtout avec Humildon.
+[1241.12s - 1246.20s] | SPEAKER_00   | Parce que comme tout, ce n'était pas qu'un jour, on nous dit qu'on ne joue pas à Humildon.
+[1246.64s - 1249.38s] | SPEAKER_00   | On le savait un petit peu avant qu'il y avait des discussions comme ça.
+[1249.38s - 1259.22s] | SPEAKER_00   | donc effectivement j'étais défait un peu par la décision de Wimbledon
+[1259.22s - 1261.12s] | SPEAKER_00   | parce que c'est un tournoi que j'adore jouer
+[1261.12s - 1264.30s] | SPEAKER_00   | c'est le grand slam où je n'ai pas encore fait quart de finale
+[1264.30s - 1266.88s] | SPEAKER_00   | c'est le seul grand slam et pourtant j'aime bien jouer sur le gazon
+[1266.88s - 1271.76s] | SPEAKER_00   | pour moi c'est le grand slam j'ai envie de dire le plus iconique
+[1271.76s - 1275.46s] | SPEAKER_00   | je suis un travailleur indépendant
+[1275.46s - 1280.88s] | SPEAKER_00   | Et c'est pour ça que je veux jouer à tous les tournois dans tous les pays du monde,
+[1281.52s - 1291.02s] | SPEAKER_00   | jouer pour le public et juste profiter des rencontres avec des différents fans, gens.
+[1291.50s - 1296.18s] | SPEAKER_00   | J'étais bien défait, mais j'ai retourné chez moi.
+[1296.54s - 1301.66s] | SPEAKER_00   | J'ai entraîné fort avec mon équipe pour essayer de bien finir la saison.
+[1302.36s - 1308.80s] | SPEAKER_00   | Finalement, bon, j'ai attendu un mieux, mais j'ai continué à faire mon travail comme il faut.
+[1308.92s - 1310.04s] | SPEAKER_00   | Et c'est ça qui compte pour moi.
+[1310.72s - 1313.46s] | SPEAKER_11   | Vous avez commencé petit, à jouer d'abord en Russie.
+[1313.90s - 1316.82s] | SPEAKER_11   | Et puis après 18 ans, vous venez en France, vous vous entraînez ici, à Cannes.
+[1317.88s - 1320.98s] | SPEAKER_11   | Donc, quels souvenirs vous gardez de ce parcours ?
+[1320.98s - 1325.30s] | SPEAKER_00   | Je vais être honnête, je ne me souviens pas la première fois comment j'ai pris la raquette de tennis en main.
+[1325.74s - 1330.50s] | SPEAKER_00   | Je me souviens qu'il y avait un grand pub, je faisais de la natation à ce moment-là.
+[1330.50s - 1336.48s] | SPEAKER_00   | Et il y avait un grand pub, et c'est soit moi, soit ma mère, je ne me souviens pas, qui dit « Allez, on va essayer ».
+[1336.48s - 1349.14s] | SPEAKER_00   | C'était que mes parents qui ont payé toute ma carrière sportive jusqu'à, j'imagine, 20 ans, avant que je rentre en top 100.
+[1349.54s - 1357.64s] | SPEAKER_00   | L'année 2016, elle était énorme parce que c'est l'année où je commence 330, je change ma raquette pour Technifibre.
+[1357.64s - 1365.00s] | SPEAKER_00   | Je finis l'année top 100 mondiale et il y avait un grand concours qui s'appelait Young Guns.
+[1365.56s - 1368.08s] | SPEAKER_00   | Et j'ai réussi à le gagner, il y avait 50 000 à gagner.
+[1368.60s - 1374.24s] | SPEAKER_00   | C'était une aide énorme à ce moment-là parce que c'est le moment quand tu rentres dans le top 100,
+[1374.40s - 1376.64s] | SPEAKER_00   | si tu veux stabiliser, il faut prendre une équipe plus grande,
+[1377.20s - 1382.54s] | SPEAKER_00   | il faut bien payer l'entraîneur, l'entraîneur physique, toute ton équipe autour.
+[1382.90s - 1386.10s] | SPEAKER_11   | En 2021, vous gagnez l'US Open, donc une ascension fulgurante.
+[1386.48s - 1388.78s] | SPEAKER_11   | Qu'est-ce qui reste de tout ça humainement ?
+[1388.78s - 1392.80s] | SPEAKER_00   | Il y avait beaucoup, beaucoup de moments de souffrance, surtout, et ça c'est le même pour tout le monde,
+[1392.86s - 1397.98s] | SPEAKER_00   | quand tu passes des juniors à pro, parce qu'en junior j'étais 13 mondiales, j'ai joué des Grands Chelens,
+[1397.98s - 1400.60s] | SPEAKER_00   | c'est pas mal, c'est pas énorme, mais c'est pas mal.
+[1401.10s - 1403.46s] | SPEAKER_00   | Et tu rentres en pro et tu te dis, tout le monde joue bien.
+[1403.66s - 1408.28s] | SPEAKER_00   | Comment j'ai fait pour... J'étais avec Alexander Boubli, qui est aussi top joueur maintenant.
+[1408.92s - 1414.48s] | SPEAKER_00   | J'étais là sur un futur et je lui ai dit, mais comment tu fais pour être au top ?
+[1414.48s - 1415.66s] | SPEAKER_00   | C'est impossible, j'avais dit ça.
+[1416.10s - 1418.00s] | SPEAKER_00   | Et maintenant, on est là-bas, donc on peut réguler de ça.
+[1418.16s - 1420.20s] | SPEAKER_00   | Donc, oui, il faut essayer de faire.
+[1420.54s - 1423.14s] | SPEAKER_11   | J'ai vu que vous aviez déclaré, après l'Open d'Australie,
+[1423.20s - 1425.60s] | SPEAKER_11   | la finale perdue face à Rafael Nadal cette année.
+[1425.78s - 1428.26s] | SPEAKER_11   | Vous menez pourtant largement dans le match.
+[1428.86s - 1431.34s] | SPEAKER_11   | Que le gamin qui est en vous avait arrêté de rêver.
+[1431.88s - 1432.86s] | SPEAKER_11   | Pourquoi ?
+[1432.86s - 1436.08s] | SPEAKER_00   | Déjà, il faut le dire dans un contexte, c'était 30 minutes après le match.
+[1437.46s - 1439.86s] | SPEAKER_00   | Peut-être un des plus grands matchs que j'ai perdus dans ma carrière.
+[1440.22s - 1443.14s] | SPEAKER_00   | Donc, ça rentre dans le contexte, les émotions que tu ressens.
+[1443.14s - 1445.78s] | SPEAKER_00   | avec le public pendant le match
+[1445.78s - 1447.02s] | SPEAKER_00   | c'était pas facile
+[1447.02s - 1449.12s] | SPEAKER_00   | je me souviens très bien un moment
+[1449.12s - 1450.46s] | SPEAKER_00   | dans le deuxième set je le gagne
+[1450.46s - 1453.74s] | SPEAKER_00   | avec un point, un tie-break énorme
+[1453.74s - 1455.58s] | SPEAKER_00   | il servit pour le set, Rafa je pense
+[1455.58s - 1458.64s] | SPEAKER_00   | point énorme à 6-5 pour moi au tie-break
+[1458.64s - 1460.48s] | SPEAKER_00   | et je suis content
+[1460.48s - 1462.18s] | SPEAKER_00   | comme tous les joueurs sportifs
+[1462.18s - 1464.34s] | SPEAKER_00   | et je regarde, il y avait des gens qui m'ont sifflé
+[1464.34s - 1465.10s] | SPEAKER_00   | en ce moment là
+[1465.10s - 1467.02s] | SPEAKER_00   | et bon ça en tennis ça arrive rarement
+[1467.02s - 1469.56s] | SPEAKER_00   | et après le match, je sais pas
+[1469.56s - 1471.48s] | SPEAKER_00   | j'étais pas bien
+[1471.48s - 1472.66s] | SPEAKER_00   | avec moi-même
+[1472.66s - 1475.62s] | SPEAKER_00   | Et donc, ce gamin, il ne rêvait plus.
+[1476.08s - 1478.30s] | SPEAKER_11   | Qu'est-ce qui ferait de nouveau rêver ce gamin, en fait?
+[1479.12s - 1481.78s] | SPEAKER_00   | Ah, c'est quand même de gagner les grands titres.
+[1482.06s - 1484.24s] | SPEAKER_00   | C'est le plus important, mais c'est très dur.
+[1484.58s - 1485.74s] | SPEAKER_00   | Et c'est très dur.
+[1486.28s - 1488.36s] | SPEAKER_00   | Il y a tout le monde qui veut les gagner.
+[1488.98s - 1492.22s] | SPEAKER_00   | Et moi, je trouve le tennis très spécial comme sport, vraiment.
+[1492.76s - 1496.02s] | SPEAKER_00   | C'est qu'il y a deux joueurs et il n'y a pas match nul.
+[1496.28s - 1497.32s] | SPEAKER_00   | Il y a toujours un qui perd.
+[1497.98s - 1501.24s] | SPEAKER_00   | Et effectivement, quand on regarde des gens comme Nova, Krafa, Roger,
+[1501.24s - 1505.58s] | SPEAKER_00   | il perd rarement donc tu t'habitues à que ouais il rentre sur le terrain il
+[1505.58s - 1511.08s] | SPEAKER_00   | gagne eux ils sont des phénomènes ils ont gagné 63 titres de grand chelem
+[1511.08s - 1518.76s] | SPEAKER_00   | sur pour 3 pour 3 et ouais c'est très dur mais je rêve de regagner les grands
+[1518.76s - 1523.80s] | SPEAKER_00   | titres que j'ai pas réussi à faire cette année et je vais tout faire pour
+[1523.80s - 1528.32s] | SPEAKER_00   | essayer de le faire et c'est ça qui me fait rêver aussi de cette essayer de le
+[1528.32s - 1539.13s] | SPEAKER_01   | faire les confidences de dahil mededef ex numéro un mondial de tennis on se retrouve dans un instant
+[1539.13s - 1543.27s] | SPEAKER_01   | pour la deuxième partie de 64 minutes on reviendra sur les grands moments politiques de cette année
+[1543.27s - 1549.21s] | SPEAKER_01   | 2022 et sur les rendez vous à venir pour 2023 avec nos invités restez avec nous sur tv 5 monde

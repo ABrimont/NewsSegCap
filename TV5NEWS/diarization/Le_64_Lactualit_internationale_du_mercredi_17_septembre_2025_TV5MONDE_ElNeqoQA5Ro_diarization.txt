@@ -1,0 +1,289 @@
+INTERVALLE           | LOCUTEUR     | TEXTE
+----------------------------------------------------------------------------------------------------
+[004.56s - 008.94s] | SPEAKER_20   | Soyez les bienvenus dans 64 minutes. Merci d'avoir choisi TV5MONDE à la une de l'actualité.
+[009.10s - 014.24s] | SPEAKER_20   | Le tapis rouge pour Donald Trump au château de Windsor au premier jour de sa visite d'État au Royaume-Uni.
+[014.68s - 018.12s] | SPEAKER_20   | Le président américain a été reçu par le roi Charles III et la reine Camillia.
+[018.58s - 024.48s] | SPEAKER_20   | Nous verrons quels sont les enjeux de ce voyage dans un instant avec notre correspondante Marie Billon en direct de Londres.
+[025.02s - 028.54s] | SPEAKER_20   | Il avait avoué son acte à ses proches avant de se rendre à la police aux États-Unis.
+[028.94s - 030.90s] | SPEAKER_20   | Première comparution pour Tyler Robinson.
+[030.90s - 036.04s] | SPEAKER_20   | Il a été inculpé du meurtre avec préméditation de l'influenceur conservateur Charlie Kirk.
+[036.76s - 039.10s] | SPEAKER_20   | Le jeune homme âgé de 22 ans risque la peine de mort.
+[039.66s - 045.44s] | SPEAKER_20   | L'exode des Palestiniens de la bande de Gaza se poursuit au deuxième jour de l'offensive terrestre israélienne sur Gazaville.
+[045.90s - 049.40s] | SPEAKER_20   | Plus de 100 personnes ont été tuées en 48 heures selon l'agence de presse Wafa.
+[049.88s - 055.60s] | SPEAKER_20   | Le pape Léon XIV dénonce cette opération et exprime sa profonde solidarité avec les Palestiniens.
+[055.60s - 060.80s] | SPEAKER_20   | Et pour la première fois, l'Union européenne pose sur la table la question des sanctions contre Israël.
+[060.90s - 064.46s] | SPEAKER_20   | Nous serons en direct avec notre correspondant à Bruxelles, Paul Germain.
+[065.36s - 068.80s] | SPEAKER_20   | À suivre dans la deuxième partie, un fléau mondial qui inquiète les médecins.
+[068.98s - 074.02s] | SPEAKER_20   | L'obésité dépasse désormais la sous-nutrition chez les enfants et les adolescents à travers le monde.
+[074.12s - 077.14s] | SPEAKER_20   | C'est l'UNICEF qui sonne l'alerte. On en parle dans le grand angle.
+[077.74s - 081.10s] | SPEAKER_20   | Et puis c'est l'adaptation au cinéma de l'un des romans les plus célèbres d'Afrique de l'Ouest.
+[081.22s - 086.56s] | SPEAKER_20   | Une si longue lettre de la réalisatrice sénégalaise Angèle Diabang connaît un succès phénoménal.
+[086.56s - 089.84s] | SPEAKER_20   | Nous le verrons dans la page culture. C'est à Dakar que ça se passe.
+[090.44s - 095.98s] | SPEAKER_20   | On commence donc avec la visite de Donald Trump au château de Windsor,
+[096.14s - 100.44s] | SPEAKER_20   | accueil en grande pompe pour le président des Etats-Unis, accompagné de son épouse Melania.
+[100.94s - 106.08s] | SPEAKER_20   | L'hélicoptère de Donald Trump, seul président américain, a effectué une deuxième visite d'Etat au Royaume-Uni.
+[106.22s - 108.34s] | SPEAKER_20   | Il s'est posé vers midi sur la pelouse du domaine royal.
+[108.90s - 112.44s] | SPEAKER_20   | Il a ensuite eu droit à une cérémonie militaire d'une envergure sans précédent.
+[112.52s - 114.24s] | SPEAKER_20   | Marie Billon est donc en direct de Londres.
+[114.60s - 117.52s] | SPEAKER_20   | Bonsoir Marie, vous suivez pour TV5 Monde cette visite d'Etat.
+[117.52s - 120.78s] | SPEAKER_20   | D'abord, pourquoi un tel faste pour Donald Trump ?
+[124.14s - 130.74s] | SPEAKER_01   | Eh bien, c'est parce que le roi qui a invité officiellement Donald Trump à venir faire cette visite d'État,
+[130.84s - 133.50s] | SPEAKER_01   | mais c'était sur les conseils du gouvernement de Keir Starmer.
+[133.66s - 137.84s] | SPEAKER_01   | Et le gouvernement part du principe qu'il vaut mieux être un ami de Donald Trump
+[137.84s - 143.28s] | SPEAKER_01   | plutôt qu'être, pas un ennemi, mais en tout cas être peu aimé par Donald Trump.
+[143.36s - 145.40s] | SPEAKER_01   | Parce qu'on sait bien que quand Donald Trump n'aime pas un pays,
+[145.82s - 148.20s] | SPEAKER_01   | il peut potentiellement augmenter les droits de douane.
+[148.28s - 150.88s] | SPEAKER_01   | Et c'est ce que veut absolument éviter le Royaume-Uni.
+[150.88s - 155.92s] | SPEAKER_01   | Keir Starmer a une bonne relation de travail et personnel avec Donald Trump.
+[156.00s - 159.80s] | SPEAKER_01   | Il sait que Donald Trump aime les dorures et le fast et aime qu'on le mette à l'honneur.
+[160.20s - 166.40s] | SPEAKER_01   | Et il a donc proposé au roi Charles III de lui faire un signe d'honneur unique, de faire cette seconde visite d'État.
+[166.74s - 175.32s] | SPEAKER_01   | Le but donc c'est d'avoir de bonnes relations diplomatiques avec Donald Trump qui créent des bonnes relations économiques.
+[175.32s - 179.54s] | SPEAKER_01   | Et d'ailleurs Donald Trump est venu ici au Royaume-Uni avec plusieurs chefs d'entreprise.
+[179.54s - 187.02s] | SPEAKER_01   | et il y a confirmation d'investissement américain dans les domaines de l'intelligence artificielle et du nucléaire
+[187.02s - 190.06s] | SPEAKER_01   | justement avec les chiffres d'entreprise qui viennent avec Donald Trump aujourd'hui.
+[190.48s - 194.72s] | SPEAKER_20   | Alors Marie, autant pour moi, vous êtes évidemment, nous l'avons remarqué à Windsor et non pas à Londres
+[194.72s - 197.80s] | SPEAKER_20   | et pour cause vous suivez cette réception spectaculaire.
+[197.96s - 203.86s] | SPEAKER_20   | Alors des images impressionnantes qui contrastent Marie avec les manifestations à Londres contre la venue de Donald Trump.
+[207.85s - 212.25s] | SPEAKER_01   | Oui absolument, alors il y avait quelques manifestants effectivement devant le château de Windsor
+[212.25s - 216.77s] | SPEAKER_01   | mais le grand rassemblement se situe aujourd'hui dans le centre de Londres.
+[217.07s - 221.03s] | SPEAKER_01   | Beaucoup de Britanniques ne sont pas contents qu'on déroule littéralement le tapis rouge
+[221.03s - 224.51s] | SPEAKER_01   | pour un politique et un chef d'État aussi controversé que Donald Trump.
+[224.59s - 229.55s] | SPEAKER_01   | Pas content non plus que le roi soit obligé de faire des sourires à un homme
+[229.55s - 234.11s] | SPEAKER_01   | avec lequel on sait qu'il a des valeurs qui ne sont pas spécialement les mêmes.
+[234.49s - 239.69s] | SPEAKER_01   | Et puis surtout, c'est l'argent du contribuable qui est utilisé pour payer la sécurité,
+[239.69s - 243.75s] | SPEAKER_01   | notamment qui est nécessaire pour cette visite d'Etat.
+[244.07s - 248.43s] | SPEAKER_01   | Plus de 1600 policiers sont mis en alerte à Windsor et à Londres.
+[248.75s - 251.67s] | SPEAKER_01   | Cela coûte cher au gouvernement et aux contribuables.
+[252.29s - 257.23s] | SPEAKER_01   | Et ils ne comprennent pas pour certains, ceux qui manifestent en tout cas contre Donald Trump aujourd'hui,
+[257.57s - 263.51s] | SPEAKER_01   | que Keir Starmer ne soit pas plus bruyant dans ses critiques du président américain,
+[263.81s - 267.87s] | SPEAKER_01   | notamment pour sa position qui juge timorée sur Gaza et sur l'Ukraine.
+[268.27s - 270.95s] | SPEAKER_20   | Marie Billon, en direct de Windsor, en Grande-Bretagne.
+[271.01s - 273.23s] | SPEAKER_20   | Merci beaucoup, Marie, pour toutes ces précisions.
+[273.97s - 277.83s] | SPEAKER_20   | Aux États-Unis, maintenant, Tyler Robinson a été inculpé officiellement du meurtre
+[277.83s - 282.07s] | SPEAKER_20   | avec préméditation de l'influenceur conservateur Charlie Kirk, âgé de 31 ans.
+[282.53s - 285.85s] | SPEAKER_20   | Le procureur du comté de l'Utah a annoncé requérir la peine de mort.
+[286.31s - 290.05s] | SPEAKER_20   | Elle accusait qui, à 22 ans, avait avoué son acte à ses proches avant de se rendre.
+[290.65s - 292.85s] | SPEAKER_20   | Retour sur cette audience avec Sophie Goldstein.
+[294.62s - 296.72s] | SPEAKER_04   | Pouvez-vous décliner votre identité ?
+[296.72s - 304.68s] | SPEAKER_09   | Les Américains, suspendus à leurs écrans pour la première comparution de Tyler Robinson, 22 ans,
+[305.24s - 309.78s] | SPEAKER_09   | inculpé du meurtre de l'influenceur ultraconservateur Charlie Kirk, 31.
+[310.32s - 315.76s] | SPEAKER_09   | Il apparaît en visioconférence depuis sa prison, vêtu d'une combinaison anti-suicide.
+[316.24s - 320.30s] | SPEAKER_04   | Merci d'être présent, monsieur Robinson. Je suis le juge Graff.
+[320.30s - 328.60s] | SPEAKER_09   | Un avocat commis d'office provisoirement poursuit le juge au regard de la situation financière du suspect décrit comme indigent.
+[329.28s - 332.48s] | SPEAKER_09   | Il énonce ensuite les charges retenues. Elles sont accablantes.
+[333.02s - 336.72s] | SPEAKER_09   | Assassinat avec circonstances aggravantes et préméditation.
+[337.78s - 347.34s] | SPEAKER_04   | Tyler James Robinson a délibérément choisi Charlie Kirk en raison de sa croyance ou de sa perception de l'expression politique de Charlie Kirk.
+[347.34s - 355.38s] | SPEAKER_09   | « Peine capitale requise, annonce le procureur de l'état du Utah, qui entend faire valoir le droit.
+[355.56s - 363.72s] | SPEAKER_09   | Rien que le droit, l'épreuve, les circonstances et la nature du crime seuls pris en compte, dit-il, ce n'est pas un tribunal populaire. »
+[363.72s - 368.78s] | SPEAKER_09   | L'entrave à la justice et la subornation de témoins sont également retenus contre Tyler Robinson.
+[369.32s - 377.51s] | SPEAKER_09   | Il a interagi avec sa famille, qui a reconnu le fusil du crime sur les images de vidéosurveillance et qui lui a conseillé de se rendre.
+[377.69s - 389.05s] | SPEAKER_09   | Il a également échangé par écrit, avant de tirer la balle fatale et après, avec son colocataire et compagnon, un homme biologique en cours de transition, précise l'acte d'accusation.
+[391.09s - 400.59s] | SPEAKER_17   | Colocataire, pourquoi ? Robinson, pourquoi l'ai-je fait ? Colocataire, oui. Robinson, j'en avais assez de sa haine. On ne peut pas faire de compromis avec certaines haines.
+[401.11s - 405.29s] | SPEAKER_17   | Si je parviens à saisir mon fusil sans être vu, je ne laisserai aucune preuve.
+[405.29s - 414.36s] | SPEAKER_17   | « Après avoir lu le mot, le colocataire a répondu « Quoi ? Tu plaisantes, j'espère ? » »
+[414.36s - 416.38s] | SPEAKER_09   | Prochaine audience le 29 septembre.
+[416.90s - 424.82s] | SPEAKER_09   | Sans attendre que justice soit rendue, Donald Trump et son vice-président ont réclamé la peine capitale dans cet état de Utah,
+[425.04s - 430.60s] | SPEAKER_09   | qui a repris l'an dernier les exécutions par injection des condamnés à mort après 15 ans de pause.
+[431.60s - 438.54s] | SPEAKER_20   | Le pape Léon XIV dénonce le déplacement forcé des Palestiniens de Gaza au deuxième jour de l'offensive terrestre israélienne.
+[438.96s - 441.66s] | SPEAKER_20   | Les civils continuent de fuir vers le sud de l'enclave.
+[441.82s - 445.42s] | SPEAKER_20   | Le récit de Grégory Fontana, attention, certaines images peuvent choquer.
+[447.23s - 454.49s] | SPEAKER_15   | L'unique option pour ceux qui le peuvent encore, fuir la ville de Gaza de jour comme de nuit, en voiture ou bien à pied.
+[454.71s - 457.31s] | SPEAKER_15   | La route qui mène vers le sud est totalement saturée.
+[457.31s - 468.09s] | SPEAKER_10   | « Nous sommes assis dans le froid et nous n'avons ni couverture, ni matelas, ni essence. Nous n'avons rien. »
+[468.09s - 475.11s] | SPEAKER_15   | Et Israël a ouvert ce matin une deuxième route en direction du sud vers une zone dite humanitaire où les déplacés sont censés se réfugier.
+[475.75s - 478.31s] | SPEAKER_15   | Une ouverture temporaire pour seulement 48.
+[478.31s - 482.89s] | SPEAKER_15   | 350 000 palestiniens auraient quitté la ville de Gaza ces derniers jours
+[482.89s - 485.99s] | SPEAKER_15   | sur le million de personnes estimées qui y vivraient encore
+[485.99s - 489.17s] | SPEAKER_15   | sous les bombardements intenses de l'armée israélienne.
+[490.02s - 492.72s] | SPEAKER_15   | Plus de 150 frappes aériennes en moins de 24 heures
+[492.72s - 496.32s] | SPEAKER_15   | et la destruction méthodique de toutes les infrastructures
+[496.32s - 498.48s] | SPEAKER_15   | a commencé par les tours d'habitation.
+[499.14s - 503.44s] | SPEAKER_15   | Hier, c'est un hôpital qui a été bombardé à plusieurs reprises en quelques minutes.
+[505.87s - 509.51s] | SPEAKER_11   | Je me suis réveillée en train de lutter pour ma vie sous les décombres.
+[510.07s - 529.22s] | SPEAKER_11   | « La terre entrait dans ma bouche lorsque je parlais. J'entendais ma fille, mon mari et mon fils gémir. Je n'ai pu sauver aucun d'entre eux. Je luttais pour ma vie. Deux heures plus tard, ils nous ont sortis de là. Ma fille était partie. »
+[529.22s - 533.56s] | SPEAKER_15   | Des morts par dizaines au quotidien, plus d'une centaine pour la seule journée d'hier,
+[534.02s - 537.14s] | SPEAKER_15   | au premier jour de l'opération terrestre israélienne,
+[537.60s - 540.08s] | SPEAKER_15   | une opération qui prendra le temps qu'il faut.
+[542.30s - 544.22s] | SPEAKER_05   | Nous ne sommes pas limités par le temps.
+[544.70s - 547.98s] | SPEAKER_05   | Nous estimons qu'il faudra plusieurs mois pour prendre le contrôle de la ville
+[547.98s - 549.60s] | SPEAKER_05   | et de ses points névralgiques.
+[550.86s - 553.26s] | SPEAKER_05   | Et plusieurs mois supplémentaires, voire davantage,
+[553.26s - 557.82s] | SPEAKER_05   | pour nettoyer la ville dont les infrastructures sont solides et bien établies.
+[559.22s - 564.02s] | SPEAKER_15   | Prendre le contrôle de la ville dans un premier temps, puis de la totalité de la bande de gaz.
+[566.02s - 571.14s] | SPEAKER_20   | Une offensive terrestre israélienne qui angoisse encore un peu plus la famille des otages israéliens,
+[571.24s - 575.52s] | SPEAKER_20   | toujours captifs du Hamas depuis le 7 octobre 2023, depuis près de deux ans maintenant.
+[575.64s - 579.74s] | SPEAKER_20   | L'angoisse, mais aussi, vous allez le voir, la colère qui monte contre Benyamin Netanyahou.
+[580.12s - 581.52s] | SPEAKER_20   | Image commentée par Mevalo.
+[585.72s - 589.30s] | SPEAKER_07   | Espérant cette fois être entendue, les familles d'otages crient leur colère
+[589.30s - 591.92s] | SPEAKER_07   | devant la résidence officielle de Benyamin Netanyahou.
+[591.92s - 598.02s] | SPEAKER_07   | Rassemblés mardi, l'annonce du début de l'offensive terrestre sur la ville de Gaza les plonge dans le désespoir.
+[600.88s - 606.40s] | SPEAKER_14   | Alors que nous étions chez nous, nous avons appris les bombardements de Netanyahou contre nos enfants à Gaza.
+[607.12s - 612.90s] | SPEAKER_14   | Ce soir, Netanyahou a envoyé les chariots de la mort pour emporter nos enfants dans une tempête vers le ciel.
+[614.31s - 621.11s] | SPEAKER_07   | Pour le gouvernement israélien, la seconde phase de l'opération baptisée « Chars de Gédéon » doit aussi permettre de résoudre la question des otages.
+[621.11s - 623.01s] | SPEAKER_07   | Mais ici, personne n'y croit.
+[623.33s - 627.83s] | SPEAKER_13   | Ces otages sont en grand danger.
+[628.61s - 631.77s] | SPEAKER_13   | Ils sont utilisés comme des boucliers humains dans la ville de Gaza.
+[632.35s - 635.11s] | SPEAKER_13   | Notre pression militaire met également leur vie en danger.
+[635.51s - 639.75s] | SPEAKER_13   | Les otages vivants risquent d'être tués et les morts de disparaître à jamais.
+[640.41s - 641.47s] | SPEAKER_13   | Cela fait deux ans.
+[642.17s - 644.49s] | SPEAKER_13   | La pression militaire n'a pas sauvé mon frère.
+[646.25s - 650.05s] | SPEAKER_07   | Les familles des otages voient dans cette nouvelle offensive d'autres motivations.
+[650.05s - 659.62s] | SPEAKER_01   | « Ni Netanyahou, ni aucun membre du gouvernement n'a d'enfants à Gaza. Ils bombardent nos enfants pour leur survie politique. »
+[659.62s - 668.72s] | SPEAKER_07   | Le Forum des familles des otages est disparu, qui représente la majorité des proches des otages, a déclaré mardi l'état d'urgence. Un campement a été installé sur place.
+[668.72s - 688.94s] | SPEAKER_05   | « Nous ne quitterons pas cet endroit tant que vous ne nous aurez pas rendu tous nos proches. Cela fait bien trop longtemps et vous ne pouvez plus tergiverser. Si vous n'arrêtez pas la guerre maintenant et ne ramenez pas tous les otages, vous serez responsables de la mort et de la disparition de tous les otages restants, morts et vivants. »
+[688.94s - 695.96s] | SPEAKER_07   | Les proches des otages appellent à manifester ici chaque soir devant la résidence du Premier ministre israélien, qui reste sourd à leur appel.
+[696.48s - 700.78s] | SPEAKER_07   | 48 otages sont encore détenus à Gaza, une vingtaine seraient toujours en vie.
+[702.79s - 709.31s] | SPEAKER_20   | La Commission européenne se penche pour la première fois sur le dossier des sanctions contre Israël, un dossier sensible au sein des 27.
+[709.73s - 714.59s] | SPEAKER_20   | Kaya Kalas, la chef de la diplomatie, a présenté aujourd'hui un train de mesures contre Tel Aviv.
+[714.69s - 717.07s] | SPEAKER_20   | On retrouve à Bruxelles notre correspondant Paul Germain.
+[717.07s - 724.09s] | SPEAKER_20   | Bonsoir Paul. Quelles sont au juste ces mesures et est-ce qu'elles pourraient aboutir ?
+[724.09s - 727.97s] | SPEAKER_21   | Eh bien vous avez raison de poser la question ainsi Mohamed parce que rien n'est fait.
+[728.33s - 733.17s] | SPEAKER_21   | Mais la Commission européenne ne pouvait plus attendre pour annoncer un train de sanctions.
+[733.37s - 740.05s] | SPEAKER_21   | La pression est trop forte. Il y a ce rapport de la Commission d'enquête de l'ONU qui a conclu un génocide en cours à Gaza.
+[740.43s - 745.27s] | SPEAKER_21   | Et la pression vient aussi de pays comme l'Espagne, l'Irlande ou encore la Belgique et la France.
+[745.27s - 756.91s] | SPEAKER_21   | Alors, quelles sanctions ? Il y a une semaine, Ursula von der Leyen avait déjà annoncé devant le Parlement européen des mesures contre des ministres israéliens extrémistes et contre les colons violents.
+[757.05s - 766.49s] | SPEAKER_21   | Mais pour le dire simplement, le Parlement avait estimé que c'était un peu léger. Et le Parlement européen avait d'ailleurs voté une résolution pour réclamer des mesures plus fortes.
+[766.49s - 774.05s] | SPEAKER_21   | Et aujourd'hui donc, la Commission européenne a proposé la suspension d'une partie de l'accord d'association avec Israël,
+[774.11s - 778.41s] | SPEAKER_21   | un accord qui profite beaucoup à Israël sur un plan commercial.
+[778.91s - 783.49s] | SPEAKER_21   | Israël exporte un tiers de ses marchandises vers l'Union européenne.
+[784.17s - 790.09s] | SPEAKER_21   | Maintenant, ces sanctions doivent encore être acceptées par les 27 chefs d'État.
+[790.09s - 797.01s] | SPEAKER_21   | Il faut une majorité qualifiée. Et on sait qu'un pays comme l'Allemagne a toujours freiné des quatre fers.
+[797.13s - 808.59s] | SPEAKER_21   | Mais les choses sont un petit peu en train de bouger. Le chancelier allemand sait d'ailleurs que près de 70% des électeurs de son parti, la CDU, sont favorables à des sanctions.
+[808.77s - 817.03s] | SPEAKER_21   | En tout cas, beaucoup dépendra de la position de l'Allemagne qui pourra entraîner d'autres pays hésitants comme l'Italie.
+[817.03s - 821.67s] | SPEAKER_21   | Bref, la décision finale risque d'être prise sur le fil.
+[822.13s - 825.69s] | SPEAKER_20   | Paul Germain, en direct de Bruxelles. Merci beaucoup, Paul, pour toutes ces précisions.
+[826.39s - 829.19s] | SPEAKER_20   | Elles étaient déjà très vulnérables au Zimbabwe.
+[829.29s - 833.71s] | SPEAKER_20   | Les prostituées le sont désormais encore plus depuis que les États-Unis ont coupé leur aide.
+[834.27s - 836.81s] | SPEAKER_20   | Les préservatifs sont parfois introuvables dans le pays.
+[837.31s - 841.61s] | SPEAKER_20   | Et les traitements contre le sida diminuent dangereusement, comme nous le précise Simon Rodier.
+[843.02s - 846.73s] | SPEAKER_06   | Dans les faubourgs d'Araré, Cécilia a donné rendez-vous à ses amis.
+[846.73s - 850.55s] | SPEAKER_06   | pour une distribution de préservatifs, presque sous le manteau.
+[850.69s - 855.49s] | SPEAKER_06   | Car ces produits sont devenus rares ici depuis que les aides financières américaines ont été coupées.
+[856.23s - 858.99s] | SPEAKER_06   | Ces travailleuses du sexe en ont pourtant cruellement besoin.
+[862.49s - 865.99s] | SPEAKER_12   | Je ne pouvais plus me procurer de préservatifs, mais ils sont importants,
+[866.03s - 868.67s] | SPEAKER_12   | car sans eux, je ne peux pas travailler et nourrir mes enfants.
+[869.47s - 871.61s] | SPEAKER_12   | Même les antirétroviraux n'étaient pas disponibles.
+[871.61s - 876.61s] | SPEAKER_12   | Et lorsque je me suis rendue à la clinique, les infirmières qui travaillaient pour du Seyd avaient été licenciées.
+[877.43s - 880.25s] | SPEAKER_06   | Cela fait 20 ans que Cecilia est travailleuse du sexe.
+[880.41s - 884.55s] | SPEAKER_06   | Elle est séropositive et aujourd'hui l'absence de préservatifs la rend extrêmement vulnérable.
+[885.49s - 888.61s] | SPEAKER_06   | Les solutions qu'elle et ses amis ont trouvées un temps font froid dans le dos.
+[892.15s - 896.81s] | SPEAKER_12   | Avec mes amis, on a eu l'idée d'utiliser ces petites chaussettes pour bébés à la place des préservatifs
+[896.81s - 899.67s] | SPEAKER_12   | afin de pouvoir faire notre travail et gagner de l'argent.
+[900.21s - 904.47s] | SPEAKER_12   | On pensait que l'utilisation des chaussettes était un moyen de prévenir la transmission des IST.
+[904.95s - 905.77s] | SPEAKER_12   | Mais ce n'était pas le cas.
+[906.99s - 909.93s] | SPEAKER_06   | Des dispensaires existent toujours à Harare et sa périphérie.
+[910.19s - 913.23s] | SPEAKER_06   | Certains, comme ceux de MSF, ne dépendent pas des aides américaines.
+[913.63s - 918.07s] | SPEAKER_06   | Les formations et l'éducation se poursuivent, quelques médicaments antirétroviraux sont fournis.
+[918.71s - 921.27s] | SPEAKER_06   | Mais c'est tout un système qui est totalement désorganisé.
+[921.67s - 928.53s] | SPEAKER_07   | Avant que les Etats-Unis ne réduisent leur aide, le système était bien établi et bien connu des patients eux-mêmes
+[928.53s - 930.61s] | SPEAKER_07   | et des personnes qui recherchaient des services d'aide.
+[931.25s - 936.11s] | SPEAKER_07   | Ils savaient où aller en fonction de leur tranche d'âge, de leurs caractéristiques ou des services dont ils avaient besoin.
+[936.51s - 940.33s] | SPEAKER_07   | Depuis la perturbation de l'aide américaine, c'est ça qui est le plus touché.
+[940.71s - 943.21s] | SPEAKER_07   | Ils ne savent pas où aller, ils ne savent pas où trouver des services.
+[945.65s - 949.67s] | SPEAKER_06   | La lutte contre le VIH devient impossible et les premiers chiffres officiels sont tombés.
+[950.17s - 954.69s] | SPEAKER_06   | Les décès liés au sida ont augmenté sur les six premiers mois de 2025 par rapport à 2024,
+[955.45s - 956.97s] | SPEAKER_06   | avec près de 6000 morts dans le pays.
+[957.66s - 960.80s] | SPEAKER_06   | Mais l'ampleur de l'arrêt des aides reste encore à évaluer.
+[961.02s - 968.70s] | SPEAKER_04   | Environ 90 millions de dollars américains étaient consacrés au programme de lutte contre le VIH-SIDA.
+[969.40s - 975.86s] | SPEAKER_04   | Il s'agissait évidemment de fournitures d'anti-rétroviraux, mais aussi du personnel travaillant dans les cliniques,
+[975.86s - 981.62s] | SPEAKER_04   | des processus de dépistage et de tous les autres médicaments utilisés, y compris les préservatifs.
+[983.72s - 985.10s] | SPEAKER_06   | Un coup dur, ajoute-t-il.
+[985.58s - 990.72s] | SPEAKER_06   | Au Zimbabwe, plus de 40 000 femmes exercent l'activité de travailleuses du sexe et elles entrent en concurrence.
+[991.02s - 994.12s] | SPEAKER_06   | Elles sont de plus en plus nombreuses à cause de la crise économique qui s'amplifie.
+[994.88s - 997.88s] | SPEAKER_06   | Sans préservatifs, les rapports non protégés sont de plus en plus fréquents
+[997.88s - 1001.32s] | SPEAKER_06   | et font craindre l'expansion incontrôlée du VIH.
+[1002.53s - 1005.05s] | SPEAKER_20   | Vous regardez 64 minutes, place à la Une francophone.
+[1010.23s - 1014.01s] | SPEAKER_20   | 600 000 euros, c'est le montant des pépites d'or qui ont été dérobés la nuit dernière
+[1014.01s - 1015.79s] | SPEAKER_20   | au muséum d'histoire naturelle à Paris.
+[1016.23s - 1019.77s] | SPEAKER_20   | Les cambrioleurs auraient utilisé un chalumeau pour briser la vitre blindée.
+[1020.35s - 1023.09s] | SPEAKER_20   | C'est une perte inestimable, déplore le musée.
+[1023.09s - 1026.11s] | SPEAKER_20   | Les reportages de notre partenaire France 2, il est signé Nathalie Pérez.
+[1026.61s - 1035.84s] | SPEAKER_03   | Ce sont cinq grosses pépites d'or comme celle-ci, en tout plus de 6 kilos d'or qui ont été dérobés au muséum d'histoire naturelle.
+[1036.50s - 1046.32s] | SPEAKER_03   | Dans la nuit de lundi à mardi, des cambrioleurs ont franchi la grille du jardin des plantes pour ensuite s'introduire dans le musée par cette petite porte et rejoindre la galerie des minéraux.
+[1046.98s - 1053.98s] | SPEAKER_03   | Ici, toutes les vitrines sont protégées par un blindage. Elles abritaient les fameuses pépites d'or exposées en permanence au public.
+[1054.90s - 1060.22s] | SPEAKER_03   | Les cambrioleurs les ont emportés en laissant sur place leur matériel utilisé pour le casse.
+[1061.68s - 1066.92s] | SPEAKER_19   | Ils sont rentrés par une porte de secours qu'ils ont découpée et ont ensuite atteint la salle où se trouvaient les pépites.
+[1067.58s - 1073.10s] | SPEAKER_19   | Grâce à un matériel qu'ils avaient, un matériel de bricolage commun qu'on peut trouver dans tous les magasins de bricolage,
+[1073.56s - 1079.44s] | SPEAKER_19   | ils ont découpé au chalumeau la vitrine blindée et une disqueuse pour découper et atteindre les pépites.
+[1080.42s - 1084.92s] | SPEAKER_03   | Selon la direction du muséum, le système de sécurité aurait bien fonctionné.
+[1085.34s - 1088.02s] | SPEAKER_03   | Les cambrioleurs l'auraient rapidement neutralisé.
+[1089.14s - 1094.46s] | SPEAKER_03   | Ces cinq pépites d'or volées représentent une valeur de 600 000 euros au simple poids de l'or.
+[1094.92s - 1098.16s] | SPEAKER_03   | Mais une perte scientifique et historique inestimable.
+[1099.74s - 1103.04s] | SPEAKER_16   | L'idée que ce soit juste fondu pour faire des lingots, ça nous désespère.
+[1103.04s - 1107.68s] | SPEAKER_16   | Par exemple, une de ces pépites était un don du tsar Nicolas Ier.
+[1107.68s - 1113.40s] | SPEAKER_16   | On a aussi une masse exceptionnelle qui a été trouvée, une des premières à avoir été trouvée en Guyane française.
+[1114.28s - 1119.42s] | SPEAKER_16   | Et puis celle de 5 kilos qui a plus d'un milliard d'années et qui vient d'Australie.
+[1120.44s - 1125.66s] | SPEAKER_03   | Selon les services de police, les musées sont devenus des cibles privilégiées pour les malfaiteurs.
+[1126.08s - 1131.32s] | SPEAKER_03   | Il y a quelques jours encore, des cambrioleurs ont réussi à s'introduire dans le musée de la porcelaine à Limoges
+[1131.32s - 1135.52s] | SPEAKER_03   | et à emporter un butin d'une valeur de 6,5 millions d'euros.
+[1136.96s - 1138.32s] | SPEAKER_20   | Un mot de justice en France.
+[1138.50s - 1141.68s] | SPEAKER_20   | 10 militants identitaires condamnés à des amendes allant jusqu'à 3000 euros.
+[1142.18s - 1152.90s] | SPEAKER_20   | Ces membres du groupe uscule baptisé Les Natifs étaient poursuivis pour avoir posté une banderole hostile à la participation de la chanteuse Ayana Kamoura à la cérémonie d'ouverture des Jeux Olympiques de Paris.
+[1153.40s - 1159.84s] | SPEAKER_20   | Le tribunal a estimé qu'il ne s'agissait pas d'une provocation à l'aînée en raison de l'origine, mais d'une injure publique aggravée.
+[1159.84s - 1162.20s] | SPEAKER_20   | Trois personnes ont été relaxées.
+[1163.04s - 1169.90s] | SPEAKER_20   | Direction l'Afghanistan, un pays où les femmes et les jeunes filles sont exclues des écoles, universités, salles de sport et salons beauté.
+[1170.34s - 1173.96s] | SPEAKER_20   | Mais paradoxalement, les cliniques de chirurgie esthétique leur sont ouvertes.
+[1174.08s - 1178.48s] | SPEAKER_20   | Des établissements qui se développent à Kaboul depuis le retour au pouvoir des talibans il y a 4 ans.
+[1178.88s - 1180.52s] | SPEAKER_20   | La suite nous est racontée par Pascal Achar.
+[1180.84s - 1189.36s] | SPEAKER_08   | Dans la salle d'attente de cette clinique de Kaboul, les prospectus promettent peau lisse et lèvres pulpeuses.
+[1189.98s - 1193.88s] | SPEAKER_08   | Silsila a quant à elle rendez-vous pour son second lifting.
+[1194.86s - 1198.52s] | SPEAKER_07   | Si les salons de beauté étaient ouverts, si nous pouvions prendre soin de nous-mêmes
+[1198.52s - 1203.00s] | SPEAKER_07   | et si la société ne nous mettait pas autant de pression, notre peau ne serait pas dans cet état.
+[1203.10s - 1204.62s] | SPEAKER_07   | Nous n'aurions pas besoin de chirurgie.
+[1205.20s - 1209.30s] | SPEAKER_08   | Salon de beauté et de coiffure fermés, stricte obligation de se couvrir entièrement,
+[1209.52s - 1211.68s] | SPEAKER_08   | mais chirurgie esthétique tolérée.
+[1212.18s - 1214.64s] | SPEAKER_08   | Depuis le retour au pouvoir des talibans en 2021,
+[1214.98s - 1218.94s] | SPEAKER_08   | une vingtaine de cliniques esthétiques ont fleuri dans la capitale afghane.
+[1219.36s - 1226.84s] | SPEAKER_02   | Le ministère pour la promotion de la vertu et de la prévention du vice nous a clairement et directement indiqué
+[1226.84s - 1234.14s] | SPEAKER_02   | que si une femme souhaite bénéficier d'un traitement de comblement, de botox ou de tout autre traitement, nous pouvons le lui fournir.
+[1234.14s - 1239.82s] | SPEAKER_02   | La seule condition imposée est que cela n'aille pas à l'encontre de nos valeurs culturelles et religieuses
+[1239.82s - 1244.14s] | SPEAKER_02   | et que les hommes et les femmes soient traités dans des espaces séparés.
+[1244.14s - 1255.52s] | SPEAKER_08   | Des établissements à la décoration chic et aux équipements dernier cri qui drainent une clientèle évidemment aisée, lui offrant dans ce pays délabré la promesse d'un changement.
+[1256.36s - 1267.52s] | SPEAKER_14   | De nombreux patients viennent sans véritable problème mais souhaitent subir une intervention chirurgicale comme une rhinoplastie ou une autre chirurgie faciale parce qu'ils ont vu des tendances sur Instagram.
+[1267.52s - 1280.19s] | SPEAKER_08   | La clientèle masculine n'est pas en reste pour des greffes devenues nécessaires depuis que les talibans ont ordonné aux hommes de porter une barbe équivalente au minimum à la longueur d'un poème.
+[1281.45s - 1284.77s] | SPEAKER_02   | Ici, ne pas avoir de cheveux ni de barbe est considéré comme un signe de faiblesse.
+[1286.19s - 1294.53s] | SPEAKER_08   | De 225 à 437 euros pour les implants capillaires, une fortune dans un pays où l'écrasante majorité vit sous le seuil de pauvreté.
+[1295.17s - 1299.17s] | SPEAKER_08   | En Afghanistan, où un tiers de la population n'a pas accès aux soins médicaux de base,
+[1299.39s - 1303.73s] | SPEAKER_08   | certains n'hésitent pas à s'endetter pour répondre aux dictates des talibans.
+[1305.50s - 1307.70s] | SPEAKER_20   | Et place à l'actualité économique avec Demet Korkmaz.
+[1307.70s - 1310.86s] | SPEAKER_20   | On se retrouve juste après pour la deuxième partie de 64 minutes.
+[1311.02s - 1312.56s] | SPEAKER_20   | Restez avec nous sur TV5MONDE.
+[1312.96s - 1328.77s] | SPEAKER_00   | On commence ce journal par un visage, celui de Stéphane Miran.
+[1328.99s - 1333.97s] | SPEAKER_00   | Donald Trump a réussi à placer son conseiller au sein du Conseil des gouverneurs de la Fed.
+[1333.97s - 1338.65s] | SPEAKER_00   | une nomination juste à temps pour participer à une réunion clé sur les taux d'intérêt la maison
+[1338.65s - 1343.69s] | SPEAKER_00   | blanche en faveur d'une baisse rapide accentue ainsi sa pression sur cette institution et plus
+[1343.69s - 1348.89s] | SPEAKER_00   | particulièrement sur son chef jérôme powell qui défend bec et ong son indépendance vis-à-vis de
+[1348.89s - 1354.25s] | SPEAKER_00   | l'exécutif américain ce mercredi la fête devra donc décidé de l'évolution des taux d'intérêt
+[1354.25s - 1358.59s] | SPEAKER_00   | mais alors qui décide au total 12 personnes siègent lors de ces réunions qui se tiennent
+[1358.59s - 1363.13s] | SPEAKER_00   | tous les six mois autour de la table les six membres du conseil des gouverneurs dont stephen
+[1363.13s - 1368.67s] | SPEAKER_00   | miran le président de la fed jérôme powell ainsi que le président de la fed de new york et les
+[1368.67s - 1373.53s] | SPEAKER_00   | quatre présidents des feds régionales qui change d'une année à l'autre pour cette session les
+[1373.53s - 1379.32s] | SPEAKER_00   | investisseurs s'attendent à une baisse d'un quart de point torrent calèche et garde d'honneur pendant
+[1379.32s - 1384.44s] | SPEAKER_00   | que donald trump parade en grande bretagne le mercosur et la ee et le qui n'est autre que
+[1384.44s - 1389.52s] | SPEAKER_00   | l'association européenne de libre-échange signe un accord ces deux espaces ont décidé de supprimer ou
+[1389.52s - 1392.30s] | SPEAKER_00   | ou de réduire grandement les droits de douane dans leurs échanges
+[1392.30s - 1395.08s] | SPEAKER_00   | qui vont des biens manufacturés aux services numériques
+[1395.08s - 1397.48s] | SPEAKER_00   | en passant par la propriété intellectuelle.
+[1398.14s - 1402.50s] | SPEAKER_00   | L'AELE comprend la Suisse, la Norvège, l'Islande et le Liechtenstein,
+[1403.02s - 1407.40s] | SPEAKER_00   | alors que le Mercosur réunit l'Argentine, le Brésil, l'Uruguay et la Bolivie.
+[1407.72s - 1409.78s] | SPEAKER_00   | Même si les négociations ont débuté en 2017,
+[1409.92s - 1412.30s] | SPEAKER_00   | cet accord est volontiers présenté comme une alternative
+[1412.30s - 1414.76s] | SPEAKER_00   | à l'America First de Donald Trump.
+[1415.12s - 1417.66s] | SPEAKER_00   | Désormais, la volaille brésilienne s'échangera librement
+[1417.66s - 1420.78s] | SPEAKER_00   | contre du bœuf argentin ou du saumon norvégien.
+[1421.89s - 1424.57s] | SPEAKER_00   | Le canal de Panama envisage la construction d'un gazoduc.
+[1424.83s - 1430.23s] | SPEAKER_00   | Ce projet énorme prévu pour 2027 est destiné à créer un nouveau corridor énergétique.
+[1430.67s - 1436.69s] | SPEAKER_00   | L'installation de 77 km devrait permettre d'acheminer du propane, du butane et de l'éthane
+[1436.69s - 1440.93s] | SPEAKER_00   | depuis la côte est des États-Unis vers la Chine, le Japon et la Corée du Sud.
+[1440.93s - 1446.41s] | SPEAKER_00   | L'autorité du canal estime que ce trafic devrait doubler au cours de la prochaine décennie.
+[1446.41s - 1452.59s] | SPEAKER_00   | on termine sur une nouvelle technologie des chercheurs de l'université de munich test pour
+[1452.59s - 1459.61s] | SPEAKER_00   | la première fois à marseille un robot de plongée destiné à nettoyer les mers et les océans doté
+[1459.61s - 1465.01s] | SPEAKER_00   | d'intelligence artificielle l'engin analyse les objets à l'aide d'ultrasons et de caméras avant
+[1465.01s - 1470.32s] | SPEAKER_18   | de les ramener à la surface on voit pas forcément les indicateurs mais je pense qu'il y avait s'il
+[1470.32s - 1474.92s] | SPEAKER_18   | ya des métaux lourds dans l'eau ou d'autres sans face à une situation qui est assez dangereuse
+[1474.92s - 1479.12s] | SPEAKER_18   | pour les plongeurs deuxièmement par exemple si on regarde les objets qui ont été pris actuellement
+[1479.12s - 1483.66s] | SPEAKER_18   | on a quand même une roue donc une roue ça peut être une route camion une voiture c'est quand
+[1483.66s - 1487.74s] | SPEAKER_18   | même très lourd sachant que vous êtes dans l'eau donc c'est très lourd à porter et à relever pour
+[1487.74s - 1492.69s] | SPEAKER_00   | des plongeurs et puis cette solution entièrement automatisé est capable de descendre très en
+[1492.69s - 1496.73s] | SPEAKER_00   | profondeur là où les plongeurs ne sont pas capables d'aller voilà c'est la fin de ce
+[1496.73s - 1499.07s] | SPEAKER_00   | journal de l'écho très bonne suite de programmes à vous tous

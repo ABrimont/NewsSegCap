@@ -1,0 +1,306 @@
+INTERVALLE           | LOCUTEUR     | TEXTE
+----------------------------------------------------------------------------------------------------
+[000.00s - 005.54s] | SPEAKER_00   | Soyez les bienvenus dans 64, je suis ravie de partager avec vous cette heure d'information.
+[006.50s - 009.84s] | SPEAKER_00   | Existe-t-il d'autres formes d'intelligence non humaine ?
+[009.84s - 013.08s] | SPEAKER_00   | La chasse aux extraterrestres est une quête insatiable.
+[013.62s - 018.54s] | SPEAKER_00   | Et même si on parle désormais de phénomènes aériens non identifiés, le mystère demeure.
+[019.10s - 021.08s] | SPEAKER_00   | Alors sommes-nous une exception dans l'univers ?
+[021.08s - 026.28s] | SPEAKER_00   | Quel crédit à accorder aux centaines d'expériences répertoriées par le Pentagone ?
+[026.28s - 027.94s] | SPEAKER_00   | C'est la question du Grand Angle.
+[027.94s - 034.32s] | SPEAKER_00   | Et puis on ira au cœur de l'Auvergne, non pas pour contempler le ciel, mais des œuvres d'art.
+[034.52s - 044.82s] | SPEAKER_00   | Street Art City est la capitale de rue en Europe, un lieu exceptionnel en pleine Europe qui accueille en résidence des artistes venus du monde entier.
+[046.16s - 050.10s] | SPEAKER_00   | Et puis au Francopholis, Patrick Simon a rencontré Jacques Weber et Eric Fautorino.
+[050.10s - 057.40s] | SPEAKER_00   | Ensemble, ils réveillent le souvenir des grandes chansons françaises qui ont marqué une époque et leur jeunesse.
+[057.40s - 060.44s] | SPEAKER_00   | place maintenant à l'actualité internationale.
+[061.26s - 073.24s] | SPEAKER_00   | L'Europe suffoque sous un dôme de chaleur extrême,
+[073.36s - 075.94s] | SPEAKER_00   | des températures à plus de 40 degrés de l'Est à l'Ouest.
+[076.20s - 079.26s] | SPEAKER_00   | Les incendies font des ravages en France et en Espagne,
+[079.34s - 082.02s] | SPEAKER_00   | qui a connu aujourd'hui un pic à 46 degrés.
+[083.15s - 086.99s] | SPEAKER_00   | S'adapter à des températures aussi élevées est un enjeu majeur.
+[087.21s - 091.15s] | SPEAKER_00   | Depuis quelques années, des techniques permettent de modifier artificiellement la météo,
+[091.61s - 094.19s] | SPEAKER_00   | comme provoquer la pluie ou maîtriser la foudre.
+[094.19s - 099.48s] | SPEAKER_00   | En Ukraine, le président Zelensky fait le ménage avec fracas.
+[099.70s - 105.40s] | SPEAKER_00   | La procureure générale et son chef de la sécurité ont été limogés sur fond de soupçons de trahison.
+[105.78s - 111.60s] | SPEAKER_00   | Des responsables locaux auraient collaboré avec l'ennemi russe et notamment dans les zones occupées.
+[114.90s - 121.58s] | SPEAKER_00   | Pour la première fois de son histoire, le Royaume-Uni déclenche l'alerte rouge avec des températures exceptionnellement élevées.
+[121.58s - 128.58s] | SPEAKER_00   | Une large partie du territoire est concernée et des milliers de Britanniques n'ont pas eu d'autre choix que de se ruer sur les plages.
+[128.76s - 129.44s] | SPEAKER_00   | Mathieu Serfati.
+[131.08s - 132.74s] | SPEAKER_10   | Difficile de se faire une place au soleil.
+[133.36s - 136.92s] | SPEAKER_10   | Sur la plage de Brighton, il faut jouer des coudes pour poser son parasol.
+[137.58s - 138.64s] | SPEAKER_10   | Dans les rues de la ville également.
+[139.58s - 144.66s] | SPEAKER_10   | Depuis 24 heures, les cités côtières de l'est de la Grande-Bretagne connaissent une affluence inhabituelle.
+[145.50s - 149.32s] | SPEAKER_10   | Brighton ou encore Bournemouth ont vu débarquer des milliers de Britanniques,
+[149.42s - 151.00s] | SPEAKER_10   | puisant la chaleur de l'intérieur des terres.
+[152.12s - 160.04s] | SPEAKER_06   | Pour moi, ça ressemble au printemps de toute façon. Je viens du Soudan, 40, 45 degrés, c'est juste la norme.
+[160.14s - 165.58s] | SPEAKER_06   | C'est le top. Je suis ici depuis si longtemps. Je trouve que le Covid, c'est difficile, mais la chaleur est agréable.
+[165.70s - 166.78s] | SPEAKER_06   | Ça ne me pose aucun problème.
+[170.74s - 179.00s] | SPEAKER_10   | L'agence météorologique a émis la toute première alerte rouge pour chaleur extrême, soulignant même un risque pour la vie des personnes fragiles.
+[179.00s - 186.20s] | SPEAKER_10   | Le journal The Sun en fait même sa une, titrant « Plus chaud qu'au Sahara avec l'image des plages bondées ».
+[186.20s - 192.12s] | SPEAKER_10   | Des Britanniques peu habitués à ce genre de canicules estivales, bien conscients des effets du réchauffement climatique.
+[192.84s - 200.48s] | SPEAKER_16   | C'est terrifiant parce que l'année dernière, à la même époque, notre quartier a été complètement inondé par la pluie.
+[200.98s - 204.70s] | SPEAKER_16   | Et cette année, ce n'est pas du tout pareil. Ça me fait très peur et c'est bien réel.
+[204.70s - 235.42s] | SPEAKER_00   | Cela me fait beaucoup peur.
+[235.44s - 244.22s] | SPEAKER_00   | la réalité climatique notre réalité climatique et bien c'est une réalité malheureusement mouvant
+[244.22s - 251.48s] | SPEAKER_01   | temps on n'a plus de stabilité du climat on a une situation où le réchauffement est extrêmement
+[251.48s - 261.92s] | SPEAKER_01   | rapide et où surtout les extrêmes prennent une ampleur quand totalement inédite et donc est ce
+[261.92s - 268.47s] | SPEAKER_00   | que nous sommes préparés à ces changements certainement pas certainement pas c'est pas
+[268.47s - 274.71s] | SPEAKER_01   | possible humainement de se préparer à un climat tel que celui-ci donc ce que nous devons faire
+[274.71s - 281.09s] | SPEAKER_01   | en plus comme nous n'avons pas agi durant les dernières décennies aujourd'hui nous devons à
+[281.09s - 286.83s] | SPEAKER_01   | la fois réduire drastiquement et très très rapidement les émissions de gaz à effet de
+[286.83s - 295.47s] | SPEAKER_01   | serre donc parvenir à ce tournant énergétique renoncer totalement aux énergies fossiles et
+[295.47s - 303.11s] | SPEAKER_01   | Et puis, en même temps, nous subissons déjà ce changement climatique auquel nous devons nous adapter.
+[303.85s - 313.69s] | SPEAKER_00   | Martine Robetet, on parle de canicule extrême. Est-ce que les températures peuvent aller encore au-delà ?
+[313.69s - 319.16s] | SPEAKER_00   | Est-ce qu'on peut vivre des situations à 50 degrés, par exemple ?
+[319.16s - 325.56s] | SPEAKER_01   | Oui, bien sûr. Lorsqu'on augmente les températures mondiales de quelques degrés,
+[325.56s - 331.52s] | SPEAKER_01   | les extrêmes, localement, vont prendre une ampleur totalement disproportionnée.
+[331.88s - 336.68s] | SPEAKER_01   | Donc en Inde, on arrive déjà aujourd'hui à des endroits à plus de 50 degrés.
+[336.82s - 340.38s] | SPEAKER_01   | C'est quelque chose qui va être possible dans les prochains...
+[340.38s - 341.54s] | SPEAKER_00   | Rapidement, vous pensez ?
+[341.54s - 343.56s] | SPEAKER_01   | D'ici 2050, on va arriver à des...
+[344.12s - 345.80s] | SPEAKER_01   | C'est quelque chose qui va être possible.
+[346.78s - 350.56s] | SPEAKER_01   | C'est très difficile à dire dans le sens où tous nos modèles sont dépassés
+[350.56s - 355.40s] | SPEAKER_01   | par les quantités d'émissions de gaz à effet de serre qui se produisent aujourd'hui.
+[356.10s - 365.50s] | SPEAKER_01   | Depuis 30 ans, ce qui était prévu, c'était qu'on stabilise et on réduise légèrement les émissions que nous produisons chaque année.
+[366.02s - 374.50s] | SPEAKER_01   | Or, la réalité, c'est que nous avons déjà augmenté de 50% les émissions que nous accumulons chaque année encore davantage.
+[374.50s - 379.38s] | SPEAKER_01   | Et il n'y a pas de retour possible, il n'y a pas de retour en arrière.
+[379.38s - 386.26s] | SPEAKER_01   | Nous sommes juste en train de nous précipiter toujours plus vite dans le mur du changement climatique.
+[386.46s - 390.68s] | SPEAKER_00   | Donc à défaut d'un retour en arrière, Martine Rebetter, restez avec nous.
+[390.78s - 396.24s] | SPEAKER_00   | Nous allons voir à présent comment les villes s'organisent pour résister à ces canicules.
+[396.40s - 399.90s] | SPEAKER_00   | Est-il possible de maîtriser les effets de la météo ?
+[399.90s - 402.46s] | SPEAKER_00   | La recherche ouvre le champ des possibles.
+[402.82s - 406.60s] | SPEAKER_00   | Climatiser les rues, maîtriser la foudre ou encore faire tomber la pluie,
+[406.60s - 413.34s] | SPEAKER_00   | Ce sont autant de techniques déjà mises en oeuvre. Anaïs Furtad passe en revue l'ensemble de ces dispositifs.
+[414.67s - 418.99s] | SPEAKER_15   | Des températures records, des conditions climatiques extrêmes.
+[419.65s - 423.39s] | SPEAKER_15   | Depuis des décennies, certains pays tentent de manipuler les éléments.
+[424.01s - 426.43s] | SPEAKER_15   | Mais alors, comment contrôler la météo ?
+[427.42s - 430.92s] | SPEAKER_15   | Provoquer la pluie, c'est le pari fou de dizaines de scientifiques.
+[431.44s - 434.66s] | SPEAKER_15   | La technique la plus répandue est l'ensemencement de nuages.
+[435.58s - 439.38s] | SPEAKER_15   | Démonstration aux Émirats arabes unis où il pleut dix fois moins qu'en France.
+[440.10s - 446.66s] | SPEAKER_15   | Le principe, faire décoller des avions dotés de fusées remplies de cristaux de sel et les déclencher dans les airs.
+[447.42s - 451.92s] | SPEAKER_15   | Par un processus physique de condensation, les gouttes tombent au bout de quelques minutes.
+[452.82s - 458.80s] | SPEAKER_15   | Avec plus d'un milliard de dollars investis entre 2012 et 2017 dans des programmes de modification de la météo,
+[459.32s - 462.80s] | SPEAKER_15   | la Chine est elle aussi en première ligne avec une autre méthode.
+[463.44s - 468.66s] | SPEAKER_15   | Des fusées d'azote liquide et d'iodure d'argent envoyées directement depuis la terre ferme.
+[468.94s - 471.72s] | SPEAKER_15   | Provoquer la pluie, un concept qui n'est pas nouveau.
+[472.10s - 478.56s] | SPEAKER_07   | En 1946, M. Schaeffer, qui était ingénieur chez General Electric, a inventé cette technologie.
+[479.04s - 481.50s] | SPEAKER_07   | Et très vite, le Pentagone s'est forcément intéressé à la question.
+[481.50s - 487.68s] | SPEAKER_07   | Et dès 1947, le programme Cirrus était lancé, programme militaire destiné à faire pleuvoir sur l'ennemi.
+[487.68s - 495.62s] | SPEAKER_15   | Pour lutter contre le réchauffement climatique, contre la pollution, certaines régions sont tentées de déverser de la pluie artificielle.
+[496.14s - 501.06s] | SPEAKER_15   | Mais pour quels résultats ? L'ensemencement de nuages est une méthode controversée.
+[501.60s - 505.20s] | SPEAKER_15   | Son efficacité n'est pas scientifiquement prouvée dans les régions arides.
+[506.00s - 513.50s] | SPEAKER_15   | Manipuler la météo même à petite échelle peut avoir des impacts négatifs, inondations et pollution des sols.
+[513.50s - 525.40s] | SPEAKER_13   | Si on utilise des particules chimiques et qu'on asperge les nuages en très grande quantité avec ces nanoparticules, il y aura des conséquences, c'est sûr.
+[526.20s - 532.60s] | SPEAKER_15   | Maîtriser la pluie, la foudre ou encore climatiser les rues, la recherche ouvre le champ des possibles.
+[533.18s - 536.72s] | SPEAKER_15   | Comme un aveu d'échec dans la lutte contre le réchauffement climatique.
+[540.17s - 547.53s] | SPEAKER_00   | Martine Robethé, on vient de voir toutes ces technologies destinées à maîtriser le climat, la météo,
+[547.91s - 551.89s] | SPEAKER_00   | comme climatiser les rues, maîtriser la foudre ou encore faire tomber la pluie.
+[552.59s - 561.01s] | SPEAKER_00   | Est-ce que pour soulager les populations, on n'est pas en train d'accélérer le réchauffement climatique ?
+[561.01s - 568.77s] | SPEAKER_01   | C'est sûr que le moins cher, le plus facile, ce serait de vraiment opérer le tournant énergétique,
+[568.77s - 572.85s] | SPEAKER_01   | passer aux énergies renouvelables et renoncer aux énergies fossiles.
+[573.27s - 578.05s] | SPEAKER_01   | La raison pour laquelle nous ne le faisons pas, c'est qu'il y a des intérêts dans les énergies fossiles
+[578.05s - 588.27s] | SPEAKER_01   | qui sont absolument colossaux et qui font que certains préfèrent qu'on continue à utiliser les énergies fossiles
+[588.27s - 594.15s] | SPEAKER_01   | tout en investissant dans d'autres domaines pour modérer les conséquences.
+[594.15s - 597.29s] | SPEAKER_01   | Mais les résultats, de toute façon...
+[597.29s - 604.15s] | SPEAKER_00   | Vous voulez dire alors que si on déploie ces technologies pour tenter de maîtriser la météo,
+[604.25s - 613.95s] | SPEAKER_00   | c'est aussi un cadeau qu'on offre aussi, qu'on fait à l'industrie polluante des énergies fossiles ?
+[613.95s - 620.91s] | SPEAKER_01   | Alors la première chose qu'il faut absolument réussir à faire, c'est vraiment sortir de ces énergies fossiles.
+[620.91s - 624.41s] | SPEAKER_01   | parce que vous ne pouvez pas avoir une grande...
+[624.41s - 627.79s] | SPEAKER_01   | Imaginez que vous ayez une inondation dans votre cave.
+[628.39s - 631.39s] | SPEAKER_01   | Quelqu'un vous propose une petite cuillère pour évacuer l'eau,
+[631.55s - 635.45s] | SPEAKER_01   | mais en fait, la première chose à faire, ce serait de fermer le robinet qui est grand ouvert
+[635.45s - 639.21s] | SPEAKER_01   | et qui continue d'inonder la cave.
+[639.61s - 642.15s] | SPEAKER_01   | À la fin, la petite cuillère va être utile.
+[642.65s - 646.55s] | SPEAKER_01   | Mais cela dit, on a des souffrances réelles de la population.
+[646.55s - 653.11s] | SPEAKER_01   | Donc on se trouve face à de multiples défis auxquels on doit faire face aujourd'hui.
+[653.21s - 657.73s] | SPEAKER_00   | Mais qu'est-ce que vous, vous pensez de ces technologies destinées à maîtriser la météo ?
+[657.73s - 660.93s] | SPEAKER_00   | Qu'est-ce que vous en pensez, vous ? Est-ce que c'est une bonne chose ? Est-ce que c'est dangereux ?
+[660.93s - 671.73s] | SPEAKER_01   | Écoutez, ce que je ne voudrais pas, c'est qu'on s'imagine que ces technologies peuvent nous sauver des conséquences des changements climatiques.
+[671.73s - 692.91s] | SPEAKER_01   | Ce n'est pas le cas. C'est une question de proportion. On peut arranger un petit peu les choses localement, temporairement. Ça dépend combien d'énergie on va utiliser. Le jour où on sera totalement aux énergies renouvelables, alors là, évidemment, ce genre de choses pour améliorer un petit peu la situation, ce sera utile.
+[692.91s - 703.59s] | SPEAKER_01   | Mais tant qu'on continue à émettre tellement de gaz à effet de serre et à tellement empirer les choses, c'est quelque chose qui est absolument dérisoire.
+[703.77s - 706.19s] | SPEAKER_01   | Le problème, c'est vraiment les proportions.
+[706.55s - 709.61s] | SPEAKER_00   | Merci beaucoup Martine Rebeté pour votre éclairage.
+[710.39s - 719.37s] | SPEAKER_00   | En France, la mobilisation des pompiers ne faiblit pas. Dans la région de Bordeaux, plus de 13 000 hectares de forêts sont partis en fumée en moins d'une semaine.
+[719.37s - 724.37s] | SPEAKER_00   | Les incendies ont également entraîné l'évacuation de près de 19 000 personnes.
+[724.57s - 725.41s] | SPEAKER_00   | Dimitri Porte.
+[727.23s - 729.63s] | SPEAKER_17   | Une poudrière indomptable.
+[730.39s - 734.43s] | SPEAKER_17   | Dans le regard de ce pompier, l'épuisement face aux flammes.
+[735.15s - 736.41s] | SPEAKER_17   | Le corps à corps est incessant.
+[737.17s - 738.77s] | SPEAKER_17   | Difficile de fixer l'incendie.
+[739.84s - 742.24s] | SPEAKER_17   | Les pompiers luttent pour ralentir le sinistre.
+[743.00s - 744.68s] | SPEAKER_17   | Ici, cet homme brûle le sol.
+[745.40s - 747.54s] | SPEAKER_17   | Il utilise la technique du contre-feu tactique.
+[748.22s - 751.56s] | SPEAKER_17   | Objectif, éviter que l'incendie ne se répande davantage.
+[752.52s - 756.06s] | SPEAKER_17   | Cette solution permet d'éliminer des combustibles en amont des flammes.
+[757.14s - 760.00s] | SPEAKER_17   | Le feu regagne pourtant en intensité en Gironde.
+[760.66s - 763.86s] | SPEAKER_11   | On est toujours sur des feux qui sont toujours en progression,
+[764.02s - 765.58s] | SPEAKER_11   | c'est pour ça qu'on dit qu'ils ne sont pas fixés,
+[766.06s - 769.34s] | SPEAKER_11   | mais à chaque fois on travaille au sol et on travaille avec les moyens aériens,
+[769.34s - 774.24s] | SPEAKER_11   | on travaille avec des contrefeux pour essayer de canaliser au mieux leur progression.
+[774.24s - 778.98s] | SPEAKER_17   | Des incendies hors normes à la Thèse de Buche et à l'Andiras.
+[779.56s - 783.70s] | SPEAKER_17   | Les 1700 pompiers luttent contre des feux de cime et des feux au sol.
+[784.64s - 787.76s] | SPEAKER_17   | Les flammes atteignent parfois plus de 30 mètres de haut.
+[788.58s - 790.92s] | SPEAKER_17   | Elles se dirigent vers l'océan, comme sur ces images.
+[792.05s - 794.97s] | SPEAKER_17   | Plus de 14 000 hectares de végétation ont désormais brûlé.
+[795.77s - 800.59s] | SPEAKER_17   | La préfecture annonce l'évacuation préventive de 8 000 personnes à la Thèse de Buche.
+[801.31s - 805.27s] | SPEAKER_17   | Le brasier gagne encore du terrain à la faveur des vents tourbillonnants.
+[807.78s - 811.24s] | SPEAKER_00   | Couper des arbres pour maîtriser les incendies en Gironde,
+[811.36s - 813.54s] | SPEAKER_00   | cette stratégie pourrait aider les pompiers.
+[813.54s - 818.96s] | SPEAKER_00   | C'est une région où la forêt de résine hautement inflammable est très dense, peu domestiquée.
+[819.42s - 822.66s] | SPEAKER_00   | L'idée est désormais de dégager une largeur de bois suffisante
+[822.66s - 827.68s] | SPEAKER_00   | pour que les flammes, si elles arrivent, ne touchent ni les pompiers ni les arbres à proximité.
+[827.68s - 838.14s] | SPEAKER_00   | On va maintenant s'intéresser à un laboratoire situé à Manosque, une région dans le sud de la France qui abrite un écosystème exceptionnel au sein d'une forêt est.
+[838.46s - 846.20s] | SPEAKER_00   | Des chercheurs provoquent de manière artificielle des phénomènes extrêmes pour justement aider et préparer la nature à s'en protéger.
+[846.34s - 849.74s] | SPEAKER_00   | C'est un reportage de Grégory Fontana avec Marion Lompageux.
+[849.74s - 854.66s] | SPEAKER_04   | Caroline la tortue est âgée d'une trentaine d'années
+[854.66s - 856.30s] | SPEAKER_04   | 30 ans qu'elle assiste
+[856.30s - 858.30s] | SPEAKER_04   | impuissante à la dégradation
+[858.30s - 859.34s] | SPEAKER_04   | de son environnement
+[859.34s - 863.10s] | SPEAKER_04   | L'une de ses congénères vient d'être victime
+[863.10s - 864.54s] | SPEAKER_04   | de l'un de ses pires ennemis
+[864.54s - 865.36s] | SPEAKER_04   | le feu
+[865.36s - 867.58s] | SPEAKER_08   | Vous en avez encore vu beaucoup ?
+[867.58s - 868.44s] | SPEAKER_08   | Une cinquantaine
+[868.44s - 871.36s] | SPEAKER_08   | Et sur les cinquantaines, combien de vivantes ?
+[871.36s - 873.92s] | SPEAKER_08   | 40 mortes
+[873.92s - 876.34s] | SPEAKER_04   | La tortue Hermann, une espèce protégée
+[876.34s - 878.10s] | SPEAKER_04   | emblématique du massif des morts
+[878.10s - 881.96s] | SPEAKER_09   | Il faut savoir que ces animaux vivent
+[881.96s - 883.44s] | SPEAKER_09   | depuis 1 à 2 millions d'années
+[883.98s - 886.86s] | SPEAKER_09   | Donc pendant ces années-là, il y avait des incendies.
+[887.40s - 890.04s] | SPEAKER_09   | C'est un des ennemis si ça se reproduit trop souvent.
+[890.72s - 893.86s] | SPEAKER_04   | Et c'est bien cet aspect répétitif dans des délais de plus en plus courts
+[893.86s - 897.76s] | SPEAKER_04   | qui constitue une réelle menace pour la faune et la flore en Méditerranée.
+[897.88s - 901.40s] | SPEAKER_04   | Il pleut de moins en moins, les étés sont de plus en plus chauds et secs,
+[901.70s - 903.26s] | SPEAKER_04   | les vents de plus en plus violents.
+[903.76s - 905.44s] | SPEAKER_04   | La nature n'a plus le temps de s'adapter.
+[905.98s - 908.10s] | SPEAKER_04   | Alors pour mieux anticiper le phénomène,
+[908.10s - 911.08s] | SPEAKER_04   | des scientifiques ont installé sur les hauteurs de Manosque
+[911.08s - 915.16s] | SPEAKER_04   | Un véritable laboratoire à ciel ouvert, unique en son genre.
+[915.52s - 926.62s] | SPEAKER_03   | L'idée, c'est vraiment de stresser la forêt, c'est-à-dire qu'on va arrêter les précipitations pendant toute une partie de l'année.
+[927.28s - 931.30s] | SPEAKER_04   | Et pour cela, rien de plus efficace qu'une bâche géante que l'on déplie.
+[931.70s - 938.42s] | SPEAKER_04   | En dessous, la forêt truffée de capteurs est privée de 30% de son eau et un premier constat alarmant au niveau du sol.
+[938.42s - 943.90s] | SPEAKER_03   | On voit pratiquement disparaître des groupes entiers d'organismes.
+[944.56s - 948.32s] | SPEAKER_03   | Alors peut-être qu'ils sont allés plus profond dans le sol, ils n'ont peut-être pas complètement disparu,
+[948.58s - 953.40s] | SPEAKER_03   | mais en tout cas, ils ne participent plus au travail de décomposition, etc.
+[953.72s - 956.18s] | SPEAKER_04   | Et ce travail est fondamental pour les écosystèmes.
+[956.32s - 960.02s] | SPEAKER_04   | L'autre enseignement est au niveau de la composition de la forêt elle-même.
+[961.01s - 963.63s] | SPEAKER_03   | Souvent, on nous dit, mais ça sert à quoi vos recherches, etc.
+[963.89s - 965.99s] | SPEAKER_03   | C'est très fondamental et tout.
+[965.99s - 974.13s] | SPEAKER_03   | Là, on montrait, quand on a plusieurs espèces en mélange, on peut avoir une forêt qui soit plus résiliente.
+[974.41s - 981.65s] | SPEAKER_04   | Autant de données essentielles quand on sait que la région méditerranéenne est amenée à se réchauffer 20% plus vite que le reste du monde.
+[983.30s - 987.74s] | SPEAKER_03   | Optimiste, pessimiste, on n'a pas le droit d'être pessimiste sans ça, on va droit dans le mur.
+[987.92s - 995.41s] | SPEAKER_03   | Mais je pense qu'il y a encore des capacités d'adaptation de cette forêt méditerranéenne à ce niveau-là.
+[996.15s - 997.69s] | SPEAKER_04   | Et ça peut paraître paradoxal.
+[997.77s - 1002.29s] | SPEAKER_04   | Aujourd'hui, la forêt méditerranéenne occupe une surface deux fois plus grande qu'au 19e siècle.
+[1002.55s - 1005.67s] | SPEAKER_04   | Et pourtant, elle n'a jamais été autant menacée.
+[1007.73s - 1010.09s] | SPEAKER_00   | En Ukraine, c'est la confusion la plus totale.
+[1010.31s - 1016.95s] | SPEAKER_00   | Volodymyr Zelensky a libaugé deux de ses proches, la procureure générale et le chef des services de sécurité.
+[1017.57s - 1020.81s] | SPEAKER_00   | Certains de leurs subordonnés sont soupçonnés de collaborer avec la Russie.
+[1020.81s - 1024.85s] | SPEAKER_00   | Une enquête révèle plusieurs centaines de cas de trahison.
+[1025.19s - 1026.87s] | SPEAKER_00   | Karine Henry nous donne plus d'explications.
+[1027.01s - 1036.41s] | SPEAKER_14   | Elle a dirigé l'enquête sur les atrocités commises à Butcha, engageant des poursuites pour des crimes de guerre commis par l'armée russe.
+[1037.01s - 1040.45s] | SPEAKER_14   | Irina Venediktova était procureure générale.
+[1041.07s - 1043.85s] | SPEAKER_14   | Lui était le chef des services de sécurité du pays.
+[1044.31s - 1048.11s] | SPEAKER_14   | Ivan Bakanov était aussi l'ami d'enfance de Volodymyr Zelensky.
+[1048.71s - 1052.81s] | SPEAKER_14   | Ces deux hauts responsables ont été écartés dimanche soir par le président ukrainien.
+[1052.81s - 1059.01s] | SPEAKER_05   | J'ai pris la décision de limoger la procureure générale et le chef des services de sécurité
+[1059.01s - 1060.01s] | SPEAKER_05   | ukrainien.
+[1060.01s - 1064.81s] | SPEAKER_14   | Les ordonnances de limogé ont été publiées sur le site officiel du président.
+[1064.81s - 1067.77s] | SPEAKER_14   | Ce qui leur est reproché ? La trahison.
+[1067.77s - 1073.21s] | SPEAKER_14   | Pas eux directement, mais certains de leurs subordonnés, soupçonnés de collaborer avec
+[1073.21s - 1074.21s] | SPEAKER_14   | la Russie.
+[1074.21s - 1080.47s] | SPEAKER_14   | Plus de 650 responsables locaux sont visés par une enquête des procureurs et des responsables
+[1080.47s - 1081.51s] | SPEAKER_14   | de l'application des lois.
+[1081.51s - 1097.25s] | SPEAKER_05   | Un si grand nombre de crimes contre les fondations de la sécurité nationale et les liens établis entre des responsables ukrainiens en charge de l'application des lois et les services spéciaux russes posent des questions très sérieuses aux dirigeants concernés.
+[1097.89s - 1099.83s] | SPEAKER_05   | Chacune de ces questions recevra une réponse.
+[1101.31s - 1106.29s] | SPEAKER_14   | Ces dernières heures, les forces russes poursuivaient leur bombardement sur plusieurs villes ukrainiennes.
+[1106.29s - 1116.49s] | SPEAKER_14   | Ce lundi à Bruxelles, l'Union européenne va débattre d'un durcissement des sanctions contre Moscou, les salves successives, n'ayant pas réussi à la faire reculer ni renoncer.
+[1118.14s - 1130.20s] | SPEAKER_00   | On retrouve en direct Sergei Gernov. Bonjour. Vous êtes un ancien espion du KGB. Alors, qu'est-ce qu'il se passe en Ukraine ? Comment vous comprenez cette affaire d'espionnage ?
+[1130.20s - 1135.22s] | SPEAKER_12   | D'abord, je voudrais ne pas succomber au catastrophisme.
+[1135.46s - 1139.44s] | SPEAKER_12   | C'est quelque chose, c'est un tremblement de terre, bien évidemment, autour de Zelensky,
+[1139.76s - 1143.10s] | SPEAKER_12   | mais ce n'est pas quelque chose qui est entièrement négatif.
+[1143.78s - 1148.54s] | SPEAKER_12   | En fait, le président Zelensky fait le ménage autour de lui.
+[1148.98s - 1153.62s] | SPEAKER_12   | Et il vaut mieux le faire avant que les résultats néfastes n'arrivent.
+[1153.62s - 1158.88s] | SPEAKER_00   | – Mais alors, quand même, est-ce que vous pensez qu'Ivan Bakanov,
+[1159.02s - 1163.38s] | SPEAKER_00   | comme la procureure, était au courant de ces agissements, qu'il n'aurait rien fait ?
+[1163.38s - 1168.52s] | SPEAKER_00   | Est-ce qu'ils ont été trop attentifs par rapport à la situation ?
+[1168.52s - 1174.02s] | SPEAKER_12   | – Non, non. En fait, je crois que le président Zelensky a sanctionné,
+[1174.98s - 1179.44s] | SPEAKER_12   | disons, le manque de professionnalisme de ces deux personnes.
+[1179.54s - 1181.60s] | SPEAKER_12   | Les deux personnes que nous voyons devant nous,
+[1181.60s - 1184.64s] | SPEAKER_12   | C'est les gens qui sont les nominations politiques.
+[1185.50s - 1190.62s] | SPEAKER_12   | Bakhanov, il n'avait aucun profil de renseignement, bien évidemment.
+[1190.84s - 1194.00s] | SPEAKER_12   | Il ne savait absolument pas ce que c'est que les services de renseignement.
+[1194.18s - 1195.54s] | SPEAKER_12   | C'est une nomination politique.
+[1195.72s - 1202.36s] | SPEAKER_12   | C'est quelqu'un qui a été aux côtés de Zelensky pendant sa campagne présidentielle en 2017-2019.
+[1202.82s - 1207.38s] | SPEAKER_12   | C'est celui qui a dirigé le parti, le serviteur du peuple de Zelensky.
+[1207.38s - 1211.52s] | SPEAKER_12   | Et donc, en fait, c'est quelqu'un qui est fidèle au Zelensky.
+[1211.60s - 1221.24s] | SPEAKER_12   | Et Zelensky a voulu nommer un fidèle pour assurer la mainmise politique sur le service de renseignement, le service de sécurité et de contre-espionnage.
+[1221.50s - 1224.92s] | SPEAKER_12   | En revanche, c'était quelqu'un qui ne connaissait absolument rien dans le renseignement.
+[1225.24s - 1231.62s] | SPEAKER_12   | Et ça, ça se ressent. Et donc, en fait, il ne sanctionne pas, bien évidemment, la trahison de ces deux personnes.
+[1231.82s - 1233.30s] | SPEAKER_00   | Mais son manque de professionnalisme.
+[1234.10s - 1240.94s] | SPEAKER_00   | Sergueï Girnov, est-ce qu'en temps de guerre, c'est inévitable la collaboration avec l'ennemi ?
+[1240.94s - 1246.64s] | SPEAKER_12   | C'est quelque chose qui arrive assez souvent, bien évidemment, parce que vous avez des territoires qui sont occupés.
+[1247.40s - 1254.14s] | SPEAKER_12   | Il y a des gens qui résistent, il y a des gens qui ont des convictions, mais c'est difficile d'avoir des convictions face à un ennemi armé,
+[1254.50s - 1259.34s] | SPEAKER_12   | bien évidemment, qui vous fait la pression, qui peut vous mettre en prison, qui peut vous torturer, qui peut vous tuer.
+[1260.08s - 1268.18s] | SPEAKER_12   | Bien évidemment, il y a certaines personnes qui ne résistent pas à ça, mais il y a aussi, vous savez, les tentations, diverses tentations, y compris la tentation vénale.
+[1268.18s - 1272.96s] | SPEAKER_00   | – Mais est-ce que ça veut aussi dire que la Russie, bien avant cette guerre en Ukraine,
+[1273.16s - 1276.08s] | SPEAKER_00   | avait déjà fait ce travail de maillage, justement,
+[1276.30s - 1280.98s] | SPEAKER_00   | pour avoir des collusions avec des agents locaux, par exemple ?
+[1280.98s - 1282.40s] | SPEAKER_12   | – Ça, bien évidemment, tout à fait.
+[1282.64s - 1287.54s] | SPEAKER_12   | Il y a le service, vous vous souvenez, on a entendu du service numéro 5 du FSB
+[1287.54s - 1290.38s] | SPEAKER_12   | qui a été, à un moment donné, aussi sanctionné par Poutine.
+[1290.64s - 1294.06s] | SPEAKER_12   | Je vous rappelle aussi que Poutine lui-même a sanctionné aussi autour de lui
+[1294.06s - 1297.30s] | SPEAKER_12   | un certain nombre de responsables des services de renseignement.
+[1297.30s - 1306.88s] | SPEAKER_12   | Ce fameux service numéro 5 était chargé à recruter des agents qui travailleraient pour la Russie en cas d'agression et en cas de guerre.
+[1307.14s - 1312.96s] | SPEAKER_12   | Poutine n'en était pas content. Maintenant, on voit quand même qu'ils ont partiellement réussi quand même à leur travail.
+[1313.68s - 1319.08s] | SPEAKER_00   | Alors aujourd'hui, on apprend aussi que la journaliste russe Marina Ovsiadikova,
+[1319.48s - 1326.00s] | SPEAKER_00   | devenue célèbre, vous vous en souvenez, par son irruption en direct à la télévision avec une pancarte pour critiquer la guerre en Ukraine,
+[1326.00s - 1333.68s] | SPEAKER_00   | Elle a été brièvement interpellée, elle a récidivé cette fois, elle a manifesté devant le Kremlin, elle a été relâchée dans la nuit de dimanche à lundi.
+[1334.12s - 1339.92s] | SPEAKER_00   | Cela pose donc la question du pouvoir russe. Régulièrement, il est question de rumeurs sur l'état de santé de Vladimir Poutine.
+[1340.32s - 1342.94s] | SPEAKER_00   | L'hypothèse d'un assassinat est aussi évoquée.
+[1343.36s - 1348.70s] | SPEAKER_00   | Selon Tony Radakin, le chef de l'armée britannique, ces conjectures ne sont que pures fantasmes. On l'écoute.
+[1348.70s - 1359.26s] | SPEAKER_17   | « Je pense que certains commentaires sur le fait qu'il ne soit pas en bonne santé ou qu'il finisse par se faire assassiner, je pense tout simplement que ce sont des vœux pieux.
+[1360.16s - 1364.92s] | SPEAKER_17   | En tant que professionnel militaire, nous voyons un régime relativement stable en Russie.
+[1365.56s - 1379.32s] | SPEAKER_02   | Le président Poutine a été en mesure d'étouffer toute opposition et personne au sommet n'a la motivation de le défier. »
+[1379.32s - 1384.20s] | SPEAKER_00   | ou à ses thèses à la maladie de Vladimir Poutine, ou à un assassinat de l'intérieur ?
+[1384.20s - 1386.98s] | SPEAKER_00   | Est-ce que vous y avez cru, vous ?
+[1386.98s - 1389.24s] | SPEAKER_12   | D'un parti, oui. De l'autre parti, non.
+[1389.68s - 1392.50s] | SPEAKER_12   | C'est-à-dire que Poutine, c'est quelqu'un qui a 70 ans.
+[1392.94s - 1397.92s] | SPEAKER_12   | Donc, bien évidemment, il a sa panoplie de maladies.
+[1397.92s - 1403.18s] | SPEAKER_12   | Et à vrai dire, ce que je dis quand on pose la question par rapport à l'état de santé de Poutine,
+[1403.52s - 1408.48s] | SPEAKER_12   | en fait, c'est notre lâcheté qui nous arrange, parce que ça nous arrangerait s'il mourait tout simplement.
+[1408.48s - 1416.24s] | SPEAKER_12   | Non, voilà, comme ça, il nous semble que tous nos problèmes seraient réglés.
+[1416.56s - 1418.88s] | SPEAKER_12   | Donc par rapport à ça, bien évidemment, on se pose…
+[1418.88s - 1425.51s] | SPEAKER_00   | – C'est une intox selon vous, des Occidentaux, pour déstabiliser son régime ?
+[1425.51s - 1427.73s] | SPEAKER_12   | – Disons que ce n'est pas entièrement une intox.
+[1427.73s - 1433.31s] | SPEAKER_12   | Il y a une partie aussi d'intox, parce que Poutine, c'est quelqu'un qui est un maniaque.
+[1433.71s - 1437.07s] | SPEAKER_12   | Et donc bien évidemment, lorsque, si jamais on lui reportait
+[1437.07s - 1439.39s] | SPEAKER_12   | et qu'on se pose la question sur son état de santé,
+[1439.75s - 1442.51s] | SPEAKER_12   | ça peut créer quelques difficultés chez lui au Kremlin.
+[1442.83s - 1445.41s] | SPEAKER_12   | Mais ce n'est pas ça qui va régler les problèmes.
+[1445.77s - 1450.71s] | SPEAKER_12   | D'ailleurs, je ne suis pas d'accord avec ce que dit ce représentant du renseignement britannique
+[1450.71s - 1453.81s] | SPEAKER_12   | en disant qu'il n'y a personne dans l'opposition en Russie.
+[1454.39s - 1459.31s] | SPEAKER_12   | Vous avez vous-même montré cette dame, Opsen Ekova,
+[1459.67s - 1462.75s] | SPEAKER_12   | qui protestait d'ailleurs contre l'arrestation d'un autre opposant
+[1462.75s - 1465.55s] | SPEAKER_12   | qui s'appelle Eliyahi Yachin, qui est très très connu.
+[1465.55s - 1472.55s] | SPEAKER_12   | Et la semaine dernière, même le Kremlin a publié, enfin il y a eu une fuite dans le média qui s'appelle Meduza,
+[1473.31s - 1481.41s] | SPEAKER_12   | d'un sondage qui a été commandé par le Kremlin et qui démontrait que 30% des Russes ne soutenaient absolument pas la guerre en Ukraine.
+[1481.59s - 1489.55s] | SPEAKER_12   | Et si on prenait les tranches de population qui sont les jeunes, ça monte à 56%.
+[1490.07s - 1494.17s] | SPEAKER_12   | Donc ce n'est pas si inventé que ça et il n'y a pas que de l'intox.
+[1494.17s - 1499.23s] | SPEAKER_00   | – Et le conflit, désormais, sur le terrain qui se déplace plus au sud,
+[1499.37s - 1504.49s] | SPEAKER_00   | c'est vers le littoral, est-ce que pour vous c'est une nouvelle étape de la guerre ?
+[1504.49s - 1508.11s] | SPEAKER_12   | – Oui, bien sûr, nous sommes à la troisième étape de la guerre, si on peut dire ainsi.
+[1508.49s - 1511.33s] | SPEAKER_12   | D'abord, c'était le Blitzkrieg qui n'a pas réussi,
+[1511.67s - 1515.49s] | SPEAKER_12   | après c'était la guerre tant que Poutine…
+[1515.49s - 1523.03s] | SPEAKER_12   | Enfin, ils ont regroupé les forces au Donbass pour essayer de conquérir le Donbass.
+[1523.03s - 1530.37s] | SPEAKER_12   | Et maintenant, c'est l'Ukraine qui contre-attaque. En fait, on oublie toujours de le dire. En fait, on présente comme le rouleau compresseur la force russe.
+[1530.65s - 1537.21s] | SPEAKER_12   | La force russe est épuisée. Ils ont perdu déjà la moitié des effectifs par rapport au 24 février, lorsqu'ils ont commencé cette guerre.
+[1537.53s - 1549.73s] | SPEAKER_12   | Et les Ukrainiens, justement, préparent la contre-attaque. Donc les Russes sont obligés maintenant de faire la dislocation différente de leur source.
+[1549.73s - 1558.71s] | SPEAKER_12   | Et d'ailleurs, les Ukrainiens, depuis trois semaines, frappent les dépôts de munitions, les dépôts de carburants et les postes de commandement russes.
+[1558.99s - 1560.79s] | SPEAKER_12   | Et ils sont très efficaces par rapport à ça.
+[1561.05s - 1563.69s] | SPEAKER_00   | Merci, Sergei Gernoff, pour votre éclairage.
+[1564.15s - 1570.85s] | SPEAKER_00   | Dans le reste de l'actualité, Emmanuel Macron reçoit à l'Élysée le président des Émirats arabes unis.
+[1571.15s - 1575.69s] | SPEAKER_00   | C'est la première visite d'État de Mohamed Benzaïed El Nahyan en tant que président.
+[1575.69s - 1581.07s] | SPEAKER_00   | Une visite au cours de laquelle plusieurs accords devraient être signés, notamment dans le secteur de l'énergie.
+[1581.67s - 1587.61s] | SPEAKER_00   | Une rencontre qui sera suivie d'un dîner au Grand Trianon à Versailles en présence d'une centaine d'invités.
+[1588.29s - 1593.75s] | SPEAKER_00   | Restez avec nous sur TV5MONDE. On se retrouve dans un instant pour la deuxième partie de 64 minutes.

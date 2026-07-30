@@ -1,0 +1,147 @@
+INTERVALLE           | LOCUTEUR     | TEXTE
+----------------------------------------------------------------------------------------------------
+[010.11s - 014.51s] | SPEAKER_08   | Bienvenue, nous sommes le 17 avril, voici le 12 minutes de TV5MONDE.
+[015.61s - 023.11s] | SPEAKER_08   | Vedette des yéyés, explorateur des époques et des sons, le chanteur Christophe s'est éteint jeudi à l'âge de 74 ans à Brest,
+[023.65s - 031.59s] | SPEAKER_08   | des suites d'une maladie pulmonaire. Nous reviendrons sur les 50 ans de carrière de celui que ses amis appelaient le gitan blond à la fin de cette édition.
+[032.28s - 036.56s] | SPEAKER_08   | La Chine révise à la hausse son bilan de l'épidémie de coronavirus.
+[036.56s - 043.60s] | SPEAKER_08   | Près de 1300 décès de plus à Wuhan, soit un total de 4600 morts dans le pays le plus peuplé au monde.
+[044.08s - 049.82s] | SPEAKER_08   | Pékin dément toute dissimulation dans le bilan, mais évoque des retards, des omissions et des imprécisions
+[049.82s - 055.58s] | SPEAKER_08   | dans l'enregistrement des décès au début de l'épidémie du fait de l'engorgement des hôpitaux.
+[055.70s - 060.16s] | SPEAKER_08   | Les autorités chinoises annoncent aussi un coup de frein économique historique.
+[060.16s - 065.66s] | SPEAKER_08   | le PIB, le produit intérieur brut, s'effondre de 6,8% au premier trimestre,
+[066.04s - 069.66s] | SPEAKER_08   | du jamais vu depuis la fin de l'ère maoïste en 1976.
+[070.48s - 073.79s] | SPEAKER_08   | L'économie, c'est l'urgence de Jair Bolsonaro.
+[074.17s - 077.39s] | SPEAKER_08   | Et il ne fait pas bon contre dire le tempétueux président brésilien.
+[077.81s - 082.37s] | SPEAKER_08   | En pleine crise de coronavirus, il vient de limoger son populaire ministre de la Santé,
+[082.79s - 086.85s] | SPEAKER_08   | Luis Enrique Mendetta, favorable au respect d'un confinement strict.
+[086.85s - 093.25s] | SPEAKER_01   | « N'ayez pas peur. Ne faites rien de différent d'un millimètre de ce que vous savez faire.
+[093.89s - 100.25s] | SPEAKER_01   | Je quitte ce ministère de la Santé avec une grande gratitude envers le président pour m'avoir nommé. »
+[100.25s - 106.19s] | SPEAKER_08   | Le pays compte 2000 morts pour 30 000 personnes infectées, des chiffres qui seraient là encore largement sous-estimés.
+[106.65s - 110.83s] | SPEAKER_08   | La barre des 300 000 cas y aurait en fait été franchie depuis quelques jours déjà.
+[111.27s - 115.25s] | SPEAKER_08   | Et le pic de l'épidémie n'est pas attendu avant mai ou juin dans le pays.
+[122.55s - 126.17s] | SPEAKER_13   | Après deux semaines de vacances forcées, David Ortego retourne au travail.
+[126.79s - 131.41s] | SPEAKER_13   | Avec près de 20 000 morts, l'Espagne est l'un des pays les plus touchés au monde par l'épidémie de coronavirus.
+[132.11s - 134.53s] | SPEAKER_13   | Alors forcément, David a quelques réserves.
+[136.61s - 141.35s] | SPEAKER_10   | Je crois que tous les Espagnols avaient envie de pouvoir sortir de chez eux et retravailler.
+[141.35s - 145.49s] | SPEAKER_10   | Mais la situation me fait peur. J'ai peur d'être contaminé.
+[148.62s - 151.84s] | SPEAKER_13   | Depuis lundi, en plus des commerces d'alimentation et des pharmacies,
+[151.84s - 157.12s] | SPEAKER_13   | les salariés du bâtiment et de l'industrie ont à nouveau l'autorisation de se rendre dans leur entreprise.
+[159.42s - 162.44s] | SPEAKER_10   | Ce n'est jamais comme ça. Normalement, il y a des kilomètres de bouchons ici.
+[165.22s - 169.02s] | SPEAKER_13   | David Ortego dirige cette agence de location de matériel pour les chantiers.
+[171.98s - 174.38s] | SPEAKER_13   | Protection, distance de sécurité.
+[175.80s - 177.28s] | SPEAKER_13   | Attention, attention !
+[178.53s - 184.39s] | SPEAKER_13   | En une journée, les 14 salariés ont dû bouleverser leurs habitudes jusque dans la façon de se saluer.
+[184.39s - 192.06s] | SPEAKER_10   | « Bonjour. En temps normal, au retour des vacances ou après une période d'absence comme celle-là,
+[192.56s - 198.11s] | SPEAKER_10   | on se serait serré la main et même sûrement pris dans les bras. »
+[198.11s - 202.09s] | SPEAKER_13   | Après deux semaines d'arrêt total, l'activité a donc repris mais au ralenti.
+[202.79s - 208.47s] | SPEAKER_13   | Pour éviter tout risque de contagion, les réunions sont limitées au strict minimum.
+[209.21s - 212.95s] | SPEAKER_13   | Les commerciaux de l'entreprise, comme Luis, ont dû suspendre leur tournée.
+[212.95s - 219.73s] | SPEAKER_01   | J'ai peur d'aller sur les chantiers. Après un mois de confinement à la maison, personne n'a été contaminé chez moi.
+[220.25s - 222.55s] | SPEAKER_01   | Alors je ne veux pas prendre de risques pour moi et ma famille.
+[225.93s - 231.43s] | SPEAKER_10   | C'est la santé ou le travail, le travail ou la santé, mais on doit retravailler, c'est indispensable,
+[232.05s - 237.69s] | SPEAKER_10   | parce que l'activité économique doit reprendre dans notre pays. Et le bâtiment, c'est le moteur de notre économie.
+[238.56s - 244.78s] | SPEAKER_13   | David et son équipe devront peut-être à nouveau interrompre leur activité si le nombre de contagions repartait à la hausse.
+[245.38s - 253.10s] | SPEAKER_13   | En attendant, le gouvernement s'est fixé un objectif, limiter la casse économique, qui a déjà coûté 100 milliards d'euros à l'Espagne.
+[257.43s - 260.27s] | SPEAKER_00   | La sortie de confinement en Suisse se fera en trois étapes.
+[260.27s - 267.77s] | SPEAKER_00   | Les autorités l'ont annoncé hier, le 27 avril, tout d'abord pour les prestataires de services pour lesquels il n'y a de contact que de 1 à 1,
+[267.77s - 269.65s] | SPEAKER_00   | comme les coiffeurs ou les physiothérapeutes.
+[270.23s - 273.67s] | SPEAKER_00   | Le 11 mai, ce sera le tour de tous les magasins et des écoles obligatoires.
+[273.77s - 278.17s] | SPEAKER_00   | Les autorités y ont clairement affirmé que les enfants ne sont pas un vecteur de propagation du virus.
+[278.67s - 283.29s] | SPEAKER_00   | Enfin, le 8 juin, les restaurants et les établissements de divertissement pourront rouvrir à leur tour.
+[283.77s - 289.27s] | SPEAKER_00   | Une sortie de confinement progressive, mais relativement rapide, rendue possible par le bon respect de la population,
+[289.91s - 291.61s] | SPEAKER_00   | de l'appel des autorités à rester chez soi,
+[291.61s - 297.63s] | SPEAKER_00   | le Conseil fédéral n'ayant, on le rappelle, pas décrété de confinement strict à cette Suisse multiculturelle.
+[297.77s - 300.09s] | SPEAKER_06   | La Suisse romande, la Suisse alémanique, ce n'est pas la même chose.
+[300.75s - 304.21s] | SPEAKER_06   | Nous avons des attaches très fortes avec la France du côté de la Suisse romande,
+[304.35s - 308.63s] | SPEAKER_06   | très fortes avec l'Italie au Tessin, très fortes avec l'Allemagne et l'Autriche dans la partie germanophone.
+[309.07s - 311.91s] | SPEAKER_06   | Pour nous, l'enjeu, c'est toujours de réussir à faire une forme de synthèse
+[311.91s - 315.51s] | SPEAKER_06   | pour réussir à avoir des mesures qui s'appliquent sur l'ensemble du pays.
+[316.33s - 319.93s] | SPEAKER_06   | Ce n'est pas évident, c'est un exercice d'équilibrisme assez particulier.
+[320.93s - 325.53s] | SPEAKER_06   | On a certainement, comme tous les pays l'ont fait, développé une réflexion et un modèle
+[325.53s - 331.51s] | SPEAKER_06   | qui conviennent à notre système institutionnel et à cette diversité linguistique régionale que nous avons.
+[331.97s - 335.23s] | SPEAKER_06   | Ce qui fait que je crois que nous avons des mesures qui sont très proches de ce que d'autres pays ont fait.
+[335.65s - 339.69s] | SPEAKER_06   | On ne les a pas forcément mises avec les mêmes délais, expliquées de la même manière.
+[340.17s - 343.97s] | SPEAKER_06   | Et là, je crois que c'est la richesse aussi de la diversité sur le plan européen,
+[344.11s - 346.27s] | SPEAKER_06   | de voir comment est-ce que nous nous adressons à nos populations
+[346.27s - 348.83s] | SPEAKER_06   | et comment est-ce qu'on peut faire pour trouver ensemble un chemin,
+[348.99s - 354.31s] | SPEAKER_06   | non seulement comme société pour la Suisse, mais aussi comme communauté, je dirais, pour traverser cette période.
+[354.31s - 362.41s] | SPEAKER_00   | Comme souvent en Suisse, c'est donc le pragmatisme qui prévaut et les mesures d'entrée et de sortie de cette crise sanitaire et économique ont été prises à l'aune de cette réalité.
+[363.01s - 367.29s] | SPEAKER_00   | Des décisions ont plutôt bien accepté jusqu'ici, même si elles suscitent aussi des critiques.
+[367.75s - 374.89s] | SPEAKER_00   | Le fameux compromis helvétique est donc toujours court et il s'illustrait, je trouve particulièrement bien, dans les paroles d'Alain Berset hier qui disait, je cite,
+[374.97s - 379.91s] | SPEAKER_00   | « vouloir sortir de cette crise aussi vite que possible et aussi lentement que nécessaire ».
+[383.06s - 389.04s] | SPEAKER_08   | Ils avaient fait un pari. Salariés et pensionnaires de l'EHPAD de Manles voulaient barrer la route au virus.
+[389.26s - 394.32s] | SPEAKER_08   | Ils se sont enfermés tous ensemble. Hélas, la belle aventure vient de s'achever après trois semaines.
+[394.76s - 401.94s] | SPEAKER_08   | Le personnel est exténué. La maison de retraite reprend un rythme normal avec cette peur que le Covid-19 finisse par rentrer.
+[404.23s - 411.07s] | SPEAKER_09   | Les matelas s'en vont. Voilà, c'est fini. Les salariés auront passé trois semaines jour et nuit au foyer Bergeron.
+[411.77s - 414.67s] | SPEAKER_09   | Épuisés, sans autre solution, ils n'ont pas le choix.
+[415.25s - 418.15s] | SPEAKER_09   | Yeux cernés, cœurs serrés, ils rentrent à la maison.
+[419.14s - 421.65s] | SPEAKER_11   | On s'est bien occupés de vous ?
+[421.65s - 423.91s] | SPEAKER_09   | Ensemble, ils ont vécu dans une bulle.
+[424.39s - 429.11s] | SPEAKER_09   | Le portail franchi, Natacha Makoso a découvert un monde où rôde le virus.
+[429.91s - 432.95s] | SPEAKER_11   | Ça fait bizarre, déjà mon mari n'a même pas voulu m'embrasser.
+[434.04s - 435.12s] | SPEAKER_11   | Ah ouais, non, direct.
+[436.12s - 439.20s] | SPEAKER_09   | Désormais, les horaires de travail, c'est 8h-20h.
+[439.20s - 443.34s] | SPEAKER_09   | Avec les allées et venues du personnel, la maladie peut entrer à tout moment.
+[444.00s - 449.32s] | SPEAKER_09   | Règles sanitaires drastiques, port du masque obligatoire, les résidents sont un peu perdus.
+[450.91s - 452.69s] | SPEAKER_11   | Il ne fallait pas m'interroger hier, j'étais énervée.
+[453.39s - 456.43s] | SPEAKER_11   | Même si on était là 24h sur 24, c'était plus cool.
+[456.77s - 459.13s] | SPEAKER_11   | On pouvait leur parler, on pouvait les toucher.
+[460.19s - 464.91s] | SPEAKER_11   | Ah ouais, non, c'est plus dur, mentalement c'est plus difficile aussi.
+[464.91s - 467.43s] | SPEAKER_09   | C'est le vide à l'intérieur.
+[467.85s - 469.47s] | SPEAKER_09   | Pièces réaménagées, bâchées.
+[469.91s - 473.09s] | SPEAKER_09   | Et dans la cour, l'armée a monté un sas de décontamination.
+[473.77s - 477.19s] | SPEAKER_09   | Les risques sont plus grands aujourd'hui, mais l'équipe est mieux préparée.
+[478.16s - 479.42s] | SPEAKER_02   | On est certainement plus prêt.
+[479.74s - 482.06s] | SPEAKER_02   | On a du stock de masques, par exemple, du stock de blouses.
+[482.16s - 485.04s] | SPEAKER_02   | Il nous en manque des blouses, mais on en a quand même quelques-unes.
+[485.48s - 489.58s] | SPEAKER_02   | Quand il y a trois semaines, on était au démarrage de tout le confinement,
+[489.58s - 490.38s] | SPEAKER_02   | on n'avait rien.
+[491.04s - 492.44s] | SPEAKER_02   | Aujourd'hui, on a de quoi faire face.
+[493.94s - 496.28s] | SPEAKER_03   | Pour sécuriser tout le reste des résidents,
+[496.28s - 499.26s] | SPEAKER_03   | On a été obligés de fabriquer un mur de plus.
+[499.80s - 501.62s] | SPEAKER_03   | Le coronavirus, ce sont des murs.
+[502.70s - 504.26s] | SPEAKER_09   | Et des portes fermées.
+[504.88s - 506.60s] | SPEAKER_09   | Les résidents doivent rester dans leur chambre.
+[507.42s - 511.36s] | SPEAKER_09   | Pour s'occuper l'esprit, M. Croizart se laisse doucement glisser dans le passé.
+[511.76s - 513.06s] | SPEAKER_07   | Allez, c'est parti !
+[513.06s - 516.36s] | SPEAKER_09   | Ce souvenir des belles choses est de Gisèle, son unique amour.
+[516.52s - 517.90s] | SPEAKER_07   | Voilà, maintenant je garde derrière.
+[518.22s - 521.26s] | SPEAKER_09   | Ils se sont connus à l'âge de 10 ans, à l'école pendant la guerre.
+[521.80s - 524.06s] | SPEAKER_07   | Puis un jour, elle me dit, je me marierai avec toi.
+[524.06s - 528.06s] | SPEAKER_07   | Et puis le temps a passé, on se connaissait bien quand même.
+[528.82s - 530.52s] | SPEAKER_07   | Les fondations, ensemble, ça l'est.
+[531.54s - 536.26s] | SPEAKER_07   | Et bien son rêve s'est réalisé, 26 ans, on s'est mariés ensemble.
+[536.72s - 537.44s] | SPEAKER_07   | C'est un beau content.
+[538.69s - 544.15s] | SPEAKER_09   | Ils sont peut-être coincés dans leur chambre, mais ils ont encore les pensées vagabondes.
+[544.65s - 547.33s] | SPEAKER_09   | Jour 25, aucun symptôme du Covid-19.
+[547.91s - 550.31s] | SPEAKER_09   | La maison de retraite est devenue bien silencieuse.
+[551.50s - 553.74s] | SPEAKER_09   | Ainsi va la vie au foyer Bergeron.
+[553.74s - 566.85s] | SPEAKER_12   | L'aventure, le jeune Daniel Bellivaco a toujours adoré ça.
+[567.25s - 570.13s] | SPEAKER_12   | A 15 ans, il fugue et tente sa chance à Paris.
+[570.79s - 573.99s] | SPEAKER_12   | Un médaillon offert par sa grand-mère lui inspire son nom de scène,
+[574.55s - 577.15s] | SPEAKER_12   | Christophe, comme le saint patron des voyageurs.
+[578.37s - 585.87s] | SPEAKER_04   | J'ai toujours suivi ma route depuis l'âge de 15 ans,
+[587.26s - 592.70s] | SPEAKER_04   | avec mes passions et comme moi je l'entendais sans trop écouter.
+[592.70s - 598.26s] | SPEAKER_04   | Je ne vais pas dire les conseils des autres, mais les critiques des autres.
+[598.92s - 601.64s] | SPEAKER_04   | Les conseils, oui, pas d'écouter. Les critiques, non.
+[602.92s - 605.32s] | SPEAKER_12   | Et ça lui réussit de n'en faire qu'à sa tête.
+[605.78s - 610.60s] | SPEAKER_12   | Son premier succès planétaire, Aline, se vend à des millions d'exemplaires dans le monde.
+[611.22s - 613.56s] | SPEAKER_12   | Le chanteur de charme a tout juste 20 ans.
+[614.08s - 616.62s] | SPEAKER_12   | Depuis, il ne sait jamais l'assez de la chanter.
+[617.42s - 626.22s] | SPEAKER_05   | Je vais crier, auquel revient.
+[632.09s - 640.45s] | SPEAKER_12   | Et les tubes s'enchaînent.
+[640.45s - 665.27s] | SPEAKER_05   | Indémodable, Christophe devient une icône des nuits parisiennes.
+[665.69s - 671.63s] | SPEAKER_12   | Il explore les sons et les instruments, se lance dans l'électro avant d'apprendre le piano à 67 ans.
+[672.07s - 678.77s] | SPEAKER_04   | En fait, j'étais un petit peu enfermé dans les synthétiseurs, c'était une grosse connerie.
+[678.77s - 687.10s] | SPEAKER_04   | et que ce piano vient de m'ouvrir l'espace passionnel de la chanson
+[687.10s - 690.52s] | SPEAKER_04   | et qu'avec ça on peut voyager, parce qu'un piano il y en a partout
+[690.52s - 696.92s] | SPEAKER_04   | et que si demain, ça ne marche pas, ce qui peut très bien arriver.
+[698.28s - 703.40s] | SPEAKER_04   | Grâce à ce que j'étudie en ce moment, je pourrais à 90 ans être dans un bar
+[703.40s - 705.68s] | SPEAKER_04   | et jouer du blues, voilà mon blues à moi.
+[705.68s - 712.54s] | SPEAKER_12   | L'année dernière, une vingtaine d'artistes
+[712.54s - 714.66s] | SPEAKER_12   | Est invité à revisiter son répertoire
+[714.66s - 716.60s] | SPEAKER_12   | Notamment ces deux jeunes rappeurs
+[716.60s - 717.52s] | SPEAKER_12   | Quasi inconnus
+[717.52s - 720.52s] | SPEAKER_12   | Christophe est là, dans le miroir
+[720.52s - 722.14s] | SPEAKER_12   | Comme pour la première fois
+[722.14s - 724.30s] | SPEAKER_12   | Spectateur de sa propre vie

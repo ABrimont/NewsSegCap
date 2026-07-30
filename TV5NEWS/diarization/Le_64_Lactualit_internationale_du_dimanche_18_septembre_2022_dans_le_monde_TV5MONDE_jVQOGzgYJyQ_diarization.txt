@@ -1,0 +1,295 @@
+INTERVALLE           | LOCUTEUR     | TEXTE
+----------------------------------------------------------------------------------------------------
+[000.00s - 003.52s] | SPEAKER_02   | Bienvenue sur TV5MONDE, ravie de vous retrouver pour 64 minutes.
+[004.08s - 008.32s] | SPEAKER_02   | Un dimanche politique dans votre grand journal avec la rentrée de Marine Le Pen,
+[008.66s - 013.26s] | SPEAKER_02   | celle d'Edouard Philippe ou encore la mise en garde de François Bayrou sur la réforme des retraites,
+[013.62s - 014.62s] | SPEAKER_02   | c'est notre grand angle.
+[015.24s - 020.08s] | SPEAKER_02   | Molière, comme vous ne l'avez jamais vue ni entendue, un spectacle qui va vous surprendre.
+[020.42s - 024.34s] | SPEAKER_02   | Marjorie Adelson a adoré, elle va nous expliquer pourquoi dans sa chronique Culture.
+[024.90s - 028.04s] | SPEAKER_02   | Et enfin les inédits du festival du film francophone d'Angoulême,
+[028.04s - 031.90s] | SPEAKER_02   | Le Rwanda était à l'honneur, c'est le pays natal de Sonia Roland.
+[032.36s - 037.96s] | SPEAKER_02   | L'ex-Miss France, devenue actrice et réalisatrice, est élue des grandes invitées de cette édition.
+[047.20s - 053.44s] | SPEAKER_02   | J-1 avant les funérailles de la reine Elisabeth II, l'épilogue grandiose de 10 jours d'hommage à travers le Royaume-Uni.
+[053.80s - 059.20s] | SPEAKER_02   | Plus de 2000 personnes vont assister à ces obsèques, dont 500 dirigeants et têtes couronnées.
+[059.60s - 061.96s] | SPEAKER_02   | Un casse-tête diplomatique et sécuritaire.
+[061.96s - 071.44s] | SPEAKER_02   | Scène de panique à Taïwan, l'île redoute des répliques après le puissant séisme de magnitude 6,8 survenu au large de la côte sud-est
+[071.44s - 078.20s] | SPEAKER_02   | L'alerte au tsunami a été levée, une personne est morte, notre correspondante Alice Herré est en direct de Taipei
+[078.20s - 084.16s] | SPEAKER_02   | Les journées européennes du patrimoine s'achèvent, nous vous emmenons au château de Chantilly en France
+[084.16s - 090.10s] | SPEAKER_02   | Un spectacle son et lumière qui nous plonge dans l'histoire bouillonnante de ce site, c'est notre grand format
+[090.10s - 097.30s] | SPEAKER_02   | À 20h, heure de Londres, le Royaume-Uni se figera.
+[097.52s - 100.20s] | SPEAKER_02   | Une minute de silence en hommage à la reine Elisabeth II.
+[100.70s - 103.82s] | SPEAKER_02   | Un moment que certains vivront dans cette file impressionnante.
+[104.24s - 108.32s] | SPEAKER_02   | Ceux et celles qui patientent encore ont une chance de se recueillir devant la dépouille de la monarque.
+[108.76s - 110.90s] | SPEAKER_02   | Ce sera possible jusqu'à 6h30 du matin.
+[111.36s - 113.16s] | SPEAKER_02   | Ensuite, place à des funérailles d'État.
+[113.58s - 117.40s] | SPEAKER_02   | Je vous le disais, plus de 2000 invités dont 500 dirigeants et têtes couronnées.
+[117.82s - 119.18s] | SPEAKER_02   | Parmi eux, le président français.
+[119.34s - 122.14s] | SPEAKER_02   | Vous le voyez, Emmanuel Macron est arrivé avec son épouse.
+[122.14s - 125.96s] | SPEAKER_02   | Il vient d'arriver à Londres, donc il va rendre hommage à la reine.
+[126.36s - 130.30s] | SPEAKER_02   | Alors d'autres ont décliné l'invitation, certains n'ont pas été invités,
+[130.42s - 134.20s] | SPEAKER_02   | comme Vladimir Poutine ou encore Donald Trump, qui vient, qui ne vient pas.
+[134.38s - 137.90s] | SPEAKER_02   | Et pourquoi ? La géopolitique des funérailles, c'est avec Kevin Berg.
+[139.08s - 141.06s] | SPEAKER_01   | C'est une cérémonie historique.
+[141.44s - 143.50s] | SPEAKER_01   | Des funérailles d'État dans l'abbaye de Westminster.
+[144.18s - 146.30s] | SPEAKER_01   | 2000 convives invités, des places limitées.
+[146.76s - 148.72s] | SPEAKER_01   | Et au petit jeu de l'échiquier diplomatique,
+[148.72s - 152.40s] | SPEAKER_01   | chaque présence, chaque absence de responsable politique sera scrutée.
+[152.68s - 158.28s] | SPEAKER_01   | Pas convié, pas invité, la Russie de Vladimir Poutine, jugé responsable de la gérance d'Ukraine.
+[159.24s - 161.84s] | SPEAKER_01   | Pour le maître du Kremlin, c'est une humiliation diplomatique.
+[162.86s - 165.84s] | SPEAKER_01   | Furieux, il dénonce une attitude blasphématoire et immorale.
+[166.36s - 170.42s] | SPEAKER_01   | Alors que Lena Zelensky, première dame d'Ukraine, sera elle bien présente.
+[171.42s - 176.82s] | SPEAKER_01   | Dans le sillage de la Russie, d'autres bannis, Bélarussie, Afghanistan, Birmanie, Corée du Nord et Syrie.
+[177.44s - 179.50s] | SPEAKER_01   | Autre absence notable, celle du pape François.
+[180.06s - 183.38s] | SPEAKER_01   | Il sera représenté par son ministre des Affaires étrangères.
+[184.77s - 187.19s] | SPEAKER_01   | Lui voulait y aller, mais ne sera finalement pas de la partie.
+[187.75s - 192.21s] | SPEAKER_01   | L'ancien président américain, Donald Trump, ne sera pas dans la délégation conduite par Joe Biden.
+[192.87s - 197.71s] | SPEAKER_01   | Face au nombre de places limitées, de 2 à 3 par pays, il devra rester aux Etats-Unis.
+[199.20s - 201.58s] | SPEAKER_01   | Joe Biden et sa femme Jill sont arrivés hier.
+[202.02s - 206.96s] | SPEAKER_01   | Premier sur la liste officielle des invités, ils pourront même se rendre à l'abbaye en limousine blindée.
+[207.66s - 210.88s] | SPEAKER_01   | Quand les autres présidents conviés feront, eux, le trajet en bus.
+[211.68s - 216.68s] | SPEAKER_01   | Pas du loup de tous, Emmanuel Macron aurait refusé, mais l'arrangement conclu reste inconnu.
+[217.68s - 220.38s] | SPEAKER_01   | Pour la Chine présente, acceptez mes déplacements limités.
+[220.94s - 228.16s] | SPEAKER_01   | Invité au funérail officiel, mais qui voit ses représentants interdits de pénétrer dans le palais de Westminster pour participer à la veillée.
+[228.94s - 234.30s] | SPEAKER_01   | Conséquence directe de son interdiction faite à cette parlementaire britannique de pénétrer sur son territoire.
+[235.11s - 238.91s] | SPEAKER_01   | Du côté des présents, on notera la venue d'Ursula von der Leyen et Charles Michel.
+[239.31s - 243.13s] | SPEAKER_01   | Les deux dirigeants européens traverseront la Manche sous fond de tensions liées au Brexit.
+[244.56s - 247.90s] | SPEAKER_01   | Présence polémique aussi celle du prince saoudien Mohamed Ben Salman,
+[248.44s - 253.24s] | SPEAKER_01   | absent de la scène internationale depuis l'assassinat du journaliste Jamal Khashoggi en 2018.
+[254.08s - 255.74s] | SPEAKER_01   | Autres invités présents l'étaient couronnés.
+[256.62s - 260.42s] | SPEAKER_01   | L'empereur du Japon, le prince de Monaco ou encore la reine Margrethe du Danemark.
+[260.72s - 262.58s] | SPEAKER_01   | Désormais dernière reine régnante d'Europe.
+[263.44s - 266.22s] | SPEAKER_01   | Dernière difficulté à gérer maintenant, le placement des présents.
+[266.98s - 272.96s] | SPEAKER_01   | Objectif, faire en sorte que personne ne se sente offensé s'il venait à se retrouver placé derrière un pilier.
+[274.48s - 276.68s] | SPEAKER_02   | Des funérailles d'Etat sous très haute surveillance.
+[277.16s - 279.66s] | SPEAKER_02   | Un casse-tête sécuritaire qu'il faut résoudre.
+[279.92s - 281.78s] | SPEAKER_02   | A Londres, la correspondance de Marie Billan.
+[282.65s - 286.83s] | SPEAKER_04   | C'est la plus grande opération policière de toute l'histoire du Royaume-Uni.
+[287.49s - 291.47s] | SPEAKER_04   | Certaines autorités ont estimé que c'est comme s'il y avait en même temps les Jeux Olympiques,
+[291.47s - 298.37s] | SPEAKER_04   | le marathon de Londres, le carnaval de Notting Hill et un mariage royal, sans oublier une centaine de visites d'Etat en même temps.
+[298.77s - 303.65s] | SPEAKER_04   | Il y aura plus de 10 000 policiers dans les rues de Londres, épaulés aussi par des militaires.
+[304.05s - 310.05s] | SPEAKER_04   | Il faut bien sûr assurer la sécurité des milliers, voire du million de personnes qui pourraient se trouver dans les rues de la capitale
+[310.05s - 314.61s] | SPEAKER_04   | pour repasser le cortège avec le cercueil de la reine Elisabeth II.
+[315.07s - 317.45s] | SPEAKER_04   | Il y aura des fouilles, bien sûr, dans les sacs.
+[317.45s - 323.85s] | SPEAKER_04   | Les poubelles aux alentours ainsi que les cabines téléphoniques sont fouillées et la plupart seront scellées.
+[324.25s - 326.57s] | SPEAKER_04   | Il devrait aussi y avoir des tireurs d'élite sur les toits.
+[326.95s - 333.87s] | SPEAKER_04   | Il faut aussi bien sûr assurer la sécurité des environ 300 chefs d'État et de gouvernement qui sont invités au funérail.
+[333.97s - 335.99s] | SPEAKER_04   | C'est aussi une logistique un petit peu compliquée.
+[336.35s - 341.13s] | SPEAKER_04   | La plupart des chefs d'État ne pourront pas venir avec leur voiture personnelle jusqu'à l'abbaye de Westminster.
+[341.29s - 342.63s] | SPEAKER_04   | Joe Biden y aura droit.
+[343.03s - 347.37s] | SPEAKER_04   | Mais la plupart des chefs d'État et de gouvernement doivent se retrouver à l'hôpital royal de Chelsea.
+[347.45s - 351.43s] | SPEAKER_04   | pour être emmené jusqu'à l'abbaye de Westminster en bus VIP
+[351.43s - 356.21s] | SPEAKER_04   | afin que les chefs d'État et de gouvernement puissent arriver en toute sécurité
+[356.21s - 360.31s] | SPEAKER_04   | mais aussi le plus rapidement possible et le plus sereinement possible
+[360.31s - 364.21s] | SPEAKER_04   | pour assister au funérail de la reine Elisabeth II demain en fin de matinée.
+[365.17s - 370.69s] | SPEAKER_02   | Depuis l'annonce de la mort d'Elisabeth II, nous sommes submergés par les photographies de la souveraine et des siens
+[370.69s - 373.29s] | SPEAKER_02   | mais les clichés qui vont suivre sont inédits.
+[373.29s - 380.21s] | SPEAKER_02   | certains remontent avant son accession au trône, des moments saisis en Afrique de l'Est par le photographe kényan Mohamed Amin.
+[380.59s - 382.51s] | SPEAKER_02   | Philippe de Clermont-Tonnerre nous les dévoile.
+[384.30s - 388.60s] | SPEAKER_14   | Derrière la porte de ce banal appartement de Nairobi, des milliers de diapositives.
+[389.46s - 394.84s] | SPEAKER_14   | Ces archives inédites retracent les innombrables visites d'Elisabeth II sur le continent africain.
+[395.44s - 401.40s] | SPEAKER_14   | Derrière l'objectif, un célèbre photographe kényan, Mohamed Amin, a suivi la souveraine pendant 30 ans.
+[401.40s - 404.50s] | SPEAKER_14   | Son fils, Salim Amin, dévoile aujourd'hui.
+[404.60s - 405.82s] | SPEAKER_14   | les archives de son père.
+[407.72s - 410.20s] | SPEAKER_07   | Il prenait des photos en couleur et en noir et blanc,
+[410.34s - 412.58s] | SPEAKER_07   | comme il fallait le faire à l'époque pour pouvoir les vendre.
+[413.62s - 415.70s] | SPEAKER_07   | Certains magazines ne voulaient que de la couleur
+[415.70s - 417.78s] | SPEAKER_07   | et les agences voulaient surtout du noir et blanc.
+[419.98s - 422.66s] | SPEAKER_14   | Sur cette photo, on peut apercevoir Elisabeth
+[422.66s - 425.76s] | SPEAKER_14   | en compagnie de l'ancien président kényan, Jomo Kenyatta.
+[426.42s - 427.96s] | SPEAKER_14   | Un cliché, parmi tant d'autres,
+[428.20s - 431.40s] | SPEAKER_14   | immortalisant la souveraine aux côtés de dirigeants africains.
+[431.40s - 436.92s] | SPEAKER_07   | Il l'a photographié au moins une douzaine de fois dans différents pays d'Afrique de l'Est.
+[438.54s - 447.08s] | SPEAKER_07   | Il l'a photographié au Soudan, en Éthiopie avec l'empereur Elie Selassie, puis évidemment au Kenya.
+[448.46s - 454.40s] | SPEAKER_07   | Il était présent à la plupart des événements où elle s'est rendue sur le continent entre les années 50 et les années 80.
+[454.40s - 462.48s] | SPEAKER_14   | Ici, Elisabeth est le prince Philippe à l'hôtel Tritops dans le parc national d'Aberdar au Kenya.
+[463.38s - 467.96s] | SPEAKER_14   | La même où en 1952, la future monarque a pris le décès de son père.
+[468.56s - 474.04s] | SPEAKER_14   | La princesse devint alors instantanément reine, un moment historique capturé par Mohamed Amin.
+[477.10s - 482.96s] | SPEAKER_07   | Il a appris à la connaître un peu et elle s'est souvenue de lui lorsqu'elle l'a décorée au Royaume-Uni.
+[482.96s - 489.38s] | SPEAKER_07   | Aujourd'hui, on ne peut plus s'approcher autant d'un membre de la famille royale pour les photographier et les filmer.
+[491.54s - 494.68s] | SPEAKER_07   | Ce sont leurs propres photographes qui fournissent le contenu.
+[495.50s - 503.62s] | SPEAKER_07   | Mais sur de nombreuses photos, vous pouvez voir la mêlée de journalistes qui l'entouraient et qui étaient littéralement à deux pas d'elle, ce qui n'est plus le cas aujourd'hui.
+[504.60s - 511.64s] | SPEAKER_14   | Des images d'une autre époque, celle du siècle dernier, des clichés qui pour la plupart n'avaient jamais été rendus publics.
+[512.96s - 521.50s] | SPEAKER_02   | Des bâtiments qui s'effondrent, des trains qui déraillent, un séisme de magnitude 6,8 est survenu ce dimanche au large de la côte est de Taïwan.
+[521.94s - 526.34s] | SPEAKER_02   | Et si l'alerte au tsunami a finalement été levée, ces secousses ont provoqué la panique.
+[526.66s - 531.86s] | SPEAKER_02   | Avant de retrouver notre correspondante en direct de Taipé, on fait le point avec Antoine Delpierre.
+[531.86s - 539.08s] | SPEAKER_06   | En quelques minutes à peine, le tremblement de terre a stoppé nette toute activité dans le sud-est de Taïwan.
+[539.08s - 546.10s] | SPEAKER_06   | De cette partie de badminton brutalement interrompue à cette baignade agitée au 60e étage d'un immeuble de Kaohsiung,
+[547.08s - 552.32s] | SPEAKER_06   | en passant par la circulation sur cette route rendue impossible après la chute de plusieurs arbres.
+[553.95s - 561.41s] | SPEAKER_06   | Même à plus de 150 km de l'épicentre, les trains de la gare de Hualien se sont mis à danser comme de fragiles jouets pour enfants.
+[562.15s - 565.73s] | SPEAKER_06   | Et plus loin encore, à Taipei, la capitale située au nord de l'île,
+[565.73s - 571.81s] | SPEAKER_06   | les participants à cette formation de la protection civile ont dû soudainement mettre à profit la leçon du jour.
+[572.67s - 577.51s] | SPEAKER_06   | La région proche de l'épicentre avait déjà été touchée la veille par un séisme de moindre importance,
+[578.01s - 581.87s] | SPEAKER_06   | avant que les secousses plus fortes ce dimanche ne fassent s'effondrer plusieurs bâtiments.
+[583.13s - 586.13s] | SPEAKER_04   | Tout le monde était sur la route hier. Personne n'osait entrer dans l'immeuble ici.
+[587.03s - 590.03s] | SPEAKER_04   | C'était horrible et j'ai eu peur. Beaucoup de choses sont tombées.
+[590.51s - 591.71s] | SPEAKER_04   | Les routes étaient pleines de monde.
+[592.59s - 595.11s] | SPEAKER_04   | Tout le monde était dehors. C'était effrayant.
+[596.11s - 601.43s] | SPEAKER_06   | Si l'alerte au tsunami a été levée, les dégâts n'en sont pas moins considérables.
+[602.05s - 607.43s] | SPEAKER_06   | Tandis que les secours extraient des décombres, des survivants, comme ici à Yuli, cette mère et sa fillette,
+[607.83s - 612.03s] | SPEAKER_06   | sur les réseaux sociaux et à la télévision, les images de destruction se multiplient.
+[612.49s - 619.25s] | SPEAKER_06   | Ponts renversés, routes impraticables, des ravages fréquemment observés dans ces régions du sud et de l'est de Taïwan,
+[619.25s - 626.57s] | SPEAKER_06   | moins peuplées que la façade ouest du pays, la zone étant en proie à une intense activité sismique du fait de sa position.
+[626.59s - 628.51s] | SPEAKER_06   | sur la ceinture de feu du Pacifique.
+[630.34s - 631.56s] | SPEAKER_02   | Alice Herré, bonsoir.
+[631.64s - 633.52s] | SPEAKER_02   | Vous êtes notre correspondante à Taipei.
+[633.64s - 634.86s] | SPEAKER_02   | Il est minuit chez vous.
+[635.20s - 637.78s] | SPEAKER_02   | Vous êtes à 300 km de l'épicentre.
+[637.90s - 640.14s] | SPEAKER_02   | Et pourtant, ce séisme, vous l'avez ressenti.
+[641.82s - 643.16s] | SPEAKER_03   | Oui, tout à fait, je l'ai ressenti.
+[643.30s - 648.96s] | SPEAKER_03   | On a ressenti un séisme hier soir et deux ce matin, très fort.
+[649.10s - 653.66s] | SPEAKER_03   | Il y aurait eu plus de 50 séismes depuis hier.
+[654.82s - 657.82s] | SPEAKER_03   | Trois ont été fortement ressentis depuis la capitale Taipei.
+[657.82s - 663.32s] | SPEAKER_03   | Donc là, les images que l'on voit, c'est à Taoyuan, qui est à 400 km de l'épicentre.
+[663.96s - 668.00s] | SPEAKER_03   | Et on voit que le plafond s'effondre.
+[668.58s - 671.86s] | SPEAKER_03   | Donc pour l'instant, on ne sait pas exactement combien il y a de victimes.
+[672.34s - 678.36s] | SPEAKER_03   | Les autorités taïwanaises font état de 79 blessés et d'un mort, comme vous l'avez mentionné.
+[679.14s - 686.16s] | SPEAKER_03   | Et donc le trafic, notamment, est suspendu et les écoles ne vont pas ouvrir dans l'Est de Taïwan demain.
+[686.16s - 694.93s] | SPEAKER_02   | Voilà pour ce qui est actuellement. Je rappelle qu'il est minuit. Est-ce qu'il y a d'autres consignes qui ont été données par les autorités ?
+[694.93s - 703.77s] | SPEAKER_03   | Oui. La présidente Taïwan s'est exprimée. Elle a appelé à la vigilance tout en rassurant la population et dire que la situation était sous contrôle.
+[704.69s - 714.01s] | SPEAKER_03   | On peut s'attendre à certaines répliques. Notamment, nous avons eu sur les réseaux sociaux des appels à faire attention aux objets qui peuvent tomber.
+[714.01s - 716.87s] | SPEAKER_03   | Tout ça pour d'éventuelles répliques.
+[716.99s - 722.35s] | SPEAKER_03   | Là, on sait qu'à Taïwan, c'est une terre où on est habitué quand même aux tremblements de terre.
+[722.53s - 726.79s] | SPEAKER_03   | Mais personnellement, moi, depuis trois ans, je n'ai jamais eu un tremblement de terre de cette taille.
+[727.63s - 734.25s] | SPEAKER_03   | Il y a environ 18 000 séismes par an, dont 1 000 que l'on peut ressentir par la population.
+[735.19s - 738.19s] | SPEAKER_02   | Merci Alice Herré. Vous étiez en direct de Taipé.
+[738.85s - 743.21s] | SPEAKER_02   | Quant au puissant typhon Nanmadol, il a atteint la côte sud-ouest du Japon.
+[743.21s - 749.27s] | SPEAKER_02   | Les autorités ont demandé à des millions de personnes de se mettre à l'abri des vents violents et des pluies torrentielles qui s'abattent dans la région.
+[749.85s - 756.87s] | SPEAKER_02   | Les rafales atteignent les 234 km heure et au moins 20 000 personnes s'apprêtent à passer la nuit dans des abris.
+[757.59s - 764.61s] | SPEAKER_02   | Et enfin, pour clore cette page, sachez que Fiona, cette tempête qui a fait de nombreux dégâts et au moins un mort en Guadeloupe, se renforce en ouragan.
+[765.03s - 767.67s] | SPEAKER_02   | Elle menace maintenant les côtes portoriquaines.
+[769.08s - 773.74s] | SPEAKER_02   | Le football français dans une mauvaise passe avec coup sur coup deux affaires sordides.
+[773.88s - 780.38s] | SPEAKER_02   | Mathias Pogba a été incarcéré. Le frère aîné du champion de 2018 est accusé, entre autres, d'extorsion de fond.
+[780.86s - 784.78s] | SPEAKER_02   | Même punition pour l'ex-joueuse du PSG, Aminata Diallo, aujourd'hui en prison.
+[785.22s - 786.96s] | SPEAKER_02   | Les explications d'Antoine Elpierre.
+[788.39s - 794.95s] | SPEAKER_06   | Les images glaçantes publiées ces dernières heures par la joueuse du Paris Saint-Germain, Keira Amraoui,
+[795.45s - 798.05s] | SPEAKER_06   | abîment encore un peu plus le milieu du football français.
+[798.69s - 803.19s] | SPEAKER_06   | Accompagnées d'un long texte, ces photos évoquent cette nuit du 4 novembre 2021,
+[803.19s - 809.01s] | SPEAKER_06   | où la milieu de terrain fut victime d'une violente agression à coups de barres de fer sur ses jambes.
+[809.15s - 813.59s] | SPEAKER_12   | Cette nuit-là, leur objectif était simple, ôter par une violence extrême mon outil de travail
+[813.59s - 815.95s] | SPEAKER_12   | en brisant mes jambes et mettre un terme à ma carrière.
+[816.92s - 821.56s] | SPEAKER_06   | Près d'un an après les faits, son ex-coéquipière au PSG, Aminata Diallo,
+[821.84s - 826.42s] | SPEAKER_06   | a été mise en examen pour violences aggravées et associations de malfaiteurs.
+[826.84s - 831.44s] | SPEAKER_06   | Elle est suspectée d'être la commanditaire de l'agression contre Keira Amraoui.
+[831.44s - 836.22s] | SPEAKER_06   | La rivalité entre les deux joueuses, évoluant au même poste, serait en cause.
+[836.84s - 842.98s] | SPEAKER_06   | Une affaire dont l'emballement médiatique rappelle cette autre polémique récente du côté masculin du foot français.
+[843.50s - 849.12s] | SPEAKER_06   | Elle concerne l'international Paul Pogba, champion du monde et milieu de terrain de la Juventus de Turin,
+[849.50s - 853.34s] | SPEAKER_06   | mis en cause sur les réseaux sociaux par Mathias Pogba, son frère,
+[853.62s - 860.44s] | SPEAKER_06   | dont la mise en examen et l'incarcération révèlent la face sombre du football et de l'entourage qui gravite autour des joueurs.
+[860.44s - 867.74s] | SPEAKER_06   | Tentative d'extorsion, chantage et révélation lunaire autour d'un maraboutage présumé contre son coéquipier Kylian Mbappé.
+[868.32s - 874.02s] | SPEAKER_06   | Après de 60 jours de la Coupe du monde au Qatar, difficile de laisser la polémique à la porte des vestiaires.
+[874.62s - 877.40s] | SPEAKER_00   | C'est pas le climat des plus apaisés que j'ai pu connaître.
+[877.54s - 888.78s] | SPEAKER_00   | Je me rends compte qu'il y a tellement de fausses informations qui sont des mensonges et qui avec le temps et la répétition deviennent des absurdités.
+[888.78s - 895.10s] | SPEAKER_06   | Déjà entaché par l'affaire de la sextape impliquant Karim Benzema et Mathieu Valbuena en 2014,
+[895.74s - 900.06s] | SPEAKER_06   | les relations entre joueurs et joueuses dans le football français se révèlent plus sombres
+[900.06s - 903.38s] | SPEAKER_06   | que ne le présentent les responsables de la Fédération nationale.
+[903.84s - 910.24s] | SPEAKER_06   | La FFF et son dirigeant Noël Legret, eux-mêmes taclés pour leur management présumé défaillant
+[910.24s - 916.90s] | SPEAKER_06   | à la suite de révélations de viols, d'abus et de harcèlement sexuel passés sous silence par l'institution.
+[916.90s - 923.52s] | SPEAKER_02   | le football français dans la tourmente guillaume germain bonjour vous êtes journaliste auteur de
+[923.52s - 928.84s] | SPEAKER_02   | nombreux ouvrages dont 60 ans d'euros de football alors ces affaires sordides elle mène rivalité
+[928.84s - 937.48s] | SPEAKER_02   | sportive argent dérive mafieuse quand vous l'expliquer tout simplement bonjour le football
+[937.48s - 944.14s] | SPEAKER_08   | est finalement la vitrine aussi de la société vivons dans une société qui est plus dur où la
+[944.14s - 949.24s] | SPEAKER_08   | concurrence est plus rude et le football n'est ni plus ni moins qu'un effet accélérateur il ya
+[949.24s - 952.94s] | SPEAKER_08   | il y a un effet accélérateur de cette société qui devient plus difficile.
+[954.12s - 957.00s] | SPEAKER_08   | En plus, le foot, c'est l'élément supplémentaire, l'effet accélérateur,
+[957.10s - 958.84s] | SPEAKER_08   | c'est que le foot génère énormément d'argent.
+[959.74s - 963.06s] | SPEAKER_08   | Simplement d'un chiffre, entre 2000 et 2020,
+[963.24s - 966.42s] | SPEAKER_08   | le salaire médian d'un joueur de foot en Ligue 1 était multiplié par deux.
+[966.54s - 968.76s] | SPEAKER_08   | Donc on voit qu'il y a beaucoup plus d'argent qui est généré.
+[969.34s - 972.70s] | SPEAKER_08   | Et puis des dérivés publicitaires, donc beaucoup plus d'argent.
+[972.70s - 977.48s] | SPEAKER_08   | On le voit, certains grands clubs sont financés par le Qatar, d'autres par Abu Dhabi.
+[977.48s - 986.74s] | SPEAKER_08   | Donc plus d'argent qui génère évidemment des jalousies, des rivalités, des susceptibilités et tout ça explique un petit peu ce climat qu'on observe actuellement.
+[987.24s - 992.12s] | SPEAKER_02   | Est-ce que c'est l'entourage des joueurs qui pose problème ?
+[992.12s - 995.46s] | SPEAKER_08   | Oui, c'est clairement l'entourage des joueurs qui pose problème.
+[996.76s - 1007.54s] | SPEAKER_08   | Longtemps, les joueurs faisaient appel à des agents, à des spécialistes, des agents de gestion de patrimoine et ça fonctionnait plutôt bien malgré quelques dérives.
+[1007.54s - 1016.58s] | SPEAKER_08   | On peut citer il y a quelques années Bruno Bellone, par exemple, qui a été escroqué lui aussi par un promoteur immobilier qui s'est retrouvé sans argent.
+[1017.24s - 1024.30s] | SPEAKER_08   | Et face à ces dérives, les joueurs ont commencé à s'entourer de leur famille, d'un environnement, ce qu'ils appellent les amis, la famille pour les protéger.
+[1024.84s - 1030.44s] | SPEAKER_08   | Et il s'avère qu'y compris dans l'environnement le plus proche, il y a des gens malveillants dans la famille.
+[1030.44s - 1035.94s] | SPEAKER_08   | On le voit dans l'affaire Pogba, c'est le frère lui-même qui tente d'escroquer son frère.
+[1035.94s - 1046.28s] | SPEAKER_08   | En tout cas, c'est ce qu'il nous a dit. Donc on le voit, c'est l'environnement le plus proche. Et pourtant, les joueurs pensent avoir confiance en eux, pensent que ce sont des personnes dignes de confiance.
+[1046.68s - 1048.26s] | SPEAKER_08   | Et parfois, ça peut se retourner contre eux.
+[1048.56s - 1059.20s] | SPEAKER_02   | Alors comment lutter contre ce phénomène ? Si vous nous dites qu'ils préfèrent se tourner vers leur famille, est-ce qu'il faut une meilleure éducation ? C'est un des clubs, un meilleur accompagnement ?
+[1059.20s - 1063.18s] | SPEAKER_08   | Oui, clairement, je pense que tout se joue à travers l'éducation.
+[1063.78s - 1066.26s] | SPEAKER_08   | Et l'éducation, c'est dans les centres de formation.
+[1066.42s - 1069.98s] | SPEAKER_08   | Dans les centres de formation, on devrait avoir des formations beaucoup plus poussées
+[1069.98s - 1073.50s] | SPEAKER_08   | autour d'une notion qui est celle du discernement,
+[1073.64s - 1076.80s] | SPEAKER_08   | apprendre à se méfier, à se poser les bonnes questions quant à l'environnement,
+[1077.40s - 1081.26s] | SPEAKER_08   | des personnes qui gravitent autour, de comprendre les choses
+[1081.26s - 1083.28s] | SPEAKER_08   | plutôt que de faire tout simplement confiance.
+[1083.88s - 1088.02s] | SPEAKER_08   | Mais on le comprend, l'argent les amène aussi à être un petit peu sur une autre planète,
+[1088.02s - 1093.64s] | SPEAKER_08   | à s'imaginer un peu comme les rois du monde et puis finalement à baisser la vigilance.
+[1093.92s - 1098.10s] | SPEAKER_08   | Et c'est une erreur parce que derrière, évidemment, ça laisse la porte ouverte à plein d'abus.
+[1098.40s - 1103.50s] | SPEAKER_02   | Alors justement, comment faire ? Effectivement, vous l'avez dit, ils gagnent énormément d'argent très vite et ils sont très jeunes.
+[1103.90s - 1107.48s] | SPEAKER_02   | Que peut-on faire ?
+[1107.48s - 1110.50s] | SPEAKER_08   | C'est vraiment à travers la formation.
+[1111.16s - 1117.46s] | SPEAKER_08   | Clairement, dans les centres de formation, il doit y avoir des modules qui doivent être apportés pour travailler à cela,
+[1117.46s - 1121.80s] | SPEAKER_08   | à faire attention, l'accompagnement psychologique à la réussite,
+[1121.88s - 1124.32s] | SPEAKER_08   | parce que c'est de ça dont il s'agit, c'est une réussite financière,
+[1124.70s - 1129.10s] | SPEAKER_08   | mais il faut faire attention à tout le reste, un accompagnement à ce niveau-là.
+[1129.16s - 1131.72s] | SPEAKER_08   | Mais évidemment, ils sont très jeunes quand ils rentrent en centre de formation,
+[1131.92s - 1138.36s] | SPEAKER_08   | ils ont 12, 13, 14 ans, et c'est à ce moment-là qu'il faut vraiment travailler autour de ces jeunes
+[1138.36s - 1140.52s] | SPEAKER_08   | pour les préparer à leur métier futur.
+[1141.37s - 1144.61s] | SPEAKER_02   | Mais Guillaume Germain, est-ce qu'ils gagnent trop finalement ?
+[1144.61s - 1148.35s] | SPEAKER_02   | Est-ce qu'il faudrait les payer moins ?
+[1148.35s - 1151.95s] | SPEAKER_08   | Non, enfin, c'est un faux débat, celui du salaire.
+[1152.05s - 1159.19s] | SPEAKER_08   | Le football brasse énormément d'argent parce qu'il y a une médiatisation de ce sport qui est de plus en plus forte.
+[1160.05s - 1166.21s] | SPEAKER_08   | Simplement, là aussi, d'un chiffre, la personne qui est le plus suivie sur les réseaux sociaux, sur Instagram notamment, c'est Ronaldo.
+[1166.21s - 1173.17s] | SPEAKER_08   | Et une simple publication de ce joueur sur les réseaux génère énormément d'argent, énormément de business.
+[1173.67s - 1176.93s] | SPEAKER_08   | On ne peut pas le reprocher, c'est l'économie du marché du football.
+[1176.93s - 1188.51s] | SPEAKER_08   | Et c'est difficile de lutter contre cela. En revanche, il faut pouvoir cadrer les joueurs, tenter de les rendre vigilants à leur environnement, faire attention.
+[1189.23s - 1197.49s] | SPEAKER_08   | On l'a vu, Pogba, et on lui a demandé 13 millions d'euros, ce qui est une somme complètement déraisonnable, pour un accompagnement pendant 13 ans.
+[1197.49s - 1207.89s] | SPEAKER_08   | Donc là, oui, effectivement, je pense que Pogba a eu le bon réflexe, celui de pousser l'affaire devant la justice afin de pouvoir faire valoir ses droits.
+[1208.23s - 1211.77s] | SPEAKER_02   | Merci Guillaume Germain pour cet éclairage. Merci à vous.
+[1213.16s - 1218.36s] | SPEAKER_02   | Les Journées européennes du patrimoine se terminent ce dimanche. 64 minutes vous emmènent à Chantilly en France.
+[1218.76s - 1222.40s] | SPEAKER_02   | Chantilly et son célèbre château, un spectacle sans lumière non raconte son histoire.
+[1222.86s - 1226.12s] | SPEAKER_02   | celle de son illustre propriétaire, Henri d'Orléans du Pdomal,
+[1226.48s - 1229.92s] | SPEAKER_02   | du fracas de la Révolution française à la ville blanche d'Alger en passant par Londres.
+[1230.30s - 1233.10s] | SPEAKER_02   | Un voyage inoubliable au son du corps, c'est notre grand format.
+[1233.44s - 1236.54s] | SPEAKER_02   | Il est signé Grégory Fontana, Guillaume Gouet et Corinne Lannoy.
+[1238.01s - 1245.16s] | SPEAKER_09   | Les gens sont assis, c'est comme au cinéma, on les plonge dans le noir
+[1245.16s - 1249.16s] | SPEAKER_09   | et à la différence d'autres types de spectacles, là on le conçoit véritablement comme un film.
+[1249.16s - 1253.04s] | SPEAKER_09   | On est sur une autre forme de narration qui est beaucoup plus intense.
+[1255.87s - 1260.39s] | SPEAKER_10   | Comme au cinéma, sauf qu'un château, ça n'aura échappé à personne et loin d'être un écran plat.
+[1260.57s - 1264.89s] | SPEAKER_10   | Autant d'aspérité, d'irrégularité sur le bâtiment dont il faut d'abord tenir compte.
+[1265.36s - 1269.22s] | SPEAKER_09   | On fait un premier repérage et on fait une modélisation 3D de cet environnement.
+[1269.84s - 1271.18s] | SPEAKER_09   | On vient le transformer visuellement.
+[1271.18s - 1276.36s] | SPEAKER_09   | Donc on va d'abord le représenter tel qu'il est en le soulignant par des traits sur son architecture.
+[1276.54s - 1283.30s] | SPEAKER_09   | Mais on va aussi le transformer pour l'emmener dans un registre parfois notamment plus oriental puisqu'on part en voyage sur son spectacle.
+[1283.30s - 1288.40s] | SPEAKER_09   | Et c'est tout le château qui vient se transformer pour proposer des nouvelles compositions, des nouvelles architectures.
+[1293.08s - 1301.24s] | SPEAKER_10   | Si l'image a le grand mérite de ne pas endommager un bâtiment si prestigieux, c'est en revanche beaucoup plus délicat quand il s'agit de manier flammes et explosifs.
+[1303.52s - 1309.14s] | SPEAKER_05   | Là, c'est les derniers calages de synchro entre les flammes et la musique.
+[1309.80s - 1314.32s] | SPEAKER_05   | On a fait les dernières répétitions hier et donc on rajoute quelques séquences.
+[1314.90s - 1317.38s] | SPEAKER_10   | Là aussi, on part du virtuel pour arriver à la réalité.
+[1317.62s - 1321.64s] | SPEAKER_10   | Tout est chronométré à la seconde près avec la même préoccupation.
+[1321.76s - 1324.10s] | SPEAKER_10   | Le spectacle, oui, mais la sécurité avant tout.
+[1324.46s - 1329.08s] | SPEAKER_05   | Même si le simulateur est assez réaliste, la réalité n'est jamais tout à fait la même.
+[1329.34s - 1332.82s] | SPEAKER_05   | Par exemple, pour la sécurité, c'est facile de mettre des produits dans tous les sens.
+[1333.36s - 1335.20s] | SPEAKER_05   | Normalement, il ne faut pas oublier qu'on doit faire attention.
+[1335.20s - 1338.76s] | SPEAKER_05   | On a un peu tendance avec le simulateur à vouloir en mettre plein,
+[1339.22s - 1342.90s] | SPEAKER_05   | alors qu'il faut vraiment rester raisonnable et toujours penser que c'est...
+[1342.90s - 1345.54s] | SPEAKER_05   | A la fin, c'est quand même des vrais artifices, ce n'est pas un jeu.
+[1346.89s - 1353.19s] | SPEAKER_10   | Le public, lui, n'y voit que du feu et il ne réalise peut-être pas à quel point pour un cheval un tel spectacle son et lumière,
+[1353.33s - 1357.17s] | SPEAKER_10   | c'est avant tout un vacarme assourdissant dont il a naturellement peur.
+[1358.88s - 1364.06s] | SPEAKER_13   | Hier, par exemple, à la répétition, c'était drôle, ils ont allumé les lumières, mais au fur et à mesure.
+[1364.20s - 1366.98s] | SPEAKER_13   | Mais nous, on nous avait dit à grandes écuries, vous y allez.
+[1367.14s - 1370.04s] | SPEAKER_13   | Donc nous, je fonce à grandes écuries, mais les lumières n'étaient pas mises.
+[1370.04s - 1373.46s] | SPEAKER_13   | Donc pour le cheval, il a pilé, il n'y avait que du noir.
+[1373.98s - 1381.82s] | SPEAKER_10   | Et pour une minute quarante d'apparition sur scène, l'intelligence artificielle laisse la place à un long travail d'apprentissage et de mise en confiance du cheval.
+[1382.42s - 1385.00s] | SPEAKER_10   | Répéter le jour pour être prêt la nuit venue.
+[1385.70s - 1394.86s] | SPEAKER_13   | Travailler avec le vivant, donc on travaille avec des animaux, ils peuvent avoir une réaction d'inquiétude et ça c'est le métier, c'est des risques qu'il faut maîtriser.
+[1394.86s - 1398.66s] | SPEAKER_13   | Mais on peut ne pas maîtriser aussi et ça fait partie de notre métier.
+[1398.96s - 1400.60s] | SPEAKER_13   | Le but étant vraiment de tout préparer.
+[1400.60s - 1413.02s] | SPEAKER_13   | C'est cette relation qu'on a avec eux aussi qui est très importante parce qu'on passe notre vie avec eux, donc on sait comment ils sont. C'est du feeling aussi.
+[1413.94s - 1423.64s] | SPEAKER_10   | Le cheval, c'est l'autre patrimoine de Chantilly. Il est partout, jusqu'à l'intérieur de ses murs. Le vivant est les nouvelles technologies au service d'un château et vice versa.
+[1423.64s - 1433.12s] | SPEAKER_11   | C'est une façon de faire vivre le patrimoine, mais aussi de le faire découvrir et mieux connaître de personnes qui ne viendraient peut-être pas s'il y avait un son et lumière.
+[1434.08s - 1440.94s] | SPEAKER_11   | Chantilly, c'est vraiment un monument complet et varié de l'art français qui abrite la deuxième collection de peinture ancienne après le Louvre.
+[1442.28s - 1446.24s] | SPEAKER_10   | Joyaux parmi les joyaux, les trois grâces de Raphaël, prodige de la Renaissance.
+[1446.24s - 1455.14s] | SPEAKER_10   | A l'image des plus de 800 autres tableaux de la collection, elles n'ont pas bougé depuis le 19e siècle, toujours accrochées aux mêmes clous comme figées dans le temps.
+[1458.05s - 1462.69s] | SPEAKER_11   | Dans le testament du duc d'Aumale, il y a l'obligation de ne rien bouger à l'intérieur.
+[1463.13s - 1470.09s] | SPEAKER_11   | Alors c'est un atout parce qu'on fait découvrir à quoi ressemblait une demeure du 19e, mais ça peut être parfois un handicap.
+[1470.33s - 1475.63s] | SPEAKER_11   | Et c'est pour ça qu'il faut utiliser les nouvelles technologies d'aujourd'hui pour faire vivre des lieux comme celui-ci.
+[1476.67s - 1480.59s] | SPEAKER_10   | Deuxième épisode d'une fresque en trois actes entamée en 2021.
+[1480.93s - 1485.21s] | SPEAKER_10   | Le dernier spectacle est prévu pour l'année prochaine à l'occasion des Journées du patrimoine 2023.
+[1490.52s - 1496.76s] | SPEAKER_02   | On se retrouve dans un instant pour la deuxième partie de 64 minutes avec notre grand angle politique, comme tous les dimanches.
+[1497.14s - 1501.80s] | SPEAKER_02   | Et puis, bien sûr, vous allez découvrir ce spectacle consacré à Molière, un spectacle très surprenant.
+[1502.40s - 1506.68s] | SPEAKER_02   | Marjorie Adelson a adoré et elle va nous expliquer pourquoi dans sa chronique Culture.
+[1507.32s - 1508.80s] | SPEAKER_02   | Restez avec nous sur TV5.

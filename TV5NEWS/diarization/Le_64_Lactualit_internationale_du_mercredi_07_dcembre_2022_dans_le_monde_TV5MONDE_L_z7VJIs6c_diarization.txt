@@ -1,0 +1,350 @@
+INTERVALLE           | LOCUTEUR     | TEXTE
+----------------------------------------------------------------------------------------------------
+[000.00s - 005.80s] | SPEAKER_07   | TV5 Monde. Au sommaire de 64 minutes, les tensions entre l'Algérie et le Maroc.
+[005.94s - 009.30s] | SPEAKER_07   | Pourquoi un tel bras de fer entre les deux voisins du Maghreb ?
+[009.30s - 011.20s] | SPEAKER_07   | Comment apaiser la situation ?
+[011.20s - 012.88s] | SPEAKER_07   | Décryptage dans le grand angle.
+[012.98s - 014.86s] | SPEAKER_07   | Et c'est la magie du sport, malgré ses querelles.
+[015.22s - 017.98s] | SPEAKER_07   | De nombreux Algériens soutiennent les Lyons de l'Atlas.
+[018.08s - 021.04s] | SPEAKER_07   | Le Maroc a créé l'exploit en éliminant l'Espagne.
+[021.18s - 025.78s] | SPEAKER_07   | C'est la quatrième sélection africaine de l'histoire à atteindre les quarts de finale d'une Coupe du Monde.
+[026.20s - 028.92s] | SPEAKER_07   | Le premier long métrage de la Québécoise Charlotte Lebon.
+[028.92s - 033.14s] | SPEAKER_07   | Falcon Lake raconte avec tendresse une histoire d'amour et de fantômes.
+[033.22s - 036.24s] | SPEAKER_07   | Patrick Simonin a rencontré l'équipe du film. 64 minutes, c'est parti.
+[045.95s - 047.99s] | SPEAKER_07   | À la ligne de l'actualité, stupeur en Allemagne.
+[048.09s - 050.47s] | SPEAKER_07   | Un projet de coup d'État vient d'être déjoué.
+[050.65s - 053.47s] | SPEAKER_07   | La police a démantelé un réseau terroriste d'extrême droite
+[053.47s - 057.79s] | SPEAKER_07   | qui préparait plusieurs attaques armées, notamment contre le Bundestag, le Parlement allemand.
+[058.29s - 060.01s] | SPEAKER_07   | Un petit air de liberté en Chine.
+[060.17s - 065.77s] | SPEAKER_07   | Pékin annonce un allègement général des mesures sanitaires contre la pandémie de Covid-19.
+[065.77s - 070.19s] | SPEAKER_07   | Ce revirement intervient après un mouvement de contestation inédit à travers le pays.
+[070.71s - 071.87s] | SPEAKER_07   | Comment juger Daesh ?
+[071.87s - 074.25s] | SPEAKER_07   | Trois ans après la chute de l'organisation djihadiste,
+[074.35s - 077.13s] | SPEAKER_07   | des enquêteurs des Nations Unies poursuivent un travail de fourmi.
+[077.59s - 080.99s] | SPEAKER_07   | Objectif, recueillir les preuves et les témoignages des exactions
+[080.99s - 085.07s] | SPEAKER_07   | pour amener Daesh à répondre de ces crimes commis en Irak et en Syrie.
+[088.53s - 091.81s] | SPEAKER_07   | Le jour n'était pas encore levé quand plus de 3000 policiers allemands
+[091.81s - 095.05s] | SPEAKER_07   | ont mené un vaste coup de filet contre un réseau terroriste d'extrême droite.
+[095.17s - 097.75s] | SPEAKER_07   | 25 personnes ont été arrêtées à travers l'Allemagne.
+[097.75s - 099.29s] | SPEAKER_07   | Le récit de Sophie Goldstein.
+[100.77s - 105.03s] | SPEAKER_02   | C'est l'opération sécuritaire la plus importante jamais menée en Allemagne.
+[105.43s - 107.73s] | SPEAKER_02   | Cible, les milieux de l'ultra-droite.
+[108.05s - 114.27s] | SPEAKER_02   | Cette extrême droite identifiée comme premier risque terroriste national avant le risque djihadiste.
+[114.73s - 118.27s] | SPEAKER_02   | 3000 hommes mobilisés dans 11 des 16 États régionaux allemands.
+[118.75s - 119.91s] | SPEAKER_02   | Plus de 130 perquisitions.
+[121.03s - 124.93s] | SPEAKER_02   | L'opération s'est étendue jusqu'à Kitzbühel en Autriche et Pérouge en Italie.
+[124.93s - 129.89s] | SPEAKER_02   | 25 individus appréhendés au total, nombreux en Bavière.
+[132.32s - 135.00s] | SPEAKER_06   | C'est un grand succès pour la sécurité et l'état de droit
+[135.00s - 138.50s] | SPEAKER_06   | que nous ayons pu identifier les activités de ces personnes à temps.
+[140.48s - 146.04s] | SPEAKER_02   | La création de la cellule remonte à fin novembre 2021, explique le procureur fédéral.
+[146.62s - 150.06s] | SPEAKER_02   | Des individus issus des citoyens du Reich, les Reichsbürger,
+[150.06s - 159.90s] | SPEAKER_02   | 21 000 sympathisants estimés dans le pays, unis par le rejet de l'ordre étatique existant, animés de la volonté de le remplacer par une forme d'État propre,
+[160.34s - 164.90s] | SPEAKER_02   | impliquant la violence et l'utilisation de moyens militaires, note le parquet de Karlsruhe,
+[165.42s - 171.26s] | SPEAKER_02   | et soupçonnés d'avoir fait des préparatifs concrets pour pénétrer dans le Parlement, la Chambre des députés.
+[171.26s - 175.60s] | SPEAKER_02   | Des extrémistes l'avaient tenté en août 2020 contre les mesures anti-Covid.
+[176.26s - 180.84s] | SPEAKER_02   | Complotisme, conspirationnisme, négationnisme, des croyances partagées.
+[181.97s - 183.71s] | SPEAKER_02   | Les élus n'y sont pas imperméables.
+[184.05s - 188.33s] | SPEAKER_02   | Une juge, ex-députée de l'Alternative für Deutschland, de l'AFD, l'extrême droite,
+[188.75s - 190.91s] | SPEAKER_02   | est l'une de trois femmes interpellées ce mercredi.
+[191.43s - 193.03s] | SPEAKER_02   | D'autres figures retiennent l'attention.
+[193.47s - 196.53s] | SPEAKER_02   | Un certain Heinrich Treize, membre de la noblesse de Thuringe,
+[196.93s - 200.07s] | SPEAKER_02   | leader politique de la cellule démantelée selon la presse allemande,
+[200.07s - 207.65s] | SPEAKER_02   | et sa compagne, une ressortissante russe qui, selon les procureurs, a tenté d'établir des contacts avec des représentants russes.
+[207.97s - 212.75s] | SPEAKER_02   | Moscou dément tout lien avec des organisations terroristes ou illégales en Allemagne.
+[213.27s - 219.55s] | SPEAKER_02   | 27 autres individus sont dans le viseur de Berlin, dont un militaire des forces spéciales et plusieurs réservistes,
+[220.13s - 222.43s] | SPEAKER_02   | soupçonnés eux aussi d'appartenir à la même cellule.
+[222.99s - 228.91s] | SPEAKER_02   | Le chef militaire du Gros Piuscule, un ancien parachutiste, interpellé ce mercredi, pourrait les éclairer.
+[230.69s - 236.01s] | SPEAKER_07   | La Chine a-t-elle lâché du lest en raison de la colère populaire contre la politique dite du zéro Covid ?
+[236.01s - 241.57s] | SPEAKER_07   | Ou bien faut-il y voir un lien avec le déficit commercial qui continue de se creuser ?
+[241.57s - 246.49s] | SPEAKER_07   | Pékin annonce en tout cas un assouplissement général des mesures sanitaires, comme nous le précise Florent Krebseg.
+[247.90s - 253.74s] | SPEAKER_05   | La fin du zéro Covid. Le terme de trois années d'une mesure décriée a été annoncé ainsi.
+[253.74s - 266.62s] | SPEAKER_09   | « La compréhension du virus et de la maladie, la réduction des risques, l'approvisionnement efficace en vaccins et en médicaments sont quelques-uns des éléments clés pour que nous revenions aux conditions de vie d'avant l'épidémie. »
+[266.62s - 270.82s] | SPEAKER_05   | Au moment même de cette annonce, des habitants de Pékin faisaient la queue pour se faire tester.
+[271.38s - 276.58s] | SPEAKER_05   | Désormais, si ce test est positif, il n'est plus question d'être amené dans un centre de quarantaine.
+[276.90s - 281.42s] | SPEAKER_05   | Les cas asymptomatiques et les cas légers pourront être soignés à domicile.
+[281.42s - 284.08s] | SPEAKER_05   | Le recours au confinement sera réduit.
+[284.58s - 291.24s] | SPEAKER_05   | Les tests à grande échelle comme celui-ci ne seront plus menés que dans les écoles, les hôpitaux ou les centres de retraite.
+[291.80s - 293.84s] | SPEAKER_05   | Leurs fréquences seront réduites.
+[294.56s - 299.66s] | SPEAKER_05   | Il ne sera plus nécessaire d'afficher un code santé de couleur verte pour accéder aux bâtiments publics.
+[299.72s - 306.80s] | SPEAKER_05   | Autre nouveauté, il sera désormais possible de voyager d'une province à l'autre sans avoir à présenter un test négatif.
+[307.24s - 318.34s] | SPEAKER_05   | Immédiatement après cette dernière annonce, les recherches sur le principal site du pays pour les réservations de trajet pour le nouvel an chinois ont bondi, atteignant un record en trois ans.
+[318.80s - 322.60s] | SPEAKER_05   | Dans les rues de Pékin, ces mesures d'allègement sont évidemment bien accueillies.
+[324.77s - 328.17s] | SPEAKER_08   | Je suis très content. Cela arrive un peu tard, mais c'est mieux que rien.
+[331.19s - 334.29s] | SPEAKER_19   | J'espère que nous pourrons nous ouvrir aux autres un peu plus.
+[334.29s - 341.73s] | SPEAKER_05   | Cet allègement intervient après une colère populaire inédite depuis Tiananmen.
+[342.41s - 346.59s] | SPEAKER_05   | Et quelques heures après la publication de nouveaux chiffres inquiétants pour la Chine.
+[347.03s - 352.07s] | SPEAKER_05   | En novembre, les importations et les exportations ont connu leur plus forte chute depuis deux ans.
+[352.63s - 357.97s] | SPEAKER_05   | Le pays a enregistré cette année la pire performance en matière de croissance en 40 ans.
+[358.39s - 363.89s] | SPEAKER_05   | Malgré cette levée de restrictions, la bourse de Hong Kong a chuté de plus de 3% aujourd'hui à la clôture.
+[364.29s - 368.65s] | SPEAKER_05   | La fin du zéro Covid n'a pas pour autant mis un terme aux craintes de récession.
+[370.68s - 375.46s] | SPEAKER_07   | L'embarras des États-Unis après les attaques de drones qui ont visé trois bases aériennes en Russie.
+[375.82s - 379.78s] | SPEAKER_07   | Moscou accuse Kiev qui de son côté, rappelons-le, n'a pas revendiqué ses opérations.
+[380.40s - 385.08s] | SPEAKER_07   | Washington déclare ne pas encourager l'Ukraine à lancer de telles frappes en Russie.
+[386.15s - 390.75s] | SPEAKER_07   | Moscou a déployé 150 000 réservistes mobilisés en Ukraine.
+[390.75s - 393.89s] | SPEAKER_07   | Voilà ce qu'a déclaré ces dernières heures Vladimir Poutine.
+[393.89s - 399.01s] | SPEAKER_07   | Le président russe évoque également 77 000 hommes directement engagés au combat.
+[400.50s - 408.32s] | SPEAKER_11   | Sur 300 000 de nos combattants mobilisés, nos hommes, nos défenseurs de la patrie, 150 000 se trouvent dans la zone d'opération.
+[409.40s - 411.78s] | SPEAKER_11   | C'est-à-dire que la moitié des soldats sont en formation.
+[414.44s - 420.80s] | SPEAKER_11   | 77 000 se trouvent directement dans des unités de combat, tandis que le reste se trouve en deuxième ou troisième ligne,
+[420.80s - 423.54s] | SPEAKER_11   | agissant en tant que troupes de défense territoriale
+[423.54s - 426.76s] | SPEAKER_11   | ou suivant une formation complémentaire dans la zone de l'opération.
+[429.62s - 432.52s] | SPEAKER_07   | Voilà pour cette page consacrée à la guerre en Ukraine.
+[432.72s - 437.04s] | SPEAKER_07   | Comment juger Daesh trois ans après la chute de l'organisation djihadiste ?
+[437.04s - 441.80s] | SPEAKER_07   | Des enquêteurs des Nations Unies mènent l'enquête pour recueillir des preuves et des témoignages.
+[441.80s - 448.82s] | SPEAKER_07   | L'objectif, c'est de parvenir à poursuivre en justice des responsables de Daesh et des responsables d'exaction.
+[449.20s - 450.84s] | SPEAKER_07   | Les précisions d'Antoine Delpierre.
+[452.27s - 457.33s] | SPEAKER_03   | C'est une plongée dans les heures les plus sombres de l'Irak, sous le joug du groupe État islamique.
+[457.89s - 462.57s] | SPEAKER_03   | Entre le 12 et le 13 juin 2014, à Tikrit, 160 kilomètres au nord de Bagdad,
+[463.01s - 466.91s] | SPEAKER_03   | 1700 prisonniers chiites ont été exécutés par les djihadistes.
+[467.37s - 471.77s] | SPEAKER_03   | Un massacre reconstitué et documenté grâce au travail de l'UNITAD,
+[472.11s - 478.19s] | SPEAKER_03   | une équipe d'enquêteurs de l'ONU spécifiquement affectée à la recherche des preuves des crimes du groupe État islamique.
+[478.19s - 482.93s] | SPEAKER_03   | À sa tête, l'allemand Christian Ritscher, ici dans ses bureaux de la capitale irakienne.
+[482.93s - 488.61s] | SPEAKER_08   | « Des crimes ont été commis par l'EI contre toutes les communautés ici en Irak.
+[489.23s - 491.39s] | SPEAKER_08   | Il est donc très important d'avoir une vue d'ensemble.
+[492.13s - 495.45s] | SPEAKER_08   | Et quand je parle de crimes, je pense surtout aux crimes internationaux,
+[495.75s - 500.41s] | SPEAKER_08   | tels que le génocide, les crimes contre l'humanité et les crimes de guerre. »
+[500.41s - 505.59s] | SPEAKER_03   | Une liste des crimes du groupe Etat islamique qui s'allonge encore cinq ans après sa chute en Irak.
+[505.59s - 512.01s] | SPEAKER_03   | Comme ici, dans le district de Sinyar, au nord-ouest du pays, avec la découverte de plus de 80 charniers.
+[512.57s - 519.67s] | SPEAKER_03   | À l'été 2014, Daesh s'était emparé de cette zone, le foyer historique des yézidis persécutés par les djihadistes.
+[520.09s - 526.49s] | SPEAKER_03   | Après plusieurs mois d'investigation, de recueil de témoignages ou encore d'analyse de documents et de vidéos de propagande,
+[526.87s - 533.63s] | SPEAKER_03   | les enquêteurs de l'Unitad concluaient l'année dernière avoir recueilli la preuve claire et convaincante d'un génocide.
+[535.59s - 539.67s] | SPEAKER_08   | Peut-être y aura-t-il à l'avenir un tribunal pour les crimes de l'État islamique.
+[543.03s - 546.33s] | SPEAKER_08   | Alors, bien sûr, l'UNITAD fournira ses preuves à ce tribunal.
+[547.37s - 552.13s] | SPEAKER_08   | Les procès équitables incluent des preuves, des témoins qui peuvent témoigner devant le tribunal,
+[552.33s - 556.77s] | SPEAKER_08   | des victimes qui peuvent raconter toute l'histoire et dire à la cour ce qui leur est arrivé.
+[557.99s - 562.79s] | SPEAKER_08   | C'est ce que nous visons, et non pas des procès basés sur des confessions qui ne tiennent que quelques heures.
+[563.63s - 571.07s] | SPEAKER_03   | Alors que les enquêteurs de l'Unitad viennent d'ouvrir le dossier des destructions par le groupe Etat islamique de l'héritage culturel irakien,
+[571.07s - 581.09s] | SPEAKER_03   | leur dernier rapport, cette semaine, faisait état de la mise au point et du déploiement, entre 2014 et 2019, par le groupe djihadiste, d'armes chimiques et biologiques,
+[581.41s - 588.53s] | SPEAKER_03   | mais aussi d'autres crimes majeurs, notamment des violences sexuelles en masse et la persécution de la communauté chrétienne en Irak.
+[590.05s - 594.95s] | SPEAKER_07   | Et certains terroristes de Daesh ont déjà été condamnés à perpétuité devant la justice française.
+[595.13s - 597.49s] | SPEAKER_07   | C'est le cas notamment de Salah Abdeslam et Mohamed Abrini.
+[597.89s - 601.25s] | SPEAKER_07   | Les deux hommes sont jugés depuis lundi à Bruxelles, en Belgique.
+[601.65s - 603.21s] | SPEAKER_07   | C'est la une francophone de ce journal.
+[609.89s - 611.71s] | SPEAKER_07   | Et c'est l'une des principales informations de la journée.
+[611.83s - 616.81s] | SPEAKER_07   | Salah Abdeslam et Mohamed Abrini ont quitté l'audience, tout comme trois autres co-accusés.
+[616.95s - 620.65s] | SPEAKER_07   | Tout est fait pour qu'on se taise, tout est fait pour nous briser psychologiquement,
+[620.65s - 625.15s] | SPEAKER_07   | a déclaré l'un de leurs avocats les précisions de Laurent Vanneberg.
+[626.00s - 629.40s] | SPEAKER_10   | C'est Ali El Haddad Asoufi qui a pris la parole ce matin.
+[629.50s - 633.32s] | SPEAKER_10   | Il a expliqué son envie de témoigner au procès depuis six ans et demi.
+[633.44s - 636.74s] | SPEAKER_10   | Mais il estime, et je cite, que tout est fait pour qu'on se taise,
+[636.88s - 639.58s] | SPEAKER_10   | nous briser psychologiquement et nous humilier.
+[639.58s - 643.78s] | SPEAKER_10   | Il dit donc ne pas avoir les moyens de témoigner sereinement lors de ce procès.
+[644.16s - 646.66s] | SPEAKER_10   | Je vous propose d'écouter son avocat Jonathan Detail.
+[646.66s - 652.18s] | SPEAKER_12   | – On amène les clients dans des véhicules blindés, ce n'était pas le cas en France,
+[652.28s - 657.28s] | SPEAKER_12   | mais soit s'ils doivent faire 30 mètres de leur cellule au parloir de l'avocat,
+[657.42s - 660.58s] | SPEAKER_12   | on leur pose un loup et on les saucissonne comme du jambon.
+[662.16s - 665.52s] | SPEAKER_12   | Le parloir avocat n'est pas confidentiel, l'avocat doit parler à travers un micro,
+[665.64s - 670.08s] | SPEAKER_12   | la porte reste ouverte, il y a des genuflexions, il y a des privations sensorielles,
+[670.58s - 673.84s] | SPEAKER_12   | il y a des caméras au-dessus des toilettes, bref, il y a tout ce qu'il ne faut pas,
+[673.96s - 676.20s] | SPEAKER_12   | il y a tout ce qui est inutile, il y a tout ce qui est frustrant et humiliant.
+[676.70s - 681.82s] | SPEAKER_10   | Pour ce troisième jour de procès, le box est donc bien vide puisque 5 accusés sont partis,
+[681.94s - 686.46s] | SPEAKER_10   | les 5 qui ont été condamnés déjà à Paris, qui ont vécu des transferts, de la détention
+[686.46s - 689.00s] | SPEAKER_10   | et qui ont aussi des points de comparaison avec le procès de Paris.
+[689.40s - 691.70s] | SPEAKER_10   | La présidente a répondu à ces interpellations.
+[691.86s - 696.78s] | SPEAKER_10   | Elle a dit qu'elle n'était pas compétente pour les transferts, mais qu'elle a relayé ses demandes aux autorités.
+[696.78s - 701.80s] | SPEAKER_10   | Du côté des partis civils, blessés grièvement lors des attentats, on se dit choqués par certains mots.
+[702.24s - 703.80s] | SPEAKER_10   | Mise à nu, traitement dégradant.
+[703.80s - 707.88s] | SPEAKER_10   | Je vous propose d'écouter Marie Zallier, elle est avocate de partie civile.
+[708.32s - 714.31s] | SPEAKER_17   | C'est extrêmement choquant et douloureux. Je rappelle la souffrance des victimes pendant des mois, des années.
+[715.33s - 718.81s] | SPEAKER_17   | Certaines sont toujours marquées dans leur chair et souffrent au quotidien.
+[719.29s - 723.19s] | SPEAKER_17   | Les victimes lancent aussi un appel aux accusés.
+[724.11s - 730.43s] | SPEAKER_17   | Soyez responsables, prenez sur vous et même si c'est difficile, s'il vous plaît, venez.
+[730.43s - 737.37s] | SPEAKER_17   | la cour dans la salle d'audience, je pense, les traite de manière équitable, respectueuse.
+[737.61s - 741.09s] | SPEAKER_10   | La balle est donc désormais dans le camp du SPF Justice, mais sans évolution.
+[741.55s - 745.73s] | SPEAKER_10   | Les avocats de la Défense imaginent peut-être introduire une procédure judiciaire.
+[746.85s - 751.21s] | SPEAKER_07   | Et on le rappelle, le 22 mars 2016, les attaques de Bruxelles à l'aéroport et dans le métro
+[751.21s - 754.37s] | SPEAKER_07   | avaient fait 32 morts et des centaines de blessés.
+[754.91s - 759.55s] | SPEAKER_07   | L'actualité en Amérique centrale à présent avec le Honduras et l'entrée en vigueur
+[759.55s - 761.07s] | SPEAKER_07   | aujourd'hui de l'état d'exception.
+[761.53s - 763.63s] | SPEAKER_07   | Des centaines de policiers ont été déployés
+[763.63s - 766.29s] | SPEAKER_07   | pour s'attaquer frontalement au crime organisé.
+[766.65s - 767.71s] | SPEAKER_07   | Le récit de Mèvalo.
+[769.12s - 770.90s] | SPEAKER_18   | Tous les voyageurs doivent descendre
+[770.90s - 772.40s] | SPEAKER_18   | à la demande de la police
+[772.40s - 773.94s] | SPEAKER_18   | qui vient d'arrêter cet autodus.
+[774.68s - 775.84s] | SPEAKER_18   | Fouille aux corps minutieuses
+[775.84s - 778.04s] | SPEAKER_18   | ou des affaires personnelles,
+[778.28s - 780.64s] | SPEAKER_18   | contrôle d'identité, tout le monde y passe.
+[782.24s - 783.72s] | SPEAKER_08   | Nous lançons officiellement aujourd'hui
+[783.72s - 786.12s] | SPEAKER_08   | l'opération encadrée par l'état d'exception
+[786.12s - 787.28s] | SPEAKER_08   | dans les quartiers et banlieues
+[787.28s - 788.44s] | SPEAKER_08   | que nous avons identifiés
+[788.44s - 790.42s] | SPEAKER_08   | comme comptant la plus forte population
+[790.42s - 792.24s] | SPEAKER_08   | de membres d'organisations criminelles.
+[793.34s - 796.94s] | SPEAKER_18   | Depuis mardi, plusieurs dizaines de quartiers de la capitale hondurienne
+[796.94s - 799.12s] | SPEAKER_18   | et de la principale ville industrielle du pays,
+[799.58s - 802.48s] | SPEAKER_18   | contrôlés par des gangs puissants, vivent sous état d'exception.
+[803.30s - 806.96s] | SPEAKER_18   | Décrétés jeudi dernier par la chef de l'État pour lutter contre le crime organisé
+[806.96s - 811.36s] | SPEAKER_18   | lié au trafic de drogue, des centaines de policiers patrouillent dans des rues désertes.
+[811.92s - 814.34s] | SPEAKER_18   | Toute personne est considérée comme suspecte.
+[814.64s - 818.34s] | SPEAKER_04   | Je me sens très bien parce qu'on circule légalement et on circule en travaillant.
+[818.34s - 824.08s] | SPEAKER_04   | Je vais vendre mes plantains frits. Là, je les ai dans la cabine. Je me sens bien, heureux.
+[824.56s - 827.62s] | SPEAKER_18   | En vertu du décret, des garanties constitutionnelles sont suspendues.
+[828.16s - 831.66s] | SPEAKER_18   | Pendant 30 jours, les forces de l'ordre ont tous les droits, ou presque,
+[832.00s - 836.16s] | SPEAKER_18   | comme celui de procéder à des arrestations sans mandat. Et ça ne plaît pas à tout le monde.
+[837.66s - 839.40s] | SPEAKER_11   | Ici, le gouvernement fait ce qu'il veut.
+[840.88s - 844.04s] | SPEAKER_11   | Il s'en prend aux gens qui ouvrent leurs commerces, qui ferment leurs locaux.
+[844.04s - 846.38s] | SPEAKER_11   | C'est ce que les gens disent. Il y a une mauvaise communication.
+[848.34s - 853.24s] | SPEAKER_18   | Le pays se trouve au cœur de ce qu'on appelle le triangle de la mort en Amérique centrale,
+[853.64s - 855.92s] | SPEAKER_18   | miné par la violence, la pauvreté et la corruption.
+[856.66s - 860.78s] | SPEAKER_18   | En instaurant l'état d'exception, les autorités honduriennes emboîtent le pas au Salvador voisin,
+[861.24s - 863.72s] | SPEAKER_18   | où un état d'urgence est en vigueur depuis le printemps dernier.
+[864.40s - 867.82s] | SPEAKER_18   | Le taux de criminalité au Honduras est quatre fois supérieur à la moyenne mondiale,
+[868.44s - 870.46s] | SPEAKER_18   | l'œuvre des gangs et du trafic de drogue.
+[872.50s - 876.20s] | SPEAKER_07   | Quelques semaines après la conférence mondiale de Charmelle Cher sur le climat,
+[876.44s - 879.68s] | SPEAKER_07   | place à la COP15 de Montréal, le coup d'envoi.
+[879.78s - 881.70s] | SPEAKER_07   | a été donnée ces dernières minutes.
+[881.82s - 883.78s] | SPEAKER_07   | La conférence de l'ONU sur la biodiversité.
+[884.82s - 887.40s] | SPEAKER_07   | 190 pays sont réunis pour une durée de deux semaines.
+[887.90s - 889.56s] | SPEAKER_07   | Ces pays vont tenter de trouver un accord historique
+[889.56s - 892.18s] | SPEAKER_07   | pour protéger 30% des terres et des mers.
+[892.30s - 895.44s] | SPEAKER_07   | On retrouve en direct du Palais des congrès de Montréal Catherine François.
+[895.52s - 896.14s] | SPEAKER_07   | Bonjour Catherine.
+[896.42s - 897.78s] | SPEAKER_07   | Sous quel signe démarre cette COP15 ?
+[903.67s - 907.69s] | SPEAKER_15   | Alors, un mot pour résumer l'ambiance qui règne ici, Mohamed.
+[907.87s - 909.03s] | SPEAKER_15   | C'est le mot urgence.
+[909.15s - 910.61s] | SPEAKER_15   | C'est l'urgence d'agir.
+[910.61s - 916.09s] | SPEAKER_15   | parce que la biodiversité de notre planète vit une crise sans précédent.
+[916.35s - 917.61s] | SPEAKER_15   | Je vous donne deux chiffres.
+[918.01s - 922.67s] | SPEAKER_15   | Un million d'espèces animales et végétales sont menacées de disparition actuellement
+[922.67s - 929.61s] | SPEAKER_15   | et il y a une baisse depuis 1970 de 70 % des populations d'animaux sauvages.
+[930.53s - 934.87s] | SPEAKER_15   | Alors ici, ce qu'on veut faire finalement, c'est s'entendre sur un accord, un accord cadre
+[934.87s - 940.19s] | SPEAKER_15   | qui va permettre de protéger les zones terrestres et maritimes de la planète
+[940.19s - 944.19s] | SPEAKER_15   | de 30 %. C'est un objectif qui est ambitieux, surtout que les
+[944.27s - 948.19s] | SPEAKER_15   | 196 nations qui sont présentes ici pour négocier cet accord,
+[948.27s - 952.21s] | SPEAKER_15   | eh bien, elles doivent accepter cette entente à l'unanimité.
+[952.27s - 956.21s] | SPEAKER_15   | On parle en fait d'un accord qui pourrait être comme celui de
+[956.27s - 960.21s] | SPEAKER_15   | l'accord de Paris sur le réchauffement climatique qui
+[960.27s - 964.21s] | SPEAKER_15   | aurait la même portée. Et en fait, ce qu'on dit, c'est que
+[964.29s - 968.21s] | SPEAKER_15   | la lutte contre les changements climatiques et la lutte pour
+[968.21s - 971.21s] | SPEAKER_15   | l'une que l'autre et que ce sont des combats qui sont liés
+[971.27s - 974.21s] | SPEAKER_15   | étroitement. Antonio Guterres, qui est le secrétaire général
+[974.29s - 977.21s] | SPEAKER_15   | de l'ONU, qui vient de donner une conférence de presse,
+[977.29s - 980.23s] | SPEAKER_15   | qualifie l'humanité d'arme d'extinction massive. Et il le
+[980.29s - 983.23s] | SPEAKER_15   | dit, il n'y a pas de planète B, comme le pensent certains
+[983.29s - 988.23s] | SPEAKER_15   | milliardaires.
+[988.29s - 991.23s] | SPEAKER_15   | Et Catherine, cet événement, cette COP 15, elle se déroule
+[991.29s - 994.23s] | SPEAKER_07   | sous très haute sécurité à Montréal.
+[994.23s - 996.23s] | SPEAKER_07   | à Montréal?
+[996.29s - 1003.16s] | SPEAKER_15   | ANNE-MARIE LECROIX, ministre des Finances et de l'Education
+[1003.24s - 1004.16s] | SPEAKER_15   | du Canada
+[1004.24s - 1006.24s] | SPEAKER_15   | Le palais des congrès où je suis actuellement est considéré
+[1006.30s - 1008.24s] | SPEAKER_15   | actuellement comme un territoire onusien. Alors, des barrières
+[1008.30s - 1010.24s] | SPEAKER_15   | de sécurité ont été érigées autour de l'édifice. Il y a un
+[1010.30s - 1012.24s] | SPEAKER_15   | important déploiement de policiers également pour
+[1012.30s - 1014.28s] | SPEAKER_15   | assurer la sécurité parce qu'il y a eu des manifestations.
+[1014.34s - 1015.28s] | SPEAKER_15   | Il va y en avoir d'autres.
+[1015.34s - 1017.34s] | SPEAKER_15   | On veut assurer la sécurité des 18 000 personnes qui participent
+[1017.42s - 1019.34s] | SPEAKER_15   | à cette conférence et cette conférence qui se poursuit
+[1019.42s - 1020.38s] | SPEAKER_15   | à Montréal jusqu'au 19 décembre.
+[1020.44s - 1021.48s] | SPEAKER_15   | Sous-titrage Société Radio-Canada
+[1029.16s - 1032.34s] | SPEAKER_07   | Catherine François à Montréal pour TV5Monde
+[1032.34s - 1034.22s] | SPEAKER_07   | On suivra Catherine bien entendu avec vous
+[1034.22s - 1036.92s] | SPEAKER_07   | Cette COP et on verra s'il y aura fameux coups de marteau
+[1036.92s - 1038.44s] | SPEAKER_07   | Comme il y avait eu à Paris
+[1038.44s - 1040.66s] | SPEAKER_07   | Pour sceller cet accord historique
+[1040.66s - 1042.86s] | SPEAKER_07   | Qu'on espère la chronique culture
+[1042.86s - 1044.16s] | SPEAKER_07   | A présent Pascal Bourgault
+[1044.16s - 1046.16s] | SPEAKER_07   | Nous a rejoint, bonsoir Pascal
+[1046.16s - 1046.88s] | SPEAKER_07   | Bonsoir Mohamed
+[1046.88s - 1048.80s] | SPEAKER_07   | On commence avec le cinéma
+[1048.80s - 1051.14s] | SPEAKER_07   | On est mercredi, beaucoup de films sortent
+[1051.14s - 1053.00s] | SPEAKER_07   | Et un film a attiré votre attention
+[1053.00s - 1054.72s] | SPEAKER_07   | La très grande évasion
+[1054.72s - 1055.96s] | SPEAKER_07   | J'ai bien dit la très grande évasion
+[1055.96s - 1058.76s] | SPEAKER_19   | Je vous rassure, il ne s'agit pas de la grande évasion
+[1058.76s - 1063.70s] | SPEAKER_19   | à laquelle vous pensez, mon cher Mohamed, mais la très grande évasion fiscale.
+[1064.30s - 1067.38s] | SPEAKER_19   | Oui, c'est un documentaire extrêmement bien fait par Yannick Ergoed,
+[1067.42s - 1069.34s] | SPEAKER_19   | que nous avons rencontré à Paris.
+[1069.72s - 1073.22s] | SPEAKER_19   | Alors vous allez me dire, beurk, beurk, beurk, un documentaire sur l'évasion fiscale.
+[1073.34s - 1077.86s] | SPEAKER_19   | Eh bien, pas du tout. C'est drôle, c'est informatif et surtout c'est essentiel.
+[1078.06s - 1084.21s] | SPEAKER_19   | Est-ce que vous savez combien chaque année l'argent disparaît, est fraudé fiscalement ?
+[1084.21s - 1086.01s] | SPEAKER_07   | – Des milliards, mais allez, des dizaines de milliards.
+[1086.01s - 1091.71s] | SPEAKER_19   | 80 et 100 milliards j'étais pas loin c'est près d'un tiers 1 entre un tiers et un quart du budget
+[1091.71s - 1096.45s] | SPEAKER_19   | global de la france vous imaginez tout ce qu'on pourrait faire avec cet argent magique alors quand
+[1096.45s - 1100.39s] | SPEAKER_19   | le président macron il n'y a pas d'argent magique on regarde tout de suite la rencontre avec le
+[1100.39s - 1108.21s] | SPEAKER_05   | réalisateur chaque jour des millions de francs français entre en suisse pas d'argent magique
+[1108.21s - 1113.79s] | SPEAKER_13   | oui on dit surtout que cet argent n'était pas forcément magique mais effectivement il existe
+[1113.79s - 1117.07s] | SPEAKER_13   | et qu'une grande partie de cet argent qui manque au budget de l'État,
+[1117.67s - 1122.61s] | SPEAKER_13   | donc au financement des services publics, des infrastructures, de l'école, de la justice, de l'hôpital,
+[1123.05s - 1124.97s] | SPEAKER_13   | il existe dans les paradis fiscaux.
+[1125.51s - 1127.71s] | SPEAKER_13   | Voilà, et c'est ce qu'on veut raconter dans ce film,
+[1127.89s - 1130.83s] | SPEAKER_13   | raconter à la fois les mécanismes de la fraude et de l'évasion fiscale,
+[1131.37s - 1133.59s] | SPEAKER_13   | mais justement à travers une phrase comme celle-là,
+[1133.81s - 1140.13s] | SPEAKER_13   | pointer les responsabilités politiques du phénomène de l'évasion fiscale et de la fraude fiscale.
+[1140.53s - 1142.91s] | SPEAKER_14   | Nous payons tous nos impôts exigés par la loi.
+[1143.79s - 1145.63s] | SPEAKER_13   | Oui, nous payons des taxes.
+[1146.07s - 1148.33s] | SPEAKER_14   | Quand ils payent beaucoup, ils payent 2 ou 3 %.
+[1148.33s - 1152.97s] | SPEAKER_07   | Alors, Pascale, ce n'est pas la première fois qu'on a des films, des documentaires consacrés à ces scandales,
+[1153.09s - 1155.61s] | SPEAKER_07   | notamment les Panama Papers, on peut dire aussi les Lux Papers.
+[1155.93s - 1157.77s] | SPEAKER_07   | Qu'est-ce que ce film apporte de nouveau ?
+[1157.77s - 1160.79s] | SPEAKER_19   | Alors, vous avez raison, c'est vrai que régulièrement, on parle de scandales
+[1160.79s - 1164.83s] | SPEAKER_19   | et on les traite un peu comme des faits d'hiver, mais il n'y avait jamais eu un film documentaire
+[1164.83s - 1169.37s] | SPEAKER_19   | qui reprend tous ces scandales et surtout qui explique les mécanismes politiques,
+[1169.47s - 1172.25s] | SPEAKER_19   | parce qu'il y a des responsabilités politiques derrière.
+[1172.83s - 1176.23s] | SPEAKER_19   | Pourquoi est-ce qu'aujourd'hui la fraude fiscale est devenue quasi illégale ?
+[1176.23s - 1179.99s] | SPEAKER_19   | C'est-à-dire qu'il y a des phénomènes d'optimisation, comme on les appelle fiscaux,
+[1180.07s - 1185.03s] | SPEAKER_19   | parce qu'il y a des cabinets de lobbyistes qui conseillent les gouvernements ou les parlements
+[1185.03s - 1187.43s] | SPEAKER_19   | pour que les lois aient des petites failles.
+[1187.43s - 1192.81s] | SPEAKER_19   | Et ces petites failles permettent aux gens riches ou aux grandes entreprises multinationales
+[1192.81s - 1196.19s] | SPEAKER_19   | de s'y faufiler et de faire de l'évasion fiscale.
+[1196.29s - 1198.35s] | SPEAKER_19   | Alors un très bon exemple, c'est Apple.
+[1198.47s - 1199.55s] | SPEAKER_19   | Tout le monde connaît Apple.
+[1199.55s - 1204.87s] | SPEAKER_19   | Eh bien, figurez-vous qu'Apple ne paye d'impôts ni aux États-Unis, ni en Europe.
+[1204.99s - 1209.15s] | SPEAKER_19   | C'est une entourloupe qui a été mise au jour par une commission du Sénat américain,
+[1209.19s - 1213.09s] | SPEAKER_19   | parce qu'il y a quand même aussi des sénateurs et des députés qui font leur travail.
+[1213.53s - 1215.99s] | SPEAKER_19   | Cette entourloupe est absolument incroyable. Regardez.
+[1229.93s - 1245.16s] | SPEAKER_00   | — Now, Mr. Bullock, AOI is incorporated in Ireland. Is that correct? — Yes, Mr. Chairman. It is incorporated in Ireland.
+[1245.30s - 1252.78s] | SPEAKER_00   | — And where is AOI a tax resident? — It does not have a tax residency.
+[1253.36s - 1267.77s] | SPEAKER_13   | — Le cas Apple, c'est classiquement celle d'une entreprise qui fait des milliards de bénéfices et dont une très grande partie de ses bénéfices sont localisés dans un paradis fiscal. Voilà.
+[1267.77s - 1275.79s] | SPEAKER_13   | Donc ça a donné lieu à des enquêtes aux États-Unis, ça a donné lieu à une enquête au niveau de la Commission européenne et une amende de 13 milliards d'euros.
+[1276.81s - 1287.39s] | SPEAKER_13   | Et le cas emblématique d'Apple, c'est que cette amende, il ne la paiera pas parce que l'entreprise a fait appel et que la Cour de justice de l'Union européenne lui a donné raison.
+[1287.39s - 1299.65s] | SPEAKER_13   | Et pourquoi ? Parce qu'un pays, l'Irlande, qui était le principal bénéficiaire des mécanismes d'évasion fiscale d'Apple, a soutenu l'entreprise.
+[1299.99s - 1310.67s] | SPEAKER_13   | Elle a préféré refuser de toucher cette amende, on va dire de prendre fait et cause pour Apple, pour conserver son statut de paradis fiscal.
+[1311.47s - 1314.25s] | SPEAKER_07   | Voilà un film, allez voir, on a compris Pascal, pour vous il est quoi ?
+[1314.25s - 1314.87s] | SPEAKER_19   | Oui, vous avez bien compris.
+[1315.05s - 1316.85s] | SPEAKER_07   | Absolument, d'utilité publique vous disiez, c'est ça ?
+[1316.85s - 1320.29s] | SPEAKER_19   | Oui, d'utilité publique, il faut comprendre. C'est compliqué, mais ce film est là pour nous aider.
+[1320.45s - 1328.11s] | SPEAKER_07   | Voilà. Le président chinois, Xi Jinping, lui, est arrivé en Arabie saoudite ce mercredi, principal fournisseur de pétrole de la Chine.
+[1328.23s - 1334.03s] | SPEAKER_07   | Démet Korkmaz nous en dit plus dans le journal de l'économie. On se retrouve juste après pour la deuxième partie de 64 minutes.
+[1334.21s - 1335.59s] | SPEAKER_07   | Restez avec nous sur TV5MONDE.
+[1349.32s - 1352.88s] | SPEAKER_14   | C'est l'heure du journal de l'éco sur TV5MONDE. Merci d'être avec nous.
+[1353.62s - 1356.36s] | SPEAKER_14   | Est-ce une coïncidence pour ce qui est de la Chine ? On peut en douter.
+[1356.36s - 1363.18s] | SPEAKER_14   | L'allègement général des règles Covid annoncées par Pékin coïncide avec la publication des chiffres du commerce extérieur.
+[1363.52s - 1365.48s] | SPEAKER_14   | Et ils sont au plus bas depuis 2020.
+[1365.84s - 1369.02s] | SPEAKER_14   | En novembre, les exportations et les importations se sont effondrées.
+[1369.34s - 1374.70s] | SPEAKER_14   | Les confinements très stricts ont fortement perturbé la production des usines et des chaînes de logistique.
+[1375.12s - 1378.98s] | SPEAKER_14   | Conclusion, les exportations ont dégringolé de 8,7%.
+[1378.98s - 1382.90s] | SPEAKER_14   | Cette chute est d'autant plus significative que la période octobre-novembre
+[1382.90s - 1388.36s] | SPEAKER_14   | et traditionnellement celle où les ventes à l'étranger sont au plus haut en raison des fêtes de fin d'année.
+[1388.88s - 1392.90s] | SPEAKER_14   | Par ailleurs, le président Xi Jinping est arrivé ce mercredi en Arabie saoudite.
+[1393.08s - 1396.08s] | SPEAKER_14   | Il est reçu chez son principal fournisseur de pétrole.
+[1396.42s - 1402.56s] | SPEAKER_14   | La rencontre sera dominée par les questions énergétiques car Pékin est aussi le principal importateur d'or noir.
+[1403.02s - 1408.66s] | SPEAKER_14   | Les discussions devraient aussi porter sur l'implication des entreprises chinoises dans des méga-projets saoudiens.
+[1408.66s - 1419.10s] | SPEAKER_14   | La ville futuriste à 500 milliards de dollars, appelée Neom, exploitera la reconnaissance faciale et autres technologies de surveillance qui sont déjà largement utilisées par la Chine.
+[1420.09s - 1422.91s] | SPEAKER_14   | Joe Biden célèbre le retour du Made in America.
+[1423.21s - 1428.05s] | SPEAKER_14   | Il s'est déplacé en Arizona où se construit une usine de puces électroniques.
+[1428.21s - 1432.23s] | SPEAKER_14   | Le géant taïwanais TSMC va plus que tripler ses investissements.
+[1432.65s - 1437.67s] | SPEAKER_14   | 40 milliards de dollars pour fabriquer au plus près d'Apple, qui est l'un de ses plus gros clients.
+[1437.67s - 1444.39s] | SPEAKER_14   | Tim Cook était lui aussi au côté du président américain qui veut relocaliser la production des semi-conducteurs.
+[1444.55s - 1446.99s] | SPEAKER_14   | Ce projet devrait créer 10 000 emplois.
+[1448.88s - 1453.38s] | SPEAKER_11   | Il y a 30 ans, l'Amérique détenait plus de 30% de la production mondiale de puces.
+[1453.66s - 1454.82s] | SPEAKER_11   | Puis quelque chose s'est produit.
+[1455.04s - 1459.26s] | SPEAKER_11   | La fabrication américaine, l'épine dorsale de notre économie, a commencé à se vider.
+[1459.78s - 1461.90s] | SPEAKER_11   | Les entreprises ont déplacé des emplois à l'étranger.
+[1462.80s - 1464.92s] | SPEAKER_11   | Aujourd'hui, nous n'en produisons plus que 10%,
+[1464.92s - 1470.88s] | SPEAKER_11   | bien que nous soyons à la pointe de la recherche et de la conception de nouvelles technologies en matière de puces.
+[1471.84s - 1477.42s] | SPEAKER_14   | Dans cette compétition féroce que se livrent les nations, l'Inde cherche sa place parmi les grands.
+[1477.92s - 1482.08s] | SPEAKER_14   | Cinquième économie mondiale, le pays a l'une des croissances les plus élevées.
+[1482.56s - 1485.64s] | SPEAKER_14   | 7% cette année, c'est deux fois plus que la moyenne mondiale.
+[1486.02s - 1490.80s] | SPEAKER_14   | Et surtout, l'année prochaine, l'Inde va passer devant la Chine en termes de population.
+[1491.30s - 1494.30s] | SPEAKER_14   | Des arguments supplémentaires dans sa quête de puissance.
+[1494.30s - 1501.84s] | SPEAKER_14   | « L'Inde est clairement à un moment où elle dispose d'une fenêtre d'opportunité à bien des égards.
+[1504.22s - 1509.74s] | SPEAKER_16   | Il y a un grand nombre de pays dans le monde, qui sont importants en soi, qui cherchent à se lier à l'Inde,
+[1510.28s - 1517.50s] | SPEAKER_16   | qui cherchent une relation accélérée et considèrent l'Inde comme une partie de la réponse à certains de leurs problèmes. »
+[1517.50s - 1520.76s] | SPEAKER_14   | L'Inde devra surtout lutter contre la fuite de ses cerveaux.
+[1520.76s - 1525.14s] | SPEAKER_14   | Presque 900 000 Indiens ont renoncé à leur nationalité depuis 2015.
+[1525.52s - 1529.58s] | SPEAKER_14   | Parmi eux, 5000 millionnaires qui se sont installés à l'étranger.
+[1530.26s - 1531.40s] | SPEAKER_14   | C'est la fin de ce journal de l'éco.
+[1531.48s - 1532.34s] | SPEAKER_14   | Merci de l'avoir suivi.
+[1532.44s - 1533.82s] | SPEAKER_14   | Très bonne suite de programme à vous tous.

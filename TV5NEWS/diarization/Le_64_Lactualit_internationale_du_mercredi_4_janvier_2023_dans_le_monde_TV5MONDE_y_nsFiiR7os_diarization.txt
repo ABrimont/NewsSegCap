@@ -1,0 +1,325 @@
+INTERVALLE           | LOCUTEUR     | TEXTE
+----------------------------------------------------------------------------------------------------
+[000.00s - 001.64s] | SPEAKER_17   | Merci d'avoir choisi TV5MONDE.
+[001.82s - 005.56s] | SPEAKER_17   | Un nouveau variant d'Omicron qui se propage à vitesse grand V aux Etats-Unis.
+[005.72s - 008.26s] | SPEAKER_17   | Une épidémie hors de contrôle en Chine.
+[008.70s - 011.88s] | SPEAKER_17   | La pandémie de Covid-19 menace-t-elle à nouveau notre planète ?
+[011.88s - 014.34s] | SPEAKER_17   | En ce début d'année, nous recevons pour en parler Christine Roussiau.
+[014.80s - 017.00s] | SPEAKER_17   | Elle est virologue à l'hôpital parisien Necker.
+[018.00s - 020.56s] | SPEAKER_17   | Indignation et colère au Québec et bien au-delà,
+[020.68s - 025.04s] | SPEAKER_17   | Céline Dion ne fait pas partie du classement des 200 plus grands chanteurs de tous les temps
+[025.04s - 027.24s] | SPEAKER_17   | établi par le magazine américain Rolling Stone.
+[027.44s - 029.86s] | SPEAKER_17   | Pascal Bourgault nous en dit plus dans la chronique culture.
+[030.00s - 033.22s] | SPEAKER_17   | Elle a été nommée aventurière de l'année par le National Geographic.
+[033.40s - 038.58s] | SPEAKER_17   | Sarah Marquis enchaîne les expéditions de l'extrême depuis 30 ans maintenant à pied et seule à travers le monde.
+[038.68s - 042.80s] | SPEAKER_17   | La Baroudeuse suisse est l'invité de Patrick Simonin. 64 minutes, c'est parti.
+[052.24s - 056.90s] | SPEAKER_17   | À la une de l'actualité, une situation sanitaire qui s'aggrave de plus en plus en Chine.
+[057.00s - 059.18s] | SPEAKER_17   | Un mois après l'abandon de la politique, zéro Covid.
+[059.50s - 062.04s] | SPEAKER_17   | Des patients cherchent désespérément des médicaments.
+[062.50s - 068.20s] | SPEAKER_17   | Selon l'Organisation mondiale de la santé, les statistiques officielles ne reflètent pas la réalité de la vague de contamination.
+[068.92s - 073.94s] | SPEAKER_17   | En Allemagne, la ministre de la Défense en mauvaise posture après des voeux 2023 improbables,
+[074.34s - 079.42s] | SPEAKER_17   | critiquée jusque dans son propre camp, la social-démocrate Christine Lambrecht multiplie les gaffes.
+[079.92s - 086.30s] | SPEAKER_17   | Et puis en France, la détection d'objets métalliques, loisirs pour les uns, activités lucratives et illégales pour d'autres,
+[086.30s - 091.02s] | SPEAKER_17   | qui, vous le verrez, utilisent des détecteurs pour trouver des objets sur des sites archéologiques.
+[091.02s - 095.46s] | SPEAKER_17   | et c'est tout le patrimoine national qui risque d'être pillé peu à peu.
+[098.97s - 101.23s] | SPEAKER_17   | Ce qui est rare et cher, c'est bien connu.
+[101.33s - 105.59s] | SPEAKER_17   | Et dans une Chine noyée sous le Covid, les médicaments se vendent à prix d'or,
+[105.67s - 110.59s] | SPEAKER_17   | les hôpitaux sont submergés et de nouveaux patients reprochent aux autorités
+[110.59s - 113.31s] | SPEAKER_17   | de sous-évaluer le nombre de morts. Le récit de Guillaume Villadier.
+[115.25s - 119.47s] | SPEAKER_10   | Ils sont peut-être des centaines à attendre aux urgences de l'hôpital Ouachan.
+[119.85s - 123.77s] | SPEAKER_10   | Et comme il n'y a plus de place, les perfusions se font dans la salle d'attente.
+[123.77s - 126.83s] | SPEAKER_10   | Dans tous les hôpitaux de Shanghai, c'est la même scène.
+[127.25s - 133.89s] | SPEAKER_10   | L'arrivée en permanence de nouvelles ambulances, les files d'attente interminables et ces lits de réanimation dans les couloirs.
+[134.55s - 137.21s] | SPEAKER_10   | Partout, les services de santé sont submergés.
+[137.69s - 143.05s] | SPEAKER_10   | Alors qu'en Pékin, on n'annonce que 5 décès du Covid sur tout le territoire chinois pour la journée de mardi.
+[143.37s - 146.89s] | SPEAKER_11   | C'est totalement ridicule. Ce n'est pas crédible.
+[147.69s - 152.91s] | SPEAKER_11   | Vous savez, parmi mes parents proches, 4 sont déjà morts, c'est-à-dire dans une seule famille.
+[152.91s - 158.51s] | SPEAKER_11   | J'espère que le gouvernement dira honnêtement à son peuple et au monde entier ce qu'il se passe réellement ici.
+[159.88s - 166.40s] | SPEAKER_01   | Je ne fais pas beaucoup attention aux données, mais c'est certain qu'elles sont en retard et que certaines ne seront pas rapportées.
+[166.96s - 169.26s] | SPEAKER_01   | Il n'y a certainement aucun moyen de tout savoir.
+[170.55s - 175.01s] | SPEAKER_10   | Officiellement, pendant les trois ans de stratégie zéro Covid en Chine, tout était sous contrôle.
+[175.49s - 181.39s] | SPEAKER_10   | La stratégie a radicalement changé, les populations sont déconfinées, désormais le virus circule partout.
+[181.39s - 184.19s] | SPEAKER_10   | Mais officiellement, tout est toujours sous contrôle.
+[185.71s - 191.31s] | SPEAKER_15   | La Chine n'a cessé d'améliorer son taux de vaccination et de renforcer sa capacité de traitement.
+[191.87s - 199.69s] | SPEAKER_15   | La plus grande chaîne de production de vaccins Covid-19 au monde a été construite avec une capacité de production annuelle de plus de 7 milliards de doses.
+[200.25s - 203.21s] | SPEAKER_15   | La situation est précise et contrôlable.
+[203.55s - 207.53s] | SPEAKER_10   | Pas question donc pour Pékin d'accepter directement la main tendue des Occidentaux.
+[207.53s - 210.51s] | SPEAKER_10   | Dès décembre, les États-Unis ont proposé leur assistance.
+[211.11s - 215.75s] | SPEAKER_10   | Mardi, c'est l'Union européenne qui s'est dite prête à offrir des vaccins adaptés aux derniers variants,
+[216.17s - 222.41s] | SPEAKER_10   | des vaccins à ARN messager plus efficaces que le Sinovac, le sérum chinois de technologie classique.
+[222.41s - 228.61s] | SPEAKER_10   | En guise de réponse, les autorités chinoises se disent prêtes à renforcer la coopération internationale face au Covid.
+[229.07s - 232.73s] | SPEAKER_10   | Pas de quoi calmer les inquiétudes face à cette nouvelle flambée épidémique.
+[233.17s - 237.59s] | SPEAKER_10   | Quelques autorités locales ou hospitalières ont même commencé à publier leurs propres chiffres.
+[238.07s - 243.63s] | SPEAKER_10   | Rien qu'à Shanghai, les deux tiers des 25 millions d'habitants pourraient avoir eu le Covid ces dernières semaines.
+[245.30s - 249.06s] | SPEAKER_17   | Et face à une telle situation, l'Union européenne cherche une réponse commune.
+[249.12s - 253.20s] | SPEAKER_17   | Les 27 envisagent de demander un test à tous les voyageurs en provenance de Chine.
+[253.66s - 259.40s] | SPEAKER_17   | L'Espagne, l'Italie et la France et une dizaine d'autres pays ont d'ores et déjà imposé des tests obligatoires à l'aéroport
+[259.40s - 262.24s] | SPEAKER_17   | à l'arrivée des voyageurs qui viennent de Chine.
+[262.40s - 267.14s] | SPEAKER_17   | Pékin proteste et promet des mesures de représailles.
+[268.02s - 273.52s] | SPEAKER_17   | La Russie annonce un nouveau bilan après le bombardement ukrainien sur Makivka dans le Donbass, selon Moscou.
+[273.68s - 278.08s] | SPEAKER_17   | 89 soldats russes ont été tués et la polémique enfle sur les responsabilités.
+[278.08s - 286.58s] | SPEAKER_17   | Un correspondant de guerre russe récemment décoré par Vladimir Poutine affirme que l'Ukraine a sans doute localisé le bâtiment grâce à des drones et des renseignements.
+[287.08s - 295.52s] | SPEAKER_17   | Ce qui jette un doute sur ce que vous allez entendre, la version de la hiérarchie militaire qui reproche aux soldats d'avoir utilisé leur portable la nuit du Nouvel An.
+[295.52s - 301.57s] | SPEAKER_11   | « À l'heure actuelle, une commission mène l'enquête sur les circonstances de cette attaque.
+[302.95s - 315.03s] | SPEAKER_11   | Mais il est déjà évident que la cause principale est l'allumage et l'utilisation massive par le personnel de téléphones portables à portée des armes ennemies, contrairement à l'interdiction. »
+[315.03s - 321.63s] | SPEAKER_17   | Et dans ce conflit, il y a ceux qui ont pris les armes pour défendre l'Ukraine, ceux qui ont évacué les civils piégés ou encore les blessés.
+[321.63s - 330.11s] | SPEAKER_17   | D'autres se consacrent au corps de ceux qui sont tombés, ukrainiens ou russes, pour tenter de les rendre à leur famille et de ne pas les laisser sans sépulture.
+[330.67s - 332.81s] | SPEAKER_17   | Regardez ces images commentées par Antoine Delpierre.
+[334.66s - 338.32s] | SPEAKER_18   | C'est un travail de fourmis, ingrat et méticuleux.
+[338.90s - 339.76s] | SPEAKER_18   | Dangereux aussi.
+[340.36s - 346.86s] | SPEAKER_18   | Alors que les bombardements non loin sont incessants, chaque corps, qu'il soit russe ou ukrainien, est minutieusement inspecté.
+[347.42s - 352.48s] | SPEAKER_18   | Dans la hâte et la violence des combats, ils ont souvent été ensevelis avec des armes, des explosifs.
+[352.80s - 355.54s] | SPEAKER_18   | certains même ont été parfois délibérément piégés.
+[356.22s - 359.92s] | SPEAKER_18   | Rien pourtant qui puisse dérouter de sa mission ce jeune volontaire.
+[361.68s - 364.04s] | SPEAKER_10   | Quand on déterne aux gars, je pense qu'on fait une bonne action.
+[364.58s - 365.98s] | SPEAKER_10   | Leurs parents les attendent à la maison.
+[366.40s - 368.74s] | SPEAKER_10   | Ils peuvent être enterrés correctement selon la tradition,
+[369.22s - 372.34s] | SPEAKER_10   | que ce soit le rite funéraire chrétien ou celle d'une autre croyance.
+[372.82s - 376.10s] | SPEAKER_10   | Ils ne devraient pas reposer dans une forêt, un champ ou dans la rue.
+[376.50s - 378.22s] | SPEAKER_10   | Quand on trouve un corps, je n'ai pas de malaise.
+[378.22s - 380.06s] | SPEAKER_10   | Je me sens plutôt bien au contraire.
+[380.06s - 394.96s] | SPEAKER_18   | A l'origine, l'association ukrainienne Tulip Noir, créée il y a plus de 20 ans, fouillait les sols à la recherche des soldats de la Seconde Guerre mondiale ou encore des victimes de l'Holodomor, cette famine orchestrée par Staline au début des années 30.
+[395.54s - 401.68s] | SPEAKER_18   | Pour Oleksiy, qui dirige aujourd'hui à 37 ans l'organisation, tout cela a commencé très jeune avec son frère.
+[401.68s - 406.25s] | SPEAKER_08   | « Quand nous allions dans les bois, c'était la fin mai ou le début de l'été.
+[406.87s - 409.39s] | SPEAKER_08   | Tout était vert, mais il y avait des taches blanches dans les bois.
+[410.05s - 411.03s] | SPEAKER_06   | C'était des ossements humains.
+[411.61s - 415.45s] | SPEAKER_08   | Il y en avait tellement que je pensais que ce n'était pas réel, que c'était des os d'animaux.
+[416.13s - 422.02s] | SPEAKER_08   | Des crânes étaient éparpillés, ainsi que des équipements de soldats soviétiques et allemands. »
+[422.02s - 426.02s] | SPEAKER_18   | Depuis 2014, et plus encore depuis le début de l'invasion russe en Ukraine,
+[426.42s - 431.40s] | SPEAKER_18   | ces volontaires ont adapté leur expérience des fouilles archéologiques à la guerre en temps réel.
+[431.84s - 435.90s] | SPEAKER_18   | Alors que les corps des soldats russes sont rendus à l'adversaire en vue de les échanger,
+[436.38s - 440.80s] | SPEAKER_18   | les militaires ukrainiens tombés au front sont identifiés puis renvoyés à leur famille.
+[441.40s - 446.52s] | SPEAKER_18   | Des raisons pour tenir psychologiquement, de quoi ne pas devenir fou face aux découvertes macabres.
+[447.98s - 449.40s] | SPEAKER_08   | On ne s'y habitue jamais.
+[450.46s - 455.04s] | SPEAKER_08   | Chaque fois que vous détruisez un garçon, vous vivez son cauchemar et l'horreur qu'il a vécu dans son dernier moment.
+[455.04s - 461.64s] | SPEAKER_18   | Quand il comprend que c'est la fin, qu'il n'y aura pas de retour en arrière, avec lui, vous revivez tout ça.
+[463.20s - 470.46s] | SPEAKER_18   | Depuis le 24 février 2022, l'organisation Tulipe Noire a retrouvé environ 600 cadavres de soldats.
+[472.60s - 480.40s] | SPEAKER_17   | Et c'est précisément sur cette guerre en Ukraine que la ministre allemande de la Défense s'est pris les pieds dans le tapis avec une vidéo de vœux totalement improbable.
+[480.40s - 487.02s] | SPEAKER_17   | La polémique est d'autant plus grande que la ministre Christine Lambrecht concernée n'en est pas à son coup d'essai.
+[487.36s - 488.68s] | SPEAKER_17   | Les précisions de Sophie Goldstein.
+[488.68s - 496.66s] | SPEAKER_15   | Samedi dernier à Berlin, les festivités du Nouvel An battent leur plein entre feux d'artifice et pétards.
+[497.24s - 498.78s] | SPEAKER_15   | C'est leur déveu et débilan.
+[499.24s - 502.86s] | SPEAKER_15   | La ministre de la Défense poste cette vidéo sur son compte Instagram.
+[505.62s - 507.94s] | SPEAKER_12   | Une guerre fait rage au milieu de l'Europe.
+[508.24s - 511.72s] | SPEAKER_12   | Cela s'est traduit pour moi par de nombreuses impressions particulières
+[511.72s - 516.08s] | SPEAKER_12   | et beaucoup de rencontres avec des gens intéressants et formidables.
+[516.54s - 518.62s] | SPEAKER_12   | Pour cela, je vous dis un grand merci.
+[519.70s - 524.50s] | SPEAKER_15   | Amateurisme sur la forme, légèreté face à la gravité des enjeux sur le fond.
+[525.02s - 529.64s] | SPEAKER_15   | La vidéo fait scandale en Allemagne et plonge Christine Lambrecht dans un océan de critiques
+[529.64s - 534.44s] | SPEAKER_15   | alors où les berlinois testent leur résistance au froid dans le lac Oranke.
+[535.00s - 540.68s] | SPEAKER_15   | Des voeux d'ordre privé tentent de faire valoir le porte-parole du ministère de la Défense.
+[540.84s - 542.46s] | SPEAKER_15   | Mais l'argument ne passe pas.
+[542.98s - 545.94s] | SPEAKER_15   | Rien n'est privé quand on est ministre, affirme le tag Spiegel,
+[545.94s - 548.54s] | SPEAKER_15   | qui souligne le silence de l'intéressé depuis.
+[548.84s - 554.40s] | SPEAKER_15   | Bild, le quotidien le plus lu du pays, épingle une ministre embarrassante et interpelle le chancelier.
+[554.86s - 558.78s] | SPEAKER_15   | « Quand en aurez-vous enfin assez avec Madame Lambrecht ? »
+[558.78s - 563.10s] | SPEAKER_15   | Le chancelier Scholz se moque-t-il vraiment de l'impact de l'Allemagne en Europe et dans le monde ?
+[563.10s - 568.60s] | SPEAKER_15   | Interroge pour sa part Armin Laschet, candidat malheureux à la succession d'Angela Merkel.
+[569.50s - 573.42s] | SPEAKER_15   | Les appels à la démission se multiplient dans les rangs de l'opposition de droite.
+[573.42s - 582.22s] | SPEAKER_15   | Il faut dire que Christine Lambrecht accumule les erreurs et apparaît désormais incompétente au risque de fragiliser l'image du gouvernement et du pays.
+[582.80s - 590.48s] | SPEAKER_15   | Souvent moquée, perçue comme peu engagée à la tête d'une défense allemande au matériel Vetus, elle a également pris quelques libertés.
+[590.94s - 595.52s] | SPEAKER_15   | En avril dernier, elle avait embarqué son fils pour les vacances sur une île en mer du Nord.
+[595.90s - 597.98s] | SPEAKER_15   | Il avait posté cette photo sur Instagram.
+[598.62s - 602.86s] | SPEAKER_15   | Problème, c'était un hélicoptère de l'armée à plus de 5000 euros l'heure de vol.
+[605.08s - 609.12s] | SPEAKER_17   | On continue avec 64 minutes. Place désormais à la Une francophone.
+[615.26s - 620.84s] | SPEAKER_17   | Et à la Une, ce soir, le drapeau suisse hissé au siège du Conseil de sécurité des Nations unies à New York.
+[620.94s - 625.60s] | SPEAKER_17   | La Confédération helvétique a officiellement entamé son mandat de deux ans en tant que membre non permanent.
+[626.06s - 628.28s] | SPEAKER_17   | Reportage Massimilio Herbert, Tristan Dessert.
+[629.88s - 631.42s] | SPEAKER_13   | Il restera en place pendant deux ans.
+[631.92s - 635.18s] | SPEAKER_13   | Parmi ceux des 15 membres du Conseil de sécurité, quelques nouveaux drapeaux,
+[635.74s - 639.68s] | SPEAKER_13   | dont celui de la Suisse qui fait son entrée au sein de l'organe exécutif des Nations unies.
+[640.30s - 643.64s] | SPEAKER_13   | Pour l'ambassadrice à l'ONU, Pascale Beresville, c'est un moment historique.
+[645.06s - 651.96s] | SPEAKER_04   | Alors que je me tiens ici, représentant mon pays qui rejoint le Conseil de sécurité pour la première fois de son histoire,
+[652.22s - 656.18s] | SPEAKER_04   | je ressens un profond sentiment d'humilité et de responsabilité.
+[657.57s - 664.31s] | SPEAKER_13   | Membre des Nations Unies depuis 2002 seulement, la Suisse a été élue au Conseil de sécurité en juin dernier avec un double défi,
+[664.83s - 668.83s] | SPEAKER_13   | Respecter le principe de neutralité et faire entendre sa voix dans un organe
+[668.83s - 673.19s] | SPEAKER_13   | qui reste le plus souvent paralysé par le droit de veto des cinq membres permanents, dont la Russie.
+[673.79s - 677.67s] | SPEAKER_14   | On mettra l'accent sur le droit humanitaire, le droit international, dans tous les contextes.
+[677.77s - 681.19s] | SPEAKER_14   | Et on essayera aussi de contribuer avec des contributions concrètes.
+[682.03s - 685.23s] | SPEAKER_13   | À partir de jeudi, les réunions du Conseil vont très vite s'enchaîner.
+[685.61s - 688.25s] | SPEAKER_14   | Donc on commencera par les armes chimiques en Syrie.
+[688.91s - 693.77s] | SPEAKER_14   | On espère que ça soit suivi par l'adoption de la prolongation de l'aide humanitaire en Syrie.
+[693.77s - 697.39s] | SPEAKER_14   | dont dépendent plus de 4 millions de personnes.
+[698.01s - 701.79s] | SPEAKER_14   | Puis il y aura des discussions sur la Colombie, sur le Sahel,
+[702.17s - 705.39s] | SPEAKER_14   | sur les opérations de maintien de paix au Mali, en Chypre.
+[706.11s - 709.53s] | SPEAKER_14   | Et probablement qu'il y aura aussi quelques séances extraordinaires,
+[709.61s - 712.01s] | SPEAKER_14   | par exemple sur l'Ukraine ou l'Afghanistan.
+[712.91s - 715.99s] | SPEAKER_13   | La Suisse restera membre du Conseil de sécurité jusqu'à fin 2024
+[715.99s - 718.99s] | SPEAKER_13   | et par deux fois, elle en assurera la présidence tournante.
+[719.45s - 723.38s] | SPEAKER_17   | Quand une simple formalité se transforme en fiasco,
+[723.38s - 727.82s] | SPEAKER_17   | Aux États-Unis, les Républicains ont échoué à élire le président de la Chambre des représentants.
+[727.92s - 729.10s] | SPEAKER_17   | C'est du jamais vu depuis 100 ans.
+[729.50s - 733.48s] | SPEAKER_17   | Un quatrième tour de scrutin vient de débuter à midi heure locale.
+[733.92s - 738.40s] | SPEAKER_17   | Donald Trump appelle les Républicains à soutenir Kevin McCarthy pour sortir de cette impasse.
+[738.80s - 744.92s] | SPEAKER_17   | En attendant de connaître les résultats du nouveau vote, Antoine Delpierre nous détaille les raisons de ce couac républicain.
+[744.92s - 754.51s] | SPEAKER_18   | Trois tours de scrutin et les sourires forcés de Kevin McCarthy n'y auront rien changé.
+[754.89s - 761.71s] | SPEAKER_18   | Le représentant de la Californie n'a pu rassembler les 218 voix nécessaires pour être désigné président de la Chambre
+[761.71s - 764.91s] | SPEAKER_18   | et succéder ainsi à la démocrate Nancy Pelosi.
+[765.09s - 772.21s] | SPEAKER_18   | La suspension de séance décidée jusqu'à mercredi lui permettra-t-elle de surmonter les divisions dans son propre camp ?
+[772.21s - 773.07s] | SPEAKER_18   | Rien n'est moins sûr.
+[773.65s - 777.25s] | SPEAKER_18   | En façade pourtant, le républicain s'est montré rassembleur.
+[777.79s - 784.43s] | SPEAKER_08   | Si nous sommes capables de résoudre nos différences cette fois-ci, nous ne serons que plus forts pour pouvoir accomplir les choses que nous voulons faire.
+[785.49s - 792.81s] | SPEAKER_18   | Alors que le mouvement conservateur est en totale perte de repère, Kevin McCarthy incarne à lui seul le désarroi des républicains.
+[792.81s - 802.81s] | SPEAKER_18   | Avec leur courte majorité, 222 voix contre 212 pour les démocrates, les conservateurs sont dépendants des élus extrêmes, pro-Trump ou conspirationnistes.
+[803.07s - 808.99s] | SPEAKER_18   | Une vingtaine d'entre eux, les Never Kevin, ont ainsi décidé de ne pas soutenir le favori républicain,
+[809.27s - 813.59s] | SPEAKER_18   | provoquant ce coup de théâtre historique, déplorable pour les démocrates.
+[814.41s - 818.33s] | SPEAKER_08   | C'est une triste journée pour le peuple américain.
+[819.17s - 824.15s] | SPEAKER_08   | Les démocrates de la Chambre sont unifiés, prêts et désireux de se mettre au travail au nom des Américains.
+[824.69s - 829.95s] | SPEAKER_08   | Nous sommes prêts à essayer de trouver un terrain d'entente avec l'autre côté pour résoudre les problèmes au nom du peuple américain.
+[829.95s - 833.39s] | SPEAKER_08   | Mais nous n'avons pas de partenaire volontaire chez les républicains.
+[836.05s - 844.61s] | SPEAKER_18   | Alors que certains démocrates envisagent déjà une proposition d'alliance de Kevin McCarthy contre les extrêmes de son camp pour s'emparer du poste de speaker,
+[845.35s - 849.45s] | SPEAKER_18   | sa victoire, quelle qu'elle soit, fera de lui un faible président de la Chambre.
+[851.28s - 859.64s] | SPEAKER_17   | Et la politique américaine toujours, puisque l'ambassade des États-Unis à Cuba a décidé de reprendre la délivrance de visas pour les Cubains qui veulent s'installer sur le sol américain.
+[860.12s - 865.00s] | SPEAKER_17   | Décision qui intervient dans un contexte d'exode migratoire record, en particulier vers la Floride.
+[865.48s - 872.88s] | SPEAKER_17   | Sur le plan politique, toujours pas de normalisation en vue entre Washington et l'île communiste Cuba, qui est toujours sous embargo.
+[873.82s - 880.14s] | SPEAKER_17   | Au Vietnam, c'est une véritable course contre la montre qui était engagée pour sauver un enfant tombé dans un trou profond de 35 mètres.
+[880.14s - 887.18s] | SPEAKER_17   | Il y a quatre jours, le petit Haïli Aho a chuté alors qu'il cherchait de la ferraille sur un chantier dans le sud du pays.
+[887.62s - 888.92s] | SPEAKER_17   | Image commentée par Louisa Abrit.
+[892.04s - 894.98s] | SPEAKER_04   | Son corps repose à 35 mètres de profondeur.
+[895.88s - 901.66s] | SPEAKER_04   | Le Vietnam a mobilisé des centaines de soldats et d'ingénieurs pour tenter de le sauver, mais sans succès.
+[902.44s - 905.94s] | SPEAKER_04   | Thay Ly Hao, 10 ans, était tombé dans ce trou il y a 4 jours.
+[906.88s - 912.16s] | SPEAKER_04   | Coincé au fond de ce pilier en béton, blessé, sans suffisamment d'oxygène pour respirer.
+[914.74s - 917.48s] | SPEAKER_10   | Nous avions donné la priorité au sauvetage du garçon.
+[917.48s - 923.68s] | SPEAKER_10   | Mais jusqu'à présent, les conditions font qu'il est impossible que le garçon ait survécu.
+[925.80s - 928.18s] | SPEAKER_10   | Et il y a suffisamment de preuves qu'il est mort.
+[929.74s - 932.78s] | SPEAKER_04   | Pour ses parents, l'attente a été interminable.
+[933.80s - 939.74s] | SPEAKER_04   | Fils aîné d'une famille en difficulté, Taily Hao s'est rendu sur le chantier pour chercher de la ferraille avec ses amis
+[939.74s - 944.14s] | SPEAKER_04   | quand il a glissé dans ce trou, pourtant large de seulement 25 cm.
+[944.14s - 948.80s] | SPEAKER_04   | C'est le sommet d'un pilier coulé dans le sol pour construire un nouveau pont.
+[949.70s - 953.46s] | SPEAKER_04   | Pour l'heure, les sauveteurs se disent déterminés à remonter le corps de l'enfant.
+[954.10s - 957.52s] | SPEAKER_04   | Mais selon les autorités, la tâche va être très difficile.
+[959.42s - 965.34s] | SPEAKER_17   | Direction la Birmanie à présent, ex-colonie britannique qui célèbre avec face les 75 ans de son indépendance.
+[965.44s - 969.62s] | SPEAKER_17   | Les troupes birmanes ont défilé dans les rues de Naipido, la capitale établie par les militaires.
+[970.14s - 973.58s] | SPEAKER_17   | Le régime a décidé de libérer à cette occasion 7000 prisonniers.
+[973.58s - 981.58s] | SPEAKER_17   | Et puis il y a cette décision qui en dit long sur la nature de la jeune militaire berman qui a décidé de décorer un moine bouddhiste extrémiste.
+[981.72s - 986.76s] | SPEAKER_17   | Il s'appelle Achin Wiratu. L'homme est connu pour ses prêches de haine contre les musulmans notamment.
+[987.24s - 988.82s] | SPEAKER_17   | Florent Krebsaig revient sur son parcours.
+[990.94s - 997.64s] | SPEAKER_19   | Le moine Wiratu, lors d'une prière, il offre à première vue l'image d'un homme apaisé.
+[998.18s - 1001.88s] | SPEAKER_19   | Une impression qui vole en éclat lorsqu'il prend la parole devant ses fidèles.
+[1001.88s - 1006.04s] | SPEAKER_20   | « Que se passe-t-il si on se marie avec des musulmans ? »
+[1006.04s - 1007.86s] | SPEAKER_20   | « Notre religion va disparaître. »
+[1007.86s - 1010.64s] | SPEAKER_20   | « Donc vous allez vous marier avec un alcoolique ou un musulman ? »
+[1010.64s - 1013.70s] | SPEAKER_00   | « Avec ! »
+[1013.70s - 1015.46s] | SPEAKER_20   | « Un chien galeux ou un musulman ? »
+[1015.46s - 1016.74s] | SPEAKER_00   | « Avec un chien galeux ! »
+[1016.74s - 1017.68s] | SPEAKER_20   | « Vous choisissez quoi ? »
+[1017.68s - 1019.04s] | SPEAKER_00   | « On choisit le chien ! »
+[1019.04s - 1019.84s] | SPEAKER_19   | « Oui, oui ! »
+[1019.84s - 1021.28s] | SPEAKER_19   | « Oui, choisis le chien ! »
+[1021.28s - 1025.86s] | SPEAKER_19   | Voici donc l'homme qui, selon la junte, attend œuvrer pour l'union de la Birmanie.
+[1026.38s - 1030.14s] | SPEAKER_19   | Pour ce moine, l'islam menace sa religion et son pays.
+[1030.14s - 1034.32s] | SPEAKER_19   | Un discours islamophobe d'une radicalité extrême.
+[1034.66s - 1040.92s] | SPEAKER_19   | allant jusqu'à soutenir et encourager des agressions, des expropriations ou des destructions
+[1040.92s - 1044.58s] | SPEAKER_19   | comme l'incendie de cette section musulmane d'un cimetière de Mandalay.
+[1045.36s - 1049.82s] | SPEAKER_19   | Après ces temps de prison, l'agent le libère et le laisse à nouveau clamer son message de haine
+[1049.82s - 1054.00s] | SPEAKER_19   | contre les musulmans en général et la communauté Rohingya en particulier.
+[1055.00s - 1060.42s] | SPEAKER_19   | Il se satisfait de faire la une du magazine Time, évoquant le terrorisme bouddhiste.
+[1060.42s - 1064.00s] | SPEAKER_19   | On le compare à Hitler ou à l'équivalent de Ben Laden.
+[1064.00s - 1078.77s] | SPEAKER_19   | En 2017, un grand réalisateur, Barbet Schroder, consacre aux bons extrémistes un documentaire très à charge, mais dans lequel Ouratou assume tout.
+[1079.37s - 1085.02s] | SPEAKER_07   | La première fois que je l'avais vu, je voyais un personnage qui incarnait un peu une sorte de bienveillance.
+[1085.62s - 1088.02s] | SPEAKER_07   | Il sortait pourtant de prison à ce moment-là, c'était en 2012.
+[1088.52s - 1092.04s] | SPEAKER_07   | Il avait été emprisonné pour propos injurieux envers les musulmans.
+[1092.04s - 1098.98s] | SPEAKER_07   | C'est un personnage complexe, mais c'est quand même un personnage qui a soufflé sur les braises du racisme pendant 15 ans en Birmanie,
+[1099.08s - 1103.22s] | SPEAKER_07   | qui est absolument néfaste et toxique pour le pays.
+[1103.82s - 1110.84s] | SPEAKER_19   | Même s'ils sont soutenus par la junte, les bouddhistes ultra-nationalistes, derrière le moine Wiratu, représentent aujourd'hui un poids marginal.
+[1111.46s - 1120.42s] | SPEAKER_19   | Les autres bouddhistes birmans, au moment de l'Aïd, ont pris l'habitude d'offrir des fleurs blanches aux quelques rares musulmans qui ont décidé de rester dans le pays.
+[1124.21s - 1128.45s] | SPEAKER_17   | Ils permettent de retrouver des objets que l'on vient de perdre il y a quelques heures à peine,
+[1128.57s - 1132.57s] | SPEAKER_17   | mais aussi parfois des objets qui datent de plusieurs siècles sur des sites archéologiques.
+[1133.01s - 1136.65s] | SPEAKER_17   | C'est le cas en France où de plus en plus de sites sont pillés.
+[1137.11s - 1139.09s] | SPEAKER_17   | Vous voyez cette enquête signée à Alexandra Alley.
+[1140.78s - 1143.28s] | SPEAKER_03   | On les appelle les détectoristes.
+[1144.00s - 1146.58s] | SPEAKER_03   | Cet homme fait rue d'histoire prospecte en famille.
+[1147.42s - 1149.54s] | SPEAKER_03   | Plusieurs heures à chercher des vestiges dans le sol.
+[1151.51s - 1154.49s] | SPEAKER_02   | Une cuillère en argent.
+[1154.49s - 1161.47s] | SPEAKER_02   | Les gens allaient à l'armée. Peut-être qu'ils sont venus ici et puis ils se sont assis là et puis ils ont mangé et puis il y a un bidasse qui a perdu ses couverts.
+[1161.71s - 1167.31s] | SPEAKER_02   | La magie de la détection c'est ça. Tu te dis voilà il y a des gens qui étaient là il y a 3, 4, 5 siècles voire plus.
+[1168.32s - 1175.02s] | SPEAKER_03   | Pour détecter, il est censé demander l'autorisation à la préfecture. Il se contente de l'accord des propriétaires de terrain.
+[1175.14s - 1181.86s] | SPEAKER_02   | Si quelqu'un vient faire un trou dans ma cour, je veux savoir pourquoi il le fait. Je leur demande l'autorisation même 3, 4 fois, 10 fois dans l'année.
+[1182.60s - 1184.70s] | SPEAKER_03   | Mais depuis 2016, la loi est stricte.
+[1185.30s - 1188.02s] | SPEAKER_03   | Sans l'accord de l'Etat, ce qu'il fait est illégal.
+[1188.72s - 1191.84s] | SPEAKER_03   | Les préfectures n'accordent que très rarement les autorisations.
+[1193.50s - 1194.92s] | SPEAKER_09   | On voit qu'il y a un outil qui a été utilisé.
+[1196.08s - 1197.52s] | SPEAKER_09   | Soit une pelle, soit une pioche.
+[1198.06s - 1201.22s] | SPEAKER_03   | Jusqu'où peut aller l'appétit des chercheurs de métaux ?
+[1201.22s - 1204.34s] | SPEAKER_03   | Dans le sud de la France, ces ruines sont vieilles de 2500 ans.
+[1204.82s - 1206.70s] | SPEAKER_03   | Une ancienne ferme régulièrement pillée.
+[1207.72s - 1209.78s] | SPEAKER_09   | Là, il y a quelqu'un qui a fouillé sur ce secteur-là.
+[1209.82s - 1210.38s] | SPEAKER_09   | On voit que ça a été creusé.
+[1210.38s - 1215.77s] | SPEAKER_09   | Et les pierres qui se trouvaient certainement là ont été soulevées.
+[1216.21s - 1216.83s] | SPEAKER_09   | Elles ont été mises sur le côté.
+[1217.13s - 1218.69s] | SPEAKER_09   | Ça, c'est la destruction de patrimoine archéologique.
+[1218.97s - 1219.77s] | SPEAKER_09   | C'est un emprisonnement.
+[1220.55s - 1221.23s] | SPEAKER_09   | 100 000 euros d'amende.
+[1221.75s - 1227.17s] | SPEAKER_03   | En déterrant ces objets anciens, les prospecteurs privent les archéologues d'indications précieuses.
+[1227.53s - 1230.33s] | SPEAKER_09   | On sait que c'est un endroit qui était privilégié par les chasseurs du 18e siècle.
+[1231.51s - 1233.49s] | SPEAKER_09   | Donc, si on retire toutes les balles de mousquées, on n'a plus aucune trace.
+[1233.61s - 1235.15s] | SPEAKER_09   | Donc, on ne sait pas que ces chasseurs venaient sur cet endroit-là.
+[1235.51s - 1238.89s] | SPEAKER_09   | C'est une image, mais on peut la transposer pour différentes périodes et pour différents objets.
+[1239.55s - 1242.49s] | SPEAKER_03   | A chaque constatation, un procès verbal est dressé.
+[1243.39s - 1247.67s] | SPEAKER_03   | Pas de quoi freiner certains chercheurs de métaux, car leurs trouvailles se revendent bien.
+[1248.41s - 1251.63s] | SPEAKER_03   | Sur les sites d'enchaire, des milliers de pièces archéologiques sont en vente.
+[1252.09s - 1253.67s] | SPEAKER_06   | C'est proposé à la vente 1 euro.
+[1254.29s - 1257.33s] | SPEAKER_06   | Pour le détectoriste qui les a repérées, ça ne vaut rien du tout.
+[1257.57s - 1261.55s] | SPEAKER_06   | Son geste a été destructeur pour le contexte et puis par la suite pour l'objet.
+[1261.55s - 1265.65s] | SPEAKER_06   | Parce que ces objets ont été nettoyés, mais ils ont été nettoyés comment ?
+[1266.48s - 1270.62s] | SPEAKER_03   | Le trafic de biens archéologiques en France est estimé à 13 millions d'euros.
+[1271.70s - 1274.04s] | SPEAKER_03   | Parfois, les saisies sont hors normes.
+[1274.58s - 1276.34s] | SPEAKER_03   | Elles sont exposées dans ce musée.
+[1277.48s - 1280.48s] | SPEAKER_03   | A lui seul, un vigneron qui avait employé les gros moyens.
+[1281.34s - 1286.58s] | SPEAKER_03   | Des cartes, un hélicoptère s'est fait arrêter en possession d'une grande quantité de monnaie gauloise.
+[1286.76s - 1288.70s] | SPEAKER_05   | Il avait des pièces de monnaie dans son coffre.
+[1288.70s - 1298.56s] | SPEAKER_05   | C'est ainsi que les douanes ont mis la main sur à la fois une collection privée totalement démesurée de plusieurs milliers d'objets
+[1298.56s - 1306.56s] | SPEAKER_05   | et qui a valu à cette personne à la fois une peine de prison avec sursis et une amende exemplaire de l'ordre de 200 000 euros.
+[1307.24s - 1314.00s] | SPEAKER_03   | Un public désormais sensibilisé à ce patrimoine, confisqué parfois entre les mains de quelques-uns.
+[1315.62s - 1318.54s] | SPEAKER_17   | L'actualité économique, c'est tout de suite avec Démet Korkmaz.
+[1318.60s - 1321.46s] | SPEAKER_17   | On se retrouve juste après pour la deuxième partie de 64 minutes.
+[1321.66s - 1323.56s] | SPEAKER_17   | Restez avec nous sur TV5MONDE.
+[1323.58s - 1341.33s] | SPEAKER_00   | Le journal de l'écho sur TV5MONDE, merci d'être avec nous.
+[1342.07s - 1343.83s] | SPEAKER_00   | Il en court 115 ans de prison.
+[1344.15s - 1348.51s] | SPEAKER_00   | Sam Bankman-Fried est arrivé en costume sombre et sac à dos au tribunal fédéral de New York.
+[1348.87s - 1352.49s] | SPEAKER_00   | Le fondateur de la plateforme de crypto-monnaie FTX a plaidé non coupable.
+[1353.03s - 1356.57s] | SPEAKER_00   | Il est accusé d'avoir détourné des milliards de dollars grâce à une pyramide de Ponzi.
+[1356.57s - 1366.55s] | SPEAKER_00   | Il est également soupçonné d'avoir investi dans de l'immobilier au Bahamas et d'avoir effectué des donations au profit de personnalités politiques démocrates, toujours avec les fonds de FTX.
+[1366.97s - 1371.19s] | SPEAKER_00   | Le régulateur américain estime à 8 milliards le total des fonds détournés.
+[1371.67s - 1376.49s] | SPEAKER_00   | Arrêté en décembre, il est placé en liberté surveillée moyennant une caution de 250 millions de dollars.
+[1377.07s - 1382.71s] | SPEAKER_00   | Deux de ses principaux associés ont plaidé coupable le mois dernier. Le procès doit débuter le 2 octobre.
+[1382.71s - 1390.23s] | SPEAKER_00   | à wall street les valeurs technologiques continue de plonger tesla encore perdu 12% et apple qui
+[1390.23s - 1395.13s] | SPEAKER_00   | suit la même tendance a perdu mille milliards de dollars l'année dernière l'effondrement de
+[1395.13s - 1400.31s] | SPEAKER_00   | la tech et le miroir grossissant d'une bérésina généralisée et elle n'est pas qu'américaine
+[1400.31s - 1405.59s] | SPEAKER_00   | selon l'agence bloomberg l'ensemble des bourses mondiales ont perdu 25 mille milliards de dollars
+[1405.59s - 1412.03s] | SPEAKER_00   | en 2022 pour retrouver la confiance des investisseurs elon musk nomme un bras droit
+[1412.03s - 1416.15s] | SPEAKER_00   | Tom Zhu, qui dirigeait Tesla Chine, devient le numéro 2 du groupe.
+[1416.65s - 1419.33s] | SPEAKER_00   | Il supervisera les usines d'assemblage aux États-Unis
+[1419.33s - 1422.37s] | SPEAKER_00   | et prendra la direction commerciale Amérique du Nord et Europe.
+[1422.99s - 1425.77s] | SPEAKER_00   | Cette annonce intervient alors qu'Elon Musk est très critiqué
+[1425.77s - 1427.63s] | SPEAKER_00   | pour passer trop de temps à la tête de Twitter.
+[1428.13s - 1430.79s] | SPEAKER_00   | Celui qui passait pour l'homme le plus riche de la planète
+[1430.79s - 1433.91s] | SPEAKER_00   | est désormais l'homme qui a perdu le plus d'argent dans l'histoire.
+[1434.45s - 1438.45s] | SPEAKER_00   | Sa fortune a fondu de 200 milliards de dollars en 14 mois seulement.
+[1438.45s - 1443.90s] | SPEAKER_00   | Comme l'Allemagne et l'Espagne, la France profite de la baisse des prix de l'énergie.
+[1444.12s - 1449.58s] | SPEAKER_00   | L'inflation en décembre est tombée à 5,9% contre 6,2% à l'automne.
+[1449.68s - 1453.10s] | SPEAKER_00   | C'est une bonne nouvelle, mais elle pourrait être de courte durée,
+[1453.24s - 1456.72s] | SPEAKER_00   | car contrairement à ses voisins, la France n'a pas encore atteint son pic.
+[1456.72s - 1461.24s] | SPEAKER_00   | Il pourrait intervenir autour du mois de février pour s'établir à 7%
+[1461.24s - 1465.34s] | SPEAKER_00   | avant de reculer plus durablement, mais pas avant le mois de mars.
+[1466.99s - 1469.05s] | SPEAKER_00   | Brittany Ferry célèbre ses 50 ans.
+[1469.29s - 1473.11s] | SPEAKER_00   | Cette compagnie française, acteur incontournable du transport transmanche,
+[1473.25s - 1476.37s] | SPEAKER_00   | est née de l'entêtement d'agriculteurs du Finistère.
+[1476.47s - 1480.99s] | SPEAKER_00   | Ils ont profité de l'intégration du Royaume-Uni dans la communauté économique européenne
+[1480.99s - 1482.87s] | SPEAKER_00   | pour désenclaver la Bretagne.
+[1483.19s - 1485.63s] | SPEAKER_00   | Leur premier bateau, ils l'ont cherché en Espagne.
+[1485.93s - 1489.45s] | SPEAKER_00   | Le Kerisnel était à l'époque destiné à une toute autre activité.
+[1489.85s - 1494.15s] | SPEAKER_16   | Le 2 janvier 1973, le Kerisnel qui a été acheté à un chantier de Vigo
+[1494.15s - 1498.35s] | SPEAKER_16   | et qui était normalement au départ un bateau pour porter des chars israéliens
+[1498.35s - 1504.09s] | SPEAKER_16   | puisqu'il était commandé par un armateur qui avait un contrat avec le gouvernement israélien.
+[1504.21s - 1506.67s] | SPEAKER_16   | Finalement, ce contrat n'a pas eu lieu. Le bateau est resté dans le port.
+[1507.07s - 1512.49s] | SPEAKER_16   | Ils l'ont acheté et ils l'ont converti à transporter des chou-fleurs, des artichauts et des oignons.
+[1513.18s - 1515.76s] | SPEAKER_00   | La compagnie transporte toujours des chou-fleurs.
+[1515.88s - 1518.80s] | SPEAKER_00   | Elle est surtout devenue le premier employeur de marins en France.
+[1519.18s - 1522.84s] | SPEAKER_00   | 12 navires assurent la liaison avec le Royaume-Uni, l'Irlande et l'Espagne.
+[1522.84s - 1528.50s] | SPEAKER_00   | La crise sanitaire a failli entraîner sa perte. Il a fallu l'intervention de l'État pour éviter le dépôt de bilan.
+[1528.82s - 1533.00s] | SPEAKER_00   | Et puis le Brexit pèse aussi lourdement car c'est 15% d'échanges économiques en moins.
+[1533.42s - 1536.74s] | SPEAKER_00   | D'ailleurs, de l'autre côté de la Manche, les Britanniques sont eux aussi lésés.
+[1537.12s - 1542.06s] | SPEAKER_00   | D'après un récent sondage, ils sont désormais 65% à réclamer un nouveau scrutin.
+[1542.42s - 1546.72s] | SPEAKER_00   | C'est donc deux tiers des Britanniques qui regretteraient la sortie de l'Union européenne.
+[1547.44s - 1550.04s] | SPEAKER_00   | Fin de ce journal de l'écho. Merci de votre fidélité.

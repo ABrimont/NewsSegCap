@@ -1,0 +1,347 @@
+INTERVALLE           | LOCUTEUR     | TEXTE
+----------------------------------------------------------------------------------------------------
+[011.98s - 020.00s] | SPEAKER_12   | Vous êtes sur TV5Monde, soyez les bienvenus dans 64 minutes, une édition en grande partie consacrée à la mobilisation en France en faveur de la libération de Christophe Glaise.
+[020.40s - 025.16s] | SPEAKER_12   | Le journaliste de Sofut a été condamné en appel à 7 ans de prison pour apologie du terrorisme.
+[025.58s - 029.58s] | SPEAKER_12   | Nous recevons notamment ses parents et son avocat. Son frère sera avec nous un peu plus tard.
+[029.96s - 035.08s] | SPEAKER_12   | Le directeur de Reporters sans frontières aussi et en direct d'Alger, notre correspondant permanent Khaled Drareni.
+[035.66s - 041.92s] | SPEAKER_12   | En République démocratique du Congo, le groupe armé AFC M23 affirme qu'il va retirer ses forces d'Ouvira, dans la province du Sud Kivu.
+[042.26s - 048.28s] | SPEAKER_12   | Une annonce qui survient alors que les États-Unis accentuent leur pression sur le Rwanda voisin qui soutient ses miliciens.
+[048.28s - 055.70s] | SPEAKER_12   | Les propos de Donald Trump sur le meurtre de Rob Reiner et de son épouse provoquent indignation et consternation jusque dans son camp.
+[055.84s - 061.46s] | SPEAKER_12   | Le président des États-Unis impute le drame, je cite, à l'antitrumpisme enragé du cinéaste.
+[061.46s - 070.70s] | SPEAKER_12   | Il y a 13 jours, le 3 décembre, Christophe Gleize était donc condamné en appel à 7 ans de prison par le tribunal de Tizi Ouzou.
+[071.14s - 076.58s] | SPEAKER_12   | Retour sur cette affaire, sur ce feuilleton judiciaire qui dure depuis plus d'un an et demi maintenant avec Mévalo.
+[078.35s - 082.25s] | SPEAKER_06   | On n'a pas de nouvelles, mais le procès a lieu actuellement.
+[083.65s - 091.05s] | SPEAKER_11   | 3 décembre 2025, Maxime Gleize attend le verdict du procès en appel de son frère dans les locaux de Reporters sans frontières.
+[091.63s - 096.17s] | SPEAKER_11   | L'audience s'est ouverte deux heures plus tôt, à Tizi Ouzou, en Algérie.
+[097.07s - 099.81s] | SPEAKER_11   | L'espoir est permis, mais la prudence reste de mise.
+[100.39s - 104.79s] | SPEAKER_05   | On a juste une envie, c'est qu'il rentre des deux mains, mais c'est pas entre nos mains.
+[105.23s - 106.89s] | SPEAKER_11   | La nuit est tombée au moment de la décision.
+[107.61s - 110.09s] | SPEAKER_11   | La condamnation de Christophe Glaise est confirmée.
+[110.84s - 113.70s] | SPEAKER_15   | Je tiens à vous dire le choc qui est le nôtre.
+[113.78s - 116.24s] | SPEAKER_15   | Je rappelle que Christophe Glaise est le seul journaliste français détenu à l'étranger.
+[117.06s - 120.62s] | SPEAKER_15   | Il a écopé de la peine de prison pour la deuxième fois la plus lourde jamais prononcée
+[120.62s - 122.02s] | SPEAKER_15   | quant à un journaliste français depuis 10 ans.
+[122.90s - 127.94s] | SPEAKER_15   | Et moi, je vous le dis, sur quel ton il va falloir expliquer que le journalisme n'est pas un crime ?
+[127.94s - 132.20s] | SPEAKER_11   | Cela fait maintenant 18 mois que le journaliste sportif indépendant est retenu en Algérie.
+[132.78s - 137.58s] | SPEAKER_11   | Arrêté le 28 mai 2024 à Tizi Ouzou, où il réalise un reportage sur les heures de gloire
+[137.58s - 140.72s] | SPEAKER_11   | de la jeunesse sportive de Kabylie, la JSK, dans les années 80.
+[141.22s - 146.06s] | SPEAKER_11   | Il est placé sous contrôle judiciaire et condamné 13 mois plus tard, le 29 juin 2025,
+[146.24s - 150.78s] | SPEAKER_11   | à 7 ans de prison ferme avec mandat de dépôt pour apologie du terrorisme
+[150.78s - 155.22s] | SPEAKER_11   | et possession de publications dans un but de propagande nuisant à l'intérêt national.
+[155.80s - 159.50s] | SPEAKER_11   | RSEF décide alors de rendre publique sa situation pour la première fois.
+[160.53s - 167.29s] | SPEAKER_07   | Christophe est une personne honnête, intègre dans la vie comme dans son journalisme.
+[168.87s - 175.92s] | SPEAKER_07   | Il doit bénéficier d'une libération inconditionnelle et immédiate.
+[175.92s - 182.50s] | SPEAKER_11   | La justice algérienne reproche aux collaborateurs de SoFoot et Society d'avoir été en contact avec un dirigeant de la JSK,
+[182.90s - 191.68s] | SPEAKER_11   | responsable également du mouvement pour l'autodétermination de la Kabylie, le MAC, classé organisation terroriste par les autorités algériennes il y a quatre ans.
+[192.18s - 197.68s] | SPEAKER_11   | Mais Christophe Glaise semble surtout être le bouc émissaire de la crise diplomatique sans fin entre Paris et Alger.
+[198.26s - 204.06s] | SPEAKER_11   | Le journaliste de 36 ans a déposé un pourvoi en cassation. Sa mère demande sa grâce au président Tebboune.
+[204.06s - 207.51s] | SPEAKER_12   | – Et la mère de Christophe Glez est avec nous.
+[207.77s - 210.51s] | SPEAKER_12   | Bonsoir Sylvie Godard, soyez la bienvenue sur TV5MONDE,
+[210.55s - 212.31s] | SPEAKER_12   | à vos côtés le père de Christophe Glez.
+[212.39s - 215.63s] | SPEAKER_12   | Bonsoir, merci d'être avec nous, Francis Godard.
+[215.75s - 218.19s] | SPEAKER_12   | Et puis Emmanuel Daoud, avocat du journaliste français.
+[218.29s - 219.73s] | SPEAKER_12   | Merci maître d'être avec nous ce soir.
+[220.21s - 224.75s] | SPEAKER_12   | Sylvie Godard, vous gardez espoir deux semaines après cette peine de sept ans de prison, confirme en appel.
+[224.95s - 231.66s] | SPEAKER_10   | – Oui, bien sûr, nous gardons espoir, toute la famille, tous les amis de Christophe,
+[231.66s - 237.10s] | SPEAKER_10   | parce que lui ne baisse pas les bras, il est combatif
+[237.10s - 242.86s] | SPEAKER_10   | et nous devons être à la hauteur de Christophe et donc nous gardons espoir.
+[242.86s - 245.82s] | SPEAKER_12   | – Quand vous dites qu'il est combatif, justement, comment va votre fils ?
+[245.82s - 250.34s] | SPEAKER_12   | Quelles sont vos dernières nouvelles de lui depuis ce verdict il y a 13 jours ?
+[250.34s - 254.26s] | SPEAKER_10   | – Alors les dernières nouvelles, c'est Maître Emmanuel Daoud
+[254.26s - 258.34s] | SPEAKER_10   | qu'il a vu le 4 décembre, juste après le procès.
+[258.34s - 275.94s] | SPEAKER_10   | Et donc, c'était très important pour nous d'avoir son feedback parce qu'il nous a dit que malgré le verdict de sept ans de prison ferme, Christophe ne baissait pas les bras et restait droit dans ses bottes.
+[276.46s - 280.34s] | SPEAKER_12   | Le lendemain, vous avez été surpris par cette combativité ?
+[280.34s - 285.66s] | SPEAKER_04   | – Quand vous avez un tel verdict et que vous espériez être libéré rapidement,
+[285.90s - 288.74s] | SPEAKER_04   | quand vous êtes avocat, vous avez peur de retrouver votre client
+[288.74s - 292.48s] | SPEAKER_04   | dans une situation de détresse psychologique totale.
+[293.24s - 296.96s] | SPEAKER_04   | Et quand j'ai vu Christophe, qu'il m'a accueilli avec un grand sourire,
+[297.56s - 299.16s] | SPEAKER_04   | beaucoup de force, beaucoup de sérénité,
+[299.38s - 303.72s] | SPEAKER_04   | évidemment, il a pensé immédiatement à ses parents, à son frère,
+[304.62s - 306.82s] | SPEAKER_04   | à sa compagne, à sa grand-mère, et il m'a dit,
+[306.82s - 310.74s] | SPEAKER_04   | « Dites bien que je vais bien, dites bien, enfin dites bien, parce qu'on se tutoie maintenant,
+[310.84s - 315.38s] | SPEAKER_04   | dites bien que je vais bien, que je suis solide et moi je vis cela comme une expérience.
+[316.26s - 319.54s] | SPEAKER_04   | Je vois toujours le verre à moitié plein et il faut continuer à se battre.
+[320.00s - 323.42s] | SPEAKER_04   | Et dites bien aussi que tous les messages de solidarité que je reçois,
+[323.58s - 327.36s] | SPEAKER_04   | toutes les lettres que je reçois, c'est une énorme bouffée d'oxygène pour moi
+[327.36s - 329.96s] | SPEAKER_04   | et ça me permet de tenir debout et je vais continuer à me battre. »
+[329.96s - 334.52s] | SPEAKER_12   | – Francis Godard, vous étiez tous les deux les parents de Christophe Glaise à Atiziouzou
+[334.52s - 337.28s] | SPEAKER_12   | pour ce procès en appel.
+[337.72s - 339.02s] | SPEAKER_12   | Quand est-ce que vous allez le revoir ?
+[339.02s - 341.01s] | SPEAKER_12   | Est-ce que vous le savez ?
+[341.01s - 345.19s] | SPEAKER_02   | On compte, disons, le revoir entre fin janvier et début février.
+[345.19s - 350.73s] | SPEAKER_02   | Mais comme les délais de validité des visas sont assez brefs,
+[350.81s - 353.81s] | SPEAKER_02   | c'est un mois seulement, il vaut mieux qu'on attende un peu
+[353.81s - 358.41s] | SPEAKER_02   | pour savoir quel sera le moment le plus propice pour y aller.
+[358.41s - 361.19s] | SPEAKER_12   | Jusque-là, les autorités algériennes vous délivrent ces visas ?
+[361.69s - 362.77s] | SPEAKER_02   | Quand vous les demandez ?
+[362.77s - 365.23s] | SPEAKER_02   | Au début, ils ne les livraient pas comme ça.
+[365.65s - 368.89s] | SPEAKER_02   | C'est dans un second temps qu'on a pu avoir les visas beaucoup plus rapidement.
+[369.83s - 373.23s] | SPEAKER_02   | Mais disons que la première année, on ne pouvait pas les obtenir.
+[373.47s - 375.81s] | SPEAKER_02   | Maintenant, on les a beaucoup plus facilement.
+[375.93s - 378.71s] | SPEAKER_12   | Alors, si nous vous recevons, c'est pour parler de la mobilisation.
+[378.71s - 381.85s] | SPEAKER_12   | On va le voir d'abord au niveau des villes, des associations,
+[382.19s - 386.53s] | SPEAKER_12   | dans les médias également, en France et sans doute pas seulement.
+[386.99s - 388.63s] | SPEAKER_12   | Mais d'abord, Maître Daoud, j'aimerais vous demander,
+[389.19s - 392.65s] | SPEAKER_12   | au sujet de ce pourvoi en cassation, pourquoi cette décision ?
+[392.65s - 396.25s] | SPEAKER_12   | Qu'est-ce que ça change ? Quelle est la suite ? Que va-t-il se passer ?
+[396.25s - 400.67s] | SPEAKER_04   | Alors, nous avons décidé avec Christophe et avec sa famille,
+[400.75s - 404.21s] | SPEAKER_04   | mais c'est Christophe qui a pris la décision, conseillé par ses deux avocats,
+[404.29s - 409.55s] | SPEAKER_04   | dont mon confrère Amirouche Bakouri, d'introduire ce pauvre en cassation pour deux motifs essentiellement.
+[409.71s - 416.35s] | SPEAKER_04   | Le premier, c'était la seule façon pour lui de pouvoir bénéficier de la visite régulière d'un avocat
+[416.35s - 420.37s] | SPEAKER_04   | au travers du permis de communiquer qu'a mon confrère, donc sans restriction aucune.
+[421.01s - 425.43s] | SPEAKER_04   | Et vous imaginez bien combien c'est important pour un détenu de pouvoir voir son avocat quand il le souhaite.
+[425.59s - 434.47s] | SPEAKER_04   | Deuxième raison, c'est que Christophe, il l'a dit à son procès, n'a pas commis la moindre infraction à la déontologie journalistique,
+[434.47s - 443.11s] | SPEAKER_04   | n'a pas commis la moindre approximation par rapport à cela et il ne pouvait pas accepter une condamnation
+[443.11s - 448.73s] | SPEAKER_04   | qui laisserait à penser qu'il avait commis des fautes et des manquements à la déontologie journalistique.
+[448.73s - 452.17s] | SPEAKER_04   | Mais je vous le dis tout de suite, c'est d'abord à visée humanitaire.
+[452.93s - 459.01s] | SPEAKER_04   | Et nous, ce sur quoi nous sommes mobilisés, avec le comité de soutien, avec les parents, avec RSF,
+[459.49s - 464.61s] | SPEAKER_04   | c'est la demande de grâce qu'a adressée Sylvie à M. le président Théboune.
+[464.61s - 468.77s] | SPEAKER_04   | Donc le pourvoi en cassation, ce n'est pas une issue judiciaire.
+[469.13s - 471.11s] | SPEAKER_04   | Nous n'y croyons plus à la voie judiciaire.
+[471.11s - 475.13s] | SPEAKER_12   | Mais ce pourvoi en cassation n'empêche pas la grâce du président Benel Magid Théboune.
+[475.13s - 479.79s] | SPEAKER_04   | – Absolument pas, pour une raison simple, c'est que prenons cette hypothèse que nous appelons de nos voeux,
+[480.21s - 486.59s] | SPEAKER_04   | imaginons que ce recours, cette demande en grâce soit correctement instruit et rapidement instruit,
+[486.77s - 490.59s] | SPEAKER_04   | dès lors que le signal sera envoyé, Christophe, par l'intermédiaire de son avocat,
+[490.65s - 493.71s] | SPEAKER_04   | se désistera de son pouvoir en cassation, la décision deviendra définitive
+[493.71s - 495.87s] | SPEAKER_04   | et la grâce pourrait être immédiatement effective.
+[496.01s - 500.95s] | SPEAKER_04   | Donc il ne faut pas se focaliser là-dessus, nous savons très bien de part et d'autre,
+[500.95s - 508.41s] | SPEAKER_04   | je dis bien de part et d'autre de la Méditerranée, que ce pauvre en cassation est un recours humanitaire, encore une fois.
+[508.75s - 517.29s] | SPEAKER_04   | Et si l'on veut faire preuve de bienveillance, d'indulgence, d'humanité, vraiment, ce pauvre en cassation, ce n'est pas un problème loin sans faux.
+[517.59s - 523.05s] | SPEAKER_12   | Alors, Sylvie Godard, on le sait, votre fils était un passionné de football, de journalisme sportif.
+[524.01s - 527.95s] | SPEAKER_12   | Vous, vous demandez désormais à ce que des voix célèbres,
+[528.41s - 531.91s] | SPEAKER_12   | notamment des footballeurs, le soutiennent ouvertement, publiquement.
+[532.43s - 536.21s] | SPEAKER_10   | Ah oui, bien sûr, ça, ce serait vraiment très important pour nous
+[536.21s - 539.87s] | SPEAKER_10   | parce que nous sommes allés plusieurs fois en Algérie maintenant
+[539.87s - 544.45s] | SPEAKER_10   | et nous avons vu comment le peuple algérien aime le foot.
+[544.45s - 547.85s] | SPEAKER_10   | C'est une passion que partage Christophe.
+[547.87s - 551.31s] | SPEAKER_12   | Il y a la Coupe d'Afrique des Nations qui commence dans quelques jours au Maroc.
+[551.31s - 557.91s] | SPEAKER_10   | Donc, c'est très important que des joueurs de foot se mobilisent pour Christophe.
+[557.99s - 560.07s] | SPEAKER_10   | Ce serait un grand honneur pour lui.
+[560.07s - 568.41s] | SPEAKER_10   | On pense à toutes ces gloires, ces icônes qui sont respectées, admirées en Algérie,
+[568.81s - 573.29s] | SPEAKER_10   | comme Zinedine Zidane, comme Kylian Mbappé, comme Karim Benzema,
+[573.69s - 576.05s] | SPEAKER_10   | et j'en citerai d'autres après.
+[576.47s - 580.67s] | SPEAKER_10   | Mais c'est ça, c'est qu'il faut vraiment qu'ils se mobilisent pour lui,
+[580.67s - 583.83s] | SPEAKER_10   | parce que Christophe s'est toujours mobilisé pour eux.
+[584.01s - 585.87s] | SPEAKER_12   | En fait, c'est une mobilisation, si on vous croit bien,
+[585.95s - 590.49s] | SPEAKER_12   | sur tous les terrains judiciaires, associatifs, publics, médiatiques.
+[590.79s - 592.13s] | SPEAKER_12   | Il y a aussi le terrain politique.
+[592.23s - 595.58s] | SPEAKER_12   | Vous avez été reçu au Sénat hier. Comment ça s'est passé ?
+[595.58s - 599.20s] | SPEAKER_02   | D'une part, un grand nombre de sénateurs étaient là,
+[599.32s - 601.20s] | SPEAKER_02   | mais ils ne sont pas toujours nombreux dans l'hémicycle.
+[601.20s - 605.42s] | SPEAKER_02   | Il l'était. Voilà, il était autour de nous hier.
+[605.92s - 610.34s] | SPEAKER_02   | Et le président Larcher nous a assuré de son soutien actif.
+[610.96s - 617.04s] | SPEAKER_02   | en usant les réseaux des personnes qu'il connaît dans le monde.
+[617.28s - 621.38s] | SPEAKER_12   | – Vous aviez été reçu aussi par le président Emmanuel Macron au lendemain du verdict ?
+[621.38s - 627.02s] | SPEAKER_02   | – Tout à fait, donc nous avons pu ainsi échanger nos informations
+[627.02s - 631.16s] | SPEAKER_02   | et comprendre aussi quelles étaient les intentions d'action du président Macron
+[631.16s - 634.86s] | SPEAKER_02   | qui ne va pas rester immobile dans cette affaire.
+[634.86s - 640.60s] | SPEAKER_12   | – Maître Daoud, dans la salle d'audience, il y avait, selon certaines sources,
+[640.60s - 643.70s] | SPEAKER_12   | le numéro 3 de la FIFA, la Fédération internationale de football.
+[643.80s - 646.80s] | SPEAKER_12   | Est-ce que c'est une information que vous pouvez nous confirmer ?
+[646.80s - 650.66s] | SPEAKER_12   | Kevin Lamour, franco-suisse d'ailleurs, était-il présent ?
+[650.66s - 653.68s] | SPEAKER_12   | Et est-ce que selon vous, la Fédération internationale de football,
+[653.76s - 658.60s] | SPEAKER_12   | à quelques mois de la Coupe du Monde, peut aussi aider votre client dans cette affaire ?
+[659.18s - 666.24s] | SPEAKER_04   | Il était bien présent et le rôle que peut jouer la Fédération, la FIFA, est fondamental.
+[667.36s - 673.99s] | SPEAKER_04   | Comment t'imaginer qu'au mois de juin, lors du premier match entre l'Algérie et l'Argentine,
+[675.06s - 678.48s] | SPEAKER_04   | sous les yeux du monde entier, de milliards de téléspectateurs,
+[678.64s - 685.44s] | SPEAKER_04   | l'équipe d'Algérie foule ce terrain de foot avec un journal sportif spécialisé en football
+[685.44s - 687.58s] | SPEAKER_04   | dans les geôles algériennes. C'est impensable.
+[688.26s - 692.30s] | SPEAKER_04   | Et je pense que pour les amoureux du ballon rond, pour le peuple algérien,
+[692.44s - 695.84s] | SPEAKER_04   | pour les amoureux du foot et les amoureuses du foot aussi,
+[695.84s - 704.22s] | SPEAKER_04   | Ce n'est pas pensable. De la même façon, c'est mon espoir, mon espérance, c'est qu'il en sera de même pour la Cannes.
+[705.46s - 713.12s] | SPEAKER_04   | Ce n'est pas possible qu'un grand pays de foot ait dans une de ses tôles, pardon d'être trivial comme cela,
+[713.62s - 722.04s] | SPEAKER_04   | un journaliste sportif qui n'a fait que son métier et qui en plus adore l'Afrique, respecte et adore le peuple algérien
+[722.04s - 725.02s] | SPEAKER_04   | et qui aiment les footballeurs algériens.
+[725.16s - 727.86s] | SPEAKER_04   | Je dis, ce ne sont vraiment pas des propos d'avocats, de circonstances.
+[728.28s - 731.20s] | SPEAKER_04   | Ça correspond à l'exacte réalité de l'état d'esprit de Christophe.
+[731.54s - 735.22s] | SPEAKER_04   | Donc pour l'ensemble de ces raisons, la mobilisation du football,
+[735.80s - 739.54s] | SPEAKER_04   | en France mais à l'international, est très importante.
+[739.54s - 744.92s] | SPEAKER_04   | Et comme je ne vais pas faire semblant de te vouvoyer, comme tu le disais,
+[745.44s - 751.60s] | SPEAKER_04   | évidemment si nous avions Zidane, Mbappé, Benzema et d'autres,
+[752.04s - 753.70s] | SPEAKER_04   | Ce serait formidable.
+[754.00s - 758.66s] | SPEAKER_12   | Vous avez écrit aussi un courrier au président du Paris Saint-Germain, Nasser El Khalifi.
+[759.48s - 761.10s] | SPEAKER_12   | Que lui demandez-vous ?
+[761.10s - 765.90s] | SPEAKER_10   | Je lui demande également ce geste de solidarité.
+[766.12s - 770.16s] | SPEAKER_10   | Ce club est mondialement connu, mondialement respecté.
+[770.86s - 777.94s] | SPEAKER_10   | Et ce serait important qu'il puisse adresser, sous la forme qu'il juge la plus adaptée,
+[778.16s - 780.96s] | SPEAKER_10   | un message de soutien à Christophe.
+[780.96s - 784.94s] | SPEAKER_12   | – Sur les conditions de détention de votre fils, que pouvez-vous nous en dire ?
+[784.94s - 788.44s] | SPEAKER_12   | On en avait déjà parlé il y a quelques semaines sur notre plateau, c'était au mois d'octobre.
+[788.80s - 793.32s] | SPEAKER_12   | Donc bien avant ce verdict en appel, quelles sont ces conditions de détention ?
+[793.32s - 796.74s] | SPEAKER_10   | – Alors elles n'ont pas changé depuis fin juin.
+[797.82s - 805.64s] | SPEAKER_10   | Donc il est dans une cellule de 10 mètres carrés avec un co-détenu avec qui il s'entend bien.
+[805.64s - 812.52s] | SPEAKER_10   | Et donc, justement, ils partagent des goûts pour le football.
+[813.12s - 814.42s] | SPEAKER_10   | Donc, ils en parlent.
+[814.74s - 818.92s] | SPEAKER_10   | Ils ont baigné sport dans la prison.
+[819.30s - 819.74s] | SPEAKER_12   | – Chaîne sportive.
+[819.92s - 820.06s] | SPEAKER_10   | – Voilà.
+[820.42s - 824.70s] | SPEAKER_12   | Alors, direction Alger, où nous attend notre correspondant permanent Khaled Drarani.
+[824.92s - 827.00s] | SPEAKER_12   | Bonsoir Khaled, nous venons vers vous ce soir.
+[827.08s - 827.38s] | SPEAKER_12   | Pourquoi ?
+[827.38s - 830.84s] | SPEAKER_12   | Pour savoir tout simplement comment parle-t-on de cette affaire en Algérie.
+[833.99s - 839.33s] | SPEAKER_06   | Alors, on ne parlait pas beaucoup de cette affaire en Algérie pendant une année entière, comme vous le savez,
+[839.47s - 842.27s] | SPEAKER_06   | puisque à la demande de la famille et de rapporteurs sans frontières,
+[842.39s - 847.37s] | SPEAKER_06   | l'affaire de Christophe a été tenue au secret pour essayer de trouver une issue favorable.
+[847.93s - 852.45s] | SPEAKER_06   | L'opinion publique algérienne, on peut le dire, n'a entendu parler de l'affaire de Christophe Gleize
+[852.45s - 857.25s] | SPEAKER_06   | qu'après sa condamnation le 29 juin dernier à 7 ans de prison,
+[857.25s - 861.73s] | SPEAKER_06   | puis à sa condamnation en appel le 3 décembre.
+[861.73s - 863.53s] | SPEAKER_06   | Il y a eu quelques articles de presse.
+[864.37s - 868.07s] | SPEAKER_06   | Certains médias aussi veulent faire entrer l'affaire de Christophe
+[868.07s - 870.61s] | SPEAKER_06   | dans un conflit algéro-français,
+[870.77s - 872.03s] | SPEAKER_06   | toujours faire le parallèle,
+[872.43s - 875.79s] | SPEAKER_06   | surtout avec l'affaire de l'équipement algérien Boalem Sansad.
+[876.65s - 878.73s] | SPEAKER_12   | Khaled Raréni, correspondant permanent de l'Élysée.
+[878.81s - 881.19s] | SPEAKER_12   | Khaled, on vous retrouve tout à l'heure dans la deuxième partie
+[881.19s - 883.87s] | SPEAKER_12   | avec notamment le frère de Christophe Glaise,
+[883.95s - 886.29s] | SPEAKER_12   | avec notamment le directeur général de Reporters sans frontières,
+[886.37s - 887.89s] | SPEAKER_12   | un responsable de SoFoot Magazine,
+[887.89s - 892.67s] | SPEAKER_12   | pour lequel travaille Christophe Glaise.
+[893.09s - 896.31s] | SPEAKER_12   | Une réaction, vous, vous allez pouvoir y aller prochainement en Algérie
+[896.31s - 898.23s] | SPEAKER_12   | pour plaider la cause de votre client ?
+[898.23s - 903.09s] | SPEAKER_04   | – D'abord, celui qui s'occupe de cela, c'est mon confrère Amirouch Bakouri.
+[903.73s - 911.53s] | SPEAKER_04   | C'est lui qui est l'avocat algérien et qui est là pour assurer le contact,
+[911.83s - 916.61s] | SPEAKER_04   | si nécessaire, en relation avec évidemment la famille et avec le comité de soutien.
+[917.13s - 922.15s] | SPEAKER_04   | Je ferai une demande au mois de janvier et on verra bien ce qui se passera en fonction de l'évolution de la situation.
+[922.41s - 926.73s] | SPEAKER_12   | Sylvie Godard, si vous deviez là maintenant tout de suite vous adresser à Christophe Gleize, votre fils,
+[927.41s - 932.37s] | SPEAKER_12   | en vous adressant à lui comme vous le feriez dans la vie privée, que lui diriez-vous ?
+[932.37s - 941.31s] | SPEAKER_10   | Que nous pensons toutes les minutes à lui, nous agissons pour sa libération,
+[941.31s - 955.43s] | SPEAKER_10   | Nous nous mobilisons à côté de RSF et de ses avocats pour sa libération et qu'ils tiennent le coup parce qu'il va bientôt être libre avec nous.
+[955.97s - 962.81s] | SPEAKER_12   | Merci beaucoup Sylvie Godard. Merci à vous également Francis Godard et Emmanuel Daoud, avocat de Christophe Gleize.
+[962.81s - 969.95s] | SPEAKER_12   | Nous poursuivrons cette édition dans la deuxième partie de ce journal avec de nombreux autres invités.
+[970.49s - 973.13s] | SPEAKER_12   | Une actualité qui fait d'ailleurs écho à ce dont on parle.
+[973.35s - 978.55s] | SPEAKER_12   | Roberta Mezzola, la présidente du Parlement européen, a remis aujourd'hui le prix Sakharov au cours d'une cérémonie à Strasbourg.
+[978.69s - 982.09s] | SPEAKER_12   | C'est le prix Sakharov. C'est un peu le Nobel de la paix au niveau européen.
+[982.19s - 985.17s] | SPEAKER_12   | On retrouve en direct de Strasbourg Paul Germain.
+[985.35s - 990.25s] | SPEAKER_12   | Paul, on parlait de Christophe Glaise. Les lauréats 2025 sont aussi deux journalistes emprisonnés.
+[992.46s - 994.58s] | SPEAKER_09   | Effectivement, on va mettre deux journalistes emprisonnés.
+[994.58s - 1001.84s] | SPEAKER_09   | D'abord, Zia Amaglobeli, c'est une journaliste géorgienne qui a participé à des manifestations contre le gouvernement.
+[1002.26s - 1005.72s] | SPEAKER_09   | Et c'est ce qui lui vaut d'être en prison depuis le début de l'année.
+[1005.88s - 1013.16s] | SPEAKER_09   | Et l'autre lauréat, c'est Andrei Poksobut, un journaliste biélorusse qui a couvert les manifestations contre le président Loukachenko.
+[1013.56s - 1018.20s] | SPEAKER_09   | Il est devenu une des principales figures de la lutte pour la démocratie en Biélorussie.
+[1018.36s - 1022.48s] | SPEAKER_09   | Cela fait deux ans qu'il est détenu dans une colonie pénitentiaire.
+[1022.48s - 1027.02s] | SPEAKER_09   | Les deux lauréats ont donc été représentés aujourd'hui à Strasbourg par des proches.
+[1027.16s - 1031.38s] | SPEAKER_09   | La fille d'Andrei Pogsobout a ainsi participé à la cérémonie ce midi.
+[1031.50s - 1035.42s] | SPEAKER_09   | Ce qu'il faut savoir, c'est que ce sont les différents groupes politiques au Parlement européen
+[1035.42s - 1038.46s] | SPEAKER_09   | qui proposent les candidats au prix Sakharov.
+[1038.78s - 1044.66s] | SPEAKER_09   | Andrei Pogsobout et Zia Amaglobelli étaient les candidats du PPE, le grand groupe de centre-droit.
+[1045.06s - 1049.20s] | SPEAKER_09   | Et il faut noter que dans le camp de la gauche, les socialistes et la gauche radicale
+[1049.20s - 1052.88s] | SPEAKER_09   | avait aussi proposé de décerner le prix Sakharov à des journalistes,
+[1053.20s - 1056.22s] | SPEAKER_09   | en l'occurrence les journalistes qui travaillent à Gaza.
+[1056.38s - 1059.68s] | SPEAKER_09   | Et pour la petite histoire, le groupe de l'Europe des Nations Souveraines,
+[1059.74s - 1063.06s] | SPEAKER_09   | dans lequel se trouve l'AFD, le parti allemand d'extrême droite,
+[1063.42s - 1066.74s] | SPEAKER_09   | ce groupe avait suggéré de récompenser Charlie Kirk,
+[1066.74s - 1069.82s] | SPEAKER_09   | l'influenceur américain qui a été assassiné.
+[1070.10s - 1073.94s] | SPEAKER_09   | Bon, l'année prochaine, Donald Trump sera peut-être proposé.
+[1074.58s - 1077.74s] | SPEAKER_12   | Merci beaucoup Paul, Paul Germain, en direct de Strasbourg pour TV5MONDE.
+[1077.74s - 1087.06s] | SPEAKER_12   | On poursuit ce journal direction la République démocratique du Congo où le groupe AFC M23 annonce qu'il va retirer ses forces d'Ouvira dans la province du Sud Kivu.
+[1087.24s - 1092.34s] | SPEAKER_12   | Voilà qui survient au moment où Washington accentue sa pression sur le Rwanda qui soutient ses miliciens.
+[1092.70s - 1094.02s] | SPEAKER_12   | Les précisions de Grégory Fontana.
+[1095.70s - 1100.26s] | SPEAKER_05   | Un retrait, oui, mais sous condition, dit le M23.
+[1100.74s - 1104.56s] | SPEAKER_05   | Non, au départ des libérateurs, disent ses habitants autorisés pour l'occasion,
+[1104.56s - 1110.48s] | SPEAKER_05   | a défilé jusqu'à la mairie, nouvelle place forte du mouvement rebelle dans le sud Kivu.
+[1111.97s - 1116.73s] | SPEAKER_11   | Depuis qu'ils sont entrés ici, voilà une semaine, nous n'avons entendu aucun bruit de balles.
+[1117.05s - 1121.79s] | SPEAKER_11   | Les gens dorment bien, les activités ont repris, les bus quittent ou vira jusqu'à Bukavu.
+[1122.35s - 1124.83s] | SPEAKER_05   | Revendiquer le retour à une vie normale depuis six jours,
+[1124.97s - 1128.33s] | SPEAKER_05   | après les plus de 70 morts et 200 000 déplacés selon l'ONU,
+[1128.85s - 1133.91s] | SPEAKER_05   | la crainte affichée, même si l'une des conditions du M23 avant tout départ
+[1133.91s - 1138.25s] | SPEAKER_05   | et d'obtenir la garantie que la sécurité des habitants sera bien assurée.
+[1138.87s - 1140.01s] | SPEAKER_02   | Nous avons beaucoup souffert.
+[1140.65s - 1143.85s] | SPEAKER_02   | Aujourd'hui, nous avons la chance d'avoir les éléments de la FCM 23.
+[1144.23s - 1146.51s] | SPEAKER_05   | Alors si nous voyons qu'ils partent, nous n'allons pas rester.
+[1146.91s - 1148.09s] | SPEAKER_05   | Il faudra que l'on parte avec eux.
+[1148.87s - 1152.37s] | SPEAKER_05   | Autre condition posée par le M23, la démilitarisation de la ville
+[1152.37s - 1154.95s] | SPEAKER_05   | et le déploiement d'une force qualifiée de neutre.
+[1154.95s - 1160.43s] | SPEAKER_05   | Les manifestants contestent les pressions américaines à l'origine de cette annonce de retrait unilatéral.
+[1160.43s - 1167.67s] | SPEAKER_05   | comme le précise le texte, présenté comme une mesure de confiance en soutien au processus de Doha à Kinshasa.
+[1168.05s - 1171.67s] | SPEAKER_05   | On demande des faits et surtout le respect de la souveraineté de l'État congolais.
+[1171.67s - 1178.49s] | SPEAKER_00   | Un retrait assorti des conditions ne peut en aucun cas remettre en cause la souveraineté de l'État congolais.
+[1179.11s - 1185.61s] | SPEAKER_00   | Aucun groupe armé n'a qualité pour imposer des exigences politiques ou sécuritaires à la RDC.
+[1185.61s - 1190.93s] | SPEAKER_05   | et d'ajouter que si les initiatives de doha et de washington sont importantes elles doivent avant
+[1190.93s - 1198.29s] | SPEAKER_05   | tout mené je cite à la cessation des hostilités et au désarmement des groupes armés les dirigeants
+[1198.29s - 1202.13s] | SPEAKER_12   | de plusieurs pays européens et de l'union européenne propose la formation d'une force
+[1202.13s - 1207.71s] | SPEAKER_12   | internationale multinationale pour l'ukraine elle serait composée de contributions de nations
+[1207.71s - 1211.75s] | SPEAKER_12   | volontaires et soutenu par les états unis une proposition inscrite dans la déclaration
+[1211.75s - 1216.57s] | SPEAKER_12   | conjointe rendue publique par le gouvernement allemand après deux jours de négociations à
+[1216.57s - 1221.69s] | SPEAKER_12   | berlin entre volodymyr zelensky le président ukrainien et des émissaires américains les
+[1221.69s - 1225.79s] | SPEAKER_12   | états unis l'enquète d'abord sur l'attentat de sydney qui progresse l'attaque terroriste
+[1225.79s - 1231.13s] | SPEAKER_12   | antisémite semble motivé par l'idéologie du groupe daesh selon le premier ministre
+[1231.13s - 1236.31s] | SPEAKER_12   | australien anthony albanesi et d'après la chaîne locale abc les deux tireurs sont allés aux
+[1236.31s - 1240.79s] | SPEAKER_12   | philippines pour y mener des exercices d'entraînement militaire le récit de thomas ladone
+[1244.06s - 1247.74s] | SPEAKER_16   | Deux jours après l'attentat antisémite, toujours aucune revendication.
+[1248.44s - 1251.94s] | SPEAKER_16   | Mais pour les enquêteurs australiens, la piste islamiste se précise.
+[1253.60s - 1259.34s] | SPEAKER_08   | Il semblerait qu'il y ait des preuves indiquant que cet acte ait été inspiré par une organisation terroriste Daesh,
+[1259.82s - 1264.54s] | SPEAKER_08   | notamment la présence de drapeaux du groupe Etat islamique dans le véhicule qui a été saisi.
+[1265.60s - 1270.72s] | SPEAKER_16   | L'un de ces drapeaux, confectionné à la main, a même été retrouvé sur le pare-brise de la voiture des terroristes.
+[1270.72s - 1283.46s] | SPEAKER_16   | S'agit d'Akram, le père a été abattu par la police, mais son fils Naved est toujours vivant et interrogé par les enquêteurs qui s'intéressent plus particulièrement au dernier voyage que les assaillants auraient effectué à l'étranger.
+[1283.66s - 1294.20s] | SPEAKER_03   | Je peux confirmer qu'ils se sont bien rendus aux Philippines. Les raisons de leur voyage, son objectif et les lieux qu'ils ont visités font actuellement l'objet d'une enquête.
+[1294.20s - 1306.08s] | SPEAKER_16   | Le voyage d'attrait d'il y a un mois, la chaîne australienne ABC affirme que les terroristes y auraient suivi un entraînement militaire auprès d'organisations islamistes locales.
+[1306.08s - 1310.60s] | SPEAKER_03   | Nous continuons à enquêter sur les motifs de cette tragédie et nous continuerons à le faire.
+[1310.92s - 1315.42s] | SPEAKER_03   | Il s'agit d'une enquête très complexe et il est important que nous la menions de manière approfondie.
+[1317.22s - 1320.92s] | SPEAKER_16   | En attendant les avancées de l'enquête, les hommages continuent à Bondi Beach.
+[1321.38s - 1327.14s] | SPEAKER_16   | Mardi dans la soirée, des Australiens endeuillés se sont rassemblés autour d'un mémorial fleuri de centaines de bouquets.
+[1329.11s - 1333.53s] | SPEAKER_12   | Les États-Unis ont à nouveau bombardé des navires dans l'est du Pacifique.
+[1333.69s - 1337.03s] | SPEAKER_12   | Trois au total, selon l'armée américaine, ces bateaux seraient liés au narcotrafic.
+[1337.81s - 1342.81s] | SPEAKER_12   | Le bilan s'élève à huit morts, ce qui porte à 95 personnes tuées depuis septembre.
+[1343.45s - 1349.51s] | SPEAKER_12   | Dans ce type d'opération, les États-Unis qui ont considérablement renforcé leur présence militaire en mer des Caraïbes depuis le mois d'août,
+[1349.51s - 1351.79s] | SPEAKER_12   | notamment au large du Venezuela.
+[1353.12s - 1356.72s] | SPEAKER_12   | Les déclarations de Donald Trump sur le meurtre de Rob Reiner et de son épouse
+[1356.72s - 1358.74s] | SPEAKER_12   | provoquent l'indignation jusque dans son camp.
+[1359.14s - 1361.78s] | SPEAKER_12   | Le chef de la Maison-Blanche a imputé ce drame, je cite,
+[1361.84s - 1364.42s] | SPEAKER_12   | à l'antitrumpisme enragé du cinéaste.
+[1364.80s - 1365.90s] | SPEAKER_12   | Le récit de Florent Krebseg.
+[1367.68s - 1372.54s] | SPEAKER_13   | Hollywood Boulevard, des fleurs sur l'étoile d'un auteur, réalisateur, acteur
+[1372.54s - 1377.40s] | SPEAKER_13   | qui apporta de la romance, du rire, du divertissement à des millions d'amoureux du cinéma.
+[1377.40s - 1380.84s] | SPEAKER_13   | Les hommages se multiplient également sur les réseaux sociaux.
+[1381.24s - 1384.58s] | SPEAKER_13   | de Paul McCartney, qui apparaîtra dans son prochain film,
+[1384.98s - 1387.14s] | SPEAKER_13   | à l'auteur Stephen King, en passant par Jane Fonda.
+[1387.60s - 1390.32s] | SPEAKER_13   | Plus de messages de personnalité du monde du spectacle,
+[1390.70s - 1391.68s] | SPEAKER_13   | mais aussi politiques.
+[1392.26s - 1396.32s] | SPEAKER_13   | Mais un tweet et une intervention verbale ont dénoté dans cette communion.
+[1397.34s - 1399.96s] | SPEAKER_08   | C'était une personne dérangée en ce qui concerne Trump.
+[1401.06s - 1403.34s] | SPEAKER_08   | Il a dit que j'étais un ami de la Russie.
+[1403.96s - 1406.16s] | SPEAKER_08   | Je n'étais donc pas du tout fan de Rob Reiner.
+[1406.46s - 1409.06s] | SPEAKER_08   | Je pense qu'il était très mauvais pour notre pays.
+[1410.05s - 1417.37s] | SPEAKER_13   | Rob Reiner était effectivement engagé à gauche et ne manquait pas de s'en prendre régulièrement à l'actuel locataire de la Maison-Blanche.
+[1417.71s - 1424.19s] | SPEAKER_13   | Mais les propos de Donald Trump ont aussitôt été condamnés, notamment par trois élus républicains et bon nombre de démocrates.
+[1425.15s - 1427.59s] | SPEAKER_05   | Il ne connaît pas la honte. Un abruti fini.
+[1428.87s - 1434.05s] | SPEAKER_13   | Condamnation des propos de Donald Trump également en provenance d'artistes et d'une star des émissions du soir.
+[1434.05s - 1443.49s] | SPEAKER_14   | « Je sais que Rob voudrait que nous continuions à dénoncer les atrocités répugnantes qui continuent de sortir de la bouche de cet homme malade et irresponsable.
+[1443.91s - 1451.55s] | SPEAKER_14   | C'est ce que nous allons faire encore et encore jusqu'à ce que tout le monde se réveille. »
+[1451.55s - 1457.67s] | SPEAKER_13   | Rob Reiner et son épouse auraient donc été assassinés dans leur maison par leur propre fils, Nick Reiner, après une violente dispute.
+[1458.23s - 1464.35s] | SPEAKER_13   | En 2015, le père et le fils avaient ensemble collaboré sur un film inspiré du passé de toxicomanes de Nick.
+[1465.01s - 1469.19s] | SPEAKER_13   | Rob Reiner disait qu'il aimait faire des films sur des histoires qui impliquent des personnes,
+[1469.69s - 1475.32s] | SPEAKER_13   | sur des êtres humains qui vivent sur Terre, comme ces deux-là, Harry et Sally.
+[1476.08s - 1479.40s] | SPEAKER_13   | Peu de temps après l'annonce du meurtre, Billy Crystal, qui jouait le rôle d'Harry,
+[1479.88s - 1483.82s] | SPEAKER_13   | a été vu marchant lentement, non loin de la maison de la famille Reiner.
+[1484.38s - 1492.07s] | SPEAKER_12   | L'économie imposée 100% de voitures électriques en 2035 n'est plus un objectif de l'Union européenne.
+[1492.11s - 1493.39s] | SPEAKER_12   | On en parle avec Demet Korkmaz.
+[1498.28s - 1502.16s] | SPEAKER_12   | Bonsoir, Démeth. On peut parler d'un coup de frein ou d'un nouveau rétro-pédalage ?
+[1502.16s - 1504.56s] | SPEAKER_01   | Alors, pas tout à fait. Ça dépend de quel point de vue.
+[1505.06s - 1508.72s] | SPEAKER_01   | Alors, c'est en réalité l'interdiction totale qui est remise en cause.
+[1508.84s - 1514.12s] | SPEAKER_01   | Bruxelles fixe désormais le seuil à 90 %, ce qui veut dire qu'au-delà de 2035,
+[1514.34s - 1518.62s] | SPEAKER_01   | seuls 10 % de voitures thermiques seront autorisées à rouler sur les routes européennes.
+[1519.28s - 1521.72s] | SPEAKER_01   | 90 % devront être encore électriques.
+[1521.72s - 1525.74s] | SPEAKER_01   | La Commission va également accorder un prêt d'un milliard et demi d'euros aux entreprises
+[1525.74s - 1527.96s] | SPEAKER_01   | qui produiront des batteries en Europe.
+[1528.28s - 1532.30s] | SPEAKER_01   | Pour l'Allemagne, l'Italie et même globalement tous les équipementiers,
+[1532.96s - 1538.56s] | SPEAKER_01   | c'est une victoire car tous les moteurs seront donc autorisés au-delà de cette échéance.
+[1539.22s - 1542.88s] | SPEAKER_01   | Le CEPA, qui est l'Association des fournisseurs automobiles européens,
+[1542.96s - 1547.54s] | SPEAKER_01   | avait sonné l'alerte demandant à Bruxelles d'aller au-delà de l'idéalisme
+[1547.54s - 1551.36s] | SPEAKER_01   | pour reconnaître les réalités industrielles et géopolitiques actuelles.
+[1551.46s - 1553.48s] | SPEAKER_12   | Et on comprend donc que c'est un argument qui a été entendu.
+[1553.48s - 1563.54s] | SPEAKER_01   | Oui, Ursula von der Leyen n'a pas été sourde. La Commission européenne a organisé ces derniers mois trois réunions de crise avec les grands constructeurs.
+[1563.80s - 1573.38s] | SPEAKER_01   | La dernière a eu lieu en septembre. Tous sont alertés sur les risques qui pèsent sur l'emploi. En Europe, l'industrie automobile emploie 1,7 million de personnes.
+[1573.38s - 1579.64s] | SPEAKER_01   | 76 000 emplois ont déjà été supprimés depuis 2024 et ce n'est pas fini car d'après une étude,
+[1579.74s - 1584.48s] | SPEAKER_01   | 300 000 à 350 000 postes pourraient être menacés d'ici les cinq prochaines années
+[1584.48s - 1588.58s] | SPEAKER_01   | si l'objectif du tout électrique était maintenu au-delà de 2035.
+[1588.76s - 1592.26s] | SPEAKER_12   | Il y a donc les pertes d'emplois, il y a aussi plus basiquement des problèmes d'infrastructures.
+[1592.76s - 1598.70s] | SPEAKER_01   | Effectivement, comme acheter une voiture électrique alors que le déploiement des stations de recharge est encore insuffisant,
+[1598.70s - 1605.30s] | SPEAKER_01   | 75% des stations sont concentrées dans trois pays européens, Pays-Bas, Allemagne et France.
+[1605.46s - 1609.62s] | SPEAKER_01   | On comprend alors pourquoi les Européens ne se bousculent pas pour acheter des voitures électriques.
+[1609.74s - 1613.62s] | SPEAKER_01   | Leur vente n'a progressé que de 16% cette année.
+[1613.88s - 1616.22s] | SPEAKER_12   | Merci beaucoup, Démeth, pour ce point complet.
+[1616.76s - 1620.56s] | SPEAKER_12   | Vous regardez 64 minutes. Dans un instant, le frère de Christophe Glaise,
+[1620.64s - 1624.42s] | SPEAKER_12   | le directeur général de Reporters sans frontières, mais aussi un responsable du magazine SoFoot
+[1624.42s - 1626.74s] | SPEAKER_12   | et notre correspondant à Alger, Khaled Drarani.
+[1626.74s - 1628.26s] | SPEAKER_12   | Restez avec nous sur TV5Monde.
+[1628.70s - 1629.70s] | UNKNOWN      | Merci.

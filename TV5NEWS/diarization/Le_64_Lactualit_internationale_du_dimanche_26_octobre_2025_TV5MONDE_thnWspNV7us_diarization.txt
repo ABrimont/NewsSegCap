@@ -1,0 +1,318 @@
+INTERVALLE           | LOCUTEUR     | TEXTE
+----------------------------------------------------------------------------------------------------
+[011.79s - 016.53s] | SPEAKER_14   | Vous regardez 64 minutes et vous avez bien raison, bienvenue sur TV5, le monde à la une.
+[017.09s - 020.87s] | SPEAKER_14   | Ce rebondissement, une semaine après le cambriolage du Louvre,
+[021.11s - 024.21s] | SPEAKER_14   | deux suspects sont actuellement entendus par des enquêteurs.
+[024.59s - 027.69s] | SPEAKER_14   | L'un d'entre eux a été appréhendé alors qu'il tentait de quitter la France.
+[028.11s - 029.79s] | SPEAKER_14   | Aucun bijou n'a encore été retrouvé.
+[030.13s - 032.75s] | SPEAKER_14   | On fait le point sur l'enquête dès le début de cette édition.
+[033.65s - 035.75s] | SPEAKER_14   | Et c'est reparti pour le show Donald Trump.
+[035.99s - 039.55s] | SPEAKER_14   | Petit pas de danse sur le tarmac à Kuala Lumpur
+[039.55s - 042.07s] | SPEAKER_14   | et aussi signature de contrat en cascade.
+[042.45s - 044.51s] | SPEAKER_14   | Le président américain étant tourné en Asie,
+[044.85s - 047.41s] | SPEAKER_14   | il doit rencontrer Xi Jinping, le président chinois.
+[047.79s - 050.27s] | SPEAKER_14   | Un rendez-vous crucial pour l'économie mondiale.
+[050.49s - 051.37s] | SPEAKER_14   | On vous explique tout ça.
+[052.03s - 055.21s] | SPEAKER_14   | Une petite virée avec Benjamin Violet, ça vous tente.
+[055.41s - 057.57s] | SPEAKER_14   | Le chanteur français vient de sortir un double album,
+[057.69s - 061.63s] | SPEAKER_14   | le disque bleu, multiplie les allers-retours entre la France et l'Argentine.
+[062.09s - 065.91s] | SPEAKER_14   | Benjamin Violet se confie à notre consoeur de la RTBF.
+[066.37s - 069.17s] | SPEAKER_14   | Sinon, 64 minutes vous propose un Istanbul.
+[069.17s - 075.39s] | SPEAKER_14   | 3000 km, 7 pays traversés, le tout en vélo, un périple mené par Titoin et Zayane.
+[075.57s - 080.23s] | SPEAKER_14   | Nos deux cyclotouristes sont les invités de rebond, c'est notre chronique sport du dimanche.
+[081.74s - 085.40s] | SPEAKER_14   | Les musées sont-ils devenus les nouvelles bijouteries des cambrioleurs ?
+[085.40s - 088.52s] | SPEAKER_14   | Alors que l'enquête s'accélère, je vous le disais, après le braquage du Louvre,
+[088.88s - 093.42s] | SPEAKER_14   | nous poserons la question à nos invités, est-ce que ces joyaux sont des cibles faciles ?
+[093.42s - 096.30s] | SPEAKER_14   | Comment les protéger ? On vous dit tout dans notre débat.
+[096.30s - 101.72s] | SPEAKER_14   | L'enquête s'est accélérée ces dernières 24 heures.
+[101.90s - 105.98s] | SPEAKER_14   | Deux suspects ont été interpellés une semaine après le cambriolage du Louvre.
+[106.32s - 109.02s] | SPEAKER_14   | Ils ont été identifiés grâce à leur ADN.
+[109.28s - 113.80s] | SPEAKER_14   | Deux autres personnes sont actuellement recherchées, mais toujours aucune trace des bijoux volés.
+[113.96s - 115.54s] | SPEAKER_14   | On fait le point sur l'enquête avec Pascal Achard.
+[117.42s - 119.28s] | SPEAKER_12   | Visite guidée sur les lieux du crime.
+[119.60s - 124.56s] | SPEAKER_12   | Une semaine après le cambriolage au Louvre, les touristes continuent à se rassembler qu'est François Mitterrand.
+[126.38s - 128.96s] | SPEAKER_13   | Voilà, c'est la fenêtre derrière le balcon.
+[128.96s - 136.22s] | SPEAKER_13   | Ça s'est passé dimanche dernier. À 9h30, 4 voleurs sont arrivés dans un camion de déménagement qu'ils avaient loué.
+[138.28s - 142.44s] | SPEAKER_12   | Des voleurs qui ont laissé derrière eux plusieurs indices dont des traces d'ADN.
+[142.96s - 152.72s] | SPEAKER_12   | 7 jours plus tard et nette accélération de l'enquête, le parquet de Paris communique et confirme l'interpellation hier samedi de deux suspects en région parisienne.
+[153.20s - 157.10s] | SPEAKER_12   | Deux hommes que les enquêteurs surveillaient depuis quelques temps.
+[157.10s - 160.46s] | SPEAKER_12   | L'un d'entre eux a été arrêté vers 22h à l'aéroport de Roissy.
+[161.16s - 163.06s] | SPEAKER_12   | Il était en partance pour l'Algérie.
+[163.78s - 169.42s] | SPEAKER_12   | Âgé d'une trentaine d'années, il est originaire du département de la Seine-Saint-Denis-Limitrof de Paris
+[169.42s - 173.38s] | SPEAKER_12   | et connu des services de police, idem pour l'autre suspect.
+[174.36s - 180.88s] | SPEAKER_12   | Tous deux ont été placés en garde à vue pour vol en bande organisée et association de malfaiteurs criminels.
+[181.28s - 187.10s] | SPEAKER_12   | Le ministre français de l'Intérieur s'est réjoui de cette avancée et a félicité les enquêteurs.
+[187.36s - 192.56s] | SPEAKER_05   | Les investigations doivent se poursuivre. Ce sera avec la même détermination. On continue.
+[193.30s - 198.44s] | SPEAKER_12   | Une centaine d'enquêteurs à pied d'oeuvre en effet pour tenter de retrouver les deux autres membres du commando
+[198.44s - 204.96s] | SPEAKER_12   | et les huit joyaux de la Couronne de France, un trésor national estimé à 88 millions d'euros.
+[206.33s - 209.25s] | SPEAKER_14   | Deux suspects interpellés en garde à vue. Bonsoir Frédéric Lose.
+[209.47s - 209.87s] | SPEAKER_01   | Bonsoir.
+[209.99s - 213.51s] | SPEAKER_14   | Merci d'être avec nous. Vous êtes secrétaire général du syndicat des commissaires de la police nationale.
+[213.93s - 217.41s] | SPEAKER_14   | Est-ce que ces auditions peuvent-elles être déterminantes et comment ?
+[218.67s - 225.21s] | SPEAKER_01   | Les auditions vont être importantes, pas forcément déterminantes, parce que c'est une enquête complète.
+[225.51s - 229.79s] | SPEAKER_01   | Il y a des traces numériques, la police scientifique a joué un rôle très important.
+[230.29s - 236.63s] | SPEAKER_14   | 850 prélèvements de traces et d'ADN, ça ne fait pas un peu amateur ?
+[236.63s - 241.43s] | SPEAKER_01   | Heureusement qu'il y a encore, que même ceux qui sont professionnels laissent des traces.
+[242.15s - 247.25s] | SPEAKER_01   | Manifestement, on l'a vu, ils ont été dérangés et puis ils n'ont pas pu brûler la nacelle,
+[247.25s - 252.81s] | SPEAKER_01   | et puis ils ont oublié une disqueuse, des gants et un certain nombre d'objets, un casque.
+[253.53s - 260.17s] | SPEAKER_01   | Bon, après, les empreintes qui sont relevées ne veulent pas dire qu'elles soient toutes exploitables
+[260.17s - 261.23s] | SPEAKER_01   | et qu'elles sont toutes matchées.
+[261.41s - 268.35s] | SPEAKER_01   | Mais en tout cas, c'est une aide pour administrer la preuve qui est fondamentale.
+[268.35s - 271.51s] | SPEAKER_14   | – Donc pour vous, est-ce que les enquêteurs sont allés vite ou pas ?
+[271.51s - 273.83s] | SPEAKER_14   | Est-ce qu'on est dans les temps pour retrouver les bijoux ?
+[273.83s - 275.79s] | SPEAKER_01   | – Si, il faut rendre hommage aux enquêteurs.
+[275.79s - 297.81s] | SPEAKER_01   | Si vous voulez, bien sûr, il y a la recherche des bijoux. Ce n'est pas facile parce que par définition, les cambrioleurs ont un temps d'avance. Mais en moins de six jours, vous avez vu qu'il y a eu des moyens énormes qui ont été mis en place. La BRI, la brigade de répression du bandétisme également, l'office central de lutte contre le trafic des biens culturels. Et en six jours, c'est une avancée majeure.
+[297.81s - 309.77s] | SPEAKER_01   | Donc après, interpeller ceux qui ont fait l'acte, apparemment, c'est en cours, puisque deux d'entre eux vont être confondus. Interpeller les commanditaires, ça, c'est peut-être autre chose.
+[310.39s - 323.91s] | SPEAKER_01   | Et puis après, vous avez tout ce qui concerne une enquête sur les actes préparatoires, parce qu'on ne vient pas fraquer le lourd comme ça. Et puis une autre enquête dans l'enquête sur la partie recel, c'est-à-dire que vont devenir les bijoux.
+[323.91s - 326.39s] | SPEAKER_01   | Est-ce qu'ils vont être dessertis ? Est-ce qu'ils vont être fondus ?
+[326.39s - 329.11s] | SPEAKER_01   | En tout cas, pour l'instant, c'est très prometteur
+[329.11s - 331.73s] | SPEAKER_01   | et on peut rendre hommage à la police judiciaire, à son efficacité.
+[332.15s - 335.79s] | SPEAKER_01   | Le problème numéro un, la polémique, ne portera pas tellement sur l'enquête,
+[335.91s - 338.61s] | SPEAKER_01   | mais sur la sécurité du Louvre et des autres musées.
+[338.77s - 341.01s] | SPEAKER_14   | – Effectivement, on y reviendra largement dans la deuxième partie
+[341.01s - 342.87s] | SPEAKER_14   | de cette émission avec vous, Frédéric Clos.
+[342.91s - 345.91s] | SPEAKER_14   | Donc merci pour ce point factuel sur ces deux suspects interpellés.
+[346.51s - 349.91s] | SPEAKER_14   | Mais vous dites qu'il y a encore beaucoup d'enquêtes à mener.
+[350.03s - 351.57s] | SPEAKER_14   | Merci, je vous dis à tout à l'heure.
+[352.13s - 355.59s] | SPEAKER_14   | Je vous le disais en titre, Donald Trump entame une tournée importante en Asie
+[355.59s - 358.91s] | SPEAKER_14   | avec en point d'orgue une rencontre avec son homologue chinois Xi Jinping.
+[359.35s - 361.19s] | SPEAKER_14   | Ce sera jeudi au sommet de l'APEC.
+[361.55s - 363.87s] | SPEAKER_14   | Le président américain veut-il calmer le jeu,
+[364.05s - 367.93s] | SPEAKER_14   | aplanir les différences économiques déclenchées par sa guerre douanière ?
+[367.93s - 370.75s] | SPEAKER_14   | Il a donné le ton dès son arrivée à Kuala Lumpur.
+[370.83s - 372.05s] | SPEAKER_14   | On voit tout cela avec Sophie Goldstein.
+[374.68s - 378.90s] | SPEAKER_15   | La Malaisie, première étape de la tournée asiatique de Donald Trump
+[378.90s - 381.14s] | SPEAKER_15   | qui se met en scène en showman.
+[381.14s - 388.64s] | SPEAKER_15   | Un président américain qui se veut au centre de tout, la diplomatie trumpienne au service du commerce et des affaires.
+[389.26s - 395.92s] | SPEAKER_15   | Un accord de réciprocité commercial signé avec le Cambodge, un autre signé avec la Thaïlande sur les terres rares.
+[396.46s - 405.38s] | SPEAKER_15   | Donald Trump co-signe également une déclaration commune avec les deux pays censés mettre fin à leurs différents frontaliers, une quarantaine de morts fin juillet.
+[405.38s - 419.08s] | SPEAKER_10   | « Les accords de Kuala Lumpur, c'est un bon nom. Les deux pays s'engagent à cesser toute hostilité et à construire de bonnes relations de voisinage. »
+[419.08s - 429.66s] | SPEAKER_15   | Huitième fin de guerre en huit mois de deuxième mandat sans orgueil, Trump, qui a fait office de médiateur entre Bangkok et Phnom Penh, menace de répercussions commerciales à l'appui.
+[429.66s - 432.30s] | SPEAKER_10   | Il n'y a jamais rien eu de tel, jamais.
+[432.58s - 437.30s] | SPEAKER_15   | Le cercle de ses soutiens déclarés pour le Nobel de la paix s'élargit avec l'appui thaïlandais,
+[437.82s - 442.12s] | SPEAKER_15   | mais rien n'est réglé sur le fond selon les analystes et les parties prenantes elles-mêmes.
+[442.88s - 445.80s] | SPEAKER_01   | J'appellerais ça le chemin vers la paix.
+[448.22s - 456.66s] | SPEAKER_00   | À l'heure qu'il est, je crois que nos deux commandants disputent de la possibilité d'un début de retrait partiel des armes lourdes pour la première phase.
+[456.66s - 467.18s] | SPEAKER_15   | Le président américain enchaîne avec la Malaisie, signature d'un accord commercial bilatéral et sur les terres rares, en marge du sommet régional de l'ASEAN.
+[468.35s - 478.07s] | SPEAKER_10   | Mon message au pays du sud-est asiatique est que les États-Unis sont avec vous à 100%. Nous voulons être un partenaire fort et un ami pour de nombreuses générations à venir.
+[478.07s - 489.02s] | SPEAKER_15   | En attendant d'autres accords espérés avec la Chine, sur fond de guerre commerciale, le moment fort est prévu jeudi à Séoul avec une rencontre Trump-Xi.
+[489.62s - 496.72s] | SPEAKER_15   | Les négociateurs s'affairent en coulisses. Un consensus préliminaire atteint avec les États-Unis, selon un officiel chinois.
+[498.29s - 503.77s] | SPEAKER_14   | Bonsoir Emmanuel Véran, merci d'être en direct dans 64 minutes. Vous êtes spécialiste de la Chine contemporaine.
+[504.23s - 508.91s] | SPEAKER_14   | Cette tournée asiatique de Donald Trump, elle est cruciale pour l'économie américaine et même mondiale ?
+[508.91s - 515.65s] | SPEAKER_08   | – Oui, fondamental, pourquoi ? Parce qu'en fait, la Trump est absolument sur les terres asiatiques,
+[515.79s - 522.23s] | SPEAKER_08   | donc du sud-est asiatique, à l'occasion de ce forum, de ce sommet entre les pays d'Asie du Sud-Est et les États-Unis,
+[522.37s - 526.63s] | SPEAKER_08   | alors même que c'est dans une sorte d'arrière-cours, c'est dans l'environnement immédiat de la Chine.
+[526.95s - 532.65s] | SPEAKER_08   | Et on voit bien depuis 20 à 30 ans maintenant qu'avec l'ouverture, la montée en puissance de la Chine, sa mondialisation,
+[533.13s - 538.69s] | SPEAKER_08   | précisément l'Asie du Sud-Est est devenue cette sorte d'arrière-cours avec une industrie chinoise très présente,
+[538.69s - 543.45s] | SPEAKER_08   | au Vietnam, en Malaisie, en Indonésie, un jeu diplomatique extrêmement présent, etc.
+[543.65s - 549.77s] | SPEAKER_08   | Bref, donc en fait, on a derrière ce forum, ce sommet États-Unis-ASEAN,
+[550.19s - 553.59s] | SPEAKER_08   | un bras de fer qui est plutôt sino-américain, bien évidemment,
+[553.73s - 555.95s] | SPEAKER_08   | qui a un intérêt vis-à-vis des pays d'Asie du Sud-Est,
+[556.05s - 559.95s] | SPEAKER_08   | mais c'est une grille de lecture qui doit être placée au niveau d'un bras de fer
+[559.95s - 561.71s] | SPEAKER_08   | de la rivalité sino-américaine.
+[561.93s - 564.75s] | SPEAKER_14   | – Donc un bras de fer, et il y a cette rencontre annoncée
+[564.75s - 566.93s] | SPEAKER_14   | entre les deux hommes, Xi Jinping et Donald Trump,
+[566.93s - 570.91s] | SPEAKER_14   | Ce sera jeudi lors d'un autre sommet, celui de l'APEC.
+[571.45s - 574.93s] | SPEAKER_14   | Comment ça peut se passer ? Comment vous voyez cette situation ?
+[576.74s - 579.96s] | SPEAKER_08   | – Alors le sommet de l'APEC, en deux mots, rapidement pour planter le décor,
+[580.10s - 582.26s] | SPEAKER_08   | si je puis dire, est à une autre échelle.
+[582.38s - 586.72s] | SPEAKER_08   | C'est le sommet économique, le forum économique de l'Asie-Pacifique.
+[586.84s - 590.12s] | SPEAKER_08   | C'est-à-dire qu'on a une échelle de l'ensemble de l'océan Pacifique et de l'Asie.
+[590.50s - 592.28s] | SPEAKER_08   | Et donc vous retrouvez là-dedans les deux grandes puissances,
+[592.42s - 595.66s] | SPEAKER_08   | la Chine et les États-Unis, mais d'autres pays comme le Japon,
+[595.66s - 597.68s] | SPEAKER_08   | des pays comme le Canada, des pays d'Amérique latine.
+[598.02s - 606.54s] | SPEAKER_08   | Donc en fait, on va être là également sur une logique de bras de fer, de rivalité, tous azimuts, que ce soit sur le commerce, les technologies, la politique, les sujets stratégiques ou militaires,
+[606.92s - 615.60s] | SPEAKER_08   | mais élargi à l'ensemble du bassin pacifique avec les pays aussi, une partie des pays d'Asie du Sud-Est qu'on a mentionné au début de cet entretien.
+[615.60s - 624.44s] | SPEAKER_08   | Et on voit bien que ce sommet qui a cette année lieu en Corée du Sud est l'objet de beaucoup de, j'allais dire non pas de doutes, mais d'incertitudes.
+[624.44s - 632.78s] | SPEAKER_08   | Notamment, il est possible que d'ici deux jours, il y ait ou trois jours, un revirement et que finalement, si Jinping refuse ou ne rencontre pas Trump, tout reste possible.
+[633.18s - 640.86s] | SPEAKER_08   | A priori, à ce stade, la brouille des derniers jours, des dernières semaines est en train de non pas se tasser, mais diplomatiquement en train de se régler pour qu'il se rende compte.
+[640.96s - 651.30s] | SPEAKER_08   | Mais on peut avoir de nouveau des annonces, aussi bien côté Pékin que Washington, de soit d'un côté une réhausse des droits de douane ou côté chinois, des mesures de rétorsion,
+[651.30s - 658.40s] | SPEAKER_08   | comme on l'a vu sur les fameuses terres rares, terres rares qui sont essentielles dans l'industrie avancée, les systèmes militaires ou civils.
+[658.66s - 663.38s] | SPEAKER_14   | – Effectivement, c'est un point très important, mais il y a eu des annonces par les Américains,
+[663.44s - 668.24s] | SPEAKER_14   | comme quoi il y avait des contrats qui étaient signés, notamment sur les terres rares, sauf erreur de ma part, et le soja.
+[670.36s - 675.64s] | SPEAKER_08   | – Absolument, c'est une manière pour l'administration américaine, non pas de souffler le chaud et le froid,
+[675.76s - 680.70s] | SPEAKER_08   | mais de montrer à la planète, en particulier à ces pays de l'Apec, et plus largement à ces pays de l'Asie,
+[680.70s - 683.96s] | SPEAKER_08   | là où se passe l'essentiel de l'économie de l'industrie mondiale,
+[684.28s - 689.56s] | SPEAKER_08   | que les Américains ne sont pas hors-jeu et qu'ils restent précisément dans le rapport de force avec la Chine
+[689.56s - 694.20s] | SPEAKER_08   | et que la Chine a des moyens de rétorsion mais qu'économiquement en interne ne va pas si bien que cela.
+[694.64s - 698.10s] | SPEAKER_08   | Et donc c'est une capacité pour les États-Unis de chercher à faire plier la Chine.
+[698.28s - 702.48s] | SPEAKER_08   | On est véritablement sur une ligne de crête et finalement cette ligne de crête, ce bras de fer,
+[702.48s - 706.78s] | SPEAKER_08   | va durer sans qu'il n'y ait ni d'un côté ni de l'autre de véritables concessions.
+[706.78s - 708.46s] | SPEAKER_14   | – Emmanuel Véran, vous restez avec nous.
+[708.56s - 711.88s] | SPEAKER_14   | La Chine est dirigée depuis 13 ans par Xi Jinping d'une main de fer.
+[712.28s - 715.44s] | SPEAKER_14   | Le président chinois a encore fait la démonstration de son intransigeance.
+[715.92s - 717.46s] | SPEAKER_14   | Mévalo nous a rejoint pour nous en parler.
+[717.56s - 718.80s] | SPEAKER_14   | Bonsoir Mé. – Bonsoir Estelle.
+[718.86s - 722.04s] | SPEAKER_14   | – Le PCC, le parti communiste chinois, a procédé à des nouvelles purges.
+[722.40s - 725.92s] | SPEAKER_03   | – Oui, des purges en marge de la session plénière du comité central du parti
+[725.92s - 727.64s] | SPEAKER_03   | qui s'est tenue en début de semaine.
+[728.06s - 731.80s] | SPEAKER_03   | Alors regardez attentivement ces images de cette réunion au sommet à huis clos
+[731.80s - 734.50s] | SPEAKER_03   | sous les applaudissements des officiels du parti.
+[735.04s - 739.46s] | SPEAKER_03   | Xi fait son entrée, vous allez le voir, devant des chaises vides.
+[739.78s - 744.88s] | SPEAKER_03   | Alors comme le plan est court, voici d'autres images vues du haut de rangs entiers vidés.
+[744.88s - 751.62s] | SPEAKER_03   | Sur les 376 membres et suppléants du comité central du parti nommé en 2022, 61 manquaient à l'appel.
+[751.94s - 756.38s] | SPEAKER_03   | Or les seules raisons de manquer un plénum du PCC sont la santé ou les purges.
+[756.42s - 764.24s] | SPEAKER_03   | Une façon donc de confirmer aux yeux de tous que le parti de facto unique chinois s'est encore une fois débarrassé de certains de ses membres.
+[764.24s - 766.50s] | SPEAKER_03   | Alors, qui sont les nouvelles victimes de ces purges ?
+[766.50s - 770.42s] | SPEAKER_03   | Les nouvelles purges ont été en fait annoncées quelques jours avant le plénum du parti.
+[770.94s - 774.24s] | SPEAKER_03   | En tout, pas moins de neuf généraux ont été limogés simultanément.
+[775.00s - 781.68s] | SPEAKER_03   | Et c'est l'éviction du numéro 3 de l'armée populaire de libération, dont le chef n'est autre que Xi Jinping, qui a le plus surpris.
+[782.00s - 790.42s] | SPEAKER_03   | Le général He Weidong était aussi membre du bureau politique du comité central du PCC et vice-président de la très puissante commission militaire centrale.
+[790.42s - 794.46s] | SPEAKER_03   | Promis en octobre 2022, il était considéré comme l'un des proches du président chinois,
+[794.84s - 796.44s] | SPEAKER_03   | visé par une enquête pour corruption.
+[796.76s - 799.88s] | SPEAKER_03   | On le voit ici lors de ses dernières apparitions publiques,
+[800.16s - 804.22s] | SPEAKER_03   | car il a disparu depuis plusieurs mois, comme d'autres de ses co-accusés.
+[804.30s - 808.34s] | SPEAKER_03   | Il faut rappeler que Xi Jinping a fait de la lutte contre la corruption une priorité.
+[808.78s - 809.54s] | SPEAKER_03   | Officiellement, oui.
+[809.96s - 816.82s] | SPEAKER_03   | Et à ce titre, les purges, les disparitions, les détentions au secret se sont multipliées depuis son arrivée au pouvoir.
+[817.28s - 824.94s] | SPEAKER_03   | Depuis le début de la présidence de Xi Jinping, plus de 17% des généraux qu'il a promis ont fait l'objet d'investigations poussées ou disparues.
+[825.46s - 830.90s] | SPEAKER_03   | 406 hauts fonctionnaires au total ont été démis de leur fonction, selon nos confrères de la BBC.
+[831.42s - 841.62s] | SPEAKER_03   | Parmi eux, Tang Renjian, ministre de l'Agriculture de 2020 à 2024, a été condamné à mort le 28 septembre avec sursis à exécution de deux ans.
+[841.62s - 845.72s] | SPEAKER_03   | Il est accusé d'avoir touché des pots de vin par une valeur de 32 millions d'euros.
+[845.72s - 848.50s] | SPEAKER_03   | « Xi Jinping excelle dans l'art de l'art purge ».
+[848.50s - 851.12s] | SPEAKER_14   | – Merci Mévalo pour cette mise au point.
+[851.44s - 855.64s] | SPEAKER_14   | Nous sommes toujours avec Emmanuel Véran, spécialiste de la Chine contemporaine.
+[855.92s - 859.46s] | SPEAKER_14   | Comment vous expliquez cette stratégie, ces purges qui continuent,
+[859.50s - 862.62s] | SPEAKER_14   | comme vient de nous l'expliquer May ?
+[862.62s - 864.92s] | SPEAKER_08   | – C'est bien le mot, c'est la continuité.
+[865.06s - 867.44s] | SPEAKER_08   | C'est-à-dire que depuis l'arrivée au pouvoir de Xi Jinping,
+[867.98s - 872.36s] | SPEAKER_08   | il a depuis 2012 à maintenant 2025, de manière continue,
+[872.98s - 877.14s] | SPEAKER_08   | organisé, comme il le nomme à travers les termes maintenant institutionnels,
+[877.16s - 880.56s] | SPEAKER_08   | mais c'est du parti, une campagne anticorruption qui touche tous les niveaux,
+[880.84s - 883.66s] | SPEAKER_08   | toutes les strates, y compris les plus hauts postes,
+[883.76s - 886.46s] | SPEAKER_08   | et ici, comme vous l'avez rappelé, notamment des officiers généraux
+[886.46s - 890.14s] | SPEAKER_08   | qui sont dans la partie sommitale de la pyramide du pouvoir
+[890.14s - 893.56s] | SPEAKER_08   | sur la dimension militaire et politique.
+[893.92s - 894.82s] | SPEAKER_08   | Ça veut donc dire quoi ?
+[894.82s - 898.66s] | SPEAKER_08   | Ça veut donc dire que Xi Jinping envoie un signal au système chinois,
+[898.66s - 900.96s] | SPEAKER_08   | au parti État, au parti communiste lui-même,
+[901.34s - 905.06s] | SPEAKER_08   | qu'il reste le chef et que son noyau dur de 4, 5, 6 grandes personnes
+[905.06s - 908.48s] | SPEAKER_08   | qui sont autour de lui, lui sont extrêmement loyales, fidèles,
+[908.92s - 910.48s] | SPEAKER_08   | tout ça vous pouvez mettre avec des guillemets,
+[910.86s - 914.18s] | SPEAKER_08   | mais que c'est bien Xi Jinping et ce noyau dur qui continue d'incarner
+[914.18s - 918.08s] | SPEAKER_08   | et de conserver le pouvoir et la direction, si je puis dire,
+[918.12s - 919.40s] | SPEAKER_08   | de la République populaire de Chine.
+[919.40s - 924.62s] | SPEAKER_08   | Le deuxième signal, c'est un signal qui est envoyé en plus de la population au monde,
+[924.76s - 927.76s] | SPEAKER_08   | c'est-à-dire qu'on balaye toutes les rumeurs,
+[928.26s - 931.92s] | SPEAKER_08   | Xi Jinping soit-disant malade, plusieurs AVC, etc., peut-être,
+[932.24s - 933.50s] | SPEAKER_08   | mais en tout cas il est toujours là,
+[933.50s - 940.32s] | SPEAKER_08   | Et il va incarner ce pouvoir encore pendant un moment. C'est le deuxième grand signal, le deuxième grand message qui est adressé.
+[940.60s - 949.10s] | SPEAKER_08   | Ce qui montre bien qu'on a cette concentration, malgré les turpitudes, du pouvoir entre les mains de Xi Jinping et de 4, 5, 6 personnes autour de lui.
+[949.42s - 953.48s] | SPEAKER_14   | Merci Emmanuel Véran d'avoir été en direct dans 64 minutes.
+[954.22s - 960.66s] | SPEAKER_14   | Le cessez-le-feu se maintient dans la bande de Gaza, même si l'armée israélienne a mené une frappe la nuit dernière contre un membre du djihad islamique.
+[961.04s - 964.12s] | SPEAKER_14   | Benyamin Netanyahou assume. Écoutez le Premier ministre israélien.
+[965.27s - 969.39s] | SPEAKER_05   | Notre politique de sécurité est entre les mains d'Israël.
+[969.77s - 972.59s] | SPEAKER_05   | Nous ne sommes pas prêts à tolérer des attaques contre nous.
+[972.59s - 978.47s] | SPEAKER_05   | Nous répondons à notre discrétion contre les attaques, comme nous l'avons vu au Liban et récemment à Gaza.
+[980.13s - 982.93s] | SPEAKER_05   | Nous ne demandons l'approbation de personne pour cela.
+[984.19s - 989.35s] | SPEAKER_14   | Quant aux familles palestiniennes, Gazaoui, certaines ont pu retourner chez elles, enfin, ce qu'il en restait.
+[989.35s - 994.57s] | SPEAKER_14   | mais d'autres ne peuvent même pas y accéder, leur habitation étant située dans cette zone tampon
+[994.57s - 997.39s] | SPEAKER_14   | où se trouve l'armée israélienne, comme nous l'explique Luc Hortel.
+[998.88s - 1003.36s] | SPEAKER_10   | À Al-Zawahida, pour de nombreuses familles, la guerre ne s'est pas vraiment terminée.
+[1004.04s - 1006.44s] | SPEAKER_10   | Depuis le cessez-le-feu entre Israël et le Hamas,
+[1006.74s - 1010.88s] | SPEAKER_10   | une ligne jaune marque le retrait des troupes israéliennes à l'intérieur du territoire.
+[1011.48s - 1013.90s] | SPEAKER_10   | Une zone tampon censée garantir la trêve,
+[1014.32s - 1017.46s] | SPEAKER_10   | mais qui empêche aujourd'hui des milliers de Gazaouis de rentrer chez eux.
+[1019.70s - 1025.98s] | SPEAKER_09   | Après le cessez-le-feu, il était dangereux pour nous de retourner chez nous car notre maison se trouve au-delà de la ligne jaune.
+[1027.20s - 1031.70s] | SPEAKER_09   | Ma maison est détruite maintenant alors que j'ai travaillé toute ma vie pour la construire.
+[1033.32s - 1036.48s] | SPEAKER_10   | Annie vit aujourd'hui avec sa femme et ses enfants dans une tente.
+[1037.10s - 1043.12s] | SPEAKER_10   | Une famille dans la précarité, bloquée parmi tant d'autres à quelques kilomètres de leur quartier désormais inaccessible.
+[1043.76s - 1048.72s] | SPEAKER_13   | La vie est extrêmement difficile ici en ce qui concerne la cuisine et l'approvisionnement en nourriture.
+[1048.72s - 1052.60s] | SPEAKER_13   | Nous menions une vie agréable auparavant, mais l'occupation a tout gâché.
+[1053.18s - 1059.52s] | SPEAKER_10   | Les tentes s'étendent à perte de vue, les habitants manquent d'eau, de nourriture et d'un espoir concret de retour.
+[1060.16s - 1063.74s] | SPEAKER_10   | La ligne jaune s'est transformée en barrière invisible d'un nouvel exil.
+[1066.78s - 1069.22s] | SPEAKER_09   | Après tous les bombardements intenses que nous avons subis,
+[1070.80s - 1075.80s] | SPEAKER_09   | notre espoir de revenir chez nous et de voir l'accord réellement appliqué s'est considérablement affaibli.
+[1078.92s - 1090.38s] | SPEAKER_10   | « À Alzaouaïda, la trêve tient encore, mais pour Annie et Sanaa, la paix restera hors d'atteinte tant que la ligne jaune les séparera de leur maison détruite. »
+[1090.38s - 1096.02s] | SPEAKER_14   | Les jeux sont faits en Côte d'Ivoire. Maintenant, les Ivoiriens attendent les résultats de ce premier tour de la présidentielle.
+[1096.16s - 1105.12s] | SPEAKER_14   | Cinq candidats en lice, dont l'actuel chef d'État, Hassan Ouattara. Nous retrouvons notre envoyé spécial, Fanny Noirau-Cabré, en direct du siège de la commission électorale ivoirienne.
+[1105.54s - 1108.00s] | SPEAKER_14   | Les résultats provisoires sont donnés en ce moment même.
+[1108.00s - 1116.70s] | SPEAKER_04   | – Et oui, vous pouvez, Estelle, apercevoir derrière moi le dispositif où sont annoncés ces résultats.
+[1117.16s - 1123.20s] | SPEAKER_04   | Alors dès hier soir déjà, la Commission électorale indépendante avait commencé à donner certains votes de la diaspora,
+[1123.46s - 1126.02s] | SPEAKER_04   | comme au Gabon, en Espagne ou en Afrique du Sud.
+[1126.10s - 1133.54s] | SPEAKER_04   | Mais c'est véritablement tout à l'heure, depuis environ trois heures, que les chiffres locaux par département sont communiqués.
+[1133.66s - 1137.02s] | SPEAKER_04   | Alors ça prend un peu de temps parce qu'il y a plus d'une centaine de départements ici,
+[1137.02s - 1145.78s] | SPEAKER_04   | plus les districts d'Abidjan et de Yamoussoukro où là les résultats sont donnés par commune et puis il y a encore aussi certains votes de la diaspora.
+[1146.46s - 1155.16s] | SPEAKER_04   | On n'en est qu'au début mais les premiers résultats communiqués donnent le président sortant Alassane Ouattara favori,
+[1155.38s - 1164.06s] | SPEAKER_04   | largement en tête dans plus de la moitié des suffrages et même dans certaines zones, notamment des départements dans le nord du pays,
+[1164.06s - 1173.60s] | SPEAKER_04   | Il obtient plus de 90% des voix. La participation, elle, est inégale selon les zones, selon les départements, passant du simple double.
+[1174.08s - 1179.86s] | SPEAKER_04   | Il est encore trop tôt pour donner une tendance générale, nationale et globale de cette participation.
+[1180.04s - 1189.30s] | SPEAKER_04   | Mais la commission électorale estime que cette nuit ou au plus tard demain, on devrait connaître l'ensemble de ces résultats provisoires.
+[1189.30s - 1193.20s] | SPEAKER_14   | – Merci Fanny, et bien sûr on va suivre tout ça dans notre journal Afrique
+[1193.20s - 1195.40s] | SPEAKER_14   | présenté par Patrice Férus.
+[1196.24s - 1200.10s] | SPEAKER_14   | À Djibouti, il n'y a plus de limite d'âge qui tienne pour se présenter à la présidentielle.
+[1200.32s - 1204.18s] | SPEAKER_14   | Ainsi en a décidé l'Assemblée nationale qui a voté la suppression de cette mention
+[1204.18s - 1205.72s] | SPEAKER_14   | inscrite dans la Constitution.
+[1206.20s - 1212.06s] | SPEAKER_14   | Voilà qui ouvre la voie à une nouvelle candidature d'Ismaël Omar Ghele au pouvoir depuis 1999.
+[1213.32s - 1218.24s] | SPEAKER_14   | Au Soudan, les paramilitaires affirment avoir fait tomber la ville d'El Facher au Darfour.
+[1218.24s - 1221.50s] | SPEAKER_14   | Déclaration faite après avoir pris le quartier général de l'armée
+[1221.50s - 1227.32s] | SPEAKER_14   | Si cette information se confirme, ce serait une victoire majeure pour les forces de soutien rapide
+[1227.32s - 1232.33s] | SPEAKER_14   | Comme tous les dimanches, place à notre rendez-vous, à vrai dire
+[1232.33s - 1235.29s] | SPEAKER_14   | Cette semaine, retour sur ce clip du rappeur Gradur
+[1235.29s - 1237.93s] | SPEAKER_14   | Qui a provoqué beaucoup de réactions sur les réseaux sociaux
+[1237.93s - 1241.51s] | SPEAKER_14   | Sa tenue rappelle celle du président congolais Mobutu
+[1241.51s - 1245.05s] | SPEAKER_14   | Mais à vrai dire, qui était celui qu'on appelait le roi du Zahir ?
+[1245.05s - 1246.93s] | SPEAKER_14   | Réponse avec Nina Soyez
+[1246.93s - 1257.10s] | SPEAKER_11   | Mais à vrai dire, qui était celui qu'on appelait Roi du Zahir, plus connu sous le nom de Mobutu ?
+[1257.10s - 1265.80s] | SPEAKER_11   | Si je vous pose cette question, c'est parce que vous avez peut-être vu passer cet extrait du son Le Mouvement des rappeurs Gradur, Niska, Zed et Guy de Besbar.
+[1266.22s - 1274.36s] | SPEAKER_11   | Le titre s'inscrit dans un projet artistique qui s'appelle Projet Congo et qui vise à mettre en avant le rap francophone à travers des artistes d'origine congolaise.
+[1275.10s - 1279.70s] | SPEAKER_11   | Seulement, la bande-annonce du dernier titre du projet a fait beaucoup parler d'elle sur les réseaux sociaux.
+[1279.70s - 1282.32s] | SPEAKER_11   | Et plus précisément à cause de cette image.
+[1282.78s - 1285.94s] | SPEAKER_11   | Le rappeur gradure, habillé d'une toque léopard et d'un abacost,
+[1286.26s - 1288.58s] | SPEAKER_11   | tenu symbole de l'ex-président congolais Mobutu.
+[1289.28s - 1292.68s] | SPEAKER_11   | Certains s'offusquent d'une allégorie à la plus sombre période du pays,
+[1293.12s - 1296.22s] | SPEAKER_11   | tandis que pour d'autres, ceux qui ont connu Mobutu l'adorent.
+[1296.94s - 1301.82s] | SPEAKER_11   | Mobutu Sese Seko a indéniablement marqué l'histoire politique de la République démocratique du Congo.
+[1302.42s - 1308.32s] | SPEAKER_11   | Alors chef d'état-major de l'armée, il est l'un des responsables de l'assassinat en 1961 de Patrice Lumumba,
+[1308.32s - 1312.82s] | SPEAKER_11   | leader de l'indépendance et premier premier ministre congolais élu démocratiquement.
+[1313.38s - 1316.96s] | SPEAKER_11   | Il parvient à prendre le pouvoir en 1965, après deux coups d'État.
+[1317.46s - 1320.32s] | SPEAKER_11   | Et s'il y arrive, c'est grâce au soutien des puissances occidentales,
+[1320.62s - 1322.58s] | SPEAKER_11   | les États-Unis et la Belgique, entre autres.
+[1323.16s - 1324.74s] | SPEAKER_11   | Il instaure alors un régime de fer,
+[1325.08s - 1328.38s] | SPEAKER_11   | où toute voie d'opposition est immédiatement réprimée, voire tuée.
+[1329.16s - 1332.90s] | SPEAKER_11   | Il développe un culte de la personnalité et souhaite endosser tous les statuts.
+[1333.38s - 1336.78s] | SPEAKER_11   | Président de la République, président du parti unique, commandant des armées,
+[1336.78s - 1338.58s] | SPEAKER_11   | Il se fera même nommé maréchal.
+[1339.32s - 1343.50s] | SPEAKER_11   | Le règne de Mobutu, c'est aussi une période où le pays, la monnaie, le fleuve,
+[1343.80s - 1345.08s] | SPEAKER_11   | changent de nom pour Zahir.
+[1345.76s - 1347.76s] | SPEAKER_11   | On parle de zahirianisation du pays,
+[1348.12s - 1351.92s] | SPEAKER_11   | qui se traduit notamment par la nationalisation de biens encore sous contrôle étranger,
+[1352.26s - 1355.02s] | SPEAKER_11   | et aussi d'un renforcement du sentiment de fierté nationale.
+[1355.52s - 1358.12s] | SPEAKER_11   | Mais l'institutionnalisation d'un système de corruption
+[1358.12s - 1361.14s] | SPEAKER_11   | et un appauvrissement de la population au fil des années
+[1361.14s - 1363.08s] | SPEAKER_11   | rendra Mobutu impopulaire.
+[1363.64s - 1367.02s] | SPEAKER_11   | Il finira ses jours au Maroc, malade, après avoir fui son pays.
+[1367.82s - 1371.66s] | SPEAKER_11   | Son image est donc aujourd'hui contrastée et cela fait toujours débat comme on peut le voir.
+[1372.16s - 1377.60s] | SPEAKER_11   | Dans le clip final, disponible sur Youtube, le passage rendant hommage à Mobutu a par ailleurs été supprimé.
+[1382.77s - 1385.17s] | SPEAKER_14   | Pas de polémique mais une invitation au voyage.
+[1385.37s - 1389.43s] | SPEAKER_14   | Benjamin Biolay sort un double album qui nous emmène de part et d'autre de l'Atlantique.
+[1389.43s - 1394.43s] | SPEAKER_14   | Alison Delpierre, notre consoeur de la RTBF, s'est laissée emporter par ce disque bleu.
+[1394.43s - 1411.91s] | SPEAKER_06   | – Cet être contemporain de la chanson française, Benjamin Biolay s'est touché en plein cœur.
+[1412.79s - 1419.81s] | SPEAKER_02   | Musicien de génie, il le prouve encore dans le disque bleu en étendant sa palette de couleurs musicales,
+[1420.07s - 1425.83s] | SPEAKER_02   | comme une invitation au voyage entre la France et l'Argentine où il vit en alternance.
+[1425.83s - 1432.09s] | SPEAKER_07   | – Quand je suis là-bas, il y a un moment où je fais comme partout ailleurs, je prends ma guitare, je compose des chansons.
+[1432.09s - 1437.39s] | SPEAKER_07   | Je suis plus libre par rapport au texte, parce que personne ne comprend un traitre mot de ce que je raconte,
+[1437.57s - 1440.05s] | SPEAKER_07   | et voire je mens si on me demande de quoi je parle.
+[1440.77s - 1447.01s] | SPEAKER_07   | Parce que je n'ai pas envie que les gens aient envie de surligner l'émotion principale du texte, c'est de la musique de toute façon.
+[1447.41s - 1454.25s] | SPEAKER_02   | Benjamin Biolère reprend aussi ce poème de Louis Aragon, « Oh la guitare », à qui il a donné vie en musique.
+[1454.25s - 1456.03s] | SPEAKER_06   | « Oh la guitare »
+[1456.03s - 1460.97s] | SPEAKER_02   | S'il est passante de Brassens.
+[1460.97s - 1466.33s] | SPEAKER_06   | A celle qu'on connaît à peine, qu'un destin différent t'entraîne.
+[1467.78s - 1470.84s] | SPEAKER_02   | Comme un hommage à ceux qui l'inspirent encore tant.
+[1471.98s - 1479.26s] | SPEAKER_02   | Un onzième album pour celui qui a forcé le destin en partant de chez lui à 14 ans pour étudier le trombone au conservatoire de Lyon.
+[1479.82s - 1481.60s] | SPEAKER_02   | Fuir et assouvir sa passion.
+[1482.24s - 1487.78s] | SPEAKER_02   | Et il a eu raison, rencontrant le succès avec des titres comme La Superbe ou encore Ton Héritage.
+[1487.78s - 1489.91s] | SPEAKER_06   | Il va falloir avec.
+[1494.15s - 1495.93s] | SPEAKER_02   | Et il a toujours gardé la flamme.
+[1496.03s - 1508.11s] | SPEAKER_07   | En tous les cas, je suis toujours dans le même état, dans le même enthousiasme quand je commence, quand je sens que je commence à choper un truc, que la mélodie se précise, que l'idée du texte vient et ça me met en transe.
+[1508.27s - 1523.52s] | SPEAKER_07   | C'est comme, je pense, les gens qui aiment fabriquer des choses. Mais il y a sans doute un moment où ça m'amusera moins. Je fais ça depuis que j'ai 14 ans, j'en ai 52. Peut-être dans 10 ans, ça commencera à faire un peu long, quoi. Mais aller savoir, on ne peut pas savoir.
+[1526.70s - 1537.64s] | SPEAKER_02   | Benjamin Biolay continue à marquer de son empreinte le paysage musical français avec pudeur et détermination.
+[1538.32s - 1544.62s] | SPEAKER_02   | Cet artiste sera en concert acoustique chez nous en mars prochain et de retour en octobre pour une version plus rock.
+[1546.52s - 1549.80s] | SPEAKER_14   | Ils ont pris la mer cet après-midi depuis le Havre en France.
+[1550.16s - 1552.72s] | SPEAKER_14   | Les concurrents de la Transat Café L'Or sont prévenus.
+[1552.80s - 1554.84s] | SPEAKER_14   | Les conditions météo sont très difficiles.
+[1555.28s - 1558.50s] | SPEAKER_14   | Trois des Joshian 50 ont abandonné dans les premières heures de la course.
+[1558.50s - 1563.52s] | SPEAKER_14   | à un périple de 11 482 kilomètres qui les mènera jusqu'en Martinique.
+[1564.22s - 1567.94s] | SPEAKER_14   | Et nous on se retrouve dans un instant pour la deuxième partie de 64 minutes avec notre débat.
+[1568.34s - 1572.12s] | SPEAKER_14   | Les musées sont-ils devenus les nouvelles bijouteries des cambrioleurs ?
+[1572.12s - 1573.02s] | SPEAKER_14   | Réponse tout de suite.

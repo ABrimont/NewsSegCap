@@ -1,0 +1,306 @@
+INTERVALLE           | LOCUTEUR     | TEXTE
+----------------------------------------------------------------------------------------------------
+[011.54s - 015.96s] | SPEAKER_03   | Soyez les bienvenus dans 64 minutes. Merci d'avoir choisi TV5 Monde à la une de l'actualité.
+[016.08s - 018.90s] | SPEAKER_03   | L'exode des civils soudanais à El Fasher au Darfour.
+[019.34s - 024.36s] | SPEAKER_03   | Ils sont des milliers à tenter de fuir chaque jour les massacres perpétrés par les paramilitaires FSR.
+[024.36s - 031.06s] | SPEAKER_03   | Et selon la Cour pénale internationale, la CPI, ces atrocités pourraient constituer des crimes de guerre et des crimes contre l'humanité.
+[031.62s - 034.06s] | SPEAKER_03   | Les New-Yorkais élisent aujourd'hui leur nouveau maire.
+[034.18s - 037.98s] | SPEAKER_03   | Le démocrate Zoran Mamdani est le grand favori de cette élection.
+[037.98s - 042.20s] | SPEAKER_03   | Face à lui, l'ex-gouverneur Andrew Cuomo, évincé de la primaire démocrate,
+[042.30s - 045.32s] | SPEAKER_03   | et le républicain Curtis Silouan, figure populiste.
+[045.44s - 047.64s] | SPEAKER_03   | Nous serons en direct de New York dans quelques instants,
+[048.04s - 051.04s] | SPEAKER_03   | avec notre correspondante Elisabeth Guedel qui se trouve devant un bureau de vote.
+[051.58s - 055.44s] | SPEAKER_03   | Les suites du scandale des poupées à caractère pédopornographique en France et Chine
+[055.44s - 057.24s] | SPEAKER_03   | affirment vouloir collaborer avec la justice.
+[057.62s - 060.62s] | SPEAKER_03   | Le parquet de Paris ouvre des enquêtes au nom de la protection des mineurs
+[060.62s - 064.38s] | SPEAKER_03   | sur le géant chinois de commerce en ligne, mais aussi sur ses concurrents,
+[064.38s - 066.16s] | SPEAKER_03   | AliExpress, Temu et Wish.
+[066.16s - 069.70s] | SPEAKER_03   | C'est dans ce contexte que débarque demain Chine au BHV.
+[070.22s - 074.30s] | SPEAKER_03   | Le prix Goncourt décerné à Laurent Mauvignier pour La maison vide.
+[074.70s - 083.10s] | SPEAKER_03   | L'écrivain est distingué pour ce roman monumental, une réinvention de l'histoire de sa propre famille sur quatre générations dans une maison de la campagne française.
+[083.64s - 091.72s] | SPEAKER_03   | 64 débats consacrés ce soir aux banlieues françaises, 20 ans après les émeutes provoquées, déclenchées à l'époque par la mort de Zia Débouna.
+[092.08s - 095.54s] | SPEAKER_03   | Qu'est-ce qui a changé ? Faut-il parler d'un état d'urgence permanent ?
+[095.54s - 096.72s] | SPEAKER_03   | 64 minutes, c'est parti.
+[101.62s - 105.72s] | SPEAKER_03   | Au Soudan, les témoignages se multiplient sur les massacres, les viols et les pillages
+[105.72s - 110.40s] | SPEAKER_03   | commis par la paramilitaire FSR qui ont pris la ville d'El Facher au Darfour il y a une dizaine de jours.
+[110.78s - 114.64s] | SPEAKER_03   | Les civils continuent donc de fuir par milliers pour tenter d'échapper à ces exactions.
+[115.00s - 116.34s] | SPEAKER_03   | Le récit de Grégory Fontana.
+[116.58s - 118.38s] | SPEAKER_03   | Attention, certaines images peuvent choquer.
+[120.25s - 126.49s] | SPEAKER_17   | Un huis clos sanglant dans lequel plusieurs milliers de civils ont été tués après la chute d'El Facher.
+[126.73s - 130.51s] | SPEAKER_17   | Désormais, entre les mains des paramilitaires, des forces de soutien rapides.
+[130.69s - 134.51s] | SPEAKER_17   | Pour ceux qui ont échappé à la mort, il n'y a qu'une seule alternative, fuir.
+[135.01s - 141.45s] | SPEAKER_17   | Et c'est dans les camps de réfugiés installés dans le nord du Darfour, à Tawila, que la parole peut enfin se libérer.
+[144.50s - 147.72s] | SPEAKER_16   | Je dormais et j'ai été réveillé par des tirs nourris tôt le matin.
+[149.41s - 152.45s] | SPEAKER_16   | Je n'avais jamais entendu des coups de feu aussi intenses auparavant.
+[153.03s - 155.31s] | SPEAKER_16   | Ça n'arrêtait pas depuis 3 ou 4 heures du matin.
+[157.07s - 163.09s] | SPEAKER_16   | Tout le monde a quitté la ville. Les soldats et les civils sont partis pour échapper aux tirs qui nous entouraient.
+[163.55s - 166.65s] | SPEAKER_17   | Selon les Nations Unies, plus de 36 000 personnes ont fui la région.
+[166.87s - 173.61s] | SPEAKER_17   | L'ONU qui confirme détenir des informations faisant état d'exécution de masse par les forces de soutien rapide.
+[174.15s - 179.47s] | SPEAKER_17   | Une milice soutenue par les Émirats Arabes Unis qui s'apparentent de plus en plus à un groupe rebelle.
+[179.47s - 183.41s] | SPEAKER_17   | Après deux ans et demi de conflits avec l'armée soudanaise,
+[183.89s - 187.75s] | SPEAKER_17   | les paramilitaires sont donc parvenus à conquérir la capitale du nord d'Arfour,
+[187.91s - 192.39s] | SPEAKER_17   | une ville clé rendue inaccessible aux journalistes ou défenseurs des droits humains.
+[192.95s - 197.17s] | SPEAKER_17   | Un pas de plus vient d'être franchi vers la partition de facto du Soudan,
+[197.63s - 201.31s] | SPEAKER_17   | déjà en proie à l'une des plus graves crises humanitaires au monde.
+[204.96s - 208.64s] | SPEAKER_19   | Les forces de soutien rapide nous ont embattus et humiliés.
+[208.64s - 211.50s] | SPEAKER_19   | Ils nous ont tout pris et nous ont laissé sans rien.
+[212.26s - 214.90s] | SPEAKER_19   | Je ne trouve pas mon mari et je ne sais pas s'il est mort ou vivant.
+[215.64s - 220.96s] | SPEAKER_19   | Nous avons trouvé des corps d'autres personnes qu'ils étaient en train de battre et à qui ils volaient leurs affaires.
+[221.38s - 223.56s] | SPEAKER_19   | Nous avons vu beaucoup de corps au sol.
+[224.85s - 228.61s] | SPEAKER_17   | Le croissant rouge s'attend à de nouvelles arrivées massives de réfugiés à Tawila.
+[228.93s - 234.81s] | SPEAKER_17   | Il y installe 1200 tentes supplémentaires pour porter la capacité d'accueil du camp à 7000 places.
+[234.81s - 240.39s] | SPEAKER_17   | De son côté, le Qatar fait de même et achemine aide alimentaire, eau potable et clinique mobile.
+[242.50s - 248.34s] | SPEAKER_03   | En Côte d'Ivoire, le Conseil constitutionnel vient de proclamer les résultats officiels et définitifs de la présidentielle.
+[248.52s - 258.76s] | SPEAKER_03   | Il confirme la réélection d'Alassane Ouattara avec 89,77% des voix et une participation de 50,10% précisément.
+[260.07s - 261.71s] | SPEAKER_03   | Il est un peu plus de midi à New York.
+[261.71s - 265.25s] | SPEAKER_03   | Plus de 5 millions d'électeurs sont appelés aux urnes pour choisir leur nouveau maire.
+[265.25s - 272.91s] | SPEAKER_03   | Le démocrate Zoran Mamdani est archi-favori face à lui, l'ancien gouverneur démocrate Andrew Cuomo et le républicain Curtis Sliwa.
+[273.31s - 278.15s] | SPEAKER_03   | Zoran Mamdani qui a fait campagne jusqu'au bout contre la pauvreté, comme nous le précise Sophie Goldstein.
+[279.87s - 283.19s] | SPEAKER_01   | Dernier démarchage avant le jour J ce mardi à New York.
+[283.67s - 285.31s] | SPEAKER_01   | Dernier porte-à-porte pour convaincre.
+[285.77s - 292.11s] | SPEAKER_01   | Lui a choisi le Queens, quartier où Trump a grandi, et celui où son candidat, Zoran Mamdani, est élu local.
+[292.11s - 299.11s] | SPEAKER_15   | L'administration Trump a multiplié les déclarations clairement et extrêmement anti-immigrants et xénophobes.
+[300.01s - 304.17s] | SPEAKER_15   | Le dire n'a rien de controversé et dans cette ville, c'est particulièrement impopulaire.
+[306.85s - 314.35s] | SPEAKER_01   | New York, la plus grande ville des États-Unis et la plus cosmopolite, pourrait bien élire pour maire l'homme qui monte depuis des mois.
+[314.89s - 320.21s] | SPEAKER_01   | Zoran Mamdani, 34 ans, né en Ouganda de parents indiens, émigré aux Etats-Unis,
+[320.81s - 328.01s] | SPEAKER_01   | se présente comme un socialiste, un communiste selon Trump, insulte suprême au pays de l'ultralibéralisme.
+[329.11s - 332.01s] | SPEAKER_10   | Ensemble, on va geler les loyers !
+[333.29s - 339.89s] | SPEAKER_01   | L'ancien rappeur a fait campagne sur le logement, mais aussi les transports, la justice.
+[339.89s - 349.65s] | SPEAKER_01   | Il communique sur les réseaux en espagnol, deuxième langue aux Etats-Unis, mais aussi en hindi, en bengali et en arabe. Il a pris des cours.
+[351.17s - 354.07s] | SPEAKER_01   | Un phénomène qui a ringardisé ses opposants.
+[354.73s - 363.55s] | SPEAKER_01   | Notamment l'ancien gouverneur Andrew Cuomo, étiqueté indépendant depuis que le parti démocrate a investi Mamdani, de loin le favori des sondages.
+[364.01s - 368.57s] | SPEAKER_01   | Troisième et dernier, le républicain Sliwan, qui n'a pas voulu se désister.
+[369.89s - 382.38s] | SPEAKER_10   | « Aux plus d'un million de musulmans qui vivent dans cette ville et à qui on fait sentir que nous sommes des étrangers chez nous, plus jamais. »
+[382.38s - 388.60s] | SPEAKER_01   | Sans même attendre d'être élu, Mamdani a promis d'être le maire de tous à New York, 8,5 millions d'habitants.
+[388.60s - 396.08s] | SPEAKER_10   | « Et cela inclut les Juifs de New York qui peuvent s'inquiéter de mes positions sur Israël et la Palestine et s'y opposer. »
+[396.08s - 400.78s] | SPEAKER_01   | Plus de 700 000 électeurs ont choisi le vote anticipé, quatre fois plus qu'en 2021.
+[401.04s - 412.18s] | SPEAKER_08   | « Je crois que les gens, spécialement les jeunes, voient dans cette élection pas seulement qui va diriger New York, mais qui va diriger le pays d'une certaine façon. »
+[412.18s - 415.72s] | SPEAKER_01   | Un test pour la démocratie américaine, ajoute l'étudiant.
+[416.16s - 426.26s] | SPEAKER_01   | New York n'est certes pas représentative des États-Unis politiquement, mais le soutien déclaré de Trump à l'adversaire de Mamdani et l'intimidation de ses électeurs ne trompent pas.
+[426.76s - 431.02s] | SPEAKER_01   | le président ne veut pas d'un maire qui galvaniserait la contestation contre lui.
+[433.27s - 436.25s] | SPEAKER_03   | Et on retrouve en direct de New York notre correspondante Elisabeth Guedel.
+[436.45s - 444.35s] | SPEAKER_03   | Elisabeth, vous êtes devant un bureau de vote. Est-ce que les électeurs new-yorkais sont au rendez-vous ?
+[444.35s - 449.95s] | SPEAKER_12   | D'un côté, oui. On sent une forte mobilisation cette année des New-Yorkais pour élire leur maire.
+[450.15s - 456.01s] | SPEAKER_12   | Depuis 6h du matin à l'heure d'ouverture des bureaux de vote, les électeurs défilent dans celui qui est derrière moi
+[456.01s - 459.53s] | SPEAKER_12   | comme dans les quelques 1200 bureaux de vote de la ville.
+[459.53s - 464.49s] | SPEAKER_12   | Mais cette mobilisation, Mohamed, on l'a surtout senti dans le vote par anticipation.
+[464.63s - 466.99s] | SPEAKER_12   | Vous savez, on peut voter à l'avance ici à New York.
+[467.27s - 472.43s] | SPEAKER_12   | 735 000 électeurs ont déjà voté et particulièrement des jeunes.
+[472.75s - 479.93s] | SPEAKER_12   | Peut-être un bon signe pour Zoran Mamdani qui avait particulièrement fait campagne auprès de ce jeune électorat.
+[480.11s - 485.55s] | SPEAKER_12   | En tout cas, on saura donc à la fermeture des bureaux de vote ce soir à 21h le taux de participation
+[485.55s - 492.05s] | SPEAKER_12   | qu'on attend au record pour cette élection municipale qui attire toute l'attention de tout le pays.
+[492.77s - 499.61s] | SPEAKER_03   | Elisabeth Zoran-Mamdani est prévenue, s'il l'emporte, il devra composer avec Donald Trump qui brandit déjà des menaces contre lui.
+[503.01s - 509.63s] | SPEAKER_12   | Oui, Donald Trump qui est pourtant le président des États-Unis, il n'est pas censé s'impliquer directement dans une campagne locale.
+[509.63s - 517.19s] | SPEAKER_12   | Il l'a fait évidemment, il a appelé à voter pour l'adversaire de Zoran-Mamdani, l'ancien gouverneur Andrew Cuomo,
+[517.19s - 519.37s] | SPEAKER_12   | qu'il connaît bien, un ancien du Queens.
+[519.81s - 524.05s] | SPEAKER_12   | Il a aussi appelé, par exemple, la communauté juive à voter contre Mamdani.
+[524.19s - 527.45s] | SPEAKER_12   | Donc pour coups au mot, on a entendu Mamdani, qui est un musulman,
+[527.57s - 531.49s] | SPEAKER_12   | qui a tenté pourtant de rassurer cette communauté juive très importante à New York.
+[531.59s - 534.87s] | SPEAKER_12   | Et Donald Trump qui menace même effectivement de couper les fonds.
+[535.01s - 539.31s] | SPEAKER_12   | Il faut savoir que la ville de New York reçoit plus de 7,5 milliards de dollars
+[539.31s - 541.69s] | SPEAKER_12   | chaque année de l'État fédéral.
+[541.83s - 544.99s] | SPEAKER_12   | C'est plus de 6% de son budget pour le fonctionnement de la ville.
+[544.99s - 550.21s] | SPEAKER_12   | aussi un financement pour les grands travaux d'infrastructures de la ville, tunnels, le métro.
+[550.73s - 557.85s] | SPEAKER_12   | Donc c'est important, même si Donald Trump, a priori, ne pourrait pas couper de sa propre initiative ce budget.
+[558.01s - 561.59s] | SPEAKER_12   | Ça dépend du Congrès. Évidemment, tout est possible avec Donald Trump.
+[561.75s - 566.91s] | SPEAKER_12   | Donc en tout cas, on s'attend à un bras de fer, effectivement, entre Zoran Mandini, s'il est élu, et le président des États-Unis.
+[567.53s - 570.27s] | SPEAKER_03   | Elisabeth Guedel, en direct de New York pour TV5. Merci Elisabeth.
+[570.27s - 574.27s] | SPEAKER_03   | On suivra évidemment la suite de cette élection avec vous sur TV5.
+[574.27s - 584.17s] | SPEAKER_03   | Et toujours au chapitre de la politique américaine, la mort de Dick Cheney, l'ex-vice-président de George Bush, fils et mort à l'âge de 84 ans, néo-conservateur sans complexe,
+[584.25s - 592.93s] | SPEAKER_03   | inspirateur de l'invasion américaine de l'Irak en 2003. Il était devenu sur le tard adversaire de Donald Trump. Notre éditorialiste Slimane Zeguido nous a rejoint.
+[593.33s - 600.51s] | SPEAKER_03   | Bonsoir Slimane. – Bonsoir. – Pourquoi Dick Cheney est-il considéré comme le plus puissant, le plus influent des vice-présidents de l'histoire des États-Unis ?
+[600.51s - 605.13s] | SPEAKER_07   | Eh oui, d'abord parce qu'il est resté 9 ans vice-président de 2001 à 2009,
+[605.37s - 609.49s] | SPEAKER_07   | mais aussi il était surpuissant parce qu'il avait en face de lui un président
+[609.49s - 613.93s] | SPEAKER_07   | qui était totalement inexpérimenté, qui était un piètre orateur,
+[614.29s - 618.65s] | SPEAKER_07   | qui était assez impopulaire et surtout il était totalement ignorant
+[618.65s - 623.73s] | SPEAKER_07   | des arcanes de la vie politique à Washington et encore beaucoup moins de la vie internationale.
+[623.85s - 626.05s] | SPEAKER_07   | Et on l'a nettement bien vu.
+[626.09s - 627.37s] | SPEAKER_07   | L'axe du mal, c'était lui ?
+[627.37s - 636.87s] | SPEAKER_07   | Alors l'axe du mal, c'était lui, et c'était lui qui était l'architecte, vous venez de le dire, de l'invasion de l'Irak en 2003 contre les résolutions de l'ONU.
+[636.87s - 647.25s] | SPEAKER_07   | Et donc dans cette invasion, il avait encouragé l'idée que l'Irak détenait déjà des armes bactériologiques et chimiques, ce qui était totalement faux,
+[647.57s - 652.15s] | SPEAKER_07   | que l'Irak était sur le point d'accéder à la bombe atomique, ce qui était évidemment totalement faux,
+[652.15s - 661.83s] | SPEAKER_07   | Et aussi que Saddam Hussein, président de l'Irak, était le financier d'Al-Qaïda qui avait provoqué les attentats terroristes du 11 septembre.
+[662.05s - 667.91s] | SPEAKER_07   | Tout cela était totalement faux. Mais cette guerre avait causé quand même la mort de 500 000 personnes.
+[668.55s - 672.49s] | SPEAKER_07   | Une tragédie sur laquelle il n'a jamais émis le moindre remord.
+[672.89s - 681.15s] | SPEAKER_07   | Mais en plus de cela, et c'est en cela qu'on a dit qu'il était surpuissant parce qu'il avait fait tomber des tabous, y compris pour la vie américaine.
+[682.06s - 684.98s] | SPEAKER_07   | Le premier tabou, c'est l'autorisation de la torture.
+[685.60s - 690.00s] | SPEAKER_07   | Autorisation clairement assumée, aussi bien en Irak, dans les centres de détention.
+[690.42s - 694.92s] | SPEAKER_07   | Rappelez-vous de ce sinistre Abu Ghraib, où des Irakiens étaient déshabillés,
+[695.36s - 696.74s] | SPEAKER_07   | on lâchait des chiens sur eux.
+[696.74s - 703.50s] | SPEAKER_07   | Et à Guantanamo, à Cuba, où les hommes étaient traités totalement déshumanisés.
+[703.84s - 706.60s] | SPEAKER_07   | Et enfin, l'ultime tabou qu'il avait brisé,
+[707.06s - 710.58s] | SPEAKER_07   | vous savez qu'aux États-Unis, la liberté individuelle est sacro-sainte,
+[710.58s - 721.84s] | SPEAKER_07   | eh bien, il avait émis des décrets pour autoriser les services secrets à s'introduire dans l'intimité des gens, à contrôler leur courrier, à écouter leur téléphone.
+[721.94s - 730.06s] | SPEAKER_03   | C'est le Patriot Act. Une dernière question, Slimane. Avait-il vraiment pris ses distances avec Donald Trump ? On dit qu'il était un adversaire de l'actuel président américain.
+[730.70s - 736.68s] | SPEAKER_07   | Et quel adversaire ? Il était tellement farouchement opposé à Donald Trump, surtout après l'invasion du Congrès,
+[736.68s - 741.62s] | SPEAKER_07   | qu'il avait dit que c'était, selon lui, depuis la création des États-Unis,
+[741.82s - 745.26s] | SPEAKER_07   | l'homme le plus dangereux pour la démocratie américaine.
+[745.62s - 748.94s] | SPEAKER_07   | Et il l'avait même qualifié, je cite, de lâche.
+[749.14s - 751.00s] | SPEAKER_03   | Merci, Slimane, pour ce décryptage.
+[751.36s - 755.68s] | SPEAKER_03   | Dick Cheney, ancien vice-président américain, décédé à l'âge de 84 ans.
+[756.22s - 760.22s] | SPEAKER_03   | L'ouverture à Paris du procès de Lafarge pour financement du terrorisme en Syrie.
+[760.62s - 764.08s] | SPEAKER_03   | Le cimentier et huit anciens employés sont jugés pour avoir versé de l'argent
+[764.08s - 769.58s] | SPEAKER_03   | à des groupes djihadistes comme l'État islamique ou encore Jabhat al-Nosra, le Front al-Nosra,
+[770.02s - 772.56s] | SPEAKER_03   | et d'avoir maintenu l'activité de l'usine sur place.
+[772.74s - 774.78s] | SPEAKER_03   | C'est une première en France pour une multinationale.
+[775.14s - 778.96s] | SPEAKER_03   | Mais sachez que l'entreprise française incriminée aujourd'hui a déjà plaidé coupable
+[778.96s - 781.06s] | SPEAKER_03   | pour les mêmes faits devant la justice américaine.
+[781.26s - 782.48s] | SPEAKER_03   | C'était en 2022.
+[783.44s - 785.94s] | SPEAKER_03   | La justice toujours en France, mais sur un tout autre sujet.
+[785.94s - 790.20s] | SPEAKER_03   | Le parquet a ouvert des enquêtes sur quatre géants de la mode dite jetable en ligne
+[790.20s - 794.12s] | SPEAKER_03   | accusé de proposer à la vente des poupées à caractère pédopornographique,
+[794.36s - 797.14s] | SPEAKER_03   | AliExpress, Temu, Wish et surtout Shein.
+[797.44s - 801.82s] | SPEAKER_03   | Shein qui ouvre demain à Paris sa première boutique physique dans le grand magasin BHV.
+[802.20s - 803.12s] | SPEAKER_03   | Les précisions de Mévalo.
+[804.38s - 806.56s] | SPEAKER_18   | Action coup de poing lundi en plein Paris,
+[807.12s - 810.86s] | SPEAKER_18   | menée par des militants de la protection de l'enfance devant les portes du BHV.
+[811.14s - 814.02s] | SPEAKER_04   | Shein alimente la pédocriminalité,
+[814.02s - 819.53s] | SPEAKER_04   | nous renforts, appel à l'action immédiate du BHV.
+[819.53s - 829.72s] | SPEAKER_18   | La raison de leur colère, cette poupée pour adultes, vendue avec des arguments de vente aussi explicites que glaçants sur le site du géant asiatique Shein,
+[830.04s - 835.80s] | SPEAKER_18   | qui s'apprête à ouvrir son tout premier magasin physique permanent dans les locaux de l'historique grand magasin parisien.
+[836.32s - 843.48s] | SPEAKER_05   | Il doit y avoir une rupture du partenariat entre BHV et Shein, tout simplement, parce qu'est-ce qu'on a le droit de pactiser, quand ça s'appelle le BHV,
+[843.48s - 849.56s] | SPEAKER_05   | avec une entreprise qui participe à la pédocriminalité. Voilà, c'est ça la question qui est posée aujourd'hui.
+[849.56s - 861.22s] | SPEAKER_18   | Une opération pas vraiment du goût du directeur du célèbre bazar de l'hôtel de ville, venu arracher les affiches collées par les militants, sans doute trop dérangeantes, avant de tenter de mettre un terme à la polémique.
+[861.70s - 871.36s] | SPEAKER_15   | Tout ce qui sera vendu au BHV sera conforme, respectera la législation française et européenne et régulariser les marketplaces, c'est un enjeu particulièrement important.
+[871.38s - 875.56s] | SPEAKER_05   | Faire un partenariat avec une entreprise qui participe à la pédocriminalité, ça ne vous dérange pas ?
+[875.56s - 880.82s] | SPEAKER_18   | Dès samedi, le géant asiatique de la mode ultra-éphémère avait assuré avoir retiré de sa plateforme
+[880.82s - 883.34s] | SPEAKER_18   | toutes les poupées à caractère pédopornographique,
+[883.72s - 888.60s] | SPEAKER_18   | dont leur vente avait été signalée à la justice par la Direction générale de la répression des fraudes.
+[889.00s - 891.44s] | SPEAKER_18   | Mais face au scandale, le gouvernement menace.
+[891.88s - 896.44s] | SPEAKER_00   | Si ces comportements sont répétés, nous serons en droit, et je le demanderai,
+[897.16s - 900.76s] | SPEAKER_00   | qu'on interdise l'accès de la plateforme Chine au marché français.
+[900.90s - 902.50s] | SPEAKER_00   | C'est dans la loi, c'est le toit, nous l'avons voté.
+[903.46s - 907.64s] | SPEAKER_18   | Chine affirme avoir mis en place une interdiction totale des produits de type poupée sexuelle
+[907.64s - 912.62s] | SPEAKER_18   | et traquer les responsables, des garanties suffisantes pour le propriétaire du BHV.
+[912.98s - 917.38s] | SPEAKER_15   | J'ai confiance en les produits qui seront vendus par Chine, produits par Chine au BHV.
+[917.44s - 921.82s] | SPEAKER_18   | Au nom de la protection des mineurs, Chine est depuis lundi soir dans le viseur de la justice française
+[921.82s - 925.44s] | SPEAKER_18   | ou comme d'autres géants asiatiques de l'e-commerce tel qu'Aliexpress est ému.
+[925.44s - 930.78s] | SPEAKER_18   | En attendant, Chine ouvrira comme prévu un espace de 1200 m2 au BHV mercredi,
+[930.78s - 933.72s] | SPEAKER_18   | Une première mondiale. Business is business.
+[935.39s - 942.51s] | SPEAKER_03   | Les affaires sont les affaires. Un rapport maintenant publié il y a tout juste quelques heures et qui nous éclaire sur les flux migratoires à travers le monde.
+[942.67s - 948.93s] | SPEAKER_03   | Florent Krebsaig nous a rejoint pour en parler. Bonsoir Florent. Vous avez épluché pour nous ce rapport riche d'enseignements.
+[949.39s - 952.65s] | SPEAKER_03   | Premier constat, c'est que l'immigration régulière a diminué en 2024.
+[953.11s - 960.93s] | SPEAKER_08   | Effectivement Mohamed. Dans ce rapport 2025, on apprend que les 38 pays de l'OCDE, cela va des Etats-Unis à l'Australie en passant par l'Union européenne,
+[960.93s - 966.79s] | SPEAKER_08   | ces pays ont accueilli l'année dernière 6 200 000 nouveaux migrants reconnus,
+[967.19s - 969.27s] | SPEAKER_08   | c'est-à-dire dotés d'un titre de séjour.
+[969.57s - 974.13s] | SPEAKER_08   | Ce nombre de migrants réguliers est en baisse de 4 % par rapport à 2023.
+[974.55s - 980.97s] | SPEAKER_08   | On apprend dans ce rapport que le regroupement familial est le principal motif de migration vers ces pays riches
+[980.97s - 986.29s] | SPEAKER_08   | et que la migration liée au travail a très fortement diminué, vous le voyez,
+[986.43s - 988.69s] | SPEAKER_08   | moins 21 % par rapport à l'année précédente.
+[988.69s - 992.01s] | SPEAKER_08   | Et vers quels pays, Florent, se dirigent en priorité ces migrants ?
+[992.01s - 997.41s] | SPEAKER_08   | Eh bien, on va vous afficher sur notre magnifique mur le top 5 de ces pays dans l'ordre.
+[997.61s - 1001.09s] | SPEAKER_08   | Les États-Unis, l'Allemagne, le Canada, le Royaume-Uni et l'Espagne.
+[1001.77s - 1003.89s] | SPEAKER_03   | Ça, c'est le top 5 dans l'ordre, Florent.
+[1003.97s - 1008.07s] | SPEAKER_03   | Et il y a un chiffre aussi qui a attiré votre attention dans ce rapport, c'est celui des demandeurs d'asile.
+[1008.55s - 1013.53s] | SPEAKER_08   | Oui, ces pays riches de l'OCDE ont reçu en 2024 un nombre historique de demandes d'asile.
+[1013.93s - 1017.69s] | SPEAKER_08   | Un peu plus de 3 millions, c'est le chiffre des demandes, pas des acceptations.
+[1017.69s - 1024.37s] | SPEAKER_08   | Par exemple, aux États-Unis, le nombre de demandes durant cette année 2024 a explosé.
+[1024.79s - 1027.73s] | SPEAKER_08   | Le chiffre a augmenté de 43%.
+[1027.73s - 1031.33s] | SPEAKER_08   | On a encore en tête les longues marches vers la frontière américaine.
+[1031.69s - 1038.21s] | SPEAKER_08   | Ces exilés, accueillis aux États-Unis ou pas, provenaient essentiellement, vous le voyez, de l'Amérique latine.
+[1038.49s - 1043.23s] | SPEAKER_08   | 125 000 demandes d'asile avaient été acceptées aux États-Unis en 2024.
+[1043.23s - 1045.43s] | SPEAKER_08   | Donc 2024, année record.
+[1046.07s - 1049.03s] | SPEAKER_08   | Pour 2025 et les années à venir, on efface tout.
+[1049.13s - 1053.37s] | SPEAKER_08   | Donald Trump a annoncé un durcissement des conditions liées à l'immigration en général
+[1053.37s - 1055.45s] | SPEAKER_08   | et à l'asile sur le sol américain.
+[1055.89s - 1060.75s] | SPEAKER_08   | Sur ce document de la Maison-Blanche, rendu public il y a cinq jours,
+[1060.87s - 1066.57s] | SPEAKER_08   | on apprend que les demandeurs d'asile acceptés en 2026 ne seront plus que 7500.
+[1066.57s - 1072.25s] | SPEAKER_08   | On passe de 125 000 en 2024 à 7500 en 2026.
+[1072.25s - 1078.83s] | SPEAKER_08   | et en priorité des Sud-Africains blancs, victimes selon Donald Trump de discrimination dans leur pays.
+[1079.01s - 1083.45s] | SPEAKER_08   | Un gros tour de vis donc on le voit sur l'immigration aux Etats-Unis, même chose pour les autres pays ?
+[1083.45s - 1090.27s] | SPEAKER_08   | Alors l'OCDE pour 2025 et dans ses projections prévoit un durcissement des lois, notamment en Europe.
+[1090.51s - 1098.89s] | SPEAKER_08   | Voici les exemples parmi d'autres de ce qui a été d'ores et déjà annoncé en Belgique, en Autriche, en Allemagne et en Grande-Bretagne.
+[1098.89s - 1105.01s] | SPEAKER_08   | Réduction des acceptations de demandes d'asile, des baisses notables de prestations sociales pour l'Irlande.
+[1105.09s - 1111.69s] | SPEAKER_08   | Et puis les Pays-Bas viennent d'annoncer des restrictions dans l'accès à l'hébergement et aux aides financières.
+[1111.93s - 1118.63s] | SPEAKER_03   | Merci beaucoup, Florent, pour ce point très complet et qui permet parfois d'aller au-delà des idées reçues sur la question migratoire à travers le monde.
+[1120.04s - 1127.46s] | SPEAKER_03   | Dans l'actualité économique maintenant, il y a la suite de la cinquième édition de l'Africa Financial Summit, un sommet sur la finance africaine.
+[1127.46s - 1133.48s] | SPEAKER_03   | Ça se passe à Casablanca, au Maroc. Une des questions centrales, c'est le besoin en liquidité des économies africaines.
+[1133.84s - 1137.76s] | SPEAKER_03   | Les précisions de nos envoyés spéciaux, Démetre Korkmaz et Guillaume Gouet, c'est 64 échos.
+[1142.75s - 1147.47s] | SPEAKER_13   | Une question centrale évoquée ici à l'affice, c'est le manque de liquidité des économies africaines.
+[1147.91s - 1155.35s] | SPEAKER_13   | Pour vous donner un ordre de grandeur, les pays d'Afrique de l'Ouest traitent l'équivalent de 1900 milliards d'euros par an
+[1155.35s - 1160.05s] | SPEAKER_13   | versus 2500 milliards d'euros par jour pour les pays européens.
+[1160.05s - 1163.69s] | SPEAKER_13   | La raison principale invoquée est le faible taux de bancarisation.
+[1164.53s - 1172.01s] | SPEAKER_13   | Écoutez le dirigeant d'une fintech africaine qui se charge de fournir des liquidités et de la devise aux banques africaines.
+[1172.37s - 1177.89s] | SPEAKER_06   | Vous avez une population qui garde la majorité de son cash sous le lit.
+[1178.69s - 1182.85s] | SPEAKER_06   | Comment pouvez-vous espérer que les banques soient liquides ?
+[1182.85s - 1186.53s] | SPEAKER_06   | Vous prenez l'exemple de BNP Paribas au Soge, à Soge en France,
+[1186.53s - 1188.81s] | SPEAKER_06   | et JP Morgan aux États-Unis,
+[1189.27s - 1191.51s] | SPEAKER_06   | vous avez des économies où structurellement,
+[1192.15s - 1197.33s] | SPEAKER_06   | la majorité de l'épargne des familles sont dans les banques.
+[1197.77s - 1200.83s] | SPEAKER_06   | Donc c'est normal que la BNP soit bien capitalisée
+[1200.83s - 1203.35s] | SPEAKER_06   | ou que la JP Morgan soit extrêmement capitalisée.
+[1203.85s - 1207.01s] | SPEAKER_06   | Mais quand vous regardez l'une des plus grosses banques de la zone BCAO,
+[1207.57s - 1208.77s] | SPEAKER_06   | c'est la Soge et Côte d'Ivoire.
+[1209.84s - 1211.46s] | SPEAKER_06   | Quel est son bilan ?
+[1211.46s - 1212.40s] | SPEAKER_06   | C'est un bilan faible.
+[1212.40s - 1216.30s] | SPEAKER_06   | Un bilan qui ne peut même pas se comparer à une petite banque du Massachusetts
+[1216.30s - 1217.26s] | SPEAKER_06   | aux Etats-Unis.
+[1217.52s - 1220.82s] | SPEAKER_13   | Et pourtant, il existe une masse monétaire considérable.
+[1221.00s - 1224.00s] | SPEAKER_13   | Et la ministre de l'économie du Maroc l'a encore rappelé ici.
+[1224.46s - 1229.48s] | SPEAKER_13   | L'épargne en Afrique représente l'équivalent de 500 milliards de dollars par an.
+[1229.76s - 1233.08s] | SPEAKER_13   | Or, moins de 10% de cette manne est réinvestie localement.
+[1233.54s - 1236.32s] | SPEAKER_13   | Ce qui freine ces investissements intra-africains,
+[1236.72s - 1240.26s] | SPEAKER_13   | c'est aussi le manque d'intégration financière à l'échelle continentale.
+[1240.58s - 1243.24s] | SPEAKER_13   | C'est ce que nous explique le directeur général d'HPS,
+[1243.24s - 1248.14s] | SPEAKER_13   | qui est une multinationale marocaine spécialisée dans les solutions de paiement électronique.
+[1248.82s - 1253.22s] | SPEAKER_02   | Imaginez que si une plateforme en Mauritanie devrait tourner toute seule
+[1253.22s - 1257.56s] | SPEAKER_02   | avec une autre plateforme au Sénégal, une autre plateforme au Maroc, une autre plateforme en Tunisie.
+[1258.50s - 1263.92s] | SPEAKER_02   | Le fait de massifier tout cela fait qu'on est au-delà de l'économie d'échelle.
+[1264.08s - 1267.30s] | SPEAKER_02   | C'est l'attractivité que ça apporte au niveau de l'investissement.
+[1268.06s - 1271.88s] | SPEAKER_13   | Et s'il faut soulever un dernier frein à cette intégration financière,
+[1271.88s - 1277.78s] | SPEAKER_13   | Sachez qu'en Afrique, 80% des transactions sont réalisées en devise étrangère.
+[1278.36s - 1284.98s] | SPEAKER_03   | Le Monde de Linda, à présent Linda Giger qui nous a rejoint.
+[1285.14s - 1286.10s] | SPEAKER_03   | Bonsoir Linda.
+[1286.26s - 1286.58s] | SPEAKER_03   | Bonsoir.
+[1286.60s - 1290.04s] | SPEAKER_03   | Une belle histoire aujourd'hui, un nouveau lieu culturel hautement symbolique.
+[1290.28s - 1293.00s] | SPEAKER_14   | Oui, c'est l'histoire Mohamed d'une rencontre entre deux hommes.
+[1293.36s - 1295.60s] | SPEAKER_14   | Deux hommes qui en apparence tout séparent.
+[1296.04s - 1300.96s] | SPEAKER_14   | La terre sur laquelle ils vivent, l'un est à Gaza, l'autre est à Jérusalem.
+[1300.96s - 1307.92s] | SPEAKER_14   | la nationalité l'un est palestinien l'autre israélien la langue qu'il parle l'hébreu et
+[1307.92s - 1313.34s] | SPEAKER_14   | l'arabe et puis la religion l'un est musulman l'autre est juif et un jour linda la vie réunit
+[1313.34s - 1318.54s] | SPEAKER_14   | ces deux hommes absolument ils font connaissance à paris grâce à l'association nous réconcilier
+[1318.54s - 1324.66s] | SPEAKER_14   | qui a été créé après le 7 octobre 2023 et qui tente de tisser des liens entre les communautés
+[1324.66s - 1331.68s] | SPEAKER_14   | déchiré et ça marche les deux hommes se lie d'amitié ils inventent un concept un restaurant
+[1331.68s - 1338.28s] | SPEAKER_14   | palestinien israélien edgar laloum est l'un des deux personnages de cette histoire franco
+[1338.28s - 1345.09s] | SPEAKER_14   | israélien il a vécu trente ans à jérusalem et nous parle de la cuisine les plats qui vont
+[1345.09s - 1349.79s] | SPEAKER_09   | être préparés qui vont être proposés aujourd'hui sont les plats que les israéliens les palestiniens
+[1349.79s - 1355.07s] | SPEAKER_09   | mange de la même manière c'est là exactement les mêmes mais ils savent même pas à quel point ils
+[1355.07s - 1359.85s] | SPEAKER_09   | sont proches ne serait-ce que par les repas et que la manière dont ils consomment leur
+[1359.85s - 1366.96s] | SPEAKER_03   | leur et le menu mais l'eau à la bouche linda notamment des médias fait maison oui ou mousse
+[1366.96s - 1374.28s] | SPEAKER_14   | falafel galette salade gaza oui le restaurant allie les deux gastronomie des deux cultures
+[1374.28s - 1377.72s] | SPEAKER_14   | Il a été baptisé Sababa, le goût de la paix.
+[1378.24s - 1379.42s] | SPEAKER_14   | Ce n'est pas innocent.
+[1379.74s - 1381.40s] | SPEAKER_14   | Il a ouvert ses portes il y a trois semaines à Paris.
+[1381.58s - 1384.36s] | SPEAKER_14   | C'était, souvenez-vous, au tout début de la trêve à Gaza.
+[1384.82s - 1389.94s] | SPEAKER_14   | Et le but, c'est justement de rapprocher les Israéliens et les Palestiniens autour d'un plat.
+[1390.24s - 1393.42s] | SPEAKER_14   | Parce qu'il y en a des deux côtés qui veulent vivre ensemble.
+[1394.24s - 1397.60s] | SPEAKER_14   | Raja Abou Daga est le chef palestinien de l'histoire.
+[1397.72s - 1399.58s] | SPEAKER_14   | Lui, il a vécu 30 ans à Gaza.
+[1400.61s - 1403.55s] | SPEAKER_11   | Il y a toute une vie ensemble.
+[1403.55s - 1409.43s] | SPEAKER_11   | On a les mêmes coutumes, la même langue. La preuve, le mot Sababa ou le mot Sababa, c'est connu, on est de côté.
+[1410.61s - 1412.71s] | SPEAKER_11   | Ça veut dire la joie de vivre.
+[1413.56s - 1419.90s] | SPEAKER_14   | Voilà, la joie de vivre. Sababa, ça veut dire la joie de vivre en hébreu et en arabe.
+[1420.36s - 1423.98s] | SPEAKER_14   | Alors, l'expérience va se poursuivre jusqu'au mois de juin prochain.
+[1424.78s - 1430.96s] | SPEAKER_14   | Sababa est un restaurant éphémère qui est accueilli quatre jours semaine dans un centre culturel, le Consulat Voltaire.
+[1430.96s - 1434.54s] | SPEAKER_14   | C'est dans le 11e arrondissement, si jamais vous passez par là.
+[1434.80s - 1438.12s] | SPEAKER_03   | Oui, on imagine qu'il y en a beaucoup en tout cas qui vont se précipiter sur ce lieu.
+[1438.64s - 1441.78s] | SPEAKER_03   | Après juin, est-ce que l'aventure peut continuer, pourrait continuer, Linda?
+[1441.84s - 1445.56s] | SPEAKER_14   | Oui, une aventure non seulement restaurative, mais aussi musicale et poétique,
+[1445.96s - 1450.06s] | SPEAKER_14   | puisque des concerts et des lectures de poèmes sont organisés pendant les repas.
+[1450.40s - 1457.50s] | SPEAKER_14   | Elle pourrait continuer cette aventure, puisque nos deux amis envisagent de s'installer définitivement dans un lieu parisien.
+[1457.50s - 1463.86s] | SPEAKER_14   | Le temps, espère-t-il, de voir la trêve fragile au Proche-Orient se transformer en paix durable.
+[1464.00s - 1466.78s] | SPEAKER_03   | Merci beaucoup Linda. On pourra y aller un soir, pourquoi pas ?
+[1466.78s - 1467.54s] | SPEAKER_14   | On y va ce soir, si vous voulez.
+[1467.56s - 1469.74s] | SPEAKER_03   | Après 64, ma foi, il faut peut-être réserver, attention.
+[1470.12s - 1471.18s] | SPEAKER_03   | Merci beaucoup Linda.
+[1471.64s - 1475.90s] | SPEAKER_03   | Le monde de Linda qui nous raconte des histoires qui en disent beaucoup sur notre époque.
+[1476.12s - 1478.74s] | SPEAKER_03   | Pour le meilleur et pour le pire, ce soir c'était pour le meilleur.
+[1478.86s - 1479.34s] | SPEAKER_03   | Merci Linda.
+[1479.94s - 1485.90s] | SPEAKER_03   | Vous regardez 64 minutes, on se retrouve après une courte pause pour 64 débats consacrés ce soir aux banlieues françaises.
+[1485.90s - 1489.30s] | SPEAKER_03   | Quelle est la situation économique, sociale et sécuritaire ?
+[1489.30s - 1493.76s] | SPEAKER_03   | 20 ans tout juste après les émeutes déclenchées par la mort de Ziad et Bouna en région parisienne.
+[1493.82s - 1494.98s] | SPEAKER_03   | Les images avaient fait le tour du monde.
+[1495.34s - 1497.46s] | SPEAKER_03   | Qu'est-ce qui a changé ? Le malaise persiste-t-il ?
+[1497.46s - 1500.08s] | SPEAKER_03   | Faut-il parler d'un état d'urgence permanent ?
+[1500.08s - 1501.80s] | SPEAKER_03   | Nos invités s'apprêtent à nous rejoindre.
+[1502.04s - 1503.58s] | SPEAKER_03   | Restez avec nous sur TV5Monde.

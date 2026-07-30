@@ -1,0 +1,383 @@
+INTERVALLE           | LOCUTEUR     | TEXTE
+----------------------------------------------------------------------------------------------------
+[000.36s - 012.58s] | SPEAKER_04   | Vous regardez 64 minutes, bienvenue sur TV5MONDE, ravie de vous retrouver.
+[013.02s - 017.62s] | SPEAKER_04   | A la une de l'actualité, la paix en Ukraine, des négociations sont en cours à Miami.
+[018.08s - 022.04s] | SPEAKER_04   | Elles sont menées par le chef de la diplomatie américaine, Marco Rubio.
+[022.52s - 024.90s] | SPEAKER_04   | Alors que pensent les Ukrainiens de cet accord ?
+[024.90s - 028.74s] | SPEAKER_04   | Sont-ils prêts à céder alors qu'ils ont perdu tant d'hommes et de femmes dans cette guerre ?
+[028.74s - 031.82s] | SPEAKER_04   | Vous entendrez des réactions dès le début de cette édition.
+[032.50s - 035.70s] | SPEAKER_04   | Donald Trump veut-il s'immiscer dans la présidentielle Honduras ?
+[035.70s - 039.48s] | SPEAKER_04   | Le président américain appelle à voter contre les narco-communistes.
+[039.60s - 042.22s] | SPEAKER_04   | Il soutient ouvertement l'un des candidats de droite.
+[042.64s - 045.00s] | SPEAKER_04   | Son adversaire de gauche dénonce des ingérences.
+[045.22s - 046.80s] | SPEAKER_04   | Le scrutin se tient aujourd'hui.
+[047.40s - 048.88s] | SPEAKER_04   | Léon XIV est arrivé au Liban.
+[049.00s - 050.72s] | SPEAKER_04   | Le pape vient de s'adresser aux Libanais.
+[050.84s - 052.32s] | SPEAKER_04   | Il plaide pour la réconciliation.
+[052.88s - 055.34s] | SPEAKER_04   | Que représente cette visite pour la population ?
+[055.34s - 060.26s] | SPEAKER_04   | Nous serons en direct de Beyrouth avec Anthony Samrani, rédacteur en chef à Lorient le jour.
+[061.10s - 063.62s] | SPEAKER_04   | Encore un champion d'en rebond, un champion de MMA.
+[063.62s - 067.12s] | SPEAKER_04   | Ce sport de combat spectaculaire a longtemps été interdit en France.
+[067.48s - 070.22s] | SPEAKER_04   | Aujourd'hui, il séduit avec plus de 60 000 licenciés.
+[070.64s - 072.18s] | SPEAKER_04   | Et nous recevons Alisson Silva.
+[072.54s - 074.88s] | SPEAKER_04   | Il vient tout juste de remporter son premier titre.
+[076.08s - 079.80s] | SPEAKER_04   | Alors que l'Ukraine joue son avenir, intéressons-nous aux disparus de la guerre,
+[079.92s - 083.28s] | SPEAKER_04   | des soldats dont on est sans nouvelles, des hommes qui ont été enlevés aussi,
+[083.58s - 088.06s] | SPEAKER_04   | des maris, des pères, des fils que des milliers de femmes recherchent sans relâche.
+[088.40s - 091.54s] | SPEAKER_04   | Peut-on continuer à vivre avec ces fantômes ?
+[091.54s - 092.84s] | SPEAKER_04   | C'est le débat de notre émission.
+[095.88s - 097.86s] | SPEAKER_04   | Rendez-vous a été pris ce dimanche à Miami.
+[098.06s - 106.34s] | SPEAKER_04   | Marco Rubio, le chef de la diplomatie américaine, reçoit donc une délégation ukrainienne avec Steve Witkoff, l'envoyé spécial du président américain.
+[107.00s - 110.80s] | SPEAKER_04   | Est-ce que Kiev va réussir à infléchir les Américains ?
+[110.80s - 113.98s] | SPEAKER_04   | La cessation de territoire est au cœur de cette rencontre diplomatique.
+[114.36s - 116.40s] | SPEAKER_04   | Elle est aussi au cœur du débat en Ukraine.
+[116.56s - 117.14s] | SPEAKER_04   | Pascal Bourgo.
+[117.66s - 127.99s] | SPEAKER_14   | L'hymne national accompagne toujours dans leur dernière demeure ceux qui ont donné leur vie pour l'Ukraine.
+[128.67s - 135.63s] | SPEAKER_14   | Nous sommes dans le cimetière militaire de Lviv, à l'ouest du pays, à plus de 1000 kilomètres du champ de bataille, là où ce soldat est tombé.
+[136.57s - 141.03s] | SPEAKER_14   | L'un des frères d'armes remet à sa veuve le drapeau pour service rendu à la patrie.
+[143.47s - 148.25s] | SPEAKER_14   | De tous ces jeunes hommes et ces jeunes femmes, il restera ces tombes et cette phrase.
+[148.91s - 152.33s] | SPEAKER_14   | Mémoire éternelle pour les héros, ces héros qui ne meurent jamais.
+[153.41s - 157.59s] | SPEAKER_14   | Ici, les familles craignent que le futur plan de paix ne trahisse ces sacrifices.
+[158.15s - 161.91s] | SPEAKER_14   | Ola Kachmarik refuse que la mort de son fils soit vaine.
+[163.22s - 167.30s] | SPEAKER_03   | Plus les Russes vont avancer, plus ils voudront de territoire.
+[167.82s - 170.68s] | SPEAKER_03   | C'est pour ça que nos dirigeants sont obligés de négocier.
+[171.34s - 174.00s] | SPEAKER_03   | Mon fils s'est battu pour cette terre, il est mort.
+[174.46s - 176.96s] | SPEAKER_14   | Et maintenant, on céderait ces territoires comme ça.
+[177.64s - 180.86s] | SPEAKER_14   | Tant d'enfants seraient alors morts pour rien, vraiment pour rien.
+[182.36s - 185.16s] | SPEAKER_14   | Cette autre mère endeuillée partage la même colère.
+[185.16s - 188.16s] | SPEAKER_14   | Pas question de céder de territoire aux Russes.
+[188.50s - 194.74s] | SPEAKER_09   | « Pourquoi mon fils est mort ? On ne peut pas avoir confiance dans la parole de Moscou.
+[195.20s - 200.72s] | SPEAKER_09   | Il y a 100 ans, ma grand-mère disait ne jamais faire confiance à un chien, un cheval ou un russe. »
+[200.72s - 206.72s] | SPEAKER_14   | Plus de 1000 soldats ukrainiens sont déjà enterrés dans ce cimetière de Lviv, où bientôt, il manquera de place.
+[207.44s - 211.26s] | SPEAKER_14   | La mairie envisage d'aménager un nouveau cimetière en périphérie de la ville,
+[211.82s - 215.92s] | SPEAKER_14   | tout en espérant que les accords de paix rendent ces travaux inutiles.
+[215.92s - 219.70s] | SPEAKER_13   | « Que Dieu fasse que la guerre se termine le plus vite possible.
+[221.42s - 228.12s] | SPEAKER_13   | Et que l'accord de paix soit juste pour qu'on cesse d'enterrer nos proches. »
+[228.12s - 232.04s] | SPEAKER_14   | D'après un récent sondage de l'Institut international de sociologie de Kiev,
+[232.64s - 235.42s] | SPEAKER_14   | les Ukrainiens sont divisés quant aux négociations de paix.
+[236.16s - 242.06s] | SPEAKER_14   | A peine 54% d'entre eux s'opposent à toute concession territoriale, même si cela prolonge la guerre.
+[244.03s - 246.63s] | SPEAKER_04   | Parier sur la guerre en Ukraine, c'est aujourd'hui possible.
+[246.63s - 249.05s] | SPEAKER_04   | Ce nouveau phénomène se développe sur les réseaux.
+[249.21s - 255.19s] | SPEAKER_04   | Il existe des plateformes où l'on peut donc prédire, miser, parier sur les avancées militaires, notamment russes,
+[255.51s - 257.91s] | SPEAKER_04   | comme s'il s'agissait d'un simple cours de bourse.
+[258.03s - 258.85s] | SPEAKER_04   | Bonsoir Luc Hortel.
+[258.95s - 259.25s] | SPEAKER_04   | Bonsoir.
+[259.53s - 261.93s] | SPEAKER_04   | Alors comment ça marche Luc ?
+[261.93s - 264.63s] | SPEAKER_10   | Eh bien Estelle, l'idée est simple, ce sont des marchés prédictifs,
+[265.47s - 271.53s] | SPEAKER_10   | c'est-à-dire une plateforme où les participants parient sur la probabilité qu'un événement futur se produise,
+[271.87s - 273.49s] | SPEAKER_10   | présenté comme des jeux de paris en ligne.
+[273.95s - 278.47s] | SPEAKER_10   | Sur Polymarket, la plateforme de pari la plus connue, vous voyez quelques exemples à l'écran.
+[278.71s - 283.67s] | SPEAKER_10   | Les utilisateurs peuvent notamment parier sur la prise d'une ville ou l'évolution d'une ligne de front.
+[284.13s - 285.31s] | SPEAKER_10   | Voici une démonstration.
+[285.57s - 286.71s] | SPEAKER_10   | Ici, un marché demande.
+[287.09s - 290.77s] | SPEAKER_10   | L'armée russe contrôlera-t-elle ce village d'ici ce dimanche ?
+[290.77s - 296.27s] | SPEAKER_10   | Là, une courbe montre la probabilité de signature d'un accord de cessez-le-feu entre l'Ukraine et la Russie.
+[296.73s - 300.37s] | SPEAKER_10   | Et au fil des mises à jour des cartes, les valeurs montent ou chutent comme des actions.
+[300.77s - 302.75s] | SPEAKER_04   | Alors donc, ce n'est pas seulement informatif.
+[302.75s - 305.29s] | SPEAKER_04   | C'est vraiment conçu comme un jeu sur une vraie guerre.
+[305.89s - 308.63s] | SPEAKER_10   | Exactement, avec des couleurs, des classements, des récompenses.
+[309.19s - 311.11s] | SPEAKER_10   | Tout est simplifié, presque ludique.
+[311.33s - 316.09s] | SPEAKER_10   | Comme vous pouvez le voir derrière moi, sur ce site, on peut carrément se balader sur la carte.
+[316.39s - 318.51s] | SPEAKER_10   | On peut se balader sur le champ de bataille.
+[318.65s - 323.59s] | SPEAKER_10   | On trouve en direct les points chauds sur lesquels parier et analyser les tendances des paris.
+[324.13s - 325.83s] | SPEAKER_10   | Mais c'est là que naît la polémique.
+[326.21s - 331.01s] | SPEAKER_10   | Transformer une guerre bien réelle avec ses morts, ses blessés, ses déplacés en Paris en ligne,
+[331.01s - 334.11s] | SPEAKER_10   | s'est perçue comme profondément cynique, voire effrayant.
+[334.49s - 337.07s] | SPEAKER_10   | Pour certains, on ne suit plus la guerre, on mise dessus.
+[337.29s - 339.09s] | SPEAKER_04   | Est-ce que cela a suscité des réactions ?
+[339.09s - 340.25s] | SPEAKER_10   | Oui, de très fortes réactions.
+[340.55s - 344.37s] | SPEAKER_10   | L'un des outils les plus utilisés par les observateurs pour suivre la guerre en Ukraine,
+[344.83s - 346.95s] | SPEAKER_10   | la carte interactive Deep State Map,
+[347.17s - 350.43s] | SPEAKER_10   | a découvert que ces données étaient exploitées par ces plateformes de Paris.
+[351.03s - 355.03s] | SPEAKER_10   | Deep State a immédiatement annoncé qu'il limiterait dorénavant l'accès à ces données
+[355.03s - 358.45s] | SPEAKER_10   | pour empêcher toute utilisation commerciale ou spéculative.
+[358.45s - 364.37s] | SPEAKER_10   | Un geste rare et un message clair, leurs données ne doivent pas servir à gagner de l'argent sur la guerre.
+[364.53s - 365.99s] | SPEAKER_10   | Donc au moins maintenant il y a un débat.
+[366.81s - 369.25s] | SPEAKER_10   | Et effectivement plusieurs questions persistent.
+[369.93s - 374.67s] | SPEAKER_10   | Qui contrôle les données du champ de bataille ? Faut-il limiter leur usage pour éviter les dérives ?
+[374.67s - 379.61s] | SPEAKER_10   | Et surtout, comment empêcher qu'un conflit bien réel devienne un terrain de jeu numérique ?
+[379.61s - 384.67s] | SPEAKER_04   | Un phénomène nouveau, dérangeant, cynique même, qui soulève de nombreuses questions comme vous nous l'avez expliqué.
+[384.79s - 386.59s] | SPEAKER_04   | Merci Luc pour ce décryptage.
+[387.53s - 389.77s] | SPEAKER_04   | Benyamin Netanyahou veut être gracié.
+[389.87s - 393.73s] | SPEAKER_04   | Le Premier ministre israélien, qui est poursuit pour corruption par la justice de son pays,
+[394.05s - 396.81s] | SPEAKER_04   | a fait une demande officielle au président, Isaac Herzog.
+[397.13s - 399.13s] | SPEAKER_04   | Une demande soutenue, vous le savez, par Donald Trump,
+[399.19s - 402.57s] | SPEAKER_04   | qui avait déjà demandé à son homologue israélien de faire ce geste.
+[402.97s - 405.71s] | SPEAKER_04   | Et voici l'argument avancé par Benyamin Netanyahou.
+[407.71s - 412.71s] | SPEAKER_00   | L'État d'Israël est confronté à d'immenses défis, mais aussi à d'énormes opportunités.
+[412.71s - 415.61s] | SPEAKER_00   | Pour repousser les menaces et saisir ces opportunités,
+[415.61s - 421.61s] | SPEAKER_00   | l'unité nationale est indispensable la poursuite du procès nous déchire de l'intérieur suscitant
+[421.61s - 428.65s] | SPEAKER_00   | de vives divisions et creusant les fossés mais à tous les 14 est arrivé au liban deuxième et
+[428.65s - 433.91s] | SPEAKER_04   | dernière étape de son premier voyage à l'étranger en tant que chef de l'église catholique le liban
+[433.91s - 437.87s] | SPEAKER_04   | une terre chrétienne mais aussi un pays sous pression militaire il ya une semaine tout juste
+[437.87s - 444.75s] | SPEAKER_04   | une frappe israélienne visait un meuble de beyrouth clara d'anthony heureux les artisans de
+[444.75s - 449.97s] | SPEAKER_06   | la paix. Une référence biblique qui est venue porter le pape Léon XIV à Beyrouth où il a
+[449.97s - 455.43s] | SPEAKER_06   | atterri ce dimanche, accueilli par le président libanais Joseph Aoun. C'est la première fois
+[455.43s - 461.97s] | SPEAKER_06   | qu'un souverain pontife se rend au Liban depuis Benoît XVI en 2012. Un souffle d'espoir pour cette
+[461.97s - 466.95s] | SPEAKER_06   | nation longtemps érigée comme modèle de coexistence des religions et enfoncée dans de
+[466.95s - 473.01s] | SPEAKER_06   | multiples crises. Malgré le cessez-le-feu établi il y a un an, l'armée israélienne a intensifié
+[473.01s - 480.15s] | SPEAKER_06   | ses frappes dans le sud du pays ces dernières semaines nous espérons que la paix reviendra
+[480.15s - 485.17s] | SPEAKER_13   | bientôt si dieu le veut nous en avons assez nous sommes fatigués nous avons atteint un point où il
+[485.17s - 491.93s] | SPEAKER_02   | n'y a plus d'espoir le pape léon vient nous bénir et demander la paix nous devons attendre de voir
+[491.93s - 498.49s] | SPEAKER_06   | ce qui se passera après son départ samedi le hezbollah a d'ailleurs exhorté le pape à rejeter
+[498.49s - 505.87s] | SPEAKER_06   | l'agression d'israël contre le liban une semaine après l'assassinat de son chef militaire nous
+[505.87s - 510.85s] | SPEAKER_01   | saluons cette visite qui intervient un moment charnière nous prions pour que le saint père
+[510.85s - 517.03s] | SPEAKER_01   | contribue à protéger la paix au liban a libéré le pays et à mettre un terme à l'agression israélienne
+[517.03s - 523.87s] | SPEAKER_06   | une visite sous haute sécurité route fermée interdiction de drones le pays a même déclaré
+[523.87s - 531.27s] | SPEAKER_06   | deux jours fériés aujourd'hui 40% de la population libanaise et chrétienne une part qui diminue ces
+[531.27s - 535.93s] | SPEAKER_06   | dernières décennies mais dont le rôle reste important le poste de président de la république
+[535.93s - 544.74s] | SPEAKER_04   | est réservé à cette communauté et nous sommes en direct de beyrouth bonsoir anthony sambrani vous
+[544.74s - 550.50s] | SPEAKER_04   | êtes rédacteur en chef à lorient le jour quotidien libanais historique est ce qu'on la ressent cette
+[550.50s - 558.87s] | SPEAKER_04   | Cette visite de Léon XIV, est-ce que la pression militaire s'est assouplie ?
+[558.87s - 559.99s] | SPEAKER_11   | Alors d'abord, bonsoir.
+[560.09s - 563.03s] | SPEAKER_11   | Et d'abord, cette visite, elle était particulièrement attendue.
+[563.59s - 567.85s] | SPEAKER_11   | Et effectivement, c'est un peu une parenthèse, j'ai envie de dire, enchantée
+[567.85s - 573.31s] | SPEAKER_11   | dans un pays qui est régulièrement sous la pression des drones israéliens,
+[573.31s - 579.07s] | SPEAKER_11   | des bombardements, de l'absence de volonté du Hezbollah de se désarmer
+[579.07s - 585.59s] | SPEAKER_11   | et avec la perspective désormais d'une nouvelle guerre de grande ampleur qui se rapproche de plus en plus.
+[585.93s - 590.49s] | SPEAKER_11   | Donc la venue du pape Léon ne produira pas de miracle,
+[590.65s - 596.65s] | SPEAKER_11   | mais nous permet le temps d'un week-end de nous rappeler qu'un autre Liban est peut-être encore possible.
+[596.91s - 601.33s] | SPEAKER_04   | Voilà une parenthèse enchantée, c'est ce que vous dites sur cette venue du pape.
+[601.33s - 603.91s] | SPEAKER_04   | Il s'est adressé aux Libanais il y a quelques instants.
+[604.17s - 608.92s] | SPEAKER_04   | Qu'est-ce que vous retenez de ces premiers mots ?
+[608.92s - 612.76s] | SPEAKER_11   | Pour le Vatican, le Liban est important pour deux raisons.
+[612.96s - 616.46s] | SPEAKER_11   | Tout d'abord, c'est la présence chrétienne au Moyen-Orient.
+[616.62s - 619.78s] | SPEAKER_11   | On sait que les chrétiens sont de moins en moins nombreux au Moyen-Orient.
+[619.78s - 627.18s] | SPEAKER_11   | Et dans ces mots, il a encouragé notamment les jeunes Libanais à rester dans le pays.
+[627.36s - 630.62s] | SPEAKER_11   | Il a peur, il craint très clairement un exode massif.
+[631.10s - 634.06s] | SPEAKER_11   | Et la deuxième chose qui est très importante du point de vue du Vatican
+[634.06s - 637.74s] | SPEAKER_11   | et qui avait fait l'objet d'une expression de la part de Jean-Paul II
+[637.74s - 642.24s] | SPEAKER_11   | dès le début des années 90 qui était « Le Liban est un pays message ».
+[642.24s - 647.12s] | SPEAKER_11   | C'est cette idée d'un pays où peuvent cohabiter plusieurs religions,
+[647.38s - 651.14s] | SPEAKER_11   | plusieurs communautés, où la pluralité peut s'exprimer.
+[651.74s - 656.08s] | SPEAKER_11   | Et la deuxième partie de son message allait dans ce sens.
+[656.48s - 660.24s] | SPEAKER_11   | Il a appelé à la réconciliation et il a appelé quelque part à préserver
+[660.24s - 664.58s] | SPEAKER_11   | cette chose très précieuse qui est peut-être l'une des dernières
+[664.58s - 667.08s] | SPEAKER_11   | que le Liban a encore à offrir au monde.
+[667.42s - 671.04s] | SPEAKER_04   | – Alors les chrétiens ont toujours été profondément enracinés dans le pays.
+[672.84s - 675.06s] | SPEAKER_04   | Vous l'avez dit, ils redoutent un exode.
+[675.38s - 677.20s] | SPEAKER_04   | Il y a aussi cet accord qui veut que le président de la République
+[677.20s - 678.34s] | SPEAKER_04   | soit un chrétien maronite.
+[678.60s - 684.11s] | SPEAKER_04   | Est-ce qu'ils ont toujours autant de poids ou pas ?
+[684.11s - 687.15s] | SPEAKER_11   | – Non, très clairement, l'influence chrétienne,
+[687.15s - 690.25s] | SPEAKER_11   | elle est sur le déclin au Liban.
+[690.25s - 693.73s] | SPEAKER_11   | Votre envoyé spécial citait le chiffre de 40%.
+[693.73s - 696.11s] | SPEAKER_11   | Vous savez, il n'y a pas vraiment de chiffre officiel au Liban.
+[696.67s - 703.27s] | SPEAKER_11   | Et très probablement, le chiffre réel est bien en deçà de cela, peut-être même en deçà de 30%.
+[703.27s - 706.45s] | SPEAKER_11   | Et il y a des tensions fortes qui sont légitimes,
+[706.53s - 710.73s] | SPEAKER_11   | parce que les chrétiens institutionnellement tiennent encore de nombreux leviers de pouvoir.
+[711.19s - 714.71s] | SPEAKER_11   | Le président de la République, le chef de l'armée, le gouverneur de la Banque centrale,
+[714.71s - 720.15s] | SPEAKER_11   | la moitié du Parlement, des postes très élevés dans la justice.
+[720.25s - 727.31s] | SPEAKER_11   | et c'est en même temps une population qui démographiquement est de moins en moins représentative dans la population.
+[727.79s - 732.93s] | SPEAKER_11   | Donc on va devoir aller, qu'on le veuille ou non, vers une évolution du système
+[732.93s - 736.41s] | SPEAKER_11   | qui pourrait être au détriment des chrétiens à un moment donné.
+[736.41s - 739.71s] | SPEAKER_04   | – Est-ce qu'il y a un regret que le pape ne se rende pas dans le sud du Liban,
+[740.15s - 746.51s] | SPEAKER_04   | qui lui est vraiment très souvent bombardé ?
+[746.51s - 751.51s] | SPEAKER_11   | – Oui bien sûr, parce que le sud du Liban, c'est une zone qui a été sous les bombes
+[751.51s - 755.57s] | SPEAKER_11   | Maintenant, depuis deux ans, il y a des villages qui ont totalement disparu.
+[756.03s - 762.37s] | SPEAKER_11   | Le sud du Liban aussi, c'est un espace qui, bibliquement, est très important,
+[762.63s - 769.09s] | SPEAKER_11   | avec des endroits qui sont cités régulièrement dans la Bible
+[769.09s - 771.87s] | SPEAKER_11   | et qui ont une importance cruciale aux yeux des chrétiens.
+[772.45s - 775.61s] | SPEAKER_11   | Et en même temps, c'est assez normal, j'ai envie de dire,
+[775.97s - 777.87s] | SPEAKER_11   | compte tenu de la situation sécuritaire,
+[777.99s - 780.47s] | SPEAKER_11   | que le pape ne puisse pas se rendre dans le sud du pays.
+[780.47s - 787.55s] | SPEAKER_11   | Ce serait trop risqué pour lui et on comprend que le Vatican ait voulu éviter ça.
+[787.65s - 794.95s] | SPEAKER_11   | Je pense que c'est déjà presque miraculeux aujourd'hui qu'il puisse venir se rendre au Liban dans des conditions acceptables.
+[795.47s - 799.15s] | SPEAKER_04   | Anthony Samourani en direct de Beyrouth, merci d'avoir été avec nous.
+[799.25s - 803.11s] | SPEAKER_04   | Et bien sûr, nous allons suivre cette visite de Léon XIV demain dans 64 minutes.
+[803.49s - 805.77s] | SPEAKER_04   | Il a un emploi du temps très chargé.
+[806.72s - 809.62s] | SPEAKER_04   | Une présidentielle sous haute tension en Honduras.
+[809.90s - 812.62s] | SPEAKER_04   | La gauche affronte deux candidats conservateurs.
+[813.04s - 817.08s] | SPEAKER_04   | Non seulement les résultats s'annoncent très serrés, mais Donald Trump est accusé d'ingérence.
+[817.46s - 820.60s] | SPEAKER_04   | Le président américain a appelé à voter contre les narco-communistes.
+[820.96s - 823.10s] | SPEAKER_04   | Les explications de Ndarek Aling Lopi.
+[825.23s - 828.25s] | SPEAKER_07   | Continuité, une nouvelle page de l'histoire politique hondurienne.
+[828.79s - 833.21s] | SPEAKER_07   | Pour ces élections générales, les électeurs devront départager cinq candidats à la présidentielle.
+[833.59s - 836.21s] | SPEAKER_07   | Même si la criminalité et l'économie font partie des préoccupations,
+[836.95s - 843.09s] | SPEAKER_07   | Ces derniers jours, l'ombre de Donald Trump plane sur le scrutin et inquiète jusqu'à la candidate du Parti Libre au pouvoir.
+[843.61s - 845.57s] | SPEAKER_07   | Elle dénonce ses récentes actions.
+[845.91s - 854.07s] | SPEAKER_07   | Il n'y a aucun doute qu'il y a deux actions concrètes à trois jours des élections qui sont totalement interventionnistes.
+[856.05s - 861.23s] | SPEAKER_07   | La candidate de gauche pointe ici du doigt la grâce présidentielle accordée vendredi par le président américain.
+[862.09s - 869.63s] | SPEAKER_07   | Il a gracié son ancien homologue hondurien, Juan Orlando Hernandez, condamné à 45 ans de prison pour trafic international de drogue.
+[870.15s - 875.03s] | SPEAKER_07   | Autre action résolument interventionniste de Donald Trump, son soutien à un candidat de droite.
+[875.69s - 879.67s] | SPEAKER_07   | Car pour le républicain, l'Amérique latine fait partie de sa sphère d'influence.
+[880.25s - 884.07s] | SPEAKER_07   | Il compte s'immiscer dans la bataille entre les trois premiers candidats en tête des sondages.
+[884.41s - 890.15s] | SPEAKER_07   | Eric Simon-Docard face aux deux candidats de droite, Nasri Asfoura et Salvador Nasrallah.
+[890.73s - 895.15s] | SPEAKER_07   | Alors, 48 heures avant les élections générales au Honduras, il a publié ce message.
+[895.89s - 901.03s] | SPEAKER_12   | Si Tito Asfura est élu président du Honduras, les États-Unis lui apporteront leur plein soutien,
+[901.23s - 906.35s] | SPEAKER_12   | car ils ont une grande confiance en lui, en ses politiques et en ce qu'il fera pour le peuple hondurien.
+[906.81s - 910.03s] | SPEAKER_12   | S'il n'est pas élu, les États-Unis ne gaspilleront pas leur argent.
+[910.53s - 912.13s] | SPEAKER_12   | Make Honduras great again.
+[912.81s - 918.07s] | SPEAKER_07   | Un soutien du président américain, mais aussi un message sur son souhait pour l'issue du scrutin.
+[918.89s - 921.55s] | SPEAKER_07   | Donald Trump n'en est pas à son coup d'essai en matière d'ingérence.
+[922.01s - 928.73s] | SPEAKER_07   | Au Brésil, le président américain a tenté de peser de tout son poids pour sauver son soldat et ancien président Jair Bolsonaro,
+[929.47s - 933.57s] | SPEAKER_07   | condamné à 27 ans de prison pour tentative de coup d'État contre son adversaire Lula,
+[933.99s - 936.33s] | SPEAKER_07   | et qui a commencé à purger sa peine mercredi.
+[938.24s - 940.86s] | SPEAKER_04   | Plus de 800 morts et des centaines de disparus.
+[941.06s - 946.12s] | SPEAKER_04   | Ce macabre décompte n'en finit pas en Asie du Sud-Est après les fortes inondations de ces derniers jours.
+[946.12s - 951.76s] | SPEAKER_04   | Le pays le plus touché reste l'Indonésie avec près de 450 morts, un bilan encore provisoire.
+[952.18s - 955.76s] | SPEAKER_04   | Au moins deux villes de l'île de Sumatra étaient encore inaccessibles ce dimanche.
+[956.24s - 960.14s] | SPEAKER_04   | Les autorités ont déployé deux navires de guerre pour livrer de l'aide.
+[962.13s - 965.11s] | SPEAKER_04   | Tous les dimanches, nous démêlons le vrai du faux dans A vrai dire.
+[965.23s - 968.53s] | SPEAKER_04   | Vous avez peut-être entendu ou vous passez cette déclaration de Marine Le Pen.
+[968.67s - 975.21s] | SPEAKER_04   | La figure du Rassemblement national a déclaré que la France était le seul pays à proposer des soins gratuits pour les personnes sans papier.
+[975.69s - 977.67s] | SPEAKER_04   | Vrai ou faux ? Réponse avec Nina Soyez.
+[981.60s - 986.52s] | SPEAKER_08   | La France est-elle le seul pays à proposer des soins gratuits pour les personnes sans papier ?
+[986.52s - 991.48s] | SPEAKER_08   | C'est ce qu'a avancé la chef de file des députés du Rassemblement national, Marine Le Pen, le 8 novembre,
+[991.70s - 993.90s] | SPEAKER_08   | lors de l'examen du budget de la Sécurité sociale.
+[993.90s - 1001.10s] | SPEAKER_02   | Parce qu'en réalité, il n'y a pas un seul pays au monde qui met en place la gratuité totale des médicaments
+[1001.10s - 1007.72s] | SPEAKER_02   | pour ceux qui sont en situation illégale, alors que ceux qui cotisent payent eux-mêmes non seulement leur cotisation,
+[1007.72s - 1012.08s] | SPEAKER_02   | mais en plus la franchissent dans leur propre pays.
+[1012.76s - 1014.68s] | SPEAKER_08   | Mais à vrai dire, est-ce le cas ?
+[1014.68s - 1017.86s] | SPEAKER_08   | Une couverture des soins est-elle prévue dans d'autres pays ?
+[1017.86s - 1019.90s] | SPEAKER_08   | Nos confrères de Factoscope ont vérifié.
+[1020.52s - 1021.90s] | SPEAKER_08   | Revenons rapidement sur la France.
+[1022.54s - 1025.08s] | SPEAKER_08   | En France, il y a l'Aide médicale d'État, l'AME,
+[1025.54s - 1027.94s] | SPEAKER_08   | qui permet à des individus en situation irrégulière
+[1027.94s - 1031.12s] | SPEAKER_08   | de bénéficier d'une prise en charge de soins médicaux et hospitaliers.
+[1031.99s - 1033.67s] | SPEAKER_08   | Ce ne sont cependant pas tous les soins.
+[1033.87s - 1035.53s] | SPEAKER_08   | Et parfois, il y a des restes à charge.
+[1035.99s - 1039.63s] | SPEAKER_08   | Il faut aussi que la personne soit sur le territoire français depuis au moins trois mois
+[1039.63s - 1043.05s] | SPEAKER_08   | et que ses revenus ne dépassent pas 847 euros mensuels.
+[1043.63s - 1047.07s] | SPEAKER_08   | Depuis sa création en 2000, il est récurrent que l'AME soit remise en question
+[1047.07s - 1049.97s] | SPEAKER_08   | en comparant la France à ses voisins européens.
+[1050.01s - 1053.31s] | SPEAKER_08   | Et pourtant, par exemple, en Belgique, il y a l'aide médicale urgente,
+[1053.53s - 1055.19s] | SPEAKER_08   | prévue pour les personnes en séjour illégale.
+[1055.97s - 1058.45s] | SPEAKER_08   | Elle ne couvre pas exclusivement les situations d'urgence,
+[1058.45s - 1061.99s] | SPEAKER_08   | car comme le précise ce site d'information publique de la ville de Bruxelles,
+[1062.47s - 1065.63s] | SPEAKER_08   | l'AMU concerne non seulement les services d'urgence en cas d'accident,
+[1066.03s - 1070.15s] | SPEAKER_08   | mais aussi l'aide préventive, dentiste, médicaments, lunettes, kinésithérapie.
+[1070.55s - 1072.31s] | SPEAKER_08   | On parle aussi de prise en charge des soins.
+[1073.46s - 1076.50s] | SPEAKER_08   | En Suisse, les politiques de santé diffèrent d'un canton à l'autre.
+[1076.98s - 1079.22s] | SPEAKER_08   | Mais on peut lire sur le site du plus grand syndicat du pays
+[1079.22s - 1084.44s] | SPEAKER_08   | que dans certains cantons, les hôpitaux publics ont le devoir d'assurer une prise en charge médicale
+[1084.44s - 1086.64s] | SPEAKER_08   | de base à la charge des autorités publiques,
+[1087.00s - 1088.62s] | SPEAKER_08   | sans que vous n'ayez à payer de factures,
+[1088.62s - 1092.46s] | SPEAKER_08   | car certaines institutions ont constitué des fonds ou des provisions pour cela.
+[1093.04s - 1096.62s] | SPEAKER_08   | Enfin, dernier exemple, en Espagne, le gouvernement a approuvé en mai 2024
+[1097.24s - 1101.92s] | SPEAKER_08   | une loi garantissant des consultations médicales pour tous les exilés résidant dans le pays,
+[1102.22s - 1104.62s] | SPEAKER_08   | y compris ceux qui se trouvent en situation irrégulière.
+[1105.20s - 1109.90s] | SPEAKER_08   | Les médicaments prescrits sont cependant soumis à un ticket modérateur de 40% du prix de vente,
+[1110.36s - 1113.60s] | SPEAKER_08   | un montant identique à celui appliqué au reste de la population.
+[1114.58s - 1120.26s] | SPEAKER_08   | Donc non, la France n'est pas le seul pays en Europe à garantir une couverture de soins pour les personnes sans papier.
+[1126.55s - 1132.31s] | SPEAKER_04   | Assignée femme à la naissance, Lou Trottignon raconte sa transition dans Mérou, un spectacle à voir en ce moment à Paris.
+[1132.45s - 1134.97s] | SPEAKER_04   | C'est tous les lundis et mardis au Théâtre Saint-Georges.
+[1135.13s - 1135.93s] | SPEAKER_04   | Bonsoir Lou Trottignon.
+[1136.15s - 1136.59s] | SPEAKER_04   | Bonsoir.
+[1136.59s - 1138.43s] | SPEAKER_04   | Ravie de vous accueillir dans 64 minutes.
+[1138.83s - 1142.13s] | SPEAKER_04   | Mais pourquoi donc intituler ce spectacle Mérou ?
+[1142.13s - 1144.27s] | SPEAKER_04   | Eh bien, vous l'expliquez très vite sur scène.
+[1144.39s - 1144.75s] | SPEAKER_04   | On regarde.
+[1144.75s - 1151.15s] | SPEAKER_05   | J'avais décidé que j'y verrais jusqu'à 100 ans et qu'à 50 ans je deviendrais un homme.
+[1151.55s - 1152.51s] | SPEAKER_05   | Comme ça j'aurais fait moite-moite.
+[1153.31s - 1154.49s] | SPEAKER_05   | C'est pas mal comme plan, non ?
+[1154.49s - 1158.58s] | SPEAKER_05   | Vous êtes mignons parce que c'est vraiment un plan de merde, mais...
+[1158.58s - 1162.50s] | SPEAKER_05   | Mais sauf qu'en grandissant, moi j'avais pas de modèle de personne qui faisait moite-moite.
+[1162.78s - 1164.66s] | SPEAKER_05   | Y'avait pas de star moite-moite, y'avait pas tout ça.
+[1165.04s - 1166.34s] | SPEAKER_05   | C'était dur de grandir comme ça.
+[1166.84s - 1169.90s] | SPEAKER_05   | J'ai vraiment écumé tout internet pour trouver un modèle qui me ressemblait.
+[1170.46s - 1171.26s] | SPEAKER_05   | Et en bon, j'ai trouvé.
+[1172.68s - 1175.15s] | SPEAKER_05   | C'est le mérou !
+[1175.15s - 1176.57s] | SPEAKER_05   | Vous avez pas l'air choqués par cette information.
+[1176.57s - 1183.12s] | SPEAKER_05   | c'est un poisson au début de sa vie les femelles à la moitié de sa vie devient mal même redevenir
+[1183.12s - 1188.75s] | SPEAKER_05   | femelle quand j'ai vu ça j'étais là c'est trop moi c'est un poisson de 2 mètres de long il est
+[1188.75s - 1199.42s] | SPEAKER_05   | trop moche je la il fait tout le temps cette tête là je comprends son sentiment de vie constante la
+[1199.42s - 1207.62s] | SPEAKER_04   | panique vous avez pas l'air très paniqué alors on va voir un mérou voilà bon je voulais quand
+[1207.62s - 1211.58s] | SPEAKER_04   | rappeler à quoi ressemblait un mérouche connaissait pas du tout cette particularité et dans votre
+[1211.58s - 1217.34s] | SPEAKER_04   | spectacle vous parlez de transition de genre mais surtout de liberté oui on veut ou pas exactement
+[1217.34s - 1223.40s] | SPEAKER_05   | je parle de la recherche de qui on est ça je pense que c'est une recherche que tout le monde fait et
+[1223.40s - 1227.74s] | SPEAKER_05   | en particulier les personnes trans parce que c'est une recherche qu'on doit faire contre la société
+[1227.74s - 1233.68s] | SPEAKER_04   | qui ne veut pas forcément nous et il ya beaucoup de doutes de confusion et même moi c'est vrai que
+[1233.68s - 1239.44s] | SPEAKER_04   | parfois même on se dit mais il elle et elle et ça vous jouez là dessus oui parce que souvent les
+[1239.44s - 1243.94s] | SPEAKER_05   | gens ils sont stressés ou mal à l'aise comme si c'était stressant de nous parler alors qu'en
+[1243.94s - 1248.38s] | SPEAKER_05   | vrai déjà on a un grand sens de l'humour et puis c'est pas grave de se tromper c'est pas grave de
+[1248.38s - 1253.00s] | SPEAKER_05   | faire des erreurs moi j'en fais même sur moi même donc l'idée c'est de s'excuser de se reprendre et
+[1253.00s - 1257.94s] | SPEAKER_04   | puis tout va bien tout va bien et alors qu'il ya la communauté queer là aussi là c'est amusant
+[1257.94s - 1262.86s] | SPEAKER_04   | parce que vous jouez sur les clichés les codes et vous rappelez que queer vont finalement on sait
+[1262.86s - 1263.42s] | SPEAKER_04   | c'est pas trop.
+[1264.04s - 1265.70s] | SPEAKER_04   | Ça veut dire, on sait, mais pas vraiment.
+[1265.72s - 1268.04s] | SPEAKER_05   | On sait, disons que chacun a un peu sa définition.
+[1268.14s - 1268.98s] | SPEAKER_05   | Après, il y a quand même des bases.
+[1269.16s - 1271.74s] | SPEAKER_05   | C'est toutes les personnes qui ne sont pas hétéros
+[1271.74s - 1272.86s] | SPEAKER_05   | et dans les normes, en gros.
+[1272.96s - 1273.98s] | SPEAKER_05   | Et c'était une insulte.
+[1274.28s - 1275.60s] | SPEAKER_05   | Et vraiment, on se les réappropriait.
+[1275.74s - 1276.84s] | SPEAKER_05   | Donc, c'est quelque chose que je raconte.
+[1277.34s - 1279.12s] | SPEAKER_05   | Mais je pense qu'on peut emprunter quelque chose
+[1279.12s - 1281.74s] | SPEAKER_05   | de la pensée queer, sans être forcément queer,
+[1281.82s - 1282.54s] | SPEAKER_05   | donc pas hétéro,
+[1283.18s - 1285.04s] | SPEAKER_05   | parce que c'est une pensée hyper intéressante
+[1285.04s - 1286.58s] | SPEAKER_05   | qui permet de questionner des connaissances
+[1286.58s - 1287.80s] | SPEAKER_05   | qu'on pensait avoir sur soi-même.
+[1288.24s - 1289.92s] | SPEAKER_05   | Donc, toujours cette remise en question.
+[1290.08s - 1292.16s] | SPEAKER_05   | Oui, je trouve que ce serait trop triste,
+[1292.16s - 1295.02s] | SPEAKER_05   | C'est une vie où on sait déjà tout sur soi-même ou sur les autres.
+[1295.28s - 1299.92s] | SPEAKER_04   | Alors, vous posez beaucoup de questions et d'ailleurs, le public aussi s'interroge avec vous.
+[1300.60s - 1302.10s] | SPEAKER_04   | Il y a beaucoup de ping-pong.
+[1302.34s - 1305.44s] | SPEAKER_05   | Ça, c'est ce que vous aimez aussi dans le stand-up ?
+[1305.44s - 1308.44s] | SPEAKER_05   | Oui, le stand-up, c'est vraiment un art qui se construit avec le public.
+[1308.58s - 1311.10s] | SPEAKER_05   | Moi, je suis là pour parler avec les gens, pour faire plaisir aux gens.
+[1311.56s - 1314.86s] | SPEAKER_05   | Peu importe si c'est des personnes queer, pas queer, hétéro, pas hétéro.
+[1315.40s - 1319.54s] | SPEAKER_05   | Et je trouve ça magnifique de pouvoir créer ce lien avec les gens pendant le spectacle.
+[1319.54s - 1326.32s] | SPEAKER_04   | Voilà, il vaut mieux ne pas être un cinquantenaire cis-blanc, on peut venir quand même, si on peut venir.
+[1326.46s - 1330.76s] | SPEAKER_04   | Mais après, il faut avoir de l'humour et de la dérision comme vous, parce que c'est très féministe comme spectacle.
+[1331.12s - 1334.14s] | SPEAKER_04   | Et d'ailleurs, j'ai découvert que Simone de Beauvoir, elle avait joué un rôle très important.
+[1334.94s - 1341.84s] | SPEAKER_05   | Oui, c'est la première autrice féministe que j'ai lue et qui m'a vraiment ouvert les yeux sur la condition de la femme
+[1341.84s - 1349.10s] | SPEAKER_05   | et la condition des personnes genrées de tout le monde, en fait, et à quel point la femme, ça se construit.
+[1349.10s - 1351.00s] | SPEAKER_05   | l'identité de la femme, quand elle dit
+[1351.00s - 1352.98s] | SPEAKER_05   | on n'est pas femme, on le devient, c'est quelque chose
+[1352.98s - 1354.78s] | SPEAKER_05   | qu'on construit et qu'on apprend
+[1354.78s - 1357.04s] | SPEAKER_05   | et je pense qu'on peut désapprendre pas mal de choses
+[1357.04s - 1358.34s] | SPEAKER_05   | sur notre genre.
+[1358.92s - 1360.74s] | SPEAKER_04   | On me sent vraiment, c'est vraiment le fil conducteur
+[1360.74s - 1362.72s] | SPEAKER_04   | c'est toujours se poser toutes ces questions
+[1362.72s - 1364.90s] | SPEAKER_04   | vous nous expliquez votre parcours
+[1364.90s - 1366.72s] | SPEAKER_04   | du combattant ou combattante pour pouvoir faire
+[1366.72s - 1368.62s] | SPEAKER_04   | une mammectomie, c'est ça ?
+[1368.62s - 1369.48s] | SPEAKER_04   | On dit mammectomie, tout va bien.
+[1370.38s - 1372.82s] | SPEAKER_04   | Je commence à hésiter. C'est une réponse
+[1372.82s - 1374.72s] | SPEAKER_04   | à toutes celles qui disent, oui on en fait trop
+[1374.72s - 1376.84s] | SPEAKER_04   | c'est trop facile, maintenant on peut changer de genre
+[1376.84s - 1378.78s] | SPEAKER_04   | comme on veut, vous remettez
+[1379.10s - 1383.66s] | SPEAKER_05   | un peu les pendules à l'heure bah oui c'est vrai que notre président a dit qu'on pouvait faire des
+[1383.66s - 1387.26s] | SPEAKER_05   | mammectomies à la mairie qu'on peut changer de sexe à la même donc ça enlevé c'est effectivement
+[1387.26s - 1393.22s] | SPEAKER_05   | enlever sa poitrine en réalité bon c'est pas du tout possible de faire ça ça prend énormément de
+[1393.22s - 1398.34s] | SPEAKER_05   | temps moi ça m'a pris deux ans avant d'obtenir le droit à faire cette opération donc non c'est très
+[1398.34s - 1403.70s] | SPEAKER_05   | très compliqué d'accéder aux simples droits de santé pour les personnes trans et les débats
+[1403.70s - 1408.08s] | SPEAKER_04   | les polémiques alors c'est un petit peu calmé notamment en france ces derniers temps ça vous
+[1408.08s - 1412.40s] | SPEAKER_04   | agace à vous énerve que d'ailleurs toujours hyper calme et vous préférez répondre par l'humour par
+[1412.40s - 1416.18s] | SPEAKER_05   | votre spectacle je préfère répondre par l'humour oui parce qu'en fait quand on va un peu loin on
+[1416.18s - 1422.90s] | SPEAKER_05   | se rend compte que les arguments transphobes ils sont un peu absurde quoi et surtout défendre les
+[1422.90s - 1427.60s] | SPEAKER_05   | personnes trans et défendre la cause des femmes c'est défendre la cause des hommes aussi c'est
+[1427.60s - 1432.46s] | SPEAKER_05   | défendre juste la liberté d'être soi même dans le genre donc oui je le prends avec humour et je
+[1432.46s - 1437.60s] | SPEAKER_04   | pense que l'humour triomphera est ce que vous êtes inquiet aujourd'hui de la montée de la transphobie
+[1437.60s - 1440.82s] | SPEAKER_04   | parce que là aussi dans le spectacle vous en parlez beaucoup et vous rappelez vous êtes le
+[1440.82s - 1446.52s] | SPEAKER_04   | seul humoriste trans de france alors pas le seul un des seuls un des oui un des seuls mais on est
+[1446.52s - 1450.48s] | SPEAKER_04   | beaucoup vous êtes vous enfin tout cas celui qui a peut-être plus la lumière la visibilité la
+[1450.48s - 1457.38s] | SPEAKER_04   | visibilité et et que ça c'est un peu bizarre au 21e siècle ah bah oui c'est très tardif c'est
+[1457.38s - 1462.48s] | SPEAKER_05   | très tardif quand on voit on voit des interviews dans les archives de marsha p johnson qui est une
+[1462.48s - 1469.50s] | SPEAKER_05   | une grande militante trans racisée des années 70-80,
+[1470.26s - 1471.46s] | SPEAKER_05   | elle est très drôle déjà.
+[1471.64s - 1474.32s] | SPEAKER_05   | On a toujours été très très drôle, on a toujours utilisé l'humour.
+[1474.82s - 1476.60s] | SPEAKER_05   | Donc la transphobie, elle existe depuis très longtemps.
+[1476.90s - 1477.92s] | SPEAKER_05   | C'est vrai qu'il y a eu une montée,
+[1478.34s - 1480.52s] | SPEAKER_05   | mais moi je pense que c'est parce qu'on est de plus en plus visible
+[1480.52s - 1482.44s] | SPEAKER_05   | et que c'est pour ça que les gens réagissent
+[1482.44s - 1485.32s] | SPEAKER_05   | et du coup il y a un espoir dans ce sens-là.
+[1485.56s - 1487.58s] | SPEAKER_04   | Et en même temps, vous vous rappelez que c'est 0,3% ?
+[1487.58s - 1489.18s] | SPEAKER_04   | C'est ce que vous dites, vous n'avez pas vérifié votre chiffre ?
+[1489.18s - 1489.50s] | SPEAKER_04   | Oui, oui.
+[1489.50s - 1493.10s] | SPEAKER_05   | Donc, tout le monde focus sur vous, mais vous ne comprenez pas trop en fait.
+[1493.28s - 1496.92s] | SPEAKER_05   | Oui, on est vraiment un tout petit pourcentage de la population en réalité.
+[1497.34s - 1500.50s] | SPEAKER_04   | Voilà, et en tout cas, écoutez, si vous voulez vous poser des questions et rire surtout,
+[1500.80s - 1501.86s] | SPEAKER_04   | eh bien, il faut aller voir Merou.
+[1502.34s - 1504.34s] | SPEAKER_04   | Merci, Loutrotini, d'être venu sur notre plateau.
+[1504.36s - 1504.96s] | SPEAKER_05   | Merci beaucoup, avec plaisir.
+[1505.18s - 1508.72s] | SPEAKER_04   | Au Théâtre Saint-Georges à Paris, si vous y passez, c'est les lundis et mardis.
+[1508.84s - 1509.38s] | SPEAKER_04   | Merci à vous.
+[1509.74s - 1510.04s] | SPEAKER_04   | Merci.
+[1510.52s - 1512.50s] | SPEAKER_04   | À suivre maintenant le débat de 64 minutes.
+[1512.64s - 1516.00s] | SPEAKER_04   | Peut-on vivre dans un pays hanté, hanté par les fantômes de la guerre ?
+[1516.00s - 1518.82s] | SPEAKER_04   | En Ukraine, des femmes cherchent sans relâche leurs disparus.
+[1519.20s - 1521.84s] | SPEAKER_04   | Certaines prennent même les armes pour les retrouver sur la ligne de front.
+[1522.26s - 1524.48s] | SPEAKER_04   | Restez avec nous pour le débat de 64 minutes.

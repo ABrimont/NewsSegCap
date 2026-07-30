@@ -1,0 +1,347 @@
+INTERVALLE           | LOCUTEUR     | TEXTE
+----------------------------------------------------------------------------------------------------
+[000.00s - 003.78s] | SPEAKER_09   | Bienvenue dans votre grand rendez-vous d'info, le 64 minutes sur TV5MONDE.
+[004.36s - 008.64s] | SPEAKER_09   | La France s'apprête à accueillir cette semaine une conférence internationale de soutien au Liban,
+[008.80s - 010.88s] | SPEAKER_09   | en pleine guerre entre Israël et le Hezbollah.
+[011.42s - 013.66s] | SPEAKER_09   | Que peut-on attendre de cette initiative ?
+[013.66s - 017.46s] | SPEAKER_09   | La diplomatie française est-elle encore audible au Proche-Orient ?
+[017.46s - 020.50s] | SPEAKER_09   | On en parle ce soir avec notre duo de journalistes francophones,
+[020.58s - 022.04s] | SPEAKER_09   | Perrine Tarnot et Richard Verli.
+[022.12s - 026.26s] | SPEAKER_09   | Nous reviendrons aussi sur la présidentielle américaine et sur le budget de la France.
+[026.46s - 028.52s] | SPEAKER_09   | Attention, cure d'austérité en perspective.
+[028.52s - 030.96s] | SPEAKER_09   | On décrypte tout cela dans 30 minutes.
+[031.70s - 035.36s] | SPEAKER_09   | Et puis juste après, Pascal Bourgault nous emmènera dans le tout premier musée français
+[035.36s - 037.98s] | SPEAKER_09   | exclusivement dédié aux artistes femmes.
+[038.06s - 041.82s] | SPEAKER_09   | Il a vu le jour à Mougins, initiative d'un riche collectionneur d'art britannique.
+[042.30s - 044.12s] | SPEAKER_09   | Mais d'abord, les principaux titres de l'actualité.
+[044.78s - 059.63s] | SPEAKER_09   | De vote décisif en Moldavie, l'ex-république soviétique élisait aujourd'hui son futur dirigeant.
+[059.85s - 063.63s] | SPEAKER_09   | Élection présidentielle doublée d'un référendum sur l'avenir du pays.
+[064.11s - 067.21s] | SPEAKER_09   | Sera-t-il tourné vers la Russie ou vers l'Union européenne ?
+[067.21s - 073.01s] | SPEAKER_09   | Les électeurs étaient appelés à voter pour ou contre l'inscription de l'objectif européen dans la Constitution.
+[073.85s - 075.95s] | SPEAKER_09   | Nouvelle journée de bombardement au Liban.
+[076.13s - 081.85s] | SPEAKER_09   | Israël dit avoir éliminé trois membres de premier plan du Hezbollah et ciblé un centre de commandement du mouvement.
+[082.39s - 086.61s] | SPEAKER_09   | Le Hezbollah revendique lui aussi plusieurs attaques contre les forces israéliennes.
+[086.61s - 092.85s] | SPEAKER_09   | Nous recevrons les signataires d'une tribune appelant à davantage de pression internationale contre Tel Aviv.
+[093.65s - 095.63s] | SPEAKER_09   | Et puis nous irons à New York, aux Etats-Unis.
+[095.63s - 099.95s] | SPEAKER_09   | Le High Line, célèbre promenade du sud-ouest de Manhattan, fête ses 15 ans.
+[100.47s - 102.67s] | SPEAKER_09   | Reportage de Catherine François dans 20 minutes.
+[106.10s - 111.98s] | SPEAKER_09   | C'est donc aujourd'hui que se joue une partie de l'avenir de la Moldavie avec ce double vote, l'élection présidentielle
+[111.98s - 116.32s] | SPEAKER_09   | et le référendum sur l'inscription de l'objectif européen dans la Constitution.
+[116.96s - 122.94s] | SPEAKER_09   | Le pays a déjà un pied dans l'Union européenne avec l'ouverture officielle de négociations d'adhésion en juin dernier.
+[123.42s - 126.08s] | SPEAKER_09   | Un rapprochement vu d'un très mauvais oeil par la Russie.
+[126.08s - 126.54s] | SPEAKER_09   | le bureau.
+[127.94s - 130.00s] | SPEAKER_06   | Ce bureau électoral de la capitale
+[130.00s - 132.00s] | SPEAKER_06   | Chisinau est complètement plongé
+[132.00s - 134.22s] | SPEAKER_06   | dans le noir. A l'aide de la
+[134.22s - 136.18s] | SPEAKER_06   | lumière de leur téléphone, les premiers
+[136.18s - 138.40s] | SPEAKER_06   | électeurs moldaves déposent leur bulletin.
+[139.47s - 140.31s] | SPEAKER_06   | Dans ce petit pays
+[140.31s - 142.27s] | SPEAKER_06   | d'Europe de l'Est, démocratie fragile,
+[142.69s - 144.33s] | SPEAKER_06   | pauvre et minée par la corruption,
+[144.85s - 146.69s] | SPEAKER_06   | les coupures d'électricité sont fréquentes.
+[147.17s - 148.29s] | SPEAKER_06   | Mais le vote d'aujourd'hui est
+[148.29s - 150.35s] | SPEAKER_06   | crucial et doit quand même se tenir.
+[150.93s - 152.53s] | SPEAKER_06   | 2,7 millions de personnes
+[152.53s - 154.51s] | SPEAKER_06   | sont appelées aux urnes pour une double élection.
+[154.51s - 161.51s] | SPEAKER_06   | D'abord, le scrutin présidentiel qui voit la présidente sortante, europhile et pro-ukrainienne Maya Sandu, se représenter.
+[162.53s - 169.29s] | SPEAKER_06   | Ensuite, le référendum qui pose la question d'une future adhésion de la République de Moldavie à l'Union européenne.
+[169.67s - 174.83s] | SPEAKER_10   | J'ai voté pour un pays européen, pour une vie meilleure, pour un avenir meilleur pour nos enfants.
+[175.51s - 178.15s] | SPEAKER_10   | J'espère qu'après nos élections, on rejoindra l'Union européenne.
+[179.11s - 185.39s] | SPEAKER_06   | Mais un autre adversaire dont le nom n'est pas imprimé sur les bulletins s'est invité dans la campagne, la Russie.
+[185.87s - 189.05s] | SPEAKER_06   | L'ombre du Kremlin n'a en effet jamais quitté la Moldavie.
+[189.53s - 195.19s] | SPEAKER_06   | Depuis plusieurs mois, Moscou multiplie les opérations en tout genre visant à déstabiliser ce double scrutin.
+[195.69s - 200.37s] | SPEAKER_06   | Le parquet fédéral Moldave enquête notamment sur plus de 150 000 virements bancaires.
+[200.65s - 207.97s] | SPEAKER_06   | Entre 50 et 100 euros par vote selon les autorités qui estiment qu'il s'agit là de tentatives flagrantes de la part de la Russie.
+[208.15s - 209.31s] | SPEAKER_06   | d'acheter des électeurs.
+[210.83s - 213.83s] | SPEAKER_00   | Dans aucun pays, il n'existe un mécanisme permettant d'effectuer
+[213.83s - 217.23s] | SPEAKER_00   | 150 000 virements bancaires à des personnes afin de les motiver,
+[217.67s - 220.79s] | SPEAKER_00   | de les corrompre pour qu'elles votent en faveur d'un candidat aux élections.
+[221.79s - 224.77s] | SPEAKER_06   | En faveur d'un candidat comme Alexander Stoyanov.
+[225.15s - 227.93s] | SPEAKER_06   | L'opposant prône un rapprochement avec la Russie.
+[228.45s - 232.95s] | SPEAKER_06   | S'il prend part à l'élection présidentielle, il boycottera en revanche le référendum
+[232.95s - 236.79s] | SPEAKER_06   | qu'il estime jouer d'avance pour le oui à l'intégration européenne.
+[236.79s - 243.55s] | SPEAKER_06   | Et il n'est pas le seul. D'autres candidats ont annoncé qu'ils pourraient ne pas reconnaître les résultats du référendum européen.
+[243.95s - 250.20s] | SPEAKER_09   | En Ukraine, le président Volodymyr Zelensky continue de défendre son plan de la victoire.
+[250.36s - 258.14s] | SPEAKER_09   | Le dirigeant s'est entretenu hier à Kiev avec le chef de la diplomatie française, Jean-Noël Barraud, en visite dans le pays pour 48 heures.
+[258.34s - 264.60s] | SPEAKER_09   | Cette rencontre intervient alors que la Corée du Sud alerte sur la présence de militaires nord-coréens en Russie.
+[264.60s - 273.86s] | SPEAKER_09   | D'après Séoul, un premier contingent de 1500 soldats envoyés par Pyongyang s'entraînent déjà dans l'extrême orient russe avant de rejoindre le front ukrainien.
+[273.94s - 275.26s] | SPEAKER_09   | Explication de Luc Hortel.
+[275.82s - 279.92s] | SPEAKER_04   | Des troupes nord-coréennes aperçues en plein entraînement dans l'est de la Russie.
+[280.44s - 286.94s] | SPEAKER_04   | Des images qui marqueraient une escalade inédite dans le conflit en Ukraine si l'information venait à être confirmée.
+[287.56s - 293.00s] | SPEAKER_04   | Vendredi, les renseignements sud-coréens ont publié des images satellites d'installations militaires en Russie
+[293.00s - 295.90s] | SPEAKER_04   | où des soldats nord-coréens se seraient rassemblés.
+[296.34s - 299.54s] | SPEAKER_04   | Un premier contingent de 1500 hommes serait déjà sur place.
+[300.06s - 302.62s] | SPEAKER_04   | Le président ukrainien Volodymyr Zelensky a réagi.
+[306.22s - 311.88s] | SPEAKER_02   | Nous savons que la Corée du Nord s'apprête à envoyer environ 10 000 soldats pour combattre contre nous.
+[311.88s - 319.22s] | SPEAKER_02   | Nous assistons ici à un premier pas dans cette guerre, un premier pas vers une guerre mondiale.
+[320.94s - 327.28s] | SPEAKER_04   | L'Ukraine a publié un exemplaire d'un questionnaire qui aurait été distribué aux soldats nord-coréens à leur arrivée en Russie.
+[327.88s - 331.90s] | SPEAKER_04   | Il leur faut y remplir leur mensuration pour obtenir un uniforme à leur taille.
+[332.56s - 338.86s] | SPEAKER_04   | Sur une autre vidéo publiée sur les réseaux sociaux, on peut apercevoir les soldats récupérer leur pactage dans un centre d'accueil.
+[338.86s - 342.00s] | SPEAKER_04   | Des éléments qui viennent confirmer l'inquiétude de Kiev.
+[342.72s - 348.66s] | SPEAKER_04   | Côté sud-coréen, la population redoute les conséquences de ce déploiement nord-coréen dans une guerre active.
+[348.96s - 354.56s] | SPEAKER_11   | L'envoi de troupes en Ukraine par la Corée du Nord semble constituer une menace très sérieuse pour la sécurité,
+[355.16s - 358.48s] | SPEAKER_11   | non seulement pour notre pays, mais aussi pour la situation internationale.
+[359.56s - 362.78s] | SPEAKER_12   | La Russie, qui a reçu des armes nord-coréennes pendant sa guerre,
+[362.78s - 367.10s] | SPEAKER_12   | pourrait intervenir même dans un conflit mineur entre la Corée du Sud et la Corée du Nord.
+[367.64s - 368.60s] | SPEAKER_12   | Ce serait très dangereux.
+[368.86s - 383.69s] | SPEAKER_04   | Citant des sources anonymes au sein des services de renseignement, la télévision ukrainienne Suspilnay a affirmé que 18 soldats nord-coréens ont déjà déserté leur position dans les régions russes de Kursk et de Bryansk, près de la frontière ukrainienne.
+[383.97s - 394.57s] | SPEAKER_04   | En juin, la Corée du Nord et la Russie ont signé un pacte de défense mutuelle, un rapprochement diplomatique survenu alors que Pyongyang fournissait déjà massivement des munitions à Moscou.
+[394.57s - 401.72s] | SPEAKER_09   | – Israël revendique l'élimination de trois membres de premier plan du Hezbollah au Liban.
+[401.88s - 405.26s] | SPEAKER_09   | L'armée israélienne dit les avoir abattus dans le sud du pays
+[405.26s - 407.94s] | SPEAKER_09   | où elle mène aujourd'hui encore d'intenses bombardements.
+[408.52s - 412.64s] | SPEAKER_09   | Elle revendique aussi une frappe contre un centre de commandement du mouvement chiite à Beyrouth.
+[413.12s - 416.56s] | SPEAKER_09   | Retour sur cette nouvelle journée de violence et d'affrontements avec Loubureau.
+[418.89s - 423.07s] | SPEAKER_06   | – Dès le petit matin, les missiles israéliens tombent sur le sud de Beyrouth.
+[423.53s - 427.41s] | SPEAKER_06   | L'armée israélienne avait ordonné dans la nuit aux habitants de deux quartiers
+[427.41s - 429.59s] | SPEAKER_06   | d'évacuer le plus rapidement possible.
+[430.13s - 433.51s] | SPEAKER_06   | Les frappes ont touché un centre de commandement du Hezbollah, d'après elle.
+[433.95s - 437.53s] | SPEAKER_06   | Le sud du Liban et la vallée de la Beka ont également été visés.
+[438.01s - 440.09s] | SPEAKER_06   | Trois soldats libanais auraient été tués.
+[441.21s - 443.53s] | SPEAKER_11   | On sent bien que tout le monde a peur de cette crise.
+[443.87s - 445.61s] | SPEAKER_11   | Personne ne sait comment on va s'en sortir.
+[446.65s - 450.93s] | SPEAKER_04   | Leur plan est connu, c'est la destruction des zones qu'ils considèrent comme acquises au Hezbollah
+[450.93s - 452.85s] | SPEAKER_04   | et ils veulent les détruire un par un.
+[453.39s - 457.27s] | SPEAKER_04   | Hier, ils ont trouvé une excuse pour frapper des infrastructures de stockage d'armes.
+[457.57s - 459.57s] | SPEAKER_04   | Leur plan est de détruire et de détruire.
+[460.67s - 466.17s] | SPEAKER_06   | De l'autre côté de la frontière, l'armée israélienne affirme que 70 projectiles venus du Liban
+[466.17s - 469.67s] | SPEAKER_06   | ont été tirés en quelques minutes sur son territoire ce dimanche.
+[470.35s - 474.31s] | SPEAKER_06   | La plupart ont été interceptés, comme ici, au-dessus de la ville de Haïfa.
+[474.77s - 479.31s] | SPEAKER_06   | Le Hezbollah a déclaré avoir visé des soldats israéliens dans deux villages frontaliers.
+[479.31s - 484.67s] | SPEAKER_06   | Le premier ministre Benyamin Netanyahou, dont la résidence privée a été visée hier par un drone,
+[485.13s - 487.81s] | SPEAKER_06   | réaffirme sa détermination à continuer la guerre.
+[488.63s - 492.19s] | SPEAKER_00   | Nous poursuivons notre combat contre les autres mandataires terroristes de l'Iran.
+[492.33s - 493.33s] | SPEAKER_00   | Nous allons gagner cette guerre.
+[493.61s - 495.35s] | SPEAKER_06   | Est-ce que quelque chose vous en dissuadera ?
+[495.35s - 495.53s] | SPEAKER_06   | Non.
+[496.90s - 500.02s] | SPEAKER_06   | Depuis le début des affrontements entre l'armée israélienne et le Hezbollah,
+[500.48s - 503.16s] | SPEAKER_06   | plus d'un million de Libanais ont été déplacés par les combats.
+[503.92s - 509.52s] | SPEAKER_06   | À l'échelle du pays, cela représente un habitant sur cinq qui a été forcé de quitter son domicile.
+[511.16s - 514.06s] | SPEAKER_09   | Benyamin Netanyahou et son gouvernement toujours sous pression.
+[514.06s - 518.26s] | SPEAKER_09   | En Israël, plus de 1800 personnes israéliennes et franco-israéliennes
+[518.26s - 520.78s] | SPEAKER_09   | signent ce week-end une tribune dans Libération.
+[521.14s - 526.82s] | SPEAKER_09   | Ils appellent à une pression internationale pour que Israël cesse, je cite, le massacre.
+[527.04s - 527.60s] | SPEAKER_09   | Ce sont leurs mots.
+[528.08s - 533.54s] | SPEAKER_09   | Et parmi les signataires de cette tribune, Révitale Madar, bonsoir et merci beaucoup d'être avec nous.
+[533.96s - 537.58s] | SPEAKER_09   | Vous êtes politologue chargée de recherche à l'Institut universitaire européen
+[537.58s - 541.68s] | SPEAKER_09   | et nous sommes en direct d'AIFA dans le nord d'Israël avec Gaï El Hanan,
+[541.88s - 544.00s] | SPEAKER_09   | acteur et signataire également de ce texte.
+[544.12s - 545.82s] | SPEAKER_09   | Merci à vous d'être avec nous.
+[545.82s - 547.66s] | SPEAKER_09   | Première question pour vous, Révitale Madar.
+[547.66s - 552.24s] | SPEAKER_09   | D'abord, pourquoi cette tribune ? Quel est le message que vous avez souhaité faire passer ?
+[552.24s - 559.62s] | SPEAKER_01   | On voit pendant la dernière année qu'Israël continue de cibler les Palestiniens à Gaza,
+[559.84s - 565.40s] | SPEAKER_01   | de commettre un génocide, de nettoyage ethnique dans la Cisjordanie,
+[565.58s - 570.80s] | SPEAKER_01   | qu'elle bombarde ou elle voit juste dans les Moyens-Orients
+[570.80s - 578.52s] | SPEAKER_01   | et qu'il n'y a pas de chance pour un changement de l'intérieur.
+[578.52s - 584.38s] | SPEAKER_01   | En même temps, dans les situations actuelles, je suis plus sûre que même des sanctions contre Israël,
+[584.58s - 590.58s] | SPEAKER_01   | à l'égard d'Israël, vont vraiment influencer la société israélienne et juive.
+[590.58s - 607.90s] | SPEAKER_01   | Mais d'après moi, la pression qu'on implore aux États et envers Israël, c'est vraiment le seul moyen non-violent qu'on a pour le moment.
+[608.98s - 611.72s] | SPEAKER_01   | Il nous faut le soutenir à cause de cette raison.
+[612.62s - 616.02s] | SPEAKER_09   | Gaïa Lannan, est-ce que vous êtes d'accord avec ce qu'on vient d'entendre ?
+[616.02s - 619.58s] | SPEAKER_09   | Le changement ne peut pas venir aujourd'hui de l'intérieur du pays ?
+[619.58s - 625.14s] | SPEAKER_09   | – Il doit venir nécessairement de la pression internationale ?
+[625.14s - 629.06s] | SPEAKER_13   | – Tout à fait, l'intervention internationale est la seule issue
+[629.06s - 633.16s] | SPEAKER_13   | qu'il reste pour l'État d'Israël, à ce moment-là, à mon avis.
+[635.15s - 639.39s] | SPEAKER_09   | – Gaïa Lenan, vous justement, vous êtes originaire d'Haïfa,
+[639.49s - 643.01s] | SPEAKER_09   | dans le nord d'Israël, vous êtes sur place, c'est là que se trouve votre maison.
+[643.11s - 647.09s] | SPEAKER_09   | La ville, on le sait, est régulièrement prise pour cible par le Hezbollah.
+[647.23s - 650.27s] | SPEAKER_09   | Il y a eu des tirs, notamment de missiles, de projectiles, de roquettes,
+[650.27s - 655.75s] | SPEAKER_09   | ces dernières 24 heures, l'État israélien ne doit-il pas justement se défendre,
+[655.77s - 659.27s] | SPEAKER_09   | en particulier dans le nord, de ces attaques du Hezbollah ?
+[661.02s - 664.08s] | SPEAKER_13   | – Justement, l'État israélien doit se défendre,
+[664.20s - 669.02s] | SPEAKER_13   | c'est pour cette raison exactement que l'État israélien doit cesser le feu
+[669.02s - 671.20s] | SPEAKER_13   | et se mettre à table pour parler.
+[672.30s - 679.56s] | SPEAKER_13   | Et cette destruction incroyable, en fait c'est la première fois que je le vois,
+[679.56s - 682.76s] | SPEAKER_13   | là, sur votre télé française.
+[684.90s - 687.86s] | SPEAKER_13   | J'essaie de ne pas le voir depuis que j'ai appris,
+[687.98s - 690.36s] | SPEAKER_13   | de ne pas regarder ces gens d'image à Gaza.
+[691.34s - 695.88s] | SPEAKER_13   | La destruction totale qui vise les civils, les femmes et les enfants
+[695.88s - 697.52s] | SPEAKER_13   | ne peut pas mener à une solution,
+[698.06s - 701.76s] | SPEAKER_13   | mais ça peut mener à ce que Benjamin Netanyahou reste au pouvoir
+[701.76s - 704.18s] | SPEAKER_13   | et pousse les élections.
+[705.24s - 708.18s] | SPEAKER_09   | Vous avez des mots très forts dans cette tribune.
+[708.18s - 713.84s] | SPEAKER_09   | Il est écrit « Nous avons été horrifiés par les crimes de guerre perpétrés par le Hamas et ses complices le 7 octobre
+[713.84s - 718.54s] | SPEAKER_09   | et nous sommes épouvantés des innombrables crimes de guerre commis par Israël.
+[719.00s - 723.82s] | SPEAKER_09   | Vous dites que l'État d'Israël est aujourd'hui engagé dans une trajectoire suicidaire. »
+[723.82s - 725.04s] | SPEAKER_09   | Ça veut dire quoi ?
+[725.04s - 733.24s] | SPEAKER_01   | Ça veut dire qu'Israël a des objectifs qui n'ont rien à voir avec la sécurité même des Juifs israéliens.
+[733.24s - 752.28s] | SPEAKER_01   | Et ils ont vraiment... Ils vont faire ce qu'ils doivent faire pour atteindre ces objectifs de toujours élargir la colonisation des territoires palestiniens, peut-être aussi des territoires au Liban.
+[752.28s - 768.20s] | SPEAKER_01   | Et c'est pour moi vraiment le fait qu'après le 7 octobre, on a vu les chefs d'État, les chefs d'organismes, d'organisations internationales qui ont soutenu Israël inconditionnellement.
+[768.20s - 779.62s] | SPEAKER_01   | Et pour moi, quelqu'un qui prétend, qui n'a pas compris comment Israël va réagir envers l'attaque de Hamas,
+[780.74s - 786.32s] | SPEAKER_01   | ou il soit ignorant ou il est vraiment malhonnête.
+[786.80s - 791.48s] | SPEAKER_01   | Parce que si on regarde vraiment les décennies de la politique israélienne,
+[791.48s - 799.34s] | SPEAKER_01   | Et on ne peut pas dire que les choses auraient pu aller dans une différente trajectoire.
+[800.00s - 804.48s] | SPEAKER_01   | Israël dit clairement qu'il veut coloniser le territoire palestinien.
+[805.18s - 809.66s] | SPEAKER_01   | Ça fait des années que même de parler sur un État palestinien en Israël
+[809.66s - 816.92s] | SPEAKER_01   | est considéré comme un acte contre Israël propre.
+[816.92s - 822.37s] | SPEAKER_01   | Alors comment on peut attendre des autres résultats ?
+[822.37s - 824.33s] | SPEAKER_09   | – Gaïa Lannan, je me tourne vers vous.
+[824.43s - 829.99s] | SPEAKER_09   | On vous a senti tout à l'heure très émue par ces images de Gaza que vous évoquez.
+[830.09s - 834.89s] | SPEAKER_09   | En même temps, votre histoire personnelle familiale est marquée par ce conflit.
+[834.99s - 839.57s] | SPEAKER_09   | Vous avez perdu votre sœur de 14 ans dans un attentat suicide.
+[839.71s - 844.31s] | SPEAKER_09   | Est-ce que vous pensez que malgré tout, les sociétés civiles des deux côtés,
+[844.31s - 849.25s] | SPEAKER_09   | côté israéliens et palestiniens peuvent s'unir et essayer de trouver des voies de dialogue
+[849.25s - 852.15s] | SPEAKER_09   | qui ne viendraient pas des responsables politiques,
+[853.05s - 855.31s] | SPEAKER_09   | qui aujourd'hui sont dans une logique guerrière ?
+[855.85s - 858.03s] | SPEAKER_13   | – Je suis très content que vous me posiez cette question.
+[858.75s - 869.13s] | SPEAKER_13   | Je suis convaincu, et je le sais aussi, de savoir tout plein que les initiatives inondables
+[869.13s - 872.31s] | SPEAKER_13   | de dialogue dans toutes sortes,
+[872.31s - 894.67s] | SPEAKER_13   | Et moi, je peux parler seulement de théâtre, de quatre ou cinq productions et de collaborations avec des artistes arabes qui ont été annulés. C'est-à-dire cette vague de cohabitation, de coexistence entre les peuples arabes et Israël.
+[894.67s - 900.23s] | SPEAKER_13   | et il est là, et c'est exactement ce que des gens comme Sinoir et comme Bibi,
+[901.11s - 904.83s] | SPEAKER_13   | et je ne sais pas qui d'autre partage avec eux,
+[905.23s - 912.67s] | SPEAKER_13   | essaient de cacher tout ce qui est bien dans nos sociétés.
+[913.39s - 915.65s] | SPEAKER_13   | Je parle de familles endeuillées qui travaillent ensemble,
+[915.77s - 919.17s] | SPEAKER_13   | je parle des réfusniques, des objecteurs de confiance,
+[919.27s - 921.49s] | SPEAKER_13   | des deux côtés qui sont ensemble,
+[921.49s - 925.51s] | SPEAKER_13   | Je parle des enfants qui étudient ensemble
+[925.51s - 928.89s] | SPEAKER_13   | Mes enfants qui étaient avec moi dans le couloir trois fois aujourd'hui
+[928.89s - 933.87s] | SPEAKER_13   | Pendant les sirènes et le boum qui faisait trembler la maison
+[933.87s - 936.93s] | SPEAKER_13   | C'est vrai, le Hezbollah, il nous tire dessus
+[936.93s - 941.13s] | SPEAKER_13   | Et mes enfants, ils vont dans l'école bilingue
+[941.13s - 943.63s] | SPEAKER_13   | L'école hébreu-arabe
+[943.63s - 945.89s] | SPEAKER_13   | Et il y en a quatre comme ça
+[945.89s - 946.99s] | SPEAKER_13   | Personne n'en parle
+[946.99s - 948.31s] | SPEAKER_13   | Personne n'en parle
+[948.31s - 952.05s] | SPEAKER_13   | et on aide à cacher justement ce qui peut amener à la paix.
+[952.75s - 957.75s] | SPEAKER_13   | Si vous regardez d'autres situations parallèles dans le monde, c'est pareil.
+[958.63s - 964.79s] | SPEAKER_13   | Personne ne parlait de la coexistence entre Noirs et Blancs en Afrique du Sud.
+[965.55s - 969.91s] | SPEAKER_13   | Quand c'était confortable, le revend des armes, etc.
+[970.57s - 971.63s] | SPEAKER_13   | Enfin, chez nous, de toute façon.
+[972.89s - 975.97s] | SPEAKER_09   | Révit Almadar, une dernière question pour vous.
+[975.97s - 978.69s] | SPEAKER_09   | Vous avez ces mots tous signataires de la tribune.
+[978.85s - 981.67s] | SPEAKER_09   | Vous dites que de nombreux chefs d'État s'indignent et condamnent Israël,
+[981.73s - 984.37s] | SPEAKER_09   | mais ces déclarations ne sont pas suivies d'effet.
+[984.59s - 986.57s] | SPEAKER_09   | Nous en avons assez des mots creux.
+[987.07s - 990.37s] | SPEAKER_09   | Quelles actions concrètes est-ce que vous attendez aujourd'hui des dirigeants internationaux ?
+[990.37s - 994.95s] | SPEAKER_09   | Et est-ce que vous pensez que le fait d'arrêter, de livrer des armes à Israël
+[994.95s - 998.25s] | SPEAKER_09   | peut être, comme certains le disent, injustement des leviers
+[998.25s - 1001.11s] | SPEAKER_09   | pour mettre fin à cette spirale de la violence dans la région ?
+[1001.11s - 1004.27s] | SPEAKER_01   | Le fait que ça fait un an de ce génocide,
+[1004.27s - 1008.79s] | SPEAKER_01   | Il n'y a pas d'embargo des armes pour Israël.
+[1009.29s - 1010.79s] | SPEAKER_01   | Ça, c'est insupportable.
+[1010.99s - 1015.03s] | SPEAKER_01   | On est vraiment dans une situation où nous, les militantes,
+[1016.11s - 1020.43s] | SPEAKER_01   | et bien sûr la société palestinienne et maintenant la société libanais,
+[1020.81s - 1022.51s] | SPEAKER_01   | sommes vraiment désespérés.
+[1023.67s - 1026.59s] | SPEAKER_01   | Comme je dis, je ne suis pas sûre qu'en ce moment,
+[1026.77s - 1031.61s] | SPEAKER_01   | Israël va tout de suite changer les politiques.
+[1031.61s - 1037.07s] | SPEAKER_01   | Mais il faut vraiment des sanctions diplomatiques, des sanctions économiques.
+[1037.25s - 1043.13s] | SPEAKER_01   | C'est insupportable qu'Israël continue à commettre tous ces crimes de guerre.
+[1043.75s - 1058.77s] | SPEAKER_01   | Et en même temps, relativement, en ces civils qu'il attaque, chaque jour, les Israéliens continuent de vivre leur vie relativement confortablement.
+[1058.77s - 1065.29s] | SPEAKER_01   | Et ça, c'est un des problèmes majeurs de cette année.
+[1065.69s - 1066.19s] | SPEAKER_09   | – Et ce sera le mot de la fin.
+[1066.29s - 1069.79s] | SPEAKER_09   | Merci infiniment à tous les deux, Révit Al-Madar et Gaï El-Hanan.
+[1069.91s - 1075.25s] | SPEAKER_09   | Merci beaucoup d'avoir répondu à nos questions sur le plateau du 64 minutes sur TV5MONDE.
+[1075.31s - 1079.93s] | SPEAKER_09   | L'offensive israélienne au Liban, un sujet qui provoque des réactions jusqu'au Sénégal.
+[1079.99s - 1085.63s] | SPEAKER_09   | Des centaines de personnes ont manifesté hier à Dakar, principalement des expatriés libanais.
+[1085.63s - 1088.57s] | SPEAKER_09   | Ils dénoncent des attaques aveugles contre les civils.
+[1088.77s - 1092.45s] | SPEAKER_09   | 117 Sénégalais ont par ailleurs été rapatriés du Liban.
+[1092.45s - 1095.29s] | SPEAKER_09   | Ils sont de retour sur le sol sénégalais depuis hier soir.
+[1095.79s - 1098.65s] | SPEAKER_09   | Et nous sommes en direct de Dakar avec Adama Meng.
+[1098.85s - 1100.69s] | SPEAKER_09   | Bonsoir et merci beaucoup d'être avec nous.
+[1101.23s - 1104.75s] | SPEAKER_09   | Vous êtes le président de l'ONG Action pour les droits humains et l'amitié ONG
+[1104.75s - 1108.25s] | SPEAKER_09   | qui s'est justement mobilisée pour demander ces rapatriements.
+[1108.67s - 1113.03s] | SPEAKER_09   | D'abord, avez-vous pu parler avec ces Sénégalais rapatriés hier soir du Liban ?
+[1113.03s - 1119.60s] | SPEAKER_07   | Merci. Effectivement, nous avons pu parler avec certains d'entre eux.
+[1119.92s - 1122.83s] | SPEAKER_09   | – Dans quel état d'esprit sont-ils aujourd'hui ?
+[1122.83s - 1125.15s] | SPEAKER_09   | Sont-ils traumatisés par ce qu'ils ont vécu,
+[1125.19s - 1128.15s] | SPEAKER_09   | par les bombardements israéliens qu'ils ont pu subir au Liban ?
+[1129.76s - 1132.42s] | SPEAKER_07   | – Naturellement, ils sont traumatisés,
+[1132.94s - 1138.28s] | SPEAKER_07   | mais également il faut dire que c'est un sentiment de joie de revenir dans son pays.
+[1139.16s - 1139.36s] | SPEAKER_07   | Voilà.
+[1140.00s - 1140.90s] | SPEAKER_09   | – Un sentiment de joie.
+[1141.00s - 1145.04s] | SPEAKER_09   | Quel est le profil de ces 117 Sénégalais rapatriés ?
+[1145.04s - 1147.94s] | SPEAKER_09   | Est-ce qu'il s'agit d'hommes, de femmes, de familles avec des enfants ?
+[1147.94s - 1149.96s] | SPEAKER_07   | – Oui, effectivement.
+[1149.96s - 1155.38s] | SPEAKER_07   | Il faut savoir une chose, il y a beaucoup de Sénégalais qui partent là-bas pour travailler.
+[1155.64s - 1157.80s] | SPEAKER_07   | C'est comme des nounous, des femmes de ménage.
+[1158.24s - 1164.92s] | SPEAKER_07   | Il y a aussi des Sénégalais qui ont de la famille là-bas, qui vivent là-bas.
+[1165.56s - 1168.84s] | SPEAKER_07   | Et il y a aussi d'autres qui étaient partis là-bas.
+[1168.98s - 1171.60s] | SPEAKER_07   | Comme je l'ai dit, ce sont ces différents profils qu'on a.
+[1172.30s - 1175.96s] | SPEAKER_07   | Des familles, des gens qui travaillent, qui sont d'origine sénégalaise.
+[1175.96s - 1183.96s] | SPEAKER_07   | et d'autres qui ont un parent qui est sénégalais et l'autre parent qui soit libanais.
+[1185.46s - 1189.54s] | SPEAKER_09   | Est-ce que certains Sénégalais sont rentrés par leurs propres moyens
+[1189.54s - 1195.22s] | SPEAKER_09   | avant même que cette première opération de rapatriement soit menée ?
+[1195.22s - 1201.38s] | SPEAKER_07   | Tout à fait. Il y a des Sénégalais qui sont rentrés en prenant un vol commercial.
+[1201.38s - 1207.80s] | SPEAKER_07   | commercial même lorsque nous faisons notre conférence de presse vous avez vu qu'il y
+[1207.80s - 1215.18s] | SPEAKER_07   | avait une qui a pris un vol commercial pour venir témoigner donc c'est sénégalais là avait alerté
+[1215.18s - 1220.16s] | SPEAKER_07   | depuis donc certains ne pouvaient pas attendre raison pour laquelle ils ont pris de leur argent
+[1220.16s - 1225.68s] | SPEAKER_07   | d'autres ils sont ils se sont cotisés voilà leur famille qui était là raison pour laquelle ils sont
+[1225.68s - 1227.16s] | SPEAKER_07   | revenus au pays.
+[1227.84s - 1229.50s] | SPEAKER_09   | – Une dernière question à Damameng.
+[1229.70s - 1231.76s] | SPEAKER_09   | Le président sénégalais, Bassirou Dioumaïfaye,
+[1231.76s - 1234.26s] | SPEAKER_09   | a donc accueilli hier soir les rapatriés.
+[1234.66s - 1237.54s] | SPEAKER_09   | Qu'est-ce que vous, vous attendez en tant qu'acteur de la société civile,
+[1237.72s - 1241.45s] | SPEAKER_09   | de plus de la part des autorités sénégalaises ?
+[1241.45s - 1246.03s] | SPEAKER_07   | – D'abord, il faut, on va dire, l'accompagnement psychologique.
+[1246.25s - 1248.79s] | SPEAKER_07   | D'abord, je vais reprendre d'abord pour dire,
+[1248.99s - 1253.27s] | SPEAKER_07   | il faut non seulement recenser ces populations-là
+[1253.27s - 1255.65s] | SPEAKER_07   | qui sont venues par eux-mêmes,
+[1256.09s - 1262.01s] | SPEAKER_07   | par vol commercial, recenser aussi ceux qui sont venus, les 117,
+[1262.27s - 1266.63s] | SPEAKER_07   | il faut savoir qu'ils sont au nombre de 900 personnes qui étaient recensées au début.
+[1266.91s - 1268.91s] | SPEAKER_09   | – 900 personnes recensées au début.
+[1269.33s - 1272.61s] | SPEAKER_09   | Merci beaucoup Adama Meng, excusez-nous malheureusement,
+[1273.17s - 1277.53s] | SPEAKER_09   | nous sommes rattrapés par le temps, merci beaucoup en tout cas d'avoir répondu à nos questions.
+[1277.65s - 1281.53s] | SPEAKER_09   | Je rappelle que vous êtes président de l'ONG Action pour les droits humains et l'amitié.
+[1281.53s - 1292.41s] | SPEAKER_09   | Aux États-Unis, à présent, plus que 16 jours avant la présidentielle du 5 novembre, Kamala Harris qui fête aujourd'hui ses 60 ans et Donald Trump ont tous les deux mis le cap sur la Pennsylvanie.
+[1292.97s - 1303.19s] | SPEAKER_09   | Un État parmi les plus disputés. Alors dans cette dernière ligne droite, toutes les attaques sont permises. Écoutez cette nouvelle passe d'armes à distance entre le candidat républicain et sa rivale démocrate.
+[1303.19s - 1325.66s] | SPEAKER_04   | « Il faut donc dire à Kamala Harris que vous en avez assez. Nous ne pouvons pas te supporter. Tu es une vice-présidente de merde. Tu es la pire vice-présidente. Kamala, tu es virée. Sors d'ici. Tu es virée. »
+[1325.66s - 1331.00s] | SPEAKER_08   | Je pense que Donald Trump n'est pas un homme sérieux.
+[1334.36s - 1339.52s] | SPEAKER_11   | Et que les conséquences de son retour à la Maison-Blanche seront très graves. Vraiment très graves.
+[1341.74s - 1349.22s] | SPEAKER_09   | Et au resto aux Etats-Unis, direction New York, où le High Line, célèbre promenade du sud-ouest de Manhattan, fête ses 15 ans.
+[1349.66s - 1352.20s] | SPEAKER_09   | La coulée verte s'étale sur près de 2,5 km.
+[1352.20s - 1358.88s] | SPEAKER_09   | Un projet ambitieux avec un impact, vous allez le voir, direct sur l'économie, l'urbanisme et l'environnement new-yorkais.
+[1359.00s - 1360.64s] | SPEAKER_09   | C'est un reportage signé Catherine François.
+[1361.12s - 1368.76s] | SPEAKER_10   | Plus de 6 millions de personnes, rien de moins, ont défilé sur le High Line de New York l'an dernier.
+[1369.30s - 1377.26s] | SPEAKER_10   | Et depuis son inauguration en juin 2009, la promenade a accueilli 75 millions de visiteurs new-yorkais comme touristes.
+[1377.26s - 1387.72s] | SPEAKER_10   | Cette ancienne voie ferrée désaffectée, recyclée en sentiers verts sur l'impulsion de citoyens, est devenue l'une des principales attractions touristiques de la ville.
+[1387.72s - 1391.48s] | SPEAKER_05   | Ce qui est formidable avec le High Line, c'est que ça a réussi dans toutes sortes de dimensions.
+[1392.26s - 1398.78s] | SPEAKER_05   | Ça permet aux New Yorkais et aux visiteurs de voir la ville sous un angle complètement différent d'abord.
+[1399.30s - 1404.98s] | SPEAKER_05   | Tout d'un coup, d'imaginer un espace public surélevé par rapport à la rue, d'avoir cette espèce de jardin dans le ciel.
+[1404.98s - 1408.02s] | SPEAKER_10   | Pour Richard Hayden, le High Line est l'un des plus importants
+[1408.08s - 1411.02s] | SPEAKER_10   | jardins publics des dernières décennies. Directeur de
+[1411.08s - 1414.02s] | SPEAKER_10   | l'horticulture de Friends of the High Line, l'organisme
+[1414.08s - 1417.02s] | SPEAKER_10   | qui gère le parc, il supervise une quinzaine d'employés
+[1417.10s - 1420.02s] | SPEAKER_10   | qui veillent sur les fleurs, plantes et arbres, tous vivaces
+[1420.10s - 1423.06s] | SPEAKER_10   | et indigènes, qui embellissent la promenade de plus de
+[1423.14s - 1426.06s] | SPEAKER_10   | deux kilomètres.
+[1426.10s - 1429.10s] | SPEAKER_10   | RICHARD HAYDEN, directeur de l'horticulture de Friends of
+[1429.18s - 1431.10s] | SPEAKER_03   | the High Line, Friends of the High Line
+[1431.10s - 1434.42s] | SPEAKER_03   | C'est devenu un symbole de résilience et de renaissance.
+[1434.90s - 1437.92s] | SPEAKER_03   | Une renaissance parce qu'on a réussi à faire une métamorphose,
+[1438.40s - 1444.12s] | SPEAKER_03   | que cela continue d'évoluer et que c'est une connexion entre différents quartiers et communautés de New York.
+[1448.86s - 1453.08s] | SPEAKER_10   | Car le parc a aussi complètement métamorphosé le sud-ouest de Manhattan,
+[1453.80s - 1456.58s] | SPEAKER_10   | négligé voire malfamé pendant des années.
+[1456.58s - 1462.90s] | SPEAKER_10   | ont ouvert des boutiques branchées, des galeries d'art, des studios d'artistes, des restaurants et des cafés.
+[1463.44s - 1469.10s] | SPEAKER_10   | Et ont surgi de terre des édifices, tous plus audacieux les uns que les autres sur le plan architectural,
+[1469.84s - 1473.18s] | SPEAKER_10   | qui vantent leur vue sur le High Line et les prix qui vont avec.
+[1473.62s - 1479.68s] | SPEAKER_05   | De créer un espace public de qualité, pour créer de la valeur, pour attirer des promoteurs,
+[1479.68s - 1486.36s] | SPEAKER_05   | créer des logements, créer des bureaux, convaincre les gens d'investir et de réimaginer toute une portion de la ville,
+[1486.36s - 1492.28s] | SPEAKER_10   | Au-delà de cet impact économique, le High Line est aussi devenu l'un des poumons verts de New York.
+[1492.74s - 1498.82s] | SPEAKER_10   | La végétation capture le CO2, libère de l'oxygène et tempère la ville durant les chaleurs estivales.
+[1500.02s - 1506.48s] | SPEAKER_10   | Enfin, le parc s'est donné la mission de démocratiser l'art en accueillant des expositions et des œuvres d'art.
+[1507.08s - 1511.46s] | SPEAKER_10   | Mais cette promenade unique en son genre est peut-être victime de son succès.
+[1511.46s - 1514.50s] | SPEAKER_10   | de construire ici, à l'extrémité nord du High Line,
+[1514.56s - 1517.50s] | SPEAKER_10   | d'autres gratte-ciel ainsi qu'un casino. Et c'est un projet
+[1517.56s - 1520.54s] | SPEAKER_10   | qui fait monter au barricade l'organisme Friends of the High
+[1520.60s - 1523.58s] | SPEAKER_10   | Line parce qu'il estime qu'il représente une menace
+[1523.64s - 1526.58s] | SPEAKER_10   | pour le parc.
+[1526.60s - 1529.58s] | SPEAKER_10   | DAVID HAYDEN, directeur, Friends of the High Line
+[1529.64s - 1532.62s] | SPEAKER_03   | de l'Ontario
+[1532.68s - 1535.66s] | SPEAKER_03   | Ces gratte-ciels vont changer la lumière qui baigne le High Line,
+[1535.72s - 1538.68s] | SPEAKER_03   | les vents qui y circulent, ils vont changer les espaces verts
+[1538.68s - 1541.68s] | SPEAKER_03   | de la promenade, voir l'accès à la nature.
+[1541.74s - 1543.68s] | SPEAKER_14   | Hervé Descote, écrivain, écrivain, écrivain, écrivain, écrivain
+[1543.76s - 1545.68s] | SPEAKER_14   | et écrivain, écrivain, écrivain, écrivain, écrivain
+[1545.76s - 1547.68s] | SPEAKER_10   | Je pense que dans les villes intelligentes, on trouve
+[1547.76s - 1548.72s] | SPEAKER_10   | toujours des bons compromis.
+[1548.80s - 1550.72s] | SPEAKER_10   | Hervé Descote a conçu l'éclairage du parc pour s'y
+[1550.80s - 1552.72s] | SPEAKER_10   | promener le soir. Une lumière diffuse tout en douceur au ras
+[1552.80s - 1554.72s] | SPEAKER_10   | du sol. Il croit que le High Line va continuer à se développer
+[1554.80s - 1555.72s] | SPEAKER_10   | et à évoluer.
+[1555.80s - 1557.84s] | SPEAKER_10   | Hervé Descote, écrivain, écrivain, écrivain, écrivain, écrivain
+[1557.90s - 1559.84s] | SPEAKER_10   | On va promouvoir le High Line dans toutes les villes
+[1559.84s - 1562.88s] | SPEAKER_14   | dans toutes les villes possibles, ou des projets similaires,
+[1562.94s - 1565.88s] | SPEAKER_14   | des parcs, de la verdure, comment retrouver quand même
+[1565.94s - 1568.92s] | SPEAKER_14   | un sens entre le côté urbain et le parc, comment le parc
+[1568.98s - 1571.92s] | SPEAKER_14   | retrouve quand même sa place dans les villes de demain.
+[1571.98s - 1574.92s] | SPEAKER_14   | Bref, continuons à rêver pour offrir au public des
+[1574.98s - 1577.92s] | SPEAKER_10   | aménagements aussi remarquables que celui du High Line.

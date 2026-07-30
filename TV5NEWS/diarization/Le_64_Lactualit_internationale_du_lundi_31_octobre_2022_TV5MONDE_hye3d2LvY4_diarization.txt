@@ -1,0 +1,316 @@
+INTERVALLE           | LOCUTEUR     | TEXTE
+----------------------------------------------------------------------------------------------------
+[000.00s - 002.72s] | SPEAKER_02   | Soyez les bienvenus, merci d'avoir choisi TV5MONDE.
+[003.16s - 005.98s] | SPEAKER_02   | Son visage s'affiche sur les télévisions du monde entier.
+[006.14s - 008.32s] | SPEAKER_02   | Lula est de retour à la tête du Brésil.
+[008.74s - 010.86s] | SPEAKER_02   | La vie des Brésiliens va-t-elle changer ?
+[010.86s - 014.42s] | SPEAKER_02   | Faut-il s'attendre à un tournant en matière de politique étrangère ?
+[014.42s - 016.02s] | SPEAKER_02   | Décryptage dans le grand angle.
+[016.52s - 020.98s] | SPEAKER_02   | Aïda, c'est le titre du tout nouvel album de la chanteuse franco-japonaise Maya Barou.
+[021.32s - 023.86s] | SPEAKER_02   | Nicolas Georges a rencontré l'artiste.
+[023.96s - 028.62s] | SPEAKER_02   | Et puis le réalisateur belge Lucas Dont raconte avec délicatesse l'amitié fusionnelle
+[028.62s - 034.12s] | SPEAKER_02   | entre deux adolescents. Patrick Simonin sera face à l'équipe du film Close. 64 minutes, c'est parti.
+[043.70s - 050.72s] | SPEAKER_02   | Scène de liesse au Brésil. Après la victoire de Lula d'une courte tête, le candidat de gauche obtient 50,9% des voix
+[050.72s - 059.24s] | SPEAKER_02   | contre 49,1% des suffrages pour le président sortant, Jair Bolsonaro, qui reste silencieux depuis la proclamation des résultats.
+[060.02s - 065.56s] | SPEAKER_02   | Nouvelles frappes aériennes russes en Ukraine. Plus de 50 missiles de croisière ont visé des installations énergétiques.
+[066.00s - 072.40s] | SPEAKER_02   | 700 localités se retrouvent sans électricité selon Kiev et 80% des habitants de la capitale sont privés d'eau.
+[072.98s - 076.22s] | SPEAKER_02   | Et puis c'est l'une des plus grandes erreurs judiciaires de l'histoire des États-Unis.
+[076.42s - 082.14s] | SPEAKER_02   | Deux Afro-Américains ont fait 20 ans de prison après avoir été condamnés à tort pour le meurtre de Malcolm X.
+[082.50s - 089.86s] | SPEAKER_02   | 36 millions de dollars vont être versés à l'un des deux hommes et à la famille de l'autre victime décédée avant même d'avoir été innocentée.
+[089.86s - 098.98s] | SPEAKER_02   | Il a affronté un cancer, il a passé plus d'un an et demi en prison. L'insubmersible Lula est donc de retour.
+[099.34s - 104.54s] | SPEAKER_02   | Âgé de 77 ans, l'icône de la gauche latino-américaine remporte de justesse la présidentielle.
+[104.96s - 106.64s] | SPEAKER_02   | Sophie Goldstein nous dresse son portrait.
+[108.84s - 115.90s] | SPEAKER_13   | Le triomphe d'un homme à l'incroyable destin, célébré par des centaines de milliers de Brésiliens à San Paolo.
+[115.90s - 125.12s] | SPEAKER_13   | A 77 ans, Lula décroche un troisième mandat présidentiel avec 50,9% des voix face à son rival d'extrême droite.
+[126.82s - 131.72s] | SPEAKER_05   | Ce n'était pas la campagne d'un homme contre un autre, d'un parti contre un autre.
+[133.68s - 141.26s] | SPEAKER_05   | C'était la campagne d'un groupe de personnes qui aiment la liberté et la démocratie contre l'autoritarisme et l'argent.
+[141.26s - 146.90s] | SPEAKER_13   | Une courte victoire qui oblige, insiste le chef de la gauche brésilienne.
+[147.54s - 154.82s] | SPEAKER_13   | Inquié, dit-il, du silence du président sortant, Bolsonaro n'a pas reconnu sa défaite, heureux de ce qu'il appelle sa résurrection.
+[156.00s - 158.14s] | SPEAKER_05   | Ils ont essayé de monter révivant.
+[159.39s - 166.47s] | SPEAKER_13   | Lula revient de loin en effet. Élu pour la première fois président il y a 20 ans, après trois tentatives et autant d'échecs.
+[166.47s - 172.39s] | SPEAKER_13   | Il est parti de tout bas, sireur de chaussures, ouvrier métal ou entré en syndicalisme sous la dictature.
+[172.85s - 177.57s] | SPEAKER_13   | Réélu en 2006, mais pris dans le filet de lavage à taux, lavage express.
+[178.11s - 181.13s] | SPEAKER_13   | L'opération anticorruption menée par le juge Sergio Moro.
+[181.61s - 183.39s] | SPEAKER_13   | C'est à lui qu'il s'adresse ce jour-là.
+[186.61s - 192.33s] | SPEAKER_05   | Je veux dire que je suis victime de la plus grande chasse aux sorcières juridiques qu'ait jamais connue un homme politique au Brésil.
+[192.33s - 200.99s] | SPEAKER_13   | Lula est condamné à son tour dans le retentissant scandale Petrobras, 9 ans de prison.
+[204.21s - 206.07s] | SPEAKER_13   | 580 jours derrière les barreaux.
+[206.51s - 210.31s] | SPEAKER_13   | Un complot, dit-il, qui permet à Bolsonaro d'être élu en 2018.
+[210.61s - 213.21s] | SPEAKER_13   | Et puis, coup de théâtre en mars 2021.
+[213.77s - 219.13s] | SPEAKER_13   | Condamnation annulée pour vise de forme, le fameux juge Moreau a été partiel pour la Cour suprême.
+[219.63s - 223.71s] | SPEAKER_13   | Lula n'est pas blanchi sur le fond, mais l'horizon se dégage à nouveau.
+[224.35s - 230.71s] | SPEAKER_13   | Aujourd'hui, c'est un retour au pouvoir historique que la droite affairiste et l'extrême droite auront tout fait pour empêcher.
+[231.29s - 234.65s] | SPEAKER_13   | Générer des richesses sans détruire l'environnement est possible, dit Lula.
+[235.05s - 238.79s] | SPEAKER_13   | Mais les bolsonaristes bien implantés n'ont pas l'intention de s'effacer.
+[239.21s - 241.53s] | SPEAKER_13   | Le Brésil n'a jamais été aussi divisé.
+[242.07s - 247.01s] | SPEAKER_13   | C'est de ce pays-là que Lula doit prendre la tête le 1er janvier 2023.
+[247.69s - 250.88s] | SPEAKER_02   | Et notre éditorialiste Slimane Zeguidour nous a rejoint.
+[251.02s - 251.72s] | SPEAKER_02   | Bonsoir Slimane.
+[251.74s - 252.02s] | SPEAKER_02   | Bonsoir.
+[252.38s - 254.86s] | SPEAKER_02   | Sophie Goldstein vient de le dire, un pays divisé.
+[255.12s - 259.38s] | SPEAKER_02   | Lula va devoir gouverner avec un congrès très à droite, avec des États aussi très à droite,
+[259.46s - 261.46s] | SPEAKER_02   | puisque c'est un État fédéral, le Brésil.
+[261.56s - 263.53s] | SPEAKER_02   | Le plus dur commence pour Lula ?
+[263.53s - 266.51s] | SPEAKER_06   | Oui, le plus dur, mais d'une certaine manière, le plus exaltant.
+[266.71s - 269.65s] | SPEAKER_06   | Parce que, comme le disait le sujet, c'est un homme qui était en prison,
+[269.89s - 272.91s] | SPEAKER_06   | il a vécu un cancer, sa femme est morte d'un cancer.
+[273.31s - 274.95s] | SPEAKER_06   | Bref, il a une revanche à prendre.
+[275.43s - 279.41s] | SPEAKER_06   | Les plus grandes difficultés qu'il va avoir, il va les avoir sur le plan intérieur.
+[279.41s - 286.45s] | SPEAKER_06   | D'abord, la plus grande barrière qu'il y a, c'est qu'à l'intérieur de la Chambre des députés,
+[286.87s - 291.17s] | SPEAKER_06   | il y a traditionnellement au Brésil ce qu'on appelle la bancada evangelica,
+[291.53s - 294.73s] | SPEAKER_06   | c'est-à-dire un front parlementaire évangélique qui recrute dans tous les partis
+[294.73s - 297.97s] | SPEAKER_06   | et qui regroupe à peu près un tiers des députés fédéraux.
+[298.51s - 302.69s] | SPEAKER_06   | Pour ces gens-là, les filles mères, le mariage entre personnes du même sexe,
+[302.79s - 306.51s] | SPEAKER_06   | la dépénalisation de l'avortement et même l'homosexualité,
+[306.51s - 309.29s] | SPEAKER_06   | qui est considéré ouvertement comme une maladie mentale,
+[309.39s - 311.77s] | SPEAKER_06   | il préconise son traitement psychiatrique.
+[312.13s - 316.49s] | SPEAKER_06   | C'est-à-dire, sur ce plan-là, ce sera vraiment la croix et la bannière,
+[316.59s - 317.33s] | SPEAKER_06   | c'est le cas de le dire.
+[318.03s - 323.77s] | SPEAKER_06   | Autre chose, c'est que la réalisation la moins contestable de Lula,
+[324.23s - 327.85s] | SPEAKER_06   | c'est ce qu'il avait appelé le plan zéro fin,
+[328.29s - 332.49s] | SPEAKER_06   | et qui consistait à donner à des millions d'enfants chaque matin
+[332.49s - 335.19s] | SPEAKER_06   | une collation à l'école dans un verre de lait
+[335.19s - 337.43s] | SPEAKER_06   | et des viennoiseries.
+[337.87s - 342.27s] | SPEAKER_06   | Tout cela avec Bolsonaro a été mis en ruine.
+[342.61s - 346.33s] | SPEAKER_06   | Et en plus, il y a le problème du Covid qui est venu encore désertifier
+[346.33s - 350.15s] | SPEAKER_06   | le problème des aides sociales de l'État.
+[350.65s - 351.71s] | SPEAKER_06   | Pourquoi c'est difficile ?
+[351.71s - 355.27s] | SPEAKER_06   | Parce que pour gouverner, vous me disiez, le Congrès à droite.
+[355.41s - 358.81s] | SPEAKER_06   | Oui, mais parmi les neuf partis qui soutiennent Lula,
+[359.13s - 361.31s] | SPEAKER_06   | il y a des partis de droite et il y a des évangéliques.
+[361.85s - 364.73s] | SPEAKER_02   | Et Slimane, sur le plan international, une avalanche de réactions.
+[364.73s - 367.53s] | SPEAKER_02   | d'ailleurs de la part de gouvernements de gauche comme de droite,
+[367.97s - 371.87s] | SPEAKER_02   | États-Unis, France, Grande-Bretagne, Canada, Chine, Inde, Russie, Mexique, Chili,
+[371.95s - 372.53s] | SPEAKER_02   | la liste est longue.
+[372.83s - 376.65s] | SPEAKER_02   | Qu'est-ce que ça va changer cette alternance sur le plan de la politique étrangère de Brasilia ?
+[376.65s - 381.23s] | SPEAKER_06   | Là, eh bien, avec les voeux qu'il vient de recevoir de gens aussi divers
+[381.23s - 383.59s] | SPEAKER_06   | que Joe Biden ou Vladimir Poutine,
+[384.13s - 388.75s] | SPEAKER_06   | il a les mains libres pour redonner au Brésil la place qu'il mérite
+[388.75s - 393.37s] | SPEAKER_06   | par sa démographie, par sa puissance économique et même technologique,
+[393.37s - 400.31s] | SPEAKER_06   | le jeu qu'il a toujours voulu jouer et qu'il a commencé à jouer pour la première fois dans son histoire avec Lula.
+[400.77s - 407.55s] | SPEAKER_06   | C'est-à-dire intervenir en Afrique, dans le monde arabe, en Chine, en Inde et en Russie.
+[407.93s - 413.65s] | SPEAKER_06   | C'est ce qui a fait que le Brésil a d'emblée intégré le système du BRICS.
+[414.51s - 421.39s] | SPEAKER_06   | Et en fait, ce que Lula va mettre en œuvre une seconde fois, c'est une doctrine élaborée par un militaire
+[421.39s - 428.45s] | SPEAKER_06   | qui s'appelait Golbery-Coutaud-Da Silva dans les années 50 et qu'on qualifiait de deux Gaules du Brésil
+[428.45s - 433.79s] | SPEAKER_06   | et qui disait ceci, le Brésil devrait sortir du huis clos nord-sud avec les États-Unis
+[433.79s - 439.69s] | SPEAKER_06   | pour faire une politique sud-sud avec l'Afrique, le monde arabe, la Chine et l'Inde comme je l'ai dit.
+[439.69s - 447.01s] | SPEAKER_02   | Merci Slimane. Volodymyr Zelensky lui aussi félicite le président élu qui prendra ses fonctions le 1er janvier,
+[447.01s - 448.71s] | SPEAKER_02   | Le conflit russo-ukrainien, justement.
+[449.21s - 452.03s] | SPEAKER_02   | Moscou a une nouvelle fois mené des attaques aériennes massives
+[452.03s - 454.81s] | SPEAKER_02   | contre des installations énergétiques dans plusieurs régions du pays.
+[455.23s - 459.01s] | SPEAKER_02   | Selon Kiev, des centaines de localités n'ont plus de courant ce soir.
+[459.09s - 460.49s] | SPEAKER_02   | Le récit de Grégory Fontana.
+[461.41s - 466.35s] | SPEAKER_07   | Une nouvelle salve d'une cinquantaine de missiles de croisière tirés à travers tout le pays,
+[467.03s - 471.41s] | SPEAKER_07   | comme ici à Zaporizhia, où c'est une centrale électrique qui serait en flamme.
+[471.41s - 482.66s] | SPEAKER_07   | – Mikolaïev, avec ce tir, au loin, ou bien Kharkiv, la deuxième ville du pays où le temps de l'alerte, le métro, sert une nouvelle fois de refuge.
+[483.78s - 494.16s] | SPEAKER_13   | – Qu'est-ce que je ressens ? Évidemment que je suis indignée et en colère. Je ne veux pas dire certains mots, mais oui, je ressens de la haine pour tout ce qui se passe.
+[494.16s - 495.16s] | SPEAKER_13   | – Merci.
+[495.74s - 498.34s] | SPEAKER_07   | – La capitale Kiev également sous les tirs de missiles
+[498.34s - 501.88s] | SPEAKER_07   | où au moins cinq explosions ont été signalées en une vingtaine de minutes.
+[502.48s - 506.78s] | SPEAKER_07   | Dès les premières heures de la journée, 80% des habitants seraient depuis privés d'eau.
+[507.26s - 509.78s] | SPEAKER_07   | Plusieurs quartiers seraient sans électricité.
+[509.90s - 513.66s] | SPEAKER_07   | 350 000 foyers seraient directement concernés, selon la mairie.
+[514.50s - 518.76s] | SPEAKER_07   | Au total, l'électricité serait coupée dans plusieurs centaines de localités à travers le pays.
+[519.32s - 522.14s] | SPEAKER_07   | La présidence ukrainienne dénonce une nouvelle attaque massive
+[522.14s - 525.52s] | SPEAKER_07   | contre les installations énergétiques ukrainiennes,
+[525.82s - 528.92s] | SPEAKER_07   | des raids que confirme le ministère russe de la Défense.
+[529.91s - 533.05s] | SPEAKER_03   | Les forces armées russes ont poursuivi leur frappe
+[533.05s - 535.89s] | SPEAKER_03   | avec des armes aériennes et maritimes à longue portée
+[535.89s - 538.91s] | SPEAKER_03   | et de haute précision contre le commandement militaire
+[538.91s - 541.17s] | SPEAKER_03   | et les systèmes énergétiques de l'Ukraine.
+[541.73s - 546.30s] | SPEAKER_03   | Et d'ajouter que toutes les cibles ont été atteintes.
+[546.30s - 549.84s] | SPEAKER_02   | Et la question de l'exportation des céréales revient sur le devant de la scène.
+[549.92s - 552.14s] | SPEAKER_02   | Dans ce conflit, la Russie est sortie de l'accord
+[552.14s - 556.72s] | SPEAKER_02   | qui permet l'acheminement du blé et du maïs après une attaque sur sa flotte en Crimée ce week-end.
+[557.16s - 561.94s] | SPEAKER_02   | Mais malgré tout, regardez cette image, plusieurs cargos chargés de céréales sont arrivés en Turquie
+[561.94s - 566.68s] | SPEAKER_02   | ces dernières heures en provenance de ports ukrainiens via le corridor humanitaire.
+[567.95s - 572.13s] | SPEAKER_02   | Voilà pour la guerre en Ukraine. Au Liban maintenant, Michel Aoun a quitté la présidence
+[572.13s - 575.55s] | SPEAKER_02   | après un mandat de six ans chaotique qui a vu l'effondrement du pays.
+[576.09s - 580.31s] | SPEAKER_02   | Malgré quatre tentatives, le Parlement de Beyrouth n'a pas réussi à élire son successeur,
+[580.31s - 582.09s] | SPEAKER_02   | comme nous le précise Antoine Delpierre.
+[582.27s - 590.22s] | SPEAKER_08   | Sans successeur à qui remettre son pouvoir, Michel Aoun n'a pas quitté le palais de Baabda tout à fait seul.
+[590.22s - 598.74s] | SPEAKER_08   | Sur la place adjacente, des milliers de partisans du courant patriotique libre, ce parti qu'il a fondé il y a 30 ans, s'étaient rassemblés pour l'acclamer.
+[599.20s - 601.16s] | SPEAKER_08   | Un départ qui n'avait rien d'un adieu.
+[601.16s - 622.44s] | SPEAKER_09   | « Maintenant, nous allons passer à la deuxième phase. Une deuxième phase qui sera très fatigante car nous ne pourrons nous détendre qu'après avoir mis fin à cette souffrance qui nous a été imposée. Nous devons sortir le pays de l'ornière profonde dans laquelle mes rivaux nous ont mis. »
+[622.44s - 632.08s] | SPEAKER_08   | A défaut d'une cérémonie de passation de pouvoir, le président libanais s'est ensuite offert un bain de foule gigantesque jusqu'à sa demeure privée dans une banlieue huppée de la capitale.
+[634.29s - 641.05s] | SPEAKER_16   | Aujourd'hui pour moi c'est un jour de fierté, ce n'est pas un adieu. Il a toujours été et sera toujours président avant et après son mandat.
+[641.65s - 645.35s] | SPEAKER_16   | Nous sommes fiers de lui et nous sommes ici pour lui dire que nous serons toujours avec lui.
+[645.35s - 652.87s] | SPEAKER_15   | C'est un moment historique. Lorsque le général Aoun a commencé son mandat il y a six ans, c'était avec le peuple.
+[653.41s - 657.79s] | SPEAKER_15   | Aujourd'hui, il quitte le palais pour terminer son combat avec le peuple à ses côtés.
+[658.82s - 665.42s] | SPEAKER_08   | En quittant son poste à la veille de l'expiration de son mandat, Michel Aoun aggrave un peu plus le blocage politique.
+[665.42s - 674.88s] | SPEAKER_08   | Le président chrétien Maronite a signé un décret contestant le droit de diriger le pays au premier ministre démissionnaire Najib Mikati, musulman sunnite,
+[674.88s - 683.16s] | SPEAKER_08   | qui tente depuis des mois de former un nouveau gouvernement sans y parvenir en raison des divergences avec le CPL de Michel Aoun, allié du Hezbollah.
+[684.10s - 691.38s] | SPEAKER_08   | Ni le camp du puissant mouvement armé musulman chiite, ni celui de ses opposants ne disposent d'une majorité claire pour imposer un candidat,
+[691.54s - 700.06s] | SPEAKER_08   | une vacance du pouvoir, une paralysie des institutions malvenues alors que le pays du cèdre s'enfonce chaque jour un peu plus dans la crise économique.
+[701.32s - 704.84s] | SPEAKER_02   | Et avec nous pour aller plus loin, Raphaël Gourada, bonsoir, merci d'être avec nous.
+[704.90s - 709.82s] | SPEAKER_02   | Vous êtes spécialiste du Liban, chercheur associé à l'École des hautes études en sciences sociales.
+[710.26s - 715.09s] | SPEAKER_02   | La crise risque-t-elle de s'aggraver au Liban ?
+[715.09s - 715.85s] | SPEAKER_02   | Oui, certainement.
+[718.76s - 722.08s] | SPEAKER_02   | Pardonnez-moi Raphaël Gourada, on a du mal à vous entendre.
+[722.60s - 724.22s] | SPEAKER_02   | Réessayez de nous parler à l'instant.
+[727.72s - 730.56s] | SPEAKER_02   | Hélas, on ne vous entend pas, Raphaël Gourada.
+[730.56s - 737.38s] | SPEAKER_02   | On va essayer peut-être de rétablir la liaison, mais on va poursuivre ce journal, Raphaël Gourada, peut-être dans un instant.
+[737.92s - 740.44s] | SPEAKER_02   | Mais en attendant, c'est cette information qu'on a apprise il y a quelques minutes.
+[740.52s - 743.06s] | SPEAKER_02   | Un journaliste haïtien est mort à Port-au-Prince.
+[744.18s - 749.40s] | SPEAKER_02   | Romelson Vilsain est décédé après avoir été touché à la tête par une grenade lacrymogène
+[749.40s - 753.10s] | SPEAKER_02   | alors qu'il manifestait pour la libération d'un collègue en garde à vue.
+[753.62s - 757.84s] | SPEAKER_02   | La mort de Romelson Vilsain survient une semaine après la découverte du corps de Gary Tess,
+[757.84s - 762.26s] | SPEAKER_02   | animateur de radio, tué dans le sud du pays.
+[763.38s - 765.84s] | SPEAKER_02   | Raphaël Gourada, est-ce que vous m'entendez bien ?
+[766.66s - 767.26s] | SPEAKER_02   | Oui, très bien.
+[767.28s - 771.46s] | SPEAKER_02   | Je vous disais, est-ce que la crise risque encore de s'aggraver un peu plus au Liban
+[771.46s - 774.44s] | SPEAKER_02   | avec ce départ du président Aoun qui a été prévu,
+[774.50s - 776.72s] | SPEAKER_02   | mais surtout ce décret qu'il signe juste avant de partir,
+[777.38s - 781.90s] | SPEAKER_02   | considérant le gouvernement Najib Mikati comme démissionnaire ?
+[781.90s - 784.04s] | SPEAKER_12   | Alors, effectivement, il y a deux points principaux.
+[784.12s - 786.70s] | SPEAKER_12   | Le premier, c'est qu'effectivement, la situation va s'aggraver.
+[786.70s - 792.92s] | SPEAKER_12   | Malheureusement, c'est une situation à laquelle le Liban est habitué depuis un certain nombre d'années.
+[792.92s - 812.44s] | SPEAKER_12   | Je rappelle que le mandat de Michel Aoun a pris place après plus de deux années de vacances présidentielles et plus de 46 rassemblements au sein du Parlement au cours desquels les députés n'ont pas réussi à élire le président avant que le général Aoun soit élu.
+[812.44s - 828.04s] | SPEAKER_12   | Mais en ce qui concerne le départ, le contexte dans lequel le président Raoult quitte le palais de Barabda, c'est moins la portée constitutionnelle du décret, puisque celui-ci n'a aucune valeur.
+[828.04s - 836.04s] | SPEAKER_12   | Le gouvernement Niket, qui est déjà démissionnaire, et le président n'a pas les moyens d'imposer à ce gouvernement démissionnaire de ne pas gérer les affaires courantes.
+[836.40s - 847.20s] | SPEAKER_12   | Par contre, là, on voit un signal très, très négatif sur, je dirais, le contexte politique qui s'ouvre, en tout cas pour le Liban, pour les prochains mois.
+[847.36s - 854.52s] | SPEAKER_12   | Et nous ne l'espérons pas pour les prochaines années, puisqu'il augure d'un véritable affrontement entre, d'une part, les partisans du général Aoun
+[854.52s - 859.62s] | SPEAKER_12   | et ceux qui sont plus ou moins forcés de le suivre ou de le soutenir.
+[859.70s - 862.52s] | SPEAKER_12   | Et je pense notamment au Hezbollah, qui le soutient dans les faits,
+[862.56s - 866.28s] | SPEAKER_12   | mais qui peut se retrouver embarrassé par cette posture très, très juste,
+[866.34s - 867.16s] | SPEAKER_12   | qu'au boutiste du général.
+[867.84s - 873.08s] | SPEAKER_12   | Et ses opposants, que ce soit ses opposants en termes de partis politiques
+[873.08s - 874.14s] | SPEAKER_12   | et de systèmes d'alliances.
+[874.48s - 877.84s] | SPEAKER_12   | Je pense notamment aux forces libanaises, qui est l'autre grand parti chrétien au Liban.
+[877.84s - 883.24s] | SPEAKER_12   | Mais également les forces au sein même de son mouvement d'alliance,
+[883.24s - 887.04s] | SPEAKER_12   | et notamment le parti Amal dont le chef Nabi Berri est président du Parlement.
+[887.30s - 893.16s] | SPEAKER_02   | Merci beaucoup Raphaël Gourada pour toutes ces précisions sur la situation politique au Liban.
+[893.78s - 898.48s] | SPEAKER_02   | A Goma, en République démocratique du Congo, des milliers de personnes ont manifesté contre le Rwanda,
+[898.70s - 902.22s] | SPEAKER_02   | pays voisin accusé par Kinshasa de soutenir les rebelles du M23.
+[902.72s - 905.82s] | SPEAKER_02   | Des rebelles qui ont gagné du terrain ces derniers jours dans l'est du pays.
+[906.18s - 909.34s] | SPEAKER_02   | On fait le point avec Lola Colomba et Amani Alimassi.
+[909.34s - 917.87s] | SPEAKER_14   | C'est une pêche à l'épuisette d'un genre un peu particulier, puisque l'espèce pêchée ici n'est autre que le produit de la négligence de l'homme.
+[918.29s - 924.59s] | SPEAKER_14   | Du plastique en tout genre, polystyrène, emballage, bouteilles, récupérées un par un et déposées dans ces...
+[924.59s - 929.61s] | SPEAKER_02   | Voilà, et vous l'aurez compris, il ne s'agissait malheureusement pas de la RDC, mais d'un sujet sur l'environnement.
+[930.05s - 936.75s] | SPEAKER_02   | En Égypte, on essaiera de vous montrer tout à l'heure ces images en provenance de Goma, au nord Kivu, en République démocratique du Congo.
+[936.75s - 944.53s] | SPEAKER_02   | L'actualité en Afrique, c'est aussi la Somalie où le président Hassan Cheikh Mahmoud lance un appel à l'aide à la communauté internationale
+[944.53s - 949.07s] | SPEAKER_02   | pour venir en aide aux 300 blessés de l'attentat qui a été perpétré samedi à Mogadiscio.
+[949.59s - 952.33s] | SPEAKER_02   | La double attaque à la voiture piégée a fait 104 morts.
+[952.79s - 957.09s] | SPEAKER_02   | Elle a été revendiquée par les Shebabs, un groupe islamiste lié à Al-Qaïda.
+[958.97s - 963.29s] | SPEAKER_02   | Les Israéliens votent demain, mardi, pour de nouvelles législatives anticipées.
+[963.29s - 967.43s] | SPEAKER_02   | Comme souvent, les petits partis devraient jouer un rôle clé sur l'issue du scrutin.
+[967.71s - 969.55s] | SPEAKER_02   | notamment les partis arabes israéliens.
+[969.69s - 972.21s] | SPEAKER_02   | Reportage Inès Gilles et Sharon Aronovich.
+[974.05s - 977.47s] | SPEAKER_17   | Aoum El Fahem, une des plus importantes villes arabes d'Israël,
+[977.91s - 979.11s] | SPEAKER_17   | où se préparent aux élections.
+[979.85s - 982.19s] | SPEAKER_17   | Pour pousser la population locale à se rendre aux urnes,
+[982.73s - 984.33s] | SPEAKER_17   | ces militantes distribuent des tracts.
+[985.21s - 988.75s] | SPEAKER_17   | Leur crainte, une abstention forte parmi les Arabes israéliens
+[988.75s - 991.77s] | SPEAKER_17   | qui, comme Anas, se sentent délaissés par les politiciens.
+[994.25s - 998.87s] | SPEAKER_09   | Aoum El Fahem, ça fait plusieurs années qu'on vit dans une situation de peur et de violence.
+[999.63s - 1004.93s] | SPEAKER_09   | Est-ce que le gouvernement veut vraiment mettre fin aux crimes dans la communauté arabe ?
+[1004.93s - 1010.39s] | SPEAKER_17   | Depuis le début de l'année, au moins 75 Arabes israéliens ont été tués dans des crimes organisés.
+[1011.39s - 1016.93s] | SPEAKER_17   | En cause, selon la communauté arabe, la pauvreté et le manque d'action de la police israélienne.
+[1017.99s - 1021.57s] | SPEAKER_09   | Regardez, vous voyez les impacts de balles sur la maison ?
+[1021.57s - 1026.09s] | SPEAKER_17   | C'est ici qu'a été tué Nidal, le collègue et ami d'enfance d'Anas.
+[1026.59s - 1029.19s] | SPEAKER_09   | Voilà son bureau. C'est ici qu'il passait ses journées.
+[1029.71s - 1032.35s] | SPEAKER_17   | Père de famille, il laisse derrière lui une fille de 11 ans.
+[1034.11s - 1037.63s] | SPEAKER_09   | Il y a deux ans, j'ai pris une décision, toujours être le dernier à écrire sur un crime.
+[1038.97s - 1042.55s] | SPEAKER_04   | Parce que je sais que le premier qui écrit est le premier à se mettre en danger.
+[1046.17s - 1051.27s] | SPEAKER_17   | Pour enrayer cette violence, le représentant du parti islamiste Raham, Mansour Abbas,
+[1051.87s - 1053.43s] | SPEAKER_17   | multiplie les rassemblements politiques.
+[1053.43s - 1058.69s] | SPEAKER_17   | En 2021, son parti était la première formation arabe à rentrer dans une coalition.
+[1059.35s - 1063.99s] | SPEAKER_17   | Aujourd'hui, il espère récolter un maximum de voix pour renouveler ce tour de force.
+[1066.13s - 1072.53s] | SPEAKER_15   | Un citoyen arabe qui est passif, marginalisé, personne ne s'intéresse à son avis, personne ne règle ses problèmes.
+[1074.99s - 1079.43s] | SPEAKER_17   | La composition du prochain gouvernement est entre les mains de l'électorat arabe.
+[1079.43s - 1086.27s] | SPEAKER_17   | une forte participation des Arabes israéliens pourrait faire basculer les résultats en faveur du centre de la gauche.
+[1087.69s - 1093.79s] | SPEAKER_09   | Ça prend 4 minutes de mettre un papier dans une urne et ces 4 minutes peuvent changer la politique gouvernementale.
+[1095.07s - 1101.69s] | SPEAKER_09   | Si les Arabes sont absents du gouvernement, d'autres vont prendre leur place et passer des lois qui vont dégrader notre situation.
+[1102.45s - 1108.53s] | SPEAKER_17   | Cet expert fait référence à Itamar Benvir et son parti suprémaciste juif, Ousma Yaoudit.
+[1108.53s - 1114.27s] | SPEAKER_17   | Si Benyamin Netanyahou revient au pouvoir, ce politicien d'extrême droite pourrait devenir ministre.
+[1115.23s - 1121.05s] | SPEAKER_17   | Selon les sondages, le nombre d'Arabes israéliens qui comptent se rendre aux urnes est en hausse avec des élections.
+[1122.27s - 1127.64s] | SPEAKER_02   | Et comme promis maintenant, retour sur les tensions entre le Congo Kinshasa et le Rwanda.
+[1127.88s - 1137.04s] | SPEAKER_11   | Alors qu'il n'était encore qu'un petit groupe hier, ce lundi à Goma, les manifestants contre le Rwanda se comptent par milliers.
+[1138.09s - 1141.27s] | SPEAKER_11   | Drapeau brandi, certains munis de bâtons et de pierres,
+[1141.85s - 1145.41s] | SPEAKER_11   | alors que la police tente de disperser la foule par des tirs de sommation.
+[1146.65s - 1151.07s] | SPEAKER_11   | Plus tard, certains se dirigent vers un poste frontière situé en face du Rwanda.
+[1152.06s - 1154.76s] | SPEAKER_11   | Ce soir, les autorités locales appellent au calme.
+[1154.76s - 1163.02s] | SPEAKER_18   | Le gouverneur de province demande à la population d'éviter des conflits intercommunautaires inutiles
+[1163.02s - 1167.27s] | SPEAKER_18   | qui ne profiteront qu'à l'ennemi.
+[1168.61s - 1174.09s] | SPEAKER_18   | En plus, il invite la société civile et les mouvements citoyens
+[1174.09s - 1178.73s] | SPEAKER_18   | de s'abstenir d'organiser des manifestations populaires
+[1178.73s - 1183.13s] | SPEAKER_18   | susceptibles de favoriser l'infiltration de l'ennemi.
+[1183.63s - 1187.31s] | SPEAKER_11   | Les contestataires accusent le Rwanda de soutenir la rébellion du M23.
+[1188.41s - 1192.13s] | SPEAKER_11   | Ce week-end, le groupe armé a encore gagné du terrain dans l'est du pays,
+[1192.13s - 1196.03s] | SPEAKER_11   | en s'emparant notamment des villes de Kiwanja et de Rutsuru-Centre.
+[1196.03s - 1206.87s] | SPEAKER_03   | Un petit Rwanda ne doit pas nous agresser comme ça. Le Congo est un grand pays, un éléphant. Vraiment, je ne veux pas qu'un seul centimètre de mon pays soit pris.
+[1207.29s - 1216.31s] | SPEAKER_03   | Je félicite notre président pour avoir chassé l'ambassadeur du Rwanda. C'est bon. Maintenant, toutes les relations avec le Rwanda doivent être rompues.
+[1216.83s - 1221.73s] | SPEAKER_11   | Le Rwanda conteste systématiquement tout soutien au mouvement du M23.
+[1222.81s - 1226.43s] | SPEAKER_02   | On en vient à cette erreur judiciaire qui fait grand bruit aux Etats-Unis.
+[1226.67s - 1232.81s] | SPEAKER_02   | Deux hommes ont passé 20 ans derrière les barreaux après avoir été condamnés injustement pour le meurtre de Malcolm X.
+[1232.97s - 1240.25s] | SPEAKER_02   | 36 millions de dollars vont être versés à l'un des deux hommes et à la famille de l'autre victime décédée avant d'avoir été innocentée.
+[1240.49s - 1241.39s] | SPEAKER_02   | Le récit de Mavalo.
+[1242.69s - 1250.87s] | SPEAKER_10   | Sans le moindre signe d'émotion, il écoute la juge de la Cour suprême de l'état de New York demander l'abandon de l'acte d'accusation retenu contre lui.
+[1250.87s - 1256.87s] | SPEAKER_11   | à M. Aziz et à votre famille, ainsi qu'à la famille de M. Islam.
+[1256.87s - 1261.31s] | SPEAKER_11   | Je regrette que ce tribunal ne puisse pas réparer entièrement
+[1261.31s - 1264.63s] | SPEAKER_11   | les graves erreurs judiciaires commises dans cette affaire
+[1264.63s - 1266.93s] | SPEAKER_11   | et vous rendre les nombreuses années perdues.
+[1269.41s - 1271.57s] | SPEAKER_10   | Nous sommes le 18 novembre 2021.
+[1272.37s - 1276.99s] | SPEAKER_10   | Sous les applaudissements, Mohamed Aziz, 83 ans, est officiellement innocenté,
+[1276.99s - 1281.47s] | SPEAKER_10   | plus de 50 ans après avoir été reconnu coupable de l'assassinat de Malcolm X.
+[1282.05s - 1288.97s] | SPEAKER_19   | Bien que je n'ai pas besoin que la cour, ses procureurs ou qu'un morceau de papier me disent que je suis innocent,
+[1289.37s - 1294.89s] | SPEAKER_19   | je suis très heureux que ma famille, mes amis et les avocats qui ont travaillé et qui m'ont soutenu pendant toutes ces années
+[1294.89s - 1297.37s] | SPEAKER_19   | voient enfin la vérité qu'ils connaissaient.
+[1298.59s - 1302.71s] | SPEAKER_10   | Innocenté le même jour, Khalil Islam, décédé 12 ans plus tôt.
+[1302.71s - 1307.79s] | SPEAKER_10   | L'épilogue de l'une des plus grosses erreurs judiciaires de l'histoire des Afro-Américains.
+[1309.20s - 1319.00s] | SPEAKER_10   | 21 février 1965, alors qu'il prononce un discours à l'Odobon Ballroom, une salle de spectacle de Harlem, Malcolm X tombe sous les balles de plusieurs tireurs.
+[1321.28s - 1327.50s] | SPEAKER_10   | Rapidement, Muhammad Aziz, alias Norman Butler, et Khalil Islam, alias Thomas Johnson, sont arrêtés.
+[1328.30s - 1331.88s] | SPEAKER_10   | Tous les deux sont alors membres de l'organisation radicale Nation of Islam,
+[1332.40s - 1335.82s] | SPEAKER_10   | que l'icône de la cause noire a quitté, et clament leur innocence.
+[1336.70s - 1340.62s] | SPEAKER_10   | La police met aussi la main sur Moudjahid Abdoulalim, alias Thomas Hagan.
+[1341.26s - 1347.36s] | SPEAKER_10   | Ce dernier reconnaît avoir tiré sur le leader afro-américain et met hors de cause ses deux co-accusés en vain.
+[1347.66s - 1352.14s] | SPEAKER_10   | Les deux hommes passeront 20 ans pour l'un, 22 ans pour l'autre derrière les barreaux.
+[1353.04s - 1356.34s] | SPEAKER_10   | Il faudra attendre la diffusion de ce documentaire en février 2020,
+[1356.34s - 1361.50s] | SPEAKER_10   | remettant en cause leur présence sur les lieux de l'assassinat pour que la justice réexamine le dossier.
+[1362.24s - 1365.94s] | SPEAKER_10   | Un an après avoir été innocentés, les voilà aujourd'hui dédommagés.
+[1366.56s - 1371.08s] | SPEAKER_10   | 36 millions de dollars répartis à parts égales, versés par la ville et l'État de New York.
+[1372.33s - 1377.85s] | SPEAKER_03   | Ce règlement apporte une certaine mesure de justice aux personnes qui ont passé des décennies en prison
+[1377.85s - 1383.71s] | SPEAKER_03   | et qui ont été stigmatisées pour avoir été faussement accusées du meurtre d'une figure emblématique.
+[1384.63s - 1388.73s] | SPEAKER_10   | Une erreur que l'on tente de réparer pour un crime toujours non-élucidé.
+[1389.37s - 1393.59s] | SPEAKER_10   | Qui a tué Malcolm X ? 57 ans après, le mystère reste entier.
+[1395.16s - 1397.36s] | SPEAKER_02   | Le journal de l'économie avec Vicky Bogart.
+[1397.62s - 1413.72s] | SPEAKER_00   | Le journal de l'économie sur TV5Monde. Bonjour à tous et merci d'être avec nous.
+[1414.58s - 1418.80s] | SPEAKER_00   | Un fleuron de l'industrie du verre contraint de cesser sa production dès ce lundi.
+[1419.22s - 1426.36s] | SPEAKER_00   | Duralex a mis ses salariés au chômage technique pendant 5 mois car la fabrication de verre est très gourmande en électricité et en gaz.
+[1426.36s - 1431.10s] | SPEAKER_00   | et avec la hausse des coûts de l'énergie, continuer à produire dans ces conditions ne serait plus rentable.
+[1431.44s - 1436.80s] | SPEAKER_00   | Et pourtant, l'entreprise, vieille de 80 ans, avait réussi à faire face à la concurrence internationale.
+[1437.24s - 1441.62s] | SPEAKER_00   | Après avoir été placée en redressement judiciaire, elle avait été reprise il y a un an et demi
+[1441.62s - 1444.06s] | SPEAKER_00   | et ses ventes repartaient enfin à la hausse.
+[1444.48s - 1447.94s] | SPEAKER_00   | Son chiffre d'affaires a dépassé les 23 millions d'euros en 2021.
+[1448.62s - 1451.56s] | SPEAKER_00   | Le gouvernement français a bien prévu des aides pour les industries,
+[1451.72s - 1454.20s] | SPEAKER_00   | particulièrement touchées par l'augmentation du coût de l'énergie.
+[1454.70s - 1460.00s] | SPEAKER_00   | Mais cela fait plus d'un an que le spécialiste du verre trempé fait face à des conditions de production défavorables.
+[1460.58s - 1465.86s] | SPEAKER_00   | De son côté, la direction assure que les stocks vont permettre de poursuivre l'activité commerciale pendant cette mise en veille.
+[1466.30s - 1469.70s] | SPEAKER_00   | Et elle espère négocier de nouveaux prix de l'énergie en avril.
+[1470.08s - 1471.96s] | SPEAKER_00   | C'est en fait tout le secteur qui est touché.
+[1472.14s - 1477.40s] | SPEAKER_00   | C'est le cas également du leader mondial des arts de la table, Arc, qui prévoit d'arrêter plusieurs fours cet hiver.
+[1477.82s - 1480.24s] | SPEAKER_00   | Une situation inédite qui inquiète les syndicats.
+[1480.80s - 1483.08s] | SPEAKER_01   | Autant de fours à l'arrêt, c'est une première.
+[1483.72s - 1489.02s] | SPEAKER_01   | C'est une première qui nous inquiète beaucoup d'ailleurs, parce que ce n'est pas des fours à l'arrêt qu'on met en pause, on arrête le four.
+[1489.62s - 1491.26s] | SPEAKER_01   | C'est-à-dire que pour le redémarrer, ça va être compliqué.
+[1491.82s - 1496.64s] | SPEAKER_01   | Il va falloir un certain temps, il faut au moins six semaines quasiment pour redémarrer un four correctement.
+[1497.46s - 1503.60s] | SPEAKER_00   | Autre conséquence directe de la flambée des prix d'énergie, Safran met en pause son projet d'usine de freins à Lyon.
+[1504.08s - 1506.40s] | SPEAKER_00   | Safran, c'est le champion des moteurs et des pièces d'avion.
+[1506.98s - 1513.40s] | SPEAKER_00   | Déjà retardé à cause de la crise sanitaire, l'investissement de 230 millions d'euros devait voir le jour en 2024,
+[1513.96s - 1517.70s] | SPEAKER_00   | mais il est désormais suspendu à l'évolution des prix du gaz et de l'électricité.
+[1518.14s - 1522.26s] | SPEAKER_00   | Car l'énergie représente 40% des coûts de fabrication des freins carbone.
+[1522.82s - 1527.06s] | SPEAKER_00   | Dans ces conditions, le PDG du groupe explique qu'il n'est plus rentable de produire en France.
+[1527.54s - 1532.36s] | SPEAKER_00   | Pour le moment, le dispositif d'aide aux entreprises prévu par le gouvernement ne s'appliquerait pas à Safran,
+[1532.36s - 1535.26s] | SPEAKER_00   | mais de nouvelles règles devraient être annoncées dans les prochains jours.
+[1536.35s - 1542.65s] | SPEAKER_00   | Les résultats trimestriels des géants de la tech américains ont été dévoilés et ils sont pour la plupart décevants.
+[1542.83s - 1547.47s] | SPEAKER_00   | Si des entreprises comme Snap, Meta ou encore Amazon avaient largement profité de la pandémie,
+[1547.87s - 1550.61s] | SPEAKER_00   | elles sont aujourd'hui rattrapées par la conjoncture économique.
+[1551.09s - 1553.05s] | SPEAKER_00   | Seule Apple tire son épingle du jeu.
+[1553.41s - 1558.07s] | SPEAKER_00   | La marque à la pomme a presque franchi la barre des 400 milliards de dollars de chiffre d'affaires annuel
+[1558.07s - 1561.21s] | SPEAKER_00   | pour environ 100 milliards de dollars de résultats nets.
+[1561.21s - 1567.51s] | SPEAKER_00   | Mais les perspectives de croissance s'assombrissent à cause de la stratégie zéro Covid en Chine et à cause de l'inflation.
+[1568.79s - 1575.99s] | SPEAKER_00   | 460 millions d'euros de bénéfices pour Air France KLM au troisième trimestre, c'est mieux qu'avant la crise sanitaire.
+[1576.47s - 1581.33s] | SPEAKER_00   | La compagnie a réussi à tirer profit de la période estivale en transportant 25 millions de passagers.
+[1581.87s - 1585.71s] | SPEAKER_00   | Le groupe devrait terminer l'année dans le vert pour la première fois depuis 2019.
+[1586.92s - 1590.34s] | SPEAKER_00   | Et c'est la fin de ce journal de l'économie. Merci à vous pour votre fidélité et à demain.
+[1591.82s - 1621.80s] | SPEAKER_08   | Sous-titrage Société Radio-Canada

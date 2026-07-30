@@ -1,0 +1,136 @@
+INTERVALLE           | LOCUTEUR     | TEXTE
+----------------------------------------------------------------------------------------------------
+[009.77s - 013.75s] | SPEAKER_11   | Bienvenue, nous sommes le 30 avril, voici le 12 minutes de TV5MONDE.
+[014.29s - 020.43s] | SPEAKER_11   | L'image saisissante d'une file d'attente de 4 km de long vers un poste de distribution de panier repas.
+[020.59s - 026.45s] | SPEAKER_11   | Nous sommes dans la ville de Saint-Orient en Afrique du Sud où la faim est une conséquence de la pandémie.
+[026.81s - 033.47s] | SPEAKER_11   | La bonne nouvelle, après 5 semaines de confinement, les autorités du pays prévoient de rouvrir demain le secteur agricole,
+[033.77s - 036.53s] | SPEAKER_11   | ainsi que les usines et les commerces essentiels.
+[037.56s - 042.90s] | SPEAKER_11   | Aucune file d'attente à Rome, où le déconfinement interviendra à partir du 4 mai de manière régionale.
+[043.14s - 045.52s] | SPEAKER_11   | En attendant, l'économie est en berne.
+[045.84s - 050.54s] | SPEAKER_11   | Avec une chute de son PIB, l'Italie entre à son tour dans une récession record.
+[050.84s - 052.30s] | SPEAKER_11   | Même effet pour la France.
+[052.88s - 056.48s] | SPEAKER_11   | L'ensemble de la zone euro affiche une baisse de près de 4%.
+[056.48s - 062.93s] | SPEAKER_11   | A Paris, une distribution de masques devant les transports en commun, des paquets de 10 offerts.
+[062.93s - 066.75s] | SPEAKER_11   | Les versions payantes, on commence à les trouver dans les bureaux de tabac notamment.
+[067.17s - 073.89s] | SPEAKER_11   | Une nouvelle cargaison d'une dizaine de millions de masques en provenance de Shanghai a été débarquée à l'aéroport de Roissy, près de Paris.
+[074.51s - 077.19s] | SPEAKER_11   | Deux autres avions sont attendus la semaine prochaine.
+[077.79s - 083.39s] | SPEAKER_00   | Nous doublerons le pont aérien d'un pont maritime de manière à avoir 50 millions de masques supplémentaires,
+[083.49s - 088.67s] | SPEAKER_00   | ce qui nous permettra au total d'importer 150 millions de masques par semaine à côté de Mimel.
+[091.88s - 098.94s] | SPEAKER_06   | Remdesivir, retenez bien son nom, il pourrait s'agir du traitement le plus efficace contre le Covid-19.
+[098.94s - 101.54s] | SPEAKER_06   | En tout cas, c'est ce que pensent les Américains.
+[101.98s - 111.04s] | SPEAKER_06   | Le d'habitude très mesuré Dr Fauci, l'épidémiologiste qui conseille la Maison Blanche, n'a pas hésité à le comparer au premier traitement contre le sida.
+[112.30s - 119.00s] | SPEAKER_12   | Les données montrent que le remdesivir a un effet clair, significatif et positif pour diminuer le temps de guérison.
+[119.00s - 128.79s] | SPEAKER_06   | Selon l'étude américaine qui vient d'être rendue publique, le remdesivir, injecté en intraveineuse pendant 10 jours,
+[129.29s - 135.23s] | SPEAKER_06   | permettrait d'accélérer la guérison des malades du Covid-19, passant de 15 à 11 jours.
+[135.23s - 141.43s] | SPEAKER_06   | Et pour les cas les plus graves, la mortalité serait potentiellement réduite de 11 à 8%.
+[141.43s - 149.21s] | SPEAKER_06   | En France, le traitement avait déjà suscité l'enthousiasme des févriers en soignant le premier malade du virus dans l'Hexagone.
+[149.25s - 165.23s] | SPEAKER_02   | Un médicament antiviral qui s'administre par voie intraveineuse et qui est actuellement le candidat le mieux positionné pour être évalué en termes d'efficacité sur le terrain épidémique en Chine dans le cadre d'un essai thérapeutique comparatif.
+[165.79s - 171.25s] | SPEAKER_06   | La Chine a rendu elle aussi le bilan de son essai sur le remdesivir et il n'est pas aussi élogieux.
+[171.73s - 179.15s] | SPEAKER_06   | Mené sur 4 fois moins de patients, l'étude conclut que le médicament élaboré par le labo américain Gailid équivaut à un placebo.
+[179.95s - 187.21s] | SPEAKER_06   | Alors efficace ou pas, c'est sans doute l'étude européenne qui porte sur 4 traitements et plus de 3000 patients qui tranchera.
+[187.83s - 190.71s] | SPEAKER_06   | Les premiers résultats sont attendus dans les prochains jours.
+[190.71s - 198.84s] | SPEAKER_09   | C'est une survivante qui veut bien témoigner de son calvaire, de sa convalescence.
+[199.40s - 201.28s] | SPEAKER_09   | Corinne a réchappé du Covid-19.
+[201.80s - 204.80s] | SPEAKER_09   | Elle le récupère dans sa chambre de l'hôpital Lariboisière à Paris.
+[205.16s - 209.42s] | SPEAKER_10   | J'étais très étonnée d'être encore en vie.
+[213.82s - 217.33s] | SPEAKER_10   | Quand on me dit, on vous raconte ce qui s'est passé.
+[218.89s - 222.84s] | SPEAKER_10   | Mais en fait, moi je croyais qu'en fait j'étais carrément morte.
+[223.74s - 229.07s] | SPEAKER_10   | Et qu'on m'avait fait revenir en fait.
+[230.57s - 233.17s] | SPEAKER_09   | Directrice d'un foyer pour handicapés dans la région parisienne,
+[233.35s - 236.47s] | SPEAKER_09   | Elle n'avait jamais pensé au danger qui la menaçait, elle aussi.
+[236.87s - 243.49s] | SPEAKER_10   | Ce qui est dur, c'est d'avoir perdu mon autonomie, de me voir comme ça aujourd'hui.
+[245.10s - 248.42s] | SPEAKER_10   | Je me suis fait rire avec les personnes anxiétiques que j'entends.
+[249.57s - 250.45s] | SPEAKER_10   | Ça fait un drôle d'été.
+[251.64s - 254.98s] | SPEAKER_09   | La malade est restée une semaine plongée dans un coma artificiel.
+[255.42s - 260.64s] | SPEAKER_09   | Elle se retrouve aujourd'hui avec une trachéotomie, une ouverture dans la gorge qui lui permet de respirer.
+[260.64s - 264.64s] | SPEAKER_09   | Mais Corinne est une battante qui redécouvre les petits bonheurs de la vie.
+[264.64s - 281.96s] | SPEAKER_10   | Depuis que je suis dans ce service là, c'est plus humain, on se pose, on peut rigoler, on se parle, j'apprends à vivre avec tout ça.
+[281.96s - 292.93s] | SPEAKER_10   | Mon fleurant d'honneur, le début de la rééducation, c'était mon rêve, c'était de reboire les noms.
+[295.36s - 311.10s] | SPEAKER_10   | Et quand j'ai pu boire le filière, le cristalline, je me suis dit, on ne se rend pas compte comment les petites choses du quotidien, c'est énorme en fait.
+[311.10s - 323.60s] | SPEAKER_04   | L'annonce a fait grand bruit. Dans cette fiole, la substance qui pourrait servir de vaccin des octobres prochains contre le virus responsable de l'épidémie de Covid-19.
+[324.43s - 334.10s] | SPEAKER_04   | On la doit à Martin Bachmann, responsable du département d'immunologie de l'université de Berne en Suisse et professeur de vaccinologie à l'université d'Oxford en Angleterre.
+[334.32s - 340.22s] | SPEAKER_04   | Depuis le début de l'année, il travaille en collaboration avec une équipe de chercheurs d'une université chinoise à la mise au point de ce vaccin.
+[340.82s - 343.62s] | SPEAKER_04   | Pour cela, elle ne travaille pas avec une forme affaiblie du virus,
+[344.04s - 346.50s] | SPEAKER_04   | mais a entrepris d'en isoler une partie bien spécifique.
+[347.72s - 350.66s] | SPEAKER_03   | Là, nous voyons le virus avec ses protéines Spike.
+[351.20s - 355.34s] | SPEAKER_03   | Elles sont nécessaires au virus pour s'accrocher à la cellule et pouvoir ensuite l'infecter.
+[356.14s - 360.56s] | SPEAKER_04   | Ces protéines sont en effet la clé d'entrée du virus dans nos cellules où il se reproduit.
+[360.56s - 364.80s] | SPEAKER_04   | L'idée est de prélever une partie de cette protéine, de la multiplier,
+[365.10s - 367.94s] | SPEAKER_04   | puis les fixer à des virus factices et inactifs,
+[367.94s - 370.90s] | SPEAKER_04   | qui seront enfin injectés sous forme de vaccins.
+[374.78s - 377.70s] | SPEAKER_04   | Au contexte de ces faux virus, mais vraies protéines,
+[378.14s - 380.72s] | SPEAKER_04   | le corps humain développera des anticorps spécifiques.
+[381.24s - 384.16s] | SPEAKER_04   | Des anticorps qui seront à même de neutraliser le vrai virus
+[384.16s - 388.72s] | SPEAKER_04   | lorsqu'il pénétrera l'organisme en l'empêchant de percer les membranes de nos cellules.
+[389.70s - 392.76s] | SPEAKER_04   | Testé jusqu'ici sur différents animaux, du cheval à la souris,
+[393.20s - 395.86s] | SPEAKER_04   | le prototype de ce vaccin a montré de bons résultats
+[395.86s - 397.88s] | SPEAKER_04   | tant en matière de tolérance que d'efficacité
+[397.88s - 399.96s] | SPEAKER_04   | et pourrait rapidement être distribué.
+[399.96s - 410.58s] | SPEAKER_03   | Dans le meilleur des cas, si les expériences que nous menons sont concluantes, nous aurons un nouveau type de vaccin plus facile à produire et en 6 mois, nous pourrions fabriquer des millions de doses de vaccin.
+[411.10s - 420.24s] | SPEAKER_04   | L'organe suisse responsable de l'approbation et de la supervision des produits thérapeutiques qui suit l'état d'avancement de ce vaccin parle toutefois d'un délai de 8 à 14 mois.
+[420.82s - 422.92s] | SPEAKER_04   | Mais pas de quoi décourager Martin Bachmann.
+[423.18s - 428.94s] | SPEAKER_03   | Je suis très confiant, c'est d'ailleurs dans ma nature et je serai très certainement le premier à essayer ce vaccin.
+[429.82s - 433.22s] | SPEAKER_04   | Un vaccin qui a défaut de pouvoir stopper la vague actuelle de Covid-19
+[433.22s - 437.94s] | SPEAKER_04   | pourrait au moins permettre à nos sociétés de recommencer à fonctionner normalement dans un avenir proche.
+[442.52s - 445.24s] | SPEAKER_11   | Autre piste pour un vaccin, en Chine cette fois.
+[445.46s - 450.88s] | SPEAKER_11   | Dans le pays, quatre essais cliniques sont menés, parmi lesquels celui de la firme Sinovac Biotech.
+[450.88s - 454.74s] | SPEAKER_11   | Ici, on se dit prêt à fabriquer 100 millions de doses par an.
+[455.24s - 459.16s] | SPEAKER_11   | Alors que les essais sur l'homme ne sont pas finalisés et que l'agrément n'a pas été délivré,
+[459.62s - 462.80s] | SPEAKER_11   | la production a démarré et la boîte existe.
+[462.88s - 467.68s] | SPEAKER_11   | La clé pour une bonne communication de crise ? Trouver un héros.
+[468.04s - 473.02s] | SPEAKER_11   | Voici Tom Moore, cet ancien combattant de l'armée britannique fait aujourd'hui ses 100 ans.
+[473.50s - 481.20s] | SPEAKER_03   | Captain Tom, je sais que je parle au nom du pays tout entier pour vous souhaiter un joyeux centenaire.
+[482.87s - 487.31s] | SPEAKER_11   | Au début du mois, Tom Moore s'était engagé à parcourir 100 fois la longueur de son jardin
+[487.31s - 490.65s] | SPEAKER_11   | et ainsi recueillir la somme de 1000 livres pour les soignants.
+[491.07s - 497.11s] | SPEAKER_11   | Résultat, 33 millions du baume au cœur pour un pays durement touché par le virus.
+[498.37s - 503.67s] | SPEAKER_11   | Le dernier bilan de la pandémie au Royaume-Uni a brutalement augmenté, plus de 26 000 morts.
+[503.67s - 508.95s] | SPEAKER_11   | Pour la première fois, ce bilan comprend le nombre de victimes dans les maisons de retraite.
+[509.41s - 515.43s] | SPEAKER_11   | En France, comment se passe la vie dans la maison de retraite médicalisée de Molle en Charente ?
+[515.43s - 518.83s] | SPEAKER_11   | Après trois semaines passées en confinement total avec leurs pensionnaires,
+[518.83s - 525.29s] | SPEAKER_11   | Les salariés ont repris un fonctionnement normal avec chaque jour la peur de voir rentrer le virus.
+[525.87s - 528.19s] | SPEAKER_11   | C'est la suite du feuilleton de TV5 Monde.
+[531.85s - 539.45s] | SPEAKER_08   | C'est donc arrivé. Des poussées de fièvre, de la toux, un, deux, puis sept pensionnaires soupçonnés d'être atteints du Covid-19.
+[540.05s - 541.51s] | SPEAKER_08   | Le foyer Bergeron a donné l'alerte.
+[541.51s - 547.66s] | SPEAKER_05   | On va aller chercher votre gorge, d'accord ? Et après...
+[547.66s - 556.01s] | SPEAKER_08   | Des infirmières en tenue de cosmonautes sont venues du centre hospitalier de Ruffecq, à 20 km de là.
+[556.73s - 559.89s] | SPEAKER_08   | Les sept résidents présentant des signes du virus passent entre leurs mains.
+[563.23s - 565.07s] | SPEAKER_08   | Il y a peu encore, ce n'était qu'un exercice.
+[565.69s - 567.85s] | SPEAKER_08   | Elodie Marchadier apprenait à s'équiper au cas où.
+[568.09s - 569.57s] | SPEAKER_08   | Et puis, c'est devenu pour de vrai.
+[570.19s - 572.11s] | SPEAKER_08   | Le virus est-il dans cette chambre ?
+[572.11s - 574.61s] | SPEAKER_08   | Qui l'a fait entrer ? Et si c'était elle ?
+[574.61s - 577.59s] | SPEAKER_08   | D'un coup, la jeune auxiliaire de vie a senti un poids sur ses épaules.
+[577.59s - 586.70s] | SPEAKER_05   | Je ne me cache pas, j'en ai pleuré. On se pose des questions. Pourquoi ? Comment c'est arrivé ? Qui c'est qui l'a peut-être ?
+[586.70s - 592.84s] | SPEAKER_05   | Et qu'on ne voit pas de signes apparents parce qu'on se prend les températures le matin, le soir à la débauche.
+[593.98s - 596.58s] | SPEAKER_05   | Donc, c'est une multitude de questions.
+[597.34s - 599.38s] | SPEAKER_08   | Depuis, les pensionnaires ne sortent plus de leur chambre.
+[599.38s - 606.42s] | SPEAKER_14   | J'ai voulu prendre l'essenceur pour descendre en banc. Et on m'a dit non, non, non, on ne descend pas.
+[606.42s - 609.46s] | SPEAKER_14   | Alors ça m'a mis un petit peu la puce à l'oreille.
+[609.74s - 612.66s] | SPEAKER_08   | Comme à son habitude, M. Croisard garde le moral.
+[612.94s - 617.02s] | SPEAKER_14   | Écoutez, on peut avoir de la fièvre sans être atteint du coq.
+[618.02s - 622.96s] | SPEAKER_08   | Ce qui stresse le plus M. Croisard, ce n'est pas tant le coco, le coronavirus, c'est l'inactivité.
+[623.30s - 625.00s] | SPEAKER_08   | Alors chaque matin, il fait sa gym.
+[626.01s - 635.21s] | SPEAKER_14   | On fait marcher les doigts, les épaules. Ah, c'est déjà pas mal.
+[638.30s - 640.94s] | SPEAKER_08   | L'attente commence, résultat dans les 24 heures.
+[640.94s - 644.32s] | SPEAKER_13   | Ça ne sert à rien de s'agiter dans tous les sens en levant les bras au ciel en disant que c'est une catastrophe.
+[645.56s - 646.66s] | SPEAKER_13   | Il y a beaucoup de gens qui l'ont fait.
+[646.96s - 650.00s] | SPEAKER_13   | Le but du jeu maintenant, c'est de faire en sorte que quand ça rentre,
+[650.46s - 653.56s] | SPEAKER_13   | on fasse les bonnes choses, au bon endroit et au bon moment.
+[653.74s - 656.68s] | SPEAKER_13   | Et là, c'est vrai que le fait qu'on soit confinés, ça nous a préparés à ça.
+[657.18s - 659.68s] | SPEAKER_13   | Que tout se passe bien et que tout le monde est négatif.
+[660.76s - 664.76s] | SPEAKER_13   | Vendredi 1er mai, je viendrai distribuer un vrai apéro, pas un truc à base de grenadine.
+[665.12s - 665.70s] | SPEAKER_13   | Un vrai de vrai.
+[666.96s - 669.94s] | SPEAKER_08   | Les résultats sont arrivés, tous négatifs.
+[670.60s - 672.18s] | SPEAKER_08   | Elodie Marchadier se sent plus légère.
+[672.76s - 675.86s] | SPEAKER_08   | Jour 38, aucun symptôme donc du Covid-19.
+[676.38s - 678.16s] | SPEAKER_08   | C'est sûr, on va trinquer ce 1er mai.
+[678.68s - 680.30s] | SPEAKER_08   | Ainsi va la vie au foyer Bergeron.
+[683.24s - 684.70s] | SPEAKER_01   | Bonjour, je suis Marie-Ama.
+[685.14s - 688.66s] | SPEAKER_01   | On vous amène la culture à domicile ici sur TV5MONDE.
+[689.08s - 690.64s] | SPEAKER_01   | Là, vous êtes dans ma cuisine.
+[690.96s - 693.38s] | SPEAKER_01   | Et donc, dans ces temps-là de confinement, restez chez vous.
+[693.76s - 695.84s] | SPEAKER_01   | Ne touchez pas vos visages et lavez-vous les mains souvent.
+[696.28s - 699.54s] | SPEAKER_01   | Et surtout, nettoyez aussi les objets que vous touchez beaucoup,
+[699.90s - 701.04s] | SPEAKER_01   | comme par exemple vos portables.
+[701.26s - 706.28s] | SPEAKER_01   | Et comme ça, on va se revoir très très bientôt, en bonne santé. Merci.
+[739.51s - 744.58s] | SPEAKER_07   | Even if we hurt a little more

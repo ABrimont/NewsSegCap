@@ -1,0 +1,322 @@
+INTERVALLE           | LOCUTEUR     | TEXTE
+----------------------------------------------------------------------------------------------------
+[003.28s - 006.48s] | SPEAKER_16   | Vous regardez 64 minutes, bienvenue sur TV5Monde.
+[006.64s - 010.60s] | SPEAKER_16   | A la une de l'actualité, San Saito, ce parti d'extrême droite,
+[010.70s - 014.54s] | SPEAKER_16   | fait une très forte percée au Japon, populiste, anti-immigration.
+[014.90s - 018.70s] | SPEAKER_16   | Il remporterait au moins 16 sièges au Sénat, une victoire pour les uns
+[018.70s - 020.60s] | SPEAKER_16   | et un échec pour la coalition au pouvoir.
+[021.02s - 022.94s] | SPEAKER_16   | L'avenir du Premier ministre est menacé.
+[023.86s - 028.10s] | SPEAKER_16   | Le discours du roi des Belges, c'est une tradition en cette veille de fête nationale.
+[028.54s - 031.36s] | SPEAKER_16   | Philippe dénonce la situation humanitaire à Gaza,
+[031.36s - 037.42s] | SPEAKER_16   | analyse à suivre du meilleur spécialiste de la monarchie belge vincent dujardin à tout à l'heure
+[037.42s - 043.96s] | SPEAKER_16   | à rose sur la loi du plomb en france une pétition initiée par une étudiante dépasse le million de
+[043.96s - 049.12s] | SPEAKER_16   | signatures c'est du jamais vu un débat pourrait avoir lieu à l'assemblée nationale et parmi les
+[049.12s - 053.38s] | SPEAKER_16   | points qui fâche le retour d'un pesticides interdits en france mais pas dans d'autres
+[053.38s - 059.44s] | SPEAKER_16   | pays européens qu'en est il en allemagne notre correspondante hélène cole est en direct de berlin
+[061.86s - 065.28s] | SPEAKER_16   | Allons-nous devenir des mériens, vivre sur ou sous les mers ?
+[065.28s - 068.24s] | SPEAKER_16   | Des cités bleues hébergent en Corée du Sud, au Maldives.
+[068.70s - 072.10s] | SPEAKER_16   | Quelle architecture mettre en place ? Quels risques éviter ?
+[072.10s - 074.80s] | SPEAKER_16   | Sommes-nous prêts ? Tout simplement, c'est notre grand temple.
+[075.66s - 077.82s] | SPEAKER_16   | Elle est devenue soprano presque par hasard.
+[077.92s - 080.00s] | SPEAKER_16   | Chez elle, on écoutait peu de musique classique.
+[080.00s - 083.90s] | SPEAKER_16   | Mais Cyrielle Jiki a choisi sa voix, celle des grands opéras.
+[084.20s - 086.08s] | SPEAKER_16   | Rencontre dans votre rendez-vous culture.
+[089.30s - 092.10s] | SPEAKER_16   | Japonais d'abord, un slogan qui en rappelle un autre.
+[092.10s - 100.02s] | SPEAKER_16   | Le parti Sanseito remporterait au moins 16 sièges au Sénat, une percée inédite alors que la coalition au pouvoir perd sa majorité.
+[100.42s - 102.10s] | SPEAKER_16   | Un revers cuisant pour le Premier ministre.
+[102.44s - 104.86s] | SPEAKER_16   | Il était impopulaire, il pourrait démissionner.
+[104.94s - 106.60s] | SPEAKER_16   | Les explications d'Alexandre Malès.
+[108.14s - 113.24s] | SPEAKER_06   | Il visait 50 sièges sur 125, sa coalition n'en aura obtenu que 41.
+[114.04s - 119.74s] | SPEAKER_06   | Défaite cuisante pour Shigeru Ishiba, le Premier ministre japonais pourrait même être poussé à la démission
+[119.74s - 122.32s] | SPEAKER_06   | dix mois seulement après son arrivée au pouvoir.
+[122.80s - 130.16s] | SPEAKER_19   | La situation est difficile. Nous devons l'examiner très humblement et sérieusement. Je me montrerai conscient de ma responsabilité.
+[131.69s - 139.45s] | SPEAKER_06   | Autre résultat très scruté, celui du parti populiste anti-immigration, Sanseito, au slogan « Le Japon d'abord ».
+[139.45s - 146.83s] | SPEAKER_06   | Menée par Soe Kamia, la formation opposition jugée pro-russe obtient 16 sièges contre 2 dans l'Assemblée actuelle.
+[147.49s - 150.93s] | SPEAKER_06   | Un résultat inédit aidé par les déclarations du parti.
+[151.49s - 157.21s] | SPEAKER_06   | Ses représentants accusent la mondialisation et les étrangers d'être responsables de la situation économique du pays.
+[157.77s - 162.33s] | SPEAKER_06   | Au Japon, l'inflation reste forte, notamment à cause de la vertigineuse flambée des prix du riz.
+[162.77s - 164.49s] | SPEAKER_06   | Ils ont doublé en l'espace d'un an.
+[165.61s - 169.05s] | SPEAKER_03   | Je suis inquiet parce que les produits de base augmentent, mais pas les salaires.
+[171.41s - 174.55s] | SPEAKER_09   | Je vis de ma pension et le montant est de plus en plus réduit.
+[174.55s - 179.25s] | SPEAKER_04   | « Beaucoup de partis promettent de dépenser de l'argent et je ne suis pas d'accord.
+[179.53s - 182.71s] | SPEAKER_04   | Donc cela a été une décision difficile pour moi. »
+[182.71s - 188.27s] | SPEAKER_06   | Le Japon pourrait donc entrer en terrain inconnu avec un gouvernement en minorité dans les deux chambres du Parlement.
+[188.69s - 190.97s] | SPEAKER_06   | Du jamais vu depuis la Seconde Guerre mondiale.
+[191.69s - 195.43s] | SPEAKER_12   | « La coalition s'est accrochée obstinément à ces anciennes méthodes.
+[195.61s - 198.77s] | SPEAKER_12   | Cela n'a fait qu'alimenter les mécontentements croissants du peuple.
+[199.21s - 203.53s] | SPEAKER_12   | Ils ont fait semblant de vouloir vraiment lutter contre l'inflation en augmentant les revenus.
+[203.53s - 206.81s] | SPEAKER_12   | mais ils n'ont pas réussi à mettre en œuvre des politiques concrètes.
+[207.25s - 212.07s] | SPEAKER_12   | Cela semait le doute non seulement parmi les électeurs, mais au sein de la coalition elle-même.
+[213.39s - 216.59s] | SPEAKER_06   | Le résultat de ce scrutin semble donc historique au Japon.
+[217.13s - 222.81s] | SPEAKER_06   | Le parti libéral-démocrate gouverne le pays de manière presque ininterrompue depuis 1955.
+[223.85s - 226.43s] | SPEAKER_16   | Un retour au calme précaire à Soida en Syrie.
+[226.57s - 230.11s] | SPEAKER_16   | Après une semaine de violence, tous les combattants tribaux auraient quitté la ville.
+[230.55s - 233.59s] | SPEAKER_16   | Les affrontements qui les opposaient aux Druzes ont fait plus de 1000 morts.
+[233.63s - 236.05s] | SPEAKER_16   | et déplacé plus de 128 000 personnes.
+[236.39s - 236.71s] | SPEAKER_16   | Antoine Jou.
+[238.23s - 240.91s] | SPEAKER_07   | Le calme semble être revenu à Suéda.
+[241.69s - 245.61s] | SPEAKER_07   | Ces soldats de la sécurité nationale bloquent l'entrée de la ville au Bédouin,
+[246.21s - 249.35s] | SPEAKER_07   | province ravagée par un conflit intercommunautaire.
+[250.19s - 254.01s] | SPEAKER_07   | Dans un autre village, des druzes chantent dans un cortège funèbre,
+[254.55s - 258.53s] | SPEAKER_07   | hommage à ceux d'entre eux tombés samedi après l'annonce de l'arrêt des combats.
+[259.27s - 262.37s] | SPEAKER_07   | Le gouvernement adama s'affirme ce dimanche que les tirs ont cessé
+[262.37s - 265.85s] | SPEAKER_07   | et que Suéda a été évacuée de tous les combattants tribaux.
+[266.78s - 270.34s] | SPEAKER_07   | Samedi, dans un discours retransmis à la télévision syrienne,
+[270.76s - 279.12s] | SPEAKER_07   | le président intérimaire Ahmed Al-Shara appelait toutes les parties à respecter pleinement le cessez-le-feu signé entre la Syrie et Israël
+[279.12s - 283.22s] | SPEAKER_07   | qui a bombardé le pays en affirmant vouloir protéger la minorité de ruse.
+[283.82s - 288.26s] | SPEAKER_07   | L'État syrien s'engage à protéger toutes les minorités et communautés du pays.
+[289.34s - 294.94s] | SPEAKER_07   | Cet appel à l'arrêt immédiat des combats était accompagné du déploiement des forces de sécurité à Suéda,
+[295.58s - 299.06s] | SPEAKER_07   | des soldats accusés de se battre du côté des bédouins sunnites.
+[300.13s - 307.57s] | SPEAKER_07   | Lors d'une conférence de presse, le ministre de l'Information Hamza Al-Mustafa accuse les Drus de ne pas vouloir la paix.
+[308.17s - 312.75s] | SPEAKER_04   | Bien que plusieurs accords aient été conclus avec eux, ils ont constamment agi autrement.
+[313.43s - 318.01s] | SPEAKER_04   | Peut-être dès le départ, avec le soutien d'Israël, ils ont œuvré à faire monter les tensions,
+[318.51s - 320.69s] | SPEAKER_04   | menant aux conséquences que nous voyons aujourd'hui.
+[321.45s - 324.33s] | SPEAKER_07   | Selon l'Organisation internationale pour les migrations,
+[324.87s - 328.55s] | SPEAKER_07   | plus de 120 000 personnes ont été déplacées depuis le début des affrontements,
+[329.19s - 332.43s] | SPEAKER_07   | des combats qui ont fait près de 1000 morts en un peu plus d'une semaine.
+[333.58s - 337.36s] | SPEAKER_16   | Des colons juifs accusés de s'en prendre aux Palestiniens en Cisjordanie,
+[337.36s - 341.86s] | SPEAKER_16   | ce n'est pas la première fois, mais là, ils s'attaqueraient à l'eau aussi précieuse que vitale.
+[342.28s - 345.54s] | SPEAKER_16   | Ils sont accusés de saboter des puits, des pompes, des canalisations.
+[346.22s - 347.98s] | SPEAKER_16   | Plusieurs villages auraient été touchés.
+[347.98s - 349.48s] | SPEAKER_16   | Les précisions d'Antoine Delpierre.
+[351.42s - 356.12s] | SPEAKER_04   | Cette semaine, il y a eu ce dépôt de véhicules incendiés à l'est de Ramallah,
+[356.68s - 361.30s] | SPEAKER_04   | ces attaques contre des troupeaux de moutons et brebis d'éleveurs palestiniens dans la vallée du Jourdain,
+[361.88s - 367.22s] | SPEAKER_04   | sans compter la semaine d'avant encore, ces affrontements au sud-ouest de la Cisjordanie occupée.
+[367.72s - 373.36s] | SPEAKER_04   | Depuis plusieurs mois, les colons extrémistes israéliens sont accusés d'intensifier leurs assauts
+[373.36s - 376.76s] | SPEAKER_04   | contre les installations et les moyens de subsistance des Palestiniens.
+[377.34s - 381.60s] | SPEAKER_04   | Plus récemment, ils s'en sont pris à cette ressource précieuse et rare par ici qu'est l'eau.
+[382.02s - 386.90s] | SPEAKER_04   | Ce mardi, les colons sont allés jusqu'à se baigner dans les bassins de cette station de captage
+[386.90s - 389.64s] | SPEAKER_04   | après en avoir saboté les pompes et les canalisations.
+[390.14s - 393.82s] | SPEAKER_04   | D'après les responsables de la source, l'une des plus importantes de ces Jordani.
+[394.44s - 397.84s] | SPEAKER_05   | Quand vous limitez l'accès à l'eau dans une région,
+[397.84s - 401.72s] | SPEAKER_05   | les habitants finissent par partir vers des zones où l'eau est disponible.
+[402.30s - 406.46s] | SPEAKER_05   | Et dans le cadre d'un plan systématique visant à déplacer des populations,
+[406.76s - 409.76s] | SPEAKER_04   | L'eau est le moyen le plus simple et le plus rapide.
+[410.28s - 416.32s] | SPEAKER_04   | Ce responsable accuse le gouvernement israélien de soutenir les attaques des colons contre ces installations hydriques,
+[416.70s - 418.98s] | SPEAKER_04   | les seules que les Palestiniens peuvent exploiter.
+[419.48s - 427.76s] | SPEAKER_04   | Car en Cisjordanie, la plupart des sources et des puits se trouvent en zone C, 60% du territoire occupé, totalement sous le contrôle d'Israël.
+[428.22s - 435.42s] | SPEAKER_04   | C'est ainsi que le projet d'un nouveau forage, pourtant proposé par l'ONU et la Banque mondiale, a été abandonné en raison des restrictions légales.
+[435.42s - 442.30s] | SPEAKER_03   | « Depuis plus de 30 ans, nous souffrons de pénuries. Et à cause de ces pénuries, les gens ont cessé de planter.
+[442.82s - 445.88s] | SPEAKER_03   | Toutes ces terres étaient cultivées de manière saisonnière avec l'irrigation.
+[446.40s - 451.74s] | SPEAKER_03   | Et maintenant, cela fait des années que plus personne ne plante rien car les niveaux d'eau ont baissé. »
+[451.74s - 456.62s] | SPEAKER_04   | D'après l'ONG israélienne Betselem, l'occupation entraîne de fortes disparités.
+[457.06s - 462.78s] | SPEAKER_04   | En Cisjordanie, 100% des Israéliens, y compris dans les colonies, ont accès à l'eau courante chaque jour,
+[462.78s - 465.58s] | SPEAKER_04   | contre seulement 36% des palestiniens.
+[466.82s - 471.16s] | SPEAKER_16   | Le pape appelle à mettre fin immédiatement à la barbarie de la guerre à Gaza.
+[471.58s - 475.72s] | SPEAKER_16   | Léon XIV dénonce l'usage aveugle de la force dans l'enclave palestinienne.
+[476.08s - 479.90s] | SPEAKER_16   | Aujourd'hui, 73 personnes sont mortes en allant chercher de l'aide humanitaire
+[479.90s - 482.36s] | SPEAKER_16   | selon la défense civile palestinienne.
+[483.02s - 486.00s] | SPEAKER_16   | Gaza, il en a été aussi question dans le discours du roi des Belges.
+[486.12s - 489.86s] | SPEAKER_16   | Ce discours est une tradition à la veille de la fête nationale le 21 juillet.
+[489.86s - 495.22s] | SPEAKER_16   | Le roi Philippe a mis en garde contre les dérives humanitaires dans l'enclave palestinienne.
+[495.64s - 504.28s] | SPEAKER_00   | Je m'associe pleinement à leurs plaidoyers et joins ma voix à tous ceux qui dénoncent les graves dérives humanitaires à Gaza,
+[505.20s - 511.22s] | SPEAKER_00   | où des innocents meurent de faim et tombent sous les bombes, étouffés dans leur enclave.
+[513.12s - 519.66s] | SPEAKER_00   | La situation actuelle n'a que trop duré. Elle est une honte pour l'humanité toute entière.
+[519.66s - 528.52s] | SPEAKER_00   | Nous soutenons l'appel du secrétaire général des Nations Unies à mettre fin immédiatement à cette crise insoutenable.
+[529.50s - 538.20s] | SPEAKER_16   | Vincent Dujardin, bonsoir. Vous êtes spécialiste de la monarchie belge, commentateur de la RTBF, notre partenaire pour les cérémonies du 21 juillet.
+[538.54s - 542.62s] | SPEAKER_16   | Comment vous l'avez trouvé ce discours plus international que d'habitude, plus engagé ?
+[542.62s - 548.80s] | SPEAKER_17   | Plus international certainement, parce qu'il était quasiment exclusivement international cette fois-ci,
+[549.42s - 553.10s] | SPEAKER_17   | et engagé aussi sur la bande de Gaza certainement avec des mots très forts,
+[553.20s - 556.58s] | SPEAKER_17   | on vient les entendre, honte pour l'humanité, dérive humanitaire, etc.
+[557.36s - 561.84s] | SPEAKER_17   | Mais il était à la fois fort et fin, dans la mesure où il a introduit ces mots très forts,
+[562.48s - 564.66s] | SPEAKER_17   | en évoquant d'abord aussi, c'est typique du roi Philippe,
+[564.70s - 569.06s] | SPEAKER_17   | qui veut toujours constater certes des éléments très douloureux, voire tragiques,
+[569.06s - 574.20s] | SPEAKER_17   | mais aussi en évoquant des éléments, des signes d'espoir, des éléments d'espoir.
+[574.34s - 581.96s] | SPEAKER_17   | Et il a introduit ce passage sur Gaza en évoquant la rencontre qu'il a eue avec un père israélien et un père palestinien
+[581.96s - 586.60s] | SPEAKER_17   | qui avaient tous les deux perdu un enfant dans un passé récent,
+[587.04s - 592.46s] | SPEAKER_17   | mais qui voulaient dépasser la vengeance, qui voulaient dépasser la haine en portant un message de paix.
+[592.60s - 595.76s] | SPEAKER_17   | Et donc il y avait aussi ce signe d'espérance qu'il évoquait.
+[595.76s - 602.02s] | SPEAKER_17   | Mais c'est vrai, vous avez raison, des mots assez forts, c'est assez rare que le roi prononce des mots si engagés.
+[602.12s - 610.78s] | SPEAKER_17   | Il l'avait fait sur l'Ukraine aussi, là en parlant d'actes barbares, en qualifiant d'actes barbares l'agression russe en Ukraine.
+[610.94s - 613.90s] | SPEAKER_17   | C'était des mots qu'il avait prononcés à deux reprises en 2022.
+[614.14s - 619.36s] | SPEAKER_16   | Oui, et là il a dit que l'Europe devait être un rempart. Et ce n'est pas rien depuis Bruxelles.
+[619.36s - 629.16s] | SPEAKER_17   | Oui, il est très européen depuis toujours, mais en constatant aussi que l'Europe est faible en matière de politique étrangère et de politique de défense.
+[629.16s - 637.48s] | SPEAKER_17   | Et donc, dans son discours, il appelle aussi à un renforcement des forces, justement, de défense européenne,
+[637.94s - 642.30s] | SPEAKER_17   | en sachant que les valeurs que porte l'Union ne pourront être sonores, ne pourront être écoutées,
+[642.86s - 647.30s] | SPEAKER_17   | que si en matière de politique étrangère et de politique de défense, on peut faire entendre notre voix.
+[647.30s - 655.56s] | SPEAKER_17   | On peut le faire en matière économique. L'Europe est un géant économique et on le voit dans les discussions face aux exigences commerciales de M. Trump.
+[656.04s - 659.74s] | SPEAKER_17   | Mais par contre, en matière de défense et de politique étrangère, la voie de l'Europe est très faible.
+[660.18s - 664.34s] | SPEAKER_17   | Et donc, il a plus de leadership de l'Union en renforçant ces piliers-là.
+[664.78s - 672.90s] | SPEAKER_16   | Alors, il y a un baromètre de la monarchie 2025. Vous le savez, Vincent Dujardin, les Belges octroient au roi Philippe une moyenne de 6,9.
+[672.90s - 679.90s] | SPEAKER_16   | C'est en nette progression. Alors comment vous l'expliquez ? Est-ce que les Belges ont besoin de la monarchie ? Ça cimente la nation ?
+[681.98s - 689.78s] | SPEAKER_17   | C'est vrai que c'est un score assez élevé. Cette survie, c'est pas mal pour un chef d'État. Je ne sais pas combien est le chef d'État français actuellement.
+[690.22s - 692.78s] | SPEAKER_17   | Mais ce n'est pas comparable non plus parce que le roi règne mais ne gouverne pas.
+[693.22s - 699.98s] | SPEAKER_17   | Et vous le voyez aux Pays-Bas que la popularité du roi William Alexander était quand même en forte chute ces derniers temps.
+[700.56s - 704.96s] | SPEAKER_17   | Ici, il est plutôt en 11, il a pris 1,1 point sur 10 quand même en deux ans.
+[705.70s - 709.84s] | SPEAKER_17   | Alors ça s'explique, disent les Belges, par le fait qu'il inspire confiance,
+[710.42s - 712.96s] | SPEAKER_17   | par son professionnalisme, par son humanisme aussi.
+[713.96s - 716.84s] | SPEAKER_17   | Et peut-être aussi, vous avez raison, parce que les Belges se rendent compte
+[716.84s - 718.70s] | SPEAKER_17   | que derrière l'homme, il y a bien sûr l'institution,
+[719.32s - 722.08s] | SPEAKER_17   | et que ce n'est pas le roi qui est le ciment de l'unité belge,
+[722.16s - 722.80s] | SPEAKER_17   | c'est plutôt le contraire.
+[723.00s - 724.76s] | SPEAKER_17   | Tant que les Belges ont envie d'avoir une Belgique,
+[725.12s - 728.18s] | SPEAKER_17   | un roi est utile, notamment au moment de la formation du gouvernement fédéral,
+[728.18s - 733.10s] | SPEAKER_17   | Et on le voit très clairement maintenant sur Bruxelles, à contrario, là le roi ne joue aucun rôle.
+[733.66s - 739.64s] | SPEAKER_17   | Mais nous n'arrivons toujours pas à avoir un gouvernement pour la région bruxelloise après plus d'un an, après les émissions.
+[740.30s - 744.94s] | SPEAKER_16   | Merci infiniment Vincent Dujardin d'avoir été en direct dans 64 minutes.
+[745.92s - 748.76s] | SPEAKER_16   | Arrô contre la loi Duplon, c'est notre une francophone.
+[754.15s - 758.57s] | SPEAKER_16   | Plus d'un million de signatures recueillies en seulement dix jours, c'est inédit.
+[758.57s - 761.95s] | SPEAKER_16   | Le débat pourrait donc être relancé sur la loi Duplon.
+[761.95s - 768.63s] | SPEAKER_16   | Un texte controversé au vu de ce qu'elle implique, notamment la réintroduction d'un pesticide interdit en France.
+[768.99s - 771.13s] | SPEAKER_16   | Celle qui a lancé le mouvement, une étudiante s'en réjouit.
+[771.25s - 774.37s] | SPEAKER_16   | Alexandre Péreau, Jules Longchamp et Benjamin Poulin.
+[774.99s - 779.37s] | SPEAKER_08   | A l'origine, une étudiante de 23 ans qui n'en revient toujours pas.
+[780.16s - 785.70s] | SPEAKER_11   | Un mot félicitation. Merci à toutes celles et ceux qui ont signé, relayé et surtout qui croient en ce combat.
+[786.18s - 788.42s] | SPEAKER_11   | Grâce à vous, la voix du peuple résonne un peu plus fort.
+[788.42s - 793.64s] | SPEAKER_08   | Adopté définitivement au début de la semaine dernière après un coup de pression de la FNSEA,
+[793.64s - 799.64s] | SPEAKER_08   | principal syndicat agricole, devant l'Assemblée, la loi Duplon, censée faciliter le métier
+[799.64s - 805.58s] | SPEAKER_08   | d'agriculteur, réintroduit notamment l'acétamipride, un pesticide controversé. Pour le sénateur à
+[805.58s - 810.18s] | SPEAKER_08   | l'origine de la loi ce matin, le succès de la pétition ne change rien.
+[810.18s - 816.50s] | SPEAKER_14   | Ça m'inspire pas grand chose, ça veut dire que l'opposition s'exprime. Moi je veux bien qu'on interdise tout en France,
+[816.50s - 821.74s] | SPEAKER_14   | sur le couvert de vouloir être plus clean que les autres mais la réalité en fait c'est quoi
+[821.74s - 826.70s] | SPEAKER_14   | c'est que on interdit de produire en france et on achète des produits qui viennent de l'étranger pour
+[826.70s - 831.68s] | SPEAKER_08   | l'heure cette pétition seule ne change rien à la loi mais en passant la barre symbolique des 500
+[831.68s - 836.00s] | SPEAKER_08   | mille signatures elle peut faire l'objet d'un débat si les présidents de groupe le décide
+[836.00s - 841.84s] | SPEAKER_08   | c'est ce que demande la gauche et la présidente de l'assemblée y est favorable enfin en partie
+[841.84s - 848.18s] | SPEAKER_15   | « Il faut entendre ce que nous disent les Français. Il y aura un débat à l'Assemblée autour de cette pétition.
+[848.52s - 856.38s] | SPEAKER_15   | Mais ce débat ne remettra pas en cause, ne peut pas remettre en cause, le texte qui vient d'être voté à l'Assemblée nationale et au Sénat. »
+[856.38s - 860.16s] | SPEAKER_08   | Alors les écologistes en appellent directement au président de la République.
+[860.16s - 867.10s] | SPEAKER_18   | « Nous disons à M. Emmanuel Macron que s'il veut encore exercer un peu de pouvoir, s'il veut être le garant de la protection des Français,
+[867.10s - 873.10s] | SPEAKER_18   | S'il veut entendre la parole citoyenne populaire qui s'exprime massivement, il peut ne pas promulguer cette loi et on passe à autre chose.
+[873.56s - 876.94s] | SPEAKER_08   | Le débat autour de cette pétition aura lieu à l'Assemblée à la rentrée.
+[878.09s - 884.07s] | SPEAKER_16   | Un pesticide autorisé dans 26 pays sur 27 en Europe, c'est ce qu'affirme le sénateur Laurent Duplon.
+[884.53s - 888.61s] | SPEAKER_16   | Bonsoir Hélène Colle, vous êtes notre correspondante à Berlin. Alors qu'en est-il en Allemagne ?
+[888.61s - 899.26s] | SPEAKER_09   | Alors effectivement, en Allemagne, l'acétamipride est autorisé à titre provisoire et dérogatoire et ce jusqu'à l'été 2027.
+[899.64s - 903.98s] | SPEAKER_09   | L'Office fédéral de protection des consommateurs a renouvelé son autorisation en avril dernier,
+[904.48s - 907.74s] | SPEAKER_09   | notamment pour aider les producteurs de betteraves et de pommes de terre.
+[907.90s - 915.52s] | SPEAKER_09   | Mais il y a dix jours, on a appris que son utilisation devait finalement être à nouveau proscrite pour certaines cultures,
+[915.52s - 923.46s] | SPEAKER_09   | car les taux rédividuels d'agents toxiques retrouvés sur les fruits et sur les légumes étaient finalement encore bien trop hauts.
+[923.62s - 930.80s] | SPEAKER_09   | Et donc, dès la mi-août ici, il sera de nouveau interdit d'épandre ce néonicotinoïde sur les cultures maraîchères de salade,
+[931.14s - 936.74s] | SPEAKER_09   | d'épinards, de blettes, de concombre, de poivron et sur les fruits rouges, par exemple sur les cultures de groseilles.
+[937.06s - 941.66s] | SPEAKER_16   | Alors, importante mobilisation en France. On l'a dit, la pétition a franchi le million de signatures.
+[942.06s - 945.85s] | SPEAKER_16   | Est-ce que ça s'était passé comme ça en Allemagne ?
+[945.85s - 948.65s] | SPEAKER_09   | Alors non, il n'y a pas de débat enflammé, comme en France actuellement,
+[948.79s - 953.07s] | SPEAKER_09   | mais ici on se souvient quand même très bien de cette immense mobilisation populaire
+[953.07s - 957.81s] | SPEAKER_09   | il y a six ans en faveur de la biodiversité et pour sauver les abeilles.
+[957.95s - 960.43s] | SPEAKER_09   | Il y avait une pétition qui s'appelait « Sauver les abeilles »,
+[960.43s - 964.75s] | SPEAKER_09   | qui avait rassemblé près de 2 millions de signatures en quelques mois seulement en Bavière.
+[965.15s - 967.89s] | SPEAKER_09   | Et cela avait débouché sur un référendum d'initiative populaire.
+[967.89s - 972.99s] | SPEAKER_09   | Et cela avait contraint le Land de Bavière, qui est la région la plus agricole ici en Allemagne,
+[972.99s - 979.79s] | SPEAKER_09   | à revoir sa législation sur les insecticides avec des objectifs très audacieux de réduction des étendages.
+[979.87s - 981.71s] | SPEAKER_09   | On est déjà à moins 20% en 5 ans.
+[982.09s - 985.87s] | SPEAKER_09   | Et puis en parallèle, il y a le développement des espaces d'agriculture biologique
+[985.87s - 989.31s] | SPEAKER_09   | puisque l'objectif, c'est d'en avoir 30% en Bavière d'ici 5 ans.
+[989.67s - 992.23s] | SPEAKER_16   | Hélène Colle, en direct de Berlin, merci à vous.
+[993.10s - 998.08s] | SPEAKER_16   | Les jeunes filles enceintes pourront-elles poursuivre leurs études en République démocratique du Congo ?
+[998.08s - 1001.44s] | SPEAKER_16   | Jusqu'ici, leur grossesse était le plus souvent synonyme d'exclusion.
+[1001.44s - 1006.66s] | SPEAKER_16   | Les autorités ordonnent leur maintien à l'école, mais l'église catholique s'y refuse.
+[1006.94s - 1010.46s] | SPEAKER_16   | Reportage d'Adi Songo-Ozo avec Antoine Delpierre.
+[1010.93s - 1017.95s] | SPEAKER_04   | C'est une simple circulaire émanant la semaine dernière du ministère de l'éducation nationale qui a allumé la polémique.
+[1018.17s - 1026.97s] | SPEAKER_04   | Dans celle-ci, le gouvernement encourage le maintien en classe des jeunes élèves enceintes pour éviter qu'elles ne soient victimes d'exclusion ou de discrimination.
+[1026.97s - 1032.79s] | SPEAKER_04   | une consigne qui a fait bondir l'église catholique qui gère un tiers des écoles dans le pays.
+[1032.79s - 1038.31s] | SPEAKER_04   | La conférence épiscopale nationale du Congo a annoncé qu'elle ne respecterait pas la circulaire
+[1038.31s - 1043.17s] | SPEAKER_04   | et invite les établissements conventionnés catholiques à transférer tout cas de grossesse
+[1043.17s - 1048.47s] | SPEAKER_04   | vers des écoles qui l'acceptent, une position soutenue par certains défenseurs des droits de
+[1048.47s - 1053.05s] | SPEAKER_13   | l'enfant. Ce qui est important ici c'est protéger les autres enfants pour qu'ils ne soient pas
+[1053.05s - 1056.81s] | SPEAKER_13   | être contaminé parce qu'il a fait le feu d'entraînement lorsqu'il fit et grossi
+[1056.81s - 1060.91s] | SPEAKER_13   | petite fille il va partager son expérience sexuelle aux enfants et les
+[1060.91s - 1064.33s] | SPEAKER_13   | autres enfants vont trouver que ça sera normal de pouvoir aller avec les hommes
+[1064.33s - 1067.93s] | SPEAKER_13   | et finalement on va se retrouver avec beaucoup de filles enceintes à l'école
+[1067.93s - 1071.87s] | SPEAKER_13   | et son or quand ça n'aura aucun sens pour le gouvernement congolais c'est
+[1071.87s - 1074.81s] | SPEAKER_04   | tout le contraire maintenir les jeunes élèves enceintes en
+[1074.81s - 1078.67s] | SPEAKER_04   | classe pendant leur grossesse c'est aussi mettre sur la table à l'école
+[1078.67s - 1082.87s] | SPEAKER_04   | auprès des filles mais aussi des garçons les sujets majeurs de la sexualité
+[1082.87s - 1084.45s] | SPEAKER_04   | et de la contraception.
+[1085.23s - 1086.21s] | SPEAKER_01   | Il ne faut pas se tromper.
+[1087.64s - 1090.24s] | SPEAKER_01   | L'Église, qui est notre partenaire dans la formation
+[1090.24s - 1095.44s] | SPEAKER_01   | ou dans l'éducation, doit aussi, sur certains sujets,
+[1095.62s - 1097.18s] | SPEAKER_01   | regarder comment évolue le temps.
+[1097.64s - 1101.04s] | SPEAKER_01   | Non pas pour en faire l'apologie, mais pour être sûr
+[1101.04s - 1104.70s] | SPEAKER_01   | que nous avons donné à nos enfants la possibilité
+[1104.70s - 1108.14s] | SPEAKER_01   | de se prémunir ou de se protéger et d'éviter des cas
+[1108.14s - 1110.30s] | SPEAKER_01   | où on a des filles grosses à l'école.
+[1110.30s - 1116.08s] | SPEAKER_04   | Et parmi ces cas, certains sont ceux de ces jeunes filles, victimes de violences sexuelles.
+[1116.44s - 1118.66s] | SPEAKER_04   | Elles subissent bien souvent la double peine.
+[1119.04s - 1127.10s] | SPEAKER_02   | Nous ne devons pas tuer l'avenir, l'avenir de ces filles-là, parce que dans son parcours, une erreur s'est commise.
+[1128.20s - 1132.90s] | SPEAKER_02   | Et même sur le plan moral, pour ceux qui défendent la question sur le plan moral.
+[1133.71s - 1139.15s] | SPEAKER_02   | Mais je crois que la morale nous enseigne à assister ceux qui sont vulnérables.
+[1139.15s - 1143.95s] | SPEAKER_02   | Nous ne voyons pas comment l'Église, soit-elle catholique, peut s'opposer à cette mesure.
+[1144.63s - 1152.25s] | SPEAKER_04   | À ces détracteurs, le gouvernement rappelle ses enquêtes qui révèlent que le niveau d'instruction a un effet démontré sur le taux de fécondité
+[1152.25s - 1158.69s] | SPEAKER_04   | et que la constitution congolaise garantit un égal accès pour tous et toutes à l'éducation.
+[1159.73s - 1163.75s] | SPEAKER_16   | L'actualité sportive du week-end avec le Tour de France qui a quitté les Pyrénées.
+[1164.15s - 1168.83s] | SPEAKER_16   | Une 15e étape de 169 km remportée par le belge Tim Wellens.
+[1168.83s - 1172.01s] | SPEAKER_16   | Il a franchi en solitaire la ligne d'arrivée à Carcassonne.
+[1172.49s - 1174.63s] | SPEAKER_16   | Tadej Pogacar reste en jaune.
+[1174.99s - 1177.31s] | SPEAKER_16   | Et qui dit sport dit Lise-Laure. Bonsoir Lise-Laure.
+[1177.39s - 1178.11s] | SPEAKER_16   | Bonsoir Estelle.
+[1178.31s - 1179.67s] | SPEAKER_16   | Et on va parler tennis avec vous.
+[1179.75s - 1182.91s] | SPEAKER_16   | Et un premier titre pour la française Loïs Boisson.
+[1183.07s - 1184.61s] | SPEAKER_16   | On se souvient très bien d'elle en France.
+[1184.65s - 1187.13s] | SPEAKER_10   | Oui, c'était la révélation de Roland Garros.
+[1187.23s - 1194.17s] | SPEAKER_10   | Elle a décroché son premier titre sur le circuit WTA en battant la hongroise en finale du tournoi de Hambourg.
+[1194.17s - 1196.51s] | SPEAKER_10   | La hongroise s'appelle Anna Bondar.
+[1196.79s - 1198.59s] | SPEAKER_10   | Score 7-5, 6-3.
+[1198.83s - 1201.53s] | SPEAKER_16   | Et on poursuit avec une prodige du basket.
+[1201.69s - 1203.21s] | SPEAKER_16   | C'est une première historique.
+[1203.51s - 1207.85s] | SPEAKER_16   | Une basketeuse française participait hier soir au All-Star Games aux Etats-Unis.
+[1207.99s - 1208.81s] | SPEAKER_10   | Et c'est inédit.
+[1208.89s - 1209.65s] | SPEAKER_10   | C'est inédit.
+[1209.77s - 1211.81s] | SPEAKER_10   | Le All-Star Games, Estelle, c'est le top.
+[1211.95s - 1213.31s] | SPEAKER_10   | C'est le tournoi des étoiles.
+[1213.67s - 1216.47s] | SPEAKER_10   | Ce sont les meilleures joueuses du monde de la WNBA,
+[1216.97s - 1220.15s] | SPEAKER_10   | la célèbre ligue féminine de basket américaine qui sont sélectionnées.
+[1220.61s - 1222.31s] | SPEAKER_10   | Seules 24 joueuses sont prises.
+[1222.31s - 1228.09s] | SPEAKER_10   | Alors, Gabby William, elle est devenue en 2024 la première française sélectionnée.
+[1228.09s - 1234.37s] | SPEAKER_10   | Et cette nuit à Indianapolis, son équipe a perdu sur le score de 151 à 131.
+[1234.45s - 1243.01s] | SPEAKER_10   | Mais la tricolore, figurez-vous, en 23 minutes a marqué 16 points, fait 5 passes et en plus un tir spectaculaire à 4 points.
+[1243.23s - 1246.23s] | SPEAKER_16   | Bon, elle est tricolore certes, mais elle est un petit peu américaine aussi quand même.
+[1246.47s - 1249.33s] | SPEAKER_10   | Oui, elle est un peu américaine. D'abord, il faut parler de son parcours.
+[1249.43s - 1254.69s] | SPEAKER_10   | C'est vrai, elle est née en 1996 au Nevada d'une mère française et d'un père américain.
+[1254.69s - 1259.43s] | SPEAKER_10   | et elle a donc une double culture qui fait un peu sa force dans sa carrière.
+[1259.63s - 1262.59s] | SPEAKER_10   | Elle a grandi dans le système américain, formée à UConn,
+[1262.91s - 1266.31s] | SPEAKER_10   | l'université la plus prestigieuse pour le basket féminin.
+[1266.79s - 1270.03s] | SPEAKER_10   | Puis elle a été draftée quatrième en 2018.
+[1270.49s - 1272.65s] | SPEAKER_10   | En 2021, elle choisit de jouer avec la France.
+[1272.77s - 1275.43s] | SPEAKER_10   | Elle va disputer les JO, repart avec le bronze.
+[1275.75s - 1278.91s] | SPEAKER_10   | Et puis, il y a eu Estelle, les JO de Paris.
+[1278.91s - 1280.43s] | SPEAKER_16   | Oui, que vous avez suivi, Lise-Laure.
+[1280.55s - 1284.41s] | SPEAKER_16   | Les JO de Paris à la maison où elle a marqué la compétition avec la France.
+[1284.69s - 1289.59s] | SPEAKER_16   | vice-championne olympique qui perd en finale face aux meilleurs, les Etats-Unis.
+[1289.87s - 1292.87s] | SPEAKER_10   | Les Etats-Unis, mais la fin de match, il faut dire, le scénario de fin est cruel
+[1292.87s - 1298.09s] | SPEAKER_10   | car Gabby Williams va rater un panier qui pouvait amener les Bleus aux prolongations,
+[1298.51s - 1303.55s] | SPEAKER_10   | mais elle est élue meilleure défenseur du tournoi olympique et membre du All-Star 5.
+[1303.71s - 1306.95s] | SPEAKER_16   | Donc c'est une joueuse très forte, brillante.
+[1307.35s - 1309.39s] | SPEAKER_10   | Qu'est-ce qui la distingue des autres ?
+[1309.39s - 1309.85s] | SPEAKER_10   | Son jeu.
+[1309.85s - 1311.93s] | SPEAKER_10   | son jeu parce que dans ce jeu,
+[1312.13s - 1314.11s] | SPEAKER_10   | avec ses 1m75, elle a intégré
+[1314.11s - 1316.43s] | SPEAKER_10   | deux systèmes, le système américain
+[1316.43s - 1317.71s] | SPEAKER_10   | et le système européen.
+[1318.13s - 1319.87s] | SPEAKER_10   | Elle joue actuellement à Seattle
+[1319.87s - 1322.35s] | SPEAKER_10   | et puis à Fenerbahce en Turquie
+[1322.35s - 1324.19s] | SPEAKER_10   | après deux saisons à Las Velles
+[1324.19s - 1326.37s] | SPEAKER_10   | à Lyon en France. Les coachs
+[1326.37s - 1328.13s] | SPEAKER_10   | américains, il faut dire, apprécient sa
+[1328.13s - 1330.51s] | SPEAKER_10   | polyvalence sportive, une polyvalence
+[1330.51s - 1332.23s] | SPEAKER_10   | qui est rare en NBA parce qu'en NBA,
+[1332.61s - 1334.35s] | SPEAKER_10   | on privilégie la spécialisation,
+[1334.73s - 1336.03s] | SPEAKER_10   | le poste, un seul poste.
+[1336.45s - 1338.07s] | SPEAKER_10   | Donc, Gabrielle William,
+[1338.07s - 1341.81s] | SPEAKER_10   | elle peut marquer la meilleure joueuse adverse, quel que soit son poste.
+[1341.87s - 1342.85s] | SPEAKER_10   | Et ça, c'est une qualité.
+[1343.13s - 1345.93s] | SPEAKER_10   | Elle est impressionnante et elle a le palmarès qui va avec.
+[1346.33s - 1347.43s] | SPEAKER_10   | Oui, j'en cite quelques-uns.
+[1347.63s - 1351.27s] | SPEAKER_10   | Alors, elle avait été en 2022, elle avait été sacrée meilleure joueuse de l'Euroleague.
+[1351.59s - 1356.41s] | SPEAKER_10   | En 2024, elle a été sacrée joueuse française et désignée joueuse européenne.
+[1356.51s - 1360.81s] | SPEAKER_10   | Gabi William incarne parfaitement, en fait, cette génération de sportifs franco-américains
+[1360.81s - 1364.41s] | SPEAKER_10   | qui rayonnent et qui font également rayonner le basket féminin français.
+[1364.51s - 1365.39s] | SPEAKER_10   | Alors, voilà pour le basket.
+[1365.39s - 1368.53s] | SPEAKER_16   | En football, là, c'est un petit peu plus décevant.
+[1368.93s - 1372.03s] | SPEAKER_16   | Les Françaises n'ont pas réussi à briser la malédiction.
+[1372.43s - 1375.17s] | SPEAKER_16   | Elles ne se sont pas qualifiées hier pour les demi-finales de l'Euro.
+[1375.43s - 1378.33s] | SPEAKER_10   | Oui, elles ne se sont pas qualifiées, on n'a pas compris, parce qu'elles ont eu un début.
+[1378.53s - 1382.95s] | SPEAKER_10   | Elles ont eu un début de match qui était intéressant avec un pénalty, une expulsion.
+[1383.33s - 1385.45s] | SPEAKER_10   | Elles ont joué contre des Allemandes qui étaient réduites à 10,
+[1385.71s - 1388.55s] | SPEAKER_10   | mais elles n'ont jamais réussi à trouver le chemin.
+[1388.75s - 1391.33s] | SPEAKER_10   | Elles ont été battues au tir au but 5 à 6.
+[1391.53s - 1393.67s] | SPEAKER_10   | Trose déception. Allez, un tout petit mot de la Cannes.
+[1393.67s - 1396.77s] | SPEAKER_10   | – Vous voyez, alors la Cannes, on connaît l'affiche maintenant des demi-finales.
+[1396.83s - 1398.65s] | SPEAKER_10   | Elles vont se dérouler le 22 juillet.
+[1398.77s - 1402.17s] | SPEAKER_10   | On aura un Nigeria-Afrique du Sud et un Maroc-Ghana.
+[1402.41s - 1403.75s] | SPEAKER_10   | – Merci Lise-Laure. – Merci.
+[1403.97s - 1405.05s] | SPEAKER_10   | – Et 64 minutes se poursuit.

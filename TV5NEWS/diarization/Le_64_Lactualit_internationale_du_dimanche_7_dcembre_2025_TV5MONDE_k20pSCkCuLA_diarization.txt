@@ -1,0 +1,330 @@
+INTERVALLE           | LOCUTEUR     | TEXTE
+----------------------------------------------------------------------------------------------------
+[007.13s - 011.51s] | SPEAKER_02   | Bonsoir à tous, bienvenue dans 66 minutes. Voici les titres de l'actualité.
+[012.23s - 016.13s] | SPEAKER_02   | Le Bénin a été secoué ce dimanche par une tentative de coup d'État.
+[016.27s - 021.83s] | SPEAKER_02   | À la télévision, un groupe de militaires avait annoncé avoir démis de ses fonctions le président Patrice Talon.
+[022.57s - 028.13s] | SPEAKER_02   | Face au durcissement de la police migratoire de Donald Trump, vous verrez comment des habitants de New York s'organisent
+[028.13s - 033.23s] | SPEAKER_02   | pour échapper aux arrestations toujours plus violentes de la police fédérale de l'immigration.
+[034.19s - 038.21s] | SPEAKER_02   | Un an après la chute de Bachar el-Assad, un musée pas comme les autres a vu le jour.
+[038.71s - 044.13s] | SPEAKER_02   | Il se visite avec un casque de réalité virtuelle et reconstitue l'enfer des prisons du régime
+[044.13s - 047.31s] | SPEAKER_02   | pour que la mémoire des disparus ne soit jamais effacée.
+[048.13s - 053.31s] | SPEAKER_02   | Et à la fin de ce journal, un clin d'œil à Martin Parr, le photographe star de l'agence Magnum et mort.
+[053.37s - 060.33s] | SPEAKER_02   | Avec ses couleurs saturées, son flash frontal, son humour so british, il avait longtemps divisé avant de conquérir le monde.
+[061.77s - 065.15s] | SPEAKER_02   | Cela fait tout juste un an que la cathédrale Notre-Dame a rouvert ses portes,
+[065.23s - 066.73s] | SPEAKER_02   | cinq ans après le terrible incendie.
+[067.19s - 070.03s] | SPEAKER_02   | Depuis, l'édifice enregistre des records d'affluence.
+[070.47s - 073.51s] | SPEAKER_02   | Ce soir, on s'interroge sur la place du patrimoine religieux
+[073.51s - 076.11s] | SPEAKER_02   | dans nos sociétés laïques et multiculturelles.
+[076.51s - 080.51s] | SPEAKER_02   | Notre-Dame au-delà des pierres, que reste-t-il du sacré dans nos monuments ?
+[080.51s - 082.75s] | SPEAKER_02   | On en parle juste après le journal avec nos invités.
+[088.56s - 090.74s] | SPEAKER_02   | Cette tentative de coup d'État au Bénin,
+[090.74s - 094.32s] | SPEAKER_02   | un groupe de militaires a tenté de s'emparer du pouvoir ce dimanche matin.
+[094.32s - 099.66s] | SPEAKER_02   | L'entourage du président parle d'un échec et affirme que Patrice Talon est en sécurité.
+[099.78s - 100.96s] | SPEAKER_02   | Les précisions de Loubureau.
+[102.95s - 108.93s] | SPEAKER_05   | Il est encore tôt ce matin à Cotonou lorsque sur la télévision publique, un groupe de soldats apparaît à l'écran.
+[109.45s - 119.86s] | SPEAKER_01   | Le comité militaire pour la refondation CMR, réuni ce jour, dimanche 7 décembre 2025 à Cotonou, a délibéré et décidé ce qu'il suit.
+[121.54s - 124.72s] | SPEAKER_01   | Monsieur Patrice Talon est démis de ses fonctions de président de la République.
+[125.38s - 129.72s] | SPEAKER_05   | Suspension de la Constitution, dissolution des institutions, fermeture des frontières.
+[130.12s - 132.32s] | SPEAKER_05   | Le groupe de militaires annonce un coup d'État.
+[132.80s - 137.12s] | SPEAKER_05   | Mais s'il contrôle à ce moment la télévision publique, ce n'est pas le cas du reste de la ville.
+[137.76s - 144.54s] | SPEAKER_05   | D'après plusieurs sources concordantes, les mutins auraient tenté de prendre d'assaut la résidence de Patrice Talon avant d'être repoussés.
+[145.08s - 148.84s] | SPEAKER_05   | L'ambassade de France confirme d'ailleurs la présence de tirs dans le quartier ce matin.
+[149.44s - 155.54s] | SPEAKER_05   | Des affrontements ont également été signalés aux abords du palais présidentiel, sans qu'il soit possible d'en connaître l'ampleur.
+[155.96s - 161.76s] | SPEAKER_05   | À la mi-journée, le flou persistait. Des blindés ont été aperçus dans plusieurs rues de la capitale économique.
+[162.42s - 168.08s] | SPEAKER_05   | Peu de temps après, le ministre de l'Intérieur a pris la parole pour annoncer que la mutinerie avait été déjouée.
+[168.08s - 176.17s] | SPEAKER_15   | Les forces armées béninoises et leur hiérarchie, fidèles à leur serment, sont restées républicaines.
+[177.80s - 185.42s] | SPEAKER_15   | Leur riposte a permis de garder le contrôle de la situation et de faire échec à la manœuvre.
+[186.49s - 192.71s] | SPEAKER_05   | D'après l'AFP, une douzaine de militaires auraient été arrêtés, dont les auteurs présumaient de la tentative de coup d'État.
+[193.21s - 198.47s] | SPEAKER_05   | Si la situation reste incertaine, plusieurs témoins indiquent que le calme est revenu ce soir dans Cotonou.
+[198.75s - 204.23s] | SPEAKER_05   | Le président Patrice Talon ne s'est pour l'heure pas exprimé, mais son entourage assure qu'il est en sécurité.
+[205.46s - 209.96s] | SPEAKER_02   | Malgré l'accord de paix signé à Washington entre la République démocratique du Congo et le Rwanda,
+[210.32s - 212.86s] | SPEAKER_02   | les bombardements continuent dans l'Est congolais.
+[213.28s - 216.22s] | SPEAKER_02   | Des centaines de civils franchissent la frontière vers le Rwanda.
+[216.36s - 218.74s] | SPEAKER_02   | Philippine de Clermont-Tonnerre et Lionel Bélon.
+[219.88s - 222.58s] | SPEAKER_07   | Ces civils congolais arrivent à pied à la frontière.
+[223.30s - 227.98s] | SPEAKER_07   | Côté rwandais, des bus les attendent pour les emmener vers un camp de déplacés.
+[228.30s - 234.62s] | SPEAKER_07   | La plupart viennent de Kamagnola, à 5 km à peine, où les combats ne cessent pas.
+[234.78s - 239.96s] | SPEAKER_08   | Les bombes explosaient au-dessus des maisons. Les enfants meurent, les parents aussi.
+[241.06s - 244.64s] | SPEAKER_08   | On nous a demandé de rester enfermés dans les maisons, mais cela nous a semblé impossible.
+[244.64s - 251.56s] | SPEAKER_16   | Il y a au moins plus de 10 000 ménages déplacés, internes, dans des brousses, dans des caniveaux.
+[251.94s - 258.64s] | SPEAKER_16   | Et les autres, au moins plus de 500 familles qui se sont réfugiées pour le moment dans le pays voisin, dans la commune voisine de Bougarama.
+[259.32s - 268.78s] | SPEAKER_07   | Impossible de rester chez eux à Kamaniola, la localité stratégique, théâtre d'affrontements violents entre le M23 et les forces armées congolaises.
+[269.26s - 273.72s] | SPEAKER_07   | A Sangue, une quarantaine de blessés sont arrivés la veille dans cet hôpital.
+[274.24s - 278.14s] | SPEAKER_07   | Alors qu'elle fuyait sa ville, cette femme a été touchée par un éclat d'obus.
+[279.30s - 285.64s] | SPEAKER_21   | Ceux qui étaient devant et derrière nous n'ont pas été atteints, mais nous au milieu avons été touchés par les bombes successives.
+[286.12s - 288.98s] | SPEAKER_21   | Des gens ont commencé à tomber, d'autres sont morts sur le coup.
+[289.46s - 294.64s] | SPEAKER_21   | J'ai été blessée, je pensais être la seule, mais mon enfant qui était sur mon dos a lui aussi été touché.
+[296.00s - 299.90s] | SPEAKER_07   | Six morts ont été comptabilisées, dont un enfant de moins de deux ans.
+[300.90s - 304.76s] | SPEAKER_07   | L'accord de paix signé jeudi à Washington n'a pour l'instant eu aucun effet.
+[305.12s - 308.80s] | SPEAKER_07   | Les combats semblent au contraire s'intensifier et se rapprocher d'Uvira,
+[309.18s - 314.54s] | SPEAKER_07   | dernière grande ville du sud Kivu, à échapper au contrôle du M23 soutenu par le Rwanda.
+[315.54s - 318.56s] | SPEAKER_02   | En visite pour la première fois en Israël depuis sa prise de fonction,
+[318.72s - 321.70s] | SPEAKER_02   | Friedrich Merz a réaffirmé le soutien de Berlin à Tel Aviv.
+[322.14s - 326.60s] | SPEAKER_02   | Ce dimanche, le chancelier allemand a été reçu par le Premier ministre Benyamin Netanyahou.
+[327.18s - 331.50s] | SPEAKER_02   | Une visite dans un contexte où les manifestations contre le gouvernement se poursuivent.
+[331.84s - 335.98s] | SPEAKER_02   | Les manifestants protestent, notamment contre une éventuelle grâce présidentielle
+[335.98s - 338.66s] | SPEAKER_02   | qui pourrait être accordée à Benyamin Netanyahou.
+[338.80s - 340.20s] | SPEAKER_02   | Daguerre Gerling-Lopi.
+[340.20s - 345.73s] | SPEAKER_23   | Benyamin Netanyahou comparé au criminel colombien Pablo Escobar.
+[346.31s - 347.99s] | SPEAKER_23   | Le ton de cette manifestation est donné.
+[348.63s - 352.75s] | SPEAKER_23   | Dans la foule, des citoyens s'opposent à la grâce demandée par le Premier ministre israélien.
+[354.39s - 361.03s] | SPEAKER_23   | Candidat à sa propre succession en 2026, Benyamin Netanyahou est devant la justice pour trois affaires de corruption.
+[361.59s - 365.95s] | SPEAKER_21   | Notre Premier ministre est accusé de crimes très graves.
+[365.95s - 371.29s] | SPEAKER_08   | Il tente d'échapper à la justice et pour ce faire, il a également demandé une grâce.
+[373.79s - 378.07s] | SPEAKER_08   | C'est complètement fou car on ne peut pas obtenir de grâce si l'on ne plaide pas coupable.
+[379.93s - 384.87s] | SPEAKER_23   | Benyamin Netanyahou est le premier chef de gouvernement à être poursuivi alors qu'il exerce ses fonctions.
+[385.35s - 390.69s] | SPEAKER_23   | Dans sa lettre de demande de grâce, il insiste sur le besoin selon lui de mettre fin aux divisions.
+[391.43s - 397.79s] | SPEAKER_23   | Dans cette démarche, il a reçu l'appui de Donald Trump qui a lui-même écrit à Isaac Herzog, le président israélien.
+[398.66s - 402.90s] | SPEAKER_23   | Mais sur cette place, tous demandent au chef de l'État de répondre défavorablement.
+[403.88s - 407.86s] | SPEAKER_23   | La demande de Netanyahou est perçue comme un coup politique avant les élections.
+[408.86s - 413.00s] | SPEAKER_23   | Alors une partie de l'opinion publique exige que le gouvernement fasse son autocritique
+[413.00s - 416.30s] | SPEAKER_23   | et rende des comptes sur la politique menée après le 7 octobre.
+[416.30s - 424.16s] | SPEAKER_04   | Ce que nous faisons ce soir, c'est protester contre les actions du gouvernement.
+[426.18s - 433.16s] | SPEAKER_04   | Principalement la décision de ne pas créer de commission d'enquête pour examiner les suites des événements du 7 octobre.
+[434.38s - 444.36s] | SPEAKER_04   | Et le fait que ce gouvernement refuse d'enrôler des hommes ultra-orthodoxes dans l'armée, alors qu'il y a un besoin urgent de 12 000 soldats en ce moment.
+[446.30s - 451.43s] | SPEAKER_23   | À 76 ans et plus de 18 ans à la tête du gouvernement,
+[451.83s - 456.95s] | SPEAKER_23   | Benyamin Netanyahou est le premier ministre israélien ayant passé le plus grand nombre d'années en exercice.
+[457.59s - 461.19s] | SPEAKER_23   | Le chef du gouvernement clame toujours son innocence et dénonce une cabale.
+[463.18s - 467.60s] | SPEAKER_02   | Dans le même temps, six Jordaniens occupés des familles bedouines sont contraintes de fuir.
+[467.60s - 471.20s] | SPEAKER_02   | Depuis des mois, elles subissent de harcèlements croissants de colons israéliens,
+[471.62s - 476.06s] | SPEAKER_02   | menaces, intimidations, violences jusqu'à l'abandon de leur village Mevalo.
+[476.06s - 483.34s] | SPEAKER_06   | C'était au début du mois de novembre. Ahmed, un bédouin, s'occupe de ses chèvres comme chaque jour.
+[483.94s - 485.64s] | SPEAKER_06   | Mais il ne travaille pas l'esprit tranquille.
+[486.32s - 489.52s] | SPEAKER_06   | A 100 mètres de son village, situé dans le centre de la Cisjordanie occupée,
+[490.14s - 492.12s] | SPEAKER_06   | viennent de s'installer de jeunes colons israéliens.
+[492.90s - 495.74s] | SPEAKER_06   | Ils surveillent le hameau en permanence depuis les collines.
+[496.90s - 502.16s] | SPEAKER_14   | Mes frères ont décidé de partir. Ils ont dit qu'il n'y a aucune protection et les colons attaquent tout le monde.
+[502.58s - 504.54s] | SPEAKER_14   | Nous avons perdu la plupart de notre bétail.
+[504.54s - 513.90s] | SPEAKER_06   | Ahmed s'était juré de rester sur ses terres. Il vit désormais à 13 km de chez lui, avec 4 de ses frères et leur famille.
+[515.54s - 520.78s] | SPEAKER_14   | Un colon est venu s'installer au sommet de la colline, près de chez moi, surplombant directement ma maison.
+[521.28s - 527.00s] | SPEAKER_14   | Il criait toute la nuit, lançait des pierres et traversait les maisons. C'était des harcèlements que personne ne pouvait supporter.
+[528.30s - 532.38s] | SPEAKER_06   | Un déplacement forcé pour la sécurité de ses enfants, assure Ahmed.
+[532.38s - 541.30s] | SPEAKER_14   | « Quitter un lieu où vous avez vécu toute votre vie est extrêmement douloureux, surtout lorsque c'est à cause de groupes agissant comme des mafias qui viennent vous déraciner.
+[541.84s - 548.36s] | SPEAKER_14   | C'est dur, mais que peut-on faire ? Ce sont eux les forts et nous les faibles. Nous n'avons aucun pouvoir. »
+[548.36s - 556.38s] | SPEAKER_06   | Aujourd'hui, seuls des activistes osent s'aventurer dans le village d'Ahmed et sa famille, désertés, pour le protéger des pillages par les colons.
+[557.26s - 559.90s] | SPEAKER_19   | Dans un sens, c'est une terre sans loi.
+[560.26s - 564.96s] | SPEAKER_19   | Il y a bien des autorités dans la zone, mais aucune règle n'est jamais ou seulement très rarement appliquée.
+[566.76s - 571.48s] | SPEAKER_06   | Les colons sont toujours là et font même coucou à la caméra en toute impunité.
+[573.58s - 580.78s] | SPEAKER_19   | Ils s'efforcent de nettoyer cette zone spécifique car elle est cruciale pour la continuité territoriale d'un éventuel État palestinien.
+[580.78s - 586.42s] | SPEAKER_19   | Donc cet endroit a une très grande valeur à leurs yeux et de plus, il n'est pas très densément peuplé.
+[586.70s - 591.60s] | SPEAKER_19   | Donc pour eux, le nettoyage ethnique de cette zone est une priorité et c'est relativement facile.
+[592.53s - 597.41s] | SPEAKER_06   | Depuis les attaques du 7 octobre, la violence de certains colons s'est accrue en Cisjordanie occupée.
+[597.93s - 602.89s] | SPEAKER_06   | Les agresseurs ne sont quasiment jamais traduits en justice, relèvent les ONG qui recensent les incidents.
+[604.33s - 608.05s] | SPEAKER_02   | Un an après la chute de Bachar el-Assad, un musée pas comme les autres a vu le jour.
+[608.05s - 613.57s] | SPEAKER_02   | Il se visite avec un casque de réalité virtuelle créé par d'anciens détenus et des citoyens syriens.
+[613.95s - 619.39s] | SPEAKER_02   | Il reconstitue l'enfer des prisons du régime pour que la mémoire des disparus ne soit jamais effacée.
+[619.51s - 622.35s] | SPEAKER_02   | Héloïse Blondel, Thomas Fung et Bouchra El Zoubi.
+[623.86s - 628.84s] | SPEAKER_22   | En plein centre de Damas, le musée des prisons syriennes offre une immersion unique.
+[629.66s - 634.52s] | SPEAKER_22   | Grâce à ce casque de réalité virtuelle, Amal peut se déplacer pour la première fois
+[634.52s - 637.70s] | SPEAKER_22   | dans la prison où son père a été détenu puis relâché.
+[638.62s - 641.26s] | SPEAKER_05   | Est-ce que tu vois la prison, là, devant toi ?
+[641.26s - 642.04s] | SPEAKER_22   | Oui, je vois.
+[642.72s - 647.00s] | SPEAKER_22   | Devant ses yeux, les cellules et les sous-sols de la branche 215.
+[647.99s - 653.59s] | SPEAKER_22   | Ici, les prisonniers ont été exécutés, torturés ou brisés par les conditions de détention.
+[654.33s - 658.61s] | SPEAKER_22   | Entre 2011 et 2020, pas moins de 1500 détenus y ont perdu la vie.
+[659.13s - 662.13s] | SPEAKER_22   | Sur les murs sont encore gravées les traces de leur passage.
+[664.05s - 666.53s] | SPEAKER_11   | Ce que les gens ont vécu est indescriptible.
+[666.53s - 669.29s] | SPEAKER_11   | C'est l'enfer, c'est l'enfer total.
+[671.73s - 675.67s] | SPEAKER_11   | Il y a eu beaucoup de gens blessés et nous, on doit ressentir cette douleur.
+[677.43s - 680.09s] | SPEAKER_12   | Sinon, on ne pourra pas les aider.
+[682.89s - 688.74s] | SPEAKER_22   | Le 9 décembre dernier, le dictateur Bachar Al-Assad est renversé et les prisons s'ouvrent.
+[689.38s - 694.62s] | SPEAKER_22   | Des milliers de registres confidentiels, d'interrogatoires et d'actes de décès sont découverts.
+[694.62s - 700.28s] | SPEAKER_22   | Et des parts d'anciens prisonniers, Omar Alouane et l'équipe du musée ont pu collecter ces preuves.
+[702.94s - 709.60s] | SPEAKER_05   | Dans le chaos qui a suivi la chute, beaucoup de gens ont pu prendre des photos des documents.
+[712.00s - 717.48s] | SPEAKER_05   | Grâce à ça, on a pu enquêter sur l'organisation bureaucratique pour connaître le nombre de personnels,
+[717.76s - 720.26s] | SPEAKER_05   | où ils se trouvaient et qui donnait les ordres.
+[720.26s - 726.14s] | SPEAKER_05   | Aujourd'hui, on travaille pour montrer la vérité et ça, c'est le premier pas.
+[726.14s - 733.73s] | SPEAKER_22   | Une étape essentielle pour les proches sans réponse. Le fils et le mari de Mariam Hassan
+[733.73s - 739.97s] | SPEAKER_22   | ont disparu le 16 septembre 2013. Depuis 12 ans, plus aucune nouvelle. Pour elle,
+[739.97s - 744.11s] | SPEAKER_22   | comme pour d'autres, ce musée est une façon de se souvenir de ceux qui ont disparu.
+[744.11s - 753.05s] | SPEAKER_11   | ça a été douloureux de voir comment il vivait j'ai prié pour qu'il soit mort
+[753.05s - 760.49s] | SPEAKER_11   | après le premier mois de détention quand j'ai vu ça mais l'idée de musée est incroyable car
+[760.49s - 765.95s] | SPEAKER_11   | il sert à préserver l'histoire pour qu'elle ne disparaisse pas les musées ne seront pas oubliés
+[765.95s - 773.87s] | SPEAKER_22   | un travail de mémoire et de vérité est devenu indispensable en syrie plus de
+[773.87s - 778.87s] | SPEAKER_22   | De 300 000 personnes restent portées disparues sans qu'aucune réponse officielle n'ait été donnée.
+[779.90s - 783.50s] | SPEAKER_02   | Aux Etats-Unis, face au durcissement de la politique migratoire de Donald Trump,
+[783.60s - 789.04s] | SPEAKER_02   | des habitants de New York s'organisent pour échapper aux arrestations de la police fédérale de l'immigration.
+[789.16s - 789.78s] | SPEAKER_02   | Lola Colomba.
+[792.74s - 795.04s] | SPEAKER_09   | Retour sur les bancs de l'école pour ces New Yorkais.
+[795.54s - 801.38s] | SPEAKER_09   | Chacun prend des notes attentivement au cours d'un séminaire dispensé par la coalition Hands of New York.
+[802.02s - 804.02s] | SPEAKER_09   | Traduisez, pas touche à New York.
+[804.26s - 809.82s] | SPEAKER_09   | L'objectif, former les citoyens à réagir face aux descentes de la police anti-immigration.
+[810.68s - 818.40s] | SPEAKER_09   | Parmi les outils préconisés, des slogans à scander ou encore des sifflets pour alerter sur la présence de ces agents.
+[820.97s - 826.79s] | SPEAKER_18   | On verra bien. Je n'ai pas utilisé ça depuis très longtemps, depuis les cours de gym au lycée.
+[827.37s - 830.25s] | SPEAKER_18   | J'en ai un pour moi et j'en ai un pour mon colocataire à la maison.
+[830.25s - 836.91s] | SPEAKER_09   | Le but, ne pas rester passif face aux interpellations musclées de migrants sans papiers
+[836.91s - 841.01s] | SPEAKER_09   | qui ont fait la réputation de cette force américaine nommée ICE ces dernières années.
+[841.93s - 844.99s] | SPEAKER_09   | A la faveur du durcissement de la politique de l'administration Trump,
+[845.63s - 849.59s] | SPEAKER_09   | les agents, souvent masqués, coursent les clandestins partout dans le pays.
+[850.17s - 854.41s] | SPEAKER_09   | Mais aussi certains citoyens américains accusés d'avoir fait obstruction à leur action.
+[855.27s - 860.43s] | SPEAKER_09   | Ces séquences, parfois filmées et diffusées en ligne, provoquent régulièrement l'indignation.
+[861.05s - 867.77s] | SPEAKER_03   | Je suis très inquiète de ce qui se passe.
+[868.13s - 872.25s] | SPEAKER_03   | Je pense que nous avons tous vu les vidéos montrant ce qui s'apparente à des enlèvements.
+[872.75s - 876.55s] | SPEAKER_03   | Un mépris total de toutes les normes que je croyais être celles de la démocratie,
+[876.95s - 881.37s] | SPEAKER_03   | les normes de la Constitution, le droit à un procès équitable, tout.
+[882.97s - 887.31s] | SPEAKER_09   | Identifier les agents d'ICE, filmer leurs opérations et donner l'alerte à leur arrivée.
+[887.85s - 891.89s] | SPEAKER_09   | La formation dispensée à New York a tout l'air d'une action de désobéissance civile.
+[893.35s - 896.95s] | SPEAKER_17   | Je pense qu'ici, dans cette ville, même si beaucoup d'entre nous sont d'accord,
+[897.43s - 899.25s] | SPEAKER_17   | beaucoup ne savent pas encore comment agir.
+[899.53s - 902.73s] | SPEAKER_17   | C'est très important pour moi, car je pense que nous pouvons y arriver.
+[903.03s - 904.63s] | SPEAKER_17   | Mais cela demandera l'effort de tous.
+[906.98s - 911.28s] | SPEAKER_09   | En 2025, des manifestations contre l'ail sont eues lieu partout dans le pays.
+[912.00s - 914.78s] | SPEAKER_09   | Donald Trump, lui, continue de durcir le ton.
+[915.54s - 922.06s] | SPEAKER_09   | En novembre, il a annoncé son intention de suspendre définitivement l'immigration venue, dit-il, des pays du tiers-monde.
+[926.60s - 933.04s] | SPEAKER_02   | Ce drame en Inde, 25 personnes sont mortes dans l'incendie d'une discothèque à Goa, station balnéaire dans l'ouest du pays.
+[933.52s - 936.26s] | SPEAKER_02   | Le feu s'est déclaré dans la nuit de samedi à dimanche après minuit.
+[936.68s - 938.90s] | SPEAKER_02   | Plusieurs touristes figurent parmi les victimes.
+[939.02s - 944.41s] | SPEAKER_23   | D'ordinaire, musique à fond et rire envahissent les rues.
+[944.41s - 948.19s] | SPEAKER_23   | Mais ce matin, l'ancienne colonie portugaise se réveille sonnée.
+[949.21s - 954.45s] | SPEAKER_23   | Cette discothèque prisée des touristes est située à l'ouest de l'Inde, dans la station balnéaire de Goa.
+[954.91s - 958.89s] | SPEAKER_23   | Derrière cette palissade en bois, une partie de la bâtisse est partie en fumée.
+[959.63s - 961.71s] | SPEAKER_23   | Plusieurs personnes ont perdu la vie dans l'incendie.
+[962.43s - 964.51s] | SPEAKER_13   | Un des membres de ma famille travaillait de nuit.
+[964.85s - 968.59s] | SPEAKER_13   | Certains ont entendu une explosion dans l'hôtel-discothèque et il est mort sur le coup.
+[970.37s - 972.87s] | SPEAKER_13   | Dès notre arrivée, nous nous sommes demandé pourquoi il y avait de la fumée.
+[973.29s - 975.27s] | SPEAKER_00   | Puis on a appris qu'il y avait eu un incendie.
+[976.51s - 981.21s] | SPEAKER_13   | On a eu de la chance car si notre chauffeur de taxi n'était pas en retard, on aurait été nous aussi dans la salle.
+[983.89s - 986.63s] | SPEAKER_23   | La vitesse de propagation des flammes a surpris tout le monde.
+[987.11s - 992.45s] | SPEAKER_23   | Ce samedi soir, dès l'alerte lancée, les secours se sont rendus sur place pour éteindre l'incendie.
+[993.33s - 996.19s] | SPEAKER_23   | Les découvertes macabres se sont succédées pour les ambulanciers.
+[996.39s - 1000.91s] | SPEAKER_23   | Des victimes sont mortes asphyxiées, d'autres présentent des traces sévères de brûlures.
+[1001.39s - 1007.01s] | SPEAKER_23   | Explosion de gaz ou spectacle pyrotechnique, une enquête est en cours pour déterminer les raisons du drame.
+[1007.53s - 1013.91s] | SPEAKER_23   | Mais déjà, les autorités pointent du doigt l'activité de l'établissement sans les autorisations nécessaires au bon fonctionnement.
+[1015.69s - 1018.61s] | SPEAKER_18   | L'incident survenu aujourd'hui à Goa est tragique.
+[1019.19s - 1023.07s] | SPEAKER_18   | Un tel drame ne devrait jamais se produire dans un état touristique comme Goa.
+[1023.73s - 1029.37s] | SPEAKER_18   | Certaines personnes opèrent sans autorisation, voire illégalement, et c'est ce qui a provoqué l'incendie.
+[1031.57s - 1034.79s] | SPEAKER_23   | Les autorités promettent de tout mettre en œuvre pour identifier les coupables.
+[1035.29s - 1040.65s] | SPEAKER_23   | Et dans un communiqué, le Premier ministre indien, Narendra Modi, s'est dit profondément attristé.
+[1041.98s - 1047.06s] | SPEAKER_02   | On revient sur cette annonce cette semaine de la reprise, dès la fin du mois, des recherches dans l'océan Indien
+[1047.06s - 1052.12s] | SPEAKER_02   | pour tenter de retrouver l'épave du vol MH370 de la Malaysia Airlines.
+[1052.30s - 1058.96s] | SPEAKER_02   | Il y a 11 ans, souvenez-vous, le Boeing 777 disparaissait avec 239 personnes à son bord.
+[1058.96s - 1062.02s] | SPEAKER_02   | et Grégory Fontana depuis, le mystère reste entier.
+[1062.22s - 1065.88s] | SPEAKER_00   | Oui, et c'est même le plus grand mystère de l'histoire de l'aéronautique moderne
+[1065.88s - 1071.04s] | SPEAKER_00   | où absolument personne n'est en mesure d'expliquer pourquoi ni comment en ce 8 mars 2014,
+[1071.70s - 1076.88s] | SPEAKER_00   | l'avion de la compagnie malaisienne a subitement disparu des écrans radars au-dessus du golfe de Thaïlande,
+[1076.94s - 1079.78s] | SPEAKER_00   | 38 minutes seulement après son décollage.
+[1080.12s - 1084.44s] | SPEAKER_00   | La découverte un an plus tard de débris dans l'océan Indien n'a toujours pas permis d'y voir plus clair
+[1084.44s - 1093.74s] | SPEAKER_00   | Et depuis 11 ans, le crash du MH370 alimente toutes les spéculations à la hauteur de l'emballement médiatique qu'il a provoqué.
+[1093.88s - 1097.96s] | SPEAKER_00   | Accident, détournement, acte terroriste, suicide du pilote.
+[1098.04s - 1101.66s] | SPEAKER_00   | On a même évoqué la possibilité que l'avion ait été abattu par un missile.
+[1101.92s - 1106.74s] | SPEAKER_02   | Et donc après d'importantes campagnes, des campagnes de recherche ont été menées par plusieurs pays.
+[1106.98s - 1112.12s] | SPEAKER_00   | Oui, et le gouvernement malaisien a défini pour ces prochaines campagnes de recherche
+[1112.62s - 1115.38s] | SPEAKER_00   | Un périmètre de recherche qui est beaucoup plus petit que le précédent.
+[1115.48s - 1119.06s] | SPEAKER_00   | Une zone d'environ 15 000 km2 au large de l'Australie.
+[1119.66s - 1122.70s] | SPEAKER_00   | Le gouvernement ne précise pas pourquoi cependant il a fait ce choix.
+[1122.88s - 1127.94s] | SPEAKER_00   | Il s'appuie sur l'expertise d'une société américaine qui a déjà participé à des recherches.
+[1128.46s - 1132.20s] | SPEAKER_00   | Cette fois-ci, cette société va mobiliser un navire beaucoup plus puissant,
+[1132.20s - 1138.30s] | SPEAKER_00   | équipé de véhicules sous-marins entièrement autonomes qui peuvent descendre jusqu'à 6000 m de profondeur.
+[1138.30s - 1144.26s] | SPEAKER_00   | « 55 jours de mission et pas plus, la société ne sera payée qu'en cas de succès ».
+[1144.26s - 1148.44s] | SPEAKER_00   | Alors à la question, est-il possible encore de trouver la carcasse de l'appareil
+[1148.44s - 1151.56s] | SPEAKER_00   | et surtout les fameuses boîtes noires qui contiennent toutes les données du vol ?
+[1151.56s - 1156.64s] | SPEAKER_00   | Eh bien les autorités malaisiennes admettent que les chances de succès restent quand même très faibles.
+[1156.78s - 1158.82s] | SPEAKER_02   | Alors pourquoi relancer ces recherches, Grégory ?
+[1158.82s - 1161.40s] | SPEAKER_00   | Eh bien tout d'abord parce qu'il faut mettre fin à toutes ces spéculations
+[1161.40s - 1164.70s] | SPEAKER_00   | et puis il y a les familles des victimes, il faut leur apporter des réponses.
+[1165.04s - 1167.78s] | SPEAKER_00   | Ces familles de victimes sont en majorité en Chine.
+[1168.20s - 1171.36s] | SPEAKER_00   | Les rassemblements n'ont jamais cessé depuis 11 ans.
+[1171.86s - 1174.38s] | SPEAKER_00   | Les familles réclament non seulement les corps de leurs proches,
+[1174.46s - 1177.74s] | SPEAKER_00   | mais ils veulent savoir aussi toute la vérité sur cette enquête.
+[1178.06s - 1181.22s] | SPEAKER_00   | Et la Malaisie est régulièrement accusée de tout leur cacher
+[1181.22s - 1185.10s] | SPEAKER_00   | et se retrouve sous la pression de Pékin qui rappelle dès qu'elle le peut
+[1185.10s - 1190.32s] | SPEAKER_00   | que les autorités chinoises accordent une très grande importance au suivi de cette enquête.
+[1190.88s - 1196.36s] | SPEAKER_00   | Les recherches qui s'apprêtent à être menées dès le 30 décembre de ce mois seront sûrement les dernières.
+[1196.36s - 1198.32s] | SPEAKER_02   | Merci beaucoup Grégory Fontana.
+[1198.48s - 1204.56s] | SPEAKER_02   | Les directions à présent Montréal où la station de train Édouard-Montpetit a été entièrement métamorphosée
+[1204.56s - 1208.00s] | SPEAKER_02   | grâce à l'artiste québécois d'origine haïtienne Manuel Mathieu.
+[1208.42s - 1213.46s] | SPEAKER_02   | Il a travaillé, vous allez le voir, en étroite collaboration avec un atelier de création de mosaïques
+[1213.46s - 1218.04s] | SPEAKER_02   | pour réaliser des immenses tableaux colorés qui enchantent l'œil des passagers.
+[1218.22s - 1220.46s] | SPEAKER_02   | Reportage de notre correspondante Catherine François.
+[1220.46s - 1228.79s] | SPEAKER_10   | Une station de métro transformée en galerie d'art, avec ses cinq
+[1228.79s - 1231.85s] | SPEAKER_10   | immenses tableaux en mosaïque qui accueillent les passagers.
+[1231.85s - 1238.45s] | SPEAKER_10   | Une oeuvre spectaculaire créée par Manuel Mathieu en collaboration avec l'atelier montréalais
+[1238.45s - 1239.45s] | SPEAKER_10   | Mosaïca.
+[1239.45s - 1240.45s] | SPEAKER_20   | MANUEL MATHIEU, créateur, Atelier Montréalais Mosaïca
+[1240.45s - 1241.45s] | SPEAKER_20   | C'est un projet qui a pris deux ans.
+[1241.45s - 1247.51s] | SPEAKER_20   | Donc j'ai gagné un concours, il y avait quatre ou cinq finalistes total, et j'ai présenté
+[1247.51s - 1248.51s] | SPEAKER_20   | ce projet.
+[1248.51s - 1251.51s] | SPEAKER_20   | de mes dessins, de ma peinture et de ma céramique pour créer
+[1251.57s - 1254.55s] | SPEAKER_20   | des images uniques. Et ce sont ces images que l'on retrouve
+[1254.61s - 1255.89s] | SPEAKER_20   | aujourd'hui dans le Mont Habité.
+[1255.95s - 1258.95s] | SPEAKER_20   | L'oeuvre s'appelle le Mont Habité parce que l'artiste
+[1259.03s - 1261.99s] | SPEAKER_10   | québécois d'origine haïtienne s'est inspiré de la roche
+[1262.05s - 1264.99s] | SPEAKER_10   | du Mont-Royal, la colline emblématique de Montréal,
+[1265.05s - 1268.09s] | SPEAKER_10   | qu'il a fallu creuser pour construire cette station
+[1268.17s - 1269.59s] | SPEAKER_10   | à plus de 70 m sous terre.
+[1269.67s - 1272.67s] | SPEAKER_10   | Manuel Mathieu a observé des morceaux de roche sous un
+[1272.73s - 1273.83s] | SPEAKER_10   | microscope.
+[1273.83s - 1276.37s] | SPEAKER_10   | sous un microscope et le kaléidoscope de couleurs
+[1276.43s - 1277.87s] | SPEAKER_10   | l'a fasciné.
+[1277.93s - 1280.33s] | SPEAKER_10   | MANUEL MATHIEU, réalisateur, Caléidoscope de couleurs
+[1280.41s - 1281.91s] | SPEAKER_10   | de Montréal
+[1281.97s - 1284.41s] | SPEAKER_20   | Et je me suis dit que je vais utiliser ça comme source
+[1284.47s - 1286.85s] | SPEAKER_20   | d'inspiration pour qu'on ait vraiment la sensation que
+[1286.91s - 1289.35s] | SPEAKER_20   | ces images sortent de la pierre et complètent un peu la pierre,
+[1289.41s - 1291.99s] | SPEAKER_20   | tout en ajoutant un peu une touche de mon travail
+[1292.05s - 1293.31s] | SPEAKER_20   | artistique aussi.
+[1293.39s - 1296.15s] | SPEAKER_20   | Et on la reconnaît bien, la touche Manuel Mathieu.
+[1296.21s - 1299.05s] | SPEAKER_20   | Grâce au travail de l'artiste, il a pu faire des choses
+[1299.13s - 1302.15s] | SPEAKER_10   | qui sont très intéressantes pour lui.
+[1302.15s - 1306.62s] | SPEAKER_10   | grâce au travail spectaculaire de Mosaïka.
+[1307.30s - 1310.06s] | SPEAKER_10   | Cet atelier montréalais est spécialisé en mosaïque.
+[1310.22s - 1314.24s] | SPEAKER_10   | Il a déjà créé plus de 300 oeuvres d'art public partout dans le monde
+[1314.24s - 1316.80s] | SPEAKER_10   | depuis sa fondation il y a 27 ans.
+[1318.31s - 1322.91s] | SPEAKER_10   | C'est donc là qu'ont été conçus, fabriqués et découpés manuellement
+[1322.91s - 1327.57s] | SPEAKER_10   | en milliers de morceaux les céramiques qui composent les cinq tableaux.
+[1329.17s - 1333.79s] | SPEAKER_10   | Manuel, Mathieu et les artistes de Mosaïka se sont mutuellement stimulés
+[1333.79s - 1335.79s] | SPEAKER_10   | dans ce projet.
+[1335.85s - 1338.79s] | SPEAKER_10   | EMANUEL, créateur, Mosaïca, Mosaïca, Mosaïca, Mosaïca
+[1338.87s - 1341.79s] | SPEAKER_10   | et Mosaïca, Mosaïca, Mosaïca et Mosaïca
+[1341.87s - 1344.81s] | SPEAKER_04   | Emmanuel a beaucoup interagi avec nous parce qu'il venait
+[1344.87s - 1347.81s] | SPEAKER_04   | souvent regarder les textures, et puis il était toujours
+[1347.87s - 1349.81s] | SPEAKER_10   | enthousiaste.
+[1349.87s - 1352.81s] | SPEAKER_10   | C'est vraiment une collaboration entre nous deux.
+[1352.87s - 1355.81s] | SPEAKER_10   | Nous nous sommes nourris mutuellement. Il nous a emmenés
+[1355.87s - 1358.81s] | SPEAKER_10   | à un autre niveau.
+[1358.89s - 1361.81s] | SPEAKER_10   | Ici, c'est intéressant parce qu'on a quelques textures créées
+[1361.81s - 1364.55s] | SPEAKER_10   | sur le projet pendant plus de trois ans. Un travail
+[1364.61s - 1367.59s] | SPEAKER_10   | colossal, avec une très grande variété de formes, couleurs,
+[1367.65s - 1368.81s] | SPEAKER_10   | textures de mosaïque.
+[1368.89s - 1371.59s] | SPEAKER_10   | Réussir les dégradés de couleurs, refléter la fluidité
+[1371.65s - 1374.59s] | SPEAKER_10   | de la peinture de Manuel Mathieu avec ce matériel rigide.
+[1374.65s - 1377.59s] | SPEAKER_10   | MANUEL MATHIEU, artiste, Musée de la peinture
+[1377.65s - 1379.59s] | SPEAKER_10   | de Montréal
+[1379.67s - 1381.63s] | SPEAKER_20   | C'était une collaboration mémorable.
+[1381.69s - 1384.63s] | SPEAKER_10   | Les tableaux de mosaïque ont été assemblés dans l'atelier
+[1384.69s - 1387.63s] | SPEAKER_10   | panneau par panneau. Puis une équipe a pris trois semaines
+[1387.71s - 1390.63s] | SPEAKER_10   | pour les installer sur les murs de la station.
+[1390.63s - 1393.53s] | SPEAKER_10   | de la station. L'artiste ne cache pas sa fierté d'avoir réalisé
+[1393.59s - 1396.57s] | SPEAKER_10   | le plus gros projet de sa vie, qui est aussi sa première oeuvre
+[1396.63s - 1399.61s] | SPEAKER_10   | d'art public. Il a tellement aimé la mosaïque qu'il va
+[1399.67s - 1402.61s] | SPEAKER_10   | maintenant l'intégrer dans sa pratique.
+[1402.67s - 1404.61s] | SPEAKER_10   | FRANÇOIS DELOUIN, artiste, Montréal
+[1404.67s - 1406.61s] | SPEAKER_20   | du Québec
+[1406.67s - 1408.61s] | SPEAKER_20   | J'espère que je pourrai amener ce langage de mosaïque un peu
+[1408.69s - 1410.61s] | SPEAKER_20   | partout. Donc j'espère vraiment que ce sera un tremplin pour
+[1410.69s - 1412.61s] | SPEAKER_20   | collaborer à une autre échelle.
+[1412.69s - 1414.63s] | SPEAKER_10   | Le Québécois se réjouit également que le mont habité
+[1414.69s - 1416.63s] | SPEAKER_10   | embellisse le quotidien des passagers. Du transport
+[1416.69s - 1418.63s] | SPEAKER_10   | collectif montréalien, le mont habité est un des plus
+[1418.63s - 1428.02s] | SPEAKER_02   | du transport collectif montréalais il avait l'oeil moqueur et la palette éclatante martin
+[1428.02s - 1433.08s] | SPEAKER_02   | par photographe star de l'agence magnum est mort il avait fait des touristes en chaussettes des
+[1433.08s - 1438.12s] | SPEAKER_02   | buffets kitsch et des scènes ordinaires son grand théâtre visuel avec ses couleurs saturées son flash
+[1438.12s - 1443.06s] | SPEAKER_02   | frontal son humour british il avait longtemps divisé avant de conquérir le monde surtout la
+[1443.06s - 1447.82s] | SPEAKER_02   | france qu'il a toujours mieux compris que ses compatriotes notre collègue pascal achard l'avait
+[1447.82s - 1454.26s] | SPEAKER_13   | rencontrés en 2022 écouté très difficile de décrire ce qu'est une bonne photo mais elle
+[1454.26s - 1458.54s] | SPEAKER_13   | doit raconter une histoire avoir un angle particulier une contradiction une ambiguïté
+[1458.54s - 1464.24s] | SPEAKER_13   | c'est impossible à décrire quand on la voit on sait qu'elle fonctionne et puis vous savez je
+[1464.24s - 1467.86s] | SPEAKER_13   | ne prends pas beaucoup de bonnes photos je suis bien meilleur pour faire de mauvaises photos
+[1467.86s - 1475.58s] | SPEAKER_13   | évidemment j'aime les couleurs vives vous savez j'aime chercher des scènes que je trouve
+[1475.58s - 1481.76s] | SPEAKER_13   | intéressantes, des scènes qui peuvent receler une contradiction. Alors oui, c'est pour ça que je
+[1481.76s - 1486.44s] | SPEAKER_13   | suis photographe et pas écrivain. C'est ça que j'essaie de trouver et c'est ce que vous y voyez.
+[1486.44s - 1492.64s] | SPEAKER_13   | Voilà comment je définis mon rapport au monde à travers la photographie. Je pense que mon thème
+[1492.64s - 1498.20s] | SPEAKER_13   | principal ce sont les gens et leurs activités. La plupart des photos ici présentes montrent des
+[1498.20s - 1504.86s] | SPEAKER_13   | gens. C'est ce qui me passionne le plus. Je définis mon travail simplement comme de la photographie
+[1504.86s - 1509.94s] | SPEAKER_13   | documentaire autrement dit je n'analyse pas mon propre travail il y a une certaine malice il ya
+[1509.94s - 1513.76s] | SPEAKER_13   | une pointe d'humour d'accord mais je pense qu'il est important d'intégrer des éléments à mon
+[1513.76s - 1517.76s] | SPEAKER_13   | travail mais il est difficile de vous expliquer précisément son fonctionnement c'est aux
+[1517.76s - 1524.54s] | SPEAKER_13   | spectateurs de l'interpréter je propose des images à regarder et chacun est libre de se faire sa
+[1524.54s - 1530.77s] | SPEAKER_02   | propre pire allez c'est la fin de la première partie ce journal rester avec nous on se retrouve
+[1530.77s - 1535.75s] | SPEAKER_02   | dans quelques instants pour la deuxième partie de 64 minutes ce soir dans notre débat on fera un
+[1535.75s - 1541.73s] | SPEAKER_02   | bilan après la réouverture de notre dame et juste après on reçoit le skipper charles corderly à tout

@@ -1,0 +1,345 @@
+INTERVALLE           | LOCUTEUR     | TEXTE
+----------------------------------------------------------------------------------------------------
+[007.38s - 011.82s] | SPEAKER_12   | Soyez les bienvenus dans 64 minutes. Merci d'avoir choisi TV5MONDE à la une de l'actualité.
+[011.92s - 017.52s] | SPEAKER_12   | La crise politique à Madagascar. Les militaires ralliés à la contestation annoncent ce soir qu'ils prennent le pouvoir.
+[018.10s - 021.72s] | SPEAKER_12   | André Joradjouel, le chef de l'État, lui, a déjà quitté le pays.
+[022.36s - 026.48s] | SPEAKER_12   | Gaza, le jour d'après. Les camions d'aide humanitaire continuent d'entrer dans l'enclave palestinienne.
+[026.64s - 031.56s] | SPEAKER_12   | L'ONU et la Croix-Rouge internationale demandent l'ouverture de tous les points de passage.
+[031.56s - 037.96s] | SPEAKER_12   | Et puis du cinéma avec l'arbre de l'authenticité, c'est le premier long-métrage du plasticien Samy Baloghi.
+[038.38s - 042.98s] | SPEAKER_12   | Une plongée édifiante dans l'histoire coloniale de la forêt équatoriale du bassin du Congo.
+[043.38s - 046.10s] | SPEAKER_12   | Un film à découvrir dans la chronique culture de Pascal Bourgault.
+[046.56s - 051.44s] | SPEAKER_12   | 64 débats, le plan Trump peut-il vraiment régler le conflit israélo-palestinien ?
+[051.44s - 053.32s] | SPEAKER_12   | La paix est-elle possible ?
+[053.32s - 056.02s] | SPEAKER_12   | Vous entendrez les points de vue du politologue Jean-Paul Chagnolo,
+[056.46s - 059.98s] | SPEAKER_12   | de l'ex-ambassadeur de France en Israël Eric Danon et celui d'Ofer Braunstein,
+[059.98s - 064.54s] | SPEAKER_12   | président du Forum international pour la paix et la réconciliation au Proche-Orient.
+[067.27s - 071.23s] | SPEAKER_12   | Il a quitté Madagascar, mais il se considère toujours comme le président du pays.
+[071.61s - 075.29s] | SPEAKER_12   | Mais ce soir, l'unité militaire qui s'est ralliée aux jeunes contestataires il y a quelques jours
+[075.29s - 078.37s] | SPEAKER_12   | annonce donc qu'elle prend le pouvoir. Les précisions de l'ordre de matos.
+[080.06s - 083.39s] | SPEAKER_08   | Qui dirige Madagascar ce mardi ?
+[083.39s - 086.63s] | SPEAKER_08   | Plus le président Radzoel, selon les députés malgaches.
+[087.29s - 092.05s] | SPEAKER_08   | 130 d'entre eux sur 163, soit plus de la majorité des deux tiers requises,
+[092.05s - 094.87s] | SPEAKER_08   | ont voté sa destitution dans l'après-midi.
+[095.03s - 097.93s] | SPEAKER_15   | En application de l'article 49 de la Constitution,
+[098.69s - 101.69s] | SPEAKER_15   | l'ensemble des nationales passées en session extra-gouvernementale
+[101.69s - 106.37s] | SPEAKER_15   | ont enfin déprononcé la question définitive du président de la République et de la République
+[106.37s - 111.59s] | SPEAKER_15   | en raison d'incompatibilité, incompatibilité manifeste entre ses fonctions
+[111.59s - 116.85s] | SPEAKER_15   | et président de la République et d'autres activités réalisant de la somme mandat
+[116.85s - 122.47s] | SPEAKER_15   | de nature à porter atteinte à l'identité de la nation ainsi que à la souveraineté nationale.
+[122.89s - 126.29s] | SPEAKER_08   | Une destitution illégale, selon Andrzej Zohel,
+[126.67s - 131.59s] | SPEAKER_08   | qui continue de s'exprimer depuis son exil, quelque part hors des frontières de son pays.
+[132.31s - 136.75s] | SPEAKER_08   | Lundi soir, il écartait toute possibilité de démission dans un message vidéo.
+[137.59s - 142.01s] | SPEAKER_08   | Ce mardi, il publie plusieurs communiqués mis en ligne sur les réseaux sociaux.
+[142.15s - 144.51s] | SPEAKER_08   | Pour dissoudre l'Assemblée nationale d'abord,
+[144.51s - 149.47s] | SPEAKER_08   | puis pour préciser que sa destitution par cette même Assemblée est illégale.
+[150.23s - 152.85s] | SPEAKER_08   | Mais un autre acteur s'est fait entendre ce mardi.
+[153.31s - 158.37s] | SPEAKER_08   | Le Capsat, l'unité militaire qui s'est ralliée au mouvement de contestation à Madagascar.
+[158.93s - 164.11s] | SPEAKER_08   | Son chef a pris la parole juste après le vote de la destitution du président Radzoel.
+[164.47s - 165.83s] | SPEAKER_14   | On a pris le pouvoir.
+[167.09s - 168.55s] | SPEAKER_14   | Ça c'est le palais présidentiel.
+[168.55s - 180.29s] | SPEAKER_14   | On dissout à partir d'aujourd'hui le Sénat, la HCC, la HCJ et la HCDED.
+[181.22s - 185.12s] | SPEAKER_14   | L'Assemblée nationale, on la laisse travailler, continue à travailler.
+[185.54s - 190.60s] | SPEAKER_08   | Une situation confuse, mais qui semble convenir à la plupart des manifestants,
+[191.00s - 195.86s] | SPEAKER_08   | réunis encore ce mardi, place du 13 mai, comme depuis plus de deux semaines maintenant.
+[195.86s - 203.46s] | SPEAKER_13   | C'est incroyable parce qu'il y a deux semaines, on se battait force à force avec les militaires.
+[204.06s - 211.76s] | SPEAKER_13   | Et aujourd'hui, nous avons gagné. Une annonce vraiment qui mérite une célébration nationale.
+[211.98s - 216.72s] | SPEAKER_08   | Une célébration nationale qui s'organise de manière spontanée dans la capitale.
+[217.74s - 222.32s] | SPEAKER_08   | Après des jours de tensions et de violences, au moins 22 personnes ont été tuées
+[222.32s - 227.68s] | SPEAKER_08   | et plus d'une centaine blessés, d'après un bilan de l'ONU, pendant toute la période de manifestation.
+[229.70s - 235.08s] | SPEAKER_12   | Il faudrait au minimum 600 camions pendant 60 jours pour enrayer la crise humanitaire et la famine à Gaza.
+[235.28s - 238.70s] | SPEAKER_12   | Enclaves assiégés et bombardés pendant deux ans par l'armée israélienne.
+[238.84s - 242.64s] | SPEAKER_12   | Quatre jours après l'entrée en vigueur du cessez-le-feu, l'aide a bel et bien repris.
+[243.12s - 245.30s] | SPEAKER_12   | Mais au compte-gouttes, le récit de Pascal Achar.
+[245.30s - 253.52s] | SPEAKER_07   | Le jour d'après et les dernières images en provenance de la ville de Gaza, un immense champ de ruines.
+[255.02s - 263.10s] | SPEAKER_07   | Au lendemain de l'accord de paix entre Israël et le Hamas, dans les rues, un semblant de vie reprend son cours entre espoir et désillusion.
+[265.70s - 270.60s] | SPEAKER_02   | Nous remercions tous les pays qui ont participé au cessez-le-feu, de l'ouest à l'est.
+[270.78s - 276.32s] | SPEAKER_02   | Et remercions Dieu que le cessez-le-feu ait eu lieu afin que les gens puissent reprendre leur souffle et rentrer chez eux.
+[277.06s - 284.58s] | SPEAKER_03   | « Le sommet de paix de Sharm el-Sher, du début à la fin, a pour but de protéger Israël uniquement.
+[285.12s - 293.56s] | SPEAKER_03   | Le monde a peur pour le peuple israélien, qu'il considère comme opprimé, alors qu'Israël est l'oppresseur et le colonisateur. »
+[293.56s - 297.68s] | SPEAKER_07   | Aujourd'hui, l'heure est à la reconstruction avec les moyens du bord.
+[298.02s - 303.10s] | SPEAKER_07   | Et l'essentiel pour les Palestiniens reste de trouver eau potable et nourriture.
+[303.10s - 314.92s] | SPEAKER_16   | « Je soutiens tout effort visant à instaurer la sécurité, la stabilité et la relance économique, afin de réconforter la population car elle est fatiguée. »
+[314.92s - 321.96s] | SPEAKER_07   | Reste maintenant aussi la mise en route de la deuxième phase du plan de paix, notamment l'acheminement de l'aide humanitaire à Gaza.
+[322.68s - 326.12s] | SPEAKER_07   | Le plan Trump prévoit l'entrée de 600 camions par jour.
+[326.12s - 336.26s] | SPEAKER_07   | L'ONU et le Comité international de la Croix-Rouge n'ont pu que constater ce mardi l'arrivée de quelques camions dans l'enclave et ont plaidé pour l'ouverture de tous les points de passage.
+[337.06s - 347.04s] | SPEAKER_07   | En Égypte, à quelques encablures du point de passage de Rafah menant à la bande de Gaza, l'aide humanitaire reste bloquée dans l'attente du feu vert d'Israël.
+[348.50s - 351.04s] | SPEAKER_12   | Et on retrouve notre correspondant à Gaza, Rami Aboujamous.
+[351.28s - 354.94s] | SPEAKER_12   | Bonsoir Rami, racontez-nous ce que vous avez vu aujourd'hui, mardi à Gaza Ville.
+[355.02s - 362.36s] | SPEAKER_12   | Est-ce que la vie reprend peu à peu depuis l'entrée en vigueur du cessez-le-feu, il y a quatre jours ?
+[362.36s - 369.50s] | SPEAKER_17   | On peut dire que la vie reprend, mais la non-vie aussi, parce que c'est malheureusement la fin de la phase de la mort.
+[369.98s - 371.44s] | SPEAKER_17   | On est dans la phase de la non-vie.
+[372.10s - 377.86s] | SPEAKER_17   | Vous avez vu avec ce reportage, il n'y a pas de vie à Gaza.
+[377.86s - 386.60s] | SPEAKER_17   | On est toujours dans le mode de survie parce que l'infrastructure a été détruite, les maisons ont été détruites, même la personne a été détruite.
+[387.70s - 395.14s] | SPEAKER_17   | Malheureusement, on est dans une phase où on est en train de trouver ou bien de découvrir les plaies, la profondeur des plaies.
+[395.84s - 399.70s] | SPEAKER_17   | Malheureusement, on n'est pas arrivé au stade de penser les plaies, mais plutôt de les découvrir.
+[400.50s - 403.06s] | SPEAKER_17   | La destruction est totale, la tristesse est totale.
+[403.06s - 406.66s] | SPEAKER_17   | Tous les jours, on est en train de récupérer des corps, de trouver des corps sur les décombres.
+[407.86s - 409.70s] | SPEAKER_17   | On trouvait des maisons toujours détruites.
+[410.18s - 414.50s] | SPEAKER_17   | Donc malheureusement, c'est comme quelqu'un qui sort d'une opération chirurgicale,
+[414.54s - 416.68s] | SPEAKER_17   | mais toujours anesthésié.
+[417.62s - 421.18s] | SPEAKER_17   | Maintenant, il se réveille, il sent la douleur qu'il est en train de se sentir
+[421.18s - 424.12s] | SPEAKER_17   | et qu'à force de cette opération chirurgicale,
+[424.16s - 429.04s] | SPEAKER_17   | deux ans après un génocide, la vie ne va pas reprendre le jour au lendemain.
+[429.04s - 430.56s] | SPEAKER_12   | – Alors Rami, je veux que vous parliez justement,
+[431.20s - 434.04s] | SPEAKER_12   | avec cette métaphore d'opération chirurgicale,
+[434.68s - 436.80s] | SPEAKER_12   | signalons que Médecins du Monde appelle la France
+[436.80s - 440.02s] | SPEAKER_12   | à accueillir des Palestiniens blessés de Gaza.
+[440.18s - 444.42s] | SPEAKER_12   | Selon MSF, près de 20 000 personnes ont besoin d'une prise en charge urgente,
+[444.54s - 445.80s] | SPEAKER_12   | notamment en chirurgie.
+[446.26s - 449.06s] | SPEAKER_12   | Les hôpitaux de Gaza, Rami, ne peuvent pas faire face ?
+[449.06s - 449.80s] | SPEAKER_12   | Toujours pas ?
+[451.20s - 455.16s] | SPEAKER_17   | Malheureusement, tout le système de santé, pas que les hôpitaux,
+[455.24s - 456.94s] | SPEAKER_17   | mais tout le système de santé a été anéanti.
+[458.08s - 461.14s] | SPEAKER_17   | La moitié, voire trois quarts des hôpitaux ont été bombardés.
+[461.40s - 464.96s] | SPEAKER_17   | Ce qui reste maintenant, c'est juste des hôpitaux qui fonctionnent de façon partielle.
+[464.96s - 471.52s] | SPEAKER_17   | Il y a des hôpitaux de campagne, de MSF et d'autres ONG internationales, mais tout ça, ça ne répond pas aux besoins.
+[472.00s - 478.42s] | SPEAKER_17   | Il y a 20 000 personnes qui ont des besoins nécessaires d'urgence pour être transférées,
+[478.54s - 488.16s] | SPEAKER_17   | mais malheureusement, il y en a beaucoup aussi qui ont besoin de médicaments, de matériel médical, parce que les hôpitaux ont été anéantis.
+[488.16s - 494.82s] | SPEAKER_17   | Quand on parle d'aide humanitaire, ce n'est pas que le manger et le boire, c'est aussi les médicaments, le matériel médical.
+[494.96s - 496.56s] | SPEAKER_17   | Et malheureusement, ce n'est pas le cas.
+[496.70s - 497.96s] | SPEAKER_17   | C'est le cadre médical aussi.
+[498.44s - 503.38s] | SPEAKER_17   | On a besoin de cadre médical parce que les chirurgies ou bien les interventions,
+[503.78s - 504.76s] | SPEAKER_17   | c'est pour le cadre, le cadre.
+[504.94s - 507.80s] | SPEAKER_17   | Après deux ans de guerre, ce n'est pas faisable.
+[508.24s - 511.50s] | SPEAKER_17   | Et là, on parle de besoin de transfert immédiat,
+[511.64s - 513.96s] | SPEAKER_17   | mais il y en a aussi malheureusement ceux qui souffraient
+[513.96s - 516.08s] | SPEAKER_17   | et qui souffrent toujours des maladies graves,
+[516.30s - 518.34s] | SPEAKER_17   | comme le cancer, comme la maladie Riemann,
+[518.44s - 519.98s] | SPEAKER_17   | comme beaucoup de maladies chroniques.
+[520.38s - 522.00s] | SPEAKER_17   | Ils ont besoin d'un traitement immédiat.
+[522.12s - 523.84s] | SPEAKER_17   | Malheureusement, ça n'existe pas ce traitement.
+[523.84s - 530.60s] | SPEAKER_17   | Par exemple, le seul hôpital pour les patients de cancer a été démoli.
+[531.20s - 538.28s] | SPEAKER_17   | Et ce qui est resté avant qu'ils se retirent les Israéliens de ce qu'on appelle le Corée d'Or à Tzari,
+[538.66s - 540.14s] | SPEAKER_17   | ils l'ont brûlé.
+[540.34s - 542.82s] | SPEAKER_17   | Et c'est le seul hôpital qui traitait tout ce qui est maladie de cancer.
+[543.24s - 548.26s] | SPEAKER_17   | Donc malheureusement, c'est la mort lente et silencieuse de ces gens-là
+[548.26s - 551.24s] | SPEAKER_17   | et surtout des patients blessés à cause de la guerre.
+[551.80s - 553.44s] | SPEAKER_12   | Alors Ami, peut-être juste une dernière question.
+[553.44s - 560.90s] | SPEAKER_12   | On a vu ces colonnes humaines, cette marée humaine qui remontait vers Gaza Ville dès le cessez-le-feu entré en vigueur.
+[561.70s - 564.78s] | SPEAKER_12   | En général, certaines familles ne retrouvent pas leur maison.
+[565.12s - 574.87s] | SPEAKER_12   | Comment ça se passe en quelques mots pour elles lorsqu'elles arrivent là où elles vivaient avant les raids aériens de l'armée israélienne ?
+[574.87s - 579.95s] | SPEAKER_17   | Malheureusement, c'est le choc pour la majorité de cette population qui a été obligée de sortir,
+[579.95s - 583.89s] | SPEAKER_17   | ou bien de quitter leur quartier dans la ville de Gaza.
+[584.11s - 590.27s] | SPEAKER_17   | Surtout récemment, la technique israélienne, c'était de faire passer des dandés robotiques
+[590.27s - 592.67s] | SPEAKER_17   | télécommandés pour expulser des quartiers entiers.
+[593.21s - 598.33s] | SPEAKER_17   | Et malheureusement, ces gens-là, ils n'avaient pas accès pour savoir si leur maison est toujours intacte ou pas.
+[598.41s - 601.77s] | SPEAKER_17   | C'est pour ça qu'il y avait une marée humaine le premier jour de ces sept jours,
+[602.21s - 604.99s] | SPEAKER_17   | justement pour aller voir est-ce que la maison est toujours intacte.
+[604.99s - 611.35s] | SPEAKER_17   | malheureusement trois quarts voire la majorité de ces familles personnes sont trouvés que leur
+[611.35s - 615.97s] | SPEAKER_17   | maison et c'est démoli les quartiers entiers le quartier de chéradouane qui est considéré un peu
+[615.97s - 621.07s] | SPEAKER_17   | presque au sein de la ville de gaza depuis le quartier de chéradouane on peut voir israël
+[621.07s - 627.75s] | SPEAKER_17   | alors que c'était un quartier surpublé au niveau population mais aussi urbain il y avait beaucoup
+[627.75s - 631.65s] | SPEAKER_17   | beaucoup de bâtiments, beaucoup d'habitations,
+[632.07s - 634.43s] | SPEAKER_17   | et malheureusement, tout a été anéanti.
+[634.89s - 637.49s] | SPEAKER_17   | Pareil pour Jabalia, pareil pour le camp de réfugiés du Chapti,
+[637.65s - 638.65s] | SPEAKER_17   | pareil pour Tadélawa.
+[638.77s - 641.25s] | SPEAKER_17   | Le quartier Tadélawa était plus ou moins un quartier
+[641.25s - 645.33s] | SPEAKER_17   | qui avait beaucoup de bâtiments, qui était bien peuplé, bien organisé,
+[645.39s - 647.93s] | SPEAKER_17   | parce que c'est un quartier récent, si on peut dire,
+[648.05s - 651.35s] | SPEAKER_17   | et malheureusement, tout a été anéanti, tout a été terrassé.
+[651.69s - 654.53s] | SPEAKER_17   | C'est le choc de la majorité, c'est pour ça qu'il y a des gens
+[654.53s - 657.27s] | SPEAKER_17   | qui sont retournés au sud, parce qu'ils ne trouvent pas un endroit
+[657.27s - 660.99s] | SPEAKER_17   | où il y a les Hauts-Nord, donc ils ont dit qu'on va préférer rester au Sud
+[660.99s - 662.43s] | SPEAKER_17   | parce qu'il n'y a plus de Chine.
+[662.81s - 665.07s] | SPEAKER_12   | – Merci beaucoup Rami pour ces précisions.
+[665.17s - 669.17s] | SPEAKER_12   | Rami Aboujamous, correspondant TV5MONDE, donc en direct de Gazaville.
+[669.65s - 673.95s] | SPEAKER_12   | Et après deux ans de guerre, le Hamas reste toujours la seule force politique
+[673.95s - 675.49s] | SPEAKER_12   | et sécuritaire de la bande de Gaza.
+[675.95s - 680.63s] | SPEAKER_12   | Regardez ces images de Reuters, des hommes exécutés en public par le Hamas,
+[680.79s - 685.81s] | SPEAKER_12   | images authentifiées par l'agence de presse et confirmées par une source du Hamas,
+[685.81s - 689.19s] | SPEAKER_12   | toujours auprès de cette agence de presse britannique, donc Reuters.
+[689.69s - 692.01s] | SPEAKER_12   | Notre éditorialiste Slimane Zeghidour nous a rejoint.
+[692.43s - 693.29s] | SPEAKER_12   | Bonsoir Slimane.
+[693.35s - 693.67s] | SPEAKER_00   | Bonsoir.
+[693.77s - 696.43s] | SPEAKER_12   | Le Hamas règne toujours en maître sur Gaza.
+[696.89s - 699.53s] | SPEAKER_12   | Que sait-on d'abord pour commencer de ces images ?
+[699.53s - 702.49s] | SPEAKER_12   | Est-ce qu'il y a un son ? Est-ce qu'il y a quelque chose qui nous permette de savoir
+[702.49s - 706.67s] | SPEAKER_12   | qui sont ces hommes exécutés publiquement par le Hamas ?
+[706.67s - 709.71s] | SPEAKER_01   | Alors ces images évidemment sont saisissantes, terribles.
+[710.23s - 715.65s] | SPEAKER_01   | J'ai capté un mot en arabe, je crois que ça doit être cela, c'est le mot gawad.
+[715.65s - 722.07s] | SPEAKER_01   | qui veut dire larbin, qui veut dire délateur, autrement dit, des traîtres.
+[722.87s - 725.57s] | SPEAKER_01   | Donc, ils ont été traités comme on l'a vu.
+[726.13s - 731.53s] | SPEAKER_01   | Je pense que le Hamas a délibérément laissé filmer cette scène
+[731.53s - 734.55s] | SPEAKER_01   | pour être diffusée via l'agence Reuters.
+[734.83s - 738.11s] | SPEAKER_01   | Pourquoi ? Parce que s'il n'a plus rien à perdre en termes d'images
+[738.11s - 740.61s] | SPEAKER_01   | en Europe occidentale et en Amérique,
+[740.61s - 746.83s] | SPEAKER_01   | à l'intérieur de la pour la population de gaza cette image est destinée à l'intérieur de gaza
+[746.83s - 754.89s] | SPEAKER_01   | comme images dissuasives par rapport à la pléthore de clans mafieux de réseaux de trafiquants et des
+[754.89s - 761.73s] | SPEAKER_01   | milices soutenus notoirement et armés par israël dans la rue ben yamina tenir lui même il ya 60
+[761.73s - 766.53s] | SPEAKER_12   | arrestations parmi ses milices justement qui était soutenu par israël c'est cela 60 arrestations
+[766.53s - 768.75s] | SPEAKER_01   | probablement des dizaines de morts.
+[769.29s - 773.85s] | SPEAKER_01   | Et c'est une guerre inexpiable que le Hamas a commencé contre ces groupes,
+[773.99s - 778.15s] | SPEAKER_01   | d'autant plus qu'ils ont comme zone de réplique la partie, la moitié de Gaza
+[778.15s - 780.95s] | SPEAKER_01   | dans laquelle se trouve encore l'armée israélienne.
+[781.23s - 783.39s] | SPEAKER_01   | Donc c'est une guerre à mort, c'est l'un ou l'autre.
+[784.09s - 787.63s] | SPEAKER_12   | – Et Slimane, le Hamas à la baguette, la question peut surprendre,
+[788.07s - 790.23s] | SPEAKER_12   | avec le feu vert de Donald Trump ?
+[790.23s - 794.83s] | SPEAKER_01   | – Oui, oui, le Hamas a pris en charge la gouvernance de Gaza
+[794.83s - 799.03s] | SPEAKER_01   | avec l'aval de Donald Trump et c'est Donald Trump lui-même qui le dit
+[799.03s - 803.71s] | SPEAKER_01   | puisqu'hier dans son avion Air Force One en retournant à Washington,
+[803.93s - 807.25s] | SPEAKER_01   | on lui a posé la question, on lui a dit le Hamas est en train de faire la loi,
+[807.33s - 811.39s] | SPEAKER_01   | il a dit ceci, oui le Hamas est une force qui est encore debout,
+[812.03s - 817.31s] | SPEAKER_01   | Gaza dans le chaos dans lequel elle se trouve peut vivre des choses extrêmement rédhibitoires,
+[817.73s - 824.39s] | SPEAKER_01   | donc il faut que le Hamas fasse l'ordre et nous lui avons donné notre approbation pour un certain temps.
+[824.39s - 826.41s] | SPEAKER_01   | Jusqu'à quand ? Personne ne le sait.
+[826.59s - 833.29s] | SPEAKER_12   | Merci beaucoup Slimane pour cet éclairage sur la bande de Gaza et sur ces images que l'on a vues,
+[833.73s - 836.37s] | SPEAKER_12   | exécution en public due à masse de plusieurs hommes.
+[836.91s - 839.29s] | SPEAKER_12   | Un cessez-le-feu à Gaza, mais toujours pas en Ukraine.
+[839.43s - 844.01s] | SPEAKER_12   | Donald Trump n'a pas encore réussi son pari, mais il poursuit ses efforts diplomatiques.
+[844.43s - 849.63s] | SPEAKER_12   | Le président américain confirme d'ailleurs qu'il recevra son homologue ukrainien vendredi à la Maison-Blanche.
+[850.17s - 853.95s] | SPEAKER_12   | Et à trois jours de ce nouveau tête-à-tête, la guerre continue.
+[854.37s - 859.63s] | SPEAKER_12   | Les forces russes ont mené une attaque massive de drones contre un site d'infrastructure dans la région de Tcherniv.
+[860.11s - 866.27s] | SPEAKER_12   | Un convoi d'aide humanitaire de l'ONU a par ailleurs été ciblé également d'une frappe dans la région de Kersone, dans le sud.
+[866.71s - 869.59s] | SPEAKER_12   | Les Nations Unies dénoncent des bombardements inacceptables.
+[870.31s - 874.55s] | SPEAKER_12   | Trois ans et huit mois de guerre et toujours pas de trêve en vue pour les Ukrainiens.
+[874.99s - 879.13s] | SPEAKER_12   | Quel est l'état d'esprit de la population ? Est-ce qu'elle garde encore le moindre espoir ?
+[879.13s - 881.55s] | SPEAKER_12   | Voici des témoignages rassemblés pour nous par Sophie Goldstein.
+[883.14s - 888.44s] | SPEAKER_09   | Le soleil se lève à Kiev. La ligne de front est à plusieurs centaines de kilomètres,
+[888.90s - 892.48s] | SPEAKER_09   | mais la guerre avec la Russie est dans tous les esprits, nuit comme jour.
+[893.00s - 896.62s] | SPEAKER_09   | Le cessez-le-feu à Gaza suscite également de nombreuses réactions.
+[898.23s - 901.65s] | SPEAKER_03   | Je ne crois pas qu'on puisse aboutir à la paix en Ukraine dans un avenir proche.
+[902.05s - 903.43s] | SPEAKER_03   | En ce moment, c'est plutôt l'escalade.
+[903.43s - 908.25s] | SPEAKER_03   | Nos infrastructures énergétiques sont sous attaque constante et nous détruisons leur raffinerie de pétrole.
+[908.25s - 913.07s] | SPEAKER_03   | Un accord comme celui entre Israël et Gaza, je ne le vois pas venir.
+[914.67s - 921.53s] | SPEAKER_06   | Poutine est tellement sûr de sa victoire qu'il n'acceptera aucun accord.
+[923.55s - 925.39s] | SPEAKER_09   | Mais certains veulent y croire.
+[926.13s - 928.53s] | SPEAKER_09   | Honnêtement, nous l'attendons tous depuis longtemps.
+[929.61s - 930.77s] | SPEAKER_09   | La paix viendra un jour.
+[931.71s - 934.85s] | SPEAKER_09   | Les forces ukrainiennes, dit-elle, feront la différence.
+[934.85s - 938.81s] | SPEAKER_09   | Mais les Ukrainiens, en attendant, payent le prix fort.
+[940.09s - 942.41s] | SPEAKER_09   | 9h, la capitale s'immobilise.
+[942.67s - 947.07s] | SPEAKER_09   | Tous les feux synchronisés au rouge, une volonté des autorités municipales.
+[947.71s - 953.81s] | SPEAKER_09   | Automobilistes, mais aussi scolaires, employés marquent un temps d'arrêt jusque dans les clubs de sport.
+[954.37s - 957.25s] | SPEAKER_09   | Une minute de silence en l'honneur des victimes de la guerre.
+[957.69s - 962.43s] | SPEAKER_09   | Pratique instaurée en 2022 à l'initiative d'un petit groupe d'activistes.
+[963.15s - 970.75s] | SPEAKER_10   | Cette minute de silence, c'est pour honorer la mémoire de ceux qui ont donné ce qu'ils avaient de plus précieux pour la défense de notre indépendance.
+[971.71s - 976.55s] | SPEAKER_06   | On dit que notre mémoire et notre peuple ne sont pas des statistiques.
+[977.11s - 982.87s] | SPEAKER_06   | On a tous perdu quelqu'un et ce souvenir, ce n'est pas ce souvenir de leur mort, mais de leur vie.
+[983.87s - 988.71s] | SPEAKER_06   | Comment ils ont aimé, comment ils ont vécu, les gens qu'ils appréciaient, ce qu'ils pensaient.
+[988.71s - 997.71s] | SPEAKER_09   | La personne qui unit ses amis, c'est elle, Irina Tsiboug, 25 ans, fauchée par une mine.
+[998.27s - 1001.39s] | SPEAKER_09   | Sa mort l'année dernière avait soulevé une émotion nationale.
+[1001.97s - 1004.27s] | SPEAKER_09   | Elle était médecin dans une unité de combat.
+[1006.07s - 1010.21s] | SPEAKER_12   | En Iran, un tribunal a infligé de lourdes peines de prison aux ressortissants français
+[1010.21s - 1014.43s] | SPEAKER_12   | Cécile Collère et Jacques Paris, accusés d'espionnage pour le compte de la France et d'Israël,
+[1014.43s - 1015.33s] | SPEAKER_12   | ce qu'ils ont toujours nié.
+[1015.85s - 1019.15s] | SPEAKER_12   | 31 ans de prison pour Cécile Collère, 32 pour Olivier Paris.
+[1019.61s - 1021.81s] | SPEAKER_12   | Ils sont détenus depuis plus de trois ans en Iran.
+[1021.97s - 1024.59s] | SPEAKER_12   | La France considère qu'ils sont pris en otage.
+[1025.65s - 1030.23s] | SPEAKER_12   | La crise politique à présent en France, pression maximale sur les épaules de Sébastien Lecornu.
+[1030.37s - 1032.71s] | SPEAKER_12   | Lorsqu'il est monté à la tribune de l'Assemblée nationale,
+[1033.21s - 1037.11s] | SPEAKER_12   | le nouveau Premier ministre a prononcé son discours de politique générale devant les députés
+[1037.11s - 1040.77s] | SPEAKER_12   | alors qu'il est sous la menace d'une censure qui pourrait intervenir dès demain,
+[1040.87s - 1042.29s] | SPEAKER_12   | même si elle semble s'écarter.
+[1042.49s - 1044.85s] | SPEAKER_12   | Pourquoi elle semble s'écarter ? Écoutez plutôt.
+[1044.85s - 1052.88s] | SPEAKER_11   | « Je proposerai au Parlement dès cet automne que nous suspendions la réforme de 2023 sur les retraites jusqu'à l'élection présidentielle.
+[1053.34s - 1062.76s] | SPEAKER_11   | Aucun relèvement de l'âge n'interviendra à partir de maintenant jusqu'à janvier 2028, comme l'avait précisément demandé la CFDT.
+[1063.40s - 1075.05s] | SPEAKER_11   | En complément, la durée d'assurance sera elle aussi suspendue et restera à 170 trimestres jusqu'à janvier 2028. »
+[1075.05s - 1082.19s] | SPEAKER_12   | Le Corneu, le parti socialiste, annonce qu'il ne votera aucune démotion de censure, ni celle de LFI, ni celle du Rassemblement national.
+[1082.81s - 1091.17s] | SPEAKER_12   | En Belgique, grève générale et manifestations massives à l'appel des syndicats qui dénoncent toujours la politique du gouvernement de Bart de Wever, jugée trop à droite.
+[1092.01s - 1095.31s] | SPEAKER_12   | En point de mire notamment des manifestants, la réforme chômage.
+[1095.69s - 1100.15s] | SPEAKER_12   | 80 000 personnes ont défilé selon la police belge, 140 000 selon les organisateurs.
+[1100.15s - 1106.89s] | SPEAKER_12   | Des échauffourées ont parfois été constatées en queue de cortège entre manifestants et forces de l'ordre.
+[1107.47s - 1111.59s] | SPEAKER_12   | Des tracteurs au cœur de Paris, aux Invalides et à la Tour Eiffel.
+[1112.05s - 1118.03s] | SPEAKER_12   | Les agriculteurs se mobilisent contre le Mercosur, traité de libre-échange entre l'Union européenne et quatre pays sud-américains.
+[1118.51s - 1125.03s] | SPEAKER_12   | Brésil, Argentine, Uruguay et Paraguay, des rassemblements à l'appel de la Confédération paysanne.
+[1125.55s - 1128.93s] | SPEAKER_12   | Le Mercosur, on en parle justement ce soir avec Démet Kortmaz.
+[1133.92s - 1134.66s] | SPEAKER_12   | Bonsoir, Demet.
+[1134.94s - 1139.36s] | SPEAKER_12   | Ce traité entame sa dernière ligne droite après son adoption par la Commission européenne en septembre,
+[1139.38s - 1140.48s] | SPEAKER_12   | il y a quelques semaines seulement.
+[1140.92s - 1145.34s] | SPEAKER_12   | Les États membres doivent signer ce texte qui est négocié depuis 26 ans, près de 30 ans, Demet.
+[1145.66s - 1148.26s] | SPEAKER_12   | La Commission espère un feu vert d'ici le mois de décembre, c'est ça ?
+[1148.26s - 1148.82s] | SPEAKER_04   | Absolument.
+[1148.98s - 1153.24s] | SPEAKER_04   | Alors, l'accord doit, vous l'avez dit, faciliter les échanges entre les pays de l'Union européenne
+[1153.24s - 1158.28s] | SPEAKER_04   | et cinq pays d'Amérique latine, Brésil, Argentine, Uruguay, Paraguay et la Bolivie.
+[1158.28s - 1162.82s] | SPEAKER_04   | Alors, à terme, 90% des biens échangés seront exemptés de tarifs douaniers.
+[1163.16s - 1165.76s] | SPEAKER_04   | Dans un premier temps, ils le seront autour de 7%.
+[1165.76s - 1169.96s] | SPEAKER_04   | À l'heure actuelle, l'Europe importe autant qu'elle exporte vers ces pays.
+[1170.14s - 1174.64s] | SPEAKER_04   | C'est donc un rapport équilibré de l'ordre de 55 milliards dans les deux sens.
+[1174.94s - 1176.68s] | SPEAKER_12   | Et quels sont les volumes prévus, Démeth ?
+[1176.68s - 1179.54s] | SPEAKER_04   | Alors, on va prendre trois exemples emblématiques.
+[1179.92s - 1184.70s] | SPEAKER_04   | Le traité prévoit l'arrivée de 99 000 tonnes de bœuf en Europe,
+[1184.70s - 1189.18s] | SPEAKER_04   | ce qui représente 1,6% de la production européenne.
+[1189.26s - 1191.90s] | SPEAKER_04   | 180 000 tonnes de volaille, c'est 1,4%.
+[1191.90s - 1198.24s] | SPEAKER_04   | Et enfin, dernier exemple, 190 000 tonnes de sucre, c'est un peu plus de 1%.
+[1198.24s - 1202.40s] | SPEAKER_12   | Et Démeth, est-ce qu'il y a des secteurs qui s'y retrouvent ?
+[1202.40s - 1207.74s] | SPEAKER_04   | Alors, des secteurs qui se retrouvent absolument, mais avant cela...
+[1207.74s - 1209.64s] | SPEAKER_12   | Avant les secteurs, pardon, la production d'abord.
+[1209.82s - 1215.80s] | SPEAKER_04   | La production d'abord. Alors, on a l'impression qu'un 1,6%, ce n'est pas grand-chose.
+[1215.80s - 1223.50s] | SPEAKER_04   | Mais en réalité, ce qui va arriver de ces pays, ce sont des viandes nobles comme la bavette, comme le faux filet.
+[1223.96s - 1227.80s] | SPEAKER_04   | Et donc là, dans ces cas-là, on est à un quart de la production européenne.
+[1228.68s - 1231.22s] | SPEAKER_04   | Et puis ces viandes arrivent du Brésil et d'Argentine.
+[1232.22s - 1235.82s] | SPEAKER_04   | Ce sera vendu beaucoup moins cher, 20 à 30 %.
+[1235.82s - 1238.24s] | SPEAKER_04   | Et puis ce n'est pas là le seul point de crispation.
+[1238.82s - 1242.18s] | SPEAKER_04   | Ces pays sont beaucoup moins regardants sur les normes environnementales.
+[1242.50s - 1244.52s] | SPEAKER_04   | Et ils utilisent également plus de pesticides.
+[1244.52s - 1249.90s] | SPEAKER_04   | D'ailleurs, le Brésil est le pays au monde à utiliser le plus de produits phytosanitaires.
+[1250.00s - 1253.38s] | SPEAKER_04   | Et on sait depuis un rapport l'année dernière de l'Union européenne
+[1253.38s - 1258.28s] | SPEAKER_04   | que la traçabilité et les contrôles sanitaires dans ces pays sont très peu fiables.
+[1258.62s - 1261.56s] | SPEAKER_04   | Les Européens ont donc peu de garanties sur les importations.
+[1262.28s - 1264.52s] | SPEAKER_12   | On arrive maintenant au...
+[1265.08s - 1267.92s] | SPEAKER_12   | C'est vrai, des mecs, ça part en film, mais on comprend pourquoi les producteurs sont en colère.
+[1268.14s - 1270.34s] | SPEAKER_12   | Alors, est-ce qu'il y a maintenant, on y vient, justement, des secteurs,
+[1270.84s - 1272.52s] | SPEAKER_12   | c'est la question qui me taraude, qui s'y retrouvent.
+[1272.52s - 1274.56s] | SPEAKER_12   | On retrouve, on voit notamment des spiritueux.
+[1274.86s - 1282.60s] | SPEAKER_04   | Absolument. En France, indéniablement, c'est le vin et le champagne qui sont taxés actuellement à 20 et 35 %.
+[1282.60s - 1289.92s] | SPEAKER_04   | Et puis, grand secteur gagnant, c'est l'automobile en Allemagne qui est aussi actuellement taxée à 35 %.
+[1289.92s - 1293.72s] | SPEAKER_12   | Voilà donc pour cette page. Et des mètres dans le reste de l'actualité économique, il y a Safran.
+[1293.78s - 1296.66s] | SPEAKER_12   | Safran qui annonce un investissement très stratégique au Maroc.
+[1296.66s - 1302.82s] | SPEAKER_04   | Absolument. 350 millions d'euros avec la construction d'un complexe aéronautique.
+[1303.06s - 1307.76s] | SPEAKER_04   | Pour la première fois, Safran va assembler ses moteurs d'avion de ligne hors de France.
+[1307.92s - 1311.44s] | SPEAKER_04   | 350 pièces seront assemblées près de Casablanca.
+[1311.82s - 1316.02s] | SPEAKER_04   | Avec ce projet, le Maroc intègre la chaîne de valeur mondiale de l'aéronautique.
+[1316.38s - 1320.32s] | SPEAKER_04   | Et Safran espère doubler ses exportations d'ici 2029.
+[1320.54s - 1322.26s] | SPEAKER_12   | D'ici trois ans environ, Demet.
+[1322.32s - 1325.84s] | SPEAKER_12   | Et on termine sur une autre entreprise française, Demet, qui s'illustre à l'étranger.
+[1325.84s - 1328.64s] | SPEAKER_12   | J'ai bien dit entreprise française, c'est rare quand on parle des techs.
+[1328.72s - 1332.18s] | SPEAKER_12   | Elle s'appelle Yuka et elle aide les Américains à mieux manger.
+[1332.34s - 1333.52s] | SPEAKER_12   | Vaste défi, plutôt réussi.
+[1334.00s - 1338.52s] | SPEAKER_04   | Absolument. L'application qui permet de noter les aliments fait un carton aux États-Unis.
+[1338.70s - 1344.16s] | SPEAKER_04   | C'est devenu son premier marché avec 24 millions d'utilisateurs contre 22 millions en France.
+[1344.62s - 1350.12s] | SPEAKER_04   | Même le ministre de la Santé américain, Robert Francis Kennedy Jr., l'a téléchargé sur son portable.
+[1350.48s - 1352.90s] | SPEAKER_04   | Et vous savez ce qui a fait décoller la plateforme ?
+[1352.90s - 1357.12s] | SPEAKER_04   | Ce sont des vidéos TikTok qui sont devenues virales, évidemment.
+[1357.36s - 1361.06s] | SPEAKER_12   | Merci beaucoup, Démeth, pour ce point toujours très complet.
+[1361.88s - 1365.94s] | SPEAKER_12   | Dans moins d'un mois, la COP30 s'ouvre au Brésil avec un défi colossal,
+[1366.04s - 1371.34s] | SPEAKER_12   | unir les pays du monde pour ne pas relâcher, abandonner l'action contre le changement climatique.
+[1371.44s - 1375.42s] | SPEAKER_12   | Et regardez cette image, certains décideurs sont déjà sur place au Brésil.
+[1375.48s - 1376.62s] | SPEAKER_12   | On appelle ça une pré-COP.
+[1376.68s - 1381.30s] | SPEAKER_12   | On est à un mois de l'événement, donc, avant l'ouverture de la grande conférence de l'ONU sur le climat.
+[1381.30s - 1386.80s] | SPEAKER_12   | Ça se passera à Bélème, mais Valo nous a rejoints pour en parler.
+[1387.12s - 1387.78s] | SPEAKER_12   | Bonsoir, May.
+[1388.34s - 1391.80s] | SPEAKER_12   | Les négociateurs du monde entier réunis à Brasilia pour cette pré-COP.
+[1391.84s - 1394.90s] | SPEAKER_12   | On est tout juste un mois avant sa grande cérémoniale.
+[1395.72s - 1399.46s] | SPEAKER_12   | Vous allez nous parler d'une étude qui fait froid dans le dos quand on veut défendre notre planète.
+[1400.34s - 1403.98s] | SPEAKER_12   | Une nouvelle étude, les récifs coralliens n'ont jamais été aussi menacés
+[1403.98s - 1407.22s] | SPEAKER_12   | selon une équipe de 160 chercheurs, pas moins.
+[1408.14s - 1411.92s] | SPEAKER_05   | Et ces scientifiques se disent quasi certains que les récifs coralliens tropicaux d'eau chaude
+[1411.92s - 1415.34s] | SPEAKER_05   | ont franchi un point de basculement climatique catastrophique.
+[1415.70s - 1419.24s] | SPEAKER_05   | Selon eux, avec un réchauffement actuel d'environ 1,4 degré Celsius,
+[1419.64s - 1422.40s] | SPEAKER_05   | ces récifs subissent un dépérissement sans précédent.
+[1422.50s - 1428.68s] | SPEAKER_05   | Ils ont même connu au cours de l'année 2024-2025 le pire épisode de blanchissement jamais enregistré,
+[1429.02s - 1431.96s] | SPEAKER_05   | provoqué par le réchauffement climatique et donc des océans.
+[1432.28s - 1436.92s] | SPEAKER_12   | Alors je vous pose la question, ça m'a toujours fasciné, pourquoi met cette décoloration au juste ?
+[1437.28s - 1446.80s] | SPEAKER_05   | C'est sous l'effet de la chaleur et de l'irradiation solaire que les coraux expulsent les micro-organismes qui leur donnent ces couleurs fascinantes et leur fournissent l'essentiel de leur énergie.
+[1447.10s - 1453.26s] | SPEAKER_05   | Ils finissent donc par dépérir et à une température plus basse qu'estimée. On écoute l'auteur principal de cette étude.
+[1455.44s - 1465.24s] | SPEAKER_00   | Cela a confirmé notre déduction collective selon laquelle le point de basculement de la température pour les coraux était probablement inférieur à 1,5°C.
+[1465.24s - 1471.16s] | SPEAKER_00   | La température à laquelle nous pensons que ces points de basculement pourraient être franchis ne cesse de baisser.
+[1472.16s - 1476.12s] | SPEAKER_12   | Mais pourquoi le blanchiment de ces coraux qui font notre merveille ?
+[1476.12s - 1478.68s] | SPEAKER_12   | En tout cas, c'est très beau à voir. Pourquoi est-ce que ça inquiète autant ?
+[1478.68s - 1482.16s] | SPEAKER_05   | Parce que ces récifs coralliens sont des oasis de vie, Mohamed.
+[1482.30s - 1484.28s] | SPEAKER_05   | Ils sont aussi des formidables protecteurs.
+[1484.40s - 1487.82s] | SPEAKER_05   | Regardez, ils forment des barrières contre l'érosion côtière et les tempêtes.
+[1488.16s - 1491.60s] | SPEAKER_05   | Ils absorbent beaucoup de CO2, donc participent à la régulation du climat.
+[1491.60s - 1498.76s] | SPEAKER_05   | Ils sont des réservoirs de biodiversité. Pas moins de 30% des espèces marines connues sont menacées s'ils disparaissent.
+[1499.12s - 1502.50s] | SPEAKER_05   | Et 500 millions de personnes dépendent directement de leur survie.
+[1502.70s - 1504.90s] | SPEAKER_12   | Et est-ce que cette situation est irréversible ?
+[1504.90s - 1507.56s] | SPEAKER_05   | Elle est quasi irréversible, Mohamed.
+[1508.06s - 1515.68s] | SPEAKER_05   | Et donc, justement, l'objectif le plus ambitieux de l'accord de Paris était de limiter le réchauffement climatique à 1,5 degré Celsius.
+[1515.68s - 1522.02s] | SPEAKER_05   | Or, les chercheurs estiment que même si ce seuil est respecté, la vaste majorité des coraux seront condamnés.
+[1522.36s - 1527.32s] | SPEAKER_05   | Les chercheurs appellent une fois de plus à la réduction drastique des émissions de gaz à effet de serre dues à l'activité humaine.
+[1527.66s - 1535.04s] | SPEAKER_05   | Et ils exigent des mesures immédiates et inédites des dirigeants à la COP30 qui se tiendra, vous l'avez dit Mohamed, le mois prochain au Brésil.
+[1535.28s - 1540.52s] | SPEAKER_12   | Merci beaucoup, mais allez, je sais que vous suivez beaucoup le football avec moi à TV5MONDE.
+[1540.52s - 1543.92s] | SPEAKER_12   | L'exploit sensationnel du Cap Vert avec 500 000 habitants.
+[1544.54s - 1548.88s] | SPEAKER_12   | Ce pays niché au large du Sénégal a décroché son billet pour la Coupe du monde 2026.
+[1549.26s - 1553.20s] | SPEAKER_12   | Le Cap Vert qui devient le plus petit pays africain à atteindre le mondial.
+[1553.32s - 1555.56s] | SPEAKER_12   | Voilà pour cette première partie. On se retrouve après une courte pause.

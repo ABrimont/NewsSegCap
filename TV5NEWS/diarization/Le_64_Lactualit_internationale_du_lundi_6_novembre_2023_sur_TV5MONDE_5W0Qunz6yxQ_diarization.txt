@@ -1,0 +1,325 @@
+INTERVALLE           | LOCUTEUR     | TEXTE
+----------------------------------------------------------------------------------------------------
+[000.00s - 001.76s] | SPEAKER_03   | Merci d'avoir choisi TV5MONDE.
+[002.16s - 009.50s] | SPEAKER_03   | Après la guerre en Ukraine, le conflit israélo-palestinien est-il en train de révéler les fractures entre le nord et le sud de la planète ?
+[009.50s - 015.30s] | SPEAKER_03   | La guerre entre l'armée israélienne et le Hamas est-elle en train de redistribuer les cartes sur l'échiquier politique mondial ?
+[015.30s - 016.52s] | SPEAKER_03   | Décryptage dans le grand angle.
+[016.96s - 018.90s] | SPEAKER_03   | C'est un spectacle de haute voltige.
+[019.02s - 024.18s] | SPEAKER_03   | Coup de projecteur ce soir sur The Black Blues Brothers, une comédie musicale et acrobatique qui fait escale à Paris.
+[024.66s - 026.16s] | SPEAKER_03   | Reportage dans notre page culture.
+[026.16s - 029.34s] | SPEAKER_03   | Une histoire française, c'est le titre des mémoires d'Alain Juppé.
+[029.34s - 034.06s] | SPEAKER_03   | L'ex-premier ministre français est l'invité de Patrick Simonin. 64 minutes, c'est parti.
+[043.27s - 053.87s] | SPEAKER_03   | À la une de l'actualité, la bande de Gaza coupée en deux par l'armée israélienne sur un axe nord-sud alors que les habitants de cette zone sont sommés de fuir vers le sud sans garantie de sécurité.
+[054.35s - 059.75s] | SPEAKER_03   | 18 agences de l'ONU demandent un cessez-le-feu humanitaire immédiat face, je cite, au choc et à l'horreur.
+[060.13s - 063.67s] | SPEAKER_03   | Parallèlement, l'armée israélienne poursuit ses opérations en Cisjordanie occupée.
+[063.67s - 068.85s] | SPEAKER_03   | La jeune icône palestinienne Haïd Tamimi a été arrêtée dans son village de Nabil Saleh.
+[068.93s - 070.45s] | SPEAKER_03   | Les précisions dans quelques instants.
+[071.47s - 074.53s] | SPEAKER_03   | Et puis aux États-Unis, Donald Trump à nouveau au tribunal.
+[074.69s - 079.43s] | SPEAKER_03   | Mais cela n'empêche pas le candidat républicain de faire la course en tête dans les sondages.
+[079.67s - 083.47s] | SPEAKER_03   | Le prétendant à la Maison-Blanche a donné favori à un an de la présidentielle.
+[083.89s - 085.05s] | SPEAKER_03   | Joe Biden est à la peine.
+[085.21s - 088.61s] | SPEAKER_03   | Nous serons en direct de New York avec notre correspondante Elisabeth Guedel.
+[091.82s - 098.32s] | SPEAKER_03   | 31 jours après les attaques du Hamas et 31 jours après le début de l'offensive israélienne, toujours pas de trêve humanitaire en vue.
+[098.66s - 104.00s] | SPEAKER_03   | Les bombardements se poursuivent sur l'enclave palestinienne qui est désormais coupée en deux. Le récit de Florent Krebseg.
+[105.45s - 115.25s] | SPEAKER_22   | Une nouvelle journée de bombardements sur la bande de Gaza. Le pilonnage de l'enclave se poursuit après une nuit où les frappes se sont enchaînées à un rythme soutenu.
+[115.25s - 124.16s] | SPEAKER_22   | L'armée israélienne affirme traquer les positions du Hamas et consolide un objectif, couper l'enclave en deux parties.
+[125.58s - 130.58s] | SPEAKER_10   | Aujourd'hui, les forces de l'armée israélienne ont encerclé la ville de Gaza.
+[131.44s - 136.02s] | SPEAKER_10   | Elles ont atteint le bord de la mer dans la partie sud de la ville et l'ont encerclée.
+[136.92s - 141.40s] | SPEAKER_10   | Aujourd'hui, il existe Gaza du sud et Gaza du nord.
+[142.24s - 145.44s] | SPEAKER_22   | Une partie nord que des milliers de familles sont encore en train de quitter.
+[145.78s - 149.04s] | SPEAKER_22   | Certaines ont à peine avec elles le nécessaire vital.
+[150.07s - 154.95s] | SPEAKER_10   | Nous nous sommes réfugiés à l'école Al-Fahoura, au nord de Beit Laïa, mais elle a été bombardée.
+[155.35s - 160.03s] | SPEAKER_10   | Ils ont envoyé des avertissements, mais les personnes qui fuyaient ont été prises pour cible.
+[160.77s - 165.07s] | SPEAKER_10   | Aujourd'hui, ils ont envoyé des tracts, alors que nous nous dirigeons du nord au sud.
+[165.61s - 166.81s] | SPEAKER_10   | Nous suivons leurs instructions.
+[166.81s - 172.30s] | SPEAKER_22   | – Quelle que soit la partie de l'enclave, le blocus est toujours aussi strict.
+[173.16s - 177.42s] | SPEAKER_22   | Mais l'image de cet avion militaire jordanien sur le tarmac de l'aéroport d'Aman
+[177.42s - 182.16s] | SPEAKER_22   | pourrait rassurer ceux qui appellent à une intensification de l'aide humanitaire.
+[182.78s - 187.68s] | SPEAKER_22   | Le roi Abdallah II de Jordanie, la nuit dernière, a fait cette annonce sur les réseaux sociaux.
+[188.52s - 191.68s] | SPEAKER_00   | – L'armée de l'air a largué à minuit une aide médicale d'urgence
+[191.68s - 194.00s] | SPEAKER_00   | à l'hôpital de campagne jordanien à Gaza.
+[194.76s - 198.00s] | SPEAKER_22   | Un largage d'équipements médicaux, mais aussi de nourriture.
+[198.50s - 203.04s] | SPEAKER_22   | Une première réalisée avec la coordination des autorités israéliennes.
+[204.45s - 209.21s] | SPEAKER_22   | Face à un bilan qui s'alourdit de jour en jour, les dirigeants des principales agences de l'ONU
+[209.21s - 216.75s] | SPEAKER_22   | ont publié ce dimanche soir un rare communiqué commun pour exprimer leur indignation et appeler à un cessez-le-feu.
+[217.53s - 222.43s] | SPEAKER_22   | La perspective d'une trêve, une nouvelle fois rejetée ce week-end par l'exécutif israélien.
+[222.43s - 232.03s] | SPEAKER_03   | On l'a appris il y a quelques minutes, le Hamas affirme avoir tiré 16 roquettes du Liban vers Israël et dit avoir visé le sud de la ville de Haïfa.
+[232.13s - 237.67s] | SPEAKER_03   | L'armée israélienne annonce de son côté avoir répliqué à 30 tirs en provenance du sud du Liban.
+[238.19s - 242.87s] | SPEAKER_03   | Sur le front diplomatique maintenant, Antony Blinken poursuit son exercice d'équilibriste dans la région.
+[243.29s - 250.23s] | SPEAKER_03   | Le chef de la diplomatie américaine tente d'apporter un soutien aux Palestiniens sur le plan humanitaire, mais il rejette toute idée de cesser le feu.
+[250.23s - 256.57s] | SPEAKER_03   | Après Tel Aviv, Amman et Ramallah, il est en visite à Ankara, en Turquie, alors que les critiques pleuvent sur les Etats-Unis.
+[257.01s - 258.27s] | SPEAKER_03   | Les précisions de Guillaume Villadier.
+[259.33s - 263.66s] | SPEAKER_09   | Blinken, assassin, dégage de Turquie.
+[264.18s - 269.54s] | SPEAKER_09   | Pour ces quelques centaines de manifestants, le chef de la diplomatie américaine n'a rien à faire à Ankara.
+[270.34s - 277.54s] | SPEAKER_09   | Nous ne voulons pas de ces pourparlers avec Antony Blinken, qui a apporté un soutien sans limite non pas à la guerre, mais au génocide d'Israël.
+[277.54s - 294.38s] | SPEAKER_09   | Aucun responsable d'envergure pour accueillir Anthony Blinken à l'aéroport, une poignée de main plutôt fraîche avec le chef de la diplomatie à Canfidan et Recep Tayyip Erdogan aux abonnés absents, le président turc ne jugeant pas nécessaire de bouleverser son agenda pour le rencontrer.
+[295.02s - 298.50s] | SPEAKER_09   | En visitant le Proche-Orient pour la deuxième fois depuis le début de la guerre à Gaza,
+[298.98s - 304.20s] | SPEAKER_09   | le secrétaire d'État américain espérait sans doute rééquilibrer l'image des États-Unis dans la région.
+[304.74s - 308.92s] | SPEAKER_09   | Mais comment prétendre à un rôle de médiateur soucieux des intérêts de tous
+[308.92s - 313.70s] | SPEAKER_09   | quand on s'oppose en premier protecteur d'Israël et qu'en accord avec l'État hébreu,
+[313.70s - 316.88s] | SPEAKER_09   | on s'oppose à tous ces selfs à Gaza ?
+[316.88s - 318.98s] | SPEAKER_09   | Première étape, Jérusalem, vendredi.
+[319.32s - 323.72s] | SPEAKER_09   | L'émissaire de la Maison-Blanche demande à son fidèle allié des pauses dans les bombardements.
+[323.72s - 336.82s] | SPEAKER_11   | Nous pensons que la situation sera facilitée par des pauses humanitaires, par des arrangements sur le terrain qui renforcent la sécurité des civils et permettent une livraison plus efficace et plus durable de l'aide humanitaire.
+[337.62s - 340.72s] | SPEAKER_11   | Option aussitôt rejetée par Benyamin Netanyahou.
+[341.66s - 346.08s] | SPEAKER_09   | Israël refuse une trêve temporaire qui n'inclurait pas la libération de nos otages.
+[347.00s - 349.22s] | SPEAKER_09   | Deuxième étape samedi, la Jordanie.
+[349.58s - 354.28s] | SPEAKER_09   | Table ronde et réunion bilatérale, Anthony Blinken rencontre ses homologues des pays arabes.
+[355.96s - 362.00s] | SPEAKER_11   | Lorsque je vois un garçon palestinien ou une fille palestinienne extrait des décombres d'un immeuble,
+[362.40s - 364.00s] | SPEAKER_11   | je suis touché aux tripes.
+[364.24s - 367.58s] | SPEAKER_11   | Comme tout le monde, je vois mes propres enfants dans leur visage.
+[368.62s - 372.58s] | SPEAKER_09   | Mais en évoquant à nouveau des pauses humanitaires et non pas un cessez-le-feu,
+[372.92s - 374.80s] | SPEAKER_09   | l'émissaire de la Maison-Blanche ne convainc pas.
+[374.80s - 383.38s] | SPEAKER_08   | « Les positions américaines et arabes divergent quant aux mesures à prendre immédiatement pour mettre fin à ce désastre. »
+[383.38s - 385.60s] | SPEAKER_09   | Une visite surprise à Ramallah n'y changera rien.
+[385.96s - 390.08s] | SPEAKER_09   | Le chef de la diplomatie américaine réitère le soutien de Washington aux Palestiniens.
+[390.44s - 392.64s] | SPEAKER_09   | Il dénonce les déplacements de population à Gaza.
+[393.14s - 399.34s] | SPEAKER_09   | Le président de l'autorité palestinienne Mahmoud Abbas, lui, parle de génocide, d'atteinte aux droits internationaux.
+[399.34s - 407.20s] | SPEAKER_09   | A ses côtés, Anthony Blinken semble soudain condamné à la très inconfortable, voire impossible, position de l'équilibriste.
+[408.65s - 413.91s] | SPEAKER_03   | Elle est devenue à l'adolescence une icône pour les Palestiniens pour avoir tenu tête et frappé des soldats israéliens,
+[413.99s - 415.85s] | SPEAKER_03   | ce qui lui a valu à l'époque huit mois de prison.
+[416.35s - 423.71s] | SPEAKER_03   | On apprend que la militante Haed Tamimi a été arrêtée aujourd'hui par l'armée israélienne dans son village de Nabil Saleh en Cisjordanie occupée.
+[424.25s - 428.11s] | SPEAKER_03   | Les précisions de Philippine de Clermont-Tonnerre.
+[428.11s - 434.57s] | SPEAKER_14   | Cheveux ébouriffés, la mine fatiguée, Haed Tamimi est interpellé sur son lit par un soldat israélien.
+[435.09s - 440.89s] | SPEAKER_14   | Sur cette vidéo, son appartement retourné, situé à Nabissaleh, un village de Cisjordanie occupé.
+[441.67s - 445.47s] | SPEAKER_14   | La militante palestinienne quitte son immeuble, escortée par l'armée.
+[446.15s - 453.73s] | SPEAKER_14   | Un post sur Instagram, appelant à massacrer des Israéliens dans toutes les villes de Cisjordanie, serait à l'origine de son arrestation.
+[454.35s - 456.83s] | SPEAKER_14   | Sa mère assure que sa fille n'en est pas l'auteur.
+[457.31s - 459.67s] | SPEAKER_14   | Les appels à sa libération se multiplient.
+[461.06s - 465.88s] | SPEAKER_14   | Haed Tamimi, une icône pour le monde palestinien qui suit ses faits d'armes depuis toute petite.
+[466.42s - 470.70s] | SPEAKER_14   | En 2012, du haut de ses 11 ans, elle crie et brandit du poing devant un soldat israélien.
+[477.33s - 482.35s] | SPEAKER_14   | Puis trois ans plus tard, elle prend la défense d'un enfant plaqué par un officier israélien cagoulé.
+[482.85s - 488.19s] | SPEAKER_14   | Cette vidéo devient virale et propulse l'ado à la crinière blonde en héroïne de la cause palestinienne.
+[488.99s - 493.47s] | SPEAKER_14   | Née dans une famille d'activistes pacifiques, son père a passé plusieurs années en prison.
+[493.97s - 497.67s] | SPEAKER_14   | Aïd Tamimi ne manque pas une occasion de défier l'occupation israélienne.
+[498.77s - 501.91s] | SPEAKER_14   | C'est en 2017 qu'elle acquiert une grande notoriété,
+[502.35s - 506.27s] | SPEAKER_14   | quand avec sa cousine, elle assène des coups de pied et gifle deux soldats israéliens
+[506.27s - 509.11s] | SPEAKER_14   | qui, selon sa famille, avaient pénétré la cour de sa maison.
+[509.69s - 513.09s] | SPEAKER_14   | La jeune fille est alors arrêtée et interrogée sans ménagement.
+[515.28s - 517.18s] | SPEAKER_14   | Qui parle sur cette vidéo ?
+[518.28s - 527.03s] | SPEAKER_11   | c'est qui c'est qui elle est blanche comme toi quand elle va à la mer comme un hamburger toi
+[527.03s - 535.85s] | SPEAKER_11   | aussi comment tu es au soleil comme ma soeur rouge rouge si tu ne nous donnes pas ce que
+[535.85s - 543.73s] | SPEAKER_11   | l'on veut on va arrêter tout le monde de cette vidéo tu connais nous marwan osama mara tu les
+[543.73s - 547.83s] | SPEAKER_11   | Décollez tous, on les arrêtera tous si tu ne coopères pas.
+[548.27s - 553.33s] | SPEAKER_14   | Libérée huit mois plus tard, Aïd Tamimi sort de prison, bien décidée à poursuivre son combat.
+[553.91s - 557.91s] | SPEAKER_15   | J'espère continuer mes études à l'université et étudier le droit.
+[558.09s - 564.05s] | SPEAKER_15   | Comme ça, je pourrai parler de la situation de mon pays et mettre le sujet sur la table dans les conférences internationales.
+[564.05s - 568.37s] | SPEAKER_15   | Et je pourrai parler de la question des prisonniers, pas seulement ici, mais dans le monde entier.
+[569.43s - 575.31s] | SPEAKER_14   | La jeune femme était depuis régulièrement invitée partout dans le monde pour défendre la cause palestinienne.
+[577.03s - 580.89s] | SPEAKER_03   | Et depuis le 7 octobre, plus de 10 000 Palestiniens ont été tués par l'armée israélienne.
+[581.07s - 583.99s] | SPEAKER_03   | Selon le ministère palestinien de la Santé, administré par le Hamas,
+[584.11s - 589.45s] | SPEAKER_03   | 1 400 Israéliens ont été tués par le Hamas lors des attaques du 7 octobre dernier,
+[589.75s - 591.27s] | SPEAKER_03   | selon les autorités israéliennes.
+[591.39s - 597.49s] | SPEAKER_03   | Et parmi eux, 40 victimes françaises, selon un nouveau bilan communiqué par la première ministre française, Elisabeth Borne.
+[597.49s - 620.31s] | SPEAKER_17   | Le bilan ce matin, il est de 40 morts et 8 disparus. Parmi ces disparus, il y a évidemment des otages. La discussion est en cours, d'abord avec les autorités israéliennes, mais aussi avec les partenaires de la région. Notre priorité, c'est bien sûr la libération des otages.
+[621.36s - 626.98s] | SPEAKER_03   | Et un mois après les attaques du Hamas sur le sol israélien, les enquêteurs poursuivent un travail minutieux et difficile.
+[627.68s - 632.16s] | SPEAKER_03   | Là où 260 festivaliers ont été tués à bout portant par le mouvement palestinien,
+[632.16s - 637.76s] | SPEAKER_03   | ils inspectent les carcasses des voitures incendiées et mitraillées par les commandos du Hamas.
+[637.86s - 639.24s] | SPEAKER_03   | Les précisions de Florent Krebsaig.
+[640.24s - 646.18s] | SPEAKER_22   | Des centaines de voitures, toutes étaient présentes sur les lieux du festival Nova.
+[647.34s - 650.92s] | SPEAKER_22   | Dans ce parking ont été séparés les épaves brûlées, comme celle-ci,
+[651.46s - 653.88s] | SPEAKER_22   | et les voitures accidentées, plus ou moins identifiables,
+[654.02s - 656.66s] | SPEAKER_22   | celles qui ont été atteintes par les balles des commandos du Hamas.
+[658.36s - 661.34s] | SPEAKER_22   | Après s'être assuré qu'elles ne contenaient pas d'explosifs,
+[661.52s - 664.34s] | SPEAKER_22   | toutes ces voitures ont été amenées dans cet endroit,
+[664.88s - 667.12s] | SPEAKER_22   | afin d'entamer le processus d'identification.
+[667.12s - 671.82s] | SPEAKER_10   | La première tâche est de nous assurer que dans toutes ces voitures,
+[672.12s - 674.56s] | SPEAKER_10   | aucun reste humain ne soit envoyé à la poubelle.
+[675.22s - 679.40s] | SPEAKER_10   | Alors, ils fouillent et fouillent tout pour essayer de retrouver tous ces restes.
+[680.62s - 684.16s] | SPEAKER_22   | C'est la tâche de ces personnes à l'intérieur de cette voiture.
+[684.48s - 688.90s] | SPEAKER_22   | Il y a des enquêteurs de la police, des scientifiques, mais aussi des archéologues,
+[689.46s - 691.32s] | SPEAKER_22   | habitués aux travaux de recherche minutieux.
+[692.08s - 697.44s] | SPEAKER_22   | Avec eux, des équipes de ZAKA, une unité chargée de regrouper les restes humains,
+[697.44s - 702.44s] | SPEAKER_22   | les identifier, comme cet homme à la casquette bleue qui enchaîne les découvertes macabres.
+[702.44s - 714.63s] | SPEAKER_10   | « Dans cette voiture, on vient de trouver des morceaux d'un crâne. Je fais ce travail parce que la plupart des enfants et des adultes qui étaient dans ces voitures étaient juifs.
+[715.49s - 727.50s] | SPEAKER_10   | Et nous devons essayer de rassembler tous les morceaux, tout le sang, tout ce qui appartient aux juifs en un seul endroit et l'amener dans un cimetière. »
+[727.50s - 731.46s] | SPEAKER_22   | Les règles religieuses et celles de la science s'entremêlent dans cet univers morbide.
+[732.04s - 738.16s] | SPEAKER_22   | Il s'agit également ici de gratter les châssis des voitures afin de trouver les numéros de série et donc les propriétaires.
+[738.72s - 743.40s] | SPEAKER_22   | Établir des liens avec des corps ou des personnes disparues, donc sans doute enlevées.
+[744.30s - 749.62s] | SPEAKER_22   | Le lieu est donc tenu par des militaires et des scientifiques, mais parfois sur une zone où il n'y a plus rien à chercher,
+[750.34s - 753.40s] | SPEAKER_22   | des propriétaires de voitures comme Laura ont le droit d'entrer.
+[754.22s - 757.02s] | SPEAKER_22   | Elle retrouve la caravane qu'elle occupait durant l'attaque du Hamas.
+[757.68s - 761.22s] | SPEAKER_22   | Pour la première fois depuis le 7 octobre, elle pénètre à l'intérieur.
+[765.55s - 770.15s] | SPEAKER_22   | Pendant six heures, avec son mari et ses amis, elle est restée enfermée dans cet espace réduit
+[770.15s - 772.69s] | SPEAKER_22   | en entendant tout ce qui se passait à l'extérieur.
+[773.51s - 777.73s] | SPEAKER_22   | Les agresseurs ont tenté à plusieurs reprises d'ouvrir la porte alors que son mari la maintenait fermée.
+[778.05s - 779.89s] | SPEAKER_22   | Ils n'ont pas réussi à entrer.
+[779.89s - 785.17s] | SPEAKER_22   | Au milieu de ce décor, les quelques objets restants, difficile de comprendre.
+[787.37s - 792.47s] | SPEAKER_20   | J'espérais en quelque sorte trouver des réponses ici, mais je suppose qu'il n'y a pas de réponses à mes questions.
+[792.95s - 794.93s] | SPEAKER_20   | Cela ne m'expliquera pas pourquoi j'ai survécu.
+[795.77s - 801.13s] | SPEAKER_20   | Tout est en plastique, cela n'a aucun sens, mais d'une manière ou d'une autre, cela nous a sauvé la vie.
+[803.02s - 805.90s] | SPEAKER_22   | Difficile de trouver un sens dans cet amas d'acier.
+[806.66s - 809.88s] | SPEAKER_22   | Le but ici est plus basique, trouver des identités.
+[809.88s - 839.89s] | SPEAKER_03   | C'est vrai.
+[839.91s - 840.55s] | SPEAKER_03   | En ce moment même.
+[844.01s - 846.85s] | SPEAKER_23   | Oui, il est au tribunal de Manhattan, Donald Trump.
+[846.97s - 852.85s] | SPEAKER_23   | En tant que témoin, pas d'accusé, il doit convaincre le juge, pas le jury, c'est un procès au civil,
+[853.25s - 857.85s] | SPEAKER_23   | le juge qu'il n'a pas cherché à frauder auprès des banques et des compagnies d'assurance,
+[857.95s - 862.97s] | SPEAKER_23   | qu'il n'a pas cherché à gonfler la valeur de ses biens pour obtenir des prêts très avantageux.
+[862.97s - 869.09s] | SPEAKER_23   | Alors, le juge est déjà convaincu par les documents qu'il a vus, les preuves, dit-il, qu'il y a eu fraude.
+[869.19s - 871.41s] | SPEAKER_23   | Maintenant, il se focalise sur les pénalités.
+[871.41s - 881.79s] | SPEAKER_23   | Donald Trump risque gros entre une amende de 250 millions de dollars et plus grave, une interdiction pour lui et ses deux fils aînés à la tête de la Trump Organization
+[881.79s - 886.97s] | SPEAKER_23   | de faire des affaires dans l'État de New York. Ça pourrait même s'étendre à d'autres États.
+[887.13s - 893.51s] | SPEAKER_23   | Donc c'est vraiment, et c'est important pour Donald Trump évidemment, l'avenir de son empire familial, son business qui est en jeu.
+[893.51s - 901.39s] | SPEAKER_03   | Et jusqu'ici Elisabeth, malgré ses déboires judiciaires, Donald Trump faisait la course en tête. Est-ce toujours le cas après la publication de ses nouveaux sondages ?
+[901.39s - 914.35s] | SPEAKER_23   | Oui, Donald Trump qui a beau avoir un procès en cours à New York, trois autres voire quatre, qu'il attend dans les mois à venir, il reste largement en tête des sondages.
+[914.45s - 924.15s] | SPEAKER_23   | Non seulement pour la course à l'investiture républicaine, il devance de plus de 20 points ses principaux rivaux du parti, mais également Joe Biden.
+[924.15s - 931.65s] | SPEAKER_23   | Il devance le président démocrate sortant de plusieurs points dans cinq États clés,
+[931.77s - 939.25s] | SPEAKER_23   | notamment la Pennsylvanie ou encore la Géorgie, des États que Joe Biden a eu du mal à obtenir, à remporter en 2020.
+[939.79s - 943.95s] | SPEAKER_23   | Plus des trois quarts des Américains estiment aujourd'hui, toujours selon les sondages,
+[944.35s - 947.87s] | SPEAKER_23   | estiment que leur pays va dans la mauvaise direction.
+[948.05s - 953.25s] | SPEAKER_23   | Ils font plus confiance à Donald Trump qu'à Joe Biden en ce qui concerne l'économie, l'immigration,
+[953.25s - 958.99s] | SPEAKER_23   | la sécurité intérieure, même la politique étrangère sur le conflit au Proche-Orient.
+[959.39s - 963.15s] | SPEAKER_23   | Donc il y a un vent de panique qui souffle dans l'entourage de Joe Biden
+[963.15s - 966.89s] | SPEAKER_23   | alors que Donald Trump continue de grimper dans les sondages.
+[967.09s - 969.39s] | SPEAKER_03   | Elisabeth Guedel en direct de New York pour TV5.
+[969.45s - 970.91s] | SPEAKER_03   | Merci beaucoup Elisabeth.
+[971.49s - 973.39s] | SPEAKER_03   | L'actualité en Afrique avec la Guinée d'abord.
+[973.51s - 977.11s] | SPEAKER_03   | Le calme est revenu après les violences qui ont fait neuf morts lors de l'opération Commando
+[977.11s - 978.53s] | SPEAKER_03   | contre la prison de Conakry.
+[978.91s - 982.27s] | SPEAKER_03   | Quatre accusés dans le procès du massacre du 28 septembre 2009
+[982.27s - 983.63s] | SPEAKER_03   | s'étaient évadés samedi matin.
+[983.99s - 987.85s] | SPEAKER_03   | Trois d'entre eux, dont l'ex-chef de la jeune Moussa Dadis Kamara,
+[988.01s - 990.63s] | SPEAKER_03   | ont regagné leurs cellules dès samedi soir.
+[990.73s - 992.75s] | SPEAKER_03   | Les forces de sécurité recherchent activement.
+[993.11s - 994.97s] | SPEAKER_03   | Le colonel Claude Pivy reporta.
+[995.03s - 996.27s] | SPEAKER_03   | Jean-Luc Aiguesi, Abdoulah Manba.
+[996.71s - 1002.85s] | SPEAKER_06   | Le capitaine Dadis Kamara repris, le colonel Moussa Thiekbouro Kamara aussi.
+[1003.35s - 1008.87s] | SPEAKER_06   | Un certain calme est revenu à Conakry après la spectaculaire évasion à la maison centrale samedi matin.
+[1009.67s - 1013.01s] | SPEAKER_06   | Reste quand même quelques checkpoints militaires à l'entrée de Kaloum,
+[1013.45s - 1016.87s] | SPEAKER_06   | car un prisonnier manque à l'appel, le colonel Claude Pivy,
+[1017.45s - 1020.37s] | SPEAKER_06   | personnage clé puisque son fils pourrait avoir conduit l'attaque.
+[1020.45s - 1024.63s] | SPEAKER_19   | C'est son fils, lui-même militaire, qui aurait conduit ces commandos.
+[1025.01s - 1029.09s] | SPEAKER_19   | Lorsque le ratissage a terminé, des informations plus amples seront données
+[1029.09s - 1031.39s] | SPEAKER_19   | sur l'identité de toutes les personnes qui ont composé le commando.
+[1032.06s - 1037.14s] | SPEAKER_06   | Claude Pivy est un des principaux accusés du procès du massacre du 28 septembre 2009.
+[1037.14s - 1044.16s] | SPEAKER_06   | Il occupait alors le poste de ministre chargé de la sécurité présidentielle lorsque Moussa Daddys Kamara était au pouvoir.
+[1044.84s - 1049.60s] | SPEAKER_06   | Ainsi, il avait dû témoigner au procès l'année dernière, comme ici le 22 novembre 2022.
+[1049.60s - 1053.84s] | SPEAKER_01   | Parce que moi j'ai une carrière qui est bien remplie, une carrière militaire qui est bien remplie.
+[1055.07s - 1059.57s] | SPEAKER_01   | Parce que tous ceux qui sont là, personne ne peut dire qu'il a fait la guerre de la sur-region plus que moi.
+[1061.12s - 1063.84s] | SPEAKER_01   | Ce pays-là a été sous mon contrôle pendant quelques semaines.
+[1065.35s - 1067.45s] | SPEAKER_01   | Mais je n'ai pas fait du mal à quelqu'un.
+[1068.17s - 1071.93s] | SPEAKER_01   | Même un seul garde-corps de la présidente, je n'ai pas tiré l'arme sur lui.
+[1072.29s - 1074.03s] | SPEAKER_01   | Mais eux, ils ont tiré l'arme sur moi comme ils veulent.
+[1074.98s - 1080.44s] | SPEAKER_01   | Mais ce que je voulais, c'était le dossier des militaires pour donner main à main au président Conté, le général.
+[1080.94s - 1081.66s] | SPEAKER_01   | Et je l'ai donné.
+[1082.79s - 1088.15s] | SPEAKER_06   | De fait, au-delà de cette affaire, le colonel Pivi est aussi une figure importante et connue de l'armée guinéenne.
+[1088.73s - 1091.97s] | SPEAKER_06   | Il a servi les régimes de Lansana Conté et Alpha Condé.
+[1091.97s - 1094.95s] | SPEAKER_18   | Il a été un grand soldat dans ce pays.
+[1094.95s - 1098.37s] | SPEAKER_18   | Il l'est d'ailleurs, même si aujourd'hui il est dans cette situation.
+[1099.37s - 1102.01s] | SPEAKER_18   | Il a fait la guerre dans la sous-région.
+[1102.41s - 1105.37s] | SPEAKER_18   | Il a un parcours qu'on ne peut pas contester aujourd'hui.
+[1106.01s - 1109.33s] | SPEAKER_18   | Le mythe qui l'entoure plane encore sur l'armée guinéenne.
+[1109.67s - 1110.67s] | SPEAKER_18   | Là, il faut le reconnaître.
+[1111.19s - 1117.03s] | SPEAKER_18   | Maintenant, voilà, donc quand il dit qu'il préfère la mort que de se rendre,
+[1117.03s - 1120.27s] | SPEAKER_18   | on peut comprendre, vous savez, c'est un soldat dans l'âme,
+[1120.71s - 1122.99s] | SPEAKER_18   | avec l'orgueil qui l'entoure.
+[1122.99s - 1129.35s] | SPEAKER_18   | Bon, donc c'est fort possible, c'est-à-dire que ce n'est pas évident qu'il accepte de se rendre.
+[1130.13s - 1135.29s] | SPEAKER_06   | Alors que la recherche de Claude Pivy se poursuit, la question de la sécurité des prisons guinéennes est posée.
+[1135.75s - 1137.23s] | SPEAKER_06   | Les évasions y sont récurrentes.
+[1137.59s - 1141.51s] | SPEAKER_06   | Un phénomène particulièrement étonnant concernant la maison centrale de Conakry.
+[1142.01s - 1144.85s] | SPEAKER_06   | Celle-ci est gardée en permanence par un bataillon militaire.
+[1146.47s - 1149.53s] | SPEAKER_03   | Quatre personnes sont mortes ce week-end en tentant de rallier les Canaris.
+[1149.93s - 1155.31s] | SPEAKER_03   | Malgré les risques, les candidats à l'exil sont toujours plus nombreux à tenter de traverser l'Atlantique au péril de leur vue,
+[1155.41s - 1159.75s] | SPEAKER_03   | notamment au départ du Sénégal, comme en l'expliquaient les précisions de Louisa Abrit.
+[1161.16s - 1165.54s] | SPEAKER_16   | Pour certains, cette embarcation est une simple pirogue de pêche sénégalaise.
+[1166.24s - 1169.46s] | SPEAKER_16   | Mais pour Hassan, c'est l'espoir d'aller vers une vie meilleure.
+[1170.33s - 1173.09s] | SPEAKER_02   | En Europe, la vie est belle. L'Europe, ce n'est pas le Sénégal.
+[1173.57s - 1176.85s] | SPEAKER_02   | C'est pour ça qu'on veut aller en Espagne. C'est pour ça qu'on prend des bateaux et qu'on part.
+[1177.76s - 1180.10s] | SPEAKER_16   | Comme la plupart de ses voisins, Hassan est pêcheur.
+[1180.84s - 1185.14s] | SPEAKER_16   | Mais depuis l'arrivée de bateaux étrangers, les méthodes de pêche traditionnelles ne font pas le poids.
+[1185.76s - 1192.40s] | SPEAKER_16   | Alors, faute de revenus suffisants, ils sont un petit groupe à avoir pris la mer sur une pirogue, direction les îles Canaries.
+[1193.26s - 1197.06s] | SPEAKER_02   | C'était très dur. On n'avait pas de nourriture, d'essence ou d'eau.
+[1197.64s - 1200.36s] | SPEAKER_02   | Le moteur ne marchait plus. J'ai dû boire de l'eau de mer.
+[1200.36s - 1206.24s] | SPEAKER_02   | J'avais peur. J'ai pensé à ma mère. Car ce risque, je l'ai pris pour ma famille, pour personne d'autre.
+[1207.17s - 1212.57s] | SPEAKER_16   | Une semaine après leur départ, ils sont secourus par un bateau italien et renvoyés au Sénégal par avion.
+[1213.41s - 1215.37s] | SPEAKER_16   | Mais Hassan, lui, compte repartir bientôt.
+[1216.23s - 1222.33s] | SPEAKER_16   | En 2023, ils sont près de 23 000 à avoir réussi la dangereuse traversée jusqu'aux îles espagnoles.
+[1222.93s - 1226.87s] | SPEAKER_04   | Actuellement, nous avons l'état de la mer qui est défavorable, qui est assez démenté.
+[1227.61s - 1229.97s] | SPEAKER_04   | Et là, c'est pas bon pour la pirogue.
+[1230.15s - 1232.15s] | SPEAKER_04   | Vous voyez, avec le navire, déjà, ça bouge beaucoup.
+[1232.15s - 1241.71s] | SPEAKER_04   | Imaginez avec une pirogue qui est à 20 ans de maître, avec des personnes qui sont en manque de trucs à l'intérieur.
+[1242.41s - 1244.87s] | SPEAKER_04   | C'est assez risqué et très dangereux.
+[1245.51s - 1251.03s] | SPEAKER_04   | Donc, aujourd'hui, c'est le plus simple de pouvoir les récupérer le plus rapidement possible.
+[1251.61s - 1256.11s] | SPEAKER_16   | Des ONG alertent régulièrement sur la multiplication de naufrages meurtriers.
+[1256.71s - 1260.93s] | SPEAKER_16   | Les bilans non officiels se chiffrent selon elles en dizaines, voire en centaines de morts.
+[1262.27s - 1264.89s] | SPEAKER_03   | Vous regardez 64 minutes, place à la Une francophone.
+[1269.65s - 1276.91s] | SPEAKER_03   | En France, les sénateurs ont commencé à examiner le projet de loi d'immigration du gouvernement porté par le ministre de l'Intérieur Gérald Darmanin.
+[1277.69s - 1283.49s] | SPEAKER_03   | Des associations de défense des immigrés, vous le voyez sur cette image, ont manifesté devant le Sénat.
+[1283.49s - 1288.59s] | SPEAKER_03   | Elles dénoncent, je cite, une accumulation de mesures répressives et contraires aux principes humanistes.
+[1288.59s - 1298.63s] | SPEAKER_03   | La majorité et la droite sont divisées sur l'article 3, article relatif à la régularisation de travailleurs en situation irrégulière dans ce qu'on appelle les métiers en tension.
+[1298.99s - 1300.81s] | SPEAKER_03   | Les précisions d'Astrid Mezmorian.
+[1302.09s - 1307.47s] | SPEAKER_13   | Longtemps dans les tiroirs, maintes fois reportés, le projet de loi immigration arrive au Sénat.
+[1307.69s - 1309.79s] | SPEAKER_13   | Point de crispation, l'article 3.
+[1310.05s - 1315.41s] | SPEAKER_13   | Il crée une carte de séjour temporaire pour les étrangers clandestins travaillant dans les métiers en tension.
+[1315.41s - 1317.51s] | SPEAKER_13   | Ils pourraient en faire eux-mêmes la demande.
+[1317.51s - 1321.51s] | SPEAKER_13   | L'article 3, c'est la ligne rouge des Républicains.
+[1323.12s - 1330.14s] | SPEAKER_05   | C'est un article qui donne un droit automatique à ceux qui sont arrivés frauduleusement sur notre territoire,
+[1330.46s - 1334.40s] | SPEAKER_05   | c'est-à-dire aux clandestins, ils auront un droit automatique à être régularisés.
+[1334.88s - 1340.30s] | SPEAKER_05   | Ce sera un signal que la France accueille, si j'ose dire, à tour de bras.
+[1340.60s - 1344.12s] | SPEAKER_13   | Le texte, catalyseur des divisions au sein même de la majorité,
+[1344.12s - 1347.90s] | SPEAKER_13   | l'aile gauche en a fait un casus belli, expurgé de l'article 3.
+[1347.90s - 1350.74s] | SPEAKER_13   | Elle menace de ne pas le voter, ce député l'affirme.
+[1351.30s - 1356.52s] | SPEAKER_13   | Darmanin est coincé. S'il voulait renoncer à l'article 3, il risque de perdre son aile gauche de renaissance.
+[1356.86s - 1359.60s] | SPEAKER_13   | Il se retrouverait avec une bronca de 50 députés.
+[1360.02s - 1362.86s] | SPEAKER_13   | Et s'il garde l'article 3, il a la bronca côté LR.
+[1363.64s - 1367.18s] | SPEAKER_13   | Et s'il n'y avait que cela, d'autres mesures seront âprement débattues.
+[1367.48s - 1370.42s] | SPEAKER_13   | Le gouvernement veut durcir les conditions du droit d'asile,
+[1371.08s - 1374.58s] | SPEAKER_13   | faciliter l'éloignement, y compris pour les étrangers en situation régulière,
+[1375.12s - 1378.52s] | SPEAKER_13   | Condamné pour crime d'élit ou comportement menaçant l'ordre public,
+[1379.06s - 1380.58s] | SPEAKER_13   | un pis-à-lait pour le Rassemblement national.
+[1380.60s - 1384.38s] | SPEAKER_07   | Je viens dire aux Français et je viens lancer un appel à la vigilance au peuple français,
+[1384.88s - 1387.90s] | SPEAKER_07   | ce texte de loi ne changera pas la politique d'immigration.
+[1388.54s - 1391.44s] | SPEAKER_13   | Comme pour les retraites, tout pourrait se jouer in extremis.
+[1391.44s - 1393.62s] | SPEAKER_13   | Alors y aura-t-il un 49-3 ?
+[1393.62s - 1396.12s] | SPEAKER_13   | Elisabeth Borne et Gérald Darmanin s'y refusent.
+[1396.36s - 1398.56s] | SPEAKER_13   | Mais l'hypothèse n'est pas exclue dans la majorité.
+[1399.12s - 1402.66s] | SPEAKER_13   | Pour un texte de fermeté, un 49-3 passerait dans l'opinion.
+[1402.66s - 1404.96s] | SPEAKER_13   | veut croire ce député renaissance.
+[1405.62s - 1411.48s] | SPEAKER_13   | Le risque pour Gérald Darmanin n'est-il pas de créer des mécontents à droite et en même temps à gauche ?
+[1411.48s - 1413.72s] | SPEAKER_13   | Majorité relative, quand tu nous tiens.
+[1414.78s - 1416.94s] | SPEAKER_03   | L'actualité économique maintenant avec Démet Korkmaz.
+[1429.72s - 1432.02s] | SPEAKER_12   | C'est l'heure du journal de l'écho sur TV5 Monde.
+[1432.10s - 1433.24s] | SPEAKER_12   | Merci d'être avec nous.
+[1433.92s - 1436.80s] | SPEAKER_12   | En France, la mesure est passée quasi inaperçue du débat.
+[1436.80s - 1440.80s] | SPEAKER_12   | Pourtant, à partir du 1er janvier 2024, un nouvel impôt va faire son apparition.
+[1440.80s - 1448.42s] | SPEAKER_12   | Le projet de loi finance intègre le taux d'imposition minimal de 15% sur les bénéfices des multinationales.
+[1448.50s - 1452.44s] | SPEAKER_12   | Cette fameuse mesure avait en son temps fait tant débat au sein de l'OCDE.
+[1452.88s - 1456.16s] | SPEAKER_12   | Alors, combien pourrait rapporter ce nouvel impôt ?
+[1456.16s - 1463.66s] | SPEAKER_12   | Les estimations varient entre 1,5 et 4 milliards d'euros pour la France et jusqu'à 150 milliards au niveau mondial.
+[1464.02s - 1467.86s] | SPEAKER_12   | Pour bien comprendre ce que représentent ces montants, il faut les mettre en perspective.
+[1467.86s - 1476.98s] | SPEAKER_12   | Et d'après une étude du FMI, l'évitement fiscal de ces très grandes entreprises leur permettrait de soustraire l'équivalent de 565 milliards d'euros par an.
+[1477.42s - 1481.02s] | SPEAKER_12   | Ce qui fait dire à certaines ONG que le taux de 15% est bien trop bas.
+[1481.18s - 1485.98s] | SPEAKER_12   | Un taux à 25% serait plus juste et plus utile pour la transition écologique.
+[1486.30s - 1496.84s] | SPEAKER_12   | L'impact d'ailleurs de l'inaction climatique pourrait coûter jusqu'à 10% du PIB mondial, soit 10 000 milliards de dollars par an selon une estimation de la Banque centrale européenne.
+[1496.84s - 1499.74s] | SPEAKER_12   | Et puis se pose aussi la question de la justice fiscale.
+[1499.90s - 1504.66s] | SPEAKER_12   | Une PME ou une petite entreprise éco-responsable doit-elle supporter la même imposition
+[1504.66s - 1509.06s] | SPEAKER_12   | que les mastodontes écoutaient les propositions de l'ONG Max Avelard ?
+[1509.06s - 1512.56s] | SPEAKER_21   | En modulant la TVA d'une part, une TVA plus chère ou moins chère,
+[1512.88s - 1515.02s] | SPEAKER_21   | et puis en modulant l'impôt sur les sociétés d'autre part,
+[1515.38s - 1518.86s] | SPEAKER_21   | pourquoi une entreprise qui paye le vrai prix équitable des produits
+[1518.86s - 1523.58s] | SPEAKER_21   | doit-elle payer le même impôt sur les sociétés à la fin de l'année, 25% que les autres,
+[1523.58s - 1527.04s] | SPEAKER_21   | que celle qui, elle, va largement ponctionner dans le patrimoine naturel,
+[1527.34s - 1529.56s] | SPEAKER_21   | générer auteur d'elle de la pauvreté et de la misère sociale.
+[1529.90s - 1530.56s] | SPEAKER_21   | C'est injuste.
+[1531.43s - 1537.25s] | SPEAKER_12   | Le Japon devrait perdre cette année son titre de troisième puissance économique au profit de l'Allemagne.
+[1537.45s - 1541.35s] | SPEAKER_12   | Les entreprises manquent de main-d'oeuvre dans un pays où les moins de 15 ans
+[1541.35s - 1544.51s] | SPEAKER_12   | ne représentent plus que 11% de la population.
+[1544.93s - 1547.91s] | SPEAKER_12   | Le Yen a également perdu 30% face au dollar en deux ans.
+[1548.33s - 1550.39s] | SPEAKER_12   | Et la dégringolade ne devrait pas s'arrêter là.
+[1550.39s - 1553.85s] | SPEAKER_12   | En 2026, le Japon devrait être de nouveau devancé.
+[1553.97s - 1555.35s] | SPEAKER_12   | cette fois par l'Inde.
+[1556.11s - 1559.69s] | SPEAKER_12   | Le Premier ministre australien s'est rendu en Chine pour une visite de quatre jours.
+[1559.85s - 1562.87s] | SPEAKER_12   | Anthony Albani sera reçu par Xi Jinping à Pékin.
+[1563.07s - 1564.85s] | SPEAKER_12   | Première rencontre du genre en sept ans.
+[1565.29s - 1568.21s] | SPEAKER_12   | Le dégel entre les deux pays avait déjà commencé en mars dernier,
+[1568.29s - 1572.31s] | SPEAKER_12   | lorsque Pékin a rouvert ses portes au charbon australien, puis levé.
+[1572.31s - 1580.31s] | SPEAKER_12   | Les taxes prohibitives sur l'orge restent désormais la suppression des droits de douane de 220% sur le vin australien.
+[1580.31s - 1586.93s] | SPEAKER_12   | être payé correctement avec un minimum légal c'est la raison pour laquelle huit coursiers de
+[1586.93s - 1592.41s] | SPEAKER_12   | six nationalités différentes ont décidé de s'élancer de paris un périple à vélo qui doit
+[1592.41s - 1597.39s] | SPEAKER_12   | les mener à bruxelles au siège de la commission européenne où se discute en ce moment la directive
+[1597.39s - 1602.25s] | SPEAKER_12   | relative aux droits des travailleurs des plateformes cela concerne 28 millions de
+[1602.25s - 1607.01s] | SPEAKER_12   | personnes au sein de l'union européenne la requalification des travailleurs indépendants
+[1607.01s - 1610.97s] | SPEAKER_12   | indépendants en salariés pourrait concerner 5,5 millions de personnes,
+[1611.41s - 1615.47s] | SPEAKER_12   | qu'ils soient chauffeurs de taxi, travailleurs domestiques ou livreurs de repas.
+[1616.03s - 1618.09s] | SPEAKER_12   | Fin de ce journal de l'éco, merci de votre attention.

@@ -1,0 +1,306 @@
+INTERVALLE           | LOCUTEUR     | TEXTE
+----------------------------------------------------------------------------------------------------
+[000.00s - 004.22s] | SPEAKER_17   | Bienvenue dans votre grand rendez-vous d'info, le 64 minutes sur TV5MONDE.
+[004.80s - 007.52s] | SPEAKER_17   | Au sommaire, l'interminable feuilleton politique en France.
+[007.70s - 012.36s] | SPEAKER_17   | Près de 50 jours après les législatives, le pays attend toujours son nouveau gouvernement.
+[012.90s - 015.60s] | SPEAKER_17   | Le chef de l'État, Emmanuel Macron, poursuit ses consultations.
+[015.86s - 017.48s] | SPEAKER_17   | Il pourrait s'exprimer demain soir.
+[017.92s - 020.92s] | SPEAKER_17   | On en parle dans 30 minutes, ce sera notre grand angle politique.
+[021.68s - 026.72s] | SPEAKER_17   | À suivre, la rentrée littéraire et la sortie de Jacaranda, dernier livre de l'artiste Gaël Fay.
+[026.72s - 032.16s] | SPEAKER_17   | Un ouvrage qui explore le génocide au Rwanda et ses conséquences à travers quatre générations.
+[032.66s - 036.72s] | SPEAKER_17   | Et puis à suivre l'invité de Patrick Simonin, il reçoit aujourd'hui le chanteur Hugo Frey.
+[036.82s - 040.76s] | SPEAKER_17   | Interview à découvrir dans 50 minutes, mais d'abord les principaux titres de l'actualité.
+[041.44s - 057.02s] | SPEAKER_17   | Nouveau déferlement de violence au Proche-Orient, le Hezbollah libanais a lancé ce matin une vaste attaque contre Israël.
+[057.16s - 061.50s] | SPEAKER_17   | Le mouvement dit agir en représailles après la mort d'un de ses chefs militaires.
+[062.06s - 066.46s] | SPEAKER_17   | Israël n'a pas dit son dernier mot, prévient de son côté le Premier ministre israélien.
+[067.24s - 071.68s] | SPEAKER_17   | Tension entre Paris et Moscou après l'interpellation en France de Pavel Durov.
+[071.82s - 076.28s] | SPEAKER_17   | Le patron de Télégramme devait être présenté aujourd'hui à la justice française.
+[076.54s - 080.50s] | SPEAKER_17   | Il est soupçonné de plusieurs infractions liées à sa messagerie cryptée.
+[081.38s - 086.78s] | SPEAKER_17   | Et puis la France qui commémore aujourd'hui les 80 ans de la libération de Paris, la capitale française,
+[086.78s - 089.34s] | SPEAKER_17   | sortie quasi intacte des combats.
+[089.34s - 094.42s] | SPEAKER_17   | Comment est-ce possible alors qu'Hitler avait à l'époque donné l'ordre de détruire la ville ?
+[094.42s - 097.26s] | SPEAKER_17   | Nous reviendrons sur cet épisode qui divise les historiens.
+[100.39s - 104.95s] | SPEAKER_17   | Israël a donc décrété l'état d'urgence sur l'ensemble de son territoire pour 48 heures.
+[105.11s - 108.89s] | SPEAKER_17   | Ce matin, le Hezbollah a mené du Liban voisin une vaste attaque.
+[109.09s - 114.69s] | SPEAKER_17   | Le mouvement chiite revendique le tir de centaines de drones et roquettes contre des positions israéliennes.
+[115.07s - 118.59s] | SPEAKER_17   | Une opération saluée par le Hamas palestinien. Antoine Delpierre.
+[120.45s - 125.93s] | SPEAKER_04   | Depuis la mort d'un de ses hauts chefs militaires dans une frappe israélienne à Beyrouth le 30 juillet dernier,
+[126.35s - 128.43s] | SPEAKER_04   | le Hezbollah avait promis vengeance.
+[128.85s - 131.47s] | SPEAKER_04   | Pour les Israéliens, ne restait plus qu'à savoir quand.
+[131.93s - 133.71s] | SPEAKER_04   | Ce fut très tôt, ce dimanche matin.
+[134.61s - 138.35s] | SPEAKER_04   | Le mouvement chiite libanais a lancé des centaines de drones et de roquettes.
+[138.83s - 141.77s] | SPEAKER_04   | Pour le Hezbollah, cette attaque s'est achevée avec succès
+[141.77s - 148.13s] | SPEAKER_04   | après avoir visé et endommagé 11 sites militaires dans le nord d'Israël et sur le plateau du Golan occupé.
+[148.13s - 152.93s] | SPEAKER_04   | D'après Israël, l'attaque n'a fait aucune victime et que des dégâts mineurs.
+[153.25s - 158.33s] | SPEAKER_04   | Après avoir décrété l'état d'urgence pour 48 heures, les autorités ont levé la plupart des restrictions.
+[160.11s - 167.25s] | SPEAKER_08   | L'armée israélienne a détruit des milliers de roquettes à courte portée qui visaient toutes à blesser nos civils et nos forces en Galilée.
+[167.63s - 174.23s] | SPEAKER_08   | En outre, l'armée israélienne a intercepté tous les drones que le Hezbollah a lancés sur une cible stratégique dans le centre d'Israël.
+[174.23s - 181.87s] | SPEAKER_04   | Avant même le début de l'attaque, l'armée israélienne a affirmé avoir mené des frappes préventives au Liban.
+[182.31s - 187.71s] | SPEAKER_04   | Avant que, selon un porte-parole, ces avions ne détruisent des milliers de rampes de lancement de roquettes du Hezbollah.
+[188.17s - 192.45s] | SPEAKER_04   | Le Hezbollah qui affirme de son côté qu'il ne s'agissait que d'une première phase.
+[193.64s - 196.76s] | SPEAKER_04   | Mais jusqu'à quel point peut-il réellement riposter ?
+[196.76s - 202.66s] | SPEAKER_04   | D'après le ministère libanais de la Santé, trois personnes ont été tuées dans le sud du Liban par les frappes israéliennes.
+[202.66s - 213.04s] | SPEAKER_04   | Et dans ce pays, au bord de l'asphyxie économique et politique, le Hezbollah est contraint de mesurer sa confrontation avec Israël à l'aune du soutien dont il bénéficie au sein de la société.
+[216.04s - 220.02s] | SPEAKER_06   | La situation au Liban est telle que personne ne veut d'une guerre à grande échelle.
+[220.44s - 225.04s] | SPEAKER_06   | Elle provoquerait au Liban des destructions qui rendraient la vie là-bas encore pire qu'elle ne l'est actuellement.
+[225.04s - 234.64s] | SPEAKER_06   | Et le Hezbollah sait que, contrairement à la guerre de 2006, cette fois-ci, de nombreux Libanais l'accuseraient d'avoir déclenché une guerre que personne au Liban, ou d'ailleurs en Israël, ne voulait.
+[237.06s - 240.08s] | SPEAKER_04   | Reste à savoir ce qu'en pense le régime à Téhéran.
+[240.44s - 247.50s] | SPEAKER_04   | Puissant parrain du Hezbollah, l'Iran ne semble pas pour l'heure être prêt à entrer dans une confrontation plus sévère avec Israël.
+[248.88s - 259.84s] | SPEAKER_17   | Israël qui annonce de son côté la mort d'un de ses marins dans cette attaque menée par le chef du Hezbollah, Hassan Nasrallah, lui prit la parole cet après-midi à la télévision.
+[260.30s - 263.50s] | SPEAKER_17   | Il a notamment rappelé les objectifs de cette riposte. On l'écoute.
+[265.53s - 276.91s] | SPEAKER_04   | Nous avons établi des critères pour notre riposte, notamment que l'objectif ne soit pas civil, même si nous en avions le droit parce que des civils ont été tués dans la banlieue sud de Beyrouth.
+[276.91s - 284.17s] | SPEAKER_04   | La cible principale de l'opération d'aujourd'hui était la base de Glilot, où se trouve l'unité d'espionnage israélienne.
+[284.85s - 291.05s] | SPEAKER_04   | La base ciblée est située à 110 km de la frontière libanaise et à 1,5 km de Tel Aviv.
+[291.61s - 293.17s] | SPEAKER_04   | C'est une riposte en profondeur.
+[294.28s - 297.66s] | SPEAKER_17   | Et nous sommes à présent en direct de Beyrouth avec Wissam Charaf.
+[297.72s - 303.60s] | SPEAKER_17   | Wissam, qu'est-ce que vous retenez de ce discours d'Assad Nasrallah et de sa tonalité ?
+[303.60s - 308.50s] | SPEAKER_20   | – Écoutez, le chef du Hezbollah, dans son discours, s'est évertué à déconstruire le narratif
+[308.50s - 311.24s] | SPEAKER_20   | employé par les Israéliens depuis l'attaque de ce matin.
+[311.78s - 316.06s] | SPEAKER_20   | Les Israéliens ont dit, le Hezbollah était prêt à lancer 6 000 missiles sur Israël,
+[316.22s - 322.54s] | SPEAKER_20   | nous avons fait une opération préventive grâce à laquelle le Hezbollah n'a pu lancer que 320 missiles.
+[323.14s - 327.40s] | SPEAKER_20   | Hassan Nasrallah a lui répondu, malgré toutes les forces mises en place par les Israéliens,
+[327.52s - 331.10s] | SPEAKER_20   | nous avons réussi à leur envoyer les 320 missiles prévus
+[331.10s - 334.64s] | SPEAKER_20   | et même à atteindre une base de renseignement militaire proche de Tel Aviv.
+[335.12s - 339.52s] | SPEAKER_20   | Donc chacun, comme vous le voyez, essaye de revendiquer une victoire sur cette journée.
+[340.12s - 343.16s] | SPEAKER_20   | Mais ensuite, Nasrallah a quand même dit une chose importante.
+[343.28s - 347.26s] | SPEAKER_20   | Il a fini par signer, en quelque sorte, la fin des hostilités en disant aux Libanais
+[347.26s - 350.06s] | SPEAKER_20   | que ceux qui veulent rentrer chez eux le fassent.
+[350.16s - 352.18s] | SPEAKER_20   | Le pays peut revenir à la vie normale.
+[352.48s - 357.14s] | SPEAKER_20   | En ajoutant un bémol, car il n'est pas sûr que la base autour de Tel Aviv a bien été atteinte,
+[357.14s - 363.32s] | SPEAKER_20   | Il a dit que si cette première phase n'a pas suffi, nous reviendrons à l'assaut.
+[364.08s - 368.14s] | SPEAKER_17   | Wissam, quel est aujourd'hui l'état d'esprit de la population libanaise ?
+[369.13s - 371.05s] | SPEAKER_20   | Les Libanais sont inquiets globalement.
+[371.19s - 375.07s] | SPEAKER_20   | Cela fait depuis le 30 juillet, date de l'assassinat de Fouad Chokre, le commandant du Hezbollah,
+[375.55s - 378.67s] | SPEAKER_20   | que le pays est sous tension en attendant la vengeance du Hezbollah.
+[379.25s - 385.61s] | SPEAKER_20   | La vengeance semble chose faite, mais les Libanais sont surtout très anxieux de savoir si ce chapitre est définitivement clos.
+[385.61s - 389.51s] | SPEAKER_20   | Il faut savoir que depuis cet assassinat, le Liban est en état de suspension.
+[389.81s - 394.13s] | SPEAKER_20   | Tous les projets sont annulés, économiques, culturels, touristiques, tout est mis en veille.
+[394.61s - 398.21s] | SPEAKER_20   | Alors le discours du chef du Hezbollah aujourd'hui semble rassurer les Libanais,
+[398.57s - 401.93s] | SPEAKER_20   | tout en disant un peu comme Netanyahou, même si c'est formulé différemment,
+[402.19s - 403.81s] | SPEAKER_20   | nous n'avons pas dit notre dernier mot.
+[404.17s - 407.41s] | SPEAKER_17   | Merci beaucoup Wissam Charaf en direct de Beyrouth au Liban.
+[407.57s - 410.95s] | SPEAKER_17   | Intéressons-nous à présent de plus près au Hezbollah libanais.
+[411.03s - 414.51s] | SPEAKER_17   | Le mouvement est parfois accusé de former un État dans l'État au Liban.
+[414.51s - 419.13s] | SPEAKER_17   | Il a gagné en puissance ces dernières années. Comment et avec quel soutien ?
+[419.13s - 421.91s] | SPEAKER_17   | Tout cela nous est expliqué par Antoine Delpierre.
+[423.61s - 428.29s] | SPEAKER_04   | C'était il y a une semaine. Le Hezbollah diffusait cette vidéo de propagande.
+[428.89s - 436.41s] | SPEAKER_04   | Sur fond de paroles menaçantes de son chef, Hassan Nasrallah, de longs tunnels, des motos, des véhicules et ce lanceur de missiles.
+[437.13s - 443.55s] | SPEAKER_04   | Des images confirmant en partie les estimations de nombreux spécialistes du mouvement à propos de son impressionnant arsenal.
+[443.55s - 448.69s] | SPEAKER_04   | et qui donne à voir la puissance acquise par l'organisation depuis sa création.
+[450.50s - 456.46s] | SPEAKER_04   | Mouvement de résistance à l'occupation israélienne du Liban, soutenu dès l'origine par la révolution iranienne,
+[456.82s - 459.00s] | SPEAKER_04   | le Hezbollah naît en 1982.
+[459.72s - 466.94s] | SPEAKER_04   | D'abord clandestin, le groupe islamiste chiite et sa branche armée s'organisent en 1985 autour d'une charte.
+[466.94s - 473.80s] | SPEAKER_04   | Parmi ses membres, une figure émerge, Hassan Nasrallah, qui accède à la tête de l'organisation en 1992.
+[474.00s - 478.00s] | SPEAKER_04   | C'est lui qui va développer la stratégie dite de la libanisation.
+[478.60s - 481.94s] | SPEAKER_04   | Dans ce pays, à l'état défaillant, il finance des aides sociales,
+[482.28s - 485.30s] | SPEAKER_04   | met en place des institutions caritatives, construit des écoles.
+[485.68s - 491.78s] | SPEAKER_04   | Un processus qui vise à enraciner le mouvement dans toutes les strates de la société libanaise jusqu'à l'hégémonie.
+[492.50s - 494.32s] | SPEAKER_04   | Aujourd'hui, son influence est indéniable.
+[494.70s - 496.62s] | SPEAKER_04   | La milice contrôle plusieurs zones du pays.
+[496.98s - 502.42s] | SPEAKER_04   | La plaine de la Bekaa, toute la frontière avec la Syrie de Bachar el-Assad avec lequel le mouvement coopère,
+[502.88s - 508.80s] | SPEAKER_04   | Toute la banlieue sud de la capitale, Beyrouth, et enfin le sud du pays, lieu de tension avec Israël.
+[509.24s - 511.08s] | SPEAKER_04   | Comme en 2006, un tournant.
+[511.58s - 513.88s] | SPEAKER_04   | Après cette guerre, le Hezbollah change d'échelle.
+[514.28s - 519.40s] | SPEAKER_04   | D'une guérilla de 10 000 hommes, la milice se transforme en une armée estimée à 50 000 soldats,
+[519.68s - 522.12s] | SPEAKER_04   | avec plusieurs divisions et même une force d'élite.
+[522.46s - 530.87s] | SPEAKER_04   | Des éléments qui démontreront leur capacité d'intervention extérieure en 2013, pendant la guerre civile syrienne.
+[530.87s - 534.65s] | SPEAKER_04   | L'artillerie est aussi beaucoup plus performante et sophistiquée.
+[535.15s - 543.97s] | SPEAKER_04   | D'après les experts, l'organisation dispose de drones, de roquettes d'artillerie lourde, de missiles balistiques ainsi que de missiles antiaériens, anti-chars et anti-navires.
+[544.31s - 546.85s] | SPEAKER_04   | De quoi frapper Israël en profondeur.
+[547.21s - 554.39s] | SPEAKER_04   | En quatre décennies, le Hezbollah est devenu tout autant une puissance régionale qu'une arme de dissuasion à la disposition de Téhéran.
+[554.39s - 563.41s] | SPEAKER_17   | Et avant de refermer cette page consacrée au Proche-Orient, sachez qu'hier soir encore des milliers d'Israéliens ont manifesté à Tel Aviv.
+[564.03s - 569.93s] | SPEAKER_17   | Manifestation pour appeler à un accord de cesser le feu dans la bande de Gaza et à la libération des derniers otages.
+[571.00s - 578.64s] | SPEAKER_17   | Sa cavale n'aura duré que quelques heures. L'auteur présumé de l'attaque contre la synagogue de la Grande Motte dans le sud de la France a été arrêté.
+[578.64s - 584.30s] | SPEAKER_17   | C'était hier soir lors d'une opération du RAID. Reportage d'Hugo Puffnet et Brian Bock pour France Télévisions.
+[584.94s - 587.26s] | SPEAKER_09   | Dans le quartier, peu les ont vus ou entendus.
+[587.64s - 590.80s] | SPEAKER_09   | Mais les policiers sont bien intervenus dans ces tours cette nuit.
+[591.50s - 595.84s] | SPEAKER_09   | Ils ont arrêté le suspect principal repéré hier sur des images de vidéosurveillance
+[595.84s - 600.76s] | SPEAKER_09   | où il portait ostensiblement un keffier, un drapeau palestinien,
+[601.52s - 604.76s] | SPEAKER_09   | et à la ceinture, ce qui semble être une arme à feu.
+[606.04s - 608.48s] | SPEAKER_09   | C'est le ministre de l'Intérieur qui l'a annoncé peu avant minuit.
+[608.48s - 611.54s] | SPEAKER_09   | C'est une interpellation mouvementée où le suspect s'en est pris au policier
+[611.54s - 613.30s] | SPEAKER_09   | à l'aide d'une arme chargée à blanc.
+[614.18s - 621.06s] | SPEAKER_09   | Avant l'intervention des forces de l'ordre, il a ouvert le feu sur la colonne d'intervention qui a riposté l'individu a été blessé au visage.
+[622.98s - 628.38s] | SPEAKER_09   | L'homme s'était caché dans un département voisin, le Gard, dans l'une des trois tours du quartier Pissevin à Nîmes.
+[629.20s - 632.88s] | SPEAKER_09   | Pour la communauté musulmane sur place, cette arrestation est un soulagement.
+[632.88s - 641.00s] | SPEAKER_01   | J'ai condamné avec force l'acte qui a été commis contre la synagogue parce que pour moi et pour les musulmans en général, un lieu de culte est sacré.
+[641.32s - 643.94s] | SPEAKER_01   | Que ce soit une synagogue, une mosquée ou une église, c'est sacré.
+[644.32s - 648.79s] | SPEAKER_09   | Un sentiment partagé par la communauté juive et notamment celle de la Grande Motte.
+[648.89s - 654.75s] | SPEAKER_09   | Jointe au téléphone, la présidente de la synagogue avait appelé hier les fidèles à la plus grande vigilance.
+[656.13s - 661.53s] | SPEAKER_15   | Lorsqu'on a appris qu'il était armé et qu'il n'avait pas été arrêté, bien sûr, nous étions tous dans l'inquiétude.
+[661.75s - 671.31s] | SPEAKER_15   | Le mot d'ordre, c'était de rentrer chez soi et d'attendre le travail de la gendarmerie et de la police municipale et de la PSJ qui est venue de Montpellier, bien sûr.
+[671.31s - 675.50s] | SPEAKER_09   | Tous en ont la certitude. Un drame a été évité de justesse.
+[675.98s - 679.40s] | SPEAKER_09   | Le suspect se serait trompé dans les horaires des offices religieux.
+[680.69s - 685.73s] | SPEAKER_13   | Il avait certainement en tête les horaires des offices en hiver et qu'en été, c'est une heure après.
+[686.37s - 692.41s] | SPEAKER_13   | Et donc, quand il a mis le feu, etc., il pensait certainement que les gens étaient à l'intérieur.
+[693.23s - 695.99s] | SPEAKER_09   | Le suspect toujours à l'hôpital n'a pas encore été entendu.
+[696.17s - 699.27s] | SPEAKER_09   | Trois autres personnes ont également été placées en garde à vue.
+[699.27s - 704.22s] | SPEAKER_17   | L'État islamique revendique l'attentat de Zollingen en Allemagne.
+[704.32s - 709.30s] | SPEAKER_17   | Une attaque au couteau qui a fait trois morts et huit blessés vendredi soir en pleine fête communale.
+[709.80s - 712.92s] | SPEAKER_17   | Son auteur, un Syrien de 26 ans, s'est rendu aux autorités.
+[713.36s - 716.22s] | SPEAKER_17   | Le parquet antiterroriste allemand a ouvert une enquête.
+[717.18s - 719.24s] | SPEAKER_17   | Plus d'une centaine de morts au Burkina Faso.
+[719.44s - 724.62s] | SPEAKER_17   | La commune de Barçalogo, dans le centre du pays, a été la ciblière d'une attaque terroriste.
+[724.62s - 730.18s] | SPEAKER_17   | Un massacre perpétré alors que les habitants creusaient des tranchées aux côtés des forces de sécurité.
+[731.08s - 737.04s] | SPEAKER_17   | En Ukraine, deux journalistes de l'agence Reuters ont été blessés, un troisième est toujours porté disparu.
+[737.46s - 743.14s] | SPEAKER_17   | D'après les autorités locales, une frappe russe a visé cette nuit un hôtel de Kramatorsk dans l'est du pays.
+[744.04s - 747.70s] | SPEAKER_17   | Dans l'actualité également, ces tensions diplomatiques entre Moscou et Paris.
+[747.70s - 754.56s] | SPEAKER_17   | Après l'arrestation en France de Pavel Durov, le patron de Telegram devait être présenté aujourd'hui à la justice française.
+[754.62s - 758.64s] | SPEAKER_17   | Elle le soupçonne de plusieurs infractions liées à sa messagerie cryptée.
+[759.06s - 760.86s] | SPEAKER_17   | Explication de Christina Moleova.
+[762.63s - 765.03s] | SPEAKER_16   | Arrestation remarquée au Bourget ce samedi.
+[765.81s - 772.67s] | SPEAKER_16   | Peu après 19h sur le tarmac de l'aéroport, la police interpelle un passager tout juste descendu de son jet privé.
+[773.17s - 777.45s] | SPEAKER_16   | Son nom, Pavel Dourov, le fondateur et PDG de la messagerie Chiffre et Télégramme.
+[778.49s - 784.47s] | SPEAKER_16   | Accompagné de son garde du corps et de son assistante, le milliardaire franco-russe arrivait de Bakou en Azerbaïdjan
+[784.47s - 786.77s] | SPEAKER_16   | et avait prévu de passer la nuit à Paris.
+[787.29s - 791.79s] | SPEAKER_16   | Une interpellation dénoncée immédiatement par l'ambassade de Russie en France.
+[792.83s - 797.97s] | SPEAKER_08   | Nous avons immédiatement demandé aux autorités françaises d'expliquer les raisons de cette détention
+[797.97s - 803.39s] | SPEAKER_08   | et avons exigé que ces droits soient protégés et qu'un accès consulaire lui soit accordé.
+[803.79s - 807.47s] | SPEAKER_08   | À ce jour, la partie française refuse toujours de coopérer sur cette question.
+[808.21s - 813.69s] | SPEAKER_16   | Figure emblématique de la tech mondiale, Pavel Dourov se fait connaître en 2006 en créant VK,
+[813.69s - 816.25s] | SPEAKER_16   | un réseau social très populaire en Russie.
+[816.75s - 822.11s] | SPEAKER_16   | Mais c'est sa messagerie chiffrée Telegram, plateforme centrée sur la liberté d'expression et l'anonymat
+[822.11s - 826.31s] | SPEAKER_16   | qui le rendra célèbre dans le monde entier et qui lui vaudra plusieurs mandats d'arrêt,
+[826.73s - 831.79s] | SPEAKER_16   | notamment celui émis en France par Lofmin, spécialisé dans la lutte contre les violences faites aux mineurs.
+[832.55s - 837.51s] | SPEAKER_16   | Les autorités françaises considèrent que la plateforme est utilisée à des fins de blanchiment d'argent,
+[837.89s - 841.81s] | SPEAKER_16   | de trafic de stupéfiants ou encore de partage de contenus pédocriminels.
+[842.41s - 846.25s] | SPEAKER_16   | Des accusations que l'intéressé a toujours réfutées au nom de la liberté.
+[846.89s - 851.35s] | SPEAKER_04   | Je préfère être libre que de recevoir des ordres de qui que ce soit.
+[852.41s - 854.93s] | SPEAKER_04   | Pour moi, il n'a jamais été question de devenir riche.
+[854.93s - 856.73s] | SPEAKER_04   | Toute ma vie, j'ai voulu être libre.
+[857.81s - 861.71s] | SPEAKER_04   | Et ma mission dans la vie, c'est de permettre aux autres de devenir également libres.
+[863.25s - 866.49s] | SPEAKER_16   | Pavel Dourov doit être présenté à la justice ce dimanche.
+[867.03s - 871.27s] | SPEAKER_16   | Les autorités françaises n'ont pour l'heure pas divulgué les raisons précises de son interpellation.
+[871.81s - 878.51s] | SPEAKER_17   | que leur reproche moscou il devait partir huit jours dans l'espace ils y passeront finalement
+[878.51s - 883.43s] | SPEAKER_17   | huit mois les deux astronautes bloqués à bord de la station de la station spatiale internationale
+[883.43s - 890.27s] | SPEAKER_17   | sont désormais fixés sur leur sort un vaisseau de spacex les ramènera sur terre en février une
+[890.27s - 896.57s] | SPEAKER_17   | affaire qui marque un sacré revers pour le géant boeing thibault schuffard pour la rtbf starliner
+[896.57s - 901.43s] | SPEAKER_07   | s'est arrimé à la station spatiale internationale en juin dernier suny williams et butch wilmore
+[901.43s - 906.17s] | SPEAKER_07   | effectuait un vol test qui ne devait durer que huit jours pourtant les deux astronautes ne
+[906.17s - 926.17s] | SPEAKER_00   | seront de retour sur terre qu'en février prochain la décision vient de tomber et ce qui semble être
+[926.17s - 930.75s] | SPEAKER_07   | une bonne nouvelle pour les naufragés est en fait un coup de tonnerre commerciale starliner
+[930.75s - 932.65s] | SPEAKER_07   | est conçu par la société Boeing.
+[932.77s - 935.19s] | SPEAKER_07   | La navette ne peut revenir sur Terre avec son équipage
+[935.19s - 936.99s] | SPEAKER_07   | en raison de problèmes techniques
+[936.99s - 938.85s] | SPEAKER_07   | que les ingénieurs tentent de résoudre
+[938.85s - 940.01s] | SPEAKER_07   | depuis plusieurs semaines.
+[940.45s - 942.17s] | SPEAKER_07   | Alors l'équipage devra rentrer sur Terre
+[942.17s - 944.71s] | SPEAKER_07   | avec la navette Crew 9 de la société SpaceX,
+[945.09s - 946.61s] | SPEAKER_07   | le concurrent direct de Boeing.
+[947.05s - 948.55s] | SPEAKER_07   | Un revers de taille pour l'entreprise
+[948.55s - 950.35s] | SPEAKER_07   | déjà abîmée par des malfaçons
+[950.35s - 951.79s] | SPEAKER_07   | sur les avions qu'elle fabrique.
+[960.75s - 964.49s] | SPEAKER_07   | En attendant, Butch Wilmore et Suni Williams
+[964.49s - 967.63s] | SPEAKER_07   | profitent du séjour prolongé et travaillent dans la station.
+[979.45s - 982.19s] | SPEAKER_07   | L'expérience ne leur semble donc pas cauchemardesque,
+[982.31s - 986.15s] | SPEAKER_07   | mais elle restera sans doute gravée dans leur mémoire.
+[986.25s - 988.71s] | SPEAKER_17   | Et place à présent à notre Une francophone.
+[989.19s - 998.00s] | SPEAKER_17   | La France commémore aujourd'hui les 80 ans de la libération de Paris.
+[998.22s - 1003.70s] | SPEAKER_17   | Grande cérémonie présidée par le chef de l'État, des célébrations marquées par une parade automobile
+[1003.70s - 1007.84s] | SPEAKER_17   | et de la patrouille de France, des discours et des hommages dans tout Paris.
+[1008.02s - 1013.86s] | SPEAKER_17   | Le 25 août 1944, la capitale française est sortie quasi intacte des combats.
+[1014.16s - 1016.72s] | SPEAKER_17   | Hitler avait pourtant donné l'ordre de détruire la ville,
+[1017.14s - 1021.18s] | SPEAKER_17   | mais le général von Scholtitz aurait décidé de ne pas lui obéir.
+[1021.18s - 1024.50s] | SPEAKER_17   | Est-ce par manque de temps ou par volonté d'épargner Paris ?
+[1024.50s - 1026.42s] | SPEAKER_17   | Eh bien cet épisode divise les historiens.
+[1026.78s - 1028.82s] | SPEAKER_17   | Il nous est raconté par Victor Di Bartolo.
+[1029.94s - 1033.72s] | SPEAKER_02   | 25 août 1944, Paris est libéré.
+[1035.20s - 1038.34s] | SPEAKER_02   | Le dernier gouverneur militaire du Grand Paris, Dietrich von Scholtitz,
+[1038.40s - 1041.34s] | SPEAKER_02   | est emmené au PC du général Leclerc, Carmon Parnasse.
+[1042.66s - 1044.22s] | SPEAKER_02   | Il vient signer la rédition allemande.
+[1045.41s - 1046.63s] | SPEAKER_02   | Paris est épargné.
+[1047.45s - 1052.23s] | SPEAKER_02   | Pourtant, Dietrich von Scholtitz avait reçu l'ordre d'Adolf Hitler de faire sauter la capitale.
+[1052.85s - 1053.73s] | SPEAKER_02   | Il n'obéira pas.
+[1054.59s - 1059.69s] | SPEAKER_02   | Dans ses mémoires d'après-guerre, le général affirme avoir tenté l'impossible pour sauver Paris de la destruction.
+[1060.53s - 1071.86s] | SPEAKER_18   | Si pour la première fois, j'ai des obéis, c'est parce que je savais qu'il y avait des raisonnés.
+[1073.25s - 1076.55s] | SPEAKER_02   | Une version enjolivée de l'histoire, entretenue par le cinéma.
+[1077.41s - 1081.25s] | SPEAKER_02   | En 1966, le film Paris brûle-t-il est un succès populaire.
+[1082.11s - 1086.37s] | SPEAKER_02   | Il présente Dietrich von Scholtitz comme un général humaniste qui désobéit aux fureurs.
+[1087.41s - 1094.35s] | SPEAKER_03   | N'y a-t-il pas un moyen d'aller avertir rapidement de Gaulle du danger ?
+[1094.35s - 1095.88s] | SPEAKER_03   | Avertir de Gaulle ?
+[1095.88s - 1102.68s] | SPEAKER_03   | Si on tient à sauver Paris avant qu'il ne soit trop tard, il faut que les alliés arrivent ici le plus vite possible.
+[1103.74s - 1107.26s] | SPEAKER_02   | Alors, Dietrich von Scholtitz, sauveur de Paris ?
+[1107.26s - 1108.74s] | SPEAKER_02   | Faux, disent les historiens.
+[1109.46s - 1110.96s] | SPEAKER_02   | Il n'aurait en réalité pas eu le choix.
+[1111.68s - 1113.58s] | SPEAKER_02   | L'historienne Sylvie Zaynman le confirme.
+[1113.58s - 1117.42s] | SPEAKER_02   | Dittrich von Scholtitz a manqué de temps et de moyens pour miner la ville.
+[1118.22s - 1123.78s] | SPEAKER_21   | Il n'a pas les recrues suffisantes, il n'a pas les soldats en nombre,
+[1123.92s - 1126.92s] | SPEAKER_21   | des soldats du génie en plus, des explosifs en nombre.
+[1128.12s - 1134.32s] | SPEAKER_21   | Probablement le minage a dû commencer, mais c'est interrompu faute de renfort.
+[1135.36s - 1140.30s] | SPEAKER_02   | Le fils du général, Timo von Scholtitz, continue lui de défendre la version de son père.
+[1140.30s - 1143.63s] | SPEAKER_01   | Mon père et moi.
+[1144.60s - 1147.22s] | SPEAKER_02   | Timo von Scholtitz a 22 ans lorsque son père décède.
+[1147.88s - 1150.48s] | SPEAKER_02   | Il n'a pas l'occasion d'évoquer avec lui ses souvenirs de soldats.
+[1151.26s - 1155.20s] | SPEAKER_02   | Ce n'est que des années plus tard qu'il accumulera photos et documents sur son père.
+[1156.00s - 1163.24s] | SPEAKER_05   | Qui d'autre aurait pu sauver Paris si ce n'est la personne qui a reçu cet ordre de détruire Paris et qui ne l'a pas appliqué ?
+[1163.24s - 1167.40s] | SPEAKER_05   | Il avait détruit des villes en Russie. Il savait comment détruire une ville.
+[1169.90s - 1173.52s] | SPEAKER_05   | En moins d'une semaine, il aurait pu brûler Paris, mais il ne voulait pas faire ça.
+[1174.60s - 1181.72s] | SPEAKER_02   | Après sa reddition, Dietrich von Scholtitz est prisonnier de guerre trois ans en Angleterre puis aux Etats-Unis.
+[1182.76s - 1188.16s] | SPEAKER_02   | Jamais inquiété par la justice, il retournera vivre en Allemagne avec sa femme et ses trois enfants.
+[1190.15s - 1193.21s] | SPEAKER_17   | Et notre éditorialiste Slimane Zeghidour nous a rejoint en plateau.
+[1193.33s - 1194.17s] | SPEAKER_17   | Bonsoir Slimane.
+[1194.17s - 1194.55s] | SPEAKER_17   | Bonsoir.
+[1194.87s - 1195.73s] | SPEAKER_17   | Ravi de vous retrouver.
+[1195.89s - 1198.99s] | SPEAKER_17   | Alors vous nous parlez ce soir d'un épisode assez peu connu de la libération
+[1198.99s - 1203.61s] | SPEAKER_17   | lorsque les tirailleurs algériens ont pénétré dans Marseille pour libérer la ville.
+[1204.35s - 1210.11s] | SPEAKER_19   | Les tirailleurs algériens étaient la force de combat centrale de ce qu'on appelait l'armée d'Afrique.
+[1210.11s - 1215.69s] | SPEAKER_19   | L'armée d'Afrique qui a participé au débarquement en Provence en 1944, le 15 août,
+[1216.09s - 1220.61s] | SPEAKER_19   | et qui a participé à la libération de tout le sud, inclut Marseille.
+[1221.13s - 1227.67s] | SPEAKER_19   | Ces tirailleurs algériens ont été la force d'élite de l'armée française la plus décorée.
+[1227.67s - 1234.33s] | SPEAKER_19   | Elle a été citée plus d'une soixantaine de fois et elle a été créée en 1842 en Algérie.
+[1234.59s - 1244.77s] | SPEAKER_19   | Depuis sa création en Algérie, comme régiment de tirailleurs algériens, ils avaient pour écusson, établi par le Second Empire,
+[1244.85s - 1252.23s] | SPEAKER_19   | l'écusson, c'est qu'il montre un Coran ouvert avec un cimetère et l'expression Allah Akbar écrite en arabe.
+[1252.23s - 1256.29s] | SPEAKER_19   | Pourquoi ? Parce qu'à l'époque, la France dominait une dizaine de pays musulmans
+[1256.29s - 1260.45s] | SPEAKER_19   | et qu'elle se présentait officiellement comme une puissance musulmane.
+[1260.75s - 1264.65s] | SPEAKER_19   | Donc, on retrouva ensuite ces tirailleurs algériens dans la guerre de Crimée,
+[1265.27s - 1268.23s] | SPEAKER_19   | ensuite dans la guerre du Mexique, ensuite à Madagascar,
+[1268.89s - 1270.89s] | SPEAKER_19   | dans les guerres contre la Prusse, dans les guerres d'Italie.
+[1271.33s - 1275.97s] | SPEAKER_19   | Et pendant la Première Guerre mondiale, le régiment s'est distingué héroïquement
+[1275.97s - 1278.19s] | SPEAKER_19   | au point d'être cité 55 fois.
+[1278.31s - 1281.91s] | SPEAKER_19   | Et à la Deuxième Guerre mondiale, évidemment, avec l'armée d'Afrique
+[1281.91s - 1284.37s] | SPEAKER_19   | qui était hors de portée de l'occupant allemand,
+[1284.69s - 1287.43s] | SPEAKER_19   | c'était vraiment le corps de bataille central de la France
+[1287.43s - 1291.35s] | SPEAKER_19   | qui a fait la percée par le sud pendant que les Américains et les Anglais
+[1291.35s - 1293.79s] | SPEAKER_19   | entraient par la Normandie.
+[1294.09s - 1296.19s] | SPEAKER_19   | En fait, les Allemands ont été pris en tenaille.
+[1296.51s - 1299.35s] | SPEAKER_19   | Il ne faut jamais oublier l'apport de l'Afrique du Nord
+[1299.35s - 1303.07s] | SPEAKER_19   | et donc de l'armée d'Afrique dans la libération de la France
+[1303.07s - 1304.87s] | SPEAKER_19   | et de l'Europe du jour nazi.
+[1305.21s - 1305.89s] | SPEAKER_19   | J'ajoute un détail.
+[1305.93s - 1306.33s] | SPEAKER_19   | Oui ?
+[1306.33s - 1307.05s] | SPEAKER_17   | Allez-y, Slimane.
+[1307.39s - 1311.89s] | SPEAKER_19   | J'ajoute un détail assez intéressant, disons, historiquement parlant.
+[1311.91s - 1322.67s] | SPEAKER_19   | C'est que parmi les tirailleurs maghrébins qui ont fait le débarquement en Provence le 15 août et qui ensuite ont libéré la Corse et Marseille,
+[1322.99s - 1334.23s] | SPEAKER_19   | il y avait un certain Ahmed Benbella, ancien footballeur de l'Olympique de Marseille, qui s'est battu à Monte Cassino au point d'avoir été décoré quatre fois, y compris par le général de Gaulle.
+[1334.23s - 1348.07s] | SPEAKER_19   | Eh bien, cet Ahmed Benbella, dix ans après avoir été décoré pour s'être battu bravement sous le drapeau français, va être un des leaders de la guerre d'indépendance algérienne contre la France.
+[1348.37s - 1352.57s] | SPEAKER_19   | Et il sera le premier président de la République algérienne en 1962.
+[1353.17s - 1361.99s] | SPEAKER_19   | Quant au régiment de tirailleurs algériens, il a perdu le substantif d'Algériens en 1958 pour des raisons évidentes, la guerre d'Algérie,
+[1361.99s - 1367.89s] | SPEAKER_19   | parce qu'il y avait des tirailleurs qui sont devenus pour de bon des tirailleurs algériens, passant du côté du FLN.
+[1368.27s - 1373.29s] | SPEAKER_19   | Et le régiment a été dissous en 1964 avec tous les honneurs.
+[1373.71s - 1378.77s] | SPEAKER_17   | Merci beaucoup Slimane Zeghidour pour cet éclairage historique absolument passionnant.
+[1378.89s - 1385.37s] | SPEAKER_17   | Et pour aller plus loin, sachez que vous pouvez retrouver notre article consacré à ces tirailleurs algériens, héros de la libération de la France.
+[1385.83s - 1388.03s] | SPEAKER_17   | Rendez-vous sur le site de TV5MONDE.
+[1388.57s - 1390.63s] | SPEAKER_17   | On va maintenant prendre la direction de la Syrie,
+[1390.81s - 1394.77s] | SPEAKER_17   | où une association tente de redonner le sourire aux enfants déplacés par la guerre.
+[1395.27s - 1399.55s] | SPEAKER_17   | En pleine canicule, l'association a installé trois piscines dans un camp de la région d'Alep.
+[1399.93s - 1402.79s] | SPEAKER_17   | Un rare moment de répit que nous raconte Antoine Joubeau.
+[1404.05s - 1409.25s] | SPEAKER_11   | En musique, ces enfants profitent d'un moment de fraîcheur.
+[1409.99s - 1413.63s] | SPEAKER_11   | Mais pour en arriver là, il faut d'abord monter les bassines.
+[1414.25s - 1417.55s] | SPEAKER_11   | Les bénévoles s'en chargent sous le regard impatient des enfants.
+[1417.55s - 1422.89s] | SPEAKER_11   | Une fois prête, petite mise en chauffe, les premiers plongeons ouvrent le bal.
+[1424.80s - 1427.20s] | SPEAKER_11   | Éclaboussures et même tentatives de nage,
+[1428.14s - 1431.22s] | SPEAKER_11   | des jeux dans l'eau que ces enfants découvrent pour la première fois.
+[1432.52s - 1435.36s] | SPEAKER_10   | Cette activité est destinée à soulager les enfants de la chaleur.
+[1435.82s - 1438.46s] | SPEAKER_10   | L'idée était d'amener un centre aquatique pour les enfants dans le camp.
+[1438.86s - 1441.72s] | SPEAKER_10   | Les enfants d'ici ne savent peut-être pas ce qu'est un centre de vacances.
+[1442.38s - 1444.52s] | SPEAKER_11   | Dans ce camp surpeuplé du nord de la Syrie,
+[1445.06s - 1448.74s] | SPEAKER_11   | Les habitants disent ne pas avoir d'accès gratuit à l'eau propre depuis un an et demi.
+[1449.52s - 1452.16s] | SPEAKER_11   | Ces trois piscines offrent un répit dans cette guerre sans fin.
+[1453.56s - 1456.90s] | SPEAKER_14   | Je vous jure, ces enfants n'ont jamais mis un pied dans une piscine.
+[1457.24s - 1460.24s] | SPEAKER_14   | Ils n'ont jamais nagé parce qu'ils ne pouvaient tout simplement pas y aller.
+[1460.70s - 1463.56s] | SPEAKER_14   | Ils grandissent dans ce camp, ils sont assoiffés, affamés.
+[1463.56s - 1466.32s] | SPEAKER_14   | Ils vivent dans des tentes et sont exposés au soleil.
+[1466.96s - 1472.86s] | SPEAKER_11   | Un goûter clos cette journée, marqué, enfin, par un peu d'insouciance pour ces dizaines d'enfants.
+[1472.86s - 1478.68s] | SPEAKER_17   | – Voilà, et on marque à présent une courte pause sur TV5Monde.
+[1478.78s - 1482.86s] | SPEAKER_17   | On se retrouve dans un instant pour le grand décryptage de l'actualité politique en France.
+[1482.98s - 1486.16s] | SPEAKER_17   | Nous serons avec Périne Tarnot et Richard Verli, à tout de suite.

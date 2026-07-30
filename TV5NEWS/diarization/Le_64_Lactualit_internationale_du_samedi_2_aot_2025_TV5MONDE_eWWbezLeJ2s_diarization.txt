@@ -1,0 +1,290 @@
+INTERVALLE           | LOCUTEUR     | TEXTE
+----------------------------------------------------------------------------------------------------
+[000.28s - 010.82s] | SPEAKER_02   | Vous êtes sur TV5MONDE, bienvenue, 64 minutes, c'est votre grand rendez-vous, voici les titres.
+[011.42s - 016.40s] | SPEAKER_02   | Comme un relan de guerre froide, Donald Trump a décidé d'envoyer des sous-marins nucléaires.
+[016.80s - 020.34s] | SPEAKER_02   | Une réponse aux déclarations qualifiées de provocantes de Dmitri Medvedev.
+[020.68s - 024.14s] | SPEAKER_02   | L'ancien président russe a rappelé la dangerosité de la main morte.
+[024.50s - 030.00s] | SPEAKER_02   | Que faut-il comprendre ? Des cryptages avec Pierre de Jong, expert en géopolitique et géostratégie.
+[030.58s - 034.70s] | SPEAKER_02   | Un retour au calme, mais pas un retour à la normale à Souaïda en Syrie.
+[034.70s - 040.00s] | SPEAKER_02   | La population manifeste pour demander le retrait des troupes gouvernementales et dénonce un blocus.
+[040.52s - 044.94s] | SPEAKER_02   | Ses habitants demandent de l'aide. La communauté druze se mobilise en Israël.
+[045.92s - 053.78s] | SPEAKER_02   | Ils viennent du monde entier. Des centaines de milliers de jeunes catholiques s'apprêtent à vivre une grande veillée de prière à Rome autour du pape, Léon XIV.
+[054.20s - 056.22s] | SPEAKER_02   | C'est l'un des temps forts du jubilé des jeunes.
+[056.74s - 060.58s] | SPEAKER_02   | Antonino Gallofaro, notre correspondant, est en direct de Rome.
+[060.58s - 065.24s] | SPEAKER_02   | L'intelligence artificielle, elle va de plus en plus vite.
+[065.46s - 067.24s] | SPEAKER_02   | Tchad GPT-5 arrive cet été.
+[067.50s - 072.02s] | SPEAKER_02   | Mark Zuckerberg veut investir des milliards pour construire une super intelligence.
+[072.50s - 078.44s] | SPEAKER_02   | Les géants américains de la tech qui voient d'un mauvais oeil le code de bonne conduite européen qui se met en place.
+[078.60s - 079.74s] | SPEAKER_02   | C'est notre grand angle.
+[081.55s - 082.83s] | SPEAKER_02   | Venez chanter Carmen.
+[083.11s - 085.13s] | SPEAKER_02   | Comment résister à cette injonction ?
+[085.13s - 090.85s] | SPEAKER_02   | Amateurs et professionnels sont venus donner de la voix à ce concert organisé par le festival Lyrique en mer.
+[090.85s - 092.59s] | SPEAKER_02   | Ça se passe à Belle-Île en France.
+[092.97s - 099.75s] | SPEAKER_02   | Nos envoyés spéciaux nous font vivre cette 27e édition consacrée à l'opéra français le plus célèbre au monde.
+[100.01s - 101.37s] | SPEAKER_02   | 64 minutes, c'est parti.
+[104.58s - 108.66s] | SPEAKER_02   | Moscou n'a pas encore réagi officiellement après l'annonce de Donald Trump.
+[108.76s - 115.92s] | SPEAKER_02   | Le président américain a ordonné l'envoi de deux sous-marins nucléaires en réponse aux provocations, je cite, de Dmitri Medvedev.
+[116.36s - 119.78s] | SPEAKER_02   | L'ancien président russe est très acerbe sur les réseaux sociaux.
+[119.78s - 123.22s] | SPEAKER_02   | Alors coup de bluff ou coup de pression, on voit tout cela avec Sophie Goldstein.
+[124.70s - 129.96s] | SPEAKER_09   | Dans le bras de fer avec la Russie, des sous-marins positionnés par les Etats-Unis.
+[130.32s - 138.26s] | SPEAKER_09   | Ou, le président américain ne le dit pas, bâtiments à propulsion nucléaire ou porteurs de jibes nucléaires, pas d'avantage.
+[138.88s - 145.44s] | SPEAKER_09   | L'annonce vendredi par Donald Trump interroge. Que signale-t-elle ? La presse américaine tente d'en savoir plus.
+[145.44s - 153.67s] | SPEAKER_07   | « Une menace a été proférée par l'ancien président russe et je dois faire très attention, on va protéger notre peuple.
+[154.51s - 161.29s] | SPEAKER_07   | Il parlait du nucléaire, quand on parle du nucléaire, il faut être prêt et nous sommes tout à fait prêts. »
+[161.29s - 168.23s] | SPEAKER_09   | C'est de l'ancien président Medvedev, coutumier des propos provocateurs sur les réseaux depuis l'invasion de l'Ukraine dont parle Trump.
+[168.23s - 180.83s] | SPEAKER_09   | La semaine dernière, l'actuel numéro 2 du Conseil de sécurité russe a fait allusion au système automatisé ultra-secret mis en place par Moscou pour contrôler son arsenal nucléaire pendant la guerre froide.
+[181.37s - 194.23s] | SPEAKER_09   | Dans un autre message, Medvedev stigmatise la nervosité américaine, renvoyant à la multiplication des ultimatums américains à Moscou, dernière en date 8 août, pour un accord de fin de guerre en Ukraine.
+[194.85s - 198.29s] | SPEAKER_09   | Ultimatum menaçant et contre-productif pour le Kremlin.
+[199.09s - 204.87s] | SPEAKER_09   | C'est au côté de son ami et homologue Bélarus dans la région russe de Kareli, frontalière de la Finlande.
+[205.13s - 208.05s] | SPEAKER_09   | Membre de l'OTAN, que réagit Vladimir Poutine ?
+[208.05s - 213.39s] | SPEAKER_07   | Récemment encore, nos ennemis parlaient d'une défaite nécessaire de la Russie sur le champ de bataille.
+[213.39s - 218.49s] | SPEAKER_07   | Ils ont une passion unique et brûlante. Arrêtez notre avancée en Ukraine à tout prix.
+[219.85s - 224.19s] | SPEAKER_09   | Il faut éradiquer les causes au cœur de la crise, ajoute également le président russe,
+[224.19s - 231.05s] | SPEAKER_09   | qui joue le temps et les conquêtes territoriales en Ukraine quand Washington joue la montre et s'impatiente publiquement.
+[231.49s - 235.73s] | SPEAKER_09   | Un troisième cycle de négociations s'est interrompu la semaine dernière à Istanbul.
+[236.45s - 241.03s] | SPEAKER_09   | Jusqu'ici, aucun accord avec l'Ukraine, si ce n'est sur l'échange de prisonniers.
+[241.80s - 250.30s] | SPEAKER_02   | Nous sommes en direct avec Pierre De Jong. Bonsoir, vous êtes le cofondateur de l'Institut Témis, spécialisé dans la formation des cadres de haut niveau des armées.
+[250.30s - 257.74s] | SPEAKER_02   | Alors on sait ce qui a provoqué la colère de Donald Trump, ce serait cette petite phrase de Dmitri Medvedev sur Télégramme le 31 juillet,
+[258.10s - 264.85s] | SPEAKER_02   | qu'il se souvienne de la dangerosité de la main morte, de quoi s'agit-il ?
+[264.85s - 269.43s] | SPEAKER_00   | Alors là on ressort les vieux cadavres des cantines de la guerre froide.
+[270.29s - 275.73s] | SPEAKER_00   | La main morte c'est vraiment un concept qui date vraiment des années 70-80.
+[276.13s - 277.33s] | SPEAKER_00   | C'était quoi ce concept ?
+[277.33s - 280.33s] | SPEAKER_00   | En fait, c'était un concept que les Russes ont mis en place,
+[280.41s - 284.77s] | SPEAKER_00   | qui était que si les Américains tirent en premier sur le Kremlin, par exemple,
+[285.19s - 288.57s] | SPEAKER_00   | et qu'on tuait Poutine, je prends un exemple, un cas d'école, par exemple,
+[288.93s - 295.21s] | SPEAKER_00   | évidemment, il y aurait une rétorsion, un tir automatique en direction de Washington et sur la Maison-Blanche.
+[295.59s - 298.61s] | SPEAKER_00   | Je veux dire, même si le décideur nucléaire,
+[298.61s - 301.33s] | SPEAKER_00   | parce que dans le pays nucléaire, c'est toujours le chef de l'État qui est le chef, bien évidemment,
+[301.49s - 305.25s] | SPEAKER_00   | si les Américains arrivaient à tuer le chef, automatiquement, il y aurait une mesure de rétorsion,
+[305.33s - 307.15s] | SPEAKER_00   | un tir de rétorsion sur la Maison-Blanche.
+[307.15s - 311.67s] | SPEAKER_00   | et l'ISET Versailles. Très concrètement, les Américains avaient mis en place le même système.
+[312.05s - 316.03s] | SPEAKER_00   | Le nucléaire se conçoit sur la parité, sur la crédibilité, sur la parité, sur l'équilibre.
+[316.39s - 322.21s] | SPEAKER_00   | Donc c'est une mesure d'équilibre qui disait que, à l'époque ça s'appelait la destruction mutuelle assurée.
+[322.33s - 327.15s] | SPEAKER_00   | C'était un peu le terme. C'est ce qui fait qu'à partir de là, ça devenait tellement grotesque,
+[327.25s - 331.39s] | SPEAKER_00   | tellement ridicule que ça s'est stabilisé. C'est qu'à partir de là que les Américains et les Russes
+[331.39s - 333.65s] | SPEAKER_00   | ont commencé à négocier et à signer des accords.
+[333.65s - 337.59s] | SPEAKER_02   | Donc ça pourrait expliquer l'envoi de ces sous-marins nucléaires.
+[337.75s - 343.95s] | SPEAKER_02   | En fait, c'est quoi ? C'est un coup de bluff ? C'est un coup de pression de Donald Trump ?
+[343.95s - 347.15s] | SPEAKER_00   | Il n'y a pas de rapport. Le problème, c'est qu'on rentre dans une rhétorique nucléaire.
+[347.31s - 350.75s] | SPEAKER_00   | C'est exactement le sujet. Donc très concrètement, Medvedev, au passage,
+[350.87s - 353.41s] | SPEAKER_00   | ce n'était pas son rôle de faire ça. Mais je ferme la parenthèse.
+[353.75s - 357.19s] | SPEAKER_00   | Donc Medvedev menace directement les États-Unis de la main morte.
+[357.65s - 359.83s] | SPEAKER_00   | Donc le président américain, il l'a dit d'ailleurs dans son interview,
+[360.33s - 363.27s] | SPEAKER_00   | il est lui tenu, compte tenu qu'il est chef de l'État américain,
+[363.27s - 372.81s] | SPEAKER_00   | Il doit protéger ses citoyens. Et donc, il considère que c'est une menace. C'est une menace du fait que, je veux dire, que c'est votre ennemi, si vous voulez, il va survivre à vos coups nucléaires.
+[373.17s - 381.31s] | SPEAKER_00   | Ça, c'est impensable dans le système. Il faut accepter la destruction. C'est la destruction à la scie propre qui fait qu'on accepte, si vous voulez, de baisser de niveau, de baisser en tension.
+[381.77s - 391.97s] | SPEAKER_00   | Donc, Medvedev a mis la barre très, très haut. Maintenant, le fait de mettre deux sous-marins nucléaires, comment dire, à la mer, j'imagine que les Américains, en permanence, si vous voulez, ont au moins deux ou trois sous-marins à la mer.
+[391.97s - 395.83s] | SPEAKER_00   | Ça fait partie de la dissuasion. La France, par exemple, a toujours un sous-marin à la mer.
+[396.09s - 400.25s] | SPEAKER_00   | On ne sait pas où il est. Il est au fond des mers, il attend et il peut communiquer.
+[400.39s - 404.93s] | SPEAKER_00   | Enfin, il reçoit des messages de son état-major, mais il y a toujours un sous-marin à la mer.
+[405.01s - 409.65s] | SPEAKER_00   | Donc on peut considérer que ces sous-marins, en fait, ne sont pas sortis des ports américains.
+[409.93s - 413.31s] | SPEAKER_00   | Ils sont déjà en mer depuis un certain temps. Ils sont en permanence à la mer.
+[413.53s - 416.61s] | SPEAKER_02   | Alors Pierre de Jong, ceci arrive dans un contexte particulier.
+[416.89s - 421.55s] | SPEAKER_02   | L'ultimatum lancé par Donald Trump pour l'Ukraine, il expire le 8 août, donc ça approche très vite.
+[421.97s - 425.35s] | SPEAKER_02   | Vladimir Poutine, lui, a fait une déclaration, il a dit que pourquoi pas la paix,
+[425.43s - 429.47s] | SPEAKER_02   | mais il a surtout dit que Moscou avait lancé la production en série de l'Horachnik,
+[429.59s - 434.73s] | SPEAKER_02   | son missile hypersonique de dernière génération, qui peut porter une charge nucléaire, on y revient encore.
+[434.99s - 441.38s] | SPEAKER_02   | Est-ce que ça c'est plus inquiétant que ces sous-marins nucléaires dépêchés par Donald Trump ?
+[441.38s - 443.78s] | SPEAKER_00   | En fait, on est dans une logique, je dirais, réciproque.
+[444.10s - 447.28s] | SPEAKER_00   | Les uns comme les autres s'envoient des messages, ça s'appelle des signalements.
+[447.60s - 449.12s] | SPEAKER_00   | Le nucléaire, si vous voulez, doit être visible.
+[449.26s - 450.64s] | SPEAKER_00   | Si c'est invisible, il y a un problème.
+[450.64s - 467.28s] | SPEAKER_00   | Dès lors que c'est visible et qu'on communique, je veux dire que c'est une manière de communiquer avec votre adversaire potentiel. Vous voyez, au passage, les Américains ont 14 sous-marins nucléaires lanceurs d'engin. Les Russes ont exactement le même chiffre. Donc, on est sur une forme de parité. Donc, on est dans le déclaratoire quelque part, dans la gesticulation.
+[467.28s - 474.52s] | SPEAKER_00   | Donc l'Orechnik, c'est un cas particulier, parce que l'Orechnik, c'est un missile nucléaire intermédiaire, porté entre 500 et 5000 km.
+[474.94s - 478.24s] | SPEAKER_00   | Ça, c'est un missile qui avait disparu des radars depuis longtemps.
+[478.64s - 484.20s] | SPEAKER_00   | Rappelez-vous les tensions qu'il y a eu à l'époque du Mitterrand avec le SS-20 et le Pershing qui est en Europe.
+[484.52s - 489.14s] | SPEAKER_00   | Pourquoi c'est compliqué ? Parce que l'Orechnik est un missile destiné à tirer sur l'Europe.
+[489.28s - 490.40s] | SPEAKER_00   | Il a une portée de 5000 km.
+[490.40s - 498.52s] | SPEAKER_00   | Donc si vous le mettez en Biélorussie, évidemment ces cibles seront les pays européens.
+[498.90s - 502.24s] | SPEAKER_00   | Et ça c'est très déstabilisant pour l'Europe qui va évidemment rentrer en agitation.
+[502.68s - 508.08s] | SPEAKER_00   | Pour les Américains ça ne change strictement rien parce que l'Orestnik n'est pas un missile intercontinental.
+[508.76s - 512.98s] | SPEAKER_02   | Merci Pierre de Jong d'avoir accepté notre invitation et merci pour toutes ces précisions.
+[513.70s - 516.56s] | SPEAKER_02   | Autre décision très commentée de Donald Trump.
+[516.56s - 520.82s] | SPEAKER_02   | Le président américain a renvoyé la directrice du bureau fédéral des statistiques.
+[521.16s - 523.58s] | SPEAKER_02   | Nous sommes en direct de New York avec Elisabeth Guedel.
+[524.02s - 526.20s] | SPEAKER_02   | Bonjour, vous êtes notre correspondante aux Etats-Unis.
+[526.72s - 529.60s] | SPEAKER_02   | Un licenciement directement lié aux chiffres sur l'emploi.
+[529.92s - 532.32s] | SPEAKER_02   | Ils ont été dévoilés hier et ne sont pas très bons.
+[536.32s - 539.72s] | SPEAKER_10   | Et oui, tous les premiers vendredis de chaque mois, Estelle,
+[540.06s - 543.26s] | SPEAKER_10   | le bureau fédéral des statistiques, qui dépend du ministère du Travail,
+[543.50s - 548.64s] | SPEAKER_10   | publie effectivement les chiffres de l'emploi, taux de chômage, création de postes.
+[548.64s - 557.48s] | SPEAKER_10   | Les présidents américains ont l'habitude de s'en servir quand ils sont bons pour vanter leur politique économique ou de ne pas les commenter quand ils ne sont pas bons.
+[557.68s - 562.94s] | SPEAKER_10   | Or les statistiques d'hier montrent un net ralentissement des embauches aux Etats-Unis.
+[563.12s - 567.12s] | SPEAKER_10   | Ça n'a pas plu du tout à Donald Trump qui lui a eu une réaction radicale.
+[567.18s - 576.18s] | SPEAKER_10   | Il a carrément limogé la responsable de ce bureau, Erika McEnterfer, l'accusant sans preuve d'avoir falsifié ses chiffres,
+[576.18s - 582.72s] | SPEAKER_10   | de les avoir revus à la baisse pour lui nuire et pour donner une mauvaise image des Républicains.
+[582.80s - 587.82s] | SPEAKER_10   | Il l'accuse même d'avoir gonflé ses chiffres dans le passé à la faveur de Joe Biden.
+[587.94s - 591.02s] | SPEAKER_10   | Le président démocrate l'avait nommé à ce poste.
+[591.14s - 593.88s] | SPEAKER_10   | Jusqu'à présent, Donald Trump ne s'était pas plaint des chiffres,
+[593.90s - 596.12s] | SPEAKER_10   | qui étaient plutôt bons, plutôt en sa faveur.
+[596.22s - 599.86s] | SPEAKER_10   | Mais donc là, il a décidé de limoger Erika MacKenzie-Tarfer
+[599.86s - 604.54s] | SPEAKER_10   | et de la remplacer par, je cite, une personne beaucoup plus compétente et qualifiée,
+[604.54s - 610.72s] | SPEAKER_10   | Autrement dit, quelqu'un, dans le langage de Donald Trump, de loyal au président des États-Unis.
+[610.96s - 618.40s] | SPEAKER_02   | Oui, Elisabeth, alors des chiffres qui ne sont donc manipulés, selon le président américain, une directrice licenciée.
+[618.48s - 625.38s] | SPEAKER_02   | Mais quelles sont les réactions des politiques, médiatiques même ?
+[625.38s - 632.78s] | SPEAKER_10   | Alors, côté politique, les démocrates dénoncent un acte de dictateur digne de l'ère soviétique, des régimes totalitaires.
+[632.78s - 642.92s] | SPEAKER_10   | Ce sont les économistes qui sont les plus inquiets. Ils ont peur d'une certaine défiance, que ça suscite une défiance dans l'opinion vis-à-vis des statistiques,
+[643.20s - 650.10s] | SPEAKER_10   | notamment les chiffres économiques publiés par le gouvernement américain. Et puis en fait, de nombreux Américains se demandent qui va accepter ce poste
+[650.10s - 655.90s] | SPEAKER_10   | avec cette menace d'être viré en permanence si les chiffres déçoivent le président des États-Unis.
+[655.90s - 659.16s] | SPEAKER_02   | – Elisabeth Guedel en direct de New York, merci.
+[659.82s - 663.80s] | SPEAKER_02   | Hier à Gaza, aujourd'hui à Tel Aviv, l'émissaire américain Steve Witkoff
+[663.80s - 667.78s] | SPEAKER_02   | est allé à la rencontre des proches d'otages israéliens retenus par le Hamas.
+[668.24s - 672.36s] | SPEAKER_02   | Et si ces derniers ne sont pas libérés, le chef d'état-major israélien prévient
+[672.36s - 676.68s] | SPEAKER_02   | que la guerre continuera sans répit dans le territoire palestinien.
+[677.90s - 681.44s] | SPEAKER_02   | Le cessez-le-feu tient toujours à Souaïda, dans le sud de la Syrie,
+[681.60s - 685.06s] | SPEAKER_02   | mais les habitants réclament le retrait des troupes gouvernementales.
+[685.06s - 689.36s] | SPEAKER_02   | Il dénonce un blocus, il y a eu des centaines à manifester ce vendredi.
+[689.74s - 694.80s] | SPEAKER_02   | De l'autre côté de la frontière, en Israël, l'aide s'organise grâce à la communauté druze.
+[694.90s - 696.38s] | SPEAKER_02   | Image commentée par Luc Hurtel.
+[698.27s - 703.15s] | SPEAKER_07   | Après les combats meurtriers à Soueyda, la situation humanitaire reste critique.
+[703.77s - 708.37s] | SPEAKER_07   | Les violences qui ont secoué la province syrienne fin juillet ont fait des milliers de déplacés.
+[708.73s - 710.63s] | SPEAKER_07   | Et il y a peu de nourriture sur place.
+[711.29s - 714.63s] | SPEAKER_07   | De longues files d'attente se forment devant les rares boulangeries encore ouvertes.
+[714.63s - 719.06s] | SPEAKER_07   | C'est un blocus, il n'y a pas de carburant et nous manquons de farine.
+[719.90s - 724.10s] | SPEAKER_07   | En Israël, depuis le village de Julis, la communauté druze s'organise
+[724.10s - 726.48s] | SPEAKER_07   | pour soutenir ses co-religionnaires en détresse.
+[727.64s - 731.66s] | SPEAKER_07   | Nous avons mis en place une cellule de crise ici afin de suivre ce qui se passe à Suéda
+[731.66s - 733.76s] | SPEAKER_07   | pour pouvoir aider nos frères et sœurs qui s'y trouvent.
+[734.90s - 739.24s] | SPEAKER_07   | Fin juillet, après une semaine d'affrontements sanglants entre druzes et milices bédouines
+[739.24s - 743.14s] | SPEAKER_07   | alliées à des rebelles sunnites, un fragile cessez-le-feu a été imposé.
+[743.78s - 746.20s] | SPEAKER_07   | Plus de 40 villages ont été attaqués ou détruits.
+[746.92s - 750.38s] | SPEAKER_07   | Mais un blocus limite toujours l'acheminement de l'aide selon les habitants.
+[750.80s - 753.68s] | SPEAKER_07   | De leur côté, les autorités syriennes démentent tout blocage.
+[754.76s - 761.78s] | SPEAKER_07   | Les bénévoles druses, mêlant compétences civiles et militaires, restent en contact permanent avec la région assiégée.
+[762.70s - 766.60s] | SPEAKER_08   | La plupart des attaques se sont produites ici, près de la frontière israélienne.
+[766.60s - 769.12s] | SPEAKER_08   | C'est notre arrière-cour. Nous devons agir vite.
+[770.42s - 772.16s] | SPEAKER_08   | Nous recevons des informations en temps réel.
+[772.16s - 775.02s] | SPEAKER_08   | Ils nous disent ce dont ils ont besoin, ce qui a été livré.
+[776.46s - 781.34s] | SPEAKER_07   | Dans les entrepôts, les colis alimentaires, produits d'hygiène et matériel de première nécessité
+[781.34s - 784.56s] | SPEAKER_07   | sont soigneusement préparés pour être envoyés côté syrien.
+[785.36s - 789.66s] | SPEAKER_06   | Il manque tellement de produits essentiels, même si c'est au bout du monde, nous irons les aider.
+[790.70s - 796.26s] | SPEAKER_07   | Plus de 200 000 déplacés, des villages détruits, un accès toujours restreint malgré le cessez-le-feu.
+[796.64s - 798.86s] | SPEAKER_07   | La crise à Souaïda est loin d'être terminée.
+[799.52s - 803.72s] | SPEAKER_07   | La communauté de Russes d'Israël reste mobilisée, solidaire et vigilante.
+[805.17s - 808.07s] | SPEAKER_02   | Son procès a tenu en haleine toute la Colombie.
+[808.43s - 813.55s] | SPEAKER_02   | Alvaro Uribe devient le premier ancien président condamné et privé de liberté de l'histoire du pays.
+[813.55s - 819.55s] | SPEAKER_02   | Il écope de 12 ans d'assignation à résidence pour entrave à la justice et subordination de témoins.
+[819.99s - 822.59s] | SPEAKER_02   | Un jugement qui divise, comme nous le rappelle Sophie Goldstein.
+[824.28s - 828.22s] | SPEAKER_09   | C'est une longue procédure judiciaire qui aboutit en Colombie,
+[828.22s - 831.46s] | SPEAKER_09   | alors que des procureurs ont tenté de classer l'affaire.
+[831.86s - 836.92s] | SPEAKER_09   | Mais ce n'est que la partie émergée de l'iceberg sur les liens entre pouvoir et escadron de la mort,
+[837.40s - 840.16s] | SPEAKER_09   | responsable de nombreux crimes contre des civils.
+[840.56s - 845.12s] | SPEAKER_09   | Et pour la première fois, un ancien président est condamné et privé de liberté,
+[845.36s - 849.14s] | SPEAKER_09   | Alvaro Ribé, aux affaires entre 2002 et 2010.
+[851.18s - 854.16s] | SPEAKER_09   | Entrave à la justice et subornation de témoins,
+[854.16s - 859.20s] | SPEAKER_09   | dans l'objectif d'éviter d'être associé au ministre d'extrême droite en guerre contre les guérillas.
+[859.86s - 861.48s] | SPEAKER_09   | 12 ans de prison, énonce la juge.
+[862.02s - 863.60s] | SPEAKER_09   | Peine maximale pour de telles charges.
+[864.14s - 866.12s] | SPEAKER_09   | L'accusé écoute à distance.
+[867.08s - 871.40s] | SPEAKER_00   | Madame la juge, je proteste fermement contre ce traitement envers mes enfants.
+[871.94s - 873.72s] | SPEAKER_00   | Vous m'avez traité de la pire des manières.
+[875.10s - 876.56s] | SPEAKER_10   | Oui, monsieur, calmez-vous.
+[876.74s - 879.64s] | SPEAKER_10   | Je ne suis pas en train de m'en prendre à votre famille et je ne le ferai jamais.
+[880.36s - 887.90s] | SPEAKER_09   | Quelques minutes auparavant, la juge a imputé à l'un des fils de l'ancien président la fuite du jugement dans les médias.
+[888.40s - 894.66s] | SPEAKER_09   | A moins d'un an de la présidentielle, le procès diffusé en direct à la télévision a captivé les Colombiens.
+[895.10s - 896.58s] | SPEAKER_09   | La décision polarise.
+[899.72s - 903.14s] | SPEAKER_06   | J'ai eu de nombreux amis qui sont morts, qui ont été persécutés.
+[903.14s - 908.58s] | SPEAKER_06   | J'ai aussi fait partie des persécutés et on sent que notre dignité est en train d'être restituée.
+[909.96s - 914.62s] | SPEAKER_06   | Malheureusement, ce n'est pas une erreur de justice, c'est une erreur politique.
+[914.98s - 918.84s] | SPEAKER_06   | Et c'est pour cela que je suis ici, car on ne peut pas laisser la justice se politiser.
+[921.72s - 924.76s] | SPEAKER_09   | C'est également l'axe de défense de ces avocats.
+[925.34s - 933.08s] | SPEAKER_09   | Alvaro Uribe, écarté de la vie politique pour 8 ans avec près de 850 000 dollars d'amende à payer, fait appel.
+[933.78s - 938.32s] | SPEAKER_09   | D'ici là, commence l'assignation à résidence pour l'ancien chef d'Etat colombien.
+[938.32s - 943.98s] | SPEAKER_09   | La justice a voulu une peine avec effet immédiat pour empêcher sa fuite à l'étranger.
+[945.22s - 952.32s] | SPEAKER_02   | Des milliers de jeunes catholiques du monde entier se préparent à une gigantesque veillée de prière avec le pape Léon XIV.
+[952.76s - 954.86s] | SPEAKER_02   | C'est le point d'orgue du jubilé des jeunes.
+[955.30s - 959.64s] | SPEAKER_02   | Avant de retrouver en direct de Rome notre correspondant, portrait des influenceurs catholiques.
+[960.34s - 963.78s] | SPEAKER_02   | Ces missionnaires numériques qui redonnent la foi à toute une génération.
+[963.94s - 964.86s] | SPEAKER_02   | Christina Moleova.
+[964.86s - 970.40s] | SPEAKER_05   | Ces derniers jours sur la place Saint-Pierre, impossible de les rater.
+[971.04s - 978.50s] | SPEAKER_05   | Smartphone et perche à selfie à la main, des dizaines d'influenceurs déambulent dans les rues de Rome pour tourner de nouveaux contenus pour leurs réseaux sociaux.
+[979.20s - 985.70s] | SPEAKER_05   | Tous sont ici à l'occasion du jubilé des missionnaires numériques et influenceurs catholiques, une première organisée par le Vatican.
+[986.40s - 990.18s] | SPEAKER_05   | Parmi eux, le père Giuseppe Fussari, véritable star en Italie.
+[990.18s - 998.00s] | SPEAKER_08   | Le Saint-Esprit est cette force intérieure que Dieu nous donne pour réussir à entrer en communication pleine avec la parole de Jésus.
+[998.90s - 1007.56s] | SPEAKER_05   | Ce prêtre de Brescia, adepte de musculation et de tatouage, parle d'art, de son chien et de l'évangile à ses 63 000 abonnés sur Instagram.
+[1009.46s - 1015.14s] | SPEAKER_08   | Cet événement nous aide à mieux nous connaître les uns les autres, à faire en sorte que nos actions commencent à être partagées,
+[1015.14s - 1021.20s] | SPEAKER_08   | à mieux comprendre ce qui est vraiment important, peut-être en abandonnant quelque chose qui fait partie de notre créativité.
+[1023.56s - 1031.86s] | SPEAKER_05   | Instagram, TikTok ou podcast, plus de 1000 personnes de 70 pays ont participé à l'événement, inauguré par le pape Léon XIV en personne.
+[1032.50s - 1038.98s] | SPEAKER_05   | En soutenant ces nouveaux visages du catholicisme en ligne, le Saint-Siège veut toucher un nouveau public, plus jeune et plus connecté.
+[1038.98s - 1043.34s] | SPEAKER_05   | Une mission que Sœur Albertine a commencée il y a déjà plusieurs années.
+[1043.98s - 1047.98s] | SPEAKER_05   | La religieuse de 29 ans, dont certaines vidéos dépassent le million de vues,
+[1048.50s - 1053.76s] | SPEAKER_05   | considère ce jubilé comme une reconnaissance de son engagement sur ces nouveaux terrains missionnaires numériques.
+[1053.98s - 1061.14s] | SPEAKER_03   | Que l'Église, que le Vatican décide d'organiser cet événement, ça nous dit, ça nous encourage dans cette mission, ça nous dit,
+[1061.14s - 1068.96s] | SPEAKER_03   | en fait c'est important, allez-y, on est avec vous et on va chercher ensemble justement comment porter cette nouvelle évangélisation
+[1068.96s - 1070.56s] | SPEAKER_03   | Donc c'est très encourageant.
+[1071.08s - 1074.68s] | SPEAKER_05   | Mais pour l'instant, la position du Vatican sur le sujet demeure floue.
+[1075.24s - 1078.72s] | SPEAKER_05   | Aucune règle ou recommandation précise n'a été transmise aux missionnaires,
+[1079.06s - 1083.86s] | SPEAKER_05   | à part prêcher la paix, la vérité et l'amour dans un monde en proie à de fortes turbulences.
+[1084.90s - 1088.94s] | SPEAKER_02   | Nous sommes avec Antonino Gallofaro, vous êtes notre correspondant à Rome.
+[1089.58s - 1090.54s] | SPEAKER_02   | Bonsoir, bienvenue.
+[1091.10s - 1094.22s] | SPEAKER_02   | Grande veillée ce soir des jeunes catholiques avec Léon XIV.
+[1094.36s - 1097.39s] | SPEAKER_02   | Quelle est l'atmosphère ?
+[1097.39s - 1101.97s] | SPEAKER_01   | Eh bien, festif, comme toute la semaine. Je ne crois pas qu'il y ait d'autres mots pour décrire ce qui se passe à Rome en ce moment.
+[1102.85s - 1110.77s] | SPEAKER_01   | À Tor Vergata, plus précisément, on est dans la banlieue au sud-est de la ville, exactement là où avait déjà eu lieu le Jubilé des Jeunes de l'an 2000.
+[1111.25s - 1117.45s] | SPEAKER_01   | Tous ces jeunes attendent la veillée de prière. D'après les autorités, il y aurait déjà sur place au moins 300 000 personnes.
+[1117.89s - 1122.73s] | SPEAKER_01   | On en attend entre 500 000 et 1 million, si on se réfère à ce qu'a dit le pape Léon XIV.
+[1123.17s - 1127.59s] | SPEAKER_01   | Festif, je le répète, car les jeunes, en attendant, participent à des concerts,
+[1127.83s - 1130.91s] | SPEAKER_01   | ils chantent, ils dansent, comme ils l'ont fait à Rome pendant toute la semaine.
+[1131.81s - 1135.01s] | SPEAKER_01   | Et puis ce soir, après la veillée, ils dormiront sur place.
+[1135.11s - 1137.23s] | SPEAKER_01   | Le dîner et le petit déjeuner leur ont déjà été fournis.
+[1137.75s - 1141.99s] | SPEAKER_01   | Ils dorment sur place parce que demain matin, la messe qui conclut ce jubilé de jeunes
+[1141.99s - 1144.15s] | SPEAKER_01   | se tiendra avec Léon XIV au même endroit.
+[1144.33s - 1149.43s] | SPEAKER_02   | Donc l'occasion aussi pour Léon XIV de resserrer ses liens avec la jeunesse,
+[1149.43s - 1152.41s] | SPEAKER_02   | 100 jours maintenant qu'il a été nommé pape.
+[1154.26s - 1155.60s] | SPEAKER_01   | Oui, il y a plus que resserré.
+[1155.66s - 1157.50s] | SPEAKER_01   | Je pense qu'ils apprennent encore à se connaître.
+[1157.78s - 1161.32s] | SPEAKER_01   | Léon XIV a été élu il y a seulement quelques temps.
+[1161.74s - 1165.88s] | SPEAKER_01   | Ils souffrent encore de la comparaison avec le charisme de François.
+[1166.28s - 1170.82s] | SPEAKER_01   | Ils ont un point commun les deux, c'est qu'un de leurs premiers grands rendez-vous populaires,
+[1171.00s - 1172.44s] | SPEAKER_01   | c'est une rencontre avec les jeunes.
+[1172.76s - 1177.66s] | SPEAKER_01   | Le pape François s'était au GMJ de Rio en 2013, quelques semaines après son élection.
+[1178.02s - 1180.48s] | SPEAKER_01   | Léon XIV sait se jubiler des jeunes.
+[1180.90s - 1186.34s] | SPEAKER_01   | Le pape américain est malgré tout plus jeune que François lorsqu'il a été élu, 69 ans contre 76 ans.
+[1186.76s - 1190.90s] | SPEAKER_01   | C'est une différence que les jeunes ressentent, qu'ils sentent plus proche d'eux, ce pape plus jeune.
+[1190.98s - 1193.40s] | SPEAKER_01   | Du moins, c'est ce qu'ils m'ont dit quand je les ai rencontrés.
+[1193.82s - 1196.10s] | SPEAKER_01   | Cela veut dire que peut-être Léon XIV les comprend mieux.
+[1196.10s - 1198.92s] | SPEAKER_01   | Il comprend l'importance d'Internet, des réseaux sociaux.
+[1199.02s - 1202.54s] | SPEAKER_01   | D'ailleurs, une des premières rencontres du pape Léon XIV de ce Jubilé des jeunes,
+[1202.60s - 1207.50s] | SPEAKER_01   | on l'a entendu d'ailleurs tout à l'heure dans le sujet, c'est avec les influenceurs catholiques.
+[1207.50s - 1211.52s] | SPEAKER_01   | Donc le Vatican voit dans le virtuel un nouveau terrain de mission.
+[1211.94s - 1215.72s] | SPEAKER_01   | Et puis, même s'il est plus discret, il a déjà su les conquérir, les séduire ces jeunes.
+[1215.90s - 1222.54s] | SPEAKER_01   | Il suffit de penser, mardi à la fin d'une messe au Vatican, il a apparu, il a fait une surprise à ces jeunes, il allait les rencontrer.
+[1222.92s - 1224.70s] | SPEAKER_01   | Maintenant, ce que les jeunes attendent, c'est son message.
+[1224.84s - 1227.58s] | SPEAKER_01   | Qu'est-ce qu'il a à leur dire vraiment ? On le saura entre ce soir et demain matin.
+[1228.58s - 1232.80s] | SPEAKER_02   | Antonino Gallofaro, en direct de Rome, merci d'avoir été avec nous dans 64 minutes.
+[1232.80s - 1239.32s] | SPEAKER_02   | Les mondiaux de natation à Singapour avec un deuxième sacre pour le français Maxime Grousset
+[1239.32s - 1242.64s] | SPEAKER_02   | Sa deuxième médaille d'or, cette fois sur 100 mètres papillon
+[1242.64s - 1245.90s] | SPEAKER_02   | Le français avait remporté l'épreuve 50 mètres papillon lundi
+[1245.90s - 1251.64s] | SPEAKER_02   | Et il en a remporté une troisième en bronze cette fois lors du 4 fois 100 mètres nage libre mixte
+[1251.64s - 1254.32s] | SPEAKER_02   | Le Tour de France féminin avant dernière étape
+[1254.32s - 1256.86s] | SPEAKER_02   | Et quelle étape ? Pauline Ferrand-Prévot l'a fait
+[1256.86s - 1260.34s] | SPEAKER_02   | La championne olympique française a survolé le col de la Madeleine
+[1260.34s - 1263.86s] | SPEAKER_02   | Une victoire qui lui permet de s'emparer du maillot jaune.
+[1264.34s - 1268.82s] | SPEAKER_02   | Un tour de France féminin qui a trouvé son public, Marion Rousse s'en réjouit sur notre antenne.
+[1269.18s - 1273.44s] | SPEAKER_02   | La directrice de la compétition revient aussi sur le parcours de la seule coureuse africaine.
+[1273.94s - 1276.40s] | SPEAKER_04   | C'est vrai que Kim Lecour est juste impressionnante.
+[1276.52s - 1281.06s] | SPEAKER_04   | Elle s'était déjà dévoilée aux yeux du grand public avec sa victoire à Liège-Bastogne-Liège.
+[1281.62s - 1285.92s] | SPEAKER_04   | Elle vient de l'île Maurice et on a pu échanger pas mal avec elle.
+[1286.02s - 1288.74s] | SPEAKER_04   | Elle était tellement fière de pouvoir représenter son pays.
+[1289.32s - 1295.26s] | SPEAKER_04   | Elle me confiait qu'elle avait l'impression que peu de personnes connaissaient la place de l'île Maurice sur la carte.
+[1295.74s - 1300.44s] | SPEAKER_04   | Et puis, on a vu surtout des mauriciens, des mauriciennes venir très nombreux sur le bord de la route.
+[1300.86s - 1306.78s] | SPEAKER_04   | On a attendu plus longtemps chez les hommes, c'est vrai, pour voir le continent africain pouvoir s'imposer et porter le maillot jaune.
+[1307.14s - 1311.86s] | SPEAKER_04   | Nous, on a attendu que quatre éditions dans le tour de France Femmes avec Zwift et c'est une grande fierté pour nous.
+[1311.86s - 1317.64s] | SPEAKER_04   | Il nous fallait une course de référence qui puisse faire parler du cyclisme féminin.
+[1317.64s - 1320.66s] | SPEAKER_04   | parce que moi, j'ai connu une époque lorsque j'étais cycliste professionnelle
+[1320.66s - 1324.64s] | SPEAKER_04   | où je n'avais pas de salaire, il fallait que j'aille travailler pour gagner de l'argent
+[1324.64s - 1327.12s] | SPEAKER_04   | et puis surtout, on n'était pas du tout médiatisé.
+[1327.60s - 1329.90s] | SPEAKER_04   | Donc, on savait que ça passerait par le Tour de France
+[1329.90s - 1332.76s] | SPEAKER_04   | parce que c'est la plus belle course au monde, que ce soit chez les hommes et chez les femmes
+[1332.76s - 1337.84s] | SPEAKER_04   | et que la grosse force du Tour de France, c'est que ça capte évidemment un public de connaisseurs,
+[1337.90s - 1340.92s] | SPEAKER_04   | de passionnés, mais également de gens qui ne vont pas regarder du vélo tout au long de l'année
+[1340.92s - 1343.90s] | SPEAKER_04   | et qui vont regarder le Tour de France parce qu'il y a une magie qui opère,
+[1343.90s - 1347.50s] | SPEAKER_04   | il y a la caravane qui passe, il y a le fait que ce soit un spectacle gratuit, populaire.
+[1347.64s - 1351.70s] | SPEAKER_04   | les vacances des gens et donc sur la première édition on s'est imposé dans le quotidien des
+[1351.70s - 1356.28s] | SPEAKER_04   | gens et eux en retour nous ont adopté et de là bien c'était retransmis dans plus de 190 pays
+[1356.28s - 1361.26s] | SPEAKER_04   | dans le monde des partenaires ont voulu investir dans le cyclisme féminin parce que ça fait des
+[1361.26s - 1365.88s] | SPEAKER_04   | grosses audiences et encore plus cette année donc il fallait vraiment pérenniser notre épreuve et
+[1365.88s - 1371.10s] | SPEAKER_02   | je suis très confiante maintenant pour l'avenir du cyclisme féminin. Objectif Lune ça se précise
+[1371.10s - 1375.72s] | SPEAKER_02   | l'équipage de la capsule Crew Dragon de SpaceX est amarré à la station spatiale internationale
+[1376.70s - 1380.72s] | SPEAKER_02   | une mission de six mois pour simuler des scénarios d'alunissage près du pôle sud lunaire.
+[1382.28s - 1383.52s] | SPEAKER_02   | Et on se retrouve dans quelques minutes.

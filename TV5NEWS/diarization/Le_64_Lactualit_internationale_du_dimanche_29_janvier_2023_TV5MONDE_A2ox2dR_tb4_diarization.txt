@@ -1,0 +1,294 @@
+INTERVALLE           | LOCUTEUR     | TEXTE
+----------------------------------------------------------------------------------------------------
+[000.00s - 005.46s] | SPEAKER_09   | Soyez les bienvenus sur TV5MONDE, 64 minutes, c'est toute l'actualité francophone et internationale.
+[006.16s - 011.12s] | SPEAKER_09   | Elisabeth Borne, inflexible, a deux jours d'une nouvelle journée de mobilisation intersyndicale.
+[011.38s - 017.72s] | SPEAKER_09   | La première ministre française prévient, l'âge de départ à 64 ans n'est plus négociable.
+[017.84s - 021.90s] | SPEAKER_09   | Une réforme des retraites qui va être encore au cœur de notre dimanche en politique.
+[022.66s - 027.12s] | SPEAKER_09   | Ragapop, un nom qui claque, celui d'un groupe ukrainien militant et provoquant.
+[027.12s - 031.74s] | SPEAKER_09   | Pascal Bongo les a rencontrés, reportage dans la chronique Culture.
+[032.40s - 035.60s] | SPEAKER_09   | Ces chansons ont marqué toute une génération, Nicolas Perrac aime les mots,
+[035.72s - 038.78s] | SPEAKER_09   | il signe son quatrième roman, sans oublier qu'un jour on s'est aimé,
+[039.12s - 041.92s] | SPEAKER_09   | l'auteur français nous fait voyager entre la Bretagne et Cuba.
+[042.28s - 054.58s] | SPEAKER_09   | Équité ces sanctions décidées par le gouvernement israélien,
+[054.74s - 056.78s] | SPEAKER_09   | au lendemain des attaques à Jérusalem-Est,
+[056.78s - 059.90s] | SPEAKER_09   | certains droits des familles des assaillants vont être révoqués,
+[060.18s - 062.78s] | SPEAKER_09   | comme l'accès à la sécurité sociale des proches,
+[062.86s - 066.22s] | SPEAKER_09   | qui pourraient aussi perdre leur carte d'identité israélienne.
+[066.40s - 071.13s] | SPEAKER_09   | Georges Santos, l'élu républicain qui embarrasse ses pairs aux Etats-Unis
+[071.13s - 074.23s] | SPEAKER_09   | Le voilà qualifié en super menteur
+[074.23s - 077.03s] | SPEAKER_09   | L'homme s'est inventé une nouvelle vie pour se faire élire
+[077.03s - 079.51s] | SPEAKER_09   | Le voilà aujourd'hui moqué, son portrait à suivre
+[079.51s - 084.29s] | SPEAKER_09   | Enfin un retour sur une page sombre de l'histoire française avec notre grand format
+[084.29s - 089.25s] | SPEAKER_09   | Nous partons sur la trace de ceux et celles qui ont été internés à Strouthof en Alsace
+[089.25s - 091.97s] | SPEAKER_09   | Seul camp de concentration français nazi
+[091.97s - 097.30s] | SPEAKER_09   | Les bureaux de vote viennent de fermer en Tunisie
+[097.30s - 106.00s] | SPEAKER_09   | Deuxième jour des législatives et une question. Le record d'abstention du premier tour, soit près de 90%, sera-t-il battu ce dimanche soir ?
+[106.00s - 113.70s] | SPEAKER_09   | Bonsoir Sarah Samia Amfis, vous suivez pour nous ce scrutin à Tunis. Alors le désaveu démocratique se confirme-t-il ?
+[113.70s - 119.74s] | SPEAKER_17   | Alors oui Estelle, la tendance se confirme pour ce deuxième tour. On observe une très faible affluence dans les bureaux de vote.
+[119.74s - 124.04s] | SPEAKER_17   | A 15h, le taux de participation n'était que de 7,73%.
+[124.04s - 129.90s] | SPEAKER_17   | Au total, 262 candidats sont actuellement en balotage pour les 131 sièges toujours vacants.
+[130.36s - 134.56s] | SPEAKER_17   | Pour rappel, la nouvelle assemblée constituante sera composée de 161 députés.
+[134.92s - 141.54s] | SPEAKER_17   | Un scrutin législatif qui marque la dernière étape des réformes imposées depuis plus d'un an et demi par le président Kaïs Saïed,
+[141.70s - 148.94s] | SPEAKER_17   | avec un retour à un régime ultra-présidentialiste qui est en rupture totale avec le système parlementaire en place depuis 2014.
+[148.94s - 156.64s] | SPEAKER_17   | un Parlement avec pas ou peu de pouvoir, des futurs députés inconnus du grand public et sans affiliation politique affichée.
+[156.94s - 160.20s] | SPEAKER_17   | Ces élections législatives passent presque inaperçues en Tunisie.
+[160.28s - 163.94s] | SPEAKER_17   | D'ailleurs, les préoccupations des Tunisiens sont ailleurs que dans ce scrutin.
+[164.78s - 168.70s] | SPEAKER_17   | Leur pouvoir d'achat a plongé ces derniers mois avec une inflation supérieure à 10%.
+[168.70s - 174.36s] | SPEAKER_17   | Ils subissent également des pénuries sur les produits subventionnés comme le lait, le sucre ou encore le café.
+[174.36s - 181.62s] | SPEAKER_17   | la raison de ces pénuries à répétition, pour les économistes, l'État tunisien n'a plus assez de liquidités pour payer ses fournisseurs.
+[181.96s - 186.78s] | SPEAKER_17   | Le pays est d'ailleurs aujourd'hui endetté à plus de 80% de son PIB.
+[187.16s - 191.90s] | SPEAKER_17   | Alors reste à savoir quelle sera la feuille de route du président Kays Saïed à l'issue de ce scrutin
+[191.90s - 196.32s] | SPEAKER_17   | pour ainsi répondre aux urgences sociales et économiques dans son pays.
+[196.82s - 203.34s] | SPEAKER_09   | Merci Sarah Samia, vous étiez en direct de Tunis où la conférence de presse se prépare pour ses législatives.
+[203.34s - 207.14s] | SPEAKER_09   | On va y revenir dans le journal Afrique présenté par Dominique Chimbakala.
+[208.04s - 212.84s] | SPEAKER_09   | Je vous le disais en titre, au lendemain des fusillades qui ont fait sept morts et plusieurs blessés à Jérusalem-Est,
+[213.06s - 216.70s] | SPEAKER_09   | des mesures sont tombées rapidement. Elles frappent les familles des assaillants.
+[217.10s - 220.20s] | SPEAKER_09   | Ces sanctions vont jusqu'à la révocation de la sécurité sociale.
+[220.68s - 223.76s] | SPEAKER_09   | D'autres mesures pourraient suivre. Le détail avec Guillaume Villadier.
+[225.06s - 232.00s] | SPEAKER_14   | Benyamin Netanyahou et son cabinet de sécurité arrivent d'un pas décidé, comme s'il n'y avait aucune minute à perdre.
+[233.86s - 239.82s] | SPEAKER_11   | Notre réponse sera forte, rapide et précise. Quiconque essaye de nous blesser, nous répliquerons.
+[241.42s - 246.16s] | SPEAKER_14   | Quelques heures plus tard, ce dimanche matin, des soldats israéliens condamnent l'entrée de cette maison.
+[246.70s - 255.72s] | SPEAKER_14   | Ici vivait la famille de Haïri Al-Kam, identifiée par les médias comme étant l'auteur de la fusillade de la synagogue qui a fait sept morts vendredi soir.
+[255.72s - 261.68s] | SPEAKER_14   | Les défenseurs des droits de l'homme ont beau dénoncer depuis des années cette politique du châtiment collectif,
+[262.16s - 269.98s] | SPEAKER_14   | Benyamin Netanyahou a promis d'accélérer les procédures pour mettre sous scellé ou démolir les maisons des responsables d'attaques anti-israéliennes.
+[270.36s - 280.89s] | SPEAKER_14   | Le cabinet de sécurité israélien envisage aussi désormais de révoquer les droits à la sécurité sociale des familles de terroristes et même leur carte d'identité israélienne.
+[281.21s - 286.25s] | SPEAKER_14   | Le Premier ministre veut aussi faciliter l'obtention du permis de port d'armes pour les civils.
+[286.61s - 288.65s] | SPEAKER_14   | C'est ce que demandent ses alliés d'extrême droite.
+[288.65s - 292.41s] | SPEAKER_14   | Le ministre de l'Intérieur, par exemple, qui vendredi, sur les lieux de l'attaque,
+[292.77s - 297.55s] | SPEAKER_14   | affirmait « quand les civils ont des armes, ils peuvent se défendre ».
+[297.55s - 301.85s] | SPEAKER_14   | Samedi soir, à Tel Aviv, des milliers d'Israéliens se sont à nouveau rassemblés
+[301.85s - 305.03s] | SPEAKER_14   | pour protester contre les réformes du gouvernement Netanyahou.
+[306.38s - 309.82s] | SPEAKER_16   | « Nous devons venir ici aujourd'hui, surtout en raison des attentats.
+[310.24s - 312.94s] | SPEAKER_16   | Être solidaires et montrer que la violence n'est pas la solution,
+[313.42s - 316.72s] | SPEAKER_11   | que la dictature n'est pas la solution. »
+[316.72s - 328.62s] | SPEAKER_14   | Une minute de silence en hommage aux victimes des attentats, mais pas question pour autant d'accepter pour ces Israéliens les mesures d'exception annoncées par le gouvernement le plus à droite de l'histoire du pays.
+[329.76s - 335.32s] | SPEAKER_09   | Les suites du passage à tabac de Thierry Nichols aux Etats-Unis. Ce jeune Afro-Américain est mort trois jours plus tard.
+[335.32s - 344.86s] | SPEAKER_09   | La police de Memphis a dissous l'unité des cinq policiers accusés. L'unité Scorpion avait été lancée en 2021 pour lutter contre les délinquants violents dans des quartiers sensibles.
+[344.86s - 347.98s] | SPEAKER_09   | Elle était composée de trois équipes de 30 agents.
+[348.54s - 350.70s] | SPEAKER_09   | Les images de cette arrestation choquaient l'Amérique.
+[350.88s - 352.62s] | SPEAKER_09   | Elles ont entraîné de nombreux commentaires.
+[352.76s - 354.32s] | SPEAKER_09   | Vous allez entendre Donald Trump.
+[354.70s - 355.50s] | SPEAKER_09   | Il est en campagne.
+[355.82s - 358.32s] | SPEAKER_09   | Le multimillionnaire veut reconquérir la Maison-Blanche.
+[358.72s - 361.56s] | SPEAKER_09   | Mais ça risque d'être compliqué, comme nous l'explique Alexandre Malisson.
+[363.70s - 366.34s] | SPEAKER_11   | Habitué à la lumière, c'est dans l'ombre de son avion
+[366.34s - 370.14s] | SPEAKER_11   | que Donald Trump a réagi aux images de l'interpellation mortelle de Tyree Nichols,
+[370.64s - 372.94s] | SPEAKER_11   | un Afro-Américain mort sous les coups de la police.
+[372.94s - 382.02s] | SPEAKER_14   | « Quand il a commencé à crier « Maman », c'était si triste. C'était absolument effroyable. En même temps, vous devez lutter contre le crime.
+[382.46s - 393.08s] | SPEAKER_14   | Il faut trouver les bonnes personnes qui savent quand il faut être dur et quand il ne faut pas l'être. Dans le cas présent, ils sont très, très durs. C'est de la folie. C'était triste à regarder. »
+[393.08s - 400.50s] | SPEAKER_11   | Une séquence rare de Donald Trump, d'habitude fervent soutien de la police, est prise dans un contexte politique compliqué pour l'ancien président.
+[401.20s - 404.42s] | SPEAKER_11   | Sa campagne pour l'investiture républicaine à la présidentielle piétine,
+[404.76s - 406.68s] | SPEAKER_11   | plusieurs de ses grands donateurs ont déserté.
+[407.10s - 411.32s] | SPEAKER_11   | Et Ron DeSantis, l'étoile montante du parti, lui fait de plus en plus d'ombre.
+[412.50s - 415.34s] | SPEAKER_11   | Pas de quoi faire peur à Donald Trump, ni à ses supporters.
+[416.48s - 421.16s] | SPEAKER_11   | DeSantis est fantastique, mais je ne pense pas que ce soit encore tout à fait son moment.
+[421.58s - 422.74s] | SPEAKER_12   | Peut-être en 2028.
+[423.56s - 427.46s] | SPEAKER_16   | J'aime bien Ron DeSantis. Je l'ai rencontré au Trump international.
+[427.76s - 429.36s] | SPEAKER_16   | Il doit rester gouverneur.
+[431.07s - 435.27s] | SPEAKER_11   | Ces supporters, Trump les a rencontrés dans le New Hampshire et la Caroline du Sud.
+[435.71s - 441.01s] | SPEAKER_11   | Pas de hasard, ils font partie des premiers États qui organiseront leur primaire républicaine début 2024.
+[441.87s - 445.31s] | SPEAKER_11   | La route est encore longue pour un président qui a perdu son ordre à ces derniers mois.
+[445.91s - 447.91s] | SPEAKER_11   | Des critiques que Trump balaie d'un revers de main.
+[447.91s - 453.91s] | SPEAKER_14   | Ils disent qu'il ne fait pas campagne. C'était il y a un mois quand j'ai annoncé ma candidature.
+[454.45s - 459.27s] | SPEAKER_14   | Eh bien, j'ai dit, vous savez, j'ai deux ans. Ils ont dit qu'il ne tient pas de meeting, qu'il ne fait pas campagne.
+[459.27s - 466.23s] | SPEAKER_14   | Peut-être qu'il a perdu cette étape. Mais je suis de plus en plus en colère maintenant et plus déterminé aujourd'hui que je ne l'ai jamais été.
+[467.96s - 473.30s] | SPEAKER_11   | Pourtant, pétré dans les affaires judiciaires, cette rage suffira-t-elle pour signer son retour à la Maison-Blanche ?
+[473.30s - 476.44s] | SPEAKER_11   | Ses soutiens préviennent n'enterrer pas trop vite Donald Trump.
+[477.06s - 481.68s] | SPEAKER_11   | Nombreuses sont les fois où sa chute a été annoncée. Il a pourtant survécu à tous les scandales.
+[484.31s - 488.09s] | SPEAKER_09   | Et un autre républicain fait la une des médias et pour une fois, il s'en passerait bien.
+[488.49s - 490.99s] | SPEAKER_09   | Georges Santos a un parcours qui laisse bouche bée.
+[491.13s - 493.35s] | SPEAKER_09   | Star de volée, multimillionnaire, drag queen à ses heures.
+[494.01s - 499.51s] | SPEAKER_09   | Seulement voilà, tout ou presque et faux, portrait d'un mythomane avec Philippine de Clermont-Tonnerre.
+[499.51s - 506.85s] | SPEAKER_08   | Une mère victime des attentats du 11 septembre, des grands-parents juifs survivant de l'Holocauste.
+[506.85s - 509.09s] | SPEAKER_14   | Je suis très fier de l'histoire de mes grands-parents.
+[509.41s - 513.45s] | SPEAKER_08   | Des diplômes universitaires, des postes occupés au sein de banques prestigieuses.
+[513.57s - 515.39s] | SPEAKER_08   | J'ai un diplôme de l'université.
+[515.39s - 518.69s] | SPEAKER_08   | Jusqu'à sa passion dévorante pour le volet.
+[528.89s - 534.87s] | SPEAKER_08   | Le républicain George Santos s'est taillé un CV sur mesure pour conquérir son strapontin au Congrès américain.
+[535.35s - 538.49s] | SPEAKER_08   | Fraîchement élu dans la circonscription du comté de Nassau en novembre,
+[538.49s - 541.75s] | SPEAKER_08   | il est démasqué deux mois plus tard par un article du New York Times.
+[541.75s - 548.39s] | SPEAKER_08   | L'homme de 34 ans est un affabulateur, un menteur, devenu la risée des médias et des réseaux sociaux.
+[559.00s - 567.82s] | SPEAKER_08   | Le scandale fait sourire autant qu'il indigne. Au Congrès, les appels à son départ se multiplient.
+[567.82s - 572.32s] | SPEAKER_12   | George Santos pense que les gens oublieront tout simplement cette histoire.
+[573.22s - 578.70s] | SPEAKER_12   | « Vous ne vous en sortirez pas alors que vous êtes le plus grand fraudeur de l'histoire politique américaine moderne. »
+[578.70s - 581.48s] | SPEAKER_08   | Mais pour George Santos, pas question de démissionner.
+[582.38s - 585.78s] | SPEAKER_08   | Imperturbable, le républicain assure vouloir aller jusqu'au bout de son mandat.
+[586.20s - 589.36s] | SPEAKER_14   | « Je reste engagé à faire tout ce que j'ai promis durant ma campagne.
+[589.76s - 592.80s] | SPEAKER_14   | Je ne suis pas un escroc, je ne suis pas factice. »
+[592.80s - 595.84s] | SPEAKER_08   | Une expulsion par le Congrès de George Santos est peu probable.
+[595.84s - 600.56s] | SPEAKER_08   | Ce dernier pourrait conserver son siège jusqu'aux prochaines élections de novembre 2024.
+[600.56s - 604.86s] | SPEAKER_08   | En attendant, ces mensonges continuent de faire l'objet de nouvelles révélations,
+[605.06s - 609.52s] | SPEAKER_08   | comme ces photos lui prétendent un passé de drag queen récemment dévoilé dans les médias.
+[610.06s - 612.84s] | SPEAKER_08   | Des zones d'ombre entourent enfin le financement de sa campagne.
+[613.30s - 615.98s] | SPEAKER_08   | Plusieurs enquêtes judiciaires ont été lancées contre lui.
+[616.90s - 624.04s] | SPEAKER_09   | Nous l'évoquions ce vendredi, le 27 janvier marque la journée internationale de commémoration de l'Holocauste.
+[624.32s - 629.12s] | SPEAKER_09   | Cette date, c'est celle de la libération du camp d'Auschwitz-Birkenau en 1945.
+[629.12s - 634.26s] | SPEAKER_09   | Alors en France, il n'y a eu qu'un seul camp de concentration nazie, celui du Strouthof en Alsace.
+[634.70s - 637.72s] | SPEAKER_09   | Qui étaient ces détenus ? Qu'ont-ils subi ? C'est notre grand format.
+[637.84s - 641.22s] | SPEAKER_09   | Il est signé Sophie Goldstein, Guillaume Gouet et Rodolphe Clémando.
+[641.88s - 652.37s] | SPEAKER_18   | C'est la villa du commandant, oui, avec sa... où il habitait en été.
+[652.73s - 657.31s] | SPEAKER_18   | En été, puis avec la piscine et puis j'ai la petite terrasse qui est devant.
+[660.06s - 662.64s] | SPEAKER_18   | Donc là, on est à 50 mètres du camp.
+[664.32s - 667.68s] | SPEAKER_06   | Robert Stegman a consacré plus de 30 ans de recherche au Strouthof.
+[667.68s - 681.56s] | SPEAKER_18   | Sur ce chemin, pratiquement 30 000 détenus sont arrivés, sont passés, soit par ce chemin ou par le chemin supérieur entre 1941 et fin août 1944.
+[682.72s - 690.86s] | SPEAKER_06   | C'est là, sur cette terre d'Alsace frontalière, annexée en 1940 après la défaite de la France, que l'Allemagne nazie installe un camp de concentration.
+[690.86s - 721.35s] | SPEAKER_18   | « Pour la plupart d'entre eux, surtout s'ils n'ont jamais été dans un camp de concentration, c'est la surprise la plus totale. Ils ne savent pas du tout où ils sont. Ils sont dans un lieu que l'intelligence humaine n'imaginerait même pas, avec des cris, avec des odeurs, avec d'autres personnes qui sont complètement agarres, qui parlent d'autres langues. »
+[721.35s - 727.89s] | SPEAKER_06   | en moins de deux heures l'individu est réduit à un numéro à partir de ce moment là il n'existe
+[727.89s - 733.65s] | SPEAKER_18   | plus en tant qu'homme il n'est plus selon la terminologie nazie que ce qu'on appelle un
+[733.65s - 738.97s] | SPEAKER_18   | ch'tuc c'est à dire un morceau donc c'est de la marchandise ce ne sont pas des humains il
+[738.97s - 744.09s] | SPEAKER_18   | s'agit de briser effectivement toute vérité toute capacité de résistance dans leur grande majorité
+[744.09s - 750.13s] | SPEAKER_06   | ce sont des prisonniers politiques résistants de tous les pays d'europe ou classés opposants
+[750.13s - 756.43s] | SPEAKER_06   | système nazi les polonais sont les plus nombreux plus d'un tiers suivi des soviétiques un détenu
+[756.43s - 761.88s] | SPEAKER_06   | sur dix et français c'est le cas de fernand travers mon arrière-père était passeur à messe
+[761.88s - 767.40s] | SPEAKER_04   | qui faisait passer la frontière entre le reich la moselle était annexé on était allemand avec
+[767.40s - 771.78s] | SPEAKER_04   | la france occupée la meurtre et moselle et mon arrière-père va donc se faire arrêter dans le
+[771.78s - 778.08s] | SPEAKER_04   | cadre d'une d'un agent double qui était dans le réseau payé par les par les allemands fernand
+[778.08s - 784.74s] | SPEAKER_06   | En travers parlé, écrit l'allemand, il est désigné chef de chambre et bloc 12, responsable à ce titre de la propreté des lieux.
+[785.12s - 789.20s] | SPEAKER_06   | Il échange des lettres avec sa famille sous surveillance de la censure et reçoit des colis.
+[790.04s - 794.70s] | SPEAKER_06   | Rien de tel pour les NN, ces résistants que les nazis veulent regrouper et plonger dans l'oubli.
+[794.70s - 803.58s] | SPEAKER_18   | Au total, il y aura eu près de 2500 déportés NN, donc classés NN, Nahrt und Nebel,
+[803.58s - 809.90s] | SPEAKER_18   | C'est-à-dire qu'à partir du moment où ils entraient dans un camp, personne ne devait savoir où ils étaient.
+[810.02s - 813.88s] | SPEAKER_18   | Ils ne pouvaient savoir où ils étaient et ils ne pouvaient communiquer avec personne.
+[814.10s - 816.60s] | SPEAKER_18   | C'était terminé. Ils entraient dans la nuit et dans le brouillard.
+[817.60s - 819.08s] | SPEAKER_18   | D'où cette expression aussi.
+[820.43s - 832.25s] | SPEAKER_06   | Henri Gaillot, un NN, dessine en secret la faim, l'appel, le froid et le vent glacial, la violence, la maladie et les expériences médicales.
+[832.25s - 837.19s] | SPEAKER_06   | Le virus du typhus notamment est testé sur des cobayes humains.
+[839.00s - 844.86s] | SPEAKER_06   | Le stroutophe a son infirmerie redoutée, sa table de dissection et sa prison, lieu de torture.
+[845.82s - 847.74s] | SPEAKER_06   | Pour les condamnés à mort, une cage.
+[848.66s - 851.36s] | SPEAKER_06   | Pour les détenus qui tentent l'évasion, le gibet.
+[852.20s - 857.18s] | SPEAKER_18   | L'ensemble des détenus du camp doit systématiquement passer devant le détenu pendu.
+[857.18s - 864.98s] | SPEAKER_18   | C'est le cérémonial macabre mis en place par les nazis pour bien faire comprendre ce qui pouvait arriver.
+[866.51s - 871.85s] | SPEAKER_06   | Le travail forcé est harassant. Il a fallu construire le camp principal et ses 70 camps annexes.
+[872.55s - 879.89s] | SPEAKER_06   | Mais aussi la route qui mène à la carrière. Un filon de granit rose déterminant dans le choix de l'emplacement du camp Souches.
+[880.07s - 887.83s] | SPEAKER_01   | Cette carrière fait partie des plans d'Albert Speer, d'utilisation de la main d'oeuvre pour après réaliser des grandes constructions en Allemagne.
+[887.85s - 893.63s] | SPEAKER_01   | L'archéologie, en croisant avec les données d'archives, ça permet de compléter cette histoire du camp du Stroutov qu'on ne connaît encore pas totalement.
+[895.48s - 903.52s] | SPEAKER_06   | En 1943, une chambre à gaz est aménagée dans l'ancienne salle des fêtes pour la collection de crânes et de squelettes judéo-bolchéviques
+[903.52s - 909.92s] | SPEAKER_06   | voulues par le professeur Hirth de la faculté de médecine nazie de Strasbourg, validée au sommet.
+[910.62s - 915.40s] | SPEAKER_18   | Puisqu'on était à ce moment-là en plein développement du processus de la solution finale,
+[915.40s - 926.88s] | SPEAKER_18   | Il s'agissait de conserver scientifiquement des traces de ce dont les nazis allaient débarrasser l'Europe, c'est-à-dire les juifs.
+[927.34s - 932.38s] | SPEAKER_06   | 86 juifs, hommes et femmes, ont été sélectionnés dans cet objectif à Birkenau.
+[933.00s - 936.30s] | SPEAKER_06   | Le bourreau, c'est Joseph Kramer, le commandant du camp.
+[936.92s - 943.20s] | SPEAKER_06   | Il racontera plus tard avoir introduit dans l'entonnoir les sels cyanhydriques que lui a remis Hirth, puis l'eau.
+[943.82s - 945.74s] | SPEAKER_06   | La combinaison dégage un gaz mortel.
+[946.40s - 948.08s] | SPEAKER_06   | Kramer regarde les victimes tomber.
+[948.58s - 950.40s] | SPEAKER_18   | Je le cite à peu près de mémoire.
+[950.74s - 952.66s] | SPEAKER_18   | Je n'ai eu aucune émotion sur ce qui a été fait.
+[953.14s - 955.18s] | SPEAKER_18   | J'ai d'ailleurs été élevé comme ça.
+[955.34s - 957.24s] | SPEAKER_18   | Voilà, bon, donc c'est clair.
+[958.04s - 959.50s] | SPEAKER_18   | Pour lui, c'est sans état d'âme.
+[960.52s - 964.68s] | SPEAKER_18   | Et ce qui explique que l'année suivante, c'est l'homme dont on avait vraiment besoin.
+[965.46s - 970.24s] | SPEAKER_18   | Il a été muté à Birkenau et il y avait 500 000 juifs qui l'attendaient.
+[970.76s - 971.24s] | SPEAKER_18   | Voilà.
+[971.24s - 976.15s] | SPEAKER_18   | Donc tout Kramer est là-dedans.
+[976.96s - 979.76s] | SPEAKER_06   | Kramer poursuit son oeuvre de mort à Bergen-Belsen.
+[980.44s - 987.14s] | SPEAKER_06   | Il y est arrêté en avril 1945 par les Britanniques, jugé par un tribunal militaire et exécuté en décembre.
+[987.50s - 989.68s] | SPEAKER_06   | Le médecin nazi Hirth s'est suicidé.
+[992.23s - 997.61s] | SPEAKER_06   | Été 44, les exécutions par balles de personnes arrêtées à l'extérieur du camp se multiplient.
+[998.86s - 1002.22s] | SPEAKER_06   | Le four crématoire carbure dans une odeur pestilentielle.
+[1002.90s - 1007.72s] | SPEAKER_18   | La première chose qui surprenait les détenus quand ils sont revenus après la guerre dans les camps,
+[1007.80s - 1009.16s] | SPEAKER_18   | c'est qu'ils entendaient des chants d'oiseaux.
+[1010.19s - 1013.25s] | SPEAKER_18   | Il n'y avait pas d'oiseaux autour des camps, tellement ça sentait mauvais.
+[1015.07s - 1019.59s] | SPEAKER_06   | Le camp principal est vide à l'arrivée des soldats américains en novembre 1944.
+[1020.43s - 1023.81s] | SPEAKER_06   | 6000 hommes ont été évacués dans l'urgence et expédiés à Dachau.
+[1024.41s - 1028.09s] | SPEAKER_06   | Fernand Travert et Henri Gaillot, le passeur et le dessinateur, survivront.
+[1028.43s - 1031.79s] | SPEAKER_06   | Après la défaite nazie, l'Alsace redevient française.
+[1032.29s - 1034.41s] | SPEAKER_06   | Le Stroutov sert de prison pour les collabos.
+[1035.38s - 1036.58s] | SPEAKER_06   | Aujourd'hui, c'est un musée.
+[1037.10s - 1038.98s] | SPEAKER_06   | Seul camp de concentration sur le sol français,
+[1039.46s - 1041.26s] | SPEAKER_06   | rénové sous l'égide des monuments historiques.
+[1041.84s - 1047.92s] | SPEAKER_06   | 52 000 personnes y ont vécu, 22 millions périt entre 1941 et 1944.
+[1049.02s - 1051.26s] | SPEAKER_09   | Et si vous voulez aller plus loin sur le sujet,
+[1051.38s - 1054.02s] | SPEAKER_09   | je vous invite à aller sur notre site tv5mondes.com
+[1054.02s - 1057.82s] | SPEAKER_09   | pour une page spéciale réalisée par Sophie Goldstein.
+[1057.82s - 1062.80s] | SPEAKER_09   | Au moins 166 personnes sont mortes en Afghanistan à cause du froid.
+[1062.92s - 1066.20s] | SPEAKER_09   | Une vague de froid qui s'est abattue sur le pays depuis une vingtaine de jours.
+[1066.70s - 1069.80s] | SPEAKER_09   | Le thermomètre est descendu jusqu'à moins 33 degrés.
+[1070.10s - 1071.32s] | SPEAKER_09   | Les précisions d'Oumy Diallo.
+[1072.80s - 1078.34s] | SPEAKER_10   | Devant sa boutique, vide comme son ventre, Achour Ali doit affronter un nouvel ennemi.
+[1078.98s - 1084.34s] | SPEAKER_10   | A la misère s'ajoute le froid jusqu'à moins 34 degrés du jamais vu en 15 ans.
+[1085.60s - 1087.22s] | SPEAKER_02   | Mes enfants gèlent à la maison.
+[1087.22s - 1092.28s] | SPEAKER_02   | Ils n'ont pas de vêtements chauds et malheureusement, cet hiver est extrêmement froid.
+[1094.64s - 1099.04s] | SPEAKER_10   | À 30 ans, il vit avec sa famille dans un sous-sol en béton non chauffé,
+[1099.58s - 1104.12s] | SPEAKER_10   | seul abri pour ses cinq enfants, où la température est en dessous de zéro.
+[1105.44s - 1106.64s] | SPEAKER_02   | Regardez nos conditions de vie.
+[1107.66s - 1113.24s] | SPEAKER_02   | Si les plus grands ne peuvent pas supporter ces températures, alors comment les plus petits le pourraient ?
+[1113.24s - 1115.92s] | SPEAKER_02   | Les enfants se réveillent en pleurs la nuit et ils sont tous malades.
+[1117.43s - 1122.21s] | SPEAKER_10   | Selon les autorités, plus de 160 personnes sont mortes de froid au mois de janvier.
+[1122.71s - 1126.19s] | SPEAKER_10   | Pour faire face, les habitants en sont réduits à brûler du plastique.
+[1127.68s - 1132.40s] | SPEAKER_10   | Dans ce champ enneigé de l'ouest de la capitale, les ordures servent de combustible.
+[1133.81s - 1136.89s] | SPEAKER_12   | Les gens n'ont pas l'argent pour acheter du bois, du charbon et un poêle.
+[1137.51s - 1140.65s] | SPEAKER_12   | Les gens ont tellement de problèmes. Il fait beaucoup plus froid que les autres années.
+[1141.39s - 1149.12s] | SPEAKER_10   | Chute de neige et pluie verglaçante ont occasionné inondations, coupures d'électricité et même incendies,
+[1149.62s - 1152.42s] | SPEAKER_10   | aggravant la crise économique et humanitaire en cours.
+[1153.00s - 1157.78s] | SPEAKER_10   | Selon les ONG, plus de la moitié des 38 millions d'habitants sont au bord de la famine
+[1157.78s - 1161.40s] | SPEAKER_10   | et près de 4 millions d'enfants souffrent de malnutrition.
+[1163.62s - 1166.80s] | SPEAKER_09   | Le peuple est attendu ce mardi en République démocratique du Congo.
+[1167.06s - 1171.88s] | SPEAKER_09   | Son objectif, faire taire les armes, mais évoquera-t-il les élections à venir ?
+[1171.88s - 1175.20s] | SPEAKER_09   | L'Église catholique a toujours eu un rôle politique important dans le pays.
+[1175.58s - 1178.80s] | SPEAKER_09   | Mais aujourd'hui, il faut aussi faire face à la concurrence des évangéliques.
+[1179.04s - 1180.78s] | SPEAKER_09   | On voit tout cela avec Ndarek Alinglopi.
+[1182.92s - 1184.80s] | SPEAKER_16   | Prière et réflexion.
+[1185.46s - 1189.62s] | SPEAKER_16   | Comme chaque dimanche, Déo Malela est au premier rang pour assister à la messe.
+[1190.26s - 1195.02s] | SPEAKER_16   | Fervent catholique, il ne rate aucun des événements qui rythment la vie de son Église de Bény.
+[1195.02s - 1200.36s] | SPEAKER_03   | J'aime beaucoup venir ici parce qu'il y a le fondement, la base de l'évangile.
+[1200.36s - 1207.50s] | SPEAKER_03   | Et ici, peu importe s'il y a beaucoup d'églises, mais tout ce qui est pigné, tout ce qui est ressources, on trouve ici.
+[1209.86s - 1214.96s] | SPEAKER_16   | En République démocratique du Congo, près de 40% de la population est catholique.
+[1215.64s - 1221.42s] | SPEAKER_16   | Une conviction profonde qui pourtant n'empêche pas Déo Maléla de s'investir aussi dans la foi évangélique.
+[1223.93s - 1229.99s] | SPEAKER_16   | Une petite infidélité aux croyances transmises par sa famille, le jeune homme a rejoint la communauté il y a quelques mois.
+[1230.75s - 1234.81s] | SPEAKER_16   | Déo Maléla entre en quasi-trance avec le reste des fidèles.
+[1235.47s - 1238.53s] | SPEAKER_16   | L'église du réveil a bel et bien trouvé son crédeau.
+[1239.77s - 1244.21s] | SPEAKER_13   | Les gens l'apprécient parce qu'ils trouvent la vérité dedans, ils trouvent la guérison dedans,
+[1244.69s - 1248.13s] | SPEAKER_13   | et de fois les saints-esprits le parlent d'une manière ou d'une autre.
+[1248.69s - 1256.23s] | SPEAKER_13   | Ils ont vraiment cette soif et ils aiment l'église du réveil à cause de la révélation qu'ils trouvent dedans et la bénédiction.
+[1256.51s - 1260.51s] | SPEAKER_16   | Cet engouement trouve aussi son explication dans l'histoire du pays.
+[1261.13s - 1270.45s] | SPEAKER_16   | C'est dans les années 1980, sous la présidence Mobutu, que les églises évangéliques ont gagné en influence pour contrer les voix catholiques critiques envers le régime.
+[1271.01s - 1273.15s] | SPEAKER_16   | Depuis, elles ont trouvé leur public.
+[1273.83s - 1281.13s] | SPEAKER_03   | Je préfère plus les églises des rêvés parce que dans ces genres de rencontres, dans ces genres d'églises, tu te guéris d'une manière miraculée.
+[1281.13s - 1284.61s] | SPEAKER_16   | Un miracle auquel désormais de nombreux Congolais souhaitent croire.
+[1285.19s - 1289.43s] | SPEAKER_16   | À travers le pays, il y aurait aujourd'hui près de 30 000 églises évangéliques.
+[1289.43s - 1294.76s] | SPEAKER_09   | On reste en Afrique pour notre une francophone cap sur le Sénégal
+[1294.76s - 1304.89s] | SPEAKER_09   | Les Sénégalais, enfin ceux qui en ont les moyens, peuvent s'essayer aux joies de la chute libre
+[1304.89s - 1309.13s] | SPEAKER_09   | Une plongée dans le vide à 4300 mètres d'altitude qui fait des émules
+[1309.13s - 1313.07s] | SPEAKER_09   | Le spectacle est à couper le souffle pour ces parachutistes amateurs
+[1313.07s - 1316.11s] | SPEAKER_09   | Voyez ce reportage de Maya Boyer pour France Télévisions
+[1316.11s - 1320.45s] | SPEAKER_07   | Au milieu des pélicans de la mangrove
+[1320.45s - 1325.03s] | SPEAKER_07   | Depuis quelques mois, de drôles d'oiseaux ont fait leur apparition
+[1325.03s - 1331.31s] | SPEAKER_07   | Des parachutistes aux ailes colorées, fans de sensations fortes, comme Jean-Charles.
+[1331.57s - 1332.89s] | SPEAKER_18   | Non, j'y sais !
+[1332.89s - 1334.07s] | SPEAKER_18   | Et toi ?
+[1334.07s - 1341.09s] | SPEAKER_07   | Le businessman sénégalais a tout appris ici, dans cette école de parachutisme temporaire gérée par des Français.
+[1341.23s - 1342.83s] | SPEAKER_05   | Combien tu pèses ?
+[1342.83s - 1343.73s] | SPEAKER_05   | Ne mens pas.
+[1343.73s - 1344.59s] | SPEAKER_05   | Je suis un rouge.
+[1346.51s - 1347.59s] | SPEAKER_05   | Allez, venez là les garçons.
+[1347.75s - 1351.03s] | SPEAKER_07   | Aujourd'hui, il est venu faire découvrir sa passion à deux de ses amis.
+[1351.07s - 1352.33s] | SPEAKER_05   | Alors, tu vas être un petit peu serré.
+[1352.33s - 1371.38s] | SPEAKER_07   | dans l'avion la vue est imprenable sur le delta du saloum victor sira on est à 3 minutes du
+[1371.38s - 1382.18s] | SPEAKER_07   | langage 4300 mètres d'altitude c'est l'heure du grand saut une plongée dans le vide à plus
+[1382.18s - 1383.62s] | SPEAKER_07   | de 200 km heure.
+[1388.27s - 1389.21s] | SPEAKER_05   | Ouais, on l'entend crier.
+[1397.76s - 1398.94s] | SPEAKER_00   | À l'ouverture des portes,
+[1399.04s - 1400.86s] | SPEAKER_00   | là, tu sens ton cœur battre
+[1400.86s - 1402.12s] | SPEAKER_00   | la chamade comme pas possible.
+[1402.50s - 1404.26s] | SPEAKER_00   | Je suis content d'en parler autour de moi
+[1404.26s - 1405.26s] | SPEAKER_00   | et de voir des gens qui viennent
+[1405.26s - 1407.76s] | SPEAKER_00   | et qui sont contents de l'avoir fait.
+[1408.60s - 1410.82s] | SPEAKER_07   | Depuis sa formation en solo l'an dernier,
+[1411.44s - 1413.18s] | SPEAKER_07   | Jean-Charles, lui, est devenu accro.
+[1414.72s - 1416.78s] | SPEAKER_07   | Il prépare aujourd'hui son dixième saut.
+[1419.00s - 1423.66s] | SPEAKER_05   | qui se débrouille et s'il y a quoi que ce soit, je suis là pour assurer sa sécurité et je viendrai le récupérer.
+[1424.82s - 1428.38s] | SPEAKER_05   | Voilà, tout va bien J.C ? T'as confiance en moi ?
+[1428.38s - 1433.76s] | SPEAKER_07   | Aujourd'hui, une trentaine de personnes sont venues goûter aux joies de la chute libre.
+[1434.52s - 1439.00s] | SPEAKER_07   | Sur la saison, le club français s'attend à réaliser plus de 5000 sauts.
+[1449.88s - 1452.68s] | SPEAKER_09   | Lui aussi plane très haut au-dessus de ses concurrents.
+[1452.68s - 1458.40s] | SPEAKER_09   | Novak Djokovic a remporté son dixième Open d'Australie en battant Stéphanos Tsitsipas.
+[1458.40s - 1460.52s] | SPEAKER_09   | 22 titres en grand chelem
+[1460.52s - 1462.40s] | SPEAKER_09   | le serbe égale le record de son rival
+[1462.40s - 1464.56s] | SPEAKER_09   | Raphaël Nadal et retrouve la place
+[1464.56s - 1466.68s] | SPEAKER_09   | de numéro 1 mondial, il a dédié ce trophée
+[1466.68s - 1468.32s] | SPEAKER_09   | à son public et dire qu'il y a un an il était
+[1468.32s - 1470.64s] | SPEAKER_09   | expulsé de ce tournoi parce qu'il n'était
+[1470.64s - 1473.00s] | SPEAKER_09   | pas vacciné contre la Covid-19
+[1473.00s - 1474.92s] | SPEAKER_09   | On se retrouve dans un instant
+[1474.92s - 1477.30s] | SPEAKER_09   | pour la deuxième partie de 64 minutes
+[1477.30s - 1478.74s] | SPEAKER_09   | Restez avec nous sur TV5Monde

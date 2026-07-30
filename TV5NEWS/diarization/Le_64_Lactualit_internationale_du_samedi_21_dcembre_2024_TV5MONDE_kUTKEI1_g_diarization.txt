@@ -1,0 +1,282 @@
+INTERVALLE           | LOCUTEUR     | TEXTE
+----------------------------------------------------------------------------------------------------
+[000.00s - 002.70s] | SPEAKER_16   | Retrouvez pour votre grand rendez-vous d'information quotidien.
+[003.44s - 009.80s] | SPEAKER_16   | Un témoignage pour l'histoire ce soir dans notre grand angle avec ces chercheurs français qui se sont lancés un pari fou,
+[010.06s - 012.88s] | SPEAKER_16   | recenser l'ensemble du patrimoine de Gaza.
+[013.46s - 015.90s] | SPEAKER_16   | Une grande partie a été détruite par la guerre.
+[016.28s - 019.72s] | SPEAKER_16   | Un travail titanesque, vous le verrez pour ne pas oublier.
+[020.62s - 023.74s] | SPEAKER_16   | Et puis comme chaque week-end, notre rendez-vous Vendée Globe,
+[023.88s - 028.22s] | SPEAKER_16   | nous rejoindrons la navigatrice franco-allemande Isabelle Joschke sur son bateau.
+[028.22s - 035.56s] | SPEAKER_16   | Elle poursuit son tour du monde à la voile en solitaire avec le sourire et loin des galères cette semaine.
+[035.74s - 039.10s] | SPEAKER_16   | Mais avant cela, place à l'actualité. 64 minutes, c'est parti.
+[049.34s - 057.62s] | SPEAKER_16   | Et à la une de ce samedi 21 décembre, l'émotion et le recueillement en Allemagne au lendemain de l'attaque meurtrière au marché de Noël de Magdebourg.
+[058.10s - 063.62s] | SPEAKER_16   | Le principal suspect lui est toujours interrogé par les enquêteurs. Nous ferons le point dans un instant.
+[063.62s - 069.95s] | SPEAKER_16   | La ville de Tel Aviv en Israël visait la nuit dernière par un missile tiré depuis le Yémen.
+[070.19s - 071.77s] | SPEAKER_16   | Il y aurait de nombreux blessés.
+[072.27s - 075.97s] | SPEAKER_16   | Attaque revendiquée par les rebelles houthis du Yémen.
+[077.37s - 079.13s] | SPEAKER_16   | C'est un texte qualifié d'historique.
+[079.23s - 083.59s] | SPEAKER_16   | La Suisse et l'Union européenne ont conclu toute une série d'accords pour régler leurs relations.
+[084.07s - 087.99s] | SPEAKER_16   | Mais le Parlement et les citoyens suifs doivent encore le valider.
+[088.23s - 089.85s] | SPEAKER_16   | Et ce n'est pas forcément gagné.
+[089.85s - 093.83s] | SPEAKER_16   | C'est ce que nous expliquera notre correspondant Michel Thirouti dans un instant.
+[094.65s - 104.55s] | SPEAKER_16   | 5 morts et plus de 200 blessés, c'est le dernier bilan de l'attaque à Magdebourg ce vendredi soir dans le nord-est de l'Allemagne.
+[105.01s - 109.07s] | SPEAKER_16   | Une voiture a foncé sur la foule sur 400 mètres dans les allées d'un marché de Noël.
+[109.65s - 116.43s] | SPEAKER_16   | L'auteur des faits a pu être arrêté, il est toujours interrogé par les enquêteurs et les raisons de son acte restent mystérieuses.
+[116.49s - 118.55s] | SPEAKER_16   | On fait le point avec Christina Molehova.
+[120.28s - 126.72s] | SPEAKER_07   | L'étre est tiré d'une nuit sans sommeil. Le chancelier allemand Olaf Scholz est arrivé en fin de matinée à Magdebourg.
+[126.72s - 129.56s] | SPEAKER_07   | sur les lieux de l'attaque à la voiture Bélier vendredi.
+[130.28s - 133.84s] | SPEAKER_07   | Tous de noirs vêtus, lui et ses ministres ont rendu hommage aux victimes.
+[135.08s - 140.30s] | SPEAKER_18   | C'est un acte terrible de blesser et de tuer autant de personnes avec une telle brutalité.
+[140.86s - 145.72s] | SPEAKER_18   | Nous avons appris que plus de 200 personnes ont été blessées, 5 sont mortes à ce jour.
+[146.82s - 148.84s] | SPEAKER_07   | Un bilan toujours provisoire.
+[149.34s - 153.74s] | SPEAKER_07   | C'est ici que quelques heures plus tôt, une voiture a foncé sur la foule d'un marché de Noël,
+[153.94s - 155.84s] | SPEAKER_07   | fauchant les badauds sur 400 mètres.
+[155.84s - 167.28s] | SPEAKER_07   | Un homme a été immédiatement arrêté et rapidement identifié comme étant Taleb A, un médecin d'origine saoudienne exerçant à Bernbourg, une commune proche de Magdebourg.
+[168.56s - 173.48s] | SPEAKER_07   | Sur son compte X, illustré d'un fusil mitrailleur, il se présente comme un opposant militaire.
+[177.40s - 181.94s] | SPEAKER_07   | La voix que l'on entend est la sienne dans ce poste mis en ligne avant de passer à l'action.
+[182.48s - 185.48s] | SPEAKER_07   | Il dénonce notamment les dangers d'une islamisation de l'Allemagne
+[185.48s - 189.16s] | SPEAKER_07   | et affirme avoir été menacé de mort pour apostasie de l'islam.
+[189.78s - 193.18s] | SPEAKER_07   | L'homme est également un sympathisant du parti d'extrême droite AFD.
+[193.84s - 198.08s] | SPEAKER_07   | Les autorités affirment que la piste de l'attentat islamiste est donc écartée.
+[199.08s - 204.34s] | SPEAKER_06   | À ce stade, nous pouvons seulement affirmer avec certitude que l'auteur était manifestement islamophobe.
+[204.66s - 208.28s] | SPEAKER_06   | Tout le reste doit faire l'objet d'une enquête plus approfondie et nous devons attendre.
+[208.28s - 213.36s] | SPEAKER_07   | Devant l'église de Magdebourg, de nombreux habitants viennent se recueillir.
+[213.78s - 215.06s] | SPEAKER_07   | Tous sont encore sous le choc.
+[216.42s - 219.36s] | SPEAKER_08   | C'est inimaginable. Je suis choquée, je n'ai pas de mots.
+[219.62s - 223.24s] | SPEAKER_08   | J'habite juste derrière le centre commercial à proximité de la catastrophe.
+[223.84s - 225.02s] | SPEAKER_07   | C'est tout simplement impensable.
+[226.50s - 230.66s] | SPEAKER_07   | Selon plusieurs journaux locaux, l'Arabie saoudite aurait alerté les autorités allemandes
+[230.66s - 235.58s] | SPEAKER_07   | d'un probable passage à l'acte de Taleb A après des publications extrémistes sur ses réseaux sociaux.
+[236.20s - 243.52s] | SPEAKER_07   | Cet accident rappelle cruellement le camion bélier qui avait frappé aveuglément le marché de Noël de Berlin il y a huit ans jour pour jour.
+[244.08s - 249.02s] | SPEAKER_07   | 13 personnes étaient mortes des suites de cet attentat qui avait alors été revendiqué par Daech.
+[252.62s - 255.42s] | SPEAKER_16   | Vous l'avez vu, le chancelier allemand s'est rendu sur les lieux.
+[255.42s - 258.42s] | SPEAKER_16   | Il a lancé un appel à la cohésion nationale.
+[259.28s - 263.14s] | SPEAKER_16   | Hélène Colle est notre envoyée spéciale TV5Monde à Magdebourg.
+[263.14s - 269.56s] | SPEAKER_16   | Et quasiment 24 heures après le drame, l'heure est au recueillement en mémoire des victimes de cette attaque.
+[270.79s - 276.39s] | SPEAKER_04   | Écoutez, je suis depuis la nuit dernière à Magdebourg et au fil des heures, à mesure que le bilan s'alourdissait,
+[276.45s - 278.53s] | SPEAKER_04   | on a vraiment senti que l'ambiance changeait ici.
+[278.97s - 285.85s] | SPEAKER_04   | Au petit matin, aux alentours du marché de Noël, les quelques habitants qui étaient là étaient muets, blafards, comme frappés par la sidération.
+[285.85s - 292.69s] | SPEAKER_04   | A la mi-journée, on a vu une foule, les visages en larmes, venir déposer des fleurs, des bougies,
+[292.81s - 294.55s] | SPEAKER_04   | juste en face du lieu de la tragédie.
+[294.87s - 297.19s] | SPEAKER_04   | Et un mot sur les lèvres, pourquoi ?
+[297.19s - 303.63s] | SPEAKER_04   | Pourquoi ? Car les motivations de l'assaillant saoudien, militant anti-islam et sympathisant de l'extrême droite,
+[304.07s - 307.05s] | SPEAKER_04   | sont extrêmement déconcertantes et troubles, et cela rajoute de la peine.
+[307.43s - 312.41s] | SPEAKER_04   | Et puis ce soir ici, c'est l'heure du deuil, du recueillement, de l'unité aussi.
+[312.41s - 316.69s] | SPEAKER_04   | à 19h à l'appel des deux diocèses, l'église catholique et protestante,
+[317.03s - 318.57s] | SPEAKER_04   | et aussi à l'appel de plusieurs imams.
+[318.87s - 321.61s] | SPEAKER_04   | On attend plusieurs centaines de personnes dans la cathédrale,
+[321.73s - 326.59s] | SPEAKER_04   | sur le parvis ici pour une soirée de recueillement, de prière, de moments spirituels.
+[326.65s - 329.39s] | SPEAKER_04   | La ville a besoin de se sentir unie, a besoin de se sentir soutenue.
+[329.75s - 333.01s] | SPEAKER_04   | Le chancelier social-démocrate Olaf Scholz a passé la journée ici,
+[333.13s - 336.47s] | SPEAKER_04   | aux côtés du ministre président de la région, qui lui est un conservateur.
+[336.57s - 340.73s] | SPEAKER_04   | On essaye de tenir la politique à l'écart, mais à deux mois des élections législatives,
+[340.73s - 345.27s] | SPEAKER_04   | Cela semble impossible car l'insécurité est déjà un thème de campagne ici.
+[345.85s - 348.75s] | SPEAKER_16   | Hélène Colle à Magdebourg en Allemagne pour TV5MONDE.
+[349.41s - 355.87s] | SPEAKER_16   | Un accord de cessez-le-feu plus proche que jamais à Gaza, c'est ce qu'annonce ce samedi le Hamas et deux autres groupes palestiniens.
+[356.25s - 365.95s] | SPEAKER_16   | Ils se sont réunis au Caire ce vendredi soir et ils ont souligné l'engagement de chacun à mettre un terme à la guerre à Gaza avec Israël.
+[365.95s - 369.37s] | SPEAKER_16   | Israël, où la ville de Tel Aviv a été bombardée cette nuit.
+[369.49s - 373.11s] | SPEAKER_16   | Les rebelles Houthis ont revendiqué cette attaque aux missiles tirés depuis l'Yémen.
+[373.59s - 376.73s] | SPEAKER_16   | Il y aurait une quinzaine de blessés, le récit de Mévalo.
+[377.77s - 381.14s] | SPEAKER_02   | Un cratère au beau milieu d'un jardin d'enfants.
+[381.84s - 384.20s] | SPEAKER_02   | Les dégâts témoignent de la puissance de la déflagration.
+[384.92s - 387.80s] | SPEAKER_02   | Les appartements alentours ont presque tous été endommagés.
+[388.30s - 390.84s] | SPEAKER_02   | Leurs habitants, surpris dans leur sommeil.
+[394.10s - 396.80s] | SPEAKER_06   | Des fenêtres ont été soufflées et des briques sont tombées.
+[397.26s - 400.92s] | SPEAKER_06   | Zohar, ma fille, est la vraie héroïne.
+[401.48s - 403.18s] | SPEAKER_06   | Elle nous a réveillés et nous a sortis du lit.
+[406.73s - 410.59s] | SPEAKER_02   | L'attaque a eu lieu en pleine nuit, dans le quartier de Jaffa, au sud de Tel Aviv.
+[411.03s - 415.39s] | SPEAKER_02   | Les services de secours sont arrivés immédiatement sur place, pris de court, eux aussi.
+[415.39s - 420.55s] | SPEAKER_02   | Nous ne savons pas exactement ce qui s'est passé ici,
+[420.69s - 422.97s] | SPEAKER_17   | mais nos forces sont arrivées très tôt sur zone,
+[423.05s - 427.33s] | SPEAKER_17   | en collaboration avec les pompiers, la police et la municipalité de Tel Aviv.
+[427.33s - 432.57s] | SPEAKER_17   | Nous avons environ 15 blessés légers. Nous recherchons des blessés graves, mais tout est sous contrôle.
+[434.81s - 442.23s] | SPEAKER_02   | Rapidement, les autorités israéliennes parlent d'un projectile lancé depuis le Yémen que les systèmes de défense ont échoué à intercepter,
+[442.77s - 448.01s] | SPEAKER_02   | avant que les rebelles houthis ne revendiquent ce samedi matin une nouvelle attaque contre le territoire israélien.
+[450.09s - 457.49s] | SPEAKER_14   | Avec l'aide de Dieu, la force de missile défense armée yéménite a visé une cible militaire de l'ennemi israélien dans la zone occupée de Jaffa.
+[457.81s - 461.13s] | SPEAKER_14   | avec un missile balistique hypersonique de type Palestine 2.
+[461.95s - 463.97s] | SPEAKER_14   | Le missile a atteint sa cible avec précision.
+[465.01s - 468.95s] | SPEAKER_02   | S'agit-il de la même frappe ? Pas de confirmation côté israélien.
+[469.55s - 475.05s] | SPEAKER_02   | Jeudi déjà, les Houthis soutenus par l'Iran avaient tiré un missile sur Israël partiellement intercepté.
+[475.63s - 479.41s] | SPEAKER_02   | Cette école, dans la banlieue de Tel Aviv, avait été touchée sans faire de victime.
+[479.91s - 484.21s] | SPEAKER_02   | Le même jour, et en guise de représailles, l'armée israélienne lançait une série de raids
+[484.21s - 489.03s] | SPEAKER_02   | contre des cibles outillées au Yémen, des frappes meurtrières accompagnées d'une mise en garde.
+[491.68s - 494.62s] | SPEAKER_20   | Ils apprennent et apprendront de la manière la plus dure
+[494.62s - 498.48s] | SPEAKER_20   | que celui qui frappe Israël doit payer un prix très fort.
+[499.22s - 503.02s] | SPEAKER_02   | Selon l'armée israélienne, depuis le début de la guerre entre Israël et le Hamas à Gaza,
+[503.44s - 507.70s] | SPEAKER_02   | les rebelles yéménites ont tiré plus de 200 missiles et 170 drones vers Israël.
+[508.20s - 510.06s] | SPEAKER_02   | La plupart ont été détruits en vol.
+[511.56s - 517.68s] | SPEAKER_16   | Et sachez que l'armée israélienne a intercepté quelques heures plus tard un drone venu de l'Est, au-dessus de son territoire.
+[518.20s - 525.96s] | SPEAKER_16   | Elle n'a pas précisé l'origine du drone, mais plusieurs attaques similaires ont été revendiquées ces derniers mois par des groupes pro-iraniens en Irak.
+[526.40s - 534.26s] | SPEAKER_16   | En Russie, cinq personnes sont mortes ce vendredi dans une frappe ukrainienne sur la ville de Rilsk, dans la région frontalière de Kursk.
+[534.26s - 540.82s] | SPEAKER_16   | Et puis ce samedi matin, c'est une attaque massive de drones ukrainiens qui a touché la ville de Kazan, dans le centre de la Russie.
+[541.36s - 545.64s] | SPEAKER_16   | Des immeubles ont été touchés et ont dû être évacués, mais il n'y aurait pas de victimes.
+[547.44s - 552.80s] | SPEAKER_16   | On en vient à la situation à Mayotte, une semaine jour pour jour après le passage du cyclone Shido.
+[552.96s - 556.70s] | SPEAKER_16   | Certains habitants commencent peu à peu à reconstruire leurs habitations.
+[556.82s - 560.86s] | SPEAKER_16   | Des habitants qui manquent de tout au quotidien, notamment d'eau et de vivres.
+[561.28s - 564.32s] | SPEAKER_16   | Le dernier bilan humain s'est encore aggravé ces dernières heures.
+[564.32s - 568.00s] | SPEAKER_16   | Il s'élève à présent à 35 morts selon les derniers chiffres officiels.
+[568.60s - 571.36s] | SPEAKER_16   | Un bilan sans doute bien en dessous de la réalité.
+[571.84s - 574.82s] | SPEAKER_16   | Reportage signé Juliette Poissonnier et Clarisse Debati.
+[576.19s - 580.77s] | SPEAKER_06   | Ce matin à Pamandie, ces maorais doivent patienter des heures sous la chaleur
+[580.77s - 583.51s] | SPEAKER_06   | pour recevoir quelques vivres et tenter de survivre.
+[584.17s - 587.97s] | SPEAKER_06   | Un sentiment d'urgence qui persiste une semaine après le passage du cyclone.
+[588.29s - 592.43s] | SPEAKER_19   | J'attends pour prendre de l'eau puisque dans les magasins on en trouve de moins en moins.
+[592.43s - 599.53s] | SPEAKER_19   | Et c'est assez fatigant de faire la queue pendant plusieurs heures pour aller chercher de l'eau alors qu'il fait chaud.
+[599.95s - 609.27s] | SPEAKER_03   | Une boîte de raviolis, une boîte de maïs, deux boîtes de sardines et quatre bouteilles d'eau pour six personnes.
+[610.11s - 613.39s] | SPEAKER_03   | Quand on vous crie qu'on a de l'aide alimentaire, voilà.
+[614.44s - 616.32s] | SPEAKER_06   | Il faut aussi tout reconstruire.
+[616.76s - 619.90s] | SPEAKER_06   | A Mamoudzou, cet homme tente d'offrir une nouvelle maison à sa soeur.
+[620.52s - 623.20s] | SPEAKER_06   | Elle a perdu son mari lors du passage du cyclone.
+[625.44s - 627.10s] | SPEAKER_05   | Depuis qu'il est mort, je ne dors pas.
+[628.08s - 630.08s] | SPEAKER_05   | Je reste éveillée jusqu'à 2h du matin.
+[630.28s - 634.02s] | SPEAKER_05   | Je prie et je pense à ma vie, à ce que je vais devenir sans lui.
+[636.27s - 638.53s] | SPEAKER_06   | Combien de Mahorais ont disparu ?
+[638.53s - 640.67s] | SPEAKER_06   | L'île peine toujours à compter ses morts.
+[641.37s - 643.75s] | SPEAKER_06   | Car les secours n'ont pas accès à toutes les zones reculées.
+[644.25s - 646.11s] | SPEAKER_06   | De nombreuses routes sont toujours bloquées.
+[646.21s - 647.97s] | SPEAKER_00   | Il faudra dégager vraiment tous les endroits.
+[647.97s - 653.59s] | SPEAKER_00   | Il faut savoir que beaucoup, beaucoup de lieux sur l'île sont encore peut-être non reconnus.
+[653.65s - 661.35s] | SPEAKER_00   | La reconnaissance n'a pas encore été faite car il faut beaucoup de moyens pour dégager le réseau routier pour pouvoir reconnaître ces lieux.
+[661.55s - 665.35s] | SPEAKER_00   | Donc il faudra encore, je pense, quelques semaines, voire quelques mois pour avoir un vrai bilan définitif.
+[665.89s - 668.71s] | SPEAKER_06   | Aujourd'hui, le bilan provisoire s'élève à 35 morts.
+[669.13s - 672.41s] | SPEAKER_06   | La préfecture a demandé aux communes sinistrées de recenser les disparus.
+[674.05s - 679.39s] | SPEAKER_16   | Et après son déplacement à Mayotte, Emmanuel Macron enchaîne avec une visite, cette fois à Djibouti.
+[679.55s - 684.11s] | SPEAKER_16   | Ce samedi, il a rencontré son homologue djiboutien Ismail Omar Ghele.
+[684.23s - 687.13s] | SPEAKER_16   | Ils ont signé deux accords commerciaux ensemble.
+[687.71s - 694.31s] | SPEAKER_16   | Hier, Emmanuel Macron fêtait Noël avant l'heure avec les soldats de la dernière grande base française en Afrique.
+[694.49s - 699.17s] | SPEAKER_16   | Une base qui va d'ailleurs se réinventer selon le président de la République.
+[699.31s - 699.53s] | SPEAKER_16   | Écoutez.
+[700.32s - 702.56s] | SPEAKER_09   | Nous avons voulu faire évoluer notre modèle.
+[702.56s - 715.72s] | SPEAKER_09   | Là où, dans de nombreux pays, nous avions des bases historiques posées, nous avons voulu repenser notre présence en co-construisant un partenariat et des coopérations avec de nombreux pays.
+[716.18s - 728.26s] | SPEAKER_09   | Djibouti ne participe pas de cette manœuvre d'ensemble parce que, depuis des décennies, la nature même de notre base ici, de nos opérations, est profondément différente.
+[729.02s - 733.78s] | SPEAKER_09   | Elle repose sur une expression claire du besoin en matière de sécurité de notre partenaire.
+[734.98s - 738.12s] | SPEAKER_09   | Et elle nourrit un agenda qui est un agenda beaucoup plus large
+[738.12s - 743.78s] | SPEAKER_09   | et qui est la condition, comme je l'évoquais, de la réalisation de notre stratégie indo-pacifique.
+[745.36s - 748.86s] | SPEAKER_16   | Dans le reste de l'actualité, le soulagement de la famille de Samuel Paty,
+[749.08s - 752.64s] | SPEAKER_16   | ce professeur assassiné par un islamiste radical en octobre 2020.
+[753.10s - 756.32s] | SPEAKER_16   | Tous les accusés ont été reconnus coupables dans cette affaire.
+[756.50s - 759.16s] | SPEAKER_16   | Retour sur un procès hors normes dans notre Une francophone.
+[759.48s - 767.94s] | SPEAKER_16   | – 7 semaines d'audience, plus de 30 heures de délibération.
+[768.12s - 771.38s] | SPEAKER_16   | La cour d'assises spéciale de Paris a donc livré son verdict hier
+[771.38s - 773.50s] | SPEAKER_16   | dans le procès de l'assassinat de Samuel Paty.
+[774.10s - 776.86s] | SPEAKER_16   | Tous les accusés ont donc été reconnus coupables
+[776.86s - 780.94s] | SPEAKER_16   | et les peines prononcées ont été supérieures aux réquisitions du parquet
+[780.94s - 783.66s] | SPEAKER_16   | entre 3 et 16 ans de réclusion criminelle.
+[784.08s - 786.86s] | SPEAKER_16   | Le récit d'Éric Pelletier et Océane Laballette.
+[787.38s - 790.58s] | SPEAKER_10   | – Après 7 semaines d'audience, le verdict vient de tomber.
+[790.58s - 794.38s] | SPEAKER_10   | La sœur de Samuel Paty sort très émue et confie son soulagement.
+[794.62s - 799.18s] | SPEAKER_08   | D'entendre ces mots de coupable, en fin de compte, c'est ça dont j'avais besoin.
+[799.82s - 805.88s] | SPEAKER_08   | La cour, le précédent, a dit ce qui s'était passé et ce que chacun avait fait et qu'ils étaient coupables.
+[806.84s - 808.48s] | SPEAKER_08   | Et ça fait du bien.
+[809.10s - 815.78s] | SPEAKER_10   | La cour d'assises antiterroristes condamne les huit accusés avec des peines parfois plus lourdes que celles réclamées par l'accusation.
+[815.78s - 818.72s] | SPEAKER_10   | jusqu'à 16 ans de réclusion pour les complices
+[818.72s - 820.86s] | SPEAKER_10   | qui ont aidé l'assassin à trouver une arme.
+[821.38s - 824.26s] | SPEAKER_10   | Un verdict à la hauteur des attentes de la famille du professeur.
+[824.40s - 828.72s] | SPEAKER_15   | La cour d'assises antiterroristes de Paris a parfaitement compris
+[828.72s - 831.82s] | SPEAKER_15   | et dans sa décision a restitué la pleine mesure
+[831.82s - 835.22s] | SPEAKER_15   | des mécanismes délétères que les islamistes mettent en œuvre
+[835.22s - 837.92s] | SPEAKER_15   | pour continuer leur travail de conquête en France.
+[838.26s - 839.96s] | SPEAKER_15   | Ce soir, c'est la République qui a gagné.
+[840.52s - 842.46s] | SPEAKER_10   | Le père de la collégienne qui avait menti
+[842.46s - 845.36s] | SPEAKER_10   | est condamné à 13 ans de prison pour avoir, selon la cour,
+[845.78s - 850.36s] | SPEAKER_10   | orchestrer une campagne de haine contre Samuel Paty, décision contestée par son conseil.
+[850.62s - 854.28s] | SPEAKER_01   | C'est un verdict qui en plus est rendu à une heure de grande écoute,
+[854.38s - 858.32s] | SPEAKER_01   | comme si en réalité la justice était faite pour apaiser l'opinion publique
+[858.32s - 862.40s] | SPEAKER_01   | et pas pour juger des gens, pour juger des individus qui n'ont rien
+[862.40s - 865.52s] | SPEAKER_01   | en ce qui concerne celui que nous défendions, d'un terroriste.
+[865.94s - 869.46s] | SPEAKER_10   | Abdel Hakim Seyfrioui, le prédicateur islamiste qui avait pris à partie
+[869.46s - 873.36s] | SPEAKER_10   | le professeur sur les réseaux sociaux et lui condamné à 15 ans de réclusion.
+[873.76s - 874.76s] | SPEAKER_10   | Son avocat s'insurge.
+[875.78s - 879.74s] | SPEAKER_10   | Monsieur Seffrioui, aujourd'hui, est un prisonnier politique.
+[880.20s - 886.26s] | SPEAKER_10   | C'est un prisonnier politique, alors qu'il n'est absolument pas en lien avec le terroriste.
+[886.84s - 890.70s] | SPEAKER_10   | Plusieurs avocats de la défense ont d'ores et déjà annoncé leur intention de faire appel.
+[891.00s - 894.84s] | SPEAKER_10   | Il y aura donc un nouveau procès pour juger de l'assassinat de Samuel Paty.
+[895.88s - 901.82s] | SPEAKER_16   | En Italie, l'actuel vice-premier ministre Matteo Salvini a quitté dans son procès pour séquestration de migrants.
+[901.82s - 907.16s] | SPEAKER_16   | On lui reprochait d'avoir bloqué un navire à bord duquel se trouvaient des migrants secourés en Méditerranée.
+[907.70s - 913.86s] | SPEAKER_16   | Il était alors ministre de l'Intérieur d'un précédent gouvernement et avait refusé de les laisser débarquer dans le pays.
+[914.46s - 917.50s] | SPEAKER_16   | Les juges ont estimé que l'infraction n'était pas caractérisée.
+[919.66s - 923.64s] | SPEAKER_16   | La Suisse et l'Union européenne ont conclu un accord qualifié d'historique.
+[923.74s - 929.36s] | SPEAKER_16   | Ce vendredi, un accord qui vise à simplifier et à renforcer la coopération économique entre les deux partenaires.
+[929.36s - 933.10s] | SPEAKER_16   | La Suisse aura notamment un accès facilité au marché intérieur européen.
+[933.14s - 939.08s] | SPEAKER_16   | Et vous allez le voir, ce n'est pas la première fois que les deux parties tentent de se rapprocher, comme le raconte Pierre Nebel.
+[940.73s - 944.36s] | SPEAKER_13   | L'histoire de l'accord avec l'Europe est longue, très longue.
+[945.10s - 948.38s] | SPEAKER_13   | Elle commence en 2008. Pascal Couchepin est encore au Conseil fédéral.
+[948.92s - 955.46s] | SPEAKER_13   | Et pour la première fois, l'Europe demande à la Suisse de mettre à jour ses relations bilatérales au sein d'un grand accord global.
+[956.95s - 962.33s] | SPEAKER_13   | Mais le Conseil fédéral prendra cinq ans pour se décider, en traçant des lignes rouges.
+[962.33s - 968.47s] | SPEAKER_11   | Ça veut dire que nous voulons sauvegarder entièrement le droit de référendum si on doit modifier les lois en Suisse.
+[969.09s - 972.84s] | SPEAKER_13   | Mais deux mois plus tard, patatras.
+[973.40s - 978.12s] | SPEAKER_13   | La Suisse accepte l'initiative sur l'immigration de masse de l'UDC et l'Europe est furieuse.
+[978.40s - 980.60s] | SPEAKER_13   | Les Suisses reviendront à genoux.
+[980.70s - 983.88s] | SPEAKER_04   | C'est fait, Bruxelles a donc mis ses menaces à exécution.
+[985.18s - 991.16s] | SPEAKER_13   | L'Europe suspend la participation de la Suisse à Erasmus et aux accords de recherche, c'est la glaciation.
+[992.12s - 995.20s] | SPEAKER_13   | Malgré des bises de façade, plus rien ne bouge.
+[996.85s - 1002.95s] | SPEAKER_13   | Alors, en 2016, le Parlement décide d'une application très douce de l'initiative UDC, qui est furieuse.
+[1003.31s - 1008.11s] | SPEAKER_13   | Ce qui nous est proposé aujourd'hui, c'est un rien, c'est un vacuum, c'est une nullité de texte.
+[1008.57s - 1011.17s] | SPEAKER_13   | Mais voilà, cela permet de relancer les négociations.
+[1011.67s - 1013.99s] | SPEAKER_13   | En 2018, la Suisse parvient à un projet d'accord.
+[1014.11s - 1018.51s] | SPEAKER_13   | Mais la résistance interne est forte, notamment en raison de la protection des salaires.
+[1018.95s - 1021.25s] | SPEAKER_13   | En 2021, même l'OPS n'y croit plus.
+[1021.89s - 1026.41s] | SPEAKER_12   | Je pense qu'il faut effectivement se faire à l'idée que cet accord cadre ne pourra pas être signé.
+[1027.84s - 1032.00s] | SPEAKER_13   | Alors en mai, le Conseil fédéral tire la prise à l'accord cadre. Tout s'effondre.
+[1032.56s - 1036.40s] | SPEAKER_13   | C'est un gâchis, c'est dommage. On prend acte de ça.
+[1037.22s - 1042.29s] | SPEAKER_13   | L'UDC fête la victoire. Ignacio Cassis tente alors de relancer la machine.
+[1042.73s - 1048.03s] | SPEAKER_13   | Propose un accord par paquet avec l'Europe et, malgré le scepticisme des syndicats et d'une partie de l'économie,
+[1049.01s - 1055.21s] | SPEAKER_13   | Fin novembre, les négociateurs sont à bout touchant, prêts à conclure après plus de 10 ans de négociations.
+[1057.12s - 1058.70s] | SPEAKER_16   | Et bonsoir Michel Tchérouti.
+[1058.96s - 1062.38s] | SPEAKER_16   | Alors cet accord, il a été qualifié de bon et avantageux par les deux parties,
+[1062.88s - 1066.16s] | SPEAKER_16   | mais il devra encore être approuvé par le Parlement et le peuple suisse.
+[1066.50s - 1073.40s] | SPEAKER_16   | Michel, alors quelles sont exactement les prochaines étapes et comment cela va-t-il se passer concrètement ?
+[1073.40s - 1076.44s] | SPEAKER_12   | Bonsoir Nicolas. Dans un premier temps, il ne va pas se passer grand-chose,
+[1076.44s - 1081.34s] | SPEAKER_12   | puisque la Suisse étant une démocratie directe, ce sera au peuple que reviendra le dernier mot.
+[1081.58s - 1085.96s] | SPEAKER_12   | Donc le peuple suisse votera sur ces paquets d'accords d'ici trois ans.
+[1086.02s - 1093.92s] | SPEAKER_12   | Dans un premier temps, ce qu'il va se passer, c'est que partis, médias, parlementaires vont éplucher ces accords
+[1093.92s - 1098.34s] | SPEAKER_12   | afin d'en tirer la substantifique moelle, parce que finalement aujourd'hui, personne ne les connaît véritablement.
+[1099.14s - 1104.36s] | SPEAKER_12   | Avec du côté de la gauche, du Parti socialiste et des Verts, évidemment une attention toute particulière
+[1104.36s - 1106.90s] | SPEAKER_12   | qui sera accordé à la protection des salaires et donc des travailleurs.
+[1107.54s - 1111.42s] | SPEAKER_12   | Du côté du Parti libéral radical, donc la droite, les libéraux en économie,
+[1111.56s - 1116.40s] | SPEAKER_12   | eux s'attachent à ce qu'il n'y ait pas trop d'entraves ou le moins d'entraves possibles pour commercer.
+[1116.54s - 1121.06s] | SPEAKER_12   | Du côté de l'UDC, donc l'Union démocratique du centre, qui est de longue date opposée à l'Union européenne,
+[1121.70s - 1127.74s] | SPEAKER_12   | eh bien on sera évidemment attentifs à cette clause qui permet de stopper l'immigration aux besoins,
+[1127.82s - 1131.36s] | SPEAKER_12   | ce qui n'empêchera pas l'UDC de dire tout le mal qu'elle pense de l'Union européenne.
+[1131.42s - 1132.82s] | SPEAKER_12   | Elle le fait d'ailleurs depuis des années.
+[1132.82s - 1140.92s] | SPEAKER_12   | Et puis, on sera également attentif en Suisse à cette participation financière du pays à l'Union européenne, au projet de l'Union européenne.
+[1141.00s - 1146.28s] | SPEAKER_12   | Aujourd'hui, elle est de 100 millions par année. Après l'acceptation des accords, s'ils sont acceptés, elle passera à 350 millions.
+[1146.36s - 1153.30s] | SPEAKER_12   | C'est une sorte de ticket d'entrée, on va dire de prix d'entrée pour la Suisse pour participer au marché de l'Union européenne, puisque la Suisse ne fait pas partie de l'Union européenne.
+[1153.40s - 1159.88s] | SPEAKER_12   | Bref, ce qui va se passer dans les trois prochaines années, Nicolas, ça va être pas mal, pas mal, pas mal de discussions à l'interne en Suisse,
+[1159.88s - 1164.10s] | SPEAKER_12   | entre partisans, entre opposants à l'Union européenne
+[1164.10s - 1167.90s] | SPEAKER_12   | afin de convaincre le maximum de personnes de voter pour un camp ou pour l'autre.
+[1168.02s - 1170.44s] | SPEAKER_12   | Et aujourd'hui, ce que l'on voit, d'ailleurs on le voit depuis un certain nombre d'années,
+[1170.58s - 1173.44s] | SPEAKER_12   | c'est que les opposants à l'Union européenne font plutôt la course en tête
+[1173.44s - 1178.00s] | SPEAKER_12   | à voir si dans les trois prochaines années, les autres partis réussiront à rallier
+[1178.00s - 1182.64s] | SPEAKER_12   | un certain nombre de citoyens qui pourraient voter en faveur de cet accord.
+[1182.76s - 1184.16s] | SPEAKER_12   | Ce sera donc d'ici trois ans.
+[1184.70s - 1187.42s] | SPEAKER_16   | Les précisions de Michel Tchirouti. Merci beaucoup Michel.
+[1188.63s - 1192.13s] | SPEAKER_16   | Allez, place maintenant à notre rendez-vous hebdomadaire avec le Vendée Globe.
+[1198.35s - 1201.89s] | SPEAKER_16   | Et là, on retrouve sur son bateau la navigatrice franco-allemande Isabelle Joschke
+[1201.89s - 1207.11s] | SPEAKER_16   | qui poursuit donc son Vendée Globe, un tour du monde à la voile, en solitaire, sans escale ni assistance.
+[1207.59s - 1211.87s] | SPEAKER_16   | Elle nous raconte cette nouvelle semaine passée au milieu des mers et elle a plutôt le sourire.
+[1212.99s - 1215.75s] | SPEAKER_21   | Eh bien, cette semaine, c'est bien passé.
+[1215.75s - 1224.29s] | SPEAKER_21   | Mais franchement, c'était chouette parce que c'est un peu la fin de l'océan Indien et le début de l'océan Pacifique,
+[1225.01s - 1226.81s] | SPEAKER_21   | dans lequel je suis en train de rentrer là maintenant.
+[1228.20s - 1234.56s] | SPEAKER_21   | Et voilà, j'ai vu mon dernier gros coup de vent avec une mer difficile, là, il y a quelques jours.
+[1235.36s - 1239.22s] | SPEAKER_21   | Et puis, juste avant le passage du Cap-Léouine, ça a commencé à se calmer.
+[1239.22s - 1244.06s] | SPEAKER_21   | L'état de la mer est devenu beaucoup plus praticable et beaucoup plus agréable,
+[1244.06s - 1246.94s] | SPEAKER_21   | même si je continue d'être secouée, et ça va encore très vite,
+[1247.42s - 1251.06s] | SPEAKER_21   | mais c'est juste plus du tout l'enfer que ça a été pendant plusieurs semaines, là.
+[1251.96s - 1255.36s] | SPEAKER_21   | Et j'avoue que depuis, j'ai un peu l'impression de revivre.
+[1256.28s - 1263.96s] | SPEAKER_21   | Et en même temps, je mesure la fatigue que ça a entraîné de résister à ces coups de vent successifs,
+[1265.24s - 1266.76s] | SPEAKER_21   | à ces difficultés.
+[1267.58s - 1270.14s] | SPEAKER_21   | Et du coup, je suis dans une phase un peu entre deux,
+[1270.14s - 1273.38s] | SPEAKER_21   | où je souffle un peu, je vois que je suis bien crevée,
+[1273.38s - 1279.42s] | SPEAKER_21   | et j'essaie de récupérer un maximum parce qu'il y a une phase compliquée à venir derrière.
+[1280.16s - 1283.84s] | SPEAKER_21   | Là, en fait, moi, je navigue bord à bord avec Giancarlo qui est à moins d'un mille.
+[1285.58s - 1290.52s] | SPEAKER_21   | Je ne peux pas vraiment vous le montrer derrière la vitre, mais il est vraiment juste à côté de moi
+[1290.52s - 1293.28s] | SPEAKER_21   | et c'est très sympa. On s'est parlé tout à l'heure.
+[1294.90s - 1296.56s] | SPEAKER_21   | Voilà, on a l'impression d'être en régate.
+[1297.74s - 1301.02s] | SPEAKER_21   | Et après, il y a Jean Le Cam qui est un petit peu plus en retrait derrière,
+[1301.12s - 1303.00s] | SPEAKER_21   | à quelques dizaines de milles, mais vraiment pas loin.
+[1303.00s - 1309.26s] | SPEAKER_21   | Donc c'est sympa, on se tire la bourre, on se sent un petit peu moins seul en fait, c'est assez rigolo.
+[1309.86s - 1314.50s] | SPEAKER_21   | Le fait d'arriver à mi-course, c'est super plaisant, je me dis que ça je l'ai fait.
+[1316.00s - 1324.48s] | SPEAKER_21   | Parce que c'est long, c'est quasiment 40 jours de navigation, c'est vraiment long, dont une partie qui a été difficile.
+[1325.38s - 1332.70s] | SPEAKER_21   | Mais je me dis, voilà, ça c'est fait, et maintenant à chaque jour, je pourrais me dire que le temps qui me reste sera plus court que le temps passé.
+[1333.00s - 1335.18s] | SPEAKER_21   | Merci, ciao, bonne semaine.

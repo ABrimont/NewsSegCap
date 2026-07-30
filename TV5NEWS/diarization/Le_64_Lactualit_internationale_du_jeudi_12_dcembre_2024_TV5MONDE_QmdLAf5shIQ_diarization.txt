@@ -1,0 +1,344 @@
+INTERVALLE           | LOCUTEUR     | TEXTE
+----------------------------------------------------------------------------------------------------
+[000.00s - 004.50s] | SPEAKER_03   | L'Ukraine et la Russie vont-elles bientôt se mettre à la table des négociations ?
+[004.50s - 006.74s] | SPEAKER_03   | Et si oui, à quel prix pour les Ukrainiens ?
+[006.74s - 009.92s] | SPEAKER_03   | Nous poserons la question au président du Conseil de l'Europe, Alain Berset.
+[010.04s - 014.02s] | SPEAKER_03   | Il rentre tout juste de Kiev où il a été reçu par Volodymyr Zelensky.
+[014.54s - 018.34s] | SPEAKER_03   | On connaît le mot français, le mot francophone de l'année 2024.
+[018.66s - 021.10s] | SPEAKER_03   | Qui en est l'auteur ou l'autrice ? De quel pays ?
+[021.10s - 025.98s] | SPEAKER_03   | Réponse dans la chronique de Linda Giger qui a eu l'idée de lancer ce tout nouveau concours TV5MONDE.
+[026.26s - 027.50s] | SPEAKER_03   | 64 minutes, c'est parti.
+[027.50s - 041.75s] | SPEAKER_03   | Une de l'actualité, la Syrie avec la chute du bastion iranien de Saïda Zeynab.
+[041.99s - 046.77s] | SPEAKER_03   | Cette ville située près de Damas a été reprise il y a quelques jours dans le calme par les rebelles islamistes.
+[047.17s - 051.97s] | SPEAKER_03   | Une situation qui contraste avec les combats dans le nord du pays entre forces kurdes et milices pro-turc.
+[052.35s - 057.57s] | SPEAKER_03   | Sur le plan politique, le nouveau pouvoir suspend la constitution et le parlement pour une période de trois mois.
+[058.33s - 064.59s] | SPEAKER_03   | La stratégie de la peur en Géorgie, le pouvoir accentue la répression pour tenter d'étouffer la voix des manifestants pro-européens
+[064.59s - 066.21s] | SPEAKER_03   | qui se rassemblent tous les soirs.
+[066.37s - 070.85s] | SPEAKER_03   | Depuis deux semaines, l'Union européenne brandit la menace des sanctions contre Tbilissi.
+[071.39s - 073.95s] | SPEAKER_03   | Et puis, Boulam Sansal, maintenu en détention en Algérie.
+[074.13s - 077.89s] | SPEAKER_03   | L'écrivain franco-algérien, âgé de 75 ans, a été arrêté il y a près d'un mois
+[077.89s - 081.77s] | SPEAKER_03   | pour atteinte à l'unité nationale et à l'intégrité territoriale du pays.
+[082.05s - 084.95s] | SPEAKER_03   | Nous recevons ce soir son avocat, François Zimré.
+[087.52s - 090.78s] | SPEAKER_03   | La Syrie, loin d'être apaisée après la chute de Bachar el-Assad.
+[090.86s - 094.52s] | SPEAKER_03   | Les forces kurdes et les milices pro-turcs se livrent de violents combats dans le nord.
+[094.52s - 099.34s] | SPEAKER_03   | des affrontements qui auraient fait 218 morts en l'espace de trois jours autour de Damas.
+[099.52s - 100.84s] | SPEAKER_03   | En revanche, le calme règne.
+[100.92s - 105.18s] | SPEAKER_03   | À l'image de Saïda Zainab, ce bastion iranien a été repris par les rebelles.
+[105.30s - 106.32s] | SPEAKER_03   | Le récit de Mevalo.
+[107.54s - 111.08s] | SPEAKER_15   | C'était l'un des principaux bastions de l'influence iranienne en Syrie.
+[111.70s - 115.06s] | SPEAKER_15   | Les combattants du Hezbollah libanais et des autres groupes soutenus par l'Iran,
+[115.32s - 120.48s] | SPEAKER_15   | alliés de Bachar al-Assad, ont fui face à l'avancée des rebelles qui contrôlent désormais la ville.
+[121.43s - 127.01s] | SPEAKER_15   | Située à une dizaine de kilomètres au sud de Damas, Saïda Zainab abrite le tombeau de Zainab,
+[127.41s - 131.83s] | SPEAKER_15   | petite-fille du prophète Mahomet et fille de son gendre Ali, premier imam chiite.
+[132.39s - 138.33s] | SPEAKER_15   | Un sanctuaire, révéré par les fidèles de cette branche de l'islam, cible à plusieurs reprises des djihadistes.
+[138.99s - 145.41s] | SPEAKER_15   | Des déplacés y ont trouvé refuge. Le directeur du site assure que les insurgés sunnites se montrent bienveillants.
+[145.41s - 154.13s] | SPEAKER_09   | « Les frères de Yait Tahrir al-Sham sont venus nous rassurer, nous parler et ont coordonné leur action avec la nôtre.
+[154.97s - 159.69s] | SPEAKER_09   | Ils sont toujours là. Nous les avons rencontrés hier. Nous sommes en contact direct.
+[160.07s - 165.29s] | SPEAKER_09   | Et tout ce qui se passe, ils le gèrent immédiatement et de manière excellente. »
+[165.29s - 169.57s] | SPEAKER_15   | Depuis qu'ils ont pris le pouvoir, les rebelles assurent que les minorités n'ont pas à s'inquiéter.
+[170.17s - 174.31s] | SPEAKER_15   | Mais depuis quatre jours, des familles entières se prestent à la frontière avec le Liban.
+[175.03s - 179.77s] | SPEAKER_15   | Presque toutes sont membres de la minorité chiite ou halawite, celle du dictateur déchu,
+[180.27s - 185.09s] | SPEAKER_15   | et craignent représailles et persécutions, comme cette femme, professeure des écoles à Damas.
+[187.11s - 189.53s] | SPEAKER_12   | Ils ont déjà commencé à vouloir nous contrôler.
+[190.15s - 195.41s] | SPEAKER_12   | Ils disent, vous devez prier comme nous, vous devez pratiquer votre religion, comme nous le voulons.
+[195.41s - 200.47s] | SPEAKER_12   | Ils vont nous attaquer, comme ça s'est passé avant, car c'est ce qu'ils avaient dit déjà avant.
+[200.47s - 204.59s] | SPEAKER_12   | Ils avaient promis de nous respecter et puis ils ont commencé à tuer tout le monde.
+[207.63s - 209.27s] | SPEAKER_15   | Même inquiétude chez les chrétiens.
+[210.11s - 213.41s] | SPEAKER_15   | A Damas, ils se font discrets. Les églises se sont vidées.
+[214.21s - 217.91s] | SPEAKER_15   | Cet homme travaillait dans un bar de nuit du quartier chrétien de la capitale.
+[218.51s - 221.79s] | SPEAKER_15   | Des islamistes proches du nouveau pouvoir lui ont rendu visite.
+[223.33s - 226.87s] | SPEAKER_10   | Il y a deux jours, ils sont arrivés sur des motos, ils étaient armés.
+[227.57s - 230.61s] | SPEAKER_10   | Ils ont demandé aux gens où sont les lieux pour acheter de l'alcool.
+[231.19s - 233.91s] | SPEAKER_10   | Alors j'ai dit, pourquoi tu veux acheter de l'alcool ?
+[233.91s - 238.07s] | SPEAKER_10   | Il a répondu, je ne veux rien, je veux juste détruire cet endroit et tirer dessus.
+[238.59s - 240.07s] | SPEAKER_15   | Il ne s'est finalement rien passé.
+[240.91s - 244.57s] | SPEAKER_15   | Seul l'avenir dira si les promesses des nouveaux dirigeants sont sincères.
+[246.22s - 250.54s] | SPEAKER_03   | La Syrie, plus que jamais au cœur d'une bataille régionale et d'un nouvel échiquier géopolitique.
+[250.54s - 252.60s] | SPEAKER_03   | Anthony Blinken est en visite en Jordanie.
+[253.04s - 256.18s] | SPEAKER_03   | Le chef de la diplomatie américaine a rencontré le roi Abdallah II,
+[256.18s - 260.48s] | SPEAKER_03   | puis le ministre des Affaires étrangères Ayman Safadi à Aqaba, au bord de la mer Rouge.
+[260.92s - 264.82s] | SPEAKER_03   | Antony Blinken plaide pour une transition inclusive menée par les Syriens
+[264.82s - 268.66s] | SPEAKER_03   | et il met en garde contre le déclenchement de nouveaux conflits en Syrie.
+[268.82s - 270.78s] | SPEAKER_03   | Il est attendu demain en Turquie.
+[270.96s - 274.14s] | SPEAKER_03   | Voilà qui nous amène au rôle justement que jouent les différents acteurs régionaux.
+[274.58s - 276.58s] | SPEAKER_03   | Notre éditorialiste Slimane Zeghidour nous a rejoint.
+[276.68s - 277.46s] | SPEAKER_03   | Bonsoir Slimane.
+[277.74s - 280.76s] | SPEAKER_03   | Vu le nombre de protagonistes et d'ingérences en Syrie,
+[280.86s - 285.78s] | SPEAKER_03   | peut-on dire que l'intégrité territoriale de ce pays du Proche-Orient est menacée ?
+[285.78s - 292.98s] | SPEAKER_14   | C'est vraiment la question la plus grave qui se soit posée à la Syrie depuis son indépendance il y a presque 80 ans.
+[293.70s - 299.60s] | SPEAKER_14   | Donc Bachar le dictateur est parti, mais le territoire syrien, regardons une carte pour pouvoir comprendre ce qui s'y passe.
+[300.32s - 307.92s] | SPEAKER_14   | Regardez la carte. Il y a aujourd'hui, après le départ des Iraniens, il y a 52 bases étrangères.
+[308.72s - 312.98s] | SPEAKER_14   | Il y a dans la région qui sont en haut bleu, les deux points bleus, verts,
+[313.30s - 320.08s] | SPEAKER_14   | il y a 10 000 soldats turcs sur 12 bases militaires qui sont là depuis des mois.
+[320.66s - 323.94s] | SPEAKER_14   | Alors à droite, sur la partie jaune, ils surveillent les Kurdes,
+[323.94s - 330.94s] | SPEAKER_14   | parce que la partie jaune est constituée de Kurdes syriens qui cherchent à arracher cette région,
+[331.72s - 332.94s] | SPEAKER_14   | la séparer du territoire syrien.
+[332.94s - 334.14s] | SPEAKER_14   | C'est là où il y a des combats violents depuis trois jours.
+[334.14s - 337.86s] | SPEAKER_14   | C'est là où il y a des combats violents, où la Turquie veut rester là-bas.
+[337.92s - 339.32s] | SPEAKER_14   | Elle n'a pas l'intention de partir.
+[339.94s - 345.54s] | SPEAKER_14   | Et c'est la Turquie qui a financé, aidé, donné toute la logistique au HTS,
+[345.70s - 350.00s] | SPEAKER_14   | qui est la Commission pour la libération de Damas,
+[350.00s - 353.66s] | SPEAKER_14   | qui a pris le pouvoir et qui, aujourd'hui, contrôle toute la partie
+[353.66s - 355.84s] | SPEAKER_14   | qui était sous le contrôle du pouvoir central,
+[356.30s - 360.94s] | SPEAKER_14   | c'est-à-dire 60% du territoire, mais 80% de la population syrienne.
+[361.70s - 366.88s] | SPEAKER_14   | Il y a les deux bases russes qui totalisent en tout 7500 soldats,
+[366.88s - 368.96s] | SPEAKER_14   | dans 21 bases militaires
+[368.96s - 371.20s] | SPEAKER_14   | alentours de ces deux bases aériennes
+[371.20s - 372.94s] | SPEAKER_14   | en haut et navales au sud.
+[372.96s - 373.88s] | SPEAKER_03   | Une base américaine également.
+[374.14s - 376.08s] | SPEAKER_14   | Il y a une base américaine au sud-est
+[376.08s - 379.18s] | SPEAKER_14   | avec 900 soldats et il y a aussi des conseillers américains
+[379.18s - 380.28s] | SPEAKER_14   | dans la partie kurde.
+[380.62s - 383.32s] | SPEAKER_14   | Enfin, dans le Golan, la région bleue,
+[383.96s - 385.98s] | SPEAKER_14   | il y a la partie qui est occupée
+[385.98s - 387.66s] | SPEAKER_14   | et à travers laquelle
+[387.66s - 388.92s] | SPEAKER_14   | se sont disposés
+[388.92s - 390.92s] | SPEAKER_14   | dans le nom incelant des troupes de l'ONU.
+[391.28s - 393.28s] | SPEAKER_14   | Israël a fait
+[393.28s - 394.46s] | SPEAKER_14   | une incursion dans cette zone
+[394.46s - 396.52s] | SPEAKER_14   | et regardez, dans la partie bleue foncée,
+[396.88s - 402.30s] | SPEAKER_14   | L'armée israélienne est entrée dans le territoire syrien souverain depuis quelques jours.
+[402.80s - 410.22s] | SPEAKER_14   | Autrement dit, tous ces pays-là, il ne faut pas oublier les pays du Golfe qui financent la plupart des groupes armés qui sont sur place
+[410.22s - 413.90s] | SPEAKER_14   | et qui ont participé avec leur argent à l'effondrement du régime.
+[413.90s - 422.32s] | SPEAKER_14   | Donc tous ces sponsors vont demander un renvoi d'ascenseurs et que leurs intérêts soient préservés sur le territoire syrien.
+[422.32s - 426.98s] | SPEAKER_14   | Donc le nouveau pouvoir aura vraiment beaucoup, beaucoup de défis à relever.
+[427.14s - 429.24s] | SPEAKER_03   | Merci Slimane pour cet éclairage.
+[429.54s - 434.64s] | SPEAKER_03   | C'est la fin d'un feuilleton de près d'un an qui a mis le feu aux poudres dans la corne de l'Afrique, dans l'est du continent.
+[434.74s - 439.60s] | SPEAKER_03   | L'Éthiopie et la Somalie ont fini par signer un accord sous l'égide du président turc Recep Tayyip Erdogan.
+[439.68s - 447.48s] | SPEAKER_03   | Le texte prévoit notamment l'accès de l'Éthiopie aux eaux internationales via la Somalie sans attenter à sa souveraineté territoriale.
+[447.48s - 452.70s] | SPEAKER_03   | On ne connaît toujours pas à l'heure qu'il est le nom du futur Premier ministre français.
+[452.84s - 454.16s] | SPEAKER_03   | Il pourrait être annoncé ce soir.
+[454.78s - 457.18s] | SPEAKER_03   | Emmanuel Macron a en tout cas écourté sa visite en Pologne.
+[457.28s - 463.22s] | SPEAKER_03   | Le président français, qui n'a donc toujours pas fait son choix, ne visitera pas le musée de l'insurrection de Varsovie comme prévu initialement.
+[463.32s - 465.50s] | SPEAKER_03   | Il est attendu à Paris d'un instant à l'autre.
+[465.50s - 471.74s] | SPEAKER_03   | Il a été reçu un peu plus tôt dans la journée par le Premier ministre polonais Donald Tusk, puis par le président Andrzej Duda.
+[472.20s - 476.68s] | SPEAKER_03   | Ils ont évoqué le soutien européen à l'Ukraine dans la perspective de négociations de paix.
+[478.12s - 482.30s] | SPEAKER_17   | Et il nous faut donc travailler de manière très étroite avec les Américains, avec évidemment l'Ukraine,
+[483.08s - 490.46s] | SPEAKER_17   | pour trouver un chemin possible qui prenne en compte les intérêts de l'Ukraine, sa souveraineté,
+[491.22s - 493.68s] | SPEAKER_17   | et les intérêts des Européens et leur sécurité.
+[494.16s - 503.02s] | SPEAKER_03   | Un mauvais chiffre pour l'économie russe. L'inflation frôle les 9% et c'est le pouvoir d'achat de la population qui diminue sans cesse.
+[503.46s - 508.64s] | SPEAKER_03   | L'explosion des prix du beurre et de l'huile de tournesol, par exemple, a fait les gros titres de la presse russe ces derniers jours.
+[509.08s - 510.50s] | SPEAKER_03   | Les précisions de Grégory Fontana.
+[511.72s - 516.44s] | SPEAKER_18   | Dans cette ville ouvrière de 30 000 habitants, située à une quarantaine de kilomètres de Moscou,
+[516.60s - 521.12s] | SPEAKER_18   | il devient, comme dans le reste de la Russie, de plus en plus difficile de joindre les deux bouts.
+[521.12s - 526.74s] | SPEAKER_18   | Le coût de la vie abondit de 30% en quelques mois et même les récentes hausses de salaire ne suffisent plus.
+[529.42s - 532.76s] | SPEAKER_15   | Les prix ont augmenté rapidement et fortement au cours des deux dernières années.
+[534.36s - 538.08s] | SPEAKER_15   | Si auparavant vous dépensiez entre 15 et 18 euros pour un sac de provision,
+[538.58s - 542.32s] | SPEAKER_15   | Des courses normales aujourd'hui, il est impossible d'en avoir autant pour un tel montant.
+[544.84s - 547.56s] | SPEAKER_18   | Les ménages modestes qui paient le coût de la guerre en Ukraine,
+[547.80s - 550.80s] | SPEAKER_18   | une nouvelle hausse des dépenses militaires a été adoptée le mois dernier
+[550.80s - 554.68s] | SPEAKER_18   | et devrait atteindre les 130 milliards d'euros dès l'année prochaine,
+[554.86s - 556.80s] | SPEAKER_18   | soit près d'un tiers du budget de l'État.
+[557.00s - 560.04s] | SPEAKER_18   | Le rouble est à son plus bas niveau depuis deux ans.
+[561.84s - 566.52s] | SPEAKER_06   | De nombreux facteurs influencent cette situation, ainsi que de nombreux facteurs saisonniers.
+[567.46s - 570.98s] | SPEAKER_06   | La situation est sous contrôle. Il n'y a certainement pas de raison de paniquer.
+[572.70s - 579.28s] | SPEAKER_18   | Le Kremlin tente de rassurer alors que l'inflation devrait flirter avec les 9% après déjà deux années de hausse consécutive.
+[579.40s - 582.90s] | SPEAKER_18   | Impossible d'emprunter tant les coûts du crédit sont devenus prohibitifs.
+[583.48s - 586.18s] | SPEAKER_18   | Le quotidien se limite à faire des choix pour remplir son frigo.
+[587.32s - 591.20s] | SPEAKER_00   | Je me limite beaucoup maintenant. Je n'achète pas de bœuf, c'est trop cher pour moi.
+[591.20s - 594.14s] | SPEAKER_00   | J'achète encore du poulet pour la soupe, du lait et du pain.
+[594.60s - 596.68s] | SPEAKER_00   | Rarement du fromage blanc parce que tout est très cher.
+[596.96s - 598.84s] | SPEAKER_00   | J'achète juste ce qu'il faut pour ne pas mourir de faim.
+[599.52s - 603.10s] | SPEAKER_18   | Et pour tenter de ne pas affoler les consommateurs, un exemple parmi tant d'autres.
+[603.22s - 605.68s] | SPEAKER_18   | La plaquette de beurre est passée de 250 grammes à 200,
+[605.90s - 609.00s] | SPEAKER_18   | ce qui permet d'afficher des prix qui paraissent plus accessibles.
+[609.60s - 613.48s] | SPEAKER_18   | Mais en toile de fond, la même crainte exprimée à travers ces deux témoignages
+[613.48s - 617.44s] | SPEAKER_18   | de voir le conflit s'aggraver avec la menace d'une guerre nucléaire.
+[619.41s - 623.93s] | SPEAKER_03   | Et dans ce contexte, la stratégie de la peur qui gagne du terrain en Géorgie,
+[623.93s - 625.65s] | SPEAKER_03   | ex-république soviétique du Caucase.
+[626.09s - 630.43s] | SPEAKER_03   | Le pouvoir accentue la répression pour tenter d'étouffer la voix des manifestants pré-européens
+[630.43s - 632.81s] | SPEAKER_03   | qui se rassemblent tous les soirs depuis deux semaines.
+[633.21s - 636.43s] | SPEAKER_03   | L'Union européenne a brandi aujourd'hui la menace de sanctions contre Tbilisi.
+[636.83s - 637.99s] | SPEAKER_03   | Le récit de Florent Krebseg.
+[638.39s - 645.53s] | SPEAKER_06   | La réponse du gouvernement aux manifestations de l'opposition ne se limite pas aux arrestations
+[645.53s - 651.63s] | SPEAKER_06   | ou aux ordres de dispersion accompagnés des jets d'eau sous haute pression.
+[651.63s - 655.67s] | SPEAKER_06   | C'était le 7 décembre dernier, dans une rue de Tbilissi.
+[656.13s - 659.11s] | SPEAKER_06   | Un groupe d'hommes cagoulés tourne autour d'une manifestation.
+[659.73s - 661.63s] | SPEAKER_06   | Une équipe de télévision est repérée.
+[662.33s - 664.73s] | SPEAKER_06   | La reporter tente de s'interposer.
+[665.51s - 666.13s] | SPEAKER_06   | Voici la suite.
+[670.17s - 673.87s] | SPEAKER_06   | Lorsque l'image revient, un homme à terre est roué de coups.
+[675.51s - 681.49s] | SPEAKER_06   | Le même soir, une trentaine d'individus, toujours cagoulés, s'introduisent dans les locaux de l'opposition.
+[681.49s - 690.11s] | SPEAKER_06   | Sous le regard de policiers impassibles, ils s'en prennent violemment aux personnes présentes, dont le dirigeant Koba Kabatsi, que l'on voit à terre.
+[691.47s - 696.75s] | SPEAKER_06   | Quelques jours plus tard, de retour dans ses locaux, il retrouve ses collègues et témoigne.
+[697.60s - 704.80s] | SPEAKER_08   | Il y avait eu beaucoup de perquisitions ces derniers jours dans différents partis politiques, dans nos bureaux, mais aussi dans d'autres partis.
+[705.78s - 707.90s] | SPEAKER_08   | J'ai pensé qu'ils étaient là pour une autre perquisition.
+[708.58s - 712.94s] | SPEAKER_08   | J'étais sur le point de leur demander et à ce moment-là, j'ai été frappé par derrière.
+[715.14s - 716.98s] | SPEAKER_00   | Bien sûr, le gouvernement est derrière tout cela.
+[718.78s - 722.88s] | SPEAKER_08   | Un gouvernement qui a une peur pathologique de la liberté, de la démocratie,
+[723.06s - 725.34s] | SPEAKER_08   | une peur pathologique des droits de l'homme.
+[727.48s - 731.00s] | SPEAKER_06   | Irakli Pipia, lui, n'est pas un dirigeant de l'opposition.
+[731.38s - 734.48s] | SPEAKER_06   | Il participait à une manifestation contre le pouvoir pro-russe.
+[734.80s - 739.78s] | SPEAKER_06   | Lui aussi, il portera longtemps les traces et le souvenir de son arrestation.
+[741.25s - 744.59s] | SPEAKER_09   | Ils m'ont attrapé et m'ont dit que maintenant c'était à mon tour.
+[745.39s - 753.73s] | SPEAKER_09   | J'ai commencé à prier et l'un des hommes, dont le tour était de me frapper, a essayé de m'écouter plus attentivement.
+[754.09s - 758.91s] | SPEAKER_09   | Lorsqu'il a compris que je priais, il s'est mis en colère et a commencé à me frapper en criant.
+[759.53s - 762.97s] | SPEAKER_00   | « Est-ce que ça t'aide ? Est-ce que ta prière t'aide maintenant ? »
+[762.97s - 764.57s] | SPEAKER_09   | Et il a continué à me frapper.
+[764.57s - 775.29s] | SPEAKER_09   | « Le parti au pouvoir tente d'effrayer les honnêtes citoyens pour qu'ils ne sortent plus manifester. »
+[775.29s - 779.17s] | SPEAKER_06   | Une méthode musclée qui, selon les autorités, porte ses fruits.
+[779.77s - 784.95s] | SPEAKER_07   | « Dès que nous avons détruit le foyer de violence, dès que nous sommes entrés dans les bureaux du parti,
+[786.56s - 790.12s] | SPEAKER_07   | la violence a immédiatement cessé dans les rues de la capitale.
+[790.12s - 798.11s] | SPEAKER_07   | Quand il n'y avait pas de violence de la part des manifestants, il n'y avait pas de réponse du ministère de l'Intérieur.
+[799.59s - 806.17s] | SPEAKER_06   | Malgré les traces de violence et les arrestations, l'opposition au régime pro-russe se poursuit tous les soirs,
+[806.43s - 809.71s] | SPEAKER_06   | même si l'on note une légère baisse dans le nombre de manifestants.
+[810.45s - 812.97s] | SPEAKER_06   | Ils appellent toujours à de nouvelles élections.
+[815.68s - 818.14s] | SPEAKER_03   | Vous regardez 64 minutes, place à la Une francophone.
+[824.11s - 828.35s] | SPEAKER_03   | Nous vous l'avons mentionné hier sur ce plateau, Boilem Sansal est maintenu en détention en Algérie.
+[828.49s - 831.43s] | SPEAKER_03   | Décision prise par la chambre d'accusation de la cour d'appel d'Alger.
+[831.87s - 836.39s] | SPEAKER_03   | L'écrivain franco-algérien âgé de 75 ans a été arrêté il y a près d'un mois à l'aéroport
+[836.39s - 839.39s] | SPEAKER_03   | pour atteinte à l'unité nationale et à l'intégrité territoriale du pays
+[839.39s - 841.97s] | SPEAKER_03   | pour complot également contre la sûreté de l'État.
+[842.37s - 847.17s] | SPEAKER_03   | Sa maison d'édition Galima rappelle à la mobilisation son avocat, maître François Zimré, est notre invité.
+[847.25s - 849.47s] | SPEAKER_03   | Bonsoir, soyez le bienvenu sur TV5MONDE.
+[849.75s - 852.77s] | SPEAKER_03   | D'abord un mot sur votre réaction hier, quel a-t-elle été ?
+[852.77s - 855.89s] | SPEAKER_03   | Est-ce que vous attendiez à ce maintien en détention de Bollem-Sensal ?
+[855.89s - 862.75s] | SPEAKER_05   | Oui, je m'attendais en fait à ce maintien en détention, même si cette détention me choque et me heurte,
+[862.75s - 870.49s] | SPEAKER_05   | et elle heurte comme elle heurte tous ceux qui pensent qu'on ne devrait jamais, nulle part, être emprisonné pour ses idées, pour sa pensée.
+[871.56s - 879.20s] | SPEAKER_05   | Et pour moi, je suis très heureux de pouvoir m'exprimer aujourd'hui devant vous et à travers vous, peut-être par-delà la Méditerranée,
+[879.20s - 883.44s] | SPEAKER_05   | pour essayer d'expliquer pourquoi ça suscite une indignation.
+[884.20s - 889.08s] | SPEAKER_05   | Alors moi, je comprends que des propos ont pu heurter, blesser.
+[889.24s - 890.88s] | SPEAKER_05   | J'essaie de me mettre à la place de l'autre.
+[891.04s - 891.92s] | SPEAKER_05   | Et c'est ce qu'il y a de plus difficile.
+[892.04s - 894.72s] | SPEAKER_05   | Vous savez, aujourd'hui, on peut faire des choses formidables.
+[894.84s - 896.48s] | SPEAKER_05   | On peut communiquer par Internet.
+[896.76s - 897.62s] | SPEAKER_05   | On peut aller sur la Lune.
+[898.10s - 899.86s] | SPEAKER_05   | Mais il y a quelque chose qui est toujours aussi difficile,
+[900.02s - 901.30s] | SPEAKER_05   | c'est de se mettre à la place de l'autre.
+[901.42s - 904.10s] | SPEAKER_05   | Moi, j'essaie de comprendre ce qu'il y a dans la psychologie
+[904.10s - 907.80s] | SPEAKER_05   | de ceux qui se sont sentis offusqués par les écrits de Boilem Sansal
+[907.80s - 909.38s] | SPEAKER_05   | au point de le jeter en prison.
+[909.82s - 911.76s] | SPEAKER_05   | Et je veux aussi trouver les mots pour leur expliquer
+[911.76s - 915.72s] | SPEAKER_05   | pourquoi cela nous heurte, et pas simplement nous,
+[915.82s - 917.64s] | SPEAKER_05   | parce que ce n'est pas un problème franco-algérien,
+[917.82s - 919.34s] | SPEAKER_05   | comme on l'a souvent dit, ce n'est pas vrai.
+[919.62s - 923.74s] | SPEAKER_05   | Bien sûr que le contexte d'une relation qui n'est pas ce qu'elle devrait être
+[923.74s - 928.66s] | SPEAKER_05   | n'aide pas, mais il ne doit pas être l'otage de ces difficultés
+[928.66s - 930.20s] | SPEAKER_05   | dans la relation franco-algérienne.
+[930.80s - 932.88s] | SPEAKER_05   | Et ce que je vois, c'est que dans le monde entier,
+[933.00s - 937.70s] | SPEAKER_05   | en Amérique du Sud, en Argentine, au Venezuela,
+[937.90s - 945.70s] | SPEAKER_05   | mais également en Allemagne, au Danemark, où j'étais il y a quelques jours, en Italie, dans le monde entier,
+[946.40s - 953.42s] | SPEAKER_05   | je vois des gens qui sont choqués, qui se manifestent parce qu'on ne met pas un écrivain en prison pour délit d'opinion.
+[953.74s - 956.52s] | SPEAKER_05   | Que chacun réponde de ce qu'il pense, de ce qu'il dit, c'est une chose.
+[957.10s - 962.04s] | SPEAKER_05   | Mais il y a quand même une notion de proportionnalité, de gravité.
+[962.04s - 967.18s] | SPEAKER_03   | On va voir les propos, parce que l'Algérie ne dit pas clairement, à part les griefs que je viens d'évoquer.
+[967.18s - 969.82s] | SPEAKER_03   | Et on ne sait pas exactement de quels propos l'on parle, mais on va essayer d'y voir plus clair.
+[969.88s - 972.00s] | SPEAKER_03   | Mais d'abord, est-ce que vous avez des nouvelles de Wolem Sansal ?
+[972.00s - 975.12s] | SPEAKER_03   | Comment va-t-il ? Quel est son état de santé ? Et d'ailleurs, où est-il ? Où se trouve-t-il ?
+[975.12s - 980.76s] | SPEAKER_05   | Alors, j'ai des nouvelles qui sont indirectes, parce qu'elles passent par l'excellente équipe d'avocats algériens
+[980.76s - 985.42s] | SPEAKER_05   | avec lesquels j'ai le privilège de travailler, mais qui eux-mêmes ne sont pas toujours informés en temps réel.
+[985.42s - 991.56s] | SPEAKER_05   | Vous voyez, on a appris à posteriori qu'il avait été déplacé de l'hôpital Al-Mustafa à la prison de Colère.
+[991.56s - 997.50s] | SPEAKER_05   | Et bon, je pense que d'après les informations que j'ai sur sa santé, ça va.
+[997.68s - 1000.32s] | SPEAKER_05   | Son moral, ça allait encore la semaine dernière.
+[1000.56s - 1002.00s] | SPEAKER_05   | Est-ce qu'il va bien aujourd'hui ? Je n'en sais rien.
+[1002.70s - 1005.16s] | SPEAKER_05   | Il faut évidemment qu'il tienne.
+[1005.64s - 1007.14s] | SPEAKER_05   | Mais c'est un homme de 80 ans.
+[1008.00s - 1010.16s] | SPEAKER_03   | 75 ans, il a quasiment 80 ans.
+[1010.50s - 1013.18s] | SPEAKER_03   | Est-ce que vous pensez qu'il a été arrêté pour ses déclarations ?
+[1013.18s - 1016.96s] | SPEAKER_03   | Lors d'un entretien à ce média d'extrême droite qui s'appelle Frontières en France,
+[1017.26s - 1021.40s] | SPEAKER_03   | il a notamment dit que la France n'a pas colonisé le Maroc car c'est un grand État.
+[1021.40s - 1024.42s] | SPEAKER_03   | C'est facile de coloniser des petits trucs qui n'ont pas d'histoire.
+[1024.80s - 1027.66s] | SPEAKER_03   | Comme l'Allemagne avec la France, on peut occuper, mais pas coloniser un grand État.
+[1028.12s - 1033.38s] | SPEAKER_03   | Il a aussi dit que le Ouest algérien appartenait au Maroc au moment de la conquête française de l'Algérie.
+[1033.68s - 1034.70s] | SPEAKER_03   | Est-ce que vous avez des informations ?
+[1034.70s - 1038.62s] | SPEAKER_03   | Ce sont ces propos-là qui tombent sous le coup de la loi en Algérie ?
+[1038.62s - 1040.80s] | SPEAKER_05   | Je le suppose, mais je n'en suis pas certain.
+[1041.40s - 1043.86s] | SPEAKER_05   | Et quand bien même ce qu'il dit prête à débat,
+[1044.46s - 1048.10s] | SPEAKER_05   | quand bien même cela heurte des certitudes, des convictions, des vérités,
+[1048.66s - 1050.90s] | SPEAKER_05   | quand bien même, encore une fois, ça fait débat.
+[1050.90s - 1053.94s] | SPEAKER_05   | Tous les jours, nous lisons des choses qui ne nous plaisent pas.
+[1054.22s - 1056.46s] | SPEAKER_05   | – Vous comprenez que ça peut heurter de nombreux Algériens ?
+[1056.46s - 1060.30s] | SPEAKER_05   | – Mais je comprends que ça peut heurter tous ceux qui pensent le contraire.
+[1060.54s - 1062.06s] | SPEAKER_05   | Et c'est tout à fait leur droit d'ailleurs.
+[1062.78s - 1064.84s] | SPEAKER_05   | Et je ne suis pas là pour dire qu'il dit vrai.
+[1065.54s - 1069.08s] | SPEAKER_05   | Je suis là pour dire qu'on ne met pas quelqu'un en prison
+[1069.08s - 1071.32s] | SPEAKER_05   | parce qu'il a dit des choses qui ne vous plaisent pas.
+[1071.34s - 1072.72s] | SPEAKER_03   | – Vous avez pu parler avec lui ? Pas encore ?
+[1072.72s - 1073.76s] | SPEAKER_05   | – Non, non, non, malheureusement.
+[1073.88s - 1078.86s] | SPEAKER_05   | Et d'ailleurs, je déplore que l'exercice des droits de la défense soit compliqué par cela.
+[1078.86s - 1080.74s] | SPEAKER_05   | – Vous n'avez pas eu de visa pour aller en Algérie ?
+[1080.74s - 1083.66s] | SPEAKER_05   | Non, mais j'espère que je l'aurai. J'espère vraiment que je l'aurai.
+[1083.78s - 1088.64s] | SPEAKER_05   | Vous savez, j'inscris ma démarche dans le fil d'une vieille tradition d'avocats français
+[1088.64s - 1092.86s] | SPEAKER_05   | qui soutiennent les libertés, y compris en Algérie, en 1957.
+[1093.48s - 1099.24s] | SPEAKER_05   | Il y a un groupe d'avocats français qui ont pris tous les risques pour venir défendre des Algériens, des indépendantistes.
+[1099.24s - 1100.16s] | SPEAKER_05   | Notamment Gisèle Halimi.
+[1100.48s - 1107.48s] | SPEAKER_05   | Notamment Gisèle Halimi qui disait que la cause de l'Algérie, c'est la cause de la liberté, de la justice et de la dignité.
+[1107.48s - 1119.12s] | SPEAKER_05   | Eh bien moi, je veux inscrire ma démarche dans les pas de Gilles Zadalimi, qui n'est absolument pas une démarche contre l'Algérie, mais simplement pour la liberté.
+[1119.62s - 1123.88s] | SPEAKER_05   | Et pour un homme, encore une fois, parce qu'il y a les principes, la liberté auxquels nous sommes tous attachés.
+[1124.24s - 1133.00s] | SPEAKER_05   | Surtout en France, vous savez, on a une vieille tradition d'écrivains embastillés, de Voltaire à Victor Hugo, qui a été contraint à l'exil.
+[1133.00s - 1136.64s] | SPEAKER_05   | Et nous n'en sommes pas fiers, d'ailleurs, de cela.
+[1136.64s - 1139.40s] | SPEAKER_05   | et donc aujourd'hui ça nous choque
+[1139.40s - 1141.26s] | SPEAKER_05   | parce qu'on nous a appris que c'était pas bien
+[1141.26s - 1142.94s] | SPEAKER_05   | de mettre un écrivain en prison
+[1142.94s - 1145.48s] | SPEAKER_05   | mais il y a les principes
+[1145.48s - 1147.48s] | SPEAKER_05   | disais-je, mais puis il y a un homme
+[1147.48s - 1149.16s] | SPEAKER_05   | avec sa réalité, un homme
+[1149.16s - 1151.36s] | SPEAKER_05   | qui n'a certainement pas voulu
+[1151.36s - 1153.16s] | SPEAKER_05   | choquer pour choquer, qui a dit ce qu'il pense
+[1153.16s - 1155.36s] | SPEAKER_05   | et qui est un homme profondément
+[1155.36s - 1157.14s] | SPEAKER_05   | affable, qui fait de l'affabilité
+[1157.14s - 1159.20s] | SPEAKER_05   | une valeur essentielle
+[1159.20s - 1161.44s] | SPEAKER_05   | et qui ne mérite pas d'être conservé
+[1161.44s - 1163.18s] | SPEAKER_03   | Merci beaucoup Maître François Zimré
+[1163.18s - 1165.30s] | SPEAKER_03   | avocat de Boilem Sansal qui on le rappelle
+[1165.30s - 1168.60s] | SPEAKER_03   | Elle est maintenue en détention, décision prise hier par la justice algérienne.
+[1168.66s - 1169.06s] | SPEAKER_03   | Merci à vous.
+[1169.44s - 1169.66s] | SPEAKER_03   | Merci.
+[1169.94s - 1173.38s] | SPEAKER_03   | L'Arabie saoudite accueillera la Coupe du monde de football en 2034.
+[1173.56s - 1175.80s] | SPEAKER_03   | Pas de surprise puisqu'elle était la seule candidate.
+[1176.24s - 1180.82s] | SPEAKER_03   | Une désignation qui soulève déjà des interrogations en termes de droits humains, mais aussi d'environnement.
+[1181.20s - 1182.78s] | SPEAKER_03   | Reportage de Franck Rorbasser.
+[1184.66s - 1189.28s] | SPEAKER_04   | Élu par acclamation, l'Arabie saoudite organisera bel et bien la Coupe du monde 2034.
+[1189.64s - 1195.12s] | SPEAKER_04   | L'association suisse de football a soutenu la candidature saoudienne, tout en ayant fait part de ses inquiétudes.
+[1195.12s - 1202.40s] | SPEAKER_13   | On est confiants, mais évidemment, on veut être certains que ce qui est promis sera mis en œuvre.
+[1202.54s - 1210.52s] | SPEAKER_13   | C'est pour ça que nous demandons à la FIFA qu'il y ait un processus d'accompagnement avec des organisations spécialisées,
+[1210.96s - 1217.96s] | SPEAKER_13   | par exemple comme Amnesty International pour les droits de l'homme ou BWA pour le droit des travailleurs.
+[1218.34s - 1222.18s] | SPEAKER_04   | 15 stades tous plus beaux les uns que les autres, dont 11 sont quand même à construire.
+[1222.18s - 1228.80s] | SPEAKER_04   | – Derrière le projet reluisant du Royaume saoudien, des questions éthiques se posent sur la responsabilité de la Fédération internationale de football.
+[1229.28s - 1239.00s] | SPEAKER_01   | – Étant donné que la FIFA n'a pas pris les précautions nécessaires pour vérifier que les droits humains soient respectés lors de cette Coupe du Nôtre,
+[1239.12s - 1245.52s] | SPEAKER_01   | ça nous inquiète beaucoup et la FIFA risque d'être responsable d'une série de violations des droits humains,
+[1246.46s - 1251.56s] | SPEAKER_01   | notamment en termes de droits des travailleurs, en termes d'expulsion forcée, mais aussi de discrimination.
+[1252.32s - 1255.42s] | SPEAKER_04   | Un scénario qui rappelle celui de la Coupe du monde 2022 au Qatar.
+[1256.06s - 1263.92s] | SPEAKER_01   | Ça pourrait même être pire qu'au Qatar dans la mesure où en Arabie Saoudite, les ONG, les syndicats, les journalistes n'ont même pas le droit d'enquêter.
+[1264.12s - 1266.38s] | SPEAKER_01   | Ils ne sont même pas autorisés à entrer dans le pays pour enquêter.
+[1266.90s - 1269.46s] | SPEAKER_01   | Donc une de nos premières revendications, c'est qu'ils puissent le faire.
+[1269.96s - 1273.54s] | SPEAKER_04   | L'Arabie Saoudite a maintenant 10 ans devant elle pour respecter ses promesses.
+[1274.76s - 1279.83s] | SPEAKER_03   | Voilà pour cette première partie.
+[1279.83s - 1287.15s] | SPEAKER_03   | Et à suivre dans la deuxième partie de 64 minutes, notre grand angle avec le témoignage d'Alain Berset, secrétaire général du Conseil de l'Europe.
+[1287.23s - 1293.89s] | SPEAKER_03   | Il rentre tout juste d'Ukraine où il a passé plusieurs jours. Il a été reçu par le président ukrainien Volodymyr Zelensky.
+[1294.27s - 1300.47s] | SPEAKER_03   | Alain Berset qui s'apprête donc à nous rejoindre. On le voit à l'image. Mais avant, l'actualité économique avec Patrice Ferrus.
+[1300.53s - 1303.49s] | SPEAKER_03   | On se retrouve juste après. Restez avec nous sur TV5 Monde.
+[1303.95s - 1320.84s] | SPEAKER_02   | Une frontière et un bilan budgétaire. Voici quelques mots clés de ce journal de l'économie.
+[1321.70s - 1328.20s] | SPEAKER_02   | Bonjour à tous. D'abord, la menace de l'augmentation des tarifs douaniers que l'Américain Donald Trump veut imposer à son voisin canadien
+[1328.20s - 1330.42s] | SPEAKER_02   | dès son arrivée à la Maison-Blanche le mois prochain.
+[1330.56s - 1335.96s] | SPEAKER_02   | Des droits de douane qui passeraient à 25 %, ce qui entretient une certaine inquiétude à Ottawa.
+[1336.36s - 1339.62s] | SPEAKER_02   | Le gouverneur de la Banque du Canada a pris la parole sur le sujet. Écoutez.
+[1339.62s - 1353.28s] | SPEAKER_11   | C'est clair que c'est une grande incertitude et si ces tarifs sont mis en place, il y aura un grand effet sur l'économie canadienne.
+[1353.46s - 1366.04s] | SPEAKER_11   | Les tarifs sont sur exactement quoi? À quel niveau? Est-ce qu'il y a des exceptions? Est-ce que le Canada met des tarifs sur les exportations des États-Unis?
+[1367.01s - 1371.35s] | SPEAKER_02   | Et il ne faut pas perdre de vue que Donald Trump prévoit de maintenir cette pression douanière
+[1371.35s - 1375.23s] | SPEAKER_02   | jusqu'à ce que le Canada se montre à ses yeux beaucoup plus strict à la frontière.
+[1375.67s - 1380.63s] | SPEAKER_02   | Monsieur Trump évoque sans entrer dans les détails un déferlement aux Etats-Unis de fentanyl,
+[1380.89s - 1385.67s] | SPEAKER_02   | cette drogue très dévastatrice, et de migrants illégaux, le tout en provenance donc selon lui du Canada.
+[1386.05s - 1389.71s] | SPEAKER_02   | De manière plus prosaïque, c'est surtout la balance commerciale entre les deux pays,
+[1389.71s - 1392.97s] | SPEAKER_02   | très largement en faveur du Canada, qui ne plaît pas à Donald Trump.
+[1392.97s - 1397.51s] | SPEAKER_02   | Les dernières données de 2023 montrent un excédent de 109 milliards de dollars pour Ottawa.
+[1397.99s - 1400.73s] | SPEAKER_02   | En clair, le Canada vend plus aux États-Unis que l'inverse.
+[1401.11s - 1405.81s] | SPEAKER_02   | Le gouvernement Trudeau veut en tout cas contrer cette menace douanière qu'il prend très au sérieux.
+[1406.23s - 1410.37s] | SPEAKER_02   | Il a présenté hier après-midi au Premier ministre des provinces un plan en cinq mesures.
+[1410.61s - 1416.07s] | SPEAKER_02   | Il consiste à mieux détecter le fentanyl, améliorer la coopération policière à la frontière,
+[1416.39s - 1421.29s] | SPEAKER_02   | améliorer également le partage d'informations, mieux s'équiper en outils de surveillance, en drones notamment,
+[1421.29s - 1425.53s] | SPEAKER_02   | et puis réduire les afflux considérés comme inutiles à la frontière.
+[1425.65s - 1430.33s] | SPEAKER_02   | Une stratégie dévoilée, mais un plan qui est loin d'être solidifié puisqu'il n'est pas chiffré.
+[1431.45s - 1438.51s] | SPEAKER_02   | Convoqué en France par les députés qui cherchent à identifier les causes et les responsables du dérapage inédit des comptes publics en 2024,
+[1438.91s - 1445.45s] | SPEAKER_02   | Bruno Le Maire, l'ancien ministre de l'économie et des finances, s'est montré très offensif ce matin en direction des parlementaires.
+[1445.45s - 1451.08s] | SPEAKER_16   | Je parle devant des parlementaires qui ont combattu le nouveau pacte de stabilité européen.
+[1451.58s - 1458.50s] | SPEAKER_16   | Je parle devant des parlementaires qui, à de rares exceptions près, ont tous voulu alourdir la facture des mesures exceptionnelles de soutien face au Covid
+[1458.50s - 1461.30s] | SPEAKER_16   | et qui refusent maintenant de sortir de ces mesures.
+[1461.96s - 1467.38s] | SPEAKER_16   | Je parle devant des parlementaires qui se précipitent aux 20h pour annoncer que les retraites seront bien revalorisées au 1er janvier.
+[1468.18s - 1471.32s] | SPEAKER_16   | Et vous dites vouloir réduire le poids de la dette ? Hypocrisie.
+[1472.12s - 1478.38s] | SPEAKER_02   | Et puis un budget plus maîtrisé cette fois, celui du comité d'organisation des Jeux olympiques et paralympiques de Paris 2024.
+[1478.38s - 1481.98s] | SPEAKER_02   | Ces Jeux auront coûté près de 4,5 milliards d'euros.
+[1482.40s - 1487.42s] | SPEAKER_02   | Le comité piloté par Tony Estanguet annonce même un excédent de 27 millions d'euros,
+[1487.56s - 1490.70s] | SPEAKER_02   | dont une partie devrait être reversée au mouvement sportif français.
+[1491.12s - 1496.10s] | SPEAKER_02   | Un excédent en grande partie dû à des recettes billetteries plus importantes que prévues.
+[1497.78s - 1500.40s] | SPEAKER_02   | Et c'est tout pour l'économie et pour aujourd'hui. Merci, à demain.

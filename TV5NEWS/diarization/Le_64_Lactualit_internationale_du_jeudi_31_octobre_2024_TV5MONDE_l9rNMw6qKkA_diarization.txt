@@ -1,0 +1,302 @@
+INTERVALLE           | LOCUTEUR     | TEXTE
+----------------------------------------------------------------------------------------------------
+[000.00s - 002.62s] | SPEAKER_01   | 64 minutes, merci d'avoir choisi TV5MONDE.
+[003.14s - 005.02s] | SPEAKER_01   | À quoi sert encore l'ONU ?
+[005.02s - 010.10s] | SPEAKER_01   | Pourquoi l'Organisation des Nations Unies est-elle impuissante face aux guerres qui font rage un peu partout dans le monde,
+[010.22s - 013.70s] | SPEAKER_01   | notamment au Proche-Orient, en Ukraine ou encore au Soudan ?
+[013.70s - 015.24s] | SPEAKER_01   | Décryptage dans le grand angle.
+[015.82s - 018.36s] | SPEAKER_01   | Après 15 ans passé à la tête du Théâtre des Champs-Elysées,
+[018.44s - 022.36s] | SPEAKER_01   | Michel Franck effectue la dernière saison de son troisième et ultime mandat.
+[022.74s - 026.30s] | SPEAKER_01   | Il sera avec nous dans la page Culture pour nous parler notamment de Dialogue des Carmelites,
+[026.38s - 028.86s] | SPEAKER_01   | opéra de Francis Poulenc, mis en scène par Olivier Py.
+[029.30s - 030.46s] | SPEAKER_01   | 64 minutes, c'est parti.
+[039.81s - 044.11s] | SPEAKER_01   | À la ligne de l'actualité, le bilan humain des crues et des inondations qui s'alourdit en Espagne.
+[044.21s - 046.23s] | SPEAKER_01   | Il s'élève désormais à 158 morts.
+[046.37s - 049.17s] | SPEAKER_01   | La grande majorité des victimes se trouve dans la région de Valence.
+[049.17s - 053.53s] | SPEAKER_01   | Mais la région voisine de Castille-la-Manche et l'Andalousie ont aussi été touchées.
+[053.99s - 055.29s] | SPEAKER_01   | Les dégâts sont considérables.
+[056.24s - 059.40s] | SPEAKER_01   | Les dernières images de la campagne américaine avec notamment Donald Trump
+[059.40s - 062.24s] | SPEAKER_01   | qui se met en scène avec un gilet orange dans un camion poubelle.
+[062.40s - 063.60s] | SPEAKER_01   | Nous verrons exactement pourquoi.
+[064.22s - 068.00s] | SPEAKER_01   | Le candidat républicain et sa rivale, la candidate démocrate Kamala Harris,
+[068.08s - 072.84s] | SPEAKER_01   | qui mettent l'accent sur les états pivots de l'ouest du pays à cinq jours de la présidentielle.
+[073.46s - 077.80s] | SPEAKER_01   | C'était il y a 50 ans, Mohamed Ali face à George Foreman à Kinshasa, au Zahir,
+[077.88s - 079.46s] | SPEAKER_01   | actuelle République démocratique du Congo.
+[079.54s - 082.90s] | SPEAKER_01   | Un match de boxe légendaire devant 100 000 spectateurs.
+[082.90s - 086.14s] | SPEAKER_01   | Un événement gravé dans la mémoire collective des Congolais.
+[086.54s - 087.02s] | SPEAKER_01   | Reportage.
+[087.68s - 094.69s] | SPEAKER_01   | En Espagne, des rescapés des inondations parlent de vagues qui déferlent comme un tsunami.
+[094.69s - 099.01s] | SPEAKER_01   | Les crues dévastatrices qui frappent la région de Valence ont fait près de 160 morts.
+[099.43s - 101.41s] | SPEAKER_01   | Bilan provisoire qui ne cesse de s'alourdir.
+[101.55s - 102.45s] | SPEAKER_01   | Le récit de Mévalo.
+[103.39s - 107.49s] | SPEAKER_11   | Les opérations de secours se poursuivent ce jeudi encore dans la région de Valence.
+[108.15s - 113.01s] | SPEAKER_11   | Une région dévastée parce qu'elle est d'ores et déjà considérée comme une catastrophe nationale.
+[113.59s - 118.35s] | SPEAKER_11   | À l'image de cette autoroute encore bloquée par des véhicules littéralement balayés par les flots.
+[119.25s - 122.83s] | SPEAKER_11   | La pluie a cessé de tomber mercredi, laissant place à la désolation.
+[123.03s - 124.69s] | SPEAKER_11   | Partout, les pluies se sont abattues.
+[125.07s - 128.89s] | SPEAKER_11   | Comme ici, à Torrent. La rivière a débordé, un pont a cédé.
+[129.81s - 134.49s] | SPEAKER_09   | Horrible. Normalement, ici, la vue est superbe. Ce pont était vraiment sympa.
+[134.87s - 137.39s] | SPEAKER_09   | C'était un ancien pont et maintenant, il ne reste plus rien.
+[138.41s - 144.45s] | SPEAKER_11   | À Outiel, l'une des communes les plus meurtries, l'unité militaire d'urgence d'habitation, ou presque, n'a été épargnée.
+[144.95s - 150.19s] | SPEAKER_11   | Dès mercredi, les habitants ont retroussé leurs manches, soulagés malgré tout d'avoir échappé à la mort.
+[150.19s - 157.65s] | SPEAKER_10   | « Beaucoup de gens ont perdu la vie. La vérité, c'est que tout ça, ce sont mes économies, mes efforts, ma vie. Mais nous sommes vivants. »
+[157.65s - 161.71s] | SPEAKER_11   | À Sedavi, comme dans de nombreuses communes, les habitants sont privés d'eau et d'électricité.
+[162.15s - 166.97s] | SPEAKER_11   | Ils sont encore sous le choc de la violence et de la fulgurance des inondations. Et parce qu'ils ont vu.
+[167.47s - 172.77s] | SPEAKER_19   | « Nous avons vu un jeune homme qui a été emporté par le courant. Il était sur le toit d'une voiture.
+[172.95s - 178.49s] | SPEAKER_19   | On aurait dit qu'il avait essayé de sauter dans une autre voiture. Mais il a été emporté par le courant. »
+[178.49s - 180.49s] | SPEAKER_11   | L'oeuvre de la pire goutte froide du siècle.
+[181.01s - 185.13s] | SPEAKER_11   | Des pluies torrentielles causées par un front froid traversant le sud et l'est du pays.
+[185.63s - 188.47s] | SPEAKER_11   | Un phénomène météorologique appelé Dana en Espagne.
+[189.03s - 192.87s] | SPEAKER_11   | Ces images satellites montrent la ville de Valence avant et après les inondations,
+[193.39s - 195.01s] | SPEAKER_11   | du jamais vu depuis les années 80.
+[195.63s - 198.55s] | SPEAKER_11   | Et l'épisode n'est pas terminé selon Pedro Sanchez.
+[199.47s - 203.45s] | SPEAKER_13   | Je voudrais dire aux habitants des provinces de Valence et de Castellón
+[203.45s - 208.43s] | SPEAKER_13   | que la tempête continue, alors s'il vous plaît, restez chez vous, ne sortez pas.
+[209.37s - 213.29s] | SPEAKER_11   | Arrivé à Valence jeudi matin, premier des trois jours de deuil national décrété,
+[213.63s - 216.45s] | SPEAKER_11   | le chef du gouvernement espagnol a observé une minute de silence
+[216.45s - 219.21s] | SPEAKER_11   | avant de se rendre au centre de coordination des secours.
+[219.73s - 223.19s] | SPEAKER_11   | La question de la réactivité des autorités régionales fait déjà polémique.
+[225.16s - 229.20s] | SPEAKER_01   | Le puissant typhon baptisé Kangrei a touché terre à Taïwan avec des pluies diluviennes
+[229.20s - 232.74s] | SPEAKER_01   | et des vents qui atteignent par endroit les 250 km par heure.
+[233.24s - 235.24s] | SPEAKER_01   | Les écoles et les bureaux sont fermés.
+[235.42s - 236.82s] | SPEAKER_01   | Un jour férié a été décrété.
+[236.82s - 240.58s] | SPEAKER_01   | Un premier bilan des autorités fait état d'un mort et 73 blessés.
+[240.68s - 242.26s] | SPEAKER_01   | Image commentée par Jules Lalanne-Larieux.
+[244.54s - 248.54s] | SPEAKER_19   | Des vagues allant jusqu'à 10 mètres s'abattent sur les côtes taïwanaises.
+[248.94s - 257.98s] | SPEAKER_19   | Ce jeudi, le typhon Kongrei a touché terre, accompagné de vents à plus de 190 km heure et des pluies torrentielles, notamment sur l'est de l'archipel.
+[259.02s - 262.46s] | SPEAKER_19   | Selon l'Agence nationale des incendies, les dégâts sont considérables.
+[262.96s - 269.26s] | SPEAKER_19   | 250 000 foyers privés d'électricité, 34 coulées de boue et près de 170 bâtiments lourdement endommagés.
+[269.60s - 272.44s] | SPEAKER_19   | Près de 9600 personnes ont dû être évacuées d'urgence.
+[273.64s - 280.00s] | SPEAKER_19   | S'il a perdu en intensité après avoir touché terre, le typhon a soudainement repris de la force, comme le confirme cet habitant.
+[281.74s - 288.28s] | SPEAKER_16   | Au début, il ne pleuvait pas beaucoup, mais tout à coup, j'ai entendu le bruit d'une inondation qui ressemblait au tonnerre ou au passage d'un train.
+[288.90s - 292.16s] | SPEAKER_16   | J'ai senti que quelque chose n'allait pas et je suis sorti rapidement pour vérifier.
+[292.74s - 296.08s] | SPEAKER_19   | Prévoyante, les autorités ont mis en place un dispositif inédit.
+[296.58s - 300.52s] | SPEAKER_19   | 35 000 soldats ont été déployés, prêts à intervenir en cas d'urgence.
+[301.73s - 305.25s] | SPEAKER_19   | A l'aéroport de Taipei, ce sont près de 400 vols qui ont été annulés.
+[305.87s - 308.75s] | SPEAKER_19   | Certains ont tout de même tenté d'atterrir, comme sur ces images.
+[311.99s - 316.15s] | SPEAKER_19   | Désertes, les rues de la capitale sont-elles en proie à des inondations ?
+[316.15s - 319.11s] | SPEAKER_19   | Malgré tout, Li a tenu à ouvrir sa boutique aujourd'hui.
+[320.71s - 322.83s] | SPEAKER_03   | Je ne pense pas qu'il y aura des clients aujourd'hui.
+[322.83s - 326.71s] | SPEAKER_03   | J'ai surtout peur des inondations parce qu'il peut y avoir beaucoup d'eau.
+[327.39s - 331.13s] | SPEAKER_03   | L'intérieur du magasin peut être inondé. La dernière fois, l'intérieur a été inondé.
+[331.85s - 334.39s] | SPEAKER_19   | Troisième typhon a frappé l'archipel depuis juillet.
+[334.89s - 337.37s] | SPEAKER_19   | Congreil est de loin le plus puissant de la saison.
+[337.95s - 344.49s] | SPEAKER_19   | Avec ses 320 km de diamètre, il est considéré comme le typhon le plus étendu à toucher terre depuis près de 30 ans.
+[346.06s - 350.34s] | SPEAKER_01   | Le président égyptien Adel Fattah el-Sissi a reçu aujourd'hui William Burns,
+[350.34s - 360.92s] | SPEAKER_01   | Le directeur de la CIA, service de renseignement américain, les autorités du CAIR, affirment que les deux hommes ont évoqué les efforts qui visent à parvenir à un cessez-le-feu à Gaza et au Liban.
+[361.16s - 367.34s] | SPEAKER_01   | Mais pour l'heure, la guerre continue. Israël poursuit ses bombardements, notamment dans la région de Balbek, dans l'est du Liban.
+[367.80s - 371.64s] | SPEAKER_01   | Selon l'UNICEF, au moins un enfant est tué chaque jour depuis près d'un mois au Liban.
+[372.08s - 376.02s] | SPEAKER_01   | Le Hezbollah, de son côté, multiplie les salves de roquettes sur le nord d'Israël.
+[376.02s - 384.32s] | SPEAKER_01   | Ces dernières heures, 7 Israéliens ont été tués par ces tirs au lendemain de la première prise de parole de Naïm Kassem, le nouveau chef du Hezbollah.
+[384.42s - 385.70s] | SPEAKER_01   | Les précisions de Sophie Goldstein.
+[387.60s - 391.42s] | SPEAKER_08   | Il s'affiche à côté du portrait d'Assad Nasrallah tué par Israël.
+[391.76s - 398.24s] | SPEAKER_08   | Le nouveau chef du Hezbollah, Naïm Kassem, se dit déterminé à poursuivre ce qu'il appelle la résistance contre Israël,
+[398.84s - 402.10s] | SPEAKER_08   | tout en entrouvrant la porte à un cessez-le-feu sous condition.
+[406.28s - 414.78s] | SPEAKER_01   | Si les Israéliens décident de mettre fin à l'agression, nous acceptons, mais dans les conditions que nous jugeons appropriées et adéquates.
+[416.53s - 427.73s] | SPEAKER_08   | Aucun projet sérieux sur la table, ajoute le chef du mouvement chiite libanais pro-iranien, alors que des discussions ont lieu au sein du gouvernement israélien, selon un ministre israélien.
+[427.89s - 435.21s] | SPEAKER_08   | Tirs du Hezbollah sur le nord d'Israël, pilonnage d'Israël sur le sud du Liban, la guerre se poursuit donc.
+[435.21s - 442.43s] | SPEAKER_08   | L'armée israélienne dit avoir ciblé des réservoirs de carburant du Hezbollah à Somor dans la plaine de la Beka.
+[443.05s - 445.17s] | SPEAKER_08   | La région de Balbek frappée également.
+[445.71s - 449.97s] | SPEAKER_08   | Des milliers de personnes ont fui la ville historique après un ordre d'évacuation.
+[450.49s - 455.21s] | SPEAKER_08   | L'armée israélienne prévient ce jeudi de nouvelles attaques contre plusieurs villages,
+[455.69s - 460.43s] | SPEAKER_08   | ainsi que le camp de réfugiés palestiniens de Rachidieh, dans le sud du Liban.
+[462.28s - 464.64s] | SPEAKER_16   | Personne ne sait plus où aller pour se mettre en sécurité.
+[464.64s - 469.30s] | SPEAKER_16   | Nous sommes fatigués. Le plus important, c'est que les attaques israéliennes ne durent pas.
+[470.08s - 474.80s] | SPEAKER_16   | Ils doivent trouver une solution, cesser le feu et appliquer la résolution 1701 de l'ONU.
+[475.86s - 478.58s] | SPEAKER_16   | Ça fait 30 ans que nous vivons dans la peur et dans la guerre.
+[478.86s - 482.98s] | SPEAKER_16   | Et tous les 10 ans, il y a une guerre et des destructions. On ne peut plus continuer comme ça.
+[484.68s - 488.94s] | SPEAKER_19   | Honnêtement, depuis l'explosion dans le port de Beyrouth le 4 août 2020, on n'a plus d'espoir.
+[489.06s - 494.18s] | SPEAKER_19   | Ce n'est pas notre guerre. On est mis dans cette situation. Quoi qu'il fasse, la solution nous échappe.
+[494.64s - 499.96s] | SPEAKER_08   | Resté optimiste, affirmait mercredi le Premier ministre libanais par intérim.
+[500.68s - 507.56s] | SPEAKER_08   | Najib Mikati évoquait un possible développement positif à la veille de l'arrivée du médiateur américain en Israël.
+[507.56s - 513.86s] | SPEAKER_08   | Mais à Washington, un règlement de la guerre entre Israël et le Hezbollah est jugé prématuré.
+[514.36s - 517.68s] | SPEAKER_08   | On y travaille, assure le porte-parole du département d'État.
+[517.68s - 525.68s] | SPEAKER_01   | Les historiens américains parleront peut-être dans quelques années de la séquence des ordures depuis quelques jours.
+[525.76s - 531.68s] | SPEAKER_01   | La campagne électorale américaine est rythmée par ce mot qui fait la navette entre les candidats démocrates et républicains
+[531.68s - 537.50s] | SPEAKER_01   | et qui a trouvé son point d'orgue il y a quelques heures avec un Donald Trump qui apparaît avec un gilet orange.
+[537.62s - 539.50s] | SPEAKER_01   | La suite nous est racontée par Florent Krebseg.
+[540.72s - 543.64s] | SPEAKER_16   | La campagne pour la présidentielle américaine en est là.
+[543.64s - 552.54s] | SPEAKER_16   | La foule et la presse, venus accueillir le candidat républicain à la fonction suprême, le voient sortir de son avion affublé d'un gilet orange.
+[553.50s - 559.80s] | SPEAKER_16   | Le message à première vue n'est pas très clair. C'est lorsqu'il s'approche des journalistes que les choses se précisent.
+[561.50s - 567.50s] | SPEAKER_19   | 250 millions de personnes ne sont pas des ordures. Je pourrais vous dire qui sont les vrais déchets, mais nous ne le dirons pas ici.
+[568.28s - 575.10s] | SPEAKER_16   | Donald Trump répond ainsi au président Biden, qui a qualifié avant-hier les partisans du candidat républicain d'ordures.
+[575.36s - 580.06s] | SPEAKER_16   | Ce qui explique le fait que Donald Trump monte aujourd'hui dans ce camion poubelle.
+[581.18s - 584.32s] | SPEAKER_16   | Joe Biden a bien tenté de revenir sur ses propos, mais sans succès.
+[584.54s - 588.44s] | SPEAKER_16   | L'entourage du président est embarrassé, jusqu'à la porte-parole de la Maison-Blanche,
+[588.44s - 593.44s] | SPEAKER_16   | qui a fait ce qu'elle a pu devant les journalistes qui ont tenté de comprendre cette phrase.
+[597.66s - 608.70s] | SPEAKER_14   | comprennent qu'il pourra.
+[609.52s - 614.92s] | SPEAKER_16   | Le dépôt d'ordures s'est donc logiquement déposé sur le parcours de la campagne de Kamala Harris.
+[615.82s - 619.92s] | SPEAKER_19   | Avez-vous parlé au président Biden depuis son commentaire d'hier soir sur les ordures ?
+[621.50s - 626.60s] | SPEAKER_10   | Laissez-moi être claire, je ne suis pas du tout d'accord avec le fait de critiquer les gens en fonction de leur vote.
+[627.66s - 633.72s] | SPEAKER_10   | Le travail que je fais consiste à représenter tous les gens, qu'ils me soutiennent ou pas.
+[633.96s - 639.72s] | SPEAKER_16   | Par ces mots, Kamala Harris très clairement se désolidarise du président Biden.
+[641.24s - 648.16s] | SPEAKER_16   | Pour rappel, toute cette séquence a débuté au début de la semaine avant le discours de Donald Trump au Madison Square Garden de New York.
+[648.56s - 653.18s] | SPEAKER_16   | Un prétendu humoriste a comparé Porto Rico à une île flottante remplie d'ordures.
+[653.74s - 658.64s] | SPEAKER_16   | Une blague ouvertement raciste qui aurait pu être exploitée dans le camp démocrate.
+[660.09s - 665.71s] | SPEAKER_01   | Et on poursuit cette page américaine avec Richard Verlier, envoyé spécial du Média Suisse Blic en collaboration avec TV5.
+[665.71s - 671.87s] | SPEAKER_01   | Bonjour Richard, vous poursuivez votre retour des Etats-Unis en camping-car pour prendre le pouls de cette campagne présidentielle.
+[672.45s - 678.81s] | SPEAKER_01   | Vous êtes en direct de West Palm Beach en Floride et vous êtes à 5 minutes de Mar-a-Lago, la propriété de Donald Trump.
+[678.81s - 695.34s] | SPEAKER_17   | — Effectivement. On y était d'ailleurs tout à l'heure avec le camping-car que vous voyez derrière moi. On était à Mar-a-Lago. Alors il n'est pas possible de s'approcher littéralement devant les grilles du golfe de Donald Trump parce qu'il y a des voitures du shérif, de la police locale qui sont à peu près partout.
+[695.46s - 705.78s] | SPEAKER_17   | Il y a également de gros blocs en ciment qui empêchent les voitures d'accéder. Mais en revanche, il y a un pont qui permet d'accéder à Mar-a-Lago parce que c'est une prexile. Et sur ce pont, on a pu prendre des photos.
+[705.78s - 713.74s] | SPEAKER_17   | Alors, on n'a pas pu discuter avec personne littéralement à Mar-a-Lago, mais quand on est revenu, on a pu discuter avec des gens de West Palm Beach.
+[714.06s - 721.50s] | SPEAKER_17   | Et effectivement, vous imaginez bien que cette dernière controverse avec la thématique des ordures, elle est dans les têtes et elle pourrait avoir un impact électoral.
+[722.16s - 729.10s] | SPEAKER_01   | Richard Verli, en direct des États-Unis. Merci Richard. On continuera à suivre cette campagne. Il est quelques jours qu'il reste avec vous.
+[729.10s - 733.66s] | SPEAKER_01   | Au Brésil maintenant, plus de 6 ans après l'assassinat de l'élue Marielle Franco,
+[733.98s - 736.46s] | SPEAKER_01   | ces meurtriers présumés sont jugés à Rio de Janeiro.
+[737.08s - 742.48s] | SPEAKER_01   | Le 14 mars 2018, la conseillère municipale, féministe, militante des droits humains et LGBT,
+[742.92s - 745.30s] | SPEAKER_01   | était tuée avec son chauffeur alors qu'elle rentrait chez elle.
+[745.46s - 746.80s] | SPEAKER_01   | Les précisions de Sophie Goldstein.
+[747.24s - 756.42s] | SPEAKER_08   | Elle réclame justice pour Marielle, comme tout le monde la connaît encore au Brésil, 6 ans après son assassinat.
+[756.96s - 761.76s] | SPEAKER_08   | Marielle Franco, élue et militante charismatique qui avait fait du tournesol son emblème,
+[762.28s - 767.42s] | SPEAKER_08   | a battu de plusieurs balles dans sa voiture le 14 mars 2018 avec son chauffeur.
+[767.90s - 771.74s] | SPEAKER_08   | Famille et amis espèrent enfin que la vérité soit dite.
+[772.38s - 776.68s] | SPEAKER_10   | Nous espérons que justice sera faite, que les assassins seront condamnés
+[776.68s - 780.60s] | SPEAKER_10   | et qu'à partir de maintenant, tous ceux qui s'attaquent à la vie des femmes noires
+[780.60s - 783.04s] | SPEAKER_10   | seront inculpés par l'État et par la justice.
+[783.04s - 791.21s] | SPEAKER_08   | Le procès s'est donc ouvert mercredi à Rio. 84 ans de prison requis par le parquet à l'encontre
+[791.21s - 796.85s] | SPEAKER_08   | des deux accusés, des policiers qui comparaissent à distance depuis leur prison. L'auteur des tirs
+[796.85s - 802.69s] | SPEAKER_08   | à la mitraillette et le conducteur du véhicule. Un million de dollars pour commettre le crime,
+[802.69s - 808.35s] | SPEAKER_08   | la Somme l'a rendu fou, a expliqué le premier qui demande pardon aux familles. Neuf témoins
+[808.35s - 812.97s] | SPEAKER_08   | sont appelés à comparaître, 7 jurés tirés au sort sont confinés dans les
+[812.97s - 816.21s] | SPEAKER_08   | dépendances du tribunal. L'implication de la police dans
+[816.21s - 820.03s] | SPEAKER_08   | l'assassinat de cet activiste, engagé de longue date contre les violences
+[820.03s - 824.23s] | SPEAKER_08   | policières pour les droits des habitants des favelas, notamment des Noirs, des
+[824.23s - 828.85s] | SPEAKER_08   | femmes et des membres de la communauté LGBT, fait de ce procès l'un des plus
+[828.85s - 832.19s] | SPEAKER_08   | attendus au Brésil.
+[832.19s - 835.73s] | SPEAKER_08   | Nous sommes mobilisés pour que justice soit faite, mais aussi pour marquer le
+[835.73s - 841.23s] | SPEAKER_08   | fait que le brésil peut aller de l'avant contre l'impunité mais la lutte contre l'impunité
+[841.23s - 846.29s] | SPEAKER_08   | justement est loin d'être gagné car les commanditaires présumés de l'assassinât eux ne
+[846.29s - 852.59s] | SPEAKER_08   | sont pas jugés arrêté en mars dernier il nie toute implication trois hommes l'ancien chef de la police
+[852.59s - 858.41s] | SPEAKER_08   | de la ville accusé d'avoir fait obstruction à l' enquête et deux frères un député et un conseiller
+[858.41s - 865.36s] | SPEAKER_08   | de la cour des comptes de rio l'instruction se poursuit les concernant des zones d'exclusion
+[865.36s - 870.16s] | SPEAKER_01   | autour de cliniques qui pratiquent l'avortement cela se passe en angleterre et au pays de galles
+[870.16s - 874.78s] | SPEAKER_01   | on retrouve notre correspondante en direct de londres marie billon bonsoir marie pourquoi
+[874.78s - 883.63s] | SPEAKER_15   | au juste ce dispositif est bien parce qu'il y avait régulièrement des militants qui attendait
+[883.63s - 887.91s] | SPEAKER_15   | les femmes devant les entrées des cliniques et des hôpitaux qui pratiquent l'avortement il ya
+[887.91s - 891.87s] | SPEAKER_15   | quelques jours encore j'ai vu notamment un homme distribué les prospectus aux femmes qui en sortait
+[891.87s - 895.85s] | SPEAKER_15   | et puis juste en face de la clinique un autre qui faisait les 100 pas devant un caddie sur lequel
+[895.85s - 900.91s] | SPEAKER_15   | Elle était installée, une image religieuse, mais j'ai recueilli aussi des témoignages qui étaient beaucoup plus perturbants,
+[901.27s - 906.71s] | SPEAKER_15   | notamment des militants anti-avortement qui interpellaient les femmes qui entraient dans la clinique en les appelant « maman, maman ».
+[906.71s - 914.91s] | SPEAKER_15   | Ou même ces militants anti-avortement menaçaient très clairement les soignants, des menaces de mort même parfois, ou de crever leurs pneus.
+[915.03s - 922.47s] | SPEAKER_15   | Donc à partir d'aujourd'hui, dans toute la Grande-Bretagne, il est interdit de s'approcher de ces cliniques à moins de 150 mètres
+[922.47s - 929.15s] | SPEAKER_15   | si on veut interpeller les femmes ou en tout cas si on veut donner son opinion sur l'avortement.
+[929.73s - 931.95s] | SPEAKER_15   | C'est quelque chose qui était attendu depuis longtemps.
+[932.11s - 935.63s] | SPEAKER_15   | On sait que les femmes ne renonçaient pas à se faire avorter à cause de ces militants.
+[935.71s - 940.21s] | SPEAKER_15   | Par contre, elles pouvaient repousser les rendez-vous et cela a donc diminué leurs possibilités pour les soins.
+[940.57s - 944.47s] | SPEAKER_01   | Et Marie, quelle est la loi britannique concernant l'interruption volontaire de grossesse ?
+[948.00s - 952.04s] | SPEAKER_15   | Alors en Grande-Bretagne, c'est toujours la loi de 1861 qui est en vigueur.
+[952.04s - 957.76s] | SPEAKER_15   | C'est-à-dire que l'avortement reste criminalisé pour les femmes et c'est un délit pour les médecins.
+[958.08s - 965.46s] | SPEAKER_15   | Sauf qu'en 1967, la loi a été amendée pour que l'avortement soit légalisé dans certaines circonstances.
+[965.60s - 968.60s] | SPEAKER_15   | Encore aujourd'hui, une femme doit justifier de son choix si elle veut avorter.
+[969.04s - 972.00s] | SPEAKER_15   | Et deux médecins doivent approuver son choix.
+[972.38s - 977.72s] | SPEAKER_15   | Alors de fait, les raisons qu'on doit donner pour avoir le droit à l'avortement sont tellement larges
+[977.72s - 981.16s] | SPEAKER_15   | que toutes les personnes qui sont sous 24 semaines peuvent avorter.
+[981.16s - 984.64s] | SPEAKER_15   | mais le fait que ce ne soit pas un droit déplait encore à beaucoup de personnes ici.
+[984.98s - 986.30s] | SPEAKER_15   | Ça, c'est le cas dans toute la Grande-Bretagne.
+[986.38s - 990.98s] | SPEAKER_15   | En Irlande du Nord, où le droit à l'avortement était beaucoup plus restreint jusqu'en 2020,
+[991.12s - 992.82s] | SPEAKER_15   | la loi a été complètement réécrite.
+[993.14s - 997.72s] | SPEAKER_15   | Et depuis 2020, en Irlande du Nord, uniquement au Royaume-Uni, l'avortement est véritablement un droit.
+[998.12s - 1000.08s] | SPEAKER_01   | Marie Billon, en direct de Londres pour TV5.
+[1000.16s - 1001.66s] | SPEAKER_01   | Merci Marie pour toutes ces précisions.
+[1002.68s - 1006.40s] | SPEAKER_01   | La Corée du Nord a lancé un missile balistique intercontinental
+[1006.40s - 1011.08s] | SPEAKER_01   | avec une durée de vol la plus longue enregistrée à ce jour, selon le Japon.
+[1011.26s - 1016.36s] | SPEAKER_01   | Kim Jong-un dit avoir mené un test crucial pour renforcer la dissuasion nucléaire du pays.
+[1016.84s - 1022.80s] | SPEAKER_01   | Ce tir est le premier essai d'armes effectué par Pyongyang depuis les accusations d'envoi de milliers de soldats nord-coréens en Russie.
+[1023.22s - 1027.26s] | SPEAKER_01   | Les États-Unis, la Corée du Sud et l'Union européenne condamnent ce nouveau tir.
+[1028.02s - 1031.08s] | SPEAKER_01   | Vous regardez 64 minutes, place maintenant à la Une francophone.
+[1036.56s - 1038.88s] | SPEAKER_01   | Le lac Léman nous paraît soudain moins mystérieux.
+[1038.98s - 1042.72s] | SPEAKER_01   | L'université de Lausanne annonce que des chercheurs ont percé l'un de ses secrets.
+[1042.72s - 1049.02s] | SPEAKER_01   | On sait désormais pourquoi le plus grand lac alpin qui passe par la Suisse et la France produit du gaz à effet de serre, du CO2.
+[1049.40s - 1051.22s] | SPEAKER_01   | C'est un reportage d'Elias Bailif.
+[1052.48s - 1055.52s] | SPEAKER_07   | Les océans comme puits de carbone, on ne fait pas mieux.
+[1055.78s - 1058.44s] | SPEAKER_07   | Ils absorbent 25% de nos émissions.
+[1059.26s - 1061.24s] | SPEAKER_07   | Les lacs, eux, c'est tout le contraire.
+[1061.46s - 1063.28s] | SPEAKER_07   | La plupart produisent même du CO2.
+[1063.80s - 1064.48s] | SPEAKER_07   | C'est le cas du léman.
+[1065.26s - 1068.48s] | SPEAKER_02   | Ce qu'émet le léman en termes de gaz à effet de serre,
+[1068.48s - 1075.72s] | SPEAKER_02   | c'est peu ou prou l'équivalent de ce qui est émis par le transport automobile de la ville de Lausanne sur la même année.
+[1076.20s - 1080.26s] | SPEAKER_07   | Ces émissions de CO2 lacustres, traditionnellement, voici comment on les explique.
+[1080.78s - 1083.82s] | SPEAKER_07   | L'eau des pluies draine de la matière organique dans les eaux du lac.
+[1084.30s - 1088.88s] | SPEAKER_07   | Les micro-organismes du lac décomposent cette matière et ça, ça génère du CO2.
+[1089.82s - 1097.14s] | SPEAKER_02   | Ce qui ne collait pas dans le cas du léman, c'est que le léman reçoit très peu de matière organique des sols aux alentours.
+[1097.60s - 1103.98s] | SPEAKER_07   | Alors, pour tenter de percer ce mystère, les chercheurs de l'Uni l'ont collecté des données grâce à cette plateforme.
+[1105.58s - 1107.52s] | SPEAKER_07   | Et l'explication, ils l'ont trouvée.
+[1108.12s - 1111.46s] | SPEAKER_07   | Si le lac produit du CO2, c'est en raison de l'érosion des roches.
+[1111.94s - 1116.10s] | SPEAKER_07   | En leur coulant dessus, l'eau de pluie libère des minéraux qui finissent dans le lac.
+[1116.10s - 1123.26s] | SPEAKER_07   | Puis vient l'été où la chaleur et les algues transforment ces minéraux en micro-particules de calcaire et...
+[1123.26s - 1128.58s] | SPEAKER_02   | Lorsque ces particules se forment, on a production de dioxyde de carbone.
+[1128.86s - 1132.28s] | SPEAKER_02   | Et il est là ce dioxyde de carbone supplémentaire qui nous manquait
+[1132.28s - 1135.40s] | SPEAKER_02   | et qui explique ces émissions positives à l'échelle annuelle.
+[1136.04s - 1139.10s] | SPEAKER_07   | Cette explication ne concerne d'ailleurs pas que le lac Léman.
+[1139.30s - 1141.98s] | SPEAKER_07   | Elle vaut aussi pour certains des plus grands lacs de la planète,
+[1142.42s - 1145.26s] | SPEAKER_07   | comme les lacs Herrier et Michigan aux États-Unis.
+[1146.93s - 1148.21s] | SPEAKER_01   | C'était il y a 50 ans.
+[1148.37s - 1151.55s] | SPEAKER_01   | Mohamed Ali affrontait George Foreman à Kinshasa, aux Aïrs,
+[1151.55s - 1153.43s] | SPEAKER_01   | actuelle République démocratique du Congo.
+[1153.43s - 1158.85s] | SPEAKER_01   | Un match entré dans l'histoire de la boxe, de l'histoire du sport tout court devant 100 000 spectateurs.
+[1159.29s - 1162.83s] | SPEAKER_01   | L'événement reste un demi-siècle plus tard gravé dans la mémoire des Congolais
+[1162.83s - 1166.07s] | SPEAKER_01   | comme nous le montre ce reportage de Daddy Songozo et lors de Matos.
+[1167.06s - 1169.00s] | SPEAKER_18   | Ça c'est fameux.
+[1169.80s - 1176.36s] | SPEAKER_09   | Un bout de carton en parfait état aux couleurs vertes et jaunes de l'ancien Zahir du président Mobutu.
+[1176.82s - 1182.12s] | SPEAKER_09   | Une relique conservée précieusement par Baudouin Bayoungassa, 79 ans.
+[1182.12s - 1187.86s] | SPEAKER_00   | C'était un bandit, 5 Zahir, équivalent à 10 dollars la carte.
+[1188.00s - 1189.38s] | SPEAKER_00   | Et j'ai gardé ça sur les mains.
+[1190.39s - 1193.45s] | SPEAKER_00   | Et moi j'en ai payé 2 parce qu'on était avec mon épouse.
+[1194.68s - 1199.98s] | SPEAKER_09   | Ce sportif passionné, ancien préparateur physique de l'équipe congolaise de football,
+[1200.44s - 1205.72s] | SPEAKER_09   | était là ce 30 octobre 1974, lors du combat du siècle.
+[1206.32s - 1209.00s] | SPEAKER_09   | George Foreman, Mohamed Ali, à Kinshasa.
+[1209.60s - 1212.30s] | SPEAKER_09   | Son ami Blaise Pascal Landou aussi.
+[1212.56s - 1223.16s] | SPEAKER_09   | Il se souvient de la fièvre qui a alors gagné la capitale congolaise, de ce match programmé au cœur de la nuit pour une retransmission télé optimale aux Etats-Unis.
+[1223.16s - 1242.24s] | SPEAKER_18   | À 3h du matin, le combat a commencé. Tout le monde criait Ali Boumye, Ali Boumye, puisque la majorité des spectateurs étaient pour Mohamed Ali.
+[1242.24s - 1268.97s] | SPEAKER_18   | Les Ali Boumaïé, Ali Boumaïé, lui aussi les a scandés il y a 50 ans dans ce stade Tata Raphael,
+[1268.97s - 1271.49s] | SPEAKER_09   | qui s'appelait à l'époque stade du 20 mai.
+[1271.49s - 1275.69s] | SPEAKER_09   | Judex Chibanda a été l'un des 60 000 spectateurs.
+[1275.69s - 1280.13s] | SPEAKER_09   | Il se souvient de chaque coup porté par chacun des deux poids lourds américains
+[1280.13s - 1286.21s] | SPEAKER_09   | et du chaos final au huitième round infligé au favori George Foreman par Mohamed Ali,
+[1286.63s - 1290.53s] | SPEAKER_09   | déchut de son titre mondial pour avoir refusé de combattre au Vietnam.
+[1291.65s - 1295.25s] | SPEAKER_09   | Le septuagénaire dit aujourd'hui que ce combat a changé sa vie.
+[1295.79s - 1300.15s] | SPEAKER_09   | Devenu entraîneur, il a fondé le premier club de boxe féminine de RDC.
+[1300.15s - 1310.16s] | SPEAKER_12   | je suis fier tout d'abord puisque mohamed ali a inspiré ce pays si vous regardez bien très
+[1310.16s - 1319.85s] | SPEAKER_12   | bien même dans le web et au web et à web et c nous avons beaucoup de boxeurs congolais à partir
+[1319.85s - 1327.29s] | SPEAKER_12   | de 1974 tous les congolais foncez maintenant pour travailler la boxe auparavant nos pères
+[1327.29s - 1338.27s] | SPEAKER_09   | Le match du siècle reste un moment mythique dans l'histoire de la boxe et dans les mémoires de ceux et celles qui la pratiquent en RDC.
+[1339.25s - 1346.79s] | SPEAKER_09   | Les anciens racontent aux plus jeunes cet événement sportif et politique qui a rapproché afro-américains et africains.
+[1347.27s - 1349.69s] | SPEAKER_01   | L'économie maintenant avec Vicky Bogart.
+[1350.15s - 1367.46s] | SPEAKER_04   | Le journal de l'économie sur TV5Monde, bonjour à tous et merci d'être avec nous.
+[1367.46s - 1375.64s] | SPEAKER_04   | Au terrible bilan humain des inondations dans la région de Valence, dans le sud-est de l'Espagne, s'ajoutent des conséquences économiques très lourdes.
+[1376.10s - 1380.68s] | SPEAKER_04   | Les experts du secteur de l'assurance peinent à se souvenir d'un sinistre d'une telle ampleur,
+[1380.76s - 1387.36s] | SPEAKER_04   | touchant les infrastructures, les logements, les industries, les centres commerciaux, les exploitations agricoles ou encore les véhicules.
+[1387.86s - 1393.94s] | SPEAKER_04   | Les pertes économiques, bien qu'encore très difficiles à évaluer, pourraient atteindre entre 3 et 5 milliards d'euros.
+[1393.94s - 1399.60s] | SPEAKER_04   | En Espagne, c'est un organisme public qui est chargé d'indemniser les dommages causés par les catastrophes naturelles.
+[1400.04s - 1403.66s] | SPEAKER_04   | Il est financé par des prélèvements inclus dans les polices d'assurance.
+[1404.20s - 1409.70s] | SPEAKER_04   | Dès que les experts pourront accéder aux zones sinistrées, un premier bilan de l'ampleur des dégâts sera établi.
+[1410.58s - 1417.50s] | SPEAKER_04   | Dans le reste de l'actualité, Total Energy a vu son bénéfice net chuter à 2,1 milliards d'euros au troisième trimestre,
+[1417.92s - 1421.66s] | SPEAKER_04   | en baisse de 65% par rapport à la même période en 2023.
+[1422.26s - 1426.72s] | SPEAKER_04   | Le groupe a été affecté par la diminution des prix du pétrole et des marges de raffinage.
+[1427.24s - 1434.54s] | SPEAKER_04   | Malgré ce contexte, Total Energy distribue un dividende en hausse et prévoit 2 milliards de dollars de rachats d'actions d'ici la fin de l'année.
+[1434.98s - 1438.08s] | SPEAKER_04   | C'est un procédé qui bénéficie généralement aux actionnaires.
+[1439.22s - 1443.54s] | SPEAKER_04   | Ce jeudi, c'est la journée mondiale de l'épargne, une habitude bien française.
+[1443.54s - 1448.38s] | SPEAKER_04   | Les ménages disposent d'un pactole de 6 267 milliards d'euros.
+[1448.88s - 1451.32s] | SPEAKER_04   | C'est presque le double de la dette de la France.
+[1451.32s - 1456.64s] | SPEAKER_04   | Tout le monde convoite ce trésor. Les banques, les assureurs, les entreprises et bien sûr l'État.
+[1457.22s - 1462.72s] | SPEAKER_04   | L'assurance vie capte la majorité de cette épargne avec près de 2 000 milliards d'euros d'encours.
+[1463.24s - 1471.80s] | SPEAKER_04   | Les livrets réglementés comme le livret A, bien que très populaire, représentent 429 milliards d'euros, soit 5 fois moins que l'assurance vie.
+[1472.28s - 1479.66s] | SPEAKER_04   | Le taux du livret A devrait d'ailleurs passer de 3 à 2,5 % au 1er février prochain à cause de la baisse de l'inflation.
+[1480.20s - 1486.70s] | SPEAKER_04   | Enfin, 557 milliards d'euros dorment encore sur des comptes courants qui ne sont pas ou très peu rémunérés,
+[1487.06s - 1489.66s] | SPEAKER_04   | tandis que les comptes à terme, eux, gagnent en popularité.
+[1490.64s - 1496.92s] | SPEAKER_04   | Tout autre chose maintenant, c'est un symbole de la tradition japonaise, du kawaii qui signifie « mignon ».
+[1496.92s - 1500.08s] | SPEAKER_04   | Hello Kitty célèbre ce 1er novembre ses 50 ans.
+[1500.26s - 1502.82s] | SPEAKER_04   | C'est aussi l'une des franchises les plus lucratives au monde.
+[1503.30s - 1509.34s] | SPEAKER_04   | Depuis sa création en 1974, elle a rapporté des revenus estimés à plus de 80 milliards de dollars.
+[1509.34s - 1511.36s] | SPEAKER_04   | à la société japonaise Sanrio.
+[1511.88s - 1513.94s] | SPEAKER_04   | Un parc à thème, lui-même dédié au Japon,
+[1514.10s - 1515.78s] | SPEAKER_04   | en outre devrait voir le jour en Chine.
+[1516.30s - 1518.74s] | SPEAKER_04   | Loin de s'essouffler, sa popularité s'amplifie.
+[1519.16s - 1522.80s] | SPEAKER_04   | Warner Bros. prépare même un film pour le plus grand bonheur de ses fans.
+[1524.81s - 1527.61s] | SPEAKER_05   | J'ai toujours eu des objets Hello Kitty autour de moi
+[1527.61s - 1528.99s] | SPEAKER_05   | depuis que je suis toute petite.
+[1529.25s - 1531.73s] | SPEAKER_05   | Et mon sac à dos et les affaires que j'emmenais à l'école maternelle
+[1531.73s - 1532.87s] | SPEAKER_05   | étaient généralement Kitty.
+[1533.35s - 1534.35s] | SPEAKER_05   | J'ai toujours aimé Kitty.
+[1535.48s - 1537.04s] | SPEAKER_04   | Et c'est la fin de ce journal de l'économie.
+[1537.16s - 1539.10s] | SPEAKER_04   | Merci à vous pour votre fidélité et à demain.

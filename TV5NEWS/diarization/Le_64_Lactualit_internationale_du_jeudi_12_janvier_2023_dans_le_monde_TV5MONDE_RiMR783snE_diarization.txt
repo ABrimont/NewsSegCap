@@ -1,0 +1,413 @@
+INTERVALLE           | LOCUTEUR     | TEXTE
+----------------------------------------------------------------------------------------------------
+[000.00s - 002.60s] | SPEAKER_12   | 64 minutes, merci d'avoir choisi TV5MONDE.
+[003.60s - 006.02s] | SPEAKER_12   | Espionnage, valise de billets, rendez-vous secret,
+[006.20s - 009.60s] | SPEAKER_12   | où en est l'enquête sur la corruption au Parlement européen ?
+[009.60s - 013.78s] | SPEAKER_12   | Comment ce Parlement peut-il surmonter ce scandale d'écriptage dans le grand angle ?
+[013.78s - 017.66s] | SPEAKER_12   | Le guitariste de légende britannique Jeff Beck est mort à l'âge de 78 ans.
+[017.80s - 021.96s] | SPEAKER_12   | Nicolas Georges reviendra sur la carrière de ce virtuose et caméléon musical.
+[022.34s - 024.10s] | SPEAKER_12   | Patrick Simonin reçoit ce soir CAC.
+[024.46s - 027.82s] | SPEAKER_12   | Le dessinateur inaugure demain à Paris une rencontre droit de l'homme, droit de la femme,
+[027.82s - 031.96s] | SPEAKER_12   | même combat avec des artistes du monde entier. 64 minutes, c'est parti.
+[041.54s - 045.30s] | SPEAKER_12   | À la une de l'actualité, la bataille de Soledad. L'armée ukrainienne affirme qu'elle
+[045.30s - 050.44s] | SPEAKER_12   | défend cette localité du Donbass malgré une situation difficile. Pourquoi la Russie
+[050.44s - 054.24s] | SPEAKER_12   | veut-elle absolument conquérir cette zone de l'est de l'Ukraine ? Nous poserons la
+[054.24s - 058.84s] | SPEAKER_12   | question à Alexandre Makogonov, porte-parole de l'ambassade de Russie en France.
+[059.36s - 063.10s] | SPEAKER_12   | La ministre française des Affaires étrangères Catherine Colonna et son homologue allemande
+[063.10s - 066.88s] | SPEAKER_12   | Anna Lena Baerbock en visite en Éthiopie pour soutenir le processus de paix.
+[067.30s - 071.80s] | SPEAKER_12   | Une visite qui survient au moment où les combattants indépendantistes du Tigré déposent les armes.
+[072.30s - 074.22s] | SPEAKER_12   | C'est une première qui fait couler beaucoup d'encre.
+[074.36s - 078.42s] | SPEAKER_12   | La prochaine conférence de l'ONU sur le climat, la COP 28, qui aura lieu à Dubaï,
+[078.54s - 084.16s] | SPEAKER_12   | sera présidée par Sultan Ahmed Al-Jaber, le patron de la compagnie nationale pétrolière des Émirats Arabes Unis,
+[084.28s - 086.34s] | SPEAKER_12   | également ministre de l'Industrie.
+[087.14s - 093.62s] | SPEAKER_12   | Et on commence donc ce journal avec la féroce bataille entre Russes et Ukrainiens à Soledad,
+[093.62s - 096.64s] | SPEAKER_12   | Dans le Donbass, le récit de Louisa Abrit.
+[097.86s - 100.12s] | SPEAKER_00   | À travers les faubourgs fumants de Soledad,
+[100.96s - 103.18s] | SPEAKER_00   | cette ambulance file dans les ruines de la ville.
+[104.06s - 106.46s] | SPEAKER_00   | Il faut se dépêcher pour évacuer les blessés
+[106.46s - 109.08s] | SPEAKER_00   | et échapper au combat acharné.
+[109.85s - 112.19s] | SPEAKER_00   | Sur les réseaux sociaux, les soldats décrivent
+[112.19s - 115.67s] | SPEAKER_00   | des face-à-face sanglants et de nombreuses frappes d'artillerie.
+[116.49s - 118.27s] | SPEAKER_06   | Malgré cette situation difficile,
+[118.83s - 121.05s] | SPEAKER_06   | les soldats ukrainiens se battent désespérément
+[121.05s - 127.67s] | SPEAKER_06   | En essayant de percer nos lignes de défense sans succès pour prendre Soledad, l'ennemi subit de lourdes pertes.
+[128.55s - 131.83s] | SPEAKER_06   | La zone à l'extérieur de la ville est couverte des corps des troupes de Poutine.
+[132.45s - 134.67s] | SPEAKER_06   | Ils se déplacent sur les cadavres de leurs camarades.
+[135.52s - 144.36s] | SPEAKER_00   | Pourtant hier, depuis les mines de Soledad, Evgeny Prigozhin, le patron du groupe paramilitaire russe Wagner, affirmait avoir pris la ville.
+[145.40s - 146.96s] | SPEAKER_00   | Pendant que Moscou tempère cette annonce,
+[147.54s - 151.54s] | SPEAKER_00   | ils se mettent en scène dans une vidéo qui semble, elle aussi, dire l'inverse.
+[152.16s - 155.08s] | SPEAKER_03   | Les Ukrainiens doivent être environ à 2 km au-dessus de nous.
+[155.60s - 156.94s] | SPEAKER_03   | Mais ça va, ce n'est que temporaire.
+[157.90s - 159.96s] | SPEAKER_03   | Et en dessous, tu penses qu'il y en a ?
+[159.96s - 162.66s] | SPEAKER_03   | En dessous, c'est sûr, allons-y, on va peut-être les trouver.
+[163.66s - 167.72s] | SPEAKER_00   | Selon de nombreuses sources, la bataille de Soledad serait la plus violente
+[167.72s - 168.92s] | SPEAKER_00   | depuis le début de la guerre.
+[169.59s - 173.25s] | SPEAKER_00   | Sur ces images satellites, la ville est complètement anéantie.
+[173.79s - 178.03s] | SPEAKER_00   | Les combats se poursuivent dans les ruines alors que des civils seraient encore sur place.
+[179.56s - 182.58s] | SPEAKER_12   | Bonsoir Alexandre Makogonov, soyez le bienvenu sur TV5.
+[182.64s - 184.94s] | SPEAKER_12   | Vous êtes le porte-parole de l'ambassade de Russie en France.
+[185.22s - 188.70s] | SPEAKER_12   | Est-ce que ce soir la Russie revendique, oui ou non, la prise de Soledad ?
+[189.48s - 192.82s] | SPEAKER_09   | Pour ce moment, je n'ai pas encore de communication officielle.
+[193.46s - 198.02s] | SPEAKER_09   | Selon certaines sources non officielles, la partie occidentale de la ville,
+[198.02s - 203.44s] | SPEAKER_09   | qui était encore hier sous le contrôle des troupes ukrainiennes, est passée sous le contrôle des troupes russes.
+[203.44s - 206.88s] | SPEAKER_09   | Ça veut dire que toute la ville, maintenant, est libérée par les troupes russes.
+[207.08s - 213.44s] | SPEAKER_09   | Mais je vous répète, ce n'est pas les chaînes télégrammes, les sources, disons, locales.
+[214.24s - 216.66s] | SPEAKER_09   | Ce n'est pas le ministère de la Défense russe qui le confirme encore.
+[216.72s - 222.78s] | SPEAKER_09   | Est-ce que, pour vous, comme le dit l'Ukraine, c'est la bataille la plus sanglante, la plus meurtrière depuis le début de la guerre ?
+[222.78s - 225.80s] | SPEAKER_09   | C'est la bataille, bien sûr, sanglante, avec des victimes.
+[226.32s - 230.62s] | SPEAKER_09   | Vous voyez les images avec des ruines que représente aujourd'hui cette ville.
+[230.62s - 233.42s] | SPEAKER_09   | – Vous avez un bilan côté russe ?
+[233.42s - 236.62s] | SPEAKER_09   | – Non, pas encore, parce qu'en tout cas, si ça continue…
+[237.30s - 239.10s] | SPEAKER_12   | – Mais c'est des dizaines de morts par jour, c'est quoi ?
+[239.10s - 240.96s] | SPEAKER_12   | C'est des centaines de morts par jour de part et d'autre ?
+[240.96s - 244.16s] | SPEAKER_09   | – Je ne peux pas ni démentir, ni confirmer ces informations-là,
+[244.30s - 246.90s] | SPEAKER_09   | mais tout ce que nous savons, c'est que la partie ukrainienne,
+[246.96s - 248.58s] | SPEAKER_09   | quand même, subit les pertes énormes.
+[248.60s - 251.72s] | SPEAKER_12   | – Pourquoi vouloir à tout prix prendre le contrôle de Soledad et de Barmout,
+[252.34s - 253.32s] | SPEAKER_12   | d'un point de vue militaire ?
+[253.32s - 255.88s] | SPEAKER_09   | – En tout cas, d'un point de vue militaire aussi,
+[256.28s - 259.04s] | SPEAKER_09   | ainsi que de point de vue politique, il s'agit des villes russes
+[259.04s - 261.90s] | SPEAKER_09   | qui se trouve sur le territoire d'une région désormais russe,
+[262.00s - 264.32s] | SPEAKER_09   | qui est la République Populaire de Donetsk.
+[264.34s - 266.26s] | SPEAKER_09   | – Vous voulez dire russophone, on est en Ukraine toujours.
+[266.66s - 269.48s] | SPEAKER_09   | – Bon, pour vous peut-être vous êtes en Ukraine, mais pour nous, déjurez.
+[270.34s - 273.62s] | SPEAKER_09   | Et là déjà, à partir d'aujourd'hui, de facto, c'est la Russie.
+[273.92s - 277.92s] | SPEAKER_12   | – Le droit international ne reconnaît pas ce territoire comme étant russe, Alexandre Makogonov.
+[277.92s - 281.22s] | SPEAKER_09   | – Écoutez, avant tout, la chose la plus importante,
+[281.34s - 285.08s] | SPEAKER_09   | c'est que la population locale reconnaît ce territoire comme russe
+[285.08s - 287.86s] | SPEAKER_09   | parce que cette population locale a voté pour revenir en Russie.
+[287.86s - 289.70s] | SPEAKER_09   | Et la Russie reconnaît ces territoires comme russes.
+[289.80s - 290.94s] | SPEAKER_09   | Ça, c'est vraiment le point de départ.
+[290.98s - 292.86s] | SPEAKER_12   | – Il reste 500 civils, dont 15 enfants.
+[293.34s - 296.04s] | SPEAKER_12   | Est-ce que vous confirmez ces chiffres dans cette ville de Soledad ?
+[296.04s - 297.94s] | SPEAKER_09   | – Non, je ne peux pas le confirmer, non.
+[298.14s - 299.84s] | SPEAKER_09   | Non, je n'ai aucune confirmation sur ce sujet.
+[299.86s - 302.87s] | SPEAKER_12   | – Que vont-ils devenir en cas de victoire de la Russie ?
+[302.87s - 304.71s] | SPEAKER_09   | – Ces gens sont libres de partir.
+[304.85s - 306.97s] | SPEAKER_09   | S'ils voulaient partir, peut-être qu'ils seraient déjà partis.
+[307.11s - 310.67s] | SPEAKER_09   | Mais peut-être qu'ils venaient rester, justement, pour rester russes.
+[310.75s - 311.51s] | SPEAKER_12   | On ne sait jamais.
+[311.51s - 314.45s] | SPEAKER_12   | – Wagner a revendiqué la prise de cette ville,
+[314.55s - 316.93s] | SPEAKER_12   | notamment Yevgeny Prigogine.
+[317.33s - 319.93s] | SPEAKER_12   | Pourquoi cette revendication avant même qu'il y ait un communiqué ?
+[319.93s - 321.35s] | SPEAKER_12   | Très vite, la Russie a tempéré.
+[322.35s - 324.39s] | SPEAKER_09   | Oui, mais bon, on peut le comprendre.
+[324.65s - 330.87s] | SPEAKER_09   | Il participe aussi à cette libération, à l'opération de la libération de cette ville.
+[331.17s - 334.67s] | SPEAKER_09   | Il a libéré peut-être un certain secteur et s'est félicité déjà.
+[334.93s - 339.13s] | SPEAKER_12   | Mais qui combat dans cette bataille ? Seulement Wagner au sol ou est-ce qu'il y a des troupes de l'armée régulière russe ?
+[339.13s - 344.65s] | SPEAKER_09   | Bien sûr, il y a des troupes de l'armée régulière qui ont encerclé la ville pour le moment de hier soir du nord et du sud.
+[344.65s - 346.73s] | SPEAKER_09   | Et là, aujourd'hui, peut-être, cette ville est déjà prise.
+[346.85s - 349.53s] | SPEAKER_09   | Mais en tout cas, c'est non seulement Wagner, bien sûr, il y a des troupes russes.
+[349.65s - 353.17s] | SPEAKER_12   | – Est-ce qu'il n'y a pas un tiraillement entre les forces régulières russes
+[353.17s - 357.03s] | SPEAKER_12   | et ce groupe Wagner qui commencerait à faire de l'ombre, à prendre trop de place, oui ou non ?
+[357.03s - 361.05s] | SPEAKER_09   | – Mais ce genre de concept n'existe que dans l'imagination des médias,
+[361.17s - 363.45s] | SPEAKER_09   | et surtout des médias occidentaux, qui spéculent sur ce sujet.
+[363.59s - 365.59s] | SPEAKER_09   | En fait, ils travaillent côte à côte, ensemble.
+[365.77s - 368.27s] | SPEAKER_12   | – Pourquoi lui dire, hier, on a gagné, la Russie dit juste après,
+[368.47s - 370.29s] | SPEAKER_12   | attention, il ne faut pas proclamer victoire trop tôt.
+[370.39s - 371.41s] | SPEAKER_12   | C'est un jeu, alors, vous dites ?
+[371.41s - 373.83s] | SPEAKER_09   | – Mais non, il n'y a aucun jeu, il n'y a aucune concurrence.
+[373.99s - 376.71s] | SPEAKER_09   | En fait, vous pouvez imaginer ses émotions, bien sûr,
+[376.85s - 379.37s] | SPEAKER_09   | il se félicitait de cette victoire parce qu'il était très content.
+[379.71s - 381.37s] | SPEAKER_09   | – Mais vous comprenez, Alexandre Macogonoff,
+[381.47s - 383.81s] | SPEAKER_12   | que l'image que ça donne, c'est qu'Evgeny Prigozhin,
+[383.95s - 386.67s] | SPEAKER_12   | apparemment, il se permet de faire ce qu'il veut.
+[387.53s - 388.37s] | SPEAKER_12   | Il dit ce qu'il veut.
+[388.43s - 390.65s] | SPEAKER_09   | – Mais peut-être, en fait, on ne sait jamais,
+[390.73s - 393.59s] | SPEAKER_09   | peut-être qu'il joue avec vous, il joue sur vos émotions,
+[393.71s - 395.63s] | SPEAKER_09   | il veut peut-être se faire cette pub.
+[395.75s - 396.37s] | SPEAKER_12   | – Alors d'accord, très bien.
+[396.45s - 397.31s] | SPEAKER_12   | Alors du point de vue du Kremlin,
+[397.41s - 399.41s] | SPEAKER_12   | est-ce que c'est un patriote qui travaille pour l'État russe
+[399.41s - 402.39s] | SPEAKER_12   | ou est-ce que c'est un mercenaire qui joue sa propre partition ?
+[402.39s - 405.91s] | SPEAKER_12   | Après tout, la France a connu des mercenaires, Bob Denard notamment, il y a des dizaines d'années.
+[406.17s - 408.17s] | SPEAKER_12   | Est-ce que c'est un patriote ou un mercenaire ?
+[408.17s - 410.59s] | SPEAKER_09   | – Vous me demandez le point de vue du Kremlin, j'en sais rien.
+[410.81s - 412.27s] | SPEAKER_09   | – Vous êtes le porte-parole de l'ambassade.
+[412.57s - 416.47s] | SPEAKER_09   | – Oui, mais là je ne peux pas m'exprimer pour le Kremlin qui n'a pas encore s'exprimer sur ce sujet
+[416.47s - 417.45s] | SPEAKER_09   | et peut-être n'en va pas s'exprimer.
+[417.57s - 420.91s] | SPEAKER_09   | Donc là c'est quelqu'un qui participe aussi à l'opération militaire spéciale.
+[420.91s - 424.15s] | SPEAKER_09   | – Soledad, ça veut dire don du sel, vous confirmez que ça veut dire ça ?
+[424.15s - 424.39s] | SPEAKER_12   | – Oui, c'est ça, exactement.
+[424.39s - 426.01s] | SPEAKER_09   | – Il y a des mines de sel. – Il y a des mines de sel.
+[426.19s - 431.37s] | SPEAKER_12   | – Si Wagner l'emporte, elle va faire main basse sur ses ressources naturelles.
+[431.43s - 432.23s] | SPEAKER_12   | Comment ça va se passer ?
+[432.23s - 434.01s] | SPEAKER_09   | – Non, pas du tout. Pourquoi ? Non, non, non.
+[434.55s - 436.53s] | SPEAKER_09   | – Non, je vous pose la question, comment ça se passerait ?
+[436.53s - 438.29s] | SPEAKER_09   | – Le fait de la libération de ces mines de sel,
+[438.39s - 441.01s] | SPEAKER_09   | ça signifie tout simplement la libération d'une certaine partie de la ville.
+[441.13s - 444.07s] | SPEAKER_09   | Parce que ces mines de sel, quand même, leur longueur est énorme.
+[444.25s - 447.73s] | SPEAKER_09   | C'est comme, vous savez, je ne sais même pas combien de kilomètres,
+[447.85s - 450.15s] | SPEAKER_09   | parce que ça existe depuis des siècles, mais en tout cas, non.
+[450.15s - 452.31s] | SPEAKER_09   | Ils participent tout simplement à l'opération.
+[452.31s - 456.35s] | SPEAKER_12   | Alors on va maintenant parler, si vous le voulez bien, de ces armements qui sont livrés à l'Ukraine.
+[456.43s - 459.05s] | SPEAKER_12   | La France promet de livrer des blindés, vous le savez.
+[459.51s - 460.79s] | SPEAKER_12   | Ça a beaucoup fait réagir en Russie.
+[460.87s - 463.17s] | SPEAKER_12   | Je vous propose de regarder cette séquence à la télévision russe.
+[463.23s - 463.95s] | SPEAKER_12   | On en parle juste après.
+[465.37s - 466.53s] | SPEAKER_11   | Une attaque préventive.
+[467.17s - 468.31s] | SPEAKER_11   | Macron fournit des chars.
+[468.59s - 472.13s] | SPEAKER_11   | Envoyons une frappe préventive contre la France pour son parti pris au conflit.
+[472.83s - 475.79s] | SPEAKER_04   | Il y avait la France et maintenant il n'y aura plus de France.
+[477.59s - 480.35s] | SPEAKER_04   | Quelqu'un serait-il contrarié par cela ?
+[480.35s - 483.09s] | SPEAKER_04   | Frappez la France une fois et ce sera la fin.
+[483.65s - 485.31s] | SPEAKER_04   | Tout le monde aura peur, je vous l'assure.
+[485.85s - 486.95s] | SPEAKER_04   | Personne n'osera y aller.
+[487.41s - 490.73s] | SPEAKER_04   | Il n'y a pas besoin d'engager notre potentiel stratégique, notre triade.
+[491.21s - 495.21s] | SPEAKER_04   | Nous avons assez de munitions pour détruire la France ou même la Grande-Bretagne.
+[496.74s - 501.90s] | SPEAKER_12   | Alexandre Makovinov, provocation ou c'est une hypothèse sérieuse, une frappe de la Russie contre la France ?
+[501.90s - 506.74s] | SPEAKER_09   | Il s'agit d'un show télévisé où il y a plein d'expressions.
+[506.74s - 507.54s] | SPEAKER_09   | Il a l'air très sérieux.
+[507.82s - 509.90s] | SPEAKER_09   | Oui, il est très sérieux, mais quand même, c'est un avis privé.
+[509.90s - 513.78s] | SPEAKER_12   | – Mais quand même, reconnaissez qu'il y a quelques années avant la guerre en Ukraine,
+[513.92s - 515.62s] | SPEAKER_12   | c'était impensable de voir ça à la télévision russe.
+[515.72s - 519.06s] | SPEAKER_12   | Il y a un lien de cause à effet entre l'armement promis par la France à l'Ukraine
+[519.06s - 520.18s] | SPEAKER_12   | et ces images que l'on vient de voir.
+[520.40s - 523.80s] | SPEAKER_12   | Est-ce que la Russie considère la France comme un pays ennemi aujourd'hui ?
+[523.80s - 527.44s] | SPEAKER_09   | – Quand vous dites il y a quelques années, il y a quelques années tout était impensable.
+[527.56s - 528.92s] | SPEAKER_09   | Tout ce qui se passe aujourd'hui, ça s'est empressé.
+[528.96s - 531.16s] | SPEAKER_09   | – Et aujourd'hui la France est un pays ennemi selon vous pour la Russie ?
+[531.16s - 532.88s] | SPEAKER_09   | – Écoutez, ce n'est pas un pays ennemi mais…
+[532.88s - 533.78s] | SPEAKER_09   | – Hostile ?
+[533.78s - 537.60s] | SPEAKER_09   | – Vous savez, appeler la France aujourd'hui un pays ami, ce serait un peu exagéré.
+[537.60s - 537.70s] | SPEAKER_09   | – Ami ?
+[537.70s - 538.84s] | SPEAKER_09   | – Amis ? – Ce ne serait pas trop vrai.
+[539.14s - 540.82s] | SPEAKER_09   | Ici, on appelle la France un pays amicaux.
+[540.82s - 542.14s] | SPEAKER_09   | – Donc hostile ?
+[542.14s - 545.16s] | SPEAKER_09   | – C'est un pays, en tout cas, qui officiellement fait partie
+[545.16s - 547.42s] | SPEAKER_09   | de la liste des pays non amicaux pour la Russie.
+[547.58s - 548.46s] | SPEAKER_09   | – Kobéligérant ?
+[548.46s - 550.96s] | SPEAKER_09   | – Kobéligérant, c'est un terme juridique,
+[551.08s - 553.56s] | SPEAKER_09   | c'est au juriste de définir si c'est kobélégérant ou pas,
+[553.66s - 555.44s] | SPEAKER_09   | mais en tout cas, les pays occidentaux,
+[555.60s - 558.70s] | SPEAKER_09   | en fournissant encore plus et plus et plus d'armes en Ukraine,
+[559.14s - 562.22s] | SPEAKER_09   | se rapprochent de plus en plus de cette ligne de kobélégérance.
+[562.22s - 566.64s] | SPEAKER_12   | – Il y a aussi cette frégate qui est allongée aujourd'hui des côtes françaises,
+[567.56s - 572.18s] | SPEAKER_12   | C'est déjà arrivé ? Le contexte est plutôt particulier ? Un mot à ce sujet ?
+[572.18s - 577.06s] | SPEAKER_09   | – Je ne peux pas commenter les décisions de nos militaires, leurs manœuvres, leurs déplacements.
+[577.08s - 577.92s] | SPEAKER_09   | – Transport des Irkons ?
+[577.92s - 580.34s] | SPEAKER_09   | – Franchement, non.
+[580.34s - 581.30s] | SPEAKER_12   | – Il va où ce bateau ?
+[581.30s - 582.12s] | SPEAKER_12   | – Pas de commentaire là-dessus.
+[582.92s - 585.34s] | SPEAKER_12   | – Et on ne sait pas où il va ? Il est en Méditerranée à l'heure qu'il est ?
+[585.34s - 585.90s] | SPEAKER_12   | – Aucune idée.
+[585.90s - 589.38s] | SPEAKER_12   | – Il y a une chose qu'on aimerait comprendre, Alexandre Makogonov,
+[589.44s - 591.30s] | SPEAKER_12   | c'est que la Russie, avant ce conflit, tout le monde se disait
+[591.30s - 592.66s] | SPEAKER_12   | que c'était une des armées la plus puissante du monde.
+[592.90s - 595.44s] | SPEAKER_12   | C'est vrai que l'armée russe, après l'armée soviétique,
+[595.44s - 598.16s] | SPEAKER_12   | Elle a été formée à faire face, à tenir tête à l'OTAN.
+[598.42s - 600.58s] | SPEAKER_12   | Comment expliquez-vous autant de difficultés ?
+[600.58s - 604.46s] | SPEAKER_12   | Tiens d'ailleurs, pourquoi est-ce qu'à nouveau, changement à la tête du commandement des opérations en Ukraine,
+[604.56s - 609.24s] | SPEAKER_12   | Valéry Gerasimov, chef d'état-major qui remplace Sergeï Surovikin, pourquoi ?
+[609.24s - 613.44s] | SPEAKER_12   | Surovikin, il paye les frappes qui ont causé de nombreuses pertes du côté de…
+[614.00s - 616.26s] | SPEAKER_09   | – Tout d'abord, il n'y a pas une armée dans le monde, croyez-moi,
+[616.32s - 617.86s] | SPEAKER_09   | il n'y a pas une armée dans le monde qui n'a pas de problème.
+[617.96s - 620.96s] | SPEAKER_12   | – Makivka, l'évacuation de Kersen, non, c'est un conflit qui est dur, on le voit au sol.
+[620.96s - 624.76s] | SPEAKER_12   | Mais tout de même, la Crimée, 8 avions détruits.
+[625.62s - 628.30s] | SPEAKER_12   | Il n'y a pas de système de défense antiaérienne russe efficace ?
+[628.30s - 631.40s] | SPEAKER_09   | – S'il y a quelques changements au sein du commandement militaire russe,
+[631.74s - 635.78s] | SPEAKER_09   | ça veut dire que le commandement militaire veut optimiser tout simplement
+[635.78s - 638.42s] | SPEAKER_09   | le système de gestion de l'opération militaire spéciale
+[638.42s - 640.96s] | SPEAKER_09   | et concentrer peut-être plus de pouvoir dans les mains de la même personne
+[640.96s - 643.90s] | SPEAKER_09   | qui est à la fois à la tête de la planification de cette opération
+[643.90s - 645.06s] | SPEAKER_09   | et de sa mise en œuvre.
+[645.14s - 649.02s] | SPEAKER_09   | – Mais pourquoi est-ce qu'il manque de matériel, de logistique,
+[649.02s - 650.92s] | SPEAKER_09   | de commandement sur le terrain ?
+[650.92s - 653.78s] | SPEAKER_09   | Pourquoi ça manque ? Non, non, non, ça s'améliore, ça s'adapte,
+[653.86s - 657.36s] | SPEAKER_09   | on adapte tout à cette nouvelle donne qui change chaque jour,
+[657.62s - 660.76s] | SPEAKER_09   | la situation évolue, bien sûr, c'est quelque chose sans précédent, je le répète.
+[660.76s - 667.04s] | SPEAKER_12   | – Justement pour finir, il y a eu Moscou qui libère un ex-militaire américain,
+[667.10s - 669.38s] | SPEAKER_12   | on l'a appris il y a quelques minutes, qui a été détenu pendant 9 mois,
+[669.88s - 671.82s] | SPEAKER_12   | est-ce qu'en contrepartie il y a eu des échanges ?
+[671.82s - 677.98s] | SPEAKER_09   | – Vous savez, c'est un dialogue qui s'effectue entre la Russie et les États-Unis à huis clos,
+[678.36s - 679.96s] | SPEAKER_09   | donc là je ne peux pas vous donner de commentaire.
+[679.96s - 683.02s] | SPEAKER_12   | – Là, on a Moscou libère un ex-militaire américain détenu pendant 9 mois
+[683.02s - 687.80s] | SPEAKER_12   | ou alors c'est la suite du précédent échange avec la basketteuse américaine, avec Victor Booth ?
+[687.80s - 691.08s] | SPEAKER_09   | – Mais ça s'inscrit dans le cadre de ce dialogue entre les Russes et les États-Unis concernant les prisonniers.
+[691.08s - 693.10s] | SPEAKER_12   | – Juste pour finir en quelques mois, Alexandre Macron,
+[693.24s - 694.54s] | SPEAKER_12   | est-ce qu'il reste une place pour la paix ?
+[694.54s - 698.06s] | SPEAKER_12   | Il y a eu cette trêve sur le papier pour la Noël orthodoxe.
+[698.12s - 699.44s] | SPEAKER_12   | Est-ce qu'il reste encore une place pour la discussion ?
+[699.44s - 703.04s] | SPEAKER_09   | – Il y a toujours une place pour la paix, mais pour avoir cette place pour la paix,
+[703.14s - 706.10s] | SPEAKER_09   | il y a toujours avoir une place pour la bonne volonté politique
+[706.10s - 710.88s] | SPEAKER_09   | qui est absent en ce moment du côté ukrainien et du côté de l'Occident
+[710.88s - 715.05s] | SPEAKER_09   | qui exerce son influence sur le régime de Kiev.
+[715.17s - 718.73s] | SPEAKER_09   | Il peut lui dire oui, donc là, il est le temps quand même de négocier
+[718.73s - 719.93s] | SPEAKER_09   | ou on continue de faire l'oeuvre.
+[720.01s - 723.27s] | SPEAKER_09   | Donc là, maintenant, il est évident que la piste militaire est privilégiée.
+[723.61s - 726.91s] | SPEAKER_09   | Donc là, le régime de Kiev continue à suivre cette piste.
+[726.93s - 730.89s] | SPEAKER_09   | – Et pour vous, ce qui livre des armes souffle sur le conflit ?
+[730.89s - 733.23s] | SPEAKER_09   | – Le problème, c'est que la livraison massive d'armes,
+[733.35s - 735.65s] | SPEAKER_09   | ça ne fait que provoquer encore et encore le conflit.
+[735.65s - 738.03s] | SPEAKER_09   | ça ne rapproche jamais la paix.
+[738.23s - 739.95s] | SPEAKER_09   | C'est ça le problème.
+[740.13s - 743.11s] | SPEAKER_12   | – Merci Alexandre Macogonoff, porte-parole de l'ambassade de Russie en France.
+[743.17s - 746.47s] | SPEAKER_12   | Merci d'avoir répondu à nos questions en direct sur TV5MONDE.
+[746.83s - 750.57s] | SPEAKER_12   | Joe Biden très embarrassé, il est soupçonné à son tour d'avoir détenu illégalement
+[750.57s - 753.71s] | SPEAKER_12   | des documents secrets, des documents confidentiels classés,
+[753.79s - 757.41s] | SPEAKER_12   | ont été retrouvés dans son ancien bureau, du temps où il était vice-président,
+[757.51s - 759.61s] | SPEAKER_12   | mais aussi dans un placard de sa fondation.
+[759.71s - 762.47s] | SPEAKER_12   | Et on vient de l'apprendre, dans la résidence privée de Joe Biden,
+[762.89s - 764.33s] | SPEAKER_12   | Donald Trump n'a pas tardé à réagir,
+[764.33s - 768.87s] | SPEAKER_12   | alors qu'il est lui-même visé par une enquête sur des documents retrouvés dans sa résidence de Floride.
+[769.09s - 774.01s] | SPEAKER_12   | Quand est-ce que le FBI va perquisitionner la Maison-Blanche, déclare le président américain.
+[774.05s - 778.33s] | SPEAKER_12   | Et vous le voyez à l'image, Kevin McCarthy, fraîchement élu à la Chambre des représentants à la présidence,
+[778.77s - 780.89s] | SPEAKER_12   | il demande une enquête sur cette affaire Biden.
+[783.00s - 785.72s] | SPEAKER_12   | La décision fait grand bruit dans les pays concernés.
+[785.80s - 789.72s] | SPEAKER_12   | 30 000 migrants qualifiés vont pouvoir rentrer chaque mois aux États-Unis,
+[790.06s - 793.12s] | SPEAKER_12   | en provenance de Cuba, d'Haïti, du Nicaragua ou encore du Venezuela.
+[793.56s - 798.40s] | SPEAKER_12   | Depuis cette annonce de l'administration Biden, les Haïtiens se ruent sur les passeports, comme nous le précise Guillaume Villadier.
+[800.00s - 801.58s] | SPEAKER_03   | Difficile de garder son sang-froid.
+[802.50s - 807.48s] | SPEAKER_03   | Combien de temps cet agent de sécurité va-t-il encore réussir à faire entrer les gens au Congo ?
+[807.48s - 811.64s] | SPEAKER_03   | Devant le bureau central de l'immigration, ils sont des centaines.
+[812.08s - 822.98s] | SPEAKER_03   | Depuis que Joe Biden a annoncé qu'il allait autoriser l'entrée chaque mois de 30 000 personnes en provenance de Cuba, du Nicaragua, du Venezuela et d'Haïti, tout le monde veut un passeport.
+[823.12s - 840.64s] | SPEAKER_05   | « Je vais tenter ma chance comme les autres. S'ils ont une opportunité, moi aussi. J'ai de la famille aux États-Unis, 4 sœurs des citoyennes américaines et 13 nièces et neveux, citoyens américains eux aussi. Certains sont même dans l'armée. »
+[840.64s - 848.86s] | SPEAKER_03   | Officiellement, à Port-au-Prince, un passeport coûte l'équivalent de 50 euros. Mais face à la lenteur et à la corruption de l'administration ou de ce qu'il en reste,
+[849.34s - 852.18s] | SPEAKER_03   | Beaucoup sont prêts à payer le double, voire beaucoup plus.
+[852.76s - 854.46s] | SPEAKER_03   | Rien n'est trop cher pour quitter l'enfer.
+[854.92s - 856.40s] | SPEAKER_03   | Haïti n'a plus de président.
+[856.78s - 860.24s] | SPEAKER_03   | Sa capitale est livrée aux gangs, aux enlèvements, aux fusillades.
+[860.62s - 864.88s] | SPEAKER_03   | 70% de la population est au chômage et vit dans une extrême pauvreté,
+[865.30s - 867.52s] | SPEAKER_03   | à la merci de la dernière épidémie de choléra.
+[869.32s - 871.18s] | SPEAKER_04   | Je ne trahirai jamais mon pays.
+[871.80s - 873.38s] | SPEAKER_04   | Je resterai toujours haïtien.
+[873.56s - 876.14s] | SPEAKER_04   | Mais je vis dans un pays qui ne fonctionne pas,
+[876.14s - 879.96s] | SPEAKER_04   | qui ne respectent pas les gens et ne valorisent pas les jeunes.
+[882.40s - 886.66s] | SPEAKER_04   | Tant qu'il n'y aura pas des mesures drastiques pour respecter la dignité humaine,
+[887.42s - 889.98s] | SPEAKER_04   | il y aura toujours cette foule devant l'immigration.
+[892.08s - 894.38s] | SPEAKER_03   | En élargissant les voies légales d'immigration,
+[894.92s - 899.66s] | SPEAKER_03   | Washington espère enrayer le flux ininterrompu de migrants qui se pressent à sa frontière.
+[900.22s - 902.94s] | SPEAKER_03   | A ceux qui voudraient malgré cela entrer illégalement aux États-Unis,
+[902.94s - 909.52s] | SPEAKER_03   | Joe Biden a prévenu qu'ils seront immédiatement refoulés et interdits de territoire américain pendant cinq ans.
+[910.94s - 915.84s] | SPEAKER_12   | La ministre française des Affaires étrangères Catherine Colonna et son homologue allemand Danalena Baerbock
+[915.84s - 919.64s] | SPEAKER_12   | en visite en Éthiopie pour soutenir le processus de paix qui reste très fragile.
+[920.20s - 925.18s] | SPEAKER_12   | Une visite qui survient au moment où les combattants indépendantistes du Tigré déposent les armes.
+[925.50s - 929.30s] | SPEAKER_12   | En deux ans, la guerre civile a fait des centaines de milliers de morts et deux millions de déplacés.
+[929.80s - 930.80s] | SPEAKER_12   | Le récit de Mevalo.
+[930.80s - 942.71s] | SPEAKER_06   | On a posé devant les caméras de la télévision publique éthiopienne des chars, des canons, des munitions, rassemblées au camp d'Agoula, proche de Mekélé, la capitale du Tigré.
+[943.35s - 948.71s] | SPEAKER_06   | Ces armes sont celles des combattants de la région rebelle, remises mercredi aux forces armées d'Addis-Abeba.
+[949.33s - 954.59s] | SPEAKER_11   | Le Tigré a remis ses armes lourdes dans le cadre de son engagement à appliquer l'accord de Praetoria.
+[954.97s - 961.79s] | SPEAKER_11   | Nous espérons que cela contribuera grandement à accélérer la mise en œuvre complète de l'accord. Nous espérons et attendons.
+[962.37s - 968.51s] | SPEAKER_06   | Un accord de cessez-le-feu signé le 2 novembre dernier sous l'égide de l'Union africaine pour mettre fin à deux ans de conflits.
+[969.21s - 972.73s] | SPEAKER_06   | Depuis, les relations entre les belligérants se normalisent peu à peu.
+[973.39s - 977.11s] | SPEAKER_06   | Une délégation du gouvernement éthiopien s'est rendue à Mekelle le 26 décembre,
+[977.57s - 981.23s] | SPEAKER_06   | une première depuis le début de la guerre, avant le retour de la police fédérale
+[981.23s - 985.05s] | SPEAKER_06   | et la reprise des vols commerciaux vers la région après 18 mois d'interruption.
+[985.73s - 988.89s] | SPEAKER_06   | Le désarmement des forces du Front de Libération du Peuple du Tigré,
+[988.89s - 991.63s] | SPEAKER_06   | débuté mardi sous le contrôle des bérets verts de l'UA,
+[992.09s - 995.29s] | SPEAKER_06   | est considéré comme une étape clé du processus de paix en Éthiopie.
+[996.15s - 1001.21s] | SPEAKER_03   | Au total, nous avons vu la remise et la reprise de matériel militaire
+[1001.21s - 1005.51s] | SPEAKER_03   | par les forces de défense du Tigré et la force de défense nationale éthiopienne
+[1005.51s - 1009.47s] | SPEAKER_03   | et bien sûr la République fédérale démocratique d'Éthiopie.
+[1010.09s - 1015.03s] | SPEAKER_06   | L'accord signé le 12 novembre à Nairobi prévoit que la remise des armes lourdes par les rebelles
+[1015.03s - 1018.51s] | SPEAKER_06   | s'accompagne du retrait des troupes érythréennes, appui de l'armée éthiopienne.
+[1018.89s - 1022.07s] | SPEAKER_06   | Mais selon plusieurs témoins, des troupes seraient encore présentes.
+[1022.81s - 1027.23s] | SPEAKER_06   | L'accès à la région est toujours restreint, difficile de savoir ce qui s'y passe réellement.
+[1027.95s - 1032.61s] | SPEAKER_06   | Selon l'ONU, cette guerre, à huis clos, aurait fait plus de 2 millions de déplacés
+[1032.61s - 1035.57s] | SPEAKER_06   | et provoqué une situation humanitaire proche de la famille.
+[1036.87s - 1043.26s] | SPEAKER_12   | Le patron d'un géant pétrolier peut-il présider la conférence sur les changements climatiques, les fameuses COP ?
+[1043.26s - 1047.88s] | SPEAKER_12   | La réponse peut surprendre, mais c'est bel et bien possible, le récit de Grégory Fontana.
+[1049.25s - 1051.75s] | SPEAKER_07   | Peut-on être à la fois pompier et pyroman ?
+[1051.75s - 1057.51s] | SPEAKER_07   | C'est bien la question que pose la nomination de Sultan Ahmed Al-Jaber à la présidence de la COP28.
+[1058.23s - 1065.31s] | SPEAKER_07   | Lui qui est aussi PDG de la compagnie nationale Emirati des hydrocarbures, l'une des principales exportatrices de pétrole dans le monde.
+[1065.65s - 1072.31s] | SPEAKER_08   | Alors toute la question est de savoir si c'est une bonne chose ou pas d'impliquer quelqu'un qui représente plus peut-être un agent pollueur.
+[1072.31s - 1077.17s] | SPEAKER_08   | C'est un peu comme si on avait nommé Pouyanné qui dirige Total à la tête de la COP.
+[1077.17s - 1091.09s] | SPEAKER_08   | Et dans le même temps, ce n'est peut-être pas forcément totalement infondé que d'impliquer, à condition que ça aboutisse à quelque chose, un personnage central de l'industrie pétrolière pour aussi préparer l'après-pétrole avec ces entreprises-là.
+[1091.99s - 1102.35s] | SPEAKER_07   | Ces défenseurs mettent justement en avant son autre casquette, celle du fondateur de Mazdar, la deuxième plus grande société des énergies renouvelables dans le monde, avec des investissements dans plus de 40 pays.
+[1102.35s - 1106.29s] | SPEAKER_07   | Ce qui en ferait alors un acteur incontournable face à l'urgence climatique.
+[1106.29s - 1110.93s] | SPEAKER_07   | D'une façon plus globale, c'est la tendance de la plupart des pays du Golfe de se tourner vers le vert.
+[1111.67s - 1118.03s] | SPEAKER_08   | Il y a aussi de la part des pays du Golfe en général la volonté d'essayer de se faire plus discret
+[1118.03s - 1122.79s] | SPEAKER_08   | en fournissant certaines pistes et certaines nouvelles sources d'énergie renouvelable.
+[1122.93s - 1127.01s] | SPEAKER_08   | À partir du moment où vous avez des pays avec un tel degré d'ensoleillement,
+[1127.15s - 1130.39s] | SPEAKER_08   | il serait évidemment absurde de ne pas profiter de cela.
+[1130.95s - 1135.16s] | SPEAKER_07   | D'autant que dans les pays du Golfe, la question des changements climatiques est cruciale.
+[1135.16s - 1140.98s] | SPEAKER_07   | Si rien n'est fait, certaines régions pourraient tout simplement devenir invivables d'ici la fin du siècle.
+[1142.65s - 1147.33s] | SPEAKER_12   | Et peut-on dire que la même logique est à l'œuvre en Suisse jusqu'au 31 décembre dernier ?
+[1147.33s - 1152.01s] | SPEAKER_12   | Albert Rosti était le principal défenseur du pétrole auprès de ses collègues députés helvétiques.
+[1152.09s - 1155.37s] | SPEAKER_12   | Et depuis le 1er janvier, il est chargé du climat au Conseil fédéral.
+[1155.51s - 1160.37s] | SPEAKER_12   | C'est l'exécutif suisse. Il sera donc le négociateur de la Confédération helvétique à cette COP 28.
+[1160.73s - 1162.55s] | SPEAKER_12   | Michel Cherouti est en direct de Genève.
+[1162.55s - 1166.03s] | SPEAKER_12   | Bonsoir Michel. Comment réagit-on à cette affaire en Suisse ?
+[1168.78s - 1173.78s] | SPEAKER_10   | Bonsoir Mohamed. Non, je ne suis pas certain qu'on puisse tirer un parallèle entre le sujet qu'on vient de voir sur la COP28
+[1173.78s - 1177.52s] | SPEAKER_10   | et puis la nomination d'Albert Rechty au ministère qui englobe notamment l'environnement.
+[1177.62s - 1179.88s] | SPEAKER_10   | Il faut comprendre que la Suisse, c'est quand même le pays du compromis.
+[1180.06s - 1185.76s] | SPEAKER_10   | Alors certes, c'est étonnant pour l'extérieur et même peut-être en Suisse de retrouver quelqu'un qui a défendu les lobbies pétroliers
+[1185.76s - 1189.00s] | SPEAKER_10   | ou le lobby de l'automobile à la tête de l'environnement.
+[1189.14s - 1191.38s] | SPEAKER_10   | D'ailleurs, les écologistes et les partis de gauche ont réagi.
+[1191.38s - 1198.20s] | SPEAKER_10   | Ils ont déjà indiqué qu'ils allaient mettre en place une plateforme pour observer très finement ce qu'allait faire Albert Rechty
+[1198.20s - 1203.96s] | SPEAKER_10   | et s'il allait tenter éventuellement de biaiser, on va dire, la politique générale qui a été définie en matière du climat par Berne depuis des années.
+[1204.38s - 1207.78s] | SPEAKER_10   | Maintenant, il faut comprendre qu'un conseiller fédéral en Suisse fait partie d'un exécutif.
+[1207.90s - 1212.30s] | SPEAKER_10   | C'est un super ministre, mais ce n'est pas à lui seul qu'il va pouvoir définir une politique.
+[1213.02s - 1216.86s] | SPEAKER_10   | La politique, elle est définie par le législateur. Le législateur, c'est le Parlement.
+[1216.98s - 1219.90s] | SPEAKER_10   | Le conseiller fédéral, lui, c'est l'exécutif. Il va insuffler une politique.
+[1219.90s - 1222.50s] | SPEAKER_10   | Mais après, elle doit être acceptée par le Parlement.
+[1222.80s - 1226.40s] | SPEAKER_10   | Et ce n'est pas rare en Suisse que le Parlement soit en opposition avec le Conseil fédéral.
+[1226.88s - 1229.20s] | SPEAKER_10   | Et puis la Suisse est une démocratie directe, je ne vous en prends rien.
+[1229.60s - 1232.26s] | SPEAKER_10   | Ce qui veut dire qu'à la fin, c'est le peuple qui a son mot à dire.
+[1232.36s - 1235.02s] | SPEAKER_10   | C'est-à-dire qu'il n'est pas d'accord avec une loi, il peut s'y opposer par référendum
+[1235.02s - 1237.88s] | SPEAKER_10   | ou il peut proposer une nouvelle loi par initiative.
+[1238.20s - 1241.64s] | SPEAKER_10   | Sachant aussi qu'en Suisse, il n'y a pas ce qu'on a beaucoup vu en France récemment,
+[1241.72s - 1246.34s] | SPEAKER_10   | ce fameux article 49.3 qui fait que le gouvernement peut passer par-dessus le Parlement
+[1246.34s - 1251.30s] | SPEAKER_10   | pour mettre en place une loi sans que ce dernier ne soit véritablement consulté.
+[1251.38s - 1255.42s] | SPEAKER_10   | Et puis enfin, dernière chose, le Conseil fédéral fonctionne de manière collégiale,
+[1255.60s - 1258.46s] | SPEAKER_10   | c'est-à-dire que les décisions sont prises entre les sept différents membres
+[1258.46s - 1261.96s] | SPEAKER_10   | et chacun est tenu de défendre la position de tout le Conseil fédéral.
+[1262.06s - 1264.26s] | SPEAKER_10   | Donc il ne pourrait pas y avoir un Albert Rushdie, par exemple,
+[1264.34s - 1269.24s] | SPEAKER_10   | qui déciderait de son côté d'une politique de l'environnement qui soit la sienne,
+[1269.24s - 1272.44s] | SPEAKER_10   | à l'opposé de ce que souhaitent les six autres membres du Conseil fédéral.
+[1272.56s - 1275.56s] | SPEAKER_10   | Bref, on en revient toujours à cette histoire de compromis, de consensus.
+[1275.56s - 1279.98s] | SPEAKER_10   | Ce n'est pas forcément la personne idéale de par son passé pour occuper ce poste.
+[1280.32s - 1290.86s] | SPEAKER_10   | Mais en même temps, les garde-fous juridiques en place dans la politique suisse font que ce sera difficile pour lui, voire impossible, de pouvoir s'écarter d'une politique générale décidée par le Parlement.
+[1291.04s - 1294.00s] | SPEAKER_12   | Michel Chirouti à Genève. Merci Michel pour ces précisions.
+[1294.50s - 1297.58s] | SPEAKER_12   | Comme chaque jeudi maintenant, à vrai dire, Patrice Férus est avec nous.
+[1297.64s - 1298.40s] | SPEAKER_12   | Bonsoir Patrice.
+[1298.40s - 1309.72s] | SPEAKER_12   | Une question ce soir, l'Italie serait tellement opposée à la politique de l'Union Européenne concernant les voitures thermiques, qu'elle serait sur le point de ne pas respecter les règles communes.
+[1309.82s - 1314.56s] | SPEAKER_02   | C'est le message qui est relayé plus de 10 000 fois depuis sa publication le mois dernier sur Twitter et sur Facebook.
+[1315.00s - 1322.60s] | SPEAKER_02   | Et regardez ce qu'il dit, l'Italie vient de décider de ne pas respecter cette folie européenne d'interdire les voitures thermiques en 2035.
+[1322.92s - 1327.84s] | SPEAKER_12   | Folie européenne, référence Patrice à l'accord politique trouvé au sein de l'Union Européenne en octobre dernier.
+[1327.84s - 1335.84s] | SPEAKER_02   | Oui, un accord politique provisoire qui veut qu'à partir de 2035, tous les véhicules neufs vendus seront des véhicules à zéro émission de CO2.
+[1336.04s - 1338.82s] | SPEAKER_02   | En clair, il n'y aura plus de voitures neuves à moteur thermique.
+[1338.96s - 1345.84s] | SPEAKER_02   | Pour l'Italie, c'est une marche forcée vers l'électrification du parc automobile qui n'a aucun sens selon le vice-président du conseil, Matteo Salvini.
+[1346.58s - 1350.72s] | SPEAKER_12   | Mais ça ne veut pas dire, Patrice, que l'Italie ne va pas se conformer à cette règle commune décidée par l'Union ?
+[1350.72s - 1356.76s] | SPEAKER_02   | Non, l'Italie n'a pas formellement indiqué qu'elle ne respecterait pas ce règlement attendu pour 2035.
+[1356.76s - 1359.40s] | SPEAKER_02   | – Et bien alors, pourquoi l'Italie agit-elle de la sorte ?
+[1359.40s - 1363.22s] | SPEAKER_02   | – Eh bien pour gagner du temps, car l'Italie sait qu'elle est en retard en matière de véhicules propres.
+[1363.58s - 1368.36s] | SPEAKER_02   | Seulement 4% du parc des véhicules neufs contre 13% en France par exemple.
+[1368.70s - 1372.42s] | SPEAKER_02   | Et ça s'explique notamment par le fait que l'électricité coûte très cher en Italie.
+[1372.86s - 1375.96s] | SPEAKER_02   | Le kilowattheure a augmenté de près de 38% en un an.
+[1376.26s - 1381.70s] | SPEAKER_02   | Donc acheter un véhicule électrique neuf, c'est un investissement particulièrement douloureux pour les ménages italiens.
+[1381.78s - 1384.30s] | SPEAKER_02   | – L'intérêt du gouvernement italien, c'est donc de continuer à négocier ?
+[1384.30s - 1388.38s] | SPEAKER_02   | Oui, tant que le texte final n'est pas validé, car après il ne pourra plus légalement s'y opposer.
+[1388.56s - 1390.88s] | SPEAKER_12   | À vrai dire, version intégrale tout à l'heure sur les réseaux sociaux.
+[1390.96s - 1392.54s] | SPEAKER_12   | Merci Patrice, à la semaine prochaine.
+[1392.66s - 1394.74s] | SPEAKER_12   | L'actualité économique continue avec Démet Korkmaz.
+[1409.64s - 1412.62s] | SPEAKER_01   | Bonjour et bienvenue à tous à la une du journal de l'écho.
+[1413.00s - 1417.10s] | SPEAKER_01   | La découverte du plus grand gisement de terre rare connu en Europe.
+[1417.32s - 1423.48s] | SPEAKER_01   | Et c'est le groupe minier suédois Elkab qui annonce l'avoir identifié dans le Grand Nord, dans la région de Kiruna.
+[1423.48s - 1427.22s] | SPEAKER_01   | Le gisement recèlerait plus d'un million de tonnes de métaux.
+[1427.22s - 1433.36s] | SPEAKER_01   | Au moment où l'Europe s'inquiète de sa dépendance à la Chine, cette découverte est une étape importante pour sa transition écologique.
+[1433.76s - 1439.28s] | SPEAKER_01   | Ces minéraux servent notamment à fabriquer des batteries pour les véhicules électriques ou bien des turbines d'éoliennes.
+[1439.58s - 1446.68s] | SPEAKER_01   | Mais l'exploitation ne devrait pas intervenir avant 10-15 ans car très vite va se poser la question de la rentabilité et la durabilité.
+[1448.22s - 1452.88s] | SPEAKER_11   | L'échéance de l'exploitation dépendra de notre capacité à tout mettre en place sur le site.
+[1452.88s - 1456.94s] | SPEAKER_11   | Mais le principal défi d'ici là sera d'obtenir les autorisations.
+[1457.28s - 1460.92s] | SPEAKER_11   | Sans cela, nous ne pourrons pas commencer le processus d'exploitation.
+[1461.66s - 1462.54s] | SPEAKER_11   | Cela va être crucial.
+[1463.42s - 1466.48s] | SPEAKER_00   | Et puis ensuite, il y aura aussi la question des investissements.
+[1466.78s - 1470.26s] | SPEAKER_00   | Les investissements risquent d'être énormes parce que le gisement est grand.
+[1470.74s - 1472.84s] | SPEAKER_11   | Cela va prendre du temps pour tout mettre en place.
+[1474.10s - 1481.60s] | SPEAKER_01   | En France, le sucrier Tereos a été condamné à 9 millions d'euros de dommages et intérêts pour préjudice écologique.
+[1482.04s - 1486.84s] | SPEAKER_01   | En 2020, la pollution d'un fleuve dans le nord a provoqué la mort de plusieurs tonnes de poissons.
+[1486.84s - 1495.90s] | SPEAKER_01   | Le propriétaire de la marque Béguincet a été reconnu coupable de négligence dans l'entretien d'une digue qui a laissé échapper des eaux de lavage de betteraves.
+[1496.18s - 1500.58s] | SPEAKER_01   | Jusqu'en Wallonie, la région belge recevra la quasi-totalité de l'amende.
+[1501.72s - 1505.94s] | SPEAKER_01   | Après avoir connu le fracas de la guerre, les prix du blé sont en chute.
+[1506.28s - 1512.58s] | SPEAKER_01   | Les très belles récoltes russes et australiennes font tomber les cours à leur plus bas niveau depuis septembre 2021.
+[1512.58s - 1519.44s] | SPEAKER_01   | En Europe, la tonne passe sous les 290 euros, de quoi effacer près de 10 mois de fluctuation.
+[1519.90s - 1523.64s] | SPEAKER_01   | La Russie, première exportateur, écoule une excellente récolte.
+[1523.98s - 1531.28s] | SPEAKER_01   | On s'attend à des exportations historiquement élevées, en dépit des coûts du transport en mer et des primes d'assurance qui grimpent sur la mer Noire.
+[1533.06s - 1539.04s] | SPEAKER_01   | C'est pour répondre aux exigences du FMI que l'Egypte est contrainte de dévaluer sa monnaie pour la troisième fois.
+[1539.04s - 1544.80s] | SPEAKER_01   | Elle a perdu la moitié de sa valeur en moins d'un an. Il faut désormais 35 livres pour un dollar.
+[1545.24s - 1550.76s] | SPEAKER_01   | Dans un pays où la majorité des produits sont importés, la faiblesse de la monnaie a des conséquences dramatiques.
+[1550.84s - 1558.36s] | SPEAKER_01   | L'inflation frôle les 22%. Et avec une dette extérieure à 150 milliards de dollars, l'Egypte a sollicité une nouvelle aide du FMI.
+[1558.88s - 1563.88s] | SPEAKER_01   | Elle risque d'être sans effet car les intérêts représentent à eux seuls un tiers de cette somme.
+[1564.32s - 1571.34s] | SPEAKER_01   | Selon l'agence Moody's, l'Égypte est l'un des cinq pays du monde le plus exposé au risque de défaut de paiement de sa dette extérieure.
+[1572.14s - 1575.26s] | SPEAKER_01   | Fin de ce journal de l'écho. Merci de votre fidélité.

@@ -1,0 +1,321 @@
+INTERVALLE           | LOCUTEUR     | TEXTE
+----------------------------------------------------------------------------------------------------
+[013.87s - 016.91s] | SPEAKER_17   | Vous regardez TV5MONDE, bienvenue, ravie de vous retrouver.
+[017.15s - 020.21s] | SPEAKER_17   | Nous sommes ensemble pour 64 minutes à la une.
+[020.47s - 023.53s] | SPEAKER_17   | Les Etats-Unis vont-ils frapper militairement l'Iran ?
+[023.53s - 025.33s] | SPEAKER_17   | Donald Trump entretient le doute.
+[025.67s - 029.11s] | SPEAKER_17   | Téhéran se dit prêt à riposter et s'emporte contre les Européens.
+[029.47s - 035.77s] | SPEAKER_17   | Le régime iranien récuse leur décision de qualifier les gardiens de la révolution d'organisation terroriste.
+[036.07s - 038.85s] | SPEAKER_17   | Alors qu'est-ce que cela change ? Décryptage dans un instant.
+[039.45s - 043.21s] | SPEAKER_17   | Le Venezuela peut-il relancer son industrie pétrolière ?
+[043.21s - 047.89s] | SPEAKER_17   | Une réforme vient d'être adoptée pour ouvrir le secteur au privé et réduire les impôts.
+[048.25s - 052.47s] | SPEAKER_17   | C'est ce que voulait Washington, qui assouplit donc ses sanctions contre Caracas.
+[053.05s - 055.87s] | SPEAKER_17   | Les États-Unis qui s'apprêtent à vivre un nouveau shutdown.
+[056.21s - 061.47s] | SPEAKER_17   | Cette deuxième paralysie budgétaire s'annonce inévitable, mais elle devrait être plus courte.
+[061.93s - 064.49s] | SPEAKER_17   | Démocrates et Républicains se seraient mis d'accord.
+[064.65s - 067.71s] | SPEAKER_17   | C'est la question de l'ICE qui envenime les débats.
+[068.31s - 071.55s] | SPEAKER_17   | Le trophée Jules Verne, c'est un tour du monde à la voile mythique,
+[071.71s - 074.75s] | SPEAKER_17   | record battu par Thomas Coville et ses coéquipiers.
+[075.07s - 079.51s] | SPEAKER_17   | Et vous le voyez, le navigateur français a fait ce qu'a la TV5Monde avec Benjamin Schwartz.
+[079.93s - 083.41s] | SPEAKER_17   | Il nous raconte comment ils ont réussi cet exploit.
+[083.57s - 084.77s] | SPEAKER_17   | C'est un travail d'équipe.
+[085.51s - 088.85s] | SPEAKER_17   | Quand les alliés d'hier deviennent trop versatiles, que faire ?
+[088.85s - 093.91s] | SPEAKER_17   | Le premier ministre canadien en appelle aux puissances moyennes, à tort ou à raison.
+[093.91s - 098.87s] | SPEAKER_17   | On en débat dans Allons-y Franco, l'actualité vue par les médias francophones.
+[099.19s - 101.13s] | SPEAKER_17   | C'est dans la deuxième partie de cette émission.
+[104.17s - 108.07s] | SPEAKER_17   | Les forces américaines sont en place, prêtes à intervenir.
+[108.21s - 109.47s] | SPEAKER_17   | Mais le feront-elles ?
+[109.47s - 112.69s] | SPEAKER_17   | Donald Trump dit espérer ne pas avoir à frapper l'Iran.
+[113.07s - 116.75s] | SPEAKER_17   | Les autorités iraniennes qui répondent que la riposte serait immédiate.
+[117.07s - 119.11s] | SPEAKER_17   | Quant à la Turquie, elle tente de calmer le jeu.
+[119.19s - 120.69s] | SPEAKER_17   | On fait le point avec Anne-Sophie Piret.
+[121.91s - 124.27s] | SPEAKER_16   | Venue en Turquie pour rencontrer son homologue,
+[124.27s - 133.19s] | SPEAKER_16   | Le chef de la diplomatie iranienne s'est dit prêt ce vendredi à reprendre les discussions sur le nucléaire avec les Etats-Unis, mais à certaines conditions.
+[134.89s - 139.99s] | SPEAKER_00   | La République islamique d'Iran n'a aucun problème à négocier, mais les négociations ne peuvent pas avoir lieu sous la menace.
+[140.65s - 144.75s] | SPEAKER_16   | Des menaces proférées par les Etats-Unis, auxquelles l'Iran avait promis une riposte.
+[144.99s - 148.61s] | SPEAKER_16   | Les Etats-Unis pourraient-ils entrer en guerre avec la République islamique ?
+[148.61s - 150.79s] | SPEAKER_16   | Donald Trump continue de souffler le chaud et le froid.
+[150.79s - 159.17s] | SPEAKER_00   | Nous sommes puissants militairement. J'ai renforcé l'armée pendant mon premier mandat et désormais nous avons un groupe aéronaval qui se dirige vers un pays appelé l'Iran.
+[159.45s - 161.61s] | SPEAKER_00   | Et j'espère ne pas devoir utiliser cette force.
+[162.29s - 167.31s] | SPEAKER_16   | La semaine dernière, c'est toute une armada américaine qui se rapprochait de l'Iran, désormais à portée de tir.
+[167.71s - 171.23s] | SPEAKER_16   | Le chef de l'ONU, Antonio Guterres, appelle à la désescalade.
+[172.13s - 178.97s] | SPEAKER_09   | Nous estimons qu'il est important qu'un dialogue s'instaure afin de parvenir à un accord, notamment sur la question nucléaire,
+[178.97s - 183.85s] | SPEAKER_09   | et d'éviter ainsi une crise qui pourrait avoir des conséquences dévastatrices pour la région.
+[188.49s - 193.33s] | SPEAKER_16   | Et justement, dans cette région, la Turquie se positionne en médiateur du conflit.
+[193.67s - 199.41s] | SPEAKER_16   | Elle qui veut à tout prix éviter une escalade militaire à ses portes et plaide pour un accord sur le nucléaire.
+[202.49s - 205.71s] | SPEAKER_06   | Ces négociations ouvriront la voie à la levée des sanctions contre l'Iran
+[205.71s - 208.49s] | SPEAKER_06   | et à son intégration dans le système économique international.
+[208.97s - 212.63s] | SPEAKER_06   | Ces mesures apporteront des avantages considérables à toutes les parties.
+[215.23s - 220.17s] | SPEAKER_16   | Selon la presse turque, le président Erdogan souhaite l'organisation d'une réunion trilatérale
+[220.17s - 223.31s] | SPEAKER_16   | États-Unis, Iran, Turquie dans les jours à venir.
+[224.81s - 227.29s] | SPEAKER_17   | Téhéran 13 en colère aussi contre les Européens.
+[227.41s - 230.91s] | SPEAKER_17   | L'Union européenne considère désormais le corps des gardiens de la révolution
+[230.91s - 233.21s] | SPEAKER_17   | comme organisation terroriste.
+[233.33s - 236.95s] | SPEAKER_17   | Alors qu'est-ce que cela implique et pourquoi le décider maintenant ?
+[236.95s - 239.19s] | SPEAKER_17   | Décryptage avec vous, Sophie Goldstein, bonsoir.
+[239.19s - 249.65s] | SPEAKER_02   | Bonsoir Estelle. En effet, le corps des gardiens de la révolution iranienne rejoint le groupe Etat islamique et Al-Qaïda sur la liste des organisations considérées comme terroristes par l'Union européenne.
+[250.21s - 261.59s] | SPEAKER_02   | C'est la réponse des 27 à la répression sanglante des manifestations pacifiques en Iran et à l'arrestation arbitraire de militants politiques et de défenseurs des droits de l'homme, précise le Conseil européen.
+[261.59s - 268.13s] | SPEAKER_02   | Et en effet, le corps des gardiens jouait un rôle central dans la répression des preuves réunies par Amnesty International.
+[268.75s - 276.09s] | SPEAKER_02   | Il peut compter notamment sur ses milices Bassidj, entre 600 000 et 900 000 personnes dans toutes les strates de la société.
+[276.33s - 280.19s] | SPEAKER_02   | Alors quel peut être l'impact de cette décision des Européens ?
+[280.19s - 287.59s] | SPEAKER_02   | Eh bien, fort impact symbolique pour commencer, car les dirigeants des gardiens de la Révolution sont sous la coupe directe du guide suprême qui les nomme.
+[287.59s - 293.85s] | SPEAKER_02   | En charge actuellement, c'est Mohamed Pakpour, un vétéran de la guerre Iran-Irak.
+[294.37s - 298.31s] | SPEAKER_02   | Gardien de la révolution, pour rappel, c'est un État dans l'État en Iran.
+[298.73s - 302.13s] | SPEAKER_02   | Bras idéologique du régime, puissant service de renseignement,
+[302.23s - 305.81s] | SPEAKER_02   | il contrôle tous les secteurs stratégiques de l'économie iranienne
+[305.81s - 311.81s] | SPEAKER_02   | et sont désormais visés par des mesures restrictives,
+[312.29s - 316.59s] | SPEAKER_02   | interdiction d'entrée, de mettre des fonds ou des ressources économiques à disposition
+[316.59s - 324.99s] | SPEAKER_02   | j'allais avoir 15 personnes et six entités concernées dont escandar momeni ministre iranien
+[324.99s - 330.11s] | SPEAKER_02   | de l'intérieur et chef du conseil de la sécurité nationale voilà qui a fait réagir les autorités
+[330.11s - 336.11s] | SPEAKER_02   | iraniennes absolument erreur stratégique majeure pour le chef de la diplomatie iranienne décision
+[336.11s - 341.61s] | SPEAKER_02   | irresponsable et malveillante pour les forces armées iraniennes qui y voit la main des états
+[341.61s - 346.83s] | SPEAKER_02   | unis et d'israël alors à noter que ce ne sont pas les premières sanctions européennes à l'égard de
+[346.83s - 352.29s] | SPEAKER_02   | responsables et d'identité iranienne au final il faut le savoir aussi l'union européenne ne
+[352.29s - 359.17s] | SPEAKER_02   | fait que s'aligner sur la position des états unis du canada et de l'australie en listant les gardiens
+[359.17s - 363.75s] | SPEAKER_02   | de la révolution comme terroriste pourquoi ne pas l'avoir fait avant d'assez toute la question sans
+[363.75s - 369.05s] | SPEAKER_02   | doute pour conserver une possibilité de dialogue avec teheran notamment sur le nucléaire pendant
+[369.05s - 374.83s] | SPEAKER_02   | longtemps c'était la position de la france et de l'italie entre autres non sans inquiétude pour la
+[374.83s - 380.23s] | SPEAKER_02   | vingtaine d'européennes qui serait la vingtaine d'européens qui serait toujours retenu en iran
+[380.23s - 386.69s] | SPEAKER_02   | ne pas s'aliéner le régime des mollahs donc tout cela semble dépasser un moment de tension maximale
+[386.69s - 394.43s] | SPEAKER_17   | entre washington et terre merci sophie pour ce décryptage l'étau américain se dessert autour
+[394.43s - 397.25s] | SPEAKER_17   | autour du Venezuela, Washington assouplit ses sanctions
+[397.25s - 400.37s] | SPEAKER_17   | et accepte de rouvrir l'espace aérien commercial.
+[400.83s - 404.39s] | SPEAKER_17   | Voilà qui fait suite à l'adoption d'une réforme de la loi sur les hydrocarbures.
+[404.83s - 408.65s] | SPEAKER_17   | Elle va permettre au secteur privé d'investir dans l'industrie pétrolière du pays.
+[409.01s - 411.59s] | SPEAKER_17   | Les précisions de Philippine de Clermont-Tonnerre.
+[411.59s - 417.44s] | SPEAKER_15   | 20 ans de politique chaviste enterrée en à peine 3 jours de débat.
+[419.76s - 421.68s] | SPEAKER_09   | Adopté à l'unanimité.
+[421.68s - 433.94s] | SPEAKER_09   | En conséquence, la réforme de la loi organique sur les hydrocarbures est promulguée pour l'histoire, pour l'avenir, pour nos filles et nos fils.
+[434.98s - 441.38s] | SPEAKER_15   | En deuxième lecture jeudi, les députés de Caracas ont accepté d'ouvrir le pétrole au secteur privé.
+[442.08s - 446.52s] | SPEAKER_15   | Une réforme votée sous la pression des Etats-Unis qui exigeait que les choses aillent vite.
+[447.18s - 451.26s] | SPEAKER_15   | Le texte bouleverse le modèle hérité de l'ex-président Hugo Chavez.
+[451.26s - 463.41s] | SPEAKER_15   | Les entreprises sont désormais autorisées à exploiter, distribuer et commercialiser la production avec une fiscalité plus avantageuse et sans participation obligatoire de l'Etat.
+[464.25s - 467.33s] | SPEAKER_15   | Ce dernier reste toutefois propriétaire des gisements.
+[468.26s - 477.12s] | SPEAKER_15   | Dans la foulée du vote, la Maison-Blanche annonce alléger les sanctions contre la Société nationale de gaz et de pétrole en vigueur depuis 2019.
+[477.12s - 488.04s] | SPEAKER_14   | « Dans les prochaines heures, vous verrez une vidéo qui nous remplira de fierté, car il s'agira de notre première exportation de la première molécule de gaz de l'histoire du Venezuela.
+[488.94s - 496.32s] | SPEAKER_14   | Le navire est déjà au Venezuela et nous le verrons partir dans les prochaines heures. Je partagerai ensuite cette vidéo avec notre peuple. »
+[496.32s - 502.72s] | SPEAKER_15   | Après la capture le 3 janvier du président vénézuélien Nicolas Maduro, Caracas s'est acculée à coopérer.
+[503.46s - 508.84s] | SPEAKER_15   | Les Etats-Unis ont déclaré conserver jusqu'à nouvel ordre le contrôle sur le pétrole vénézuélien.
+[509.70s - 515.74s] | SPEAKER_15   | Avec cette nouvelle loi, Washington espère convaincre les entreprises américaines de revenir investir dans le pays.
+[516.60s - 522.76s] | SPEAKER_15   | La plupart ont exprimé leur réticence, réclamant davantage de sécurité et un environnement plus stable.
+[522.76s - 531.44s] | SPEAKER_15   | Dans le même temps, Donald Trump a annoncé jeudi avoir demandé la réouverture de l'espace aérien du Venezuela aux vols commerciaux.
+[532.72s - 539.16s] | SPEAKER_17   | Un ancien présentateur de CNN arrêté aux Etats-Unis pour avoir filmé une manifestation contre l'Aïs.
+[539.62s - 545.66s] | SPEAKER_17   | Don Lemon avait diffusé en direct un rassemblement qui avait interrompu un office religieux.
+[546.12s - 549.40s] | SPEAKER_17   | L'Aïs qui risque d'entraîner une nouvelle paralysie budgétaire.
+[549.52s - 552.42s] | SPEAKER_17   | Un shutdown inévitable mais de courte durée.
+[552.72s - 555.00s] | SPEAKER_17   | Les explications de Philippine de Clairementonner.
+[555.50s - 561.77s] | SPEAKER_15   | Pour faire plier Donald Trump, les démocrates brandissent la menace d'une nouvelle paralysie.
+[562.51s - 566.21s] | SPEAKER_15   | Vendredi, le Sénat doit adopter d'ultimes crédits budgétaires.
+[566.81s - 572.67s] | SPEAKER_15   | 1200 milliards de dollars destinés à couvrir jusqu'en septembre l'exercice du ministère de l'Intérieur.
+[573.33s - 578.57s] | SPEAKER_15   | Une instance dont dépendent l'ICE et la CBP, les deux polices anti-immigration,
+[579.07s - 583.29s] | SPEAKER_15   | à l'origine de la mort par balle de deux Américains en l'espace de deux semaines.
+[583.29s - 590.77s] | SPEAKER_09   | « Monsieur le Président, le Sénat examine actuellement plusieurs projets de loi de financement du gouvernement,
+[591.39s - 598.75s] | SPEAKER_09   | dont un qui alloue plus de 10 milliards de dollars au département responsable du meurtre d'Alex Pretty et du chaos qui règne dans tout le pays.
+[600.01s - 608.25s] | SPEAKER_09   | Il serait inadmissible d'adopter ce projet de loi sans modifier en profondeur le fonctionnement de l'AIS et de la police des frontières. »
+[608.25s - 612.17s] | SPEAKER_15   | Pour valider le texte, les démocrates exigent des garanties préalables.
+[612.79s - 619.21s] | SPEAKER_15   | Sans leur vote, le gouvernement se retrouverait dans l'incapacité de faire fonctionner une partie de l'administration fédérale.
+[619.83s - 624.65s] | SPEAKER_15   | Un compromis aurait été trouvé inextrémiste, a annoncé jeudi soir Donald Trump.
+[625.33s - 629.19s] | SPEAKER_15   | Les sénateurs n'adopteraient que cinq des six volets du texte budgétaire.
+[629.19s - 635.89s] | SPEAKER_15   | La partie concernant le ministère de l'Intérieur ferait l'objet de nouvelles négociations au cours des deux prochaines semaines.
+[635.89s - 642.95s] | SPEAKER_07   | Les Républicains et les Démocrates du Congrès se sont unis pour financer la quasi-totalité du gouvernement jusqu'en septembre.
+[643.49s - 648.15s] | SPEAKER_07   | Nous espérons que les Républicains et les Démocrates voteront ensemble en faveur de cette mesure.
+[648.59s - 651.03s] | SPEAKER_07   | Un vote positif, bipartite, indispensable.
+[652.17s - 656.11s] | SPEAKER_15   | Malgré cet accord, un bref arrêt aura tout de même lieu ce week-end.
+[656.75s - 660.33s] | SPEAKER_15   | Le vote à la Chambre basse ne pouvant se dérouler avant lundi au plus tôt.
+[660.33s - 666.19s] | SPEAKER_15   | L'État fédéral se retrouvera donc bien à minuit vendredi en situation de shutdown partiel.
+[666.85s - 671.87s] | SPEAKER_15   | Il n'est pas non plus assuré que la Chambre des représentants accepte la nouvelle version du Sénat.
+[673.13s - 677.19s] | SPEAKER_17   | Les Ukrainiens vont-ils pouvoir profiter d'une trêve au moins pour le week-end ?
+[677.19s - 680.37s] | SPEAKER_17   | Donald Trump assure que Vladimir Poutine lui a donné son accord.
+[680.77s - 686.07s] | SPEAKER_17   | Le président ukrainien lui a accepté le principe d'un arrêt mutuel des frappes sur les infrastructures énergétiques.
+[686.41s - 690.39s] | SPEAKER_17   | Et pourtant, des missiles russes ont frappé la banlieue de Kharkiv.
+[690.39s - 697.25s] | SPEAKER_17   | C'est une première. L'armée israélienne reconnaît que plus de 70 000 personnes ont été tuées à Gaza.
+[697.45s - 698.31s] | SPEAKER_17   | Bonsoir, Suleiman Zeghidou.
+[698.33s - 698.69s] | SPEAKER_01   | Bonsoir.
+[699.05s - 701.85s] | SPEAKER_17   | Ce bilan humain est le même que celui avancé par le Hamas.
+[702.27s - 712.97s] | SPEAKER_01   | Et oui, Estelle, après plus de deux ans de démentis, de dénis et de critiques acerbes contre la presse internationale accusée de relayer la propagande du Hamas,
+[712.97s - 720.43s] | SPEAKER_01   | l'armée israélienne se rallie enfin au bilan établi par le ministère de la Santé dirigé par le Hamas à Gaza,
+[721.01s - 725.29s] | SPEAKER_01   | mais corroboré par l'ONU et les grandes ONG internationales.
+[725.80s - 732.90s] | SPEAKER_01   | 70 000 morts, chiffre qui n'inclut pas les milliers de victimes encore ensevelies sous les décombres
+[732.90s - 735.78s] | SPEAKER_01   | et qu'on évalue à peu près à 10 000.
+[736.44s - 741.12s] | SPEAKER_01   | Toujours est-il que cet aveu, tardif mais tout à fait lucide,
+[741.58s - 746.76s] | SPEAKER_01   | en dit long sur les débats qui agitent la haute hiérarchie militaire israélienne
+[746.76s - 748.80s] | SPEAKER_01   | et peut-être l'ensemble des dirigeants.
+[749.60s - 754.00s] | SPEAKER_01   | À propos non pas du nombre de morts, mais du poids de ces morts.
+[754.00s - 761.00s] | SPEAKER_01   | Car ces officiers savent que s'ils jouissent maintenant d'une certaine impunité garantie par l'allié américain,
+[761.00s - 769.46s] | SPEAKER_01   | Tant ou tard, ils devront rendre des comptes à leur conscience, à leur opinion publique, mais aussi à la justice internationale.
+[769.86s - 775.46s] | SPEAKER_01   | D'où cette reconnaissance d'un bilan sur lequel il y a un consensus international.
+[775.78s - 778.88s] | SPEAKER_01   | Un bilan qui pourrait être sous-évalué, malgré tout.
+[779.36s - 785.04s] | SPEAKER_01   | Oui. Et là, on l'apprend par la bouche de l'ancien chef d'état-major, le général Herzi Alevi,
+[785.04s - 793.26s] | SPEAKER_01   | qui avait dirigé la guerre de Gaza pendant les 17 premiers mois, qui n'est pas réputé d'être un modéré ou même un pacifiste,
+[793.58s - 804.22s] | SPEAKER_01   | qui lui déclare que selon lui, l'armée israélienne aurait tué 10% des 2,2 millions de Gazaouis, c'est-à-dire à peu près 200 000 victimes.
+[804.68s - 807.92s] | SPEAKER_01   | C'est un chiffre qui est dit quand même par quelqu'un qui n'est pas n'importe qui.
+[807.92s - 827.08s] | SPEAKER_01   | Pour revenir au bilan que corrobore l'armée israélienne, ce bilan, l'armée israélienne s'oppose seulement au fait qu'il n'y a pas eu de gens morts de faim et que donc elle n'a pas utilisé la famine comme arme de guerre, ce qui est aussi un crime de guerre majeur.
+[827.08s - 844.33s] | SPEAKER_01   | Néanmoins, dernière chose, en août dernier, des données des services de renseignement militaire israélien divulgués par la presse indiquaient que 83% des victimes de Gaza étaient des civils, c'est-à-dire majoritairement des femmes et des enfants.
+[844.55s - 847.89s] | SPEAKER_17   | Merci Slimane pour cet éclairage.
+[848.29s - 854.23s] | SPEAKER_17   | Une visite aux enjeux économiques, c'est ce que retient la presse chinoise du déplacement de Keir Starmer en Chine.
+[854.23s - 863.67s] | SPEAKER_17   | Si les contrats ne se comptent pas en milliards de dollars d'investissement, le Premier ministre britannique a signé une série d'accords avec des droits de douane revus et corrigés,
+[863.83s - 867.23s] | SPEAKER_17   | avancés aussi notables sur les visas, comme le précise Keir Starmer.
+[868.02s - 877.48s] | SPEAKER_11   | Hier, nous avons engagé des discussions chaleureuses et avons obtenu de vrais progrès, car le Royaume-Uni a beaucoup à offrir, comme j'ai pu le démontrer.
+[877.48s - 885.28s] | SPEAKER_11   | Ces discussions ont abouti à une réduction de moitié des droits de douane sur le whisky et à l'exemption de visa pour les Britanniques voyageant en Chine.
+[885.98s - 890.48s] | SPEAKER_11   | Il s'agit là d'un avantage très important, symbolique de ce que nous faisons avec cette relation.
+[894.43s - 902.01s] | SPEAKER_17   | Nous retrouvons en direct de Londres notre correspondante Marie Billon, une visite présentée comme fructueuse mais qui reste très controversée.
+[903.40s - 907.42s] | SPEAKER_13   | Oui, alors Keir Starmer maintient que les accords qui ont été passés avec la Chine
+[907.42s - 915.24s] | SPEAKER_13   | et la levée de sanctions contre plusieurs parlementaires sont la preuve que son approche est la bonne.
+[915.36s - 918.94s] | SPEAKER_12   | En fait, plusieurs parlementaires avaient été sanctionnés en 2021 pour avoir condamné
+[918.94s - 922.94s] | SPEAKER_12   | ce qu'ils qualifiaient de génocide contre la minorité ouïghour en Chine.
+[922.94s - 927.36s] | SPEAKER_12   | Mais en fait, même ces parlementaires ne sont pas satisfaits de cet accord.
+[927.36s - 934.26s] | SPEAKER_12   | Alors, dans une lettre commune, ils ont dit que tant que l'activiste pro-démocratie de nationalité britannique Jimmy Lai restait en prison,
+[934.40s - 938.30s] | SPEAKER_12   | eh bien, cette levée des sanctions obtenues par Keir Starmer n'était pas un réconfort.
+[938.88s - 941.70s] | SPEAKER_12   | Et puis surtout, les parlementaires n'étaient pas les seuls à avoir été sanctionnés.
+[941.78s - 946.58s] | SPEAKER_12   | Des universitaires, notamment, avaient été sanctionnés et eux restent sous le coup de sanctions chinoises.
+[946.58s - 952.56s] | SPEAKER_12   | Keir Starmer lui assure que toutes les questions épineuses ont été levées avec Xi Jinping lors de son entretien hier,
+[952.56s - 959.48s] | SPEAKER_12   | mais ça n'a pas convaincu ceux qui estiment que le Premier ministre britannique se compromet et met en danger la sécurité du pays
+[959.48s - 963.18s] | SPEAKER_12   | en essayant de renforcer les liens avec la Chine.
+[963.78s - 967.40s] | SPEAKER_12   | On sait que le régime chinois est souvent accusé d'espionnage et de sabotage.
+[967.52s - 973.98s] | SPEAKER_12   | Malgré tout, la semaine dernière, le gouvernement de Keir Starmer a approuvé le projet d'une méga-ambassade au cœur de Londres.
+[974.50s - 979.64s] | SPEAKER_12   | Et ces derniers jours, Keir Starmer a invité le président Xi Jinping à venir lui-même au Royaume-Uni.
+[979.64s - 988.94s] | SPEAKER_12   | Et Donald Trump a lui-même donné son avis. Le président américain qui a jugé ce rapprochement avec la Chine de dangereux est par contre interrogé là-dessus.
+[989.28s - 993.46s] | SPEAKER_12   | Kirsten Moore a rappelé que Donald Trump lui-même avait prévu de se rendre en Chine au printemps prochain.
+[994.08s - 996.78s] | SPEAKER_17   | Marie Billon, en direct de Londres. Merci.
+[997.60s - 1005.54s] | SPEAKER_17   | Des nouvelles de Christophe Glaise. Notre confrère journaliste qui a été condamné à 7 ans de prison en Algérie a reçu la visite de Ségolène Royal ce vendredi matin.
+[1005.54s - 1011.06s] | SPEAKER_17   | La rencontre a eu lieu au parloir de la prison de Coléa, c'est à 35 km d'Alger.
+[1011.40s - 1015.26s] | SPEAKER_17   | Christophe Gleize vient tout juste d'être transféré dans cet établissement moderne.
+[1015.68s - 1021.48s] | SPEAKER_17   | L'Elysée évoque une initiative personnelle de l'exte finaliste à la présidentielle de 2007.
+[1022.30s - 1024.08s] | SPEAKER_17   | Ce sont les nouveaux Phileas Fogg.
+[1024.28s - 1029.34s] | SPEAKER_17   | Thomas Coville, Benjamin Schwartz et leurs coéquipiers ont remporté le trophée Jules Verne.
+[1029.34s - 1033.78s] | SPEAKER_17   | C'était dimanche dernier, les navigateurs français ont fait escale à TV5Monde,
+[1033.78s - 1036.62s] | SPEAKER_17   | à un entretien enregistré il y a quelques heures seulement.
+[1037.82s - 1042.00s] | SPEAKER_17   | Ils ont remporté le mythique trophée Jules Verne avec un nouveau record à la clé,
+[1042.12s - 1044.82s] | SPEAKER_17   | un tour du monde à la voile sans assistance et sans escale,
+[1044.98s - 1049.96s] | SPEAKER_17   | en 40 jours, 10 heures, 45 minutes, soit 12 heures plus vite que Francis Joyon.
+[1050.06s - 1051.96s] | SPEAKER_17   | C'était en 2017. Bonsoir Thomas Coville.
+[1052.24s - 1052.60s] | SPEAKER_10   | Bonsoir.
+[1052.84s - 1055.24s] | SPEAKER_17   | Ravi de vous accueillir. C'est votre dixième tour du monde.
+[1055.62s - 1058.62s] | SPEAKER_17   | Et là, c'est vous qui skippiez le bateau, un magnifique trimaran.
+[1059.10s - 1062.28s] | SPEAKER_17   | Et à vos côtés, Benjamin Schwartz. Vous êtes l'un des Sodeboys. Bonsoir.
+[1062.50s - 1062.90s] | SPEAKER_04   | Bonsoir.
+[1063.28s - 1064.44s] | SPEAKER_17   | Merci d'être avec nous.
+[1064.78s - 1068.74s] | SPEAKER_17   | Donc vous étiez sept, vous compris Thomas, à vous lancer dans cette aventure, je le disais.
+[1068.86s - 1071.14s] | SPEAKER_17   | Donc félicitations parce que c'est un record.
+[1071.26s - 1073.72s] | SPEAKER_17   | Alors on n'a pas le trophée puisqu'il est toujours au musée.
+[1073.96s - 1075.58s] | SPEAKER_04   | Musée national de la marine à Paris.
+[1075.78s - 1079.28s] | SPEAKER_17   | Donc voilà, mais c'est un trophée qui est mythique pour les skippers.
+[1079.92s - 1083.78s] | SPEAKER_17   | On se rappelle, on va revoir ces images de votre arrivée triomphale dans la rate de Brest.
+[1084.16s - 1085.22s] | SPEAKER_17   | C'était donc dimanche.
+[1085.22s - 1087.94s] | SPEAKER_17   | Est-ce que vous avez atterri et comment vous vous sentez ?
+[1087.94s - 1090.74s] | SPEAKER_10   | Atterri, oui, puisque c'est un bateau volant, Sodebo.
+[1090.74s - 1103.16s] | SPEAKER_10   | Donc on a atterri, au moment où on passait la ligne, on a posé le bateau et d'un seul coup, la tension, la pression qu'on a, que tout pourrait s'arrêter à chaque instant, retombe.
+[1103.80s - 1108.82s] | SPEAKER_10   | Ça, c'est notre premier soulagement. C'est la première sensation qu'on ressent de ça.
+[1109.80s - 1116.42s] | SPEAKER_10   | Et puis après, je prends conscience que j'ai envie de profiter, de le partager.
+[1116.42s - 1120.92s] | SPEAKER_10   | et c'est peut-être vous, le public à l'arrivée à Brest qui était très nombreux, ma famille.
+[1121.92s - 1130.36s] | SPEAKER_10   | Et j'avais envie de jouir de cette joie qu'on avait eue ensemble à faire ce trophée Jules Verne.
+[1130.76s - 1134.32s] | SPEAKER_17   | Et justement avec tout ce public qui était massé, vraiment beaucoup, beaucoup de monde,
+[1134.38s - 1137.84s] | SPEAKER_17   | est-ce qu'on se sent comme un aventurier des temps modernes, un héros ?
+[1137.84s - 1141.74s] | SPEAKER_17   | On l'a dit, nous, journalistes, est-ce que vous vous sentez un héros ?
+[1141.74s - 1146.84s] | SPEAKER_04   | Alors, on n'était absolument pas au courant du dispositif qui nous attendait à l'arrivée.
+[1148.88s - 1154.80s] | SPEAKER_04   | Aline et l'équipe COM nous avaient conservé dans notre bulle jusqu'à l'arrivée
+[1154.80s - 1158.44s] | SPEAKER_04   | pour qu'on puisse terminer notre travail dans les meilleures conditions possibles.
+[1159.22s - 1163.88s] | SPEAKER_04   | Et en rentrant, en approchant du goulet dans la rade de Brest, en approchant la rade,
+[1164.40s - 1168.72s] | SPEAKER_04   | on a vu arriver un premier bateau, deux, trois bateaux et on était là, c'est cool,
+[1169.02s - 1169.96s] | SPEAKER_04   | il y a des gens qui viennent nous voir.
+[1170.48s - 1177.10s] | SPEAKER_04   | Et en arrivant dans le goulet, il y a eu une nuée de bateaux qui sont venus à notre rencontre avec des fans, nos familles, nos amis.
+[1177.36s - 1180.98s] | SPEAKER_04   | Et c'est là qu'on a pris vraiment la mesure de ce qu'on avait fait.
+[1181.18s - 1183.60s] | SPEAKER_04   | Et depuis, on est un petit peu sur un petit nuage.
+[1184.44s - 1188.50s] | SPEAKER_04   | On est arrivé, il y avait l'abeille Bourbon avec ses jets d'eau qui étaient là pour nous accueillir.
+[1189.52s - 1191.22s] | SPEAKER_04   | Les quais qui étaient noirs de monde.
+[1191.40s - 1193.04s] | SPEAKER_04   | C'était vraiment fantastique.
+[1193.04s - 1194.70s] | SPEAKER_17   | Tout a très bien commencé très vite.
+[1194.86s - 1196.34s] | SPEAKER_17   | Vous avez battu les records très rapidement.
+[1196.60s - 1198.68s] | SPEAKER_17   | Vous avez passé l'équateur en 4 jours, 4 heures, 2 minutes.
+[1199.10s - 1199.96s] | SPEAKER_17   | Pareil pour le Cap Espérance.
+[1200.36s - 1204.00s] | SPEAKER_17   | Et c'est à la fin, au final, avec cette fameuse tempête Ingrid,
+[1204.12s - 1206.26s] | SPEAKER_17   | on a senti, on en parlait avec vous, Benjamin Schwartz,
+[1206.60s - 1213.14s] | SPEAKER_17   | il y avait l'angoisse de ne pas arriver alors que vous étiez à quelques heures d'arrivée.
+[1213.26s - 1215.08s] | SPEAKER_17   | Et là, il y a eu cette tempête, vous avez eu peur ?
+[1215.08s - 1217.48s] | SPEAKER_04   | Peur, non, mais c'est du stress en fait.
+[1217.58s - 1218.54s] | SPEAKER_04   | C'est énormément de stress.
+[1219.66s - 1222.22s] | SPEAKER_04   | Déjà, le stress des conditions qu'on allait rencontrer,
+[1222.22s - 1227.10s] | SPEAKER_04   | parce que personne n'avait jamais rencontré ce genre de conditions avec un tel bateau à bord,
+[1227.28s - 1228.36s] | SPEAKER_04   | mais pas uniquement à bord.
+[1228.68s - 1232.28s] | SPEAKER_04   | aucun bateau n'avait jamais été dans des conditions comme ça.
+[1232.46s - 1234.18s] | SPEAKER_04   | C'est-à-dire des creux de 10 mètres ?
+[1234.18s - 1235.18s] | SPEAKER_04   | De l'ordre de 10 mètres.
+[1235.92s - 1238.94s] | SPEAKER_04   | Concernant le vent, c'est quelque chose qu'on avait déjà rencontré,
+[1239.24s - 1242.02s] | SPEAKER_04   | mais c'est principalement la mer qui a fait la difficulté.
+[1242.60s - 1245.28s] | SPEAKER_04   | Donc il y avait déjà cette appréhension de savoir comment ça allait se passer.
+[1246.36s - 1250.82s] | SPEAKER_04   | Et ensuite, la principale peur ou le principal stress,
+[1251.06s - 1253.44s] | SPEAKER_04   | c'est la casse potentielle, parce que dans ces conditions,
+[1254.26s - 1256.50s] | SPEAKER_04   | on peut casser le bateau, on a cassé le bateau.
+[1256.50s - 1258.70s] | SPEAKER_04   | rien qui nous a empêché de terminer
+[1258.70s - 1261.04s] | SPEAKER_04   | mais on était sur la corde raide
+[1261.04s - 1263.18s] | SPEAKER_17   | clairement. Oui, Thomas Coville, vous avez eu peur pour votre bateau
+[1263.18s - 1264.86s] | SPEAKER_17   | déjà comment il va, enfin surtout
+[1264.86s - 1267.08s] | SPEAKER_17   | pour votre équipage évidemment, mais vous vous dites
+[1267.08s - 1268.86s] | SPEAKER_17   | je peux aller jusque là avec le bateau
+[1268.86s - 1272.07s] | SPEAKER_17   | vous le connaissez si bien que ça ?
+[1272.07s - 1272.73s] | SPEAKER_10   | Je le connais
+[1272.73s - 1274.85s] | SPEAKER_10   | très bien mais on a encore une fois
+[1274.85s - 1276.89s] | SPEAKER_10   | travaillé en amont avec, on a beaucoup
+[1276.89s - 1278.95s] | SPEAKER_10   | de fibre optique, on est en relation aussi avec
+[1278.95s - 1281.05s] | SPEAKER_10   | l'équipe à terre qui nous
+[1281.05s - 1283.07s] | SPEAKER_10   | aide à mettre le curseur, c'était un peu mon rôle
+[1283.07s - 1285.33s] | SPEAKER_10   | j'ai 6 compétiteurs
+[1285.33s - 1290.01s] | SPEAKER_10   | bord qu'aucune envie ça allait plus vite plus loin plus fort et donc j'ai souvent été celui
+[1290.01s - 1294.03s] | SPEAKER_10   | qui était grognon et dire non on descend un peu d'un cran et c'est pas facile à faire parce que
+[1294.03s - 1298.85s] | SPEAKER_10   | nous aussi moi aussi j'avais envie d'aller vite mais cette responsabilité que j'ai à ce moment
+[1298.85s - 1305.95s] | SPEAKER_10   | là on l'a partagé avec avec benjamin et et notre duo finalement emmener le reste de l'équipage et
+[1305.95s - 1311.09s] | SPEAKER_10   | notre cohésion à tous les deux entre le dessin ce que c'est benjamin qui a dessiné la trace c'est
+[1311.09s - 1316.37s] | SPEAKER_10   | C'est Benjamin qui, météorologiquement parlant, a imaginé et travaillé sur ça.
+[1316.51s - 1320.13s] | SPEAKER_10   | Et après, on travaillait, nous, sur la décision et prise de risque de stratégie.
+[1320.59s - 1324.03s] | SPEAKER_10   | Donc notre duo déterminait beaucoup de choses.
+[1324.33s - 1328.09s] | SPEAKER_17   | Alors, est-ce que vous avez envie, là, un peu de repos ou vous êtes déjà prêt à repartir,
+[1328.49s - 1333.78s] | SPEAKER_17   | notamment vous, tous les deux, en duo pour de nouvelles aventures ?
+[1333.78s - 1337.58s] | SPEAKER_04   | Cette année, déjà, le bateau va être en chantier pendant quelques mois.
+[1338.32s - 1340.30s] | SPEAKER_04   | Et ensuite, la remise à l'eau au mois de juin.
+[1340.30s - 1347.50s] | SPEAKER_04   | Et l'objectif majeur cette année, il est en solitaire pour Thomas, puisqu'il a la route du Rhum en ligne de mire au mois d'octobre.
+[1348.50s - 1350.80s] | SPEAKER_10   | On a ça en ligne de mire pour tout le groupe.
+[1351.06s - 1358.90s] | SPEAKER_10   | C'est un événement majeur en France qui souvent d'ailleurs occulte un peu les rendez-vous en équipage.
+[1359.08s - 1361.54s] | SPEAKER_10   | Il y a le Vendée Globe et la route du Rhum en France.
+[1362.36s - 1367.48s] | SPEAKER_10   | Là, on est très heureux, très content d'avoir mis en valeur un projet de collectif, de groupe, d'équipage.
+[1367.48s - 1371.74s] | SPEAKER_10   | Oui, à la fin de l'année, c'est plus en solitaire
+[1371.74s - 1373.20s] | SPEAKER_10   | Et puis après, il y aura de nouveau en double
+[1373.20s - 1375.66s] | SPEAKER_10   | Et puis après, c'est sans fin
+[1375.66s - 1378.22s] | SPEAKER_10   | On va rentrer dans une phase qui est passionnante aussi
+[1378.22s - 1382.78s] | SPEAKER_10   | C'est du debriefing, c'est-à-dire apprendre, comprendre et faire mieux
+[1382.78s - 1387.38s] | SPEAKER_17   | Merci vraiment à vous deux d'être venus nous parler de cette incroyable aventure
+[1387.38s - 1390.16s] | SPEAKER_17   | Ce trophée Jules Verne, vous avez battu ce record
+[1390.16s - 1394.16s] | SPEAKER_17   | Et peut-être la prochaine fois, vous reviendrez pour nous raconter toutes ces aventures
+[1394.16s - 1395.82s] | SPEAKER_17   | À deux ou en solo
+[1397.52s - 1400.76s] | SPEAKER_17   | Entretien que vous pouvez suivre en intégralité sur nos réseaux sociaux.
+[1401.30s - 1404.68s] | SPEAKER_17   | C'était un crooner, une personnalité atypique et engagée.
+[1404.84s - 1408.22s] | SPEAKER_17   | Sammy Davis Jr. se définissait comme noir, juif et borne.
+[1408.56s - 1413.14s] | SPEAKER_17   | C'est aussi le titre d'un spectacle qui célèbre cet artiste afro-américain.
+[1413.44s - 1415.54s] | SPEAKER_17   | Reportage Pascal Achard, Guillaume Gouet.
+[1417.96s - 1427.82s] | SPEAKER_05   | Je suis né le 8 décembre 1925, au 4e étage de ce vieil immeuble, à Harlem.
+[1429.12s - 1432.96s] | SPEAKER_03   | Un gamin de Harlem, enfant de la balle et talent précoce.
+[1432.96s - 1439.72s] | SPEAKER_03   | C'est à trois ans que Sammy Davis Junior fit ses premiers pas sur les planches avec son père et son oncle.
+[1440.70s - 1448.50s] | SPEAKER_05   | D'aussi loin que je me souvienne, j'ai toujours aimé divertir. Je suis né pour ça.
+[1449.16s - 1455.66s] | SPEAKER_03   | Une épopée musicale pour porter sur le devant de la scène l'héritage d'un artiste aux multiples facettes.
+[1457.90s - 1460.50s] | SPEAKER_08   | L'héritage de Sammy Davis Junior, c'est l'entertainment.
+[1460.50s - 1464.34s] | SPEAKER_08   | c'est-à-dire qu'il a ouvert la porte à plein de musiciens et artistes noirs
+[1464.34s - 1467.08s] | SPEAKER_08   | qui n'étaient pas forcément mis en valeur à l'époque.
+[1467.36s - 1469.04s] | SPEAKER_05   | On dit toujours, les Américains, ils savent tout faire,
+[1469.14s - 1470.72s] | SPEAKER_05   | chanter, danser, être au cinéma.
+[1471.32s - 1477.20s] | SPEAKER_05   | Et il avait parti des précurseurs de cette identité artistique américaine.
+[1479.30s - 1481.18s] | SPEAKER_03   | Une dizaine de tableaux rythmés
+[1481.18s - 1484.32s] | SPEAKER_03   | revisitent les grands épisodes et combats de sa vie
+[1484.32s - 1487.36s] | SPEAKER_03   | au cœur d'une Amérique ségrégationniste.
+[1490.55s - 1492.53s] | SPEAKER_08   | Qu'est-ce que tu fous devant moi, négro ?
+[1492.53s - 1496.24s] | SPEAKER_08   | Ouais, c'est à toi que je parle, négro.
+[1497.54s - 1501.76s] | SPEAKER_08   | Il était confronté tout le temps au racisme, mais il a toujours prôné le vivre ensemble.
+[1502.60s - 1505.44s] | SPEAKER_08   | Et c'est ça que j'ai envie de... C'est vraiment le message du spectacle avant tout.
+[1507.29s - 1510.91s] | SPEAKER_08   | C'est un personnage qui a toujours voulu exister parce qu'il était, il ne s'est jamais trahi.
+[1514.03s - 1519.72s] | SPEAKER_05   | Mon talent sera l'arme dont je me servirai afin de combattre le pire des ennemis.
+[1523.60s - 1527.58s] | SPEAKER_05   | C'était un homme de combat dans ses actes de tous les jours.
+[1527.58s - 1546.66s] | SPEAKER_05   | C'était une personne qui, par sa vie, ses choix qui n'étaient pas consensuels à l'époque, le fait d'être noire et juive, le fait d'être une personne afro-américaine et d'épouser une femme blanche dans les années 60 aux Etats-Unis, c'était une revendication, c'était un combat, c'était de pouvoir faire tout ça.
+[1546.66s - 1551.08s] | SPEAKER_03   | Étoile d'Hollywood, amie de Frank Sinatra ou d'Elvis Presley
+[1551.08s - 1554.12s] | SPEAKER_03   | mais aussi soutien de la lutte pour les droits civiques
+[1554.12s - 1558.48s] | SPEAKER_03   | Un portrait fascinant et émouvant
+[1558.48s - 1562.66s] | SPEAKER_03   | de celui qui lutta avec panache jusqu'à son décès en 1990
+[1562.66s - 1566.26s] | SPEAKER_03   | pour faire briller son art et son identité
+[1566.26s - 1570.99s] | SPEAKER_17   | A tout de suite avec la bande d'Allons-y Franco

@@ -1,0 +1,308 @@
+INTERVALLE           | LOCUTEUR     | TEXTE
+----------------------------------------------------------------------------------------------------
+[006.06s - 009.94s] | SPEAKER_13   | Soyez les bienvenus dans 64 minutes. Merci d'avoir choisi TV5 Monde.
+[009.94s - 013.38s] | SPEAKER_13   | À la une de l'actualité, onzième jour de guerre entre Israël et l'Iran.
+[013.74s - 019.06s] | SPEAKER_13   | L'armée israélienne affirme avoir visé le quartier général des gardiens de la révolution ainsi que le site de Fordo.
+[019.52s - 024.20s] | SPEAKER_13   | En Israël, des sirènes d'alerte ont à nouveau retenti ce lundi à l'approche de missiles iraniens.
+[024.62s - 026.76s] | SPEAKER_13   | Nous serons tout à l'heure en direct à Tel Aviv.
+[027.12s - 032.58s] | SPEAKER_13   | Et dans le grand angle, nous verrons que reste-t-il du droit international avec l'un des meilleurs spécialistes du sujet.
+[032.58s - 038.66s] | SPEAKER_13   | Sur le front diplomatique, la visite à Moscou du ministre iranien des Affaires étrangères Abbas Arakchi.
+[038.80s - 043.52s] | SPEAKER_13   | Vladimir Poutine a fustigé les bombardements américains sur les sites nucléaires iraniens.
+[043.62s - 046.32s] | SPEAKER_13   | Le président russe dénonce, je cite, une agression sans justification.
+[047.20s - 050.58s] | SPEAKER_13   | Et puis en Syrie, un attentat suicide a fait au moins 25 morts.
+[050.68s - 054.94s] | SPEAKER_13   | Le bilan s'est alourdi. Dans une église de Damas, les autorités y voient la main de Daesh.
+[055.00s - 059.74s] | SPEAKER_13   | Le chef de l'État, Ahmad El-Shara, promet que les auteurs de cette attaque seront traduits en justice.
+[059.74s - 062.96s] | SPEAKER_13   | On vient de l'apprendre, plusieurs arrestations ont eu lieu.
+[064.23s - 069.09s] | SPEAKER_13   | Et puis dans la deuxième partie, l'histoire d'un poème interdit qui a traversé les siècles,
+[069.15s - 071.47s] | SPEAKER_13   | un roman signé Aline Dessarzan.
+[071.61s - 075.37s] | SPEAKER_13   | Il a pour titre Le secret de Tirsé, l'écrivaine suisse qui vit à Montréal,
+[075.51s - 078.07s] | SPEAKER_13   | fait escale dans la chroniculture de Nicolas Georges.
+[079.83s - 085.97s] | SPEAKER_13   | Une édition qui est donc en grande partie consacrée à la guerre qui oppose depuis 11 jours maintenant Israël à l'Iran.
+[086.13s - 088.97s] | SPEAKER_13   | Nous serons en direct de Tel Aviv, je vous le disais dans quelques instants,
+[088.97s - 093.25s] | SPEAKER_13   | mais aussi à Bruxelles où sont réunis les chefs de la diplomatie de l'Union européenne
+[093.25s - 097.99s] | SPEAKER_13   | et à Moscou puisque, je vous le disais, une visite du chef de la diplomatie iranienne a eu lieu.
+[098.23s - 102.39s] | SPEAKER_13   | Mais d'abord, les dernières informations rassemblées pour nous par Grégory Fontana.
+[104.17s - 109.71s] | SPEAKER_06   | Onzième jour de frappe israélienne sur l'Iran avec pour cible principale la capitale, Téhéran.
+[110.21s - 113.73s] | SPEAKER_06   | Des raids aériens menés d'une force sans précédent selon Israël
+[113.73s - 117.29s] | SPEAKER_06   | avec la volonté affichée de frapper au cœur du régime.
+[117.29s - 123.37s] | SPEAKER_06   | L'opération n'était pas terminée que déjà l'armée israélienne publiait ces images du ministre israélien de la Défense
+[123.37s - 128.53s] | SPEAKER_06   | en train de suivre l'évolution des frappes aériennes et faisait un premier point.
+[129.61s - 133.81s] | SPEAKER_11   | En ce moment même, les avions de l'armée de l'air aggravent les dégâts dans la région de Téhéran,
+[134.05s - 136.93s] | SPEAKER_11   | en particulier sur le quartier général des Gardiens de la Révolution.
+[137.49s - 140.01s] | SPEAKER_11   | Autant d'éléments qui constituent une menace pour l'État d'Israël.
+[140.75s - 147.05s] | SPEAKER_06   | Des sites énergétiques ont également été visés, privant d'électricité plusieurs quartiers de Téhéran pendant plusieurs heures.
+[147.05s - 150.07s] | SPEAKER_06   | Des cibles militaires également, tels ces avions de chasse.
+[150.69s - 155.35s] | SPEAKER_06   | Et puis, une nouvelle vague de bombardements sur les installations nucléaires de Fordow,
+[155.89s - 161.27s] | SPEAKER_06   | officiellement pour en obstruer les tunnels d'accès après le raid américain mené la veille.
+[161.67s - 165.67s] | SPEAKER_06   | Si le Pentagone affirme avoir dévasté le programme nucléaire iranien,
+[166.33s - 173.11s] | SPEAKER_06   | à Vienne, en Autriche, l'Agence internationale de l'énergie atomique réunie en urgence veut beaucoup plus mesurer.
+[173.77s - 176.31s] | SPEAKER_06   | Il est impossible en l'état d'évaluer l'étendue des dégâts.
+[176.31s - 180.09s] | SPEAKER_06   | Mais surtout, l'AIEA demande le retour de ses inspecteurs.
+[180.51s - 184.45s] | SPEAKER_15   | Tout d'abord, il faut revenir à la table des négociations.
+[184.71s - 189.75s] | SPEAKER_15   | Et pour cela, permettre aux inspecteurs de l'AIEA de pouvoir retourner sur les sites nucléaires iraniens
+[189.75s - 195.81s] | SPEAKER_15   | et de faire le point sur les stocks d'uranium, surtout sur les 400 kilos enrichis à 60%.
+[195.81s - 204.15s] | SPEAKER_06   | Un stock d'uranium enrichi que les gardiens de la Révolution affirment avoir retiré des sites 48 heures avant l'intervention américaine,
+[204.15s - 205.75s] | SPEAKER_06   | selon l'agence Reuters.
+[205.75s - 211.39s] | SPEAKER_06   | Le danger du nucléaire, argument repris par l'Iran pour faire pression sur Israël et les Etats-Unis.
+[212.07s - 217.45s] | SPEAKER_19   | Ces attaques illégales pourraient avoir des conséquences environnementales considérables et dévastatrices,
+[217.93s - 222.55s] | SPEAKER_19   | posant un risque sérieux de contamination non seulement pour l'Iran mais pour toute la région.
+[224.11s - 227.75s] | SPEAKER_06   | La prison d'Evin à Téhéran a été également endommagée par l'aviation israélienne.
+[228.49s - 234.81s] | SPEAKER_06   | C'est ici que sont détenus tous les opposants au régime et prisonniers politiques, le symbole de la répression du régime iranien.
+[234.81s - 243.87s] | SPEAKER_13   | Et concernant ce point précis de la prison des vignes, sachez que la France juge inacceptable ce bombardement israélien qui a touché ce bâtiment.
+[244.01s - 247.09s] | SPEAKER_13   | Des Français et des Franco-Iraniens y sont détenus.
+[247.65s - 250.91s] | SPEAKER_13   | Direction Tel Aviv où nous attend notre envoyée spéciale Sophie Goldstein.
+[251.07s - 256.51s] | SPEAKER_13   | Bonsoir Sophie. Les sirènes ont à nouveau retenti aujourd'hui encore plus que ces derniers jours.
+[256.79s - 264.73s] | SPEAKER_02   | Et oui, onzième jour de guerre lancé par Israël et l'Iran a répliqué.
+[264.73s - 272.61s] | SPEAKER_02   | Et pour ce onzième jour, les Israéliens ont entendu les alertes sonner abondamment.
+[273.15s - 275.73s] | SPEAKER_02   | Il était environ 10h25 à Tel Aviv.
+[277.09s - 285.43s] | SPEAKER_02   | Signal, discipline, les Israéliens descendent dans les abris sécurisés de leurs immeubles, quand il y en a, les fameux mitlats.
+[286.09s - 289.01s] | SPEAKER_02   | Nous, nous étions sur la route vers Jérusalem.
+[289.01s - 312.53s] | SPEAKER_02   | Nous nous sommes arrêtés, nous sommes allés au premier lieu où il pouvait y avoir un abri, c'était en automne et nous sommes descendus, se trouvait là-bas 300 personnes et l'alerte a duré 40 minutes, là où habituellement elle dure 20 minutes et cela non seulement à Tel Aviv mais partout en Israël du nord au sud.
+[312.53s - 316.95s] | SPEAKER_02   | Au moins 10 missiles lancés par l'Iran, selon l'armée israélienne.
+[317.41s - 319.57s] | SPEAKER_02   | 6 ont atteint Israël.
+[319.77s - 321.93s] | SPEAKER_02   | 3 au moins ont été interceptés.
+[322.29s - 324.93s] | SPEAKER_02   | Il y a eu un point d'impact dans le sud d'Israël.
+[325.33s - 327.47s] | SPEAKER_02   | Une centrale électrique touchée.
+[328.39s - 333.05s] | SPEAKER_02   | L'approvisionnement aux consommateurs a été perturbé un temps.
+[333.17s - 335.23s] | SPEAKER_02   | Et puis tout semble être rentré dans l'ordre.
+[336.05s - 337.45s] | SPEAKER_13   | Sophie Goldstein, merci beaucoup.
+[337.55s - 340.51s] | SPEAKER_13   | Sophie, merci à Lola Colomba également qui vous accompagne à les caméras.
+[340.51s - 344.15s] | SPEAKER_13   | On va maintenant regarder le reportage que vous avez tourné toutes les deux ces dernières heures.
+[344.65s - 349.41s] | SPEAKER_13   | Vous le disiez, la population vit au rythme des sirènes qui retentissent à chaque salve de missiles lancées par l'Iran.
+[349.73s - 352.91s] | SPEAKER_13   | Les habitants de Tel Aviv passent de plus en plus de temps dans des abris.
+[353.41s - 356.43s] | SPEAKER_13   | Reportage de nos envoyés spéciales Sophie Goldstein et Lola Colomba.
+[357.61s - 360.97s] | SPEAKER_02   | Depuis une semaine, c'est devenu leur maison par défaut.
+[361.51s - 364.25s] | SPEAKER_02   | Ce parking souterrain aménagé en abri antibombe.
+[364.73s - 369.77s] | SPEAKER_02   | Nous sommes ici dans les sous-sols d'un hôtel de Tel Aviv où quelques 300 personnes ont trouvé refuge.
+[369.77s - 372.97s] | SPEAKER_02   | ce lundi encore, après la nouvelle alerte aux missiles iraniens,
+[373.33s - 376.45s] | SPEAKER_02   | la 25e depuis le début de la guerre lancée par Israël.
+[376.95s - 381.03s] | SPEAKER_02   | Ces gens de tous âges sont des évacués de trois villes de la métropole de Tel Aviv.
+[381.53s - 386.27s] | SPEAKER_02   | Leurs logements ont été fortement endommagés ou détruits par des frappes de missiles iraniens.
+[386.81s - 389.27s] | SPEAKER_02   | Parmi eux, Lian, cinq jeunes enfants.
+[391.63s - 395.03s] | SPEAKER_25   | Hier, quelqu'un est venu nous voir et nous a dit que nous avions un budget de 1000 euros.
+[396.65s - 399.29s] | SPEAKER_25   | Mais je ne vais pas partir de cet hôtel, je ne vais nulle part.
+[400.27s - 402.09s] | SPEAKER_25   | Cela va leur prendre une année de réparer ma maison.
+[404.49s - 407.83s] | SPEAKER_25   | Je ne sais pas quoi faire dans cette situation où ils essaient de me mettre dehors.
+[409.35s - 411.43s] | SPEAKER_02   | Une mère inquiète et elle n'est pas la seule.
+[411.95s - 415.43s] | SPEAKER_02   | L'alerte terminée, ils sont nombreux à rechercher de l'assistance.
+[416.01s - 417.71s] | SPEAKER_02   | Les services de l'Etat sont présents.
+[418.19s - 421.81s] | SPEAKER_02   | Liane veut des garanties, les services sociaux se veulent rassurants.
+[423.75s - 425.87s] | SPEAKER_27   | Je vais parler aux autorités de tous ces cas.
+[426.17s - 429.29s] | SPEAKER_27   | Certaines personnes avec cinq enfants ont besoin de vraiment beaucoup d'aide.
+[429.29s - 431.11s] | SPEAKER_27   | et nous n'allons jeter personne dehors.
+[431.73s - 433.47s] | SPEAKER_27   | Je vais m'assurer qu'ils aient ce dont ils ont besoin.
+[435.43s - 438.97s] | SPEAKER_02   | Les autorités assurent qu'elles prendront en charge le coût des réparations
+[438.97s - 442.29s] | SPEAKER_02   | et les frais de relogement des Israéliens concernés.
+[442.71s - 444.91s] | SPEAKER_02   | Mais Liane devra bientôt quitter les lieux.
+[448.50s - 450.80s] | SPEAKER_23   | Les hôtels sont uniquement pour quelques jours.
+[452.46s - 456.14s] | SPEAKER_14   | Quand Liane aura terminé son séjour, elle aura un appartement à louer
+[456.14s - 459.44s] | SPEAKER_14   | et elle aura un budget de notre part pour cela.
+[459.58s - 467.74s] | SPEAKER_02   | Plus de 30 000 Israéliens se sont manifestés auprès des services de l'État depuis le 14 juin
+[467.74s - 470.92s] | SPEAKER_02   | et le déclenchement de la guerre par Israël contre l'Iran.
+[472.44s - 478.96s] | SPEAKER_13   | Le volet diplomatique à présent de ce conflit avec d'abord la visite à Moscou du ministre iranien des Affaires étrangères Abbas Arakchi.
+[479.16s - 481.66s] | SPEAKER_13   | Vladimir Poutine lui a apporté son soutien.
+[482.10s - 485.74s] | SPEAKER_13   | Il a fustigé les bombardements des États-Unis sur les sites nucléaires iraniens.
+[485.74s - 488.54s] | SPEAKER_13   | Le président russe dénonce une agression sans justification.
+[488.54s - 494.78s] | SPEAKER_10   | « Cette agression absolument non provoquée contre l'Iran n'a aucun fondement ni aucune justification.
+[496.60s - 501.94s] | SPEAKER_10   | Pour notre part, nous nous efforçons d'apporter notre aide au peuple iranien. »
+[501.94s - 504.86s] | SPEAKER_13   | Et on retrouve en direct de Moscou notre correspondant Julien Colling.
+[504.94s - 510.20s] | SPEAKER_13   | Bonsoir Julien. La position de Vladimir Poutine était scrutée de très près, elle était très attendue.
+[510.58s - 513.60s] | SPEAKER_13   | Le président russe prend donc les rênes du soutien à l'Iran.
+[513.60s - 518.31s] | SPEAKER_08   | Oui, de manière assez prévisible.
+[518.79s - 523.29s] | SPEAKER_08   | Poutine qui a également accusé, je cite, les frappes américaines de pousser le monde vers une ligne très dangereuse.
+[523.71s - 528.31s] | SPEAKER_08   | La Russie qui également, par la voix d'un conseiller de Poutine aujourd'hui, un conseiller à la politique extérieure de Poutine,
+[528.47s - 533.13s] | SPEAKER_08   | a également reconnu, c'est assez rare pour être souligné, le droit à l'Iran de se défendre, je cite.
+[533.55s - 537.09s] | SPEAKER_08   | Et donc effectivement, on voit que dans les propos, la Russie fait partie des très rares pays dans le monde,
+[537.57s - 540.73s] | SPEAKER_08   | un des seuls pays à vraiment prendre le parti, le côté de l'Iran, on peut dire.
+[541.11s - 545.29s] | SPEAKER_08   | Mais c'est assez logique parce qu'on sait que les deux pays sont des alliés, des partenaires en tout cas très proches.
+[545.29s - 553.27s] | SPEAKER_08   | Et notamment l'Iran, on le sait, aide également la Russie dans son invasion de l'Ukraine, notamment via la livraison de drones Shahed, bien sûr, qui aide beaucoup la Russie sur le front.
+[554.01s - 558.49s] | SPEAKER_08   | Et aussi, on peut dire que la relation entre Israël et la Russie s'est également assez fortement dégradée depuis trois ans.
+[558.79s - 561.63s] | SPEAKER_08   | Donc c'est assez logique, encore une fois, que la Russie prenne le parti de l'Iran.
+[561.71s - 568.47s] | SPEAKER_08   | Mais le problème pour l'Iran, en tout cas, du point de vue iranien, c'est que la Russie ne peut sans doute pas faire beaucoup plus, en fait, que des mots pour l'instant pour venir à son secours.
+[568.79s - 572.33s] | SPEAKER_08   | On sait que la Russie est accaparée, bien sûr, au niveau militaire par sa propre guerre en Ukraine.
+[572.33s - 576.21s] | SPEAKER_08   | ne peut pas faire grand-chose en réalité pour venir militairement en tout cas défendre l'Iran
+[576.21s - 578.55s] | SPEAKER_08   | et essayer de contrer les attaques américaines et israéliennes.
+[578.87s - 582.69s] | SPEAKER_08   | Et aussi un point important, c'est pour finir, c'est de dire que Poutine ne veut sans doute pas pour l'instant
+[582.69s - 587.05s] | SPEAKER_08   | fragiliser ses relations un peu réchauffées entre Donald Trump et lui, entre Washington et Moscou.
+[587.35s - 590.25s] | SPEAKER_08   | C'est également peut-être ce qui freine un petit peu la Russie à plus prendre action.
+[590.73s - 595.03s] | SPEAKER_08   | Un dernier mot très intéressant, c'est que l'agence Reuters aujourd'hui a sorti un confidentiel
+[595.03s - 599.63s] | SPEAKER_08   | disant qu'apparemment le ministre justement qu'on a vu à Moscou aujourd'hui des affaires étrangères iraniens
+[599.63s - 606.27s] | SPEAKER_08   | aurait amené à Poutine une lettre du grand leader Khamenei demandant à la Russie de faire beaucoup plus pour venir aider l'Iran.
+[606.73s - 609.63s] | SPEAKER_08   | Pas sûr honnêtement que ça arrive de si tôt en tout cas, ou même pas du tout.
+[610.07s - 612.71s] | SPEAKER_13   | Merci beaucoup Julien, Julien Conning en direct de Moscou.
+[612.77s - 615.53s] | SPEAKER_13   | Merci pour ce point complet dans la capitale russe.
+[615.63s - 618.61s] | SPEAKER_13   | De leur côté, les Européens tentent de parler d'une même voix.
+[619.07s - 624.11s] | SPEAKER_13   | Les 27 ministres des Affaires étrangères sont réunis à Bruxelles pour se pencher sur ce conflit entre Israël et l'Iran.
+[624.53s - 628.09s] | SPEAKER_13   | On écoute le ministre français de l'Europe et des Affaires étrangères, Jean-Noël Barraud.
+[628.09s - 648.33s] | SPEAKER_03   | Nous appelons à la retenue, nous appelons à l'arrêt des frappes, nous appelons l'Iran à ne prendre aucune mesure susceptible d'aggraver encore une situation qui est d'ores et déjà extrêmement dégradée et qui pourrait avoir des conséquences très lourdes, y compris pour la France et pour l'Europe.
+[648.93s - 653.31s] | SPEAKER_13   | Une rencontre qui a suivi pour nous notre envoyé spécial Paul Germain qui est en direct de Bruxelles.
+[653.39s - 662.38s] | SPEAKER_13   | Bonsoir Paul. Ce que l'on vient d'entendre de la bouche de Jean-Noël Barraud, c'est en résumé le message de l'Union européenne aujourd'hui ?
+[662.38s - 667.28s] | SPEAKER_07   | Effectivement Mohamed, ce que dit l'Europe c'est qu'il faut une désescalade.
+[667.48s - 671.60s] | SPEAKER_07   | C'est ce qu'a répété encore Kaya Kalas, la chef de la diplomatie européenne.
+[671.92s - 675.16s] | SPEAKER_07   | Mais il faut avouer que les Européens ont été pris de coups.
+[675.16s - 682.08s] | SPEAKER_07   | Rappelez-vous, la semaine dernière, ils étaient en train de mettre en place un cadre de négociation avec Téhéran et puis patatras.
+[682.42s - 685.40s] | SPEAKER_07   | Donald Trump a lancé ses attaques sur l'Iran.
+[685.54s - 688.84s] | SPEAKER_07   | Il faut dire que le président américain n'a jamais compté sur l'Europe.
+[688.96s - 694.60s] | SPEAKER_07   | Il avait d'ailleurs déclaré que les Européens ne sont d'aucune utilité pour résoudre ce conflit.
+[694.74s - 701.38s] | SPEAKER_07   | Autrement dit, Kaya Callas a beau porter le nom d'une cantatrice, sa voix ne porte pas beaucoup aux États-Unis.
+[701.38s - 712.28s] | SPEAKER_07   | Alors, les Européens sont-ils plus écoutés du côté de Téhéran ? Pas sûr non plus. Quand on voit, on en a parlé, que le ministre iranien des Affaires étrangères est en déplacement aujourd'hui,
+[712.44s - 722.32s] | SPEAKER_07   | mais il est à Moscou et pas à Bruxelles. Reste Israël. Ici aussi, les Européens essayent de peser, en particulier dans un autre dossier, celui de Gaza.
+[722.32s - 729.90s] | SPEAKER_07   | A Djalabib, la commissaire à l'aide humanitaire est venue dénoncer la situation devant les ministres des Affaires étrangères.
+[730.00s - 739.84s] | SPEAKER_07   | Et les 27 pourraient décider de suspendre l'accord d'association avec Israël, un accord qui donne beaucoup d'avantages commerciaux à Tel Aviv.
+[740.32s - 749.46s] | SPEAKER_07   | Des pays comme l'Espagne ou l'Irlande demandent fermement de suspendre cet accord à cause des violations des règles humanitaires à Gaza.
+[749.46s - 760.16s] | SPEAKER_07   | Mais voilà, le conflit ouvert avec l'Iran complique les choses. Certains disent que ce n'est pas le bon moment. Et quand les Européens hésitent, ça peut prendre du temps.
+[760.66s - 770.06s] | SPEAKER_13   | Paul Germain, en direct de Bruxelles. Merci beaucoup, Paul, pour toutes ces précisions. Depuis hier soir, des Français et des Franco-Israéliens sont rapatriés d'Israël.
+[770.14s - 776.26s] | SPEAKER_13   | Des avions militaires sont en train d'être mobilisés. Un premier vol a déjà eu lieu. Reportage Valérie Lerouge.
+[776.96s - 780.52s] | SPEAKER_04   | Le soulagement pour ces 160 passagers français et leur famille.
+[781.34s - 786.44s] | SPEAKER_04   | Ils ont atterri cette nuit à l'aéroport d'Orly après être restés plusieurs jours bloqués en Israël.
+[788.68s - 791.16s] | SPEAKER_24   | Ça a mis du temps à se décanter mais heureusement ça s'est décanter.
+[791.30s - 792.82s] | SPEAKER_24   | Il y a eu des avions qui ont été mis en place.
+[793.40s - 797.76s] | SPEAKER_24   | Ma fille a eu la chance d'être sélectionnée aujourd'hui et de prendre le vol aujourd'hui.
+[798.12s - 799.34s] | SPEAKER_24   | Donc c'est vraiment une très grande joie.
+[799.86s - 805.20s] | SPEAKER_04   | Ces citoyens vulnérables, selon le Quai d'Orsay, ont d'abord dû se rendre par leurs propres moyens
+[805.20s - 811.46s] | SPEAKER_04   | à la frontière avec la Jordanie, avant de rejoindre l'avion affrété par la France au départ d'Aman.
+[812.45s - 816.25s] | SPEAKER_01   | On est content d'être rentrés. Le plus dur, ça a été de se rendre à Amman.
+[816.71s - 821.21s] | SPEAKER_01   | On était un peu en panique, c'était pas simple, surtout qu'il y a eu une alerte là-bas.
+[821.31s - 824.85s] | SPEAKER_12   | On est sortis avec le consulat, on a pris le bus deux heures jusqu'à Amman.
+[825.51s - 830.49s] | SPEAKER_12   | Et après, on a bien sûr fait l'embarquement, toutes les modalités sur place, mais ça s'est vraiment très très bien passé.
+[830.49s - 835.29s] | SPEAKER_04   | Deux autres vols civils affrétés par la France décolleront cet après-midi et demain de Jordanie.
+[835.59s - 839.51s] | SPEAKER_04   | Et le gouvernement annonce aussi l'envoi d'avions militaires A400M
+[839.51s - 843.69s] | SPEAKER_04   | pour exfiltrer d'autres ressortissants de Tel Aviv vers Chypre.
+[845.28s - 849.86s] | SPEAKER_13   | Un Moyen-Orient qui sombre décidément dans le chaos chaque jour un peu plus en Syrie.
+[849.94s - 855.28s] | SPEAKER_13   | Un attentat suicide a fait au moins 25 morts dans une église de Damas où priaient des fidèles.
+[855.66s - 857.36s] | SPEAKER_13   | Les autorités y voient la main de Daesh.
+[857.44s - 860.94s] | SPEAKER_13   | Le chef de l'État, Ahmad El-Shara, appelle à l'unité, à la solidarité.
+[861.02s - 864.00s] | SPEAKER_13   | Il promet que les auteurs de cette attaque seront traduits en justice.
+[864.00s - 870.40s] | SPEAKER_13   | On apprend que plusieurs arrestations viennent d'avoir lieu sur le territoire syrien, les précisions de Florent Krebseg.
+[870.84s - 882.28s] | SPEAKER_05   | Le but était de faire le plus de victimes possible. Dans cette église Saint-Élie à Damas, un homme est entré, a ouvert le feu et s'est fait exploser.
+[884.28s - 894.38s] | SPEAKER_20   | Il est entré armé, il est entré ici en criant bande de porcs. Lorsqu'il a commencé à tirer, quelques hommes ont essayé de le maîtriser, mais il s'est fait exploser juste là, à l'endroit du cratère.
+[895.34s - 904.44s] | SPEAKER_05   | Cette attaque est la première de ce type dans la capitale syrienne depuis que des forces dirigées par des islamistes radicaux ont renversé l'ex-président Bachar al-Assad.
+[904.68s - 913.82s] | SPEAKER_05   | C'était il y a six mois. Au sein du gouvernement syrien et du ministère de l'Intérieur en particulier, aucun doute, cet attentat porte la signature de l'État islamique.
+[914.76s - 920.32s] | SPEAKER_20   | Ce n'est pas la première fois que l'État islamique tente de cibler des civils.
+[920.32s - 931.84s] | SPEAKER_20   | Nos équipes ont déjà déjoué deux tentatives d'attentats à la bombe, l'une au mausolée Chit de Sayyeda Zainab et l'autre dans une église de Maloula.
+[932.80s - 939.08s] | SPEAKER_05   | Dans ce pays, la Syrie et ce contexte, la parole d'un homme d'église, témoin de la barbarie, est politique.
+[941.58s - 946.04s] | SPEAKER_20   | Le gouvernement dit toujours qu'il s'agit d'actes individuels dont il n'est pas responsable.
+[946.82s - 950.14s] | SPEAKER_20   | Mais malheureusement, notre État ne nous protège pas de ces actes individuels.
+[950.32s - 956.50s] | SPEAKER_20   | « Ils ne nous protègent pas du tout. Nous n'avons pas l'habitude de demander la protection de qui que ce soit.
+[956.90s - 959.08s] | SPEAKER_20   | Nous avons toujours vécu sous la protection de notre Dieu.
+[959.76s - 966.56s] | SPEAKER_20   | Cependant, nous sommes des citoyens dans ce pays et il est de la responsabilité de l'État de nous protéger. »
+[966.56s - 971.20s] | SPEAKER_05   | La protection des communautés est l'un des plus grands défis pour les nouvelles autorités syriennes.
+[972.10s - 977.54s] | SPEAKER_05   | Face au rancœur, au groupe terroriste et à un contexte politique à reconstruire,
+[977.54s - 981.26s] | SPEAKER_05   | l'objectif semble très difficile à atteindre.
+[982.78s - 987.50s] | SPEAKER_13   | Une actualité au Moyen-Orient qui éclipse quelque peu le conflit russo-ukrainien.
+[987.58s - 991.02s] | SPEAKER_13   | Volodymyr Zelensky veut maintenir la pression sur la Russie.
+[991.12s - 993.88s] | SPEAKER_13   | Il s'adressera mercredi au Conseil de l'Europe à Strasbourg.
+[993.94s - 995.78s] | SPEAKER_13   | En attendant, le président ukrainien est à Londres.
+[996.14s - 1002.14s] | SPEAKER_13   | Il a été reçu par le roi Charles III après s'être entretenu avec le Premier ministre britannique Keir Starmer.
+[1002.30s - 1005.78s] | SPEAKER_13   | Une visite qui intervient après de nouveaux bombardements russes sur Kiev et sa région.
+[1006.30s - 1009.22s] | SPEAKER_13   | Au moins dix personnes ont été tuées, image commentée par Mevalo.
+[1011.11s - 1018.21s] | SPEAKER_26   | Le bilan humain n'a cessé de s'alourdir au fil de la journée, au rythme des corps extraits des décombres par les secouristes.
+[1019.38s - 1022.48s] | SPEAKER_26   | Cet homme a eu de la chance, il s'en est sorti vivant.
+[1023.04s - 1024.52s] | SPEAKER_16   | Je dormais au moment de l'explosion.
+[1025.16s - 1028.20s] | SPEAKER_16   | Quand j'ai ouvert les yeux, j'avais des briques sur moi, quelque chose dans la bouche.
+[1029.78s - 1032.68s] | SPEAKER_16   | C'était l'enfer. Je me suis réveillé sous les décombres.
+[1033.96s - 1038.46s] | SPEAKER_16   | Puis j'ai compris qu'il s'agissait d'une attaque aérienne et qu'il fallait que je sorte d'ici.
+[1038.46s - 1042.18s] | SPEAKER_26   | Un miracule est au regard des dégâts.
+[1042.80s - 1047.92s] | SPEAKER_26   | Toute une partie de son immeuble résidentiel, situé dans l'ouest de Kiev, s'est effondrée.
+[1049.74s - 1054.16s] | SPEAKER_18   | C'est une nouvelle attaque massive combinée avec des missiles balistiques et des drones.
+[1054.64s - 1056.94s] | SPEAKER_18   | Elle a endommagé plus de 15 sites dans notre ville.
+[1060.49s - 1063.07s] | SPEAKER_26   | L'attaque a commencé peu avant minuit dimanche.
+[1064.13s - 1066.13s] | SPEAKER_26   | Elle a principalement visé Kiev et sa région.
+[1066.65s - 1069.05s] | SPEAKER_26   | La Russie affirme avoir ciblé des sites militaires.
+[1069.79s - 1075.37s] | SPEAKER_26   | Une nouvelle offensive aérienne d'ampleur, à quelques heures d'une réunion des ministres européens des affaires étrangères,
+[1075.81s - 1078.43s] | SPEAKER_26   | en présence du chef de la diplomatie ukrainienne.
+[1080.29s - 1086.63s] | SPEAKER_17   | Voilà donc la véritable réponse de la partie russe à tous les efforts de paix, à toutes les propositions de paix.
+[1087.17s - 1089.07s] | SPEAKER_17   | Poutine est un fauteur de guerre.
+[1089.07s - 1098.53s] | SPEAKER_17   | Une fois de plus, c'est le moment opportun pour utiliser tous les instruments diplomatiques pour contraindre la Russie à la paix, pour la contraindre à négocier.
+[1099.05s - 1105.83s] | SPEAKER_26   | Les pourparlers avec Moscou sont dans l'impasse. Kiev demande une fois de plus des sanctions et le gèle des avoirs russes.
+[1105.93s - 1113.03s] | SPEAKER_26   | Et les frappes se poursuivent ce lundi dans la région d'Odessa notamment, où au moins deux personnes ont été tuées, selon les autorités locales.
+[1114.50s - 1120.10s] | SPEAKER_13   | L'actualité en Afrique à présent avec d'abord cette image du chef de l'État malien reçu au Kremlin par Vladimir Poutine.
+[1120.10s - 1128.96s] | SPEAKER_13   | Le général Assimi Goïta a dit au président russe que c'est grâce à la coopération avec la Russie que le Mali a pu recouvrer l'intégralité de son territoire.
+[1128.96s - 1136.40s] | SPEAKER_13   | Je cite, cette visite survient alors que le pouvoir militaire en place à Bamako s'efforce de contenir la menace djihadiste
+[1136.40s - 1140.34s] | SPEAKER_13   | en sollicitant donc souvent l'aide de la Russie pour y parvenir.
+[1141.22s - 1143.98s] | SPEAKER_13   | C'est ce qu'on appelle une valeur refuge.
+[1144.14s - 1149.02s] | SPEAKER_13   | Le cours de l'or ne cesse de grimper ces derniers mois en raison des incertitudes géopolitiques et commerciales.
+[1149.64s - 1152.86s] | SPEAKER_13   | 3000 euros l'once, voilà qui n'est pas sans conséquence.
+[1152.90s - 1157.16s] | SPEAKER_13   | Au Ghana, vous allez le voir, qui est le premier producteur de ce précieux métal en Afrique,
+[1157.16s - 1161.56s] | SPEAKER_13   | L'or attise les convoitises des chercheurs clandestins. Le récit de Simon Rodier.
+[1162.82s - 1167.84s] | SPEAKER_09   | L'usine de l'entreprise Goldfields s'étend à perte de vue dans ce sud forestier du Ghana.
+[1168.22s - 1171.10s] | SPEAKER_09   | Tarqua est la plus grande mine d'or industrielle d'Afrique de l'Ouest.
+[1171.76s - 1175.54s] | SPEAKER_09   | L'or ici rapporte des milliards de dollars au pays, premier producteur du continent.
+[1175.86s - 1180.66s] | SPEAKER_09   | Et ce minerai devient chaque jour plus précieux à la faveur de la hausse vertigineuse des cours.
+[1180.96s - 1183.88s] | SPEAKER_09   | Et cela suscite la convoitise de milliers de chercheurs d'or illégaux.
+[1184.30s - 1188.68s] | SPEAKER_09   | Goldfields déniche désormais ces mineurs sauvages, comme ils sont appelés, grâce à des drones.
+[1189.30s - 1193.10s] | SPEAKER_09   | Sur ces images en pleine forêt, sur la concession de l'entreprise, un groupe est repéré.
+[1193.70s - 1196.42s] | SPEAKER_09   | Le drone a tout changé dans la lutte contre ces mineurs.
+[1197.66s - 1201.66s] | SPEAKER_14   | Le drone est un moyen plus rapide et offre une couverture plus étendue.
+[1201.78s - 1205.46s] | SPEAKER_14   | On peut ainsi survoler toute la concession en quelques minutes.
+[1207.08s - 1212.66s] | SPEAKER_14   | Une intervention humaine impliquerait une consommation de carburant et des agents, mobilisés tout le temps.
+[1213.38s - 1219.78s] | SPEAKER_09   | Les drones et la technologie se sont donc révélés très utiles pour lutter contre la criminalité dans la mine.
+[1220.34s - 1223.38s] | SPEAKER_09   | Une fois le lieu clairement défini, la police ghanéenne prend le relais.
+[1224.02s - 1226.80s] | SPEAKER_09   | Une fois sur place, les mineurs sont partis, ils ont laissé leurs affaires.
+[1227.38s - 1228.46s] | SPEAKER_09   | Le démantèlement commence.
+[1229.34s - 1236.66s] | SPEAKER_09   | Selon un rapport d'une ONG suisse, le Ghana a perdu 229 tonnes d'or dans la contrebande illégale entre 2019 et 2023.
+[1237.32s - 1239.56s] | SPEAKER_09   | Des milliards de dollars et pas seulement à Tarquois.
+[1240.32s - 1242.58s] | SPEAKER_09   | Car le prix de l'or n'a jamais été aussi élevé.
+[1242.70s - 1246.64s] | SPEAKER_09   | Plus de 3300 dollars pour une once, environ 31 grammes.
+[1246.80s - 1251.44s] | SPEAKER_09   | Au Ghana, mais aussi au Mali, au Burkina Faso ou en Guinée, l'or génère des conflits, des affrontements.
+[1251.88s - 1255.16s] | SPEAKER_09   | Au moins 20 mineurs illégaux ont été abattus au Ghana depuis la fin de l'année dernière.
+[1255.76s - 1257.86s] | SPEAKER_09   | La situation force les autorités à réagir.
+[1258.38s - 1262.92s] | SPEAKER_06   | La Chambre des mines du Ghana a signé un protocole d'accord avec la police ghanéenne.
+[1262.92s - 1267.92s] | SPEAKER_06   | Nous espérons que ce type d'accord contribuera à lutter contre l'exploitation minière illégale.
+[1267.92s - 1273.38s] | SPEAKER_06   | Car plus elle les présente, plus le secteur à l'échelle mondiale sera mis à mal.
+[1273.96s - 1276.06s] | SPEAKER_09   | La sécurité devient donc un investissement.
+[1276.60s - 1281.06s] | SPEAKER_09   | A Tarquois, Goldfields paye un demi-million de dollars par an pour les agents et la technologie.
+[1281.52s - 1283.30s] | SPEAKER_09   | Un problème de société qui s'étend.
+[1283.82s - 1287.20s] | SPEAKER_09   | En Afrique de l'Ouest, environ 10 millions de personnes vivent grâce à l'or artisanal.
+[1287.62s - 1291.80s] | SPEAKER_09   | Avec des mines dirigées par des mafias, notamment chinoises, selon l'agence britannique Reuters.
+[1291.80s - 1298.82s] | SPEAKER_13   | Elle est la première femme de l'histoire à devenir présidente du CIO, le comité international olympique.
+[1299.14s - 1301.78s] | SPEAKER_13   | Kirstie Coventry succède officiellement à Thomas Bach.
+[1301.92s - 1304.86s] | SPEAKER_13   | Voici la passation de pouvoir.
+[1305.46s - 1311.42s] | SPEAKER_13   | L'ex-nageuse zimbabweenne, double médaillée d'or olympique, promet de ne pas être juste une chef,
+[1311.50s - 1315.20s] | SPEAKER_13   | mais aussi une amie pour l'ensemble de la communauté olympique.
+[1316.16s - 1319.94s] | SPEAKER_13   | Avant de refermer cette première partie, je vous en rappelle la principale information.
+[1320.22s - 1322.30s] | SPEAKER_13   | Onzième jour de guerre entre Israël et l'Iran.
+[1322.54s - 1329.62s] | SPEAKER_13   | L'armée israélienne appelle les Iraniens à évacuer les alentours des bases militaires.
+[1329.74s - 1332.60s] | SPEAKER_13   | Elle a visé ces dernières heures le quartier général des gardiens de la révolution.
+[1332.70s - 1337.16s] | SPEAKER_13   | La prison des vignes également, ce qui provoque une réaction de désappropriation de la France
+[1337.16s - 1341.44s] | SPEAKER_13   | puisqu'il y a des détenus français et franco-iraniens dans cette prison des vignes.
+[1341.44s - 1346.06s] | SPEAKER_13   | On y reviendra dans le Grand Angle avec une question, que reste-t-il du droit international ?
+[1346.06s - 1350.22s] | SPEAKER_13   | Mais avant, c'est toute l'actualité économique qui vous est présentée par Demet Korkmaz.
+[1350.32s - 1353.94s] | SPEAKER_13   | On se retrouve juste après pour la deuxième partie de 64 minutes.
+[1354.06s - 1355.38s] | SPEAKER_13   | Restez avec nous sur TV5Monde.
+[1355.84s - 1372.87s] | SPEAKER_22   | Quelles seraient les conséquences de la fermeture du détroit d'Hormuz sur l'économie mondiale ?
+[1372.87s - 1374.35s] | SPEAKER_22   | C'est la question éco du jour.
+[1375.09s - 1378.33s] | SPEAKER_22   | Ce lundi, les bourses asiatiques ont toutes dévissé en ouverture.
+[1378.33s - 1384.33s] | SPEAKER_22   | C'est Taïwan qui a connu le plongeon le plus spectaculaire, moins 10%, suivi par Tokyo, moins 8%.
+[1384.33s - 1388.81s] | SPEAKER_22   | A Séoul, le recul de 5% a aussi fait trembler les actionnaires.
+[1389.31s - 1393.41s] | SPEAKER_22   | Toutefois, le calme est revenu en fin de séance avec des replis moins marqués.
+[1393.73s - 1396.91s] | SPEAKER_22   | Mais alors qu'en Europe, les réactions sont restées plus mesurées.
+[1397.39s - 1401.49s] | SPEAKER_22   | Les enjeux évidemment ne sont pas les mêmes et surtout, les investisseurs pour le moment
+[1401.49s - 1405.29s] | SPEAKER_22   | ne semblent pas croire à la possibilité d'une fermeture du détroit d'Ormuz.
+[1405.29s - 1409.85s] | SPEAKER_22   | L'Iran avait déjà brandi la menace dans le passé, sans passer à l'action.
+[1410.19s - 1412.75s] | SPEAKER_22   | C'est ce que veut croire du moins cet expert des marchés financiers.
+[1412.75s - 1421.47s] | SPEAKER_10   | « La plupart des investisseurs estiment qu'il ne s'agit pas d'une conflagration, mais d'un embrasement à court terme du conflit au Moyen-Orient.
+[1424.05s - 1427.51s] | SPEAKER_10   | Ils sont relativement sereins quant à la situation et son évaluation.
+[1429.69s - 1437.67s] | SPEAKER_21   | Ce n'est qu'en cas d'escalade spectaculaire, d'une expansion du conflit, que les marchés boursiers réagiraient à des ventes massives. »
+[1437.67s - 1440.63s] | SPEAKER_22   | Les cours du pétrole ont aussi fait le yo-yo sur les marchés.
+[1440.63s - 1444.33s] | SPEAKER_22   | En Asie, le prix du baril s'est envolé de presque 6%.
+[1444.33s - 1448.83s] | SPEAKER_22   | Le Brent de la mer du Nord a atteint les 82 dollars avant de retomber.
+[1449.31s - 1452.17s] | SPEAKER_22   | Là encore, en Europe, les cours sont restés plus stables.
+[1452.61s - 1456.23s] | SPEAKER_22   | Mais alors, pourquoi cette plus grande fébrilité des marchés asiatiques ?
+[1456.23s - 1462.15s] | SPEAKER_22   | Eh bien, tout simplement parce que la Chine, la Thaïlande, la Corée du Sud ou l'Inde sont des gros importateurs d'or noir.
+[1462.67s - 1468.67s] | SPEAKER_22   | 70% du pétrole qui transite par le détroit d'Ormuz est à destination de ces pays en Asie.
+[1468.67s - 1478.99s] | SPEAKER_22   | Pour bien comprendre les enjeux autour de ce détroit large de 38 km seulement, il faut savoir qu'environ 20 millions de barils passent quotidiennement par Hormuz.
+[1479.35s - 1483.11s] | SPEAKER_22   | Ces 20 millions de barils, c'est 30% de la consommation mondiale.
+[1483.57s - 1488.99s] | SPEAKER_22   | Mais il n'y a pas que le pétrole. 20% du gaz naturel liquéfié mondial emprunte aussi ce passage.
+[1489.39s - 1496.81s] | SPEAKER_22   | C'est 310 millions de mètres cubes par jour et 80% de cette production des pays du Golfe part aussi en Asie.
+[1497.33s - 1500.47s] | SPEAKER_22   | Or, les capacités de production de GNL sont partout saturées.
+[1500.65s - 1507.17s] | SPEAKER_22   | L'Australie a atteint 90% de ses capacités, les États-Unis sont à 100% alors que la Russie a dépassé les siennes.
+[1507.57s - 1511.77s] | SPEAKER_22   | Par conséquent, le volume perdu serait presque impossible à remplacer.
+[1512.19s - 1517.09s] | SPEAKER_22   | Mais au fond, est-ce que Téhéran prendrait vraiment le risque de se couper de toute cette manne ?
+[1517.09s - 1522.91s] | SPEAKER_22   | Peu probable, disent certains analystes, car le pétrole représente pour l'Iran entre 20 et 25% de son PIB.
+[1523.37s - 1528.13s] | SPEAKER_22   | Bloquer le détroit d'Hormuz aurait aussi de graves répercussions sur son économie.
+[1528.57s - 1533.05s] | SPEAKER_22   | Pour l'heure, les images satellites montrent une activité maritime relativement habituelle dans la zone.
+[1533.49s - 1537.93s] | SPEAKER_22   | Par contre, les tarifs pour affréter un tanker dans le golfe Persique ont presque doublé
+[1537.93s - 1541.43s] | SPEAKER_22   | et les primes d'assurance ont augmenté de 60%.
+[1541.43s - 1543.65s] | SPEAKER_22   | Voilà, c'est tout pour le journal de l'écho.
+[1543.85s - 1546.15s] | SPEAKER_22   | Très bonne suite de programme à vous tous sur TV5MONDE.

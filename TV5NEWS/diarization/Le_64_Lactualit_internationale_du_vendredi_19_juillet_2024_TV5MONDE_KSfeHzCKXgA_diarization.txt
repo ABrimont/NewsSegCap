@@ -1,0 +1,324 @@
+INTERVALLE           | LOCUTEUR     | TEXTE
+----------------------------------------------------------------------------------------------------
+[002.45s - 007.07s] | SPEAKER_19   | Bienvenue dans votre grand rendez-vous d'info, le 64 minutes sur TV5MONDE.
+[007.65s - 009.35s] | SPEAKER_19   | Deux salles, deux ambiances aux Etats-Unis.
+[009.45s - 013.33s] | SPEAKER_19   | Les Républicains viennent d'investir Donald Trump pour la présidentielle de novembre.
+[013.47s - 015.87s] | SPEAKER_19   | Image d'un parti uni derrière son candidat.
+[016.41s - 018.73s] | SPEAKER_19   | Ambiance en revanche plus fébrile chez les démocrates.
+[018.87s - 022.85s] | SPEAKER_19   | Joe Biden, testé positif au Covid-19, est à l'isolement.
+[023.11s - 027.13s] | SPEAKER_19   | Alors finira-t-il par jeter l'éponge des cryptages dans notre grand angle ?
+[027.73s - 029.59s] | SPEAKER_19   | Et puis à suivre l'invité de Patrick Simonin.
+[029.59s - 031.81s] | SPEAKER_19   | Il reçoit aujourd'hui l'artiste Alain Chanfort.
+[032.01s - 033.93s] | SPEAKER_19   | Interview à découvrir dans 50 minutes.
+[034.35s - 036.55s] | SPEAKER_19   | Mais d'abord, les principaux titres de l'actualité.
+[046.60s - 051.84s] | SPEAKER_19   | Une panne informatique mondiale perturbe depuis ce matin de nombreux secteurs d'activité à travers le monde.
+[052.02s - 054.44s] | SPEAKER_19   | Le trafic aérien a été fortement ralenti.
+[054.90s - 058.76s] | SPEAKER_19   | De même que les banques, les télécommunications ou encore la bourse de Londres.
+[059.16s - 061.34s] | SPEAKER_19   | Une panne liée au géant de la tech, Microsoft.
+[062.24s - 066.40s] | SPEAKER_19   | Une attaque de drone contre Tel Aviv en Israël, ça s'est passé la nuit dernière.
+[066.40s - 070.26s] | SPEAKER_19   | L'attaque a été revendiquée par les rebelles houthis du Yémen, proche de l'Iran.
+[070.68s - 072.04s] | SPEAKER_19   | Une personne a été tuée.
+[072.64s - 076.16s] | SPEAKER_19   | Et puis nous irons à Mousseau, capitale mondiale de l'émeraude, en Colombie,
+[076.26s - 078.24s] | SPEAKER_19   | reportage auprès des mineurs artisanaux.
+[078.66s - 082.30s] | SPEAKER_19   | Ils sont des centaines à se lancer chaque jour dans la recherche de la pierre précieuse
+[082.30s - 083.84s] | SPEAKER_19   | qui pourrait bien changer leur vie.
+[086.94s - 090.46s] | SPEAKER_19   | Secteur aérien, réseau de transport, médias partout dans le monde.
+[090.60s - 094.38s] | SPEAKER_19   | Depuis ce matin, des entreprises signalent d'importants problèmes informatiques.
+[094.38s - 098.50s] | SPEAKER_19   | La cause de cette panne a été identifiée sur Microsoft.
+[098.68s - 102.70s] | SPEAKER_19   | Le géant de la tech dit s'attendre à ce qu'une solution soit bientôt trouvée.
+[102.80s - 104.20s] | SPEAKER_19   | Explication de Luc Hortel.
+[105.30s - 110.06s] | SPEAKER_15   | Telle une traînée de poudre, l'écran bleu de la mort se répand à travers le globe.
+[110.62s - 115.44s] | SPEAKER_15   | Une panne informatique géante survenue ce vendredi sème la zizanie dans l'économie mondiale.
+[115.96s - 121.38s] | SPEAKER_15   | Parmi les secteurs affectés, la bourse londonienne, les aéroports et même les chaînes de télévision.
+[121.38s - 126.02s] | SPEAKER_10   | « Cela nous affecte, nous, à Sky News, dans notre émission, comme beaucoup de clients et d'entreprises.
+[126.44s - 132.08s] | SPEAKER_10   | Ce qui s'est passé, c'est que nous pensons qu'une société de logiciels de cybersécurité appelée CrowdStrike s'est apparemment effondrée.
+[132.58s - 138.84s] | SPEAKER_10   | Si nous regardons notre studio, voici à quoi cela ressemble sur de nombreux ordinateurs à travers le monde en ce moment. »
+[138.84s - 141.92s] | SPEAKER_15   | Certaines entreprises se sont retrouvées entièrement à l'arrêt.
+[142.30s - 149.62s] | SPEAKER_15   | C'est le cas de cette chaîne de supermarchés en Australie, contrainte de fermer l'ensemble de ses boutiques, faute de pouvoir faire fonctionner ses caisses.
+[149.62s - 153.74s] | SPEAKER_15   | Mais c'est surtout dans les aéroports où l'impact du bug est le plus visible.
+[154.32s - 159.62s] | SPEAKER_15   | De nombreux avions restent cloués au sol, forçant les passagers à attendre que la panne soit résolue.
+[160.72s - 167.84s] | SPEAKER_15   | C'est un truc de fou. C'est assez angoissant quand même finalement de se dire qu'on dépend de pas grand chose.
+[168.48s - 176.80s] | SPEAKER_15   | A l'origine du problème, une mise à jour défectueuse d'un logiciel antivirus déployé sur Windows, système d'exploitation le plus répandu au monde.
+[176.80s - 184.38s] | SPEAKER_15   | La société de cybersécurité CrowdStrike est mise en cause. Son PDG a annoncé dans la matinée la mise en place d'un correctif.
+[185.78s - 193.26s] | SPEAKER_14   | Il ne s'agit pas d'un incident de sécurité ou d'une cyberattaque. Le problème a été identifié, isolé et un correctif a été déployé.
+[194.22s - 198.18s] | SPEAKER_15   | Ce correctif ne s'appliquera pas automatiquement sur les machines touchées par la panne.
+[198.68s - 202.72s] | SPEAKER_15   | Le retour à la normale pour les entreprises concernées risque donc de prendre du temps.
+[202.72s - 208.20s] | SPEAKER_15   | Cette crise est la conséquence directe d'une informatique mondiale uniformisée, selon cet expert.
+[208.62s - 211.54s] | SPEAKER_05   | Ça pose un problème d'un nœud critique.
+[211.98s - 217.94s] | SPEAKER_05   | On a de fait cet éditeur américain qui est un nœud critique mondial, in fine,
+[218.48s - 221.36s] | SPEAKER_05   | et lorsqu'il y a un problème, c'est tout le monde qui a un problème.
+[221.72s - 227.42s] | SPEAKER_05   | Est-ce qu'on ne commencerait pas un travail pour diversifier un petit peu les logiciels qu'on utilise,
+[227.42s - 232.34s] | SPEAKER_05   | prendre aussi cette considération-là en ligne de compte lorsqu'on fait des achats,
+[232.34s - 236.02s] | SPEAKER_05   | lorsqu'on installe les différents logiciels au sein de l'entreprise.
+[237.16s - 242.32s] | SPEAKER_15   | En début d'après-midi, le trafic de certains aéroports reprenait doucement, comme ici à Berlin.
+[242.94s - 247.82s] | SPEAKER_15   | Le temps d'une matinée, la panne des écrans bleus aura déjà marqué l'histoire de l'informatique.
+[249.99s - 251.67s] | SPEAKER_19   | Frappe meurtrière en Israël.
+[251.73s - 256.41s] | SPEAKER_19   | Les rebelles Houthis du Yémen revendiquent une attaque de drones contre la ville de Tel Aviv.
+[256.61s - 258.03s] | SPEAKER_19   | Elle a été menée la nuit dernière.
+[258.29s - 261.07s] | SPEAKER_19   | Une personne a été tuée, plusieurs autres blessés.
+[261.15s - 262.41s] | SPEAKER_19   | Philippine de Clermont-Tonnerre.
+[263.76s - 266.56s] | SPEAKER_18   | Tel Aviv, de nouveau en état d'alerte maximale.
+[267.14s - 270.08s] | SPEAKER_18   | Ambulance et policiers cadrissent ce carrefour du centre-ville.
+[270.66s - 279.98s] | SPEAKER_18   | Cette nuit, une importante explosion a retenti dans un immeuble situé à proximité du croisement de l'avenue Ben Yehouda et de la rue Shalom Aleichem.
+[280.60s - 283.88s] | SPEAKER_18   | Une personne a été tuée et deux autres légèrement blessées.
+[284.44s - 286.50s] | SPEAKER_18   | Plusieurs résidents sont en état de choc.
+[288.05s - 292.35s] | SPEAKER_13   | Le personnel d'urgence, les démineurs et les patrouilleurs sont arrivés sur les lieux.
+[292.35s - 295.85s] | SPEAKER_13   | Nous avons compris qu'il s'agissait d'une explosion de grande ampleur.
+[296.27s - 299.59s] | SPEAKER_13   | Plusieurs bâtiments ont été touchés par les éclats de cette explosion.
+[300.19s - 303.13s] | SPEAKER_08   | Ce bruit-là, je ne l'avais jamais entendu auparavant.
+[303.71s - 308.93s] | SPEAKER_08   | Il m'a réveillé parce que la vibration du son ressemblait à celle d'un 747.
+[309.67s - 312.71s] | SPEAKER_08   | Et puis l'explosion, comme si tout avait explosé dans la pièce.
+[312.99s - 314.65s] | SPEAKER_08   | Les fenêtres et les choses du plafond.
+[315.01s - 318.75s] | SPEAKER_08   | Et c'était sur moi, rien de lourd, mais beaucoup de débris, de choses.
+[319.45s - 323.39s] | SPEAKER_18   | Quelques temps plus tard, l'attaque est revendiquée par les rebelles houthis au Yémen.
+[326.06s - 330.38s] | SPEAKER_03   | L'opération a été menée en utilisant un nouveau drone nommé Jaffa,
+[331.02s - 336.32s] | SPEAKER_03   | capable de contourner les systèmes de défense aérienne de l'ennemi et indétectable par les radars.
+[337.82s - 343.10s] | SPEAKER_18   | Le groupe menace de mener de nouvelles attaques en profondeur contre le territoire israélien.
+[343.10s - 346.28s] | SPEAKER_18   | C'est la première fois qu'il vise directement Tel Aviv.
+[346.28s - 356.10s] | SPEAKER_18   | L'armée israélienne a reconnu des failles. Si, assure-t-elle, le drone a pu être détecté, les systèmes d'interception et de défense n'ont pas été activés.
+[358.29s - 367.27s] | SPEAKER_19   | Un journaliste américain condamné à 16 ans de prison en Russie, Evan Gerkovic, a été reconnu coupable d'espionnage à l'issue d'un procès expéditif à huis clos.
+[367.83s - 372.87s] | SPEAKER_19   | Ce journaliste de 32 ans, correspondant du Wall Street Journal, avait été arrêté en 2023.
+[373.47s - 376.51s] | SPEAKER_19   | Reporter sans frontières dénonce une prise d'otage.
+[376.51s - 386.23s] | SPEAKER_19   | Il promet à son camp la victoire. Donald Trump a officiellement été investi candidat des Républicains pour la présidentielle américaine du 5 novembre.
+[386.33s - 390.51s] | SPEAKER_19   | Les Républicains qui étaient réunis jusqu'à hier en convention dans le Wisconsin.
+[390.91s - 398.45s] | SPEAKER_19   | L'événement s'est refermé sur un discours fleuve de Donald Trump, discours dans lequel il n'hésite pas à évoquer la main de Dieu. Antoine Delpierre.
+[401.05s - 405.19s] | SPEAKER_09   | Même devant ceux que ces outrances galvanisent, les fidèles parmi les fidèles,
+[405.63s - 410.17s] | SPEAKER_09   | il ne fallait pas trop en faire, ne pas trop abuser du miracle du 13 juillet dernier,
+[410.55s - 413.07s] | SPEAKER_09   | lorsqu'il échappait à une tentative d'assassinat.
+[413.57s - 416.73s] | SPEAKER_09   | Mais comment ne pas s'en servir le jour de son investiture,
+[417.05s - 420.53s] | SPEAKER_09   | le jour où le mouvement MAGA, Make America Great Again,
+[420.53s - 425.93s] | SPEAKER_09   | finit de digérer un parti républicain désormais tout acquis à la cause de Donald Trump.
+[425.93s - 434.19s] | SPEAKER_09   | Un homme changé par l'épreuve, trop douloureuse à raconter, précise-t-il, mais qu'il va tout de même détailler et interpréter pendant de longues minutes.
+[436.74s - 443.86s] | SPEAKER_11   | Le sang coulait partout et pourtant, d'une certaine manière, je me sentais en sécurité parce que j'avais Dieu à mes côtés. C'est ce que j'ai ressenti.
+[446.25s - 453.55s] | SPEAKER_09   | Une narration sur prompteur, écrite avec foi et dévotion par son équipe de campagne et reprise à la tribune par ses soutiens.
+[453.55s - 474.01s] | SPEAKER_07   | « Je pense que c'était une intervention divine. L'effet que cela a eu sur Donald Trump, c'est qu'il n'était plus seulement le candidat d'un parti politique ou un ancien président ou un futur président. C'était le leader d'une nation. »
+[474.01s - 481.57s] | SPEAKER_09   | De sa famille au simple partisan, en passant par un pasteur, un ancien secrétaire d'État ou encore un catcher, icône des années 80.
+[481.57s - 487.93s] | SPEAKER_09   | Tous sont venus dire leur admiration pour Donald Trump.
+[488.75s - 494.05s] | SPEAKER_09   | Pas sûr néanmoins qu'ils aient tout écouté du plus long discours de l'histoire des conventions nationales.
+[494.05s - 498.59s] | SPEAKER_09   | Une heure et 40 minutes où après avoir dépeint l'intervention divine du 13 juillet,
+[498.95s - 504.79s] | SPEAKER_09   | l'ancien président américain a retrouvé ses accents populistes et sa cible favorite, les étrangers.
+[505.29s - 509.77s] | SPEAKER_09   | Rendu coupable du chômage alors même que les créations d'emplois dépassent les prévisions aux Etats-Unis,
+[510.19s - 513.21s] | SPEAKER_09   | coupable des crimes, de la drogue et du déclin américain.
+[513.23s - 520.93s] | SPEAKER_11   | Je mettrai fin à la crise de l'immigration illégale en fermant notre frontière et en achevant le mur dont j'ai déjà construit la majorité.
+[523.40s - 528.34s] | SPEAKER_09   | Expulser les étrangers sans papier, forer toujours plus pour exploiter les énergies fossiles,
+[528.76s - 530.90s] | SPEAKER_09   | arrêter l'inflation, baisser les taux d'intérêt.
+[531.38s - 534.18s] | SPEAKER_09   | Dans sa vision du monde au bord de la Troisième Guerre mondiale,
+[534.18s - 540.42s] | SPEAKER_09   | Donald Trump entend tout aussi facilement mettre un terme à chaque crise internationale avec un coup de téléphone.
+[540.92s - 544.92s] | SPEAKER_09   | A l'entendre, pas de guerre en Ukraine ou à Gaza s'il était à la Maison-Blanche.
+[546.44s - 551.16s] | SPEAKER_09   | A Milwaukee, la convention républicaine aura consacré le culte d'un Donald Trump
+[551.16s - 556.56s] | SPEAKER_09   | à l'aura décuplé aux yeux de ses partisans, gonflés à bloc par son image de combattant.
+[558.60s - 561.34s] | SPEAKER_19   | La bataille se poursuit à l'Assemblée nationale française.
+[561.68s - 563.86s] | SPEAKER_19   | Après la bataille du Perchoir remportée par Yale,
+[563.86s - 568.44s] | SPEAKER_19   | les députés s'attaquaient à la répartition des autres postes clés.
+[568.94s - 572.70s] | SPEAKER_19   | Pour nous aider à comprendre les enjeux de cette nouvelle étape parlementaire,
+[572.78s - 577.52s] | SPEAKER_19   | Richard Verly, correspondant en France du site d'information suisse Blic. Bonsoir Richard.
+[577.54s - 577.92s] | SPEAKER_16   | Bonsoir.
+[578.18s - 580.44s] | SPEAKER_19   | Merci d'être avec nous ce soir Richard.
+[580.44s - 584.94s] | SPEAKER_19   | Alors peut-être un mot d'abord sur la réélection de Yael Brunpivé à la présidence de l'Assemblée.
+[585.32s - 587.50s] | SPEAKER_19   | On a presque envie de dire tout ça pour ça.
+[588.00s - 591.42s] | SPEAKER_16   | Oui, c'est exactement ce que beaucoup de gens pensent, beaucoup d'observateurs.
+[591.78s - 595.44s] | SPEAKER_16   | Parce qu'effectivement, Yael Brunpivé a retrouvé son siège de présidente.
+[596.40s - 605.86s] | SPEAKER_16   | Une majorité pourrait se dessiner entre le centre droit qu'elle représente et la droite traditionnelle, les Républicains, aujourd'hui dirigés par Laurent Wauquiez.
+[606.38s - 611.02s] | SPEAKER_16   | Or, ce camp-là, il aurait déjà pu gouverner ensemble avant la dissolution.
+[611.32s - 616.70s] | SPEAKER_16   | La grande différence, c'est qu'avant cette dissolution, ils avaient à peu près 300 députés ensemble.
+[617.02s - 618.60s] | SPEAKER_16   | Aujourd'hui, ils n'en ont plus que 220.
+[618.92s - 620.86s] | SPEAKER_16   | Donc oui, tout ça pour ça, c'est une bonne question.
+[620.86s - 624.82s] | SPEAKER_19   | Et pourquoi est-ce que la gauche a d'emblée contesté cette réélection ?
+[624.82s - 628.84s] | SPEAKER_16   | Alors, il y a deux raisons. Il y a une contestation de forme, mais qui n'est pas mince.
+[629.22s - 632.52s] | SPEAKER_16   | C'est que 17 députés sont en fait ministres.
+[632.82s - 636.28s] | SPEAKER_16   | C'est-à-dire qu'ils étaient ministres dans le gouvernement sortant, qui est démissionnaire.
+[636.42s - 639.70s] | SPEAKER_16   | Emmanuel Macron a accepté la démission de Gabriel Attal et de son gouvernement.
+[640.14s - 641.42s] | SPEAKER_16   | Mais ils sont en affaires courantes.
+[641.54s - 644.40s] | SPEAKER_16   | Donc, de facto, ils ont toujours un bureau dans leur ministère.
+[644.74s - 647.84s] | SPEAKER_16   | Ils appartiennent donc à ce qu'on appelle le pouvoir exécutif.
+[648.20s - 649.42s] | SPEAKER_16   | En même temps, ils ont été élus.
+[649.74s - 652.16s] | SPEAKER_16   | Et au titre de leur rôle de député, ils ont voté.
+[652.16s - 654.52s] | SPEAKER_16   | Or, ça, c'est le pouvoir législatif.
+[654.82s - 660.26s] | SPEAKER_16   | Peut-on accepter que le pouvoir exécutif se mêle d'une décision du pouvoir législatif,
+[660.34s - 663.12s] | SPEAKER_16   | à savoir la nomination de la présidente de l'Assemblée nationale ?
+[663.12s - 664.02s] | SPEAKER_16   | Là, il y a deux écoles.
+[664.40s - 667.16s] | SPEAKER_16   | Certains constitutionnalistes disent oui, c'est possible.
+[667.52s - 668.22s] | SPEAKER_16   | D'autres, non.
+[668.56s - 671.80s] | SPEAKER_16   | Et c'est ce qu'a voulu soulever la gauche, qui va peut-être déposer des recours.
+[671.86s - 675.16s] | SPEAKER_16   | Et le deuxième objection, c'est une objection d'ordre politique,
+[675.42s - 678.00s] | SPEAKER_16   | démocratique, entre guillemets, sur le thème,
+[678.34s - 682.30s] | SPEAKER_16   | puisque la droite disait ne pas vouloir travailler avec Emmanuel Macron,
+[682.30s - 686.08s] | SPEAKER_16   | Pourquoi au dernier moment a-t-elle donné ses voix à Yael Brunpivé ?
+[686.08s - 690.38s] | SPEAKER_16   | Sans doute en échange de postes variés à responsabilité au sein de l'Assemblée nationale.
+[690.64s - 693.86s] | SPEAKER_19   | Voilà qui est donc très clair. On va revenir à présent sur l'enjeu du jour,
+[693.98s - 696.30s] | SPEAKER_19   | donc l'élection du bureau de l'Assemblée nationale.
+[696.40s - 698.58s] | SPEAKER_19   | D'abord Richard, le bureau de l'Assemblée c'est quoi ?
+[698.58s - 702.02s] | SPEAKER_16   | Alors le bureau de l'Assemblée c'est tous ces postes qu'on appelle à responsabilité.
+[702.14s - 705.50s] | SPEAKER_16   | Vous avez les postes de vice-président, ce sont ces personnes qui siègent,
+[705.58s - 708.42s] | SPEAKER_16   | qui dirigent les débats lorsque Yael Brunpivé ne le fait pas elle-même.
+[708.42s - 715.64s] | SPEAKER_16   | Vous avez les caisseurs qui règlent toutes les questions d'intendance de l'Assemblée. L'Assemblée, c'est aussi une entreprise, si je puis dire, qu'il faut gérer.
+[716.10s - 724.34s] | SPEAKER_16   | Donc ça représente à peu près une trentaine de postes. Et bien évidemment, avec tous ces postes, il y a quelquefois des avantages matériels, appartements de fonction et autres.
+[724.40s - 731.54s] | SPEAKER_16   | Mais il y a surtout la capacité d'orienter les débats, de peser sur cette institution essentielle à la vie de la République qu'est l'Assemblée nationale.
+[731.54s - 738.72s] | SPEAKER_19   | Et traditionnellement, ces postes clés, ils sont occupés par des personnes issues du camp présidentiel ou pas nécessairement ?
+[738.72s - 746.28s] | SPEAKER_16   | Non, normalement, la règle, c'est que la répartition de ces postes doit se faire au prorata de l'importance du groupe.
+[746.54s - 751.52s] | SPEAKER_16   | Aujourd'hui, c'est une assemblée très morcelée, puisque là, on parle de camp présidentiel ou de la gauche,
+[751.80s - 759.48s] | SPEAKER_16   | mais en réalité, vous avez 11 groupes politiques, et normalement, le premier groupe, le plus important, devrait avoir le plus de postes.
+[759.48s - 765.90s] | SPEAKER_16   | Sauf que le plus important, c'est le Rassemblement national et que tous les autres partis font une sorte de cordon sanitaire
+[765.90s - 771.68s] | SPEAKER_16   | et refusent jusqu'à hier, on va voir ce qui va se passer, que le Rassemblement national ait des postes à responsabilité.
+[772.06s - 780.14s] | SPEAKER_16   | Là, ce serait quand même très problématique puisque la première force politique du pays se verrait privée de responsabilité au sein du pouvoir législatif.
+[780.50s - 785.02s] | SPEAKER_19   | Et déjà aujourd'hui, les choses ont l'air assez compliquées. Alors on va peut-être reprendre le fil de la journée.
+[785.02s - 792.04s] | SPEAKER_19   | Les présidents des groupes politiques avaient donc rendez-vous ce matin à 10h pour essayer de s'accorder sur la répartition de ces postes.
+[792.22s - 795.64s] | SPEAKER_19   | Mais alors visiblement, la première réunion a tourné court. Pourquoi ? Qu'est-ce qui s'est passé ?
+[795.64s - 801.28s] | SPEAKER_16   | Oui, parce qu'il y a eu un tour de vote. Donc on vote sur des candidats qui sont présentés par les groupes politiques.
+[801.46s - 804.90s] | SPEAKER_16   | Et on s'est aperçu qu'il y avait une dizaine de bulletins de vote en trop.
+[805.32s - 810.96s] | SPEAKER_16   | Alors ça ne manque pas d'alimenter cette petite sirène, justement, d'un scrutin mal surveillé.
+[810.96s - 814.00s] | SPEAKER_16   | Peut-être que celui d'hier avec les 17 ministres dont je vous ai parlé.
+[814.40s - 816.52s] | SPEAKER_16   | Bref, il faut reconnaître que ça tombe au mauvais moment.
+[816.88s - 822.40s] | SPEAKER_16   | Mais d'après ce qu'on sait à l'heure où je vous parle, c'est un défaut technique qui aurait dû être réglé et qui l'a sans doute été.
+[822.70s - 825.02s] | SPEAKER_19   | Et qui l'a sans doute été. Donc quelles sont les prochaines étapes ?
+[825.02s - 828.42s] | SPEAKER_19   | Là, les députés vont voter peut-être jusqu'au milieu de la nuit ?
+[828.42s - 833.90s] | SPEAKER_16   | Oui, alors l'Assemblée nationale va continuer sa session extraordinaire jusqu'à demain samedi.
+[834.08s - 836.60s] | SPEAKER_16   | Et ensuite, elle va l'interrompre et elle reprendra à la rentrée.
+[836.92s - 839.24s] | SPEAKER_16   | En fait, pour dire les choses, il y a deux questions essentielles.
+[839.24s - 841.04s] | SPEAKER_16   | La première, c'est celle que je viens d'évoquer.
+[841.04s - 844.78s] | SPEAKER_16   | Est-ce que le Rassemblement national, mais aussi la France insoumise,
+[845.10s - 847.44s] | SPEAKER_16   | ces deux camps qu'Emmanuel Macron appelle les extrêmes,
+[847.74s - 851.86s] | SPEAKER_16   | est-ce qu'ils vont pouvoir obtenir des postes à responsabilité dans cette Assemblée ?
+[851.86s - 855.72s] | SPEAKER_16   | Ça, c'est très important. Il en va quand même de l'avis démocratique, il faut bien le dire.
+[856.06s - 858.94s] | SPEAKER_16   | La deuxième question, c'est la puissante commission des finances.
+[859.08s - 862.36s] | SPEAKER_16   | Ça ne vous a pas échappé, les finances publiques de la France ne sont pas en très bon état.
+[862.68s - 865.10s] | SPEAKER_16   | Il y a des pressions, notamment de la part de la Commission européenne.
+[865.48s - 868.28s] | SPEAKER_16   | Or, traditionnellement, ce poste revient à l'opposition.
+[868.70s - 870.18s] | SPEAKER_16   | Alors là, vous n'y comprenez peut-être plus rien.
+[870.18s - 879.70s] | SPEAKER_16   | J'avoue que moi aussi, des fois, c'est compliqué. Parce que la droite républicaine, qui a voté hier avec le camp macroniste pour élire Yaoul Brown-Pivet,
+[879.88s - 883.90s] | SPEAKER_16   | néanmoins s'est déclarée dans l'opposition de manière à obtenir la présence de la Commission des finances.
+[883.90s - 887.70s] | SPEAKER_19   | – C'est ça, ils ont fait une alliance de circonstances pour le vote et ensuite, ils se sont déclarés comme étant dans l'opposition.
+[887.70s - 894.58s] | SPEAKER_16   | – Au fond, on pourrait dire qu'ils ont retourné le « en même temps » contre le président, puisqu'ils veulent en même temps faire partie de la majorité et de l'opposition.
+[895.08s - 898.32s] | SPEAKER_16   | Avouez que c'est quand même un peu surprenant et que pour beaucoup d'électeurs, c'est déroutant.
+[898.32s - 905.28s] | SPEAKER_19   | Et un dernier mot sur ce premier tour du scrutin qui a été annulé tout simplement par la présidente de l'Assemblée. Qu'est-ce qui s'est passé ?
+[905.28s - 911.08s] | SPEAKER_16   | Je vous le disais, une dizaine de bulletins en trop ont été retrouvés. Donc c'est une anomalie matérielle.
+[911.46s - 918.02s] | SPEAKER_16   | Maintenant, elle ne va pas manquer de jeter un voile hasardeux sur la manière dont tout ça se passe.
+[918.30s - 922.10s] | SPEAKER_16   | Mais encore une fois, ce qu'il faut garder en tête, et pour ça c'est une vraie question,
+[922.10s - 928.10s] | SPEAKER_16   | est-ce que le pouvoir législatif en France va être capable d'intégrer la totalité des groupes politiques ?
+[928.32s - 929.10s] | SPEAKER_16   | Ce qui serait logique.
+[929.44s - 933.94s] | SPEAKER_16   | Ou est-ce que le barrage républicain qu'on a vu au moment de l'élection va exclure le Rassemblement national ?
+[933.94s - 940.04s] | SPEAKER_16   | Ce serait aussi lui donner un énorme argument pour dire qu'on le rejette hors de la République alors qu'il se comporte bien comme parti.
+[940.38s - 942.60s] | SPEAKER_16   | Il faut faire attention à ce genre de choses. On va voir ce que ça va donner.
+[942.80s - 945.58s] | SPEAKER_19   | Merci beaucoup, Richard Berly, pour votre analyse.
+[945.68s - 947.50s] | SPEAKER_19   | Et à bientôt sur le plateau du 64.
+[948.10s - 954.98s] | SPEAKER_19   | Tout autre sujet à présent, le bilan au Bangladesh qui monte à 75 morts depuis le 1er juillet.
+[954.98s - 959.76s] | SPEAKER_19   | mouvement de contestation étudiant secoue le pays mouvement pour réclamer une réforme du
+[959.76s - 964.08s] | SPEAKER_19   | recrutement dans la fonction publique aujourd'hui des manifestants ont pris d'assaut une prison du
+[964.08s - 969.68s] | SPEAKER_19   | centre du pays ils ont libéré des centaines de détenus avant de mettre le feu à l'établissement
+[969.68s - 975.68s] | SPEAKER_19   | en côte d'ivoire la campagne de vaccination contre le paludisme a débuté elle concerne les enfants
+[975.68s - 980.50s] | SPEAKER_19   | de moins de deux ans le pays est le cinquième d'afrique a administré ce vaccin c'est un reportage
+[980.50s - 986.98s] | SPEAKER_11   | de Cléophèse Mousselat et Hugo Barbieu. Comme des dizaines d'autres mères, Ayaren est arrivé
+[986.98s - 991.38s] | SPEAKER_11   | tôt ce jour-là au centre de santé pour faire vacciner sa fille de 9 mois contre le paludisme.
+[991.38s - 996.96s] | SPEAKER_11   | Un acte totalement gratuit et c'est grâce à cette prise en charge que la fillette est aujourd'hui
+[996.96s - 1001.52s] | SPEAKER_12   | protégée. Si vraiment il se trouvait que je devais payer de l'argent, vraiment ça n'allait pas être
+[1001.52s - 1006.02s] | SPEAKER_12   | facile. Non vraiment je suis très contente du fait que vraiment c'est pas payant, que c'est
+[1006.02s - 1010.70s] | SPEAKER_12   | gratuit parce que ça permet à mon enfant d'être en bonne santé. En pharmacie elle aurait dû débourser
+[1010.70s - 1014.62s] | SPEAKER_11   | Pour ces 80 000 francs CFA, soit 125 euros pour ce seul vaccin.
+[1015.40s - 1018.10s] | SPEAKER_11   | C'est la moitié du salaire mensuel moyen en Côte d'Ivoire.
+[1018.88s - 1021.76s] | SPEAKER_01   | Quand le vaccin est gratuit, il est accessible à toute couche sociale.
+[1022.96s - 1025.80s] | SPEAKER_01   | Pauvres comme riches, tout le monde bénéficie de cette gratuité.
+[1026.50s - 1031.58s] | SPEAKER_11   | Cette campagne est assurée par l'ONG Gavi, qui assure la vaccination des enfants des pays les plus pauvres.
+[1032.18s - 1035.62s] | SPEAKER_11   | Or, depuis 20 ans, la situation économique de la Côte d'Ivoire s'est améliorée.
+[1035.62s - 1039.08s] | SPEAKER_11   | Gavi va donc retirer progressivement son aide à Abidjan
+[1039.08s - 1041.38s] | SPEAKER_11   | ainsi qu'à 9 autres pays d'Afrique
+[1041.38s - 1043.86s] | SPEAKER_11   | comme le Nigeria, le Ghana et le Sénégal notamment
+[1043.86s - 1048.64s] | SPEAKER_11   | A l'avenir, ces pays devront assurer seuls les campagnes de vaccination
+[1048.64s - 1052.00s] | SPEAKER_11   | Une décision jugée précoce par certains experts
+[1052.00s - 1054.92s] | SPEAKER_11   | qui alertent lors d'une réunion Gavi à Abidjan
+[1054.92s - 1057.72s] | SPEAKER_20   | La croissance économique ne se traduit pas forcément
+[1057.72s - 1061.96s] | SPEAKER_20   | par une augmentation des dépenses de santé primaire
+[1061.96s - 1071.58s] | SPEAKER_20   | Il demeure un manque de clarté concernant les critères d'une transition Gavi-Réussi et sur la manière d'y parvenir.
+[1072.38s - 1078.72s] | SPEAKER_11   | La voie vers l'autofinancement de la vaccination en Côte d'Ivoire coûtera plus de 231 milliards de francs CFA au pays
+[1078.72s - 1082.58s] | SPEAKER_11   | et couvrira environ trois quarts des coûts d'une campagne de vaccination.
+[1083.56s - 1091.00s] | SPEAKER_11   | Comment s'assurer alors que les vaccins arriveront là où ils sont le plus nécessaire et qu'ils bénéficieront toujours aux enfants les plus précaires ?
+[1091.00s - 1094.02s] | SPEAKER_11   | Interroger le ministre ivoirien de la Santé se veut rassurant.
+[1094.76s - 1102.14s] | SPEAKER_00   | Je crois qu'avec toutes les mesures prises et le comité qu'on va mettre en place au niveau sous-régional et au niveau de l'Afrique pour surveiller cette sortie,
+[1102.30s - 1105.22s] | SPEAKER_00   | je pense que nous allons minimiser les risques.
+[1105.82s - 1111.38s] | SPEAKER_11   | La direction ivoirienne du programme de vaccination rappelle que le paludisme est un enjeu majeur en Côte d'Ivoire.
+[1112.04s - 1114.94s] | SPEAKER_11   | La maladie cause la mort de trois enfants par jour dans le pays.
+[1116.95s - 1119.21s] | SPEAKER_19   | Et place à présent à notre Une francophone.
+[1119.21s - 1131.50s] | SPEAKER_19   | Dernière répétition avant le défilé militaire du 21 juillet en Belgique. Dans 48 heures, Bruxelles célébrera la fête nationale.
+[1131.98s - 1138.38s] | SPEAKER_19   | Une performance préparée, vous allez le voir au millimètre près, reportage de notre consoeur de la RTBF, Rachel Crivellaro.
+[1139.04s - 1150.30s] | SPEAKER_22   | Dans les airs, sur la terre ou sur des roues, à quelques jours du défilé du 21 juillet, la grande muette peaufine les derniers détails.
+[1152.09s - 1156.11s] | SPEAKER_22   | Ce jour-là, ils sont 80 véhicules militaires et civils à la manœuvre.
+[1156.83s - 1159.21s] | SPEAKER_22   | Objectif, parader dans les règles de l'art.
+[1159.65s - 1164.05s] | SPEAKER_22   | 10 km à l'heure maximum, côte à côte, mais à distance réglementaire.
+[1164.57s - 1166.67s] | SPEAKER_22   | Le lieutenant Stéphane veille au crâne.
+[1167.19s - 1170.87s] | SPEAKER_04   | Ce qui est à corriger maintenant, c'est certaines trappes ou fenêtres qui sont restées ouvertes,
+[1171.19s - 1173.81s] | SPEAKER_04   | des drapeaux qui sont mal accrochés, des gens qui ne sont pas alignés.
+[1173.81s - 1176.61s] | SPEAKER_04   | Donc ça, ça doit vraiment être un point d'attention particulier.
+[1176.61s - 1182.84s] | SPEAKER_04   | Et grâce à ça, on arrivera à un défilé relativement de bonne augure.
+[1183.56s - 1190.90s] | SPEAKER_22   | Du côté des unités terrestres, autre consigne pour les 1500 militaires qui passeront devant la tribune royale.
+[1191.38s - 1197.30s] | SPEAKER_22   | Marcher à six de front, rester synchrone sous le regard exigeant du commandant des troupes.
+[1197.52s - 1199.86s] | SPEAKER_06   | L'état des troupes est bon, c'est sûr et certain.
+[1200.12s - 1204.74s] | SPEAKER_06   | Il y a bien sûr le petit stress du jour J qui avance.
+[1204.74s - 1206.36s] | SPEAKER_06   | Ça se passe relativement bien.
+[1206.36s - 1216.48s] | SPEAKER_06   | Pour le reste, le diable se cache dans les détails, la position des médailles, les chaussures bien graissées, les bas de pantalon bien alignés, etc.
+[1217.92s - 1221.56s] | SPEAKER_22   | La tension monte aussi pour la maréchale Fontana.
+[1222.08s - 1227.56s] | SPEAKER_22   | Elle a beau piloter l'exercice depuis plusieurs années, commenter le défilé, ça se prépare.
+[1227.66s - 1233.06s] | SPEAKER_17   | S'il y a des choses qui reviennent chaque année, il y a des nouveautés, notamment en termes de matériel, puisque la défense est en pleine évolution.
+[1233.06s - 1236.86s] | SPEAKER_17   | et le défilé justement l'occasion d'expliquer aux gens, de raconter des histoires
+[1236.86s - 1240.10s] | SPEAKER_17   | parce que derrière ce matériel, derrière des opérations, il y a des êtres humains
+[1240.10s - 1242.72s] | SPEAKER_17   | et c'est raconter ces histoires-là qui sont intéressantes
+[1242.72s - 1246.00s] | SPEAKER_17   | et ça permet aussi je pense aux téléspectateurs de décolder l'actualité.
+[1246.12s - 1248.58s] | SPEAKER_17   | Par exemple, que font nos militaires en Ukraine ?
+[1248.58s - 1253.52s] | SPEAKER_22   | Dans les airs aussi, dernière répétition en croisant les doigts pour un jour J,
+[1254.26s - 1255.42s] | SPEAKER_22   | sans drache nationale.
+[1257.16s - 1259.66s] | SPEAKER_19   | On l'appelle la capitale mondiale de l'émeraude.
+[1259.66s - 1269.10s] | SPEAKER_19   | À Mousseau, en Colombie, des centaines de mineurs artisanaux partent quotidiennement à la recherche d'une pierre précieuse qui pourra peut-être les sortir de la pauvreté.
+[1269.48s - 1271.78s] | SPEAKER_19   | Des images commentées par Antoine Delpierre.
+[1272.18s - 1281.94s] | SPEAKER_09   | La scène se répète plusieurs fois par mois. Après une interminable attente, ils sont des centaines à se ruer sur les miettes de l'industrie minière.
+[1281.94s - 1294.42s] | SPEAKER_09   | Un museau, capitale mondiale de l'émeraude, les Guaqueros, les chercheurs de trésors, espèrent trouver dans les gravats rejetés par les multinationales la petite pierre précieuse verte qui fera leur fortune.
+[1294.98s - 1297.72s] | SPEAKER_09   | Une course effrénée qui vire souvent à la bousculade.
+[1300.11s - 1306.47s] | SPEAKER_02   | Je n'y vais pas parce que les gens y sont terribles. Ils vous attrapent, vous jettent, vous piétinent et vous écrasent.
+[1306.47s - 1312.40s] | SPEAKER_02   | C'est pour cela que je n'ose pas aller là-bas chez ces guerriers.
+[1314.78s - 1321.52s] | SPEAKER_09   | Dans de grands sacs de plusieurs kilos, les guaceros transportent les déchets des mines vers la rivière pour les passer au crible,
+[1321.84s - 1324.36s] | SPEAKER_09   | avec la certitude souvent de ne rien trouver.
+[1325.12s - 1330.54s] | SPEAKER_09   | Pour les rares chanceux, direction Mousseau, la ville où tout quasiment tourne autour de l'émeraude.
+[1330.54s - 1337.54s] | SPEAKER_09   | Ça commence avec la pierre, telle qu'elle est, à l'état brut, puis on la modèle et on la façonne.
+[1339.20s - 1345.88s] | SPEAKER_09   | Même ainsi façonnée et prête à être certie, ces émeraudes ne sauraient faire oublier qu'à quelques kilomètres de là,
+[1346.28s - 1351.16s] | SPEAKER_09   | les guaceros patauchent dans les rejets miniers et l'illusion de devenir riche.
+[1352.10s - 1357.00s] | SPEAKER_13   | La première que j'ai trouvée avec mes camarades, elle valait environ 2500 dollars.
+[1357.00s - 1361.86s] | SPEAKER_13   | Et on se l'est partagé à quatre. On voulait économiser cet argent, mais on l'a dépensé.
+[1363.08s - 1366.36s] | SPEAKER_15   | Quand une personne vient ici, elle ne s'en met pas plein les poches.
+[1366.68s - 1368.04s] | SPEAKER_15   | C'est un travail qui prend du temps.
+[1368.58s - 1371.40s] | SPEAKER_15   | On peut en quelques jours avoir une bonne récompense pour notre travail,
+[1371.86s - 1373.62s] | SPEAKER_15   | mais aussi ne rien trouver de toute sa vie.
+[1374.72s - 1381.56s] | SPEAKER_09   | De loin, premier producteur au monde, la Colombie a exporté pour 122 millions de dollars d'émeraudes en 2022.
+[1382.18s - 1387.44s] | SPEAKER_09   | Mais la plus grosse part du gâteau reste entre les mains des multinationales et de quelques puissantes familles
+[1387.44s - 1392.06s] | SPEAKER_09   | dans ce pays où l'extrême pauvreté touche 37% de la population.
+[1394.47s - 1399.47s] | SPEAKER_19   | Et on part maintenant sur les côtes turques où l'on peut observer un phénomène naturel plutôt réjouissant,
+[1399.69s - 1401.61s] | SPEAKER_19   | le baby-boom des tortues marines.
+[1402.09s - 1406.37s] | SPEAKER_19   | Dans le sud de la Turquie, certaines plages sont même interdites de 20h à 8h du matin
+[1406.37s - 1408.85s] | SPEAKER_19   | pour laisser le champ libre à ces petits animaux.
+[1408.97s - 1409.93s] | SPEAKER_19   | Jules-Alain Larilleux.
+[1409.93s - 1416.33s] | SPEAKER_14   | A peine sortie du nid et déjà un défi d'envergure pour ces bébés tortues.
+[1416.91s - 1418.85s] | SPEAKER_14   | Il faut rejoindre la mer à tout prix.
+[1419.67s - 1425.07s] | SPEAKER_14   | Ces tortues kawan font aujourd'hui l'objet d'une politique de préservation stricte qui porte ses fruits.
+[1425.59s - 1429.69s] | SPEAKER_14   | En seulement un an, le nombre de nids a doublé. Un véritable baby boom.
+[1430.33s - 1434.11s] | SPEAKER_14   | Pour le maire de Manavgat, préserver ses espèces est une priorité.
+[1434.11s - 1437.29s] | SPEAKER_14   | Mais il se dit prêt aussi à redoubler d'efforts.
+[1439.93s - 1443.73s] | SPEAKER_10   | Beaucoup de scientifiques viennent ici, beaucoup d'écologistes aussi.
+[1444.41s - 1447.85s] | SPEAKER_10   | Nous leur demandons ce que nous devrions faire pour protéger plus de tortues,
+[1448.03s - 1450.79s] | SPEAKER_09   | pour reproduire plus de tortues, pour protéger la mer,
+[1451.15s - 1453.57s] | SPEAKER_09   | pour protéger l'environnement, pour protéger la nature.
+[1454.05s - 1455.61s] | SPEAKER_10   | Nous leur demandons et nous les écoutons.
+[1457.95s - 1462.07s] | SPEAKER_14   | Cette région turque abrite 21 zones de nidation officielles.
+[1462.55s - 1465.93s] | SPEAKER_14   | L'accès aux plages est interdit entre 20h et 8h du matin.
+[1466.49s - 1471.51s] | SPEAKER_14   | Les bénévoles, principalement des étudiants, se relaient pour repérer et protéger les nids.
+[1472.01s - 1478.13s] | SPEAKER_14   | Ils illustrent ce changement de mentalité et font la fierté de CR, présidente de l'ONG en charge des opérations.
+[1481.21s - 1485.23s] | SPEAKER_21   | Pourquoi est-ce que je me soucie de ces enfants ? Pourquoi est-ce que je me soucie des jeunes ?
+[1485.23s - 1487.25s] | SPEAKER_21   | Parce que les jeunes sont notre nouvelle génération.
+[1488.71s - 1492.87s] | SPEAKER_21   | Cette bonté et cette beauté sont contagieuses et je veux que les gens prennent exemple sur eux.
+[1496.39s - 1502.43s] | SPEAKER_14   | Malgré tous ces efforts, ces spécimens pouvant peser jusqu'à 180 kg à l'âge adulte sont toujours en danger.
+[1503.01s - 1505.51s] | SPEAKER_14   | Si près de 60 000 œufs vont éclore chaque année,
+[1505.93s - 1509.97s] | SPEAKER_14   | seuls 30 spécimens vont survivre et reviendront ici pour féconder à leur tour.
+[1510.95s - 1514.73s] | SPEAKER_14   | Seulement, le réchauffement climatique influe sur la température du sable,
+[1515.15s - 1517.73s] | SPEAKER_14   | facteur déterminant pour l'éclosion des œufs.
+[1517.73s - 1526.17s] | SPEAKER_15   | Les bébés éclosent et leur sexe change en fonction de la température du nid dans lequel ils se trouvent.
+[1526.65s - 1529.45s] | SPEAKER_15   | Au-dessus de 29 degrés, le nombre de femelles augmente.
+[1531.37s - 1534.65s] | SPEAKER_15   | En dessous de 25-26 degrés, le nombre de mâles augmente.
+[1536.87s - 1540.57s] | SPEAKER_14   | Manavgat est un exemple de réussite en matière de protection animale.
+[1541.05s - 1544.11s] | SPEAKER_14   | Un véritable havre de paix qui attire la curiosité.
+[1544.71s - 1549.93s] | SPEAKER_14   | Prudent cependant, l'amende en cas de détérioration d'un nid s'élève à 10 500 euros.
+[1551.50s - 1552.90s] | SPEAKER_19   | A tout de suite sur TV5 Monde.

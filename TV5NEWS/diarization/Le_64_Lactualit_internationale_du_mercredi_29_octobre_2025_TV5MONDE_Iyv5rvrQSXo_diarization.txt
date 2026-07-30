@@ -1,0 +1,332 @@
+INTERVALLE           | LOCUTEUR     | TEXTE
+----------------------------------------------------------------------------------------------------
+[008.88s - 013.32s] | SPEAKER_08   | Soyez les bienvenus dans 64 minutes. Merci d'avoir choisi TV5 Monde à la une de l'actualité.
+[013.44s - 018.04s] | SPEAKER_08   | Des toits et des arbres qui s'envolent comme des feuilles mortes et des pluies également torrentielles.
+[018.04s - 023.24s] | SPEAKER_08   | La Jamaïque a été dévastée par l'ouragan Mélissa avec des vents soufflant jusqu'à 300 km par heure.
+[023.62s - 026.22s] | SPEAKER_08   | C'est désormais Cuba qui est touchée avec de nombreux dégâts.
+[026.64s - 033.16s] | SPEAKER_08   | Le monstre météorologique a un peu perdu en intensité mais les vents atteignent tout de même encore les 200 km par heure.
+[033.64s - 037.44s] | SPEAKER_08   | Israël a repris ses bombardements sur Gaza. Plus de 100 Palestiniens ont été tués.
+[037.44s - 043.34s] | SPEAKER_08   | L'armée israélienne et le Hamas se rejettent la responsabilité de la violation de la trêve décrétée il y a 19 jours.
+[043.42s - 047.20s] | SPEAKER_08   | Alors pourquoi se cesser le feu ? Volte-t-il en éclats ? Décryptage à suivre.
+[047.80s - 054.88s] | SPEAKER_08   | Au Brésil, les favelas de Rio de Janeiro, théâtre de scènes de guerre, les forces de sécurité ont donné l'assaut contre un gang de narcotrafiquants.
+[055.18s - 061.08s] | SPEAKER_08   | 64 personnes ont été tuées, dont 4 policiers. Un organisme public vient de comptabiliser 132 morts.
+[061.18s - 066.48s] | SPEAKER_08   | C'est l'opération la plus meurtrière de l'histoire de Rio. L'ONU se dit horrifiée et demande des enquêtes rapides.
+[067.22s - 069.00s] | SPEAKER_08   | Elle élève sa voix grave encore plus haut.
+[069.14s - 072.96s] | SPEAKER_08   | Imane est de retour avec un troisième album intitulé « Women Deserve Rage »,
+[072.96s - 076.90s] | SPEAKER_08   | un disque en forme d'exutoire et un cri pour défendre les femmes du monde entier.
+[077.28s - 080.16s] | SPEAKER_08   | La chanteuse sera avec nous dans la page culture de Nicolas Georges.
+[080.62s - 084.10s] | SPEAKER_08   | 64 débats consacrés au Forum de Paris sur la paix
+[084.10s - 086.78s] | SPEAKER_08   | qui planche pendant deux jours sur une question cruciale,
+[086.78s - 090.16s] | SPEAKER_08   | comment préserver le climat pour une stabilité mondiale durable.
+[090.26s - 093.90s] | SPEAKER_08   | On en parle avec nos invités et aussi dans quelques instants avec Eleonore Carrois,
+[094.30s - 097.18s] | SPEAKER_08   | Ministre française déléguée chargée notamment de la francophonie.
+[097.56s - 098.72s] | SPEAKER_08   | 64 minutes, c'est parti.
+[101.42s - 105.36s] | SPEAKER_08   | L'ouragan Mélissa poursuit donc sa course dévastatrice dans les Caraïbes.
+[105.44s - 108.04s] | SPEAKER_08   | La Jamaïque est déclarée zone sinistrée par le gouvernement.
+[108.50s - 111.76s] | SPEAKER_08   | Plus de 500 000 habitants se sont retrouvés sans électricité.
+[111.88s - 113.62s] | SPEAKER_08   | Un quart de la population tout de même.
+[113.98s - 115.40s] | SPEAKER_08   | Les dégâts sont donc considérables.
+[115.48s - 119.00s] | SPEAKER_08   | Les hôpitaux, des maisons, des écoles ou encore des commerces ont été détruits.
+[119.00s - 122.52s] | SPEAKER_08   | La puissante tempête tropicale frappe désormais l'île de Cuba.
+[122.72s - 124.00s] | SPEAKER_08   | Image commentée par Anne-Sophie Pierry.
+[124.00s - 131.22s] | SPEAKER_05   | Des routes complètement inondées et des habitants obligés de quitter leur maison en pleine nuit.
+[131.84s - 134.10s] | SPEAKER_05   | L'ouragan Mélissa a touché terre à Cuba.
+[134.80s - 137.66s] | SPEAKER_10   | Ce mercredi matin, le président cubain écrivait sur X.
+[138.26s - 139.66s] | SPEAKER_10   | La nuit a été très difficile.
+[140.14s - 144.64s] | SPEAKER_10   | Les dégâts sont considérables et l'ouragan Mélissa continue de balayer le territoire cubain.
+[145.45s - 148.15s] | SPEAKER_05   | Six provinces sur 14 ont été déclarées en état d'alerte.
+[148.57s - 152.91s] | SPEAKER_05   | Plus de 730 000 Cubains ont dû évacuer l'est du pays dans la précipitation.
+[155.15s - 159.15s] | SPEAKER_03   | Ça me fait peur, mais ce qui me fait encore plus peur, c'est d'être loin de chez moi
+[159.15s - 163.79s] | SPEAKER_03   | et que tout ce que je possède, même si c'est peu, soit emporté comme pour Sandy
+[163.79s - 167.91s] | SPEAKER_03   | et qu'ensuite, on ne me donne rien, même pas un sac de ciment.
+[168.79s - 172.21s] | SPEAKER_05   | Au moins 20 morts à Haïti, 3 en République dominicaine,
+[172.61s - 174.65s] | SPEAKER_05   | et des recherches de disparus sont encore en cours.
+[174.97s - 177.69s] | SPEAKER_05   | Mais c'est en Jamaïque que l'ouragan a fait le plus de dégâts,
+[178.05s - 180.27s] | SPEAKER_05   | avec des vents allant jusqu'à 300 km heure.
+[180.79s - 183.67s] | SPEAKER_05   | Le pays s'est réveillé ce matin dans un décor dévasté.
+[184.13s - 186.61s] | SPEAKER_05   | 500 000 personnes sont toujours privées d'électricité.
+[187.15s - 191.43s] | SPEAKER_05   | Et Sainte-Elisabeth, considérée comme le grenier à blé du pays, a été submergée.
+[191.93s - 195.73s] | SPEAKER_05   | Aucun bilan humain n'a pour le moment été communiqué, mais les habitants sont sous le choc.
+[198.34s - 201.42s] | SPEAKER_08   | C'était horrible. Le vent était vraiment violent.
+[201.80s - 205.40s] | SPEAKER_08   | Nous étions tous effondrés et nous pleurions tous quand nous entendions le vent.
+[205.88s - 206.94s] | SPEAKER_08   | C'était vraiment horrible.
+[207.54s - 211.24s] | SPEAKER_04   | On veut de quoi se nourrir. On a tout perdu. Tout perdu.
+[211.24s - 219.68s] | SPEAKER_05   | Le Premier ministre jamaïcain, Andrew Holmes, a déclaré que l'île était une zone sinistrée et a lancé un appel aux dons sur une plateforme.
+[220.18s - 225.04s] | SPEAKER_05   | Le Royaume-Uni a d'ores et déjà annoncé fournir une aide financière d'urgence de 2,8 millions d'euros,
+[225.54s - 229.16s] | SPEAKER_05   | tandis que le président américain Donald Trump s'est également engagé à agir.
+[229.54s - 236.66s] | SPEAKER_09   | D'un point de vue humanitaire, nous devons le faire. Nous surveillons donc la situation de près et nous sommes prêts à agir.
+[237.38s - 240.72s] | SPEAKER_05   | Mélissa est l'ouragan le plus puissant enregistré en 90 ans.
+[241.30s - 244.02s] | SPEAKER_05   | Rétrogradé de catégorie 5, la maximale à 3,
+[244.48s - 247.98s] | SPEAKER_05   | il devrait toucher dans les prochaines heures les Bahamas et les environs des Bermudes.
+[249.29s - 253.27s] | SPEAKER_08   | Et un témoignage à présent, celui d'un résident canadien en Jamaïque.
+[253.43s - 255.67s] | SPEAKER_08   | Bonjour Mathieu Masson-Duceppe.
+[256.05s - 257.19s] | SPEAKER_08   | Merci d'être avec nous en direct.
+[257.27s - 259.95s] | SPEAKER_08   | Vous vivez donc à Kingston, la capitale de la Jamaïque.
+[259.95s - 261.59s] | SPEAKER_08   | La première question est simple.
+[262.09s - 265.27s] | SPEAKER_08   | Que voyez-vous autour de vous ? Quelle est l'ampleur des dégâts ?
+[265.27s - 267.69s] | SPEAKER_08   | Petite coupure de liaison visiblement avec Kingston.
+[267.87s - 269.99s] | SPEAKER_08   | Je ne sais pas si Mathieu Masson-Duceppe nous entend.
+[271.49s - 274.33s] | SPEAKER_08   | Mathieu, je vous disais, il y avait une petite coupure.
+[274.43s - 275.93s] | SPEAKER_08   | Je disais, que voyez-vous autour de vous?
+[275.99s - 276.89s] | SPEAKER_08   | Quelle est l'ampleur des dégâts?
+[278.55s - 281.81s] | SPEAKER_09   | Alors, la réalité des choses, c'est que je suis relativement béni.
+[282.01s - 283.85s] | SPEAKER_09   | Kingston, ce n'est pas la fin du monde.
+[284.13s - 288.35s] | SPEAKER_09   | On a un petit peu d'accumulation d'eau, quelques arbres, des coupures électriques.
+[288.67s - 291.05s] | SPEAKER_09   | Mais nous ne sommes pas la région qui est la plus affectée.
+[291.19s - 294.55s] | SPEAKER_09   | La région la plus affectée, ça va être l'ouest de l'île.
+[294.55s - 298.69s] | SPEAKER_09   | Alors, Sainte-Élisabeth, Old Harbour, Westmoreland,
+[298.75s - 301.53s] | SPEAKER_09   | Negril, Montego Bay, c'est vraiment une catastrophe.
+[301.59s - 304.53s] | SPEAKER_08   | Toujours pas de bilan officiel humain. Est-ce que vous pouvez
+[304.59s - 307.53s] | SPEAKER_08   | nous dire si, selon vous, il y a des pertes humaines,
+[307.59s - 310.08s] | SPEAKER_08   | des victimes?
+[310.14s - 313.08s] | SPEAKER_09   | Oui. Alors, avant l'ouragan, nous étions à trois morts
+[313.16s - 316.08s] | SPEAKER_09   | en préparation. Je pense qu'en ce moment, on parle peut-être
+[316.16s - 319.08s] | SPEAKER_09   | d'environ 13, mais je ne suis pas tout à fait certain
+[319.16s - 322.10s] | SPEAKER_09   | de mes sources. On est encore en train un peu de se remettre
+[322.16s - 323.12s] | SPEAKER_08   | de tout cela.
+[323.12s - 326.12s] | SPEAKER_08   | même si on a bien compris, vous disiez que Kingston n'était pas
+[326.18s - 329.12s] | SPEAKER_08   | la ville la plus touchée, la région la plus touchée.
+[329.20s - 330.20s] | SPEAKER_08   | Quels sont les besoins?
+[330.26s - 332.03s] | SPEAKER_08   | Quelle est l'urgence?
+[332.09s - 335.03s] | SPEAKER_09   | Nourriture, eau, donations monétaires. Il faut penser
+[335.09s - 338.03s] | SPEAKER_09   | aux enfants, aux familles qui vont avoir besoin de couches,
+[338.09s - 341.03s] | SPEAKER_09   | d'essence, d'électricité, de nourriture, d'eau. Alors,
+[341.11s - 344.03s] | SPEAKER_09   | c'est vraiment ça ici en ce moment, dans les premiers 24
+[344.11s - 347.07s] | SPEAKER_09   | heures qu'on va essayer d'amener aux familles et aux communautés
+[347.15s - 348.15s] | SPEAKER_09   | jamaïcaines les plus touchées.
+[348.21s - 351.15s] | SPEAKER_09   | Vous-même, vous avez commencé à vous mobiliser. On sent
+[351.15s - 354.81s] | SPEAKER_08   | Vous-même, vous avez commencé à vous mobiliser. On sent cet élan de solidarité.
+[357.08s - 361.60s] | SPEAKER_09   | Exactement, oui. Ça fait plusieurs jours que je suis avec World Central Kitchen, en fait, José Andrés.
+[362.08s - 367.86s] | SPEAKER_09   | Et puis, on est en train d'essayer, tout de suite après cet appel, d'aller un peu en scouting et porter main forte,
+[368.14s - 374.36s] | SPEAKER_09   | arriver avec un premier contact et amener de la nourriture aux gens pour un peu rassasier la faim, etc.
+[374.92s - 380.16s] | SPEAKER_08   | On a du mal, Mathieu Masson-Duceppe, forcément, quand on ne l'a pas vécu, 300 km par heure.
+[380.16s - 383.20s] | SPEAKER_08   | Qu'est-ce que ça fait? Comment vous avez vécu ces heures,
+[383.26s - 386.14s] | SPEAKER_08   | d'abord l'avant, mais surtout les heures, le moment
+[386.20s - 388.63s] | SPEAKER_08   | où ces vents ont soufflé?
+[388.69s - 391.63s] | SPEAKER_09   | FRANÇOIS BOULEAU, directeur général de l'Agriculture
+[391.69s - 394.63s] | SPEAKER_09   | et de l'Agriculture, École des sciences de l'Agriculture
+[394.69s - 397.63s] | SPEAKER_09   | et de l'Agriculture, École des sciences de l'Agriculture
+[397.69s - 400.63s] | SPEAKER_09   | Je vous dirais que c'est comme si nous conduisions
+[400.71s - 403.63s] | SPEAKER_09   | une Ferrari et on met notre main à l'extérieur. L'eau,
+[403.71s - 406.67s] | SPEAKER_09   | elle est tellement poussée violemment qu'elle trouve
+[406.75s - 409.67s] | SPEAKER_09   | une façon de s'infiltrer dans chaque petite crevasse
+[409.67s - 415.37s] | SPEAKER_09   | bâtiments c'est relativement puissant à ma nature sincèrement le c'est impressionnant merci beaucoup
+[415.37s - 418.67s] | SPEAKER_08   | mathieu masson du cèd donc chef cuisinier je vais pas demander votre maison à vous a tenu
+[418.67s - 423.96s] | SPEAKER_08   | et le restaurant dans lequel vous travaillez a tenu enfin moi je suis chef personnel pour
+[423.96s - 428.64s] | SPEAKER_09   | les célébrités ici en jamaïque d'accord alors en ce moment j'ai pris congé de mon travail pour
+[428.64s - 436.02s] | SPEAKER_09   | pouvoir porter mais fort et la maison a tenu votre maison oui oui à part de l'eau et de l'électricité
+[436.02s - 439.02s] | SPEAKER_09   | Merci beaucoup, Mathieu Masson-Duceppe. On vous laisse
+[439.08s - 442.02s] | SPEAKER_08   | donc retourner à vos actions de solidarité. Donc, voilà ce que
+[442.10s - 445.02s] | SPEAKER_08   | l'on pouvait dire à l'heure qu'il est sur la situation en
+[445.10s - 448.04s] | SPEAKER_08   | Jamaïque après le passage de cet ouragan baptisé Mélissa.
+[448.10s - 451.04s] | SPEAKER_08   | Au Proche-Orient, le cessez-le-feu a volé en éclats.
+[451.10s - 454.04s] | SPEAKER_08   | Plus de 100 Palestiniens ont été tués. L'armée israélienne
+[454.10s - 457.04s] | SPEAKER_08   | accuse la masse d'avoir tué l'un de ses soldats dans l'enclave
+[457.10s - 460.04s] | SPEAKER_08   | palestinienne. Le mouvement palestinien accuse de son côté
+[460.12s - 463.04s] | SPEAKER_08   | israélien de violer le cessez-le-feu depuis son
+[463.04s - 468.30s] | SPEAKER_08   | Le violé le cessez-le-feu depuis son instauration il y a 19 jours, le récit d'Océane Gourdenet.
+[470.46s - 475.96s] | SPEAKER_04   | Dans le camp de Nusseherat, au centre de la bande de Gaza, les habitants constatent les dégâts des frappes menées par Israël.
+[476.64s - 479.60s] | SPEAKER_04   | Mardi, le ministre israélien de la Défense avait prévenu.
+[480.22s - 485.78s] | SPEAKER_10   | L'organisation terroriste Hamas le payera cher après avoir attaqué les soldats de l'armée israélienne à Gaza.
+[486.97s - 491.53s] | SPEAKER_04   | Au lendemain des frappes, les civils palestiniens racontent avoir été secoués par les explosions.
+[493.04s - 496.48s] | SPEAKER_11   | Tout à coup, tout est devenu noir et des pierres volaient partout.
+[497.12s - 500.46s] | SPEAKER_11   | Je me suis précipité dehors pour voir si mes enfants et ma famille allaient bien.
+[501.02s - 504.16s] | SPEAKER_11   | Je les ai trouvés sains et saufs, avec quelques blessures légères.
+[504.76s - 509.02s] | SPEAKER_11   | Mais pour nos voisins, que Dieu ait pitié d'eux, neuf personnes ont été tuées.
+[511.15s - 516.19s] | SPEAKER_04   | Ces nouveaux bombardements israéliens dans la bande de Gaza interviennent dans un contexte de trêve fragile.
+[516.61s - 520.97s] | SPEAKER_04   | Depuis le 10 octobre, Israël et le Hamas s'accusent mutuellement de violer l'accord de cesser le feu
+[520.97s - 523.65s] | SPEAKER_04   | prévus par le plan de paix proposé par Donald Trump.
+[524.57s - 528.69s] | SPEAKER_04   | Le président américain, entourné en Asie, a balayé les rumeurs d'une fin de trêve
+[528.69s - 530.43s] | SPEAKER_04   | et a justifié les frappes d'Israël.
+[531.43s - 534.91s] | SPEAKER_12   | Ils ont tué des soldats israéliens, donc les Israéliens ripostent.
+[535.03s - 538.01s] | SPEAKER_12   | Et ils devraient riposter. Quand cela arrive, ils doivent riposter.
+[538.85s - 541.39s] | SPEAKER_03   | Cela compromet-il le cessez-le-feu ?
+[541.39s - 542.75s] | SPEAKER_12   | Non, rien ne va compromettre cela.
+[543.96s - 548.54s] | SPEAKER_04   | Première phase du plan de paix, cette trêve s'accompagne de la remise des corps des otages israéliens
+[548.54s - 550.18s] | SPEAKER_04   | enlevés le 7 octobre 2023.
+[550.76s - 556.68s] | SPEAKER_04   | Pour l'heure, 15 des 28 dépouilles ont été rendues à Israël, en contrepartie de prisonniers et de corps palestiniens.
+[557.36s - 563.02s] | SPEAKER_04   | Ce contexte de cessez-le-feu fragile pose question quant à la planification de la seconde phase du plan de paix.
+[563.48s - 569.12s] | SPEAKER_04   | Ce dernier prévoit une démilitarisation du Hamas et l'administration par une force internationale de la bande de Gaza.
+[570.40s - 573.50s] | SPEAKER_08   | Et on en est donc loin, très loin. Slimane Zeguido nous a rejoint.
+[573.50s - 576.50s] | SPEAKER_08   | Bonsoir Slimane. Pourquoi ce cessez-le-feu vole-t-il en éclats ?
+[576.50s - 581.26s] | SPEAKER_07   | – Parce que ce cessez-le-feu vole en éclats sur le terrain.
+[581.42s - 586.36s] | SPEAKER_07   | Mais pour ses parents, les États-Unis, l'Égypte, Israël, le Qatar et la Turquie…
+[586.36s - 587.14s] | SPEAKER_08   | – Donald Trump, que l'on vient d'entendre.
+[587.14s - 588.24s] | SPEAKER_07   | – Donald Trump, il tient.
+[588.70s - 592.04s] | SPEAKER_07   | Donc il y a une différence, un déphasage entre ce qui se passe sur le terrain
+[592.04s - 593.82s] | SPEAKER_07   | ou comme on vient de le voir dans le sujet,
+[594.56s - 598.82s] | SPEAKER_07   | aucune des quatre clauses du cessez-le-feu n'a été respectée dans sa première phase.
+[599.32s - 601.54s] | SPEAKER_07   | Cessation des hostilités, il n'y en a pas eu.
+[601.54s - 616.76s] | SPEAKER_07   | Le feu a continué à sévir. Rien qu'hier, 100 morts, dont 30% d'enfants. L'ouverture et l'entrée massive de nourriture, de médicaments, de fournitures médicales à Gaza n'est toujours pas optimale.
+[617.28s - 624.88s] | SPEAKER_07   | Le terminal frontalier de Rafah, qui pourrait permettre aux gens de sortir et de rentrer à Gaza, est toujours fermé.
+[624.88s - 635.48s] | SPEAKER_07   | En fait, le seul point des quatre clauses qui a été, disons, avancé, c'est la libération des prisonniers palestiniens et le retour dans leur foyer des otages israéliens.
+[635.84s - 641.56s] | SPEAKER_07   | On en est maintenant à la phase la plus pathétique, tragique, sordide de l'échange des dépouilles.
+[642.72s - 651.88s] | SPEAKER_07   | Le Hamas rend des dépouilles goutte à goutte et les Israéliens pensent que le Hamas a les dépouilles qu'il ne veut pas les rendre immédiatement.
+[651.88s - 660.94s] | SPEAKER_07   | Les Israéliens, eux, restituent 15 dépouilles de Palestiniens morts chez eux pour un Israélien, pour une dépouille d'Israéliens.
+[661.56s - 668.18s] | SPEAKER_07   | Ce qui se passe, c'est que les Israéliens ont les moyens techniques de nommer les corps, alors que les Palestiniens n'ont pas ces moyens.
+[668.54s - 677.72s] | SPEAKER_07   | Ils sont réduits à montrer depuis la morgue les corps des morts pour que leur famille puisse les reconnaître à travers un signe particulier ou une infirmité.
+[678.30s - 679.66s] | SPEAKER_08   | Merci beaucoup Slimane.
+[679.70s - 684.58s] | SPEAKER_08   | Et on le rappelle, ce n'est que la première phase du plan de Donald Trump pour Gaza.
+[684.68s - 685.70s] | SPEAKER_08   | On voit que tout cela est très fragile.
+[685.78s - 687.72s] | SPEAKER_08   | Merci Slimane pour ces précisions.
+[688.42s - 691.66s] | SPEAKER_08   | Plus de 2500 policiers, des hélicoptères et des drones,
+[691.82s - 695.42s] | SPEAKER_08   | jamais Rio de Janeiro n'avait connu un assaut d'une telle ampleur.
+[695.50s - 699.54s] | SPEAKER_08   | Les forces de sécurité ont fait une descente dans deux grandes favelas du nord de Rio
+[699.54s - 702.08s] | SPEAKER_08   | pour neutraliser un gang de narcotrafiquants.
+[702.44s - 704.22s] | SPEAKER_08   | Le bilan s'élève à 64 morts.
+[704.22s - 708.60s] | SPEAKER_08   | Un organisme public parle de 130 morts, le récit de Sophie Goldstein.
+[709.74s - 713.48s] | SPEAKER_00   | Les descentes antidrogues sont fréquentes à Rio.
+[714.00s - 721.74s] | SPEAKER_00   | Mais l'opération de mardi, concentrée dans deux favelas à proximité de l'aéroport international, a tourné à la scène de guerre.
+[722.66s - 732.00s] | SPEAKER_00   | Tirs intenses, barricades, pas moins de 2500 policiers avaient été mobilisés pour combattre l'expansion territoriale du Commando Rouge,
+[732.00s - 737.40s] | SPEAKER_00   | L'une des principales factions criminelles du Brésil, implantée dans plusieurs états du pays.
+[737.94s - 742.56s] | SPEAKER_00   | La plus grande opération de l'histoire a communiqué le gouverneur de la ville.
+[742.94s - 750.00s] | SPEAKER_13   | Les policiers interviennent dans une zone de 9 millions de mètres carrés, soit deux fois la taille du quartier de Copacabana.
+[750.66s - 756.62s] | SPEAKER_00   | Problème, à leur arrivée, les forces de sécurité sont attendues par les narcotrafiquants armés.
+[756.62s - 763.16s] | SPEAKER_00   | L'opération tourne au bain de sang. Il y a des arrestations, mais aussi des morts et des blessés des deux côtés.
+[764.60s - 770.76s] | SPEAKER_02   | Jusqu'à présent, nous avons arrêté 56 criminels, 18 criminels neutralisés, 31 fusils saisis,
+[771.26s - 775.88s] | SPEAKER_02   | ainsi qu'une grande quantité de drogue qu'il n'est pas encore possible d'évaluer car ils sont en plein combat.
+[777.24s - 779.72s] | SPEAKER_02   | Malheureusement, les décès ont également touché nos policiers.
+[781.20s - 785.32s] | SPEAKER_00   | A l'hôpital Getulio Vargas débarquent les blessés, parfois ligotés.
+[785.32s - 791.74s] | SPEAKER_00   | Un défilé ininterrompu de véhicules déposant policiers, délinquants présumés ou même simples habitants.
+[792.22s - 793.20s] | SPEAKER_00   | Des riverains choqués.
+[795.72s - 798.12s] | SPEAKER_03   | Nous sommes là au milieu de ce chaos sans savoir quoi faire.
+[799.64s - 803.64s] | SPEAKER_03   | C'est horrible, j'ai peur. Cela fait des années que j'habite ici, mais ça me fait peur.
+[804.50s - 811.66s] | SPEAKER_00   | L'opération expose l'échec des politiques de sécurité brésilienne pour une trentaine d'organisations de la société civile.
+[811.66s - 818.01s] | SPEAKER_08   | La politique qu'on vote aujourd'hui aux Pays-Bas pour des législatives, l'extrême droite est favorite.
+[818.19s - 823.85s] | SPEAKER_08   | Son chef Gerd Wilders espère transformer ce scrutin en plébiscite pour son programme anti-immigration.
+[824.35s - 829.55s] | SPEAKER_08   | Mais le refus de la droite libérale néerlandaise et des chrétiens démocrates du pays de gouverner avec lui
+[829.55s - 833.51s] | SPEAKER_08   | pourraient l'empêcher d'accéder au poste de Premier ministre des Pays-Bas.
+[834.48s - 839.12s] | SPEAKER_08   | La COP30 approche à grands pas. La COP30, c'est la 30e conférence de l'ONU.
+[839.12s - 847.08s] | SPEAKER_08   | Voilà, je vous le disais, la COP30, c'est donc la conférence de l'ONU sur le climat.
+[847.16s - 849.36s] | SPEAKER_08   | Coup d'envoi le 10 novembre à Belém au Brésil.
+[849.48s - 854.62s] | SPEAKER_08   | Alors que l'Europe rétropédale sur ses objectifs initiaux, la Chine, elle, s'impose dans les énergies vertes.
+[854.86s - 855.66s] | SPEAKER_08   | Bonsoir, Demet.
+[855.82s - 862.66s] | SPEAKER_08   | On commence donc avec ce pays, la Chine, grande puissance qui est devenue aussi une superpuissance de la transition écologique.
+[863.02s - 865.40s] | SPEAKER_06   | Absolument. Le pays n'est pas un paradoxe près.
+[866.04s - 872.36s] | SPEAKER_06   | Le plus grand pollueur au monde s'est hissé en 15 ans seulement au premier rang mondial des industries vertes.
+[872.88s - 875.28s] | SPEAKER_06   | Vous allez le voir, les images sont extraordinaires.
+[875.66s - 880.48s] | SPEAKER_06   | La Chine se couvre de panneaux solaires du nord au sud à un rythme qui défie l'entendement.
+[880.92s - 883.58s] | SPEAKER_06   | Le pays a littéralement déclaré la guerre à la pollution.
+[884.08s - 888.80s] | SPEAKER_06   | Et les panneaux photovoltaïques, tout comme les éoliennes d'ailleurs, font désormais partie du paysage.
+[888.92s - 893.08s] | SPEAKER_06   | La Chine a ainsi franchi le cap des 1000 gigawatts.
+[893.08s - 900.28s] | SPEAKER_06   | Pour vous donner une idée, l'Union européenne est à 338 et les États-Unis à 239.
+[900.66s - 904.32s] | SPEAKER_06   | Pour arriver à ces niveaux, il faut évidemment des investissements colossaux.
+[904.48s - 910.10s] | SPEAKER_06   | En 2024, Pékin a consacré 625 milliards de dollars à ses énergies propres.
+[910.24s - 912.80s] | SPEAKER_06   | C'est un tiers des investissements mondiaux.
+[913.34s - 919.22s] | SPEAKER_06   | Résultat, sur le plan industriel, la Chine fabrique environ 80 % des panneaux solaires,
+[919.22s - 924.08s] | SPEAKER_06   | 60% des turbines éoliennes et 80% des cellules de batterie.
+[924.18s - 926.20s] | SPEAKER_06   | C'est l'unité de stockage de l'énergie.
+[926.80s - 931.32s] | SPEAKER_06   | Un quart de la croissance chinoise est tirée par cette industrie de la transition.
+[931.76s - 933.72s] | SPEAKER_08   | Des chiffres impressionnants d'émettre.
+[933.82s - 935.90s] | SPEAKER_08   | Et en même temps, le pays reste le premier pollueur.
+[936.02s - 937.22s] | SPEAKER_08   | Comment expliquer ce paradoxe ?
+[937.84s - 940.64s] | SPEAKER_06   | Alors la Chine continue d'augmenter ses capacités.
+[941.10s - 946.96s] | SPEAKER_06   | 93% des nouvelles constructions de centrales à charbon dans le monde se situent en Chine.
+[946.96s - 951.46s] | SPEAKER_06   | La stratégie de Pékin se résume à construire avant de démanteler.
+[951.64s - 955.44s] | SPEAKER_06   | Il faut donc garantir la sécurité énergétique avant de basculer totalement.
+[956.00s - 961.98s] | SPEAKER_06   | Parce que le pays est encore marqué par des pénuries d'électricité qui se sont produites en 2021 et 2022.
+[962.50s - 964.80s] | SPEAKER_06   | Pékin préfère donc assurer ses arrières.
+[965.14s - 970.50s] | SPEAKER_06   | Mais l'ajout des centrales à charbon ne signifie pas nécessairement davantage d'émissions.
+[970.64s - 975.86s] | SPEAKER_06   | Car le parc chinois ne fonctionne actuellement qu'à environ 50% de sa capacité.
+[975.86s - 982.30s] | SPEAKER_08   | Voilà, donc d'un côté des panneaux solaires à perte de vue et puis ces images, effectivement, d'usines à charbon, tout aussi impressionnantes.
+[982.42s - 987.42s] | SPEAKER_08   | Alors, que représente justement le charbon dans la part de l'énergie consommée en Chine par les Chinois ?
+[987.42s - 992.48s] | SPEAKER_06   | Eh bien, 59% de l'électricité chinoise provient encore du charbon.
+[992.70s - 999.86s] | SPEAKER_06   | C'est le combustible le plus polluant et donc la Chine est responsable toujours à 30% des émissions mondiales.
+[999.86s - 1004.58s] | SPEAKER_06   | ces émissions ont explosé ces vingt dernières années au fur et à mesure de sa montée en
+[1004.58s - 1010.36s] | SPEAKER_06   | puissance sur le plan économique les états unis arrivent en deuxième position avec 11% et l'union
+[1010.36s - 1016.20s] | SPEAKER_06   | européenne complète ce tableau derrière l'inde à 6% les européens ont fait le chemin inverse les
+[1016.20s - 1022.78s] | SPEAKER_06   | 27 ont réussi à baisser de 35% leurs émissions ces trente dernières années mais vous savez tout
+[1022.78s - 1027.10s] | SPEAKER_06   | est relatif même dans les chiffres rapportés au nombre d'habitants et bien les états unis passent
+[1027.10s - 1033.60s] | SPEAKER_06   | en tête avec 17 tonnes par habitant la chine tombe à 10 tonnes et les européens à 6 tonnes la chine
+[1033.60s - 1039.28s] | SPEAKER_06   | vise la neutralité carbone en 2060 c'est pas tout de suite mais les chinois ils travaillent
+[1039.28s - 1056.64s] | SPEAKER_08   | fortement merci beaucoup des maîtres pour ce point complet inventer la diplomatie dans un
+[1056.64s - 1061.00s] | SPEAKER_08   | monde qui change façonné par les guerres les bouleversements géopolitiques il ya aussi
+[1061.00s - 1065.76s] | SPEAKER_08   | l'irruption de l'intelligence artificielle sans parler du réchauffement de la planète que l'on
+[1065.76s - 1072.00s] | SPEAKER_08   | vient d'évoquer c'est le défi du forum de paris sur la paix 3000 participants attendus 80 événements
+[1072.00s - 1075.06s] | SPEAKER_08   | au programme jusqu'à demain soir avec des dirigeants venus des quatre coins du monde
+[1075.06s - 1079.86s] | SPEAKER_08   | avec nous en direct du palais de chaillot et léonard carroy bonjour et merci d'être avec
+[1079.86s - 1085.56s] | SPEAKER_08   | nous sur tv 5 monde vous êtes ministre française déléguée auprès du ministre de l'europe et des
+[1085.56s - 1089.46s] | SPEAKER_08   | affaires étrangères chargé de la francophonie des partenariats internationaux et des français de
+[1089.46s - 1093.84s] | SPEAKER_08   | l'étranger alors il ya une question centrale on le sait madame la ministre c'est celle du
+[1093.84s - 1101.89s] | SPEAKER_08   | climat climat et paix sont aujourd'hui indissociable comment sauver l'un pour préserver l'autre bonjour
+[1101.89s - 1106.51s] | SPEAKER_01   | et merci beaucoup de me recevoir depuis le palais de chaillot où se tient justement ce forum si
+[1106.51s - 1111.73s] | SPEAKER_01   | important évidemment le climat le climat qui aujourd'hui doit être notre priorité à tous
+[1111.73s - 1115.99s] | SPEAKER_01   | alors que on le voit certains pays remettent en cause l'existence même du changement climatique
+[1115.99s - 1119.47s] | SPEAKER_01   | raison pour laquelle nous devons aujourd'hui nous battre pour que le climat soit toujours
+[1119.47s - 1124.39s] | SPEAKER_01   | à l'agenda le climat mais aussi la biodiversité parce qu'il peut pas y avoir de paix durable si
+[1124.39s - 1127.43s] | SPEAKER_01   | si on ne pense pas à long terme et si on ne pense pas justement au climat.
+[1127.81s - 1131.55s] | SPEAKER_01   | Donc dans les discussions qui vont avoir lieu ici au Forum de Paris pour la paix
+[1131.55s - 1134.63s] | SPEAKER_01   | et certaines auxquelles j'ai pris part ce matin et je continuerai à prendre part,
+[1134.99s - 1138.83s] | SPEAKER_01   | nous abordons la question climatique en lien avec les questions énergétiques,
+[1138.93s - 1140.29s] | SPEAKER_01   | en lien avec les questions économiques.
+[1140.39s - 1146.73s] | SPEAKER_01   | J'étais par exemple ce matin à une table ronde sur l'évolution vers un monde sans utilisation du charbon
+[1146.73s - 1148.35s] | SPEAKER_01   | qui nécessite évidemment des adaptations.
+[1148.89s - 1152.27s] | SPEAKER_01   | Tout ça, c'est des discussions qu'on peut avoir dans des forums comme celui où nous sommes aujourd'hui.
+[1152.27s - 1160.04s] | SPEAKER_08   | Quand vous dites certains pays, Madame la ministre, vous pensez notamment aux États-Unis et à Donald Trump par rapport au climat ?
+[1160.04s - 1166.80s] | SPEAKER_01   | Oui, mais je pense surtout à ce que l'on peut voir des pays qui se disent finalement qu'ils doivent choisir entre un développement économique
+[1166.80s - 1172.56s] | SPEAKER_01   | et le développement de politiques qui prennent en compte le changement climatique.
+[1172.76s - 1179.16s] | SPEAKER_01   | Et justement, l'objectif de ce forum et l'objectif aussi de l'agenda des 4 P qui a été promu par le président de la République,
+[1179.16s - 1183.80s] | SPEAKER_01   | c'est qu'aucun pays n'ait à choisir, que nous puissions avancer ensemble sur deux jambes
+[1183.80s - 1187.56s] | SPEAKER_01   | et donc que nous n'oublions pas l'importance du climat dans toutes ces discussions,
+[1187.70s - 1189.90s] | SPEAKER_01   | y compris des discussions autour de la paix, parce qu'une fois de plus,
+[1189.98s - 1192.40s] | SPEAKER_01   | il ne peut pas y avoir de développement durable et de développement économique
+[1192.40s - 1194.50s] | SPEAKER_01   | si on ne prend pas en compte la question du climat,
+[1194.56s - 1197.66s] | SPEAKER_01   | de la même façon qu'il ne peut pas y avoir de paix durable si ce n'est pas inclus aussi.
+[1197.92s - 1201.38s] | SPEAKER_08   | – Et justement, la France essaie d'agir avec notamment une conférence
+[1201.38s - 1204.46s] | SPEAKER_08   | pour soutenir l'effort de paix dans la région des Grands Lacs,
+[1204.46s - 1205.92s] | SPEAKER_08   | notamment dans l'est de la RDC.
+[1206.14s - 1209.14s] | SPEAKER_08   | Que propose au juste la France dans ce domaine ?
+[1209.14s - 1217.47s] | SPEAKER_01   | Vous voyez, ça c'est aussi un exemple de la nécessité d'intégrer toutes les dimensions lorsque l'on pense à la paix.
+[1217.61s - 1221.79s] | SPEAKER_01   | Ce n'est pas simplement cesser les conflits, ce n'est pas simplement trouver une issue économique,
+[1221.97s - 1226.75s] | SPEAKER_01   | comme ce que proposent justement Washington et Doha, que nous soutenons évidemment, le RIF, ce plan.
+[1227.15s - 1230.89s] | SPEAKER_01   | C'est aussi penser à la catastrophe humanitaire, auprès de 28 millions de personnes
+[1230.89s - 1234.55s] | SPEAKER_01   | qui aujourd'hui dans cette zone sont en insécurité alimentaire, sont déplacées
+[1234.55s - 1237.37s] | SPEAKER_01   | et ont besoin justement que des fonds arrivent jusqu'à eux.
+[1237.37s - 1246.23s] | SPEAKER_01   | Donc cette conférence sur les grands lacs qui se tiendra demain à Paris et à laquelle Jean-Noël Barraud prendra une part extrêmement active et un vrai leadership,
+[1246.71s - 1252.11s] | SPEAKER_01   | ça sera aussi l'occasion de lever des fonds, y compris des fonds privés, pour pouvoir venir en aide à ces populations les plus vulnérables.
+[1252.21s - 1258.75s] | SPEAKER_01   | Et ça reste un des éléments essentiels de la politique ici à Paris, de notre diplomatie, c'est de ne pas oublier les populations les plus vulnérables.
+[1258.95s - 1265.51s] | SPEAKER_08   | Puisqu'on est sur la diplomatie, une question qui n'est pas directement liée à ce forum, mais vous le savez, le Cameroun vit des heures difficiles après la présidentielle
+[1265.51s - 1268.33s] | SPEAKER_08   | et les résultats contestés par l'un des candidats.
+[1268.45s - 1273.55s] | SPEAKER_08   | Est-ce que la France s'inquiète pour ces ressortissants présents dans ce pays d'Afrique centrale ?
+[1273.55s - 1278.73s] | SPEAKER_01   | La France est très attentive à l'évolution de la situation au Cameroun.
+[1278.81s - 1281.79s] | SPEAKER_01   | Et moi, j'ai aussi dans mon portefeuille les Français de l'étranger.
+[1281.89s - 1285.53s] | SPEAKER_01   | D'ailleurs, c'est un portefeuille extrêmement important pour moi qui suis une Française de l'étranger.
+[1285.53s - 1289.45s] | SPEAKER_01   | Et évidemment que la protection, la sécurité de nos compatriotes partout dans le monde,
+[1289.77s - 1292.01s] | SPEAKER_01   | c'est une priorité absolue de la diplomatie française.
+[1292.57s - 1295.85s] | SPEAKER_01   | Et que nous suivons la situation de manière très attentive.
+[1296.65s - 1303.23s] | SPEAKER_08   | Alors l'intelligence artificielle s'est invitée dans nos vies, mais aussi à travers la planète, pour le meilleur comme pour le pire.
+[1303.67s - 1311.31s] | SPEAKER_08   | Comment ce forum va-t-il aborder cette question cruciale ? Je rappelle qu'on est neuf mois après le sommet de Paris pour l'action sur l'intelligence artificielle.
+[1314.08s - 1321.86s] | SPEAKER_01   | Justement, c'est une question fondamentale parce que c'est une véritable révolution technologique, mais qui en réalité véhicule aussi un certain nombre de valeurs
+[1321.86s - 1327.12s] | SPEAKER_01   | et qui va transformer, qui transforme déjà nos modes de vie, notre rapport au travail, notre rapport aux autres
+[1327.12s - 1332.00s] | SPEAKER_01   | et puis qui creuse aussi des inégalités parce qu'on n'a pas tous accès à cette technologie de la même façon.
+[1332.38s - 1336.90s] | SPEAKER_01   | Donc réfléchir collectivement dans des instances comme celle-ci à l'intelligence artificielle,
+[1337.26s - 1341.54s] | SPEAKER_01   | c'est aussi s'interroger sur la question du biais de genre dans l'intelligence artificielle,
+[1341.96s - 1346.02s] | SPEAKER_01   | c'est se demander comment est-ce qu'on arrive à la porter aux plus vulnérables justement,
+[1346.34s - 1349.78s] | SPEAKER_01   | aux pays les plus éloignés ou qui ont le moins accès
+[1349.78s - 1358.92s] | SPEAKER_01   | Et surtout, comment est-ce qu'on fait en sorte que les valeurs démocratiques que nous portons de manière très ferme dans notre diplomatie se retrouvent aussi dans ces instruments ?
+[1358.92s - 1362.36s] | SPEAKER_08   | Et l'intelligence artificielle parfois utilisée pour la manipulation de l'information.
+[1362.82s - 1370.38s] | SPEAKER_08   | J'invite celles et ceux qui nous regardent et qui veulent en savoir plus à suivre ce forum pour avoir des clés de compréhension sur ce sujet sensible.
+[1371.14s - 1375.12s] | SPEAKER_08   | Vous avez pris vos fonctions, Eleonore Caroy, il y a tout juste 17 jours.
+[1375.12s - 1379.76s] | SPEAKER_08   | Quelle diplomatie voulez-vous incarner dans ce monde en plein bouleversement ?
+[1379.76s - 1389.65s] | SPEAKER_01   | Vous avez raison, je suis dans ces fonctions depuis un peu plus de deux semaines, mais j'étais déjà très engagée dans toutes ces questions en tant que parlementaire,
+[1389.73s - 1395.65s] | SPEAKER_01   | en tant que parlementaire qui suivait de très près et qui menait ces combats, notamment sur la protection des océans.
+[1396.13s - 1401.65s] | SPEAKER_01   | Et aujourd'hui, je veux continuer le travail qui a été fait, l'impulsion qui a été donnée par le président de la République et par Jean-Noël Barraud,
+[1402.01s - 1406.97s] | SPEAKER_01   | c'est-à-dire une France résolument offensive sur ces sujets qui sont des sujets qui nous concernent tous, ces enjeux globaux.
+[1406.97s - 1415.67s] | SPEAKER_01   | On parlait du climat, on parlait de la diplomatie féministe que nous avons aussi incarnée, portée notamment avec une conférence ici à Paris la semaine dernière.
+[1416.15s - 1425.83s] | SPEAKER_01   | Et puis évidemment se dire que si nous voulons avancer, nous devons avancer tous ensemble dans une logique partenariale, pas une logique d'aide ou une logique disons un peu passée.
+[1426.13s - 1432.63s] | SPEAKER_01   | Et cette logique partenariale, c'est aussi ce que la France va porter dans les prochains rendez-vous importants, notamment sa présidence du G7 l'an prochain.
+[1432.63s - 1438.57s] | SPEAKER_08   | – Allez, un dernier mot, vraiment, en 10 secondes, le Cambodge, vous espérez y être au prochain sommet de la francophonie ?
+[1438.57s - 1443.96s] | SPEAKER_08   | Je dis ça parce qu'il y a beaucoup de remaniement ces derniers temps en France. Vous avez envie d'y être ?
+[1443.96s - 1448.82s] | SPEAKER_01   | – Oui, absolument. Alors en 10 secondes, pour vous parler de la francophonie et du programme très ambitieux au Cambodge,
+[1448.94s - 1453.30s] | SPEAKER_01   | c'est clairement pas assez. Mais je vous invite à suivre l'organisation de cet événement.
+[1453.42s - 1456.54s] | SPEAKER_01   | Et oui, pour ma part, moi, je continuerai de toute façon à engager sur ces sujets,
+[1456.92s - 1460.84s] | SPEAKER_01   | comme je l'ai été comme parlementaire et comme je le suis à présent comme ministre,
+[1460.84s - 1467.26s] | SPEAKER_01   | parce que c'est des sujets qui nous concernent tous. Et d'ailleurs, vos téléspectateurs aussi peuvent agir, peuvent interpeller leurs élus
+[1467.26s - 1473.26s] | SPEAKER_01   | parce que nous devons agir sur ces sujets et nous devons le faire globalement, surtout dans le climat dans lequel nous vivons aujourd'hui.
+[1473.56s - 1478.18s] | SPEAKER_08   | – Eh bien rendez-vous peut-être, sans doute, donc à Phnom Penh au Cambodge où TV5Monde est regardé.
+[1478.26s - 1483.70s] | SPEAKER_08   | Le Cambodge, pays membre de la francophonie. Merci Eleonore Carrois d'avoir répondu à nos questions.
+[1483.82s - 1487.78s] | SPEAKER_08   | Merci également à notre équipe sur place, Reza Pouniwetch et Virgile Tron à la caméra.
+[1487.78s - 1492.90s] | SPEAKER_08   | Nous reviendrons évidemment sur ce forum de Paris sur la paix dans 60K Débat
+[1492.90s - 1494.94s] | SPEAKER_08   | avec nos invités qui s'apprêtent à nous rejoindre.
+[1495.08s - 1496.36s] | SPEAKER_08   | On se retrouve après une courte pause.
+[1496.50s - 1497.94s] | SPEAKER_08   | Restez avec nous sur TV5Monde.

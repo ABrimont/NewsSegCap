@@ -1,0 +1,304 @@
+INTERVALLE           | LOCUTEUR     | TEXTE
+----------------------------------------------------------------------------------------------------
+[000.00s - 005.36s] | SPEAKER_07   | De Jean-Jacques Goldman en passant par Jacques Brel, Daniel Balavoine, Edith Piaf ou encore Johnny Hallyday,
+[005.48s - 009.82s] | SPEAKER_07   | vous découvrirez dans Le Grand Angle un projet hors norme, un spectacle exceptionnel
+[009.82s - 012.44s] | SPEAKER_07   | qui nous plonge au cœur du répertoire musical francophone.
+[012.84s - 017.46s] | SPEAKER_07   | 15 000 choristes, amateurs entament une tournée dans 30 zéniths à travers la France.
+[018.04s - 021.72s] | SPEAKER_07   | Quatre dessinateurs de presse ont embarqué à bord d'un train Montpellier-Toulouse.
+[022.24s - 026.20s] | SPEAKER_07   | Ils ont voulu sensibiliser le grand public à la caricature et à la liberté d'expression
+[026.20s - 031.28s] | SPEAKER_07   | et ce, dans le cadre des commémorations des 10 ans de l'attentat meurtrier contre Charlie Hebdo.
+[031.64s - 032.90s] | SPEAKER_07   | 64 minutes, c'est parti.
+[042.82s - 045.36s] | SPEAKER_07   | À la ligne de l'actualité, un nouveau président au Liban.
+[045.54s - 049.18s] | SPEAKER_07   | Le commandant-chef de l'armée, Joseph Aoun, a été élu par le Parlement.
+[049.52s - 053.28s] | SPEAKER_07   | Joseph Aoun s'engage à des consultations rapides pour nommer un premier ministre.
+[053.78s - 057.28s] | SPEAKER_07   | Nous serons en direct de Beyrouth avec notre correspondant, Wissam Charaf.
+[057.96s - 060.22s] | SPEAKER_07   | Los Angeles, toujours cerné par les flammes,
+[060.30s - 063.94s] | SPEAKER_07   | les endroits mythiques de la capitale du cinéma sont aux prises avec des flammes
+[063.94s - 065.78s] | SPEAKER_07   | que les pompiers n'arrivent plus à maîtriser.
+[066.20s - 069.02s] | SPEAKER_07   | Au moins cinq personnes sont mortes dans les incendies
+[069.02s - 072.12s] | SPEAKER_07   | qui font rage autour de Los Angeles et qui menacent désormais,
+[072.18s - 073.50s] | SPEAKER_07   | nous le verrons, le quartier d'Hollywood.
+[074.32s - 076.84s] | SPEAKER_07   | La suite des commémorations des attaques de janvier 2015,
+[077.08s - 079.96s] | SPEAKER_07   | le Conseil représentatif des institutions juives de France
+[079.96s - 083.24s] | SPEAKER_07   | a organisé une cérémonie devant l'hypercachère de la Porte de Vincennes,
+[083.68s - 086.52s] | SPEAKER_07   | un hommage aux quatre personnes assassinées par Hamidi Koulibaly
+[086.52s - 088.06s] | SPEAKER_07   | il y a tout juste dix ans.
+[091.19s - 094.65s] | SPEAKER_07   | Le Liban n'avait pas de président de la République depuis plus de deux ans.
+[094.65s - 099.07s] | SPEAKER_07   | Les députés libanaises n'arrivaient en fait pas à élire un chef d'État, faute d'accord entre les partis.
+[099.35s - 100.39s] | SPEAKER_07   | C'est désormais chose faite.
+[100.77s - 105.43s] | SPEAKER_07   | Le général Joseph Aoun a été élu et comme le veut la tradition et comme le veut la constitution même,
+[105.75s - 108.73s] | SPEAKER_07   | il est chrétien maronite, le récit de Sophie Goldstein.
+[109.89s - 112.99s] | SPEAKER_01   | Plus de deux ans de vacances de la présidence au Liban,
+[113.47s - 118.65s] | SPEAKER_01   | faute d'accord entre forces politiques tenues par un strict partage du pouvoir entre factions confessionnelles.
+[119.53s - 123.33s] | SPEAKER_01   | Par douze fois, les tentatives d'élire un successeur au chrétien maronite Michel Aoun
+[123.33s - 127.39s] | SPEAKER_01   | ont échoué depuis la fin de son mandat en octobre 2022.
+[128.03s - 131.45s] | SPEAKER_01   | La 13e ce jeudi a été la bonne, non sans opposition,
+[132.01s - 136.99s] | SPEAKER_01   | car Joseph Aoun, appuyé notamment par Washington et Riad, ne fait pas l'unanimité.
+[137.89s - 139.65s] | SPEAKER_13   | Vous voterez Joseph Aoun aujourd'hui ?
+[139.65s - 146.41s] | SPEAKER_13   | Nous voulons préserver la Constitution et donc il est impossible pour nous d'élire le chef de l'armée aujourd'hui.
+[146.41s - 153.93s] | SPEAKER_01   | La constitution interdit d'une part l'élection d'un haut fonctionnaire en poste au cours des deux dernières années.
+[154.49s - 160.55s] | SPEAKER_01   | Sur les bancs de la chambre, où personne ne manque à l'appel, le premier tour de scrutin ne permet pas de dégager un vainqueur.
+[161.03s - 163.87s] | SPEAKER_01   | Deux tiers des voix sont requis sur 128 députés.
+[163.87s - 168.43s] | SPEAKER_01   | Or le Hezbollah pro-iranien et son allié chiite à mâle ont voté blanc.
+[168.43s - 182.27s] | SPEAKER_01   | Il faut un deuxième tour l'après-midi, précédé d'une rencontre entre représentants de ces deux formations avec le chef de l'armée pour que la situation se débloque en sa faveur.
+[182.63s - 187.21s] | SPEAKER_01   | Le Hezbollah, largement affaibli par la guerre avec Israël, s'est retiré de la course.
+[187.21s - 198.59s] | SPEAKER_11   | Joseph Aoun, 99 voix. Vote blanc, 9 voix. Souveraineté et constitution, 13 voix. Chibli Malat, 2. Vote nul, 5.
+[199.33s - 203.75s] | SPEAKER_11   | La présidence du Parlement proclame Joseph Aoun président de la République.
+[205.42s - 211.22s] | SPEAKER_01   | Sans lien de parenté avec son prédécesseur, le général Joseph Aoun, désormais habillé en civil,
+[211.58s - 214.54s] | SPEAKER_01   | entre au Parlement sous les applaudissements et près de serment.
+[215.48s - 218.52s] | SPEAKER_15   | Aujourd'hui, une nouvelle ère de l'histoire du Liban commence.
+[219.34s - 222.32s] | SPEAKER_01   | Un poste largement protocolaire que le président libanais.
+[222.68s - 225.50s] | SPEAKER_01   | Il promet de nommer un premier ministre rapidement.
+[226.02s - 228.46s] | SPEAKER_18   | On espère de la sécurité et de la protection.
+[228.46s - 231.68s] | SPEAKER_18   | Les gens sont fatigués et ne peuvent plus supporter la situation.
+[232.58s - 239.67s] | SPEAKER_01   | En jeu, reconstruire le Liban sur fond de crise profonde, institutionnelle, économique et financière.
+[240.72s - 244.32s] | SPEAKER_07   | Et on retrouve en direct de Beyrouth notre correspondant au Liban, Wissam Charaf.
+[244.38s - 247.68s] | SPEAKER_07   | Bonsoir Wissam. Qui est exactement Joseph Aoun ?
+[248.87s - 251.99s] | SPEAKER_25   | Joseph Aoun est le commandant en chef de l'armée libanaise.
+[251.99s - 258.71s] | SPEAKER_25   | Il a 60 ans et peut se targuer d'un parcours sans faute presque au sein de l'armée libanaise qu'il dirige depuis 2017.
+[259.07s - 263.59s] | SPEAKER_25   | Il reste l'une des personnalités chrétiennes les plus appréciées,
+[263.67s - 266.81s] | SPEAKER_25   | non seulement dans les milieux militaires, mais aussi dans les cercles diplomatiques.
+[267.53s - 271.35s] | SPEAKER_25   | Réussir de la sorte à la tête d'une armée multiconfessionnelle comme celle du Liban,
+[271.47s - 275.21s] | SPEAKER_25   | cela relève, il faut dire, d'une expertise politique assez poussée.
+[275.81s - 280.35s] | SPEAKER_25   | Il est à la fois proche des États-Unis sans être ouvertement hostile au Hezbollah.
+[281.03s - 284.09s] | SPEAKER_25   | Et du coup, il symbolise une forme d'équilibre et de stabilité
+[284.09s - 287.45s] | SPEAKER_25   | qui doit marquer, on l'espère, le début d'une nouvelle ère pour le Liban.
+[287.45s - 292.65s] | SPEAKER_07   | Et justement, oui Sam, quels sont les grands chantiers qui attendent le nouveau président du Liban ?
+[292.65s - 295.01s] | SPEAKER_25   | Eh bien, il aura fort à faire ce nouveau président.
+[295.17s - 300.71s] | SPEAKER_25   | Après plus de deux ans de vacances présidentielles, une grande partie des institutions du pays sont gérées par intérim.
+[301.15s - 306.89s] | SPEAKER_25   | Un président est en effet nécessaire pour approuver les nominations des grands fonctionnaires de l'État ou former un nouveau gouvernement.
+[307.73s - 313.51s] | SPEAKER_25   | Le futur chef de l'État, il va devoir également remettre debout un pays terrassé,
+[313.51s - 317.41s] | SPEAKER_25   | mise à terre par une crise économique et financière dans lesquelles il faut appliquer
+[317.41s - 322.15s] | SPEAKER_25   | des réformes cruciales pour pouvoir obtenir des aides de la communauté internationale
+[322.15s - 322.81s] | SPEAKER_25   | et du FMI.
+[323.49s - 327.55s] | SPEAKER_25   | Autre chantier très important, la situation sécuritaire alors que le cessez-le-feu entre
+[327.55s - 332.81s] | SPEAKER_25   | Israël et le Hezbollah prend fin le 27 janvier dans trois semaines, alors que l'armée israélienne
+[332.81s - 335.71s] | SPEAKER_25   | reste présente sur le territoire libanais, au Liban sud.
+[336.35s - 341.43s] | SPEAKER_25   | Et le futur président, nouveauté, devra rebâtir les relations politiques avec la Syrie
+[341.43s - 345.21s] | SPEAKER_25   | voisines, depuis que la tutelle syrienne en vigueur depuis des
+[345.21s - 348.57s] | SPEAKER_25   | dizaines d'années, eh bien, n'existe plus un mois après la
+[348.57s - 350.07s] | SPEAKER_25   | chute du régime Assad.
+[350.61s - 353.19s] | SPEAKER_07   | Wissam Charaf, en direct de Beyrouth pour TV5MONDE, on
+[353.19s - 356.19s] | SPEAKER_07   | poursuit cette page consacrée à l'élection de Joseph Aoun à la
+[356.19s - 358.73s] | SPEAKER_07   | tête de la présidence libanaise. Slimane Zeghidon, notre
+[358.73s - 360.51s] | SPEAKER_07   | éditorialiste, est avec nous. Bonsoir Slimane.
+[360.51s - 361.11s] | SPEAKER_07   | Bonsoir.
+[361.11s - 364.79s] | SPEAKER_07   | Quels sont d'abord les pouvoirs d'un président au Liban ?
+[364.79s - 368.61s] | SPEAKER_07   | Sont-ils honorifiques, protocolaires ou est-ce qu'ils
+[368.61s - 369.37s] | SPEAKER_07   | sont plus que cela ?
+[369.37s - 376.22s] | SPEAKER_02   | Plus que cela parce qu'au Liban, le président ne représente pas le pouvoir. Il incarne le pouvoir.
+[376.66s - 382.22s] | SPEAKER_02   | C'est-à-dire, évidemment, sur le plan institutionnel, le Premier ministre a plus de pouvoir de décision.
+[382.42s - 390.62s] | SPEAKER_02   | Néanmoins, sur le plan symbolique, dans un pays comme le Liban, le président incarne la continuité de l'État, l'unité de la nation.
+[391.28s - 393.80s] | SPEAKER_02   | Et donc, il donne un visage au Liban.
+[394.48s - 401.12s] | SPEAKER_02   | Pendant deux ans, le Liban n'avait pas de président et donc le Liban était d'une certaine manière en état d'apesanteur.
+[401.54s - 404.26s] | SPEAKER_02   | Il était sorti de la vie politique internationale.
+[405.08s - 408.76s] | SPEAKER_02   | Le Liban ne recevait plus de chef d'État, le chef d'État ne voyageait pas.
+[408.76s - 410.78s] | SPEAKER_02   | Donc le Liban était en marge.
+[411.16s - 418.66s] | SPEAKER_02   | Avec cette élection, le Liban réatterrit dans la réalité internationale et commence à revivre d'une certaine manière.
+[418.74s - 422.60s] | SPEAKER_07   | Et parmi ces mots les plus importants sans doute, je parle sous votre contrôle Slimane,
+[422.60s - 427.60s] | SPEAKER_07   | Ce nouveau président annonce que l'État aura le monopole des armes.
+[427.66s - 430.22s] | SPEAKER_07   | Le message s'adresse directement au Hezbollah libanais.
+[430.98s - 432.70s] | SPEAKER_02   | Oui, il n'y a pas que le Hezbollah qui est armé.
+[432.96s - 434.90s] | SPEAKER_02   | D'autres sont armés, mais ils cachent les armes.
+[435.32s - 442.72s] | SPEAKER_02   | Mais le fait qu'il veuille laisser le monopole des armes à la seule armée nationale qui est multiconventionnelle,
+[443.28s - 446.40s] | SPEAKER_02   | c'est d'abord un minimum pour un État moderne.
+[446.54s - 448.94s] | SPEAKER_02   | C'est le monopole de la violence et donc des armes.
+[448.94s - 459.28s] | SPEAKER_02   | Ce qui veut dire qu'il va rentrer en négociation avec le Hezbollah pour que le Hezbollah lui remette ses armes, mais aussi d'autres milices qui peuvent exister.
+[459.28s - 466.12s] | SPEAKER_07   | – Mais est-ce qu'il a une marge de manœuvre ou est-ce que c'est une déclaration d'intention qui s'adresse plutôt, notamment aux États-Unis, dont on voyait qu'il était plutôt proche ?
+[466.12s - 475.20s] | SPEAKER_02   | – Alors, il a plusieurs atouts. Le premier atout, c'est la lassitude de la population libanaise qui n'en peut plus de vivre dans une espèce de non-État.
+[475.20s - 479.58s] | SPEAKER_02   | Ça, c'est le premier point. Donc sur ce plan-là, il est accueilli avec soulagement.
+[480.02s - 488.00s] | SPEAKER_02   | Ensuite, il a quand même de gros soutiens. Le soutien de l'Arabie saoudite, qui est prête à donner 3 milliards de dollars à l'armée libanaise.
+[488.34s - 494.06s] | SPEAKER_02   | Il y a le soutien de la France. L'ancien ministre des Affaires étrangères, Jean-Yves Le Drian, était sur place.
+[494.42s - 499.36s] | SPEAKER_02   | Et évidemment, il y a le soutien des États-Unis et des pays arabes du Golfe.
+[499.36s - 508.44s] | SPEAKER_02   | Tout cela fait que, ajouté à cela, que la tutelle syrienne n'est plus là, le poids du Hezbollah s'est amoindri et l'influence iranienne s'est éloignée.
+[508.62s - 511.10s] | SPEAKER_02   | Tout cela fait pas mal d'atouts.
+[511.58s - 517.96s] | SPEAKER_07   | Merci Slimane. Et vous l'avez dit, la France, mais aussi le Qatar et l'Iran saluent l'élection de Joseph Aoun.
+[518.50s - 527.86s] | SPEAKER_07   | L'autre réaction nous vient d'Israël. Israël qui espère que cette arrivée au pouvoir va contribuer à la stabilité dans la région.
+[528.98s - 533.98s] | SPEAKER_07   | En Iran, on l'a appris il y a quelques minutes, un ressortissant suisse a été retrouvé mort en prison,
+[534.14s - 536.46s] | SPEAKER_07   | annonce faite tout à l'heure par la justice iranienne.
+[536.56s - 543.64s] | SPEAKER_07   | Pas plus de précisions pour l'instant donc sur le décès de ce ressortissant suisse qui était en détention en Iran.
+[544.38s - 547.70s] | SPEAKER_07   | En Syrie, le chef kurde des FDS, les forces démocratiques syriennes,
+[547.70s - 553.02s] | SPEAKER_07   | a déclaré s'être entendu avec le nouveau pouvoir central pour refuser toute idée de division territoriale du pays.
+[553.44s - 557.94s] | SPEAKER_07   | Mais entre-temps, des combats ont éclaté à Manbij entre les FDS, majoritairement kurdes,
+[558.08s - 562.76s] | SPEAKER_07   | et un groupe affilié au nouveau pouvoir appuyé par la vision turque 37 personnes
+[562.76s - 566.20s] | SPEAKER_07   | ont été tués dont cinq civils les affrontements qui accentue encore un
+[566.20s - 572.41s] | SPEAKER_07   | peu plus les inquiétudes de la minorité kurde le récit de florent krebsaï
+[572.41s - 573.91s] | SPEAKER_03   | ils sont des milliers
+[573.91s - 576.91s] | SPEAKER_03   | à manifester régulièrement leur colère et leur inquiétude
+[576.91s - 578.31s] | SPEAKER_03   | ces courbes de syrie
+[578.31s - 583.11s] | SPEAKER_03   | redoute les offensives sur leur sol des combattants soutenus par la turquie
+[583.11s - 585.97s] | SPEAKER_08   | il a levé d'être nous sommes sortis aujourd'hui pour soutenir nos forces
+[585.97s - 590.93s] | SPEAKER_08   | Dans la Nouvelle-Syrie, quelle est notre place ? Il faut qu'ils reconnaissent notre existence.
+[591.47s - 599.48s] | SPEAKER_03   | Le territoire à défendre, c'est cette zone kurde en Syrie, longeant la frontière avec le voisin turc.
+[599.96s - 605.58s] | SPEAKER_03   | Et ce ne sont pas les dernières déclarations du président turc en début de semaine qui vont rassurer ces manifestants kurdes.
+[606.38s - 612.20s] | SPEAKER_04   | Nous ne consentirons pas à la désintégration de la Syrie ou à la perturbation de sa structure.
+[612.20s - 617.98s] | SPEAKER_04   | Si nous voyons un risque à cet égard, nous prendrons rapidement les mesures nécessaires.
+[618.40s - 621.31s] | SPEAKER_03   | La menace pour les Kurdes est claire.
+[621.83s - 626.67s] | SPEAKER_03   | Dans cette manifestation, il y a les drapeaux jaunes de l'administration kurde et de son armée.
+[627.17s - 632.11s] | SPEAKER_03   | Mais pour la première fois, on voit apparaître le drapeau de l'indépendance syrienne à trois étoiles,
+[632.33s - 634.23s] | SPEAKER_03   | adopté par les nouvelles autorités de Damas.
+[634.77s - 638.55s] | SPEAKER_03   | Les Kurdes ont demandé à l'armée syrienne de les soutenir.
+[638.71s - 642.61s] | SPEAKER_03   | Mais comme rien n'est simple, voici le nouvel homme fort de la Syrie.
+[642.81s - 648.53s] | SPEAKER_03   | Très peu de temps après son arrivée au pouvoir, en train de recevoir le chef de la diplomatie turque.
+[649.21s - 652.19s] | SPEAKER_03   | La Turquie est un soutien de taille pour Damas.
+[652.97s - 657.79s] | SPEAKER_03   | Dans cette région du Rojava, ces jours-ci, d'autres drapeaux se font de plus en plus nombreux.
+[658.37s - 663.91s] | SPEAKER_03   | Trop tôt pour dire si les Américains, par exemple, viennent en nombre soutenir ou protéger la population kurde.
+[663.91s - 672.19s] | SPEAKER_03   | Mais la demande a été formulée, notamment par cette dirigeante kurde, qu'une équipe de TV5MONDE a rencontrée à Kamishli.
+[672.19s - 676.77s] | SPEAKER_23   | « Les États-Unis et la France pourraient effectivement sécuriser toute la frontière.
+[677.21s - 681.47s] | SPEAKER_23   | Nous demandons d'envoyer des troupes sur cette frontière avec la Turquie pour sécuriser la zone,
+[681.87s - 686.51s] | SPEAKER_23   | pour nous aider à protéger la région et établir de bonnes relations avec la Turquie. »
+[686.51s - 692.27s] | SPEAKER_03   | Le secrétaire d'État américain affirme que les États-Unis travaillent pour empêcher une offensive d'Ankara
+[692.27s - 694.81s] | SPEAKER_03   | contre les combattants kurdes de Syrie.
+[695.21s - 698.05s] | SPEAKER_03   | Sans plus d'informations sur la nature de ce travail,
+[698.05s - 705.05s] | SPEAKER_03   | Paris, de son côté, ne communique pas sur l'existence d'un accord ou de discussion sur cet envoi de troupes.
+[706.49s - 711.69s] | SPEAKER_07   | Au Tchad, maintenant, des tirs nourris ont retenti hier soir près de la présidence dans le centre de la capitale N'Djaména.
+[712.67s - 716.69s] | SPEAKER_07   | Selon le porte-parole du gouvernement, 19 personnes ont été tuées, dont 18 assaillants.
+[716.91s - 719.69s] | SPEAKER_07   | Les autorités tchadiennes affirment que tout est sous contrôle désormais.
+[720.17s - 723.79s] | SPEAKER_07   | On écoute Abderrahman Koulamala, ministre tchadien des Affaires étrangères.
+[723.79s - 739.49s] | SPEAKER_06   | Je suis actuellement à la présidence de la République où la situation est totalement maîtrisée. Il n'y a aucune crainte, il n'y a rien de grave. Nous ne pouvons rien vous dire pour l'instant, mais la situation est totalement sous contrôle.
+[739.49s - 746.65s] | SPEAKER_06   | Nous attendons la venue du procureur de la République pour vous montrer la réalité de ce qui s'est passé.
+[746.77s - 752.93s] | SPEAKER_06   | Mais d'ores et déjà, je voudrais rassurer l'ensemble des Canadiens que la situation est sous contrôle.
+[753.31s - 759.79s] | SPEAKER_06   | C'est un petit incident qui s'est passé et je reviendrai longuement tout au long de la soirée pour vous dire ce qui s'est passé.
+[760.75s - 767.37s] | SPEAKER_07   | Aux États-Unis, des incendies hors de contrôle en Californie et les feux qui sévissent depuis plusieurs jours autour de Los Angeles
+[767.37s - 771.89s] | SPEAKER_07   | menace désormais le quartier d'Hollywood. Il y a au moins cinq morts, bilan provisoire.
+[772.27s - 775.25s] | SPEAKER_07   | Plus de 130 000 personnes ont dû fuir leur maison en urgence.
+[775.43s - 777.33s] | SPEAKER_07   | Des images commentées par Alexandre Malesson.
+[779.85s - 784.49s] | SPEAKER_16   | Malgré tous ces efforts, Jesus Hernandez n'a rien pu faire pour sauver sa maison des flammes.
+[785.13s - 788.87s] | SPEAKER_16   | Encore intacte il y a quelques heures, il ne reste plus rien de sa demeure.
+[791.93s - 795.69s] | SPEAKER_10   | Là, il y avait le salon, juste ici, dans cette zone.
+[795.69s - 799.55s] | SPEAKER_10   | Ensuite, à gauche, la cuisine et la salle à manger.
+[801.09s - 804.23s] | SPEAKER_10   | Juste ici, il y avait une chambre et deux autres pièces derrière.
+[804.81s - 808.85s] | SPEAKER_10   | Mais comme vous pouvez le voir, la seule chose qui reste, c'est la cheminée.
+[809.67s - 811.33s] | SPEAKER_10   | Maintenant, il n'y a plus rien.
+[813.69s - 816.57s] | SPEAKER_16   | Difficile de surmonter ce sentiment d'impuissance pour ces habitants.
+[817.05s - 821.63s] | SPEAKER_16   | Toute leur vie part en fumée sous leurs yeux, mais le danger était trop grand pour ne pas quitter les lieux.
+[821.63s - 830.76s] | SPEAKER_10   | Nous avons évacué à 3h du matin lorsque les autorités nous ont demandé de partir et nous avons été obligés de le faire.
+[832.76s - 837.72s] | SPEAKER_10   | Je n'ai pas pu revenir jusqu'à présent. Maintenant, je peux voir ma maison, mais ce n'est plus une maison.
+[839.86s - 844.06s] | SPEAKER_16   | Comme William Gonzalez, 100 000 habitants ont été forcés de fuir la ville face aux flammes.
+[844.42s - 848.82s] | SPEAKER_16   | Plus de 1500 bâtiments ont été détruits. Une catastrophe inédite pour beaucoup.
+[848.82s - 862.88s] | SPEAKER_21   | C'est probablement le changement climatique qui affecte tout. Je suis sûre que ça s'est ajouté à tout ça et ça a causé ce drame. Le monde va vraiment mal et nous devons en faire plus.
+[863.98s - 866.32s] | SPEAKER_16   | Difficile de savoir quand les feux seront fixés.
+[866.86s - 872.08s] | SPEAKER_16   | Le chef des pompiers du comté a déjà prévenu qu'il ne dispose pas d'assez de soldats du feu pour faire face à la situation.
+[872.70s - 878.28s] | SPEAKER_16   | D'autant plus que la Californie est confrontée à de puissantes rafales de vent jusqu'à 160 km en mercredi.
+[878.88s - 881.30s] | SPEAKER_16   | De quoi transporter des braises sur plusieurs kilomètres.
+[883.96s - 887.54s] | SPEAKER_24   | Nous sommes toujours confrontés à des vents forts et irréguliers.
+[887.72s - 891.72s] | SPEAKER_24   | A Palisade et à Sylmar, nous sommes très engagés dans le combat contre les flammes.
+[891.72s - 897.46s] | SPEAKER_24   | Je peux également vous dire que les opérations aériennes ont enfin repris, mais nous restons tributaires du vent.
+[898.62s - 901.74s] | SPEAKER_16   | Un nouvel incendie s'est déclaré mercredi soir dans les collines de Hollywood.
+[902.32s - 904.72s] | SPEAKER_16   | Les habitants de ce quartier ont été priés d'évacuer les lieux.
+[906.54s - 913.14s] | SPEAKER_07   | Arrestations, déploiements militaires massifs, manifestations annoncées des partisans et des adversaires du pouvoir au Venezuela.
+[913.66s - 919.68s] | SPEAKER_07   | La tension monte à la veille de l'investiture du président Nicolas Maduro, dont la victoire est entachée de fraudes, selon l'opposition.
+[919.68s - 924.26s] | SPEAKER_07   | L'ONU se dit profondément inquiète des détentions arbitraires d'opposants.
+[924.34s - 925.62s] | SPEAKER_07   | Les précisions de Juliette Ossola.
+[928.23s - 932.07s] | SPEAKER_20   | Il devrait être investi président pour la troisième fois consécutive.
+[932.71s - 936.19s] | SPEAKER_20   | Mais Nicolas Maduro, au pouvoir depuis 2013, se sait menacé.
+[937.26s - 941.46s] | SPEAKER_20   | Pour ses opposants, sa victoire à la présidentielle de juillet dernier est illégitime.
+[942.36s - 946.16s] | SPEAKER_20   | Les procès verbaux des bureaux de vote n'ont jamais été rendus publics.
+[946.32s - 950.12s] | SPEAKER_20   | Selon le président vénézuélien, la faute à un piratage informatique.
+[950.96s - 953.00s] | SPEAKER_20   | Pour faire face à toute contestation dans les rues,
+[953.42s - 956.94s] | SPEAKER_20   | le président vénézuélien a mis en place un plan de sécurité nationale.
+[957.62s - 962.82s] | SPEAKER_03   | Tout le pouvoir politique du Venezuela, tout le pouvoir populaire,
+[963.54s - 968.14s] | SPEAKER_03   | toutes les forces armées nationales et toutes les forces de police doivent être activées.
+[969.64s - 973.80s] | SPEAKER_20   | Depuis le début de la semaine, le gouvernement a annoncé plus d'une centaine d'arrestations.
+[974.52s - 977.58s] | SPEAKER_20   | Nicolas Maduro a même promis une prime de 100 000 dollars
+[977.58s - 981.26s] | SPEAKER_20   | pour la capture de son principal rival, Edmundo González Urrutia.
+[981.72s - 984.58s] | SPEAKER_20   | Lui revendique aussi la victoire à l'élection de juillet.
+[985.00s - 987.88s] | SPEAKER_20   | Les procès verbaux des scrutateurs, publiés par l'opposition,
+[988.14s - 990.46s] | SPEAKER_20   | le donnent vainqueur avec 67% des voix.
+[991.08s - 995.40s] | SPEAKER_20   | Exilé à Madrid depuis le mois de septembre, il menace d'empêcher l'investiture.
+[996.74s - 999.38s] | SPEAKER_05   | Mon intention est de me rendre au Venezuela,
+[1000.30s - 1005.02s] | SPEAKER_05   | simplement pour prendre possession du mandat que les Vénézuéliens m'ont donné
+[1005.02s - 1007.64s] | SPEAKER_05   | en mélisant avec plus de 7 millions de voix.
+[1009.86s - 1013.14s] | SPEAKER_20   | L'ancien ambassadeur enchaîne les visites à l'étranger.
+[1013.54s - 1016.42s] | SPEAKER_20   | Il s'est déjà entretenu avec le président argentin Javier Milei
+[1016.42s - 1017.96s] | SPEAKER_20   | et l'américain Joe Biden.
+[1019.95s - 1021.67s] | SPEAKER_20   | Encore récemment, il était au Panama.
+[1022.64s - 1025.98s] | SPEAKER_20   | Dans les rues de Caracas, la tension monte à la veille de l'investiture.
+[1026.74s - 1029.42s] | SPEAKER_20   | Les partisans de Nicolas Maduro défilent déjà à moto
+[1029.42s - 1032.16s] | SPEAKER_20   | en réponse aux appels à manifester de l'opposition.
+[1034.80s - 1036.54s] | SPEAKER_07   | Une dernière information sur le Venezuela.
+[1036.54s - 1040.90s] | SPEAKER_07   | Là, il s'agit d'une déclaration. Nous, nous verrons tous bientôt à Caracas en liberté.
+[1041.44s - 1045.46s] | SPEAKER_07   | Voilà ce que vient de déclarer González Urrutia, l'opposant vénézuélien en exil.
+[1046.26s - 1049.00s] | SPEAKER_07   | Vous regardez 64 minutes, place Alain Francophone.
+[1055.01s - 1058.19s] | SPEAKER_07   | À la une, la suite des commémorations des attaques de janvier 2015,
+[1058.33s - 1062.41s] | SPEAKER_07   | le Conseil représentatif des institutions juives de France a organisé une cérémonie
+[1062.41s - 1064.39s] | SPEAKER_07   | devant l'hypercachère de la Porte de Vincennes.
+[1064.85s - 1068.37s] | SPEAKER_07   | Un hommage aux quatre personnes assassinées par Amélie Koulibaly,
+[1068.37s - 1071.79s] | SPEAKER_07   | qui avait pris en otage le magasin, c'était il y a 10 ans, jour pour jour.
+[1071.91s - 1073.29s] | SPEAKER_07   | Le récit d'Alexandre Malesson.
+[1074.58s - 1079.50s] | SPEAKER_16   | Johan Cohen, Philippe Braham, Yoav Atab et François-Michel Saada.
+[1080.20s - 1083.40s] | SPEAKER_16   | Voici le nom des quatre victimes de l'attentat de l'hyper-cachère.
+[1084.26s - 1086.60s] | SPEAKER_16   | C'était il y a 10 ans, le 9 janvier 2015.
+[1087.14s - 1091.38s] | SPEAKER_16   | En fin de matinée, le terroriste Hamedi Koulibaly attaque ce supermarché cachère
+[1091.38s - 1093.26s] | SPEAKER_16   | dans le 20e arrondissement de Paris.
+[1093.74s - 1096.68s] | SPEAKER_15   | Ce dernier revendiquait son acte auprès d'une chaîne de télévision
+[1096.68s - 1100.18s] | SPEAKER_15   | en reprochant à la France de s'être attaqué à l'État islamique
+[1100.18s - 1104.84s] | SPEAKER_15   | et préciser que son dernier contact avec les frères Kouachi remontait au début des attaques.
+[1105.32s - 1109.72s] | SPEAKER_16   | Les frères Kouachi, responsables des attentats contre Charlie Hebdo et contre le policier Ahmed Merabé,
+[1110.20s - 1112.00s] | SPEAKER_16   | retranchés dans une imprimerie en Seine-et-Marne.
+[1112.58s - 1115.74s] | SPEAKER_16   | Les forces de l'ordre mènent un double assaut contre les terroristes à la même heure.
+[1116.18s - 1121.48s] | SPEAKER_16   | Les trois assaillants sont tués, les otages du supermarché libérés, mais quatre victimes sont à déplorer.
+[1122.14s - 1124.64s] | SPEAKER_16   | À l'époque, les témoins près de l'hypercachère racontent.
+[1124.64s - 1130.50s] | SPEAKER_14   | « Toute la police criait, reculait, reculait. Et là, on entend boum, boum, boum, boum et plein de rafales.
+[1131.38s - 1135.14s] | SPEAKER_14   | Tout le monde criait, tout le monde courait. C'était vraiment... Les gens ont eu peur.
+[1135.30s - 1140.70s] | SPEAKER_09   | Il y a tellement de bruits, tout le monde est en panique, tout le monde s'est fait des moments vraiment...
+[1140.70s - 1144.12s] | SPEAKER_09   | Et heureusement, maintenant, c'est un cauchemar qui s'est fini. »
+[1144.12s - 1147.00s] | SPEAKER_16   | Un cauchemar qui avait profondément marqué la communauté juive.
+[1147.54s - 1151.34s] | SPEAKER_16   | Le cri fut organisé ce jeudi matin à un rassemblement pour rendre hommage aux victimes.
+[1151.94s - 1156.60s] | SPEAKER_16   | Déjà mardi, une cérémonie s'est tenue devant l'hypercachère, en présence d'Emmanuel Macron cette fois-ci.
+[1159.50s - 1162.60s] | SPEAKER_07   | Voilà pour ces commémorations en France donc de ces attaques.
+[1163.84s - 1166.56s] | SPEAKER_07   | Beaucoup plus léger à présent, ce n'est pas un poisson d'avril.
+[1166.70s - 1168.34s] | SPEAKER_07   | La période ne s'y prête pas.
+[1168.52s - 1173.12s] | SPEAKER_07   | A Gant, les habitants sont invités par la mairie à manger leur sapin de Noël.
+[1173.12s - 1176.26s] | SPEAKER_07   | Une idée qui n'est pas du goût de tout le monde, en Belgique en tout cas.
+[1176.64s - 1177.76s] | SPEAKER_07   | Reportage Kamel Azouz.
+[1178.44s - 1180.92s] | SPEAKER_17   | Préparer du beurre avec des aiguilles de sapin.
+[1180.92s - 1186.16s] | SPEAKER_17   | Ce chef islandais d'un restaurant gantois connaît bien la recette au parfum de la Scandinavie.
+[1188.08s - 1190.92s] | SPEAKER_17   | Mais pour ce chef, les aiguilles doivent être bien fraîches.
+[1205.18s - 1209.78s] | SPEAKER_17   | Au service de l'environnement de la ville de Gans, on apprécie les sapins de Noël.
+[1209.78s - 1213.66s] | SPEAKER_17   | à tel point qu'il a été suggéré aux habitants d'en manger les aiguilles.
+[1232.60s - 1235.52s] | SPEAKER_17   | Si les éléphants, par exemple, apprécient les sapins,
+[1236.02s - 1242.30s] | SPEAKER_17   | Cette suggestion de la ville de Gans reste au travers de la gorge de l'Agence fédérale pour la sécurité de la chaîne alimentaire.
+[1242.30s - 1251.16s] | SPEAKER_00   | Cette coutume en Scandinavie, elle est basée sur l'utilisation des épines de sapins qu'on retrouve dans la nature vierge et qui n'ont pas été traités.
+[1251.36s - 1257.80s] | SPEAKER_00   | Ici, on parle de sapins de Noël. Les sapins de Noël, ils sont traités, ils sont pulvérisés avec entre autres des pesticides,
+[1258.04s - 1264.30s] | SPEAKER_00   | également parfois traités avec des retardateurs de flammes, tout simplement parce qu'ils ne sont pas voués à entrer dans la chaîne alimentaire.
+[1264.30s - 1271.53s] | SPEAKER_17   | autant dire que manger les aiguilles d'un sapin de noël peut être un cadeau empoisonné voilà pour
+[1271.53s - 1275.73s] | SPEAKER_07   | cette première partie place maintenant à l'actualité économique avec des mètres cork
+[1275.73s - 1280.53s] | SPEAKER_07   | mas on se retrouve juste après pour la deuxième partie de 64 minutes restez avec nous sur tv 5
+[1280.53s - 1299.07s] | SPEAKER_19   | monde volkswagen s'appuie sur la chine pour se relancer on vous explique en quoi consiste son
+[1299.07s - 1304.85s] | SPEAKER_19   | association avec la start-up xpeng les deux constructeurs annoncent la création de 20000
+[1304.85s - 1310.05s] | SPEAKER_19   | stations de recharge ultra rapide pour voitures électriques volkswagen et xpeng vont déployer
+[1310.05s - 1315.51s] | SPEAKER_19   | leurs dispositifs dans 420 villes chinoises c'est considérable ce sera le plus vaste réseau de
+[1315.51s - 1320.97s] | SPEAKER_19   | recharge haute puissance un choix stratégique pour volkswagen le marché chinois de l'électrique et des
+[1320.97s - 1326.63s] | SPEAKER_19   | voitures hybrides est en pleine croissance les ventes sont en hausse de plus de 40% 2024 de quoi
+[1326.63s - 1333.92s] | SPEAKER_19   | compenser le ralentissement en europe on s'arrête maintenant sur le chiffre du jour 66 mille cinq
+[1333.92s - 1337.68s] | SPEAKER_19   | les faillites d'entreprises en 2024 s'envolent en France.
+[1338.14s - 1341.42s] | SPEAKER_19   | Ce qui pourrait se traduire par une hécatombe sur le plan de l'emploi.
+[1341.80s - 1343.94s] | SPEAKER_19   | Ce niveau n'avait jamais été atteint depuis 15 ans.
+[1344.42s - 1348.94s] | SPEAKER_19   | Difficile de ne pas voir un effet rattrapage post-Covid et la fin du quoi qu'il en coûte.
+[1349.56s - 1356.48s] | SPEAKER_19   | Dans les détails, les faillites des entreprises de moins de 3 salariés ont connu une hausse de 25%
+[1356.48s - 1358.46s] | SPEAKER_19   | par rapport à la période pré-pandémique.
+[1358.82s - 1363.10s] | SPEAKER_19   | Le ratio monte à 50% pour les PME et les entreprises de taille intermédiaire.
+[1363.10s - 1372.02s] | SPEAKER_19   | Si bien qu'en 2024, 260 000 emplois pourraient être menacés, soit une hausse de 42% par rapport à 2019.
+[1373.13s - 1377.51s] | SPEAKER_19   | À Las Vegas, les innovations dans le domaine de la Medtech ont le vent en poupe.
+[1377.85s - 1386.31s] | SPEAKER_19   | Dix ans après le lancement de l'Apple Watch, ce marché mondial des trackers pour mesurer tensions ou glycémies représente 60 milliards de dollars.
+[1386.85s - 1390.91s] | SPEAKER_19   | Il devrait d'après des prévisions dépasser les 100 milliards d'ici la fin de la décennie.
+[1390.91s - 1396.63s] | SPEAKER_19   | et vous allez très vite comprendre pourquoi une société californienne propose par exemple un patch connecté
+[1396.63s - 1399.39s] | SPEAKER_19   | capable de mesurer le taux de glucose dans le sang.
+[1401.79s - 1407.85s] | SPEAKER_08   | Aux Etats-Unis, environ 100 millions de personnes sont atteintes de pré-diabète, soit environ un adulte sur trois.
+[1408.19s - 1411.75s] | SPEAKER_08   | Et la grande majorité d'entre eux ne savent pas qu'ils sont atteints de pré-diabète.
+[1411.99s - 1415.99s] | SPEAKER_08   | Seuls deux adultes sur dix savent qu'ils ont été diagnostiqués.
+[1416.51s - 1419.49s] | SPEAKER_08   | Stello offre donc la possibilité, si vous portez le produit,
+[1419.89s - 1423.05s] | SPEAKER_08   | de commencer à vous rendre compte que votre glycémie est mal équilibrée
+[1423.05s - 1426.31s] | SPEAKER_08   | et que vous allez devoir commencer à faire quelque chose pour y remédier.
+[1427.71s - 1431.21s] | SPEAKER_19   | Il y a aussi des nouveautés dans le domaine de la santé cardiaque.
+[1431.37s - 1435.81s] | SPEAKER_19   | Les battements du cœur ne se mesurent plus seulement en prenant le pouls au contact de la peau.
+[1435.81s - 1439.39s] | SPEAKER_19   | Il y a un moyen plus efficace encore grâce à des écouteurs.
+[1439.39s - 1446.52s] | SPEAKER_22   | « Le canal auditif fonctionne comme un haut-parleur et diffuse chaque battement que notre cœur produit.
+[1446.98s - 1454.20s] | SPEAKER_22   | Et ces battements de cœur voyagent à travers le canal auditif, où l'oreille transforme alors ces vibrations de notre cœur en son.
+[1454.76s - 1463.30s] | SPEAKER_22   | Et nous pouvons capter ces ondes sonores en utilisant les micros des écouteurs qui peuvent être utilisés normalement en même temps. »
+[1463.30s - 1467.39s] | SPEAKER_19   | Le CES de Las Vegas fermera ses portes ce vendredi 10 janvier.
+[1467.39s - 1472.15s] | SPEAKER_19   | Et 20 000 innovations auront été présentées au public durant toute cette semaine.
+[1472.63s - 1474.37s] | SPEAKER_19   | Voilà, c'est la fin de ce journal de l'éco.
+[1474.49s - 1475.49s] | SPEAKER_19   | Très bonne suite de programme.
+[1475.61s - 1476.03s] | SPEAKER_19   | À vous tous.

@@ -1,0 +1,330 @@
+INTERVALLE           | LOCUTEUR     | TEXTE
+----------------------------------------------------------------------------------------------------
+[000.00s - 002.82s] | SPEAKER_02   | 64 minutes, merci d'avoir choisi TV5MONDE.
+[003.90s - 009.42s] | SPEAKER_02   | Imaginez une femme robot à la tête d'une entreprise en Chine, c'est désormais une réalité.
+[010.02s - 013.78s] | SPEAKER_02   | Il y a aussi la police de San Francisco qui rêve d'avoir des robots tueurs.
+[014.00s - 016.22s] | SPEAKER_02   | Jusqu'où ira la robotisation ?
+[016.22s - 020.50s] | SPEAKER_02   | Décryptage dans la deuxième partie avec Laurence de Villers, experte en intelligence artificielle.
+[021.14s - 024.80s] | SPEAKER_02   | France-Argentine avec des vrais joueurs et pas des robots, c'est une affiche de rêve.
+[024.88s - 028.86s] | SPEAKER_02   | Les Bleus qui ont éliminé le Maroc 2-0 viseront dimanche un doublé historique.
+[028.86s - 034.74s] | SPEAKER_02   | Quatre ans après leur sacre à Moscou, mais en face, il y a un certain Messie qui tentera de décrocher sa première Coupe du monde.
+[035.12s - 037.62s] | SPEAKER_02   | Simon Rodier nous dira qui est favori de cette finale.
+[038.20s - 041.40s] | SPEAKER_02   | Quelles sont les conséquences de la guerre en Ukraine sur le monde de demain ?
+[041.40s - 045.14s] | SPEAKER_02   | Vous entendrez le point de vue de Pierre Servan, expert militaire, journaliste.
+[045.28s - 047.86s] | SPEAKER_02   | Il est l'invité de Patrick Simonin. 64 minutes, c'est parti.
+[057.59s - 063.31s] | SPEAKER_02   | À l'âne de l'actualité, le parquet européen qui demande la levée de l'immunité de deux eurodéputés grecs.
+[063.31s - 067.17s] | SPEAKER_02   | La socialiste Eva Kaili, incarcérée depuis 5 jours pour des soupçons de corruption.
+[067.47s - 071.23s] | SPEAKER_02   | Et Maria Spiraki, membre du Parti populaire européen.
+[071.59s - 075.17s] | SPEAKER_02   | Information rapportée ce soir par le quotidien francophone belge.
+[075.61s - 081.49s] | SPEAKER_02   | Le soir, la ville de Kherson, totalement privée d'électricité après un nouveau bombardement russe,
+[081.57s - 086.99s] | SPEAKER_02   | annonce faite par le gouverneur ukrainien de Donetsk, qui parle d'au moins deux morts après cette nouvelle série de frappes.
+[087.29s - 092.31s] | SPEAKER_02   | Et puis en plein, une COP27, coup de projecteur sur un projet concret de préservation de la biodiversité.
+[093.13s - 097.11s] | SPEAKER_02   | Ça se passe en Belgique et aux Pays-Bas, une cinquantaine de kilomètres de la Meuse,
+[097.23s - 102.27s] | SPEAKER_02   | principal fleuve européen, remis à leur état naturel pour préserver la faune et la flore.
+[103.27s - 108.60s] | SPEAKER_02   | On commence donc avec ce scandale qui éclabousse le Parlement européen.
+[108.68s - 110.14s] | SPEAKER_02   | L'enquête semble s'accélérer.
+[110.36s - 114.58s] | SPEAKER_02   | L'ex-vice-présidente Eva Kaili s'apprête à passer sa cinquième nuit en prison.
+[115.08s - 118.24s] | SPEAKER_02   | Et selon le journal belge Le Soir, son compagnon Francesco Giorgi
+[118.24s - 122.48s] | SPEAKER_02   | a reconnu faire partie d'un réseau d'influence au service du Qatar,
+[122.48s - 126.54s] | SPEAKER_02   | mais aussi du Maroc, croit savoir le journal, les précisions de Guillaume Villadier.
+[127.62s - 132.00s] | SPEAKER_08   | J'ai été la seule à dire que le Qatar est un leader en matière de droit du travail.
+[133.46s - 139.14s] | SPEAKER_05   | Oubliez la tribune de Bruxelles, Eva Kaili reste en prison au moins jusqu'à la semaine prochaine
+[139.14s - 143.92s] | SPEAKER_05   | et le parquet belge vient de demander la levée de son immunité parlementaire.
+[144.48s - 148.78s] | SPEAKER_05   | Déchue de la vice-présidence du Parlement européen, la grecque le clame haut et fort.
+[149.22s - 153.60s] | SPEAKER_05   | Elle ne sait pas d'où viennent les centaines de milliers d'euros en billets retrouvés chez elle.
+[154.48s - 158.56s] | SPEAKER_11   | La position de Mme Kaili, à qui j'ai parlé à plusieurs reprises aujourd'hui,
+[158.90s - 161.20s] | SPEAKER_11   | est qu'elle est innocente, sans équivoque.
+[161.58s - 164.00s] | SPEAKER_11   | L'argent qui a été trouvé n'a rien à voir avec elle.
+[164.70s - 168.54s] | SPEAKER_11   | Seul son compagnon peut répondre à toute question relative à cet argent.
+[169.92s - 172.70s] | SPEAKER_05   | Le compagnon en question s'appelle Francesco Giorgi.
+[172.70s - 176.14s] | SPEAKER_05   | Lui aussi reste en détention et selon la presse belge,
+[176.14s - 179.10s] | SPEAKER_05   | l'assistant parlementaire serait passé aux aveux.
+[179.52s - 185.96s] | SPEAKER_05   | Giorgi aurait reconnu faire partie d'un réseau d'influence au service du Qatar, mais aussi du Maroc.
+[186.62s - 191.58s] | SPEAKER_05   | Doha a d'ores et déjà démenti toute tentative d'ingérence et de corruption dans les affaires européennes.
+[191.84s - 194.06s] | SPEAKER_05   | Mais à Bruxelles, l'affaire fait trembler les institutions.
+[194.56s - 199.52s] | SPEAKER_05   | Dès le week-end dernier, la présidente du Parlement avait promis de ne pas mettre la poussière sous le tapis.
+[200.00s - 202.02s] | SPEAKER_05   | Ce jeudi, elle annonce des mesures.
+[202.02s - 208.86s] | SPEAKER_08   | « Je suis en train de mettre au point un paquet de réformes d'ampleur qui sera prêt au début de l'année prochaine.
+[209.02s - 213.92s] | SPEAKER_08   | Il comprendra un renforcement des systèmes de protection des lanceurs d'alerte au sein du Parlement,
+[214.26s - 217.16s] | SPEAKER_08   | une interdiction de tous les groupes d'amitié non officiels,
+[217.68s - 220.92s] | SPEAKER_08   | une révision de la mise en œuvre des règles de notre code de conduite
+[220.92s - 228.28s] | SPEAKER_08   | et un bilan complet et approfondi de la manière dont nous traitons avec les pays tiers. »
+[228.28s - 231.34s] | SPEAKER_05   | Une enquête interne a aussi été lancée au Parlement européen.
+[231.76s - 236.32s] | SPEAKER_05   | Certains eurodéputés craignent que cette affaire ne soit que la partie émergée de l'iceberg.
+[238.06s - 245.74s] | SPEAKER_02   | Et sachez qu'Eva Kaili est désormais aussi visée par une enquête du parquet financier d'Athènes en Grèce pour corruption et blanchiment d'argent.
+[245.74s - 249.22s] | SPEAKER_02   | On poursuit cette page à présent avec nos invités.
+[249.38s - 253.74s] | SPEAKER_02   | Hans van Scharen, merci d'être avec nous, chercheur à la Corporate Europe Observatory.
+[254.66s - 260.08s] | SPEAKER_02   | Manon Aubry, députée européenne de la France Insoumise, membre du groupe de la gauche européenne.
+[260.08s - 264.34s] | SPEAKER_02   | notre correspondant paul germain puisqu'un sommet européen se tient aujourd'hui à bruxelles ans 20
+[264.34s - 268.78s] | SPEAKER_02   | car elle on commence avec vous après washington bruxelles est la ville où il ya le plus de
+[268.78s - 274.60s] | SPEAKER_02   | lobbyistes au monde vous dénoncer ces pressions c'est ces groupes de pression notamment industriel
+[274.60s - 282.77s] | SPEAKER_14   | ici on parle bien d'un état oui évidemment mais nous comme ong on depuis 2015 ont fait aussi des
+[282.77s - 288.73s] | SPEAKER_14   | recherches sur les pressions les lobbys des états tiers surtout on se focalise sur des pays
+[288.73s - 296.45s] | SPEAKER_14   | répressives qui ont qui font appui aussi à toute une industrie de lobby qui est en cours qui existe
+[296.45s - 303.37s] | SPEAKER_14   | à bruxelles et bon tous et tous ces aspects sont connus depuis des années que vous savez vous
+[303.37s - 309.31s] | SPEAKER_02   | saviez que des états étrangers pouvaient donner des valises de 600 mille euros la justice belge
+[309.31s - 314.21s] | SPEAKER_02   | poursuit son enquête à des députés pour pour influencer la politique du parlement et de
+[314.21s - 319.58s] | SPEAKER_14   | l'union non j'ai pas parlé des valises avec l'argent c'est pour cela que cette affaire
+[319.58s - 326.36s] | SPEAKER_14   | est vraiment historique parce que pour deux pour deux raisons il ya cet aspect de flagrant délit
+[326.36s - 333.32s] | SPEAKER_14   | de corruption clair et net deuxièmement c'est la première fois dans ma connaissance que tous
+[333.32s - 338.96s] | SPEAKER_14   | les partis politiques reconnaissent ensemble que ceci est un scandale on a eu beaucoup de scandales
+[338.96s - 344.18s] | SPEAKER_14   | dans la politique européenne mais très souvent c'est pas reconnu comme tel et je pense que là
+[344.18s - 346.86s] | SPEAKER_14   | Là, avec Qatar-Gate, vraiment, ça fait une différence.
+[346.98s - 350.76s] | SPEAKER_02   | Les eurodéputés demandent de suspendre l'accès du Qatar au Parlement européen.
+[350.86s - 353.94s] | SPEAKER_02   | Qu'en pensez-vous ? Ce serait une bonne chose ou pas ?
+[353.94s - 358.54s] | SPEAKER_14   | C'est une bonne chose, mais ce qui est dommage, c'est qu'on réagit seulement après des scandales comme ceci.
+[358.90s - 362.54s] | SPEAKER_14   | On a vu exactement la même chose quand M. Poutine a envahi l'Ukraine.
+[362.54s - 367.84s] | SPEAKER_14   | Tout à coup, il y avait des mesures pour empêcher des lobbyistes de Gazprom ou du Kremlin
+[367.84s - 371.86s] | SPEAKER_14   | de faire leur travail de lobby dans les institutions européennes.
+[371.86s - 380.28s] | SPEAKER_14   | Et là de nouveau, on a dénoncé ces pratiques de lobbying auprès des pays répressifs partout dans le monde.
+[380.66s - 382.04s] | SPEAKER_14   | C'est connu, c'est une industrie.
+[382.84s - 384.28s] | SPEAKER_14   | Donc c'est un peu dommage.
+[384.40s - 386.72s] | SPEAKER_02   | C'est une industrie ?
+[386.72s - 387.24s] | SPEAKER_14   | Bien sûr.
+[388.12s - 396.74s] | SPEAKER_14   | Il y a 30 000 lobbyistes à Bruxelles et certains nombres d'entre eux vont leur louer ou vont donner leur service à tout le monde qui paye.
+[396.74s - 403.40s] | SPEAKER_02   | – Et rappelons qu'on a 751 députés européens qui se retrouvent face à, vous dites, 25 000, 30 000 lobbyistes.
+[403.82s - 410.32s] | SPEAKER_02   | Merci Hans-Wans Karen. On va maintenant entendre Manon Aubry de la France Insoumise, le parti français.
+[410.76s - 416.42s] | SPEAKER_02   | Vous êtes membre de la gauche européenne. Manon Aubry, votre résolution vient d'être adoptée à la quasi-unanimité.
+[416.58s - 421.88s] | SPEAKER_02   | Le texte porte sur des soupçons de corruption par le Qatar et plus largement la nécessité de transparence
+[421.88s - 424.82s] | SPEAKER_02   | et de responsabilité au sein de ces institutions européennes.
+[424.82s - 436.44s] | SPEAKER_02   | Je le disais, 25 000 lobbyistes cherchent à influencer les décisions européennes. Est-ce que vous, Manon Aubry, vous avez déjà été approchée ? Est-ce que vous vous êtes déjà sentie sous pression ?
+[436.44s - 446.04s] | SPEAKER_09   | Vous savez, tous les jours, en tant que parlementaire européen, on est contacté par des lobbyistes. Tous les jours, en fait, les décisions européennes sont sous influence.
+[446.04s - 451.20s] | SPEAKER_09   | et j'en ai pu faire l'amère expérience lorsque j'ai négocié le dernier texte sur le Qatar.
+[451.38s - 454.66s] | SPEAKER_09   | C'était il y a à peine quelques semaines à la dernière session plénière,
+[455.08s - 458.22s] | SPEAKER_09   | un texte qui visait à dénoncer les violations des droits humains
+[458.22s - 461.10s] | SPEAKER_09   | à l'occasion de l'organisation de la Coupe du Monde au Qatar.
+[461.54s - 466.18s] | SPEAKER_09   | Un texte et une proposition de résolution auxquelles s'est opposé pendant plus d'un an
+[466.18s - 468.16s] | SPEAKER_09   | le groupe socialiste et le groupe de la droite.
+[468.56s - 471.80s] | SPEAKER_09   | Et ensuite, dans le huis clos des négociations auxquelles j'ai participé,
+[471.80s - 477.80s] | SPEAKER_09   | J'ai pu voir, sentir directement l'influence du Qatar sur les négociations,
+[478.52s - 482.56s] | SPEAKER_09   | puisque ces deux groupes n'avaient de cesse que de protéger le Qatar.
+[482.78s - 487.18s] | SPEAKER_09   | Il fallait louer les soi-disant progrès du Qatar en matière de droits du travail
+[487.18s - 490.08s] | SPEAKER_09   | et même parler de choses qui n'avaient absolument rien à voir,
+[490.46s - 493.46s] | SPEAKER_09   | comme louer le rôle énergétique que jouait le Qatar,
+[493.60s - 496.88s] | SPEAKER_09   | alors que ce n'était absolument pas le sujet de la résolution.
+[496.88s - 500.12s] | SPEAKER_02   | – Mais ça, c'est du lobbying classique ou est-ce que vous le distinguez,
+[500.12s - 503.08s] | SPEAKER_02   | par exemple du lobbying d'un grand groupe comme Monsanto
+[503.08s - 504.56s] | SPEAKER_02   | quand il s'agit des questions énergétiques.
+[504.64s - 506.46s] | SPEAKER_02   | C'est ça qu'on aimerait comprendre, le lobbying, c'est quoi ?
+[506.46s - 509.92s] | SPEAKER_02   | C'est un cadeau ? C'est demander de changer un texte en échange d'une faveur ?
+[509.92s - 512.98s] | SPEAKER_02   | C'est quoi juste la différence entre le grand groupe industriel
+[512.98s - 519.56s] | SPEAKER_02   | et l'État qui va venir intervenir pour que des députés loussent sa gloire par exemple ?
+[519.56s - 521.84s] | SPEAKER_09   | – Vous savez, les deux peuvent utiliser les mêmes pratiques.
+[521.84s - 526.16s] | SPEAKER_09   | C'est un contact établi auprès des députés européens
+[526.16s - 529.10s] | SPEAKER_09   | pour essayer d'influencer la décision politique.
+[529.10s - 541.16s] | SPEAKER_09   | Alors certains le font avec des arguments, d'autres le font avec des valises de billets. Mais la vraie question qui est posée, c'est comment on peut faire en sorte que les décisions politiques, elles, relèvent de l'indépendance.
+[541.36s - 551.66s] | SPEAKER_09   | Et la clé pour cela, c'est la transparence. Si les négociations que j'évoquais juste avant avaient été rendues publiques, alors tout le monde aurait pu s'apercevoir qu'il ne rendait pas des comptes
+[551.66s - 554.58s] | SPEAKER_09   | et qu'ils ne répondaient pas aux citoyens, ces députés mis en cause,
+[555.00s - 558.86s] | SPEAKER_09   | mais davantage à des intérêts privés ou à des États tiers.
+[559.20s - 563.02s] | SPEAKER_09   | Sachant qu'au niveau européen, il y a une faille supplémentaire sur les États
+[563.02s - 567.94s] | SPEAKER_09   | puisque les États tiers n'ont même pas à se renseigner dans le registre de transparence.
+[568.52s - 571.02s] | SPEAKER_02   | – Manon Brie, l'enquête ne fait que commencer en Belgique.
+[571.70s - 575.06s] | SPEAKER_02   | Certains disent qu'on ose imaginer la partie immergée de l'iceberg.
+[575.54s - 579.56s] | SPEAKER_02   | Ce soir, il y a une immunité qui est levée, selon le journal belge Le Soir,
+[579.56s - 582.60s] | SPEAKER_02   | pour Eva Kaili, l'ex-présidente du Parlement européen qui est incarcérée,
+[582.64s - 585.72s] | SPEAKER_02   | mais aussi pour une autre eurodéputée grecque, mais qui n'est pas du même bord politique.
+[586.06s - 589.42s] | SPEAKER_02   | Eva Kaili est du Parti socialiste européen, là on parle du Parti populaire européen,
+[589.48s - 591.56s] | SPEAKER_02   | ce qui est la droite, ce sont les deux principaux partis.
+[591.88s - 595.38s] | SPEAKER_02   | Est-ce que selon vous, on assiste à une affaire avec des brebis galeuses
+[595.38s - 601.64s] | SPEAKER_02   | ou est-ce que le problème est beaucoup plus large et plus étendu ?
+[601.64s - 606.24s] | SPEAKER_09   | Il est clair que le problème est beaucoup plus large, beaucoup plus étendu.
+[606.70s - 610.92s] | SPEAKER_09   | Aujourd'hui, on fait face à un problème systémique au niveau européen.
+[610.92s - 620.08s] | SPEAKER_09   | Et pourquoi ce problème est-il systémique ? C'est précisément parce que les règles de transparence, les règles éthiques sont bien trop insuffisantes et permettent ce type de pratique.
+[620.08s - 628.00s] | SPEAKER_02   | Mais pour vous, les deux principaux partis historiques du Parlement européen, le Parti populaire et les partis socialistes, sont responsables de cette situation ?
+[628.00s - 632.36s] | SPEAKER_09   | J'ose espérer que dans chacun de ces deux partis, il y a des députés intègres.
+[632.36s - 648.52s] | SPEAKER_09   | Mais ce dont je suis sûre, c'est tant qu'on ne changera pas les règles éthiques au sein du Parlement européen, tant qu'on ne mettra pas en place une autorité éthique indépendante, tant que l'eurodéputation ne sera pas obligatoire, ce qui sera encore.
+[648.66s - 658.12s] | SPEAKER_02   | Merci. Merci beaucoup Manon Aubry, eurodéputée française, d'avoir été avec nous. Hans van Scharen, merci également à vous pour votre éclairage.
+[658.12s - 661.82s] | SPEAKER_02   | Je rappelle que vous êtes expert au Corporate Europe Observatory.
+[662.02s - 664.92s] | SPEAKER_02   | Paul Germain, maintenant, à Bruxelles, notre correspondant Europe.
+[665.02s - 670.54s] | SPEAKER_02   | Paul, sommet européen aujourd'hui dans ce contexte de scandale qui éclabousse le Parlement européen.
+[670.60s - 675.06s] | SPEAKER_02   | Et d'ailleurs, la présidente même de ce Parlement, Roberta Mezzola, était invitée.
+[676.16s - 677.26s] | SPEAKER_01   | Oui, effectivement.
+[677.76s - 680.92s] | SPEAKER_01   | Et Roberta Mezzola, vous l'avez vu, a même tenu une conférence de presse
+[680.92s - 686.94s] | SPEAKER_01   | pour détailler un paquet de mesures anticorruption qu'elle veut mettre en place très vite au sein du Parlement européen.
+[686.94s - 693.04s] | SPEAKER_01   | Mais le sommet des 27 a bien d'autres choses sur le feu, notamment la question des relations avec les États-Unis
+[693.04s - 700.94s] | SPEAKER_01   | qui ont lancé un grand plan anti-inflation très protectionniste et qui risque de faire très mal à l'économie européenne.
+[701.04s - 708.84s] | SPEAKER_01   | Et puis il y a le fameux dossier Sparadrap. Vous avez certainement lu Tintin et vous connaissez cet épisode du capitaine Haddock
+[708.84s - 716.66s] | SPEAKER_01   | qui se débat avec un Sparadrap qui lui queule à tous les doigts de la main et dont il essaye de se débarrasser sans jamais y arriver.
+[716.66s - 721.12s] | SPEAKER_01   | Eh bien, c'est un petit peu la même chose avec le dossier du plafonnement du prix du gaz.
+[721.48s - 728.54s] | SPEAKER_01   | La Commission européenne avait échafaudé il y a un peu plus d'une semaine un mécanisme pour plafonner le prix du gaz,
+[728.64s - 731.30s] | SPEAKER_01   | mais tellement compliqué qu'il était impraticable.
+[731.58s - 738.50s] | SPEAKER_01   | Alors les 27 ministres de l'Énergie ont décidé de revoir cette copie cette semaine, mais sans arriver à un accord.
+[738.50s - 748.58s] | SPEAKER_01   | La question est de savoir quand on devrait déclencher ce fameux mécanisme pour plafonner le prix du gaz, pour en principe essayer d'alléger les factures.
+[748.70s - 755.32s] | SPEAKER_01   | Et donc cette question Sparadrap atterrit maintenant sur la table du sommet des 27 qui s'en serait bien passé.
+[755.74s - 759.54s] | SPEAKER_02   | Paul Germain à Bruxelles pour TV5. Merci Paul pour toutes ces précisions.
+[759.68s - 767.04s] | SPEAKER_02   | Voilà pour cette page consacrée à l'actualité en Europe qui, vous l'avez compris, est dominée par ce scandale au cœur du Parlement européen.
+[767.80s - 770.66s] | SPEAKER_02   | La guerre en Ukraine avec d'abord ces images apocalyptiques.
+[770.80s - 774.62s] | SPEAKER_02   | Elles montrent la ville de Marinka qui est totalement en ruine après dix mois de guerre.
+[775.02s - 780.94s] | SPEAKER_02   | Les Ukrainiens et les Russes, épaulés par Wagner, se livrent une féroce bataille pour contrôler cette zone du Donbass dans l'est de l'Ukraine.
+[781.36s - 787.36s] | SPEAKER_02   | Dimitri Porte nous décrypte cette vidéo diffusée, on le précise et c'est important, par les miliciens du groupe Wagner.
+[787.36s - 802.59s] | SPEAKER_13   | Le bruit de la guerre, des tirs à l'arme lourde, à intervalle, le flot des balles, des fusils mitrailleurs.
+[802.59s - 810.40s] | SPEAKER_13   | Nous sommes dans la ville de Marinka, dans l'oblaste de Donetsk, à bord d'un char russe.
+[810.40s - 819.24s] | SPEAKER_13   | L'artilleur vise des positions dans les bâtiments d'en face.
+[819.24s - 826.22s] | SPEAKER_13   | A l'intérieur des immeubles, une poche de résistance ukrainienne, comme le montrent
+[826.22s - 840.34s] | SPEAKER_13   | ces images.
+[840.34s - 844.69s] | SPEAKER_13   | Après des semaines de combat, Marinka est un champ de ruines.
+[844.69s - 849.75s] | SPEAKER_13   | Il ne reste que des carcasses d'arbres.
+[849.75s - 857.07s] | SPEAKER_13   | Selon Denis Puchilin, le chef de la République populaire autoproclamée de Donetsk, les troupes russes avanceraient vite.
+[858.64s - 861.42s] | SPEAKER_13   | Elles auraient libéré ce jeudi 80% de Marinka.
+[862.48s - 868.42s] | SPEAKER_13   | Selon ces mots, la prise totale du contrôle de la ville n'est qu'une question de temps.
+[873.63s - 880.13s] | SPEAKER_02   | Et dans le sud de l'Ukraine cette fois, c'est la ville de Kherson qui est totalement privée d'électricité après un nouveau bombardement russe.
+[880.13s - 886.33s] | SPEAKER_02   | C'est ce qu'annoncent les autorités locales ukrainiennes qui parlent d'au moins deux morts après cette frappe russe.
+[886.85s - 893.51s] | SPEAKER_02   | On poursuit cette page consacrée à ce conflit entre la Russie et l'Ukraine avec des témoignages plutôt rares de soldats russes mobilisés.
+[893.95s - 899.69s] | SPEAKER_02   | Ils ne sont pas au front côté ukrainien. Ils sont en Russie, précisément à Murmansk, en pleine formation au combat.
+[900.13s - 902.01s] | SPEAKER_02   | Et ils ne cachent pas leur exaspération.
+[904.58s - 908.30s] | SPEAKER_02   | Bienvenue dans les tranchées, foutue armée.
+[908.30s - 915.08s] | SPEAKER_06   | On ne nous apprend rien ici. Je n'ai tiré que deux fois seulement. Il faut arranger ça.
+[915.70s - 921.92s] | SPEAKER_02   | Comment vivre dans ce bordel ? On n'a même pas de porte, pas de toit, rien. La neige nous tombe dessus.
+[925.02s - 931.74s] | SPEAKER_02   | Qu'il soit parti faire la guerre en Ukraine ou qu'il soit parti tout simplement parce qu'il ne voulait pas faire cette guerre,
+[931.82s - 937.32s] | SPEAKER_02   | les hommes russes, une chose est sûre, ont laissé derrière eux un pays composé majoritairement de femmes
+[937.32s - 942.48s] | SPEAKER_02   | qui commencent à peine à s'adapter à cette nouvelle réalité comme nous le montre cette séquence commentée par Mévalo.
+[943.76s - 946.12s] | SPEAKER_08   | Maman avec des skis et ça, c'est papa.
+[946.94s - 951.20s] | SPEAKER_10   | Feuilleter l'album de famille avec ses fils, Ekaterina le fait presque tous les jours.
+[951.88s - 957.72s] | SPEAKER_10   | Son mari a quitté la Russie il y a presque trois mois pour échapper à la mobilisation partielle lancée par Vladimir Poutine.
+[958.78s - 964.70s] | SPEAKER_10   | Il est parti, je suis tombée malade le lendemain, j'étais tellement stressée que je n'ai pas pu aller mieux pendant un mois.
+[964.70s - 967.98s] | SPEAKER_10   | Chaque soir, c'est le même rituel.
+[968.72s - 973.20s] | SPEAKER_10   | Grâce aux nouvelles technologies, Marc et Vitya peuvent voir et parler à leur père.
+[974.12s - 981.09s] | SPEAKER_10   | Un papa qui leur lit une histoire avant d'aller dormir, un peu comme s'il était toujours là.
+[982.41s - 984.17s] | SPEAKER_10   | Mais les adieux arrivent toujours trop vite.
+[985.23s - 987.93s] | SPEAKER_10   | Et Ekaterina se retrouve seule avec ses enfants.
+[989.75s - 993.39s] | SPEAKER_10   | Le premier mois a été très triste, bien sûr, pour moi et pour les enfants.
+[993.95s - 996.99s] | SPEAKER_08   | Quand je suis contrariée, ils sont énervés, ils pleurent la nuit.
+[997.29s - 1000.79s] | SPEAKER_10   | J'ai réalisé que je devais me ressaisir et gérer mes émotions.
+[1001.39s - 1003.69s] | SPEAKER_10   | Plus de 2000 kilomètres la séparent de son époux.
+[1004.49s - 1007.25s] | SPEAKER_10   | La Rosla va trouver refuge à Belgrade, la capitale serbe.
+[1007.93s - 1009.31s] | SPEAKER_10   | Il dit ne pas avoir eu d'autre choix.
+[1011.02s - 1014.74s] | SPEAKER_05   | Légalement, il n'y avait aucune protection contre la mobilisation partielle.
+[1015.32s - 1018.24s] | SPEAKER_05   | Tout était laissé à la discrétion du commissaire militaire.
+[1018.80s - 1022.08s] | SPEAKER_05   | En un sens, je devais jouer à la roulette russe en Russie.
+[1022.56s - 1024.02s] | SPEAKER_05   | Et ce n'est pas le jeu auquel vous voulez jouer.
+[1025.54s - 1028.46s] | SPEAKER_10   | À Belgrade, Laroslav a retrouvé des compatriotes.
+[1029.44s - 1032.66s] | SPEAKER_10   | Informaticien, il travaille à distance pour son employeur russe.
+[1033.16s - 1035.14s] | SPEAKER_10   | Pour lui aussi, la séparation est douloureuse.
+[1036.62s - 1039.52s] | SPEAKER_06   | Le contact est maintenu, c'est la chose la plus importante.
+[1040.06s - 1044.74s] | SPEAKER_05   | Donc j'espère que mes enfants comprennent que leur papa est là, qu'ils les aiment, même depuis Belgrade.
+[1046.76s - 1048.78s] | SPEAKER_10   | Aucune statistique officielle n'existe.
+[1048.94s - 1054.06s] | SPEAKER_10   | Mais des dizaines de milliers de Russes auraient préféré fuir à l'étranger plutôt que d'aller faire la guerre en Ukraine.
+[1054.72s - 1059.92s] | SPEAKER_10   | Malgré l'annonce de la fin de la mobilisation, beaucoup craignent un deuxième appel et ne veulent pas revenir.
+[1061.89s - 1065.01s] | SPEAKER_02   | C'est ainsi qu'on referme cette page consacrée à la guerre en Ukraine.
+[1065.63s - 1070.65s] | SPEAKER_02   | L'actualité à présent en Angleterre, en Irlande du Nord, au Pays de Galles et en Écosse,
+[1070.77s - 1074.59s] | SPEAKER_02   | ce sont 100 000 infirmières dans les rues et en grève.
+[1075.29s - 1082.01s] | SPEAKER_02   | Mobilisation historique, elle réclame une augmentation de salaire de 19% pour faire face à l'inflation record et à la baisse du pouvoir d'achat.
+[1082.01s - 1087.37s] | SPEAKER_02   | C'est du jamais vu dans l'histoire de la NHS, le système de santé publique britannique.
+[1087.51s - 1088.45s] | SPEAKER_02   | Voilà pour ces images.
+[1088.93s - 1091.99s] | SPEAKER_02   | Vous regardez 64 minutes, place à la une francophone de ce journal.
+[1096.63s - 1100.65s] | SPEAKER_02   | Les ministres de l'environnement du monde entier débarquent à la COP15 de Montréal.
+[1100.91s - 1103.47s] | SPEAKER_02   | Alors que les négociations patinent pour trouver un accord,
+[1103.59s - 1107.41s] | SPEAKER_02   | notre partenaire Radio-Canada a voulu mettre en lumière un projet concret
+[1107.41s - 1109.81s] | SPEAKER_02   | de préservation de la biodiversité au cœur de l'Europe,
+[1109.99s - 1111.97s] | SPEAKER_02   | précisément entre les Pays-Bas et la Belgique.
+[1111.97s - 1114.31s] | SPEAKER_02   | une cinquantaine de kilomètres de la Meuse ont été remis
+[1114.37s - 1116.45s] | SPEAKER_02   | à leur état naturel pour préserver la faune et la flore.
+[1116.51s - 1118.45s] | SPEAKER_02   | C'est un reportage signé Raphaël Bouvier-Auclair.
+[1118.51s - 1120.55s] | SPEAKER_02   | Sur les abords du cours d'eau, un havre de paix
+[1120.61s - 1122.42s] | SPEAKER_12   | pour les animaux.
+[1122.48s - 1125.38s] | SPEAKER_12   | Autour de la Meuse, le fleuve qui sépare les Pays-Bas
+[1125.46s - 1129.28s] | SPEAKER_12   | de la Belgique, les berges sont devenues, il y a une quinzaine
+[1129.34s - 1132.32s] | SPEAKER_12   | d'années, un espace naturel protégé.
+[1132.38s - 1135.57s] | SPEAKER_12   | Rob Van Schijndel, de l'association Nature Monumenten,
+[1135.63s - 1138.57s] | SPEAKER_07   | assure qu'il y a quelques dizaines d'années, il n'y avait
+[1138.65s - 1141.57s] | SPEAKER_12   | presque plus de vie dans ce fleuve.
+[1141.57s - 1147.07s] | SPEAKER_12   | plus de vie dans ce fleuve, alors qu'aujourd'hui,
+[1147.15s - 1148.47s] | SPEAKER_12   | la nature a repris le dessus.
+[1148.55s - 1154.59s] | SPEAKER_07   | Pour rendre auberge leur état naturel, il a fallu racheter
+[1154.65s - 1156.69s] | SPEAKER_12   | les fermes qui y étaient installées.
+[1156.75s - 1159.69s] | SPEAKER_07   | Une perte de revenu agricole annuelle de 7 millions d'euros,
+[1159.75s - 1162.69s] | SPEAKER_12   | qui, selon Nature Monumenten, a été remplacée par des gains
+[1162.75s - 1165.73s] | SPEAKER_12   | de 22 millions d'euros, notamment dû au tourisme.
+[1165.73s - 1167.27s] | SPEAKER_12   | notamment dû au tourisme.
+[1167.33s - 1170.27s] | SPEAKER_07   | Mais transformer une zone d'une cinquantaine de kilomètres
+[1170.33s - 1173.27s] | SPEAKER_12   | en parc riche en plantes et en animaux coûte cher,
+[1173.33s - 1174.61s] | SPEAKER_12   | environ 700 millions d'euros.
+[1174.67s - 1177.51s] | SPEAKER_12   | Le gouvernement néerlandais n'a déboursé qu'une toute petite
+[1177.57s - 1178.85s] | SPEAKER_12   | portion de cette somme.
+[1178.91s - 1181.75s] | SPEAKER_12   | Pour comprendre comment le projet a été financé,
+[1181.81s - 1186.07s] | SPEAKER_12   | il faut visiter ce site minier où l'on extrait du gravier.
+[1186.13s - 1189.07s] | SPEAKER_12   | La ressource, très prisée dans le domaine de la construction,
+[1189.13s - 1192.03s] | SPEAKER_12   | est bien présente dans la région. Le projet est donc
+[1192.11s - 1195.01s] | SPEAKER_12   | financé par une partie des revenus générés par les
+[1195.01s - 1197.41s] | SPEAKER_12   | par une partie des revenus générés par cette exploitation,
+[1197.47s - 1199.85s] | SPEAKER_12   | des activités qui, au départ, ont suscité la grogne
+[1199.91s - 1201.19s] | SPEAKER_12   | d'une partie de la population.
+[1201.25s - 1203.89s] | SPEAKER_12   | Mais le consortium qui exploite la ressource a pris
+[1203.95s - 1204.99s] | SPEAKER_12   | un engagement.
+[1205.05s - 1207.83s] | SPEAKER_12   | Dès 2026, il cessera ses activités. Ses sites industriels
+[1207.89s - 1214.89s] | SPEAKER_12   | seront, à leur tour, transformés en espaces naturels.
+[1214.97s - 1217.73s] | SPEAKER_12   | Catherine Scharlakens travaille pour un organisme belge
+[1217.79s - 1218.87s] | SPEAKER_12   | de protection des parcs.
+[1218.93s - 1221.51s] | SPEAKER_12   | Son organisation a constaté que la ressource de l'agriculture
+[1221.57s - 1222.77s] | SPEAKER_12   | est en train de s'améliorer.
+[1222.77s - 1225.27s] | SPEAKER_12   | des parcs. Son organisation a constaté que pendant que
+[1225.33s - 1227.77s] | SPEAKER_12   | l'espace protégé a doublé en superficie, la biodiversité
+[1227.85s - 1228.95s] | SPEAKER_12   | végétale, elle, a triplé.
+[1229.01s - 1231.45s] | SPEAKER_12   | Les organismes impliqués dans le projet assurent que les efforts
+[1231.51s - 1233.65s] | SPEAKER_12   | entrepris depuis des années ont déjà porté fruit.
+[1233.71s - 1235.65s] | SPEAKER_12   | Et comme tous les jeudis maintenant, Patrice Ferrus
+[1235.71s - 1236.69s] | SPEAKER_12   | nous a rejoint pour Avraidir.
+[1236.75s - 1239.02s] | SPEAKER_12   | Bonsoir, Patrice.
+[1239.10s - 1241.06s] | SPEAKER_02   | La question cette semaine, le pass vaccinal pourrait effectuer
+[1241.14s - 1243.10s] | SPEAKER_02   | son grand retour pour les gens qui voyagent d'un pays à l'autre
+[1243.16s - 1244.14s] | SPEAKER_02   | en cas de grande pandémie.
+[1244.20s - 1246.10s] | SPEAKER_02   | PATRICE FERRUS, Président, Avraidir
+[1246.10s - 1250.80s] | SPEAKER_02   | effectuer son grand retour pour les gens qui voyagent d'un pays à l'autre en cas de grande pandémie.
+[1251.00s - 1254.54s] | SPEAKER_04   | C'est effectivement la petite musique que l'on entend ces derniers temps sur les réseaux sociaux
+[1254.54s - 1261.52s] | SPEAKER_04   | et sur ce site web, ce site Covid Hub, ce site suisse opposé au vaccin anti-Covid.
+[1261.60s - 1265.50s] | SPEAKER_04   | Et sur de lui, regardez, il le dit, le pass vaccinal mondial, c'est en route.
+[1266.02s - 1270.38s] | SPEAKER_04   | Et même que l'information vient du G20 réuni le mois dernier à Bali en Indonésie.
+[1270.58s - 1270.78s] | SPEAKER_04   | Écoutez.
+[1270.78s - 1282.99s] | SPEAKER_03   | « Donc mettons en place un certificat médical numérique validé par l'OMS. Si vous avez été vacciné ou testé correctement, alors vous pourrez vous déplacer.
+[1283.31s - 1300.89s] | SPEAKER_03   | Donc sur la prochaine pandémie, au lieu d'interdire à 100% la mobilité des personnes et de verrouiller l'économie mondiale, on pourra toujours assurer la mobilité de certaines personnes. »
+[1300.89s - 1305.27s] | SPEAKER_04   | la mobilité des voyageurs vaccinés ou correctement testés.
+[1305.43s - 1308.73s] | SPEAKER_04   | Ce n'est donc pas un pass vaccinal, c'est un pass sanitaire.
+[1308.91s - 1316.67s] | SPEAKER_06   | Quand vous voyagez, un pass sanitaire, ça veut dire que vous ne pouvez entrer dans un avion
+[1316.67s - 1321.97s] | SPEAKER_06   | que si vous avez été testé par exemple pour Covid-19 et que vous êtes négatif.
+[1322.05s - 1325.55s] | SPEAKER_06   | Le pass vaccinal, on ne va vous autoriser à entrer dans l'avion,
+[1325.65s - 1330.63s] | SPEAKER_06   | puisque j'ai pris comme exemple l'avion, que si vous montrez une preuve de vaccination.
+[1332.03s - 1333.33s] | SPEAKER_04   | Et quelle est la suite, Patrice ?
+[1333.33s - 1341.33s] | SPEAKER_04   | Les propositions faites à ce G20 seront étudiées à partir du 27 février 2023 par l'OMS, l'Organisation mondiale de la santé.
+[1341.99s - 1347.33s] | SPEAKER_02   | Et merci Patrice. Le module intégral, d'avrais dire, ce sera comme d'habitude sur les réseaux sociaux.
+[1347.59s - 1348.79s] | SPEAKER_02   | Merci Patrice, à la semaine prochaine.
+[1348.89s - 1349.35s] | SPEAKER_02   | À la semaine prochaine.
+[1349.73s - 1352.41s] | SPEAKER_02   | L'actualité économique, sans plus attendre, avec Démet Korkmaz.
+[1352.47s - 1355.15s] | SPEAKER_02   | On se retrouve juste après pour la deuxième partie de 64 minutes.
+[1355.67s - 1357.25s] | SPEAKER_02   | Restez avec nous sur TV5MONDE.
+[1371.09s - 1374.23s] | SPEAKER_00   | Le journal de l'écho sur TV5MONDE, merci d'être avec nous.
+[1374.23s - 1380.11s] | SPEAKER_00   | la protection de l'industrie est au centre d'un sommet qui réunit les chefs d'état européens le
+[1380.11s - 1384.67s] | SPEAKER_00   | vaste plan de joe biden a particulièrement été décrié ces dernières semaines mais plus encore
+[1384.67s - 1388.81s] | SPEAKER_00   | que les subventions américaines ce qui pénalise les sociétés européennes c'est bel et bien le
+[1388.81s - 1393.49s] | SPEAKER_00   | coût de l'énergie il est quatre fois supérieur en europe il suffit de se pencher sur quelques
+[1393.49s - 1397.81s] | SPEAKER_00   | chiffres pour le comprendre en france la consommation d'électricité continue de baisser
+[1397.81s - 1403.19s] | SPEAKER_00   | une bonne nouvelle qui cache une réalité inquiétante selon les chiffres divulgués le
+[1403.19s - 1410.59s] | SPEAKER_00   | Le recul est de quasi 10% par rapport à la moyenne des années passées, hors crise sanitaire, mais ce n'est pas grâce aux ménages.
+[1411.05s - 1414.81s] | SPEAKER_00   | Cette baisse est directement liée aux industries qui ont limité leur production.
+[1415.31s - 1418.65s] | SPEAKER_00   | La baisse de consommation dans la grande industrie est de l'ordre de 15%.
+[1418.65s - 1421.35s] | SPEAKER_00   | Concernant les ménages, c'est de l'ordre de 1%.
+[1421.35s - 1425.81s] | SPEAKER_00   | Il n'y a pas non plus de baisse significative pour le tertiaire, c'est-à-dire les bureaux.
+[1425.81s - 1434.47s] | SPEAKER_00   | Selon la Fédération de la métallurgie, le surcoût de la facture énergétique est évalué entre 50 et 70 milliards d'euros pour l'industrie.
+[1434.95s - 1440.25s] | SPEAKER_00   | Un cinquième du secteur est à risque. La chimie et la métallurgie sont en première ligne.
+[1440.59s - 1444.07s] | SPEAKER_00   | Ces difficultés ont des effets en cascade sur les PME, les sous-traitants.
+[1444.43s - 1453.57s] | SPEAKER_00   | Et pour 2023, les difficultés de production vont s'amplifier au fur et à mesure que les contrats d'approvisionnement sur un an ou deux ans vont arriver à échéance.
+[1453.57s - 1457.01s] | SPEAKER_00   | Aux États-Unis, la Fed commence à calmer le jeu.
+[1457.13s - 1463.29s] | SPEAKER_00   | Jérôme Powell relève de 0,5 point les taux d'intérêt qui se situent désormais à 4,50%.
+[1463.29s - 1466.69s] | SPEAKER_00   | Les taux vont continuer à remonter mais plus lentement.
+[1467.31s - 1469.15s] | SPEAKER_00   | Ils iront tout de même au-delà de 5%.
+[1469.15s - 1473.71s] | SPEAKER_00   | Ce léger fléchissement s'explique en réseau de l'inflation qui commence à ralentir.
+[1474.13s - 1477.11s] | SPEAKER_00   | 7,1% contre 7,7% en octobre.
+[1477.39s - 1479.53s] | SPEAKER_00   | C'est positif mais pas de quoi crier victoire.
+[1479.53s - 1483.35s] | SPEAKER_00   | Pour la Fed, il faudra plus de preuves pour être confiant.
+[1483.57s - 1486.67s] | SPEAKER_00   | A ce stade, impossible donc de faire des pronostics.
+[1487.83s - 1491.41s] | SPEAKER_06   | Je ne pense pas que quiconque sache si nous allons avoir une récession ou non.
+[1492.07s - 1495.57s] | SPEAKER_10   | Et si c'est le cas, si elle sera importante ou non. C'est impossible à savoir.
+[1497.53s - 1501.35s] | SPEAKER_06   | L'histoire nous met fortement en garde contre un assouplissement prématuré de la politique.
+[1501.35s - 1509.35s] | SPEAKER_06   | Je dirais donc que nous n'envisageons pas de réduire les taux tant que le comté ne sera pas convaincu que l'inflation est en train de descendre durablement à 2%.
+[1509.35s - 1517.14s] | SPEAKER_00   | Dans le même temps, on assiste à un afflux inhabituel des migrants à Ciudad Juarez.
+[1517.34s - 1521.68s] | SPEAKER_00   | Des centaines de personnes venues de Colombie, d'Équateur, de Cuba, du Venezuela,
+[1522.34s - 1524.16s] | SPEAKER_00   | attendent à la frontière mexicaine.
+[1524.38s - 1527.76s] | SPEAKER_00   | Tous espèrent la levée d'une mesure mise en place par Donald Trump
+[1527.76s - 1531.48s] | SPEAKER_00   | qui permet d'expulser des migrants sans aucune procédure.
+[1531.48s - 1535.16s] | SPEAKER_00   | Aux États-Unis comme en Europe, il manque cruellement de main-d'oeuvre.
+[1535.16s - 1544.90s] | SPEAKER_00   | D'après Jérôme Powell, il manque 4 millions de personnes pour compenser les départs à la retraite, les décès dus au Covid et une immigration qui reste très insuffisante.
+[1545.80s - 1550.90s] | SPEAKER_00   | C'est la fin de ce journal de l'écho. Merci de l'avoir suivi. Très bonne suite de programme. A vous tous sur TV5MONDE.

@@ -1,0 +1,300 @@
+INTERVALLE           | LOCUTEUR     | TEXTE
+----------------------------------------------------------------------------------------------------
+[000.14s - 003.74s] | SPEAKER_00   | Soyez les bienvenus dans 64 minutes. Merci d'avoir choisi TV5MONDE.
+[004.14s - 007.10s] | SPEAKER_00   | Il est temps d'ouvrir un nouveau livre ensemble,
+[007.28s - 011.40s] | SPEAKER_00   | déclaration du président français Emmanuel Macron devant le Parlement marocain.
+[011.86s - 015.90s] | SPEAKER_00   | Un discours aux accents de réconciliation. Nous verrons pourquoi dans Le Grand Angle.
+[016.44s - 019.96s] | SPEAKER_00   | À São Paulo, une fresque géante pour nous alerter sur la déforestation.
+[020.10s - 025.64s] | SPEAKER_00   | Elle a été réalisée par l'artiste brésilien Mundano à partir des cendres issues des incendies
+[025.64s - 027.28s] | SPEAKER_00   | qui ravagent une partie de l'Amazonie.
+[027.74s - 030.38s] | SPEAKER_00   | Reportage dans la page Culture, 64 minutes, c'est parti.
+[039.98s - 044.12s] | SPEAKER_00   | À la une de l'actualité, un nouveau bombardement meurtrier de l'armée israélienne à Gaza.
+[044.44s - 049.36s] | SPEAKER_00   | 93 Palestiniens ont été tués selon la défense civile à Beit Laïa, dans le nord de l'enclave.
+[049.80s - 055.68s] | SPEAKER_00   | L'armée israélienne annonce de son côté que 4 de ses soldats ont été tués dans des combats avec le Hamas.
+[056.36s - 061.02s] | SPEAKER_00   | Emmanuel Macron s'est donc exprimé devant les députés marocains au deuxième jour de sa visite d'État.
+[061.02s - 065.62s] | SPEAKER_00   | Un discours de 40 minutes pour sceller la réconciliation entre la France et le Maroc.
+[065.62s - 072.52s] | SPEAKER_00   | Le chef de l'Elysée, Ovationné, lorsqu'il a réaffirmé le soutien français à la souveraineté marocaine sur le Sahara occidental.
+[073.12s - 076.84s] | SPEAKER_00   | Nous serons en direct de Rabat avec notre correspondante Maud Ninov.
+[077.42s - 079.66s] | SPEAKER_00   | J-7 avant la présidentielle américaine.
+[079.80s - 083.02s] | SPEAKER_00   | Donald Trump et Kamala Harris sont toujours au coude à coude dans les sondages.
+[083.10s - 088.36s] | SPEAKER_00   | Et pour tenter de faire la différence, la candidate démocrate insiste sur sa défense du droit à l'avortement.
+[088.76s - 092.00s] | SPEAKER_00   | Le candidat républicain sur son rejet de l'immigration clandestine.
+[092.00s - 099.86s] | SPEAKER_00   | Un duel idéologique poussé à son paroxysme, nous le verrons en Arizona, où chacun de ces deux sujets brûlants fait l'objet d'un référendum.
+[100.46s - 108.24s] | SPEAKER_00   | On commence donc avec la situation à Gaza. L'armée israélienne a bombardé Beth Laïa dans le nord de l'enclave.
+[108.70s - 115.82s] | SPEAKER_00   | Le bilan provisoire avoisine les 100 morts selon la défense civile locale. De nombreux disparus sont toujours ensevelis sous les décombres.
+[115.96s - 117.42s] | SPEAKER_00   | Le récit de Jules-Alain Larieux.
+[118.58s - 124.98s] | SPEAKER_06   | Il faisait encore nuit lorsqu'une frappe israélienne a heurté cet immeuble de Betlaya, dans le nord de la bande de Gaza.
+[126.24s - 129.86s] | SPEAKER_06   | Toute la matinée, les secours ont extrait les corps sans vie de nombreux habitants.
+[130.44s - 137.42s] | SPEAKER_06   | Bilan, plusieurs dizaines de morts, principalement des femmes et des enfants, selon les dernières communications de la défense civile palestinienne.
+[139.88s - 142.76s] | SPEAKER_09   | La maison de la famille Abou Nasser a été bombardée.
+[143.28s - 145.70s] | SPEAKER_09   | Des dizaines de personnes déplacées vivaient dans cette maison.
+[146.22s - 148.68s] | SPEAKER_09   | La maison a été bombardée sans avertissement préalable.
+[149.86s - 153.72s] | SPEAKER_06   | Depuis le 6 octobre, l'armée israélienne concentre ses opérations dans le nord
+[153.72s - 157.00s] | SPEAKER_06   | pour empêcher, selon elle, les combattants du Hamas de se regrouper.
+[157.56s - 160.40s] | SPEAKER_06   | Les équipes de secours disent-elles ne plus pouvoir travailler.
+[161.06s - 164.84s] | SPEAKER_06   | La semaine dernière, c'est l'hôpital Kamal Hadouane qui avait été pris pour cible.
+[165.44s - 167.72s] | SPEAKER_06   | Seuls les premiers soins y sont désormais disponibles.
+[168.28s - 171.44s] | SPEAKER_06   | Il y a quelques jours, le haut commissaire de l'ONU alertait déjà
+[171.44s - 174.08s] | SPEAKER_06   | sur l'intensification des opérations dans le nord.
+[174.08s - 179.62s] | SPEAKER_06   | « La situation dans le nord de Gaza s'aggrave de jour en jour de façon inimaginable.
+[180.26s - 184.84s] | SPEAKER_06   | Les politiques et pratiques du gouvernement israélien risquent de vider la zone de tous les Palestiniens.
+[185.32s - 188.68s] | SPEAKER_06   | Nous sommes confrontés à ce qui pourrait s'apparenter à des atrocités criminelles,
+[189.12s - 192.64s] | SPEAKER_06   | incluant de possibles crimes contre l'humanité. »
+[192.64s - 195.38s] | SPEAKER_06   | Selon les derniers chiffres du ministère de la Santé du Hamas,
+[195.74s - 200.80s] | SPEAKER_06   | 43 000 Palestiniens ont perdu la vie dans la bande de Gaza depuis le 7 octobre 2023.
+[202.60s - 206.72s] | SPEAKER_00   | Et c'est dans ce contexte que le Parlement israélien a voté l'interdiction de l'UNRWA,
+[206.84s - 209.20s] | SPEAKER_00   | l'agence de l'ONU en charge des réfugiés palestiniens.
+[209.66s - 212.68s] | SPEAKER_00   | Une décision sans précédent qui provoque un tollé international.
+[213.32s - 217.46s] | SPEAKER_00   | Cette nouvelle loi met en péril l'aide aux civils palestiniens de la bande de Gaza
+[217.46s - 219.08s] | SPEAKER_00   | qui a été assiégée depuis plus d'un an.
+[219.48s - 220.78s] | SPEAKER_00   | Les précisions de Florent Krebseg.
+[222.78s - 229.14s] | SPEAKER_08   | Cette loi frappant l'UNRWA, adoptée à une écrasante majorité, 92 voix contre 10,
+[229.14s - 232.60s] | SPEAKER_08   | avait tout de même fait l'objet d'un débat tendu avant le vote.
+[233.81s - 239.79s] | SPEAKER_10   | Je suis profondément déçu par la pression exercée par certains pays pour bloquer cette législation.
+[240.45s - 245.99s] | SPEAKER_10   | Au lieu de soutenir Israël contre la terreur, ils défendent une organisation qui nous met tous en danger.
+[249.39s - 253.71s] | SPEAKER_11   | Ceux qui ne reconnaissent pas le droit à l'autodétermination du peuple palestinien
+[253.71s - 256.35s] | SPEAKER_11   | sont ceux qui présentent cette proposition.
+[256.35s - 264.27s] | SPEAKER_11   | c'est la continuation directe de cette non reconnaissance les activités de l'une roi sur
+[264.27s - 270.93s] | SPEAKER_08   | le territoire israélien y compris à jérusalem est seront donc interdites un second texte également
+[270.93s - 276.09s] | SPEAKER_08   | largement adopté interdit aux responsables israéliens de travailler avec l'une roi ce
+[276.09s - 281.61s] | SPEAKER_08   | qui devrait considérablement perturber les activités de l'agencé alors qu'israël contrôle
+[281.61s - 289.94s] | SPEAKER_08   | strictement toutes les entrées de cargaison d'aides humanitaires vers gaza ce vote a provoqué un tollé
+[289.94s - 295.62s] | SPEAKER_08   | international des états unis à l'onu en passant par plusieurs capitales européennes philippe
+[295.62s - 301.86s] | SPEAKER_08   | lazzarini le patron de l'une roi annonce que cela privera d'éducation plus de 650 mille filles et
+[301.86s - 307.38s] | SPEAKER_08   | garçons et augmentera les souffrances des palestiniens mais israël affirme par le
+[307.38s - 311.88s] | SPEAKER_08   | le biais notamment de cette vidéo, qu'une vingtaine d'employés de cette agence auraient
+[311.88s - 319.26s] | SPEAKER_08   | participé à l'attaque du Hamas sur son sol le 7 octobre 2023. L'Office de secours et de travaux
+[319.26s - 323.92s] | SPEAKER_08   | des Nations Unies pour les réfugiés de Palestine dans le Proche-Orient, créé par l'Assemblée
+[323.92s - 331.30s] | SPEAKER_08   | générale de l'ONU en 1949, gère notamment les centres de santé et des écoles à Gaza et en
+[331.30s - 337.28s] | SPEAKER_08   | Cisjordanie. Elle fournit les abris, la nourriture et les soins de base. Elle est considérée comme
+[337.28s - 339.10s] | SPEAKER_08   | la colonne vertébrale de l'aide à Gaza.
+[339.80s - 344.52s] | SPEAKER_08   | Ces deux décisions israéliennes entreront dans les faits dans 90 jours.
+[346.60s - 349.18s] | SPEAKER_00   | Au Liban, des chars israéliens ont effectué leur incursion
+[349.18s - 350.92s] | SPEAKER_00   | la plus poussée dans le sud du Liban.
+[351.10s - 353.58s] | SPEAKER_00   | Selon les médias libanais, ces chars sont arrivés aux abords
+[353.58s - 356.30s] | SPEAKER_00   | de la localité de Khiam, à 6 km de la frontière.
+[356.92s - 360.60s] | SPEAKER_00   | Hier, au moins 60 Libanais ont été tués dans plusieurs aides aériennes israéliennes
+[360.60s - 365.36s] | SPEAKER_00   | dans la région de Balbek, dans l'Est, selon un bilan du ministère de la Santé libanais.
+[365.36s - 370.88s] | SPEAKER_00   | Et ce mardi, le Hezbollah a tiré une nouvelle salve de roquettes sur la ville de Maalot, dans le nord d'Israël.
+[371.00s - 375.56s] | SPEAKER_00   | Un civil israélien a été tué selon les services de secours.
+[377.36s - 383.86s] | SPEAKER_00   | Les forces des Nations Unies au Liban annoncent qu'une roquette a visé le quartier général de la force onusienne,
+[384.40s - 386.90s] | SPEAKER_00   | blessant plusieurs casques bleus dans le sud du pays.
+[387.00s - 391.76s] | SPEAKER_00   | La finule déclare que cette roquette a été probablement tirée par le Hezbollah ou par un groupe allié.
+[392.40s - 399.80s] | SPEAKER_00   | L'Autriche annonce de son côté que huit de ses soldats ont été blessés dans la localité de Nakoura, dans le sud.
+[400.30s - 406.88s] | SPEAKER_00   | Un dernier mot sur cette page consacrée au Proche-Orient pour vous dire qu'un mois après la mort d'Assad Nasrallah, tué dans un raid israélien,
+[406.88s - 412.12s] | SPEAKER_00   | le Hezbollah s'est choisi un nouveau successeur, vous le voyez à l'image, un nouveau chef.
+[412.26s - 419.00s] | SPEAKER_00   | Il s'agit de Naïm Kassem, 71 ans, considéré comme l'historien et l'idéologue du mouvement chiite libanais.
+[420.32s - 426.80s] | SPEAKER_00   | Emmanuel Macron propose au roi Mohamed VI de signer un nouveau partenariat stratégique en 2025 à Paris,
+[427.04s - 429.82s] | SPEAKER_00   | annonce faite par le président français devant le Parlement de Rabat.
+[430.26s - 434.68s] | SPEAKER_00   | Au deuxième jour de sa visite d'État au Maroc, Emmanuel Macron longuement applaudit
+[434.68s - 440.78s] | SPEAKER_00   | lorsqu'il a réaffirmé le soutien français sur la souveraineté marocaine du Sahara occidental.
+[441.62s - 444.86s] | SPEAKER_07   | Lutte contre le terrorisme aussi qui doit continuer de nous unir.
+[444.86s - 449.34s] | SPEAKER_07   | Je pense à l'immigration illégale et à la nécessité d'une coopération naturelle et fluide,
+[449.34s - 454.91s] | SPEAKER_07   | en matière consulaire. Chacun voit bien que cette question est aussi une question de confiance réciproque.
+[456.00s - 459.06s] | SPEAKER_07   | Elle constitue pour beaucoup de Français une attente des plus fortes.
+[459.30s - 465.73s] | SPEAKER_07   | Jamais la France n'a manqué au Maroc sur toutes les questions existentielles auxquelles il a fait face.
+[466.88s - 473.66s] | SPEAKER_07   | Et je pense bien sûr en premier lieu au Sahara occidental. Je le réaffirme ici devant vous.
+[473.66s - 481.77s] | SPEAKER_07   | Pour la France, le présent et l'avenir de ce territoire s'inscrivent dans le cadre de la souveraineté marocaine.
+[482.23s - 486.74s] | SPEAKER_00   | Et on retrouve en direct de Rabat notre correspondante au Maroc, Maud Ninov.
+[486.92s - 492.34s] | SPEAKER_00   | Bonsoir Maud. Emmanuel Macron a donc fait plusieurs annonces au cours de son discours devant le Parlement de Rabat.
+[493.64s - 498.18s] | SPEAKER_13   | Alors effectivement, il s'agit surtout de confirmation de tous les grands axes évoqués.
+[498.18s - 506.20s] | SPEAKER_13   | Ce discours était un habile mélange entre les intérêts partagés avec le Maroc et les intérêts de la politique française.
+[506.42s - 511.36s] | SPEAKER_13   | Alors concrètement, côté marocain, le sujet c'est le Sahara.
+[511.74s - 520.42s] | SPEAKER_13   | La France était attendue, elle a confirmé son soutien au plan d'autonomie marocain.
+[521.14s - 526.16s] | SPEAKER_13   | La souveraineté marocaine doit absolument être soutenue sur ce dossier.
+[526.16s - 530.16s] | SPEAKER_13   | et la France va défendre le Maroc auprès des institutions internationales.
+[530.90s - 534.98s] | SPEAKER_13   | Alors pour le côté français, le sujet qui fâche, c'est l'immigration illégale.
+[535.50s - 541.32s] | SPEAKER_13   | Alors le président français a appelé à la coopération, vous l'avez entendu, naturelle et fluide.
+[541.66s - 548.38s] | SPEAKER_13   | Autrement dit, la France demande au Maroc de récupérer plus facilement les ressortissants
+[548.38s - 553.06s] | SPEAKER_13   | que la France voudrait expulser. Il s'agit des dossiers au QTF.
+[553.06s - 561.69s] | SPEAKER_13   | Le président français en retour a parlé visa, légalité, circulation et particulièrement des étudiants.
+[562.66s - 567.54s] | SPEAKER_13   | Alors il s'agit effectivement de faciliter ces échanges, pas encore trop de détails,
+[567.80s - 571.60s] | SPEAKER_13   | mais des projets pilotes pourraient être mis en place entre les deux pays.
+[572.51s - 577.41s] | SPEAKER_13   | Car les maîtres mots finalement de ces discours sont opportunité et souveraineté.
+[577.41s - 592.28s] | SPEAKER_13   | Le président français a appelé les investisseurs français à travailler avec le Maroc et a demandé au Maroc, propose au Maroc, pardon, de signer une nouvelle convention de cadre en 2025.
+[593.20s - 600.16s] | SPEAKER_13   | On le sait, effectivement, le roi Mohamed VI a accepté l'invitation d'Emmanuel Macron. Il sera donc l'année prochaine à Paris.
+[600.16s - 602.60s] | SPEAKER_00   | – Maud Ninov en direct de Rabat au Maroc.
+[602.68s - 606.64s] | SPEAKER_00   | Merci Maud, on reviendra longuement sur cette visite d'État d'Emmanuel Macron au Maroc
+[606.64s - 609.50s] | SPEAKER_00   | dans Le Grand Angle, tout à l'heure dans la deuxième partie.
+[610.20s - 613.32s] | SPEAKER_00   | À sept jours de la présidentielle américaine, Kamala Harris et Donald Trump
+[613.32s - 617.14s] | SPEAKER_00   | jettent leur dernière force dans la bataille avec des déplacements dans des États jugés clés.
+[617.70s - 621.20s] | SPEAKER_00   | Le Michigan pour la candidate démocrate qui a rendu visite à des ouvriers
+[621.20s - 623.68s] | SPEAKER_00   | d'une usine de semi-conducteurs à Ann Arbor.
+[624.14s - 629.00s] | SPEAKER_00   | La Géorgie pour le candidat républicain qui était à Atlanta.
+[629.00s - 633.08s] | SPEAKER_00   | Il a répondu à Kamala Harris qu'il l'avait qualifiée il y a quelques jours de fasciste.
+[633.58s - 634.92s] | SPEAKER_00   | On écoute Donald Trump.
+[637.70s - 640.90s] | SPEAKER_09   | Ils disent c'est Hitler, puis c'est un nazi.
+[641.38s - 644.14s] | SPEAKER_09   | Je ne suis pas un nazi, je suis le contraire d'un nazi.
+[645.92s - 649.26s] | SPEAKER_09   | Mais Kamala qualifie plus de la moitié du pays de combattants ennemis.
+[651.02s - 653.18s] | SPEAKER_09   | Et elle les traite tous de fascistes et de nazis.
+[653.74s - 654.82s] | SPEAKER_09   | Mais c'est une fasciste.
+[659.00s - 664.10s] | SPEAKER_00   | Et dans cette dernière ligne droite de la campagne, la polémique enfle après les propos dont on vous parlait hier.
+[664.24s - 666.66s] | SPEAKER_00   | Propos tenus par un humoriste, partisan de Donald Trump.
+[667.14s - 670.82s] | SPEAKER_00   | Il a qualifié Porto Rico d'île flottante d'ordures au milieu de l'océan.
+[670.88s - 674.64s] | SPEAKER_00   | Des propos ouvertement racistes qui pourraient peser lourd dans la balance.
+[674.84s - 676.22s] | SPEAKER_00   | Les précisions de Florent Krebseg.
+[677.60s - 682.98s] | SPEAKER_07   | Je ne sais pas si vous le savez, mais il y a une île flottante d'ordures au milieu de l'océan en ce moment.
+[684.24s - 686.14s] | SPEAKER_07   | Je crois qu'elle s'appelle Porto Rico.
+[686.14s - 694.88s] | SPEAKER_08   | Peu de rire et grand moment de gêne pour l'auteur de cette tentative de blague purement raciste.
+[695.48s - 701.10s] | SPEAKER_08   | 24 heures plus tard, devant le flot de réactions indignées, y compris chez des élus républicains,
+[701.32s - 704.32s] | SPEAKER_08   | le colistier de Donald Trump tente de minimiser.
+[705.22s - 709.14s] | SPEAKER_06   | Nous n'allons pas restaurer la grandeur de la civilisation américaine
+[709.14s - 711.42s] | SPEAKER_06   | si nous nous offusquons de chaque petite chose.
+[711.76s - 715.22s] | SPEAKER_06   | Ayons le sens de l'humour, amusons-nous un peu et gagnons dans 8 jours.
+[715.22s - 717.40s] | SPEAKER_06   | Que Dieu vous bénisse, je vous remercie.
+[718.02s - 721.96s] | SPEAKER_08   | À mi-jour du scrutin, alors que le vote communautaire est courtisé comme jamais,
+[722.18s - 727.66s] | SPEAKER_08   | cette blague contre les Portoriquains a enflammé les médias, les réseaux sociaux et le camp démocrate.
+[729.63s - 733.75s] | SPEAKER_15   | Je suis très fière d'avoir le soutien de gens comme Jennifer Lopez et d'autres
+[733.75s - 737.89s] | SPEAKER_15   | qui m'ont soutenue avant cette ineptie d'hier soir au Madison Square Garden.
+[739.97s - 743.41s] | SPEAKER_15   | Ils me soutiennent parce qu'ils comprennent qu'ils veulent un président des États-Unis
+[743.41s - 748.13s] | SPEAKER_15   | qui élève le peuple et non qui le dénigre, qui ne traite pas l'Amérique de poubelle.
+[751.28s - 755.20s] | SPEAKER_08   | Bienvenue à Porto Rico, une île des Caraïbes dont le statut est particulier.
+[755.42s - 761.78s] | SPEAKER_08   | Il s'agit d'un territoire non incorporé des États-Unis, mais où la loi fédérale des États-Unis est applicable.
+[762.18s - 769.34s] | SPEAKER_08   | Donc, ici, on s'intéresse de très près au programme et aux idées des candidats à la présidentielle et à la fameuse blague.
+[769.34s - 782.16s] | SPEAKER_10   | « J'ai vu la vidéo et cela m'a semblé être un énorme manque de respect. Un manque de respect envers la communauté latino et envers nous, les Portoriquains, avant tout. »
+[782.16s - 788.13s] | SPEAKER_13   | « Nous sommes précieux et Porto Rico est une terre très précieuse. Il y a beaucoup de gens très bien ici. »
+[788.13s - 795.51s] | SPEAKER_08   | Des gens qui ont encore en mémoire ce passage chez eux du président Trump. C'était il y a 7 ans, juste après le terrible cyclo de Maria.
+[795.51s - 802.97s] | SPEAKER_08   | Non seulement il avait minimisé le bilan humain de 3000 morts, mais il avait dans la foulée visité un centre de distribution d'aides d'urgence
+[802.97s - 807.93s] | SPEAKER_08   | où il avait cru bon de lancer aux personnes présentes des rouleaux de papier toilette.
+[808.79s - 813.35s] | SPEAKER_08   | Les 3 millions d'habitants de Porto Rico ne peuvent pas voter pour l'élection américaine,
+[813.43s - 817.37s] | SPEAKER_08   | mais pourraient avoir une grosse influence sur leurs proches résidant aux Etats-Unis.
+[818.01s - 824.19s] | SPEAKER_08   | 6 millions de Porto Ricains vivent aux Etats-Unis. Dans cette élection aussi serrée, ça peut compter.
+[825.64s - 831.80s] | SPEAKER_00   | On poursuit cette page américaine avec Richard Verli, envoyé spécial du Média Suisse Blic en collaboration avec TV5Monde.
+[831.84s - 838.00s] | SPEAKER_00   | Bonjour Richard, vous poursuivez votre tour des Etats-Unis en camping-car pour prendre le pouls de cette campagne présidentielle.
+[838.40s - 840.94s] | SPEAKER_00   | Vous êtes en direct, on le voit, de Savannah en Géorgie.
+[841.32s - 846.58s] | SPEAKER_00   | Vous assistez au meeting de Tim Wells qui n'est autre que le colistier de Kamala Harris.
+[846.78s - 849.88s] | SPEAKER_00   | Ça se passe en ce moment même. Quel est l'état d'esprit des militants autour de vous ?
+[849.88s - 857.99s] | SPEAKER_01   | Ils sont remontés parce qu'ils ont encore beaucoup plus d'importance à Donald Trump.
+[858.15s - 863.02s] | SPEAKER_01   | Donc ils sont pas chez les militants démocrates, mais ils sont aussi remontés parce qu'ils croient qu'ils peuvent gagner.
+[863.46s - 869.06s] | SPEAKER_01   | Et ici, à Savannah, ce meeting de Tim Holtz, alors peut-être que les portes d'ailleurs vont fermer au moment où je parle,
+[869.18s - 876.33s] | SPEAKER_01   | parce qu'il va arriver Tim Holtz, et bien je peux vous dire qu'ils sont tous convaincus que réussissent à aller chercher les voix démocrates partout.
+[876.71s - 882.01s] | SPEAKER_01   | Ils peuvent encore l'emporter. Donc au fond, c'est une colère d'un côté et c'est une grande mobilisation d'autre part.
+[882.01s - 887.13s] | SPEAKER_00   | – Avant de vous laisser assister à ce rassemblement, Richard, une question sur cet état-clé, la Géorgie.
+[887.61s - 893.89s] | SPEAKER_00   | C'est là où il y a eu le plus de contestations côté républicain il y a 4 ans avec la Pennsylvanie.
+[894.17s - 898.81s] | SPEAKER_00   | Est-ce que sur place, on redoute des troubles, des problèmes lors du scrutin ?
+[898.81s - 904.27s] | SPEAKER_01   | – Je peux vous le dire que pas plus tard qu'il y a 5 minutes, en vous écoutant, Mohamed,
+[904.35s - 908.23s] | SPEAKER_01   | je parlais avec un policier géorgien qui était juste là, de la police de Savannah,
+[908.39s - 910.03s] | SPEAKER_01   | et qui me disait que c'était une véritable inquiétude.
+[910.03s - 917.77s] | SPEAKER_01   | Ils sont inquiets pour le déroulement des opérations électorales, ou plus exactement pour le dépouillement, même s'il y a énormément d'observateurs des deux parties.
+[918.11s - 923.30s] | SPEAKER_01   | Et ils sont inquiets surtout sur ce qui va suivre et sur le risque même d'affrontement dans certains quartiers.
+[923.66s - 928.46s] | SPEAKER_01   | Donc ce n'est pas faux de le dire, le mot guerre civile, vous savez, c'est un mot qu'il faut employer avec beaucoup de précaution.
+[928.78s - 934.96s] | SPEAKER_01   | Mais il y a de la tension dans l'air, il y a en tout cas le sentiment ici des civils.
+[934.96s - 943.68s] | SPEAKER_01   | Et vous voyez, au moment où je vous parle, il y a Tim Wolfe, le policier Kamala Harris,
+[943.94s - 946.06s] | SPEAKER_01   | qui va monter sur l'espace pour que vous vienniez en roi.
+[946.12s - 949.66s] | SPEAKER_01   | Et tous les gens qui sont là sont des gens qui, juste après, vont aller frapper aux portes,
+[949.88s - 952.65s] | SPEAKER_01   | dans leur quartier, pour éviter les voies des derniers investis.
+[953.11s - 954.47s] | SPEAKER_00   | Merci beaucoup, Richard.
+[954.61s - 956.25s] | SPEAKER_00   | Richard Verlis, en direct des États-Unis,
+[956.35s - 960.79s] | SPEAKER_00   | signale aussi que l'on peut vous suivre sur le site de TV5Monde et nos réseaux sociaux
+[960.79s - 964.81s] | SPEAKER_00   | avec votre dernière contribution, votre nouvelle contribution.
+[964.81s - 969.37s] | SPEAKER_00   | et si Kamala Harris perdait l'élection parce qu'elle est une femme.
+[969.85s - 972.35s] | SPEAKER_00   | Rendez-vous donc sur notre site et nos réseaux.
+[973.15s - 976.69s] | SPEAKER_00   | Donald Trump et Kamala Harris qui sont donc au coude à coude dans les sondages
+[976.69s - 981.67s] | SPEAKER_00   | et alors que la pression monte à quelques jours du vote, chacun tente de faire la différence.
+[981.81s - 984.37s] | SPEAKER_00   | Kamala Harris insiste sur sa défense du droit à l'avortement.
+[984.85s - 987.67s] | SPEAKER_00   | Donald Trump sur son rejet de l'immigration clandestine.
+[988.07s - 994.07s] | SPEAKER_00   | Un duel idéologique poussé à son paroxysme en Arizona avec l'organisation de référendums sur ces sujets brûlants.
+[994.07s - 995.83s] | SPEAKER_00   | les précisions de Marie Poupinel.
+[997.35s - 1000.25s] | SPEAKER_12   | Les pancartes s'aiment dans les rues de cet état-clé.
+[1000.79s - 1004.21s] | SPEAKER_12   | Harris, Trump et sur certaines le numéro 139,
+[1004.67s - 1006.59s] | SPEAKER_12   | référence à la proposition 139,
+[1007.15s - 1010.39s] | SPEAKER_12   | mesure qui inscrirait le droit à l'avortement dans la Constitution de l'Arizona.
+[1011.13s - 1013.61s] | SPEAKER_12   | Ici, le pour et le contre se font face,
+[1014.09s - 1016.37s] | SPEAKER_12   | un duel qui se joue jusque dans les urnes.
+[1016.57s - 1019.63s] | SPEAKER_12   | Tout peut arriver.
+[1020.45s - 1023.61s] | SPEAKER_02   | Je ne veux pas que mes petits-fils se voient refuser l'accès à un hôpital
+[1023.61s - 1027.21s] | SPEAKER_02   | parce que quelque chose n'a pas tourné rond pour une raison ou une autre.
+[1029.77s - 1031.07s] | SPEAKER_02   | Et que ce n'est pas de leur ressort.
+[1032.79s - 1035.87s] | SPEAKER_12   | Pince, Flyer et Dialogues, ces bénévoles démocrates,
+[1035.99s - 1038.13s] | SPEAKER_12   | mettent en avant la promesse faite par Kamala Harris
+[1038.13s - 1040.79s] | SPEAKER_12   | de restaurer le droit à l'IVG en cas de victoire.
+[1041.35s - 1044.83s] | SPEAKER_12   | En 2022, la Cour suprême a annulé sa garantie fédérale.
+[1045.39s - 1049.69s] | SPEAKER_12   | Depuis, en Arizona, l'IVG est interdite après 15 semaines sans exception.
+[1050.61s - 1054.25s] | SPEAKER_12   | Ébranlée par ce revirement, cette infirmière témoigne de la crise de santé publique.
+[1056.67s - 1061.37s] | SPEAKER_12   | Il y a des déserts médicaux et il y a des femmes qui meurent à cause de ces interdictions d'avortement
+[1061.37s - 1063.89s] | SPEAKER_03   | parce qu'elles n'ont pas accès aux soins en cas de fausse couche.
+[1065.37s - 1068.23s] | SPEAKER_12   | Mais à Tucson, la jeunesse est loin d'être unanime.
+[1069.75s - 1072.57s] | SPEAKER_04   | Je voterai contre la proposition relative à l'avortement,
+[1072.57s - 1076.95s] | SPEAKER_04   | simplement parce que je suis pro-vie, je crois au caractère sacré de la vie.
+[1076.95s - 1081.35s] | SPEAKER_12   | Un autre sujet rythme la campagne américaine, l'immigration.
+[1082.05s - 1087.25s] | SPEAKER_12   | En Arizona, état frontalier du Mexique, un référendum organisé le même jour que celui sur l'avortement
+[1087.25s - 1089.61s] | SPEAKER_12   | pourrait faire de l'immigration clandestine un crime.
+[1090.21s - 1096.29s] | SPEAKER_12   | Un projet de loi en phase avec la plus grande opération d'expulsion de l'histoire américaine annoncée par Donald Trump.
+[1096.65s - 1102.67s] | SPEAKER_06   | Kamala Harris a violé son serment, détruit notre frontière souveraine
+[1102.67s - 1104.81s] | SPEAKER_06   | et libérer une armée de gangs de migrants
+[1104.81s - 1108.33s] | SPEAKER_06   | qui mènent une campagne de violence et de terreur contre nos concitoyens.
+[1109.91s - 1112.95s] | SPEAKER_12   | Parlant d'un pays changé, ravagé par l'arrivée de migrants,
+[1113.11s - 1116.07s] | SPEAKER_12   | le républicain continue de fédérer derrière son slogan
+[1116.07s - 1118.31s] | SPEAKER_12   | « Make America Great Again ».
+[1118.31s - 1122.35s] | SPEAKER_15   | Nous devons retrouver nos libertés, protéger nos frontières
+[1122.35s - 1126.29s] | SPEAKER_15   | et faire en sorte que l'Amérique ressemble à ce qu'elle était il y a 3 ou 4 ans.
+[1126.77s - 1128.81s] | SPEAKER_15   | C'est juste différent, c'est effrayant.
+[1128.81s - 1134.53s] | SPEAKER_12   | En Arizona, la course pour la Maison-Blanche est toujours aussi serrée à une semaine des élections.
+[1136.89s - 1140.59s] | SPEAKER_00   | Partons à présent en Géorgie, ex-république soviétique du Caucase.
+[1140.83s - 1145.31s] | SPEAKER_00   | Viktor Orban, premier ministre de la Hongrie, qui assure la présidence tournante de l'Union européenne,
+[1145.31s - 1151.23s] | SPEAKER_00   | est arrivé sur place à Tbilisi pour soutenir le parti prorusse, vainqueur des élections législatives ce week-end.
+[1151.67s - 1155.73s] | SPEAKER_00   | Une victoire vivement contestée par l'opposition pro-occidentale qui réclame un nouveau vote.
+[1155.73s - 1159.99s] | SPEAKER_00   | Les Etats-Unis et l'Union européenne réclament l'ouverture d'une enquête indépendante.
+[1160.09s - 1161.41s] | SPEAKER_00   | Image commentée par Oumy Diallo.
+[1165.23s - 1170.23s] | SPEAKER_03   | Au son de l'hymne de l'Union européenne, ils sont venus dire non à une Géorgie russe.
+[1170.57s - 1175.71s] | SPEAKER_03   | Ce lundi, des dizaines de milliers de Géorgiens ont manifesté à l'appel de la présidente du pays
+[1175.71s - 1179.83s] | SPEAKER_03   | pour protester contre les résultats des législatives du 26 octobre.
+[1184.31s - 1189.29s] | SPEAKER_15   | On a été volés, mais nous ne laisserons personne voler notre avenir.
+[1193.09s - 1199.45s] | SPEAKER_14   | On n'est pas d'accord avec les résultats des élections. On les considère comme illégitimes et truquées.
+[1199.83s - 1202.55s] | SPEAKER_14   | C'est une insulte envers le peuple géorgien. C'est intolérable.
+[1205.01s - 1214.49s] | SPEAKER_03   | L'opposition pro-européenne accuse Rêve Géorgien, le parti pro-russe au pouvoir, d'avoir volé le scrutin par l'achat de votes et les pressions notamment.
+[1214.73s - 1219.59s] | SPEAKER_03   | Un recomptage des voix a été annoncé dans 14% des bureaux de vote du pays.
+[1219.59s - 1227.81s] | SPEAKER_03   | En attendant, Washington a pris des sanctions contre des responsables géorgiens et Bruxelles a gelé le processus d'adhésion du pays à l'UE.
+[1230.54s - 1234.54s] | SPEAKER_03   | Depuis de nombreuses années, le peuple géorgien lutte pour la démocratie.
+[1236.10s - 1239.80s] | SPEAKER_03   | Il a le droit de savoir ce qu'il s'est passé ce week-end.
+[1239.80s - 1249.80s] | SPEAKER_03   | Il a le droit de voir les irrégularités électorales faire l'objet d'une enquête rapide, transparente et indépendante.
+[1250.14s - 1267.56s] | SPEAKER_03   | Mais au même moment, et alors que son pays assure la présidence tournante de l'UE, le premier ministre hongrois Viktor Orban est accueilli en grande pompe par le premier ministre géorgien Irakli Kobakidze pour une visite officielle de deux jours en soutien au parti pro-russe.
+[1267.84s - 1273.42s] | SPEAKER_03   | Pour Viktor Orban, les élections ont été libres et démocratiques. Il dénonce un deux poids deux mesures.
+[1273.42s - 1281.34s] | SPEAKER_06   | « Quand les libéraux gagnent, c'est la démocratie. Quand les conservateurs gagnent, là, ce n'est pas la démocratie.
+[1283.06s - 1290.30s] | SPEAKER_06   | Ces débats sont les mêmes, qu'il s'agisse de la Hongrie ou de n'importe quel pays déjà membre de l'UE. »
+[1290.30s - 1295.26s] | SPEAKER_03   | Dans un communiqué conjoint, les ministres des Affaires étrangères de 13 États membres de l'UE,
+[1295.64s - 1301.14s] | SPEAKER_03   | dont la France, l'Allemagne et la Pologne, ont fustigé le déplacement de Viktor Orban en Géorgie.
+[1301.66s - 1309.62s] | SPEAKER_03   | Plusieurs leaders de l'opposition géorgienne ont d'ores et déjà prévenu qu'ils refuseraient de siéger dans un Parlement qu'ils considèrent comme illégitime.
+[1310.06s - 1313.00s] | SPEAKER_03   | Ils réclament un nouveau scrutin sous surveillance internationale.
+[1315.50s - 1319.52s] | SPEAKER_00   | 64 minutes continue avec le journal de l'économie présenté par Vicky Bogart.
+[1319.64s - 1322.58s] | SPEAKER_00   | On se retrouve juste après pour la deuxième partie de ce journal.
+[1322.72s - 1324.00s] | SPEAKER_00   | Restez avec nous sur TV5.
+[1324.34s - 1341.48s] | SPEAKER_14   | Bonjour à tous et merci d'être avec nous à la une de l'actualité économique.
+[1341.48s - 1344.82s] | SPEAKER_14   | La présence de mercure dans le thon en conserve.
+[1345.12s - 1349.70s] | SPEAKER_14   | Deux ONG ont réalisé des tests sur 148 boîtes dans 5 pays européens.
+[1350.12s - 1351.64s] | SPEAKER_14   | Les résultats sont alarmants.
+[1352.04s - 1358.76s] | SPEAKER_14   | Toutes contenaient du mercure et certaines à des niveaux dépassant largement la limite maximale autorisée pour d'autres espèces.
+[1358.88s - 1359.12s] | SPEAKER_14   | Écoutez.
+[1359.92s - 1363.48s] | SPEAKER_14   | La boîte avec le plus de mercure qu'on a trouvé avait 3,9 mg de mercure par kilo.
+[1364.26s - 1369.56s] | SPEAKER_14   | Plus concrètement, ça veut dire qu'elle avait 13 fois plus de mercure que ce qui est autorisé pour un anchois par exemple.
+[1370.18s - 1374.22s] | SPEAKER_14   | Il faut savoir que la réglementation actuelle autorise des niveaux de mercure dans le thon
+[1374.22s - 1379.12s] | SPEAKER_14   | trois fois plus élevés que pour d'autres espèces, ce que dénoncent les ONG environnementales.
+[1379.60s - 1383.20s] | SPEAKER_14   | Ce métal lourd, nocif pour la santé, est omniprésent dans l'océan.
+[1383.34s - 1387.32s] | SPEAKER_14   | Il pénètre dans la chaîne alimentaire via le plancton et les petits poissons.
+[1387.84s - 1391.42s] | SPEAKER_14   | Comme le thon est un prédateur, il accumule les métaux lourds de ses proies.
+[1391.94s - 1395.70s] | SPEAKER_14   | L'ONG Foodwatch et Bloom demandent aux autorités et à la grande distribution
+[1395.70s - 1397.56s] | SPEAKER_14   | de prendre des mesures d'urgence.
+[1397.56s - 1402.98s] | SPEAKER_05   | Un, des tests efficaces pour évacuer tous les produits qui sont au-dessus de la norme la plus protectrice.
+[1403.44s - 1409.22s] | SPEAKER_05   | Et deux, un étiquetage en rayon au niveau des produits pour dire attention, ce produit peut contenir du mercure.
+[1409.86s - 1411.80s] | SPEAKER_05   | Les femmes enceintes et les enfants doivent l'éviter.
+[1412.62s - 1421.88s] | SPEAKER_14   | Jusqu'à 10 milliards d'euros de contrats et d'investissements entre la France et le Maroc annoncés par l'Elysée à l'occasion de la visite d'État d'Emmanuel Macron à Rabat.
+[1421.88s - 1429.34s] | SPEAKER_14   | Des entreprises françaises ont décroché plusieurs appels d'offres pour le prolongement du TGV marocain de Kenitra à Marrakech.
+[1429.78s - 1433.84s] | SPEAKER_14   | Alstom notamment pourrait bientôt livrer entre 12 et 18 rames de train.
+[1434.30s - 1439.54s] | SPEAKER_14   | Engie et Total Energy vont développer l'hydrogène vert et la liste est bien plus longue.
+[1440.72s - 1447.04s] | SPEAKER_14   | L'envolée du prix de l'or avec une hausse de plus de 40% en un an, dont une grande partie en 2024.
+[1447.64s - 1451.74s] | SPEAKER_14   | Actuellement, un lingot d'un kilo se vend autour de 82 000 euros.
+[1452.20s - 1455.38s] | SPEAKER_14   | Cette flambée est principalement due aux tensions géopolitiques.
+[1455.60s - 1458.02s] | SPEAKER_14   | L'or fonctionne comme un baromètre de la peur.
+[1458.46s - 1463.60s] | SPEAKER_14   | Dans les situations les plus extrêmes, seuls les biens physiques sont souvent acceptés comme moyens d'échange.
+[1464.10s - 1469.24s] | SPEAKER_14   | À cette crainte de conflit s'ajoutent les achats massifs des banques centrales des pays émergents.
+[1469.74s - 1475.32s] | SPEAKER_14   | Ces institutions doivent constituer des réserves financières pour garantir la valeur de leur monnaie nationale.
+[1475.98s - 1479.54s] | SPEAKER_14   | Jusqu'à présent, elles privilégiaient largement le dollar américain.
+[1479.54s - 1485.34s] | SPEAKER_14   | Mais la confiance envers les États-Unis diminue en raison de divers enjeux économiques et géopolitiques.
+[1486.00s - 1490.90s] | SPEAKER_14   | Résultat, la Banque de Chine, par exemple, est désormais devenue le premier acquéreur d'or.
+[1491.24s - 1495.18s] | SPEAKER_14   | Et si l'on en croit les analystes, le prix du métal jaune devrait continuer d'augmenter.
+[1496.32s - 1501.60s] | SPEAKER_14   | Dans le reste de l'actualité, Porsche, en crise, remet à place sa stratégie dans l'électrique.
+[1502.04s - 1505.88s] | SPEAKER_14   | Face à une baisse de 27% de ses profits sur les 9 premiers mois de l'année,
+[1506.38s - 1512.92s] | SPEAKER_14   | Le constructeur allemand a décidé de poursuivre la vente de ces modèles avec moteur à combustion plus longtemps que prévu.
+[1513.48s - 1520.88s] | SPEAKER_14   | Même les nouveaux modèles qui ne devaient être proposés qu'en version électrique seront proposés en hybride ou avec moteur thermique.
+[1521.06s - 1528.00s] | SPEAKER_14   | En Europe, le développement de l'électrique est en effet moins rapide que prévu, tandis qu'en Chine, les ventes de Porsche chutent lourdement.
+[1528.96s - 1532.30s] | SPEAKER_14   | Et c'est la fin de ce journal de l'économie. Merci à vous pour votre fidélité et à demain.

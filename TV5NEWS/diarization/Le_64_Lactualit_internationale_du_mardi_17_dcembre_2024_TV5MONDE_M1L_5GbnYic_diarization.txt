@@ -1,0 +1,331 @@
+INTERVALLE           | LOCUTEUR     | TEXTE
+----------------------------------------------------------------------------------------------------
+[000.00s - 003.30s] | SPEAKER_16   | Les bienvenus dans 64 minutes, merci d'avoir choisi TV5 Monde.
+[003.86s - 010.98s] | SPEAKER_16   | Traité séparément, le climat et la biodiversité, voilà qui risque d'aggraver encore plus la menace qui guette notre planète.
+[011.06s - 017.66s] | SPEAKER_16   | C'est en tout cas la mise en garde des Nations Unies dans un nouveau rapport qui pointe notamment les dégâts de l'agriculture non durable.
+[018.08s - 022.20s] | SPEAKER_16   | Fabrice Declare, scientifique et co-auteur de cette enquête, sera avec nous dans le Grand Angle.
+[022.70s - 028.06s] | SPEAKER_16   | Le chorégraphe Amala Dianor est en tournée européenne avec sa nouvelle pièce, sa nouvelle création, ça s'appelle Dube.
+[028.60s - 031.56s] | SPEAKER_16   | Il y a un spectacle pour 11 danseurs venus des quatre coins du globe.
+[031.74s - 033.60s] | SPEAKER_16   | Rencontre au Théâtre de la Ville à Paris.
+[034.16s - 035.70s] | SPEAKER_16   | Ça sera à découvrir dans la page Culture.
+[035.80s - 036.96s] | SPEAKER_16   | 64 minutes, c'est parti.
+[046.38s - 052.62s] | SPEAKER_16   | À la une de l'actualité, la crainte des épidémies à Mayotte, département français de l'océan Indien, ravagée par le cyclone Shido.
+[052.62s - 056.24s] | SPEAKER_16   | La situation est chaotique et le bilan humain continue de s'alourdir.
+[056.34s - 060.62s] | SPEAKER_16   | Selon le maire de Mamoudzou, plus de 200 volontaires de la Croix-Rouge pourraient avoir disparu.
+[061.58s - 065.58s] | SPEAKER_16   | Un deuil national va être décrété par le président français Emmanuel Macron
+[065.58s - 068.70s] | SPEAKER_16   | qui annonce qu'il se rendra dans l'archipel dans les prochains jours.
+[068.82s - 072.90s] | SPEAKER_16   | Nous recevons ce soir le président de Médecins du Monde, Jean-François Corti.
+[072.98s - 074.18s] | SPEAKER_16   | Bonsoir et à tout de suite.
+[074.80s - 078.78s] | SPEAKER_16   | L'Ukraine revendique l'assassinat du chef des forces nucléaires de l'armée russe.
+[079.18s - 083.62s] | SPEAKER_16   | Le général Igor Kirillov a été tué par une charge explosive dissimulée dans une trottinette.
+[084.22s - 088.52s] | SPEAKER_16   | La Grande-Bretagne l'accusait d'avoir ordonné l'utilisation d'armes chimiques en Ukraine.
+[088.52s - 091.52s] | SPEAKER_16   | Il avait sanctionné d'ailleurs pour cela au mois d'octobre.
+[091.62s - 097.96s] | SPEAKER_16   | Et puis nous irons à Larouta, localité située près de Damas et qui est devenue l'emblème de la répression du régime de Bachar Al-Assad.
+[098.44s - 102.18s] | SPEAKER_16   | Détention arbitraire, torture, famine, mais aussi armes chimiques.
+[102.58s - 105.34s] | SPEAKER_16   | Aujourd'hui, les rescapés se remémorent et réclament justice.
+[106.04s - 107.46s] | SPEAKER_16   | Reportage dans quelques instants.
+[110.43s - 114.63s] | SPEAKER_16   | À Mayotte, les autorités dénombre pour leurs 21 morts et 45 blessés en urgence absolue.
+[115.27s - 117.21s] | SPEAKER_16   | Mais ce bilan risque d'être beaucoup plus lourd.
+[117.59s - 120.37s] | SPEAKER_16   | Les fouilles n'ont pas encore débuté dans plusieurs zones dévastées.
+[120.37s - 121.75s] | SPEAKER_16   | Le récit de Juliette Ossola.
+[123.16s - 125.14s] | SPEAKER_11   | Les images satellites sont sans appel.
+[125.56s - 128.82s] | SPEAKER_11   | Voici Mayotte avant et après le passage du cyclone Chido.
+[131.19s - 133.39s] | SPEAKER_11   | Débris et morceaux de tôle jonchent le sol.
+[133.99s - 135.39s] | SPEAKER_11   | Les dégâts sont considérables.
+[135.91s - 139.31s] | SPEAKER_11   | Un tiers de la population de l'île vivait dans des habitations précaires,
+[139.77s - 142.03s] | SPEAKER_11   | entièrement détruites par le passage du cyclone.
+[142.75s - 145.59s] | SPEAKER_11   | L'heure est au déblayage, dans l'attente de l'aide humanitaire.
+[145.71s - 151.45s] | SPEAKER_15   | Les personnels que nous avons vus, gendarmes, civiles, militaires,
+[151.45s - 165.58s] | SPEAKER_15   | Ils sont tous mobilisés pour renforcer dans l'esprit qui était le nôtre d'envoyer sur place d'ici mercredi à peu près 1000 personnes sur zone pour aider.
+[166.36s - 174.66s] | SPEAKER_11   | La situation sanitaire se dégrade d'heure en heure. L'eau potable commence à manquer et l'unique hôpital de Lille a été très endommagé par le passage du cyclone.
+[174.66s - 180.62s] | SPEAKER_14   | Le but, c'est de monter un hôpital de campagne à l'identique d'un hôpital français,
+[181.36s - 185.00s] | SPEAKER_14   | en partant des urgences jusqu'au bloc opératoire et à la stérilisation,
+[185.80s - 191.92s] | SPEAKER_14   | avec un pôle mère-enfant, des sages-femmes, des puritistes, de la réanimation, etc.
+[192.92s - 199.14s] | SPEAKER_11   | Sur l'île de la Réunion, distante de 1400 km, les habitants se mobilisent pour mettre en place des collectes alimentaires
+[199.14s - 201.44s] | SPEAKER_11   | qui devraient ensuite être acheminées vers Mayotte.
+[201.44s - 205.98s] | SPEAKER_08   | On est sur un territoire aussi où fondamentalement les gens ont bon cœur.
+[206.40s - 211.62s] | SPEAKER_08   | Et donc l'idée c'était de pouvoir organiser les lents de générosité citoyenne,
+[211.70s - 214.98s] | SPEAKER_08   | le structurer par l'intermédiaire du CCAS et donner un espace commun
+[214.98s - 219.36s] | SPEAKER_08   | où les gens peuvent venir déposer là aussi collectes ciblées sur l'alimentaire
+[219.36s - 223.32s] | SPEAKER_08   | et ensuite nous charger nous avec les autorités de l'acheminement.
+[223.56s - 229.32s] | SPEAKER_11   | Un pont aérien entre les deux îles de l'océan Indien a déjà permis d'évacuer les premiers patients en situation d'urgence
+[229.32s - 232.82s] | SPEAKER_11   | et de faire parvenir à Mayotte du personnel et certains équipements.
+[234.00s - 238.96s] | SPEAKER_11   | L'Elysée a annoncé la mise en place d'un couvre-feu dès ce mardi de 22h à 4h local,
+[239.34s - 241.40s] | SPEAKER_11   | une mesure visant à éviter les pillages.
+[242.44s - 244.78s] | SPEAKER_16   | Et avec nous sur ce plateau, Jean-François Corti, bonsoir.
+[244.84s - 245.14s] | SPEAKER_16   | Bonsoir.
+[245.22s - 248.02s] | SPEAKER_16   | Soyez le bienvenu sur TV5, vous êtes le président de Médecins du Monde,
+[248.10s - 250.26s] | SPEAKER_16   | organisation non gouvernementale humanitaire.
+[251.08s - 255.26s] | SPEAKER_16   | Difficile de vous demander ce soir quelle est l'urgence à Mayotte, elle est quasiment totale.
+[255.70s - 257.72s] | SPEAKER_12   | Oui, d'abord on est très inquiets pour nos équipes aussi,
+[257.72s - 264.80s] | SPEAKER_12   | On a une trentaine de personnes qui sont en place parce qu'on a des projets au long cours sur ce territoire qui est un territoire précaire à la base,
+[264.90s - 266.72s] | SPEAKER_12   | avec beaucoup de personnes en situation de besoin.
+[267.50s - 274.72s] | SPEAKER_12   | Et on n'a pas de nouvelles de 15 de nos bénévoles qui, pour la plupart, travaillaient comme des acteurs communautaires dans les fameux bidonvilles sur lesquels on reviendra.
+[275.10s - 281.06s] | SPEAKER_12   | Donc on est encore assez anxieux et inquiets, à l'image de nos collègues de la Croix-Rouge, pour la plupart de nos équipes, dont on n'a pas encore de nouvelles.
+[281.76s - 286.34s] | SPEAKER_12   | Le contexte, c'est que 70% de la population qui vit sous le seuil de pauvreté avant la catastrophe,
+[286.34s - 290.48s] | SPEAKER_12   | C'est déjà un tiers de la population qui n'a pas accès à de l'eau potable en continu.
+[290.70s - 295.92s] | SPEAKER_12   | Et puis c'est près de 100 000 personnes, c'est aussi 30 à 40 % de personnes qui vivent dans des bidonvilles.
+[296.02s - 302.54s] | SPEAKER_12   | Et ces bidonvilles, ils ont tous été rasés par le cyclone, y compris des habitations en dur plutôt dans le nord de l'île.
+[302.92s - 309.18s] | SPEAKER_12   | On voit des images de Mamoudzou qui est dans le sud de l'île, qui a relativement tenu, mais l'ensemble des bidonvilles ont été rasées.
+[309.56s - 314.14s] | SPEAKER_12   | Un système de santé qui était déjà un petit peu à la peine, mais l'hôpital aujourd'hui qui fonctionne relativement correctement,
+[314.14s - 319.02s] | SPEAKER_12   | mais qui a besoin de renforts, des centres de santé périphériques qui n'étaient pas très fonctionnels et qui le sont moins aujourd'hui.
+[319.12s - 326.98s] | SPEAKER_12   | Donc il y a une urgence absolue parce qu'il y a énormément de besoins des personnes sans-abri et des besoins en eau, des besoins en nourriture,
+[327.46s - 332.88s] | SPEAKER_12   | des besoins en prise en charge de maladies chroniques à assurer, en plus des blessés, et surtout la prévention des risques d'épidémie.
+[333.14s - 341.82s] | SPEAKER_16   | Et l'électricité notamment, le matériel manque cruellement. On voyait à l'instant des techniciens, notamment d'EDF, qui tentent de répondre à l'urgence.
+[341.82s - 345.04s] | SPEAKER_16   | Parce qu'il y a ce pont aérien, il est hélas pour l'heure insuffisant.
+[345.44s - 348.12s] | SPEAKER_12   | Écoutez, je pense qu'aujourd'hui, l'heure n'est pas la polémique.
+[348.26s - 353.16s] | SPEAKER_12   | Il faut être solidaire d'une aide massive que, aujourd'hui, la France et les autorités françaises assurent,
+[353.16s - 354.44s] | SPEAKER_12   | il me semble, de manière correcte.
+[354.60s - 357.10s] | SPEAKER_12   | Les médecins du monde s'inscrivent dans cette logique.
+[357.20s - 359.88s] | SPEAKER_12   | Nous allons envoyer des équipes en renfort du matériel aussi.
+[360.00s - 361.82s] | SPEAKER_12   | Je pense que le temps des polémiques viendra sur heure.
+[361.90s - 366.58s] | SPEAKER_16   | Ce que je veux dire, c'est que ce n'est pas suffisant, malgré la mobilisation qui est énorme.
+[366.62s - 368.54s] | SPEAKER_12   | Absolument. Il y a encore énormément de besoins.
+[368.54s - 373.28s] | SPEAKER_12   | Les gens cherchent de l'eau pour la plupart, cherchent à manger aussi.
+[374.00s - 379.12s] | SPEAKER_12   | Donc l'aide n'est pas encore suffisamment importante parce qu'il y a des difficultés d'acheminement.
+[379.36s - 385.06s] | SPEAKER_12   | Mayotte, c'est loin. C'est une île où il faut aujourd'hui envoyer des avions essentiellement militaires qui peuvent s'y poser.
+[385.20s - 389.68s] | SPEAKER_12   | Il y a quelques blessés qui ont été déjà évacués par un point aérien sur l'île de la Réunion.
+[390.20s - 397.68s] | SPEAKER_12   | Mais il va falloir assurer la continuité de beaucoup de blessés probablement parce qu'on a des tôles qui ont volé.
+[397.68s - 402.58s] | SPEAKER_12   | Ces tôles qui constituent les bidonvilles, qui ont sûrement blessé beaucoup de personnes.
+[402.70s - 407.96s] | SPEAKER_12   | Il va falloir aussi assurer, comme je l'évoquais, la continuité des soins pour les maladies chroniques.
+[408.06s - 411.90s] | SPEAKER_12   | Et puis le choléra, c'est une pathologie qui est endémique, qui est dans la région.
+[412.00s - 418.00s] | SPEAKER_12   | Il y avait une épidémie au début de l'année qui a fait plusieurs centaines de malades et aussi quelques morts.
+[418.56s - 421.78s] | SPEAKER_12   | Par chance, près de 40 000 personnes ont été vaccinées à l'époque.
+[422.30s - 427.38s] | SPEAKER_12   | Mais dans la mesure où l'eau manque, où il faut de l'eau pour boire, mais pour se laver,
+[427.70s - 430.26s] | SPEAKER_12   | on a des populations qui vivent dehors sans rien,
+[430.66s - 434.84s] | SPEAKER_12   | le risque d'épidémie de choléra est réel si les besoins ne sont pas couverts,
+[434.94s - 437.08s] | SPEAKER_12   | notamment en termes d'accès à l'eau potable.
+[437.46s - 441.86s] | SPEAKER_16   | Vous n'avez plus de contact avec une partie de votre équipe ou avec la totalité ?
+[441.86s - 444.28s] | SPEAKER_12   | Aujourd'hui, on est en contact avec une partie de notre équipe.
+[444.28s - 446.48s] | SPEAKER_12   | Notre coordinateur est basé à Mamounzou.
+[446.64s - 449.48s] | SPEAKER_12   | Il essaie d'avoir des liens avec tous nos bénévoles,
+[449.48s - 451.96s] | SPEAKER_12   | notamment certains qui habitaient dans des bidonvilles.
+[452.08s - 454.38s] | SPEAKER_12   | On n'a pas de nouvelles de tout le monde.
+[454.52s - 456.30s] | SPEAKER_12   | On a 15 personnes qui manquent encore à l'appel.
+[456.38s - 457.82s] | SPEAKER_16   | – Mais vous avez des équipes qui travaillent quand même
+[457.82s - 459.12s] | SPEAKER_16   | et qui essayent de faire tout ce qu'elles peuvent.
+[459.14s - 462.36s] | SPEAKER_12   | – En tout cas, qui se mobilisent dans les réunions de coordination,
+[462.54s - 464.34s] | SPEAKER_12   | qui essaient de préparer aussi l'arrivée de renforts.
+[464.40s - 466.50s] | SPEAKER_12   | On a lancé un appel à dons.
+[466.56s - 469.38s] | SPEAKER_16   | – Alors justement, sur cette question, un appel aux dons,
+[469.44s - 473.10s] | SPEAKER_16   | sur votre site internet, on imagine, comme plusieurs organisations humanitaires,
+[473.14s - 475.62s] | SPEAKER_16   | on imagine la Croix-Rouge française, le Secours populaire aussi.
+[475.82s - 478.60s] | SPEAKER_12   | – Absolument. Nous, on a lancé un appel à dons dès dimanche
+[478.60s - 482.32s] | SPEAKER_12   | parce qu'on a vu l'ampleur des dégâts et on connaît le territoire de longue date.
+[482.74s - 485.44s] | SPEAKER_12   | On va essayer de s'inscrire dans l'aide médicale,
+[485.50s - 489.06s] | SPEAKER_12   | notamment en décentralisant les activités, notamment mobiles,
+[489.12s - 491.60s] | SPEAKER_12   | au plus près des personnes qui ont des besoins.
+[491.68s - 494.64s] | SPEAKER_12   | Il faut rappeler que Lille, c'est quand même 20 000 expulsions chaque année
+[494.64s - 496.58s] | SPEAKER_12   | de personnes en situation administrative fréquente.
+[496.72s - 497.72s] | SPEAKER_12   | Ça veut dire qu'il y a une énorme pression.
+[498.16s - 499.80s] | SPEAKER_12   | Des gens ont peur de se déplacer habituellement.
+[500.24s - 502.80s] | SPEAKER_12   | Je parle de près de 150 000 personnes.
+[502.96s - 504.68s] | SPEAKER_12   | On va essayer de les aider.
+[504.86s - 506.90s] | SPEAKER_12   | On va aider tout le monde, mais on ira au plus proche
+[506.90s - 510.82s] | SPEAKER_12   | de ceux qui auront le plus de mal à joindre les centres classiques de santé.
+[511.22s - 514.24s] | SPEAKER_12   | Il va y avoir énormément de besoins, donc nous avons fait un appel à dons
+[514.24s - 517.96s] | SPEAKER_12   | et il ne faut pas hésiter à nous aider pour renforcer l'aide globale
+[517.96s - 520.04s] | SPEAKER_12   | qui est absolument nécessaire à Mayotte aujourd'hui.
+[520.24s - 521.24s] | SPEAKER_16   | Voilà pour ce message.
+[521.36s - 523.86s] | SPEAKER_16   | Merci beaucoup Jean-François Corti, président de Médecins du Monde,
+[523.94s - 528.02s] | SPEAKER_16   | d'avoir témoigné ce soir sur notre plateau en direct sur TV5MONDE.
+[528.52s - 531.62s] | SPEAKER_16   | Mayotte, mais pas seulement dans sa course dévastatrice, le cyclone Shido,
+[531.92s - 533.50s] | SPEAKER_16   | n'a pas épargné le Mozambique.
+[534.10s - 536.88s] | SPEAKER_16   | Au moins 34 personnes sont mortes, là encore bilan provisoire.
+[536.90s - 544.14s] | SPEAKER_16   | 300 autres ont été blessés. Les rafales qui ont parfois atteint 260 km par heure ont provoqué des dégâts considérables.
+[544.24s - 545.80s] | SPEAKER_16   | Vous le voyez sur ces vues aériennes.
+[547.42s - 551.96s] | SPEAKER_16   | L'Ukraine, à présent, l'Ukraine qui revendique l'assassinat du chef des forces nucléaires de l'armée russe.
+[552.02s - 553.94s] | SPEAKER_16   | Il s'agit du général Igor Kirillov.
+[554.10s - 558.62s] | SPEAKER_16   | La Grande-Bretagne accusait cet homme d'avoir ordonné l'utilisation d'armes chimiques en Ukraine.
+[559.24s - 562.46s] | SPEAKER_16   | Il avait sanctionné au mois d'octobre dernier les précisions de Mavalo.
+[563.38s - 566.26s] | SPEAKER_09   | Dans la neige et en pleine rue, deux corps.
+[566.78s - 569.08s] | SPEAKER_09   | celui du général et de son assistant,
+[569.92s - 573.12s] | SPEAKER_09   | tués au pied d'un immeuble résidentiel dans le sud-est de Moscou.
+[574.40s - 577.38s] | SPEAKER_00   | Au début, nous pensions que du ciment avait peut-être été déchargé
+[577.38s - 580.32s] | SPEAKER_00   | ou quelque chose de similaire, mais l'explosion était si forte
+[580.32s - 582.20s] | SPEAKER_00   | qu'il ne s'agissait pas d'un chantier de construction.
+[582.44s - 583.36s] | SPEAKER_00   | C'était très effrayant.
+[583.96s - 588.64s] | SPEAKER_09   | Enquêteurs et experts dépêchés sur place concluent rapidement un attentat à la bombe.
+[589.86s - 594.46s] | SPEAKER_10   | Selon l'enquête, un engin explosif a été posé sur l'avenue Ryazansky à Moscou,
+[594.56s - 596.74s] | SPEAKER_10   | à côté de l'entrée d'un immeuble résidentiel.
+[596.84s - 607.80s] | SPEAKER_10   | A la suite de sa détonation, le matin du 17 décembre, le chef des forces de défense radiologique, chimique et biologique des forces armées, Igor Kirillov, et son assistant ont été tués.
+[608.48s - 613.76s] | SPEAKER_10   | L'incident est qualifié d'assassinat, d'acte terroriste, de circulation inégale d'armes et de munitions.
+[614.88s - 622.64s] | SPEAKER_09   | Un assassinat revendiqué par Kiev est perpétré à l'aide d'une trottinette électrique que l'on voit sur ces images à l'entrée de l'immeuble.
+[623.58s - 627.32s] | SPEAKER_09   | Deux hommes en sortent et font quelques pas avant que l'engin n'explose.
+[628.53s - 634.45s] | SPEAKER_09   | Nommé commandant des troupes de défense radiologique, chimique et biologique des forces armées russes en avril 2017,
+[634.89s - 638.43s] | SPEAKER_09   | le général Igor Kirillov était sous le coup de sanctions du Royaume-Uni,
+[638.59s - 642.05s] | SPEAKER_09   | notamment pour déploiement d'armes chimiques barbares en Ukraine.
+[642.63s - 650.07s] | SPEAKER_09   | Lundi, les services de sécurité ukrainiens l'avaient nommément accusé d'être responsable d'usage massif d'armes chimiques contre les forces ukrainiennes.
+[650.71s - 657.21s] | SPEAKER_09   | Il est le plus haut responsable militaire russe à être ainsi tué en plein Moscou depuis le début de l'invasion de l'Ukraine.
+[657.89s - 662.03s] | SPEAKER_06   | Je ne le connaissais que grâce aux médias. Je ne savais pas qu'il vivait dans notre immeuble.
+[663.05s - 668.27s] | SPEAKER_06   | En ce moment, vous voyez beaucoup de policiers, mais généralement tout est ouvert. N'importe qui peut entrer et sortir.
+[669.03s - 676.23s] | SPEAKER_09   | Depuis février 2022, près de 5000 cas d'utilisation de munitions chimiques par l'armée russe ont été recensés à Surkief.
+[676.81s - 679.75s] | SPEAKER_09   | Des accusations qualifiées d'absurdes par le Kremlin.
+[680.07s - 685.88s] | SPEAKER_16   | Et cela fera en février prochain trois ans que la Russie a lancé son offensive en Ukraine.
+[686.08s - 688.40s] | SPEAKER_16   | Alors un cessez-le-feu est-il possible ?
+[688.40s - 691.56s] | SPEAKER_16   | Donald Trump affirme vouloir arrêter ce qu'il appelle un carnage.
+[691.94s - 694.70s] | SPEAKER_16   | Et pourtant a dit parvenir le futur président des Etats-Unis,
+[694.80s - 699.50s] | SPEAKER_16   | dit vouloir parler à la fois au président russe Vladimir Poutine et ukrainien Volodymyr Zelensky.
+[701.52s - 707.90s] | SPEAKER_17   | Nous allons parler. Nous allons parler au président Poutine et nous allons parler à Zelensky et aux représentants de l'Ukraine.
+[707.90s - 711.34s] | SPEAKER_17   | Nous devons arrêter cette guerre, c'est un carnage.
+[712.64s - 714.98s] | SPEAKER_16   | Voilà pour la situation en Ukraine.
+[715.60s - 723.34s] | SPEAKER_16   | Il était persona non grata, Abou Mohamed Al-Joulani est désormais l'interlocuteur et le représentant de la Syrie auprès de la communauté internationale.
+[723.50s - 732.38s] | SPEAKER_16   | L'ONU pense pouvoir fournir une aide ambitieuse, dit-elle, après une rencontre avec le chef des islamistes du groupe HTS et en visite en Turquie.
+[732.38s - 738.60s] | SPEAKER_16   | Ursula von der Leyen plaide pour que l'Union européenne intensifie son engagement direct auprès du nouvel homme fort de Damas,
+[739.16s - 745.38s] | SPEAKER_16   | Al-Joulani, qui s'engage de son côté à dissoudre les factions et affirme que les rebelles seront intégrés à l'armée syrienne.
+[746.06s - 748.46s] | SPEAKER_16   | Une armée syrienne qui n'existe quasiment plus.
+[749.06s - 755.30s] | SPEAKER_16   | Elle a été détruite en quasi-totalité par des bombardements massifs de l'armée israélienne depuis l'effondrement du régime de Bachar el-Assad.
+[755.78s - 757.34s] | SPEAKER_16   | Image commentée par Florent Krebseg.
+[758.28s - 764.68s] | SPEAKER_13   | Sous les flammes et les explosions se trouvait un stock d'armes stratégiques de l'armée syrienne située à Tartous.
+[765.34s - 773.28s] | SPEAKER_13   | Deux jours avant, les habitants de Damas ont pu apercevoir vers le nord cette autre lueur, suivie d'une puissante détonation.
+[775.43s - 780.63s] | SPEAKER_13   | Voici le résultat sur place. Il y avait là une base de l'armée syrienne. Il ne reste plus rien.
+[780.97s - 785.15s] | SPEAKER_13   | A Tartous, comme ici à Damas, les bombardements proviennent de l'armée israélienne.
+[785.81s - 791.25s] | SPEAKER_13   | Des frappes concentrées sur les bases syriennes situées près de la frontière avec Israël ou le Liban,
+[791.65s - 795.53s] | SPEAKER_13   | mais aussi plus au nord, dans le territoire et le long de la Méditerranée.
+[796.03s - 800.21s] | SPEAKER_13   | Des offensives qui ont également touché Palmyre ou plus loin encore, Deir ez-Zor.
+[800.89s - 805.01s] | SPEAKER_13   | Ici, c'est une rampe de lancement de missiles Sol-Air pour la défense antiaérienne.
+[805.23s - 812.77s] | SPEAKER_13   | Là, une autre base aérienne où chaque engin volant a été méthodiquement détruit, l'un après l'autre.
+[813.33s - 815.13s] | SPEAKER_13   | Les bases navales ont également été touchées.
+[815.41s - 819.79s] | SPEAKER_13   | Bon nombre de bateaux à marée, comme ici dans le port de l'Attaqué, ont été envoyés par le fond.
+[820.85s - 827.37s] | SPEAKER_13   | L'opération militaire nommée Bashan Arrow est l'une des plus importantes attaques de l'histoire de l'aviation israélienne.
+[827.37s - 831.87s] | SPEAKER_13   | Au total, 80% des installations de l'armée syrienne auraient été détruites.
+[832.49s - 835.89s] | SPEAKER_13   | La quasi-totalité des projectiles sont désormais inopérants.
+[836.51s - 840.37s] | SPEAKER_13   | Israël, pour ses missions sur la Syrie, a employé 350 aéronefs,
+[840.37s - 844.51s] | SPEAKER_13   | soit l'équivalent de l'ensemble de la flotte de l'armée française.
+[845.01s - 847.29s] | SPEAKER_13   | Une série d'attaques préventives.
+[847.73s - 853.37s] | SPEAKER_06   | Nos actions en Syrie visent principalement à s'assurer que les organisations terroristes
+[853.97s - 856.63s] | SPEAKER_06   | n'ont pas accès à des armes hautement sophistiquées,
+[856.83s - 860.37s] | SPEAKER_06   | à des missiles balistiques ainsi qu'à des armes chimiques.
+[861.51s - 865.01s] | SPEAKER_13   | Malgré cette opération impressionnante, Benyamin Netanyahou a annoncé
+[865.01s - 867.31s] | SPEAKER_13   | qu'il ne voulait pas d'un conflit avec la Syrie,
+[867.31s - 871.83s] | SPEAKER_13   | mais qu'il définira sa politique en fonction de la réalité sur le terrain.
+[872.51s - 876.23s] | SPEAKER_13   | Une partie de ce terrain sur lequel Israël a déjà pris ses marques.
+[876.65s - 880.63s] | SPEAKER_13   | L'armée israélienne dans le Golan, il y a une semaine, a franchi la frontière
+[880.63s - 885.01s] | SPEAKER_13   | et des troupes sont à présent installées dans la zone tampon avec la Syrie.
+[886.28s - 889.50s] | SPEAKER_16   | Et partons à présent à la Gouta, localité située près de Damas
+[889.50s - 894.16s] | SPEAKER_16   | et qui est devenue l'emblème de la répression du régime de Bachar el-Assad pendant la guerre civile.
+[894.70s - 900.14s] | SPEAKER_16   | Détention arbitraire, torture, famine organisée, mais aussi bombardement et utilisation d'armes chimiques.
+[900.22s - 903.50s] | SPEAKER_16   | Aujourd'hui, les rescapés se remémorent et demandent justice.
+[903.70s - 905.50s] | SPEAKER_16   | Voyez ce reportage signé Arthur Lary.
+[906.60s - 912.92s] | SPEAKER_18   | À seulement quelques kilomètres du centre de Damas, les cicatrices de la guerre civile syrienne sont encore vives.
+[914.37s - 918.33s] | SPEAKER_18   | Pendant des années, la Ghouta orientale a été pilonnée par l'armée syrienne.
+[919.25s - 924.39s] | SPEAKER_18   | Douma est l'une de ces villes martyrs où a eu lieu la dernière attaque chimique du régime en 2018.
+[924.39s - 931.27s] | SPEAKER_18   | Abdurrahim était là. Il raconte enfin ce qu'il a vu après des années de silence.
+[933.45s - 936.17s] | SPEAKER_17   | Ils ont tiré une roquette avec du gaz sur les toits.
+[936.99s - 940.93s] | SPEAKER_17   | Les gens qui étaient dans les caves ont voulu sortir en montant vers les étages.
+[941.67s - 945.39s] | SPEAKER_17   | Mais c'était de là que venait l'attaque. Alors ils ont été touchés par l'attaque.
+[946.55s - 951.66s] | SPEAKER_17   | Quand ils sont sortis du bâtiment, ils étaient tous morts. Là, dans la rue.
+[956.22s - 961.02s] | SPEAKER_18   | Après l'attaque, Abdelrahim a été arrêté et menacé par le gouvernement.
+[963.47s - 966.43s] | SPEAKER_18   | Après quatre jours, le gouvernement est venu m'arrêter.
+[967.03s - 969.91s] | SPEAKER_17   | Ils m'ont emmené à Moscou, puis devant un tribunal à Laé.
+[971.66s - 974.88s] | SPEAKER_19   | Ils m'ont ordonné de dire qu'il n'y avait pas eu d'attaque chimique.
+[976.10s - 979.52s] | SPEAKER_17   | Ils ont menacé de faire du mal à ma famille si je changeais mon témoignage.
+[981.82s - 986.58s] | SPEAKER_18   | Pendant le siège de Douma, les habitants étaient forcés de vivre sous terre pour survivre.
+[986.66s - 994.56s] | SPEAKER_19   | « Pour nous protéger des bombardements, nous avons construit des tunnels.
+[997.42s - 1007.34s] | SPEAKER_17   | Regardez, ce sont les traces des pneus que nous avons brûlés pour empêcher les gages chimiques de s'infiltrer sous terre. »
+[1007.34s - 1010.22s] | SPEAKER_18   | C'est dans ces tunnels que s'est réfugiée la famille de Hassan Diab.
+[1010.94s - 1014.30s] | SPEAKER_18   | Il avait tout juste 11 ans quand l'attaque chimique a frappé sa maison.
+[1014.30s - 1027.46s] | SPEAKER_18   | « Après l'attaque, je ne pouvais plus respirer, ni marcher. Je ne faisais que vomir. J'ai eu des séquelles ensuite. Je devais prendre de la ventoline pour respirer. »
+[1027.46s - 1030.24s] | SPEAKER_18   | La mère de Hassan se souvient encore de ce jour funeste.
+[1030.84s - 1038.00s] | SPEAKER_11   | « Les bombardements étaient incessants et mes enfants n'arrivaient plus à respirer. Ils toussaient.
+[1038.00s - 1044.82s] | SPEAKER_11   | Ma respiration était aussi coupée, je ne pouvais plus bouger, tout était confus autour de moi.
+[1050.44s - 1054.26s] | SPEAKER_18   | En six ans, le régime s'était forcé de supprimer toutes les preuves.
+[1055.42s - 1059.82s] | SPEAKER_18   | Sur ce terrain vague, les 43 victimes autrefois enterrées ici ont disparu.
+[1062.48s - 1065.86s] | SPEAKER_17   | C'est ici que les martyrs ont été enterrés après les attaques.
+[1066.48s - 1072.24s] | SPEAKER_17   | Mais le lendemain, le gouvernement est venu et a déterré les corps pour les emmener dans un lieu tenu encore secret.
+[1074.60s - 1078.78s] | SPEAKER_18   | Après des années passées sous silence, les paroles se libèrent enfin dans la Ghouta.
+[1079.30s - 1082.30s] | SPEAKER_18   | Et les familles espèrent pouvoir retrouver les corps de leurs proches disparus.
+[1084.56s - 1088.20s] | SPEAKER_16   | Une dernière image avant de refermer cette page consacrée à la situation en Syrie.
+[1088.28s - 1091.76s] | SPEAKER_16   | Le drapeau français a été hissé sur l'ambassade de France à Damas.
+[1091.76s - 1099.82s] | SPEAKER_16   | L'émissaire Jean-François Guillaume a déclaré à son arrivée dans la capitale syrienne être venu pour une prise de contact avec les nouvelles autorités.
+[1101.32s - 1106.60s] | SPEAKER_16   | Aux Etats-Unis, une adolescente âgée de 15 ans seulement a ouvert le feu dans son établissement à Madison dans l'Owisconsin.
+[1107.30s - 1111.32s] | SPEAKER_16   | Cette collégienne scolarisée dans une école chrétienne a tué deux personnes avant de se suicider.
+[1111.82s - 1112.92s] | SPEAKER_16   | Le récit de Sophie Goldstein.
+[1114.91s - 1123.05s] | SPEAKER_16   | Et peut-être tout à l'heure alors le point sur cette nouvelle tuerie donc aux Etats-Unis qui repose, on le répète sans cesse, l'utilisation des armes à feu.
+[1123.05s - 1127.61s] | SPEAKER_16   | On va rester dans le grand continent américain avec le Canada.
+[1127.99s - 1129.55s] | SPEAKER_16   | C'est la Une francophone de ce journal.
+[1135.31s - 1137.89s] | SPEAKER_16   | C'est un véritable séisme politique au Canada.
+[1138.01s - 1139.17s] | SPEAKER_16   | On vous l'annonçait dès hier.
+[1139.31s - 1141.63s] | SPEAKER_16   | La vice-première ministre et ministre des Finances,
+[1141.73s - 1143.51s] | SPEAKER_16   | Chrystia Freeland, a démissionné.
+[1144.07s - 1146.83s] | SPEAKER_16   | Les titres des principaux quotidiens canadiens ce matin
+[1146.83s - 1148.73s] | SPEAKER_16   | se résumaient en un seul mot.
+[1148.79s - 1151.39s] | SPEAKER_16   | Le chaos, une crise politique sans précédent,
+[1151.43s - 1153.97s] | SPEAKER_16   | il faut le dire, pour le gouvernement fédéral de Justin Trudeau
+[1153.97s - 1155.93s] | SPEAKER_16   | depuis son arrivée au pouvoir il y a bientôt 10 ans.
+[1156.09s - 1157.75s] | SPEAKER_16   | On va retrouver en direct de Montréal
+[1157.75s - 1160.43s] | SPEAKER_16   | Notre correspondante Catherine François, bonjour Catherine.
+[1160.75s - 1170.91s] | SPEAKER_16   | Est-ce que cette démission de Chrystia Freeland peut avoir un impact sur l'avenir politique du premier ministre canadien, Justin Trudeau ?
+[1170.91s - 1179.69s] | SPEAKER_02   | Oui, et en fait, la question que tout le monde se pose ici, est-ce que Justin Trudeau va rester et mener les troupes libérales jusqu'aux prochaines élections,
+[1179.77s - 1183.89s] | SPEAKER_02   | qu'on attend au cours des prochains mois, ou est-ce qu'il va démissionner ?
+[1183.89s - 1188.13s] | SPEAKER_02   | Tous les chefs des partis d'opposition réclament son départ depuis hier.
+[1188.47s - 1191.03s] | SPEAKER_02   | Et puis, il y a même une fronde au sein de son parti.
+[1191.45s - 1196.31s] | SPEAKER_02   | Il y a une vingtaine de députés qui réclament la démission de Justin Trudeau depuis plusieurs semaines.
+[1196.43s - 1199.47s] | SPEAKER_02   | Et on dit que ce groupe s'est élargi depuis hier.
+[1199.89s - 1204.03s] | SPEAKER_02   | Il paraît que le premier ministre du Canada réfléchit à son avenir politique.
+[1204.03s - 1218.51s] | SPEAKER_02   | Et s'ils regardent les derniers sondages, disons que ce n'est pas très, très encourageant parce qu'ils annoncent en fait une défaite cuisante pour Justin Trudeau et pour les libéraux devant les troupes conservatrices de Pierre Poilièvre.
+[1218.73s - 1227.79s] | SPEAKER_02   | Alors, on va voir. Est-ce qu'il va rester? Est-ce qu'il va démissionner? Ça va être une affaire à suivre au cours des prochains mois et des prochaines semaines, Mohamed.
+[1228.23s - 1231.55s] | SPEAKER_16   | Catherine François, on suivra évidemment ce dossier avec vous.
+[1231.65s - 1233.99s] | SPEAKER_16   | Catherine, merci pour toutes ces précisions en direct de Montréal.
+[1234.41s - 1241.65s] | SPEAKER_16   | Et à présent, donc, les images et le commentaire de Sophie Goldstein sur cette fusillade survenue dans le Wisconsin aux Etats-Unis.
+[1242.70s - 1247.08s] | SPEAKER_07   | Des parents qui se précipitent affolés à l'école de leurs enfants.
+[1247.80s - 1253.28s] | SPEAKER_07   | Nouvelle fusillade meurtrière aux Etats-Unis, cette fois dans le nord du pays, à Madison dans le Wisconsin.
+[1253.28s - 1265.08s] | SPEAKER_07   | Il est 10h57 lundi matin lorsque plusieurs déflagrations retentissent selon des témoins dans cet établissement privé où sont scolarisés près de 400 enfants de la maternelle au lycée.
+[1265.54s - 1270.02s] | SPEAKER_07   | La police est arrivée trois minutes après avoir reçu l'alerte, explique le commissaire Barnes.
+[1270.56s - 1274.26s] | SPEAKER_07   | Il y a trois morts, dont l'auteur présumé des tirs, une fille.
+[1276.58s - 1279.22s] | SPEAKER_03   | L'auteur de la fusillade a été identifié.
+[1279.58s - 1282.14s] | SPEAKER_03   | Nathalie Rupp, 15 ans, se faisait appeler Samantha.
+[1282.76s - 1283.54s] | SPEAKER_03   | C'était une élève.
+[1285.46s - 1288.52s] | SPEAKER_03   | Les éléments dont nous disposons laissent penser à un décès par suicide.
+[1291.28s - 1294.66s] | SPEAKER_07   | Un professeur et un élève ont été retrouvés morts sur place.
+[1295.18s - 1300.56s] | SPEAKER_07   | Plusieurs autres blessés ont été conduits à l'hôpital, certains dans un état critique.
+[1301.28s - 1306.08s] | SPEAKER_10   | Ça ne va pas. Lorsque nos enfants sont à l'école, ils ne sont pas en sécurité.
+[1306.56s - 1308.84s] | SPEAKER_10   | Lorsqu'ils sont à l'église, ils ne sont pas en sécurité.
+[1309.30s - 1312.00s] | SPEAKER_10   | Et lorsqu'ils sont dehors, ils ne sont pas en sécurité.
+[1312.18s - 1314.52s] | SPEAKER_07   | Où sont-ils censés être en sécurité ?
+[1314.52s - 1318.54s] | SPEAKER_07   | Des parents catastrophés et des interrogations dans tous les esprits.
+[1319.16s - 1325.68s] | SPEAKER_03   | Beaucoup parmi vous m'ont demandé pourquoi c'est arrivé et quelle était la motivation.
+[1326.42s - 1328.48s] | SPEAKER_03   | Je ne sais pas, mais je vais vous dire ceci.
+[1329.12s - 1331.98s] | SPEAKER_03   | Nos enquêteurs travaillent dur pour trouver toutes les réponses possibles
+[1331.98s - 1336.90s] | SPEAKER_03   | afin de pouvoir prévenir ces choses dans notre communauté et dans d'autres communautés de ce pays.
+[1337.81s - 1341.47s] | SPEAKER_07   | Une perquisition a eu lieu au domicile de la tireuse présumée.
+[1341.47s - 1343.73s] | SPEAKER_07   | Des membres de sa famille interrogés.
+[1344.29s - 1349.13s] | SPEAKER_07   | La maire démocrate de Madison a appelé à faire davantage pour empêcher la violence par arme à feu.
+[1349.61s - 1356.05s] | SPEAKER_07   | Le président Biden a jugé inacceptable que les Américains soient dans l'incapacité de protéger leurs enfants.
+[1356.61s - 1360.71s] | SPEAKER_07   | Plus de 16 000 personnes ont été tuées par arme à feu aux Etats-Unis en 2024.
+[1361.43s - 1366.73s] | SPEAKER_07   | Le port d'arme à feu reste cependant un droit constitutionnel aux yeux de millions d'Américains.
+[1367.84s - 1368.72s] | SPEAKER_16   | L'économie à présent.
+[1368.72s - 1392.16s] | SPEAKER_01   | L'attractivité des Etats-Unis ne faiblit pas. Au contraire, elle semble même se renforcer avec le retour de Donald Trump à la Maison-Blanche.
+[1392.64s - 1395.24s] | SPEAKER_01   | Il suffit de regarder ces images pour s'en rendre compte.
+[1395.44s - 1399.82s] | SPEAKER_01   | Le patron de SoftBank est hilare aux côtés du futur président des Etats-Unis.
+[1400.32s - 1404.60s] | SPEAKER_01   | Masayoshi Son annonce investir une somme astronomique dans l'intelligence artificielle.
+[1405.12s - 1408.72s] | SPEAKER_01   | 100 milliards de dollars sur 4 ans pour développer un supercalculateur.
+[1408.72s - 1412.82s] | SPEAKER_01   | Ce qui va permettre au passage de créer 100 000 emplois sur le sol américain.
+[1412.82s - 1420.02s] | SPEAKER_01   | De son côté, Donald Trump promet de gros allégements fiscaux au nez et à la barbe des Chinois et des Européens qui, eux, sont en perte de vitesse.
+[1421.15s - 1426.75s] | SPEAKER_17   | Cet investissement historique est une monumentale démonstration de confiance en l'avenir de l'Amérique.
+[1427.29s - 1435.57s] | SPEAKER_17   | Et cela aidera à s'assurer que l'intelligence artificielle et les autres industries de demain seront construites, créées et développées ici, aux États-Unis.
+[1435.57s - 1444.27s] | SPEAKER_01   | Pendant ce temps, Moscou continue de contourner les sanctions européennes en transportant son pétrole grâce à des flottes fantômes.
+[1444.69s - 1449.47s] | SPEAKER_01   | Environ 600 navires vétustes, parfois vieux de 20 ans, circulent en mer Baltique et en mer Noire.
+[1450.01s - 1457.01s] | SPEAKER_01   | C'est ainsi qu'une grande partie du pétrole russe est écoulée, ce qui devrait lui rapporter pour cette seule année 230 milliards d'euros.
+[1457.43s - 1460.47s] | SPEAKER_01   | Ce pétrole n'est pas seulement écoulé en Inde ou en Chine.
+[1460.47s - 1467.51s] | SPEAKER_01   | D'après une estimation, les Européens auraient acheté depuis 2022 pour 200 milliards de pétrole et de gaz en dépit des sanctions.
+[1467.97s - 1469.93s] | SPEAKER_01   | Pour cela, Moscou utilise plusieurs stratagèmes.
+[1470.11s - 1477.25s] | SPEAKER_01   | Le transbordement permet par exemple de mélanger de navire à navire, directement en haute mer, des pétroles de différentes provenances.
+[1477.85s - 1482.31s] | SPEAKER_01   | Or, pour brouiller les pistes, les bateaux peuvent aussi désactiver leur système de géolocalisation.
+[1482.77s - 1488.19s] | SPEAKER_01   | À ce stade, les Européens n'ont sanctionné que 82 tankers sur les plus de 600 en activité.
+[1489.21s - 1491.65s] | SPEAKER_01   | TikTok est soupçonné d'ingérence électorale.
+[1491.81s - 1495.71s] | SPEAKER_01   | La Commission européenne a formellement ouvert une procédure contre la plateforme
+[1495.71s - 1501.39s] | SPEAKER_01   | accusée d'avoir ouvert la porte à de possibles manipulations dans le cadre du scrutin présidentiel en Roumanie.
+[1501.71s - 1505.91s] | SPEAKER_01   | Le candidat d'extrême droite, Kaline Dziadziescu, arrivée en tête du premier tour,
+[1505.91s - 1511.95s] | SPEAKER_01   | à la surprise générale, pourrait avoir bénéficié d'une campagne de soutien illicite orchestrée par Moscou.
+[1512.41s - 1514.57s] | SPEAKER_01   | C'est la troisième enquête lancée par la Commission.
+[1514.57s - 1520.27s] | SPEAKER_01   | TikTok est également visé pour les risques que son utilisation fait peser sur les mineurs.
+[1521.96s - 1530.52s] | SPEAKER_01   | Le coup près est tombé. Meta écope d'une amende de 251 millions d'euros de la part du régulateur irlandais qui agit pour le compte de l'Union européenne.
+[1530.96s - 1539.38s] | SPEAKER_01   | Une faille de sécurité en 2018 avait eu pour conséquence le piratage de 29 millions de comptes Facebook, dont 3 millions en Europe.
+[1539.96s - 1543.72s] | SPEAKER_01   | Et puis, Apple est également visée par une plainte déposée par la RDC,
+[1544.04s - 1546.88s] | SPEAKER_01   | des plaintes en pénal contre ses filiales en France et en Belgique.
+[1547.30s - 1552.66s] | SPEAKER_01   | Kinshasa accuse le groupe américain de s'approvisionner en minerais dans les zones de conflit.
+[1553.10s - 1556.86s] | SPEAKER_01   | La RDC est un producteur majeur d'étain, de tantal et de tungstène.
+[1557.16s - 1563.36s] | SPEAKER_01   | Or, ces minerais, les fameux 3T, sont essentiels à la fabrication d'ordinateurs et de téléphones portables.
+[1563.84s - 1566.42s] | SPEAKER_01   | Voilà, vous savez presque tout. C'est la fin de ce journal de l'écho.
+[1566.52s - 1567.84s] | SPEAKER_01   | Très bonne suite de programme à vous tous.

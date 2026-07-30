@@ -1,0 +1,302 @@
+INTERVALLE           | LOCUTEUR     | TEXTE
+----------------------------------------------------------------------------------------------------
+[000.00s - 001.04s] | SPEAKER_02   | sur TV5MONDE.
+[001.58s - 003.98s] | SPEAKER_02   | Le président français est arrivé hier soir en Argentine,
+[004.10s - 006.06s] | SPEAKER_02   | première étape de la tournée d'Emmanuel Macron.
+[006.24s - 009.22s] | SPEAKER_02   | En Amérique latine, il se rendra ensuite au Brésil et au Chili.
+[009.76s - 013.04s] | SPEAKER_02   | Il devra notamment expliquer pourquoi la France ne veut pas de l'accord
+[013.04s - 014.58s] | SPEAKER_02   | Union Européenne-Mercosur.
+[014.68s - 015.96s] | SPEAKER_02   | L'exercice s'annonce périlleux.
+[016.40s - 019.30s] | SPEAKER_02   | L'écritage dans 30 minutes, ça sera notre grand angle politique.
+[019.72s - 023.66s] | SPEAKER_02   | On parlera aussi des ennuis judiciaires de Marine Le Pen et de Rachida Dati.
+[024.36s - 028.00s] | SPEAKER_02   | L'artiste française Clara Luciani est de retour avec un troisième album.
+[028.00s - 029.86s] | SPEAKER_02   | Elle fait aussi ses premiers pas au cinéma.
+[030.00s - 034.80s] | SPEAKER_02   | Nous irons à sa rencontre dans notre page culture. Mais d'abord, les principaux titres de l'actualité.
+[035.90s - 051.92s] | SPEAKER_02   | La Russie a lancé une attaque massive contre l'Ukraine. La nuit dernière, Moscou a mené des dizaines de frappes contre des infrastructures énergétiques.
+[052.06s - 059.66s] | SPEAKER_02   | Des coupures de courant ont été signalées dans plusieurs régions. D'après Kiev, la Russie a déjà détruit la moitié de la capacité énergétique de l'Ukraine.
+[059.66s - 062.20s] | SPEAKER_02   | Nous serons en direct de la capitale ukrainienne.
+[062.82s - 069.38s] | SPEAKER_02   | 300 professionnels de la culture, archéologues, universitaires appellent l'UNESCO à protéger le patrimoine libanais.
+[069.84s - 074.44s] | SPEAKER_02   | Ils réclament des mesures renforcées pour protéger ce qu'ils qualifient de trésors irremplaçables.
+[074.92s - 078.60s] | SPEAKER_02   | Un appel lancé alors qu'Israël poursuit ses frappes contre le Hezbollah libanais.
+[078.98s - 081.86s] | SPEAKER_02   | L'un des signataires de cette lettre sera avec nous dans un instant.
+[082.58s - 086.94s] | SPEAKER_02   | Et puis nous irons au Sénégal où plus de 7 millions d'électeurs étaient appelés aux urnes aujourd'hui.
+[086.94s - 093.24s] | SPEAKER_02   | Le pays a organisé ses législatives anticipées. Un scrutin convoqué après la dissolution de l'Assemblée nationale.
+[093.40s - 096.54s] | SPEAKER_02   | En septembre, 165 sièges de députés sont en jeu.
+[099.68s - 106.04s] | SPEAKER_02   | Il était déjà très fragile. Le réseau énergétique ukrainien a été la cible d'une attaque massive de la Russie.
+[106.16s - 112.72s] | SPEAKER_02   | Moscou a lancé aujourd'hui plusieurs dizaines de missiles et de drones contre des infrastructures énergétiques partout en Ukraine.
+[113.22s - 116.62s] | SPEAKER_02   | Des frappes qui ont fait 9 morts et une vingtaine de blessés selon Kiev.
+[116.62s - 117.62s] | SPEAKER_02   | Antoine Delpierre.
+[119.69s - 126.75s] | SPEAKER_15   | La détresse des habitants d'Odessa est à la hauteur de l'attaque massive que subit la ville depuis plusieurs jours.
+[127.39s - 129.87s] | SPEAKER_15   | Le raid de la nuit dernière ne fait pas exception.
+[130.67s - 135.37s] | SPEAKER_15   | Dans cette partie du sud du pays, deux personnes ont été tuées, un adolescent blessé.
+[135.77s - 138.25s] | SPEAKER_15   | Et les dégâts sur les habitations sont importants.
+[138.45s - 141.05s] | SPEAKER_15   | À l'approche de l'hiver, les Ukrainiens s'inquiètent.
+[141.53s - 145.05s] | SPEAKER_06   | Nous avons toujours une réserve d'eau de secours, un bidon de 5 litres.
+[145.45s - 148.31s] | SPEAKER_06   | Nous l'avons épuisé ce matin, alors nous sommes venus le remplir.
+[148.31s - 150.29s] | SPEAKER_06   | Nous ne pouvons pas en transporter plus.
+[151.36s - 155.88s] | SPEAKER_15   | Les infrastructures nécessaires aux besoins essentiels comme se chauffer ou accéder à l'eau
+[155.88s - 163.16s] | SPEAKER_15   | peuvent-elles être réparées aussi vite qu'elles ne sont détruites par les frappes russes de plus en plus intenses ?
+[163.16s - 168.28s] | SPEAKER_15   | Comme le montrent ces images diffusées ce samedi de la défense antiaérienne ukrainienne
+[168.28s - 172.66s] | SPEAKER_15   | abattant dans le ciel d'Odessa des drones lancés sur la ville jeudi.
+[173.58s - 176.00s] | SPEAKER_15   | La perle de la mer Noire n'est pas la seule visée.
+[176.00s - 183.52s] | SPEAKER_15   | De Dnipro dans l'est jusqu'à Lviv à l'ouest, en passant par Mykolaiv, Zaporizhia, Kherson, aucune grande ville n'est épargnée.
+[184.99s - 191.09s] | SPEAKER_15   | De cette nuit dernière, infernale selon un porte-parole de l'armée de l'air, Kiev emporte aussi les stigmates.
+[191.65s - 197.29s] | SPEAKER_15   | Les habitants de la capitale ont dû se réfugier dans les abris avant de pouvoir rentrer chez eux une fois l'alerte terminée.
+[198.01s - 203.65s] | SPEAKER_17   | « Environ cinq minutes après le début de l'alerte au raid aérien, nous avons entendu un fort sifflement et une détonation.
+[204.37s - 209.37s] | SPEAKER_17   | Cette explosion a probablement provoqué la chute d'un éclat d'obus sur le toit et a percé le plafond en béton.
+[211.45s - 217.89s] | SPEAKER_15   | Au total, selon Kiev, 120 missiles et 90 drones ont été lancés par Moscou sur l'Ukraine la nuit dernière.
+[218.71s - 227.95s] | SPEAKER_15   | Des attaques qui visaient le réseau énergétique, dont les capacités sont déjà à moitié détruites selon les autorités et le coordinateur humanitaire des Nations Unies.
+[227.95s - 233.65s] | SPEAKER_15   | Il y a beaucoup d'inquiétudes quant à une nouvelle attaque des forces militaires de la Russie contre le secteur énergétique.
+[234.25s - 237.25s] | SPEAKER_13   | Beaucoup de reconstructions ont été faites, mais pas suffisamment.
+[237.71s - 244.59s] | SPEAKER_13   | Et la vraie inquiétude est que si les forces militaires russes devaient à nouveau cibler le secteur de l'énergie, cela pourrait être un point de bascule.
+[245.37s - 251.07s] | SPEAKER_15   | L'attaque d'ampleur qui a touché l'Ukraine dans la nuit a aussi ciblé des régions à l'extrême ouest du pays,
+[251.07s - 254.63s] | SPEAKER_15   | provoquant la mobilisation des avions de chasse polonais.
+[255.03s - 259.87s] | SPEAKER_15   | Une procédure habituelle en cas de danger proche de ses frontières a fait savoir Varsovie.
+[261.59s - 266.35s] | SPEAKER_02   | Et nous sommes à présent en direct de Kiev, la capitale ukrainienne, où l'on retrouve Maureen Mercier.
+[266.43s - 270.21s] | SPEAKER_02   | Maureen, d'abord, comment les Ukrainiens réagissent-ils à cette attaque ?
+[270.21s - 273.11s] | SPEAKER_18   | Ils sont tout simplement épuisés.
+[273.11s - 276.31s] | SPEAKER_18   | On est bientôt à 1000 jours de guerre à grande échelle.
+[276.93s - 280.21s] | SPEAKER_18   | Vous vous faites réveiller à 5h du matin par ces explosions.
+[280.21s - 284.67s] | SPEAKER_18   | Vous vérifiez que vos proches n'ont pas été touchés, c'est ça l'avis des Ukrainiens.
+[285.27s - 291.83s] | SPEAKER_18   | Une jeune mère me disait ce matin qu'elle avait dû, par exemple, abriter sa fille de 5 ans dans une grande armoire à habits
+[291.83s - 297.81s] | SPEAKER_18   | parce qu'elle n'a pas de cave chez elle et que c'est le seul endroit où elle peut éloigner sa fille des vitres.
+[298.25s - 300.49s] | SPEAKER_18   | Voilà, donc c'est une nouvelle attaque massive.
+[300.99s - 305.81s] | SPEAKER_18   | Mais je dois vous dire que le premier réflexe dans les villes comme Kiev, une fois l'attaque passée, c'est de continuer à vivre.
+[305.81s - 313.37s] | SPEAKER_18   | Et puis c'est de relativiser parce que tous les Ukrainiens ont des frères, des maris, des compagnons sur les 1000 km de front.
+[313.97s - 318.23s] | SPEAKER_18   | Ils savent qu'en ville, malgré tout, ils sont infiniment plus protégés.
+[318.35s - 323.87s] | SPEAKER_18   | Donc il y a cette décence, j'ai envie de dire, ce sont à eux, aux soldats, qu'ils pensent.
+[324.17s - 330.53s] | SPEAKER_02   | Alors justement, hier, dans une interview, le président Volodymyr Zelensky évoquait la possibilité d'un arrêt de la guerre en 2025.
+[331.09s - 334.88s] | SPEAKER_02   | Comment ces propos ont-ils été accueillis par la population ?
+[334.88s - 342.38s] | SPEAKER_18   | C'est compliqué, parce qu'évidemment, personne, vous l'imaginez, puisque les Ukrainiens ne souhaitent plus la paix.
+[342.58s - 343.88s] | SPEAKER_18   | On en revient aux soldats.
+[343.98s - 349.08s] | SPEAKER_18   | Imaginez ce que ça signifie que de devoir affronter un troisième hiver à risquer de se faire tuer dans des tranchées.
+[349.70s - 357.26s] | SPEAKER_18   | Les Ukrainiens veulent la paix, mais ils veulent la sécurité, la garantie que si un accord venait dans les prochains mois à être signé,
+[357.26s - 360.34s] | SPEAKER_18   | ils auront cette garantie que la Russie ne les attaquera plus jamais.
+[360.88s - 362.52s] | SPEAKER_18   | Or, on le sait, il n'y a rien de tel à l'horizon.
+[362.52s - 367.48s] | SPEAKER_18   | suite à l'élection de Trump, à sa volonté de mettre fin à la guerre rapidement.
+[367.90s - 370.96s] | SPEAKER_18   | L'angoisse est évidemment montée de plusieurs crans ici
+[370.96s - 376.32s] | SPEAKER_18   | parce que les Ukrainiens ont tout simplement peur d'être abandonnés littéralement.
+[377.08s - 379.92s] | SPEAKER_02   | Merci beaucoup Maureen Mercier en direct de Kiev.
+[380.74s - 382.08s] | SPEAKER_02   | C'est une première en Allemagne.
+[382.26s - 386.36s] | SPEAKER_02   | Des opposants russes en exil ont manifesté aujourd'hui contre la guerre en Ukraine.
+[386.50s - 390.04s] | SPEAKER_02   | Ils étaient au moins un millier à battre le pavé dans les rues de Berlin.
+[390.04s - 396.32s] | SPEAKER_02   | Un cortège notamment mené par Yulia Navalnaya, la veuve de l'opposant russe Alexei Navalny.
+[397.26s - 399.14s] | SPEAKER_02   | Nouvelle journée de violence au Proche-Orient.
+[399.24s - 403.22s] | SPEAKER_02   | Le Hezbollah libanais poursuit ses tirs contre Haïfa dans le nord d'Israël.
+[403.70s - 406.06s] | SPEAKER_02   | Et l'armée israélienne bombarde toujours le Liban.
+[406.24s - 408.38s] | SPEAKER_02   | Elle a ciblé aujourd'hui un bâtiment de Beyrouth.
+[408.54s - 415.34s] | SPEAKER_02   | Selon l'agence France Presse et l'agence Reuters, la frappe a tué Mohamed Afif, le responsable média du Hezbollah.
+[415.46s - 416.82s] | SPEAKER_02   | Explication de Marie Poupinel.
+[418.12s - 421.16s] | SPEAKER_12   | Depuis cinq jours, Israël cible sans relâche la banlieue sud.
+[422.34s - 425.55s] | SPEAKER_12   | Mais aussi le cœur de la capitale.
+[426.31s - 429.87s] | SPEAKER_12   | Ambulances, protections civiles, les secouristes sont à pied d'oeuvre.
+[431.51s - 434.63s] | SPEAKER_12   | Cet immeuble abritait le siège du parti syrien Ba'at.
+[435.29s - 439.57s] | SPEAKER_12   | Mohamed Afif, chef des relations presse du Hezbollah, ferait partie des victimes.
+[440.43s - 443.07s] | SPEAKER_12   | Malgré les pertes, certains Libanais restent confiants.
+[444.49s - 446.93s] | SPEAKER_08   | Si Dieu le veut, ils ne pourront pas nous vaincre.
+[446.93s - 453.75s] | SPEAKER_08   | Ils attendent que nous nous rendions. Nous ne nous rendrons pas tant que le Hezbollah dans le sud se battra et maintiendra sa position.
+[454.29s - 458.95s] | SPEAKER_08   | Personne ne pourra lui faire quoi que ce soit. Personne ne pourra nous blesser, nous faire capituler.
+[459.35s - 462.17s] | SPEAKER_08   | Si Dieu le veut, comme je vous l'ai dit, nous serons victorieux.
+[463.83s - 470.19s] | SPEAKER_12   | L'armée libanaise annonce le décès de deux soldats dans une frappe israélienne. Trois autres sont blessés.
+[470.95s - 475.71s] | SPEAKER_12   | Au Liban, depuis le 7 octobre, le bilan de la guerre atteint 3 452 morts.
+[477.76s - 479.70s] | SPEAKER_02   | Et de son côté, la finule, la force.
+[479.96s - 485.70s] | SPEAKER_02   | Intérimaire de l'ONU au Liban affirme que l'une de ses patrouilles a été ciblée par une quarantaine de tirs dans le sud du pays.
+[486.20s - 490.80s] | SPEAKER_02   | La mission onusienne pointe la responsabilité probable d'acteurs non étatiques.
+[491.58s - 496.70s] | SPEAKER_02   | Au resto au Liban, direction la banlieue sud de Beyrouth, où malgré l'intensification des frappes israéliennes,
+[496.70s - 500.74s] | SPEAKER_02   | les commerçants tentent, vous allez le voir, de maintenir leurs activités à flot.
+[501.08s - 502.42s] | SPEAKER_02   | C'est un récit signé Loubureau.
+[503.76s - 508.10s] | SPEAKER_11   | Des immeubles réduits à néant, des gravats qui jonchent les rues.
+[508.74s - 513.98s] | SPEAKER_11   | La banlieue sud de Beyrouth, autrefois si grouillante de vie, est désormais méconnaissable.
+[514.60s - 517.38s] | SPEAKER_11   | Dans ce chaos en plein jour, le danger est permanent.
+[517.90s - 520.48s] | SPEAKER_11   | Les bombardements israéliens ne s'arrêtent jamais.
+[521.06s - 523.98s] | SPEAKER_11   | Pourtant, de nombreux habitants du quartier vivent encore ici.
+[524.46s - 525.80s] | SPEAKER_11   | Leur quotidien est bouleversé.
+[527.38s - 530.06s] | SPEAKER_09   | Cet endroit s'appelle Zahredin. C'est un café.
+[530.06s - 535.96s] | SPEAKER_09   | C'est un café pour tout le monde. Ce n'est pas un endroit, comme on dit pour les terroristes, les roquettes et les tirs.
+[538.74s - 544.32s] | SPEAKER_09   | C'est un café, nous avons grandi avec, ça fait partie de notre vie. Lui, là-bas, c'est le propriétaire.
+[545.51s - 549.35s] | SPEAKER_11   | Le propriétaire d'un café dont il ne reste quasiment plus rien.
+[549.69s - 552.47s] | SPEAKER_11   | Mais lui et d'autres commerçants du quartier refusent de partir.
+[553.07s - 556.05s] | SPEAKER_11   | Ils essaient tant bien que mal de maintenir leurs affaires à flot.
+[558.12s - 561.18s] | SPEAKER_10   | Nous n'avons toujours pas fermé et nous ne le ferons pas.
+[561.30s - 566.30s] | SPEAKER_10   | Nous restons ouverts comme d'habitude. Il y a encore des gens qui vivent ici, dans le quartier.
+[568.16s - 573.64s] | SPEAKER_15   | La situation va empirer. Nous savons que les combats vont se poursuivre. Mais nous avons l'intention de rester.
+[575.58s - 580.56s] | SPEAKER_11   | Après presque deux mois d'offensive israélienne au Liban, toujours pas de cessez-le-feu en vue,
+[581.06s - 587.20s] | SPEAKER_11   | l'armée israélienne continue d'appeler à évacuer la banlieue sud de Beyrouth pour y mener ses opérations contre le Hezbollah.
+[587.80s - 592.68s] | SPEAKER_11   | Selon l'ONU, au Liban, près d'1,2 million de personnes ont été déplacées par les combats.
+[594.49s - 597.65s] | SPEAKER_02   | Et depuis le 23 septembre, les frappes d'Israël contre le Hezbollah
+[597.65s - 601.09s] | SPEAKER_02   | vissent aussi Balbek dans l'est du Liban et Tire dans le sud.
+[601.27s - 604.97s] | SPEAKER_02   | Deux villes abritant des sites antiques classés au patrimoine mondial de l'UNESCO.
+[605.55s - 606.63s] | SPEAKER_02   | Bonsoir Georges Zouin.
+[606.87s - 607.19s] | SPEAKER_14   | Bonsoir.
+[607.31s - 608.93s] | SPEAKER_02   | Merci beaucoup d'être avec nous.
+[608.93s - 614.35s] | SPEAKER_02   | Vous êtes expert en économie et en gestion du patrimoine matériel au sein de Change Libanon,
+[614.35s - 618.95s] | SPEAKER_02   | une ONG qui a réussi à mobiliser aujourd'hui 300 professionnels de la culture.
+[619.47s - 622.63s] | SPEAKER_02   | Et dans une lettre, vous interpellez l'UNESCO sur les dangers,
+[622.73s - 626.15s] | SPEAKER_02   | tous les dangers qui guettent aujourd'hui ces sites antiques libanais.
+[626.43s - 629.43s] | SPEAKER_02   | D'abord, expliquez-nous à quel point est-ce qu'ils sont menacés ?
+[629.43s - 634.56s] | SPEAKER_14   | À quel point ? Je ne pourrais pas vous donner une valeur précise,
+[634.64s - 638.56s] | SPEAKER_14   | mais je sais qu'ils sont vraiment en danger pour des raisons extrêmement simples.
+[638.72s - 642.72s] | SPEAKER_14   | Ce qui se passe actuellement au Liban est une guerre quasiment totale
+[642.72s - 648.60s] | SPEAKER_14   | et qui touche quasiment toutes les régions du pays.
+[649.14s - 652.42s] | SPEAKER_14   | Il y a certains qui sont un peu oubliés, qui sont éliminés, et c'est tant mieux.
+[653.00s - 659.22s] | SPEAKER_14   | Mais dans les zones de conflit actuellement, il y a 4 à 5 sites du patrimoine mondial
+[659.22s - 668.00s] | SPEAKER_14   | qui, eux, sont des symboles de l'histoire du pays, des rappels de ce qu'était le pays avant.
+[668.02s - 669.48s] | SPEAKER_02   | Vous pensez à quel site, par exemple ?
+[669.48s - 678.52s] | SPEAKER_14   | Eh bien, écoutez, il y a évidemment Balbek, qui est le temple romain le plus important au monde, le plus grand au monde et qui a été créé sur le Limens, donc à la limite de l'Empire.
+[678.96s - 684.12s] | SPEAKER_14   | Ça le rend particulièrement représentatif d'une période très importante.
+[684.78s - 694.50s] | SPEAKER_14   | Et l'avantage est qu'il a perduré, il a été transformé pendant longtemps en lieu de jeu pour les enfants et pour les habitants,
+[694.50s - 703.24s] | SPEAKER_14   | jusqu'au moment où un groupe de Libanais a décidé de faire un festival annuel de musique, de théâtre, de plaisir, de loisirs,
+[704.16s - 708.64s] | SPEAKER_14   | qui a eu un succès absolument énorme, tant que ce soit au Liban ou à l'étranger.
+[708.96s - 712.68s] | SPEAKER_02   | Oui, donc ça montre que ce sont des lieux antiques, des lieux d'histoire, mais aussi des lieux de vie.
+[712.68s - 722.96s] | SPEAKER_02   | Alors, à la demande du Liban, une session extraordinaire du Comité pour la protection des biens culturels en cas de conflit armé se tient demain, justement, dans les locaux parisiens de l'UNESCO.
+[723.10s - 727.42s] | SPEAKER_02   | Qu'est-ce que vous, vous attendez concrètement de cette réunion et de la part de l'UNESCO ?
+[727.42s - 741.44s] | SPEAKER_14   | Nous attendons qu'avec l'aide de l'UNESCO, on puisse activer les conventions et les règlements qui ont été approuvés par les pays belligérants, le Liban et Israël.
+[741.44s - 757.11s] | SPEAKER_14   | Comme par exemple la convention de l'AE qui ambitionne et parfois avec succès de protéger le patrimoine immobilier en période de guerre dans des zones de conflit.
+[757.59s - 768.13s] | SPEAKER_02   | On a bien vu cela dit dans l'histoire récente, je pense par exemple au conflit en Syrie, que des sites historiques comme le site de Palmyre n'ont pas pu être protégés par la communauté internationale.
+[768.13s - 794.05s] | SPEAKER_14   | Tout le problème est posé dans un cas pareil, dans la présence de deux belligérants qui reconnaissent cette convention ou d'une lutte de gang qui viendrait se batailler tout autour d'un lieu et lequel gang ne reconnaîtrait pas la convention.
+[794.05s - 797.85s] | SPEAKER_14   | Évidemment, ce n'est pas un pays, ce n'est pas un État, ce n'est pas un gouvernement.
+[798.43s - 803.51s] | SPEAKER_14   | C'est là où il y a un ordre qui fonctionne, un ordre administratif, gestionnel qui fonctionne.
+[803.51s - 807.17s] | SPEAKER_02   | Il y a effectivement ces textes internationaux, mais dans votre lettre à l'UNESCO,
+[807.27s - 812.61s] | SPEAKER_02   | vous évoquez même la mise en place de sanctions pour protéger, vous dites, ces trésors irremplaçables.
+[812.71s - 816.13s] | SPEAKER_02   | À quel type de sanctions est-ce que vous pensez précisément ?
+[816.13s - 823.59s] | SPEAKER_14   | L'UNESCO est un, comme toutes les Nations Unies, sauf les gardiens de la paix, n'ont pas d'armes.
+[823.59s - 830.65s] | SPEAKER_14   | Leur seule arme est les textes normatifs qu'ils ont, les textes des règlements, des conventions, d'accords, etc.
+[831.21s - 836.31s] | SPEAKER_14   | Dans le cas du Liban et d'Israël, les deux sont signataires de la Convention de l'Aïe,
+[836.31s - 840.21s] | SPEAKER_14   | qui ambitionne de protéger le patrimoine en période de guerre,
+[841.56s - 848.08s] | SPEAKER_14   | ou le Blue Shield, qui est une émanation visuelle de cette convention,
+[848.26s - 852.74s] | SPEAKER_14   | qui permet à l'armée qui attaque ce site ou les alentours de ce site
+[852.74s - 860.68s] | SPEAKER_14   | Il reconnaît le bouclier bleu et comprend à ce moment-là que ceci est protégé par telle convention, etc.
+[860.68s - 872.90s] | SPEAKER_14   | Et prendrait en tant qu'État le soin de ne pas s'attaquer, de ne pas détruire, de ne pas utiliser ce site qui est protégé par la Convention du patrimoine mondial pour Balbeck
+[872.90s - 880.84s] | SPEAKER_14   | et le Blue Shield qui aussi est appliqué sur Balbeck.
+[881.46s - 888.02s] | SPEAKER_14   | Donc Malbec suit d'une double protection, plus celle du patrimoine mondial.
+[888.36s - 893.64s] | SPEAKER_02   | On a bien compris l'idée, il faut que les textes internationaux signés par les deux parties en conflit,
+[894.30s - 896.24s] | SPEAKER_02   | en l'occurrence l'État israélien et l'État libanais,
+[896.36s - 899.86s] | SPEAKER_02   | soit, alors bien sûr l'État libanais n'est pas partie prenante dans le conflit,
+[899.94s - 902.46s] | SPEAKER_02   | mais soit respecté. On a bien compris votre message.
+[902.58s - 905.72s] | SPEAKER_02   | Merci beaucoup, en tout cas Georges Zouin, d'avoir répondu à nos questions.
+[905.72s - 910.60s] | SPEAKER_02   | Je rappelle que vous êtes expert en économie et gestion du patrimoine matériel au sein de l'ONG Change.
+[910.60s - 912.80s] | SPEAKER_02   | Libanon. Le Gabon
+[912.80s - 914.88s] | SPEAKER_02   | attend les résultats de son référendum.
+[914.96s - 916.68s] | SPEAKER_02   | Les électeurs étaient appelés aux urnes hier
+[916.68s - 918.82s] | SPEAKER_02   | pour adopter ou rejeter le projet de nouvelle
+[918.82s - 920.68s] | SPEAKER_02   | constitution voulue par le pouvoir.
+[920.84s - 922.66s] | SPEAKER_02   | Les opérations de dépouillement se poursuivent.
+[923.16s - 924.68s] | SPEAKER_02   | Le ministère de l'Intérieur promet
+[924.68s - 926.58s] | SPEAKER_02   | de publier les résultats provisoires le plus
+[926.58s - 929.00s] | SPEAKER_02   | vite possible, sans plus de précision.
+[929.76s - 930.88s] | SPEAKER_02   | C'est le jour J au Sénégal.
+[930.98s - 932.86s] | SPEAKER_02   | Le pays organise aujourd'hui ses législatives
+[932.86s - 934.64s] | SPEAKER_02   | anticipées, un scrutin convoqué
+[934.64s - 936.94s] | SPEAKER_02   | après la dissolution en septembre
+[936.94s - 939.14s] | SPEAKER_02   | de l'Assemblée nationale par le président
+[939.14s - 945.86s] | SPEAKER_02   | Bassirou Diomaefai, c'est donc un premier test électoral pour le pouvoir qui espère bien obtenir une majorité qualifiée.
+[946.38s - 950.88s] | SPEAKER_02   | Clément Bonnero, vous êtes en direct de Dakar. Plus de 7 millions d'électeurs sont appelés aux urnes.
+[951.30s - 953.14s] | SPEAKER_02   | Comment se déroule le scrutin ?
+[955.29s - 958.53s] | SPEAKER_16   | Le scrutin pour le moment se déroule dans le calme.
+[958.67s - 966.29s] | SPEAKER_16   | Les autorités électorales ainsi que le ministère de l'Intérieur se sont d'ailleurs félicités dans l'après-midi du bon déroulement du vote.
+[966.87s - 970.29s] | SPEAKER_16   | Aucun incident majeur n'a été notifié.
+[970.29s - 973.43s] | SPEAKER_16   | simplement quelques couacs dans certaines régions.
+[973.57s - 978.31s] | SPEAKER_16   | La presse locale qui notamment rapporte des problèmes dans le département de Bourg
+[978.31s - 981.39s] | SPEAKER_16   | où des électeurs n'ont pas réussi à trouver leur bureau de vote
+[981.39s - 984.63s] | SPEAKER_16   | ou bien des bureaux de vote qui ont ouvert tardivement.
+[985.15s - 988.05s] | SPEAKER_16   | Tout se déroule donc bien finalement.
+[988.81s - 991.43s] | SPEAKER_16   | Les autorités sont soulagées.
+[991.43s - 997.63s] | SPEAKER_16   | Elles avaient appelé au calme après les nombreuses heures qui ont émaillé la campagne.
+[997.63s - 1001.97s] | SPEAKER_16   | des affrontements, notamment entre des militants à Saint-Louis en début de semaine.
+[1002.89s - 1005.69s] | SPEAKER_16   | Et semble-t-il, cet appel au calme a été entendu.
+[1006.29s - 1012.36s] | SPEAKER_02   | Clément, est-ce qu'on a déjà une idée du taux de participation ?
+[1012.36s - 1018.32s] | SPEAKER_16   | Alors, le chiffre le plus récent que je peux vous donner, c'est un taux de participation de 34% à 15 heures.
+[1018.44s - 1022.40s] | SPEAKER_16   | Une mobilisation qui semble donc plutôt timide.
+[1022.40s - 1027.58s] | SPEAKER_16   | Les différents chiffres qui nous viennent des préfectures indiquent quant à eux de fortes disparités
+[1027.58s - 1035.08s] | SPEAKER_16   | entre les différents départements, des chiffres qui oscillent entre 20 et 30% de participation à la mi-journée.
+[1035.78s - 1039.90s] | SPEAKER_16   | Pour rappel, il y a deux ans, lors des dernières élections législatives en 2022,
+[1040.28s - 1045.52s] | SPEAKER_16   | le taux de participation finale avait atteint un petit peu moins de 47%.
+[1045.52s - 1051.52s] | SPEAKER_16   | Historiquement, il est vrai que les élections législatives au Sénégal attirent moins d'électeurs que l'élection présidentielle.
+[1052.32s - 1056.10s] | SPEAKER_16   | Mais de nombreux responsables politiques sénégalais, tout au long de la journée,
+[1056.10s - 1066.60s] | SPEAKER_16   | ont appelé leurs concitoyens à se déplacer massivement pour voter, à dépasser ce taux de participation d'il y a deux ans.
+[1067.80s - 1075.02s] | SPEAKER_16   | En tout cas, les Sénégalais ont encore un peu moins d'une heure maintenant pour aller voter, puisque les bureaux de vote ferment à 18h, heure locale.
+[1075.20s - 1078.44s] | SPEAKER_02   | Merci beaucoup Clément Bonnero, correspondant au Sénégal.
+[1078.70s - 1085.06s] | SPEAKER_02   | Aux États-Unis, le visage de la future administration se dessine en attendant son retour officiel au pouvoir le 20 janvier.
+[1085.06s - 1092.58s] | SPEAKER_02   | Donald Trump poursuit ses annonces. Il va lancer un Conseil national de l'énergie pour, dit-il, restaurer la domination énergétique du pays.
+[1093.14s - 1097.58s] | SPEAKER_02   | Ce Conseil sera présidé par Doug Burgum, également nommé ministre de l'Intérieur.
+[1098.12s - 1104.56s] | SPEAKER_02   | Et puis Caroline Leavitt, porte-parole de la campagne de Donald Trump, deviendra porte-parole de la Maison-Blanche.
+[1105.28s - 1109.20s] | SPEAKER_02   | Joe Biden a lui rencontré son homologue chinois Xi Jinping pour la dernière fois.
+[1109.38s - 1114.26s] | SPEAKER_02   | C'était hier en marge du sommet de l'APEC, le Forum de la coopération économique Asie-Pacifique.
+[1114.86s - 1117.56s] | SPEAKER_02   | Un événement organisé à Lima, au Pérou, Loubureau.
+[1120.05s - 1124.31s] | SPEAKER_11   | Sur la photo de famille, Joe Biden est le dernier à prendre place.
+[1124.85s - 1132.53s] | SPEAKER_11   | Le président américain est relégué au second rang, en haut à droite, bien loin de Xi Jinping, qui occupe la position centrale.
+[1133.07s - 1137.17s] | SPEAKER_11   | L'image des participants au sommet Asie-Pacifique de Lima pourrait être anodine.
+[1137.27s - 1140.91s] | SPEAKER_11   | Mais elle dit beaucoup de la conjoncture économique de ces prochains mois.
+[1140.91s - 1147.25s] | SPEAKER_11   | Avec le retour de Donald Trump à la Maison-Blanche, le monde se prépare à une politique américaine protectionniste.
+[1147.71s - 1151.53s] | SPEAKER_11   | Washington se retranche et la Chine, au contraire, tente de s'ouvrir.
+[1152.94s - 1161.20s] | SPEAKER_10   | La Chine est prête à travailler avec la nouvelle administration américaine pour maintenir la communication, élargir la coopération et gérer les différences.
+[1161.44s - 1168.86s] | SPEAKER_10   | Et s'efforcer de réaliser une transition en douceur dans les relations entre la Chine et les États-Unis, dans l'intérêt des populations des deux pays.
+[1169.44s - 1176.34s] | SPEAKER_11   | Pékin le sait, elle va devoir trouver d'autres partenaires, car Donald Trump lui promet une guerre ouverte en matière économique.
+[1176.92s - 1181.32s] | SPEAKER_11   | Jusqu'à 60% de droits de douane sur ses exportations sur le sol américain.
+[1181.84s - 1184.70s] | SPEAKER_11   | Et ce n'est pas Joe Biden qui va pouvoir l'en empêcher.
+[1184.96s - 1188.66s] | SPEAKER_11   | Le président américain et son homologue chinois se sont vus une dernière fois.
+[1189.06s - 1193.56s] | SPEAKER_11   | Mais pour la Chine, l'enjeu se poursuit ailleurs, dans la région Asie-Pacifique notamment.
+[1193.56s - 1198.74s] | SPEAKER_11   | Les pays participant au sommet représentent pas moins de 60% du PIB mondial.
+[1198.86s - 1212.06s] | SPEAKER_11   | Xi Jinping en a d'ailleurs profité pour inaugurer à distance un mégaport au Pérou, une infrastructure stratégique de 3,5 milliards de dollars dans le cadre de son programme économique Les Routes de la Soie.
+[1212.06s - 1226.70s] | SPEAKER_03   | Notre forum peut contribuer aujourd'hui au renforcement de la coopération multilatérale dans un contexte où les différents défis auxquels nous sommes confrontés augmentent les niveaux d'incertitude pour l'avenir.
+[1228.86s - 1234.24s] | SPEAKER_11   | Une incertitude largement alimentée par le retour de Donald Trump au pouvoir.
+[1234.78s - 1239.00s] | SPEAKER_11   | Car la Chine n'est pas la seule concernée par l'annonce d'une hausse des tarifs douaniers.
+[1239.54s - 1245.66s] | SPEAKER_11   | De nombreux autres pays, dont l'Europe, pourraient aussi se voir imposer cette taxe.
+[1245.98s - 1248.12s] | SPEAKER_02   | Et place à présent à notre Une francophone.
+[1248.66s - 1257.66s] | SPEAKER_02   | Et on prend la direction de Bakou en Azerbaïdjan où se poursuit la COP 29.
+[1257.66s - 1261.26s] | SPEAKER_02   | Vous allez le voir, les francophones ont parfois du mal à trouver leur place dans les débats.
+[1261.68s - 1263.84s] | SPEAKER_02   | La plupart des négociations se faisant en anglais.
+[1264.02s - 1265.20s] | SPEAKER_02   | Reportage d'Anne-Sophie Pierry.
+[1265.46s - 1280.50s] | SPEAKER_04   | « Parmi les 197 pays présents à la COP 29, 56 sont francophones. Mais la langue que tout le monde parle ici, c'est l'anglais. »
+[1280.50s - 1290.74s] | SPEAKER_04   | Quelques rares pavillons promeuvent l'usage du français dans les négociations, comme celui de l'Organisation internationale de la francophonie, et ce, malgré les difficultés.
+[1290.74s - 1294.18s] | SPEAKER_05   | Le processus se déroule en anglais principalement.
+[1294.92s - 1296.96s] | SPEAKER_05   | Donc nous aidons les acteurs francophones dans ce sens.
+[1297.58s - 1300.76s] | SPEAKER_05   | La deuxième difficulté pour les pays francophones,
+[1301.68s - 1306.18s] | SPEAKER_05   | c'est la sous-réprésentation des femmes et des jeunes dans la délégation des pays en développement.
+[1306.64s - 1308.78s] | SPEAKER_05   | Et la francophonie essaie d'apporter une solution à cela.
+[1309.72s - 1313.34s] | SPEAKER_04   | Cette année, près de 200 jeunes ont été formés et accompagnés par l'OIF.
+[1313.78s - 1317.78s] | SPEAKER_04   | Parmi eux, une soixantaine de femmes ont été sélectionnées et emmenées à Bakou pour la COP.
+[1317.78s - 1323.60s] | SPEAKER_04   | C'est le cas de Rokadia, dans la délégation du Sénégal, qui bénéficie depuis trois ans du programme de l'OIF.
+[1324.52s - 1328.64s] | SPEAKER_00   | J'ai eu affaire aussi avec l'OIF des formations techniques sur la finance climatique.
+[1329.18s - 1335.74s] | SPEAKER_00   | Donc c'est des formations certifiantes, avec des experts du Fonds ouvert pour le climat et des experts de la finance climatique.
+[1336.62s - 1342.14s] | SPEAKER_04   | Le programme a permis aussi à Wafika, 24 ans, de faire ses premiers pas dans la diplomatie internationale.
+[1342.14s - 1346.08s] | SPEAKER_01   | Je suis quand même agréablement surprise parce que les gens sont assez ouverts.
+[1346.08s - 1353.36s] | SPEAKER_01   | J'avais un peu des appréhensions sur le fait d'être nouvelle négociatrice et jeune négociatrice aussi face à tous ces négociateurs aguerris.
+[1353.50s - 1359.66s] | SPEAKER_01   | Mais au final, ça se passe plus au bien. Je pense que c'est aussi une question de savoir s'imposer des fois et forcer le respect.
+[1360.50s - 1367.20s] | SPEAKER_04   | Une des stratégies mises en place par les pays francophones est aussi l'organisation d'activités en parallèle des négociations officielles.
+[1367.64s - 1374.04s] | SPEAKER_19   | Ça peut être aussi une façon pour permettre à ces pays de peser réellement de tout leur poids dans ces négociations
+[1374.04s - 1378.52s] | SPEAKER_19   | parce qu'on sait que certains n'auront pas les capacités en anglais pour participer pleinement.
+[1378.86s - 1383.48s] | SPEAKER_19   | Donc avoir des activités dédiées en français, ça peut permettre à ces pays d'Afrique francophone
+[1383.48s - 1386.04s] | SPEAKER_19   | de peser dans le résultat final et le compromis.
+[1387.16s - 1389.70s] | SPEAKER_04   | Le nombre de francophones devrait tripler d'ici 30 ans.
+[1390.28s - 1394.80s] | SPEAKER_04   | Le français pourrait alors devenir, en 2050, la langue la plus parlée dans les affaires.
+[1397.40s - 1400.36s] | SPEAKER_02   | Le réchauffement climatique et ses conséquences parfois inattendues.
+[1400.36s - 1405.14s] | SPEAKER_02   | Au Pakistan, la hausse des températures fait augmenter le nombre de mariages forcés.
+[1405.58s - 1407.76s] | SPEAKER_02   | Lou Bureau nous explique pourquoi et comment.
+[1409.68s - 1413.04s] | SPEAKER_11   | Cette année-là, Najma s'en souvient comme si c'était hier.
+[1413.38s - 1415.44s] | SPEAKER_11   | Jamais, elle n'avait vu autant de pluie.
+[1416.28s - 1422.08s] | SPEAKER_11   | Il y a deux ans, une mousson extrême a frappé son village de la province du Sindh, dans le sud du Pakistan.
+[1422.70s - 1425.44s] | SPEAKER_11   | Toutes les maisons et les récoltes se sont retrouvées sous l'eau.
+[1425.86s - 1429.12s] | SPEAKER_11   | Ses parents prennent alors une décision qui va bouleverser sa vie.
+[1430.52s - 1433.52s] | SPEAKER_07   | L'inondation est arrivée et nos maisons se sont écroulées.
+[1434.16s - 1435.34s] | SPEAKER_07   | Tous les animaux sont morts.
+[1435.92s - 1439.72s] | SPEAKER_07   | Ma famille m'a dit, nous n'avons plus rien, c'est pourquoi nous allons te marier.
+[1441.74s - 1445.04s] | SPEAKER_07   | Mon mari a donné à mes parents 250 000 roupies pour le mariage.
+[1446.65s - 1450.77s] | SPEAKER_11   | Le cas de Najma est loin d'être isolé, avec des moussons de plus en plus fortes.
+[1450.77s - 1454.97s] | SPEAKER_11   | Conséquence du changement climatique, de nombreuses familles ayant perdu leur terre
+[1454.97s - 1459.73s] | SPEAKER_11   | obligent leurs filles, souvent très jeunes, à se marier afin d'obtenir une dot.
+[1460.29s - 1463.59s] | SPEAKER_11   | Cette somme d'argent leur permet ensuite de nourrir le reste de leur foyer.
+[1465.45s - 1469.53s] | SPEAKER_03   | Maintenant, nous les marions jeunes parce qu'après les inondations, nous n'avons plus rien.
+[1470.25s - 1472.75s] | SPEAKER_00   | La pauvreté a augmenté, les maisons se sont écroulées.
+[1473.33s - 1477.19s] | SPEAKER_03   | C'est pourquoi nous nous sommes dit que si nous les marions, cela réduira notre fardeau.
+[1479.57s - 1484.47s] | SPEAKER_11   | La loi pakistanaise interdit pourtant le mariage de filles et de garçons de moins de 18 ans.
+[1484.47s - 1486.71s] | SPEAKER_11   | Mais dans les campagnes, la pratique perdure.
+[1486.71s - 1492.73s] | SPEAKER_11   | Les travailleurs d'ONG appellent ces jeunes adolescentes forcées au mariage les « fiancées des moussons ».
+[1492.73s - 1497.23s] | SPEAKER_11   | Et plus l'impact du changement climatique se fait ressentir, plus le phénomène augmente.
+[1499.39s - 1503.43s] | SPEAKER_10   | Si nous regardons les chiffres compte tenu de l'impact du changement climatique,
+[1503.99s - 1509.31s] | SPEAKER_10   | nous avons eu 45 mariages cette année dans ce village, sur seulement 250 familles.
+[1509.91s - 1512.59s] | SPEAKER_10   | 15 mariages ont eu lieu au cours des trois derniers mois.
+[1512.59s - 1518.21s] | SPEAKER_11   | En 2022, le Pakistan avait fait face à des inondations extrêmes.
+[1518.75s - 1522.63s] | SPEAKER_11   | Un tiers du pays s'était retrouvé sous l'eau, entraînant la destruction des récoltes.
+[1523.11s - 1527.37s] | SPEAKER_11   | Une catastrophe pour de nombreux Pakistanais vivant déjà sous le seuil de pauvreté.
+[1527.95s - 1531.25s] | SPEAKER_11   | Et pour ces jeunes filles, forcées de vivre une vie qu'elles n'ont pas choisie.

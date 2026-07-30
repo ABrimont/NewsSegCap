@@ -1,0 +1,329 @@
+INTERVALLE           | LOCUTEUR     | TEXTE
+----------------------------------------------------------------------------------------------------
+[001.08s - 005.04s] | SPEAKER_08   | Bienvenue dans votre grand rendez-vous d'info, le 64 minutes sur TV5Monde.
+[005.74s - 008.74s] | SPEAKER_08   | Situation diplomatique tendue entre Paris et Port-au-Prince.
+[008.88s - 014.12s] | SPEAKER_08   | Haïti juge inacceptable les propos d'Emmanuel Macron sur le limogéage récent du Premier ministre haïtien.
+[014.54s - 017.38s] | SPEAKER_08   | On en parle dans 30 minutes, ça sera notre grand angle politique.
+[017.54s - 021.08s] | SPEAKER_08   | On reviendra également sur le tollé provoqué par la France insoumise.
+[021.18s - 025.54s] | SPEAKER_08   | Le parti de Jean-Luc Mélenchon souhaite supprimer le délit d'apologie du terrorisme.
+[025.54s - 030.26s] | SPEAKER_08   | La proposition provoque, vous le verrez, une poussée de fièvre dans la classe politique française.
+[030.82s - 033.96s] | SPEAKER_08   | Et puis nous irons à la rencontre de l'humoriste algérienne Inès.
+[034.04s - 037.44s] | SPEAKER_08   | Elle était cette semaine sur la scène du Montreux Comédie Festival en Suisse.
+[037.58s - 039.72s] | SPEAKER_08   | C'était la première fois qu'elle se produisait en Europe.
+[040.24s - 042.34s] | SPEAKER_08   | Mais d'abord, les principaux titres de l'actualité.
+[052.57s - 055.39s] | SPEAKER_08   | Déception des pays les plus vulnérables au changement climatique.
+[055.57s - 059.59s] | SPEAKER_08   | L'accord conclu à la COP 29 est bien loin de leurs réclamations initiales.
+[059.67s - 062.71s] | SPEAKER_08   | Le texte a été arraché à l'issue de négociations difficiles.
+[063.51s - 065.35s] | SPEAKER_08   | Satisfaction en revanche des pays du Nord.
+[065.35s - 070.45s] | SPEAKER_08   | la présidente de la Commission européenne, Ursula von der Leyen, salue le début d'une nouvelle ère.
+[071.21s - 076.77s] | SPEAKER_08   | Il y a un an, jour pour jour, Israël et le Hamas parvenaient à se mettre d'accord pour une trêve dans la bande de Gaza.
+[077.09s - 080.07s] | SPEAKER_08   | Seul et unique moment de répit depuis le début du conflit.
+[080.61s - 083.21s] | SPEAKER_08   | Il avait permis la libération d'otages et de prisonniers.
+[083.63s - 085.65s] | SPEAKER_08   | Depuis, les négociations sont au point mort.
+[085.73s - 089.51s] | SPEAKER_08   | Les manifestants israéliens étaient dans la rue hier soir pour crier leur colère.
+[090.31s - 092.69s] | SPEAKER_08   | Et puis, nous irons en Roumanie avec cette question.
+[092.69s - 095.57s] | SPEAKER_08   | L'extrême droite peut-elle réaliser une percée ?
+[095.57s - 098.47s] | SPEAKER_08   | Le pays organise aujourd'hui le premier tour de sa présidentielle.
+[098.91s - 100.33s] | SPEAKER_08   | 14 candidats sont en lice.
+[100.45s - 104.87s] | SPEAKER_08   | La semaine prochaine, les électeurs retourneront aux urnes, cette fois pour les législatives.
+[107.88s - 109.74s] | SPEAKER_08   | Mais d'abord ces images impressionnantes.
+[109.84s - 115.78s] | SPEAKER_08   | Un épais nuage de fumée au-dessus de Manille, la capitale des Philippines, est actuellement en proie à un violent incendie.
+[115.86s - 120.92s] | SPEAKER_08   | Les flammes ont déjà ravagé plus d'un millier d'habitations et continuent de se propager.
+[121.12s - 123.38s] | SPEAKER_08   | Aucune victime n'a pour l'instant été recensée.
+[124.74s - 128.98s] | SPEAKER_18   | Un bidonville rongé par les flammes, des centaines d'habitations en feu,
+[129.50s - 132.58s] | SPEAKER_18   | cela se passe dans le centre de Mani, la capitale philippine.
+[133.10s - 135.40s] | SPEAKER_18   | L'incendie s'est déclaré ce dimanche matin.
+[136.57s - 139.57s] | SPEAKER_14   | Nous avons d'abord sauvé nos enfants avant de penser à nos biens.
+[140.68s - 145.48s] | SPEAKER_18   | Les pompiers aidés par des hélicoptères de l'armée ont mis pas moins de 8 heures pour venir à bout des flammes.
+[146.02s - 149.82s] | SPEAKER_18   | Un millier d'habitations ont été touchées selon le service d'incendie et de secours.
+[150.38s - 153.10s] | SPEAKER_18   | Plusieurs centaines de familles sont parvenues à évacuer la zone,
+[153.70s - 155.50s] | SPEAKER_18   | laissant derrière elles ce qui était leur maison,
+[156.06s - 158.62s] | SPEAKER_18   | en portant ce qu'elles pouvaient dans la panique et l'urgence.
+[160.40s - 163.54s] | SPEAKER_10   | Nous prenions le petit déjeuner et nous avons entendu quelqu'un crier au feu.
+[164.06s - 167.56s] | SPEAKER_10   | Lorsque nous sommes sortis, nous avons vu l'énorme fumée et les gens paniquaient déjà.
+[168.50s - 171.22s] | SPEAKER_18   | Le feu aurait débuté au deuxième étage d'une des habitations,
+[171.56s - 173.72s] | SPEAKER_18   | en raison d'un câblage électrique défectueux.
+[174.12s - 176.98s] | SPEAKER_18   | Mais rien n'est certain et aucune victime n'est à déplorer pour le moment.
+[177.16s - 182.08s] | SPEAKER_18   | Au mois d'août, 11 personnes sont mortes dans l'incendie d'un appartement dans le quartier chinois de Manille.
+[183.98s - 190.48s] | SPEAKER_08   | Les pays du nord et du sud restent profondément divisés après l'accord conclu à la COP 29 de Bakou en Azerbaïdjan.
+[190.48s - 201.50s] | SPEAKER_08   | Dans ce texte final, les pays développés s'engagent à verser 300 milliards de dollars par an pour aider les pays en développement à s'adapter au changement climatique à l'horizon 2035.
+[202.00s - 205.56s] | SPEAKER_08   | Une somme bien inférieure à ce que réclamaient les pays les plus vulnérables.
+[205.64s - 207.20s] | SPEAKER_08   | Explication de Luc Hortel.
+[207.78s - 211.25s] | SPEAKER_13   | La montagne aura finalement accouché d'une souris.
+[211.91s - 214.31s] | SPEAKER_13   | 300 milliards de dollars par an dans 10 ans.
+[214.81s - 218.17s] | SPEAKER_13   | C'est le montant que les pays développés se sont engagés à financer
+[218.17s - 221.71s] | SPEAKER_13   | pour aider les pays pauvres à lutter contre le changement climatique.
+[222.41s - 227.97s] | SPEAKER_13   | Au terme d'une COP 29 chaotique, les acteurs du monde en développement repartent chez eux en colère.
+[228.49s - 233.87s] | SPEAKER_15   | Nous quittons Bakou en sachant que nous avons réalisé des progrès dans certains domaines,
+[233.87s - 237.57s] | SPEAKER_15   | mais que ce que nous avons obtenu est loin d'être à la hauteur de nos espérances.
+[237.95s - 240.77s] | SPEAKER_13   | Après trois nuits blanches et des tractations interminables,
+[240.77s - 243.93s] | SPEAKER_13   | Ce dimanche, le coup de maillet final retentit au petit matin.
+[244.63s - 250.61s] | SPEAKER_13   | Le président de la COP, ministre de l'écologie du Pays Haut, l'Azerbaïdjan, fait adopter l'accord par consensus,
+[251.13s - 255.29s] | SPEAKER_13   | provoquant des réclamations des délégations indiennes, boliviennes, chiliennes et suisses.
+[255.95s - 258.15s] | SPEAKER_13   | Du côté des pays développés, c'est le soulagement.
+[259.41s - 261.97s] | SPEAKER_06   | 300 milliards de dollars n'est qu'un point de départ.
+[262.39s - 268.83s] | SPEAKER_06   | Nous sommes reconnaissants à l'Alliance des petits États insulaires et aux pays les moins avancés de la confiance qu'ils nous témoignent.
+[268.83s - 271.49s] | SPEAKER_06   | Et je vous assure que nous tiendrons nos promesses.
+[272.15s - 277.59s] | SPEAKER_13   | Le 29e sommet pour le climat s'achève sur un moment d'autocongratulation du président de cette COP.
+[277.99s - 281.93s] | SPEAKER_13   | Pourtant, Bakou aura été copieusement critiqué pour son organisation
+[281.93s - 285.43s] | SPEAKER_13   | et sa répression des militants pour l'environnement et les droits humains.
+[286.39s - 292.47s] | SPEAKER_13   | Comble de l'ironie, l'appel obtenu à la COP 28 à la transition vers une sortie des énergies fossiles
+[292.47s - 294.51s] | SPEAKER_13   | ne figure plus dans le nouvel accord.
+[294.51s - 299.25s] | SPEAKER_13   | Et l'Azerbaïdjan prévoit même d'augmenter sa production de gaz destinée à l'exportation.
+[300.53s - 305.23s] | SPEAKER_04   | Les peuples autochtones souhaitent condamner les méthodes contraires à l'éthique
+[305.23s - 308.87s] | SPEAKER_04   | et les résultats encore plus contraires à l'éthique que cette COP a produit.
+[309.21s - 311.23s] | SPEAKER_04   | Il n'y a rien à célébrer ici aujourd'hui.
+[313.63s - 317.23s] | SPEAKER_12   | Si nous rentrons chez nous avec 300 milliards
+[317.23s - 320.93s] | SPEAKER_12   | et que nous disons que les pays développés prennent les devants,
+[320.93s - 324.85s] | SPEAKER_12   | C'est une insulte à ce que dit la Convention.
+[325.87s - 330.71s] | SPEAKER_13   | De nombreux délégués ont dû partir avant la fin d'une conférence qui aura joué les prolongations.
+[331.39s - 334.67s] | SPEAKER_13   | Certains d'entre eux se retrouveront en Corée du Sud dès demain, lundi,
+[334.87s - 338.69s] | SPEAKER_13   | alors que 170 pays se réunissent à Busan pour une semaine,
+[339.01s - 344.51s] | SPEAKER_13   | avec le fragile espoir de forger le premier traité international visant à éliminer la pollution plastique.
+[347.06s - 351.12s] | SPEAKER_08   | En Israël, nouvelle manifestation hier soir pour réclamer la libération des otages,
+[351.12s - 352.82s] | SPEAKER_08   | toujours retenu dans la bande de Gaza.
+[353.14s - 357.08s] | SPEAKER_08   | La dernière et seule vague de libération a eu lieu il y a un an, jour pour jour,
+[357.52s - 362.90s] | SPEAKER_08   | le 24 novembre 2023, mais depuis les négociations entre Israël et le Hamas piétinent
+[362.90s - 365.28s] | SPEAKER_08   | et ne donnent aucun résultat du cortège.
+[366.62s - 372.02s] | SPEAKER_13   | Sous le regard du monde entier, il y a un an, les brigades Al-Qassam, branches armées du Hamas,
+[372.52s - 376.58s] | SPEAKER_13   | remettaient à la Croix-Rouge internationale plus de 100 otages israéliens.
+[376.58s - 380.54s] | SPEAKER_13   | Et ce, contre la libération de 200 prisonniers palestiniens.
+[381.20s - 386.50s] | SPEAKER_13   | Un échange obtenu via l'entremise du Qatar a sorti d'une pause de 7 jours dans les combats.
+[387.56s - 392.44s] | SPEAKER_13   | Depuis, malgré de nombreuses négociations, aucun nouvel accord similaire n'a abouti.
+[393.08s - 399.70s] | SPEAKER_13   | Et il y a 15 jours, coup de théâtre, Doha jette l'éponge et annonce la suspension de son rôle de médiateur auprès des deux parties.
+[400.26s - 410.06s] | SPEAKER_13   | Cette semaine, les États-Unis ont de nouveau empêché au Conseil de sécurité de l'ONU le vote pour un appel à cesser le feu immédiat, inconditionnel et permanent à Gaza.
+[410.70s - 416.60s] | SPEAKER_15   | Nous ne pouvions pas soutenir un cessez-le-feu inconditionnel
+[416.60s - 419.06s] | SPEAKER_15   | qui n'aboutirait pas à la libération des otages.
+[420.12s - 422.04s] | SPEAKER_15   | Car comme ce Conseil l'a déjà demandé,
+[422.52s - 426.20s] | SPEAKER_15   | la libération des otages doit s'accompagner d'une fin durable de la guerre.
+[426.50s - 431.26s] | SPEAKER_13   | Côté palestinien, on dénonce une utilisation abusive du droit de veto américain
+[431.26s - 435.14s] | SPEAKER_13   | sur une résolution qui aurait pu représenter un pas vers une nouvelle trêve
+[435.14s - 436.62s] | SPEAKER_13   | et la libération d'otages.
+[436.62s - 441.34s] | SPEAKER_13   | Dans les rues de Tel Aviv, les familles continuent inlassablement de se rassembler.
+[441.90s - 446.64s] | SPEAKER_13   | Cela fait 13 mois que cette mère de famille manifeste pour la libération de son fils Itaï.
+[446.90s - 449.90s] | SPEAKER_06   | Nous voulons juste que cela se termine.
+[450.66s - 456.46s] | SPEAKER_06   | Nous voulons juste qu'Itaï revienne à la maison avec les 100 otages et que nous retournions à notre vie normale.
+[457.84s - 463.84s] | SPEAKER_13   | Ici, ils sont nombreux à pointer du doigt le premier ministre israélien, jugé responsable de l'impasse des négociations.
+[464.50s - 468.48s] | SPEAKER_13   | Benyamin Netanyahou accusé de prolonger la guerre dans son propre intérêt,
+[469.08s - 471.52s] | SPEAKER_13   | notamment pour échapper à des casseroles judiciaires.
+[471.78s - 478.60s] | SPEAKER_04   | Nous venons ici semaine après semaine pour dire arrêtez la violence, arrêtez la guerre,
+[479.10s - 482.00s] | SPEAKER_04   | concentrez-vous sur la libération des otages, ramenez-les.
+[482.58s - 483.34s] | SPEAKER_04   | Et ils ne l'ont pas fait.
+[483.68s - 487.14s] | SPEAKER_04   | Et ils continuent à ne pas nous écouter parce que le Premier ministre Netanyahou
+[487.14s - 490.06s] | SPEAKER_04   | se concentre davantage sur le maintien de sa coalition.
+[491.06s - 497.18s] | SPEAKER_13   | Benyamin Netanyahou assure qu'il n'a pas renoncé à localiser les 101 otages qui se trouveraient encore à Gaza,
+[497.74s - 499.82s] | SPEAKER_13   | mais dont on ne sait combien sont encore en vie.
+[500.44s - 504.56s] | SPEAKER_13   | Une récompense de 5 millions de dollars est offerte pour le retour de chacun d'entre eux.
+[505.02s - 511.98s] | SPEAKER_13   | Hier, la branche armée du Hamas annonçait la mort d'une otage tuée lors d'une opération de l'armée israélienne dans le nord de Gaza.
+[512.68s - 514.46s] | SPEAKER_13   | Aucune confirmation côté israélien.
+[514.96s - 519.65s] | SPEAKER_08   | Le chef de la diplomatie européenne est aujourd'hui à Beyrouth, au Liban.
+[519.65s - 523.33s] | SPEAKER_08   | Joseph Borrell a été reçu par le Premier ministre Najib Mikati.
+[523.67s - 527.35s] | SPEAKER_08   | Il a aussi rencontré le président du Parlement libanais, Nabi Berri.
+[527.55s - 530.03s] | SPEAKER_08   | Joseph Borrell s'est exprimé à l'issue de leur entretien.
+[530.53s - 535.19s] | SPEAKER_08   | Il appelle à un cessez-le-feu immédiat entre Israël et le Hezbollah libanais, le Liban,
+[535.37s - 537.11s] | SPEAKER_08   | et dit-il, au bord de l'effondrement.
+[537.33s - 539.85s] | SPEAKER_08   | On écoute tout de suite le chef de la diplomatie européenne.
+[540.53s - 546.93s] | SPEAKER_11   | En septembre, je suis venu et j'espérais encore que nous pourrions empêcher une guerre ouverte.
+[546.93s - 549.67s] | SPEAKER_11   | Une guerre ouverte d'Israël contre le Liban.
+[550.35s - 553.31s] | SPEAKER_11   | Deux mois plus tard, le Liban est au bord de l'effondrement.
+[554.97s - 562.25s] | SPEAKER_11   | Nous devons faire pression sur le gouvernement israélien et maintenir la pression sur le Hezbollah
+[562.25s - 565.13s] | SPEAKER_01   | pour qu'ils acceptent la proposition américaine de cesser le feu.
+[565.61s - 567.67s] | SPEAKER_01   | Cette proposition a été acceptée.
+[568.07s - 570.97s] | SPEAKER_11   | Elle est en attente d'un accord final avec le gouvernement israélien.
+[570.97s - 578.57s] | SPEAKER_08   | Et sachez que l'armée libanaise a annoncé la mort aujourd'hui de l'un de ses soldats dans une attaque israélienne.
+[578.71s - 580.17s] | SPEAKER_08   | 18 autres ont été blessés.
+[580.65s - 585.43s] | SPEAKER_08   | Le Hezbollah a de son côté tiré des dizaines de missiles et de drones en direction d'Israël.
+[585.89s - 590.33s] | SPEAKER_08   | Tirs qui interviennent au lendemain d'intenses bombardements israéliens sur le Liban.
+[591.15s - 594.13s] | SPEAKER_08   | Une trêve de 7 jours décrétée dans le nord-ouest du Pakistan.
+[594.13s - 600.95s] | SPEAKER_08   | La région a connu ces derniers jours une flambée de violences confessionnelles entre sunnites majoritaires et chiites minoritaires.
+[601.47s - 605.71s] | SPEAKER_08   | 82 personnes sont mortes depuis jeudi, 156 autres ont été blessées.
+[606.19s - 608.17s] | SPEAKER_08   | Retour sur ces violences avec Mévalo.
+[609.71s - 611.75s] | SPEAKER_18   | C'était vendredi à Karachi.
+[612.39s - 617.03s] | SPEAKER_18   | Des membres de la communauté chiite pakistanaise interpellent alors les autorités et demandent justice.
+[617.57s - 620.35s] | SPEAKER_18   | Après la mort de plus d'une quarantaine d'éleurs la veille,
+[620.67s - 623.67s] | SPEAKER_18   | dans le district de Khurram, dans le nord-ouest du Pakistan.
+[623.67s - 633.96s] | SPEAKER_13   | « Nous exigeons du ministre en chef qu'il change de direction et mène une enquête équitable sur cet incident.
+[634.56s - 641.78s] | SPEAKER_13   | Nous faisons appel aux institutions de sécurité et au gouvernement fédéral pour que Parachinart fasse partie du Grand Pakistan.
+[642.36s - 650.84s] | SPEAKER_02   | Alors s'il vous plaît, protégez et arrêtez le sectarisme à Parachinart. »
+[650.84s - 655.00s] | SPEAKER_18   | Cela fait des mois que la tension monte entre sunnites et chiites dans le district de Khouram.
+[655.58s - 657.74s] | SPEAKER_18   | Des violences qui ont explosé jeudi.
+[658.34s - 665.66s] | SPEAKER_18   | Ce jour-là, une dizaine d'assaillants tirent à vue sur deux convois transportant des familles chiites, pourtant sous escorte policière.
+[666.32s - 671.32s] | SPEAKER_18   | En représailles, des chiites mènent des raids vendredi et samedi sur des quartiers sunnites.
+[671.66s - 673.68s] | SPEAKER_18   | Des magasins et des maisons sont incendiés.
+[674.16s - 680.64s] | SPEAKER_18   | Une délégation dirigée par le ministre provincial de la Justice s'est rendue sur place samedi pour tenter d'apaiser la situation.
+[680.84s - 688.76s] | SPEAKER_18   | Mais dans cette ancienne zone tribale où les codes d'honneur priment, forces de sécurité et gouvernement fédéral peinent à se faire respecter et se faire entendre.
+[689.38s - 695.70s] | SPEAKER_18   | Des tirs ont encore été entendus ce dimanche. Les hostilités entre obédiences portent généralement sur la question des terres.
+[697.51s - 704.25s] | SPEAKER_08   | En Roumanie, coup d'envoi de trois semaines de marathon électoral. Le pays organise aujourd'hui le premier tour de sa présidentielle.
+[704.41s - 710.99s] | SPEAKER_08   | Dans une semaine, ses législatives. Et enfin, retour aux urnes le 8 décembre prochain pour le second tour de la présidentielle.
+[711.47s - 715.53s] | SPEAKER_08   | 14 candidats sont en lice pour succéder au président Klaus-Johannis.
+[715.71s - 717.59s] | SPEAKER_08   | Précision signée, Christina Molehova.
+[718.50s - 721.60s] | SPEAKER_17   | Dans les rues de Bucarest, impossible de les manquer.
+[722.16s - 726.84s] | SPEAKER_17   | Sur les murs et les panneaux publicitaires, les affiches des 14 candidats rappellent aux électeurs
+[726.84s - 731.08s] | SPEAKER_17   | de se rendre aux urnes ce dimanche pour le premier tour de l'élection présidentielle.
+[731.72s - 737.60s] | SPEAKER_17   | Un scrutin avec un nombre record de concurrents qui pourrait profondément changer le paysage politique roumain.
+[737.60s - 743.11s] | SPEAKER_11   | « L'électorat est très fragmenté. Nous n'avons jamais eu une situation semblable auparavant.
+[743.77s - 750.75s] | SPEAKER_11   | Le populisme est en hausse et nous ne savons pas encore qui réussira à combattre ce populisme. »
+[750.75s - 754.21s] | SPEAKER_17   | Et le visage de ce populisme croissant, c'est lui, Georges Simion.
+[754.95s - 758.39s] | SPEAKER_17   | Eurosceptique, anti-LGBT et proche de groupes conspirationnistes,
+[758.87s - 762.09s] | SPEAKER_17   | ce leader du parti d'extrême droite Alliance pour l'unité des Roumains
+[762.09s - 765.71s] | SPEAKER_17   | compte profiter de la victoire récente de son modèle Donald Trump
+[765.71s - 770.69s] | SPEAKER_17   | à l'élection américaine pour s'imposer à la tête de la nouvelle mouvance nationaliste en Europe.
+[771.21s - 774.65s] | SPEAKER_17   | Parmi les mesures de son programme, l'arrêt immédiat de l'aide à l'Ukraine
+[774.65s - 776.73s] | SPEAKER_17   | et plus d'autonomie vis-à-vis de Bruxelles.
+[777.27s - 782.69s] | SPEAKER_14   | L'Union européenne est un projet merveilleux qui a apporté la paix à l'Europe
+[782.69s - 784.21s] | SPEAKER_00   | après des siècles de guerre.
+[784.53s - 787.63s] | SPEAKER_14   | Mais Bruxelles est devenue une bulle cupide et corrompue, selon nous.
+[788.11s - 791.99s] | SPEAKER_14   | Et je suis ici avec d'autres dirigeants européens pour faire éclater cette bulle.
+[791.99s - 801.55s] | SPEAKER_17   | Face à lui, le premier ministre social-démocrate Marcel Tchiolakou a annoncé favori avec près de 25% des voix selon les derniers sondages
+[801.55s - 805.15s] | SPEAKER_17   | et plusieurs candidats du centre, dont un ancien responsable de l'OTAN.
+[805.77s - 811.13s] | SPEAKER_17   | Malgré le vaste choix de candidats, les électeurs ne sont pas convaincus et s'estiment délaissés par les politiques.
+[812.35s - 815.85s] | SPEAKER_14   | Bien sûr que je vais voter. Le seul problème est de savoir pour qui voter.
+[815.85s - 827.03s] | SPEAKER_14   | « Je me demande s'il y a au moins un candidat qui fera quelque chose pour ce pays, si ce n'est pour les personnes âgées, au moins pour les jeunes générations. »
+[827.03s - 832.93s] | SPEAKER_17   | Ce premier tour de l'élection présidentielle est le premier scrutin d'un long marathon électoral qui doit durer trois semaines.
+[833.41s - 836.31s] | SPEAKER_17   | Et ses résultats sont souvent déterminants pour les votes à venir.
+[837.01s - 840.29s] | SPEAKER_17   | Le scrutin devrait être influencé par la situation économique.
+[840.83s - 845.09s] | SPEAKER_17   | La Roumanie a l'un des déficits budgétaires les plus importants au sein de l'Union européenne.
+[845.09s - 850.01s] | SPEAKER_17   | mais aussi par la sécurité à l'heure où l'Ukraine, pays voisin, est plongée dans la guerre.
+[852.26s - 856.82s] | SPEAKER_08   | Aux Etats-Unis, Donald Trump prépare activement son retour au pouvoir en janvier.
+[857.12s - 861.36s] | SPEAKER_08   | Et d'après le Washington Post, sa première cible sera le ministère de la Justice.
+[862.06s - 864.48s] | SPEAKER_08   | Elisabeth Guedel, vous êtes en direct de New York.
+[864.70s - 868.40s] | SPEAKER_08   | Donald Trump veut en fait mettre un grand coup de balai dans ce ministère.
+[871.72s - 876.76s] | SPEAKER_16   | Oui, Donald Trump qui veut placer non seulement des personnes qu'il considère comme fidèles,
+[876.76s - 880.32s] | SPEAKER_16   | loyale à la tête de ces différents ministères et c'est ce qu'il fait.
+[880.40s - 885.12s] | SPEAKER_16   | Mais il veut également défidèler à des postes qui normalement n'ont rien à voir avec la politique
+[885.12s - 888.14s] | SPEAKER_16   | tous ces postes de fonctionnaires au sein des ministères
+[888.14s - 891.72s] | SPEAKER_16   | et qui travaillent, quelle que soit la majorité, au pouvoir.
+[891.88s - 895.20s] | SPEAKER_16   | Alors selon le Washington Post, effectivement, Donald Trump veut licencier
+[895.20s - 899.48s] | SPEAKER_16   | tous ceux qui ont travaillé sur les deux enquêtes fédérales dont il a fait l'objet
+[899.48s - 903.80s] | SPEAKER_16   | qui sont à l'arrêt depuis son élection le 5 novembre dernier,
+[904.28s - 910.28s] | SPEAKER_16   | même si ce sont des postes de juristes ou d'avocats qui sont normalement justement protégés de représailles politiques.
+[910.44s - 913.50s] | SPEAKER_16   | Alors ça sera sûrement plus difficile à faire qu'à dire.
+[913.64s - 916.66s] | SPEAKER_16   | Ça sera peut-être aussi une tactique pour pousser les gens à partir d'eux-mêmes.
+[916.66s - 924.40s] | SPEAKER_16   | Il y a déjà beaucoup de départs au sein des ministères, mais ça donne une idée de l'ambiance qui doit régner dans les bureaux de ces ministères,
+[924.40s - 933.96s] | SPEAKER_16   | cette chasse à la loyauté. Et puis surtout, ça donne une idée de la vision de Donald Trump pour cette administration qu'il veut mettre en place pour ce second mandat.
+[934.36s - 939.86s] | SPEAKER_08   | Et il veut aussi, Donald Trump, enquêter sur l'élection de 2020 qu'il considère toujours avoir remportée.
+[943.08s - 951.74s] | SPEAKER_16   | Oui, Donald Trump ne semble toujours pas prêt à tourner la page de ce scrutin présidentiel et surtout à admettre qu'il a perdu l'élection il y a 4 ans.
+[951.74s - 959.96s] | SPEAKER_16   | Et donc, toujours selon le quotidien, il veut mettre en place des cellules d'enquête pour rechercher des preuves de fraude dans les États-clés qu'il a perdu,
+[960.04s - 965.96s] | SPEAKER_16   | comme la Géorgie, par exemple. C'était une perte de quelques milliers de voix seulement.
+[966.82s - 974.12s] | SPEAKER_16   | Alors pour ça, il a une alliée de poids, aussi Pam Bondy. C'est cette alliée de poids qu'il veut mettre à la tête de la justice.
+[974.12s - 977.98s] | SPEAKER_16   | C'est une ancienne procureure de Floride, une alliée de la première heure,
+[978.10s - 983.24s] | SPEAKER_16   | celle qui a fait partie de son équipe de défense lors du procès en destitution de 2020.
+[983.40s - 990.50s] | SPEAKER_16   | Elle a également fait partie du groupe d'avocats qui a mené la contestation judiciaire contre l'élection de Joe Biden.
+[990.72s - 994.56s] | SPEAKER_16   | Donc si Pam Bondi est confirmée par le Sénat, et elle a de grandes chances de l'être,
+[994.72s - 999.94s] | SPEAKER_16   | eh bien ça sera vraiment une alliée pour Donald Trump au sein de son ministère de la Justice
+[999.94s - 1005.24s] | SPEAKER_16   | pour mener sa guerre, sa revanche contre tous ceux qui l'ont attaqué lors de son premier mandat.
+[1005.64s - 1008.96s] | SPEAKER_08   | Merci beaucoup Elisabeth Guedel, correspondante aux Etats-Unis.
+[1009.50s - 1015.58s] | SPEAKER_08   | La guerre au Soudan à présent et l'armée soudanaise qui dit avoir repris la ville de Singa dans le sud-est du pays.
+[1015.82s - 1019.72s] | SPEAKER_08   | Elle était sous contrôle des forces rebelles du général Emeti depuis juin dernier.
+[1020.02s - 1023.56s] | SPEAKER_08   | Le conflit au Soudan ne connaît aucun répit depuis avril 2023.
+[1024.14s - 1028.26s] | SPEAKER_08   | Des dizaines de milliers de personnes ont été tuées, 11 millions d'autres ont dû fuir.
+[1028.26s - 1032.94s] | SPEAKER_08   | Mais aujourd'hui, vous allez le voir, malgré les risques, certains Soudanais rentrent chez eux.
+[1033.22s - 1034.06s] | SPEAKER_08   | Luna Guepadouan.
+[1035.61s - 1039.97s] | SPEAKER_09   | Cela faisait longtemps qu'ils ne s'étaient pas retrouvés réunis tous ensemble chez eux,
+[1040.29s - 1045.61s] | SPEAKER_09   | à Omdurman, la plus grande ville du Soudan, située juste en face de la capitale Khartoum.
+[1046.29s - 1050.49s] | SPEAKER_09   | Il y a un an et demi maintenant, Ahmed et sa famille, comme beaucoup de Soudanais,
+[1050.89s - 1053.69s] | SPEAKER_09   | ont été contraints de quitter leur maison en raison de la guerre
+[1053.69s - 1058.75s] | SPEAKER_09   | qui oppose l'armée régulière et les paramilitaires des forces de soutien rapide.
+[1059.03s - 1065.88s] | SPEAKER_01   | Nous avons été forcés de partir après que les forces de soutien rapide ont intensifié leur présence ici.
+[1066.36s - 1068.74s] | SPEAKER_01   | L'armée est venue et a essayé de les expulser.
+[1069.10s - 1074.00s] | SPEAKER_01   | Ils ont demandé aux habitants d'évacuer les maisons en nous disant que la zone deviendrait une zone de combat.
+[1074.50s - 1075.42s] | SPEAKER_01   | Nous sommes donc partis.
+[1076.93s - 1083.49s] | SPEAKER_09   | Après des mois d'errance à travers le pays, Armet, son épouse et ses deux enfants ont finalement décidé de rentrer chez eux.
+[1083.49s - 1086.87s] | SPEAKER_09   | A leur retour, ils ont retrouvé leur maison en ruine.
+[1087.27s - 1090.39s] | SPEAKER_09   | Toutes leurs affaires ont été volées ou alors détruites.
+[1091.42s - 1095.50s] | SPEAKER_11   | C'est bien connu que les forces de soutien rapide volent l'argent, l'or ou les voitures.
+[1096.02s - 1099.06s] | SPEAKER_11   | J'espérais retrouver mon matériel de photographie et de design.
+[1099.06s - 1102.74s] | SPEAKER_11   | Mais malheureusement, une partie a été volée et le reste a été brûlé.
+[1103.80s - 1110.24s] | SPEAKER_09   | Plongé dans la guerre civile depuis le 15 avril 2023, le Soudan est devenu le théâtre d'une grave crise humanitaire.
+[1110.68s - 1113.48s] | SPEAKER_09   | La plus grave du monde, alerte de nombreuses ONG.
+[1114.24s - 1116.28s] | SPEAKER_09   | Aujourd'hui, en effet, tout vient à manquer.
+[1116.28s - 1120.00s] | SPEAKER_09   | à commencer par les ressources les plus essentielles.
+[1120.74s - 1123.38s] | SPEAKER_03   | Il y a de l'électricité, mais nous souffrons du manque d'eau.
+[1124.16s - 1127.22s] | SPEAKER_03   | Ces plats n'ont pas été lavés depuis deux jours à cause de ça.
+[1128.80s - 1133.28s] | SPEAKER_03   | Nous demandons que l'eau soit fournie pour que les gens puissent s'installer et avancer dans leur vie.
+[1134.55s - 1137.97s] | SPEAKER_09   | Le conflit au Soudan a déjà fait des dizaines de milliers de victimes.
+[1138.49s - 1141.45s] | SPEAKER_09   | Certaines estimations parlent même de 150 000 morts.
+[1141.93s - 1145.43s] | SPEAKER_09   | Il a également jeté sur les routes plus de 11 millions de personnes.
+[1146.05s - 1151.59s] | SPEAKER_09   | Celles restées dans le pays souffrent de tout, notamment des violences perpétrées par les deux camps qui s'opposent.
+[1153.33s - 1155.59s] | SPEAKER_08   | Et place à présent à notre Une francophone.
+[1161.52s - 1168.90s] | SPEAKER_08   | Et direction la lagune de Venise en Italie, la 60e édition de la Biennale d'art contemporain referme ses portes ce dimanche.
+[1168.90s - 1173.50s] | SPEAKER_08   | Et cette année encore, l'événement aura réussi à attirer des milliers de touristes.
+[1173.68s - 1177.74s] | SPEAKER_08   | Pascal Bourgault et Camille Balland se sont rendus pour nous sur le pavillon suisse.
+[1177.88s - 1179.72s] | SPEAKER_08   | Des images commentées par Caroline Gosse.
+[1180.70s - 1189.95s] | SPEAKER_04   | Dans la lagune de Venise, la 60e édition de la Biennale d'art contemporain attire des milliers de touristes.
+[1190.39s - 1191.91s] | SPEAKER_04   | C'est la plus prestigieuse au monde.
+[1192.63s - 1196.13s] | SPEAKER_04   | Dans ses jardins, 90 pays ont créé leurs pavillons nationaux.
+[1196.97s - 1201.09s] | SPEAKER_04   | Ici, la Belgique, la première nation à s'y être installée en 1907.
+[1202.25s - 1203.85s] | SPEAKER_04   | Et voici le pavillon suisse.
+[1204.99s - 1206.97s] | SPEAKER_04   | Jamais ici, on avait vu autant de public.
+[1207.97s - 1209.65s] | SPEAKER_04   | Visite guidée avec le commissaire.
+[1209.65s - 1226.71s] | SPEAKER_00   | Elle a des visages et donc avec un visage, elle a un laser, donc elle contrôle les pays, elle regarde tout et l'autre côté du visage est aveugle.
+[1227.25s - 1234.55s] | SPEAKER_00   | Elle préfère pas voir et donc c'est une sculpture, c'est une fontaine dédiée à cette ambiguïté de la Suisse.
+[1234.55s - 1242.55s] | SPEAKER_04   | Les visiteurs font la queue pour découvrir ce dôme spécialement fabriqué en Ukraine, un panthéon des dieux et déesses de Suisse.
+[1242.91s - 1254.78s] | SPEAKER_02   | Il y a, par exemple, une déesse qui s'occupe de détruire les documents secrets.
+[1255.52s - 1258.72s] | SPEAKER_00   | Il y a la déesse qui s'occupe de l'agriculture, de l'industrie.
+[1259.30s - 1263.04s] | SPEAKER_00   | Il y a la déesse qui s'occupe de la relation avec l'écologie, la nature.
+[1263.48s - 1267.92s] | SPEAKER_00   | Comme c'est un moment politiquement très complexe, avec beaucoup de nationalisme,
+[1268.24s - 1271.04s] | SPEAKER_00   | avec beaucoup de discours de droite, etc.,
+[1271.04s - 1274.62s] | SPEAKER_00   | c'est important quand on décide de rire du monde, il faut commencer avec soi-même.
+[1275.34s - 1279.86s] | SPEAKER_04   | Au bout de ce couloir, l'artiste suisse d'origine brésilienne,
+[1279.86s - 1282.80s] | SPEAKER_04   | en charge du pavillon, se met elle-même en scène.
+[1283.36s - 1286.72s] | SPEAKER_04   | Son hologramme géant s'élève contre la suprématie blanche
+[1286.72s - 1288.66s] | SPEAKER_04   | et la bigoterie chrétienne.
+[1304.37s - 1306.29s] | SPEAKER_04   | C'est la deuxième fois que ces touristes suisses
+[1306.29s - 1307.81s] | SPEAKER_04   | visitent leur pavillon national.
+[1308.45s - 1309.99s] | SPEAKER_04   | Pas de doute, elles sont conquises.
+[1310.63s - 1311.75s] | SPEAKER_10   | C'est ironique.
+[1311.85s - 1312.63s] | SPEAKER_10   | C'est ironique.
+[1312.79s - 1314.05s] | SPEAKER_10   | Absolument extraordinaire.
+[1314.51s - 1318.11s] | SPEAKER_10   | La dérision, l'ironie, ça fait du bien.
+[1318.57s - 1319.11s] | SPEAKER_10   | Ça fait du bien.
+[1319.13s - 1320.35s] | SPEAKER_10   | Ah oui, ça fait du bien.
+[1321.57s - 1323.53s] | SPEAKER_02   | Je crois même d'être un peu libandule à l'heure.
+[1323.53s - 1332.75s] | SPEAKER_02   | C'est une façon de se moquer que je trouve assez intelligente et picturalement intéressante.
+[1333.37s - 1338.05s] | SPEAKER_02   | Inattendue, mais les Suisses sont des bons peintres, sont des bons cinéastes.
+[1338.61s - 1342.09s] | SPEAKER_02   | C'est la face classique des Suisses. C'est tout ce qu'on ne voit pas quand on se promène chez eux.
+[1343.08s - 1345.86s] | SPEAKER_04   | Cette année, la Suisse a surpris plus d'un visiteur.
+[1346.56s - 1350.08s] | SPEAKER_04   | Prochain rendez-vous de la Biennale d'art contemporain à Venise dans deux ans.
+[1353.78s - 1357.40s] | SPEAKER_08   | Retour en Azerbaïdjan où vient de s'achever la COP 29.
+[1357.58s - 1360.42s] | SPEAKER_08   | Prenons cette fois la direction de la campagne azerbaïdjanaise
+[1360.42s - 1362.00s] | SPEAKER_08   | où une initiative a vu le jour.
+[1362.22s - 1365.78s] | SPEAKER_08   | Initiative pour aider les femmes des régions rurales à s'émanciper.
+[1366.22s - 1368.96s] | SPEAKER_08   | C'est un reportage signé Anne-Sophie Pierry et Samuel Bernard.
+[1374.10s - 1377.60s] | SPEAKER_07   | Environ trois fois par mois, Kifayat quitte Bakou, la capitale,
+[1377.98s - 1380.56s] | SPEAKER_07   | pour aller à la petite ville de Massali retrouver ses parents.
+[1382.26s - 1385.52s] | SPEAKER_07   | Et les femmes qu'elle a réunies chez eux autour d'un projet de fabrication
+[1385.52s - 1388.52s] | SPEAKER_07   | de chaussons traditionnels, lancés il y a maintenant 4 ans.
+[1389.02s - 1390.98s] | SPEAKER_07   | Ce jour-là, c'est la vérification des modèles.
+[1391.58s - 1394.68s] | SPEAKER_05   | On est en train de réfléchir, peut-être leur mettre une deuxième couche
+[1394.68s - 1396.02s] | SPEAKER_05   | parce que là, ils sont très fins.
+[1398.38s - 1399.62s] | SPEAKER_07   | Sivana a 39 ans.
+[1399.92s - 1401.54s] | SPEAKER_07   | Elle est aujourd'hui responsable des salariés,
+[1401.94s - 1403.84s] | SPEAKER_07   | passée de 1 à 20 en 4 ans.
+[1404.40s - 1407.04s] | SPEAKER_07   | Elle n'avait jamais travaillé ni gagné de salaire auparavant.
+[1408.24s - 1411.50s] | SPEAKER_06   | Je me sens très heureuse, libre, heureuse et forte.
+[1411.80s - 1413.52s] | SPEAKER_06   | Ce travail m'a donné confiance en moi.
+[1415.52s - 1419.24s] | SPEAKER_07   | Sévana gagne aujourd'hui 250 manettes, soit près de 140 euros.
+[1419.84s - 1422.54s] | SPEAKER_07   | Un revenu qui lui permet d'être plus indépendante financièrement.
+[1423.10s - 1427.42s] | SPEAKER_07   | L'initiative a aussi permis à Parvana de s'émanciper et de divorcer d'un mari violent.
+[1427.80s - 1431.20s] | SPEAKER_04   | Avant, j'étais renfermée sur moi-même, je me sentais tellement seule chez moi.
+[1431.64s - 1433.50s] | SPEAKER_04   | Mais depuis que je suis ici, je me suis ouverte.
+[1433.92s - 1435.68s] | SPEAKER_04   | J'ai commencé à changer des choses dans ma vie.
+[1436.12s - 1438.02s] | SPEAKER_04   | Ici, j'oublie les problèmes que j'ai à la maison.
+[1438.48s - 1441.80s] | SPEAKER_04   | Et grâce à la fabrique de chaussons, j'ai même pu ouvrir ma propre entreprise en ligne.
+[1443.66s - 1447.34s] | SPEAKER_07   | En plus de son initiative, Kifayat profite de ses venues à Massali
+[1447.34s - 1451.88s] | SPEAKER_07   | pour donner bénévolement des cours d'anglais aux adolescents ravis de revoir leur professeur.
+[1454.48s - 1457.04s] | SPEAKER_07   | Un moyen pour elle de faire évoluer les mentalités.
+[1459.75s - 1463.27s] | SPEAKER_05   | Une fois qu'ils maîtrisent l'anglais, c'est comme une arme.
+[1463.87s - 1468.49s] | SPEAKER_05   | Nous venons d'une société traditionnelle et dans une société traditionnelle, on n'a pas vraiment de choix.
+[1469.07s - 1473.49s] | SPEAKER_05   | Mais quand on apprend les langues, quand on apprend l'anglais, on comprend la façon dont fonctionne le monde.
+[1475.13s - 1482.49s] | SPEAKER_07   | Son engagement lui a valu un prix de l'ambassade des Etats-Unis ainsi qu'une bourse pour venir faire un stage de deux mois dans le pays.
+[1484.29s - 1487.11s] | SPEAKER_07   | C'est la première fois qu'elle revient ici depuis son retour.
+[1488.11s - 1493.03s] | SPEAKER_07   | Si le choix de Kifayat d'aider les femmes rurales émeut sa famille, il reste encore souvent incompris.
+[1493.79s - 1500.83s] | SPEAKER_17   | Quand je suis allée dans les zones rurales, il y a tellement de gens qui m'ont demandé, mais qu'est-ce que tu fais là ?
+[1500.83s - 1509.09s] | SPEAKER_05   | Tu devrais vivre à l'étranger ou à Bakou, travailler pour des grandes entreprises, devenir plus riche.
+[1509.57s - 1513.35s] | SPEAKER_05   | Et moi, j'ai toujours dit non. Moi, je veux faire quelque chose de bien.
+[1517.07s - 1520.63s] | SPEAKER_07   | Kifayat espère faire grandir encore son initiative pour aider les femmes.
+[1521.13s - 1526.19s] | SPEAKER_07   | Elle rêve à terme d'ouvrir un lieu de tourisme durable dans sa ville natale pour promouvoir la culture locale.
+[1526.19s - 1530.40s] | SPEAKER_08   | – Et on marque une courte pause sur TV5Monde.
+[1530.50s - 1533.28s] | SPEAKER_08   | On se retrouve dans un instant pour le décryptage de l'actualité politique.

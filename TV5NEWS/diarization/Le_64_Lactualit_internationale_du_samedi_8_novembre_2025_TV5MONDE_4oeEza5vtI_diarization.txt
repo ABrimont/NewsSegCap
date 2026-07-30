@@ -1,0 +1,272 @@
+INTERVALLE           | LOCUTEUR     | TEXTE
+----------------------------------------------------------------------------------------------------
+[008.02s - 011.74s] | SPEAKER_04   | Bienvenue sur TV5Monde, ravie de vous retrouver à la une de 64 minutes.
+[012.02s - 014.78s] | SPEAKER_04   | La stratégie redoutable des djihadistes au Mali.
+[015.18s - 018.64s] | SPEAKER_04   | Depuis près d'un mois, ils organisent une pénurie de carburant.
+[019.02s - 020.84s] | SPEAKER_04   | Les grands axes du pays sont bloqués.
+[021.00s - 027.62s] | SPEAKER_04   | La situation sécuritaire est telle que Paris demande à ses ressortissants de quitter le Mali, au moins temporairement.
+[028.20s - 030.10s] | SPEAKER_04   | En Iran, c'est une autre pénurie qui inquiète.
+[030.24s - 032.68s] | SPEAKER_04   | Il n'y a plus assez d'eau, notamment à Téhéran.
+[032.68s - 042.38s] | SPEAKER_04   | Le président iranien avertit les habitants que la capitale pourrait être évacuée si aucune pluie ne tombe d'ici à la fin de l'année.
+[042.76s - 045.10s] | SPEAKER_04   | 10 millions de personnes sont concernées.
+[045.64s - 049.02s] | SPEAKER_04   | Nous les avions quittés la veille du départ de la Transat Café-Lorre.
+[049.16s - 054.10s] | SPEAKER_04   | Thomas Coville et Benjamin Schwartz sont arrivés 2e dans la catégorie reine, l'ultime.
+[054.52s - 056.68s] | SPEAKER_04   | Et justement, on va les retrouver dans leur ultime.
+[057.38s - 058.96s] | SPEAKER_04   | C'était ce jeudi, donc leur victoire.
+[059.62s - 062.74s] | SPEAKER_04   | Ils seront en direct avec nous pour nous raconter cette course.
+[062.86s - 065.10s] | SPEAKER_04   | Alors quand je parle de victoire, c'est leur deuxième arrivée, vous l'avez compris.
+[065.96s - 070.18s] | SPEAKER_04   | Rosalia s'offre le luxe de sortir un nouvel album radicalement différent.
+[070.56s - 075.16s] | SPEAKER_04   | La reine de la pop espagnole nous surprend avec cette immersion dans la musique classique.
+[075.64s - 079.50s] | SPEAKER_04   | Elle passe d'une langue à l'autre, chantant même en français, vous l'entendrez.
+[080.02s - 084.28s] | SPEAKER_04   | Et dans notre débat, on s'interroge sur la place des mémoriaux éphémères,
+[084.28s - 089.92s] | SPEAKER_04   | ces fleurs, ces dessins, ces petits mots laissés par des anonymes au lendemain des attentats du 13 novembre 2015.
+[090.40s - 094.90s] | SPEAKER_04   | Ils ont été collectés, archivés, ils font partie de la mémoire et de l'histoire.
+[098.73s - 101.07s] | SPEAKER_04   | La pression djihadiste s'accentue au Mali.
+[101.23s - 105.77s] | SPEAKER_04   | La pénurie de carburant organisée par le GNIM touche tous les secteurs de l'économie.
+[106.29s - 108.57s] | SPEAKER_04   | La situation se dégrade pour la population.
+[108.79s - 112.35s] | SPEAKER_04   | Quant aux expatriés, ils sont fortement incités à quitter le pays.
+[112.81s - 114.51s] | SPEAKER_04   | Dernier appel en date, celui de la France.
+[114.61s - 115.81s] | SPEAKER_04   | Le récit d'Anne-Sophie Pierret.
+[117.45s - 120.79s] | SPEAKER_17   | Ambiance calme dans les rues de Bamako, en apparence seulement.
+[121.33s - 124.45s] | SPEAKER_17   | L'insécurité et les tensions explosent dans le pays ces dernières semaines,
+[124.95s - 130.79s] | SPEAKER_17   | à tel point que les autorités françaises recommandent à leurs ressortissants de quitter temporairement le Mali dès que possible.
+[131.45s - 136.43s] | SPEAKER_17   | La France emboîte le pas au Royaume-Uni et aux Etats-Unis qui avaient pris cette décision fin octobre.
+[136.81s - 138.75s] | SPEAKER_17   | Dans la capitale, cette annonce est critiquée.
+[139.21s - 142.91s] | SPEAKER_15   | Nous disons au ministre Abdoulaye Diop de ne plus jamais recevoir un Français,
+[142.91s - 146.79s] | SPEAKER_15   | Ni un Français, ni un Américain, ils sont tous des ennemis du Mali.
+[147.03s - 149.35s] | SPEAKER_15   | Ce sont eux qui ont besoin du Mali et non le contraire.
+[150.21s - 155.03s] | SPEAKER_17   | Depuis plusieurs semaines, le JNIM, du nom de ce groupe djihadiste affilié à Al-Qaïda,
+[155.67s - 157.93s] | SPEAKER_17   | impose un blocus sur les importations de carburant.
+[158.69s - 163.61s] | SPEAKER_17   | Tous les camions-citernes venus des États voisins sont empêchés d'entrer au Mali ou attaqués quotidiennement.
+[164.15s - 166.25s] | SPEAKER_17   | Les chauffeurs prennent la route au péril de leur vie.
+[166.65s - 168.49s] | SPEAKER_10   | On ne sait jamais si on rentrera vivant.
+[169.17s - 169.79s] | SPEAKER_10   | Seul Dieu le sait.
+[170.27s - 171.75s] | SPEAKER_10   | Si Dieu te sauve, tant mieux.
+[171.75s - 172.77s] | SPEAKER_10   | dans le cas contraire.
+[173.47s - 177.53s] | SPEAKER_17   | Ce blocus vise à paralyser l'économie et étouffer Bamako et les militaires au pouvoir
+[177.53s - 180.91s] | SPEAKER_17   | qui ont décidé de fermer temporairement écoles et universités.
+[181.66s - 187.78s] | SPEAKER_12   | Cette décision s'explique par des perturbations dans l'approvisionnement en carburant
+[187.78s - 192.18s] | SPEAKER_12   | qui affectent les mouvements des acteurs de l'école.
+[192.88s - 196.32s] | SPEAKER_17   | Assimi Goïta, le général au pouvoir depuis deux coups d'État en 2020,
+[196.52s - 199.96s] | SPEAKER_17   | puis 2021, peine à endiguer les attaques djihadistes sur le terrain
+[199.96s - 201.58s] | SPEAKER_17   | qui se multiplient ces derniers mois.
+[201.82s - 208.86s] | SPEAKER_17   | Le chef militaire malien avait rompu avec les anciens alliés occidentaux, dont la France, qui a mis fin à l'opération Barkhane en 2022.
+[209.52s - 213.86s] | SPEAKER_17   | Asimigoïta a fait appel à des paramilitaires russes pour lutter contre les groupes armés.
+[214.34s - 221.48s] | SPEAKER_17   | Des spécialistes de plusieurs groupes de réflexion alertent, Bamako pourrait tomber dans les semaines à venir, entraînant la chute du régime militaire.
+[223.00s - 229.88s] | SPEAKER_04   | Après la Cour pénale internationale, c'est la justice turque qui émet un mandat d'arrêt contre Benjamin Netanyahou pour crime de guerre,
+[229.88s - 233.12s] | SPEAKER_04   | mais aussi génocides, ce qui n'était pas retenu par la CPI.
+[233.46s - 235.88s] | SPEAKER_04   | Plusieurs responsables israéliens sont aussi visés,
+[236.10s - 238.00s] | SPEAKER_04   | comme le ministre de la Défense, Israël Katz,
+[238.34s - 241.52s] | SPEAKER_04   | ou le ministre de la Sécurité nationale, Itamar Ben-Gevir.
+[242.09s - 245.61s] | SPEAKER_04   | Les autorités israéliennes qui devront peut-être un jour s'expliquer
+[245.61s - 248.43s] | SPEAKER_04   | sur les conditions de détention de certains Palestiniens.
+[248.91s - 253.67s] | SPEAKER_04   | Cette enquête du journal britannique Guardian affirme qu'Israël détient des Palestiniens
+[253.67s - 256.69s] | SPEAKER_04   | dans une prison souterraine, dans des conditions inhumaines,
+[257.05s - 258.79s] | SPEAKER_04   | privées notamment de la lumière du jour.
+[258.79s - 262.47s] | SPEAKER_04   | On retrouve Betsabeh Salen, notre correspondante à Tel Aviv.
+[263.03s - 272.35s] | SPEAKER_04   | Bonsoir Betsabeh, on parle du complexe pénitentiaire de Raqefet, où est détenu une centaine de prisonniers.
+[272.61s - 276.19s] | SPEAKER_03   | Oui, effectivement, Raqefet qui a été créé dans les années 80.
+[276.31s - 280.13s] | SPEAKER_03   | A l'origine, c'était pour accueillir les grands criminels, qui a été fermé par la suite
+[280.13s - 285.07s] | SPEAKER_03   | et qui a été réouverte sous l'impulsion du ministre d'extrême droite, Ben Gvir,
+[285.21s - 289.49s] | SPEAKER_03   | suite au massacre du 7 octobre, pour accueillir notamment les terroristes
+[289.49s - 293.81s] | SPEAKER_03   | qui ont activement participé au massacre du 7 octobre.
+[293.89s - 303.05s] | SPEAKER_03   | Alors parmi ces terroristes, ils sont détenus dans des conditions que l'administration pénitentiaire elle-même qualifie de conditions minimales.
+[303.55s - 307.57s] | SPEAKER_03   | Selon l'article du Guardian, ces prisonniers ne voient pas la lumière de jour,
+[307.67s - 312.73s] | SPEAKER_03   | puisque même s'ils sortent une heure de leur cellule, c'est pour rester dans cette prison souterraine.
+[312.85s - 316.71s] | SPEAKER_03   | Ils sont quasiment privés de tout contact avec l'extérieur.
+[316.71s - 322.11s] | SPEAKER_03   | Ils reçoivent des rations alimentaires qui sont absolument minimales et ils sont victimes de mauvais traitements.
+[322.25s - 329.01s] | SPEAKER_03   | Selon le comité contre la torture en Israël, qui est la principale source d'informations de cet article du Guardian,
+[329.17s - 333.99s] | SPEAKER_03   | deux civils palestiniens ont même passé plusieurs mois dans cette prison sans raison apparente.
+[334.07s - 336.31s] | SPEAKER_03   | On n'a pas pu vérifier en revanche cette information.
+[337.03s - 342.95s] | SPEAKER_04   | Et depuis le début de la guerre, en général, les prisonniers palestiniens sont détenus dans des conditions bien plus difficiles.
+[342.95s - 354.03s] | SPEAKER_03   | Oui tout à fait, c'est ce que toutes les enquêtes des médias ici ainsi que les ONG vont dans ce sens.
+[354.19s - 361.07s] | SPEAKER_03   | D'ailleurs le ministre Ben Gvir lui-même se targue de ces difficiles conditions de détention des Palestiniens.
+[361.15s - 363.95s] | SPEAKER_03   | Vous savez la presse ici parle du régime Ben Gvir.
+[364.07s - 372.89s] | SPEAKER_03   | Alors même la Cour suprême a déploré les rations de nourriture jugées insuffisantes aux prisonniers palestiniens il y a à peine deux mois.
+[372.89s - 381.99s] | SPEAKER_03   | Mais malgré les ordonnances judiciaires, selon plusieurs indications, les mêmes conditions abusives dans ces prisons se poursuivent.
+[382.49s - 385.31s] | SPEAKER_04   | Bessabé Salem en direct de Tel Aviv, merci.
+[386.25s - 391.25s] | SPEAKER_04   | Et malgré une trêve précaire, malgré les destructions, la vie reprend dans la bande de Gaza.
+[391.71s - 394.73s] | SPEAKER_04   | Voyez la joie de ces étudiants de l'université Al-Aqsa.
+[395.09s - 396.89s] | SPEAKER_04   | Ils ont reçu leur diplôme.
+[397.19s - 399.47s] | SPEAKER_04   | La suite nous est racontée par Christina Moleova.
+[401.10s - 403.36s] | SPEAKER_05   | Cela fait deux ans qu'ils attendent ce moment.
+[403.98s - 409.06s] | SPEAKER_05   | Sous une tente montée spécialement pour l'occasion, au cœur même du camp de déplacés de Khan Younes,
+[409.54s - 413.86s] | SPEAKER_05   | ces dizaines d'étudiants de l'université Al-Aqsa célèbrent enfin leur remise de diplôme.
+[414.68s - 418.24s] | SPEAKER_05   | Je ne suis pas seulement diplômée en langue anglaise et en méthode d'enseignement,
+[418.68s - 424.74s] | SPEAKER_03   | mais aussi la preuve vivante que l'esprit humain ne peut être vaincu, quelle que soit la dureté des circonstances.
+[426.34s - 431.40s] | SPEAKER_17   | Il ne faut jamais perdre espoir. La guerre n'est pas la fin du chemin, mais le début d'un nouveau chemin.
+[431.78s - 433.24s] | SPEAKER_17   | Nous surmonterons tout, si Dieu le veut.
+[433.24s - 438.02s] | SPEAKER_05   | C'est la première promotion diplômée depuis le début de la guerre dans la bande de Gaza.
+[438.66s - 443.74s] | SPEAKER_05   | Pendant toute l'offensive israélienne, étudiants et enseignants ont dû improviser pour maintenir les cours,
+[444.12s - 448.76s] | SPEAKER_05   | tout en faisant face aux pénuries de nourriture, aux bombardements et aux déplacements quasi quotidiens.
+[450.10s - 453.84s] | SPEAKER_01   | Nous avons continué à enseigner avec les moyens les plus simples disponibles,
+[454.28s - 458.62s] | SPEAKER_01   | en utilisant la technologie dont nous disposions, via les réseaux sociaux et les groupes WhatsApp.
+[458.62s - 463.18s] | SPEAKER_01   | Nous avons invité nos étudiants à interagir avec nous et leur réponse a été formidable.
+[463.82s - 468.96s] | SPEAKER_05   | Depuis l'entrée en vigueur du cessez-le-feu entre Israël et le Hamas, les écoles rouvrent leurs portes.
+[469.52s - 474.26s] | SPEAKER_05   | L'université publique Al-Azhar de Gaza s'apprête même à reprendre les cours en présentiel.
+[474.90s - 476.52s] | SPEAKER_05   | Mais les conditions restent précaires.
+[477.02s - 479.02s] | SPEAKER_05   | Matériel endommagé, bâtiments détruits.
+[479.52s - 484.72s] | SPEAKER_05   | Selon les Nations Unies, plus de 95% des locaux des 11 universités de l'enclave palestinienne
+[484.72s - 488.58s] | SPEAKER_05   | ont été ciblés lors des opérations militaires de l'armée israélienne.
+[489.14s - 491.78s] | SPEAKER_05   | Malgré tout, les enseignants ne perdent pas espoir.
+[492.70s - 496.44s] | SPEAKER_11   | Avant la guerre, l'université accueillait environ 4000 étudiants.
+[496.64s - 499.80s] | SPEAKER_11   | La bonne surprise, c'est que cette année, ce nombre est beaucoup plus élevé.
+[500.28s - 505.76s] | SPEAKER_11   | Cela démontre qu'il existe une volonté palestinienne vivante et inébranlable dans le cœur de tous nos étudiants.
+[507.36s - 513.26s] | SPEAKER_05   | Selon plusieurs ONG, trois présidents d'universités, des centaines de professeurs et des milliers d'étudiants ont été tués.
+[513.68s - 515.62s] | SPEAKER_05   | Une lourde perte pour le savoir palestinien.
+[517.05s - 520.83s] | SPEAKER_04   | 10 millions de personnes obligées de quitter leur ville à cause d'un manque d'eau.
+[520.83s - 526.07s] | SPEAKER_04   | Ce n'est pas un scénario hollywoodien, mais l'annonce faite par le président iranien à la télévision,
+[526.57s - 531.43s] | SPEAKER_04   | il avertit une nouvelle fois les habitants de Téhéran, s'il ne pleut pas d'ici la fin de l'année,
+[531.51s - 533.41s] | SPEAKER_04   | la capitale pourrait être évacuée.
+[533.75s - 536.03s] | SPEAKER_04   | Les explications de Philippine de Clarentonère.
+[537.36s - 541.44s] | SPEAKER_02   | Pas une goutte de pluie tombée sur Téhéran depuis le printemps.
+[542.54s - 545.46s] | SPEAKER_02   | Face à la sécheresse sans précédent qui frappe le pays,
+[546.12s - 550.36s] | SPEAKER_02   | les autorités annoncent limiter la consommation d'eau dans la capitale.
+[551.60s - 558.50s] | SPEAKER_08   | Nous prévoyons de réduire la pression de l'eau à zéro, soit une coupure totale certaines nuits lorsque la consommation d'eau est moindre.
+[559.10s - 563.58s] | SPEAKER_08   | Cela permettra d'éviter le gaspillage, même si cela causera quelques désagréments.
+[564.44s - 568.82s] | SPEAKER_02   | Économiser le moindre litre en attendant l'arrivée des précipitations.
+[569.52s - 572.40s] | SPEAKER_02   | Car bientôt, les réserves en eau seront épuisées.
+[573.12s - 580.84s] | SPEAKER_02   | Le principal barrage en eau potable alimentant les 10 millions d'habitants de la ville n'est rempli qu'à 8% de sa capacité.
+[581.50s - 584.26s] | SPEAKER_02   | Dans deux semaines, il sera complètement à sec.
+[584.98s - 588.82s] | SPEAKER_02   | Pour le président iranien, les mesures prises pourraient ne pas suffire.
+[590.40s - 596.10s] | SPEAKER_15   | Même si nous rationnons, s'il ne pleut pas d'ici là, nous allons manquer d'eau et devrons évacuer Théa.
+[596.86s - 599.50s] | SPEAKER_02   | Si ce scénario semble impossible à mettre en œuvre,
+[599.98s - 602.72s] | SPEAKER_02   | cette déclaration, qui a choqué de nombreux Iraniens,
+[603.14s - 605.94s] | SPEAKER_02   | en dit long sur l'impuissance des autorités du pays.
+[606.78s - 608.24s] | SPEAKER_00   | Il n'y a pas de solution de rechange.
+[608.24s - 622.10s] | SPEAKER_00   | Les autorités ont construit une canalisation pour amener de l'eau d'un barrage qui est à 130 km au nord-ouest de Téhéran.
+[622.10s - 626.74s] | SPEAKER_00   | Mais ce barrage lui-même n'est rempli qu'à 30%.
+[626.74s - 630.22s] | SPEAKER_00   | Et donc très vite, on va avoir une situation de catastrophe,
+[630.38s - 634.10s] | SPEAKER_00   | puisque les experts affirment qu'il n'y aura pas de pluie durant ces prochaines semaines.
+[634.10s - 649.06s] | SPEAKER_02   | Aux pénuries d'eau s'ajoutent celles quotidiennes d'électricité. Dans un pays écrasé par l'inflation et acculé par les sanctions, la population iranienne a plus que jamais le sentiment d'avoir atteint un point de non-retour.
+[651.48s - 656.20s] | SPEAKER_04   | Une image des dégâts causés par le passage d'une violente tornade dans le sud du Brésil.
+[656.42s - 659.38s] | SPEAKER_04   | Les vents ont atteint jusqu'à 250 km heure.
+[659.80s - 665.66s] | SPEAKER_04   | Selon les autorités locales, au moins 5 personnes sont mortes et quelques 130 autres ont été blessées.
+[666.32s - 670.86s] | SPEAKER_04   | Le Brésil où s'ouvre lundi la COP 30, ce sera à Belém en Amazonie.
+[670.86s - 673.02s] | SPEAKER_04   | Le président Lula prévient.
+[673.02s - 685.94s] | SPEAKER_09   | « La terre ne peut plus supporter le modèle de développement basé sur l'utilisation intensive des combustibles fossiles qui a prévalu au cours des 200 dernières années. »
+[685.94s - 691.88s] | SPEAKER_04   | Et parmi les nombreuses alertes lancées par les Nations Unies, il y a l'impact des guerres sur l'environnement.
+[692.02s - 692.92s] | SPEAKER_04   | Bonsoir Grégory Fontana.
+[693.00s - 693.34s] | SPEAKER_15   | Bonsoir.
+[693.84s - 700.70s] | SPEAKER_04   | Trop souvent oublié, il est pourtant catastrophique à tel point qu'il est envisagé d'inscrire le crime écocide dans le droit pénal international.
+[700.70s - 705.36s] | SPEAKER_15   | Oui, et pour commencer, regardez ces images. Elles ont aujourd'hui valeur d'archive.
+[705.92s - 710.00s] | SPEAKER_15   | Ce sont celles de paysans gazaouis qui cultivent leurs terres.
+[710.10s - 712.52s] | SPEAKER_15   | Ces images ont été tournées il y a six ans.
+[712.64s - 715.86s] | SPEAKER_15   | Et puis après deux ans d'intervention militaire israélienne dans la bande de Gaza,
+[716.46s - 722.62s] | SPEAKER_15   | le résultat est simple. 97% soit la quasi-totalité des terres arboricoles ont disparu.
+[722.76s - 726.76s] | SPEAKER_15   | 82% des cultures totalement détruites.
+[726.76s - 733.16s] | SPEAKER_15   | À quoi il faut ajouter la contamination de l'eau par les munitions, la gestion devenue impossible des eaux usées,
+[733.64s - 740.60s] | SPEAKER_15   | sans oublier les 61 millions de tonnes de débris, pour la plupart eux aussi contaminés et qui doivent être maintenant déblayés.
+[740.96s - 746.84s] | SPEAKER_04   | Autre exemple, Grégory, toujours dans l'actualité récente, la destruction il y a trois ans d'un barrage en Ukraine.
+[746.96s - 751.26s] | SPEAKER_15   | Alors vous vous souvenez peut-être de ces images qui étaient quand même particulièrement spectaculaires.
+[751.26s - 756.70s] | SPEAKER_15   | Vous l'avez dit, ça se passe en Ukraine. Ce sont les images du barrage de Kakhovka, pulvérisé à coups de dynamite.
+[756.76s - 760.30s] | SPEAKER_15   | sans que l'on sache d'ailleurs si c'était l'œuvre des Ukrainiens ou bien des Russes.
+[760.38s - 765.32s] | SPEAKER_15   | Mais en attendant, l'effet a été immédiat en aval, donc en dessous du barrage.
+[765.62s - 769.48s] | SPEAKER_15   | Ce sont 600 km² de terre qui ont été inondées par des eaux polluées,
+[769.88s - 773.12s] | SPEAKER_15   | par des déchets en tout genre qui menacent non seulement les vies humaines,
+[773.46s - 776.66s] | SPEAKER_15   | mais aussi plusieurs espèces animales qui étaient déjà en danger.
+[777.10s - 782.80s] | SPEAKER_15   | En amont, donc au-dessus de ce barrage, c'est un problème de sécheresse qui s'est posé dans l'immédiat.
+[782.80s - 788.98s] | SPEAKER_15   | L'eau est devenue de plus en plus rare et ce sont 1,5 million d'hectares de terres agricoles qui ont manqué d'eau.
+[789.36s - 795.68s] | SPEAKER_15   | 1,5 million d'hectares, c'est l'équivalent d'une ville comme Mexico qui est quand même, rappelons-le, la deuxième plus grande ville au monde.
+[795.84s - 799.58s] | SPEAKER_04   | Et on part maintenant en Haïti où là, la situation conjugue tous les phénomènes.
+[799.84s - 803.52s] | SPEAKER_15   | Oui, c'est un véritable cocktail explosif en matière d'environnement.
+[803.92s - 808.58s] | SPEAKER_15   | Entre la violence générée par les gangs, les catastrophes naturelles ou bien climatiques à répétition,
+[808.58s - 812.50s] | SPEAKER_15   | tels les séismes ou bien les ouragans, la déforestation.
+[812.92s - 815.88s] | SPEAKER_15   | Aujourd'hui, Haïti a perdu 98% de ses forêts.
+[816.30s - 820.26s] | SPEAKER_15   | On ajoute à cela la pauvreté, l'insalubrité, vecteurs de maladies.
+[820.52s - 821.86s] | SPEAKER_15   | Et la liste est encore bien longue.
+[822.04s - 825.22s] | SPEAKER_04   | Et les Nations Unies alertent sur une conséquence importante.
+[825.32s - 828.42s] | SPEAKER_15   | Oui, parce que ces effets sont particulièrement pervers.
+[828.42s - 835.10s] | SPEAKER_15   | Il faut savoir que ces guerres et ces conflits sont à l'origine de déplacements massifs de populations à travers le monde.
+[835.10s - 841.40s] | SPEAKER_15   | Ne serait-ce que cette année, depuis le début de cette année, 117 millions de personnes ont fui leur pays,
+[841.80s - 847.06s] | SPEAKER_15   | ce qui provoque à leur tour des tensions, voire des conflits, voire même dans certains cas des guerres.
+[847.36s - 855.24s] | SPEAKER_04   | Merci Grégory Furtada pour ce décryptage, alors que la COP30, on le rappelle, s'ouvre lundi à Belém au Brésil.
+[855.46s - 862.10s] | SPEAKER_04   | Et si pour protéger l'environnement, il fallait le surveiller depuis l'espace, c'est l'info en plus de 64 minutes.
+[862.10s - 871.93s] | SPEAKER_04   | chaque samedi nous allons revenir sur l'une des nombreuses productions de notre rédaction web
+[871.93s - 877.63s] | SPEAKER_04   | aujourd'hui amira mafoudi nous dit tout de sentinelle 1d ce satellite radar lancé cette
+[877.63s - 883.27s] | SPEAKER_04   | semaine scrute notre planète pour mieux la protéger ça c'est le décollage d'un satellite qui va
+[883.27s - 887.39s] | SPEAKER_16   | permettre à l'europe de franchir une nouvelle étape dans sa conquête spatiale ce 4 novembre
+[887.39s - 894.23s] | SPEAKER_16   | 2025 à 18h03 heure locale la fusée ariane 6 a décollé depuis kourou en guienne française pour
+[894.23s - 899.27s] | SPEAKER_16   | mettre en orbite un nouveau satellite. Il s'appelle Sentinel 1D. Mais pourquoi ce
+[899.27s - 903.47s] | SPEAKER_16   | lancement était si important pour le programme spatial européen ? Sentinel 1D,
+[903.47s - 907.31s] | SPEAKER_16   | c'est le tout dernier né du programme Copernicus. Copernicus est le programme
+[907.31s - 911.05s] | SPEAKER_16   | européen d'observation de la Terre. Il permet de collecter des données sur
+[911.05s - 915.23s] | SPEAKER_16   | l'environnement, le climat, les océans, les forêts, la qualité de l'air ou encore
+[915.23s - 919.07s] | SPEAKER_16   | les catastrophes naturelles. Ce satellite, lui, il a une mission bien précise.
+[919.07s - 923.59s] | SPEAKER_16   | Observer la Terre de jour comme de nuit, même quand il y a des nuages. Il pourra
+[923.59s - 927.03s] | SPEAKER_16   | suivre la fonte des glaces, la dérive des icebergs, les glissements de terrain ou le
+[927.03s - 931.57s] | SPEAKER_16   | déversement des hydrocarbures dans nos mers. Bref, tout ce qui aide les scientifiques et
+[931.57s - 936.25s] | SPEAKER_16   | les autorités à comprendre les changements climatiques et à mieux réagir face aux crises
+[936.25s - 944.17s] | SPEAKER_16   | environnementales. Sentinel-1D tournera à 693 km d'altitude sur une orbite dite
+[944.17s - 949.27s] | SPEAKER_16   | héliosynchrone. Ça veut dire qu'il passera toujours au-dessus des mêmes zones à la même
+[949.27s - 952.77s] | SPEAKER_16   | Et ce lancement, c'est aussi un symbole fort pour l'Europe.
+[952.89s - 956.63s] | SPEAKER_16   | Il représente un retour en force du programme spatial européen.
+[956.75s - 963.79s] | SPEAKER_16   | Grâce à Ariane 6, l'agence spatiale européenne rattrape en partie son retard sur les Etats-Unis et SpaceX.
+[964.37s - 967.91s] | SPEAKER_16   | Les pays européens cherchent surtout à reprendre le contrôle de leur destin spatial,
+[968.47s - 971.85s] | SPEAKER_16   | un enjeu à la fois environnemental, sécuritaire et économique.
+[972.77s - 975.49s] | SPEAKER_04   | Voilà, n'hésitez pas à aller sur notre site tv50.com
+[975.49s - 979.65s] | SPEAKER_04   | où sont nos réseaux sociaux pour découvrir d'autres de nos productions.
+[980.25s - 981.65s] | SPEAKER_04   | Les suites de l'affaire Chine.
+[981.89s - 984.93s] | SPEAKER_04   | Le géant chinois échappe de peu à la suspension en France.
+[985.05s - 988.49s] | SPEAKER_04   | Le gouvernement prévient que la plateforme restera sous surveillance rapprochée.
+[989.23s - 993.49s] | SPEAKER_04   | Je cite, « Shane ne propose plus aucun produit illicite comme les poupées pédopornographiques
+[994.21s - 997.88s] | SPEAKER_04   | ou encore des armes de classe A. »
+[997.88s - 1001.44s] | SPEAKER_04   | Nous les avions eues juste avant leur grand départ, celui de la Transat Café-Lor.
+[1001.56s - 1005.78s] | SPEAKER_04   | Thomas Coville et Benjamin Schwartz sont arrivés deuxième dans la catégorie reine,
+[1005.78s - 1010.98s] | SPEAKER_04   | l'ultime, 10 jours, 17h30 et 9 secondes pour allier Le Havre et Fort-de-France.
+[1011.66s - 1016.72s] | SPEAKER_04   | Bonsoir, vous étiez à 4h26 et 11 secondes des vainqueurs, Tom Laperche et Franck Camas.
+[1017.18s - 1021.69s] | SPEAKER_04   | Heureux malgré tout, Thomas Coville ?
+[1021.69s - 1024.91s] | SPEAKER_14   | Oui, très satisfait du match plein qu'on a fait ensemble.
+[1025.81s - 1031.63s] | SPEAKER_14   | On a eu une bagarre très importante avec SVR, Lazartic comme vous l'avez dit qui avait gagné à la fin,
+[1031.75s - 1034.67s] | SPEAKER_14   | mais aussi avec Actual et on a fait une belle trajectoire.
+[1034.67s - 1038.47s] | SPEAKER_14   | Nous, marins, on est attachés à la trajectoire qu'on fait avec la météorologie.
+[1039.13s - 1044.51s] | SPEAKER_14   | Et grâce à des satellites comme Sentinelle, on a bien tiré notre épingle du jeu tout au long.
+[1044.77s - 1046.13s] | SPEAKER_04   | Je vois que vous avez bien suivi le journal.
+[1046.51s - 1049.33s] | SPEAKER_04   | Alors Benjamin, vous dites que ça s'est joué à un nuage près.
+[1051.36s - 1055.04s] | SPEAKER_13   | Effectivement, justement, en parlant de satellites, pour la traversée du Poteau Noir,
+[1055.32s - 1059.86s] | SPEAKER_13   | qui est la zone de convergence intertropicale, on utilise les images satellites en temps réel
+[1059.86s - 1066.29s] | SPEAKER_13   | pour voir la trajectoire des nuages, leur évolution, s'ils sont sur une phase de maturité, etc.
+[1066.29s - 1071.69s] | SPEAKER_13   | pour acheter notre trajectoire et en sortie de Porte-Noire, on s'est retrouvé à la même latitude que SVR
+[1071.69s - 1074.87s] | SPEAKER_13   | et lui a réussi à sortir d'un nuage alors que nous on est resté bloqué dessous
+[1074.87s - 1082.28s] | SPEAKER_13   | et il a pu reprendre un avantage assez conséquent qu'on n'a jamais réussi à combler jusqu'à la fin de la course.
+[1082.52s - 1084.92s] | SPEAKER_13   | Donc oui, ça s'est joué à close près.
+[1085.16s - 1087.34s] | SPEAKER_04   | À un nuage près, donc voilà pourquoi vous êtes arrivé deuxième.
+[1087.68s - 1091.68s] | SPEAKER_04   | Alors le secret de votre performance, c'est le bateau bien sûr, mais aussi votre binôme.
+[1091.80s - 1095.30s] | SPEAKER_04   | C'était un peu une première fois, alors vraiment l'alchimie a fonctionné.
+[1095.30s - 1098.00s] | SPEAKER_04   | Alors Thomas, j'ai lu « La clé des vieux, c'est les jeunes ».
+[1098.00s - 1099.28s] | SPEAKER_04   | Super compliment, Benjamin.
+[1102.62s - 1104.34s] | SPEAKER_14   | Ça me paraît être une évidence.
+[1105.68s - 1107.80s] | SPEAKER_14   | Le monde est aujourd'hui…
+[1107.80s - 1112.06s] | SPEAKER_14   | On a écouté tout votre sommaire, là.
+[1112.60s - 1114.68s] | SPEAKER_14   | C'est un peu triste et il est bien temps
+[1114.68s - 1120.02s] | SPEAKER_14   | qu'on laisse la clé du monde et de l'avenir aux jeunes
+[1120.02s - 1121.42s] | SPEAKER_14   | pour qu'ils aillent mieux.
+[1121.96s - 1123.74s] | SPEAKER_14   | C'est ce que j'ai essayé de faire avec Benjamin
+[1123.74s - 1125.24s] | SPEAKER_14   | et je n'ai pas été déçu.
+[1125.24s - 1130.52s] | SPEAKER_14   | mais on ne le sait pas avant d'avoir essayé et donc j'invite tous nos politiques à essayer de
+[1130.52s - 1134.72s] | SPEAKER_14   | donner la main aux jeunes pour que ça soit mieux benjamin schwartz alors j'imagine que vous êtes
+[1134.72s - 1140.36s] | SPEAKER_04   | d'accord j'ai compris que vous êtes devenu accro peut-être à l'ultime peut-être peut-être à thomas
+[1140.36s - 1147.89s] | SPEAKER_13   | peut-être au bateau c'est sûr que ces bateaux là c'est vraiment une autre dimension quoi la
+[1147.89s - 1154.55s] | SPEAKER_13   | dimension ultime de la course au large c'est des sensations qui sont mais juste dingue et
+[1154.55s - 1164.22s] | SPEAKER_13   | aimer naviguer ensemble et naviguer sur ce bateau contre ses beaux concurrents avec un plateau exceptionnel.
+[1167.89s - 1181.18s] | SPEAKER_13   | On a essayé de partager les images qu'on a envoyées et ça donne du sens aussi à ce qu'on fait, nos émotions et la beauté.
+[1183.60s - 1188.36s] | SPEAKER_04   | Eh bien merci infiniment d'avoir répondu présent, de nous avoir parlé de votre course.
+[1188.48s - 1192.96s] | SPEAKER_04   | Encore bravo pour cette deuxième place, Thomas Coville et Benjamin Schwartz.
+[1193.10s - 1196.12s] | SPEAKER_04   | Merci et on espère vous retrouver très vite pour de nouvelles aventures.
+[1196.20s - 1196.52s] | SPEAKER_04   | A bientôt.
+[1196.52s - 1203.63s] | SPEAKER_04   | elle nous embarque elle dans un nouvel univers rosalia la star de la pop espagnole a surpris
+[1203.63s - 1208.85s] | SPEAKER_04   | son monde avec luxe un quatrième album inspiré par la musique classique mais aussi l'art sous
+[1208.85s - 1219.40s] | SPEAKER_04   | toutes ses formes alison delpierre est conquise il y a dix jours elle a surpris le monde entier
+[1219.40s - 1234.63s] | SPEAKER_06   | avec ce titre rosalia sort du cadre comme toujours un chant lyrique en anglais allemand et espagnol
+[1234.63s - 1243.66s] | SPEAKER_06   | dans une ambiance mystique avec ce clip truffé de références à l'histoire de l'art à la religion et
+[1243.66s - 1259.00s] | SPEAKER_06   | à blanche neige avec la participation de bjork qui apparaît sous forme d'oiseaux pop star catalan
+[1259.00s - 1266.54s] | SPEAKER_06   | a directement donné le ton de son quatrième album luxe à fin d'heure ce room for match
+[1266.54s - 1280.50s] | SPEAKER_07   | Un album évoquant les passions, la violence du sentiment amoureux ou encore la spiritualité,
+[1280.94s - 1285.02s] | SPEAKER_06   | avec un hommage aux saintes, comme Jeanne d'Arc ou encore Rosalie de Palerme.
+[1285.46s - 1287.08s] | SPEAKER_06   | Chaque titre a du mystique.
+[1288.08s - 1290.52s] | SPEAKER_06   | Enregistré avec l'orchestre symphonique londonien,
+[1291.04s - 1295.10s] | SPEAKER_06   | 18 morceaux, 13 langues dont l'ukrainien, le mandarin ou encore l'arabe.
+[1295.10s - 1302.01s] | SPEAKER_07   | de ce qu'elle a proposé avant.
+[1317.55s - 1320.47s] | SPEAKER_06   | Et plutôt que de se reposer sur ses acquis,
+[1320.89s - 1325.71s] | SPEAKER_06   | Rosalia continue à explorer et bousculer les codes de la musique en la transcendant.
+[1325.71s - 1332.81s] | SPEAKER_06   | Entre tradition et modernité, la Catalane démontre surtout une chose, sa liberté absolue.

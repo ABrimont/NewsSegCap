@@ -1,0 +1,309 @@
+INTERVALLE           | LOCUTEUR     | TEXTE
+----------------------------------------------------------------------------------------------------
+[000.00s - 001.84s] | SPEAKER_01   | d'informations quotidiens.
+[002.52s - 004.64s] | SPEAKER_01   | Au lendemain des Jeux Olympiques de Paris,
+[004.82s - 007.44s] | SPEAKER_01   | peut-on encore aimer le sport de haut niveau ?
+[007.44s - 009.58s] | SPEAKER_01   | C'est la question à un brin provocatrice
+[009.58s - 012.02s] | SPEAKER_01   | que pose la chercheuse Pauline Londex.
+[012.16s - 014.84s] | SPEAKER_01   | Elle prône la mise en place de nouveaux modèles sportifs
+[014.84s - 015.80s] | SPEAKER_01   | plus inclusifs.
+[016.10s - 018.26s] | SPEAKER_01   | On en parle avec elle dans notre Grand Angle.
+[018.90s - 021.18s] | SPEAKER_01   | Au programme de notre page culture ce soir,
+[021.26s - 023.82s] | SPEAKER_01   | la toute première expo dédiée au naturisme.
+[024.06s - 026.04s] | SPEAKER_01   | C'est au musée Mucem de Marseille.
+[026.16s - 028.34s] | SPEAKER_01   | Et puis, on verra également le grand retour
+[028.34s - 032.50s] | SPEAKER_01   | du groupe de rock ACDC en France après 8 ans d'absence.
+[033.14s - 037.72s] | SPEAKER_01   | Juste après, aux côtés de Patrick Simonin, l'équipe du film Le Roman de Jim,
+[038.18s - 040.80s] | SPEAKER_01   | l'une des sorties ciné incontournables de l'été.
+[040.98s - 052.31s] | SPEAKER_01   | 64 minutes, c'est parti !
+[052.31s - 054.63s] | SPEAKER_01   | Et à la une de l'actualité de ce mardi 13 août,
+[054.75s - 058.75s] | SPEAKER_01   | l'offensive ukrainienne qui se poursuit dans la région de Kursk en Russie.
+[059.25s - 062.43s] | SPEAKER_01   | Il s'agit de la plus importante incursion sur le territoire russe
+[062.43s - 064.45s] | SPEAKER_01   | depuis la fin de la Seconde Guerre mondiale.
+[064.93s - 068.73s] | SPEAKER_01   | Moscou l'assure, sa riposte sur le terrain continue, vous le verrez.
+[070.22s - 076.50s] | SPEAKER_01   | Au Bangladesh, coup de projecteur sur le rôle des femmes et notamment des étudiantes dans la révolte qui a fait tomber le gouvernement.
+[077.08s - 083.98s] | SPEAKER_01   | Elles ont décidé de prendre les choses en main, elles qui étaient bien souvent les premières victimes des décisions arbitraires de l'ancien régime.
+[084.44s - 090.43s] | SPEAKER_01   | Et puis nous parlerons de la sécheresse qui touche plusieurs pays d'Afrique, exemple dans ce journal au Lesotho,
+[090.79s - 094.59s] | SPEAKER_01   | mais aussi en Tunisie où les barrages ne suffisent plus pour retenir l'eau.
+[094.59s - 097.51s] | SPEAKER_01   | Les animaux et la biodiversité sont en danger.
+[098.05s - 099.63s] | SPEAKER_01   | Reportage à suivre dans un instant.
+[102.80s - 107.32s] | SPEAKER_01   | Et on commence par les suites de l'offensive ukrainienne dans la région de Kursk en Russie.
+[107.54s - 110.26s] | SPEAKER_01   | Une attaque surprise démarrée il y a une semaine.
+[110.82s - 114.52s] | SPEAKER_01   | Pour Kiev, cette stratégie doit forcer le Kremlin à envisager la paix.
+[114.98s - 119.04s] | SPEAKER_01   | La riposte russe sur le terrain, elle, continue le récit de Loubureau.
+[120.44s - 125.98s] | SPEAKER_14   | L'entrée du président ukrainien Volodymyr Zelensky est soigneusement mise en scène devant les caméras.
+[126.46s - 132.08s] | SPEAKER_14   | Autour de la table, des généraux ministres, conseillers présidentiels ainsi que le chef des renseignements.
+[132.58s - 136.30s] | SPEAKER_14   | A distance, le commandant des forces armées, Oleksandr Sirskaj.
+[136.82s - 140.68s] | SPEAKER_14   | Les plus importantes figures de l'état ukrainien sont là pour faire cette annonce.
+[141.62s - 147.48s] | SPEAKER_12   | Cher monsieur le président, commandant-chef suprême, au cours de notre offensive dans la région de Kourks,
+[148.18s - 153.16s] | SPEAKER_12   | nous avons pris le contrôle d'environ 1000 km² de territoire de la fédération de Russie.
+[153.16s - 159.92s] | SPEAKER_14   | C'est la première fois que le gouvernement ukrainien évoque publiquement son offensive en territoire russe.
+[160.32s - 164.02s] | SPEAKER_14   | Le chiffre de 1000 km2 capturé est pour l'heure un vérifiable,
+[164.50s - 168.04s] | SPEAKER_14   | mais ce qui est certain, c'est que l'avancée ukrainienne est bien réelle.
+[168.50s - 172.34s] | SPEAKER_14   | Après une semaine d'opération, les vidéos de soldats affluent sur les réseaux sociaux.
+[172.86s - 177.26s] | SPEAKER_14   | Ici, des combattants ukrainiens retirent un drapeau russe d'un bâtiment administratif.
+[177.76s - 183.98s] | SPEAKER_14   | Cet autre soldat, lui, témoigne face caméra à l'intérieur de la petite ville de Souja, fraîchement capturée.
+[184.58s - 187.98s] | SPEAKER_19   | « Très bien les amis, je vais vous faire un petit compte-rendu.
+[188.28s - 190.26s] | SPEAKER_18   | Nous avons fouillé presque partout à Souja.
+[190.76s - 195.66s] | SPEAKER_18   | Je n'ai aucune idée de l'endroit où les Russes pourraient encore se cacher. »
+[195.66s - 199.14s] | SPEAKER_14   | Les soldats ukrainiens avancent et font aussi de nombreux prisonniers.
+[199.14s - 202.38s] | SPEAKER_14   | Sur ces images, ce sont des combattants russes tchétchènes,
+[202.68s - 206.08s] | SPEAKER_14   | alignés par dizaines contre le mur en attendant d'être évacués.
+[206.76s - 212.54s] | SPEAKER_14   | Autre scène, capturé par la caméra d'un drone, ce groupe d'une dizaine de soldats russes en train de se rendre.
+[213.00s - 215.06s] | SPEAKER_14   | Une véritable humiliation pour Moscou.
+[215.58s - 222.64s] | SPEAKER_14   | Jamais depuis la fin de la Seconde Guerre mondiale, le Kremlin n'avait fait face à une opération militaire de cette envergure sur son territoire.
+[223.08s - 225.34s] | SPEAKER_14   | Mais cette dernière n'est pas sans risque pour Kiev.
+[226.70s - 232.44s] | SPEAKER_21   | La Russie va probablement essayer de riposter assez durement, car évidemment cela lui donne une mauvaise image.
+[232.44s - 235.52s] | SPEAKER_21   | Et c'est quelque chose que Poutine ne voudra pas voir se répéter.
+[236.08s - 241.04s] | SPEAKER_21   | Cela pourrait entraîner des pertes côté ukrainien, qui sont plus difficiles à absorber que du côté russe.
+[242.26s - 245.72s] | SPEAKER_14   | Le président Vladimir Zelensky dit assumer cette prise de risque.
+[246.00s - 252.46s] | SPEAKER_14   | Selon lui, la Russie doit être forcée à faire la paix, car Poutine est déterminé à continuer la guerre.
+[255.84s - 260.62s] | SPEAKER_01   | Et la Russie de son côté organise depuis dimanche son forum de l'armement,
+[260.84s - 263.82s] | SPEAKER_01   | forum destiné à présenter les nouveautés aux acheteurs étrangers.
+[263.82s - 267.80s] | SPEAKER_01   | A l'origine, ce salon devait durer une semaine, mais il a été écourté.
+[267.88s - 269.24s] | SPEAKER_01   | On voit cela avec Sophie Goldstein.
+[271.20s - 276.68s] | SPEAKER_03   | Coïncidence du calendrier, la 10e édition du Forum russe de l'armement à Kubinka,
+[276.78s - 282.26s] | SPEAKER_03   | en grande banlieue de Moscou, se tient en pleine attaque surprise des forces ukrainiennes sur le sol russe.
+[282.28s - 287.88s] | SPEAKER_03   | L'occasion pour Moscou d'appuyer son narratif d'une Russie victime des Occidentaux.
+[288.84s - 291.48s] | SPEAKER_18   | L'opération spéciale militaire est en cours.
+[291.48s - 295.88s] | SPEAKER_18   | Il s'agit essentiellement d'une confrontation militaire entre la Russie et l'Occident.
+[296.36s - 300.58s] | SPEAKER_18   | Elle est ancrée dans la volonté des États-Unis et de ses alliés de préserver leur domination
+[300.58s - 304.90s] | SPEAKER_18   | et d'empêcher l'émergence d'un nouvel ordre multipolaire global entre eux.
+[305.84s - 311.06s] | SPEAKER_03   | Le président Poutine, qui s'exprime à distance, priorité oblige, ne le démentira pas.
+[311.62s - 315.64s] | SPEAKER_03   | La Russie entend développer les partenariats dans l'objectif, dit-il,
+[316.00s - 318.84s] | SPEAKER_03   | de construire un nouveau monde multipolaire plus juste.
+[319.46s - 323.20s] | SPEAKER_03   | Allocutions enregistrées, diffusées devant le gratin du secteur de l'armement,
+[323.72s - 328.62s] | SPEAKER_03   | militaires russes mais aussi acheteurs étrangers potentiels et invités triés sur le volet,
+[328.98s - 336.00s] | SPEAKER_03   | parmi lesquels le séparatiste ukrainien Artyom Joga et le propagandiste Soloviov, star de la télévision russe.
+[336.52s - 341.36s] | SPEAKER_15   | Je voudrais souligner à quel point le savoir-faire russe et les solutions d'innovation sans égale
+[341.36s - 344.12s] | SPEAKER_15   | ont déjà prouvé leur efficacité sur les champs de bataille.
+[344.80s - 347.24s] | SPEAKER_15   | De plus, ils sont en constante amélioration.
+[347.24s - 353.19s] | SPEAKER_03   | La guerre en Ukraine permet à l'industrie russe de progresser à l'épreuve du combat.
+[353.83s - 358.99s] | SPEAKER_03   | Ainsi parle le président Poutine qui salue au passage le travail des ingénieurs et des ouvriers.
+[359.49s - 364.09s] | SPEAKER_03   | Plus d'un demi-million de personnes ont rejoint le secteur depuis deux ans face à la demande.
+[365.45s - 370.77s] | SPEAKER_13   | Au total, mille types d'armes et d'équipements militaires sont utilisés dans l'opération militaire spéciale.
+[370.93s - 374.89s] | SPEAKER_13   | Parmi ceux-ci, nous en avons défini environ 300 qui sont particulièrement demandés.
+[374.89s - 387.15s] | SPEAKER_03   | L'effort de guerre, principal moteur de l'économie russe, porté par un budget de la défense et de la sécurité d'environ 8,7% du PIB, selon Vladimir Poutine lui-même.
+[387.51s - 398.39s] | SPEAKER_03   | Résultat, une croissance de 4% au deuxième trimestre, selon l'Agence nationale des statistiques, en repli certes, mais toujours bien supérieur à celle de l'Union européenne comme des États-Unis.
+[398.39s - 407.05s] | SPEAKER_03   | Un motif de satisfaction pour Moscou qui estime avoir fait échec aux sanctions occidentales depuis l'invasion de l'Ukraine en février 2022.
+[408.09s - 413.47s] | SPEAKER_01   | Au Proche-Orient, une roquette s'est écrasée au large de Tel Aviv.
+[413.57s - 416.77s] | SPEAKER_01   | Un tir mené depuis la bande de Gaza est revendiqué par le Hamas.
+[417.27s - 419.27s] | SPEAKER_01   | Une première depuis deux mois.
+[419.45s - 425.41s] | SPEAKER_01   | La pression internationale s'accentue pour obtenir une trêve de la bande de Gaza où les bombardements se poursuivent.
+[425.41s - 432.69s] | SPEAKER_01   | Ce mardi, une frappe israélienne a tué 10 personnes, toutes membres d'une même famille, à l'est de Ragnounes, Israël,
+[432.79s - 437.99s] | SPEAKER_01   | qui avait ordonné de nouvelles évacuations de civils dans cette zone ces derniers jours.
+[438.67s - 443.55s] | SPEAKER_01   | Et puis cette image, regardez, image de l'esplanade des mosquées à Jérusalem-Est,
+[444.05s - 449.09s] | SPEAKER_01   | où plusieurs centaines d'Israéliens se sont rassemblés ce matin pour célébrer la fête juive de Tchabéav.
+[449.09s - 452.51s] | SPEAKER_01   | Ils ont prié et hissé le drapeau israélien sur l'esplanade.
+[452.97s - 458.35s] | SPEAKER_01   | Une célébration conduite par le ministre israélien de la Sécurité nationale, Itamar Ben Gvir,
+[458.79s - 462.05s] | SPEAKER_01   | décrié par certains pour ses provocations régulières.
+[462.63s - 467.57s] | SPEAKER_01   | Sachez d'ailleurs que le ministère des Affaires étrangères jordanien a condamné sa présence sur place.
+[469.10s - 474.16s] | SPEAKER_01   | Dans le reste de l'actualité, ce dialogue très attendu entre Donald Trump et Elon Musk,
+[474.16s - 477.98s] | SPEAKER_01   | que le patron de X, ex-Twitter, dialogue programmé hier soir
+[477.98s - 480.04s] | SPEAKER_01   | sur le compte de l'ancien président des Etats-Unis
+[480.04s - 482.76s] | SPEAKER_01   | et qui devait acter son grand retour sur les réseaux sociaux.
+[483.42s - 485.82s] | SPEAKER_01   | Retour un petit peu raté à cause d'un faux départ.
+[486.16s - 489.36s] | SPEAKER_01   | Elon Musk évoque un sabotage dû à une cyberattaque.
+[489.74s - 491.10s] | SPEAKER_01   | Les précisions d'Estelle Braconnier.
+[491.86s - 494.02s] | SPEAKER_18   | C'est un honneur d'être avec vous.
+[494.82s - 495.70s] | SPEAKER_18   | Eh bien merci.
+[496.06s - 498.88s] | SPEAKER_10   | Elon Musk, Donald Trump, tels deux amis de longue date.
+[499.34s - 503.18s] | SPEAKER_10   | La discussion retransmise en direct sur X a failli tourner au fiasco.
+[503.70s - 508.48s] | SPEAKER_10   | 45 minutes de retard dû, selon Elon Musk, au piratage de son réseau social.
+[509.06s - 518.30s] | SPEAKER_18   | « Cette attaque massive montre bien qu'il y a une vraie opposition au fait que les gens puissent écouter ce que le président Trump veut dire. »
+[518.30s - 525.90s] | SPEAKER_10   | Le candidat républicain à la présidentielle a finalement pu décliner sa vision du monde face à un Elon Musk totalement acquis à sa cause,
+[526.40s - 527.98s] | SPEAKER_10   | ce qui n'a pas toujours été le cas.
+[527.98s - 541.08s] | SPEAKER_10   | Le patron de Tesla avait soutenu le président Joe Biden en 2020. Depuis, il a créé une organisation pour lever des fonds pour la campagne de Donald Trump, qui en échange a arrêté de critiquer les voitures électriques.
+[541.62s - 551.26s] | SPEAKER_10   | Il a d'ailleurs reçu un Cybertruck en cadeau. Éducation, économie ou immigration, les thèmes de campagne ont ponctué l'entretien entre deux flatteries.
+[551.26s - 557.72s] | SPEAKER_12   | « Je crois que plus de 20 millions de personnes sont entrées illégalement dans notre pays.
+[558.82s - 566.46s] | SPEAKER_10   | Beaucoup venant de prisons, d'institutions psychiatriques, d'asiles, et beaucoup sont des terroristes. »
+[566.46s - 568.80s] | SPEAKER_10   | La conversation a attiré des millions d'internautes.
+[569.32s - 573.32s] | SPEAKER_10   | Donald Trump, dont le compte sur X avait été suspendu après l'assaut du Capitole,
+[573.82s - 579.00s] | SPEAKER_10   | est de retour sur la plateforme, où il espère toucher un public différent des fidèles de ses meetings.
+[581.22s - 587.96s] | SPEAKER_01   | L'ONU dénonce le climat de peur au Venezuela et se dit très inquiet du nombre élevé de détentions arbitraires dans le pays
+[587.96s - 592.12s] | SPEAKER_01   | après les manifestations contestant la réélection de Nicolas Maduro.
+[592.30s - 599.52s] | SPEAKER_01   | Une déclaration en réponse au discours hier du chef de l'État, discours où il appelle à la plus grande fermeté dans le pays.
+[599.82s - 602.40s] | SPEAKER_01   | Lui qui a aussi pointé du doigt ses opposants.
+[602.40s - 615.70s] | SPEAKER_16   | J'exige de toutes les branches de l'État une plus grande rapidité, une plus grande efficacité et une main de fer contre la criminalité, contre la violence, contre les crimes de haine.
+[617.08s - 625.34s] | SPEAKER_16   | Où se trouve M. El Mundo González Urrutia ? Où se cache-t-il ? Pourquoi fuit-il ? Pourquoi a-t-il peur ? Pourquoi ne fuit-il pas face aux conséquences ?
+[625.34s - 633.68s] | SPEAKER_16   | Où est la fasciste en chef, Madame Machado, qui ordonne des meurtres, des assassinats, organise des petits commandos et en revendique ensuite la responsabilité ?
+[633.68s - 642.12s] | SPEAKER_01   | Au Bangladesh, cette fois, le gouvernement intérimaire piloté par le prix Nobel de la paix, Muhammad Yunus, prend ses marques.
+[642.12s - 648.90s] | SPEAKER_01   | Un gouvernement né suite à la révolte étudiante, une révolte où les femmes étaient souvent en première ligne,
+[649.14s - 654.28s] | SPEAKER_01   | elles qui sont à bien des égards les premières victimes des mécanismes arbitraires de l'ancien régime.
+[654.28s - 656.94s] | SPEAKER_01   | et le récit de Clara de Antony.
+[657.98s - 661.58s] | SPEAKER_06   | Même son arrestation n'a pas entamé sa détermination.
+[662.38s - 666.06s] | SPEAKER_06   | Nusrat Tabassoum est l'une des leaders de la contestation étudiante
+[666.06s - 668.16s] | SPEAKER_06   | née il y a un mois et demi au Bangladesh.
+[668.80s - 671.10s] | SPEAKER_06   | Comme d'autres jeunes femmes, elle a porté le mouvement
+[671.10s - 673.86s] | SPEAKER_06   | qui a mené à la chute de la première ministre du pays.
+[675.28s - 677.12s] | SPEAKER_06   | Le peuple ne pouvait plus reculer.
+[677.72s - 680.12s] | SPEAKER_06   | La colère et la demande pour l'égalité augmentaient.
+[680.12s - 689.26s] | SPEAKER_06   | A l'origine de la colère, une décision de justice autorisant le retour des quotas d'emploi public.
+[689.98s - 695.06s] | SPEAKER_06   | Une mesure décriée qui permettrait à la première ministre de confier des postes à ses proches.
+[698.56s - 701.02s] | SPEAKER_06   | Les manifestations ont été très durement réprimées.
+[703.72s - 706.22s] | SPEAKER_06   | Au moins 450 personnes ont été tuées.
+[706.90s - 712.38s] | SPEAKER_06   | Alors, quand l'armée a commencé à ouvrir le feu, des femmes se sont précipitées à l'avant du cortège,
+[712.38s - 715.72s] | SPEAKER_06   | pariant sur le fait que les soldats baisseraient les armes devant elles.
+[718.26s - 722.32s] | SPEAKER_05   | Nous sommes allées de l'avant et avons fait avancer la protestation.
+[723.96s - 729.16s] | SPEAKER_06   | Dans l'histoire du Bangladesh, c'est la première fois qu'autant de jeunes femmes rejoignent un mouvement populaire.
+[732.16s - 737.36s] | SPEAKER_06   | D'autant que la plupart d'entre elles estiment qu'elles auraient été particulièrement lésées par ce système de quotas.
+[739.36s - 745.26s] | SPEAKER_05   | L'étendue des savoirs des filles s'est élargie au fil des ans et les femmes se préoccupent davantage de leurs droits.
+[745.68s - 748.58s] | SPEAKER_05   | C'est pourquoi les femmes ont spontanément rejoint les manifestations.
+[751.02s - 754.54s] | SPEAKER_06   | Malgré tout, la scolarisation des jeunes filles reste faible au Bangladesh.
+[755.20s - 760.74s] | SPEAKER_06   | En 2021, 40% d'entre elles ont abandonné l'école avant la fin de leurs études secondaires.
+[762.55s - 767.15s] | SPEAKER_01   | En Grèce, troisième jour de lutte contre l'incendie qui s'est déclaré aux portes d'Athènes,
+[767.33s - 769.13s] | SPEAKER_01   | le pire feu de forêt de l'année dans le pays.
+[769.67s - 773.89s] | SPEAKER_01   | Les évacuations se multiplient, on dénombre déjà un mort et plusieurs blessés.
+[773.89s - 776.23s] | SPEAKER_01   | Les pompiers, eux, progressent petit à petit.
+[776.45s - 780.65s] | SPEAKER_01   | Des renforts venus de six pays, dont la France, sont attendus pour leur prêter main forte.
+[780.77s - 782.17s] | SPEAKER_01   | Les précisions de Kylian Prévost.
+[783.02s - 786.40s] | SPEAKER_20   | En pleine évacuation, ce bruit assourdissant.
+[788.36s - 794.05s] | SPEAKER_20   | À quelques centaines de mètres, un entrepôt gagné par l'incendie finit par exploser.
+[796.46s - 800.08s] | SPEAKER_20   | Plus loin dans le village, dans cet épais panache de fumée,
+[800.18s - 803.60s] | SPEAKER_20   | des habitants démunis tentent d'éteindre le feu qui s'étend jusqu'aux maisons.
+[803.60s - 811.39s] | SPEAKER_20   | Les moyens sont rudimentaires et le vent fort attise le feu.
+[814.36s - 816.52s] | SPEAKER_04   | Nous avons paniqué et nous avons évacué.
+[817.02s - 820.04s] | SPEAKER_04   | Et maintenant, nous sommes revenus pour sauver ce qui peut encore l'être.
+[822.21s - 825.27s] | SPEAKER_20   | Au nord d'Athènes, l'incendie s'étend sur 30 kilomètres.
+[825.99s - 830.25s] | SPEAKER_20   | Depuis trois jours, il avance vers le sud et se trouve désormais aux portes de la capitale.
+[832.45s - 834.61s] | SPEAKER_04   | Nos maisons sont en train de brûler.
+[834.61s - 837.35s] | SPEAKER_20   | Dans la ville d'Alandry, même désolation.
+[838.09s - 840.73s] | SPEAKER_20   | Cette habitante éclate en sanglots à même le sol.
+[841.39s - 842.43s] | SPEAKER_20   | Son quartier est en feu.
+[844.22s - 846.98s] | SPEAKER_20   | Au bout de la rue, des habitants se relaient pour freiner l'incendie.
+[848.47s - 849.67s] | SPEAKER_20   | Ils s'en remettent au destin.
+[852.89s - 857.01s] | SPEAKER_19   | Nous essayons de mouiller le bois ou les matériaux combustibles au cas où cela s'arrêterait,
+[857.27s - 858.11s] | SPEAKER_19   | mais seul Dieu peut le faire.
+[858.77s - 860.73s] | SPEAKER_19   | Il a arrêté le vent et nous avons été sauvés.
+[861.29s - 862.73s] | SPEAKER_19   | Sinon, nous serions tous brûlés.
+[863.81s - 865.25s] | SPEAKER_20   | Malgré l'arrivée des pompiers,
+[867.22s - 870.14s] | SPEAKER_20   | Dans cette ville, une Moldave d'une soixantaine d'années est décédée.
+[872.26s - 875.18s] | SPEAKER_20   | Par endroits, des dizaines de carcasses de voitures et d'immeubles.
+[876.36s - 879.82s] | SPEAKER_20   | Et toujours ces habitants qui épaulent des autorités dépassées.
+[880.66s - 884.32s] | SPEAKER_20   | Ils viennent libérer ces chiens piégés pendant plusieurs minutes dans cet immeuble.
+[885.40s - 887.40s] | SPEAKER_20   | Plus de 700 pompiers sont mobilisés.
+[888.36s - 889.98s] | SPEAKER_20   | Des milliers d'hectares ont déjà brûlé.
+[890.46s - 894.64s] | SPEAKER_01   | C'est un des fléaux qui frappe certains pays d'Afrique.
+[894.78s - 897.82s] | SPEAKER_01   | Celui de la sécheresse causée par le réchauffement climatique.
+[898.34s - 901.32s] | SPEAKER_01   | Exemple en Tunisie, dans le gouvernement de Bizerte.
+[901.88s - 905.12s] | SPEAKER_01   | Même les barrages construits pour retenir l'eau ne suffisent plus.
+[905.60s - 908.22s] | SPEAKER_01   | Les animaux et la biodiversité sont en danger.
+[908.40s - 913.76s] | SPEAKER_01   | C'est un reportage TV5MONDE, signé Mabrouka Kedir, Guel Longo et Laure de Matos.
+[914.63s - 917.27s] | SPEAKER_11   | 18 hectares de terre asséchées.
+[918.03s - 921.49s] | SPEAKER_11   | Un sol craquelé, autrefois recouvert par les eaux.
+[922.37s - 927.17s] | SPEAKER_11   | Un spectacle de désolation auquel ne s'habituent pas ces deux amoureux de la nature.
+[927.95s - 933.57s] | SPEAKER_11   | Elle travaille pour Tunisie, une organisation de défense de l'environnement, en particulier aquatique.
+[934.15s - 937.93s] | SPEAKER_11   | Lui est photographe de la vie sauvage et originaire de la région.
+[938.73s - 940.85s] | SPEAKER_17   | C'est un grand choc.
+[942.69s - 944.93s] | SPEAKER_17   | On voyait ce type de scène dans d'autres régions en Tunisie.
+[946.35s - 950.17s] | SPEAKER_17   | On ne pensait pas que ça pouvait arriver ici, mais c'est arrivé. C'est choquant.
+[951.03s - 954.93s] | SPEAKER_11   | La sécheresse frappe la Tunisie depuis plusieurs années, même ici dans le nord.
+[955.69s - 961.61s] | SPEAKER_11   | Avant, le barrage d'irrigation de Teli El Gnaïen, construit par l'Etat dans les années 1990,
+[962.29s - 966.71s] | SPEAKER_11   | regorgeait de vie, de poissons, de tortues, de rongeurs, de végétation.
+[967.55s - 971.43s] | SPEAKER_11   | Les oiseaux migrateurs que Badreddine Djemar se régalait à photographier
+[971.43s - 975.37s] | SPEAKER_11   | ne feront plus halte ici cette année pour boire et se sustenter.
+[976.62s - 982.28s] | SPEAKER_22   | L'eau est l'essence même de la vie pour tous les écosystèmes, et pas seulement dans les zones humides.
+[982.28s - 988.62s] | SPEAKER_22   | « Une zone humide, c'est un endroit où la présence de l'eau est essentielle pour la survie de tous les animaux.
+[989.32s - 994.96s] | SPEAKER_22   | Mais je le répète, ailleurs, la présence de certaines espèces dépend aussi de la présence d'autres espèces,
+[995.48s - 1001.32s] | SPEAKER_22   | car tous les animaux interagissent entre eux et la disparition d'une espèce en particulier affecte toutes les autres.
+[1001.92s - 1005.00s] | SPEAKER_11   | C'est exactement ce qui s'est passé avec les poissons ici. »
+[1005.00s - 1008.56s] | SPEAKER_11   | Les poissons du barrage, Fadel Sassi en avait fait son gagne-pain.
+[1009.22s - 1014.16s] | SPEAKER_11   | Il y a trois ans, ce pêcheur a lancé une activité d'élevage de poissons d'eau douce dans ce bassin.
+[1014.96s - 1019.06s] | SPEAKER_11   | Au fil du temps, sa production n'a cessé de baisser avec celle du niveau de l'eau.
+[1019.66s - 1025.96s] | SPEAKER_11   | Et au printemps, la situation a encore empiré lorsque des habitants de la zone ont vandalisé les installations
+[1025.96s - 1030.90s] | SPEAKER_11   | et cassé la vanne qui permet d'irriguer les champs, de remplir les ouêtes des alentours.
+[1031.14s - 1035.62s] | SPEAKER_11   | Le bassin s'est totalement vidé. Ces milliers de poissons sont morts.
+[1035.62s - 1043.52s] | SPEAKER_14   | « Mes poissons contribuaient en plus à purifier l'eau du barrage, car certaines espèces se nourrissent de moustiques, de grenouilles.
+[1044.00s - 1047.88s] | SPEAKER_14   | Ils nettoient l'eau qui peut être utilisée par les éleveurs ou les agriculteurs.
+[1048.36s - 1052.90s] | SPEAKER_11   | Ceux qui ont détruit la vanne auraient dû penser à notre bien-être à tous. »
+[1052.90s - 1055.76s] | SPEAKER_11   | Nul ne sait ici si les autorités vont réparer cette vanne.
+[1056.44s - 1061.74s] | SPEAKER_11   | Le barrage de Tel Yen Nayan n'est que l'un des nombreux barrages en Tunisie censés aider à l'irrigation.
+[1061.74s - 1068.32s] | SPEAKER_11   | Mais selon le ministère de l'Agriculture, leur taux de remplissage moyen était inférieur à 30% en juillet.
+[1069.36s - 1076.34s] | SPEAKER_11   | Fadel Sassi, lui, est retourné pêcher en mer, même si la Méditerranée est elle-même de moins en moins généreuse pour les pêcheurs.
+[1078.42s - 1081.40s] | SPEAKER_01   | Autre pays d'Afrique touché par la sécheresse, le Lesotho.
+[1081.92s - 1084.58s] | SPEAKER_01   | Sécheresse liée au phénomène mondial El Niño.
+[1084.82s - 1091.20s] | SPEAKER_01   | Les sols ne produisent quasiment plus rien et le gouvernement a déclaré l'état de catastrophe nationale le mois dernier.
+[1091.30s - 1092.28s] | SPEAKER_01   | On voit cela avec le bureau.
+[1092.28s - 1100.45s] | SPEAKER_14   | Sur des dizaines de kilomètres, des terres arides et des champs asséchés.
+[1101.07s - 1105.33s] | SPEAKER_14   | Dans ce village perché du royaume montagneux du Lesotho, à la pointe sud de l'Afrique,
+[1105.81s - 1111.21s] | SPEAKER_14   | Daniel Fofolo arpente son champ désolé, arrachant des racines mortes cramées par le soleil.
+[1112.27s - 1117.95s] | SPEAKER_14   | Il y a encore peu, ce potager nourrissait sa famille et produisait assez de légumes pour se faire un peu d'argent au marché.
+[1118.47s - 1121.87s] | SPEAKER_14   | Mais cette année, la sécheresse a transformé sa terre en poussière.
+[1121.87s - 1127.39s] | SPEAKER_18   | « J'ai déjà planté une rangée de légumes, une rangée de pommes de terre,
+[1127.77s - 1129.79s] | SPEAKER_18   | mais elles ne poussent pas parce qu'il n'y a pas de pluie.
+[1130.31s - 1136.26s] | SPEAKER_18   | Mon autre problème est que je n'ai pas d'argent pour acheter des semences. »
+[1136.26s - 1139.60s] | SPEAKER_14   | Une sécheresse dévastatrice liée au phénomène mondial El Niño.
+[1140.12s - 1143.02s] | SPEAKER_14   | En juillet, le gouvernement a déclaré l'état de catastrophe nationale.
+[1143.96s - 1148.52s] | SPEAKER_14   | Près de 80% des habitants du Lesotho dépendent de l'agriculture de subsistance.
+[1149.18s - 1152.62s] | SPEAKER_14   | À défaut d'avoir de la pluie, Arabang utilise l'eau de son robinet
+[1152.62s - 1155.76s] | SPEAKER_14   | pour arroser quelques légumes, mais cela reste insuffisant.
+[1157.58s - 1160.30s] | SPEAKER_17   | Oui, je crains qu'un jour les enfants aillent se coucher sans manger,
+[1160.86s - 1162.98s] | SPEAKER_17   | surtout si la situation continue comme ça.
+[1163.68s - 1168.10s] | SPEAKER_17   | Cela arrivera, ils dormiront le ventre vide et ils iront à l'école sans manger.
+[1170.26s - 1174.58s] | SPEAKER_14   | Face au risque de famine, le gouvernement du Lesotho a demandé l'aide internationale
+[1174.58s - 1176.12s] | SPEAKER_14   | pour nourrir les plus précaires.
+[1178.78s - 1181.52s] | SPEAKER_13   | Le Lesotho compte environ 2 millions d'habitants,
+[1181.52s - 1183.66s] | SPEAKER_13   | dont quelques 700 000 souffrent de la faim.
+[1184.24s - 1186.80s] | SPEAKER_13   | C'est grave et c'est un chiffre très important pour notre pays.
+[1189.18s - 1191.72s] | SPEAKER_14   | Le problème est le même dans les pays voisins.
+[1192.24s - 1195.54s] | SPEAKER_14   | Au moins 27 millions de personnes sont déjà affectées en Afrique australe.
+[1196.18s - 1198.68s] | SPEAKER_14   | Et selon le PAM, le programme alimentaire mondial,
+[1199.12s - 1200.94s] | SPEAKER_14   | la situation devrait encore empirer.
+[1201.52s - 1205.12s] | SPEAKER_14   | L'organisation annonce avoir besoin de 400 millions de dollars
+[1205.12s - 1209.06s] | SPEAKER_14   | pour faire face à cette sécheresse, la plus grave depuis au moins un siècle.
+[1211.12s - 1213.98s] | SPEAKER_01   | Les directions l'Ethiopie à présent avec cette question.
+[1214.16s - 1217.22s] | SPEAKER_01   | Que deviennent les déplacés de la région du Tigré ?
+[1217.22s - 1220.80s] | SPEAKER_01   | Le conflit entre les rebelles tigréens et l'armée s'est terminé en 2022.
+[1221.32s - 1224.96s] | SPEAKER_01   | Mais l'année dernière, les forces de la région Amara ont pris des armes.
+[1225.42s - 1230.48s] | SPEAKER_01   | Elles revendiquent une partie de cette zone et ce, au grand détriment des populations civiles.
+[1230.80s - 1232.68s] | SPEAKER_01   | Image commentée par Christina Moleova.
+[1233.02s - 1240.13s] | SPEAKER_09   | Un abri de fortune en toile et quelques sacs de nourriture pour tenir le mois.
+[1240.93s - 1245.61s] | SPEAKER_09   | C'est ainsi que vit depuis près de 4 ans Thibé Adissé dans le camp de déplacés de Chiré.
+[1246.43s - 1249.53s] | SPEAKER_09   | Originaire de Tseguede, un village du Tigré occidental,
+[1250.53s - 1254.67s] | SPEAKER_09   | elle et sa famille ont dû tout quitter du jour au lendemain à cause des violents combats.
+[1255.37s - 1258.83s] | SPEAKER_09   | Sa vie dans le camp est marquée par les pénuries et les incertitudes.
+[1259.87s - 1265.85s] | SPEAKER_07   | Depuis mon arrivée, j'ai lutté pour prendre soin de mes enfants qui souffrent quotidiennement du froid et de la faim.
+[1266.65s - 1271.09s] | SPEAKER_07   | Beaucoup d'autres personnes partagent ma situation, mais nous n'avons pas d'autre choix que de rester ici.
+[1272.39s - 1281.67s] | SPEAKER_09   | Comme elle, des milliers de personnes ont trouvé refuge dans ce camp situé à environ 300 kilomètres au nord-ouest de Mekele, la capitale régionale du Tigré.
+[1282.57s - 1286.15s] | SPEAKER_09   | Mais depuis plusieurs mois, l'aide essentielle se fait de plus en plus rare.
+[1286.85s - 1290.61s] | SPEAKER_09   | De nombreux déplacés se sentent laissés pour compte, comme Jeannette Mengesha.
+[1291.49s - 1297.23s] | SPEAKER_09   | Celle-ci vit désormais avec d'autres familles dans une ancienne salle de classe, transformée en hébergement d'urgence.
+[1300.37s - 1303.29s] | SPEAKER_09   | Je n'ai pas reçu d'aide humanitaire depuis 5 à 6 mois.
+[1304.01s - 1307.59s] | SPEAKER_22   | Ils enregistrent nos noms, mais ensuite ils nous disent que nous ne sommes pas sur la liste.
+[1308.33s - 1309.87s] | SPEAKER_09   | Seules quelques personnes reçoivent de l'aide.
+[1311.15s - 1316.59s] | SPEAKER_09   | Le tigré occidental reste largement inaccessible aux agences humanitaires.
+[1317.21s - 1320.57s] | SPEAKER_09   | Plusieurs ONG de défense des droits de l'homme, dont Amnesty International,
+[1321.27s - 1326.35s] | SPEAKER_09   | accusent les forces amaras d'occuper la région et d'y mener une campagne de nettoyage ethnique.
+[1330.24s - 1334.14s] | SPEAKER_15   | Selon l'accord, on nous a dit que la paix avait été rétablie et que nous pourrions rentrer chez nous.
+[1334.58s - 1338.58s] | SPEAKER_15   | Or, nous ne sommes pas rentrés et les agences d'aide n'ont pas eu la possibilité de rester.
+[1339.26s - 1341.08s] | SPEAKER_15   | Les gens ont été laissés dans l'incertitude.
+[1341.08s - 1347.40s] | SPEAKER_09   | La guerre entre l'armée et les rebelles tigréens a pris fin en novembre 2022.
+[1348.14s - 1352.52s] | SPEAKER_09   | Un conflit qui a fait au moins 600 000 morts selon une estimation de l'Union africaine.
+[1353.04s - 1355.36s] | SPEAKER_09   | Mais les combats ont repris en avril 2023.
+[1356.06s - 1360.50s] | SPEAKER_09   | Cette fois-ci, entre les forces gouvernementales et les groupes armés de la région Amhara,
+[1360.90s - 1362.56s] | SPEAKER_09   | qui revendiquent une partie du Tigré.
+[1364.40s - 1369.50s] | SPEAKER_01   | En Argentine, Hugo Horadou et Oscar Gégou, les deux rugbymen français accusés de viol,
+[1369.50s - 1371.50s] | SPEAKER_01   | ont été remis en liberté à Mendoza.
+[1372.06s - 1373.98s] | SPEAKER_01   | Interdiction en revanche pour eux de quitter le pays.
+[1374.32s - 1379.66s] | SPEAKER_01   | Ils restent inculpés de viols aggravés en Réunion sur une Argentine de 39 ans dans une chambre d'hôtel.
+[1379.98s - 1382.38s] | SPEAKER_01   | On fait le point sur cette affaire avec Mathilde Moreau.
+[1383.12s - 1389.90s] | SPEAKER_08   | Oscar Gégou et Hugo Radou quittent leur résidence surveillée, libres un peu plus d'un mois après leur arrestation.
+[1390.68s - 1396.74s] | SPEAKER_08   | Accusés de viols aggravés, les deux joueurs de rugby devront rester sur le sol argentin le temps que l'instruction se poursuive.
+[1396.74s - 1408.06s] | SPEAKER_00   | « Nous ne sommes pas entièrement satisfaits de la décision de ne pas leur permettre de quitter le pays pour l'instant, car ce n'est pas une liberté absolue pour nous. Ils ont leur vie à plus de 12 000 km d'ici. »
+[1408.06s - 1417.58s] | SPEAKER_08   | Le parquet justifie leur remise en liberté par l'existence de contradictions, d'incohérences et de zones grises dans le récit de la plaignante, mais confirme le maintien de mesures coercitives.
+[1417.58s - 1426.72s] | SPEAKER_08   | « En particulier, la rétention de leur passeport, l'interdiction de sortie du pays et d'entrer en contact par quelques moyens que ce soit avec la plaignante. »
+[1426.72s - 1434.98s] | SPEAKER_08   | Les deux joueurs sont accusés d'avoir violé et brutalisé une Argentine de 39 ans dans une chambre d'hôtel à Mendoza dans la nuit du 6 au 7 juillet dernier.
+[1435.64s - 1441.50s] | SPEAKER_08   | Arrêtés puis placés en résidence surveillée, ils reconnaissent une relation consentie mais ni toute violence.
+[1442.10s - 1449.76s] | SPEAKER_08   | De son côté, l'avocate de la plaignante déplore une mise en liberté qui génère des torts et une angoisse plus important encore à la victime.
+[1449.76s - 1459.25s] | SPEAKER_01   | Un mot de cyclisme à présent avec le Tour de France féminin après la victoire de Charlotte Cole lors de la première demi-étape ce mardi matin.
+[1459.85s - 1467.35s] | SPEAKER_01   | C'est la néerlandaise Demi Vollring qui s'est imposée cet après-midi dans le contre-la-montre de 6,3 km à Rotterdam.
+[1467.45s - 1470.49s] | SPEAKER_01   | Elle reprend donc le maillot jaune à sa compatriote Charlotte Cole.
+[1470.99s - 1475.01s] | SPEAKER_01   | La grande boucle féminine est à vivre toute cette semaine jusqu'à dimanche.
+[1475.01s - 1485.41s] | SPEAKER_01   | Et puis, cette image, regardez, image du drapeau olympique qui est arrivé par avion à Los Angeles, ville qui accueillera les JO en 2028.
+[1485.95s - 1491.83s] | SPEAKER_01   | Et c'est la maire de Los Angeles, Karen Bass, qui a rendu hommage au passage aux Jeux de Paris. Écoutez.
+[1494.93s - 1502.99s] | SPEAKER_02   | Nous avons beaucoup à apprendre de Paris, mais la chose que je trouve la plus géniale, c'est que Paris a fait en sorte que les Jeux olympiques soient pour tout le monde.
+[1502.99s - 1505.13s] | SPEAKER_02   | que vous participiez au jeu ou non.
+[1506.54s - 1510.98s] | SPEAKER_01   | Et on va continuer à parler sport dans la deuxième partie de ce 64 minutes.
+[1511.16s - 1515.68s] | SPEAKER_01   | Que faut-il réformer pour rendre l'univers du sport professionnel plus inclusif ?
+[1515.68s - 1518.36s] | SPEAKER_01   | Question dans un instant à notre invité dans le Grand Angle.
+[1518.72s - 1519.74s] | SPEAKER_01   | A tout de suite sur TV1.

@@ -1,0 +1,339 @@
+INTERVALLE           | LOCUTEUR     | TEXTE
+----------------------------------------------------------------------------------------------------
+[004.41s - 008.95s] | SPEAKER_12   | Soyez les bienvenus dans 64 minutes. Merci d'avoir choisi TV5MONDE à la une de l'actualité.
+[009.07s - 013.21s] | SPEAKER_12   | Nouvelle attaque de drones sur l'Ukraine. L'armée russe a visé la ville de Zaporizhia.
+[013.65s - 020.83s] | SPEAKER_12   | 19 personnes ont été blessées. Sur le front diplomatique, Serge Wyckoff se retrouve au cœur d'une vive polémique à quelques jours de sa visite en Russie.
+[021.31s - 029.19s] | SPEAKER_12   | Selon une conversation téléphonique révélée par Bloomberg, l'émissaire américain aurait conseillé Moscou sur la manière de négocier avec Donald Trump.
+[029.69s - 033.15s] | SPEAKER_12   | Un violent incendie à Hong Kong, regardez ces images impressionnantes.
+[033.29s - 035.57s] | SPEAKER_12   | Plusieurs immeubles ont été ravagées par les flammes.
+[035.95s - 039.33s] | SPEAKER_12   | Le bilan provisoire fait état d'au moins 13 morts, dont un pompier.
+[039.85s - 042.93s] | SPEAKER_12   | En Inde, la fin des travaux du temple Rama dans la ville d'Ayodhya,
+[043.13s - 045.65s] | SPEAKER_12   | un lieu de culte à la gloire du nationalisme hindou
+[045.65s - 048.69s] | SPEAKER_12   | où se mêlent idéologie extrémiste et enjeux politiques.
+[048.69s - 054.91s] | SPEAKER_12   | Le Premier ministre Narendra Modi y a d'ailleurs planté un drapeau hier soir au sommet de ce temple,
+[054.97s - 058.53s] | SPEAKER_12   | donc de la discorde construite sur les ruines d'une mosquée du XVIe siècle.
+[059.19s - 063.35s] | SPEAKER_12   | 64 débats. Comment documenter les crimes de guerre à Gaza ?
+[063.35s - 066.87s] | SPEAKER_12   | On en parle ce soir avec une cinéaste, la présidente d'Amnesty International France
+[066.87s - 069.27s] | SPEAKER_12   | et un ancien soldat israélien qui vit désormais en France.
+[069.59s - 070.75s] | SPEAKER_12   | 64 minutes, c'est parti.
+[071.25s - 078.78s] | SPEAKER_12   | Avant de développer ses titres, direction la Guinée-Bissau,
+[079.04s - 080.94s] | SPEAKER_12   | où la situation est confuse ce soir.
+[081.10s - 084.72s] | SPEAKER_12   | Des tirs ont retenti en milieu de la journée près du palais présidentiel
+[084.72s - 088.78s] | SPEAKER_12   | à la veille des résultats des élections présidentielles et législatives.
+[088.90s - 093.60s] | SPEAKER_12   | Un groupe de militaires dit avoir pris le contrôle du pays jusqu'à nouvel ordre.
+[093.60s - 098.76s] | SPEAKER_12   | Il s'agit d'officiers. Ils annoncent suspendre le processus électoral.
+[099.00s - 103.78s] | SPEAKER_12   | Plus d'informations dans le journal Afrique de TV5Monde ce soir, présenté par Nidia Paliakara.
+[105.18s - 110.68s] | SPEAKER_12   | La Russie parle de certains points positifs, mais estime qu'il est encore trop tôt pour parler de paix.
+[111.02s - 114.54s] | SPEAKER_12   | De leur côté, les États-Unis et l'Europe évoquent des progrès dans les négociations.
+[115.00s - 118.20s] | SPEAKER_12   | Sur le terrain, en tout cas, l'armée russe poursuit ses bombardements,
+[118.30s - 121.64s] | SPEAKER_12   | comme nous le montrent ces images commentées par Guillaume Villadier avec Sophie Goldstein.
+[123.26s - 126.24s] | SPEAKER_03   | Une fin de guerre est-elle proche en Ukraine ?
+[126.24s - 134.00s] | SPEAKER_03   | Si l'on s'en tient aux frappes russes qui se poursuivent la nuit dernière encore dans le sud à Zaporizhia sur des zones civiles, rien ne semble moins sûr.
+[134.50s - 138.04s] | SPEAKER_03   | Sur le front diplomatique, beaucoup reste à faire pour aboutir à un accord.
+[138.26s - 143.96s] | SPEAKER_03   | La Maison-Blanche en a finalement convenu, évoquant des détails délicats mais non insurmontables.
+[144.96s - 149.16s] | SPEAKER_13   | Je n'ai pas de date limite. La date limite pour moi, ce sera quand ça sera terminé.
+[149.16s - 151.66s] | SPEAKER_13   | Et je crois que tout le monde est fatigué de la guerre actuellement.
+[153.43s - 162.87s] | SPEAKER_03   | Autrement dit, l'ultimatum du 27 novembre posé en fin de semaine dernière par Trump à Kiev sur le projet d'accord de paix favorisant la Russie ne tient plus.
+[163.39s - 166.17s] | SPEAKER_03   | Pas réaliste avant la fête de Thanksgiving ce jeudi.
+[166.87s - 172.59s] | SPEAKER_03   | Le président a fait savoir qu'il renvoyait ses émissaires à Kiev et Moscou pour faire avancer le dossier.
+[173.17s - 181.69s] | SPEAKER_03   | Dan Driscoll, le secrétaire américain à l'armée, ira donc rencontrer Zelensky qui espérait se rendre à Washington dès que possible avec le soutien des Européens.
+[182.73s - 186.05s] | SPEAKER_11   | L'Ukraine dispose du cadre élaboré par nos équipes à Genève.
+[186.47s - 190.65s] | SPEAKER_11   | Ce plan est sur la table et nous sommes prêts à avancer ensemble avec les États-Unis d'Amérique,
+[190.65s - 195.01s] | SPEAKER_11   | avec l'implication personnelle du président Trump et avec l'Europe.
+[196.02s - 201.92s] | SPEAKER_03   | Quant à Steve Whitcough, il reprendra le chemin du Kremlin la semaine prochaine pour s'entretenir avec Poutine.
+[203.57s - 208.83s] | SPEAKER_12   | Et justement, on s'arrête sur cet homme, Steve Whitcough, qui sera donc reçu par le président russe la semaine prochaine.
+[208.83s - 213.71s] | SPEAKER_12   | L'émissaire américain se retrouve empêtré dans une polémique que nous dévoile Florent Krebseg.
+[215.09s - 220.29s] | SPEAKER_09   | Steve Winkoff aurait conseillé Moscou sur la manière de négocier avec Donald Trump.
+[221.07s - 227.47s] | SPEAKER_09   | L'information provient de la chaîne américaine Bloomberg qui produit la retranscription d'une discussion téléphonique de Steve Winkoff.
+[228.01s - 230.95s] | SPEAKER_09   | Un dialogue de cinq minutes datant du 14 novembre.
+[231.21s - 237.47s] | SPEAKER_09   | A l'autre bout du fil, cet homme, Yuri Uchakov, l'un des plus proches conseillers de Vladimir Poutine.
+[237.47s - 242.45s] | SPEAKER_09   | Les deux hommes préparent un rendez-vous téléphonique entre la Maison-Blanche et le Kremlin. Extrait.
+[242.89s - 248.75s] | SPEAKER_01   | Voici ce que je ferai. J'appellerai pour simplement féliciter le président, pour dire que vous le soutenez,
+[249.05s - 253.61s] | SPEAKER_01   | que vous respectez le fait qu'il soit un homme de paix et que vous êtes vraiment heureux d'avoir vu cela arriver.
+[253.95s - 257.01s] | SPEAKER_01   | Je dirai ça. Je pense qu'à partir de là, l'appel sera très bon.
+[257.75s - 262.55s] | SPEAKER_01   | J'ai dit au président que la Fédération de Russie a toujours voulu un plan de paix. C'est une certitude pour moi.
+[263.21s - 271.33s] | SPEAKER_09   | Commentaire de la rédaction de Bloomberg, Steve Witkoff sort de son rôle d'émissaire pour endosser celui de coach de la diplomatie russe.
+[272.75s - 279.55s] | SPEAKER_08   | Avez-vous eu accès à l'enregistrement de Bloomberg où on entend Witkoff conseiller les Russes sur la manière de vous convaincre ?
+[279.55s - 283.23s] | SPEAKER_14   | Je ne l'ai pas entendu, non, mais c'est quelque chose de commun.
+[283.75s - 287.21s] | SPEAKER_14   | Il doit vendre cela à l'Ukraine, il doit vendre l'Ukraine à la Russie.
+[288.71s - 290.07s] | SPEAKER_14   | C'est ce que fait un négociateur.
+[290.07s - 292.07s] | SPEAKER_14   | C'est une forme de négociation très commune.
+[292.55s - 299.53s] | SPEAKER_09   | Un point de vue loin d'être partagé, y compris dans les rangs républicains.
+[299.71s - 305.21s] | SPEAKER_09   | Il s'agit d'un problème majeur pour cet élu et pour cet autre membre républicain du Congrès.
+[305.79s - 308.43s] | SPEAKER_09   | Il est clair que Witkoff favorise les Russes.
+[308.95s - 313.59s] | SPEAKER_09   | Il est vrai que Steve Witkoff n'est jamais allé à Kiev pour rencontrer Volodymyr Zelensky.
+[313.59s - 320.43s] | SPEAKER_09   | En revanche, ces derniers mois, il s'est rendu cinq fois à Moscou pour serrer la main de Vladimir Poutine.
+[320.43s - 324.87s] | SPEAKER_09   | En attendant, un sixième déplacement d'ores et déjà inscrit sur son agenda.
+[326.82s - 329.64s] | SPEAKER_12   | Voilà pour l'actualité du conflit en Ukraine.
+[330.06s - 336.28s] | SPEAKER_12   | Le ministre iranien des Affaires étrangères en visite en France, Abbas Harakhi, a été reçu par son homologue français Jean-Noël Barraud.
+[336.38s - 340.64s] | SPEAKER_12   | Plusieurs dossiers sont sur la table. Le plus urgent, c'est le sort des ressortissants français.
+[340.78s - 344.84s] | SPEAKER_12   | Cécile Collère et Jacques Paris, libérés récemment après plus de trois ans de prison.
+[344.98s - 347.08s] | SPEAKER_12   | Ils sont actuellement à l'ambassade de France à Téhéran.
+[347.56s - 349.28s] | SPEAKER_12   | Les autorités iraniennes ne s'en cachent pas.
+[349.40s - 353.80s] | SPEAKER_12   | Elles veulent un échange avec une ressortissante iranienne, Mahdiyeh Esfandziari.
+[354.36s - 358.44s] | SPEAKER_12   | Celle-ci ne peut pas pourtant quitter la France avant son procès prévu en janvier,
+[358.64s - 363.48s] | SPEAKER_12   | durant lequel elle devra répondre notamment d'apologie du terrorisme pour des publications en ligne.
+[363.64s - 365.54s] | SPEAKER_12   | Notre éditorialiste Slimane Zeghidour est avec nous.
+[365.58s - 366.18s] | SPEAKER_12   | Bonsoir Slimane.
+[366.28s - 366.52s] | SPEAKER_12   | Bonsoir.
+[366.52s - 371.46s] | SPEAKER_12   | Alors selon Terran, cette rencontre pourrait tout simplement ouvrir la voie à une réduction des tensions entre les deux pays.
+[371.86s - 375.41s] | SPEAKER_12   | Quels sont les autres dossiers importants ?
+[375.41s - 385.09s] | SPEAKER_00   | Alors, le dossier le plus important, c'est le nucléaire, parce que l'Iran est à couteau tiré avec les Européens et l'ONU à cause de l'uranium et de l'enrichissement de l'uranium.
+[385.09s - 391.73s] | SPEAKER_00   | Et la France a joué un rôle très important, d'abord dans la formation des ingénieurs atomistes iraniens.
+[392.33s - 400.93s] | SPEAKER_00   | Et depuis 2016, date de la visite du président Rouhani à Paris, les relations sont devenues exécrables à cause de ce dossier nucléaire,
+[400.93s - 406.89s] | SPEAKER_00   | où la France a beaucoup joué à la fois pour faire adopter l'accord que Donald Trump a torpillé
+[406.89s - 410.11s] | SPEAKER_00   | et ensuite pour imposer des sanctions à l'Iran.
+[410.39s - 413.05s] | SPEAKER_00   | Ça, c'est un dossier énorme qui est loin d'être clos.
+[413.67s - 415.35s] | SPEAKER_00   | Ça va discuter donc nucléaire.
+[416.17s - 421.05s] | SPEAKER_00   | Mais autre chose, c'est que l'Iran et la France sont des acteurs majeurs sur la scène internationale
+[421.05s - 424.19s] | SPEAKER_00   | et notamment sur trois scènes capitales.
+[424.33s - 429.87s] | SPEAKER_00   | D'abord au Moyen-Orient, à Gaza autour de la question palestinienne et du conflit israélo-palestinien,
+[429.87s - 434.71s] | SPEAKER_00   | au Liban et en Syrie et même en Irak et aussi en Ukraine.
+[434.85s - 438.71s] | SPEAKER_00   | Vous savez que les drones et autres armes que l'Iran a fournies à la Russie
+[438.71s - 445.65s] | SPEAKER_00   | ont causé beaucoup de dégâts et ont pesé sur le rapport de force au profit de la Russie.
+[446.21s - 449.49s] | SPEAKER_00   | Néanmoins, si les rapports avec la France sont ambivalents,
+[449.75s - 453.15s] | SPEAKER_00   | en dents de scie depuis la révolution islamique en 1979,
+[453.73s - 456.01s] | SPEAKER_00   | et elles sont devenues même exécrables ces dernières années,
+[456.01s - 462.45s] | SPEAKER_00   | Paris et Téhéran ont compris que, vu la tournure que prennent les relations internationales au Moyen-Orient,
+[462.73s - 469.13s] | SPEAKER_00   | la redistribution géopolitique des cartes des acteurs importants devrait se voir discuter,
+[469.61s - 476.73s] | SPEAKER_00   | ne serait-ce que pour éviter les erreurs d'interprétation que pourrait provoquer un éloignement trop permétique.
+[477.23s - 481.51s] | SPEAKER_00   | Enfin, si donc, je disais, les rapports sont exécrables depuis 1979,
+[481.51s - 495.84s] | SPEAKER_00   | Les rapports entre la France et l'Iran remontent au Moyen-Âge. Ils sont très très denses depuis le XVIe siècle. Et au XIXe siècle, Napoléon Bonaparte disait que l'Iran était la France, la Perse à l'époque, était la France du Moyen-Orient.
+[495.84s - 502.76s] | SPEAKER_00   | et un président de la République française, Sadi Carnot, 1887-1894,
+[503.24s - 508.28s] | SPEAKER_00   | avait pris le prénom arabe, persan, du grand poète Saadi,
+[508.66s - 511.90s] | SPEAKER_00   | d'où son nom de président de la République, Saadi Carnot.
+[512.02s - 515.76s] | SPEAKER_12   | – Merci Slimane pour ce décryptage et ce rappel historique sur Saadi Carnot.
+[516.28s - 519.70s] | SPEAKER_12   | Plusieurs médias français appellent à la libération de Christophe Glaise,
+[519.78s - 521.74s] | SPEAKER_12   | emprisonné en Algérie depuis 150 jours.
+[522.24s - 524.14s] | SPEAKER_12   | Dans la tribune qu'il publie, ces médias écrivent
+[524.14s - 525.96s] | SPEAKER_12   | que le journaliste n'a commis aucun crime.
+[526.04s - 529.80s] | SPEAKER_12   | Christophe Glaise a été condamné à 7 ans de prison pour apologie du terrorisme.
+[529.96s - 535.08s] | SPEAKER_12   | Son procès en appel aura lieu dans une semaine, mercredi prochain, le 3 décembre.
+[535.68s - 540.10s] | SPEAKER_12   | L'armée israélienne a lancé une vaste opération dans le nord de la Cisjordanie occupée.
+[540.22s - 542.10s] | SPEAKER_12   | Elle annonce viser des groupes armés palestiniens.
+[542.62s - 545.98s] | SPEAKER_12   | Depuis le 7 octobre, jour des attaques du Hamas, les violences ont explosé.
+[546.10s - 551.02s] | SPEAKER_12   | Plus de 1000 Palestiniens, combattants ou civils, ont été tués par des soldats ou des colons,
+[551.12s - 552.64s] | SPEAKER_12   | donc en Cisjordanie.
+[553.08s - 556.04s] | SPEAKER_12   | À Gaza maintenant, la population reste dans le plus grand dénuement,
+[556.16s - 557.78s] | SPEAKER_12   | malgré le cessez-le-feu sur le papier.
+[557.86s - 559.86s] | SPEAKER_12   | Les camions d'aide humanitaire entrent au compte-gouttes,
+[560.30s - 563.30s] | SPEAKER_12   | moitié moins que ce qu'il faudrait selon les organisations humanitaires.
+[563.44s - 566.16s] | SPEAKER_12   | Et les pluies diluviennes tombées la semaine dernière n'ont rien arrangé.
+[566.62s - 569.10s] | SPEAKER_12   | Et c'est l'hiver qui se profile dans l'enclave palestinienne.
+[569.16s - 570.16s] | SPEAKER_12   | Le récit de Perrine Jouan.
+[571.89s - 575.85s] | SPEAKER_06   | Des rues inondées, des matelas trempés, des tentes détruites.
+[576.33s - 577.23s] | SPEAKER_06   | Toute la nuit, il a plu.
+[578.17s - 580.77s] | SPEAKER_06   | Ces familles de déplacés tentent de sauver le peu qu'il leur reste.
+[581.41s - 584.79s] | SPEAKER_06   | Personne pour les aider, ils évacuent l'eau boueuse avec les moyens du bord.
+[585.11s - 588.51s] | SPEAKER_02   | Nous n'avons pas fermé l'œil de la nuit, nous étions impuissants.
+[589.01s - 593.31s] | SPEAKER_02   | Nous étions juste là, nos serpillères à la main, au milieu des tentes délabrées et déchirées,
+[593.73s - 595.37s] | SPEAKER_02   | alors que l'eau s'infiltrait de toutes parts.
+[595.87s - 599.51s] | SPEAKER_02   | Des enfants se noyaient, trempés jusqu'aux os, nous devions pratiquement nager.
+[599.83s - 602.93s] | SPEAKER_02   | Nous avons dû creuser des fossés à l'intérieur de nos tentes pour nous protéger.
+[603.49s - 606.87s] | SPEAKER_06   | Selon les Nations Unies, les inondations ont aggravé la situation.
+[607.69s - 611.75s] | SPEAKER_06   | Depuis la guerre, la quasi-totalité de la population de Gaza vit dans ces tentes.
+[611.93s - 616.13s] | SPEAKER_16   | La bâche et la tente ont deux ans chacune. Elles sont complètement usées.
+[616.71s - 620.75s] | SPEAKER_16   | Pas de nouvelles tentes, personne ne vient nous aider. Nous sommes au bord du gouffre.
+[621.33s - 625.65s] | SPEAKER_16   | Nous commençons à détester l'hiver et la pluie, qui étaient autrefois une bénédiction.
+[626.13s - 627.73s] | SPEAKER_16   | Mais maintenant, c'est devenu un fléau.
+[629.53s - 634.35s] | SPEAKER_06   | Les organisations locales affirment avoir besoin de 300 000 nouvelles tentes de toute urgence.
+[635.01s - 637.87s] | SPEAKER_06   | Mais malgré le cessez-le-feu, l'aide arrive au compte-gouttes.
+[638.53s - 644.07s] | SPEAKER_06   | Pénurie alimentaire, manque de médicaments, alors que les inondations augmentent le risque d'épidémie.
+[644.91s - 648.71s] | SPEAKER_06   | L'ONU appelle encore Israël à lever les dernières restrictions sur l'aide humanitaire.
+[651.29s - 657.25s] | SPEAKER_12   | Dans l'actualité également, un incendie impressionnant qui a ravagé plusieurs immeubles dans un complexe résidentiel de Hong Kong.
+[657.25s - 661.31s] | SPEAKER_12   | Le bilan provisoire fait au état d'au moins 13 morts, dont un pompier.
+[661.43s - 662.83s] | SPEAKER_12   | Des images commentées par Mevalo.
+[662.83s - 673.53s] | SPEAKER_04   | La nuit est tombée, l'incendie reste incontrôlable. Des centaines de logements rongés par les flammes, les 700 pompiers déployés sont dépassés.
+[674.31s - 686.79s] | SPEAKER_14   | La température à l'intérieur des bâtiments concernés est très élevée. Il nous est donc assez difficile d'entrer dans le bâtiment et de monter à l'étage pour mener des opérations de lutte contre l'incendie et de sauvetage.
+[686.79s - 692.93s] | SPEAKER_04   | Les autorités ont classé le sinistre en catégorie 5, la plus haute de l'échelle d'alerte.
+[693.53s - 699.17s] | SPEAKER_04   | Plus de 4000 personnes vivent dans ce complexe résidentiel situé dans le district de Taipo, dans le nord de Hong Kong.
+[699.87s - 703.39s] | SPEAKER_04   | Les rescapés regardent impuissants leur immeuble partir en fumée.
+[705.85s - 711.79s] | SPEAKER_08   | Voir autant d'immeubles en feu, certains où les flammes pénètrent jusqu'à l'intérieur des maisons, comment pourrait-on se sentir bien ?
+[712.37s - 717.57s] | SPEAKER_08   | Même si l'incendie de notre immeuble semble être maîtrisé, voir tous ces feux autour de soi est toujours terrible.
+[717.89s - 719.41s] | SPEAKER_04   | Le bilan s'alourdit au fil des heures.
+[719.93s - 723.37s] | SPEAKER_04   | Selon les médias locaux, plusieurs personnes se trouveraient encore prises au piège.
+[724.77s - 726.37s] | SPEAKER_04   | Le feu s'est déclaré dans l'après-midi.
+[726.91s - 730.55s] | SPEAKER_04   | Les premiers secours disent être arrivés sur zone deux minutes après avoir été alertés.
+[731.01s - 733.05s] | SPEAKER_04   | Mais tout s'est embrasé très vite.
+[733.61s - 737.13s] | SPEAKER_16   | Le feu est passé d'un bloc à l'autre et il brûlait sans arrêt.
+[737.55s - 739.05s] | SPEAKER_16   | Des choses explosaient et tombaient.
+[739.55s - 741.11s] | SPEAKER_04   | Un pompier figure parmi les victimes.
+[741.67s - 745.71s] | SPEAKER_04   | Les autorités n'ont pas évoqué dans l'immédiat les causes possibles du sinistre.
+[748.62s - 752.98s] | SPEAKER_12   | Direction l'Inde à présent avec la fin des travaux du temple Rama qui se trouve dans la ville d'Ayodhya,
+[753.46s - 758.18s] | SPEAKER_12   | un lieu de culte à la gloire du nationalisme hindou où se mêlent fondamentalisme et enjeux politiques.
+[758.32s - 763.78s] | SPEAKER_12   | Le Premier ministre Narendra Modi y a d'ailleurs planté un drapeau, un drapeau religieux hier à son sommet.
+[764.22s - 765.82s] | SPEAKER_12   | Grégory Fontana nous a rejoint.
+[765.94s - 766.80s] | SPEAKER_12   | Bonsoir Grégory.
+[767.26s - 770.28s] | SPEAKER_12   | Ce geste de Narendra Modi, c'est bien plus qu'un symbole ?
+[770.28s - 773.64s] | SPEAKER_10   | Bien sûr, puisqu'il s'agit d'un drapeau sacré hindou.
+[773.74s - 777.40s] | SPEAKER_10   | Quand on plante un drapeau, c'est que généralement on est arrivé au sommet.
+[777.52s - 783.08s] | SPEAKER_10   | Et bien c'est bien le message clair que veut envoyer le Premier ministre indien au reste du monde,
+[783.66s - 787.20s] | SPEAKER_10   | à l'encontre des minorités du pays et surtout des musulmans.
+[787.36s - 791.28s] | SPEAKER_10   | C'est l'aboutissement de plus de 500 ans de luttes religieuses et idéologiques
+[791.28s - 795.42s] | SPEAKER_10   | que l'arrivée au pouvoir de Narendra Modi a permis de concrétiser.
+[795.88s - 798.08s] | SPEAKER_10   | L'édifice, on le voit, est grandiose.
+[798.08s - 805.16s] | SPEAKER_10   | Il est fait de marbre et de grès, le symbole suprême de la domination hindoue sur les autres communautés du pays.
+[805.52s - 809.78s] | SPEAKER_12   | Alors Grégory, en quoi justement ce temple incarne-t-il justement cette suprématie hindoue ?
+[809.78s - 811.80s] | SPEAKER_12   | Pourquoi cet endroit précis ?
+[811.80s - 816.26s] | SPEAKER_10   | Eh bien parce que depuis le XVIe siècle, le site accueillait une mosquée emblématique,
+[816.40s - 821.08s] | SPEAKER_10   | la mosquée aux Trois Dômes, autour de laquelle prospérait une importante communauté musulmane.
+[821.08s - 827.38s] | SPEAKER_10   | musulmanes jusqu'à ce 6 décembre 1992 où des fondamentalistes hindous détruisent le site à coup
+[827.38s - 832.06s] | SPEAKER_10   | de pioche et de marteau provoquant dans la foulée des émeutes interconfessionnelles qui ont fait à
+[832.06s - 838.78s] | SPEAKER_10   | l'époque plus de 2000 morts pour les hindous c'est à cet endroit qu'est né il y a 7 000 ans Rama c'est
+[838.78s - 845.74s] | SPEAKER_10   | une divinité majeure dans l'hindouisme c'est le symbole de l'homme parfait et très vite les
+[845.74s - 850.30s] | SPEAKER_10   | pèlerins se sont réappropriés les lieux par centaines de milliers et on comprend l'aspect
+[850.30s - 852.44s] | SPEAKER_12   | religieux, Grégory, mais où est la portée
+[852.44s - 854.88s] | SPEAKER_10   | politique, idéologique, pourrait-on dire, du Premier ministre ?
+[854.88s - 855.84s] | SPEAKER_10   | Eh bien, à chaque élection,
+[856.36s - 858.68s] | SPEAKER_10   | depuis son arrivée au pouvoir il y a 11 ans,
+[858.80s - 860.72s] | SPEAKER_10   | Narendra Modi et son parti
+[860.72s - 862.38s] | SPEAKER_10   | d'extrême droite nationaliste
+[862.38s - 864.16s] | SPEAKER_10   | ont fait de ce site la pierre angulaire
+[864.16s - 865.58s] | SPEAKER_10   | de toutes les campagnes électorales.
+[865.92s - 867.82s] | SPEAKER_10   | À la fierté hindoue, on oppose la peur
+[867.82s - 870.26s] | SPEAKER_10   | des plus de 200 millions de musulmans que compte le pays.
+[870.86s - 872.34s] | SPEAKER_10   | Depuis, leur légitimité
+[872.34s - 874.42s] | SPEAKER_10   | à participer et faire partie
+[874.42s - 876.42s] | SPEAKER_10   | de la nation est sans cesse remise en cause.
+[876.78s - 878.68s] | SPEAKER_10   | Les discours sont de plus en plus haineux,
+[878.68s - 881.88s] | SPEAKER_10   | Mais il y a aussi des actes, à l'exemple l'année dernière près de New Delhi.
+[882.30s - 885.34s] | SPEAKER_10   | C'est un autre site du patrimoine islamique qui a été détruit.
+[885.80s - 888.46s] | SPEAKER_10   | Les musulmans venaient y prier depuis 9 siècles.
+[888.56s - 891.58s] | SPEAKER_10   | Et ça c'est un virage réel dans l'histoire moderne de l'Inde ?
+[891.58s - 894.84s] | SPEAKER_10   | Mieux, c'est le début d'une nouvelle ère selon Narendra Modi
+[894.84s - 899.72s] | SPEAKER_10   | qui tire un trait de façon radicale sur la tradition laïque et plurielle
+[899.72s - 904.88s] | SPEAKER_10   | voulue par les pères fondateurs de l'Inde dès son indépendance en 1947
+[904.88s - 909.52s] | SPEAKER_10   | aux antipodes des valeurs véhiculées à l'époque par Gandhi
+[909.52s - 915.30s] | SPEAKER_10   | et reprises notamment en Occident par des personnalités comme John Lennon, les Beatles, etc.
+[915.52s - 919.00s] | SPEAKER_12   | – Merci beaucoup Grégoire pour ce point complet qui en dit long sur la situation politique
+[919.00s - 923.96s] | SPEAKER_12   | dans le pays le plus peuplé du monde qui dépasse désormais la Chine en nombre d'habitants.
+[924.68s - 927.52s] | SPEAKER_12   | C'était son dernier recours dans l'affaire Big Malion.
+[927.96s - 930.98s] | SPEAKER_12   | La Cour de cassation a confirmé la condamnation de Nicolas Sarkozy
+[930.98s - 934.02s] | SPEAKER_12   | pour le financement illégal de sa campagne de 2012.
+[934.02s - 945.02s] | SPEAKER_12   | L'ex-président français a écopé d'un an d'emprisonnement, dont six mois ferme, dans ce dossier avec l'aménagement pour la partie ferme, à savoir bracelet électronique ou semi-liberté.
+[946.12s - 951.78s] | SPEAKER_12   | Au Brésil, Jair Bolsonaro a commencé à purger sa peine de 27 ans de prison pour tentative de coup d'État.
+[952.34s - 956.98s] | SPEAKER_12   | L'ex-chef d'État brésilien a épuisé tous les recours possibles, comme nous le précise Sophie Goldstein.
+[958.81s - 961.71s] | SPEAKER_03   | Une silhouette reconnaissable de tous au Brésil.
+[962.29s - 967.17s] | SPEAKER_03   | Jair Bolsonaro, l'ancien président d'extrême droite qui refusait le verdict des urnes.
+[967.85s - 974.39s] | SPEAKER_03   | C'est ici, dans ce commissariat fédéral, qu'il a passé sa première nuit en détention sur décision de la Cour suprême.
+[974.83s - 980.19s] | SPEAKER_03   | Une cellule de 12 mètres carrés avec climatiseur, télévision et mini-réfrigérateur.
+[980.77s - 986.41s] | SPEAKER_03   | Ici aussi qu'il passera les 27 prochaines années de sa vie pour tentative de coup d'État contre son rival Lula.
+[986.41s - 991.09s] | SPEAKER_03   | à moins d'une amnistie écartée par l'actuel président de gauche.
+[991.83s - 996.83s] | SPEAKER_03   | Bolsonaro a été transféré samedi de son domicile où il était assigné à résidence
+[996.83s - 1001.41s] | SPEAKER_03   | après qu'il a tenté de scier son bracelet électronique avec un fer à souder.
+[1001.81s - 1003.57s] | SPEAKER_03   | Les réactions se multiplient depuis.
+[1004.19s - 1009.99s] | SPEAKER_03   | Scène de joie à São Paulo, certains sont venus jusque devant la prison partager leur satisfaction.
+[1010.41s - 1015.81s] | SPEAKER_02   | On peut enfin respirer aujourd'hui. On trinque pour tous et pour la démocratie au Brésil.
+[1016.41s - 1019.27s] | SPEAKER_03   | Quelques partisans également du dirigeant déchu.
+[1019.73s - 1023.73s] | SPEAKER_05   | « Je suis outré. Le meilleur président qu'on ait jamais eu.
+[1024.27s - 1026.97s] | SPEAKER_05   | Ce que fait le juge et sa clique, c'est injuste.
+[1027.59s - 1032.59s] | SPEAKER_05   | Bolsonaro est un homme droit, honnête, un père de famille. »
+[1032.59s - 1036.37s] | SPEAKER_03   | Et justement, la famille est là, sa femme et ses deux fils.
+[1036.95s - 1041.97s] | SPEAKER_03   | Jair Bolsonaro est victime d'un système truqué, affirment Flavio et Carlos Bolsonaro.
+[1042.57s - 1047.29s] | SPEAKER_03   | Le troisième fils, le député Eduardo Bolsonaro, a fui au Texas aux Etats-Unis.
+[1047.83s - 1055.51s] | SPEAKER_03   | Inculpé mardi d'obstruction à la justice après avoir promu les mesures prises par Donald Trump visant à interférer dans le procès de son père,
+[1056.15s - 1061.07s] | SPEAKER_03   | il n'hésite pas à parler de torture psychologique exercée contre Jair Bolsonaro.
+[1064.24s - 1065.68s] | SPEAKER_12   | Voilà pour la justice et la politique.
+[1065.68s - 1070.38s] | SPEAKER_12   | L'actualité économique maintenant, bulle de l'intelligence artificielle, craque boursier en vue.
+[1070.38s - 1074.78s] | SPEAKER_12   | De plus en plus d'analystes redoutent une crise financière majeure à travers le monde.
+[1074.86s - 1075.90s] | SPEAKER_12   | Chacun y va de son pronostic.
+[1076.40s - 1080.66s] | SPEAKER_12   | Demet Korkmaz nous donne quelques pistes pour comprendre les risques qui guettent la finance mondiale.
+[1085.76s - 1086.56s] | SPEAKER_12   | Bonsoir Demet.
+[1086.74s - 1087.02s] | SPEAKER_12   | Bonsoir.
+[1087.16s - 1091.68s] | SPEAKER_12   | Qu'on se le dise quand on parle de crise financière, on ne sait jamais quand elle va arriver, si elle arrive d'ailleurs.
+[1091.84s - 1095.04s] | SPEAKER_12   | Mais est-ce que l'on sait au moins ce qui pourrait la provoquer ?
+[1095.04s - 1098.48s] | SPEAKER_15   | Alors aujourd'hui, il y a trois sources majeures de préoccupations.
+[1098.90s - 1102.04s] | SPEAKER_15   | On commence par les crypto-monnaies et la chute spectaculaire du bitcoin.
+[1102.04s - 1114.18s] | SPEAKER_15   | Depuis son plus haut niveau le 7 octobre dernier, le bitcoin a perdu 30% de sa valeur passant de 126 000 dollars à moins de 87 000 dollars en moins de deux mois.
+[1114.60s - 1120.58s] | SPEAKER_15   | Très étonnamment, ces cryptos se comportent maintenant comme des produits financiers classiques qui réagissent à leur environnement.
+[1120.98s - 1126.72s] | SPEAKER_15   | Pourquoi ? Tout simplement parce que les détenteurs ne sont plus des cryptos geeks mais des investisseurs classiques.
+[1126.72s - 1129.10s] | SPEAKER_15   | Ils développent donc la même aversion au risque.
+[1129.50s - 1133.96s] | SPEAKER_15   | Et dans des moments de turbulence, les investisseurs vendent en priorité leurs crypto-monnaies.
+[1134.14s - 1137.70s] | SPEAKER_12   | Ça veut dire, Demetre, que cette crise des cryptos peut faire tâche d'huile, comme on dit ?
+[1137.70s - 1139.74s] | SPEAKER_15   | Alors absolument, c'est exactement ce qui se passe.
+[1139.84s - 1142.74s] | SPEAKER_15   | Et cette corrélation, elle est connue, elle est même documentée.
+[1143.12s - 1146.90s] | SPEAKER_15   | Après avoir vendu leurs cryptos, les investisseurs se délaissent ensuite de leurs actions.
+[1147.56s - 1151.40s] | SPEAKER_15   | Et on en vient à notre deuxième source d'inquiétude, la bulle de l'IA.
+[1151.78s - 1152.56s] | SPEAKER_15   | Tout le monde en parle.
+[1152.98s - 1156.92s] | SPEAKER_15   | Alors pourquoi l'IA ? Pas à cause de la technologie en elle-même, ni même de la demande.
+[1157.06s - 1157.94s] | SPEAKER_15   | Elle est là, elle est réelle.
+[1158.20s - 1162.10s] | SPEAKER_15   | Mais ce qui pose problème aujourd'hui, ce sont les niveaux d'endettement délirants
+[1162.10s - 1165.06s] | SPEAKER_15   | qui ne sont plus du tout corrélés à leur niveau de rentabilité.
+[1165.44s - 1171.48s] | SPEAKER_15   | Un exemple, OpenAI annonce vouloir investir 1 400 milliards de dollars dans les prochaines années.
+[1171.86s - 1173.50s] | SPEAKER_15   | C'est une montagne de dettes.
+[1173.84s - 1176.28s] | SPEAKER_15   | Mais quels sont leurs revenus ? 13 milliards de dollars.
+[1176.28s - 1180.22s] | SPEAKER_15   | Et ce n'est pas tout, l'entreprise annonce également 19 milliards de pertes
+[1180.22s - 1186.22s] | SPEAKER_15   | sur les trois premiers mois de l'année et ces premiers profits ne sont pas attendus avant 2030.
+[1186.76s - 1190.78s] | SPEAKER_15   | Alors comme toutes ces entreprises sont liées, une chute suffirait à faire basculer les autres.
+[1191.22s - 1196.52s] | SPEAKER_12   | Quand on voit ce décalage, en effet, on comprend l'inquiétude et il y a d'ailleurs un troisième motif, vous le disiez, de préoccupation des maîtres.
+[1196.58s - 1199.18s] | SPEAKER_15   | C'est ce que l'on appelle le marché du crédit privé.
+[1199.60s - 1204.62s] | SPEAKER_15   | Depuis la crise financière des subprimes en 2008, de nouveaux acteurs ont émergé,
+[1204.62s - 1211.10s] | SPEAKER_15   | des institutions non bancaires qui prêtent à des entreprises qui ne parviennent pas à lever des crédits auprès des banques classiques.
+[1211.54s - 1216.56s] | SPEAKER_15   | Alors ce marché du crédit privé est en plein essor. Regardez, son ascension est fulgurante.
+[1217.04s - 1223.52s] | SPEAKER_15   | Il est estimé à 2 000 milliards de dollars par le FMI versus 300 000 en 2010.
+[1223.82s - 1229.06s] | SPEAKER_15   | Son volume a fait x7 quasiment, mais surtout, ce marché n'est pas du tout régulé.
+[1229.22s - 1230.66s] | SPEAKER_12   | Et comment ça marche alors ?
+[1230.66s - 1240.16s] | SPEAKER_15   | Alors, ces firmes dites de crédit privé vont récolter, voilà, les fonds de crédit privé au milieu, vont récolter de l'argent auprès des fonds de pension, des assureurs et des fonds souverains.
+[1240.64s - 1247.12s] | SPEAKER_15   | Cet argent va servir à des entreprises qui ne peuvent pas donc aller auprès des banques.
+[1247.58s - 1258.70s] | SPEAKER_15   | Ces entreprises vont évidemment emprunter à des taux plus élevés et surtout à des taux variables parce que ce sont des entreprises qui sont plus fragiles, qui sont plus endettées et qui présentent un risque.
+[1258.70s - 1266.70s] | SPEAKER_15   | Si cette architecture tombe, les banques basculent avec. Pourquoi ? Parce que les banques sont tout en haut de cette pyramide.
+[1267.56s - 1276.06s] | SPEAKER_15   | C'est ce qu'on appelle la finance de l'ombre. C'est le shadow banking en anglais. Et il échappe absolument à tout contrôle des autorités de régulation.
+[1276.26s - 1281.22s] | SPEAKER_12   | La finance de l'ombre. Merci beaucoup, Demet, pour toutes ces précisions. On va continuer à parler d'intelligence artificielle.
+[1281.22s - 1282.94s] | SPEAKER_12   | Vous avez cité beaucoup de chiffres, beaucoup d'argent.
+[1283.02s - 1289.12s] | SPEAKER_12   | On va voir concrètement à quoi ça peut servir dans le monde de Linda, Linda Giguère, qui s'apprête à nous rejoindre.
+[1294.68s - 1295.38s] | SPEAKER_12   | Bonsoir Linda.
+[1295.50s - 1296.08s] | SPEAKER_12   | Bonsoir Mohamed.
+[1296.10s - 1299.22s] | SPEAKER_12   | Vous avez quelqu'un de très spécial à nous présenter ce soir.
+[1299.46s - 1301.90s] | SPEAKER_07   | Oui, il s'appelle Agibot A2.
+[1302.20s - 1304.98s] | SPEAKER_07   | Il mesure 1m69, pèse 69 kg.
+[1305.12s - 1305.52s] | SPEAKER_05   | Enchanté.
+[1305.64s - 1312.02s] | SPEAKER_07   | Et il vient de battre le record du monde pour la marche à pied la plus longue jamais réalisée par un robot humanoïde.
+[1312.10s - 1314.50s] | SPEAKER_07   | Regardez comme il est beau, notre robot Mohamed.
+[1314.50s - 1321.94s] | SPEAKER_07   | Cet engin intelligent, bipède et droit dans ses bottes est l'un des derniers nés de l'industrie mondiale de la robotique.
+[1322.28s - 1324.14s] | SPEAKER_07   | Il a été conçu par une entreprise chinoise.
+[1324.74s - 1331.12s] | SPEAKER_07   | Agibot A2 a marché un peu plus de 106 km en 56 heures sans s'arrêter. C'est un record.
+[1331.60s - 1334.38s] | SPEAKER_07   | Il est parti de la ville de Suzhou, dans l'est de la Chine.
+[1334.74s - 1343.04s] | SPEAKER_07   | Il a emprunté un itinéraire complexe selon la société Agibot, entre route nationale, zone urbaine et pont.
+[1343.04s - 1347.80s] | SPEAKER_07   | une marche de jour comme de nuit, durant laquelle il a changé 15 fois de batterie.
+[1348.30s - 1350.30s] | SPEAKER_07   | Il a finalement rejoint les quais de Shanghai.
+[1350.50s - 1354.00s] | SPEAKER_12   | Alors non seulement Agibot a deux marches, Léna, mais en plus, il sait parler, c'est ça?
+[1354.04s - 1358.46s] | SPEAKER_07   | Oui, absolument. Il s'est d'ailleurs montré très enthousiaste à l'issue de son voyage. Regardez.
+[1359.62s - 1362.40s] | SPEAKER_10   | En chemin, je me suis aventuré dans des rues et des ruelles.
+[1362.56s - 1365.76s] | SPEAKER_10   | J'ai découvert des lieux que je n'avais jamais vus auparavant.
+[1365.98s - 1367.74s] | SPEAKER_10   | C'était absolument fascinant.
+[1368.16s - 1370.86s] | SPEAKER_10   | En même temps, j'ai été confronté à plusieurs défis.
+[1370.86s - 1374.72s] | SPEAKER_10   | Des routes pleines de nids de poules, des foules de spectateurs, des scooters.
+[1375.26s - 1378.10s] | SPEAKER_12   | Ce voyage a été une expérience inoubliable.
+[1379.08s - 1384.10s] | SPEAKER_12   | Voilà une démonstration de force. En tout cas, Linda, avec cette performance, la Chine se montre, veut se montrer toujours plus conquérante.
+[1384.30s - 1391.32s] | SPEAKER_07   | Et oui, les entreprises chinoises investissent beaucoup d'argent dans ce type de robot à intelligence artificielle incarnée.
+[1391.74s - 1394.38s] | SPEAKER_07   | La Chine espère devenir leader mondial dans le domaine.
+[1394.38s - 1400.80s] | SPEAKER_07   | L'objectif, en fait, c'est que ces machines remplacent un jour les humains pour des tâches de manutention, par exemple.
+[1401.12s - 1406.60s] | SPEAKER_07   | ou alors des tâches ménagères comme passer le balai, laver, dépoussiérer, l'aide à la personne également.
+[1407.26s - 1411.66s] | SPEAKER_07   | Ces robots humanoïdes pourraient un jour entrer dans des millions de foyers
+[1411.66s - 1415.42s] | SPEAKER_07   | et contribuer aux soins des personnes âgées ou handicapées.
+[1415.48s - 1416.68s] | SPEAKER_07   | Les progrès sont constants.
+[1416.68s - 1421.82s] | SPEAKER_12   | On a d'ailleurs pu le voir lors des premiers Jeux mondiaux de robots humanoïdes à Pékin, c'était l'été dernier ?
+[1421.82s - 1428.98s] | SPEAKER_07   | Oui, tout à fait. Certains robots sont capables de courir, Mohamed, d'autres de sauter en hauteur ou en longueur.
+[1428.98s - 1434.32s] | SPEAKER_07   | On en a vu monter un escalier, vous voyez le saut en hauteur, et voilà.
+[1434.76s - 1440.04s] | SPEAKER_07   | D'autres sont capables de monter un escalier ou d'effectuer un salto arrière.
+[1440.30s - 1440.64s] | SPEAKER_07   | Attention.
+[1441.22s - 1443.88s] | SPEAKER_07   | La robotique promet de changer nos vies, Mohamed.
+[1444.34s - 1447.10s] | SPEAKER_07   | Selon les prévisions de la banque américaine Morgan Stanley,
+[1447.60s - 1452.72s] | SPEAKER_07   | le monde pourrait compter plus d'un milliard de robots humanoïdes d'ici 2050.
+[1453.48s - 1453.82s] | SPEAKER_07   | C'est demain.
+[1454.32s - 1455.36s] | SPEAKER_12   | C'est dès demain.
+[1455.36s - 1459.90s] | SPEAKER_12   | Alors Linda, je ne sais pas si Agibot A2 va participer aux prochains Jeux olympiques d'hiver.
+[1460.50s - 1461.30s] | SPEAKER_12   | Je ne sais pas s'il est prêt.
+[1461.38s - 1463.32s] | SPEAKER_12   | En tous les cas, la flamme olympique, elle, elle est prête.
+[1463.42s - 1465.46s] | SPEAKER_12   | Regardez cette image, elle a débuté son périple.
+[1466.08s - 1468.54s] | SPEAKER_12   | Elle a été allumée à Olympie, comme le veut la tradition,
+[1468.72s - 1473.24s] | SPEAKER_12   | à 72 jours de la cérémonie d'ouverture de JO 2026.
+[1473.74s - 1476.92s] | SPEAKER_12   | La flamme va voyager pendant 9 jours en Grèce avant d'arriver en Italie,
+[1477.22s - 1479.14s] | SPEAKER_12   | à Rome le 6 décembre, c'est la semaine prochaine.
+[1479.64s - 1483.68s] | SPEAKER_12   | Elle traversera ensuite la péninsule italienne sur 12 000 km
+[1483.68s - 1489.72s] | SPEAKER_12   | avant la cérémonie d'ouverture le 6 février à milan voilà pour cette image ce ne sont pas des
+[1489.72s - 1494.36s] | SPEAKER_12   | humanoïdes merci d'inventer vous regardez 64 minutes on se retrouve après une courte pause
+[1494.36s - 1498.96s] | SPEAKER_12   | pour 64 débats et une question comment documenter les crimes de guerre à gaza vous allez notamment
+[1498.96s - 1503.72s] | SPEAKER_12   | découvrir le film de kauther ben ha niya qui est sorti aujourd'hui en france à l'histoire
+[1503.72s - 1508.12s] | SPEAKER_12   | bouleversante d'une fillette palestinienne vous entendrez aussi un ancien soldat israélien et
+[1508.12s - 1510.38s] | SPEAKER_12   | et la présidente d'Amnesty International France.

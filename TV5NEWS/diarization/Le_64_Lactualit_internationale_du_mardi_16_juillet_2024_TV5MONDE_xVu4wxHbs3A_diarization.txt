@@ -1,0 +1,271 @@
+INTERVALLE           | LOCUTEUR     | TEXTE
+----------------------------------------------------------------------------------------------------
+[000.69s - 003.89s] | SPEAKER_12   | Bienvenue dans 64 minutes, merci d'avoir choisi TV5 Monde.
+[004.35s - 006.47s] | SPEAKER_12   | Il faut se calmer, ce n'est pas si grave.
+[006.69s - 010.59s] | SPEAKER_12   | En Belgique, l'introuvable coalition en France fait sourire et rappelle des souvenirs.
+[010.91s - 016.81s] | SPEAKER_12   | Les partis politiques français peuvent-ils s'inspirer des Belges qui ont acquis un certain savoir-faire en la matière ?
+[016.81s - 018.21s] | SPEAKER_12   | On en parle dans le Grand Angle.
+[018.59s - 023.89s] | SPEAKER_12   | Au sommaire également, le festival international Nuit d'Afrique avec une programmation riche et éclectique.
+[023.89s - 028.89s] | SPEAKER_12   | Parmi les têtes d'affiches, Jean-Jean Roosevelt, l'artiste répondra aux questions de Nicolas Georges,
+[028.89s - 031.43s] | SPEAKER_12   | Notre envoyé spécial en direct de Montréal.
+[031.59s - 035.35s] | SPEAKER_12   | Et puis Nicolas Perrac a retrouvé le public des francopholies de la Rochelle.
+[035.43s - 037.91s] | SPEAKER_12   | Patrick Simonin a rencontré le chanteur.
+[037.97s - 039.09s] | SPEAKER_12   | 64 minutes, c'est parti.
+[048.58s - 052.16s] | SPEAKER_12   | À la lune de l'actualité, le revirement diplomatique de Volodymyr Zelensky.
+[052.34s - 054.60s] | SPEAKER_12   | Le président ukrainien tend la main à la Russie.
+[054.74s - 058.62s] | SPEAKER_12   | Il se dit favorable à la participation de Moscou à un prochain sommet pour la paix.
+[059.02s - 060.42s] | SPEAKER_12   | Les précisions dans un instant.
+[061.00s - 065.00s] | SPEAKER_12   | Donald Trump accueilli en héros et sous haute sécurité à la convention républicaine.
+[065.00s - 070.00s] | SPEAKER_12   | Première apparition sur scène à Milwaukee, dans le Wisconsin, trois jours après l'attentat qui l'a blessé à l'oreille.
+[070.36s - 075.02s] | SPEAKER_12   | Le candidat à la présidentielle a dévoilé son colistier et vice-président en cas de victoire.
+[075.20s - 079.38s] | SPEAKER_12   | Vous découvrirez le portrait de James David Vance, sénateur âgé de 39 ans.
+[080.12s - 085.44s] | SPEAKER_12   | Il s'appelle Loévan Krekoum, il a 10 ans et il a fondu en larmes lors de l'annonce de sa victoire.
+[085.56s - 088.40s] | SPEAKER_12   | Il est ivoirien, il a été sacré champion du monde de dictée.
+[088.66s - 091.90s] | SPEAKER_12   | L'une de nos équipes l'a rencontré. Reportage à suivre.
+[094.82s - 100.44s] | SPEAKER_12   | Mais avant, Kylian Mbappé accueillit triomphalement au Real Madrid après cette saison au Paris Saint-Germain.
+[100.52s - 102.82s] | SPEAKER_12   | L'attaquant français réalise son rêve d'enfant.
+[103.04s - 106.74s] | SPEAKER_12   | Il a été présenté au stade Santiago Bernabéu devant 80 000 supporters.
+[107.30s - 108.86s] | SPEAKER_12   | L'image commentée par Jules Lalanne-Larieux.
+[109.75s - 114.68s] | SPEAKER_01   | Uno, dos, tres, à la Madrid !
+[114.68s - 116.84s] | SPEAKER_13   | Tout le peuple mérengué a l'unisson.
+[117.48s - 119.56s] | SPEAKER_13   | Le Real Madrid tient son nouveau numéro 9.
+[120.08s - 124.96s] | SPEAKER_13   | Après des années d'un feuilleton interminable, Kylian Mbappé fout enfin la pelouse du stade Bernabeu.
+[125.40s - 126.14s] | SPEAKER_13   | Une délivrance.
+[126.84s - 132.00s] | SPEAKER_13   | C'est un honneur, un privilège d'être un joueur du Real Madrid.
+[132.32s - 135.84s] | SPEAKER_13   | Ce jour est fantastique, historique pour moi, pour ma famille, pour mes amis.
+[136.48s - 139.92s] | SPEAKER_13   | Je m'attendais à une grande journée, mais elle a été bien meilleure que ce à quoi je m'attendais.
+[142.06s - 146.62s] | SPEAKER_13   | Alors qu'il sort d'un euro décevant, le natif de Bondy a eu droit à un accueil mémorable.
+[147.10s - 151.98s] | SPEAKER_13   | Les images en rappellent d'autres, celles de la présentation de Cristiano Ronaldo en 2009, son idole.
+[152.44s - 158.08s] | SPEAKER_13   | Pour l'événement, des légendes du club comme Zinedine Zidane étaient présentes et le stade a battu son record d'affluence.
+[158.66s - 165.52s] | SPEAKER_13   | A l'extérieur, les maillots floqués du numéro 9 sont déjà très nombreux, même si la volte-face du français il y a deux ans n'est pas vraiment oubliée.
+[167.26s - 175.02s] | SPEAKER_08   | J'avais deux sentiments. D'un côté, il nous a laissé tomber, j'étais vraiment en colère et je ne lui pardonnerai pas tant qu'il n'aura pas marqué son premier but pour Madrid.
+[176.62s - 183.22s] | SPEAKER_21   | D'un autre, je suis très heureuse qu'il soit là. Je t'aime beaucoup.
+[183.84s - 185.80s] | SPEAKER_08   | Si tu vois ça, regarde-moi, je t'aime.
+[189.88s - 193.80s] | SPEAKER_13   | Pour signer le français, le Real Madrid n'a pas eu à débourser le moindre centime.
+[194.12s - 195.42s] | SPEAKER_13   | Il était en fin de contrat à Paris.
+[195.98s - 199.46s] | SPEAKER_13   | Pas d'identité de transfert donc, mais une prime à la signature pour le joueur,
+[199.84s - 200.96s] | SPEAKER_13   | proche des 100 millions d'euros.
+[201.50s - 205.28s] | SPEAKER_13   | Du rêve à la réalité, Kylian Mbappé est officiellement madrilène.
+[206.66s - 211.28s] | SPEAKER_12   | C'est une déclaration qui n'est pas passée inaperçue sur la scène internationale.
+[211.44s - 216.48s] | SPEAKER_12   | Près de deux ans et demi après le début de la guerre, Volodymyr Zelensky tend la main à la Russie.
+[216.90s - 221.66s] | SPEAKER_12   | Le président de l'Ukraine se dit favorable à la participation de Moscou à un prochain sommet pour la paix.
+[222.08s - 223.12s] | SPEAKER_12   | Les précisions de Loubureau.
+[224.62s - 229.84s] | SPEAKER_11   | C'est peut-être le début d'une nouvelle ère diplomatique dans la guerre qui oppose la Russie à l'Ukraine.
+[230.00s - 235.62s] | SPEAKER_11   | Pendant longtemps, l'idée même de négociation avec Vladimir Poutine était taboue à Kiev.
+[236.12s - 240.54s] | SPEAKER_11   | Depuis le début de l'invasion, les autorités ukrainiennes avaient dicté leurs conditions.
+[241.12s - 245.62s] | SPEAKER_11   | Pas de pourparlers, sans retrait intégral des troupes de Moscou du territoire ukrainien.
+[246.08s - 256.56s] | SPEAKER_11   | Mais aujourd'hui, et pour la première fois, le président Volodymyr Zelensky se dit favorable à une participation de la Russie au deuxième sommet pour la paix, qu'il espère se tenir prochainement.
+[258.56s - 263.04s] | SPEAKER_14   | De notre côté et de celui de nos partenaires, je pense que tout sera fait.
+[263.04s - 271.74s] | SPEAKER_14   | Je pense que nous serons prêts à rapprocher le plus possible le deuxième sommet et je pense que les représentants russes devraient être présents à ce deuxième sommet.
+[274.44s - 280.30s] | SPEAKER_11   | L'Ukraine est-elle en train de revoir ses objectifs à la baisse ? C'est ce que suggère la presse américaine.
+[280.72s - 287.86s] | SPEAKER_11   | Selon elle, Washington pousserait les dirigeants ukrainiens à être moins ambitieux dans leurs objectifs au vu de la situation sur le terrain.
+[287.86s - 292.84s] | SPEAKER_11   | Après deux ans de guerre, ni la Russie ni l'Ukraine ne semblent être en mesure de l'emporter.
+[293.38s - 295.10s] | SPEAKER_11   | Le risque d'un conflit, je l'ai grandi.
+[295.64s - 301.88s] | SPEAKER_11   | Et Vladimir Poutine le répète depuis plusieurs mois, il est lui aussi disposé à venir à la table des négociations.
+[303.64s - 307.00s] | SPEAKER_13   | La défaite militaire de la Russie est impossible par définition.
+[307.28s - 308.26s] | SPEAKER_13   | Cela n'arrivera jamais.
+[308.88s - 312.58s] | SPEAKER_13   | Je pense que ceux qui contrôlent le pouvoir en Occident ont pris conscience de cette réalité.
+[312.58s - 318.00s] | SPEAKER_13   | Mais si c'est vrai et si cette prise de conscience a eu lieu, réfléchissez maintenant à ce qu'il faut faire ensuite.
+[318.38s - 319.56s] | SPEAKER_13   | Nous sommes prêts pour ce dialogue.
+[321.94s - 324.60s] | SPEAKER_11   | Négocier, oui, mais pour quels résultats ?
+[324.60s - 329.80s] | SPEAKER_11   | Si l'Ukraine et la Russie se disent prêts à entamer des tractations, les deux camps sont très loin d'un compromis.
+[330.26s - 337.16s] | SPEAKER_11   | La Russie considère quatre régions ukrainiennes comme faisant partie intégrante de son espace national, ainsi que la Crimée.
+[337.64s - 341.80s] | SPEAKER_11   | Et Kiev, de son côté, refuse catégoriquement d'abandonner des territoires.
+[341.80s - 353.20s] | SPEAKER_11   | Mais les prochaines élections américaines pourraient venir modifier ce statu quo, car en cas de victoire de Donald Trump, il n'est pas certain que les États-Unis décident de continuer à soutenir son allié ukrainien.
+[354.88s - 362.20s] | SPEAKER_12   | Et on poursuit cette page avec notre éditorialiste Liman Zegidour. Bonsoir, Liman. Pourquoi ce revirement de Volodymyr Zelensky ?
+[362.20s - 370.40s] | SPEAKER_01   | Ce n'est pas un véritable revirement, parce qu'en fait, les grandes tractations autour du conflit ukrainien ont commencé il y a un moment.
+[370.40s - 379.98s] | SPEAKER_01   | Et les Américains, déjà, Joe Biden a dit plusieurs fois que l'Amérique n'enverra jamais un soldat en Ukraine.
+[380.42s - 387.62s] | SPEAKER_01   | Lorsqu'Emmanuel Macron avait parlé dernièrement de la possibilité que des troupes françaises soient déployées sur le terrain,
+[388.08s - 394.72s] | SPEAKER_01   | il y a eu, rappelez-vous, tout de suite une clameur de refus en Allemagne et en Pologne, qui sont quand même premiers rangs.
+[394.72s - 413.36s] | SPEAKER_01   | Toujours est-il qu'il y a toujours eu un double traitement de la question ukrainienne et chez les Européens, qu'elle divise d'ailleurs, mais aussi aux États-Unis qui voulaient surtout mobiliser l'élément européen tout en intervenant derrière, en prêtant de l'argent et en incitant les Européens à donner des armes et à s'engager toujours plus en plus.
+[413.36s - 418.00s] | SPEAKER_12   | Mais pourquoi Volodymyr Zelensky aujourd'hui arrive à la table des négociations la Russie ?
+[418.00s - 427.42s] | SPEAKER_01   | Ah, parce qu'il y a eu un petit acteur, c'est Viktor Orban, qui est allé en Ukraine récemment, ensuite il est parti en Russie.
+[427.42s - 440.76s] | SPEAKER_01   | Et lui, aujourd'hui, comme hier, n'arrête pas de dire depuis cette visite que, inéluctablement, le conflit ukrainien devrait aboutir à une négociation qui inclurait la Russie.
+[440.76s - 449.08s] | SPEAKER_01   | que c'est la seule solution raisonnable, que c'est la guerre et la continuation de la politique par d'autres moyens selon le vieux concept.
+[449.62s - 453.22s] | SPEAKER_01   | La négociation, c'est aussi la continuation de la guerre par d'autres moyens.
+[453.76s - 461.88s] | SPEAKER_01   | Donc, Orban a joué un très grand rôle. Il a joué un peu le Missi Dominici de l'idéologie de Trump.
+[461.88s - 469.02s] | SPEAKER_01   | Et Trump, son nouveau colistier qui vient de choisir rien, hier seulement, a déclaré ceci.
+[469.70s - 473.72s] | SPEAKER_01   | Ce qui se passe en Ukraine, je ne m'en soucie pas du tout.
+[474.12s - 477.26s] | SPEAKER_01   | Donc il y a un risque, et Orban a réagi immédiatement.
+[477.52s - 483.92s] | SPEAKER_01   | Il y a un risque qu'en se désengageant, ne serait-ce que financièrement, du conflit ukrainien,
+[484.46s - 487.68s] | SPEAKER_01   | Orban avertit les Européens et leur dit, dans ce cas,
+[487.68s - 494.18s] | SPEAKER_01   | tout le fardeau financier de la guerre d'Ukraine va retomber sur nos épaules, nous les 27.
+[494.20s - 498.54s] | SPEAKER_12   | En fait, ce que redoute aussi Volodymyr Zelensky, c'est que si Donald Trump, si et seulement si Donald Trump revient au pouvoir,
+[498.64s - 502.78s] | SPEAKER_12   | il discutera directement avec Moscou sans passer par lui-même, c'est ce qu'il craint ?
+[502.78s - 507.08s] | SPEAKER_01   | Oui, parce que ce que Zelensky, c'est exactement cela, ce que Zelensky a compris,
+[507.54s - 515.52s] | SPEAKER_01   | c'est que si la Russie est incluse dans la négociation, la négociation serait une négociation ukraino-russe,
+[515.52s - 524.28s] | SPEAKER_01   | c'est-à-dire entre les belligérants, et que s'il ne le fait pas, s'il n'accepte pas le principe d'une présence autour du tapis vert de la Russie,
+[524.98s - 529.30s] | SPEAKER_01   | l'accord final sera russo-américain et non pas ukraino-russe.
+[529.52s - 537.36s] | SPEAKER_12   | Merci beaucoup Slimane. Voilà qui nous amène précisément à Donald Trump qui est accueilli triomphalement à la Convention républicaine.
+[537.76s - 543.38s] | SPEAKER_12   | Le candidat fait sa première apparition sur scène à Milwaukee, trois jours après avoir échappé à une tentative d'assassinat.
+[543.76s - 545.32s] | SPEAKER_12   | Des images commentées par Sacha Vitré.
+[545.52s - 548.80s] | SPEAKER_06   | « Donald J. Trump ».
+[548.80s - 555.06s] | SPEAKER_06   | Pensement sur l'oreille, Donald Trump fait son entrée, accueilli en héros et en miraculé,
+[555.18s - 559.26s] | SPEAKER_06   | comme l'appellent désormais ses partisans depuis la tentative d'assassinat de samedi.
+[561.65s - 568.77s] | SPEAKER_06   | La standing ovation dure plusieurs minutes, du jamais vu à une convention républicaine.
+[569.63s - 575.85s] | SPEAKER_06   | Sans plus attendre, l'ancien président est désigné candidat du parti républicain à l'élection du 5 novembre.
+[575.85s - 601.96s] | SPEAKER_05   | « C'est une mission qui va rendre l'Amérique riche à nouveau. C'est une mission qui va rendre l'Amérique sûre à nouveau. C'est une mission qui rendra l'Amérique à nouveau forte. Et dites-le avec moi, chers amis républicains, c'est une mission pour rendre à l'Amérique sa grandeur. Nous y voilà.
+[601.96s - 609.66s] | SPEAKER_05   | J'ai l'honneur de proposer la candidature de Donald J. Trump au poste de président des Etats-Unis.
+[612.17s - 618.15s] | SPEAKER_06   | Seule annonce marquante de la soirée, le choix du colistier pour l'épauler dans la course à la Maison-Blanche
+[618.15s - 625.13s] | SPEAKER_06   | et devenir en cas de victoire son vice-président, Donald Trump a choisi James David Vance, sénateur de l'Ohio.
+[628.11s - 632.79s] | SPEAKER_06   | A l'extérieur, dans les rues de Milwaukee, les adversaires de Donald Trump manifestent.
+[632.79s - 642.32s] | SPEAKER_14   | J'ai été choqué qu'on lui tire dessus. Je suis content qu'il aille bien, mais cela ne veut pas dire que je ne le déteste pas en tant que personne.
+[642.48s - 647.72s] | SPEAKER_14   | Et cela ne m'empêche pas de venir ici pour exprimer ma haine envers lui et envers le programme républicain.
+[648.92s - 652.98s] | SPEAKER_14   | Je pense que nous devons encore résister à ce type et ne pas lui accorder la moindre pitié.
+[652.98s - 664.22s] | SPEAKER_06   | Donald Trump acceptera l'investiture formelle du parti lors d'une soirée annoncée comme spectaculaire en clôture de la Convention républicaine ce jeudi.
+[664.70s - 666.98s] | SPEAKER_06   | Point d'orgue d'une semaine déjà historique.
+[669.04s - 674.66s] | SPEAKER_12   | Et vous l'avez entendu, Donald Trump a donc choisi James David Vance comme colistier et potentiel vice-président.
+[675.14s - 678.14s] | SPEAKER_12   | Qui est cet homme ? Quel est son parcours politique ? Et quelles sont ses idées ?
+[678.14s - 680.24s] | SPEAKER_12   | Luc Hortel nous apporte des éléments de réponse.
+[681.86s - 685.22s] | SPEAKER_14   | James David Vance rentre dans la course à la Maison Blanche.
+[685.78s - 691.38s] | SPEAKER_14   | Adoubé colistier de Donald Trump, celui qui deviendra peut-être le prochain vice-président des Etats-Unis,
+[691.76s - 694.14s] | SPEAKER_14   | est décrit comme un champion de la cause conservatrice.
+[694.84s - 698.40s] | SPEAKER_13   | Je pense que Vance a vécu la quintessence de l'histoire du rêve américain.
+[698.84s - 702.70s] | SPEAKER_13   | Je pense qu'il est capable d'apporter le même succès que celui qu'il a connu en partant de rien,
+[703.06s - 706.84s] | SPEAKER_13   | en venant des Appalaches et en réussissant à un niveau que personne ne pouvait imaginer.
+[706.84s - 713.90s] | SPEAKER_14   | Du haut de ses 39 ans, James David Vance a connu une ascension fulgurante dans le parti républicain.
+[714.44s - 718.60s] | SPEAKER_14   | Ancien militaire passé par un cabinet d'avocats, puis un fonds d'investissement,
+[719.08s - 721.96s] | SPEAKER_14   | il s'est fait connaître d'abord par l'écriture d'un best-seller
+[721.96s - 725.94s] | SPEAKER_14   | et comme fervent critique de Donald Trump lors de sa campagne de 2016.
+[726.54s - 729.16s] | SPEAKER_14   | Je n'arrive pas à supporter Trump.
+[729.40s - 734.06s] | SPEAKER_09   | Il est nocif et il mène la classe ouvrière blanche vers un endroit très sombre.
+[734.06s - 742.12s] | SPEAKER_14   | Après l'élection de Donald Trump, Vance a radicalement changé son discours avant de devenir sénateur de l'Ohio en 2022.
+[742.70s - 745.56s] | SPEAKER_14   | Un changement de posture pardonné par le camp républicain.
+[745.94s - 750.12s] | SPEAKER_08   | Il a une grande vision pour l'Amérique. Il est très fort.
+[750.54s - 753.74s] | SPEAKER_08   | Nous sommes convaincus qu'il sera capable de prendre la présidence dans 4 ans.
+[753.74s - 757.22s] | SPEAKER_08   | Ce qui est important si vous êtes vice-président, car tout peut arriver.
+[757.22s - 765.20s] | SPEAKER_14   | Anti-IVG, ardent défenseur du protectionnisme économique et de la lutte contre l'immigration,
+[765.78s - 769.78s] | SPEAKER_14   | Vance est également aligné avec Donald Trump sur les questions internationales,
+[769.86s - 774.50s] | SPEAKER_14   | à commencer par le dossier ukrainien, sur lequel il prône l'arrêt de l'aide américaine,
+[774.74s - 777.00s] | SPEAKER_14   | qu'il juge inutile et trop coûteuse.
+[777.44s - 781.58s] | SPEAKER_09   | La Russie n'aurait pas envahi l'Ukraine si Donald Trump avait été président.
+[781.58s - 785.28s] | SPEAKER_09   | Même beaucoup de mes collègues démocrates sont d'accord en privé avec cela.
+[785.28s - 791.52s] | SPEAKER_09   | Mais voici le problème, nous avons maintenant dépensé 200 milliards de dollars, mais pour quel objectif ? »
+[791.52s - 794.22s] | SPEAKER_14   | Côté démocrate, la réaction ne s'est pas faite attendre.
+[794.66s - 803.24s] | SPEAKER_14   | Avant de s'envoler pour le Nevada, le président américain Joe Biden, candidat à sa réélection, répondait aux journalistes sur le choix de Vance à la vice-présidence.
+[803.74s - 815.64s] | SPEAKER_11   | « C'est un clone de Trump sur les sujets, un clone de Trump sur les dossiers. Je ne vois donc pas de différence. »
+[815.64s - 822.16s] | SPEAKER_14   | Pour connaître James David Vance de l'électorat américain, le sénateur de l'Ohio reste pour l'heure méconnu du grand public.
+[823.89s - 830.53s] | SPEAKER_12   | Au Proche-Orient, 25 Palestiniens tués ces dernières heures par l'armée israélienne selon le croissant rouge qui fait état de deux bombardements.
+[830.73s - 837.11s] | SPEAKER_12   | L'Inde s'est raide à une nouvelle fois détruit. Une école de l'Unroi, l'agence de l'ONU en charge des réfugiés palestiniens.
+[838.47s - 843.31s] | SPEAKER_12   | C'est tout sauf une surprise. Selon des résultats partiels qui portent sur 80% des bulletins de vote,
+[843.31s - 848.83s] | SPEAKER_12   | Le président Paul Kagame, au pouvoir depuis 24 ans, est en tête avec près de 100% des voix.
+[849.01s - 851.71s] | SPEAKER_12   | Les précisions de notre correspondante à Kigali, Mariam Kone.
+[852.42s - 857.30s] | SPEAKER_00   | Il s'agit d'une estimation obtenue avec l'équivalent de 79% des voix.
+[857.70s - 862.44s] | SPEAKER_00   | C'est la présidente de la commission électorale qui l'a annoncé hier soir à la télévision nationale.
+[862.66s - 869.34s] | SPEAKER_00   | Quelques instants après, Paul Kagame a tenu un discours retransmis en direct, là aussi sur la télévision nationale,
+[869.34s - 873.00s] | SPEAKER_00   | pour remercier les Rwandais d'avoir renouvelé leur confiance.
+[873.00s - 877.62s] | SPEAKER_00   | Il s'agit du quatrième mandat de l'homme de 66 ans arrivé au pouvoir en 2000.
+[878.02s - 886.70s] | SPEAKER_00   | Cette fois-ci, le président est réélu pour un mandat de 5 ans et non de 7 ans après une modification de la Constitution en 2015.
+[887.06s - 891.68s] | SPEAKER_00   | Modification constitutionnelle qui lui permet d'ailleurs d'être président jusqu'en 2034.
+[892.08s - 897.36s] | SPEAKER_00   | Cette réélection avec des chiffres qui s'annoncent écrasants n'est en aucun cas une surprise
+[897.36s - 903.70s] | SPEAKER_00   | étant donné que le candidat du Front patriotique rwandais est habitué à des victoires avec plus de 90% des voix.
+[904.16s - 910.76s] | SPEAKER_00   | D'après la commission électorale, les résultats définitifs devraient être communiqués au plus tard, le 27 juillet.
+[911.83s - 917.13s] | SPEAKER_12   | Les 720 députés européens élus le 9 juin dernier ont pris leur fonction officiellement à Strasbourg.
+[917.29s - 922.85s] | SPEAKER_12   | La maltaise Roberta Mezzola a été réélue sans surprise pour deux ans et demi à la présidence du Parlement européen.
+[923.27s - 924.21s] | SPEAKER_12   | Le récit de Marc Julesmy.
+[924.21s - 934.35s] | SPEAKER_26   | L'hymne à la joie de Beethoven en ouverture de la session du nouveau Parlement européen à Strasbourg.
+[935.03s - 939.35s] | SPEAKER_26   | Un symbole et un espoir pour célébrer l'entrée en fonction de cette nouvelle Assemblée,
+[939.79s - 943.59s] | SPEAKER_26   | sérieusement remaniée depuis les joutes électorales du mois de juin dernier.
+[944.74s - 948.82s] | SPEAKER_26   | Après les violons, le discours inaugural de la présidente sortante de l'Assemblée,
+[949.24s - 952.74s] | SPEAKER_26   | la maltaise Roberta Mezzola, facilement réélue ce matin.
+[953.42s - 954.98s] | SPEAKER_26   | Là aussi, on regarde vers l'avenir.
+[954.98s - 965.92s] | SPEAKER_03   | Nous devons renforcer et uniformiser nos opérations pour assurer que ce Parlement puisse être le pouvoir législatif et politique que nous voudrions qu'il soit.
+[966.82s - 976.06s] | SPEAKER_26   | La future présidente de l'Assemblée va devoir faire preuve de fermeté et de psychologie pour affirmer son autorité face à un conclave qui paraît déjà moins docile que le précédent.
+[976.70s - 982.04s] | SPEAKER_26   | La nouvelle donne issue des élections européennes, c'est bien sûr le renforcement des droits radicals et nationalistes.
+[982.68s - 988.72s] | SPEAKER_26   | Soit respectivement les groupes des conservateurs et réformistes, associés à la chef du gouvernement italien Giorgia Meloni,
+[989.10s - 991.62s] | SPEAKER_26   | et des patriotes pour l'Europe de Jordan Bardella.
+[992.46s - 999.82s] | SPEAKER_26   | En face, la coalition centriste, composée du PPE, le Parti Populaire Européen, des centristes de Renew et des socialistes,
+[999.82s - 1001.84s] | SPEAKER_26   | est affaiblie, mais reste majoritaire.
+[1002.80s - 1004.84s] | SPEAKER_26   | L'Assemblée est élue pour un mandat de cinq ans.
+[1005.48s - 1010.58s] | SPEAKER_26   | Jeudi, les eurodéputés procéderont à l'élection de la future présidente de la Commission européenne,
+[1011.20s - 1014.40s] | SPEAKER_26   | Ursula von der Leyen est elle aussi candidate à sa réélection.
+[1014.92s - 1018.58s] | SPEAKER_26   | Un vote pour évaluer concrètement la nouvelle répartition des forces à Strasbourg.
+[1019.97s - 1025.11s] | SPEAKER_12   | Emmanuel Macron acceptera ce soir la démission du Premier ministre Gabriel Attal et de ses ministres.
+[1025.29s - 1027.85s] | SPEAKER_12   | Le gouvernement restera chargé des affaires courantes.
+[1028.47s - 1032.47s] | SPEAKER_12   | Une crise politique qui se poursuit donc neuf jours après le second tour des législatives
+[1032.47s - 1035.33s] | SPEAKER_12   | et l'arrivée en tête du scrutin du nouveau Front populaire.
+[1035.33s - 1037.51s] | SPEAKER_12   | Une gauche qui reste profondément divisée.
+[1037.51s - 1042.51s] | SPEAKER_12   | La France insoumise ne veut pas de Laurence Toubiana à Matignon, comme nous le précise Béatrice Gellot.
+[1043.23s - 1046.21s] | SPEAKER_16   | Elle est aujourd'hui le visage qui illustre les fractures à gauche.
+[1046.43s - 1052.85s] | SPEAKER_16   | Laurence Toubiana, présidente de la Convention citoyenne pour le climat en 2020, au cœur de la COP21 en 2015.
+[1053.45s - 1058.81s] | SPEAKER_16   | Pour les socialistes, les écologistes et les communistes, cette femme de gauche, issue de la société civile,
+[1059.21s - 1062.13s] | SPEAKER_16   | est la candidate idéale pour le poste de Premier ministre.
+[1062.33s - 1064.99s] | SPEAKER_16   | Mais les insoumis ne veulent pas en entendre parler.
+[1064.99s - 1071.67s] | SPEAKER_10   | « Si c'est effectivement ce profil sur lequel travaillent nos partenaires, je tombe de ma chaise.
+[1071.79s - 1079.13s] | SPEAKER_10   | S'il s'agit désormais de revenir avec une proposition qui vise à faire précisément l'inverse que ce sur quoi nous travaillons depuis huit jours,
+[1079.25s - 1087.75s] | SPEAKER_10   | c'est-à-dire en quelque sorte faire re-rentrer par la fenêtre les macronistes qui ont été chassés par les électrices et les électeurs au moment des élections législatives,
+[1088.09s - 1090.61s] | SPEAKER_10   | c'est une proposition qui ne me semble pas sérieuse. »
+[1090.61s - 1094.59s] | SPEAKER_16   | Le nom de Laurence Toubiana avait circulé pour entrer dans un gouvernement Macron.
+[1094.99s - 1102.61s] | SPEAKER_16   | Pour Olivier Faure et Fabien Roussel, ce n'est pas à la France Insoumise d'imposer seul le candidat du nouveau Front Populaire pour Matignon.
+[1103.17s - 1107.85s] | SPEAKER_22   | Je ne vois pas au nom de quoi il faudrait considérer que quand il y a trois formations politiques sur quatre,
+[1108.49s - 1114.99s] | SPEAKER_22   | et en réalité une majorité de parlementaires du Front Populaire qui sont prêts à accepter cette candidature,
+[1115.13s - 1119.43s] | SPEAKER_22   | je ne vois pas en quoi il faudrait considérer que la parole d'un seul s'impose à tous les autres.
+[1120.03s - 1123.23s] | SPEAKER_24   | Au fond, leur choix véritable c'est quoi ? Qu'est-ce qu'ils veulent ?
+[1123.23s - 1126.43s] | SPEAKER_24   | Ils veulent construire que l'on réponde aux attentes des Français
+[1126.43s - 1130.17s] | SPEAKER_24   | ou ils veulent trouver un prétexte pour partir et rester dans l'opposition
+[1130.17s - 1132.43s] | SPEAKER_24   | qui est beaucoup plus confortable. Je leur pose la question.
+[1133.21s - 1136.11s] | SPEAKER_16   | Des divisions que déplore l'ex-insoumis François Ruffin.
+[1136.13s - 1139.07s] | SPEAKER_25   | Ça donne raison évidemment à Emmanuel Macron qui peut se dire
+[1139.07s - 1143.17s] | SPEAKER_25   | franchement s'ils ne sont pas capables de se donner un nom de Premier ministre,
+[1143.43s - 1144.73s] | SPEAKER_25   | comment ils vont gouverner le pays ?
+[1144.73s - 1148.77s] | SPEAKER_16   | L'unité affichée mi-juin par le nouveau Front populaire semble bien loin aujourd'hui
+[1148.77s - 1153.11s] | SPEAKER_16   | alors que les discussions n'ont pas encore repris entre les quatre partenaires de gauche.
+[1153.23s - 1166.17s] | SPEAKER_12   | C'est officiel, on l'apprend à l'instant. Emmanuel Macron vient d'accepter cette démission du Premier ministre Gabriel Attal et de son gouvernement qui sera chargé des affaires courantes, notamment à l'approche des Jeux Olympiques et pendant qu'ils arrivent.
+[1166.59s - 1176.61s] | SPEAKER_12   | Partons à présent en Gambie, pays d'Afrique de l'Ouest peuplé d'un peu moins de 3 millions d'habitants. La Gambie fait partie des nations où le taux de mutilation génitale féminine est le plus élevé au monde.
+[1176.61s - 1182.71s] | SPEAKER_12   | Après des mois de controverses, le Parlement a rejeté une loi levant l'interdiction de l'excision.
+[1182.91s - 1184.61s] | SPEAKER_12   | Les précisions de Philippine de Clermont-Tonnerre.
+[1186.37s - 1190.41s] | SPEAKER_15   | Après des mois d'incertitudes, le Parlement gambien a tranché.
+[1190.97s - 1197.81s] | SPEAKER_15   | Les députés rejettent la dépénalisation de l'excision, une pratique interdite depuis 2015 dans le pays.
+[1198.43s - 1202.81s] | SPEAKER_15   | Une victoire pour les défenseurs des droits humains qui redoutaient un retour en arrière.
+[1202.81s - 1213.49s] | SPEAKER_15   | En mars, un député avait déposé une proposition de loi destinée à lever l'interdiction des mutilations génitales féminines au nom du respect de la tradition.
+[1214.31s - 1220.13s] | SPEAKER_04   | L'excision est une pratique culturelle importante soutenue par les valeurs et la tradition de l'islam,
+[1222.18s - 1225.32s] | SPEAKER_04   | qui sont des preuves évidentes de l'enseignement du prophète Mohammed.
+[1227.68s - 1233.10s] | SPEAKER_15   | Si le texte n'a pas été adopté, la bataille est pourtant loin d'être gagnée.
+[1233.36s - 1235.74s] | SPEAKER_15   | En Gambie, ce sujet divise l'opinion.
+[1236.26s - 1240.84s] | SPEAKER_15   | L'excision a beau être prohibée, seuls deux cas ont fait l'objet de poursuites en 10 ans
+[1240.84s - 1244.68s] | SPEAKER_15   | et la première condamnation n'a été prononcée qu'en août 2023.
+[1245.52s - 1248.62s] | SPEAKER_15   | Cette femme a passé des années à exciser des jeunes filles.
+[1249.04s - 1251.80s] | SPEAKER_15   | Pour elle, cette pratique ne devrait pas être interdite.
+[1253.04s - 1255.34s] | SPEAKER_07   | Avant de nous demander d'arrêter l'excision,
+[1258.83s - 1264.21s] | SPEAKER_07   | qu'ils sachent qu'une femme qui n'a pas subi l'initiation est souvent insultée par la communauté.
+[1265.31s - 1269.91s] | SPEAKER_07   | Dans mon ethnie, par exemple, on ne peut pas se marier sans dire à sa femme qu'on va l'exciser.
+[1270.65s - 1272.77s] | SPEAKER_07   | Elle ira dormir chez ses parents le soir même.
+[1273.39s - 1277.09s] | SPEAKER_07   | Et une fois de retour dans sa famille, son père proclamera haut et fort
+[1277.09s - 1281.01s] | SPEAKER_07   | qu'il garantira que sa fille reviendra chez son mari une fois excisée.
+[1283.32s - 1287.14s] | SPEAKER_15   | Face au poids des coutumes, la législation seule ne suffit pas.
+[1287.68s - 1293.30s] | SPEAKER_15   | Cette militante sensibilise femmes et hommes aux conséquences traumatisantes des mutilations génitales.
+[1294.02s - 1297.90s] | SPEAKER_15   | Elle espère faire changer les mentalités et surtout libérer la parole.
+[1299.64s - 1304.14s] | SPEAKER_18   | À partir du moment où tu te fais exciser, on te dit que si tu parles de ce qu'il t'est arrivé,
+[1304.56s - 1306.76s] | SPEAKER_18   | cette vieille femme va revenir et te mutiler de nouveau.
+[1307.32s - 1311.44s] | SPEAKER_18   | Alors imaginez une jeune fille qui est complètement terrifiée par ce qui vient de se passer.
+[1312.12s - 1315.74s] | SPEAKER_18   | Je pense aussi que maintenant que je comprends mieux les mutilations génitales féminines,
+[1316.12s - 1320.24s] | SPEAKER_18   | je sais que la raison pour laquelle j'ai été menacée de cette façon était de me faire taire.
+[1320.24s - 1329.12s] | SPEAKER_15   | En Gambie, selon l'UNICEF, 76% des filles et des femmes de 15 à 49 ans ont eu à subir ce douloureux rituel.
+[1330.49s - 1332.95s] | SPEAKER_12   | Vous regardez 64 minutes, place à la une francophone.
+[1338.35s - 1342.41s] | SPEAKER_12   | Le champion du monde de dictée est ivoirien. Il s'appelle Loévan Krekoum.
+[1342.41s - 1346.87s] | SPEAKER_12   | Il a 10 ans. Il est devenu une fierté et une source d'inspiration pour ses camarades de classe.
+[1347.31s - 1352.01s] | SPEAKER_12   | L'une de nos équipes a souhaité le rencontrer. Un reportage signé Cléophas Mossala lors de Matos.
+[1352.01s - 1358.73s] | SPEAKER_19   | Jusqu'au tout dernier jour de l'année scolaire, Loévan Krekoum a été célébré dans son école,
+[1358.73s - 1365.45s] | SPEAKER_19   | le Petit Royaume, un établissement privé de Kokodi à Abidjan. Ce matin-là, il a les
+[1365.45s - 1371.03s] | SPEAKER_19   | honneurs de la levée du drapeau. Et dans sa classe, ses camarades chantent ses louanges.
+[1371.03s - 1379.53s] | SPEAKER_19   | La gloire, il la doit à son titre de champion du monde de dictée.
+[1379.53s - 1397.30s] | SPEAKER_23   | « La dictée, je lui accorde une grande place dans ma vie. Ensuite, j'ai travaillé sur différents sites de dictée et je lis beaucoup. Je lis beaucoup. Je lis beaucoup de dictionnaires également. »
+[1397.30s - 1407.10s] | SPEAKER_02   | La personne qui est en première place de cette grande finale, il s'agit de Léovane Niel Samuel-Marie Récoum de Côte-du-Noir.
+[1407.10s - 1424.28s] | SPEAKER_19   | Son titre de champion du monde, Loé Vann l'a obtenu au mois de mai en battant 70 autres écoliers de son âge et du monde entier lors de la finale de la dictée de la francophonie organisée par la fondation Paul Gérin-Lajoie au Québec.
+[1425.66s - 1434.10s] | SPEAKER_19   | Une victoire qui n'a pas vraiment surpris son enseignante car Loé Vann, 10 ans, présente des capacités exceptionnelles et étudie beaucoup.
+[1434.88s - 1439.80s] | SPEAKER_19   | Mais son titre a rendu fière toute l'école et donne envie aux autres de suivre son exemple.
+[1439.80s - 1455.40s] | SPEAKER_20   | C'est une motivation. Cela va permettre à tous les petits camarades de se mettre au niveau, de faire aussi des recherches pour pouvoir aussi exceller comme notre ami, notre champion.
+[1456.02s - 1462.90s] | SPEAKER_20   | Et au niveau aussi des enseignants, donner encore le meilleur d'eux-mêmes pour qu'on ait encore des champions.
+[1462.90s - 1467.28s] | SPEAKER_19   | Des champions d'orthographe, chez les Crécoums, il y en a plusieurs.
+[1467.28s - 1473.28s] | SPEAKER_19   | La grande sœur de Loévan, Maëlys, a terminé cinquième de la présélection en Côte d'Ivoire,
+[1473.28s - 1475.56s] | SPEAKER_19   | au même concours, il y a deux ans.
+[1475.56s - 1476.36s] | SPEAKER_19   | MAÉLYS MAHILIS, grande sœur de Loévan, Crécoum
+[1476.36s - 1481.78s] | SPEAKER_17   | Quand je vois que mon frère m'a avancé aujourd'hui, ça me donne chaud,
+[1481.78s - 1485.10s] | SPEAKER_17   | car je suis super fière. Parce que je me dis, même si moi-même,
+[1485.10s - 1489.54s] | SPEAKER_17   | je n'ai pas réussi à relever ce défi, mon frère, lui au moins l'a fait,
+[1489.54s - 1491.30s] | SPEAKER_17   | pour la fierté de notre famille.
+[1492.30s - 1497.52s] | SPEAKER_19   | Loévan a la chance d'étudier dans une école de qualité et d'être issu d'un milieu plutôt favorisé.
+[1498.20s - 1503.36s] | SPEAKER_19   | En Côte d'Ivoire, le taux d'analphabétisme est estimé à 47% selon l'UNESCO.
+[1504.08s - 1510.86s] | SPEAKER_19   | La dictée a été réintroduite en 2021 dans le système éducatif pour tenter de faire baisser ce chiffre.
+[1511.86s - 1517.20s] | SPEAKER_12   | Voilà pour cette première partie. On se retrouve après une courte pause pour la deuxième partie de 64 minutes.
+[1517.20s - 1518.88s] | SPEAKER_12   | Restez avec nous sur TV5MONDE.

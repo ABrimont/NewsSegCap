@@ -1,0 +1,289 @@
+INTERVALLE           | LOCUTEUR     | TEXTE
+----------------------------------------------------------------------------------------------------
+[000.16s - 005.92s] | SPEAKER_05   | Bienvenue sur TV5MONDE, ravie de vous retrouver à la une de 64 minutes, cette question.
+[006.38s - 013.14s] | SPEAKER_05   | Qui sont ces nouveaux activistes, ces jeunes gens qui jettent de la soupe sur des chefs-d'oeuvre ou bloquent les autoroutes ?
+[013.14s - 017.22s] | SPEAKER_05   | Ils se nomment, dernière rénovation, sangliers radicalisés ou les dégonfleurs.
+[017.58s - 021.38s] | SPEAKER_05   | Ces militants prônent la désobéissance civile, c'est notre grand angle.
+[022.02s - 027.74s] | SPEAKER_05   | Connaissez-vous Presh ? Ce jeune rappeur beige est originaire de la République démocratique du Congo et il cartonne.
+[027.74s - 030.88s] | SPEAKER_05   | Pascal Bourgault monte le son dans sa chronique Culture
+[030.88s - 033.22s] | SPEAKER_05   | Et enfin, rencontre avec Emmanuelle de Boisson
+[033.22s - 035.82s] | SPEAKER_05   | La fondatrice du prix littéraire de la Closerie des Lilas
+[035.82s - 037.34s] | SPEAKER_05   | Est aussi romancière
+[037.34s - 041.00s] | SPEAKER_05   | Elle raconte le destin incroyable de la compagne d'Henri Miller dans June
+[041.00s - 043.30s] | SPEAKER_05   | Son dernier roman, 64 minutes, c'est parti
+[043.30s - 054.46s] | SPEAKER_05   | La sanction est tombée, elle est maximale
+[054.46s - 058.06s] | SPEAKER_05   | Grégoire de Fournasse est exclu de l'Assemblée nationale pour 15 jours
+[058.06s - 061.38s] | SPEAKER_05   | Ce député du Rassemblement national avait lancé cette phrase
+[061.38s - 063.56s] | SPEAKER_05   | Qu'il retourne en Afrique ce jeudi
+[063.56s - 068.04s] | SPEAKER_05   | lors de la prise de parole d'un député LFI, des propos jugés racistes.
+[068.94s - 071.84s] | SPEAKER_05   | Les Russes sont-ils sur le point de quitter Kersen et sa région ?
+[071.84s - 074.70s] | SPEAKER_05   | 5000 personnes seraient évacuées chaque jour, selon l'armée russe.
+[075.12s - 077.58s] | SPEAKER_05   | Nous reviendrons aussi sur les armes livrées aux Ukrainiens.
+[077.76s - 081.34s] | SPEAKER_05   | Kiev qui devra se passer des munitions suisses achetées par Berlin.
+[081.72s - 083.32s] | SPEAKER_05   | On vous explique pourquoi dans un instant.
+[084.10s - 087.88s] | SPEAKER_05   | L'Allemagne justement et cette visite controversée d'Olaf Scholz en Chine.
+[088.06s - 091.02s] | SPEAKER_05   | Premier dirigeant occidental à se rendre sur place depuis la pandémie.
+[091.02s - 097.90s] | SPEAKER_05   | Un voyage express aux enjeux économiques qui fait grincer des dents en Europe, mais aussi au sein de la coalition allemande.
+[101.04s - 104.46s] | SPEAKER_05   | Jusqu'à jeudi, Grégoire de Fournasse n'était pas connu du grand public.
+[104.64s - 108.12s] | SPEAKER_05   | Le voilà qui écope de la sanction la plus sévère pour un député français.
+[108.64s - 112.54s] | SPEAKER_05   | Cet élu du Rassemblement national est exclu pour 15 jours de l'hémicycle.
+[112.90s - 118.70s] | SPEAKER_05   | En cause, ses propos jugés racistes, Alexandre Malisson revient sur cette séquence politique mouvantée.
+[120.05s - 124.19s] | SPEAKER_07   | Une censure avec exclusion temporaire, sanction maximale.
+[124.35s - 129.75s] | SPEAKER_07   | Voilà ce que les députés viennent de voter contre leur collègue du Rassemblement national, Grégoire de Fournasse.
+[130.55s - 136.35s] | SPEAKER_07   | Le député, accusé de racisme par les autres groupes parlementaires, est exclu de l'Assemblée nationale pour 15 jours
+[136.35s - 140.07s] | SPEAKER_07   | et privé de la moitié de son indemnité parlementaire pendant deux mois.
+[140.79s - 143.59s] | SPEAKER_07   | Réaction du député quelques minutes plus tard sur Twitter.
+[144.56s - 147.48s] | SPEAKER_10   | Je suis totalement innocent des faits que l'on me reproche.
+[147.48s - 151.06s] | SPEAKER_10   | Je ressens cette sanction d'une dureté inouïe avec une grande injustice.
+[151.74s - 153.70s] | SPEAKER_10   | Mais respectueux de l'institution, je m'y soumets.
+[154.84s - 158.44s] | SPEAKER_07   | Une sanction rarissime, c'est la deuxième fois seulement qu'elle est prononcée
+[158.44s - 161.62s] | SPEAKER_07   | depuis le début de la Ve République en 1958.
+[162.40s - 164.88s] | SPEAKER_15   | Le libre débat démocratique ne saurait tout permettre.
+[165.22s - 167.20s] | SPEAKER_15   | Le racisme, quelle qu'en soit la cible,
+[167.78s - 171.68s] | SPEAKER_15   | il est la négation des valeurs républicaines qui nous rassemblent dans cet hémicycle.
+[172.16s - 175.68s] | SPEAKER_07   | L'incident se déroule hier, en pleine séance de questions au gouvernement.
+[175.68s - 185.38s] | SPEAKER_07   | Le député de la France Insoumise, Carlos Martins Bilongo, prend la parole sur le thème de l'immigration clandestine sur les bancs de l'extrême droite, Grégoire de Fournasse, l'invective.
+[185.88s - 188.98s] | SPEAKER_09   | Significatif du climat ? Pas du tout.
+[190.78s - 193.68s] | SPEAKER_07   | Indignation immédiate de la plupart des députés présents.
+[194.26s - 197.98s] | SPEAKER_07   | Quelques doutes également sur la phrase exacte prononcée par Grégoire de Fournasse.
+[198.52s - 201.12s] | SPEAKER_07   | Retourne en Afrique ou qu'il retourne en Afrique.
+[201.70s - 204.64s] | SPEAKER_07   | Le compte rendu officiel de la séance tranche pour cette deuxième option.
+[204.64s - 209.68s] | SPEAKER_07   | A l'Assemblée, la séance est interrompue. Les députés se succèdent au micro des médias.
+[210.20s - 214.28s] | SPEAKER_09   | Aujourd'hui, on m'a renvoyé à ma couleur de peau. Je suis né en France, je suis député français.
+[214.66s - 217.56s] | SPEAKER_09   | Et je ne pensais pas aujourd'hui qu'à l'Assemblée nationale, j'allais me faire insulter.
+[217.78s - 220.38s] | SPEAKER_09   | On voit la vraie face de l'Assemblée nationale. C'est honteux.
+[220.56s - 225.76s] | SPEAKER_13   | Quand j'ai dit qu'il retourne en Afrique, je ne parlais pas du député qui était en train de poser la question.
+[226.34s - 228.50s] | SPEAKER_13   | Je parlais du bateau passeur de migrants.
+[228.50s - 235.12s] | SPEAKER_13   | Nous sommes en face d'une manipulation de la France insoumise qui cherche à dénaturer mes propos pour me faire tenir des propos dégueulasses.
+[235.52s - 242.50s] | SPEAKER_07   | Ce vendredi, en début d'après-midi, des députés de la NUPES se sont réunis devant l'Assemblée nationale pour soutenir leurs collègues.
+[243.02s - 247.76s] | SPEAKER_07   | Ils demandaient la sanction maximale pour Grégoire de Fournasse. L'Assemblée nationale les a entendus.
+[249.08s - 253.22s] | SPEAKER_05   | Voilà une journée tendue, vous l'aurez compris, à l'Assemblée nationale. Beaucoup de réactions politiques.
+[253.66s - 256.84s] | SPEAKER_05   | Majid Kiat est l'envoyé spécial de France Info à l'Assemblée nationale.
+[257.52s - 264.22s] | SPEAKER_17   | Beaucoup de réactions ici après cette sanction qui a été d'abord décidée par le bureau de l'Assemblée nationale,
+[264.42s - 270.04s] | SPEAKER_17   | puis confirmée par un vote assis debout au sein de l'hémicycle de la part de l'ensemble des députés.
+[270.10s - 275.62s] | SPEAKER_17   | Marine Le Pen qui explique, je la cite, voilà une procédure où on est jugé par ses adversaires politiques
+[275.62s - 281.76s] | SPEAKER_17   | qui en réalité jugent vos idées politiques du côté de Clémentine Autain, la députée France Insoumise,
+[282.26s - 286.60s] | SPEAKER_17   | qui souhaitait une sanction très lourde à l'encontre de Grégoire de Fournasse.
+[286.60s - 293.20s] | SPEAKER_17   | Elle explique, je la cite, le vrai visage de l'extrême droite s'est exprimé de façon absolument claire et unanime dans l'hémicycle.
+[293.68s - 300.24s] | SPEAKER_17   | En début d'après-midi, un rassemblement était organisé pour soutenir Carlos Martins, bilango,
+[300.60s - 307.78s] | SPEAKER_17   | qui a expliqué que des millions de Français avaient été attaqués par les propos du député de Gironde.
+[308.06s - 313.84s] | SPEAKER_17   | C'est la plus lourde sanction contre un député depuis le début de la Ve République en 1958.
+[314.56s - 318.44s] | SPEAKER_05   | Les Russes sont-ils en train d'abandonner Kherson ?
+[318.44s - 323.94s] | SPEAKER_05   | Difficile de savoir ce qui se passe dans cette ville, dans cette région ukrainienne que Kiev veut reconquérir.
+[324.36s - 329.66s] | SPEAKER_05   | Les évacuations de civils se poursuivent à un rythme soutenu, 5000 personnes par jour si on en croit l'armée russe.
+[329.96s - 331.52s] | SPEAKER_05   | On voit tout cela avec Alexandre Malice.
+[332.77s - 339.97s] | SPEAKER_07   | Ces voitures font partie des 1200 véhicules et des 5000 civils qui sont évacués chaque jour de la région de Kherson.
+[340.59s - 342.11s] | SPEAKER_07   | Des chiffres donnés par la Russie.
+[342.47s - 346.79s] | SPEAKER_07   | Depuis mardi, les forces d'occupation russes à Kherson encouragent les civils à quitter la zone.
+[347.43s - 354.21s] | SPEAKER_07   | Dans cette vidéo publiée hier, un responsable militaire russe lance un appel aux habitants de la région, presque menaçant.
+[355.21s - 360.37s] | SPEAKER_10   | Nous sommes dans les rues de Kherson et comme vous pouvez le voir, il y a beaucoup de monde dans la ville.
+[360.89s - 365.65s] | SPEAKER_10   | Je vous le demande gentiment, avec tout ce qui va se passer et avec les décisions difficiles qui vont être prises,
+[366.05s - 366.93s] | SPEAKER_10   | protégez vos vies.
+[366.93s - 372.97s] | SPEAKER_07   | Ce vendredi matin, Vladimir Poutine commémorait le jour de l'unité nationale.
+[373.47s - 375.21s] | SPEAKER_07   | Il y a évoqué la situation à Kherson.
+[375.77s - 377.39s] | SPEAKER_07   | Des attaques semblent imminentes.
+[377.87s - 379.43s] | SPEAKER_07   | Il appelle les habitants à se protéger.
+[380.67s - 385.91s] | SPEAKER_14   | Maintenant, ceux qui vivent actuellement à Kherson doivent être éloignés des zones de combat les plus dangereuses,
+[386.27s - 391.05s] | SPEAKER_14   | car ils ne devraient pas souffrir des bombardements résultant d'offensives, de contre-offensives
+[391.05s - 393.73s] | SPEAKER_14   | et d'autres mesures liées aux opérations militaires.
+[394.53s - 397.25s] | SPEAKER_07   | En attendant d'éventuelles attaques, les évacuations se poursuivent,
+[397.37s - 399.57s] | SPEAKER_07   | comme ici avec ces civils qui arrivent en Crimée.
+[399.87s - 404.05s] | SPEAKER_07   | D'après la Russie, plusieurs dizaines de milliers de personnes ont déjà quitté la région de Kherson.
+[406.67s - 411.47s] | SPEAKER_05   | Cette contre-offensive ukrainienne s'appuie aussi sur les armes envoyées par ses alliés occidentaux.
+[411.71s - 416.19s] | SPEAKER_05   | Même la Bulgarie, membre de l'OTAN, mais russophile, va participer à cet effort de guerre.
+[416.37s - 419.59s] | SPEAKER_05   | Les Bulgares qui auront peut-être droit à un clip de remerciement.
+[420.07s - 423.03s] | SPEAKER_05   | Mais si l'aide de l'Allemagne est célébrée, pour Volodymyr Zelensky,
+[423.11s - 425.51s] | SPEAKER_05   | la France peut mieux faire les précisions d'Oumidial.
+[425.59s - 434.08s] | SPEAKER_04   | Dans ce clip décalé, Kiev remercie l'Allemagne pour ses livraisons d'armes.
+[438.82s - 442.94s] | SPEAKER_04   | Il y a trois semaines, c'est à la France que le ministère ukrainien de la Défense
+[442.94s - 446.00s] | SPEAKER_04   | avait adressé une déclaration sans équivoque.
+[447.36s - 455.38s] | SPEAKER_04   | Entre le romantisme à la française et les armes lourdes, Kiev a fait son choix.
+[458.36s - 463.34s] | SPEAKER_04   | Depuis le 24 février, la France a fourni à l'Ukraine des missiles anti-chars Milan,
+[463.86s - 467.26s] | SPEAKER_04   | une quinzaine de canons tractés et 18 canons César.
+[467.68s - 470.70s] | SPEAKER_04   | Mais pour Volodymyr Zelensky, la France doit faire plus.
+[472.00s - 477.28s] | SPEAKER_04   | Un constat partagé par de nombreux observateurs et appuyé par cette enquête de la BBC
+[477.28s - 482.88s] | SPEAKER_04   | qui affirme que moins de 2% seulement des armes livrées à l'Ukraine proviennent de la France.
+[482.88s - 495.96s] | SPEAKER_04   | Des chiffres confirmés par le Kiel Institut, institut allemand indépendant, qui répertorie l'aide militaire, financière et humanitaire promise par les gouvernements à l'Ukraine depuis le début de la guerre.
+[496.58s - 505.98s] | SPEAKER_04   | Sur 40 pays, dont les membres de l'UE et du G7, la France figure à la 13e position des donateurs, loin derrière les États-Unis, l'Allemagne et le Canada.
+[506.48s - 513.24s] | SPEAKER_04   | Oui mais voilà, l'organisation précise bien que Paris a livré la totalité des armes annoncées.
+[513.56s - 516.78s] | SPEAKER_04   | Depuis le début de la guerre, la position française est claire.
+[517.30s - 520.98s] | SPEAKER_04   | Oui au soutien militaire à l'Ukraine, non à la co-belligérance.
+[521.40s - 524.98s] | SPEAKER_04   | Pour le ministère français des armées, ce classement est donc à nuancer.
+[525.52s - 528.08s] | SPEAKER_04   | Premièrement parce que de nombreux pays, dont la France,
+[528.40s - 531.56s] | SPEAKER_04   | ne communiquent que partiellement sur leur livraison réelle d'armement.
+[532.08s - 534.88s] | SPEAKER_04   | Deuxièmement, chaque pays s'appuie sur des critères différents.
+[535.34s - 538.00s] | SPEAKER_04   | Certains feraient peser le coût de la formation aux armes
+[538.00s - 540.64s] | SPEAKER_04   | et le coût des transports des munitions dans la balance.
+[541.18s - 546.48s] | SPEAKER_04   | Enfin, le Kiel Institute considère l'Union européenne comme une entité à part dans son classement.
+[546.92s - 553.06s] | SPEAKER_04   | Or, la part française représente 450 millions d'euros, soit quasiment 20% du fonds européen.
+[553.54s - 559.47s] | SPEAKER_05   | Et l'Allemagne ne pourra pas livrer aux Ukrainiens les munitions suisses qu'elle a achetées.
+[559.85s - 562.67s] | SPEAKER_05   | Bern a dit non. Pourquoi donc ? C'est notre Une francophone.
+[562.97s - 570.70s] | SPEAKER_05   | Oui, c'est la deuxième fois que la Suisse dit non à l'Allemagne.
+[570.84s - 575.22s] | SPEAKER_05   | Pas question de livrer ses munitions fabriquées et vendues par une entreprise suisse aux Ukrainiens.
+[575.22s - 579.54s] | SPEAKER_05   | Alors pour mieux comprendre ce qui se joue, nous retrouvons en direct de Genève Jean-Marc Réclin.
+[579.72s - 584.92s] | SPEAKER_05   | Bonsoir, vous êtes directeur des risques globaux et émergents au Centre de politique de sécurité de Genève.
+[585.20s - 588.22s] | SPEAKER_05   | Alors pourquoi ce refus ? C'est la neutralité suisse qui est en jeu ?
+[589.38s - 596.78s] | SPEAKER_06   | En effet, la Suisse est un État neutre permanent qui a été reconnu en tant que tel depuis le congrès de Vienne en 1815
+[596.78s - 602.06s] | SPEAKER_06   | et donc est soumis au droit de la neutralité qui a été codifié en 1907 à l'AE.
+[602.06s - 615.00s] | SPEAKER_06   | Et parmi ces obligations, il n'y en a pas beaucoup, les neutres ne peuvent pas mettre leur territoire à disposition d'un des belligérants et surtout ils ne peuvent pas apporter un soutien militaire dans le cas d'un conflit armé.
+[615.80s - 630.00s] | SPEAKER_06   | Et une des troisièmes caractéristiques, c'est qu'il y a interdiction de livrer des biens militaires qui sont en possession de l'État, c'est-à-dire que l'armée suisse ne pourrait pas livrer des biens militaires à des belligérants.
+[630.00s - 638.44s] | SPEAKER_06   | Et en ce qui concerne les entreprises privées, il y a une obligation de respecter ce qu'on appelle l'égalité de traitement entre les belligérants.
+[639.44s - 643.34s] | SPEAKER_06   | Donc ça, c'est les conditions légales au niveau international.
+[643.62s - 648.36s] | SPEAKER_06   | Et en sus de ça, la Suisse a une loi sur l'exportation du matériel de guerre
+[648.36s - 654.78s] | SPEAKER_06   | qui interdit à la Confédération d'exporter des armes vers des pays en guerre
+[654.78s - 661.32s] | SPEAKER_06   | ou de réexporter des munitions qui ont été fabriquées par une entreprise suisse.
+[661.68s - 671.32s] | SPEAKER_06   | Donc la décision du Conseil fédéral du gouvernement suisse est une lecture légaliste de ses obligations en tant qu'état neutre.
+[671.66s - 678.18s] | SPEAKER_05   | Alors Jean-Marc Riquely, pourtant il y a un juriste suisse qui estime que le BERD pourrait invoquer une clause d'exception.
+[678.40s - 682.21s] | SPEAKER_05   | C'est dans le journal Le Temps, un journal suisse. Est-ce qu'il a tort ?
+[682.21s - 687.67s] | SPEAKER_06   | Alors en effet, il y a des clauses d'exception, mais il faut comprendre que la neutralité, c'est deux choses.
+[687.79s - 691.11s] | SPEAKER_06   | C'est le droit de la neutralité et c'est la politique de neutralité.
+[691.21s - 696.93s] | SPEAKER_06   | Et la politique de neutralité vise à rendre crédible votre position d'État neutre.
+[697.17s - 703.67s] | SPEAKER_06   | Et ça, bien sûr, c'est au bon vouloir, si vous voulez, de chaque gouvernement d'État neutre.
+[703.67s - 712.81s] | SPEAKER_06   | Dans le cas d'espèces, le Conseil fédéral, le gouvernement suisse, trouve, pense que si ces armes étaient livrées,
+[712.99s - 722.89s] | SPEAKER_06   | eh bien ça mènerait à une violation des obligations liées au fait d'être un État neutre.
+[723.03s - 733.35s] | SPEAKER_06   | Et donc ce serait une violation très grave qui mettrait probablement en danger la légitimité de la neutralité suisse.
+[733.35s - 739.55s] | SPEAKER_05   | Et pourtant, la Suisse a mis en place des sanctions économiques contre la Russie, à l'instar de l'Union européenne.
+[739.79s - 741.59s] | SPEAKER_05   | Il n'y a pas un paradoxe ?
+[741.59s - 746.25s] | SPEAKER_06   | Non, pas du tout, parce que les sanctions économiques ne sont pas du tout couvertes par le droit de la neutralité,
+[746.35s - 749.45s] | SPEAKER_06   | mais font partie de la politique de neutralité.
+[749.75s - 756.01s] | SPEAKER_06   | Et la Confédération suisse, à partir de la fin de la guerre froide, dans un rapport de 1993,
+[756.37s - 761.59s] | SPEAKER_06   | dit que la Confédération, l'État suisse, peut participer à certaines sanctions.
+[762.45s - 766.45s] | SPEAKER_06   | Cette pratique a été mise en œuvre dès 1999 avec la guerre au Kosovo.
+[766.57s - 770.75s] | SPEAKER_06   | La Suisse a repris certaines sanctions de l'Union européenne.
+[771.01s - 775.91s] | SPEAKER_06   | Et dans le cadre du conflit actuellement, la Suisse a repris toutes les sanctions de l'Union européenne.
+[776.01s - 780.91s] | SPEAKER_06   | Ce qui n'était pas le cas en 2014 parce que le gouvernement suisse avait estimé
+[780.91s - 786.69s] | SPEAKER_06   | qu'ayant la présidence de l'OSC, l'Organisation pour la Sécurité et la Coopération en Europe,
+[786.69s - 793.53s] | SPEAKER_06   | Si la Suisse reprenait ses sanctions, ça allait avoir un impact négatif sur son impartialité au sein de cette organisation.
+[794.05s - 798.83s] | SPEAKER_06   | Donc cette année, ce n'est pas le cas. La Suisse n'est pas membre de l'OSCE.
+[799.07s - 813.15s] | SPEAKER_06   | Et le gouvernement suisse a donc décidé de reprendre les sanctions de l'Union européenne parce que le gouvernement suisse estime qu'en effet, il y a une violation de la sécurité internationale.
+[813.15s - 821.65s] | SPEAKER_06   | Et donc, au niveau des valeurs, le gouvernement suisse est en phase avec les sanctions économiques qui ont été décrétées par l'Union européenne.
+[821.95s - 827.59s] | SPEAKER_05   | Merci Jean-Marc Ricli pour ces précisions. Merci d'avoir été en direct dans 74 minutes.
+[828.05s - 832.69s] | SPEAKER_05   | On en vient maintenant à cette visite controversée d'Olaf Scholz en Chine.
+[832.81s - 837.51s] | SPEAKER_05   | Le chancelier allemand est le premier dirigeant de l'Union européenne à se rendre sur place depuis la pandémie.
+[837.51s - 845.73s] | SPEAKER_05   | Un voyage express aux enjeux économiques qu'il assume parfaitement, mais les Européens lui reprochent de faire cavalier seul, comme nous l'explique Elsa Hassanit.
+[847.17s - 852.79s] | SPEAKER_18   | C'est une visite qui interroge. Le chancelier allemand Olaf Scholz est arrivé ce matin à Pékin.
+[853.37s - 859.19s] | SPEAKER_18   | Un déplacement rapide de moins de 24 heures, durant lequel le dirigeant allemand a rencontré le président Xi Jinping.
+[859.91s - 863.73s] | SPEAKER_18   | Tous deux ont vanté une relation diplomatique qui dure depuis maintenant 50 ans.
+[863.73s - 878.29s] | SPEAKER_12   | « La Chine et l'Allemagne sont deux grands pays très influents et devraient travailler ensemble en ces temps de changement et d'incertitude pour faire face aux difficultés et contribuer davantage à la paix et au développement dans le monde. »
+[878.29s - 890.91s] | SPEAKER_18   | Le chancelier allemand s'est ensuite entretenu avec le Premier ministre chinois. Au menu des discussions, la coopération économique que Berlin souhaite renforcer car les entreprises allemandes réalisent en Chine une part importante de leurs profits.
+[891.63s - 896.87s] | SPEAKER_18   | Olaf Scholz assure également avoir abordé le sujet des tensions avec Taïwan, ainsi que la guerre en Ukraine.
+[897.43s - 901.05s] | SPEAKER_18   | Les deux pays se sont accordés pour rejeter toute idée de frappe nucléaire.
+[903.50s - 907.88s] | SPEAKER_11   | J'ai dit au président qu'il était important que la Chine fasse jouer son influence sur la Russie.
+[908.48s - 913.92s] | SPEAKER_11   | La Russie doit immédiatement cesser les attaques dont souffre quotidiennement la population civile et se retirer de l'Ukraine.
+[913.92s - 920.14s] | SPEAKER_18   | Mais la venue d'Olaf Scholz, la première d'un dirigeant de l'Union européenne et du G7
+[920.14s - 923.56s] | SPEAKER_18   | depuis le début de la pandémie, est vue d'un œil critique en Europe.
+[924.16s - 928.28s] | SPEAKER_18   | Car sa visite intervient alors que Xi Jinping vient tout juste d'être reconduit
+[928.28s - 930.54s] | SPEAKER_18   | à la tête du parti communiste chinois.
+[931.24s - 934.20s] | SPEAKER_18   | L'inquiétude porte notamment sur la dérive autoritaire du pays
+[934.20s - 936.90s] | SPEAKER_18   | et sur la répression contre la minorité ouïgoure.
+[937.50s - 940.98s] | SPEAKER_18   | Le commissaire européen au marché intérieur regrette également
+[940.98s - 943.54s] | SPEAKER_18   | que Berlin fasse cavalier seul sur le dossier chinois.
+[943.54s - 954.80s] | SPEAKER_00   | La Chine est un partenaire important de l'Allemagne, on le sait, mais moi ce que je dis, c'est qu'il faut que le plus possible, désormais, on fasse ce type de démarche ensemble.
+[955.12s - 961.68s] | SPEAKER_18   | Emmanuel Macron avait également été invité par son homologue chinois, mais la date d'une potentielle visite reste à préciser.
+[962.26s - 968.92s] | SPEAKER_18   | Le président français pourrait cependant rencontrer Xi Jinping les 15 et 16 novembre prochains, lors du sommet du G20 à Bali.
+[970.31s - 973.01s] | SPEAKER_05   | Revenons à présent sur la visite du pape François à Bahreïn.
+[973.13s - 978.75s] | SPEAKER_05   | C'est la première fois qu'un souverain pontife fait le déplacement dans ce royaume majoritairement musulman du Golfe.
+[979.15s - 986.35s] | SPEAKER_05   | Il a appelé à l'unité face à la logique des blocs opposés, je le cite, entre l'Est et l'Ouest, allusion à la guerre en Ukraine.
+[986.79s - 990.43s] | SPEAKER_05   | Mais la majeure partie de ce voyage était consacrée au dialogue interreligieux.
+[991.99s - 996.09s] | SPEAKER_11   | Il s'agit avant tout d'engagements qui doivent être constamment mis en pratique,
+[996.09s - 1002.97s] | SPEAKER_11   | afin que la liberté religieuse soit totale et non limitée à la liberté de culte.
+[1003.29s - 1009.21s] | SPEAKER_11   | Afin que la dignité humaine et l'égalité des chances soient concrètement reconnues à chaque groupe et à chaque personne.
+[1010.49s - 1016.13s] | SPEAKER_11   | Afin qu'il n'y ait pas de discrimination et que les droits humains fondamentaux ne soient pas violés, mais promus.
+[1018.03s - 1018.91s] | SPEAKER_05   | Bonsoir Slimane.
+[1019.07s - 1019.43s] | SPEAKER_11   | Bonsoir.
+[1019.59s - 1024.77s] | SPEAKER_05   | Alors quand le pape défend la liberté religieuse, en fait il lance un message aux autorités de Bahreïn.
+[1024.77s - 1032.55s] | SPEAKER_01   | Oui, entre autres, parce que Bahreïn, qui est le plus petit État arabe, 600 km2, 1,5 million d'habitants,
+[1033.29s - 1041.91s] | SPEAKER_01   | et c'est un appel qui vise aussi le royaume parce que le royaume déploie une diplomatie assez louable d'ailleurs de tolérance religieuse
+[1041.91s - 1046.01s] | SPEAKER_01   | en organisant colloque sur colloque avec des musulmans, des juifs.
+[1046.11s - 1052.59s] | SPEAKER_01   | Il y a d'ailleurs une petite communauté juive bahreïnée qui est très mise en valeur avec le bouddhisme, l'hindouisme.
+[1052.59s - 1061.45s] | SPEAKER_01   | Et le problème, c'est que la majorité de Bahreïn est constituée de chiites, alors que la minorité sunnite gouverne.
+[1062.59s - 1065.41s] | SPEAKER_01   | Le chiisme n'est pas opprimé en tant que doctrine.
+[1065.95s - 1072.47s] | SPEAKER_01   | En revanche, les chiites, comme citoyens, sont à couteau tiré avec la minorité sunnite qui les domine.
+[1072.85s - 1077.95s] | SPEAKER_01   | Il y a eu des manifestations, des contestations, de la répression et même des condamnations à mort.
+[1078.89s - 1083.69s] | SPEAKER_01   | Et d'une certaine manière, le pape joint sa voix à celle des ONG internationales en disant
+[1083.69s - 1089.43s] | SPEAKER_01   | ce que vous faites pour la tolérance religieuse, pour la coexistence, qui est effective à l'intérieur du pays,
+[1089.89s - 1094.67s] | SPEAKER_01   | puisque ce pays qui est le plus petit abrite la plus grande cathédrale catholique,
+[1094.79s - 1100.93s] | SPEAKER_01   | c'est Notre-Dame d'Arabie qui a été inaugurée l'année dernière et qui est le plus grand lieu de culte d'Arabie.
+[1100.93s - 1111.86s] | SPEAKER_01   | Donc c'est de leur dire, c'est très bien ce que vous faites, mais il faut aussi voir à l'intérieur de votre propre société et respecter la vie.
+[1112.00s - 1116.26s] | SPEAKER_01   | C'est une allusion aux condamnations à mort. C'est un message très diplomatique, mais très clair.
+[1116.76s - 1122.10s] | SPEAKER_05   | Merci Slimane Zeguidour pour ce décryptage après ce voyage du pape François.
+[1123.07s - 1127.67s] | SPEAKER_05   | Inquiétude au Pakistan après la tentative d'attentat sur l'ancien Premier ministre Imran Khan.
+[1127.67s - 1131.63s] | SPEAKER_05   | Il a été blessé par balle à la jambe lors de ce rassemblement politique jeudi.
+[1132.09s - 1133.55s] | SPEAKER_05   | L'unique suspect est un ferrailleur.
+[1133.65s - 1135.57s] | SPEAKER_05   | Il aurait avoué avoir tiré sur le cortège.
+[1135.87s - 1137.15s] | SPEAKER_05   | L'homme a été placé en garde à vue.
+[1137.53s - 1140.29s] | SPEAKER_05   | Une version contestée par l'ancien champion de cricket.
+[1140.67s - 1143.85s] | SPEAKER_05   | Lui, il accuse l'actuel chef de gouvernement, le ministre de l'Intérieur
+[1143.85s - 1147.23s] | SPEAKER_05   | et un haut responsable militaire d'avoir voulu le supprimer.
+[1148.30s - 1151.72s] | SPEAKER_14   | Quatre personnes ont pris la décision à huis clos de me tuer.
+[1153.46s - 1157.66s] | SPEAKER_14   | Je suis allé à la télévision et j'ai dit aux gens qu'ils avaient décidé de me supprimer.
+[1157.80s - 1169.89s] | SPEAKER_14   | « J'ai fait une vidéo, j'ai donné les noms des quatre personnes, j'ai sorti la vidéo, de sorte que s'il m'arrivait quelque chose, le monde et mon pays sauraient ce qui s'était passé. »
+[1169.89s - 1178.07s] | SPEAKER_05   | Pas d'école ce samedi pour les écoliers de New Delhi. Les autorités prennent des mesures radicales au vu de la pollution. L'air est irrespirable.
+[1178.51s - 1183.95s] | SPEAKER_05   | C'est souvent le cas dans la capitale indienne, mais là on atteint des niveaux très inquiétants. La suite avec Mathieu Sarfati.
+[1183.95s - 1189.33s] | SPEAKER_19   | La célèbre « Gate of India », la porte de l'Inde, est à peine visible.
+[1189.59s - 1193.31s] | SPEAKER_19   | Le brouillard est si épais sur New Delhi que l'air est devenu irrespirable,
+[1193.79s - 1196.33s] | SPEAKER_19   | voire dangereux pour la santé, de l'aveu des autorités,
+[1196.83s - 1198.45s] | SPEAKER_19   | qui ont dû prendre des mesures radicales.
+[1198.79s - 1202.85s] | SPEAKER_10   | Nous fermons toutes les écoles primaires à partir de samedi à New Delhi,
+[1203.21s - 1205.05s] | SPEAKER_10   | jusqu'à ce que la situation s'améliore.
+[1206.73s - 1211.61s] | SPEAKER_19   | Pour l'instant, seules les écoles primaires et les collèges du district de New Delhi sont concernés.
+[1212.35s - 1217.97s] | SPEAKER_19   | C'est à la suite de plaintes de parents d'élèves sur les réseaux sociaux que le gouvernement local s'est résolu à prendre cette décision.
+[1218.94s - 1225.88s] | SPEAKER_19   | Certes, la capitale indienne est souvent recouverte d'un nuage de pollution et ses 20 millions d'habitants habitués à respirer un air malsain.
+[1226.54s - 1229.54s] | SPEAKER_19   | Mais ce vendredi, la pollution a atteint des niveaux inquiétants.
+[1229.70s - 1238.94s] | SPEAKER_19   | Les particules les plus dangereuses, celles qui peuvent s'infiltrer dans le système sanguin, étaient 25 fois supérieures au seuil maximum fixé par l'Organisation mondiale de la santé.
+[1238.94s - 1245.58s] | SPEAKER_16   | « Quand je sors, mes yeux se mettent à couler, j'ai mal à la gorge, mais il n'est pas question de manquer l'école.
+[1246.06s - 1255.20s] | SPEAKER_16   | La Covid a déjà causé de grosses lacunes dans leurs études, alors on dit juste à nos enfants de mettre des masques pour aller à l'école. »
+[1255.20s - 1261.28s] | SPEAKER_19   | Les autorités locales accusent comme souvent les agriculteurs et leur brûlage de champs d'être à l'origine d'un tel niveau de pollution,
+[1261.84s - 1266.04s] | SPEAKER_19   | qui s'ajoute aux émissions industrielles et à la circulation routière chaotique.
+[1266.76s - 1271.00s] | SPEAKER_02   | On entend dire que peut-être les cours auront lieu à distance pour les collégiens du district.
+[1271.50s - 1276.50s] | SPEAKER_02   | Pourtant, les activités sportives et ludiques sont maintenues et le système respiratoire des enfants se détériore.
+[1276.98s - 1279.20s] | SPEAKER_02   | Nous voulons les cours à distance pour tous les élèves.
+[1280.72s - 1288.06s] | SPEAKER_19   | Selon une étude du magazine The Lancet, la pollution atmosphérique a causé la mort en Inde de plus d'un million et demi de personnes en 2019.
+[1289.41s - 1295.19s] | SPEAKER_05   | Et à des milliers de kilomètres, les Soul Flyers prennent une bonne dose d'air pur, eux, et aussi une dose d'adrénaline.
+[1295.19s - 1301.01s] | SPEAKER_05   | en s'élançant du Mont-Blanc, un vol plané de 3 minutes et 5 secondes pour les célèbres ailes volantes du ciel.
+[1301.45s - 1305.73s] | SPEAKER_05   | Ces jeunes Français ont réalisé le plus long vol de relief en windsuit au-dessus du toit du monde.
+[1306.03s - 1311.99s] | SPEAKER_05   | Une façon surprenante de découvrir ces glaciers, ces fissures de glace et ces palèges impressionnants.
+[1329.60s - 1334.20s] | SPEAKER_05   | Notre focus entreprise maintenant avec 3 ans après son lancement typologique
+[1334.20s - 1337.38s] | SPEAKER_05   | est devenue la marque de cosmétiques la plus vendue en ligne en France.
+[1337.86s - 1340.38s] | SPEAKER_05   | Vicky Bogart a rencontré Ning Li, son fondateur.
+[1340.84s - 1359.60s] | SPEAKER_03   | Bonjour à tous et merci d'être avec nous pour ce Focus Entreprise.
+[1360.34s - 1366.22s] | SPEAKER_03   | Trois ans après son lancement, Typology est devenue la marque de cosmétiques la plus vendue en ligne en France.
+[1366.66s - 1370.40s] | SPEAKER_03   | Derrière cette success story se cache un entrepreneur hors pair, Ning Li.
+[1370.86s - 1374.90s] | SPEAKER_03   | C'est l'un des fondateurs de MyFab, un site de vente flash ou encore de Made.com,
+[1375.32s - 1380.40s] | SPEAKER_03   | une société désormais cotée en bourse qui a révolutionné la vente de meubles design en ligne.
+[1380.88s - 1385.56s] | SPEAKER_03   | Comme il nous l'explique, c'est la naissance de sa fille qui l'a incité à se lancer dans le marché des cosmétiques.
+[1386.00s - 1392.27s] | SPEAKER_08   | Comme je ne travaillais pas à ce moment-là et ma femme allait au boulot, c'est moi qui
+[1392.27s - 1398.99s] | SPEAKER_08   | étais en charge d'acheter tous les achats pour la maison, donc tous les produits de
+[1398.99s - 1400.93s] | SPEAKER_08   | bébé et la crème pour ma fille.
+[1400.93s - 1404.57s] | SPEAKER_08   | Il y avait des centaines de produits et je ne savais absolument pas choisir.
+[1404.57s - 1409.81s] | SPEAKER_08   | Donc j'ai fait un peu la recherche sur Internet de tous les ingrédients qui étaient là-dedans.
+[1409.81s - 1414.49s] | SPEAKER_08   | Et c'est vrai que le résultat de la recherche m'a fait un peu peur, très peur même.
+[1414.49s - 1418.31s] | SPEAKER_08   | c'est là où je me suis dit, probablement, il y a l'opportunité de créer une nouvelle marque
+[1418.31s - 1423.31s] | SPEAKER_08   | en partant vraiment cette fois-ci de zéro, avec une formulation exclusivement française,
+[1423.51s - 1427.29s] | SPEAKER_08   | donc tout est made in France, avec une liste d'ingrédients très, très naturelle,
+[1427.61s - 1431.33s] | SPEAKER_08   | mais surtout en écartant tous les ingrédients controversés.
+[1432.83s - 1439.21s] | SPEAKER_08   | Et ça, si ce n'est pas suffisant, il a fallu concentrer le maximum d'ingrédients actifs dans la formulation,
+[1439.85s - 1443.53s] | SPEAKER_08   | puisqu'en fait, ce qui fait l'efficacité d'un produit de soins, c'est son actif.
+[1444.07s - 1447.11s] | SPEAKER_08   | Or, pour des raisons économiques, bien sûr, les actifs coûtent cher.
+[1447.55s - 1454.93s] | SPEAKER_08   | Les marques préfèrent réduire les concentrations à une dose qu'ils appellent la dose objectivée, à savoir la minimale.
+[1455.31s - 1459.89s] | SPEAKER_08   | Le marché de la cosmétique est un des marchés les plus concurrentiels qu'on peut trouver.
+[1460.43s - 1464.67s] | SPEAKER_08   | Parce que vous savez, d'un côté, vous avez les plus gros budgets marketing du monde,
+[1464.67s - 1469.61s] | SPEAKER_08   | les L'Oréal, les VMAH, qui dépensent littéralement des milliards tous les ans sur le marketing.
+[1470.33s - 1473.79s] | SPEAKER_08   | D'un autre côté, vous avez aussi beaucoup de nouvelles marques qui montent tous les jours.
+[1473.93s - 1477.21s] | SPEAKER_08   | On s'est dit, en fait, pour sortir du lot de ce marché très, très concurrentiel,
+[1477.75s - 1482.45s] | SPEAKER_08   | il a fallu faire peu de choses, mais très bien, plutôt que faire beaucoup de choses et mal.
+[1482.57s - 1486.29s] | SPEAKER_08   | Donc le premier combat qu'on avait choisi, c'est évidemment le créneau de la vente en ligne.
+[1486.29s - 1491.77s] | SPEAKER_08   | La deuxième chose, je pense, c'est capitaliser sur un discours auquel les gens sont sensibles,
+[1492.05s - 1493.31s] | SPEAKER_08   | à savoir les produits sains.
+[1493.83s - 1497.29s] | SPEAKER_08   | Je pense que le fait que la marque soit née vraiment sur ce créneau-là
+[1497.29s - 1499.39s] | SPEAKER_08   | nous rend le plus légitime aux yeux de tous.
+[1499.87s - 1503.37s] | SPEAKER_08   | Si j'avais une baguette magique, je pense que je ferais de cette marque
+[1503.37s - 1506.95s] | SPEAKER_08   | la marque qui va pouvoir me survivre au-delà de moi et de ma famille.
+[1507.35s - 1509.55s] | SPEAKER_08   | Donc une marque qui durera vraiment beaucoup dans le temps.
+[1510.64s - 1513.32s] | SPEAKER_03   | Déjà présente en Belgique, en Angleterre et en Allemagne,
+[1513.44s - 1516.30s] | SPEAKER_03   | Typology part désormais à la conquête du marché américain
+[1516.30s - 1520.56s] | SPEAKER_03   | et elle ne devrait pas rester une marque exclusivement digitale encore très longtemps.
+[1522.04s - 1523.22s] | SPEAKER_03   | Et c'est la fin de ce Focus Entreprise.
+[1523.34s - 1524.82s] | SPEAKER_03   | Merci à vous pour votre fidélité.
+[1524.82s - 1528.16s] | SPEAKER_03   | Votre journal de l'économie revient dès lundi sur TV5MONDE.
+[1528.28s - 1529.28s] | UNKNOWN      | Merci.

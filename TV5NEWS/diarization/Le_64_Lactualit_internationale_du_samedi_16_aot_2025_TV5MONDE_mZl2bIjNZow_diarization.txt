@@ -1,0 +1,293 @@
+INTERVALLE           | LOCUTEUR     | TEXTE
+----------------------------------------------------------------------------------------------------
+[007.22s - 011.06s] | SPEAKER_06   | Vous regardez 64 minutes, bienvenue à la une de l'actualité.
+[011.56s - 016.08s] | SPEAKER_06   | Tapis rouge, poignée de main, Donald Trump qui convie Vladimir Poutine dans sa voiture.
+[016.58s - 020.34s] | SPEAKER_06   | Ces images ont fait le tour du monde, le président américain veut un accord de paix.
+[020.68s - 024.48s] | SPEAKER_06   | On appelle à Volodymyr Zelensky, le dirigeant ukrainien sera lundi à Washington.
+[025.08s - 030.04s] | SPEAKER_06   | Page spéciale dans cette édition avec nos correspondants et nos invités.
+[031.47s - 034.33s] | SPEAKER_06   | Pourquoi menacer Marwan Barghouti dans sa cellule ?
+[034.33s - 039.43s] | SPEAKER_06   | Pourquoi, lui, cette vidéo prise par le ministre israélien d'extrême droite, Ben Gevir, fait réagir ?
+[039.43s - 041.93s] | SPEAKER_06   | Marwan Barghouti a été condamné à perpétuité.
+[042.29s - 044.99s] | SPEAKER_06   | Il reste une figure de la cause palestinienne.
+[045.99s - 051.77s] | SPEAKER_06   | Pékin, capitale mondiale des robots, ces humanoïdes dopés à l'intelligence artificielle sont bluffants.
+[051.77s - 056.03s] | SPEAKER_06   | Ce week-end, ils s'affrontent sportivement, ils courent, sautent, font la roue.
+[056.29s - 060.57s] | SPEAKER_06   | Une prouesse technologique pour un marché estimé à 5000 milliards de dollars.
+[062.11s - 064.11s] | SPEAKER_06   | Y a-t-il d'autres mondes dans le cosmos ?
+[064.11s - 067.25s] | SPEAKER_06   | Réponse dans votre grand angle avec notre invité Michel Maillor.
+[067.59s - 071.17s] | SPEAKER_06   | Cet astrophysicien suisse a découvert la première exoplanète,
+[071.25s - 074.33s] | SPEAKER_06   | c'est-à-dire une planète située en dehors de notre système solaire.
+[074.63s - 075.75s] | SPEAKER_06   | C'était il y a 30 ans.
+[076.57s - 079.29s] | SPEAKER_06   | Et enfin, notre rendez-vous culture vous emmène à Montmartre,
+[079.43s - 082.93s] | SPEAKER_06   | dans deux salles emblématiques, le Trianon et l'Elysée Montmartre.
+[083.31s - 086.29s] | SPEAKER_06   | Deux siècles d'existence, du French Cancan à David Bowie,
+[086.69s - 088.05s] | SPEAKER_06   | ces lieux sont chargés d'histoire.
+[088.61s - 093.97s] | SPEAKER_06   | Une journée formidable et très réussie en Alaska.
+[093.97s - 102.55s] | SPEAKER_06   | Ça, c'est pour Donald Trump. Une rencontre opportune et très utile selon Vladimir Poutine, le président russe qui a eu droit à tous les égards en Alaska.
+[102.73s - 105.59s] | SPEAKER_06   | Une séquence chargée de symboles, comme nous l'explique Grégory Fontana.
+[107.19s - 115.29s] | SPEAKER_10   | Retour dans le Maryland avec le sentiment affiché du devoir accompli qu'il dit avoir partagé à travers plusieurs coups de fil jusque tard dans la nuit
+[115.29s - 122.17s] | SPEAKER_10   | avec les dirigeants européens, le secrétaire général de l'OTAN et le président ukrainien Volodymyr Zelensky.
+[122.93s - 126.85s] | SPEAKER_10   | Et ce constat, il l'affirme, tous ont la même vision de l'avenir.
+[127.23s - 132.61s] | SPEAKER_09   | Il a été jugé par tous que la meilleure façon de mettre fin à la guerre horrible entre la Russie et l'Ukraine
+[132.61s - 136.13s] | SPEAKER_09   | est d'aller directement à un accord de paix qui mettrait fin à la guerre,
+[136.47s - 139.79s] | SPEAKER_09   | et non à un simple accord de cesser le feu qui souvent ne tient pas.
+[140.92s - 147.06s] | SPEAKER_10   | L'accord de cesser le feu, c'était pourtant l'un des objectifs souhaités à l'occasion de la venue en Alaska de Vladimir Poutine,
+[147.80s - 149.54s] | SPEAKER_10   | sans le moindre succès au rendez-vous.
+[149.54s - 154.96s] | SPEAKER_10   | Négocier la paix façon Donald Trump, c'est une question de surenchère permanente et de démonstration de force.
+[155.16s - 162.34s] | SPEAKER_10   | Accueillir le président russe avec le survol de l'une des pièces maîtresses de la dissuasion nucléaire américaine, le bombardier B2.
+[163.04s - 167.86s] | SPEAKER_10   | Une question improvisée sur le tarmac d'un aéroport militaire ultra sécurisé.
+[168.18s - 173.59s] | SPEAKER_10   | Je cite « jusqu'à quand allez-vous continuer de tuer des civils ? »
+[173.59s - 176.45s] | SPEAKER_10   | Ce à quoi Vladimir Poutine fait mine de ne pas comprendre.
+[176.45s - 181.37s] | SPEAKER_10   | et se rendre ensuite ensemble sur le lieu de la rencontre dans la voiture présidentielle américaine.
+[181.47s - 185.41s] | SPEAKER_10   | Trois heures de réunion où seuls les participants en connaissent la teneur.
+[185.63s - 187.73s] | SPEAKER_10   | Nous nous sommes mis d'accord sur de nombreux points.
+[188.03s - 193.73s] | SPEAKER_10   | La plupart d'entre eux, je dirais, à l'exception de quelques points importants sur lesquels nous ne sommes pas encore tout à fait d'accord,
+[194.15s - 195.37s] | SPEAKER_10   | mais nous avons fait des progrès.
+[196.05s - 202.15s] | SPEAKER_10   | Aucune annonce donc lors de cette conférence de presse, si ce n'est que ces entretiens sont qualifiés de productifs.
+[202.15s - 206.73s] | SPEAKER_10   | Pas d'accord conclu, ou en tout cas pas révélé, mais pas de brouille à l'horizon non plus.
+[207.70s - 212.44s] | SPEAKER_03   | Nos négociations se sont déroulées dans une atmosphère constructive et mutuellement respectueuse.
+[214.58s - 216.90s] | SPEAKER_09   | Elles ont été très approfondies et fructueuses.
+[217.66s - 226.06s] | SPEAKER_10   | Et à chacun son effet de surprise. Vladimir Poutine invite son homologue américain à poursuivre la discussion, cette fois-ci à domicile, à Moscou.
+[226.84s - 230.54s] | SPEAKER_10   | Volodymyr Zelensky, quant à lui, est d'ores et déjà attendu à Washington dès lundi.
+[230.54s - 240.51s] | SPEAKER_06   | Page spéciale dans 64 minutes avec nos correspondants, Elisabeth Guedel à New York, Julien Colling à Moscou et nos invités, Richard Verli, bonsoir.
+[240.67s - 241.07s] | SPEAKER_06   | Bonsoir.
+[241.17s - 251.63s] | SPEAKER_06   | Correspondant à Paris du journal suisseblic.fr et nous sommes en direct avec Ulrich Bouna, chercheur associé chez Eurocréative, groupe de réflexion française sur l'Europe centrale et orientale.
+[251.63s - 258.07s] | SPEAKER_06   | Mais tout de suite, on part donc à New York retrouver Elisabeth Guedel. Il y a eu le sommet, donc cette rencontre et après tout s'est enchaîné.
+[258.07s - 269.61s] | SPEAKER_05   | Oui, sur le chemin du retour pour Washington, Donald Trump s'est entretenu avec Volodymyr Zelensky, le président ukrainien et les alliés de l'OTAN.
+[270.11s - 282.41s] | SPEAKER_05   | Et sur son réseau social, le président américain déclare que tous les dirigeants, lui compris, sont d'accord pour dire que la meilleure façon de mettre fin à la guerre en Ukraine,
+[282.41s - 287.39s] | SPEAKER_05   | c'est un accord de paix direct plutôt qu'un simple cessez-le-feu.
+[287.63s - 291.27s] | SPEAKER_05   | C'est un revirement de la part de Donald Trump qui exigeait hier encore,
+[291.35s - 296.59s] | SPEAKER_05   | juste avant la tenue du sommet, d'obtenir un arrêt des combats, même temporaire.
+[296.69s - 300.77s] | SPEAKER_05   | Je ne serais pas content si je n'obtiens pas de cessez-le-feu, c'est ce qu'il disait.
+[301.19s - 305.95s] | SPEAKER_05   | Donc changement de position et la presse américaine commente abondamment
+[305.95s - 310.57s] | SPEAKER_05   | cette nouvelle position de la Maison-Blanche qui semble plus alignée
+[310.57s - 312.43s] | SPEAKER_05   | sur celle du Kremlin.
+[312.85s - 315.09s] | SPEAKER_05   | Reste la question des garanties de sécurité.
+[315.23s - 318.77s] | SPEAKER_05   | Plusieurs médias américains assurent que Donald Trump
+[318.77s - 322.09s] | SPEAKER_05   | discuterait de garanties similaires à l'OTAN,
+[322.21s - 326.19s] | SPEAKER_05   | c'est-à-dire une forme d'intervention de Washington des États-Unis
+[326.19s - 329.45s] | SPEAKER_05   | en cas d'attaque à nouveau de l'Ukraine par la Russie
+[329.45s - 330.63s] | SPEAKER_05   | après un accord de paix.
+[331.09s - 334.09s] | SPEAKER_05   | Ce serait peut-être par exemple intervenir avec une aide
+[334.09s - 335.75s] | SPEAKER_05   | sur les renseignements, par exemple.
+[335.75s - 345.87s] | SPEAKER_05   | Mais donc il ne serait pas question d'adhésion de Kiev à l'alliance transatlantique. On le sait que Moscou refuse catégoriquement cette idée d'adhésion.
+[346.25s - 357.03s] | SPEAKER_05   | Donc c'est dans cet état d'esprit que Donald Trump va accueillir lundi le président ukrainien Volodymyr Zelensky dans le bureau Oval avec l'espoir que ça se passera mieux qu'en février dernier.
+[357.03s - 362.91s] | SPEAKER_05   | Vous vous en souvenez, ce clash très violent qui a choqué le monde entier dans ce même bureau ovale.
+[362.99s - 368.17s] | SPEAKER_05   | En tout cas, le président ukrainien a de grosses pressions sur les épaules parce que Donald Trump a été très clair.
+[368.29s - 372.55s] | SPEAKER_05   | Maintenant, la paix dépend uniquement de lui et de ses alliés.
+[373.01s - 374.73s] | SPEAKER_06   | Elisabeth Guedel en direct de New York.
+[374.83s - 381.15s] | SPEAKER_06   | Et justement, Donald Trump s'est exprimé à bord de cet avion quand il est retourné vers la Maison-Blanche.
+[381.29s - 383.47s] | SPEAKER_06   | Et lui, il le dit aussi. Enfin, il le dit, on l'a dit.
+[383.77s - 385.73s] | SPEAKER_06   | Tout est dans les mains de Volodymyr Zelensky. On l'écoute.
+[386.56s - 388.92s] | SPEAKER_10   | Maintenant, c'est vraiment au président Zelensky de conclure.
+[389.04s - 392.38s] | SPEAKER_10   | Et je dirais aussi que les nations européennes doivent un peu s'impliquer.
+[392.98s - 396.10s] | SPEAKER_10   | Et si cela leur convient, je serai présent à cette prochaine réunion.
+[396.10s - 400.98s] | SPEAKER_10   | Ils vont maintenant organiser une rencontre entre le président Zelensky et le président Poutine.
+[401.68s - 403.76s] | SPEAKER_06   | Voilà pour cette interview donnée à Fox News.
+[404.14s - 408.10s] | SPEAKER_06   | Alors, Zelensky lundi à Washington, une rencontre tripartite annoncée.
+[409.18s - 414.94s] | SPEAKER_06   | Ulrich Boudin, alors finalement, c'est un sommet qui a quand même donné des résultats ou pas ?
+[414.94s - 422.01s] | SPEAKER_13   | Ça a donné des résultats déjà pour Moscou, qui est en tout cas un succès de l'image relativement important.
+[422.29s - 425.37s] | SPEAKER_13   | Vladimir Poutine a aussi gagné du temps. Donc c'est quand même un très beau succès.
+[425.71s - 430.59s] | SPEAKER_13   | Et c'est sans doute en partie pour ça qu'il était venu. Il n'a pas obtenu tout ce qu'il voulait, Vladimir Poutine, notamment sur la partie économique.
+[431.11s - 440.05s] | SPEAKER_13   | Mais en revanche, ce qui semble désormais un petit peu ressortir, maintenant que le brouillard redescend un petit peu sur ce qui a été décidé hier,
+[440.05s - 445.05s] | SPEAKER_13   | c'est qu'effectivement Donald Trump semble s'être aligné sur l'idée de Vladimir Poutine
+[445.05s - 449.71s] | SPEAKER_13   | qui est de grosso modo traiter des causes profondes de la guerre pour arriver à la paix.
+[450.43s - 453.77s] | SPEAKER_13   | Et c'est déjà un très beau cadeau fait à Vladimir Poutine.
+[453.95s - 456.75s] | SPEAKER_13   | Effectivement, on sait que les Européens, les Ukrainiens et même Donald Trump,
+[456.81s - 459.83s] | SPEAKER_13   | d'ailleurs, étaient plutôt sur la perspective de faire un cessez-le-feu d'abord
+[459.83s - 461.23s] | SPEAKER_13   | et pour ensuite discuter du fond.
+[461.59s - 463.63s] | SPEAKER_13   | Là, effectivement, on semble changer,
+[464.01s - 467.63s] | SPEAKER_13   | Donald Trump pivote véritablement sur les positions de Vladimir Poutine,
+[467.63s - 472.07s] | SPEAKER_13   | ce qui permettrait à Vladimir Poutine de continuer sa guerre pour mettre la pression sur l'Ukraine,
+[472.43s - 476.41s] | SPEAKER_13   | tout en essayant de négocier finalement sur ses positions maximalistes.
+[476.83s - 482.33s] | SPEAKER_13   | Donc on verra ce qui se passera lundi avec la venue de Volodymyr Zelensky à Washington,
+[482.57s - 487.47s] | SPEAKER_13   | mais effectivement, ça risque quand même d'être relativement compliqué pour Volodymyr Zelensky.
+[487.79s - 491.31s] | SPEAKER_06   | Oui, compliqué pour Volodymyr Zelensky, vous êtes d'accord Richard Verli ?
+[491.31s - 496.77s] | SPEAKER_01   | Oui, alors l'élément nouveau, parce que c'est quand même une chorégraphie tout à fait, je dirais, inhabituelle,
+[496.77s - 501.95s] | SPEAKER_01   | La conférence de presse lors du sommet en Alaska aurait dû donner le bilan des discussions.
+[502.43s - 504.65s] | SPEAKER_01   | On ne savait rien quand la conférence de presse s'est terminée.
+[504.87s - 509.07s] | SPEAKER_01   | Et c'est maintenant, au fur et à mesure d'un entretien de Donald Trump,
+[509.43s - 511.87s] | SPEAKER_01   | de ses postes sur les réseaux sociaux, qu'on commence à savoir.
+[512.25s - 515.77s] | SPEAKER_01   | Dernière nouvelle qui vient d'être donnée, dépêche de l'agence France Presse,
+[516.09s - 520.33s] | SPEAKER_01   | les dirigeants européens seraient eux aussi conviés lundi à Washington.
+[520.83s - 522.49s] | SPEAKER_01   | Donc ça, ça changerait la donne.
+[522.49s - 531.75s] | SPEAKER_01   | Si effectivement Donald Trump réunit lundi un sommet de l'Ukraine et de ses alliés, ça veut dire qu'il veut les entendre, alors il va les informer évidemment,
+[532.27s - 538.53s] | SPEAKER_01   | mais ils seront les Européens et l'Ukraine à ce moment-là davantage en position de force que si Volodymyr Zelensky était seul.
+[538.71s - 549.33s] | SPEAKER_06   | Donc en fait, revirement de position de Donald Trump avec cet accord de paix et non plus de cessez-le-feu, mais en revanche, il inclut Volodymyr Zelensky et donc les dirigeants européens à voir à suivre.
+[549.33s - 554.07s] | SPEAKER_06   | On va voir aussi la position russe, si vous le voulez bien, puisque nous sommes en direct avec Julien Colling.
+[554.47s - 558.53s] | SPEAKER_06   | Vladimir Poutine s'est exprimé, lui aussi, il y a quelques minutes.
+[558.79s - 562.51s] | SPEAKER_06   | Il a dit que c'était vraiment une rencontre opportune, très utile.
+[563.05s - 572.80s] | SPEAKER_06   | Est-ce qu'on en sait un peu plus sur ce qu'il a demandé, exigé à Donald Trump ?
+[572.80s - 577.54s] | SPEAKER_14   | En tout cas, si on se fie à différentes sources de médias américains qui sont sorties aujourd'hui,
+[577.68s - 582.06s] | SPEAKER_14   | il semblerait que Vladimir Poutine ait fait des demandes effectivement assez maximalistes,
+[582.06s - 585.88s] | SPEAKER_14   | notamment selon le site Axios, qui est très bien enseigné généralement à la Maison-Blanche,
+[586.34s - 589.00s] | SPEAKER_14   | Poutine aurait carrément demandé la reconnaissance par les États-Unis
+[589.00s - 592.76s] | SPEAKER_14   | des cinq régions ukrainiennes totalement ou partiellement occupées,
+[592.86s - 597.28s] | SPEAKER_14   | donc bien sûr la Crimée, plus les quatre régions d'Ombas, Zaporizhia et Kherson,
+[597.76s - 600.64s] | SPEAKER_14   | ce qui est bien sûr une demande très forte de la part du Kremlin, si c'est adhéré,
+[601.06s - 604.86s] | SPEAKER_14   | et aussi une demande un peu plus qui était prévue par beaucoup d'experts et d'observateurs ici,
+[605.28s - 610.46s] | SPEAKER_14   | c'est le retrait, je cite, que Poutine demande des forces ukrainiennes des régions de Donetsk,
+[610.46s - 614.12s] | SPEAKER_14   | où les combats font encore rage actuellement, là où les combats sont sans doute les plus violents en ce moment.
+[614.58s - 618.38s] | SPEAKER_14   | Et donc cette région de Donetsk qui est bien sûr stratégique, puisque c'est le cœur de la stratégie russe dans le Donbass,
+[618.46s - 623.78s] | SPEAKER_14   | donc dans l'est de l'Ukraine. Et donc Poutine demanderait effectivement, selon le New York Times et le Financial Times également,
+[624.14s - 628.56s] | SPEAKER_14   | le retrait des troupes ukrainiennes du Donbass complètement pour ensuite pouvoir, je cite,
+[629.24s - 633.48s] | SPEAKER_14   | « geler le front sur la ligne actuelle de combat », donc à Zaporozhye et Kherson.
+[633.70s - 638.96s] | SPEAKER_14   | Et aussi, je cite, « commencer une discussion plus profonde sur les fameuses causes profondes et sérieuses du conflit,
+[638.96s - 644.40s] | SPEAKER_14   | comme les appellent Moscou, c'est-à-dire sans doute le statut de l'Ukraine, une sorte de perte de souveraineté également de l'Ukraine,
+[644.54s - 647.04s] | SPEAKER_14   | et bien sûr le statut de l'OTAN et qu'est-ce que va faire l'OTAN par la suite.
+[647.44s - 652.72s] | SPEAKER_14   | Donc ça c'est extrêmement important pour Poutine, il a répété aujourd'hui lors de cette réunion au Kremlin devant ses proches classiques
+[652.72s - 658.26s] | SPEAKER_14   | que pour lui tout accord à venir doit absolument commencer par ces causes profondes et sérieuses du conflit.
+[658.64s - 666.30s] | SPEAKER_14   | Donc encore une fois ça touche bien sûr à l'OTAN et à la stratégie de l'architecture de sécurité européenne concernant la Russie dans les années, les décennies à venir.
+[666.82s - 668.82s] | SPEAKER_06   | Juliane Colling, en direct de Moscou.
+[669.00s - 673.70s] | SPEAKER_06   | Les Ukrainiens, eux, ne sont pas vraiment convaincus par ce qui est en train de se passer en ce moment.
+[674.10s - 676.24s] | SPEAKER_06   | Voyez ces réactions avec Antoine Joubeau.
+[678.46s - 685.22s] | SPEAKER_03   | Au lendemain du sommet Trump-Poutine, dans les rues de Kiev, les habitants sont partagés entre ironie et scepticisme.
+[686.68s - 690.02s] | SPEAKER_08   | Encore du blabla. Tout le monde savait comment ça allait finir.
+[691.24s - 695.00s] | SPEAKER_08   | On attend maintenant des actions sérieuses, de Trump personnellement.
+[695.00s - 698.26s] | SPEAKER_08   | Cela ne sert à rien.
+[700.14s - 706.88s] | SPEAKER_09   | Il faudrait fabriquer des missiles et puis les lancer sur la Russie.
+[708.82s - 712.66s] | SPEAKER_03   | D'autres dénoncent une mise en scène au bénéfice du président russe.
+[713.58s - 715.80s] | SPEAKER_07   | La réunion d'hier n'était qu'un show.
+[716.50s - 717.46s] | SPEAKER_07   | Ça n'a rien résolu.
+[718.24s - 720.64s] | SPEAKER_07   | Poutine a juste montré qu'il n'était pas isolé.
+[721.40s - 725.08s] | SPEAKER_04   | C'est une grande victoire diplomatique pour Poutine.
+[725.08s - 731.56s] | SPEAKER_04   | Il s'est complètement légitimé et maintenant, je pense que cette rencontre ne nous apportera rien de bon.
+[732.97s - 737.15s] | SPEAKER_03   | Pour les Ukrainiens, la rencontre en Alaska était vide et inutile pour leur pays.
+[737.91s - 740.81s] | SPEAKER_03   | Toute trêve est impossible après plus de trois ans de guerre.
+[743.07s - 748.65s] | SPEAKER_07   | Même s'il y en avait une, ce serait une zone grise qui finirait par s'étendre à la moitié de l'Ukraine.
+[749.35s - 750.47s] | SPEAKER_07   | Il n'y aura pas la paix.
+[750.47s - 757.19s] | SPEAKER_03   | – Les Ukrainiens attendent désormais la visite de Volodymyr Zelensky à Washington ce lundi.
+[759.34s - 764.18s] | SPEAKER_06   | – Ulrich Bouna, est-ce que vous comprenez ce scepticisme des Ukrainiens ?
+[764.18s - 769.52s] | SPEAKER_06   | Volodymyr Zelensky lui dit aussi que finalement, le Kremlin pourra en profiter pour frapper,
+[769.74s - 772.50s] | SPEAKER_06   | intensifier ses frappes pour peser encore plus dans les négociations.
+[774.62s - 777.16s] | SPEAKER_13   | – Effectivement, on peut comprendre tout à fait les Ukrainiens.
+[777.24s - 781.26s] | SPEAKER_13   | Le problème, c'est qu'on a vraiment le sentiment pour l'instant d'avoir la liste de demandes de Vladimir Poutine
+[781.26s - 787.18s] | SPEAKER_13   | qui n'a pas changé depuis trois ans, qui est obtenir une victoire militaire complète et donc du coup une capitulation de l'Ukraine.
+[787.30s - 792.92s] | SPEAKER_13   | Parce que si l'Ukraine donne les territoires qu'elle contrôle encore au Donbass, c'est ça que ça signifie, c'est une capitulation concrètement.
+[793.60s - 796.04s] | SPEAKER_13   | Et sans potentiellement de garantie de sécurité derrière.
+[796.68s - 801.94s] | SPEAKER_13   | Alors Vladimir Poutine hier a parlé de garantie de sécurité lors de son petit discours à la sortie de la réunion avec Donald Trump.
+[802.06s - 806.68s] | SPEAKER_13   | Mais dans sa tête, la garantie de sécurité pour l'Ukraine, c'est une démilitarisation et une neutralisation de l'Ukraine.
+[806.68s - 810.22s] | SPEAKER_13   | L'Ukraine devient un pays neutre et donc du coup ce ne serait plus une menace pour la Russie.
+[810.22s - 812.16s] | SPEAKER_13   | et donc la Russie ne l'attaquerait plus.
+[812.20s - 813.74s] | SPEAKER_13   | C'est ça qu'il entend par garantie de sécurité,
+[813.86s - 817.76s] | SPEAKER_13   | ce qui n'est pas du tout la même façon de comprendre côté européen et ukrainien.
+[817.86s - 820.08s] | SPEAKER_13   | Et donc effectivement, on a pour l'instant l'impression,
+[820.26s - 821.50s] | SPEAKER_13   | donc on verra ce que ça donnera lundi,
+[821.60s - 823.88s] | SPEAKER_13   | mais qu'on a beaucoup de demandes côté russe
+[823.88s - 826.42s] | SPEAKER_13   | et qu'il n'y a aucune concession finalement de la part de Vladimir Poutine.
+[826.72s - 829.96s] | SPEAKER_13   | Donc finalement, ça ressemble quand même plus ou moins à une capitulation
+[829.96s - 832.74s] | SPEAKER_13   | et les Ukrainiens sont quand même bien placés pour savoir.
+[833.28s - 836.32s] | SPEAKER_13   | Je rappellerai quand même qu'il y a eu des accords de paix Minsk 1, Minsk 2,
+[836.92s - 838.78s] | SPEAKER_13   | notamment en 2014-2015.
+[838.78s - 842.78s] | SPEAKER_13   | Ces accords n'ont jamais été respectés par Moscou qui a repris l'offensive en 2022.
+[843.38s - 848.80s] | SPEAKER_13   | Donc tant qu'il n'y aura pas de garantie de sécurité, les Ukrainiens ont véritablement le sentiment qu'ils peuvent faire un maximum de concessions,
+[849.30s - 851.30s] | SPEAKER_13   | mais que ça ne suffira pas à apaiser Moscou.
+[851.48s - 856.16s] | SPEAKER_06   | Alors les garanties de sécurité, le président Donald Trump en a parlé avec les alliés européens,
+[856.20s - 861.32s] | SPEAKER_06   | on peut dire alliés quand même maintenant a priori, pour l'Ukraine dans le style de l'article 5 du traité de l'Atlantique Nord,
+[861.38s - 865.40s] | SPEAKER_06   | mais pas au sein de l'OTAN. Qu'est-ce qu'on doit comprendre Richard Verli ?
+[865.40s - 879.08s] | SPEAKER_01   | C'est une bonne question. A priori, il s'agirait au fond d'un accord entre les pays membres de l'OTAN et l'Ukraine, selon lequel si l'Ukraine est attaquée, ils interviendraient.
+[879.08s - 892.96s] | SPEAKER_01   | Si on traduit ce que Donald Trump aurait au conditionnel proposé lors de ses échanges téléphoniques, c'est ça, c'est-à-dire un accord bilatéral entre les pays membres de l'OTAN et l'Ukraine, mais pas une intégration de l'Ukraine dans l'OTAN.
+[892.96s - 906.22s] | SPEAKER_01   | Alors après, quelles sont les modalités ? Qu'est-ce que ça signifie concrètement ? Est-ce que les États-Unis signeront cet accord ? Parce que la seule signature qui compte pour dissuader Vladimir Poutine, c'est la signature des États-Unis, il faut bien le dire.
+[906.52s - 921.82s] | SPEAKER_01   | Tout ça est flou. Au fond, ce sommet, ça aura été deux brouillards. Le brouillard du sommet à l'issue de la conférence de presse où on ne voyait pas du tout clair et maintenant le brouillard des déclarations successives qui parfois se contredisent jusqu'à ce qu'on apprenne que demain, ce ne serait plus comme je le disais.
+[921.82s - 924.00s] | SPEAKER_01   | seulement Zelensky, mais peut-être
+[924.00s - 925.76s] | SPEAKER_01   | le Zelensky et les leaders européens.
+[925.96s - 928.26s] | SPEAKER_06   | Lundi, lundi, effectivement, à Washington.
+[928.80s - 930.00s] | SPEAKER_06   | Ulrich Bouna, vous aussi,
+[930.46s - 931.62s] | SPEAKER_06   | vous avez compris,
+[932.46s - 934.10s] | SPEAKER_06   | vous êtes d'accord avec ce flou,
+[934.22s - 936.24s] | SPEAKER_06   | où est-ce que les Américains, a priori,
+[936.42s - 938.42s] | SPEAKER_06   | avancent quand même et donnent des gages
+[938.42s - 941.19s] | SPEAKER_06   | sur ces garanties de sécurité ?
+[941.19s - 942.63s] | SPEAKER_13   | Alors, effectivement,
+[942.85s - 944.27s] | SPEAKER_13   | jusqu'à présent, les Américains avaient toujours
+[944.27s - 945.85s] | SPEAKER_13   | refusé de donner des garanties de sécurité.
+[946.01s - 947.33s] | SPEAKER_13   | C'est d'ailleurs un petit peu ce qui coinçait
+[947.33s - 949.99s] | SPEAKER_13   | pour la coalition des volontaires européens,
+[949.99s - 955.41s] | SPEAKER_13   | puisque au-delà des Français et des Britanniques, il n'y avait aucun pays européen, pour faire simple,
+[955.51s - 961.17s] | SPEAKER_13   | qui voulait s'engager à soutenir l'Ukraine éventuellement en déployant des troupes sur place ou en faisant de la protection aérienne
+[961.17s - 964.31s] | SPEAKER_13   | sans avoir, on va dire, un filet de sécurité américain derrière.
+[964.79s - 967.81s] | SPEAKER_13   | Donc effectivement, ce serait un véritable revirement de la part des Américains
+[967.81s - 972.75s] | SPEAKER_13   | et ça pourrait sans doute aider à convaincre certains pays européens d'apporter ces garanties de sécurité à l'Ukraine.
+[973.11s - 977.99s] | SPEAKER_13   | Le problème, c'est que pour l'instant, on en est effectivement à des paroles et qu'on ne sait pas véritablement ce qu'entend Donald Trump par là.
+[977.99s - 986.43s] | SPEAKER_13   | Donc il faudra creuser et je rejoins complètement ce qui vient d'être dit par Richard Verlis, c'est-à-dire qu'il y a quelques déclarations de la part de Donald Trump,
+[986.53s - 993.25s] | SPEAKER_13   | qui d'ailleurs il faut prendre un petit peu dans ses tweets, dans ses messages sur son réseau social, dans cette interview à Sean Hannity, etc.
+[993.41s - 998.41s] | SPEAKER_13   | Donc on essaie de grapher les infos à droite à gauche, mais on n'a pas de vision globale des choses.
+[998.89s - 1003.83s] | SPEAKER_13   | Et ça, c'est véritablement problématique parce qu'on ne sait pas véritablement ce sur quoi Donald Trump s'est vraiment engagé
+[1003.83s - 1011.95s] | SPEAKER_13   | ou ce sur quoi il est resté extrêmement flou, ce qui l'arrange bien finalement pour essayer d'arriver à un deal entre Moscou et Kiev.
+[1012.09s - 1014.87s] | SPEAKER_06   | Merci Ulrich Bouna. Juste très très brièvement, Richard, ton conclure.
+[1014.87s - 1017.43s] | SPEAKER_01   | Oui, justement, je voulais réagir, je voulais rebondir, pardon.
+[1017.89s - 1025.57s] | SPEAKER_01   | N'oublions pas, soyons lucides, c'est une stratégie de Donald Trump d'avoir des déclarations éparpillées, contradictoires.
+[1025.57s - 1030.55s] | SPEAKER_01   | A la fois, il se présente comme le meilleur allié des Européens et de Zelensky,
+[1030.69s - 1036.37s] | SPEAKER_01   | puisqu'il n'est pas sorti de cette conférence de presse en disant « topez-la » avec Vladimir Poutine.
+[1036.47s - 1039.83s] | SPEAKER_01   | Il va les recevoir, mais on ne sait pas trop sur quels pieds danser.
+[1040.27s - 1044.01s] | SPEAKER_01   | Et c'est une manière tout à fait, je dirais, habituelle dans les milieux d'affaires
+[1044.01s - 1045.57s] | SPEAKER_01   | pour mettre en difficulté votre interlocuteur.
+[1046.21s - 1050.05s] | SPEAKER_01   | De ce point de vue-là, Donald Trump demeure fidèle à son expérience de promoteur immobilier.
+[1050.37s - 1055.55s] | SPEAKER_06   | Merci Richard et merci à vous, Leuric Bouna, d'avoir participé à cette page spéciale.
+[1056.57s - 1060.73s] | SPEAKER_06   | Et revenons maintenant sur cette provocation de Ben Gvir en Israël.
+[1060.81s - 1064.89s] | SPEAKER_06   | Ce ministre d'extrême droite est allé menacer dans sa cellule Marwan Barghouti.
+[1064.99s - 1068.79s] | SPEAKER_06   | Alors pourquoi lui ? Eh bien cet homme est le plus célèbre des détenus palestiniens.
+[1068.91s - 1069.51s] | SPEAKER_06   | Grégory Fontana.
+[1071.32s - 1074.98s] | SPEAKER_10   | C'est le combat sans fin d'un fils pour obtenir la libération de son père,
+[1075.12s - 1079.18s] | SPEAKER_10   | Marwan Barghouti, le plus célèbre des prisonniers palestiniens en Israël.
+[1080.50s - 1082.74s] | SPEAKER_02   | Nous avons reçu cette vidéo comme un choc.
+[1083.10s - 1085.40s] | SPEAKER_10   | Ma famille n'a pas vu mon père depuis plus de deux ans.
+[1085.40s - 1087.78s] | SPEAKER_10   | Pour ma part, je ne l'ai pas vu depuis trois ans.
+[1088.74s - 1094.46s] | SPEAKER_10   | La vidéo en question, c'est celle publiée par le ministre israélien d'extrême droite Itamar Bendir,
+[1095.02s - 1103.18s] | SPEAKER_10   | où le responsable de la sécurité intérieure vient directement menacer dans sa cellule l'ancien cadre du FATA placé à l'isolement.
+[1103.34s - 1107.38s] | SPEAKER_10   | C'est la première image depuis dix ans du très charismatique prisonnier palestinien.
+[1109.41s - 1110.97s] | SPEAKER_12   | Vous ne nous vaincrez pas.
+[1111.21s - 1115.43s] | SPEAKER_12   | Quiconque fait du mal au peuple d'Israël, quiconque tue des enfants, quiconque tue des femmes,
+[1115.59s - 1120.15s] | SPEAKER_12   | Nous l'effacerons. Vous savez ? Non, non, vous devez le savoir. Et ce, tout au long de l'histoire.
+[1121.87s - 1127.61s] | SPEAKER_14   | Le gouvernement israélien est devenu ouvertement arrogant. Il sait que ce qu'il fait est contraire au droit international.
+[1128.13s - 1131.61s] | SPEAKER_02   | Pour lui, le droit international et le droit humanitaire ne signifient rien.
+[1132.21s - 1135.91s] | SPEAKER_10   | Quant à l'état de mon père, bien sûr, il a beaucoup maigri et a vieilli.
+[1136.69s - 1143.17s] | SPEAKER_10   | À 66 ans, Marwan Barouti est incarcéré depuis 2002, après avoir été enlevé par des agents israéliens à Ramallah.
+[1143.17s - 1147.35s] | SPEAKER_10   | accusé d'avoir commandité des attentats contre des civils israéliens,
+[1147.55s - 1151.27s] | SPEAKER_10   | ce qu'il a toujours nié, puis condamné à perpétuité.
+[1151.39s - 1153.89s] | SPEAKER_10   | Il était surtout le palestinien le plus recherché par Israël
+[1153.89s - 1157.57s] | SPEAKER_10   | pour le rôle de premier plan qu'il a joué dans les deux intifades.
+[1158.83s - 1162.07s] | SPEAKER_10   | Notre peuple triomphera et nous vaincrons l'occupation.
+[1162.93s - 1164.83s] | SPEAKER_10   | Dans les rangs du Fatah, depuis l'âge de 15 ans,
+[1164.95s - 1168.71s] | SPEAKER_10   | il s'imposera comme son principal responsable en Cisjordanie.
+[1168.71s - 1171.25s] | SPEAKER_10   | Il s'oppose également frontalement à Yasser Arafat,
+[1171.25s - 1175.27s] | SPEAKER_10   | dont il accuse ses services de sécurité de violation des droits de l'homme.
+[1175.85s - 1179.47s] | SPEAKER_10   | Il milite en faveur d'une solution politique au conflit israélo-palestinien,
+[1179.63s - 1185.43s] | SPEAKER_10   | défend les accords d'Oslo et dit s'inspirer de personnalités comme Gandhi ou bien Martin Luther King,
+[1185.87s - 1189.75s] | SPEAKER_10   | d'où le surnom de Mandela palestinien que certains lui attribuent.
+[1190.17s - 1193.99s] | SPEAKER_02   | Le peuple palestinien sait que l'image de Marwan Barouti ne sera pas ternie,
+[1194.19s - 1197.11s] | SPEAKER_02   | car il est leur représentant et celui de tous les prisonniers palestiniens,
+[1197.11s - 1201.35s] | SPEAKER_02   | Quoi qu'en dise Benvir ou tout autre membre du gouvernement fasciste israélien.
+[1201.75s - 1207.35s] | SPEAKER_10   | Bien que détenu, il est toujours membre du Conseil législatif palestinien depuis 1996.
+[1208.76s - 1214.64s] | SPEAKER_06   | La péninsule ibérique en proie aux flammes, des incendies ravages le nord-ouest et l'ouest de l'Espagne.
+[1214.98s - 1217.94s] | SPEAKER_06   | Trois personnes sont mortes, des milliers d'hectares sont partis en fumée.
+[1218.34s - 1221.50s] | SPEAKER_06   | Des feux de forêt aussi de l'autre côté de la frontière, au Portugal.
+[1222.02s - 1224.20s] | SPEAKER_06   | Un homme est mort alors qu'il combattait les flammes.
+[1225.45s - 1228.31s] | SPEAKER_06   | Au Pakistan, ce sont les inondations qui sont meurtrières.
+[1228.63s - 1231.45s] | SPEAKER_06   | Au moins 344 morts en 48 heures.
+[1231.83s - 1234.21s] | SPEAKER_06   | Des pluies torrentielles se sont abattues dans le nord du pays.
+[1234.61s - 1238.23s] | SPEAKER_06   | Une mousson inhabituellement intense, indiquent les autorités.
+[1239.48s - 1243.28s] | SPEAKER_06   | Direction Pékin, où se déroulent ce week-end les Jeux mondiaux des robots.
+[1243.46s - 1245.60s] | SPEAKER_06   | Ils s'affrontent au football, à la lutte, à la course.
+[1245.88s - 1246.54s] | SPEAKER_06   | C'est bluffant.
+[1246.54s - 1251.58s] | SPEAKER_06   | Et au-delà des prouesses technologiques, ce salon mondial est une vitrine pour le secteur.
+[1251.82s - 1253.13s] | SPEAKER_06   | Antoine Joubou.
+[1254.09s - 1263.17s] | SPEAKER_03   | Combats de boxe, 400 mètres sur piste et même match de football,
+[1263.91s - 1268.77s] | SPEAKER_03   | le spectacle est souvent impressionnant, parfois un peu maladroit.
+[1271.53s - 1275.69s] | SPEAKER_10   | Au foot, il tombe sans arrêt, certains courent lentement, d'autres se perdent sur la piste.
+[1276.35s - 1277.77s] | SPEAKER_10   | Ça montre encore les défauts techniques.
+[1279.24s - 1282.36s] | SPEAKER_03   | Les meilleurs humanoïdes sont même récompensés pour leur prouesse.
+[1283.20s - 1286.80s] | SPEAKER_03   | Mais au-delà du sport, c'est d'abord un laboratoire à ciel ouvert.
+[1287.50s - 1291.10s] | SPEAKER_03   | Chaque geste nourrit les algorithmes et l'apprentissage des machines.
+[1291.94s - 1300.10s] | SPEAKER_04   | Quand les robots maîtriseront ces données, ils pourront peu à peu accomplir des tâches humaines, en usine ou avec des équipements spécialisés.
+[1301.08s - 1307.66s] | SPEAKER_03   | Grâce à un plan d'investissement massif, la Chine s'est imposée comme l'une des industries robotiques les plus dynamiques de la planète.
+[1308.46s - 1312.96s] | SPEAKER_03   | En 2024, le pays comptait à lui seul deux tiers des demandes de brevets mondiaux,
+[1313.48s - 1316.20s] | SPEAKER_03   | un marché qui attire les investisseurs internationaux.
+[1316.48s - 1322.66s] | SPEAKER_00   | Leurs visions, leurs modèles d'action et de langage sont très impressionnants.
+[1324.30s - 1326.74s] | SPEAKER_11   | Comparé au reste du monde, la Chine a un énorme avantage.
+[1328.00s - 1329.86s] | SPEAKER_11   | Elle peut construire de nouveaux robots très rapidement.
+[1332.06s - 1334.12s] | SPEAKER_09   | Je vois beaucoup de nouvelles technologies.
+[1335.06s - 1335.70s] | SPEAKER_09   | C'est incroyable.
+[1335.70s - 1340.62s] | SPEAKER_09   | J'aimerais nouer des partenariats pour amener ces innovations en Afrique.
+[1341.60s - 1344.20s] | SPEAKER_03   | Selon une étude de la banque américaine Morgan Stanley,
+[1344.94s - 1349.80s] | SPEAKER_03   | le marché mondial des robots humanoïdes pourrait atteindre 5000 milliards de dollars d'ici à 2050,
+[1350.76s - 1354.22s] | SPEAKER_03   | avec plus d'un milliard de ces machines en service à travers la planète.

@@ -1,0 +1,281 @@
+INTERVALLE           | LOCUTEUR     | TEXTE
+----------------------------------------------------------------------------------------------------
+[000.55s - 003.85s] | SPEAKER_19   | Soyez les bienvenus dans 64 minutes, merci d'avoir choisi TV5Monde.
+[003.95s - 006.05s] | SPEAKER_19   | À la une de l'actualité, jour de vote au Royaume-Uni.
+[006.13s - 008.27s] | SPEAKER_19   | Les bureaux de vote ferment à 22h heure locale.
+[008.67s - 012.13s] | SPEAKER_19   | Le parti travailliste devrait, sauf coup de théâtre, remporter les élections générales.
+[012.25s - 015.21s] | SPEAKER_19   | Et c'est Keir Starmer qui hériterait du poste de Premier ministre.
+[015.37s - 018.11s] | SPEAKER_19   | Nous serons en direct de Londres avec notre correspondante Marie Billon.
+[018.71s - 021.93s] | SPEAKER_19   | J-3, avant le second tour des législatives en France.
+[022.17s - 024.77s] | SPEAKER_19   | Nous irons dans une circonscription de Haute-Normandie
+[024.77s - 029.39s] | SPEAKER_19   | où s'affronte un candidat du Rassemblement National et un candidat du nouveau Front Populaire.
+[029.39s - 036.77s] | SPEAKER_19   | Et puis il ne se quitte décidément plus. Moins de deux mois après sa visite à Pékin, Vladimir Poutine a rencontré son allié Xi Jinping à Astana.
+[037.19s - 041.23s] | SPEAKER_19   | La capitale du Kazakhstan accueille le sommet de l'organisation de la coopération de Shanghai.
+[041.41s - 046.71s] | SPEAKER_19   | Le président russe et le président chinois ont une nouvelle fois plaidé pour un ordre mondial multipolaire.
+[048.94s - 055.04s] | SPEAKER_19   | On commence donc avec les élections. Général au Royaume-Uni, Mylène Gérardot a suivi pour nous cette journée électorale.
+[055.04s - 061.18s] | SPEAKER_10   | Main dans la main avec son épouse, Keir Starmer arrive au bureau de vote.
+[061.50s - 066.32s] | SPEAKER_10   | Le chef de file des travaillistes fait figure de grand favori pour emménager Rotendon Street.
+[066.90s - 072.04s] | SPEAKER_10   | Les bureaux de vote ferment à 22h, mais l'issue de ces élections générales semble ne faire aucun doute.
+[072.62s - 077.66s] | SPEAKER_10   | Après 14 ans de pouvoir conservateur marqué par le Brexit, la gestion polémique de la pandémie,
+[077.66s - 081.92s] | SPEAKER_10   | l'inflation, l'augmentation de la pauvreté et la valse des premiers ministres,
+[082.34s - 091.04s] | SPEAKER_10   | Rishi Sunak, cinquième au poste depuis 2010, tentait surtout dans cette campagne de limiter l'époque cassée pour les Tories, désavoués par leurs électeurs traditionnels.
+[091.50s - 093.92s] | SPEAKER_13   | Je ne pense pas que je voterai un nouveau conservateur.
+[094.20s - 100.42s] | SPEAKER_13   | Après le vote du Brexit, les anciens premiers ministres Boris Johnson, Liz Truss ont totalement détruit la confiance que j'avais dans le parti.
+[100.74s - 102.56s] | SPEAKER_13   | Parti dont j'ai été membre pendant assez longtemps.
+[103.24s - 109.58s] | SPEAKER_10   | La presse britannique prend souvent parti. Cette fois, même des titres plutôt conservateurs appellent à voter pour le Labour.
+[109.58s - 115.92s] | SPEAKER_10   | Le Financial Times, The Economist, le Daily Mirror ou encore le Sun qui réclament un changement de manager.
+[116.82s - 122.92s] | SPEAKER_10   | Les sondages accordent pas moins de 40% des intentions de vote aux travaillistes, plus de 20% aux conservateurs,
+[123.38s - 128.32s] | SPEAKER_10   | 16% à l'extrême droite pro-Brexit de Nigel Farage qui pourrait enfin entrer au Parlement.
+[128.94s - 132.04s] | SPEAKER_10   | Dans les rues de Londres, les attentes sont somme toute relatives.
+[132.94s - 136.80s] | SPEAKER_04   | C'est important d'avoir la parole sur les politiques qu'on approuve ou qu'on désapprouve
+[136.80s - 139.28s] | SPEAKER_04   | ou d'avoir son mot à dire sur ceux qui prennent les décisions.
+[139.58s - 144.82s] | SPEAKER_01   | Je ne pense pas que nous verrons un grand changement, pour être honnête, en ce qui concerne le gouvernement que nous aurons.
+[145.22s - 146.92s] | SPEAKER_01   | Ils ont tous à peu près les mêmes politiques.
+[147.70s - 150.24s] | SPEAKER_11   | Quant aux abstentionnistes, ils ne sont jamais bien loin.
+[151.00s - 154.38s] | SPEAKER_11   | Je ne vote pas, je passe une journée à Kew Gardens et j'échappe à l'absurdité.
+[155.00s - 156.36s] | SPEAKER_10   | Pourquoi dites-vous ça ?
+[156.36s - 159.12s] | SPEAKER_11   | Je ne saurais pas quoi faire, ils sont tous aussi mauvais les uns que les autres.
+[160.48s - 165.50s] | SPEAKER_10   | Les premiers résultats basés sur les estimations des médias britanniques seront publiés dès ce soir.
+[166.06s - 168.22s] | SPEAKER_10   | Résultat définitif attendu demain matin.
+[169.59s - 177.81s] | SPEAKER_19   | Marie Billon est en direct de Londres. Bonsoir Marie, comment se déroule cette journée de vote ?
+[177.81s - 181.75s] | SPEAKER_07   | Eh bien écoutez, ça fait 10 heures que les Britanniques vont dans les bureaux de vote.
+[181.83s - 186.53s] | SPEAKER_07   | Ils ont encore 5 heures pour voter puisque tous les bureaux de vote ferment à 22 heures ce soir.
+[186.67s - 191.17s] | SPEAKER_07   | Il n'y a pas de chiffre de participation qui tombe dans la journée, contrairement à d'autres pays.
+[191.91s - 195.81s] | SPEAKER_07   | Donc ce sur quoi on met la dent finalement pour passer cette journée électorale,
+[195.91s - 199.35s] | SPEAKER_07   | c'est les images des chefs de parti qui vont voter.
+[199.35s - 206.61s] | SPEAKER_07   | Keir Starmer a voté, Richie Sunak, le Premier ministre sortant aussi, a voté dans sa circonscription dans le Yorkshire, toujours avec leur conjoint.
+[207.01s - 212.27s] | SPEAKER_07   | Et puis aussi, on a beaucoup d'images cocasses de chats ou de chiens qui accompagnent les personnes pour voter dans les bureaux de vote.
+[212.35s - 215.33s] | SPEAKER_07   | C'est quelque chose qu'affectionnent particulièrement les Britanniques.
+[215.43s - 223.09s] | SPEAKER_07   | Alors, on n'a pas vu de grande file d'attente devant les bureaux de vote, mais comme vous pouvez le voir derrière moi, il y a quand même du monde qui entre et qui sort.
+[223.09s - 228.83s] | SPEAKER_07   | Mais comme je vous le disais, de toute façon, il y a une grande amplitude horaire pour ce vote aujourd'hui de 7h du matin à 22h ce soir.
+[228.83s - 232.35s] | SPEAKER_19   | Et Marie, on vient de l'entendre, premières estimations attendues dans la soirée.
+[236.22s - 245.30s] | SPEAKER_07   | Oui, alors 22h, quand les bureaux de vote ferment, c'est là qu'on aura les premières estimations.
+[245.48s - 249.22s] | SPEAKER_07   | Normalement, elles sont vraiment fiables, c'est vraiment des sondages à la sortie des urnes.
+[249.62s - 252.46s] | SPEAKER_07   | Et puis à partir de minuit, les premiers résultats vont commencer à tomber.
+[252.78s - 257.98s] | SPEAKER_07   | Mais c'est à partir de 2h du matin hors local qu'on commencera à voir une carte électorale se dessiner.
+[257.98s - 265.52s] | SPEAKER_07   | Et puis ce vendredi matin, les Britanniques se réveilleront en sachant si ils ont changé de Premier ministre, si Keir Starmer sera à Downing Street.
+[265.74s - 271.44s] | SPEAKER_07   | Et alors dans ces cas-là, Rishi Sunak peut concéder sa défaite puisqu'on pense que c'est ce qui se passera avant la fin du décompte.
+[271.72s - 274.04s] | SPEAKER_07   | C'est-à-dire qu'à partir de là, il y aura la valse des limousines.
+[274.36s - 277.46s] | SPEAKER_07   | Rishi Sunak qui se rendra à Buckingham Palace pour donner sa démission au roi.
+[277.70s - 280.46s] | SPEAKER_07   | Et puis le roi qui demandera à Keir Starmer de venir le voir.
+[280.62s - 283.44s] | SPEAKER_07   | Et le roi qui demandera à Keir Starmer de former un gouvernement.
+[283.44s - 286.50s] | SPEAKER_07   | Ce ne sera pas Keir Starmer qui demandera la permission, c'est le roi qui lui demandera.
+[286.86s - 288.86s] | SPEAKER_07   | Et Keir Starmer, aux surprises, devrait accepter.
+[289.24s - 291.62s] | SPEAKER_19   | Marie Billon en direct de Londres pour TV5Monde.
+[291.68s - 293.06s] | SPEAKER_19   | Merci Marie pour ces précisions.
+[293.18s - 295.50s] | SPEAKER_19   | Les Français, eux, voteront dimanche pour le second tour.
+[295.94s - 297.58s] | SPEAKER_19   | C'est la une francophone de ce journal.
+[303.64s - 308.86s] | SPEAKER_19   | La campagne prendra fin demain soir à minuit et à trois jours du second tour des législatives.
+[308.96s - 312.10s] | SPEAKER_19   | Notre partenaire Radio-Canada a suivi un candidat du Rassemblement national
+[312.10s - 315.04s] | SPEAKER_19   | et un candidat du nouveau Front populaire en Haute-Normandie.
+[315.52s - 317.84s] | SPEAKER_19   | Un grand format signé Tamara Alteresco.
+[317.84s - 319.84s] | SPEAKER_19   | Gabriel Dejasset et Sergio Santos.
+[319.90s - 322.00s] | SPEAKER_09   | SERGIO SANTOS, présidente, École des sciences de l'éducation
+[322.08s - 324.00s] | SPEAKER_09   | et de l'éducation, École des sciences de l'éducation
+[324.08s - 325.00s] | SPEAKER_09   | et de l'éducation
+[325.08s - 327.00s] | SPEAKER_09   | Pas facile pour Alma Dufour de faire du porte-à-porte
+[327.08s - 329.02s] | SPEAKER_09   | dans ce quartier de classe moyenne en Haute-Normandie.
+[329.08s - 331.04s] | SPEAKER_09   | Mais elle assume et elle y croit.
+[331.12s - 334.08s] | SPEAKER_09   | Léputée sortante de la France insoumise, elle est arrivée
+[334.14s - 337.08s] | SPEAKER_09   | deuxième dimanche au premier tour des législatives et il ne
+[337.16s - 340.12s] | SPEAKER_09   | lui reste que deux jours pour sauver son siège sous la
+[340.18s - 343.12s] | SPEAKER_09   | bannière du nouveau Front populaire, l'Union des
+[343.12s - 344.36s] | SPEAKER_09   | de l'Union des forces de gauche.
+[344.42s - 346.62s] | SPEAKER_09   | Et si on s'est mis d'accord, c'est parce qu'on sait à quel
+[346.68s - 347.80s] | SPEAKER_09   | point le pays peut basculer.
+[347.86s - 350.20s] | SPEAKER_08   | Et elle a passé plus d'une demi-heure à essayer de
+[350.26s - 352.60s] | SPEAKER_08   | convaincre cet homme de voter pour elle dimanche.
+[352.66s - 354.96s] | SPEAKER_09   | JEAN-MARIE BOUCHER, présidente de l'Assemblée nationale
+[355.04s - 356.14s] | SPEAKER_09   | du Canada
+[356.20s - 357.44s] | SPEAKER_09   | Moi, ça me fout la trouille.
+[357.50s - 358.74s] | SPEAKER_06   | Honnêtement, vous me faites peur.
+[358.80s - 361.00s] | SPEAKER_06   | JEAN-MARIE BOUCHER, présidente de l'Assemblée nationale du
+[361.08s - 362.00s] | SPEAKER_08   | Canada
+[362.08s - 364.04s] | SPEAKER_08   | Non, non, bien sûr, mais moi, ce que je comprends pas,
+[364.10s - 365.94s] | SPEAKER_08   | c'est comment le Rassemblement national ne vous fait pas
+[366.00s - 367.04s] | SPEAKER_08   | plus peur.
+[367.12s - 369.08s] | SPEAKER_09   | Une discussion franche et sans détour.
+[369.08s - 371.08s] | SPEAKER_09   | et sans détour.
+[371.14s - 373.08s] | SPEAKER_08   | L'extrême droite, elle prend le pouvoir et on sait pas
+[373.16s - 374.16s] | SPEAKER_08   | quand elle le rend.
+[374.22s - 377.16s] | SPEAKER_08   | Honnêtement, c'est un risque que vous prenez.
+[377.22s - 379.16s] | SPEAKER_09   | Mais rien à faire, elle n'aura pas son vote.
+[379.22s - 385.16s] | SPEAKER_09   | Reste que Patrick Vanneville ne s'est jamais senti
+[385.22s - 387.16s] | SPEAKER_09   | aussi perdu, si indécis qu'il songe à voter blanc pour
+[387.24s - 388.20s] | SPEAKER_09   | la première fois de sa vie.
+[388.26s - 390.16s] | SPEAKER_09   | PATRICK VANNEVILLE, président, L'Assemblée nationale
+[390.24s - 391.16s] | SPEAKER_06   | de l'État-Montréal
+[391.16s - 397.18s] | SPEAKER_06   | comme je l'aurais dit, c'est la paix, c'est le choléra.
+[397.26s - 400.26s] | SPEAKER_09   | Car le seul autre parti en lice dans sa circonscription est
+[400.32s - 403.26s] | SPEAKER_09   | le Rassemblement national de Jordan Bardella. Il est
+[403.32s - 406.26s] | SPEAKER_09   | orphelin politique, comme tant d'autres, depuis que son candidat
+[406.32s - 409.26s] | SPEAKER_09   | du Centre, le maire de la Ville, s'est désisté il y a deux jours.
+[409.34s - 412.26s] | SPEAKER_02   | J'ai fait un bon score, mais pas suffisant.
+[412.34s - 415.30s] | SPEAKER_09   | Nous avons rencontré Laurent Bonnater au Café du Théâtre,
+[415.36s - 418.30s] | SPEAKER_09   | où il avait lancé sa campagne il y a trois semaines et où
+[418.38s - 421.30s] | SPEAKER_09   | beaucoup de ses partisans lui reprochent de s'être
+[421.30s - 423.64s] | SPEAKER_02   | Mais à un moment, il faut être raisonnable, il faut pouvoir
+[423.70s - 424.84s] | SPEAKER_02   | se regarder dans une glace.
+[424.90s - 426.88s] | SPEAKER_02   | Parce que si je restais, il y avait une certitude,
+[426.94s - 428.38s] | SPEAKER_02   | c'est que le Front national gagnait.
+[428.44s - 430.78s] | SPEAKER_09   | Et oui, il va se pincer le nez et voter pour ce qu'il considère
+[430.84s - 431.94s] | SPEAKER_09   | l'extrême gauche d'Alma Dufour.
+[432.02s - 434.38s] | SPEAKER_09   | Et il ne peut qu'espérer que ses supporters en fassent
+[434.44s - 435.54s] | SPEAKER_09   | autant.
+[435.62s - 437.48s] | SPEAKER_09   | JEAN-MARIE DELORCHE, président, Front national
+[437.54s - 438.58s] | SPEAKER_02   | du Canada
+[438.66s - 440.66s] | SPEAKER_02   | Je ne suis pas maître de mes électeurs. En France,
+[440.72s - 442.66s] | SPEAKER_02   | les consignes de vote, ça ne vaut plus rien. Les électeurs
+[442.72s - 443.86s] | SPEAKER_02   | s'en fichent et ils ont raison.
+[443.92s - 446.11s] | SPEAKER_00   | JEAN-MARIE DELORCHE, président, Front national du Canada
+[446.11s - 449.05s] | SPEAKER_00   | Je ne peux pas vous dire personnel, mais oui, difficile.
+[449.11s - 452.05s] | SPEAKER_00   | Parce qu'il y a des gens, il y a des gens à gauche qui sont très,
+[452.11s - 453.09s] | SPEAKER_00   | très bien.
+[453.15s - 456.09s] | SPEAKER_00   | Et puis il y a des gens qu'on peut pas voir. Alors, je sais
+[456.15s - 459.09s] | SPEAKER_00   | pas, madame, je verrai ça dans l'urne au dernier moment.
+[459.15s - 462.09s] | SPEAKER_00   | Ici, sur le vote de ces indécis qui redoutent d'abord et avant
+[462.15s - 465.09s] | SPEAKER_09   | tout de voir le controversé fondateur de la France
+[465.17s - 468.09s] | SPEAKER_09   | insoumise, Jean-Luc Mélenchon, devenir le prochain premier
+[468.17s - 471.11s] | SPEAKER_09   | ministre, que le Rassemblement national mise des oeuvres
+[471.17s - 474.11s] | SPEAKER_09   | sur la question de l'économie et de l'économie.
+[474.11s - 476.51s] | SPEAKER_09   | que le Rassemblement national mise désormais toutes
+[476.57s - 477.75s] | SPEAKER_09   | ses énergies.
+[477.81s - 479.49s] | SPEAKER_06   | FRANÇOIS BOUCHER, président, Rassemblement national
+[479.55s - 480.69s] | SPEAKER_06   | de l'Ontario
+[480.75s - 482.55s] | SPEAKER_06   | ou même une alliance entre Mélenchon et Macron,
+[482.61s - 483.89s] | SPEAKER_09   | on appelle le Macron-Mélenchonisme peut-être,
+[483.95s - 484.99s] | SPEAKER_09   | pour nous battre.
+[485.05s - 486.95s] | SPEAKER_09   | Dans cette région où la pauvreté côtoie la classe
+[487.03s - 488.95s] | SPEAKER_09   | moyenne, l'extrême droite ne cesse de pousser.
+[489.03s - 490.03s] | SPEAKER_09   | FRANÇOIS BOUCHER, président, Rassemblement national
+[490.09s - 491.03s] | SPEAKER_06   | de l'Ontario
+[491.09s - 492.03s] | SPEAKER_06   | Et puis, parlons d'insécurité.
+[492.09s - 494.07s] | SPEAKER_06   | Et du soir, en fait, de ces jeunes voyous racaillent,
+[494.13s - 496.13s] | SPEAKER_06   | qui, à partir de 17 h, 18 h, montent sur leurs scooters,
+[496.19s - 498.17s] | SPEAKER_06   | les menacent, prennent le contrôle de certaines places
+[498.23s - 499.21s] | SPEAKER_06   | publiques.
+[499.21s - 500.64s] | SPEAKER_06   | de certaines places publiques.
+[500.70s - 502.80s] | SPEAKER_06   | Car pour se retraiter, l'insécurité égale
+[502.86s - 505.28s] | SPEAKER_09   | l'immigration, il votera pour l'extrême droite.
+[505.34s - 507.68s] | SPEAKER_09   | FRANÇOIS-MARC PASCAL, président, Rassemblement national
+[507.74s - 509.18s] | SPEAKER_09   | pour l'immigration
+[509.24s - 511.22s] | SPEAKER_05   | Après, c'est vrai qu'on a des fois peur de dire,
+[511.28s - 513.48s] | SPEAKER_05   | je suis pour le Front, enfin, l'enseignement Front national
+[513.54s - 515.48s] | SPEAKER_05   | ou Rassemblement national, parce qu'on va passer
+[515.54s - 517.52s] | SPEAKER_05   | pour des racistes. C'est le truc qui choque en général
+[517.58s - 519.56s] | SPEAKER_05   | quand on en parle, mais c'est pas du tout ça.
+[519.62s - 521.66s] | SPEAKER_05   | J'ai plein d'amis étrangers, je leur fais même la bise
+[521.72s - 523.72s] | SPEAKER_05   | pour leur dire bonjour, il n'y a pas de souci.
+[523.80s - 525.80s] | SPEAKER_04   | Intégrons les personnes qui sont déjà là.
+[525.80s - 531.30s] | SPEAKER_09   | Le candidat RN dit qu'il n'a pas envie de débattre et passe
+[531.38s - 533.94s] | SPEAKER_09   | au prochain, en croisant au passage la photo de son
+[534.00s - 535.28s] | SPEAKER_09   | adversaire à le mode du fou.
+[535.34s - 538.32s] | SPEAKER_06   | Mais elle brave la colère des gens, consciente que si ce
+[538.38s - 541.02s] | SPEAKER_09   | n'était de Mélenchon, ses chances de faire barrage au
+[541.08s - 544.06s] | SPEAKER_09   | Rassemblement national seraient meilleures.
+[544.12s - 546.96s] | SPEAKER_09   | MARIE-CHANEL BOUCHER, présidente de l'Assemblée nationale
+[547.02s - 547.92s] | SPEAKER_09   | de l'Ontario
+[547.98s - 550.16s] | SPEAKER_08   | J'essaie de convaincre les gens de choisir pour un programme.
+[550.22s - 552.36s] | SPEAKER_08   | Déjà, je veux dire, la question de l'homme ou de la personne
+[552.42s - 554.76s] | SPEAKER_08   | qui l'incarne, même si elle est importante pour nous,
+[554.76s - 558.74s] | SPEAKER_08   | même si elle est importante pour tout le monde, elle est secondaire par rapport à pourquoi on vote.
+[558.94s - 559.52s] | SPEAKER_09   | Qu'est-ce qu'on veut?
+[560.44s - 563.64s] | SPEAKER_09   | Pour ceux qui ne veulent pas d'extrême, d'un côté comme de l'autre,
+[564.14s - 568.36s] | SPEAKER_09   | la nouvelle dynamique politique de la France est simplement insoutenable.
+[569.94s - 576.50s] | SPEAKER_19   | Je me suis planté déclaration en forme d'aveu de Joe Biden une semaine tout juste après son débat avec Donald Trump.
+[576.50s - 581.52s] | SPEAKER_19   | Le président américain a reçu le soutien de plusieurs gouverneurs démocrates qu'il a réunis à la Maison-Blanche.
+[581.52s - 589.62s] | SPEAKER_19   | Et ce alors que des ténors du parti ont pour la première fois publiquement émis des doutes sur son état de santé et sa nouvelle candidature.
+[590.52s - 594.02s] | SPEAKER_19   | On vote demain en Iran face à face au second tour de la présidentielle.
+[594.12s - 598.32s] | SPEAKER_19   | L'ultra conservateur Saïd Jalili et le réformateur Massoud Pézechkian.
+[598.74s - 602.00s] | SPEAKER_19   | Florent Krebsaig revient pour nous sur les derniers instants de la campagne.
+[603.50s - 609.16s] | SPEAKER_16   | Une foule compacte pour le dernier meeting de campagne du grand favori de cette présidentielle.
+[610.08s - 615.50s] | SPEAKER_16   | Saïd Jalili devrait profiter du report de voix des autres candidats ultraconservateurs.
+[617.18s - 622.80s] | SPEAKER_03   | Notre rival affirme que nous avons des problèmes économiques et que tout est cher.
+[623.66s - 626.92s] | SPEAKER_03   | Pour les résoudre, il a une solution dépassée et erronée.
+[627.88s - 635.54s] | SPEAKER_03   | Sa solution consiste à négocier, à faire des concessions, à rendre l'ennemi heureux et à ne rien demander en retour.
+[636.82s - 644.34s] | SPEAKER_16   | Le rival en question, le réformiste Massoud Pézechkian, hier soir, a jeté ses dernières forces dans ce stade de Téhéran.
+[646.04s - 652.54s] | SPEAKER_12   | Qui a amené la situation de la société à un point tel que nous voyons un jeune dans les rues qui pleure parce que sa vie ne va pas bien.
+[653.26s - 658.30s] | SPEAKER_12   | Nous sommes coupables. Ceux qui ont dirigé le pays doivent être tenus pour responsables.
+[658.86s - 664.77s] | SPEAKER_16   | La grande inconnue reste la participation. Elle fut très faible lors du premier tour.
+[665.45s - 669.85s] | SPEAKER_16   | Nombreux sont ceux qui pensent que le pouvoir restera entre les mains des conservateurs.
+[670.03s - 675.25s] | SPEAKER_16   | Et même en cas de surprise, le président élu appliquera la politique du guide suprême.
+[675.63s - 681.17s] | SPEAKER_16   | Il y a quelques heures, ce dernier a confié son interprétation concernant cette désaffection dans les urnes.
+[683.03s - 688.47s] | SPEAKER_16   | Si quelqu'un imagine que ceux qui ont évité de voter l'ont fait parce qu'ils étaient contre le système en place,
+[689.05s - 690.11s] | SPEAKER_15   | il se trompe lourdement.
+[690.11s - 699.93s] | SPEAKER_15   | Non, si quelqu'un ne vote pas, c'est qu'il peut avoir des problèmes, des tracas, du travail ou ne pas avoir envie de voter.
+[700.67s - 704.27s] | SPEAKER_15   | Peut-être qu'il n'a pas le temps. Il y a toutes sortes d'obstacles sur son chemin.
+[705.29s - 715.01s] | SPEAKER_16   | Avec le sentiment de contribuer à la vie politique ou pas, malgré les obstacles sur leur chemin, ce vendredi, des Iraniens se déplaceront dans les bureaux de vote.
+[717.18s - 720.52s] | SPEAKER_19   | Au Proche-Orient, toujours Israël et le Hezbollah qui se rendent coup pour coup.
+[720.74s - 726.30s] | SPEAKER_19   | Le mouvement libanais dit avoir tiré plus de 200 roquettes sur le nord d'Israël au lendemain de la mort de l'un de ses commandants.
+[726.84s - 731.98s] | SPEAKER_19   | De son côté, l'armée israélienne multiplie les bombardements sur le sud du Liban.
+[733.11s - 734.91s] | SPEAKER_19   | Il ne se quitte décidément plus.
+[734.91s - 739.75s] | SPEAKER_19   | Plus de deux mois après sa visite à Pékin, Vladimir Poutine a retrouvé son allié Xi Jinping à Astana.
+[740.23s - 745.01s] | SPEAKER_19   | La capitale du Kazakhstan a accueilli le sommet de l'Organisation de coopération de Shanghai.
+[745.01s - 749.01s] | SPEAKER_19   | les présidents russes et chinois ont une nouvelle fois plaidé pour un ordre mondial multipolaire,
+[750.01s - 754.39s] | SPEAKER_19   | juste face à ce qu'ils appellent l'hégémonie des États-Unis, les précisions d'Alexandre Malesson.
+[756.06s - 760.72s] | SPEAKER_17   | Une photo de famille pour tenter de peser plus lourd sur la scène internationale.
+[761.44s - 763.46s] | SPEAKER_17   | Deux ans et demi après le début de la guerre en Ukraine,
+[763.88s - 769.50s] | SPEAKER_17   | ce sommet d'Astana permet à Vladimir Poutine de consolider ses liens avec ses alliés les plus fidèles.
+[770.79s - 773.41s] | SPEAKER_18   | Un monde multipolaire est devenu une réalité.
+[773.41s - 783.61s] | SPEAKER_18   | Le cercle des pays qui prônent un ordre mondial juste et sont prêts à défendre résolument leurs droits légitimes et à défendre les valeurs traditionnelles est en train de s'élargir.
+[784.97s - 794.29s] | SPEAKER_17   | La Russie, la Chine ou encore l'Iran, autant de pays aux relations tendues avec l'Occident, regroupés au sein de l'Organisation de coopération de Shanghai.
+[794.97s - 801.33s] | SPEAKER_17   | Une entente fondée en 2001, mais qui a pris un nouvel élan ces dernières années sous l'impulsion de Pékin et de Moscou.
+[801.33s - 805.21s] | SPEAKER_17   | Elle compte désormais un dixième membre, la Biélorussie.
+[805.83s - 813.07s] | SPEAKER_04   | Aujourd'hui, lors du sommet d'Astana, nous prendrons une décision importante concernant la poursuite de l'expansion de notre organisation.
+[814.23s - 822.25s] | SPEAKER_04   | A cet égard, je voudrais saluer le président de la République de Biélorussie, cher Alexandre Grigorevitch Lukashenko.
+[822.25s - 832.34s] | SPEAKER_17   | L'Asie centrale, désormais zone clé pour Vladimir Poutine, qui souhaite développer d'immenses projets logistiques pour relier la Chine à l'Europe via ce territoire.
+[832.90s - 843.12s] | SPEAKER_18   | L'interaction russo-chinoise dans les affaires mondiales constitue l'un des principaux facteurs de stabilisation sur la scène internationale et nous continuons à renforcer notre coopération dans ce domaine.
+[843.12s - 849.06s] | SPEAKER_18   | Cette année, nous partageons la présidence des BRICS et c'est également une organisation créée à notre initiative.
+[849.06s - 856.70s] | SPEAKER_17   | En plus de ses dix membres, l'OCS compte 14 partenaires de dialogue, notamment la Turquie, membre de l'OTAN.
+[857.44s - 865.96s] | SPEAKER_17   | Recep Tayyip Erdogan était présent à Astana, tout comme Antonio Guterres, secrétaire général de l'ONU, signe de l'influence croissante de cette organisation.
+[868.19s - 871.29s] | SPEAKER_19   | Notre éditorialiste Slimane Zeguidour nous a rejoint. Bonsoir Slimane.
+[871.31s - 876.53s] | SPEAKER_19   | Première question, que pèse au juste l'OCS, l'Organisation des pays de la coopération de Shanghai ?
+[876.53s - 883.39s] | SPEAKER_14   | Ah, ces meneurs n'arrêtent pas de le rappeler. C'est 40% de l'humanité, 30% du PIB mondial.
+[883.79s - 890.99s] | SPEAKER_14   | C'est quasiment trois puissances nucléaires, dont deux membres du Conseil de sécurité permanent, la Chine, la Russie.
+[891.73s - 900.07s] | SPEAKER_14   | Et la Chine, comme étant l'atelier du monde, regardez sur la carte, c'est pratiquement la plus grande masse continentale de la planète.
+[900.07s - 922.19s] | SPEAKER_14   | Alors il y a trois pays qui sont en jaune et qui sont des pays pro-occidentaux comme la Turquie qui plus est membre de l'OTAN, l'Egypte et l'Arabie Saoudite qui sont en train de s'y affilier parce qu'ils rejoignent la philosophie de l'OCI sur le fait de sortir de l'hégémonie du dollar car tous ces pays-là c'est une alliance un peu...
+[922.19s - 924.03s] | SPEAKER_19   | L'OCI, l'Organisation de la coopération islamique.
+[924.19s - 926.25s] | SPEAKER_14   | C'est ça, non, de la coopération de Shanghai.
+[926.49s - 927.15s] | SPEAKER_19   | L'OCS alors, oui.
+[927.15s - 934.23s] | SPEAKER_14   | Donc, sortent de l'hégémonie du dollar l'Arabie saoudite, commercent déjà avec la Chine, avec l'Uyann ou le Rial saoudien.
+[934.69s - 938.81s] | SPEAKER_14   | Donc, ils rejoignent cette coalition qui est un peu hétéroclite.
+[939.15s - 946.95s] | SPEAKER_14   | Il y a la rivalité Inde-Chine, il y a la rivalité Tadjikistan-Kyrgyzstan et la rivalité entre la Russie et la Chine.
+[947.33s - 954.47s] | SPEAKER_14   | Parce que depuis la visite de Vladimir Poutine en Corée du Nord, il y a un peu de tension entre les deux pays.
+[954.47s - 968.22s] | SPEAKER_14   | Mais leur alliance sur l'Asie centrale ex-soviétique, qui est pour la Chine la région incontournable pour envoyer ces nouvelles routes de la soie pour aller en Europe,
+[968.66s - 970.86s] | SPEAKER_14   | ça c'est incontournable pour les deux puissances.
+[971.30s - 977.84s] | SPEAKER_14   | Et qui s'entendent, malgré leur diversité, sur le fait que l'hégémonie, ce qu'ils appellent l'hégémonie occidentale,
+[977.84s - 985.32s] | SPEAKER_14   | devraient s'arrêter, à commencer par celle du dollar, mais aussi celle de l'Internet, par exemple, celle des circuits bancaires.
+[986.02s - 993.16s] | SPEAKER_14   | C'est le 23e sommet, donc ils avancent lentement, mais sûrement vers cette contre-mondialisation
+[993.16s - 997.18s] | SPEAKER_14   | qu'ils essayent de promouvoir malgré toutes leurs contradictions.
+[997.36s - 1000.66s] | SPEAKER_19   | Merci Slimane pour cet éclairage sur ce sommet à Astana.
+[1001.22s - 1006.12s] | SPEAKER_19   | En Russie, un tribunal a rejeté la demande de remise en liberté de Laurent Vinatier,
+[1006.12s - 1013.66s] | SPEAKER_19   | Ce ressortissant français âgé de 47 ans travaillait pour une organisation non gouvernementale suisse lorsqu'il a été arrêté puis emprisonné.
+[1013.76s - 1018.60s] | SPEAKER_19   | C'était il y a un mois. Il est accusé par Moscou d'avoir violé la loi sur les agents de l'étranger.
+[1019.18s - 1024.46s] | SPEAKER_19   | Des accusations qu'il nie formellement. Sa détention préventive est prolongée au moins jusqu'au 5 août prochain.
+[1025.66s - 1028.46s] | SPEAKER_19   | Il a fait au moins 7 morts et de nombreux dégâts dans les Caraïbes.
+[1028.56s - 1031.98s] | SPEAKER_19   | L'ouragan Beryl poursuit sa redoutable route vers le Mexique.
+[1031.98s - 1037.52s] | SPEAKER_19   | Le roi Charles III vient de s'exprimer. Il est le chef d'état de plusieurs des pays des Caraïbes touchés.
+[1037.64s - 1039.98s] | SPEAKER_19   | Il se dit profondément attristé par les destructions.
+[1040.76s - 1042.12s] | SPEAKER_19   | Image commentée par Florent Krebseg.
+[1043.23s - 1046.97s] | SPEAKER_16   | Punta Alen au Mexique, un coin de paradis dans les Caraïbes.
+[1047.43s - 1051.67s] | SPEAKER_16   | La commune s'apprête à son tour à être balayée par les rafales de bérils.
+[1052.25s - 1056.65s] | SPEAKER_16   | Ce village de pêcheurs a vu partir ces dernières heures 300 de ses habitants.
+[1058.89s - 1061.15s] | SPEAKER_11   | Nous sommes dans une zone très vulnérable.
+[1061.15s - 1063.63s] | SPEAKER_11   | Nous avons la mer d'un côté et la lagune de l'autre.
+[1064.11s - 1066.99s] | SPEAKER_11   | La largeur de la commune est d'environ un demi-kilomètre.
+[1067.35s - 1069.39s] | SPEAKER_11   | C'est très dangereux pour les gens qui veulent rester ici.
+[1071.45s - 1076.85s] | SPEAKER_16   | Ceux qui restent s'occupent des travaux, des façades et des vitres, des habitations et des commerces.
+[1078.07s - 1082.71s] | SPEAKER_16   | Non loin de là, l'aéroport de Cancun a vu déferler subitement des milliers de touristes.
+[1084.89s - 1087.17s] | SPEAKER_07   | Cela fait des jours que l'on reçoit des avertissements.
+[1087.17s - 1094.81s] | SPEAKER_07   | Au début, il disait que l'ouragan était catégorien, ensuite qu'il allait prendre une autre route et maintenant, ils disent qu'il est puissant et qu'il arrive demain.
+[1096.21s - 1100.27s] | SPEAKER_07   | L'aéroport est plein, c'est la pagaille. J'espère que je pourrai partir demain.
+[1101.37s - 1109.37s] | SPEAKER_16   | Beryl a été rétrogradé en catégorie 3, mais positionné actuellement en Jamaïque, ses rafales atteignent encore plus de 200 km heure.
+[1109.37s - 1116.47s] | SPEAKER_16   | Les pluies diluviennes provoquent, comme ici, dans la capitale, d'importantes inondations et des destructions.
+[1117.81s - 1121.81s] | SPEAKER_16   | En République dominicaine, voici le résultat du passage de cet ouragan.
+[1123.08s - 1126.52s] | SPEAKER_16   | Même les routes le long du littoral ont été touchées.
+[1128.38s - 1133.98s] | SPEAKER_16   | Voici où en est l'une des principales sources de revenus de l'île de la Barbade, le port de Bridgetown.
+[1134.83s - 1137.23s] | SPEAKER_16   | 30 à 40 bateaux sont sous l'eau.
+[1137.97s - 1141.81s] | SPEAKER_16   | Parmi ceux qui sont restés en surface, un bon nombre devront passer à l'atelier.
+[1143.06s - 1149.44s] | SPEAKER_16   | Beryl devrait rester un ouragan jusqu'à ce qu'il touche terre sur la touristique péninsule du Yucatan, au Mexique.
+[1151.92s - 1153.04s] | SPEAKER_19   | Voilà pour cette première partie.
+[1153.18s - 1156.46s] | SPEAKER_19   | On se retrouve après une courte pause pour la deuxième partie de 64 minutes.

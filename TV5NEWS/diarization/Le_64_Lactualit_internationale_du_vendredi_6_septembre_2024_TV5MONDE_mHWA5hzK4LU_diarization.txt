@@ -1,0 +1,276 @@
+INTERVALLE           | LOCUTEUR     | TEXTE
+----------------------------------------------------------------------------------------------------
+[000.46s - 004.80s] | SPEAKER_14   | Bienvenue dans votre grand rendez-vous d'info, le 64 minutes sur TV5 Monde.
+[005.42s - 007.90s] | SPEAKER_14   | Au sommaire, ce nouveau naufrage meurtrier dans la Manche.
+[008.02s - 011.66s] | SPEAKER_14   | 12 personnes sont mortes cette semaine en tentant de rejoindre le Royaume-Uni.
+[012.12s - 017.14s] | SPEAKER_14   | Le Haut-Commissariat de l'ONU pour les réfugiés dénonce une tragédie et appelle à des solutions urgentes.
+[017.76s - 022.56s] | SPEAKER_14   | Son représentant en France, Paolo Artini, sera l'invité de notre Grand Angle dans 30 minutes.
+[023.18s - 028.26s] | SPEAKER_14   | Nous irons ensuite à la Mostra de Venise, en Italie, rencontre avec le réalisateur Mehdi Barsawi
+[028.26s - 031.18s] | SPEAKER_14   | pour son film Aïcha retenu dans la sélection officielle.
+[031.66s - 036.20s] | SPEAKER_14   | Il sera au micro de Pascal Bourgault et puis du cinéma encore avec Patrick Simonin.
+[036.30s - 038.60s] | SPEAKER_14   | Il reçoit aujourd'hui l'équipe du film Une vie rêvée.
+[039.04s - 042.90s] | SPEAKER_14   | Une interview à découvrir dans 50 minutes mais d'abord les principaux titres de l'actualité.
+[043.80s - 055.82s] | SPEAKER_14   | L'astre français s'attèle à la formation de son gouvernement.
+[056.02s - 060.50s] | SPEAKER_14   | Michel Barnier a rencontré aujourd'hui plusieurs responsables politiques, notamment à droite.
+[061.00s - 063.48s] | SPEAKER_14   | Il a aussi déjeuné avec le chef de l'État Emmanuel Macron.
+[063.92s - 066.56s] | SPEAKER_14   | Michel Barnier prendra la parole ce soir à 20h.
+[067.30s - 069.82s] | SPEAKER_14   | Le président ukrainien est arrivé en Italie.
+[069.92s - 072.82s] | SPEAKER_14   | Volodymyr Zelensky était toute la journée en Allemagne.
+[073.02s - 075.82s] | SPEAKER_14   | Il a participé à une réunion des pays alliés de l'Ukraine.
+[075.92s - 079.44s] | SPEAKER_14   | Il a aussi réclamé davantage d'armes pour repousser la Russie.
+[079.82s - 085.38s] | SPEAKER_14   | Un appel entendu par les Etats-Unis qui annonce 250 millions de dollars d'aide militaire à Kiev.
+[086.34s - 087.98s] | SPEAKER_14   | Et puis ce terrible drame au Kenya.
+[088.18s - 091.08s] | SPEAKER_14   | 17 enfants ont péri dans l'incendie de leur dortoir.
+[091.08s - 094.46s] | SPEAKER_14   | Ça s'est passé la nuit dernière dans une école primaire du centre du pays.
+[095.08s - 100.16s] | SPEAKER_14   | Le vice-président annonce ce soir que 70 autres écoliers sont toujours portés disparus.
+[102.94s - 105.58s] | SPEAKER_14   | Michel Barnier s'exprimera donc ce soir à 20h.
+[105.68s - 109.86s] | SPEAKER_14   | Le nouveau Premier ministre français sera l'invité du journal télévisé de TF1.
+[110.38s - 115.22s] | SPEAKER_14   | Première interview en tant que chef du gouvernement après une journée de consultation politique
+[115.22s - 117.98s] | SPEAKER_14   | en vue de former la nouvelle équipe gouvernementale.
+[118.04s - 120.28s] | SPEAKER_14   | Les précisions de Philippine de Clermont-Tonnerre.
+[121.18s - 123.86s] | SPEAKER_08   | Tous les regards sont maintenant rivés sur lui.
+[124.44s - 128.34s] | SPEAKER_08   | Nommé jeudi, le nouveau Premier ministre a débuté ses consultations.
+[129.08s - 133.74s] | SPEAKER_08   | Désormais, son prédécesseur, Gabriel Attal, président des macronistes à l'Assemblée,
+[134.16s - 136.32s] | SPEAKER_08   | est le premier à se rendre à Matignon ce matin.
+[136.94s - 140.26s] | SPEAKER_08   | Puis, c'est au tour des ténors républicains, les LR,
+[140.48s - 144.32s] | SPEAKER_08   | qui rejetaient jusqu'à présent toute participation dans le prochain gouvernement.
+[144.72s - 147.74s] | SPEAKER_08   | Mais la nomination de l'un des leurs rebat les cartes.
+[147.74s - 152.26s] | SPEAKER_16   | Pour nous, les questions de travail, les questions de sécurité, les questions d'immigration sont clés
+[152.26s - 153.82s] | SPEAKER_16   | dans la réponse qu'on apporte aux Français.
+[154.52s - 157.16s] | SPEAKER_16   | Et c'est uniquement en fonction de cela qu'on prendra nos décisions.
+[157.24s - 162.84s] | SPEAKER_03   | Une des premières questions que nous lui avons posées, c'est quel Premier ministre il compte être ?
+[162.84s - 167.00s] | SPEAKER_03   | Est-ce que ce sera un Premier ministre collaborateur ? Auquel cas, ça pourrait être sans doute.
+[167.70s - 171.44s] | SPEAKER_08   | Les LR espèrent un Premier ministre fort face au président.
+[172.02s - 176.72s] | SPEAKER_08   | L'Elysée, où était attendu juste après Michel Barnier pour un rendez-vous de travail.
+[177.52s - 184.16s] | SPEAKER_08   | Négociateur du Brexit, l'ancien ministre de Jacques Chirac est connu pour sa capacité à faire émerger des compromis.
+[184.16s - 190.34s] | SPEAKER_00   | Il faudra enfin beaucoup d'écoute, beaucoup de respect.
+[192.07s - 199.43s] | SPEAKER_00   | D'abord du respect entre le gouvernement et le Parlement, du respect à l'égard de toutes les forces politiques,
+[199.47s - 205.81s] | SPEAKER_00   | je dis bien toutes les forces politiques qui y sont représentées et je vais m'y atteler dès ce soir.
+[206.67s - 209.41s] | SPEAKER_08   | Une main tendue, aussitôt rejetée par la gauche.
+[209.93s - 214.45s] | SPEAKER_08   | Du PS à la France insoumise, sa nomination est accueillie avec colère.
+[214.91s - 219.45s] | SPEAKER_06   | Vous avez des Français qui ont voté et qui ont placé en tête le nouveau Front populaire.
+[220.07s - 224.77s] | SPEAKER_06   | Et vous avez maintenant un Premier ministre qui est issu du parti qui a fait le score le plus faible.
+[225.31s - 226.33s] | SPEAKER_06   | Il a fait 6%.
+[226.33s - 229.43s] | SPEAKER_06   | Je pense qu'aucune personnalité du PS ne rentrera dans son gouvernement.
+[229.43s - 231.87s] | SPEAKER_13   | Ce gouvernement, c'est un gouvernement Macron-Le Pen.
+[231.87s - 237.61s] | SPEAKER_13   | Il ne peut voir le jour que parce que le RN a décidé de lui donner sa bénédiction.
+[237.75s - 240.51s] | SPEAKER_13   | C'est extrêmement grave parce que tous les gens qui se sont mobilisés
+[240.51s - 244.81s] | SPEAKER_13   | pour empêcher l'extrême droite de s'emparer du pouvoir se sont fait trahir aujourd'hui.
+[245.13s - 250.47s] | SPEAKER_08   | Le RN, quant à lui, a fait savoir qu'il ne participerait pas au gouvernement,
+[250.99s - 254.41s] | SPEAKER_08   | mais affirme cependant qu'il ne votera pas de motion de censure.
+[255.01s - 257.87s] | SPEAKER_08   | À moins de divergences trop importantes sur certains sujets,
+[257.87s - 261.63s] | SPEAKER_08   | comme le pouvoir d'achat, la proportionnelle ou l'immigration.
+[261.87s - 269.91s] | SPEAKER_14   | Nouvelle appel du président ukrainien à l'Occident. Volodymyr Zelensky réclame davantage d'armes pour repousser la Russie.
+[269.91s - 275.63s] | SPEAKER_14   | Le dirigeant était aujourd'hui en Allemagne. Le pays accueillait une réunion des pays alliés de l'Ukraine.
+[275.87s - 281.51s] | SPEAKER_14   | Il s'est exprimé de la base militaire américaine de Ramstein. On écoute le président Volodymyr Zelensky.
+[282.07s - 288.77s] | SPEAKER_04   | Nous avons besoin de plus d'armes afin de repousser les forces russes de notre territoire et en particulier dans la région de Donetsk.
+[288.77s - 295.49s] | SPEAKER_04   | Nous devons disposer d'une capacité à longue portée non seulement sur le territoire occupé de l'Ukraine, mais aussi sur le territoire russe.
+[296.45s - 303.15s] | SPEAKER_14   | Et l'appel a visiblement été entendu puisque les États-Unis ont annoncé une nouvelle aide militaire de 250 millions de dollars à Kiev.
+[303.69s - 309.09s] | SPEAKER_14   | A noter que Volodymyr Zelensky a également plaidé sa cause auprès du chancelier allemand Olaf Scholz.
+[309.57s - 314.55s] | SPEAKER_14   | Le président ukrainien est à présent en Italie où il participera ce soir à un sommet économique.
+[314.55s - 319.65s] | SPEAKER_14   | Ulrich Bouna est en direct avec nous, analyste géopolitique spécialiste de l'Ukraine et de la Russie,
+[320.11s - 321.91s] | SPEAKER_14   | chercheur associé chez Open Diplomatie.
+[321.99s - 323.67s] | SPEAKER_14   | Bonsoir et merci d'être avec nous.
+[324.23s - 327.17s] | SPEAKER_14   | D'abord, Ulrich Bouna, ces 250 millions de dollars des États-Unis,
+[327.63s - 331.47s] | SPEAKER_14   | est-ce qu'ils peuvent aider l'Ukraine à reprendre la main sur le terrain ?
+[331.47s - 334.59s] | SPEAKER_17   | Alors, reprendre la main, ce n'est pas forcément.
+[335.65s - 340.11s] | SPEAKER_17   | Si l'Ukraine est en difficulté, ce n'est pas uniquement par manque de munitions,
+[340.19s - 341.05s] | SPEAKER_17   | mais ceci par manque d'hommes.
+[341.05s - 342.93s] | SPEAKER_17   | Donc, il y a une mobilisation qui est en cours.
+[342.93s - 349.87s] | SPEAKER_17   | Mais effectivement, non, ces 250 millions, ils vont surtout être probablement utilisés pour donner plus d'équipements militaires.
+[350.09s - 354.79s] | SPEAKER_17   | Donc notamment, là, on le voit sur les images, mais effectivement, des obus d'artillerie qui sont un petit peu le cœur de cette guerre d'attrition.
+[355.03s - 362.37s] | SPEAKER_17   | Probablement aussi des missiles antiaériens pour essayer de refournir un petit peu, vu qu'on sait qu'ils sont utilisés à très haute fréquence par les Ukrainiens,
+[362.89s - 367.17s] | SPEAKER_17   | pour essayer d'endiguer les frappes aériennes russes. Donc ce matériel va surtout servir à ça.
+[367.67s - 372.77s] | SPEAKER_17   | Mais si vous voulez, c'est probablement plus une aide ponctuelle. Je pense que ce que cherche Volodymyr Zelensky, c'est plutôt un engagement.
+[372.93s - 374.65s] | SPEAKER_17   | sur 2025 de la part des États-Unis.
+[375.03s - 380.19s] | SPEAKER_14   | Et tout cela intervient, Ulrich Bouna, sur fond de vastes remaniements ministériels en Ukraine.
+[380.29s - 386.05s] | SPEAKER_14   | Pourquoi est-ce que le président Volodymyr Zelensky a voulu ce remaniement auquel on a assisté cette semaine,
+[386.15s - 391.17s] | SPEAKER_14   | qui est, je le rappelle, le plus important depuis le début de l'invasion russe ?
+[391.17s - 394.59s] | SPEAKER_17   | Effectivement, il y a une dizaine de ministres, enfin il y a sept ministres qui ont démissionné,
+[394.67s - 398.65s] | SPEAKER_17   | il y en a une dizaine qui ont été nommés à leur place parce qu'il y avait des postes qui étaient vacants.
+[398.65s - 403.17s] | SPEAKER_17   | Mais grosso modo, je pense que l'objectif de Volodymyr Zelensky, il est multiple.
+[403.33s - 406.11s] | SPEAKER_17   | Le premier, c'est effectivement de reprendre un peu la main sur le gouvernement.
+[406.61s - 411.87s] | SPEAKER_17   | Un certain nombre de nouvelles personnalités qui ont été nommées, notamment le ministre des Affaires étrangères, Andriy Siviga,
+[412.31s - 417.15s] | SPEAKER_17   | c'est un très proche, en fait, d'Andriy Yermak, le chef tout puissant de l'administration présidentielle en Ukraine.
+[417.77s - 423.65s] | SPEAKER_17   | L'autre point, c'est qu'effectivement, d'ailleurs, on le voit avec la visite de Volodymyr Zelensky à Ramstein, en Italie,
+[423.65s - 432.49s] | SPEAKER_17   | et bientôt à l'Assemblée générale de l'ONU et donc à New York avec des rencontres avec les principaux hommes politiques américains.
+[432.91s - 436.29s] | SPEAKER_17   | Effectivement, Volodymyr Zelensky est dans une phase où il cherche à remobiliser ses alliés,
+[436.39s - 441.33s] | SPEAKER_17   | à présenter ce qu'il appelle son plan de paix et de plan de victoire pour 2025
+[441.33s - 445.31s] | SPEAKER_17   | et obtenir notamment un engagement de Trump et de Kamala Harris sur ce plan.
+[445.85s - 447.69s] | SPEAKER_17   | Donc effectivement, il cherche à resserrer son équipe.
+[447.69s - 453.69s] | SPEAKER_17   | Et dernier point, je pense aussi qu'en raison des difficultés dont vous parliez de l'Ukraine sur le front,
+[454.01s - 458.33s] | SPEAKER_17   | du fait qu'il n'y a plus d'élections en Ukraine, du fait de la loi martiale et de la guerre en cours,
+[459.01s - 463.37s] | SPEAKER_17   | il y a aussi probablement une certaine lassitude de la part de la population vis-à-vis des hommes politiques,
+[463.71s - 465.59s] | SPEAKER_17   | et notamment vis-à-vis des députés de la Rada.
+[465.69s - 470.01s] | SPEAKER_17   | Et donc effectivement, faire ce remaniement ministériel, changer un petit peu les têtes au sein du cabinet,
+[470.09s - 474.21s] | SPEAKER_17   | ça permet aussi de répondre un petit peu à ce besoin de renouveau exprimé par une partie de la population.
+[474.21s - 481.43s] | SPEAKER_14   | Mais alors justement, Ulrich Bouna, vous disiez à l'instant que Volodymyr Zelensky cherchait à remobiliser ses soutiens occidentaux.
+[481.53s - 492.25s] | SPEAKER_14   | Le chef de la diplomatie, l'ex-désormais chef de la diplomatie ukrainienne, Dmitro Kouleba, était une personnalité qui était quand même plutôt populaire auprès des Occidentaux.
+[492.35s - 499.21s] | SPEAKER_14   | Est-ce que c'est vraiment stratégique de l'avoir remplacé par Andriy Sibiga, qui est quand même moins connu comme personnalité ?
+[499.77s - 506.69s] | SPEAKER_17   | Alors c'est une vraie question. Pour faciliter un petit peu la transition, Andrii Sibiga avait été nommé vice-ministre des Affaires étrangères il y a quelques mois.
+[507.19s - 513.53s] | SPEAKER_17   | Donc c'est pour ça que la démission du ministre Kouleba a été un petit peu dans les tuyaux depuis quelques mois.
+[514.13s - 523.63s] | SPEAKER_17   | Sibiga a été aussi ambassadeur en Turquie. Il a été assez longtemps aussi en position, alors pas en tant qu'ambassadeur, mais en tant que premier secrétaire de l'ambassade en Pologne.
+[523.63s - 532.49s] | SPEAKER_17   | Donc il a quand même eu le temps, si vous voulez, de par sa carrière diplomatique et de par le fait aussi qu'il pilotait un petit peu la cellule diplomatique au sein de l'administration présidentielle.
+[532.83s - 539.69s] | SPEAKER_17   | Il a quand même pu bâtir des liens avec les principaux partenaires. Il n'en demeure effectivement pas moins vrai que Dmitry Kouleba a été là depuis 4 ans.
+[539.97s - 546.87s] | SPEAKER_17   | Et sa démission a provoqué une espèce de petite tonte quand même de choc chez les Alliés. Il suffit de voir l'ensemble des messages, on va dire,
+[547.35s - 552.51s] | SPEAKER_17   | en bonne continuation de la part de l'ensemble de ses partenaires internationaux pour voir que c'est quand même un changement majeur.
+[552.51s - 559.91s] | SPEAKER_14   | Merci beaucoup Ulrich Bouna, analyste géopolitique spécialiste de l'Ukraine et de la Russie, chercheur associé chez Open Diplomacy.
+[560.05s - 565.43s] | SPEAKER_14   | Tout autre sujet à présent, la vie qui reprend peu à peu à Génine dans le nord de la Cisjordanie.
+[565.89s - 570.23s] | SPEAKER_14   | L'armée israélienne s'est retirée aujourd'hui après une vaste opération dite antiterroriste.
+[570.71s - 573.59s] | SPEAKER_14   | Elle laisse derrière elle plusieurs morts et de nombreuses destructions.
+[573.71s - 574.07s] | SPEAKER_14   | Louc Bureau.
+[575.87s - 578.81s] | SPEAKER_11   | Dans les rues de Génine, c'est une scène de guerre.
+[579.27s - 583.07s] | SPEAKER_11   | Ici, un trou béant, là, des murs criblés d'impact.
+[583.59s - 588.63s] | SPEAKER_11   | Après 10 jours d'une opération israélienne ultra-violente, les habitants découvrent l'ampleur des dégâts.
+[589.23s - 591.71s] | SPEAKER_11   | Aziz revient pour la première fois dans sa maison.
+[592.25s - 594.41s] | SPEAKER_11   | L'intérieur a été complètement saccagé.
+[594.87s - 599.39s] | SPEAKER_11   | Heureusement, lui et sa famille ont pu fuir juste avant que les soldats israéliens n'arrivent.
+[600.29s - 604.45s] | SPEAKER_03   | Dieu merci, les enfants sont partis la veille. Ils sont allés chez nos voisins.
+[604.45s - 609.15s] | SPEAKER_03   | S'ils étaient restés, ils auraient été tués sans avertissement ou quoi que ce soit.
+[610.05s - 615.57s] | SPEAKER_11   | Selon les habitants, les soldats israéliens se sont retirés de la ville dans la nuit de jeudi à vendredi.
+[616.05s - 621.53s] | SPEAKER_11   | L'armée israélienne a diffusé les images de ce qu'elle qualifie d'une opération militaire antiterroriste.
+[622.05s - 627.37s] | SPEAKER_11   | Elle affirme avoir éliminé 14 combattants palestiniens et arrêté une trentaine de suspects.
+[627.99s - 631.75s] | SPEAKER_11   | Au plus fort des combats, des frappes aériennes ont même été menées sur la ville.
+[632.23s - 635.51s] | SPEAKER_11   | Des bulldozers militaires ont également détruit le bitume des rues
+[635.51s - 637.55s] | SPEAKER_11   | et éventré des façades de bâtiments.
+[638.11s - 640.87s] | SPEAKER_11   | Au milieu des décombres, la vie reprend petit à petit.
+[641.45s - 644.67s] | SPEAKER_11   | Certains habitants sont restés cloîtrés chez eux pendant plus d'une semaine.
+[644.99s - 647.97s] | SPEAKER_11   | En attendant que les choses se calment, ils peuvent enfin sortir.
+[648.83s - 652.37s] | SPEAKER_08   | Quand ils sont entrés dans la ville, ils ont utilisé des bulldozers
+[652.37s - 654.87s] | SPEAKER_08   | et ont commencé à tout détruire. Ils n'ont rien laissé.
+[655.33s - 657.05s] | SPEAKER_08   | Ils ont détruit des véhicules et des maisons.
+[657.43s - 660.71s] | SPEAKER_08   | Puis ils sont allés dans un autre quartier et ont encerclé toutes les maisons.
+[661.27s - 665.81s] | SPEAKER_08   | Depuis neuf jours, nous vivons dans la terreur et la peur et en plus il n'y a ni eau ni électricité.
+[667.67s - 673.13s] | SPEAKER_11   | Les autorités palestiniennes affirment qu'au moins 36 personnes ont été tuées dans les différents raids.
+[673.71s - 679.55s] | SPEAKER_11   | L'armée israélienne a déclaré que les opérations militaires se poursuivaient dans le nord de la Cisjordanie occupée.
+[681.20s - 683.70s] | SPEAKER_14   | Et de leur côté, les Etats-Unis maintiennent la pression.
+[683.70s - 689.18s] | SPEAKER_14   | Washington demande à Israël et au Hamas palestinien de finaliser un accord de cesser le feu dans la bande de Gaza.
+[689.72s - 693.44s] | SPEAKER_14   | Pour l'heure, les deux parties s'accusent mutuellement de faire échouer les négociations.
+[694.14s - 698.08s] | SPEAKER_14   | La politique américaine et ce discours de Donald Trump sur l'économie,
+[698.22s - 702.60s] | SPEAKER_14   | le candidat républicain à la présidentielle de novembre, a dévoilé ses mesures phares.
+[703.14s - 705.28s] | SPEAKER_14   | Discours marqué par cette annonce surprise.
+[705.54s - 711.82s] | SPEAKER_14   | S'il est réélu, Donald Trump chargera le milliardaire Elon Musk de conduire un audit de l'État.
+[711.82s - 713.98s] | SPEAKER_14   | C'était hier soir à New York, on l'écoute.
+[713.98s - 727.53s] | SPEAKER_18   | « C'est une suggestion d'Elon Musk qui m'a donné son aval total et complet. Ce type sympathique et intelligent. Il sait ce qu'il fait. Il sait ce qu'il fait. C'est très très apprécié.
+[728.89s - 741.91s] | SPEAKER_18   | Je créerai une commission sur l'efficacité du gouvernement chargée de réaliser un audit financier et de performance complète de l'ensemble du gouvernement fédéral et de formuler des recommandations en vue de réformes drastiques.
+[742.59s - 745.51s] | SPEAKER_18   | Nous devons le faire. Nous ne pouvons pas continuer comme ça.
+[750.92s - 755.60s] | SPEAKER_18   | Elon, qui n'est pas très occupé, a accepté de diriger ce groupe de travail.
+[756.28s - 759.62s] | SPEAKER_18   | Ce serait intéressant. S'il a le temps, il serait bien placé pour le faire.
+[760.22s - 761.08s] | SPEAKER_18   | Il a accepté de le faire.
+[762.81s - 766.73s] | SPEAKER_14   | Et nous sommes à présent en direct de New York où l'on retrouve Elisabeth Guedel.
+[767.11s - 772.67s] | SPEAKER_14   | Elisabeth, Elon Musk a donc confirmé qu'il serait prêt à éventuellement rejoindre une administration Trump.
+[775.63s - 780.99s] | SPEAKER_01   | Et oui, Elon Musk a même dit qu'il avait hâte de servir l'Amérique sans avoir besoin,
+[781.17s - 785.35s] | SPEAKER_01   | précise-t-il sur son réseau X, de salaire, de titre ou de reconnaissance.
+[785.47s - 789.79s] | SPEAKER_01   | Alors, ce n'est pas la première fois que Donald Trump évoque l'idée d'avoir Elon Musk à ses côtés
+[789.79s - 792.99s] | SPEAKER_01   | s'il était élu au mois de novembre, mais il n'avait jamais été aussi précis
+[792.99s - 795.65s] | SPEAKER_01   | quant au type de mission qu'il voulait lui confier.
+[795.65s - 800.95s] | SPEAKER_01   | D'ailleurs, cette audite des comptes de l'État par le patron de SpaceX peut poser des problèmes,
+[800.95s - 807.03s] | SPEAKER_01   | de conflits d'intérêts, puisque Elon Musk, avec ses fusées, travaille déjà pour le gouvernement américain.
+[807.35s - 814.59s] | SPEAKER_01   | Donald Trump, hier, a également présenté quelques mesures économiques pour faire baisser, dit-il, rapidement l'inflation.
+[814.89s - 819.19s] | SPEAKER_01   | Le pouvoir d'achat, ça reste la priorité des Américains pour cette élection.
+[819.45s - 825.95s] | SPEAKER_01   | Il dit vouloir diviser par deux le prix de l'énergie, baisser les impôts ou encore imposer des tarifs douaniers importants
+[826.73s - 829.23s] | SPEAKER_01   | pour contrer des pays comme la Chine et le Japon.
+[829.23s - 837.09s] | SPEAKER_01   | Et puis Donald Trump semble un grand défenseur des monnaies numériques puisqu'il veut faire des États-Unis la capitale mondiale des crypto-monnaies.
+[837.47s - 846.69s] | SPEAKER_01   | Hier, dans son intervention, l'ancien président s'en est surtout pris à sa rivale démocrate, accusant Kamala Harris de vouloir prendre des mesures économiques trop à gauche.
+[846.79s - 854.47s] | SPEAKER_01   | D'ailleurs, dans quatre jours, les deux candidats pourront confronter leur programme lors de leur premier débat télévisé depuis la Pennsylvanie.
+[854.47s - 859.87s] | SPEAKER_01   | Ce sera leur premier face à face. Ils ne se sont encore jamais rencontrés. Donc ce sera un débat très suivi ici aux Etats-Unis.
+[860.19s - 865.13s] | SPEAKER_14   | Merci beaucoup Elisabeth Guedel en direct des Etats-Unis où l'actualité est aussi judiciaire.
+[865.59s - 870.01s] | SPEAKER_14   | Hunter Biden, fils du président Joe Biden, a plaidé coupable de fraude fiscale.
+[870.51s - 874.73s] | SPEAKER_14   | C'était hier devant un tribunal de Los Angeles, un revirement qui lui évite un nouveau procès.
+[875.29s - 880.33s] | SPEAKER_14   | Sa peine sera prononcée le 16 décembre. Hunter Biden en cours jusqu'à 17 ans d'emprisonnement.
+[881.17s - 884.85s] | SPEAKER_14   | Le chef de la diplomatie américaine est lui attendu en République dominicaine.
+[885.01s - 889.07s] | SPEAKER_14   | Antony Blinken était hier en Haïti, pays ravagé par la violence des gangs.
+[889.61s - 893.63s] | SPEAKER_14   | Il demande aux autorités de transition de rapidement conduire le pays à des élections.
+[894.09s - 899.57s] | SPEAKER_14   | Antony Blinken a aussi annoncé une nouvelle aide humanitaire de 45 millions de dollars pour Haïti.
+[899.69s - 901.19s] | SPEAKER_14   | Explication de Louisa Abrit.
+[901.59s - 904.67s] | SPEAKER_10   | Une visite éclair, mais des annonces majeures.
+[904.67s - 912.07s] | SPEAKER_10   | À Port-au-Prince, Antony Blinken est venu faire le point sur la mission multinationale d'appui à la sécurité soutenue par l'ONU.
+[912.69s - 916.87s] | SPEAKER_07   | En ce moment critique, nous avons besoin de plus de fonds.
+[916.91s - 920.93s] | SPEAKER_07   | Nous avons besoin de plus de personnel pour soutenir et réaliser les objectifs de cette mission.
+[922.06s - 925.12s] | SPEAKER_07   | Nous sommes le plus grand contributeur d'aide humanitaire en Haïti,
+[925.22s - 930.04s] | SPEAKER_07   | ce qui inclut une aide humanitaire supplémentaire de 45 millions de dollars que j'annonce aujourd'hui,
+[930.04s - 933.98s] | SPEAKER_07   | portant le total de l'aide américaine à plus de 210 millions de dollars cette année.
+[934.93s - 938.65s] | SPEAKER_10   | Sous commandement kényan, la mission internationale tarde à se déployer.
+[938.97s - 943.55s] | SPEAKER_10   | Si ses responsables assurent qu'elle a permis de reprendre aux gangs le contrôle d'infrastructures essentielles,
+[944.13s - 946.25s] | SPEAKER_10   | les Haïtiens commencent à perdre patience.
+[946.95s - 952.45s] | SPEAKER_10   | A la veille de l'arrivée d'Anthony Blinken, le gouvernement haïtien a étendu l'état d'urgence à l'ensemble du pays.
+[953.07s - 956.43s] | SPEAKER_10   | Dans ce camp de déplacés, les habitants affirment ne pas être dupes.
+[957.46s - 961.10s] | SPEAKER_04   | Il est dans le pays pour gérer ses intérêts et ceux des Etats-Unis,
+[961.42s - 964.02s] | SPEAKER_04   | car les armes que les gangs utilisent viennent des Etats-Unis.
+[964.02s - 967.62s] | SPEAKER_04   | Il ne va rien faire pour nous. Sa visite est une vaste plaisanterie.
+[969.10s - 974.34s] | SPEAKER_10   | Si le chef de la diplomatie américaine a fait part d'un certain optimisme concernant la situation du pays,
+[974.86s - 979.14s] | SPEAKER_10   | il exhorte tout de même les autorités à mettre en place un conseil électoral rapidement.
+[980.10s - 986.02s] | SPEAKER_10   | Une recommandation entendue par Edgar Leblanc-Fils, qui dit être en mesure de le présenter dès la semaine prochaine.
+[987.14s - 991.86s] | SPEAKER_18   | Nous veillerons à la préparation des prochaines élections qui auront lieu à la fin de l'année prochaine
+[991.86s - 996.56s] | SPEAKER_18   | dans les limites prévues par la Constitution pour transférer le pouvoir au gouvernement
+[996.56s - 1000.66s] | SPEAKER_18   | qui sera élu démocratiquement le 7 février 2026.
+[1001.96s - 1005.16s] | SPEAKER_10   | Anthony Blinken s'est ensuite envolé pour la République dominicaine,
+[1005.68s - 1008.06s] | SPEAKER_10   | pays qui partage l'île d'Hispaniola avec Haïti.
+[1008.50s - 1011.28s] | SPEAKER_10   | Les relations sont notoirement houleuses entre les deux voisins.
+[1013.40s - 1016.64s] | SPEAKER_14   | Autre visite à la une, celle du pape François en Papouasie-Nouvelle-Guinée.
+[1016.76s - 1020.44s] | SPEAKER_14   | Le souverain pontife de 87 ans est arrivé à Port-Moresby,
+[1020.44s - 1023.92s] | SPEAKER_14   | Deuxième étape d'une tournée marathon de 12 jours en Asie-Pacifique.
+[1024.46s - 1027.98s] | SPEAKER_14   | Avant cela, le pape François était à Jakarta, en Indonésie.
+[1028.86s - 1031.08s] | SPEAKER_14   | On en vient à ce terrible drame au Kenya.
+[1031.38s - 1035.30s] | SPEAKER_14   | Au moins 17 enfants d'une école primaire ont perdu la vie dans l'incendie de leur dortoir.
+[1035.42s - 1039.34s] | SPEAKER_14   | Ça s'est passé la nuit dernière dans le comté de Nyeri, dans le centre du pays.
+[1039.82s - 1041.70s] | SPEAKER_14   | Plusieurs autres écoliers ont été blessés.
+[1042.14s - 1045.04s] | SPEAKER_14   | 70 autres sont ce soir toujours portés disparus.
+[1045.10s - 1046.50s] | SPEAKER_14   | Le récit de Jean-Luc Eguessier.
+[1047.80s - 1050.00s] | SPEAKER_12   | Entre la douleur et la sidération.
+[1050.44s - 1059.28s] | SPEAKER_12   | Au petit matin, les parents, les proches, beaucoup d'habitants d'un des rachats, une petite ville du centre du Kenya, s'étaient rassemblés devant l'académie Hillside.
+[1059.72s - 1064.16s] | SPEAKER_12   | C'est une école primaire qui fait pensionnat. Elle accueille environ 800 élèves de la région.
+[1065.02s - 1070.90s] | SPEAKER_12   | Dans la nuit, un incendie s'est déclaré dans le dortoir. Le toit de tôle ondulé s'est complètement effondré.
+[1071.50s - 1075.74s] | SPEAKER_12   | La police sur place continue son enquête, mais elle a déjà annoncé un bilan provisoire.
+[1075.74s - 1079.08s] | SPEAKER_12   | Au moins 17 morts et 16 enfants grièvement blessés.
+[1079.76s - 1084.44s] | SPEAKER_12   | Beaucoup semblent avoir réussi à s'échapper, mais plusieurs dizaines sont toujours portées disparues.
+[1086.06s - 1092.86s] | SPEAKER_15   | Nous avons vu plusieurs enfants brûlés. J'ai eu la chance d'en sauver un, mais j'ai entendu dire qu'il était mort un peu plus tard.
+[1093.40s - 1096.04s] | SPEAKER_15   | C'est une tragédie très triste, très troublante.
+[1097.02s - 1099.18s] | SPEAKER_12   | Ce vendredi, l'émotion a frappé tout le pays.
+[1099.18s - 1105.16s] | SPEAKER_12   | Le vice-président et le ministre de l'Intérieur se sont rendus sur place pour présenter les condoléances du gouvernement.
+[1105.74s - 1113.99s] | SPEAKER_04   | Cette blessure n'est pas une blessure pour le comté de Nyeri, c'est une blessure pour la république du Kenya.
+[1115.79s - 1124.59s] | SPEAKER_12   | Le Kenya a connu déjà plusieurs incendies d'écoles meurtriées. En 2001, 67 élèves avaient été tués dans l'incendie criminel de leur dortoir.
+[1125.07s - 1133.99s] | SPEAKER_14   | Et toujours sur le continent africain, J-1, avant la présidentielle en Algérie, l'occasion de s'intéresser ce soir à la situation économique du pays.
+[1134.53s - 1140.99s] | SPEAKER_14   | Depuis quelques années, l'Algérie s'efforce de réduire sa facture d'importation en développant des produits et industries locales.
+[1141.13s - 1146.09s] | SPEAKER_14   | Objectif, satisfaire la demande intérieure et pourquoi pas se faire une place sur les marchés étrangers.
+[1146.59s - 1149.35s] | SPEAKER_14   | Une stratégie qui semble porter ses fruits lors de Matos.
+[1150.79s - 1159.41s] | SPEAKER_09   | Dans la région de Bordj Bouarelić, sur les hauts plateaux de l'Est algérien, tout le monde connaît quelqu'un qui travaille chez Condor Electronics.
+[1159.41s - 1167.47s] | SPEAKER_09   | La branche électroménager téléphonie de l'énorme groupe industriel algérien emploie ici 8000 personnes.
+[1168.27s - 1170.73s] | SPEAKER_09   | Le site de production a été créé en 2002.
+[1171.61s - 1181.19s] | SPEAKER_09   | Dans ces différentes usines, on fabrique des téléviseurs, des climatiseurs, des réfrigérateurs, des machines à laver, même des ordinateurs et des téléphones portables.
+[1181.97s - 1184.99s] | SPEAKER_09   | La marque Condor est numéro 1 chez elle en Algérie.
+[1184.99s - 1189.75s] | SPEAKER_09   | Et elle exporte de plus en plus au Maghreb, en Afrique et même en Europe.
+[1190.70s - 1196.24s] | SPEAKER_09   | Pénétrer toujours plus les marchés extérieurs, un axe fort de la stratégie de l'entreprise.
+[1196.94s - 1200.34s] | SPEAKER_05   | Nous souhaitons augmenter le nombre de pays vers lesquels nous exportons,
+[1200.58s - 1205.20s] | SPEAKER_05   | passer de 16 à 25 pays et accroître le chiffre d'affaires de nos exportations
+[1205.20s - 1207.50s] | SPEAKER_05   | pour atteindre les 100 millions de dollars à moyen terme.
+[1210.00s - 1213.30s] | SPEAKER_05   | Nous prévoyons l'ouverture d'une nouvelle usine, nous l'annoncerons en octobre,
+[1213.30s - 1218.08s] | SPEAKER_05   | avec une capacité de 2 millions d'unités dont 75% seront destinées à l'export.
+[1220.60s - 1224.22s] | SPEAKER_09   | Des marques chinoises et européennes font par exemple appel à Condor
+[1224.22s - 1230.10s] | SPEAKER_09   | pour produire et commercialiser leurs produits sur les marchés algériens et plus largement maghrébins.
+[1230.74s - 1235.34s] | SPEAKER_09   | L'entreprise a aussi conquis 30% du marché chez son voisin tunisien.
+[1235.98s - 1241.30s] | SPEAKER_09   | Avec un partenaire local, il fabrique des réfrigérateurs et des téléviseurs en Tunisie même.
+[1242.52s - 1247.12s] | SPEAKER_09   | Condor a clairement bénéficié de l'interdiction des 2018 par l'État algérien
+[1247.12s - 1251.68s] | SPEAKER_09   | de l'importation de centaines de biens pour lesquels il existait une production locale.
+[1252.44s - 1256.62s] | SPEAKER_09   | L'objectif était de contraindre les consommateurs à acheter algérien
+[1256.62s - 1259.46s] | SPEAKER_09   | afin de rééquilibrer la balance commerciale.
+[1259.46s - 1263.65s] | SPEAKER_09   | L'Algérie a des atouts pour que ces produits s'imposent à l'extérieur.
+[1264.39s - 1267.61s] | SPEAKER_09   | Une énergie bon marché, une main d'oeuvre qualifiée.
+[1267.61s - 1277.09s] | SPEAKER_09   | Mais selon cet expert, qui conseille des entreprises algériennes et étrangères, des freins importants persistent, le poids de la bureaucratie notamment.
+[1277.09s - 1289.42s] | SPEAKER_02   | L'Algérie n'est pas assez compétitive par rapport à cet aspect qui est important. Donc la gestion des ports, le transit sont des éléments importants.
+[1289.42s - 1292.72s] | SPEAKER_02   | Et ça engendre des circuits quand on s'adresse à l'étranger.
+[1292.88s - 1296.36s] | SPEAKER_02   | Le régime du taux de change fait perdre aux entreprises algériennes
+[1296.36s - 1300.48s] | SPEAKER_02   | d'énormes possibilités de se positionner à l'étranger.
+[1301.06s - 1303.90s] | SPEAKER_02   | À mon avis, le taux de change est assez surestimé.
+[1304.30s - 1306.74s] | SPEAKER_02   | Donc le dinar est surestimé sur le plan officiel.
+[1307.36s - 1311.94s] | SPEAKER_09   | Selon le ministère algérien du commerce, les exportations hors hydrocarbures
+[1311.94s - 1316.90s] | SPEAKER_09   | sont passées d'1,8 milliard de dollars en 2020 à 7 milliards en 2023.
+[1316.90s - 1322.76s] | SPEAKER_09   | L'objectif des autorités est d'atteindre les 29 milliards de dollars d'ici à 2030.
+[1324.57s - 1326.85s] | SPEAKER_14   | Et enfin, un mot des Jeux paralympiques.
+[1326.95s - 1331.27s] | SPEAKER_14   | La Chine est toujours en tête du tableau des médailles avec 79 médailles d'or,
+[1331.39s - 1333.87s] | SPEAKER_14   | suivie de la Grande-Bretagne, 39 médailles d'or,
+[1334.29s - 1336.91s] | SPEAKER_14   | et des Etats-Unis en 3e position avec 28 médailles.
+[1336.99s - 1341.29s] | SPEAKER_14   | La France est-elle en 6e position avec 17 médailles d'or ?
+[1341.29s - 1342.95s] | SPEAKER_14   | A suivre sur TV5 dans un instant,
+[1343.39s - 1347.39s] | SPEAKER_14   | notre grand angle consacré à ces drames migratoires qui se multiplient dans la Manche.
+[1347.39s - 1351.23s] | SPEAKER_14   | On se retrouve juste après l'actualité économique présentée par Demet Korkmaz.

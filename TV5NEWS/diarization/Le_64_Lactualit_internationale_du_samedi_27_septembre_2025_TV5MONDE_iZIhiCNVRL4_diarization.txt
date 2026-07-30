@@ -1,0 +1,243 @@
+INTERVALLE           | LOCUTEUR     | TEXTE
+----------------------------------------------------------------------------------------------------
+[006.93s - 010.57s] | SPEAKER_10   | Pour regarder 64 minutes, merci d'avoir choisi TV5Monde.
+[010.95s - 014.67s] | SPEAKER_10   | À la ligne de l'actualité, nouvelle alerte aux drones en Allemagne et au Danemark.
+[014.79s - 018.25s] | SPEAKER_10   | Hier soir, c'est la plus grande base militaire danoise qui a été survolée.
+[018.69s - 021.61s] | SPEAKER_10   | L'Union européenne veut se doter d'un mur anti-drone.
+[022.05s - 025.95s] | SPEAKER_10   | Quel est ce dispositif ? Combien de temps pour le mettre en place ?
+[025.95s - 030.09s] | SPEAKER_10   | Le général Christophe Gomart, aujourd'hui député européen, est avec nous en direct.
+[030.83s - 034.51s] | SPEAKER_10   | Vers un accord de paix à Gaza, hier, Donald Trump s'est dit très optimiste.
+[034.51s - 043.01s] | SPEAKER_10   | Mais ce n'est pas la première fois. Le quotidien israélien Aretz affirme aujourd'hui que le Hamas aurait donné son aval et accepté la libération de tous les otages.
+[043.57s - 046.77s] | SPEAKER_10   | Décryptage avec notre éditorialiste Slimane Zegidour.
+[047.55s - 055.49s] | SPEAKER_10   | Nouvelle journée de mobilisation à Madagascar. Ce mouvement de colère né dans la capitale s'est propagé dans de nombreuses villes, aujourd'hui sous couvre-feu.
+[055.95s - 062.31s] | SPEAKER_10   | Les manifestants revendiquent leur droit à l'eau et à l'électricité. Le ministre de l'énergie a été limogé.
+[062.31s - 069.55s] | SPEAKER_10   | Et dans la deuxième partie de cette émission, nous vous emmenons en Irak, un pays sous emprise de ces milices chiites.
+[069.89s - 074.45s] | SPEAKER_10   | Elles ont été créées pour lutter contre Daesh, mais une fois la guerre finie, elles se sont enracinées.
+[074.83s - 078.59s] | SPEAKER_10   | Quelle sera leur influence sur les prochaines élections le 11 novembre prochain ?
+[078.59s - 085.99s] | SPEAKER_10   | Anne Poiré leur consacre un documentaire, elle sera dans notre grand angle et avec elle, le chercheur franco-iraquin Adel Bakawan.
+[085.99s - 093.51s] | SPEAKER_10   | Et dans notre page culture, nous recevons à la pianiste Pauline Chenet pour son premier album solo, Moverhood.
+[093.79s - 099.43s] | SPEAKER_10   | C'est une déclaration d'amour aux mères, aux artistes. Pas toujours facile de concilier les deux.
+[099.59s - 100.41s] | SPEAKER_10   | Voilà, vous savez tout.
+[103.87s - 109.39s] | SPEAKER_10   | Les intrusions de drones dans l'espace aérien européen, le phénomène est devenu quasiment quotidien.
+[109.63s - 115.01s] | SPEAKER_10   | Hier, c'était en Allemagne et encore une fois au Danemark, où c'est la plus grande base militaire qui a été survolée.
+[115.01s - 120.01s] | SPEAKER_10   | L'Union européenne veut se doter d'un mur anti-drone. Les explications d'Alexandre Malesson.
+[121.32s - 127.04s] | SPEAKER_02   | Après ces drones filmés au-dessus du Danemark lundi et mercredi, c'est au tour de l'Allemagne d'être visée.
+[127.68s - 135.30s] | SPEAKER_02   | Les autorités du Land du Schleswig-Holstein ont signalé vendredi soir le passage de plusieurs engins suspects près de la frontière danoise.
+[135.84s - 139.06s] | SPEAKER_02   | Un événement pris très au sérieux par le gouvernement du pays.
+[139.06s - 146.56s] | SPEAKER_07   | « Il existe une menace que l'on peut qualifier d'élevée en ce qui concerne les drones.
+[149.42s - 156.68s] | SPEAKER_07   | Il s'agit d'une menace souvent abstraite, mais très concrète dans certains cas. »
+[156.68s - 161.62s] | SPEAKER_02   | D'autres pays membres de l'OTAN ont aussi subi des survols de drones sur leur territoire en septembre.
+[161.92s - 164.26s] | SPEAKER_02   | La Norvège, la Roumanie et la Pologne.
+[164.82s - 168.20s] | SPEAKER_02   | Vendredi soir, troisième incursion en cinq jours au Danemark.
+[168.20s - 173.60s] | SPEAKER_02   | La plus grande base aérienne militaire du pays est alors survolée par des drones qui ont été abattus.
+[174.22s - 178.52s] | SPEAKER_02   | Copenhague comme Berlin soupçonnent une guerre hybride organisée par la Russie.
+[179.22s - 186.02s] | SPEAKER_03   | L'un des objectifs essentiels de ces attaques d'hybrides est toujours de faire en sorte que la personne qui les réalise puisse ne pas être identifiée.
+[186.08s - 188.00s] | SPEAKER_02   | Mais il y a peu de doute que ces attaques viennent de Russie.
+[188.82s - 196.12s] | SPEAKER_02   | Face à la menace, les ministres de la Défense d'une dizaine de pays européens ont annoncé vouloir se doter de ce qu'ils appellent un mur anti-drone,
+[196.12s - 199.04s] | SPEAKER_02   | un système de détection et d'interception rapide.
+[199.90s - 202.90s] | SPEAKER_03   | Il s'agit d'un système de défense aérien à plusieurs niveaux
+[202.90s - 207.30s] | SPEAKER_03   | qui doit se préoccuper à la fois des missiles balistiques, de croisières et des drones.
+[207.94s - 211.94s] | SPEAKER_03   | Pour contrer ces drones, il faut des capteurs, des radars et des structures de commandement.
+[212.52s - 215.30s] | SPEAKER_02   | Pour l'heure, aucun coup n'a été annoncé pour ce dispositif.
+[215.72s - 220.34s] | SPEAKER_02   | Le sujet sera abordé lors du sommet européen prévu dès mercredi à Copenhague.
+[221.73s - 226.43s] | SPEAKER_10   | Bonsoir Christophe Gomart, vous êtes député européen du PPE, groupe de centre droit.
+[226.43s - 229.81s] | SPEAKER_10   | mais aussi général, ancien directeur du renseignement militaire français.
+[230.33s - 233.63s] | SPEAKER_10   | Déjà, pourquoi le Danemark est-il ciblé ?
+[233.63s - 239.04s] | SPEAKER_10   | Est-ce parce que ce pays accueille un sommet européen la semaine prochaine ?
+[239.04s - 240.60s] | SPEAKER_06   | C'est très difficile de savoir.
+[241.16s - 242.50s] | SPEAKER_06   | D'abord, on ne sait pas d'où partent les drones.
+[243.24s - 245.56s] | SPEAKER_06   | On ne sait pas d'où ils viennent exactement.
+[247.12s - 250.22s] | SPEAKER_06   | On suppose que c'est un Russie, mais sans en avoir assez d'attitude.
+[251.08s - 252.46s] | SPEAKER_06   | C'est tout le volet d'un type de ces drones.
+[252.58s - 253.56s] | SPEAKER_06   | D'abord, c'est la nuit.
+[254.08s - 254.88s] | SPEAKER_06   | On ne les voit pas.
+[255.28s - 255.90s] | SPEAKER_06   | On les entend.
+[256.70s - 260.32s] | SPEAKER_06   | Les radars de surveillance les voient, mais c'est tout ce que l'on sait.
+[261.44s - 264.48s] | SPEAKER_06   | Là où on peut s'inquiéter, c'est qu'on n'est pas prêts,
+[264.92s - 269.86s] | SPEAKER_06   | enfin les pays occidentaux de l'Europe ne sont pas prêts à une bataille contre les drones
+[269.86s - 271.36s] | SPEAKER_06   | et à se défendre face aux drones.
+[271.92s - 278.24s] | SPEAKER_06   | Même si lors des Jeux Olympiques à Paris, les Français, policiers, gendarmes et militaires,
+[278.24s - 280.04s] | SPEAKER_06   | s'étaient préparés à une évangélique de drones.
+[280.90s - 285.68s] | SPEAKER_10   | Justement, on évoque, enfin les Européens réfléchissent à mettre en place ce mur anti-drone.
+[285.68s - 292.60s] | SPEAKER_10   | On l'évoquait dans le sujet à l'instant. Alors, on a vu à peu près à quoi cela, comment cela fonctionne.
+[292.98s - 297.68s] | SPEAKER_10   | Est-ce que c'est comme pour faire en Ukraine ? Est-ce que c'est compliqué à mettre en place, coûteux ?
+[299.14s - 304.24s] | SPEAKER_06   | Alors, ce qui l'étonne un peu quand même au niveau européen, et je ne suis pas d'autant plus que je suis au Parlement européen,
+[304.68s - 308.02s] | SPEAKER_06   | à la Commission de sécurité des dépenses, c'est qu'on n'a pas pris en compte cette menace.
+[308.94s - 313.40s] | SPEAKER_06   | Ça fait trois ans et demi de la guerre que l'invasion de l'Ukraine par la Russie a débuté.
+[313.40s - 323.32s] | SPEAKER_06   | C'est une hiérarchie de drones et on n'a pas du tout pris en compte cette menace pour protéger nous-mêmes, nos frontières et nos espaces aériens.
+[323.86s - 331.34s] | SPEAKER_06   | Alors oui, ça coûte de l'argent parce que ça nécessite de surveiller des centaines de kilomètres de frontières,
+[331.80s - 335.84s] | SPEAKER_06   | d'être capable d'intervenir pour détruire ces drones, les détecter et les détruire.
+[336.24s - 338.00s] | SPEAKER_06   | Pour les détruire, vous avez plusieurs systèmes.
+[338.64s - 344.16s] | SPEAKER_06   | Soit c'est des armes à effet dirigé pour briller, soit vous avez du brouillage dans la guerre électronique,
+[344.68s - 349.12s] | SPEAKER_06   | soit vous avez des balles à partir de mitrailleuses tirées à partir du sol.
+[349.54s - 356.96s] | SPEAKER_10   | Donc vous vous êtes d'accord, c'est une priorité pour l'Europe de s'armer, d'être prêt ?
+[356.96s - 362.56s] | SPEAKER_06   | Je pense que c'est une priorité en effet, parce que quand on regarde le conflit entre la Russie et l'Ukraine,
+[363.18s - 364.04s] | SPEAKER_06   | c'est devenu une guerre de drones.
+[364.04s - 369.26s] | SPEAKER_06   | les drones terrestres, aériens et maritimes, sont utilisés en permanence.
+[370.06s - 375.58s] | SPEAKER_06   | Et c'est d'ailleurs l'essentiel des combats, en plus des tirs d'artillerie et des tirs de missiles à partir de la nuit.
+[376.08s - 378.74s] | SPEAKER_06   | Mais ce qui fait le plus de dégâts aujourd'hui, ce sont les drones.
+[379.71s - 383.59s] | SPEAKER_10   | Et alors justement, avec ce sommet européen, est-ce que ça peut être décidé, voté ?
+[383.59s - 390.27s] | SPEAKER_10   | Est-ce que ça peut aller vite ? Parce que parfois, l'Union européenne prend le temps qu'il faut pour ce genre de décision.
+[390.27s - 409.62s] | SPEAKER_06   | Je l'espère, M. le Président. Je crois que M. Salam Dalian a annoncé son plan Réarm'Europe à 800 milliards d'euros. Aucun euro n'a pour l'instant été dépensé. Vous avez un premier outil financier qui s'appelle CEDIP pour European Defense, qui est un programme d'un milliard 600 millions.
+[409.62s - 420.26s] | SPEAKER_06   | On est toujours en énonciation pour savoir quel pourcentage de composants européens doivent comprendre ces matériels achetés par l'argent européen.
+[420.80s - 428.14s] | SPEAKER_06   | Et ensuite, vous avez un autre système qui s'appelle Security Action for Europe, SAFE, 150 milliards d'euros.
+[428.56s - 431.20s] | SPEAKER_06   | Là, ce sont des prêts à des taux intéressants.
+[431.84s - 434.66s] | SPEAKER_06   | Cet argent n'a toujours pas été prêté, entre guillemets.
+[434.96s - 437.74s] | SPEAKER_10   | Donc ça pourrait prendre du temps si je vous suis.
+[437.74s - 439.36s] | SPEAKER_10   | Le comité militaire de l'OTAN.
+[439.36s - 442.56s] | SPEAKER_10   | est en ce moment réuni à Riga en Lettonie.
+[442.86s - 445.60s] | SPEAKER_10   | Il y a notamment le président de l'Estonie qui participe.
+[446.06s - 449.95s] | SPEAKER_10   | Qu'est-ce qu'on peut attendre de ce type de réunion ?
+[449.95s - 453.09s] | SPEAKER_06   | De ce type de réunion, on peut attendre des décisions qui sont prises, en effet.
+[453.75s - 456.79s] | SPEAKER_06   | Parce que ce que disait votre reportage, c'est que ça nécessite,
+[456.91s - 458.99s] | SPEAKER_06   | une telle structure nécessite une structure de commandement.
+[459.43s - 462.31s] | SPEAKER_06   | Alors soit ça peut être le commandement de l'OTAN,
+[462.87s - 466.33s] | SPEAKER_06   | soit ça peut être l'état-major de l'Union européenne qui coordonne l'action.
+[466.33s - 469.85s] | SPEAKER_06   | Parce que l'Union européenne, c'est 27 états membres,
+[469.85s - 475.95s] | SPEAKER_06   | coordonner l'action du 27 Etats membres pour protéger son ciel et les frontières.
+[476.47s - 480.97s] | SPEAKER_06   | En effet, ça demande de l'organisation, de la coopération et puis de la décision.
+[482.00s - 485.94s] | SPEAKER_10   | Merci Christophe Gomart d'avoir accepté notre invitation.
+[487.27s - 490.35s] | SPEAKER_10   | Le quotidien des Iraniens était compliqué, il risque d'empirer.
+[490.35s - 495.35s] | SPEAKER_10   | Le Conseil de sécurité des Nations Unies rétablit à partir d'aujourd'hui les sanctions internationales
+[496.09s - 498.13s] | SPEAKER_10   | qui avaient été suspendues en 2015.
+[498.13s - 506.15s] | SPEAKER_10   | Les Européens voulaient des gages sur le programme nucléaire iranien. Londres, Paris, Berlin estiment que le compte n'y est pas. Sophie Goldstein.
+[507.99s - 520.45s] | SPEAKER_01   | Quatre voix pour, neuf contre et deux abstentions. La résolution présentée par la Chine et la Russie destinée à prolonger de six mois l'accord sur le nucléaire iranien de 2015 est donc rejetée.
+[520.45s - 542.91s] | SPEAKER_05   | « À notre grand regret, l'Iran a persisté dans son attitude de refus. Nous attendions des gestes, mais des gestes concrets et précis. L'Iran n'en a produit aucun qui soit vraiment concret et précis. Nous avons cherché un accord immédiat. L'Iran a préféré renvoyer à des négociations ultérieures. »
+[542.91s - 550.19s] | SPEAKER_01   | Début septembre, l'Iran a accepté un nouveau cadre de coopération avec l'Agence internationale de l'énergie atomique
+[550.19s - 555.93s] | SPEAKER_01   | et ce, après avoir suspendu ses relations à la suite des attaques israéliennes et américaines de juin.
+[556.57s - 561.43s] | SPEAKER_01   | Mais les conditions posées par les Européens, reprise des négociations avec Washington,
+[562.09s - 566.05s] | SPEAKER_01   | accès des inspecteurs de l'agence onusienne aux sites nucléaires sensibles,
+[566.05s - 572.79s] | SPEAKER_01   | Nathan Sfordo et Hispahan notamment, et sécurisation du stock d'uranium enrichi n'ont pas abouti.
+[572.91s - 581.01s] | SPEAKER_01   | Pour Téhéran, sauf coup de théâtre de dernière minute, c'est donc le retour dès ce samedi soir des sanctions économiques levées en 2015,
+[581.57s - 588.07s] | SPEAKER_01   | le fameux mécanisme de snapback qui prévoit le rétablissement des pénalités dans un délai de 30 jours.
+[588.45s - 597.33s] | SPEAKER_01   | Une mauvaise nouvelle pour les Iraniens et pour le régime des Mollahs qui accuse Washington d'avoir trahi la diplomatie et les Européens de l'avoir enterré.
+[597.33s - 612.77s] | SPEAKER_04   | « L'Iran ne cédera jamais à la pression. Nous ne répondons qu'au respect. Le choix est clair, escalade ou diplomatie. La responsabilité incombe à ceux qui ont rompu leurs engagements et porté atteinte aux droits internationaux. »
+[612.77s - 618.21s] | SPEAKER_01   | Dans l'immédiat, Téhéran rappelle ses ambassadeurs à Berlin, Paris et Londres pour consultation.
+[619.15s - 623.77s] | SPEAKER_01   | Cette semaine encore, l'Iran réitéré ne pas chercher à fabriquer l'arme atomique,
+[624.23s - 629.67s] | SPEAKER_01   | malgré les doutes des Occidentaux et les certitudes d'Israël, considérées comme puissance nucléaire.
+[630.97s - 636.83s] | SPEAKER_10   | C'était il y a un an, jour pour jour, Hassan Nasrallah a été tué à Beyrouth par une frappe israélienne.
+[636.83s - 642.83s] | SPEAKER_10   | Une démonstration de force du Hezbollah. Des milliers de personnes sont rassemblées devant le mausolée de leur chef.
+[642.97s - 647.17s] | SPEAKER_10   | Aujourd'hui, le Hezbollah qui avait appelé les Libanais a commémoré cette date anniversaire.
+[647.61s - 651.77s] | SPEAKER_10   | Et malgré l'opposition du gouvernement, de nombreux hommages ont été rendus.
+[651.93s - 653.41s] | SPEAKER_10   | Images commentées par Mévalo.
+[655.94s - 660.38s] | SPEAKER_13   | Ils sont des centaines, écrit leur fidélité à celui qu'ils ont perdu.
+[662.68s - 666.08s] | SPEAKER_13   | La mort ne nous fait pas peur, pas plus qu'Israël ou les Etats-Unis.
+[666.08s - 669.10s] | SPEAKER_13   | Nous restons fidèles à notre engagement envers Hassan Nasrallah.
+[669.68s - 675.10s] | SPEAKER_13   | Nous nous battrons pour lui. Nous ne céderons pas notre terre et nous ne rendrons pas nos armes.
+[676.72s - 683.44s] | SPEAKER_13   | Une cérémonie, son et lumière, organisée vendredi soir à la veille du premier anniversaire de la mort du chef historique du Hezbollah
+[683.44s - 687.64s] | SPEAKER_13   | sur le site même de la frappe israélienne qui l'a tué dans le sud de Beyrouth.
+[688.24s - 692.66s] | SPEAKER_13   | Des cercueils symbolisent les victimes de la guerre entre Israël et le mouvement islamiste libanais.
+[695.14s - 698.70s] | SPEAKER_15   | J'ai perdu mes deux yeux, mais cela ne m'a pas affecté.
+[699.42s - 703.50s] | SPEAKER_15   | Lorsque nous avons perdu Hassan Nasrallah, cela nous a profondément touchés.
+[704.77s - 708.67s] | SPEAKER_15   | Mais son martyr et celui de tous les commandants nous ont rendus plus forts.
+[709.07s - 711.51s] | SPEAKER_15   | Et si Dieu le veut, nous mènerons à la victoire.
+[713.95s - 719.89s] | SPEAKER_13   | Jeudi, des milliers de partisans du Hezbollah s'étaient déjà rassemblés sur la corniche de Beyrouth, près du rocher aux pigeons.
+[721.64s - 727.74s] | SPEAKER_13   | En dépit de l'interdiction du gouvernement libanais, les portraits d'Hassan Nasrallah et de son successeur désigné Hachem Safieddine,
+[727.74s - 732.96s] | SPEAKER_13   | tués une semaine après lui, ont été projetés sur ce site emblématique de la capitale libanaise.
+[733.44s - 735.86s] | SPEAKER_13   | Une démonstration de force et de résistance.
+[736.74s - 742.04s] | SPEAKER_13   | A la tribune des Nations Unies le lendemain, Benyamin Netanyahou lance un appel à l'exécutif libanais.
+[742.40s - 747.68s] | SPEAKER_08   | Nous avons besoin de plus que des mots.
+[748.77s - 753.07s] | SPEAKER_08   | Si le Liban prend des mesures véritables et durables pour désarmer le Hezbollah,
+[753.91s - 755.65s] | SPEAKER_08   | je suis sûr qu'une paix durable est possible.
+[755.65s - 759.65s] | SPEAKER_08   | D'ici là, nous prendrons toutes les mesures nécessaires pour nous défendre.
+[760.91s - 765.93s] | SPEAKER_13   | Sous pression américaine, le gouvernement libanais a chargé l'armée d'élaborer un plan de désarmement du Hezbollah.
+[766.35s - 773.49s] | SPEAKER_13   | Mais ce dernier conditionne toute discussion sur ces armes à un retrait israélien du sud du Liban et à l'arrêt des attaques israéliennes.
+[775.26s - 779.06s] | SPEAKER_10   | Le Hamas aurait accepté l'accord sur Gaza soutenu par Donald Trump.
+[779.22s - 782.92s] | SPEAKER_10   | Information révélée par le quotidien israélien Aretz aujourd'hui.
+[782.92s - 789.02s] | SPEAKER_10   | Voilà qui survient juste après cette déclaration du président américain. C'était hier soir à la Maison-Blanche.
+[790.56s - 802.44s] | SPEAKER_08   | Il semble que nous ayons conclu un accord sur Gaza. Nous vous tiendrons informés. Je pense que cet accord permettra de récupérer les otages et mettra fin à la guerre.
+[803.04s - 809.46s] | SPEAKER_08   | Cet accord sera synonyme de paix. Je pense que nous avons conclu un accord. Ce sera le huitième, Peter. Pas mal ?
+[809.46s - 813.06s] | SPEAKER_10   | Voilà le huitième, il faut donc rester très prudent.
+[813.16s - 814.08s] | SPEAKER_10   | Bonsoir Slimane Zeguido.
+[814.10s - 814.46s] | SPEAKER_09   | Bonsoir.
+[814.82s - 820.08s] | SPEAKER_10   | Alors cet accord, il a été présenté cette semaine à New York par Steve Witkoff,
+[820.18s - 822.90s] | SPEAKER_10   | à l'émissaire spécial de Donald Trump, 21 points.
+[823.34s - 825.62s] | SPEAKER_10   | Qu'est-ce qu'il y a dans cet accord ?
+[825.62s - 831.20s] | SPEAKER_14   | Alors cet accord de 21 points, effectivement, propose donc un arrêt des combats
+[831.20s - 835.76s] | SPEAKER_14   | et ensuite la libération dans les 48 heures, la libération de tous les otages,
+[835.76s - 840.40s] | SPEAKER_14   | la remise des dépouilles de ceux qui sont morts.
+[840.80s - 846.08s] | SPEAKER_14   | Et ensuite, l'armée israélienne entreprendrait un retrait progressif de toute la bande de Gaza,
+[846.60s - 849.30s] | SPEAKER_14   | moyennant auparavant un cessez-le-feu permanent.
+[849.64s - 852.48s] | SPEAKER_14   | Ça, c'était une des demandes du Hamas.
+[853.56s - 862.10s] | SPEAKER_14   | Et ensuite, la bande de Gaza, sa gestion ne serait pas livrée à l'autorité palestinienne qui est à Ramallah,
+[862.10s - 874.22s] | SPEAKER_14   | séparés de 55 km de la bande de Gaza, mais Gaza serait mise sous les auspices d'un organisme international créé par les Américains,
+[874.52s - 878.02s] | SPEAKER_14   | mais dans lequel figureraient peut-être des Palestiniens, des Égyptiens.
+[878.42s - 883.34s] | SPEAKER_14   | Cet organisme serait établi en Égypte pour gérer la bande de Gaza.
+[884.06s - 889.96s] | SPEAKER_14   | Et on ne dit pas avec quel argent cette bande de Gaza serait gérée.
+[889.96s - 901.40s] | SPEAKER_14   | On dit par exemple que les Gazaouis ne seraient pas contraints de quitter la bande de Gaza, sauf ceux qui le voudraient, auquel cas ils seraient encouragés.
+[901.94s - 913.54s] | SPEAKER_14   | Mais on peut détailler les différents points. Ce qui ressort, ce qui est fondamental dans ce plan, c'est qu'un, il fait doublon avec celui que la France et l'Arabie saoudite
+[913.54s - 921.34s] | SPEAKER_14   | avait proposé 48 heures avant à l'ONU et qui est basé sur les fondements du droit international.
+[921.90s - 926.22s] | SPEAKER_14   | C'est-à-dire le Hamas se retirer définitivement du pouvoir.
+[926.64s - 928.60s] | SPEAKER_14   | Là, il y a un consensus arabe.
+[928.96s - 935.04s] | SPEAKER_14   | Ensuite, Gaza serait reconnectée à la Cisjordanie et à l'autorité palestinienne
+[935.04s - 940.06s] | SPEAKER_14   | et non pas dirigée par un organisme international un peu anonyme et informel.
+[940.06s - 944.22s] | SPEAKER_10   | Oui, vous le dites, qui serait basée en Égypte, selon ce plan.
+[944.44s - 946.74s] | SPEAKER_10   | Et là, on parle du retour de Tony Blair.
+[946.90s - 950.26s] | SPEAKER_10   | Mais que vient faire Tony Blair dans cette affaire ?
+[950.26s - 952.60s] | SPEAKER_14   | Eh oui, on parle de Tony Blair parce que Tony Blair,
+[952.80s - 956.52s] | SPEAKER_14   | qui s'est rendu définitivement impopulaire au Moyen-Orient
+[956.52s - 960.82s] | SPEAKER_14   | depuis qu'il avait accepté d'accompagner George Bush dans l'invasion de l'Irak en 2003,
+[961.52s - 967.52s] | SPEAKER_14   | a ensuite reçu une mission de gérer le processus de paix israélo-palestinien.
+[967.52s - 980.60s] | SPEAKER_14   | Mais il a été, je veux dire, le souvenir qu'il a laissé, c'est le souvenir d'un homme très mandat qui n'a absolument pas fait avancer d'un iota le processus de paix.
+[980.94s - 989.90s] | SPEAKER_14   | Donc là, sa grande figure revient à l'horizon. Mais tout le monde est dubitatif parce que l'homme est tellement impopulaire.
+[989.90s - 1002.08s] | SPEAKER_14   | Ce qui est important, ce qui ressort, c'est que dans ce plan, et vraiment j'ai lu tous les points, le problème palestinien tel qu'il ressort de ce plan, ce n'est pas un problème national.
+[1002.58s - 1008.94s] | SPEAKER_14   | Les Palestiniens ne sont pas un peuple, ne sont pas une nation qui requiert un État que le droit international le reconnaît.
+[1008.94s - 1025.30s] | SPEAKER_14   | C'est une population qui a besoin d'être aidée, soulagée, prise en charge et relogée de façon humaine afin de faire monter la prospérité économique plutôt que les droits politiques et les droits nationaux.
+[1025.30s - 1030.96s] | SPEAKER_10   | Voilà pour ce plan américain qui a été présenté par Steve Witkoff. On verra s'il est mis en place ou pas.
+[1030.96s - 1033.30s] | SPEAKER_10   | Merci beaucoup, Sylvain, pour ce décryptage.
+[1033.42s - 1038.48s] | SPEAKER_10   | Et à noter qu'à l'instant, Sergueï Lavrov, le ministre des Affaires étrangères russe,
+[1038.66s - 1042.54s] | SPEAKER_10   | accuse Israël de vouloir faire exploser, je cite, le Proche-Orient.
+[1043.34s - 1044.54s] | SPEAKER_10   | Jour de vote au Gabon.
+[1044.70s - 1048.88s] | SPEAKER_10   | Premier tour des élections législatives et locales après une campagne électorale plutôt sobre.
+[1048.88s - 1051.54s] | SPEAKER_10   | L'argent a fait défaut, même selon plusieurs États-majors.
+[1051.94s - 1054.94s] | SPEAKER_10   | Aucun incident majeur n'a été déclaré.
+[1055.71s - 1059.45s] | SPEAKER_10   | À Madagascar, le limogé du ministre de l'Énergie n'aura pas suffi.
+[1059.45s - 1062.33s] | SPEAKER_10   | Un nouvel appel à manifester a été lancé pour aujourd'hui.
+[1062.63s - 1067.83s] | SPEAKER_10   | Malgré l'interdiction des autorités, ces manifestants dénoncent les coupures d'eau et d'électricité.
+[1068.25s - 1071.85s] | SPEAKER_10   | Un mouvement de colère lancé sur les réseaux sociaux par le mouvement Gen Z.
+[1072.21s - 1074.47s] | SPEAKER_10   | Un mouvement qui s'inspire un peu de ce qui s'est passé au Népal.
+[1074.83s - 1078.25s] | SPEAKER_10   | Jeudi, les manifestations tournaient à l'affrontement avec une dizaine de morts.
+[1078.63s - 1080.29s] | SPEAKER_10   | Il y a eu aussi des pillages.
+[1080.37s - 1082.33s] | SPEAKER_10   | Reportage de notre correspondante Gaëlle Borgia.
+[1084.50s - 1086.14s] | SPEAKER_09   | Un décor apocalyptique.
+[1086.48s - 1089.94s] | SPEAKER_09   | C'est tout ce qui reste de ce centre commercial chinois ouvert il y a moins d'un an.
+[1090.52s - 1095.30s] | SPEAKER_09   | Téléphone, matériel informatique, mobilier, tout a été emporté ou saccagé.
+[1095.84s - 1098.30s] | SPEAKER_09   | Slouf a assisté impuissant aux scènes de chaos.
+[1098.84s - 1103.08s] | SPEAKER_09   | Son supérieur, un ressortissant chinois dont l'appartement se trouvait au-dessus de son magasin,
+[1103.48s - 1105.58s] | SPEAKER_09   | a fui vers l'aéroport à l'arrivée des émeutiers.
+[1106.12s - 1108.56s] | SPEAKER_09   | Selon lui, les forces de l'ordre n'ont rien pu faire.
+[1111.96s - 1116.58s] | SPEAKER_16   | La vérité, c'est qu'on ne peut pas blâmer les forces de l'ordre car elles étaient trop peu nombreuses
+[1116.58s - 1119.08s] | SPEAKER_16   | et elle ne pouvait pas empêcher les gens d'entrer ici
+[1119.08s - 1122.76s] | SPEAKER_16   | parce qu'il y avait beaucoup trop de monde qui venait d'Ambuy Manarina.
+[1125.00s - 1129.26s] | SPEAKER_16   | D'autres venaient d'Ankurudjan et aussi de 67 hectares.
+[1130.38s - 1132.16s] | SPEAKER_16   | Il était impossible de les stopper.
+[1135.06s - 1137.30s] | SPEAKER_16   | Les forces de l'ordre ont fait ce qu'elles pouvaient.
+[1138.48s - 1142.68s] | SPEAKER_16   | Elles ont fait des tirs de sommation, mais c'était inutile.
+[1142.68s - 1152.28s] | SPEAKER_09   | Dans ce centre commercial, les émeutis ont désaussé le siège de l'entreprise publicitaire appartenant au président de la République.
+[1152.70s - 1155.92s] | SPEAKER_09   | Le lendemain, des partisans du mouvement Gen Z nettoient les dégâts.
+[1156.20s - 1161.54s] | SPEAKER_09   | Une initiative vue également au Népal après la mobilisation qui a fortement influencé les malgaches.
+[1162.27s - 1167.95s] | SPEAKER_00   | Je suis venue aujourd'hui pour prouver que notre génération Z n'est pas une mauvaise génération.
+[1167.95s - 1171.93s] | SPEAKER_00   | parce que nous on veut que le bien du pays, on veut que tout se rétablisse,
+[1172.01s - 1177.41s] | SPEAKER_00   | on veut juste que Madagascar soit guéri de tous nos maux, de tout ce qui se passe ici,
+[1177.53s - 1180.37s] | SPEAKER_00   | la corruption, les délestages, les coupures, tout et tout.
+[1181.25s - 1184.59s] | SPEAKER_09   | Dans cette boutique de vêtements, la responsable fustige un pillage
+[1184.59s - 1186.95s] | SPEAKER_09   | qui n'a plus rien à voir avec les revendications initiales.
+[1190.01s - 1194.97s] | SPEAKER_12   | Ils n'étaient pas vraiment intéressés par les revendications de rétablir l'électricité ou l'eau,
+[1194.97s - 1198.59s] | SPEAKER_12   | Mais ils sont entrés dans notre enceinte juste pour voler.
+[1199.43s - 1202.67s] | SPEAKER_12   | Ils pensent qu'on est riches et qu'il n'y aura pas d'impact sur nous.
+[1203.03s - 1206.51s] | SPEAKER_12   | Mais au final, ça nous impacte car toute notre vie est ici.
+[1207.21s - 1208.57s] | SPEAKER_12   | On se retrouve tous au chômage.
+[1211.31s - 1214.31s] | SPEAKER_12   | On ne sait pas combien de temps il va falloir pour récupérer tout ça.
+[1217.83s - 1221.25s] | SPEAKER_09   | Le président Hadzouel s'est exprimé 24 heures après les émeutes.
+[1221.73s - 1224.15s] | SPEAKER_09   | Il a annoncé le limogéage de son ministre de l'énergie
+[1224.15s - 1227.11s] | SPEAKER_09   | et s'est dit prêt à recevoir les jeunes et à les écouter.
+[1228.78s - 1232.10s] | SPEAKER_10   | Les mondiaux de cyclisme sur route, ça se passe à Kigali, au Rwanda,
+[1232.28s - 1233.42s] | SPEAKER_10   | et personne ne s'y attendait.
+[1233.56s - 1237.68s] | SPEAKER_10   | C'est la canadienne Magdalen Vallière qui a été sacrée championne du monde.
+[1238.14s - 1242.06s] | SPEAKER_10   | Surprise et déception pour la française Pauline Ferrand-Prévot
+[1242.06s - 1244.26s] | SPEAKER_10   | qui s'était imposée au Tour de France, je vous le rappelle.
+[1244.74s - 1247.12s] | SPEAKER_10   | Et dans un instant, on se retrouve pour notre grand angle.
+[1247.12s - 1251.08s] | SPEAKER_10   | On va s'intéresser à l'Irak qui est un peu sorti des radars médiatiques.
+[1251.44s - 1253.90s] | SPEAKER_10   | Un pays sous emprise de ces milices chiites.
+[1253.90s - 1262.14s] | SPEAKER_10   | Nous recevons Anne Poiré qui a réalisé un documentaire sur le sujet et aussi le chercheur franco-iraquien Adel Bakawan.
+[1262.40s - 1264.26s] | SPEAKER_10   | Il y aura aussi notre rendez-vous culture. A tout de suite.

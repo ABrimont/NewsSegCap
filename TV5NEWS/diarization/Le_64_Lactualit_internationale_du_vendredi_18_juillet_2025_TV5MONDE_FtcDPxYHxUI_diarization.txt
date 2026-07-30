@@ -1,0 +1,296 @@
+INTERVALLE           | LOCUTEUR     | TEXTE
+----------------------------------------------------------------------------------------------------
+[000.54s - 009.18s] | SPEAKER_05   | Vous regardez 64 minutes, nous sommes vendredi, ravis de vous retrouver.
+[009.78s - 013.12s] | SPEAKER_05   | A la une, pas de cessez-le-feu qui tiennent à Soida en Syrie.
+[013.38s - 015.00s] | SPEAKER_05   | Des violences ont encore éclaté aujourd'hui.
+[015.62s - 018.64s] | SPEAKER_05   | Les groupes tribaux proches du pouvoir affrontent des druzes.
+[018.96s - 022.26s] | SPEAKER_05   | Près de 400 corps apportés à l'hôpital de la ville depuis lundi.
+[022.42s - 023.92s] | SPEAKER_05   | L'ONU réclame des enquêtes.
+[024.68s - 027.82s] | SPEAKER_05   | L'Union européenne renforce ses sanctions contre Moscou.
+[028.24s - 033.04s] | SPEAKER_05   | 18e paquet de sanctions et une cible toute choisie, la manne pétrolière russe.
+[033.04s - 039.12s] | SPEAKER_05   | Bruxelles qui peut compter sur le soutien de Londres qui se joue en mouvement et qui espère le ralliement de Washington.
+[040.02s - 047.40s] | SPEAKER_05   | La Folinati en Suisse, l'équipe féminine de football joue sa place en demi-finale de l'Euro ce soir à Berne face aux Espagnols.
+[047.40s - 054.10s] | SPEAKER_05   | C'est historique Berne où nous retrouverons Massimo Lorenzi, rédacteur en chef du service des sports de notre partenaire la RTS.
+[054.28s - 055.10s] | SPEAKER_05   | A tout à l'heure Massimo.
+[056.84s - 060.34s] | SPEAKER_05   | Et ils adorent faire de la physique, ils excellent dans cette matière.
+[060.34s - 064.50s] | SPEAKER_05   | Des jeunes venus du monde entier participent aux 55e Olympiades de physique.
+[064.94s - 068.14s] | SPEAKER_05   | C'est à Paris. Alors à quoi sert ce type de compétition ?
+[068.14s - 071.94s] | SPEAKER_05   | Peut-être à repérer de futurs prix Nobel, comme le français Serge Haroche.
+[072.32s - 078.20s] | SPEAKER_05   | C'est l'invité du Grand Angle avec Mathurin Rouen, médaille d'argent aux IFO 2023 au Japon.
+[079.03s - 082.23s] | SPEAKER_05   | Enfin, avant-dernière soirée du Montreux Jazz Festival.
+[082.43s - 084.79s] | SPEAKER_05   | Quel bilan pour cette 59e édition ?
+[084.79s - 089.49s] | SPEAKER_05   | Nous serons en direct avec Mathieu Jaton, directeur de ce festival emblématique suisse.
+[089.49s - 092.17s] | SPEAKER_05   | C'est la chroniculture de Pascal Pogbo.
+[095.60s - 099.76s] | SPEAKER_05   | La ville de Souaïda va-t-elle marquer l'échec du nouvel homme fort syrien ?
+[099.76s - 103.12s] | SPEAKER_05   | Ahmed Al-Shara n'a eu de cesse de donner des gages à la communauté internationale.
+[104.28s - 110.34s] | SPEAKER_05   | Mais les affrontements entre des groupes tribaux et des druzes ont repris ce vendredi dans cette ville du sud-ouest de la Syrie.
+[110.78s - 112.80s] | SPEAKER_05   | Et l'armée syrienne est à la peine.
+[112.96s - 113.38s] | SPEAKER_05   | Karine Henry.
+[114.93s - 118.05s] | SPEAKER_16   | Ils arrivent de Hama, une ville du centre du pays.
+[118.63s - 120.39s] | SPEAKER_16   | Ils viennent prêter main forte aux Bédouins.
+[120.39s - 122.01s] | SPEAKER_16   | Et ils ne sont pas les seuls.
+[122.01s - 127.59s] | SPEAKER_16   | d'autres afflux de plus loin encore, de Deir ez-Zor ou de Bukamal, à la frontière de l'Irak,
+[128.17s - 130.53s] | SPEAKER_16   | des groupes tribaux arabes lourdement armés.
+[131.94s - 136.42s] | SPEAKER_11   | Nous sommes venus soutenir notre peuple bédouin et nous avons libéré le village d'Al-Masra.
+[136.70s - 141.84s] | SPEAKER_11   | Nous progressons et nous ne dormirons pas cette nuit tant que nous n'aurons pas libéré toute la région de Souaïda.
+[142.52s - 145.02s] | SPEAKER_16   | Des fumées noires s'élèvent au-dessus d'Al-Masra.
+[145.60s - 149.42s] | SPEAKER_16   | Maisons, commerces et voitures brûlées signent que les combats ont repris.
+[150.10s - 153.86s] | SPEAKER_16   | Ce village druse est désormais sous le contrôle des Bédouins et de leurs alliés.
+[154.62s - 156.72s] | SPEAKER_16   | Le cessez-le-feu était trop fragile.
+[157.46s - 161.80s] | SPEAKER_16   | En moins d'une semaine, les violences communautaires ont fait des centaines de morts et de blessés.
+[162.28s - 166.40s] | SPEAKER_16   | À l'hôpital de Souéda, les victimes sont soignées avec les moyens du bord.
+[167.04s - 169.74s] | SPEAKER_16   | Dans la ville même, la situation est catastrophique.
+[170.10s - 171.70s] | SPEAKER_16   | Plus d'eau, ni d'électricité.
+[172.20s - 173.52s] | SPEAKER_16   | Les communications sont coupées.
+[173.52s - 176.84s] | SPEAKER_16   | Il n'y a même plus de lait pour les nourrissons, racontent les habitants.
+[177.74s - 183.00s] | SPEAKER_16   | Les forces gouvernementales qui s'étaient déployées dans la région se sont retirées il y a un peu plus de 24 heures.
+[183.44s - 187.08s] | SPEAKER_16   | Des témoins et des humanitaires les accusent d'avoir pris le parti des Bédouins
+[187.08s - 190.72s] | SPEAKER_16   | et d'avoir commis des exactions contre la minorité de ruses.
+[191.66s - 194.86s] | SPEAKER_16   | Les Nations Unies ont demandé que cesse cette effusion de sang.
+[195.58s - 200.68s] | SPEAKER_04   | Des enquêtes indépendantes, rapides et transparentes doivent être menées sur toutes les violations.
+[200.68s - 204.32s] | SPEAKER_04   | Tous les responsables doivent être amenés à rendre des comptes.
+[205.27s - 214.73s] | SPEAKER_16   | Contrairement à ce que le ministère syrien de l'Intérieur avait d'abord annoncé, les forces de sécurité ne se prépareraient pas à rouler à nouveau vers la ville de Suéda.
+[216.62s - 220.00s] | SPEAKER_05   | La guerre en Ukraine, une nouvelle nuit d'offensive de part et d'autre.
+[220.32s - 228.22s] | SPEAKER_05   | La Russie a lancé 35 drones d'attaque la nuit dernière alors que Kiev a ciblé la région de Moscou avec au moins 73 drones.
+[228.36s - 232.86s] | SPEAKER_05   | Ils ont été interceptés et détruits selon le ministère de la Défense russe.
+[233.64s - 237.40s] | SPEAKER_05   | La France est-elle prête à former de nouveaux pilotes de chasse ukrainiens ?
+[237.40s - 240.36s] | SPEAKER_05   | C'est ce qu'affirme Volodymyr Zelensky, le président ukrainien,
+[240.44s - 246.08s] | SPEAKER_05   | qui se félicite des nouvelles sanctions adoptées par l'Union européenne dans le viseur, le pétrole russe.
+[246.14s - 247.86s] | SPEAKER_05   | Le détail avec Antoine Delpierre.
+[248.96s - 252.46s] | SPEAKER_01   | Ni la menace de veto jusqu'au dernier moment de la Slovaquie,
+[252.46s - 257.08s] | SPEAKER_01   | ni les réticences de Donald Trump n'auront rendu frileux les Européens.
+[257.68s - 265.20s] | SPEAKER_01   | Le 18e paquet de sanctions adopté par Bruxelles contre la Russie depuis son invasion de l'Ukraine est l'un des plus sévères.
+[265.54s - 274.52s] | SPEAKER_14   | La seule façon de pouvoir mettre fin à cette guerre, de remettre les parties autour de la table des négociations et de créer les conditions d'une paix juste et durable en Europe,
+[275.00s - 281.60s] | SPEAKER_14   | c'est d'accroître fondamentalement la pression sur la Russie sur le plan militaire en continuant les livraisons d'armes à l'Ukraine qui se défend courageusement
+[281.60s - 286.76s] | SPEAKER_14   | et sur le plan économique avec les sanctions et ce 18e paquet de sanctions est une avancée.
+[287.08s - 294.98s] | SPEAKER_01   | Ce plan prévoit d'accentuer la mesure prise par le G7 fin 2022 qui interdit à toute entreprise de vendre du pétrole russe,
+[295.08s - 299.78s] | SPEAKER_01   | essentiel pour financer la guerre du Kremlin, au-dessus d'un certain prix sous peine de sanction.
+[300.22s - 304.14s] | SPEAKER_01   | Les Européens l'ont abaissé ce vendredi à un peu plus de 45 dollars.
+[304.64s - 310.98s] | SPEAKER_01   | C'est 15% de moins que le prix moyen pour un baril de pétrole russe sur le marché, plutôt orienté à la baisse actuellement.
+[311.18s - 316.72s] | SPEAKER_01   | Si cette baisse se confirmait, le mécanisme prévoit de suivre la tendance en indexant le prix plancher,
+[317.08s - 322.94s] | SPEAKER_01   | Un nouveau train de sanctions, inutile s'il n'était pas aussi visé les navires de la flotte fantôme russe
+[322.94s - 326.76s] | SPEAKER_01   | par laquelle Moscou exporte son pétrole malgré ses mesures restrictives.
+[327.12s - 330.84s] | SPEAKER_01   | Les 27 ont donc ajouté 105 pétroliers à leur liste noire,
+[331.16s - 333.54s] | SPEAKER_01   | ainsi que plusieurs sociétés étrangères les exploitant,
+[333.90s - 338.62s] | SPEAKER_01   | ou bien encore pour la première fois, une raffinerie en Inde appartenant à un groupe russe.
+[340.05s - 344.49s] | SPEAKER_01   | Selon des diplomates à Bruxelles, d'autres pays du G7, dont le Japon ou le Canada,
+[344.49s - 349.85s] | SPEAKER_01   | pourraient rallier ce nouveau mécanisme, même si les Européens entendent désormais se montrer à la manœuvre
+[349.85s - 354.95s] | SPEAKER_01   | sans attendre l'aval de leur partenaire, au premier rang desquels l'Amérique de Donald Trump.
+[355.65s - 361.73s] | SPEAKER_13   | Les États-Unis restent notre allié le plus important hors d'Europe dans un monde géopolitiquement perturbé.
+[362.11s - 366.07s] | SPEAKER_13   | Mais il est indéniable que nous, Européens, devons reprendre les rênes.
+[366.69s - 370.55s] | SPEAKER_13   | Cela vaut non seulement pour les questions de politique de sécurité au sens strict,
+[370.77s - 372.99s] | SPEAKER_13   | mais aussi pour les questions de politiques économiques.
+[373.89s - 377.95s] | SPEAKER_01   | Pour l'heure, Washington reste sur cette annonce, ce lundi de Donald Trump,
+[378.31s - 383.27s] | SPEAKER_01   | un ultimatum de 50 jours lancé à Moscou pour faire la paix, sous peine d'alourdir ses sanctions.
+[383.89s - 387.73s] | SPEAKER_01   | Le Kremlin, de son côté, a réagi à l'annonce des nouvelles sanctions européennes,
+[387.85s - 390.81s] | SPEAKER_01   | précisant qu'il ferait en sorte d'en minimiser les conséquences
+[390.81s - 394.71s] | SPEAKER_01   | et menaçant d'effets négatifs les pays qui les ont imposés.
+[396.00s - 399.50s] | SPEAKER_05   | Berlin affiche sa fermeté en matière de politique migratoire.
+[399.50s - 404.62s] | SPEAKER_05   | 81 Afghans ont été expulsés vers leur pays. Ces hommes avaient été condamnés pénalement.
+[405.10s - 411.74s] | SPEAKER_05   | Une initiative dénoncée par l'ONU qui demande l'arrêt immédiat du renvoi forcé de tous les réfugiés et demandeurs d'asile afghans.
+[413.28s - 419.24s] | SPEAKER_05   | Serge Aklaoui est libre. Ce Français est resté 20 ans en prison. Il a été accueilli par son avocat à sa sortie.
+[419.84s - 427.04s] | SPEAKER_05   | Et voici ses premiers mots. L'espoir paie toujours. Il avait été condamné à mort en Indonésie pour trafic de drogue, ce qu'il avait toujours nié.
+[427.60s - 431.38s] | SPEAKER_05   | Serge Atlaoui avait été transféré en France en février dernier.
+[432.44s - 436.30s] | SPEAKER_05   | Autre libération à venir, celle de Georges Ibrahim Abdallah.
+[436.54s - 442.34s] | SPEAKER_05   | Ce militant libanais pro-palestinien pourra quitter sa cellule et le sol français le 25 juillet prochain.
+[442.72s - 444.46s] | SPEAKER_05   | Direction son pays, le Liban.
+[444.62s - 446.66s] | SPEAKER_05   | C'était l'un des plus anciens détenus en France.
+[447.20s - 449.36s] | SPEAKER_05   | Beyrouth salue cette décision de justice.
+[449.84s - 451.28s] | SPEAKER_05   | Israël la regrette.
+[451.64s - 455.10s] | SPEAKER_05   | Le principal intéressé, lui, remercie son comité de soutien.
+[455.10s - 467.90s] | SPEAKER_08   | Il faut voir les contradictions réelles qui existent. C'est en fonction de ces contradictions-ci, les camarades ont la capacité d'inscrire la mobilisation pour la libération du camarade incarcéré.
+[468.48s - 474.83s] | SPEAKER_08   | Ça marche, mais ça demande du temps. Et 40 ans, c'est beaucoup.
+[476.27s - 482.44s] | SPEAKER_05   | 40 ans de prison, la fin d'un imbroglio judiciaire que vous connaissez bien, Benjamin Barthes. Bonsoir.
+[482.58s - 483.06s] | SPEAKER_05   | Bonsoir.
+[483.06s - 489.36s] | SPEAKER_05   | Vous êtes journaliste au Monde, co-auteur de cette enquête, Georges Ibrahim Abdallah, prisonnier à vie de la raison d'État.
+[489.88s - 497.00s] | SPEAKER_05   | Alors libérable depuis plus de 20 ans, Georges Ibrahim Abdallah, toutes ces demandes de libération conditionnelle avaient été rejetées.
+[497.36s - 500.63s] | SPEAKER_05   | Vous vous attendiez à ce dénouement ?
+[500.63s - 507.31s] | SPEAKER_09   | Écoutez, il y a eu une telle succession de déceptions pour les soutiens de Georges Ibrahim Abdallah toutes ces dernières années
+[507.31s - 511.37s] | SPEAKER_09   | que les membres de son comité de soutien ne voulaient plus espérer.
+[511.37s - 518.21s] | SPEAKER_09   | Et vous l'avez dit, il y a eu en fait 11 demandes de remise en liberté conditionnelle depuis 1999,
+[518.45s - 527.55s] | SPEAKER_09   | parce qu'il était libérable depuis 1999, après avoir purgé la peine incompressible de 15 ans de sa peine de prison à perpétuité.
+[527.67s - 532.25s] | SPEAKER_05   | Oui, parce que condamné pour complicité dans l'assassinat d'un diplomate américain, d'un autre Israélien sur le sol français.
+[532.61s - 536.43s] | SPEAKER_05   | On le rappelle, on l'a un peu oublié, mais dans les années 80, c'était quand même l'ennemi public numéro un.
+[536.43s - 543.03s] | SPEAKER_09   | alors c'était il a été présenté par les pouvoirs publics et par une partie des médias comme l'ennemi
+[543.03s - 548.07s] | SPEAKER_09   | public numéro un parce que à l'époque robert pendreau qui était au ministère de l'intérieur
+[548.07s - 556.17s] | SPEAKER_09   | avait mis sur les épaules de sa famille les attentats les fameux attentats de 85 et 86 le
+[556.17s - 560.61s] | SPEAKER_09   | magasin tati la rue de rennes des attentats qui avait fait une dizaine de morts dans paris et qui
+[560.61s - 564.99s] | SPEAKER_09   | avait semé véritablement la panique dans la capitale française et donc robert pendreau
+[564.99s - 571.05s] | SPEAKER_09   | avait mis avait accusé la famille abdallah d'avoir commis ces attentats pour faire pression sur les
+[571.05s - 576.03s] | SPEAKER_09   | autorités françaises pour obtenir sa libération c'était totalement faux on a appris quelques mois
+[576.03s - 581.19s] | SPEAKER_09   | après la condamnation de georges ibrahim abdallah à la perpétuité qu'en fait ces attentats avaient
+[581.19s - 585.81s] | SPEAKER_09   | été commis par un tunisien manipulé par l'iran donc c'était un contexte totalement différent
+[585.81s - 591.45s] | SPEAKER_09   | donc il ya eu on l'a présenté on l'a construit comme un danger public alors que c'était un homme
+[591.45s - 599.67s] | SPEAKER_09   | qui menait un combat très circonstancié, un combat contre l'occupation du Liban par Israël.
+[599.85s - 603.59s] | SPEAKER_05   | En fait, il y avait des pressions des États-Unis, des pressions israéliennes aussi,
+[603.65s - 607.63s] | SPEAKER_05   | pour qu'il ne soit pas libéré. Pourquoi ? Parce qu'il était devenu un symbole ?
+[607.63s - 612.19s] | SPEAKER_09   | Georges Ibrahim Abdallah est un militant pro-palestinien, marxiste,
+[612.19s - 614.93s] | SPEAKER_09   | un marxiste pur et dur, vraiment canal historique,
+[615.43s - 619.39s] | SPEAKER_09   | qui se présente comme anti-sioniste et anti-impérialiste.
+[619.39s - 628.09s] | SPEAKER_09   | Donc il n'a jamais renié ses convictions. Et effectivement, les États-Unis, surtout, sont intervenus à plusieurs reprises dans la procédure.
+[628.47s - 632.91s] | SPEAKER_09   | À chaque demande de remise en liberté, les États-Unis faisaient savoir qu'ils étaient opposés à sa remise en liberté.
+[633.43s - 640.43s] | SPEAKER_09   | Notamment, il faut se rappeler qu'en 2013, il y a un câble du département d'État américain qui avait été fuité par Wikileaks,
+[640.43s - 648.87s] | SPEAKER_09   | où on voit qu'Hillary Clinton, secrétaire d'État à l'époque, demande expressément à Manuel Valls, ministre de l'Intérieur français de l'époque,
+[649.39s - 654.19s] | SPEAKER_09   | de s'opposer d'une certaine façon à la libération de Georges Abdallah.
+[654.23s - 657.49s] | SPEAKER_05   | Benjamin Barthes, vous l'avez rencontré, Georges Ibrahim Abdallah.
+[657.77s - 658.69s] | SPEAKER_05   | Alors justement, qu'est-ce que vous pensez ?
+[658.69s - 660.81s] | SPEAKER_05   | Justement que le rôle était trop grand pour lui ?
+[660.81s - 662.97s] | SPEAKER_05   | Qu'il a été un bouc émissaire ?
+[662.97s - 667.15s] | SPEAKER_09   | Écoutez, la décision de première instance qui avait été rendue l'année dernière
+[667.15s - 668.91s] | SPEAKER_09   | pour sa libération était très claire.
+[669.09s - 673.49s] | SPEAKER_09   | Elle disait que la durée de détention était devenue totalement disproportionnée.
+[673.95s - 674.91s] | SPEAKER_09   | Et effectivement, c'était le cas.
+[674.91s - 683.37s] | SPEAKER_09   | Et par ailleurs, cette décision réfutait complètement le fait que l'homme soit un risque pour l'ordre public français.
+[683.91s - 689.85s] | SPEAKER_09   | Elle disait tout au contraire que son maintien en détention faisait peser un risque sur l'ordre public,
+[689.91s - 695.11s] | SPEAKER_09   | dans la mesure où elle suscitait beaucoup de frustration dans les franges d'extrême-gauche,
+[695.19s - 697.41s] | SPEAKER_09   | qui étaient les principaux soutiens de Georges Abdallah.
+[697.67s - 700.79s] | SPEAKER_05   | En tout cas, il est obligé de retourner chez lui au Liban.
+[700.97s - 704.11s] | SPEAKER_05   | Vous comprenez aussi cette décision très radicale ?
+[704.11s - 714.37s] | SPEAKER_09   | Écoutez, de toute façon, c'était sa propre décision. Il a toujours demandé à finir ses jours dans son pays où il est attendu par sa famille et par de nombreux responsables politiques.
+[714.37s - 725.05s] | SPEAKER_09   | Donc je pense que son arrivée va être un moment de liesse au Liban. Après, la question, c'est qu'il va arriver dans un pays qui est très différent de celui qu'il a connu il y a plus de 40 ans.
+[725.05s - 728.99s] | SPEAKER_09   | et puis aussi à un pays qui est maintenu dans un état de tension permanent
+[728.99s - 732.79s] | SPEAKER_09   | par les bombardements israéliens qui se poursuivent en dépit du cessez-le-feu
+[732.79s - 735.25s] | SPEAKER_09   | qui a été conclu au début à la fin de l'année dernière.
+[735.75s - 738.33s] | SPEAKER_05   | Merci Benjamin Bard d'avoir accepté notre invitation
+[738.33s - 740.91s] | SPEAKER_05   | et on peut vous lire, je le rappelle, dans le journal français Le Monde.
+[741.69s - 745.35s] | SPEAKER_05   | La psychose, toujours à Madagascar, après la mort de 29 personnes,
+[745.35s - 748.63s] | SPEAKER_05   | elles avaient consommé de la nourriture suspecte lors d'un anniversaire.
+[749.19s - 750.35s] | SPEAKER_05   | Leurs familles veulent des explications.
+[751.15s - 755.03s] | SPEAKER_05   | Leurs proches ont-ils été victimes de botulisme ou d'un empoisonnement criminel ?
+[755.03s - 759.45s] | SPEAKER_05   | Les autorités maintiennent cette deuxième explication, mais cela reste très flou.
+[759.77s - 763.49s] | SPEAKER_05   | Notre correspondante Gaëlle Borgia, à l'origine de ces révélations, mène l'enquête.
+[765.87s - 768.17s] | SPEAKER_17   | Intoxication au botulisme ou empoisonnement.
+[768.59s - 773.35s] | SPEAKER_17   | Depuis l'anniversaire mortel du 14 juin dernier, ayant coûté la vie à au moins 29 personnes,
+[773.79s - 775.45s] | SPEAKER_17   | les familles ne savent toujours pas.
+[776.09s - 779.85s] | SPEAKER_17   | Sensation d'étouffement, incapacité à parler, vision trouble.
+[780.23s - 782.73s] | SPEAKER_17   | La majorité des victimes présentait les mêmes symptômes.
+[782.73s - 787.31s] | SPEAKER_17   | typique du botulisme, une bactérie alimentaire puissante et mortelle.
+[787.91s - 791.01s] | SPEAKER_17   | Depuis, les rumeurs et la psychose règnent dans la capitale.
+[794.58s - 799.52s] | SPEAKER_07   | Les consommations de produits frits ont beaucoup diminué depuis cette affaire d'intoxication alimentaire,
+[800.18s - 801.82s] | SPEAKER_07   | alors que les ingrédients nous coûtent cher.
+[804.32s - 806.74s] | SPEAKER_07   | Tous ceux qui contiennent de l'huile, ils n'achètent pas.
+[807.34s - 808.54s] | SPEAKER_07   | Ils ont simplement peur.
+[809.24s - 811.88s] | SPEAKER_17   | S'appuyant sur les analyses d'un laboratoire français,
+[811.88s - 818.20s] | SPEAKER_17   | les autorités affirment qu'il ne s'agit pas de botulisme, mais d'un poison tenu secret pour des raisons de sécurité.
+[818.94s - 821.60s] | SPEAKER_17   | Après enquête, nous avions identifié le laboratoire.
+[822.08s - 826.54s] | SPEAKER_17   | L'Institut de médecine légale de Strasbourg n'a pas la capacité de détecter le botulisme
+[826.54s - 830.08s] | SPEAKER_17   | et les analyses faites ne permettent pas de conclure à un empoisonnement.
+[830.78s - 833.70s] | SPEAKER_17   | Après avoir sollicité le ministre de la Santé à plusieurs reprises,
+[834.12s - 838.28s] | SPEAKER_17   | nous sommes autorisés à interroger des subordonnés pas directement impliqués dans le dossier.
+[838.28s - 844.32s] | SPEAKER_06   | « Non, je n'ai pas le nom, mais on m'a dit que c'est de l'empoisonnement.
+[844.64s - 848.70s] | SPEAKER_06   | Et moi, je ne veux pas savoir quel empoisonnement, puisque c'est l'empoisonnement, c'est l'empoisonnement.
+[848.96s - 853.76s] | SPEAKER_06   | Tout le monde peut empoisonner, peut-être qu'il y a beaucoup de poisons qu'on peut empoisonner. »
+[853.76s - 857.56s] | SPEAKER_17   | L'hypothèse du gouvernement se base sur un interrogatoire mené auprès des patients.
+[858.12s - 860.40s] | SPEAKER_17   | Tous auraient mangé un donut à l'anniversaire.
+[860.82s - 865.38s] | SPEAKER_17   | Les aliments cuits, donc exposés à la chaleur, éliminent automatiquement la bactérie.
+[865.88s - 868.88s] | SPEAKER_17   | principal argument des autorités pour écarter le botulisme,
+[869.32s - 870.78s] | SPEAKER_17   | sans analyse pour le confirmer.
+[871.36s - 876.72s] | SPEAKER_06   | Et jamais on n'a trouvé de toxines de botulisme dans une pâtisserie.
+[876.72s - 881.32s] | SPEAKER_06   | Si c'est une pâtisserie, à quoi bon d'insister sur analyse,
+[881.72s - 885.62s] | SPEAKER_06   | de chercher de botulisme dans quelque chose qu'on n'a pas trouvé ?
+[885.62s - 889.86s] | SPEAKER_17   | Selon nos informations, certains malades affirment ne pas avoir mangé de donuts.
+[890.56s - 893.74s] | SPEAKER_17   | En cas de botulisme, Madagascar ne dispose pas du remède.
+[894.32s - 897.94s] | SPEAKER_17   | Pour que l'Organisation mondiale de la santé fournisse le sérum antibotulinique,
+[898.34s - 901.14s] | SPEAKER_17   | les autorités doivent déclarer au moins un cas suspicieux.
+[903.32s - 905.48s] | SPEAKER_05   | Des pluies torrentielles frappent le Pakistan.
+[905.88s - 910.64s] | SPEAKER_05   | Nous sommes en pleine mousson, mais les inondations qui ont suivi ont ravagé l'est du pays.
+[911.04s - 914.06s] | SPEAKER_05   | Au moins 54 personnes sont mortes en 24 heures.
+[914.18s - 914.86s] | SPEAKER_05   | Marie Poupinel.
+[915.48s - 919.44s] | SPEAKER_03   | Une mousson mortelle qui charrie des ordures et des corps.
+[920.24s - 922.84s] | SPEAKER_03   | Depuis fin juin, le bilan ne cesse d'augmenter.
+[923.50s - 928.18s] | SPEAKER_03   | 180 personnes tuées, près de la moitié seraient des enfants selon les autorités pakistanaises.
+[928.86s - 932.12s] | SPEAKER_03   | Ici, dans le Penjab, la région la plus touchée par les inondations,
+[932.60s - 936.22s] | SPEAKER_03   | la crue éclair de cette rivière a poussé les habitants à évacuer leur maison.
+[936.92s - 939.14s] | SPEAKER_03   | Sur les berges, les secours s'organisent.
+[939.84s - 941.82s] | SPEAKER_03   | Plus au sud de la ville, même scénario.
+[943.30s - 945.10s] | SPEAKER_00   | C'était une mission de sauvetage très difficile.
+[946.70s - 949.26s] | SPEAKER_00   | C'était très dangereux parce que le courant de l'eau était très fort.
+[949.26s - 953.86s] | SPEAKER_00   | C'était un sauvetage risqué et ils ont réussi à sauver tout le monde.
+[955.54s - 958.42s] | SPEAKER_03   | En 24 heures, plus de 50 personnes sont mortes.
+[958.92s - 962.14s] | SPEAKER_03   | Une des journées les plus meurtrières depuis le début de la saison des pluies.
+[962.78s - 967.88s] | SPEAKER_03   | La plupart des victimes ont été écrasées par des effondrements, noyées ou électrocutées,
+[968.32s - 970.78s] | SPEAKER_03   | selon l'Autorité nationale de gestion des catastrophes.
+[971.46s - 973.50s] | SPEAKER_03   | Un sentiment de déjà-vu pour le Pakistan.
+[974.28s - 977.84s] | SPEAKER_03   | En 2022, les inondations ont tué plus de 1700 personnes
+[977.84s - 980.58s] | SPEAKER_03   | et ont terrassé une bonne partie des récoltes.
+[981.26s - 984.54s] | SPEAKER_03   | Un phénomène qui prend de l'ampleur avec le réchauffement climatique.
+[986.42s - 989.96s] | SPEAKER_12   | Chaque année, l'eau arrive, toutes les cultures sont détruites et les maisons s'effondrent.
+[991.88s - 994.12s] | SPEAKER_12   | Nous n'avons pas de digue, nous n'avons aucune protection.
+[996.32s - 999.76s] | SPEAKER_12   | Il n'y a aucune infrastructure de base et cela se produit chaque année.
+[1002.22s - 1004.74s] | SPEAKER_03   | Ce week-end, le retour de la pluie est annoncé.
+[1005.38s - 1009.96s] | SPEAKER_03   | Le service national de météorologie pakistanais alerte sur les risques de nouvelles crues.
+[1011.55s - 1016.15s] | SPEAKER_05   | À des milliers de kilomètres en Espagne, c'est un feu de forêt qui cerne Madrid, la capitale.
+[1016.61s - 1020.23s] | SPEAKER_05   | Image impressionnante de ce nuage de fumée qui plane sur la ville.
+[1020.67s - 1024.53s] | SPEAKER_05   | L'incendie est presque sous contrôle, mais il a ravagé plus de 3000 hectares.
+[1024.95s - 1028.19s] | SPEAKER_05   | Les fortes rafales de vent compliquent le travail des pompiers.
+[1028.59s - 1033.95s] | SPEAKER_05   | En France, ce sont 600 hommes qui tentent de venir à bout d'un feu de forêt qui ravage Martigues.
+[1033.95s - 1038.19s] | SPEAKER_05   | C'est dans le sud, tout à côté de Marseille. L'incendie n'est toujours pas maîtrisé.
+[1038.31s - 1043.17s] | SPEAKER_05   | La nuit dernière, neuf avions et deux hélicoptères bombardiers d'eau ont été déployés.
+[1045.12s - 1049.54s] | SPEAKER_05   | La Suisse prête à remporter l'Euroféminin de football. C'est notre une francophone.
+[1054.83s - 1058.45s] | SPEAKER_05   | La Suisse qui accueille l'Euroféminin de football et qui réalise un parcours historique.
+[1059.19s - 1063.33s] | SPEAKER_05   | Leur équipe nationale, la Nati, affronte l'Espagne ce soir pour une place en demi-finale.
+[1063.81s - 1067.09s] | SPEAKER_05   | La rencontre se tient à Berne où nous retrouvons Massimo Lorenzi.
+[1067.29s - 1072.11s] | SPEAKER_05   | Bonsoir, vous êtes le rédacteur en chef de la rédaction des sports de la RTS, notre partenaire suisse.
+[1072.41s - 1078.99s] | SPEAKER_05   | Alors Massimo, les Suisses peuvent-elles remporter cet euro ?
+[1078.99s - 1080.81s] | SPEAKER_10   | Oh, il faut être sincère, non.
+[1081.41s - 1087.89s] | SPEAKER_10   | Les équipes favorites pour cet euro, c'est l'Espagne, l'Angleterre, peut-être dans une certaine mesure la France.
+[1088.03s - 1090.95s] | SPEAKER_10   | Je ne veux pas vous heurter, mais enfin, je pense qu'elles sont un peu moins bonnes que les Espagnoles.
+[1091.33s - 1093.59s] | SPEAKER_10   | Donc la Suisse, là-dedans, c'est un petit pays de football.
+[1093.79s - 1097.05s] | SPEAKER_10   | Mais ce soir, c'est quelque chose qui dépasse l'événement footballistique.
+[1097.05s - 1103.51s] | SPEAKER_10   | C'est une fête, c'est une fête pour tout un pays parce que cette équipe était entourée de doutes avant que la compétition ne commence.
+[1103.85s - 1107.61s] | SPEAKER_10   | Elle a conquis un public, elle a réussi à faire trois matchs où elle s'est qualifiée pour l'écart.
+[1108.01s - 1115.23s] | SPEAKER_10   | Et ce soir, quoi qu'il arrive, c'est tout un pays qui sera derrière son équipe, qui la fêtera, même si très sincèrement, l'Espagne est largement favorite.
+[1115.97s - 1119.07s] | SPEAKER_05   | Massimo, oui, on a vu que la Nathie, elle est portée par son public.
+[1119.21s - 1122.97s] | SPEAKER_05   | Alors il y a ces fameuses marches, ces fanwalks, il y en a même en ce moment à Berne.
+[1123.27s - 1126.15s] | SPEAKER_05   | C'est traditionnel, c'est la Suisse qui a inventé le concept ?
+[1129.77s - 1134.05s] | SPEAKER_10   | Non, non, je ne crois pas. Je crois que ces marches se font à différents endroits d'Europe quand il y a des événements comme ça.
+[1134.19s - 1140.47s] | SPEAKER_10   | Ce qu'il y a de particulier avec cet euro féminin, c'est que ce sont des marches avec des gens joyeux, colorés, des femmes, des enfants.
+[1140.85s - 1142.67s] | SPEAKER_10   | Ça se passe très bien, dans un climat très sain.
+[1142.77s - 1147.65s] | SPEAKER_10   | Ça n'a rien à voir avec les marches d'imbéciles qu'on voit parfois dans des grandes réunions sportives et spécialement au football.
+[1148.05s - 1151.31s] | SPEAKER_10   | Ce sont des marches qui sont des marches de fête et ça traverse la ville.
+[1151.75s - 1154.39s] | SPEAKER_10   | Elle fait 3 km cette marche pour venir jusqu'ici au Vendorff.
+[1154.43s - 1157.79s] | SPEAKER_10   | Tout le monde chante, rigole. Les néerlandaises l'ont fait, les anglaises l'ont fait.
+[1157.79s - 1165.27s] | SPEAKER_10   | C'est quelque chose qu'on ne voit pas beaucoup dans le foot masculin, ou plutôt quand on le voit dans le foot masculin, c'est toujours teinté d'agressivité, voire de violence potentielle.
+[1165.61s - 1169.29s] | SPEAKER_10   | Ici, la testostérone n'est pas de mise, c'est la fête et le plaisir qui comptent.
+[1169.45s - 1181.08s] | SPEAKER_05   | Oui, on voit que c'est la fête aussi avec les nuits ouvertes, c'est ça ? Là aussi, on veut profiter de ce football féminin, de cet euro ?
+[1181.08s - 1186.12s] | SPEAKER_10   | Oui, on veut profiter de quelque chose qui donne à ce mois de juillet une couleur différente.
+[1186.12s - 1188.16s] | SPEAKER_10   | C'est vraiment quelque chose de très festif.
+[1188.58s - 1191.96s] | SPEAKER_10   | On savait que cet euro allait prendre, que c'était quelque chose qui allait réunir les gens.
+[1192.08s - 1195.42s] | SPEAKER_10   | Mais à ce point-là, je crois que ça dépasse même ceux qui avaient organisé cet euro.
+[1195.84s - 1199.54s] | SPEAKER_10   | C'est véritablement une fête populaire qui dépasse le cadre du football
+[1199.54s - 1203.46s] | SPEAKER_10   | et qui donne aussi un regard sur le sport féminin et sur le football féminin
+[1203.46s - 1206.20s] | SPEAKER_10   | que beaucoup de gens, beaucoup d'hommes n'avaient pas avant.
+[1206.32s - 1208.32s] | SPEAKER_10   | Donc en ce sens, c'est une pleine réussite.
+[1208.80s - 1215.12s] | SPEAKER_05   | Merci infiniment Massimo Lorenzi d'avoir été avec nous en direct du stade Wangdorf à Berne, Espagne-Suisse.
+[1215.12s - 1220.34s] | SPEAKER_05   | Donc aujourd'hui, Angleterre et Italie déjà qualifiées pour l'ennemi et demain, la France affronte l'Allemagne, je le rappelle.
+[1220.88s - 1223.44s] | SPEAKER_05   | Et garçons ou filles, nous n'avons pas les mêmes capacités physiques.
+[1223.56s - 1229.10s] | SPEAKER_05   | Alors pour montrer comment il faut s'adapter, des joueurs se sont mis à la place de footballeuses le temps d'un match.
+[1229.48s - 1231.92s] | SPEAKER_05   | Terrain plus grand, ballon plus lourd, ça change tout.
+[1232.08s - 1234.84s] | SPEAKER_05   | Un reportage de la RTS signé Franck Robarser.
+[1236.34s - 1240.62s] | SPEAKER_15   | Immersion dans un entraînement de la plus jeune équipe nationale, les Suissesses de moins de 15 ans.
+[1241.22s - 1245.70s] | SPEAKER_15   | Le football féminin n'a jamais été aussi populaire, mais des préjugés tenacent persiste.
+[1247.88s - 1251.72s] | SPEAKER_02   | Je pense simplement que nous sommes des battantes, même si nous sommes des femmes.
+[1251.98s - 1254.64s] | SPEAKER_02   | Parce qu'on a cette image, les hommes sont toujours meilleurs partout.
+[1254.88s - 1255.90s] | SPEAKER_02   | Mais ce n'est pas du tout le cas.
+[1257.32s - 1259.52s] | SPEAKER_15   | Dinia ne se doute pas à quel point elle a raison.
+[1260.10s - 1262.76s] | SPEAKER_15   | Une étude norvégienne fournit pour la première fois des chiffres.
+[1263.18s - 1267.98s] | SPEAKER_15   | Si l'on veut vraiment comparer, un match masculin devrait être différent, très différent.
+[1268.82s - 1271.34s] | SPEAKER_15   | Tellement différent qu'il faut d'abord trouver un terrain approprié.
+[1271.34s - 1274.92s] | SPEAKER_15   | Car tout dans le jeu devient plus grand, plus large, plus long.
+[1275.58s - 1277.26s] | SPEAKER_15   | A commencer par les dimensions du but.
+[1277.82s - 1279.86s] | SPEAKER_15   | Même le ballon est plus grand et plus lourd.
+[1280.52s - 1282.06s] | SPEAKER_15   | Et bien sûr, tout le terrain.
+[1282.86s - 1286.08s] | SPEAKER_15   | Mais tout cela est calculé de manière juste à l'aide de données scientifiques.
+[1286.70s - 1287.88s] | SPEAKER_15   | Une expérience unique.
+[1290.71s - 1295.73s] | SPEAKER_15   | Une expérience à laquelle se sont prêtés les équipes de jeunes du FC Thun et du FC Winterthur.
+[1298.01s - 1302.53s] | SPEAKER_14   | Nous avons un plus grand terrain, un plus grand but, un plus grand ballon et un temps de jeu plus long.
+[1302.53s - 1306.09s] | SPEAKER_14   | C'est proportionnel à ce que les femmes font sur le terrain en 2 fois 45 minutes.
+[1306.57s - 1308.35s] | SPEAKER_14   | Simplement pour que vous en preniez conscience.
+[1310.17s - 1313.51s] | SPEAKER_15   | Mais attention, ici, une mi-temps dure 56 minutes.
+[1316.58s - 1321.12s] | SPEAKER_15   | Sans les données précises, nous ne pouvons pas encore analyser comment les footballeurs se sont débrouillés.
+[1321.62s - 1323.68s] | SPEAKER_15   | En attendant, voici les premières impressions.
+[1326.02s - 1328.50s] | SPEAKER_15   | Je ne le ferai plus jamais, vraiment, plus jamais.
+[1329.68s - 1330.80s] | SPEAKER_15   | C'est hyper crevant.
+[1332.04s - 1333.10s] | SPEAKER_14   | Respect aux footballeuses.
+[1333.78s - 1340.36s] | SPEAKER_05   | le tour de france tadej pogacar écrase la concurrence le slovéne gagne le chrono
+[1340.36s - 1344.82s] | SPEAKER_05   | à perragud il garde donc le maillot jaune et on se retrouve dans quelques minutes

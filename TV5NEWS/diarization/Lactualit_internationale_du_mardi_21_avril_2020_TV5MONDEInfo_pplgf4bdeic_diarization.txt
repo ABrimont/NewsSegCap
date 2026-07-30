@@ -1,0 +1,155 @@
+INTERVALLE           | LOCUTEUR     | TEXTE
+----------------------------------------------------------------------------------------------------
+[009.74s - 013.86s] | SPEAKER_14   | Bienvenue, nous sommes le 21 avril, voici le 12 minutes de TV5MONDE.
+[015.48s - 018.36s] | SPEAKER_14   | Ces dernières heures, le baril de pétrole était gratuit.
+[018.78s - 022.36s] | SPEAKER_14   | Suite à une chute vertigineuse de la demande à cause de la crise sanitaire,
+[022.82s - 028.04s] | SPEAKER_14   | le baril affiché sur le marché américain la nuit dernière, moins 37 dollars.
+[028.56s - 031.18s] | SPEAKER_14   | Cela concerne les contrats de brut livrés au mois de mai.
+[031.66s - 037.28s] | SPEAKER_14   | Les excédents ont atteint un tel niveau que les coûts de stockage sont devenus supérieurs au prix du pétrole lui-même.
+[037.28s - 044.06s] | SPEAKER_14   | Pour la première fois de l'histoire, bon nombre d'investisseurs étaient donc prêts à payer les acheteurs pour s'en débarrasser.
+[044.50s - 047.44s] | SPEAKER_14   | Les places européennes et asiatiques ont quelque peu corrigé la tendance,
+[047.82s - 050.76s] | SPEAKER_14   | replaçant le cours du brut au-dessus de zéro.
+[052.60s - 055.84s] | SPEAKER_14   | L'économie et la politique américaine décidément bouleversées ces jours-ci.
+[056.72s - 059.20s] | SPEAKER_14   | Nouvelle manifestation anti-confinement.
+[059.38s - 064.18s] | SPEAKER_14   | Ces citoyens, soutenus par Donald Trump, s'opposent aux décisions de certains États.
+[064.18s - 073.08s] | SPEAKER_14   | Ici, devant le Parlement de Pennsylvanie, le principal slogan, stop au confinement, nous devons retourner au travail.
+[074.64s - 077.42s] | SPEAKER_14   | Un travail perdu pour 22 millions d'Américains.
+[077.78s - 082.18s] | SPEAKER_14   | L'hélice d'attente s'allonge, comme ici devant les services de l'assurance chômage en Floride.
+[082.78s - 088.48s] | SPEAKER_14   | Pour endiguer la vague de pertes d'emplois dans le pays, Donald Trump a fait part de sa solution.
+[088.48s - 094.96s] | SPEAKER_06   | Au vu de l'attaque de l'ennemi invisible et pour protéger les emplois de nos grands citoyens américains,
+[095.34s - 101.00s] | SPEAKER_06   | je vais signer un décret exécutif pour suspendre temporairement l'immigration aux Etats-Unis.
+[101.77s - 108.53s] | SPEAKER_01   | Notre pays franchit un cap symbolique et particulièrement douloureux et déplore plus de 20 000 décès.
+[108.99s - 112.79s] | SPEAKER_14   | C'est par ces mots qu'a été annoncé le dernier bilan du coronavirus en France.
+[113.69s - 115.59s] | SPEAKER_14   | 547 nouveaux décès répertoriés.
+[115.59s - 121.53s] | SPEAKER_14   | Pour le douzième jour consécutif, le nombre de personnes hospitalisées en réanimation est en baisse.
+[122.17s - 125.47s] | SPEAKER_14   | Le chiffre inquiétant est révélé aujourd'hui par l'Institut Pasteur.
+[125.99s - 132.17s] | SPEAKER_14   | À ce jour, 5,7% de la population française a été en contact avec le Covid-19.
+[132.73s - 135.43s] | SPEAKER_14   | Alors que le déconfinement devrait débuter le 11 mai,
+[135.87s - 141.95s] | SPEAKER_14   | les Français sont donc très loin du taux d'immunité collective qui lui est fixé à 70%.
+[141.95s - 150.11s] | SPEAKER_09   | Le laboratoire P4 de Wuhan, une forteresse objet de toutes les suspicions.
+[150.63s - 155.79s] | SPEAKER_09   | Non loin de là, le marché de Wuhan, pointé du doigt comme étant le berceau potentiel du Covid-19.
+[156.35s - 159.69s] | SPEAKER_09   | Impossible aujourd'hui d'affirmer où est né le virus et comment.
+[160.15s - 162.09s] | SPEAKER_09   | Alors les spéculations vont bon train.
+[162.73s - 165.21s] | SPEAKER_09   | La semaine dernière, des médias américains semaient le doute.
+[165.55s - 168.95s] | SPEAKER_09   | Le virus serait-il échappé du laboratoire P4 ?
+[168.95s - 173.69s] | SPEAKER_09   | Des hypothèses non étayées de preuves scientifiques, mais les États-Unis n'écartent aucune piste.
+[173.69s - 178.33s] | SPEAKER_09   | Le secrétaire d'État américain annonce une enquête pour tenter de remonter le fil de la propagation.
+[179.03s - 182.31s] | SPEAKER_09   | Donald Trump met en garde la Chine sur sa gestion de la pandémie.
+[182.59s - 186.55s] | SPEAKER_06   | S'il s'agissait d'une erreur, une erreur est une erreur.
+[186.93s - 192.63s] | SPEAKER_06   | Mais s'ils étaient sciemment responsables, oui, alors, il devrait y avoir des conséquences.
+[193.31s - 200.15s] | SPEAKER_09   | Plus prudents, les Européens reconnaissent des zones d'ombre quant aux informations fournies par la Chine et demandent plus de transparence.
+[200.15s - 211.18s] | SPEAKER_09   | Alors Pékin est contrainte de se défendre. Par la voix de sa diplomatie, son ambassadeur en France martèle « la Chine ne ment pas, jamais ».
+[211.18s - 220.12s] | SPEAKER_09   | Par la voix aussi du directeur du laboratoire de Wuhan, qui disculpe ses troupes, non le virus n'est pas sorti de ses éprouvettes. La Chine contre-attaque.
+[220.38s - 230.04s] | SPEAKER_03   | Le problème de la source du Covid-19 est une question scientifique, qui devrait être laissée à l'étude par des scientifiques et des experts médicaux, mais ne devrait pas être politisée.
+[230.04s - 233.90s] | SPEAKER_03   | Aucun élément ne prouve que le Covid-19 est originaire du laboratoire.
+[234.36s - 237.76s] | SPEAKER_09   | Autre interrogation, le nombre de morts, des doutes circulés.
+[237.90s - 241.64s] | SPEAKER_09   | La semaine dernière, Pékin a bien revu à la hausse son décompte des victimes du Covid.
+[242.12s - 245.88s] | SPEAKER_09   | Pour se défendre, la Chine communique abondamment sur sa bonne gestion de la crise,
+[246.28s - 247.82s] | SPEAKER_09   | une stratégie qui a ses limites.
+[248.40s - 251.36s] | SPEAKER_05   | Le problème de cette communication, c'est qu'elle cherche à s'opposer,
+[251.48s - 255.86s] | SPEAKER_05   | notamment aux pays étrangers, en mettant en avant l'idée que les démocraties,
+[255.86s - 258.96s] | SPEAKER_05   | par exemple, ne seraient pas capables de gérer une telle épidémie
+[258.96s - 261.38s] | SPEAKER_05   | et que seul le système politique chinois pourrait le faire.
+[261.74s - 265.20s] | SPEAKER_05   | Or cet argument est évidemment biaisé, puisqu'on voit que des démocraties,
+[265.28s - 269.60s] | SPEAKER_05   | que ce soit en Asie, la Corée du Sud, Taïwan ou en Europe, par exemple l'Allemagne,
+[269.94s - 271.48s] | SPEAKER_05   | ont très bien géré cette épidémie.
+[271.60s - 276.18s] | SPEAKER_09   | L'Australie a réclamé qu'une enquête indépendante soit ouverte quant à la gestion de l'épidémie.
+[276.64s - 279.74s] | SPEAKER_09   | Sans fondement, répond Pékin, n'enquête pas qui veut.
+[284.73s - 287.07s] | SPEAKER_07   | Alfa Barry n'a pas une minute à perdre.
+[289.74s - 292.88s] | SPEAKER_07   | Au téléphone, un migrant est peut-être en danger.
+[293.24s - 296.10s] | SPEAKER_07   | « Donne-moi une adresse. »
+[296.10s - 301.60s] | SPEAKER_07   | Cela fait huit ans que ce bénévole soutient les oubliés, des toxicomanes aux sans-abri.
+[302.30s - 307.20s] | SPEAKER_07   | Mais depuis le début de la pandémie de Covid-19, il vient en aide aux migrants africains,
+[307.78s - 310.14s] | SPEAKER_07   | des personnes parmi les plus vulnérables.
+[310.14s - 316.48s] | SPEAKER_13   | « Pour respecter la distanciation sociale, je ne monte pas dans l'appartement.
+[317.06s - 321.38s] | SPEAKER_13   | Je n'appelle qu'une ou deux personnes pour leur expliquer les précautions à prendre. »
+[321.38s - 327.62s] | SPEAKER_07   | Toute la journée, les volontaires du réseau de Tarlabassi distribuent gants, masques et gel hydroalcoolique.
+[328.08s - 332.88s] | SPEAKER_07   | Une aide précieuse pour ces sans-papiers, de quoi lutter contre la menace sanitaire.
+[333.50s - 336.16s] | SPEAKER_07   | Et en cas d'urgence, les bénévoles ont tout prévu.
+[337.27s - 341.41s] | SPEAKER_12   | Toutes les instructions se trouvent ici. Vous pouvez les suivre en français et en anglais.
+[341.77s - 345.87s] | SPEAKER_12   | Il y a un numéro WhatsApp que vous pouvez appeler si vous êtes malade ou si l'un de vos amis est malade.
+[347.57s - 352.19s] | SPEAKER_07   | Un dispositif indispensable au vu des conditions de vie des exilés.
+[352.41s - 361.08s] | SPEAKER_04   | Nous sommes neufs à vivre ici. Nous ne sortons pas. Nous nous lavons les mains régulièrement et économisons le peu de nourriture.
+[361.66s - 363.88s] | SPEAKER_04   | Je m'inquiète beaucoup des factures d'eau et d'électricité.
+[365.56s - 375.80s] | SPEAKER_07   | Le 27 mars dernier, la Turquie a annoncé l'évacuation et le placement en quarantaine de 5 800 déplacés bloqués à la frontière grecque.
+[375.80s - 384.94s] | SPEAKER_07   | Une crise migratoire en cours dans le huitième pays le plus touché par le coronavirus, avec plus de 82 000 cas confirmés.
+[390.83s - 394.03s] | SPEAKER_14   | Les effets du coronavirus sur la politique israélienne.
+[394.37s - 400.85s] | SPEAKER_14   | L'accord était impensable il y a encore quelques semaines, tant la détestation est vive entre Benyamin Netanyahou et Benny Gantz.
+[401.39s - 404.59s] | SPEAKER_14   | Les deux hommes sont tombés d'accord pour la formation d'un gouvernement d'urgence.
+[405.15s - 409.85s] | SPEAKER_14   | Netanyahou reste pour l'heure le chef d'un gouvernement qui gérera deux dossiers.
+[409.85s - 413.23s] | SPEAKER_14   | le Covid-19 qui est en train de plomber l'économie du pays
+[413.23s - 416.69s] | SPEAKER_14   | et le projet du règlement du conflit israélo-palestinien.
+[417.29s - 423.01s] | SPEAKER_14   | L'accord a été signé juste avant le début de Yom HaShoah, le jour de la Shoah.
+[424.74s - 428.50s] | SPEAKER_14   | Les cérémonies, malgré la pandémie, ont eu lieu aujourd'hui.
+[433.43s - 439.45s] | SPEAKER_03   | Ils reçoivent dans leur maison de Brooklyn, remplies de peintures, de dessins et d'objets liés à la culture juive.
+[440.19s - 442.57s] | SPEAKER_03   | Frédéric Ternat, 96 ans, est peintre.
+[442.57s - 447.01s] | SPEAKER_03   | C'est un survivant de la Shoah, passé par les camps d'Auschwitz et Terezin.
+[447.85s - 449.73s] | SPEAKER_03   | Daniel, 32 ans, est son fils.
+[450.25s - 454.57s] | SPEAKER_03   | Lui aussi est devenu artiste, New-Yorkais, imprégné par les souvenirs de l'Holocauste.
+[455.51s - 459.29s] | SPEAKER_08   | Le mot Holocauste revenait si souvent.
+[460.81s - 462.83s] | SPEAKER_08   | Ça n'est pas arrivé d'un coup.
+[466.89s - 470.75s] | SPEAKER_02   | Et je pense qu'en grandissant, j'ai commencé à me poser des questions.
+[470.75s - 473.61s] | SPEAKER_02   | C'était quelque chose qui était toujours là.
+[476.31s - 479.73s] | SPEAKER_14   | Daniel ne recevait pas de leçons formelles sur le passé.
+[481.09s - 483.05s] | SPEAKER_14   | Mais c'était la vie de notre famille.
+[484.55s - 487.79s] | SPEAKER_03   | À l'école élémentaire, Daniel faisait des dessins troublants,
+[488.09s - 491.13s] | SPEAKER_03   | représentant notamment des soldats nazis prononçant son nom.
+[491.81s - 493.37s] | SPEAKER_03   | Finalement, il se tourne vers la photo.
+[493.93s - 496.53s] | SPEAKER_03   | Une photographie Frédéric tourne un film sur lui.
+[497.21s - 500.15s] | SPEAKER_03   | Il a fait de la mémoire de son père l'objet de son art.
+[500.75s - 503.59s] | SPEAKER_08   | J'ai scanné toutes ces photos en noir et blanc qu'il y avait.
+[504.79s - 505.63s] | SPEAKER_02   | Elles sont incroyables.
+[507.61s - 513.28s] | SPEAKER_02   | Il n'y a pas un jour qui passe sans que je pense à mon père et ce qu'il a traversé.
+[515.86s - 521.20s] | SPEAKER_08   | On ne peut pas vraiment le comprendre, mais je n'ai jamais cessé d'y penser.
+[526.50s - 530.24s] | SPEAKER_03   | Daniel Terna a créé une galerie d'art dans le sous-sol de la maison parentale.
+[530.80s - 533.24s] | SPEAKER_03   | Il y a monté une exposition des tableaux paternels.
+[533.80s - 536.88s] | SPEAKER_03   | Frédéric espère qu'ils préserveront sa mémoire et celle de son époque.
+[537.40s - 540.62s] | SPEAKER_03   | Il dit, ce sont deux petites pierres d'une grande mosaïque,
+[541.12s - 544.16s] | SPEAKER_03   | mais ajoutées à d'autres, cela aura peut-être du sens.
+[550.40s - 552.52s] | SPEAKER_04   | C'est un chant qu'on aurait presque oublié.
+[553.12s - 555.36s] | SPEAKER_04   | Et pourtant, leurs auteurs ont toujours été là.
+[555.90s - 558.40s] | SPEAKER_04   | Du merle à la perruche, en passant par le goéland,
+[558.90s - 560.50s] | SPEAKER_04   | en plein cœur de Rome confinée,
+[560.50s - 564.88s] | SPEAKER_04   | les oiseaux sortent et se font entendre au plus grand bonheur de Francesca.
+[564.88s - 572.66s] | SPEAKER_11   | D'habitude, c'est juste que nous n'y prêtons pas attention, parce que nous avons autre chose à écouter ou parce que nous entendons d'autres bruits.
+[573.36s - 579.42s] | SPEAKER_04   | Et ce n'est pas juste une impression, car les oiseaux adaptent la fréquence de leurs chants à leur environnement.
+[580.14s - 589.92s] | SPEAKER_04   | Avec le confinement, la pollution sonore dans les villes a baissé de plus de 90%, de quoi leur permettre de retrouver un rythme de vie proche de celui des campagnes.
+[589.92s - 595.76s] | SPEAKER_11   | « Le coronavirus nous a certainement appris à avoir plus de respect pour les êtres vivants.
+[596.24s - 599.44s] | SPEAKER_11   | Nous ne pouvons pas les utiliser à loisir comme s'ils étaient nos jouets,
+[599.64s - 605.41s] | SPEAKER_11   | tout comme la terre et l'environnement dans lequel nous vivons. »
+[605.41s - 609.69s] | SPEAKER_04   | Et les oiseaux ont encore quelques semaines pour profiter des parcs de la ville.
+[610.81s - 615.17s] | SPEAKER_04   | Les mesures de confinement dans le pays ont été prolongées jusqu'au 3 mai prochain.
+[615.17s - 620.79s] | SPEAKER_10   | Salut à tous, c'est Alioz
+[620.79s - 622.61s] | SPEAKER_10   | Voilà, on avait envie de faire un petit coucou
+[622.61s - 624.83s] | SPEAKER_10   | A tous les téléspectateurs de TV5MONDE
+[624.83s - 627.33s] | SPEAKER_10   | Depuis la maison, forcément, depuis notre salon
+[627.33s - 629.35s] | SPEAKER_10   | Et puis on s'est dit qu'on allait peut-être vous donner
+[629.35s - 632.13s] | SPEAKER_10   | Quelques petites idées de lecture, de musique, etc
+[632.13s - 633.89s] | SPEAKER_10   | Parce qu'il faut bien s'occuper pendant ce confinement
+[633.89s - 636.13s] | SPEAKER_10   | Donc on a quand même réussi à choisir quelques livres
+[636.13s - 637.47s] | SPEAKER_10   | Dans notre grande bibliothèque
+[637.47s - 638.35s] | SPEAKER_10   | Enfin, surtout que vous aviez
+[638.35s - 639.47s] | SPEAKER_00   | Ah ça, c'est sûr
+[639.47s - 642.11s] | SPEAKER_00   | Parmi tout ça, on a ressorti
+[642.11s - 643.75s] | SPEAKER_00   | Notamment ce livre
+[643.75s - 645.69s] | SPEAKER_00   | La Serpe de Philippe Jaïnada
+[645.69s - 647.75s] | SPEAKER_00   | Un auteur que j'adore
+[647.75s - 653.63s] | SPEAKER_00   | Il y a plein d'anecdotes, il y a plein de digressions et en même temps c'est assez érudit.
+[654.11s - 657.47s] | SPEAKER_00   | Vraiment c'est intéressant, c'est un peu un pavé mais ça se lit vraiment facilement.
+[657.59s - 663.17s] | SPEAKER_00   | On a sorti aussi ce petit livre, peut-être plus confidentiel et plus exigeant, ça s'appelle Rapport sur moi.
+[663.61s - 668.33s] | SPEAKER_00   | C'est Grégoire Bouillé et franchement ça a été un de mes coups de cœur ces dernières années.
+[669.81s - 676.25s] | SPEAKER_00   | Et puis aussi Florian Aiglin, c'est peut-être l'occasion si vous avez du temps de plonger dans la trilogie de Solal Aronovich.
+[676.25s - 683.97s] | SPEAKER_00   | C'est pour moi une des plumes les plus particulières, les plus, on va dire, fortes qu'on ait en Suisse romande.
+[684.77s - 688.67s] | SPEAKER_00   | C'est brut, c'est violent, mais c'est assez jouissif.
+[689.01s - 693.55s] | SPEAKER_10   | Et puis on reste dans le petit clin d'œil suisse avec The End de notre Anne Zepp.
+[694.13s - 696.25s] | SPEAKER_10   | Je pense que c'est un ouvrage de circonstances.
+[697.19s - 697.79s] | SPEAKER_00   | Pas trop, j'espère.
+[698.09s - 699.29s] | SPEAKER_10   | Pas trop, j'espère non plus.
+[699.63s - 702.19s] | SPEAKER_10   | Mais les dessins sont magnifiques et l'histoire est superbe.
+[702.61s - 704.27s] | SPEAKER_10   | Donc voilà, on vous encourage vraiment à regarder ça.
+[704.27s - 709.97s] | SPEAKER_00   | Restez chez vous, suivez les précautions, les règles d'hygiène et puis distance sociale,
+[709.97s - 713.31s] | SPEAKER_00   | lavez-vous les mains et surtout gardez ces habitudes par la suite.
+[713.31s - 714.31s] | SPEAKER_00   | C'est mieux.
+[714.31s - 715.31s] | SPEAKER_00   | Ce serait mieux.
+[715.31s - 720.09s] | SPEAKER_00   | Et puis voilà, non c'est important, c'est important parce qu'on pourra se retrouver
+[720.09s - 721.39s] | SPEAKER_00   | plus vite en live.

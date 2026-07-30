@@ -1,0 +1,269 @@
+INTERVALLE           | LOCUTEUR     | TEXTE
+----------------------------------------------------------------------------------------------------
+[000.00s - 001.90s] | SPEAKER_12   | Merci d'avoir choisi TV5MONDE.
+[002.58s - 004.60s] | SPEAKER_12   | Qui gagnera le bras de fer ?
+[004.60s - 007.28s] | SPEAKER_12   | Les grèves peuvent-elles faire plier le gouvernement français ?
+[007.28s - 010.92s] | SPEAKER_12   | Les grèves sont-elles de manière générale encore efficaces ?
+[010.92s - 015.46s] | SPEAKER_12   | Décryptage dans le grand angle en cette troisième journée de mobilisation contre la réforme des retraites.
+[015.98s - 020.88s] | SPEAKER_12   | La musicienne Célia Oneto-Bensaid consacre son nouvel album à la compositrice Marie Gell.
+[021.28s - 027.00s] | SPEAKER_12   | Il a pour titre « Ce qu'on entend dans l'enfer », « Ce qu'on entend dans le purgatoire », « Ce qu'on entend dans le paradis ».
+[027.00s - 030.02s] | SPEAKER_12   | La pianiste sera avec nous sur ce plateau dans la deuxième partie.
+[030.52s - 035.28s] | SPEAKER_12   | Plus de 10 ans après la mort de Jalal Ami lors d'un exercice d'intégration à l'école de Saint-Cyr,
+[035.36s - 039.28s] | SPEAKER_12   | son frère Rachid Ami raconte dans un film comment ce drame a bouleversé sa famille.
+[039.40s - 043.54s] | SPEAKER_12   | Patrick Simonin reçoit ce soir l'équipe du film. 64 minutes, c'est parti.
+[053.12s - 056.88s] | SPEAKER_12   | À la ligne de l'actualité, l'état d'urgence décrété dans 10 provinces de Turquie.
+[057.12s - 062.84s] | SPEAKER_12   | Le bilan des séismes qui ont frappé le sud-est du pays et le nord de la Syrie ont fait plus de 5000 morts.
+[062.84s - 067.84s] | SPEAKER_12   | Bilan toujours provisoire, les opérations se poursuivent pour retrouver d'éventuels survivants.
+[068.30s - 072.08s] | SPEAKER_12   | En France donc, troisième journée de grève et de manifestation contre la réforme des retraites.
+[072.42s - 077.58s] | SPEAKER_12   | 400 000 personnes ont défilé à Paris selon la CGT, chiffre comparable à celui du 19 janvier dernier.
+[078.14s - 082.08s] | SPEAKER_12   | Nous pouvons améliorer ce texte, reconnaît Elisabeth Borne à l'Assemblée nationale.
+[082.60s - 087.14s] | SPEAKER_12   | Chrysoula Zakharopoulou en visite au Niger, la secrétaire d'État française chargée du développement,
+[087.14s - 090.26s] | SPEAKER_12   | de la francophonie et des partenariats internationaux
+[090.26s - 094.56s] | SPEAKER_12   | participait à la toute première édition du Business Forum Union Européenne Niger.
+[095.06s - 098.40s] | SPEAKER_12   | Elle sera avec nous en direct de Niamey dans cette première partie.
+[101.64s - 105.22s] | SPEAKER_12   | L'aide internationale commence tout juste à arriver en Turquie et en Syrie
+[105.22s - 107.02s] | SPEAKER_12   | au lendemain des séismes dévastateurs.
+[107.52s - 110.70s] | SPEAKER_12   | Selon l'Organisation mondiale de la santé, 23 millions de personnes
+[110.70s - 112.48s] | SPEAKER_12   | seraient impactées par cette catastrophe.
+[113.00s - 116.58s] | SPEAKER_12   | Et pour les sauveteurs, c'est une course contre la montre et contre le froid.
+[116.96s - 118.40s] | SPEAKER_12   | Image commentée par Diane Schlinger.
+[119.78s - 123.54s] | SPEAKER_08   | Il vient de naître ici sous les décombres et il est vivant.
+[124.38s - 126.80s] | SPEAKER_08   | Un nourrisson rescapé à Alep au milieu de l'horreur.
+[127.34s - 128.86s] | SPEAKER_08   | Sa mère est morte en lui donnant naissance.
+[130.43s - 133.59s] | SPEAKER_08   | Plus de 24 heures après le séisme, les miracles sont toujours possibles.
+[134.41s - 138.56s] | SPEAKER_08   | Dans cet amoncellement de pierres, une petite main qui bouge.
+[140.15s - 141.75s] | SPEAKER_00   | Mon Dieu, allez, n'aie pas peur.
+[142.83s - 144.89s] | SPEAKER_08   | Les secouristes creusent avec précaution.
+[146.74s - 149.36s] | SPEAKER_08   | C'est une petite fille, recroquevillée.
+[149.36s - 153.74s] | SPEAKER_08   | « Parle mon enfant, parle ! »
+[153.74s - 157.92s] | SPEAKER_08   | Un regard perdu, mais elle n'a pas de blessure grave.
+[159.16s - 161.38s] | SPEAKER_08   | Aucun répit pour la sécurité civile syrienne.
+[161.82s - 163.46s] | SPEAKER_08   | De nuit, les températures sont négatives.
+[163.76s - 167.06s] | SPEAKER_08   | Ils allument de grands feux pour se réchauffer et multiplient les sauvetages.
+[170.63s - 173.29s] | SPEAKER_08   | Là, ce sont des cris d'un enfant qui les alerte.
+[173.29s - 179.73s] | SPEAKER_07   | « Il y a une pierre qui bloque. Viens, viens, attrape ma main mon chéri ! »
+[179.73s - 182.25s] | SPEAKER_07   | Il est sorti, sain et sauf.
+[185.91s - 191.83s] | SPEAKER_08   | Des milliers de morts, de blessés et de portés disparus, en Syrie comme en Turquie.
+[193.20s - 196.52s] | SPEAKER_08   | A peine sorti des décombres, cette petite fille ne pense qu'à sa mère.
+[197.71s - 199.29s] | SPEAKER_08   | Où est ma maman ?
+[199.29s - 200.03s] | SPEAKER_00   | Elle est à l'hôpital.
+[202.01s - 203.91s] | SPEAKER_08   | Elle s'accroche à son sauveur comme à la vie.
+[206.31s - 210.97s] | SPEAKER_08   | Plus loin, l'angoisse d'une femme qui, elle, n'a pas de nouvelles de ses proches.
+[214.58s - 216.80s] | SPEAKER_08   | C'est la question que se posent tous les rescapés.
+[221.63s - 224.99s] | SPEAKER_00   | J'ai six membres de ma famille sous les décombres, mon cousin, sa femme, son enfant.
+[225.61s - 226.95s] | SPEAKER_00   | J'attends ici depuis hier.
+[227.85s - 229.05s] | SPEAKER_08   | Les secours sont débordés.
+[229.39s - 231.73s] | SPEAKER_08   | Turquie et Syrie demandent en urgence de l'aide internationale.
+[232.21s - 235.83s] | SPEAKER_08   | Plusieurs dizaines d'hommes de la sécurité civile française viennent d'arriver en Turquie
+[235.83s - 237.79s] | SPEAKER_08   | pour tenter de trouver de nouveaux survivants.
+[239.14s - 242.90s] | SPEAKER_12   | Justement, on va faire le point sur cet élan de solidarité avec Guillaume Villadier.
+[242.98s - 243.76s] | SPEAKER_12   | Bonsoir Guillaume.
+[243.76s - 248.92s] | SPEAKER_12   | Face à l'urgence, la Turquie et la Syrie ont chacune de leur côté très vite fait appel à l'aide internationale.
+[248.96s - 251.18s] | SPEAKER_12   | Et en Turquie, une partie de cette aide est déjà arrivée.
+[251.42s - 255.34s] | SPEAKER_11   | Oui, dès l'appel au secours des autorités turques et du président Erdogan,
+[255.42s - 260.22s] | SPEAKER_11   | de nombreux pays ont immédiatement annoncé l'envoi de secouristes et d'équipements.
+[260.38s - 263.60s] | SPEAKER_11   | Beaucoup de pays européens, la France, le Royaume-Uni, l'Italie,
+[263.72s - 265.90s] | SPEAKER_11   | mais aussi des pays qui sont en froid actuellement avec Ankara,
+[266.04s - 269.30s] | SPEAKER_11   | comme la Suède ou la Grèce, ont envoyé des équipes en Turquie.
+[269.30s - 273.82s] | SPEAKER_11   | Il y a aussi les États-Unis, l'Inde, la Chine et la Russie envoient aussi des secouristes.
+[273.96s - 274.84s] | SPEAKER_11   | Et même l'Ukraine, Guillaume.
+[274.88s - 281.56s] | SPEAKER_11   | Et même l'Ukraine. Volodymyr Zelensky, en personne, a annoncé que son pays allait envoyer 87 secouristes en Turquie.
+[282.10s - 290.60s] | SPEAKER_11   | Le président ukrainien qui, en revanche, n'a pas dit un mot sur la Syrie, un des seuls pays à avoir soutenu l'invasion de l'Ukraine par la Russie.
+[290.76s - 294.30s] | SPEAKER_12   | Et la réaction de Kiev le prouve. Les choses, Guillaume, sont plus compliquées pour la Syrie.
+[294.30s - 300.62s] | SPEAKER_11   | C'est un pays déchiré par 12 années de guerre civile, dont les dirigeants font l'objet de sanctions internationales.
+[300.76s - 304.90s] | SPEAKER_11   | Et leur appel au secours n'a pour le moment pas reçu le même écho.
+[305.20s - 310.68s] | SPEAKER_11   | L'Union européenne dit se tenir prête à porter assistance sans envoyer immédiatement d'aide.
+[311.12s - 312.12s] | SPEAKER_11   | Pareil pour Washington.
+[312.58s - 318.56s] | SPEAKER_11   | Et de son côté, Israël annonçait avoir approuvé l'envoi d'aide après avoir reçu une demande via des canaux diplomatiques.
+[318.96s - 323.00s] | SPEAKER_11   | Une annonce qui a été aussitôt démentie par Damas, qui ne reconnaît pas Israël.
+[323.00s - 330.40s] | SPEAKER_11   | Donc pour le moment, ce sont surtout les alliés traditionnels du régime al-Assad, la Russie et l'Iran qui promettent une aide rapide.
+[330.90s - 334.20s] | SPEAKER_11   | Des militaires russes déjà présents en Syrie participent aux opérations de secours.
+[334.52s - 339.04s] | SPEAKER_12   | L'Algérie elle aussi qui avait été, on le sait, un guillemot longtemps meurtri par des séismes dans le passé.
+[339.44s - 341.66s] | SPEAKER_12   | Et les autres régions touchées de Syrie, qu'en est-il ?
+[341.66s - 342.94s] | SPEAKER_11   | Pour les autres régions, c'est très compliqué.
+[343.08s - 350.00s] | SPEAKER_11   | On a affaire à un territoire morcelé avec des zones contrôlées par les Turcs, par les djihadistes ou encore des milices pro-kurdes.
+[350.00s - 353.24s] | SPEAKER_11   | Donc là, l'aide humanitaire va mettre beaucoup de temps à être acheminée.
+[353.52s - 355.28s] | SPEAKER_11   | Et il y a ceux qui profitent de ce chaos aussi, Guillaume.
+[355.42s - 359.44s] | SPEAKER_11   | Oui, une vingtaine de combattants du groupe Etat islamique se seraient évadés d'une prison
+[359.44s - 362.22s] | SPEAKER_11   | dans une des zones contrôlées par les forces pro-turcs.
+[362.28s - 364.30s] | SPEAKER_11   | Leur prison a été endommagée par le séisme.
+[364.42s - 366.46s] | SPEAKER_11   | Il y a eu une mutinerie. Ils se seraient donc évadés.
+[366.72s - 369.82s] | SPEAKER_12   | Merci beaucoup, Guillaume. Voilà ce que l'on pouvait dire à l'heure qu'il est sur cette page
+[369.82s - 372.42s] | SPEAKER_12   | consacrée à ces séismes dévastateurs.
+[372.70s - 377.10s] | SPEAKER_12   | L'actualité en France, évidemment dominée par la mobilisation contre la réforme des retraites.
+[377.10s - 381.18s] | SPEAKER_12   | Cette mobilisation semble-t-il moins importante que la semaine dernière, mais tout est relatif.
+[381.30s - 385.42s] | SPEAKER_12   | Les manifestants ne semblent pas vouloir désarmer face au gouvernement d'Elisabeth Borne.
+[385.78s - 391.74s] | SPEAKER_12   | La première ministre tient bon, même si elle concède à l'Assemblée que la réforme peut être améliorée.
+[391.84s - 394.70s] | SPEAKER_12   | On retrouve dans le cortège, au cœur de la manifestation, Louisa Abrit.
+[395.14s - 399.24s] | SPEAKER_12   | Louisa, la colère contre cette réforme reste très forte, vous avez pu le constater.
+[400.25s - 404.01s] | SPEAKER_09   | Oui, tout à fait. Le cortège est derrière moi, en train d'arriver à la place de la Bastille.
+[404.01s - 410.05s] | SPEAKER_09   | Il y avait beaucoup de monde aujourd'hui, de très nombreuses personnes ont pu répondre à l'appel des huit principaux syndicats.
+[410.49s - 417.85s] | SPEAKER_09   | Et ça malgré la difficulté pour se rendre sur le lieu du rendez-vous, parce que je vous le rappelle, les transports étaient fortement perturbés aujourd'hui dans la capitale.
+[418.73s - 424.83s] | SPEAKER_09   | En tout cas, c'est des Français de tous les âges qui se sont réunis. L'ambiance était plutôt calme et bon enfant.
+[425.17s - 427.91s] | SPEAKER_09   | Alors que depuis hier, les débats sont très houleux à l'Assemblée nationale.
+[428.29s - 431.93s] | SPEAKER_09   | Le gouvernement, lui, ne semble pas vouloir reculer et les manifestants non plus.
+[431.93s - 439.08s] | SPEAKER_09   | on a ressenti beaucoup beaucoup de colère dans le cortège écoutez les on est là pour dire non
+[439.08s - 445.64s] | SPEAKER_05   | à macron non à sa réforme non à son gouvernement qui refusent d'écouter le peuple ça tient bon et
+[445.64s - 450.02s] | SPEAKER_05   | on n'en a pas fini je crois qu'il ya un mécontentement profond mécontentement profond
+[450.02s - 456.36s] | SPEAKER_05   | parce qu'en fait il ya peu rien qui va ni les salaires ni les conditions de travail là maintenant
+[456.36s - 460.26s] | SPEAKER_05   | il nous rajoute la retraite on voit que tout se dégrade on nous force à travailler encore des
+[460.26s - 464.94s] | SPEAKER_06   | années personne n'a travaillé jusqu'à 64 ans personnes vont faire de nous juste des retraités
+[464.94s - 471.42s] | SPEAKER_09   | pauvres c'est tout et autour du cortège les forces de l'ordre était elle aussi venu en nombre vous
+[471.42s - 476.20s] | SPEAKER_09   | les voyez passer juste derrière moi en ce moment même au total dans toute la france c'était 11000
+[476.20s - 481.66s] | SPEAKER_09   | policiers qui étaient mobilisés 4000 ici à paris on a on n'a pas de chiffres pour l'instant
+[481.66s - 486.66s] | SPEAKER_09   | concernant la participation et les syndicats pour ce qui sera tout de même difficile de battre les
+[486.66s - 492.48s] | SPEAKER_09   | records de la dernière mobilisation du 31 janvier louisa abrit à paris pour tv5 monde merci louisa
+[492.48s - 496.92s] | SPEAKER_12   | pour ses précisions des maîtres corkmas du service économique tv5 monde nous a rejoints bonsoir des
+[496.92s - 502.50s] | SPEAKER_12   | maîtres on le voit donc la mobilisation continue malgré malgré une concession du gouvernement sur
+[502.50s - 508.44s] | SPEAKER_16   | les longues carrières les voix des républicains vont être importante et même indispensable pour
+[508.44s - 513.12s] | SPEAKER_16   | faire passer cette réforme des retraites sans recourir au 49 3 alors elisabeth borne l'a
+[513.12s - 520.06s] | SPEAKER_16   | annoncé ceux qui ont commencé à travailler avant 20 21 ans vont pouvoir partir à partir de 63 ans
+[520.06s - 525.36s] | SPEAKER_16   | donc c'est un an de gagné et ceux qui ont commencé à travailler avant 20 ans vont pouvoir partir à
+[525.36s - 531.68s] | SPEAKER_16   | partir de 62 ans cette mesure concerne trente mille personnes par an jusqu'en 2030 ouvert on
+[531.68s - 537.54s] | SPEAKER_16   | verra si cela va suffire en revanche pour jean luc mélenchon le compte n'y est pas écoutez le
+[537.54s - 541.46s] | SPEAKER_16   | Le leader de la France insoumise, il demande à Emmanuel Macron d'être raisonnable.
+[542.22s - 546.36s] | SPEAKER_10   | Dans une démocratie, à un moment donné, il faut bien que quelqu'un soit raisonnable.
+[546.44s - 553.60s] | SPEAKER_10   | Et c'est forcément lui qui doit le devenir, puisque c'est lui qui a la responsabilité d'avoir créé de toutes pièces ce conflit.
+[553.92s - 558.80s] | SPEAKER_10   | Il essaye de commencer son nouveau quinquennat par un coup de force en montrant que c'est lui le patron.
+[559.20s - 563.86s] | SPEAKER_10   | Et donc il s'en va chercher une réforme des retraites qui est injuste, qui est cruelle, qui ne sert à rien,
+[563.86s - 571.22s] | SPEAKER_10   | parce que les comptes ne sont pas en déséquilibre, au point qu'il faille infliger deux années de plus de travail aujourd'hui.
+[571.68s - 573.68s] | SPEAKER_12   | Beaucoup sont d'accord pour dire qu'il faut réformer des mètres.
+[573.76s - 576.20s] | SPEAKER_12   | La question, c'est de savoir qui doit mettre la main à la poche.
+[576.32s - 578.74s] | SPEAKER_12   | Les contestataires disent que ce sont toujours les mêmes qui payent.
+[579.08s - 583.72s] | SPEAKER_12   | Une chose est sûre, la population active est vieillissante comme dans le reste de l'Union européenne.
+[583.74s - 585.20s] | SPEAKER_16   | Voilà, c'est là le véritable défi.
+[585.30s - 589.18s] | SPEAKER_16   | Regardez ce graphique sur l'évolution de la population active en France.
+[589.18s - 595.76s] | SPEAKER_16   | A partir de 1975, la part de la population active n'a cessé d'augmenter de manière continue.
+[595.96s - 599.22s] | SPEAKER_16   | On est parti de 23 millions il y a 50 ans.
+[599.40s - 601.94s] | SPEAKER_16   | Aujourd'hui, on est à 30 millions, un peu plus de 30 millions.
+[602.32s - 604.84s] | SPEAKER_16   | Et cette part va augmenter jusqu'en 2040.
+[604.96s - 607.64s] | SPEAKER_16   | A partir de 2040, on va arriver sur un plateau.
+[607.82s - 611.20s] | SPEAKER_16   | C'est-à-dire qu'à partir de là, la population active va décliner.
+[611.42s - 617.08s] | SPEAKER_16   | En 2070, selon l'INSEE, il n'y aura plus que 29 millions d'actifs.
+[617.08s - 621.02s] | SPEAKER_16   | Mais ce qu'il faut savoir, c'est que cette estimation, c'est déjà une estimation dégradée.
+[621.14s - 629.70s] | SPEAKER_16   | L'INSEE, il y a 5 ans, en 2017, avait prévu une population active en augmentation constante jusqu'en 2070
+[629.70s - 635.62s] | SPEAKER_16   | et prévoyait pour 2070 32,5 millions d'actifs au lieu de 29 millions.
+[636.00s - 639.40s] | SPEAKER_16   | C'est l'estimation actuelle. Il y a véritablement un gros écart.
+[639.64s - 642.00s] | SPEAKER_12   | – Oui, population vieillissante, j'ai dit population active vieillissante,
+[642.00s - 647.14s] | SPEAKER_12   | Mais on a compris, la population active qui va décliner à terme et démettre cette mobilisation,
+[647.20s - 650.14s] | SPEAKER_12   | elle va se poursuivre dans quelques jours, samedi tout juste, c'est ça ?
+[650.14s - 653.52s] | SPEAKER_16   | Oui, elle va se poursuivre, mais avec un changement de stratégie.
+[653.74s - 655.58s] | SPEAKER_16   | Écoutez ce délégué syndical de Sud Rail.
+[656.20s - 659.50s] | SPEAKER_02   | Et samedi, on appelle à la manif et pas à la grève.
+[659.76s - 663.16s] | SPEAKER_02   | Les cheminots qui appellent à une manif et pas à la grève, c'est pas courant.
+[663.50s - 667.82s] | SPEAKER_02   | Pourquoi on fait ça ? Parce qu'il y a évidemment un piège qui nous est tendu.
+[668.16s - 670.74s] | SPEAKER_02   | C'est quoi ? C'est le piège de la bataille de l'opinion publique.
+[670.74s - 675.60s] | SPEAKER_02   | Et on sait que cette bataille de l'opinion publique, elle est importante, qu'aujourd'hui elle est avec nous.
+[676.50s - 683.30s] | SPEAKER_12   | Intéressante. Et d'ailleurs, on va y revenir dans la deuxième partie sur cette question de l'opinion publique et de l'efficacité ou pas des grèves en 2023.
+[683.64s - 688.34s] | SPEAKER_12   | Alors il y a l'opinion des maîtres, il y a aussi l'économie. Combien coûte une journée de grève à l'économie française ?
+[688.34s - 692.58s] | SPEAKER_16   | Alors on va dézoomer pour regarder ça d'un niveau macroéconomique.
+[692.58s - 698.28s] | SPEAKER_16   | L'impact est de l'ordre de 0,1 point du PIB trimestriel.
+[698.46s - 703.98s] | SPEAKER_16   | Quelles que soient les mobilisations, que ce soit contre la réforme de la sécurité sociale au moment de Juppé,
+[704.08s - 709.78s] | SPEAKER_16   | que ce soit contre la réforme des retraites déjà sous François Hollande, c'est donc quasiment un dolor.
+[710.16s - 714.90s] | SPEAKER_16   | Le véritable mouvement qui a impacté l'économie française, c'est mai 68.
+[715.26s - 717.56s] | SPEAKER_16   | Mais à l'époque, on était sur un autre registre.
+[718.04s - 720.76s] | SPEAKER_16   | Le pays était totalement bloqué durant un mois.
+[720.76s - 727.84s] | SPEAKER_16   | Là, le PIB a reculé de plus de 5%. C'était évidemment pas du tout dans les mêmes proportions.
+[728.42s - 731.86s] | SPEAKER_12   | Merci beaucoup, Démeth. Voilà qui a mérité d'être dit ce soir.
+[732.12s - 735.62s] | SPEAKER_12   | Merci, Démeth Korkmaz, du service économique de TV5MONDE.
+[736.26s - 740.44s] | SPEAKER_12   | Suspension de séance, rappel au règlement, ministre chahuté par les oppositions.
+[740.62s - 742.72s] | SPEAKER_12   | C'était vrai hier, ça l'est encore aujourd'hui.
+[742.92s - 747.56s] | SPEAKER_12   | Le débat sur cette réforme des retraites se dispute dans une ambiance électrique.
+[747.76s - 748.66s] | SPEAKER_12   | Le récit de Guillaume Daray.
+[749.81s - 754.75s] | SPEAKER_03   | Cela n'a pas traîné au grand désespoir de la présidente de l'Assemblée nationale.
+[756.21s - 762.44s] | SPEAKER_17   | Est-ce que vous croyez toujours comme cela dans l'hémicycle ?
+[762.44s - 764.48s] | SPEAKER_03   | Le combat débute immédiatement.
+[765.48s - 768.52s] | SPEAKER_03   | Les plus brillants et les plus offensifs à la gauche de l'hémicycle.
+[769.74s - 774.72s] | SPEAKER_03   | Députée nupe et ancienne femme de ménage, Rachel Keke dénonce une réforme qu'elle juge injuste.
+[774.72s - 781.64s] | SPEAKER_01   | Un député qui est sans faveur pour faire travailler les gens jusqu'à 64 ans.
+[782.06s - 785.30s] | SPEAKER_01   | Qui d'entre vous a déjà fait un métier pénible ?
+[786.30s - 791.42s] | SPEAKER_03   | Rappel au règlement et suspension de séance, rythme un hémicycle surchauffé.
+[793.56s - 798.94s] | SPEAKER_03   | Le ministre des Comptes publics, Gabriel Attal, défend la réforme et cible durement la gauche et le RN.
+[800.78s - 806.84s] | SPEAKER_04   | N'ayons pas peur de le dire, en matière de retraite, mesdames et messieurs les députés, c'est une réforme ou la faillite.
+[807.02s - 809.60s] | SPEAKER_04   | C'est ça la réalité de notre système aujourd'hui.
+[809.96s - 814.24s] | SPEAKER_04   | Au blocage de l'extrême gauche, l'extrême droite répond avec le mensonge.
+[814.24s - 824.20s] | SPEAKER_03   | Un climat électrique. Marine Le Pen, elle, dénonce des manoeuvres d'intimidation. Trois de ses députés ont reçu ce message sur leur téléphone.
+[833.80s - 840.52s] | SPEAKER_07   | Il s'agit donc là d'une manoeuvre qui vise à empêcher ou à distraire les députés du Rassemblement national de leur présence.
+[840.78s - 846.08s] | SPEAKER_07   | Que des gens osent utiliser ce type de méthode, je tiens à le dire, est lamentable.
+[846.08s - 852.75s] | SPEAKER_12   | voilà sachez qu'à ce sujet marine le pen annonce une action en justice elle va porter plainte donc
+[852.75s - 859.23s] | SPEAKER_12   | elle dénonce des manoeuvres d'intimidation contre le groupe rn voilà pour la vie politique française
+[859.23s - 862.71s] | SPEAKER_12   | dominée par cette réforme des retraites on va maintenant prendre la direction des états unis
+[862.71s - 868.27s] | SPEAKER_12   | qui s'apprête à vivre l'un des rituels majeurs de la vie politique le président tiendra tout
+[868.27s - 872.75s] | SPEAKER_12   | à l'heure son discours sur l'état de l'union joe biden s'adressera aux élus des deux chambres du
+[872.75s - 878.39s] | SPEAKER_12   | congrès mais aussi aux américains qui seront des millions à le suivre à la télévision elizabeth
+[878.39s - 882.75s] | SPEAKER_12   | geddel notre correspondante est en direct des états unis elizabeth joe biden va tenter de
+[882.75s - 888.99s] | SPEAKER_12   | convaincre des américains disons-le un fatigué de sa présidence oui joe biden le dit lui-même
+[888.99s - 895.25s] | SPEAKER_17   | ce discours est l'occasion pour lui de parler directement aux américains de parler des progrès
+[895.25s - 898.91s] | SPEAKER_17   | qu'il estime avoir accompli en deux ans depuis qu'il est à la maison blanche aussi bien en
+[898.91s - 906.03s] | SPEAKER_17   | en matière d'économie avec des millions d'emplois créés que sur sa gestion de la Covid.
+[906.35s - 913.99s] | SPEAKER_17   | Il va devoir effectivement convaincre ces Américains qui n'ont pas tout à fait la même perception que lui sur ces deux ans
+[913.99s - 919.97s] | SPEAKER_17   | puisque d'après les derniers sondages, 6 Américains sur 10 estiment qu'il n'a pas fait grand-chose en deux ans.
+[920.19s - 927.09s] | SPEAKER_17   | Et l'affaire du ballon espion chinois qui a traversé toutes les États-Unis la semaine dernière avant d'être détruit
+[927.09s - 932.79s] | SPEAKER_17   | renforcer l'idée d'une Amérique un peu faible, en tout cas face à la Chine,
+[932.89s - 936.27s] | SPEAKER_17   | et puis avec cette guerre en Ukraine qui dure depuis presque un an.
+[936.37s - 939.05s] | SPEAKER_17   | Donc il va devoir faire un discours très robuste,
+[939.11s - 944.47s] | SPEAKER_17   | d'autant que ce discours doit servir de tremplin à l'annonce de sa candidature,
+[944.47s - 948.37s] | SPEAKER_17   | Joe Biden, à sa réélection pour la présidentielle de 2024.
+[948.57s - 950.45s] | SPEAKER_17   | Donc pas seulement un discours sur les deux dernières années,
+[950.53s - 953.45s] | SPEAKER_17   | mais également il doit présenter sa vision pour les deux prochaines,
+[953.45s - 958.97s] | SPEAKER_17   | Une vision résolument optimiste, indiquent ses conseillers à la Maison-Blanche.
+[959.11s - 962.43s] | SPEAKER_17   | Sauf que derrière le président, ce soir lors de ce discours, il y aura sa vice-présidente.
+[962.53s - 966.65s] | SPEAKER_17   | Mais il y aura aussi, comme le veut la tradition, le président de la Chambre des représentants,
+[966.73s - 969.39s] | SPEAKER_17   | qui est cette année un républicain, Kevin McCarthy,
+[969.55s - 975.67s] | SPEAKER_17   | comme un rappel que Joe Biden va devoir maintenant agir avec un congrès très divisé.
+[975.97s - 981.63s] | SPEAKER_17   | Donc il va devoir convaincre les Américains qu'il reste l'homme de la situation à la tête de leur pays.
+[981.95s - 983.97s] | SPEAKER_12   | Elisabeth Guedel, en direct des Etats-Unis.
+[984.07s - 985.77s] | SPEAKER_12   | Merci Elisabeth pour toutes ces précisions.
+[986.67s - 991.61s] | SPEAKER_12   | Sergei Lavrov en visite au Mali en pleine idylle sécuritaire et politique entre Moscou et Bamako.
+[991.71s - 996.51s] | SPEAKER_12   | Le ministre russe des Affaires étrangères a été accueilli par son homologue malien Abdoulaye Diop.
+[996.63s - 999.49s] | SPEAKER_12   | Au programme également une rencontre avec le colonel Assimi Goïta.
+[999.83s - 1005.65s] | SPEAKER_12   | Sergei Lavrov, vous allez l'entendre, propose l'aide russe aux pays du Sahel et du Golfe pour lutter contre les groupes djihadistes.
+[1005.65s - 1035.63s] | SPEAKER_13   | « La lutte contre le terrorisme est bien sûr d'actualité pour les autres pays de la région. Nous allons leur apporter notre assistance pour surmonter ces difficultés. Cela concerne la Guinée, le Burkina Faso, le Tchad et en général la région saïlo-saïlienne et même les pays riverains du golfe de Guinée. »
+[1035.63s - 1043.67s] | SPEAKER_12   | Chrysoula Zakharopoulou est au Niger. La secrétaire d'État française chargée du développement, de la francophonie et des partenariats internationaux est avec nous en direct.
+[1043.81s - 1046.11s] | SPEAKER_12   | Donia Anmé, c'est la une francophone de ce journal.
+[1050.97s - 1054.47s] | SPEAKER_12   | Bonsoir Chrysoula Zakharopoulou. Merci d'être avec nous en direct du Niger.
+[1054.63s - 1061.55s] | SPEAKER_12   | Dans 64 minutes sur TV5MONDE, vous participez jusqu'à demain à la première édition du Business Forum Union Européenne Niger.
+[1061.69s - 1072.76s] | SPEAKER_12   | Aux côtés d'ailleurs de vos homologues portugais et grecs. Quel message êtes-vous venu porter au Niger au nom de la France ?
+[1072.76s - 1086.40s] | SPEAKER_15   | — Bonsoir. Comme vous avez dit, nous sommes ici avec mes collègues, avec mes homologues européens, mais aussi avec des représentants des autres États membres et avec la Commission européenne.
+[1086.82s - 1092.68s] | SPEAKER_15   | C'est pour la première fois. C'est une visite historique. C'est coupé.
+[1092.68s - 1103.29s] | SPEAKER_12   | Allez-y, allez-y. Vous m'entendez, Chrysoula Zakharopoulou ?
+[1103.29s - 1106.79s] | SPEAKER_12   | Visiblement, une rupture de liaison. Chrysoula Zakharopoulou ne m'entend plus.
+[1107.03s - 1110.89s] | SPEAKER_12   | On va retenter peut-être Chrysoula Zakharopoulou en direct de Niamey au Niger.
+[1110.89s - 1117.02s] | SPEAKER_12   | Est-ce que vous m'entendez bien ? On a visiblement perdu la liaison, on a bien l'image.
+[1119.99s - 1126.38s] | SPEAKER_12   | Est-ce que vous m'entendez ? Visiblement, un souci de liaison.
+[1126.56s - 1132.30s] | SPEAKER_12   | Hélas, on le rappelle, la secrétaire d'État française qui se trouve jusqu'à demain au Niger.
+[1132.30s - 1137.40s] | SPEAKER_12   | Elle a notamment rencontré le président Mohamed Bazoum. Voilà pour cette information.
+[1137.98s - 1140.24s] | SPEAKER_12   | On va vous rappeler maintenant l'une des principales informations.
+[1140.70s - 1144.96s] | SPEAKER_12   | Un million qui ne cesse hélas de s'alourdir en Syrie et en Turquie.
+[1145.18s - 1148.00s] | SPEAKER_12   | Plus de 5000 morts, plus de 5100 morts même.
+[1148.46s - 1151.72s] | SPEAKER_12   | Vous le voyez, les secouristes s'activent pour retrouver d'éventuels survivants.
+[1151.82s - 1157.24s] | SPEAKER_12   | Vous avez vu tout à l'heure cette image d'un nourrisson extrait des décombres ou encore des enfants, des personnes âgées.
+[1157.78s - 1162.92s] | SPEAKER_12   | Tout cela dans un froid. Les températures chutent jusqu'à moins 7 degrés dans la région de Gaziantep.
+[1163.24s - 1168.24s] | SPEAKER_12   | Le président Erdogan a décrété l'état d'urgence dans 10 provinces de Turquie.
+[1168.64s - 1174.92s] | SPEAKER_12   | On y revient dans un instant après une courte pause et le journal de l'économie présenté par Demet Korkmaz.
+[1175.06s - 1176.52s] | SPEAKER_12   | Restez avec nous sur TV5Monde.
+[1177.00s - 1195.42s] | SPEAKER_16   | C'est l'heure du journal de l'éco sur TV5Monde. Merci d'être avec nous.
+[1195.42s - 1206.64s] | SPEAKER_16   | La France connaît un nouveau record de son déficit commercial. 164 milliards d'euros en 2022. Il a doublé en un an. En 2021, il était de 85 milliards.
+[1206.78s - 1215.34s] | SPEAKER_16   | La hausse du prix de l'énergie a eu un impact considérable. La France a dû aussi importer de l'électricité en raison des maintenances sur son parc nucléaire.
+[1215.94s - 1224.62s] | SPEAKER_16   | Rien que sur le gaz, le coût d'importation s'est envolé de 250%. La facture totale de l'énergie de l'année dernière a représenté 115 milliards d'euros.
+[1224.62s - 1227.80s] | SPEAKER_16   | La facture a pris 70 milliards d'euros en plus.
+[1228.44s - 1232.28s] | SPEAKER_16   | Le gouvernement met aussi en avant la dépréciation de l'euro face au dollar.
+[1232.42s - 1237.72s] | SPEAKER_16   | Il est vrai qu'en 2022, la monnaie européenne a perdu 11% face au billet vert.
+[1238.40s - 1244.00s] | SPEAKER_16   | Et c'est pour éviter une guerre commerciale que Bruno Le Maire et Robert Abeck sont en visite à Washington.
+[1244.20s - 1246.82s] | SPEAKER_16   | Une rencontre avec Jeannette Yellen est prévue ce mardi.
+[1247.26s - 1251.42s] | SPEAKER_16   | Le tandem franco-allemand espère négocier des engagements pour limiter la casse.
+[1251.42s - 1260.16s] | SPEAKER_16   | L'inflation réduction acte, l'IRA, le fameux plan à 430 milliards de dollars, prévoit des millions de subventions pour verdir l'économie américaine.
+[1260.60s - 1266.10s] | SPEAKER_16   | Le risque, c'est que des entreprises européennes décident de délocaliser leur production pour profiter des incitations.
+[1266.66s - 1272.74s] | SPEAKER_16   | Pour ne pas que cela se produise, l'Europe va discuter jeudi et vendredi des actions concrètes à prendre.
+[1272.96s - 1278.98s] | SPEAKER_16   | Une sorte d'IRA à l'européenne devrait voir le jour pour booster les éoliennes, les panneaux solaires, l'hydrogène.
+[1278.98s - 1282.28s] | SPEAKER_16   | La France pousse également à la création d'un fonds souverain.
+[1282.46s - 1287.46s] | SPEAKER_16   | Cette option est pour le moment rejetée par Berlin qui craint un nouvel endettement européen
+[1287.46s - 1293.20s] | SPEAKER_16   | et surtout une guerre commerciale avec les États-Unis qui serait dommageable pour son industrie automobile.
+[1293.90s - 1296.70s] | SPEAKER_16   | Et on termine sur ce rapport de l'ONU en Afrique.
+[1296.88s - 1301.40s] | SPEAKER_16   | Ce n'est pas l'idéologie religieuse qui permet au groupe djihadiste de recruter des hommes.
+[1301.84s - 1303.88s] | SPEAKER_16   | Cet argument arrive même en troisième position.
+[1304.36s - 1307.16s] | SPEAKER_16   | En réalité, la première des raisons est le manque de travail.
+[1307.16s - 1310.46s] | SPEAKER_16   | Pour cette étude, le PNUD a réalisé des entretiens dans huit pays.
+[1310.92s - 1317.18s] | SPEAKER_16   | Les 1200 personnes interrogées sont d'anciennes recrues de Boko Haram, des Shebabs, des groupes terroristes affiliés à Al-Qaïda.
+[1317.80s - 1328.42s] | SPEAKER_16   | Par ailleurs, la moitié des personnes interrogées mentionnent comme événement déclencheur de leur engagement des violations graves des droits humains perpétrés par les forces de sécurité de leur gouvernement.
+[1329.34s - 1334.70s] | SPEAKER_16   | C'est la fin de ce journal de l'éco. Merci de l'avoir suivi. Très bonne suite de programme. A vous tous sur TV5Monde.

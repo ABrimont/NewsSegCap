@@ -1,0 +1,311 @@
+INTERVALLE           | LOCUTEUR     | TEXTE
+----------------------------------------------------------------------------------------------------
+[000.12s - 002.20s] | SPEAKER_02   | Merci d'avoir choisi TV5MONDE.
+[002.60s - 005.88s] | SPEAKER_02   | L'ordinateur et l'école, ça ne fait pas forcément bon ménage.
+[006.18s - 010.78s] | SPEAKER_02   | Stanislas Dehaene nous alerte sur l'impact des outils numériques sur les apprentissages des plus petits.
+[011.22s - 014.42s] | SPEAKER_02   | Le neuroscientifique nous explique pourquoi dans la deuxième partie.
+[015.04s - 021.34s] | SPEAKER_02   | Quand la nouvelle scène francophone côtoie les stars, l'estival de Saint-Germain les réserve comme souvent bien des surprises.
+[021.72s - 028.04s] | SPEAKER_02   | A trois jours du début des festivités, nous recevons le fondateur et directeur artistique de ce festival, Marc Pfeiffer.
+[028.64s - 033.38s] | SPEAKER_02   | Et puis d'un monde à l'autre, c'est le titre du livre écrit à quatre mains par Nicolas Hulot et Frédéric Lenoir,
+[033.48s - 039.58s] | SPEAKER_02   | l'ex-ministre français de la transition écologique et le philosophe seront, face à Patrick Simonin, mes avant-places à l'actualité.
+[048.92s - 053.56s] | SPEAKER_02   | Mardi 15 septembre 2020, journée sombre pour la liberté de la presse en Algérie.
+[053.56s - 059.30s] | SPEAKER_02   | Le journaliste Khaled Drarani, correspondant de TV5Monde, est condamné en appel à deux ans de prison ferme.
+[059.60s - 064.94s] | SPEAKER_02   | Les réactions dans un instant de Christophe Deloire, secrétaire général de Reporters sans frontières à Paris,
+[064.94s - 069.20s] | SPEAKER_02   | mais aussi du frère de Khaled Sheikib Drareni à New York.
+[069.84s - 075.18s] | SPEAKER_02   | Dans l'actualité également, on l'a appris il y a quelques minutes, la mort de l'ancien président du Mali, Moussa Traoré.
+[075.64s - 078.70s] | SPEAKER_02   | Il avait pris le pouvoir par un coup d'état militaire en 1968.
+[079.42s - 085.62s] | SPEAKER_02   | Il a dirigé le Mali d'une main de fer pendant 23 ans avant d'être évincé à son tour par un putsch militaire en 1991.
+[086.02s - 087.78s] | SPEAKER_02   | Moussa Traoré avait 84 ans.
+[088.30s - 091.74s] | SPEAKER_02   | Et puis Israël scelle son entente avec les Émirats arabes unis et Bahreïn.
+[091.74s - 097.58s] | SPEAKER_02   | Ça se passe à Washington sous l'égide du président Donald Trump et ce, à cette semaine de la présidentielle.
+[098.18s - 100.18s] | SPEAKER_02   | Indignation, nous le verrons, des Palestiniens.
+[102.90s - 107.00s] | SPEAKER_02   | Deux ans de prison ferme. Un journaliste condamné à une peine aussi lourde.
+[107.12s - 110.36s] | SPEAKER_02   | C'est du jamais vu depuis l'indépendance de l'Algérie en 1962.
+[110.90s - 117.48s] | SPEAKER_02   | Khaled Rarani a déjà purgé près de six mois. Son seul tort est d'avoir couvert chaque jour pour TV5 Monde le Hirak,
+[117.56s - 120.84s] | SPEAKER_02   | le mouvement de contestation pacifique né en février 2019.
+[120.84s - 123.50s] | SPEAKER_02   | Reportage à Alger, Kamel Zahid avec Anaïs Furtad.
+[123.82s - 129.16s] | SPEAKER_10   | L'arrivée de Raled Rarini à la cour d'Alger se fait sous escorte policière.
+[129.86s - 133.74s] | SPEAKER_10   | Le journaliste algérien a été condamné en première instance à trois ans d'emprisonnement.
+[134.12s - 135.78s] | SPEAKER_10   | Il doit être fixé sur son sort.
+[136.30s - 138.24s] | SPEAKER_10   | Quelques minutes plus tard, le verdict tombe.
+[138.94s - 141.24s] | SPEAKER_10   | Raled Rarini doit rester en prison.
+[141.68s - 145.02s] | SPEAKER_13   | Il vient d'être condamné à deux ans de prison.
+[145.82s - 150.72s] | SPEAKER_13   | Alors que ses avocats ont démontré que le dossier d'accusation était vide, complètement vide.
+[150.72s - 157.93s] | SPEAKER_13   | Non pas que je m'attendais à ce qu'on ait une justice indépendante ou une justice juste, mais là, ça dépasse l'entendement.
+[158.31s - 162.87s] | SPEAKER_00   | Je crois que c'est un acharnement flagrant contre la personne de Khaled Rarani.
+[163.43s - 167.83s] | SPEAKER_00   | C'est aussi un signe pour faire taire toute la presse libre en Algérie.
+[168.25s - 170.57s] | SPEAKER_10   | Une décision injuste selon ses soutiens.
+[176.52s - 182.16s] | SPEAKER_10   | Khaled Rarani a été arrêté début mars, officiellement pour incitation à troupement non armé
+[182.16s - 184.04s] | SPEAKER_10   | et atteintes à l'unité nationale.
+[184.60s - 187.48s] | SPEAKER_10   | Il couvrait une manifestation étudiante dans le cadre du Hirak,
+[187.94s - 189.82s] | SPEAKER_10   | le mouvement de contestation pacifique.
+[190.48s - 194.66s] | SPEAKER_10   | Lui affirme n'avoir fait que son métier de journaliste, en toute indépendance.
+[195.36s - 197.34s] | SPEAKER_10   | Sous le choc devant la sévérité de la peine,
+[197.84s - 199.92s] | SPEAKER_10   | ses avocats annoncent un pourvoi en cassation.
+[200.46s - 204.88s] | SPEAKER_03   | Les faits reprochés à l'encontre de Khaled ne pouvaient pas mener à une condamnation.
+[205.08s - 208.54s] | SPEAKER_03   | Ce genre de verdict ne peut permettre de bâtir un état de liberté.
+[208.54s - 213.54s] | SPEAKER_03   | ni une presse libre, ni un état de droit, ni concrétiser la séparation entre les pouvoirs.
+[215.33s - 219.21s] | SPEAKER_10   | Incarcéré depuis près de six mois, Khaled Rarini, 40 ans,
+[219.57s - 222.91s] | SPEAKER_10   | est devenu le symbole du combat pour la liberté de la presse en Algérie.
+[223.61s - 228.33s] | SPEAKER_10   | Il a écopé de la peine la plus lourde à l'encontre d'un journaliste depuis l'indépendance du pays.
+[230.43s - 234.67s] | SPEAKER_02   | Un rassemblement pour Khaled a lieu en ce moment devant la mairie du 3e arrondissement de Paris.
+[234.97s - 237.43s] | SPEAKER_02   | Rassemblement initié par Reporters sans frontières.
+[237.43s - 239.87s] | SPEAKER_02   | M. Ousmane Diaye, vous êtes sur place pour TV5MONDE.
+[240.25s - 242.01s] | SPEAKER_02   | A vos côtés, on le voit, Christophe Deloire.
+[242.15s - 246.97s] | SPEAKER_02   | Un portrait de notre confrère Khaled Rarani a été déployé sur la façade de la mairie.
+[248.90s - 251.46s] | SPEAKER_06   | Oui, Mohamed. Liberté pour Khaled.
+[251.58s - 256.56s] | SPEAKER_06   | C'est le cri de ralliement ici, devant la mairie du 3e arrondissement, dans le centre de Paris.
+[256.96s - 260.74s] | SPEAKER_06   | Une opération à l'initiative de la mairie de Paris et de Reporters sans frontières.
+[261.10s - 264.74s] | SPEAKER_06   | Ici, une foule d'amis, de confrères et de militants se sont rassemblés.
+[264.74s - 269.52s] | SPEAKER_06   | Mais j'ai discuté avec quelques-uns la colère, la dispute avec l'incompréhension.
+[270.02s - 274.08s] | SPEAKER_06   | Malgré le choc du verdict de ce matin, la combativité est de mise.
+[274.26s - 278.58s] | SPEAKER_06   | Et à mes côtés, Jacques-Christophe Deloire, le patron de Reporters sans frontières.
+[278.94s - 283.32s] | SPEAKER_06   | Christophe Deloire, comment vous avez réagi ce matin à l'annonce du verdict ?
+[283.32s - 285.04s] | SPEAKER_06   | Deux ans de prison pour Khaled Raréni.
+[285.04s - 290.32s] | SPEAKER_17   | – Écoeuré par une décision aberrante et qui se répète.
+[290.32s - 297.86s] | SPEAKER_17   | et on ne peut pas considérer qu'une réduction de peine de 3 à 2 ans de prison, c'est moins arbitraire.
+[298.00s - 304.40s] | SPEAKER_17   | Une décision arbitraire, presque violente, le reste, on ne fait pas du 2 tiers à 1 tiers.
+[304.66s - 308.70s] | SPEAKER_17   | Et la seule chose qui peut rendre optimiste, c'est de voir cette mobilisation.
+[309.14s - 312.64s] | SPEAKER_17   | Une mobilisation très forte en Algérie, une mobilisation dans différentes villes du monde
+[312.64s - 317.20s] | SPEAKER_17   | et puis là aussi rapidement avec la mairie de Paris, avec le soutien de la maire de Paris,
+[317.20s - 322.80s] | SPEAKER_17   | de l'adjoint aux relations internationales Arnaud N'Gatcha, du maire de Paris-Centre, on est là devant la mairie de Paris-Centre,
+[323.28s - 329.76s] | SPEAKER_17   | Ariel Veil, le directeur général de TV5Monde Yves Bigaud, voir ces rassemblements, ces rassemblements ailleurs,
+[331.04s - 338.92s] | SPEAKER_17   | on arrivera à faire savoir que ce qui se passe en Algérie est extrêmement attentatoire à la liberté de la presse et au-delà aux libertés des Algériens.
+[339.34s - 344.68s] | SPEAKER_17   | Ce que manifestement le gouvernement algérien veut faire, c'est mettre le mouvement du Irak dans une cocotte minute et fermer le couvercle.
+[344.68s - 346.08s] | SPEAKER_17   | C'est une stratégie qui est voie à l'échec.
+[346.08s - 355.58s] | SPEAKER_06   | Donc on le voit sur le fronton de la mairie de Trône, l'effigie de Khaled Rahrini. Ça veut dire comment continuer la mobilisation malgré tout ?
+[355.58s - 361.02s] | SPEAKER_17   | La mobilisation, si on regarde bien, elle s'est amplifiée à partir de la décision en première instance il y a un mois.
+[361.76s - 370.96s] | SPEAKER_17   | Et en un mois, on a réussi, je crois, et la mobilisation du comité de soutien, de médias, de présentateurs de télévision,
+[370.96s - 377.32s] | SPEAKER_17   | qui se sont mobilisés pour la première fois comme ça, à montrer dans l'ensemble du monde ce qu'était la réalité du pouvoir algérien.
+[377.38s - 381.02s] | SPEAKER_17   | Et le pouvoir algérien aujourd'hui prétend n'avoir rien à faire de son image internationale.
+[381.54s - 386.28s] | SPEAKER_17   | C'est complètement faux, mais simplement là, on doit malheureusement continuer,
+[386.36s - 389.10s] | SPEAKER_17   | alors qu'on aurait espéré qu'il n'y ait pas lieu aujourd'hui de poser cette banderole.
+[389.50s - 393.38s] | SPEAKER_06   | Merci Christophe Deloire, qui est le responsable de Reporters sans frontières.
+[393.38s - 398.48s] | SPEAKER_06   | Donc Mohamed, retenons que désormais, trône à l'effigie de la mairie du centre de Paris,
+[398.48s - 403.56s] | SPEAKER_06   | la mairie du 3e arrondissement, l'effigie de notre collègue et correspondant Khaled Drarini.
+[403.90s - 408.86s] | SPEAKER_02   | Merci Ousmane et merci à vous Christophe Deloire d'avoir été avec nous en direct au cours de ce rassemblement d'an.
+[409.36s - 414.48s] | SPEAKER_02   | La capitale française, Khaled Drarini, a perdu 15 kilos en l'espace d'à peine 6 mois.
+[414.60s - 419.48s] | SPEAKER_02   | Son état de santé suscite beaucoup d'inquiétude. Le choc est forcément immense, on s'en doute pour ses proches.
+[419.58s - 422.14s] | SPEAKER_02   | Avec nous en direct de New York, son frère, Shekib Drarini.
+[422.66s - 424.90s] | SPEAKER_02   | Bonsoir Cheikh Ibn Rarani, merci d'être avec nous.
+[425.28s - 432.05s] | SPEAKER_02   | Qu'avez-vous ressenti en apprenant cette condamnation de votre frère à deux ans de prison ferme en appel ?
+[432.05s - 439.45s] | SPEAKER_14   | Bonsoir Mohamed, pour être très sincère avec vous, toute la famille, tous les amis, nous sommes extrêmement choqués par ces décisions.
+[439.89s - 445.35s] | SPEAKER_14   | Mais nous allons continuer à nous serrer les coudes pour demander justice, pour Khaled et pour la liberté d'expression en Algérie.
+[445.69s - 447.17s] | SPEAKER_14   | Donc nous n'allons jamais baisser les bras.
+[447.89s - 450.57s] | SPEAKER_02   | Est-ce que vous pouvez nous dire comment vos parents ont appris la nouvelle ?
+[450.57s - 454.88s] | SPEAKER_02   | Est-ce qu'ils étaient au tribunal ? Est-ce que vous les avez eus au téléphone ?
+[454.88s - 457.98s] | SPEAKER_14   | Oui, bien sûr. Donc mes parents ne sont pas allés au tribunal.
+[458.60s - 460.90s] | SPEAKER_14   | J'ai eu mes cousines et ma famille qui étaient là-bas.
+[461.38s - 463.92s] | SPEAKER_14   | Je suis en contact permanent avec mon père et ma mère.
+[464.36s - 467.62s] | SPEAKER_14   | Ils sont aussi anéantis et choqués par ces décisions.
+[468.04s - 472.88s] | SPEAKER_14   | On avait l'espoir que la justice algérienne fasse quelque chose, prouve quelque chose,
+[474.68s - 477.96s] | SPEAKER_14   | montrer l'amour de Khaled qu'il avait envers son pays.
+[477.96s - 482.82s] | SPEAKER_14   | Et à travers ces décisions choquantes, nous sommes très choqués et très anéantis.
+[483.26s - 486.50s] | SPEAKER_02   | – Chakib Drarani, vous le savez, lorsque Khaled a été arrêté fin mars,
+[487.10s - 489.42s] | SPEAKER_02   | y compris TV5Monde, Reporters sans frontières,
+[489.62s - 491.22s] | SPEAKER_02   | personne ne savait comment réagir,
+[491.62s - 494.78s] | SPEAKER_02   | peut-être pour ne pas froisser ce pouvoir algérien et cette justice algérienne.
+[494.86s - 498.84s] | SPEAKER_02   | Aujourd'hui, vous, comment souhaiteriez-vous que la mobilisation se poursuive
+[498.84s - 504.24s] | SPEAKER_02   | en France, aux États-Unis où vous êtes et partout dans le monde, francophone notamment ?
+[504.24s - 505.94s] | SPEAKER_14   | – Donc le combat continue Mohamed.
+[505.94s - 517.86s] | SPEAKER_14   | Donc que ce soit en France, en Algérie, à New York, nous avons déjà entamé les démarches nécessaires pour signaler, pour crier, pour faire en sorte que Khaled soit libéré.
+[518.40s - 522.94s] | SPEAKER_14   | Et nous avons d'autres démarches que nous allons entamer à partir de demain, je vous le promets.
+[523.66s - 532.38s] | SPEAKER_02   | Dernier mot, Chakib Rarani, si vous aviez en face de vous le président algérien, le président Tebboune ou les plus hauts responsables algériens, que leur diriez-vous ?
+[532.38s - 536.54s] | SPEAKER_14   | Pour être sincère avec vous, c'est la dernière personne que j'aimerais avoir en face de moi maintenant.
+[537.04s - 545.98s] | SPEAKER_14   | Mais si le mot message pour M. Tebboune, c'est que le message que vous êtes en train de transmettre à cette génération d'aujourd'hui et de demain n'aboutira nulle part.
+[546.32s - 549.54s] | SPEAKER_14   | Parce que le héros dans cette histoire, c'est Khaled Rarini.
+[550.00s - 555.74s] | SPEAKER_02   | Chakib Rarini, merci beaucoup d'avoir pris le temps de témoigner sur TV5MONDE en direct de New York aux États-Unis.
+[555.98s - 562.36s] | SPEAKER_02   | Mobilisation que vous menez également, bien entendu, sur les réseaux sociaux, au même titre que Reporters sans frontières et TV5MONDE.
+[562.82s - 563.50s] | SPEAKER_02   | Bonsoir Slimane.
+[563.74s - 564.14s] | SPEAKER_02   | Bonsoir.
+[564.22s - 566.88s] | SPEAKER_02   | Journée sombre, on le disait, pour la presse en Algérie et bien au-delà,
+[566.98s - 570.96s] | SPEAKER_02   | pour toutes celles et ceux qui rêvent d'une Algérie libre, démocratique et prise de justice.
+[571.30s - 575.70s] | SPEAKER_02   | Mais vous, ce que vous retenez aussi, Slimane, c'est qu'au fond, et ça peut paraître paradoxal,
+[575.74s - 579.51s] | SPEAKER_02   | c'est un aveu de faiblesse du pouvoir algérien. Pourquoi ?
+[579.51s - 589.27s] | SPEAKER_12   | C'est un aveu de faiblesse parce que, par ce verdict, les décideurs algériens montrent,
+[589.27s - 617.14s] | SPEAKER_12   | Au grand jour, leur incapacité, leur inaptitude à faire face à un mouvement populaire, pacifique, jeune, indéniablement démocratique, leur incapacité intellectuelle, politique, d'y faire face autrement qu'en disqualifiant ces figures les plus populaires, en entachant leur réputation ou même, comme dans le cas de Khaled et d'autres, en les emprisant.
+[617.14s - 621.88s] | SPEAKER_02   | – Et en disant aussi qu'un journaliste comme Khaled Draréni, correspondant de TV5MONDE, menace l'unité nationale.
+[622.34s - 623.32s] | SPEAKER_02   | C'est un aveu de faiblesse.
+[623.42s - 627.40s] | SPEAKER_12   | – C'est un aveu de faiblesse, d'autant plus que pratiquement tous les soirs,
+[627.74s - 635.36s] | SPEAKER_12   | il suffit de regarder la télévision d'État, il n'y a pas un soir où il n'est pas fait État de l'armée algérienne,
+[635.68s - 641.84s] | SPEAKER_12   | de ses officiers, de ses parachutistes, de manœuvres à tir à balles réelles, de chars, de soumars.
+[641.84s - 647.12s] | SPEAKER_12   | tous les soirs, il y a quelque chose qui glorifie l'armée.
+[647.90s - 652.64s] | SPEAKER_12   | Ce qui, dans une situation normale, serait tout à fait ordinaire.
+[653.14s - 658.16s] | SPEAKER_12   | Sauf que là, face à un tel étalage de force, de puissance,
+[658.26s - 660.54s] | SPEAKER_12   | l'armée algérienne est considérée comme la deuxième d'Afrique.
+[661.74s - 663.52s] | SPEAKER_12   | Accuser un journaliste,
+[663.74s - 668.94s] | SPEAKER_12   | quand bien même il se serait livré à des déclarations outroncières et irresponsables,
+[669.16s - 671.06s] | SPEAKER_12   | ce qui n'a jamais été le cas de Khaled,
+[671.06s - 681.82s] | SPEAKER_12   | Eh bien, comment est-ce qu'on peut sentir menacé son intégrité territoriale et nationale par seulement de la parole et des pensées ?
+[681.82s - 684.06s] | SPEAKER_12   | Car ce ne sont que des pensées et des paroles.
+[684.66s - 692.80s] | SPEAKER_02   | Et en 20 secondes, Slimane, si vous le voulez bien, est-ce que c'était... On est revenu à la période de l'ère Bouteflika ou est-ce que c'est pire ?
+[692.80s - 700.26s] | SPEAKER_12   | Écoutez, de l'aveu de tous les militants les plus aguerris des droits de l'homme en Algérie, les plus neutres, c'est pire.
+[700.26s - 711.62s] | SPEAKER_12   | C'est indéniablement pire, car il y a une espèce de harcèlement grâce maintenant aux nouvelles techniques de surveillance électronique et cybernétique.
+[712.14s - 717.76s] | SPEAKER_12   | Donc le contrôle des blogueurs, il y a des dessinateurs, des artistes, des militants associatifs.
+[717.78s - 720.90s] | SPEAKER_02   | – 45 détenus d'opinion selon la Ligue algérienne des droits de l'homme, Slimane.
+[720.96s - 727.80s] | SPEAKER_12   | – Oui, détenus d'opinion selon la définition communément admise de ce que c'est qu'un détenu d'opinion.
+[727.80s - 728.86s] | SPEAKER_12   | – Merci beaucoup.
+[728.86s - 732.42s] | SPEAKER_12   | Définition que les autorités algériennes apparemment ne partagent pas.
+[732.60s - 734.48s] | SPEAKER_02   | Merci beaucoup Slimane pour ces précisions.
+[734.66s - 742.58s] | SPEAKER_02   | On reviendra bien entendu sur cette condamnation à deux ans de prison ferme de notre correspondant Khaled Drareni dans le journal Afrique ce soir de TV5 Monde.
+[743.12s - 748.10s] | SPEAKER_02   | Dans l'actualité également, la mort de l'ancien président du Mali Moussa Traoré.
+[748.58s - 751.00s] | SPEAKER_02   | Il avait pris le pouvoir par la force en 1968.
+[751.00s - 757.88s] | SPEAKER_02   | Il a ensuite régné d'une main de fer sur le pays pendant 23 ans avant d'ailleurs d'être aussi renversé par un putsch militaire.
+[758.32s - 761.70s] | SPEAKER_02   | En 1991, Moussa Traoré est étagé de 84 ans.
+[762.04s - 763.84s] | SPEAKER_02   | Karim Baldé revient sur son parcours.
+[764.34s - 768.10s] | SPEAKER_08   | Moussa Traoré, c'est d'abord l'histoire d'une accession au pouvoir incongrue.
+[768.60s - 774.42s] | SPEAKER_08   | Novembre 1968, un groupe de jeunes officiers renverse le père de l'indépendance, Modibo Keïta.
+[774.94s - 778.68s] | SPEAKER_08   | Lieutenant inconnu à l'époque, Traoré se retrouve propulsé au premier rang.
+[778.68s - 784.40s] | SPEAKER_08   | le temps des promesses et bonnes intentions, en toile de fond, un assouplissement de la doctrine marxiste.
+[785.12s - 795.19s] | SPEAKER_11   | Nous avons affirmé que nous allions réaliser la réconciliation nationale, procéder au redressement économique et financier
+[795.19s - 804.65s] | SPEAKER_11   | et après l'abolition de toutes les institutions, revenir à une vie politique normale.
+[804.65s - 811.05s] | SPEAKER_08   | Mais les actes tarderont à suivre. La constitution adoptée en 1974 maintient le parti unique.
+[811.57s - 818.65s] | SPEAKER_08   | Il faudra 5 ans de plus pour voir des élections contestables. Moussa Traoré obtient 99% des suffrages.
+[819.13s - 824.55s] | SPEAKER_08   | Son régime autoritaire étouffe toute forme de contestation jusqu'au tournant de l'année 1991.
+[825.39s - 830.01s] | SPEAKER_08   | Unis pour réclamer le multipartisme, les forces d'opposition créent le mouvement démocratique.
+[830.01s - 837.07s] | SPEAKER_08   | Un climat révolutionnaire gagne Bamako. Femmes, travailleurs, étudiants, tous descendent dans les rues de la capitale malienne.
+[837.55s - 839.27s] | SPEAKER_08   | Le pouvoir réprime dans le sang.
+[839.87s - 844.81s] | SPEAKER_04   | Le 22 mars, c'était un vendredi noir. C'était pendant le mois des carènes.
+[845.37s - 846.87s] | SPEAKER_04   | On a commencé à mettre les barricades.
+[847.87s - 853.13s] | SPEAKER_04   | Et le matin, quand les forces de l'ordre sont sorties pour essayer de calmer l'association, il y a eu des provocations.
+[854.05s - 858.41s] | SPEAKER_04   | Ça me rappelle surtout la fumée qui traversait le ciel de Bamako le vendredi noir.
+[858.41s - 864.67s] | SPEAKER_04   | Et puis les balles, le sang qui coulait, les gens qui j'en sais le long des chimères.
+[865.45s - 867.91s] | SPEAKER_08   | Moussa Traoré promet une ouverture démocratique.
+[868.31s - 874.19s] | SPEAKER_08   | Trop tard, le 26 mars 91, il quitte le pouvoir comme il y était arrivé, par un coup d'état militaire.
+[874.75s - 880.47s] | SPEAKER_08   | Jugé dans son pays, une première pour un chef d'état africain, le dictateur déchu est condamné à mort.
+[880.87s - 885.75s] | SPEAKER_08   | D'abord pour le meurtre de 200 manifestants, puis pour détournement de biens publics avec son épouse.
+[885.75s - 893.11s] | SPEAKER_08   | Mais le général revient en grâce. Moussa Traoré est libéré en 2002 par Alfa Omar Konaré, président élu après la révolution.
+[893.65s - 896.65s] | SPEAKER_08   | Décision prise au nom de la réconciliation nationale.
+[897.75s - 902.05s] | SPEAKER_02   | Israël scelle la normalisation avec les Émirats arabes unis mais aussi Bahreïn.
+[902.45s - 905.89s] | SPEAKER_02   | Accords signés tout à l'heure dans quelques minutes sans doute.
+[906.13s - 911.47s] | SPEAKER_02   | Les chefs d'État sont prêts et ça se passe à Washington sous l'égide du président des États-Unis Donald Trump.
+[911.47s - 913.95s] | SPEAKER_02   | Les Palestiniens s'indignent et dénoncent une trahison.
+[914.51s - 915.81s] | SPEAKER_02   | Images commentées par Sophie Goldstein.
+[916.86s - 921.68s] | SPEAKER_01   | Ils n'ont pas attendu la signature à Washington pour dire tout le mal qu'ils pensent de l'accord historique
+[921.68s - 925.78s] | SPEAKER_01   | entre Israël et les Émirats arabes unis d'une part et avec Bahreïn de l'autre.
+[926.28s - 930.00s] | SPEAKER_01   | À Gaza ce matin, ils étaient quelques dizaines mobilisés à l'appel du Hamas.
+[930.48s - 933.36s] | SPEAKER_01   | L'organisation palestinienne ne reconnaît pas l'État hébreu.
+[933.90s - 938.10s] | SPEAKER_15   | La normalisation, c'est la trahison de la cause palestinienne et du peuple arabe.
+[938.10s - 943.42s] | SPEAKER_15   | Nous la rejetons comme le soi-disant accord du siècle et l'annexion des territoires palestiniens.
+[944.00s - 947.02s] | SPEAKER_01   | Même son de cloche à Hébron, en Cisjordanie occupée.
+[948.00s - 952.20s] | SPEAKER_03   | Cette normalisation s'est faite sur le dos des droits et des sacrifices du peuple palestinien.
+[952.82s - 955.82s] | SPEAKER_01   | Et de dénoncer le parrain américain de ces accords.
+[956.26s - 961.28s] | SPEAKER_01   | Mais il y a plus, le silence de la Ligue arabe, le Premier ministre palestinien le déplore.
+[963.19s - 965.89s] | SPEAKER_07   | C'est un jour noir dans l'histoire de la nation arabe.
+[965.89s - 969.63s] | SPEAKER_07   | Et une défaite de la Ligue arabe qui n'est plus unie, mais divisée.
+[969.63s - 977.64s] | SPEAKER_01   | De fait, un accord entre Israël et Bahreïn, monarchie sunnite, n'aurait pu se faire sans l'adhésion de l'Arabie saoudite sunnite également.
+[978.18s - 983.70s] | SPEAKER_01   | La désunion arabe est donc actée au profit d'autres intérêts, constate ce membre de l'OLP.
+[984.88s - 987.98s] | SPEAKER_03   | Il y a un changement dans les priorités arabes.
+[988.34s - 993.80s] | SPEAKER_03   | Ce changement remplace Israël comme menace à la sécurité nationale arabe par un autre ennemi, l'Iran.
+[994.28s - 998.16s] | SPEAKER_03   | Et cela signifie l'abandon des obligations envers la cause palestinienne.
+[998.16s - 1003.72s] | SPEAKER_01   | D'autres pays pourraient suivre dans la paix avec Israël, ajoute Ahmad Madjalani.
+[1004.20s - 1010.40s] | SPEAKER_01   | Alors que les négociations israélo-palestiniennes sont au point mort 27 ans après la poignée de main à Rabin Arafat.
+[1010.92s - 1016.54s] | SPEAKER_01   | Les Émirats arabes unis et Bahreïn sont les troisième et quatrième États arabes à signer la paix avec Israël,
+[1017.04s - 1021.28s] | SPEAKER_01   | après l'Égypte en 1979 et la Jordanie en 1994.
+[1023.45s - 1027.81s] | SPEAKER_02   | Voilà, en précisant que ce n'est pas un accord de paix, contrairement à la Jordanie et à l'Égypte, avec Israël,
+[1027.81s - 1033.82s] | SPEAKER_02   | mais que c'est un accord de normalisation. Alors pourquoi est-ce que c'est signé à Washington au fond ?
+[1033.82s - 1043.82s] | SPEAKER_12   | Écoutez, Donald Trump, avec le sens de la boutade dont il a le secret, a déclaré il n'y a pas longtemps que tout ce qu'il fait pour Israël,
+[1044.12s - 1053.36s] | SPEAKER_12   | c'est-à-dire reconnaissance de Jérusalem comme capitale de l'État d'Israël et de lui seul, reconnaissance du caractère israélien du plateau syrien,
+[1053.36s - 1058.70s] | SPEAKER_12   | du Golan occupé et annexé, des pénalisations, si on peut dire,
+[1058.76s - 1062.64s] | SPEAKER_12   | ou la reconnaissance du caractère israélien des colonies,
+[1062.82s - 1068.52s] | SPEAKER_12   | tout cela a-t-il ajouté, je l'ai fait pour les évangéliques américains
+[1068.52s - 1070.24s] | SPEAKER_12   | et pas pour les juifs.
+[1070.66s - 1074.68s] | SPEAKER_12   | Et il a exprimé sa surprise selon laquelle il recevait plus de félicitations
+[1074.68s - 1077.40s] | SPEAKER_12   | des évangéliques américains que des juifs.
+[1077.40s - 1079.40s] | SPEAKER_02   | Donc ce que vous nous dites, c'est qu'il joue la carte du Proche-Orient
+[1079.40s - 1081.00s] | SPEAKER_02   | pour gagner la présidentielle, pas que, mais qu'il y a...
+[1081.00s - 1088.96s] | SPEAKER_12   | Il a gagné la présidentielle, il est sur un registre évangélique parce que les évangéliques représentent à peu près 95 millions d'habitants aux États-Unis
+[1088.96s - 1094.82s] | SPEAKER_12   | et plus de la moitié d'entre eux, on dit 60 millions, voteraient ou ont voté déjà pour Trump.
+[1094.82s - 1104.22s] | SPEAKER_12   | Et pour eux, ces évangéliques s'alignent sur les positions des ultranationalistes israéliens et de l'extrême droite messianique.
+[1104.22s - 1112.36s] | SPEAKER_12   | alors que les juifs américains, c'est connu, sont plutôt de tendance libérale et penchent plutôt démocrate.
+[1113.28s - 1119.12s] | SPEAKER_12   | Quels que soient les calculs des uns et des autres, des Émirats, du Bahreïn, de Benjamin Netanyahou et de Trump,
+[1119.60s - 1121.88s] | SPEAKER_12   | il y a un aspect électoral indéniable.
+[1122.20s - 1123.94s] | SPEAKER_02   | Merci Slimane pour cet éclairage.
+[1124.24s - 1128.26s] | SPEAKER_02   | L'ancien patron de Renault-Nissan, Carlos Ghosn, est toujours en fuite au Liban.
+[1128.40s - 1133.62s] | SPEAKER_02   | Pendant ce temps, le procès de son ancien bras droit, Greg Kelly, s'est ouvert à Tokyo, au Japon.
+[1133.62s - 1140.96s] | SPEAKER_02   | L'Américain devra répondre aux accusations de dissimulation des revenus perçus par son supérieur chez Nissan, en l'occurrence donc Carlos Ghosn.
+[1141.44s - 1146.30s] | SPEAKER_02   | La question est de savoir jusqu'à quel point il lui sera fidèle.
+[1147.14s - 1150.44s] | SPEAKER_02   | Vous regardez 64 minutes, place désormais à la Une francophone.
+[1155.94s - 1158.34s] | SPEAKER_02   | À la Une, un festival sans doute pas comme les autres.
+[1158.46s - 1161.18s] | SPEAKER_02   | L'estival de Saint-Germain-en-Lesse est en région parisienne.
+[1161.34s - 1166.02s] | SPEAKER_02   | Ça commence dans trois jours et nous avons le plaisir de recevoir son fondateur et directeur artistique.
+[1166.10s - 1167.08s] | SPEAKER_02   | Bonsoir Marc Paffer.
+[1167.36s - 1167.70s] | SPEAKER_16   | Bonsoir.
+[1167.70s - 1169.16s] | SPEAKER_02   | Soyez le bienvenu sur TV5MONDE.
+[1169.48s - 1172.26s] | SPEAKER_02   | Alors forcément, quand on parle en ce moment d'un événement culturel,
+[1172.66s - 1175.86s] | SPEAKER_02   | on vous pose la question, 33e édition forcément particulière, inédite,
+[1175.90s - 1177.20s] | SPEAKER_02   | en raison de l'épidémie de coronavirus.
+[1177.62s - 1180.94s] | SPEAKER_02   | Qu'est-ce que ça change ? Vous allez devoir prendre des précautions, on imagine ?
+[1180.94s - 1185.10s] | SPEAKER_16   | Oui, aujourd'hui on le fait, mais peut-être que dans trois jours, je vous dirai le contraire.
+[1185.64s - 1189.56s] | SPEAKER_16   | Mais pour l'instant, on a fait ce qu'il fallait pour réduire les jauges, effectivement,
+[1189.78s - 1193.58s] | SPEAKER_16   | puisqu'on est en gros à 65% des jauges au niveau du public.
+[1193.58s - 1199.46s] | SPEAKER_16   | et puis pour faire tout ce qu'il faut pour que les gestes barrières soient bien présents.
+[1199.86s - 1204.92s] | SPEAKER_02   | Si vous deviez nous dire quel est l'ADN de votre festival, sa raison d'être, quelle est-elle ?
+[1204.92s - 1205.98s] | SPEAKER_02   | La francophonie, bien sûr.
+[1206.36s - 1209.78s] | SPEAKER_16   | Écoutez, ça fait 33 ans que ce festival est un festival francophone.
+[1209.94s - 1215.66s] | SPEAKER_16   | On accueille des Belges, des Suisses, des gens de tous les pays africains, des Canadiens, des Canadiens, absolument.
+[1216.54s - 1222.38s] | SPEAKER_16   | Et donc, c'est un festival, 33 ans, et c'est organisé uniquement par une équipe bénévole.
+[1223.10s - 1224.28s] | SPEAKER_02   | Entièrement bénévole.
+[1224.38s - 1229.94s] | SPEAKER_02   | Alors au programme, les Frangines, Juliette, qui d'autre encore comme grande pointure ?
+[1229.94s - 1236.02s] | SPEAKER_16   | On termine avec une soirée belge avec Marca, qui n'est autre que le papa de Roméo, Elvis et d'Angèle.
+[1236.54s - 1238.04s] | SPEAKER_16   | Et puis par Salvatore et Adamo.
+[1239.04s - 1240.26s] | SPEAKER_02   | Grand nom de la chanson francophone.
+[1240.44s - 1243.78s] | SPEAKER_02   | La particularité, c'est que vous faites aussi émerger la nouvelle scène francophone.
+[1243.90s - 1244.96s] | SPEAKER_02   | Ça, ça vous tient à cœur ?
+[1244.96s - 1245.52s] | SPEAKER_16   | Ah oui, oui, oui.
+[1245.56s - 1248.62s] | SPEAKER_16   | Depuis le début, on fait ce qu'on appelle des vitrines francophones,
+[1248.62s - 1252.64s] | SPEAKER_16   | où on reçoit des jeunes d'un petit peu tous les pays.
+[1253.26s - 1257.46s] | SPEAKER_16   | Et là, cette année, ce sera uniquement des jeunes francophones, femmes,
+[1257.76s - 1259.48s] | SPEAKER_16   | puisque c'est un week-end au féminin.
+[1260.04s - 1261.32s] | SPEAKER_16   | Et donc, il n'y aura que des femmes.
+[1261.90s - 1266.02s] | SPEAKER_16   | La Belge, par exemple, il y a, mais aussi la Suisse,
+[1266.08s - 1270.72s] | SPEAKER_16   | qui est d'ailleurs franco-belgeo-suisse, Stéphanie Blanchoux.
+[1270.90s - 1275.48s] | SPEAKER_16   | Mais il y aurait aussi Lou-Adrienne Cassidy, qui nous vient du Québec.
+[1275.48s - 1278.00s] | SPEAKER_02   | Alors, pour celles et ceux qui veulent venir participer au festival,
+[1278.00s - 1282.58s] | SPEAKER_02   | Comment ça se passe ? Saint-Germain-Laye, Le Vésiné, Le Pec, Poissy également dans les Yvelines ?
+[1282.58s - 1287.74s] | SPEAKER_16   | Alors, il y a plein de choses qui se passent, mais principalement à Saint-Germain et au Pec.
+[1288.04s - 1291.82s] | SPEAKER_16   | Et ce sont des concerts en après-midi et en soirée.
+[1292.46s - 1293.66s] | SPEAKER_16   | Donc, il ne faut pas hésiter à venir.
+[1294.24s - 1297.32s] | SPEAKER_16   | Le prix, c'est entre 5 euros et 40 euros.
+[1297.42s - 1300.64s] | SPEAKER_02   | Pour avoir des pointures et des jeunes talents francophones, ça vaut le coup, clairement.
+[1300.82s - 1304.00s] | SPEAKER_02   | Merci beaucoup à vous, Marc Feiffer, d'avoir répondu à nos questions sur TVZ.
+[1304.00s - 1305.08s] | SPEAKER_02   | On montre tout le programme, bien entendu.
+[1305.28s - 1306.68s] | SPEAKER_02   | Si on veut en savoir plus, c'est sur Internet.
+[1306.68s - 1318.92s] | SPEAKER_02   | L'estival.fr. L'estival, c'est un très beau titre. Merci à vous. L'actualité économique, c'est tout de suite avec Patrice Férus. On se retrouve quant à nous juste après pour la deuxième partie de 64 minutes. Restez sur TV5MONDE.
+[1319.36s - 1339.98s] | SPEAKER_09   | L'économie sur TV5MONDE avec aujourd'hui un oléoduc, l'économie numérique 100% française et la 5G. Bonjour à tous.
+[1339.98s - 1347.18s] | SPEAKER_09   | D'abord une méga fusion en vue dont le secteur bancaire suisse, UBS et crédit suisse pourraient se marier avant la fin 2021.
+[1347.76s - 1352.72s] | SPEAKER_09   | Les intéressés restent discrets sur cette union mais nos confrères de Bloomberg soutiennent que ça va vraiment se faire.
+[1353.22s - 1358.26s] | SPEAKER_09   | La FINMA, les autorités fédérales de surveillance des marchés financiers seraient même déjà au courant.
+[1358.78s - 1363.12s] | SPEAKER_09   | Alors ce possible rapprochement menacerait quand même 15 000 emplois dans le monde.
+[1363.44s - 1365.46s] | SPEAKER_09   | Est-ce que ça pourrait freiner le projet ? Pas sûr.
+[1365.46s - 1368.56s] | SPEAKER_09   | D'autant qu'une autre piste de fusion serait dans les tuyaux.
+[1368.56s - 1372.54s] | SPEAKER_09   | Cela concerne les banques ibériques Bankia et CaixaBank.
+[1373.14s - 1378.44s] | SPEAKER_09   | Les contacts sont confirmés dans un contexte espagnol particulièrement difficile en ce moment.
+[1379.79s - 1386.93s] | SPEAKER_09   | A noter également dans l'actualité cet accueil en grande pompe en Tanzanie du président ougandais Yoréi Ymuseveni.
+[1387.93s - 1393.71s] | SPEAKER_09   | La Tanzanie et l'Ouganda signent un accord pour la construction d'un oléoduc de plus de 1400 km.
+[1393.71s - 1399.53s] | SPEAKER_09   | Un projet porté par le français Total, le chinois CNOOC et le britannique TLO.
+[1400.05s - 1404.03s] | SPEAKER_09   | Cela concerne l'exploitation de gisements découverts en 2006 à l'ouest de l'Ouganda.
+[1404.63s - 1411.61s] | SPEAKER_09   | Un projet doléoduc qui coûterait 3,5 milliards de dollars et qui est déjà dénoncé par des ONG pour ses conséquences sur l'environnement.
+[1412.57s - 1415.99s] | SPEAKER_09   | Retour en Europe pour Emmanuel Macron, mise sur les entreprises du numérique.
+[1416.27s - 1419.19s] | SPEAKER_09   | Et le président français tranche la question du déploiement de la 5G.
+[1419.19s - 1424.09s] | SPEAKER_09   | L'attribution des fréquences de cette technologie mobile doit débuter à la fin du mois.
+[1424.49s - 1428.57s] | SPEAKER_09   | Le président Macron rejette le moratoire voulu par l'opposition, notamment celle des écologistes.
+[1429.11s - 1431.63s] | SPEAKER_09   | Pour lui, il n'est pas question de passer à côté de cette innovation.
+[1431.77s - 1435.25s] | SPEAKER_05   | Je vais être très clair. La France, c'est le pays des lumières.
+[1435.89s - 1437.01s] | SPEAKER_05   | C'est le pays de l'innovation.
+[1437.99s - 1442.85s] | SPEAKER_05   | Et beaucoup des défis que nous avons sur tous les secteurs, ils se relèveront par l'innovation.
+[1443.49s - 1447.77s] | SPEAKER_05   | Et donc on va expliquer, débattre, lever les doutes, tordre le cou à toutes les fausses idées.
+[1448.29s - 1452.43s] | SPEAKER_05   | Mais oui, la France va prendre le tournant de la 5G parce que c'est le tournant de l'innovation.
+[1453.07s - 1456.65s] | SPEAKER_09   | Le président français s'est exprimé lors de ce rendez-vous annuel de la French Tech.
+[1457.19s - 1462.09s] | SPEAKER_09   | Une centaine de dirigeants de l'économie numérique 100% française réunis à l'Elysée, c'était hier soir.
+[1462.55s - 1466.71s] | SPEAKER_09   | Parmi les jeunes pousses, bons élèves, il y a Vodou, l'éditeur de jeux vidéo,
+[1466.81s - 1470.29s] | SPEAKER_09   | qui a généré 325 millions d'euros de revenus en 2018.
+[1470.89s - 1475.31s] | SPEAKER_09   | Vodou vient d'accueillir le géant chinois Tencent dans son capital.
+[1475.31s - 1481.33s] | SPEAKER_09   | C'est une belle porte d'entrée sur le marché asiatique et donc des rentrées de millions d'euros d'argent frais en perspective.
+[1481.99s - 1491.03s] | SPEAKER_09   | Et pour mémoire, ce secteur du numérique, c'est 20 à 30% de nouveaux emplois nets, 25 nouveaux emplois créés cette année selon les prévisions.
+[1491.53s - 1500.77s] | SPEAKER_09   | Une branche plutôt Covid compatible, autrement dit le confinement ne lui fait pas peur puisqu'elle s'appuie beaucoup sur le télétravail, les réunions virtuelles ou encore la livraison à domicile.
+[1501.21s - 1505.99s] | SPEAKER_09   | Emmanuel Macron, le président français, rappelle que le secteur va bénéficier d'un plan de relance de 7 milliards d'euros,
+[1506.43s - 1507.87s] | SPEAKER_09   | mais pas sans contrepartie.
+[1508.29s - 1513.07s] | SPEAKER_09   | Ces entreprises d'avenir devront notamment s'engager fermement sur le terrain de la diversité
+[1513.07s - 1516.85s] | SPEAKER_09   | et sur celui des réductions des inégalités hommes-femmes.
+[1516.85s - 1519.70s] | SPEAKER_09   | Et c'est tout pour aujourd'hui. Merci, à demain.

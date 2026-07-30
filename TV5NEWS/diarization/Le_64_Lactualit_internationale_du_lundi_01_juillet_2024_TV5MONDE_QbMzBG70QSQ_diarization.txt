@@ -1,0 +1,358 @@
+INTERVALLE           | LOCUTEUR     | TEXTE
+----------------------------------------------------------------------------------------------------
+[004.14s - 008.94s] | SPEAKER_12   | Soyez les bienvenus dans 64 minutes. Merci d'avoir choisi TV5 Monde à la une de l'actualité.
+[008.94s - 014.54s] | SPEAKER_12   | Le premier tour des législatives en France avec le Rassemblement national aux portes du pouvoir pour la première fois de son histoire.
+[015.06s - 018.12s] | SPEAKER_12   | Le parti de Marine Le Pen et Jordan Bardella devancent de plus de 5 points.
+[018.24s - 022.10s] | SPEAKER_12   | Le nouveau front populaire, le camp présidentiel s'effondre, la droite s'écroule.
+[022.56s - 029.94s] | SPEAKER_12   | Vous entendrez l'analyse en plateau de Richard Verli et nous serons en direct du siège du Rassemblement national à Paris avec Lola Colomba.
+[030.78s - 032.70s] | SPEAKER_12   | Les cadres du RN qui sont en ce moment réunis.
+[033.34s - 037.76s] | SPEAKER_12   | La presse étrangère parle d'ores et déjà de la fin de l'ère Macron et anticipe un séisme politique.
+[037.94s - 041.34s] | SPEAKER_12   | Les médias redoutent une accession du Rassemblement national à Matignon.
+[041.98s - 045.96s] | SPEAKER_12   | Ils craignent que cela ne déstabilise la France et que ces turbulences affaiblissent l'Union européenne.
+[046.06s - 049.84s] | SPEAKER_12   | Et puis, J-3 avant les élections générales au Royaume-Uni.
+[049.94s - 052.16s] | SPEAKER_12   | Le vote a lieu jeudi, à moins d'une grosse surprise.
+[052.16s - 057.00s] | SPEAKER_12   | C'est le Parti travailliste qui devrait remporter le scrutin après 14 ans de règne conservateur.
+[057.12s - 060.76s] | SPEAKER_12   | Nous serons en direct de Londres avec notre correspondante Marie Billon.
+[060.76s - 066.62s] | SPEAKER_12   | À suivre dans la deuxième partie, Make Europe Great Again, rendre sa grandeur à l'Europe.
+[066.74s - 069.36s] | SPEAKER_12   | Ce slogan de Viktor Orban annonce la couleur.
+[069.50s - 074.24s] | SPEAKER_12   | La Hongrie a pris aujourd'hui la présidence tournante de l'Union européenne pour une durée de six mois.
+[074.36s - 077.30s] | SPEAKER_12   | Que prévoit le Premier ministre hongrois ? Décryptage dans le grand angle.
+[077.74s - 082.84s] | SPEAKER_12   | Il explorait les mythes et l'histoire de son pays pour disséquer les mots du totalitarisme.
+[082.94s - 085.94s] | SPEAKER_12   | L'écrivain Alban Aïsmaïl Kadaré est mort à l'âge de 88 ans.
+[086.04s - 088.74s] | SPEAKER_12   | Nous reviendrons sur son œuvre monumentale.
+[088.74s - 098.30s] | SPEAKER_12   | Et puis Patrick Simonin reçoit Michel Cotta. La journaliste évoquera avec Patrick Simonin les perspectives de fin de mandat pour Emmanuel Macron. 64 minutes, c'est parti.
+[100.50s - 106.42s] | SPEAKER_12   | Deux grands blocs face à face après le premier tour des législatives en France. Le RN qui obtient un score historique, plus de 33%.
+[106.94s - 115.24s] | SPEAKER_12   | Et le nouveau Front populaire qui décroche 28% des suffrages. La coalition sortante du président Macron dépasse à peine les 20%. Le récit de Sophie Goldstein.
+[115.24s - 126.40s] | SPEAKER_05   | 30 juin 2024, historique pour le RN qui confirme sa dédiabolisation et sa normalisation auprès des Français avec plus de 33% des voix.
+[126.88s - 132.68s] | SPEAKER_05   | Un vote d'adhésion d'autant plus significatif que plus de 66% des électeurs se sont mobilisés.
+[133.14s - 137.16s] | SPEAKER_05   | Le Rassemblement National, désormais première force politique française.
+[137.16s - 146.82s] | SPEAKER_06   | Mes chers compatriotes, la démocratie a parlé et les Français ont placé le Rassemblement National et ses alliés en tête.
+[147.00s - 150.90s] | SPEAKER_06   | et ont pratiquement effacé le bloc macroniste.
+[151.42s - 156.09s] | SPEAKER_05   | Une revanche pour la fille du fondateur du parti d'extrême droite Marine Le Pen,
+[156.65s - 160.35s] | SPEAKER_05   | battue à la présidentielle, élue dimanche dans le nord de la France.
+[160.77s - 163.65s] | SPEAKER_05   | Une majorité absolue, c'est ce qu'il faut, dit-elle,
+[164.01s - 167.03s] | SPEAKER_05   | pour que Jordan Bardella ait les mains libres pour gouverner.
+[168.08s - 171.10s] | SPEAKER_11   | J'entends être un Premier ministre de cohabitation,
+[171.64s - 175.10s] | SPEAKER_11   | respectueux de la Constitution et de la fonction du Président de la République,
+[175.10s - 181.42s] | SPEAKER_11   | mais intransigeant sur la politique que nous mettrons en oeuvre au service de la France et au service des Français.
+[182.34s - 189.14s] | SPEAKER_05   | Amplifier la dynamique, c'est le mot d'ordre du RN qui vise donc la majorité absolue à l'Assemblée nationale
+[189.14s - 191.10s] | SPEAKER_05   | qu'elle n'a pas à l'issue du premier tour.
+[191.50s - 195.44s] | SPEAKER_05   | Le parti espère drainer vers lui plus de dissidents de la droite historique.
+[196.32s - 201.52s] | SPEAKER_13   | Mais la menace d'extrême gauche est plus que jamais ce soir réelle.
+[202.87s - 205.59s] | SPEAKER_05   | Objectif, deuxième tour, dimanche 7 juillet.
+[206.19s - 212.77s] | SPEAKER_05   | Tandis que les électeurs de gauche encaissent, les partis de la coalition de gauche appellent à faire barrage à l'extrême droite.
+[214.04s - 222.72s] | SPEAKER_10   | Dans l'hypothèse où il serait arrivé en tête, tandis que nous ne serions qu'en troisième position, nous retirerons notre candidature.
+[223.82s - 226.52s] | SPEAKER_05   | Focus sur les batailles triangulaires donc.
+[227.14s - 233.40s] | SPEAKER_05   | Appel à désistement également du côté du parti du président sanctionné, désormais troisième après l'union de la gauche.
+[233.40s - 237.54s] | SPEAKER_05   | Emmanuel Macron veut un rassemblement républicain et démocrate.
+[237.64s - 240.78s] | SPEAKER_05   | Le Premier ministre Gabriel Attal le formule ainsi.
+[242.05s - 243.05s] | SPEAKER_17   | Notre objectif est clair.
+[244.00s - 247.78s] | SPEAKER_17   | Empêcher le Rassemblement national d'avoir une majorité absolue au second tour,
+[248.54s - 254.50s] | SPEAKER_17   | de dominer l'Assemblée nationale et donc de gouverner le pays avec le projet funeste qui est le sien.
+[255.31s - 257.55s] | SPEAKER_05   | Consigne de vote bien reçu à Marseille,
+[257.85s - 263.11s] | SPEAKER_05   | où la ministre Sabrina Egresti-Roubache, arrivée troisième, se désiste pour faire barrage au RN.
+[263.91s - 268.83s] | SPEAKER_05   | La consigne sera-t-elle massivement entendue et suivie dans les urnes ? Cela reste à voir.
+[271.38s - 276.44s] | SPEAKER_12   | Richard Verli, correspondant en France du site d'information suisse blik.ch est avec nous.
+[276.50s - 277.24s] | SPEAKER_12   | Bonsoir Richard.
+[277.42s - 277.76s] | SPEAKER_12   | Bonsoir.
+[277.78s - 282.12s] | SPEAKER_12   | Selon vous, quel est le grand enseignement de ce premier tour des législatives anticipées ?
+[282.12s - 285.02s] | SPEAKER_15   | Emmanuel Macron a perdu son pari parce que c'était un pari.
+[285.18s - 288.38s] | SPEAKER_15   | D'abord la mise en scène, la manière dont il avait annoncé cette dissolution.
+[288.38s - 293.30s] | SPEAKER_15   | Vous vous souvenez, le soir même des élections européennes du 9 juin, ça avait pris tout le monde de cours.
+[293.34s - 297.34s] | SPEAKER_15   | Il avait encaissé cette défaite parce que déjà, à ce moment-là, c'était une défaite.
+[297.68s - 304.72s] | SPEAKER_15   | La liste macroniste n'avait fait que 15% des voix, alors que le Rassemblement national de Jordan Bardella en avait fait à peu près 32.
+[305.08s - 311.18s] | SPEAKER_15   | Donc, il a fait un coup de théâtre, il a joué au poker, il a perdu parce qu'il se retrouve aujourd'hui le dos au mur.
+[311.30s - 313.90s] | SPEAKER_15   | Alors, il y a de l'arithmétique électorale qui est possible.
+[314.32s - 318.42s] | SPEAKER_15   | Peut-être que certaines combinaisons sont moins défavorables que d'autres au président de la République,
+[318.42s - 323.28s] | SPEAKER_15   | mais dans tous les cas de figure, il a perdu de sa superbe et encore une fois, il est en position.
+[323.34s - 325.52s] | SPEAKER_15   | défensive, il n'est plus du tout
+[325.52s - 327.58s] | SPEAKER_15   | à l'offensive. Et il n'avait pas anticipé le rassemblement
+[327.58s - 329.64s] | SPEAKER_15   | de la gauche. C'est sans doute le point
+[329.64s - 331.64s] | SPEAKER_15   | crucial. Alors pourquoi ne l'avait-il
+[331.64s - 333.74s] | SPEAKER_15   | pas anticipé ? Avait-il des signaux ?
+[333.74s - 335.54s] | SPEAKER_15   | Je ne sais pas. Il se trouve que la liste de
+[335.54s - 337.36s] | SPEAKER_15   | Raphaël Glucksmann, vous vous souvenez, était
+[337.36s - 339.66s] | SPEAKER_15   | arrivée juste derrière la liste macroniste.
+[340.00s - 341.36s] | SPEAKER_15   | Est-ce qu'il a eu le sentiment que cette
+[341.36s - 343.66s] | SPEAKER_15   | poussée de la gauche, appelons-la
+[343.66s - 345.58s] | SPEAKER_15   | sociale-démocrate pro-européenne,
+[346.00s - 347.44s] | SPEAKER_15   | pourrait se transcrire dans
+[347.44s - 349.66s] | SPEAKER_15   | une explosion, dans une division
+[349.66s - 351.52s] | SPEAKER_15   | à gauche ? Eh bien, si c'est le cas,
+[351.52s - 358.50s] | SPEAKER_15   | Il s'est trompé. La deuxième surprise quand même qu'il a eue, c'est que ses candidats l'ont abandonné en race campagne.
+[358.78s - 363.46s] | SPEAKER_15   | Moi, je suis allé en reportage. Vous avez vu aussi à travers les nombreux reportages que vous avez diffusés,
+[363.84s - 368.60s] | SPEAKER_15   | l'image, le portrait d'Emmanuel Macron a littéralement disparu de toutes les affiches.
+[368.96s - 372.34s] | SPEAKER_15   | Donc autrement dit, ça aussi, je pense que c'est quelque chose qu'il avait sous-estimé,
+[372.76s - 381.18s] | SPEAKER_15   | la détestation ou la colère associée à sa personne qui a clairement joué un rôle dans le mauvais résultat
+[381.18s - 383.70s] | SPEAKER_15   | 20% des candidats macronistes.
+[383.74s - 387.18s] | SPEAKER_12   | – Il est l'homme qui a dynamité le paysage politique classique français.
+[387.82s - 390.42s] | SPEAKER_12   | Cette fois, ça va encore plus loin.
+[390.66s - 393.60s] | SPEAKER_12   | La droite est quasiment inexistante, la droite républicaine.
+[393.72s - 395.20s] | SPEAKER_15   | – Alors, je ne suis pas tout à fait d'accord.
+[395.58s - 399.88s] | SPEAKER_15   | Parce que leur point de départ, c'est les 60 députés sortants qu'ils avaient.
+[400.24s - 402.78s] | SPEAKER_15   | Or, si vous regardez, ils font quand même 10%.
+[402.78s - 405.12s] | SPEAKER_15   | Là, on parle de la droite non-ciotiste,
+[405.12s - 407.76s] | SPEAKER_15   | c'est-à-dire ceux qui ont choisi de se présenter,
+[408.14s - 409.74s] | SPEAKER_15   | mais contre le Rassemblement national,
+[409.74s - 412.46s] | SPEAKER_15   | c'est-à-dire ayant devant eux des candidats présentés par le RN.
+[412.50s - 414.64s] | SPEAKER_15   | – 10% on parle du parti du général de Gaulle quand même.
+[414.70s - 417.62s] | SPEAKER_15   | – Oui, mais il faut d'abord voir d'où ils partaient,
+[417.78s - 421.26s] | SPEAKER_15   | et par ailleurs ils sont quand même encore bien enracinés dans leur circonscription,
+[421.80s - 425.44s] | SPEAKER_15   | donc il n'est pas impossible qu'Infine, le parti Les Républicains,
+[425.50s - 427.02s] | SPEAKER_15   | d'ailleurs on ne peut même plus utiliser ce terme,
+[427.12s - 429.08s] | SPEAKER_15   | puisque Éric Ciotti en est toujours président,
+[429.46s - 432.48s] | SPEAKER_15   | disons le parti héritier du gaullisme,
+[432.92s - 437.14s] | SPEAKER_15   | pourrait quand même réussir à envoyer une cinquantaine de députés et limiter la casse.
+[437.14s - 444.62s] | SPEAKER_12   | On va prendre maintenant la direction du siège du Rassemblement national à Paris, dans le 16e arrondissement de la capitale, où nous retrouvons Lola Colombat.
+[444.72s - 448.86s] | SPEAKER_12   | Bonsoir Lola. Les cadres du RN sont en ce moment même réunis derrière vous.
+[451.16s - 456.92s] | SPEAKER_02   | Bonjour Mohamed. Oui, ils sont réunis en bureau exécutif depuis ce matin 11h30.
+[457.06s - 465.82s] | SPEAKER_02   | Et pour le parti vainqueur du premier tour de ces élections législatives anticipées, l'objectif est clair, c'est d'aller chercher la majorité absolue.
+[465.82s - 474.52s] | SPEAKER_02   | Elle est fixée à 289 députés et elle ne lui est pas acquise malgré la vague sans précédent en sa faveur hier.
+[474.80s - 480.56s] | SPEAKER_02   | Alors au travail, disent-ils, il faut aller scruter les résultats circonscription par circonscription
+[480.56s - 486.20s] | SPEAKER_02   | pour aller voir où est-ce qu'ils peuvent trouver de quoi élargir leur potentielle majorité.
+[486.58s - 490.68s] | SPEAKER_02   | Le Rassemblement national qui dit aussi envisager par endroits de se désister
+[490.68s - 493.86s] | SPEAKER_02   | pour faire barrage aux candidats de la France insoumise.
+[494.58s - 498.62s] | SPEAKER_02   | Ce matin, Jordan Bardella a d'ailleurs plébiscité un débat avec Jean-Luc Mélenchon,
+[498.94s - 503.04s] | SPEAKER_02   | mais ce dernier a exclu d'y participer et l'a renvoyé vers les dirigeants de son parti.
+[503.26s - 506.36s] | SPEAKER_12   | – Scruter les circonscriptions, là vous le disiez pour l'ERN,
+[506.44s - 509.90s] | SPEAKER_12   | mais quelle est sa grande priorité et au fond son adversaire politique ?
+[509.90s - 518.12s] | SPEAKER_02   | – La grande priorité c'est d'élaborer une stratégie contre le front républicain
+[518.12s - 521.72s] | SPEAKER_02   | que certains tentent de construire pour lui faire barrage
+[521.72s - 527.18s] | SPEAKER_02   | dans les quelques 300 circonscriptions qui sont en situation de potentiel triangulaire.
+[527.58s - 532.28s] | SPEAKER_02   | Mais le député du RN Sébastien Chenu l'a affirmé ce matin.
+[532.86s - 540.00s] | SPEAKER_02   | Le RN, même en cas de majorité relative, se tient prêt à gouverner à l'issue du second tour dimanche.
+[540.22s - 546.54s] | SPEAKER_12   | Lola Colomba en direct devant le siège du RN avec à la caméra qui vous accompagne Camille Balland.
+[546.54s - 551.54s] | SPEAKER_12   | C'est intéressant ce que vient de dire Lola. Richard Verli, justement, le RN est-il prêt, oui ou non, à gouverner ?
+[551.72s - 563.48s] | SPEAKER_15   | Oui, parce que de toute façon, il n'a pas le choix. Je dirais le seul scénario où le Rassemblement national pourrait devoir renoncer à gouverner, c'est l'hypothèse basse des 220 à 230 sièges.
+[563.58s - 574.62s] | SPEAKER_15   | Disons jusqu'à 250 sièges, là, ce sera très difficile de trouver des alliés. 250 sièges, je le rappelle, c'était le nombre de députés dont disposait Emmanuel Macron dans la précédente Assemblée.
+[574.62s - 577.02s] | SPEAKER_15   | Et on a vu que c'était difficile de gouverner dans ces conditions.
+[577.50s - 580.54s] | SPEAKER_15   | Si en revanche, le Rassemblement national arrive près des 270,
+[581.66s - 586.12s] | SPEAKER_15   | écoutez, le débauchage politique aidant, certaines nominations aidant,
+[586.42s - 590.18s] | SPEAKER_15   | ils devraient trouver des alliés, d'autant que j'ai compris dans le récit de votre envoyé spécial,
+[590.60s - 596.40s] | SPEAKER_15   | qu'en ce moment même, le parti de Marine Le Pen regarde à aider des députés sans doute de droite
+[596.40s - 599.42s] | SPEAKER_15   | à se faire élire contre la gauche, ce sera du donnant-venant.
+[599.86s - 601.28s] | SPEAKER_15   | Je vous ai aidé, aidez-nous.
+[601.28s - 604.86s] | SPEAKER_12   | – Mais quand Jordan Bardella dit, je n'irai à Matignon, que si j'ai la majorité absolue,
+[604.94s - 608.58s] | SPEAKER_12   | il parle du RN, 289 sièges, ou il parle de cette coalition que vous évoquez ?
+[608.58s - 613.86s] | SPEAKER_15   | – Non, il parle du RN plus Ciotti, c'est-à-dire le bloc qu'on peut appeler le bloc national aujourd'hui.
+[614.18s - 617.44s] | SPEAKER_15   | Mais bien évidemment, s'ils n'y arrivent pas, ils devront trouver des alliés ailleurs
+[617.44s - 622.00s] | SPEAKER_15   | et le seul endroit où ils peuvent en trouver, c'est du côté de la droite traditionnelle
+[622.00s - 627.18s] | SPEAKER_15   | et un bon moyen d'en trouver, c'est d'aider certains députés à passer le cap, à être élus
+[627.18s - 632.14s] | SPEAKER_15   | et de leur rappeler qu'ils ont quelques devoirs une fois qu'ils siégeront à l'Assemblée nationale.
+[632.24s - 635.48s] | SPEAKER_15   | – Il y aurait éventuellement les distributions de portefeuilles, on n'en est pas encore là,
+[635.60s - 638.86s] | SPEAKER_12   | puisque l'heure est à la bataille pour ce second tour des législatives.
+[638.96s - 642.86s] | SPEAKER_12   | Il est désormais lancé et se pose la fameuse question des consignes de vote.
+[643.00s - 647.00s] | SPEAKER_12   | Le nouveau Front populaire appelle ses candidats, arrivé 3e à se retirer,
+[647.22s - 650.92s] | SPEAKER_12   | idem pour la majorité avec, vous allez le voir, quelques dissensions,
+[651.06s - 652.86s] | SPEAKER_12   | comme nous le précise Alexandre Perroux.
+[652.86s - 660.83s] | SPEAKER_16   | Très vite après l'annonce des résultats hier face à la montée du Rassemblement National, ils se sont positionnés pour le second tour.
+[661.33s - 665.15s] | SPEAKER_16   | A commencer par Jean-Luc Mélenchon, sans aucune ambiguïté.
+[666.49s - 675.83s] | SPEAKER_10   | Nulle part, nous ne permettrons au RN de l'emporter et c'est pourquoi, dans l'hypothèse où il serait arrivé en tête,
+[676.09s - 682.07s] | SPEAKER_10   | tandis que nous ne serions qu'en troisième position, nous retirerons notre candidature.
+[682.07s - 686.41s] | SPEAKER_16   | Le leader de la France insoumise, comme les autres cadres du nouveau Front populaire,
+[686.83s - 688.53s] | SPEAKER_16   | appellent à faire barrage à l'extrême droite.
+[688.87s - 691.73s] | SPEAKER_16   | Mais ils appellent aussi le camp présidentiel à en faire de même
+[691.73s - 694.97s] | SPEAKER_16   | lorsque ces candidats arrivent derrière ceux de la gauche.
+[695.73s - 697.99s] | SPEAKER_16   | Visé par cet appel, le Premier ministre.
+[698.47s - 701.93s] | SPEAKER_16   | Hier soir l'air grave, il appelle lui aussi ses candidats à se retirer.
+[703.28s - 706.56s] | SPEAKER_17   | Pas une voix ne doit aller au Rassemblement national.
+[706.56s - 708.80s] | SPEAKER_17   | Cela passera par le désistement de nos candidats,
+[708.80s - 713.76s] | SPEAKER_17   | dont le maintien en troisième position aurait fait élire un député Rassemblement National
+[713.76s - 717.28s] | SPEAKER_17   | face à un autre candidat qui défend comme nous les valeurs de la République.
+[717.92s - 720.42s] | SPEAKER_16   | Mais qui désigne-t-il par cette formule ?
+[720.42s - 722.96s] | SPEAKER_16   | Pour le ministre de l'Economie, pas toute la gauche.
+[724.26s - 728.56s] | SPEAKER_16   | Je combats le Rassemblement National, mais je ne vote pas pour la France insoumise.
+[728.96s - 732.88s] | SPEAKER_16   | Alors les électeurs sont-ils prêts à suivre ces consignes de vote ?
+[732.88s - 734.98s] | SPEAKER_16   | Les avis sont partagés ce matin.
+[734.98s - 737.76s] | SPEAKER_03   | Je leur fais confiance, je crois en leur programme.
+[737.76s - 744.16s] | SPEAKER_03   | Et s'ils me disent qu'il faut voter pour un tel, je voterai pour un tel.
+[744.52s - 745.38s] | SPEAKER_14   | Non, je ne suis pas d'accord.
+[745.88s - 748.88s] | SPEAKER_14   | Si c'est une stratégie pour faire barrage, je ne sais pas.
+[748.96s - 750.66s] | SPEAKER_14   | Mais je ne suis pas d'accord pour se désister.
+[750.86s - 755.40s] | SPEAKER_11   | Moi, je préfère vraiment m'informer moi-même afin de forger ma propre opinion finalement.
+[755.80s - 759.76s] | SPEAKER_16   | Le respect ou non de ces consignes dépendra largement de la liste des candidats
+[759.76s - 763.36s] | SPEAKER_16   | dans les quelques 300 triangulaires sortis des urnes hier soir.
+[763.36s - 770.50s] | SPEAKER_12   | – Voilà, et à ce sujet, sachez que ce soir, 100 candidats potentiels qualifiés pour le second tour ont décidé de se retirer.
+[771.14s - 776.30s] | SPEAKER_12   | Demain, on en saura plus, puisque les candidats ont jusqu'à 18h pour dire s'ils veulent concourir ou non dimanche prochain.
+[776.58s - 783.66s] | SPEAKER_12   | Juste quelques mots, Richard, sur ce refus de Jean-Luc Mélenchon de débattre avec Jordan Bardella, plutôt surprenant.
+[783.86s - 790.70s] | SPEAKER_15   | – Oui, en tout cas, je pense, je n'ai pas d'informations, mais je crois que Jean-Luc Mélenchon aurait sans doute adoré monter sur scène
+[790.70s - 793.98s] | SPEAKER_15   | et que ça aurait été probablement difficile pour Jordan Bardella.
+[794.12s - 796.32s] | SPEAKER_15   | Pourquoi Jordan Bardella a lancé cette invitation ?
+[796.32s - 798.40s] | SPEAKER_15   | Parce qu'il sait bien qu'aujourd'hui, Jean-Luc Mélenchon,
+[798.52s - 800.58s] | SPEAKER_15   | c'est l'épouvantail pour toute une partie de la gauche
+[800.58s - 802.58s] | SPEAKER_15   | et pour le camp d'Emmanuel Macron.
+[802.76s - 805.62s] | SPEAKER_15   | Donc il voulait en quelque sorte attirer vers lui, Jean-Luc Mélenchon,
+[805.70s - 808.48s] | SPEAKER_15   | pour pouvoir dire ensuite, vous voyez, c'est Mélenchon le patron de la gauche.
+[808.48s - 812.44s] | SPEAKER_15   | – Et Marie Tandelier dit, Europe Écologie Vert, c'est à nous que le troisième débat revient.
+[812.46s - 813.20s] | SPEAKER_15   | – Exactement.
+[813.54s - 816.24s] | SPEAKER_15   | Donc c'était bien joué de la part de Jordan Bardella,
+[816.74s - 819.76s] | SPEAKER_15   | c'est bien répliqué de la part de Mélenchon qui se tient à l'écart,
+[819.76s - 825.32s] | SPEAKER_15   | Mais à titre personnel, j'aurais aimé voir ce débat et je crois que Jordan Bardella n'aurait sûrement pas été à son aise.
+[825.80s - 832.00s] | SPEAKER_12   | On va maintenant poursuivre avec ces législatives vues de l'étranger, plus précisément de la presse étrangère.
+[832.08s - 836.72s] | SPEAKER_12   | Philippine de Clermont-Tonnerre a parcouru pour nous plusieurs jours. On a regardé.
+[837.04s - 841.36s] | SPEAKER_04   | À la une de nombreux titres de la presse étrangère ce matin, un seul et même visage.
+[841.78s - 846.50s] | SPEAKER_04   | Le score inédit de l'extrême droite française suscite une avalanche de réactions.
+[847.12s - 850.80s] | SPEAKER_04   | En Europe et ailleurs, de nombreux médias ne cachent pas leur inquiétude.
+[851.50s - 855.98s] | SPEAKER_04   | Trois mots en français pour la une sans équivoque du quotidien grec Tanea.
+[856.52s - 862.26s] | SPEAKER_04   | Le journal qualifie de séisme pour la France et l'Europe les résultats du premier tour des législatives.
+[862.88s - 866.84s] | SPEAKER_04   | Un score annonciateur d'un sombre avenir pour le quotidien allemand Dietzeit.
+[866.92s - 870.84s] | SPEAKER_04   | Le journal prédit un effondrement du centre dans d'autres pays occidentaux.
+[870.84s - 875.66s] | SPEAKER_04   | dans le sillage de la France, où le RN est arrivé dimanche en tête,
+[876.00s - 877.66s] | SPEAKER_04   | suivi par le nouveau Front populaire.
+[878.58s - 882.28s] | SPEAKER_04   | Pour le soir belge, la classe politique française a été crucifiée.
+[882.74s - 886.64s] | SPEAKER_13   | Le vote français montre la faillite des politiques menées depuis des dizaines d'années.
+[887.22s - 891.06s] | SPEAKER_13   | L'entre-soi, les jeux tactiques, les égaux à tous les étages de la hiérarchie politique
+[891.06s - 892.92s] | SPEAKER_13   | mènent à l'enterrement de nos démocraties.
+[893.66s - 897.74s] | SPEAKER_04   | Dans ce florilège pessimiste, le chef de l'État français n'est pas épargné.
+[898.24s - 901.92s] | SPEAKER_04   | Qualifié de néolibéral autoritaire par cet hebdomadaire portugais
+[901.92s - 905.58s] | SPEAKER_04   | ou encore de dirigeant narcissique par ce média slovène.
+[906.22s - 910.46s] | SPEAKER_04   | Pour le britannique The Economist, une nouvelle ère dramatique a commencé en France.
+[910.98s - 915.92s] | SPEAKER_04   | Le basculement à l'extrême droite de la seconde économie européenne préoccupe également aux Etats-Unis.
+[916.50s - 920.28s] | SPEAKER_04   | Le Washington Post dit craindre une réduction du soutien à l'Ukraine.
+[920.52s - 924.90s] | SPEAKER_04   | Beaucoup d'éditorialistes disent espérer un sursaut dans une semaine.
+[924.90s - 929.72s] | SPEAKER_04   | A l'instar du quotidien El Pais qui appelle à l'unité contre l'extrême droite.
+[930.24s - 934.80s] | SPEAKER_04   | Pour le titre algérien francophone TSA, la France se trouve en tout cas à la croisée des chemins.
+[935.28s - 943.44s] | SPEAKER_04   | Entre une majorité absolue du RN, estime le journal, et la victoire contre l'extrême droite d'une alliance ingouvernable, tous les scénarios sont encore possibles.
+[945.60s - 949.58s] | SPEAKER_12   | Et un mot sur le plan politique. La Russie dit suivre de près ce qui se passe en France.
+[949.58s - 954.00s] | SPEAKER_12   | Le premier ministre polonais, Donald Tusk, évoque un grand danger pour la France et pour l'Europe.
+[954.48s - 958.68s] | SPEAKER_12   | Diamétralement opposé, la diabolisation ne fonctionne plus, se réjouit.
+[959.04s - 961.10s] | SPEAKER_12   | Giorgia Meloni, la chef du gouvernement italien.
+[961.54s - 964.68s] | SPEAKER_12   | Richard, en Italie, il y a Giorgia Meloni que je viens de citer.
+[964.78s - 968.84s] | SPEAKER_12   | Pourquoi Donald Tusk agite le spectre d'un cataclysme ?
+[968.84s - 970.10s] | SPEAKER_15   | Pour deux raisons essentielles.
+[970.20s - 974.10s] | SPEAKER_15   | La première, c'est que le système italien, rappelons-le, est un système parlementaire
+[974.10s - 977.74s] | SPEAKER_15   | et dans lequel Giorgia Meloni gouverne à la tête d'une coalition.
+[977.74s - 987.32s] | SPEAKER_15   | Ce n'est pas tout à fait pareil que de voir éventuellement le Rassemblement national arriver avec une majorité absolue à l'Assemblée nationale française, puis prendre la tête du gouvernement.
+[987.72s - 994.14s] | SPEAKER_15   | De la part de Donald Tusk, je pense que la véritable inquiétude, c'est que la France est aussi pays fondateur de l'Union européenne.
+[994.56s - 1000.20s] | SPEAKER_15   | C'est la deuxième économie de la zone euro. Et surtout, Emmanuel Macron était ces derniers temps la boîte à idées de l'Union européenne.
+[1000.20s - 1004.92s] | SPEAKER_15   | C'était lui qui avançait les propositions, y compris celles d'un nouvel emprunt communautaire
+[1004.92s - 1008.60s] | SPEAKER_15   | pour financer les industries de défense, pour justement mener la guerre en Ukraine.
+[1008.96s - 1010.72s] | SPEAKER_15   | Donc là, il y a une véritable inquiétude.
+[1011.06s - 1014.66s] | SPEAKER_15   | Et puis je crois que de la part de la Pologne, on se dit qu'une France affaiblie,
+[1014.96s - 1016.68s] | SPEAKER_15   | c'est toujours une Allemagne plus forte.
+[1016.96s - 1020.64s] | SPEAKER_15   | Et pour les Polonais, garder l'Allemagne à distance, c'est quelque chose d'important.
+[1020.74s - 1024.88s] | SPEAKER_12   | – Et on l'avait esquissé il y a trois semaines, mais un mot là encore sur l'ascension du RN français
+[1024.88s - 1029.96s] | SPEAKER_12   | qui illustre une sorte de normalisation des partis appelés à tort ou à raison,
+[1030.20s - 1032.96s] | SPEAKER_12   | national-populiste, souverainiste, d'extrême droite.
+[1033.36s - 1035.36s] | SPEAKER_12   | Comment expliquer cette percée ?
+[1035.36s - 1039.76s] | SPEAKER_15   | – Alors, au niveau européen, d'abord, il faut dire que l'étiage de 30%,
+[1039.76s - 1041.78s] | SPEAKER_15   | qui est celui du Rassemblement national,
+[1041.98s - 1044.58s] | SPEAKER_15   | est un étiage qu'on retrouve dans plusieurs pays européens.
+[1044.86s - 1048.82s] | SPEAKER_15   | Donc, il n'y a pas une poussée française supérieure à celle des autres pays européens,
+[1048.90s - 1052.12s] | SPEAKER_15   | même si la France est dans, je dirais, la division haute, en quelque sorte.
+[1052.44s - 1053.96s] | SPEAKER_15   | Pourquoi ? Pour deux raisons simples.
+[1054.22s - 1058.00s] | SPEAKER_15   | D'abord, parce qu'en France, on l'a beaucoup dit, c'est le « on n'a pas essayé ».
+[1058.00s - 1062.86s] | SPEAKER_15   | Tous les autres partis ont gouverné, celui-là n'a pas gouverné, alors pourquoi ne pas lui faire confiance ?
+[1062.86s - 1066.76s] | SPEAKER_15   | La deuxième chose, c'est une frustration grandissante devant l'Union européenne,
+[1067.10s - 1072.92s] | SPEAKER_15   | devant l'incapacité actuelle de l'Europe à satisfaire ce que les gens estiment leurs besoins vitaux,
+[1073.30s - 1077.34s] | SPEAKER_15   | et notamment cette insécurité liée pour beaucoup de gens à l'immigration.
+[1077.64s - 1080.68s] | SPEAKER_12   | – Et le Rassemblement national, je parle sous votre contrôle, a renoncé au Brexit.
+[1081.02s - 1082.50s] | SPEAKER_12   | Le Brexit en revanche, il a bien eu lieu.
+[1082.56s - 1085.46s] | SPEAKER_12   | On va prendre la direction de Londres où l'on retrouve notre correspondante Marie Billon.
+[1085.92s - 1088.66s] | SPEAKER_12   | Marie, on va parler avec vous ce soir des élections qui ont lieu dans trois jours.
+[1088.74s - 1091.90s] | SPEAKER_12   | Mais d'abord, dites-nous si les Britanniques parlent de ces élections françaises.
+[1095.68s - 1104.60s] | SPEAKER_01   | Oui, on en parle beaucoup. La plupart des journaux et des radios et télévisions ont démarré leurs journaux aujourd'hui par ces résultats.
+[1105.02s - 1108.96s] | SPEAKER_01   | Alors, on parle beaucoup ici de Paris raté, du président de la République française.
+[1108.96s - 1112.72s] | SPEAKER_01   | Mais on rappelle qu'il y a un second tour en France. Il n'y a pas de second tour en Royaume-Uni.
+[1112.96s - 1117.52s] | SPEAKER_01   | Donc, on dit bien que les élections ne sont pas encore terminées de l'autre côté de la Manche.
+[1117.52s - 1123.20s] | SPEAKER_01   | Ici, on ne qualifie pas le Rassemblement national d'extrême droite, mais plutôt de droite radicale ou de droite de la droite.
+[1123.70s - 1127.46s] | SPEAKER_01   | On essaye de comprendre pourquoi une partie des Français s'est tournée vers ce parti.
+[1127.82s - 1131.94s] | SPEAKER_01   | Et on relaie aussi les inquiétudes de ceux qui n'ont pas voté pour le Rassemblement national.
+[1132.10s - 1138.78s] | SPEAKER_01   | Mais tous les partis politiques britanniques qui sont interrogés disent bien qu'ils continueront évidemment à travailler avec quel gouvernement que ce soit,
+[1138.86s - 1142.32s] | SPEAKER_01   | que les Français se seront choisis de l'autre côté de la Manche.
+[1142.46s - 1144.64s] | SPEAKER_01   | On n'est pas surpris des résultats, il faut le dire.
+[1144.64s - 1146.98s] | SPEAKER_01   | mais on passe vite à être au jour ici au Royaume-Uni
+[1146.98s - 1149.04s] | SPEAKER_01   | parce que comme vous l'avez dit, semaine électorale
+[1149.04s - 1150.02s] | SPEAKER_01   | ici au Royaume-Uni aussi.
+[1150.56s - 1152.60s] | SPEAKER_12   | Marie Billon en direct de Londres, merci beaucoup Marie
+[1152.60s - 1154.86s] | SPEAKER_12   | et autant pour moi, on aura l'occasion de parler avec vous
+[1154.86s - 1156.66s] | SPEAKER_12   | de ces élections qui ont lieu dans 3 jours
+[1156.66s - 1158.96s] | SPEAKER_12   | demain sans doute, Richard
+[1158.96s - 1160.68s] | SPEAKER_12   | je me tourne vers vous à nouveau
+[1160.68s - 1163.12s] | SPEAKER_12   | que va-t-il se passer maintenant
+[1163.12s - 1164.80s] | SPEAKER_12   | quel est le scénario
+[1164.80s - 1167.48s] | SPEAKER_12   | que peut préparer Emmanuel Macron ?
+[1167.48s - 1169.50s] | SPEAKER_15   | Pour Emmanuel Macron, il y a un seul scénario
+[1169.50s - 1171.22s] | SPEAKER_15   | c'est celui que Gabriel Attal
+[1171.22s - 1173.68s] | SPEAKER_15   | a essayé d'exquiser hier lorsqu'il a pris la parole
+[1173.68s - 1179.58s] | SPEAKER_15   | devant l'hôtel Matignon, c'est trouver une majorité alternative à celle du Rassemblement national.
+[1180.06s - 1186.30s] | SPEAKER_15   | Alors comment faire ? Eh bien en agrégeant les partis existants, c'est-à-dire la coalition ensemble,
+[1186.38s - 1190.58s] | SPEAKER_15   | la coalition macroniste avec éventuellement la droite traditionnelle et une partie de la gauche.
+[1190.76s - 1195.80s] | SPEAKER_15   | La difficulté, elle est arithmétique. Si vous maintenez hors champ la France insoumise,
+[1196.16s - 1200.54s] | SPEAKER_15   | qui va faire à peu près 70 élus, a priori, vous n'y arrivez pas.
+[1200.54s - 1207.00s] | SPEAKER_15   | Donc là, Emmanuel Macron, il a un problème. D'un côté, il veut rassembler contre le RN, mais il ne veut pas rassembler tout le monde.
+[1207.48s - 1219.06s] | SPEAKER_15   | Et la France insoumise ayant conclu un pacte avec ses alliés de gauche, on voit quand même mal au lendemain du second tour les écologistes et les socialistes dire à M. Mélenchon « Au revoir, on va avec Macron ».
+[1219.06s - 1223.84s] | SPEAKER_15   | Donc personnellement, je ne vois pas de la lumière dans ce tunnel. Ça sera très difficile.
+[1223.84s - 1232.14s] | SPEAKER_15   | Alors après, il y a d'autres hypothèses, gouvernement technicien, une sorte de cessez-le-feu politique pour les Jeux olympiques, ça c'est tout autre chose.
+[1232.40s - 1238.14s] | SPEAKER_15   | Mais pour l'instant, la solution qu'envisage Emmanuel Macron, c'est de trouver une majorité alternative.
+[1238.56s - 1244.84s] | SPEAKER_15   | Et donc chaque circonscription va être scrutée, mais encore une fois, il y a un éléphant au milieu de la pièce et il s'appelle Jean-Luc Mélenchon.
+[1244.94s - 1252.64s] | SPEAKER_12   | Mais la suite du quinquennat, quelle hypothèse possible ? Est-ce la fin du macronisme, comme on l'entendait tout à l'heure de la part de certains éditorialistes à l'étranger ?
+[1252.64s - 1257.74s] | SPEAKER_15   | – Alors la fin du macronisme comme mouvement, comme parti, c'est presque indiscutable
+[1257.74s - 1261.62s] | SPEAKER_15   | quand vous voyez que les députés ne mettent même pas la photo du président.
+[1262.06s - 1266.18s] | SPEAKER_15   | Donc oui, ça c'est terminé. Est-ce que c'est la fin du président Macron ?
+[1266.18s - 1270.38s] | SPEAKER_15   | Non, la Constitution lui donne des pouvoirs, il va rester en place jusqu'en 2027,
+[1270.50s - 1273.74s] | SPEAKER_15   | c'est en tout cas ce qu'il a promis, il l'a même dit dans sa lettre aux Français.
+[1274.12s - 1276.30s] | SPEAKER_15   | Est-ce qu'il peut présider ? La réponse est oui.
+[1276.68s - 1280.78s] | SPEAKER_15   | Mais est-ce qu'il peut présider dans des conditions de cohabitation, on va dire,
+[1280.78s - 1282.76s] | SPEAKER_15   | stable, je ne parle même pas de constructive,
+[1283.40s - 1284.40s] | SPEAKER_15   | ce n'est pas du tout évident.
+[1284.62s - 1286.72s] | SPEAKER_15   | Et ça pour deux raisons. La première, c'est que sur un dossier
+[1286.72s - 1288.28s] | SPEAKER_15   | très important pour Emmanuel Macron
+[1288.28s - 1290.38s] | SPEAKER_15   | et pour le pays, à savoir l'Europe,
+[1290.76s - 1292.92s] | SPEAKER_15   | il est en confrontation absolue
+[1292.92s - 1294.36s] | SPEAKER_15   | avec le Rassemblement national,
+[1294.80s - 1296.90s] | SPEAKER_15   | malgré les nuances qu'ils ont apportées à leur programme.
+[1297.30s - 1298.86s] | SPEAKER_15   | Et la deuxième chose, c'est qu'Emmanuel Macron
+[1298.86s - 1300.26s] | SPEAKER_15   | ne peut pas se représenter.
+[1300.64s - 1302.94s] | SPEAKER_15   | Il n'a donc pas l'arme ultime pour dire
+[1302.94s - 1304.42s] | SPEAKER_15   | je peux me représenter, être élu.
+[1304.64s - 1306.50s] | SPEAKER_15   | Tout le monde sait qu'il sera parti
+[1306.50s - 1309.24s] | SPEAKER_15   | en mai 2027 et plus on va se rapprocher
+[1309.24s - 1311.64s] | SPEAKER_15   | de cette échéance, plus les couteaux vont être tirés,
+[1311.74s - 1315.02s] | SPEAKER_15   | notamment par Marine Le Pen, qui, elle, regarde du côté de l'Élysée.
+[1315.02s - 1318.92s] | SPEAKER_12   | – Merci beaucoup, Richard, pour cet éclairage toujours aussi pertinent.
+[1319.00s - 1320.62s] | SPEAKER_12   | Richard Verli, merci à vous. – Merci.
+[1320.92s - 1323.76s] | SPEAKER_12   | – C'est dans ce contexte que la Hongrie a pris officiellement
+[1323.76s - 1326.58s] | SPEAKER_12   | les rênes de l'Union européenne aujourd'hui pour une période de 6 mois,
+[1326.72s - 1328.42s] | SPEAKER_12   | une perspective qui inquiète à Bruxelles,
+[1328.86s - 1332.26s] | SPEAKER_12   | où les blocages répétés de but à peste agacent plus d'un État membre.
+[1332.66s - 1336.86s] | SPEAKER_12   | Alors, que prévoit le Premier ministre hongrois, Victor Orban ?
+[1336.86s - 1340.86s] | SPEAKER_12   | Nous tenterons d'y voir plus clair dans Le Grand Angle avec notre invité.
+[1341.50s - 1344.54s] | SPEAKER_12   | L'armée ukrainienne toujours en difficulté sur le front Est.
+[1344.72s - 1346.92s] | SPEAKER_12   | La Russie revendique la prise de deux nouveaux villages.
+[1347.00s - 1354.22s] | SPEAKER_12   | Il s'allie de Novopokrovské dans la région de Donetsk et de celui de Sepova, Novoselivka, autour de Kharkiv dans le nord-est.
+[1354.66s - 1358.76s] | SPEAKER_12   | Kharkiv où un bombardement russe a fait un mort au moins et neuf blessés.
+[1359.36s - 1362.52s] | SPEAKER_12   | La poste notamment de Kharkiv a été touchée.
+[1364.10s - 1368.36s] | SPEAKER_12   | En Mauritanie, Mohamed Oul de Razouani réélu dès le premier tour de la présidentielle.
+[1368.50s - 1371.84s] | SPEAKER_12   | Il recueille plus de 56% des voix selon les résultats officiels.
+[1372.30s - 1379.48s] | SPEAKER_12   | Son principal adversaire, Biram Dah Abeid, conteste ces chiffres qui le donnent en deuxième position avec 22% des voix.
+[1380.53s - 1382.93s] | SPEAKER_12   | Vous regardez 64 minutes, place Alain Francophone.
+[1383.39s - 1397.29s] | SPEAKER_12   | Ils sont encore sous le choc. En Suisse, des centaines d'habitants de Chipis et de Sierre ont été évacués dans la nuit de samedi à dimanche pour échapper aux inondations et à la brusque montée des eaux.
+[1397.29s - 1402.25s] | SPEAKER_12   | Il a fallu les reloger en urgence et vous allez le voir, en dehors des communes qui se sont mobilisées,
+[1402.31s - 1405.47s] | SPEAKER_12   | les habitants eux aussi font preuve d'un grand élan de solidarité.
+[1405.63s - 1409.29s] | SPEAKER_12   | C'est un reportage de notre partenaire suisse, la RTS. Il est signé Flore Ducet.
+[1410.07s - 1414.53s] | SPEAKER_09   | À 200 mètres du pont submergé, le centre d'accueil des déplacés de Chipis.
+[1415.35s - 1418.29s] | SPEAKER_09   | Cet homme passera la nuit dans ce local sans sa femme.
+[1418.29s - 1430.65s] | SPEAKER_00   | Mon épouse, ils ont opéré le dos il y a 10 jours, alors elle doit être un peu à l'aise dans un lit qui est confort, mais pas dans un matelas par terre.
+[1431.17s - 1434.75s] | SPEAKER_09   | Ici, quelques touristes et des personnes qui n'ont pas trouvé d'autre solution.
+[1437.17s - 1440.33s] | SPEAKER_09   | Les évacués de Sierre sont répartis sur trois sites.
+[1440.85s - 1446.35s] | SPEAKER_09   | Aux premières heures, cet abri a accueilli 80 personnes, plus d'une vingtaine encore hier soir.
+[1446.35s - 1450.79s] | SPEAKER_08   | On les accompagne au mieux et on répond à leurs besoins, à leurs inquiétudes.
+[1451.19s - 1455.39s] | SPEAKER_08   | Notre mission, c'est vraiment poser un cadre psychologique sur le groupe
+[1455.39s - 1459.85s] | SPEAKER_08   | et puis de les aider à surmonter ces épreuves
+[1459.85s - 1465.03s] | SPEAKER_08   | et aussi à leur fournir la médication nécessaire pour les personnes qui en ont besoin.
+[1468.25s - 1472.93s] | SPEAKER_09   | Blanche incarne cet énorme élan de solidarité car elle va loger cette famille.
+[1472.93s - 1476.23s] | SPEAKER_07   | J'ai vu tous les pompiers qui étaient en train de déménager tout le monde.
+[1476.35s - 1478.93s] | SPEAKER_07   | avec les bateaux, et toute l'équipe.
+[1479.07s - 1482.29s] | SPEAKER_07   | Et du coup, j'aurais proposé de venir dormir chez moi ce soir.
+[1483.41s - 1484.81s] | SPEAKER_09   | Ça a été pour dormir ?
+[1484.81s - 1488.29s] | SPEAKER_09   | Et ce matin, Anita, qui doit accoucher dans une dizaine de jours,
+[1488.71s - 1490.85s] | SPEAKER_09   | était ravie de se réveiller dans un vrai lit.
+[1491.39s - 1493.77s] | SPEAKER_07   | C'est compliqué quand on a une grande famille de devoir se loger
+[1493.77s - 1496.23s] | SPEAKER_07   | parce que j'ai déjà quatre enfants.
+[1496.97s - 1498.75s] | SPEAKER_07   | Mes deux grands sont partis chez des amis.
+[1499.15s - 1501.23s] | SPEAKER_07   | Je remercie les familles qui accueillent mes enfants.
+[1501.79s - 1503.99s] | SPEAKER_07   | Puis après, c'est de nous loger encore nous quatre.
+[1504.53s - 1510.21s] | SPEAKER_09   | Les évacués de Sierre et de Chipis ne savent pas encore à quel moment ils pourront regagner leur domicile.
+[1511.27s - 1516.75s] | SPEAKER_12   | Voilà pour cette première partie. On se retrouve après une courte pause pour la deuxième partie de 64 minutes.
+[1516.91s - 1518.41s] | SPEAKER_12   | Restez avec nous sur TV5Monde.

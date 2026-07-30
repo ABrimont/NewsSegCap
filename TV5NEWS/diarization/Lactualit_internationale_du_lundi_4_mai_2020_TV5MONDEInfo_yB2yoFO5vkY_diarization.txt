@@ -1,0 +1,145 @@
+INTERVALLE           | LOCUTEUR     | TEXTE
+----------------------------------------------------------------------------------------------------
+[009.78s - 013.36s] | SPEAKER_09   | Bonjour et bienvenue dans le 12 minutes de TV5 Monde.
+[013.92s - 017.10s] | SPEAKER_09   | Le grand oral du Premier ministre français devant le Sénat.
+[017.58s - 021.00s] | SPEAKER_09   | Edouard Philippe a rappelé les règles d'un déconfinement par palier.
+[021.48s - 024.82s] | SPEAKER_09   | Un retour à l'activité liée à l'état de la pandémie.
+[025.24s - 027.60s] | SPEAKER_09   | Un déconfinement qui attendra à Mayotte.
+[027.88s - 032.62s] | SPEAKER_09   | Un report dicté par le fait que le virus sur place circule activement.
+[032.62s - 038.76s] | SPEAKER_09   | Edouard Philippe a par ailleurs annoncé une aide de 200 euros pour 800 000 jeunes précaires.
+[038.76s - 042.52s] | SPEAKER_09   | L'Europe lance une collecte de fonds mondiale.
+[042.82s - 045.14s] | SPEAKER_09   | Bruxelles espère lever 7,5 milliards d'euros.
+[045.52s - 048.64s] | SPEAKER_09   | Une sorte de téléthon pour financer les recherches pour un vaccin.
+[049.26s - 052.86s] | SPEAKER_09   | En maîtresse de cérémonie, la présidente de l'Union, Ursula von der Leyen,
+[053.26s - 057.12s] | SPEAKER_09   | lançant les interventions de chefs d'État et personnalités du monde entier,
+[057.52s - 059.70s] | SPEAKER_09   | déclarant leur soutien à l'initiative.
+[059.70s - 063.66s] | SPEAKER_12   | J'appelle chacun à contribuer à cet appel aux dons que nous lançons.
+[064.50s - 067.08s] | SPEAKER_12   | Et vous pourrez, demain comme aujourd'hui, compter sur mon engagement.
+[067.08s - 074.58s] | SPEAKER_09   | L'aide de la France s'élève à 500 millions d'euros. Un absent dans le cadre de cette initiative, le président américain.
+[075.64s - 079.12s] | SPEAKER_09   | Ce lundi est une journée de déconfinement pour bon nombre de pays européens.
+[079.28s - 086.72s] | SPEAKER_09   | En Belgique, masque obligatoire dans les transports et retour progressif des employés dans les bureaux et la plupart des commerces.
+[087.26s - 089.24s] | SPEAKER_09   | Rentrée des classes le 18 mai.
+[089.76s - 096.04s] | SPEAKER_09   | En Espagne, les élèves attendront septembre, ouverture aujourd'hui de certains petits commerces, comme par exemple les coiffeurs.
+[096.04s - 101.68s] | SPEAKER_09   | Tout comme en Allemagne, qui ouvre également des lieux de culte, les musées, les zoos.
+[102.02s - 106.10s] | SPEAKER_09   | Certains landers ont même organisé les premières rentrées de classe.
+[106.68s - 111.90s] | SPEAKER_09   | L'Italie, le pays le plus touché par la pandémie, a lui aussi décidé de déconfiner à partir d'aujourd'hui.
+[116.06s - 124.76s] | SPEAKER_03   | C'est donc le premier jour de la phase 2 en Italie, ce qui veut dire concrètement que 5 millions de personnes sont retournées travailler pour la première fois depuis près de deux mois.
+[124.76s - 129.24s] | SPEAKER_03   | C'est très visible ici à Milan, qui est la capitale économique de l'Italie.
+[129.36s - 152.08s] | SPEAKER_03   | Parce que dans cette ville, les entreprises ont repris leur activité pour certaines, celles qui sont jugées stratégiques ou alors celles qui ont des plans d'organisation qui permettent aujourd'hui aux entreprises d'ouvrir, c'est-à-dire des mesures par exemple de distanciation physique entre chacun des ouvriers, mais également le port du masque qui est obligatoire, éventuellement su des gants, comme d'ailleurs dans les transports en commun.
+[152.08s - 156.88s] | SPEAKER_03   | Voilà ce qui se passe dans le nord de l'Italie, mais la menace du virus reste encore très importante.
+[157.12s - 162.66s] | SPEAKER_03   | Les cas de contagion sont encore très nombreux chaque jour, plus de 1000 au total en Italie.
+[163.02s - 170.14s] | SPEAKER_03   | Ce qui veut dire que l'attention des services publics est portée sur le fait que cette phase est une phase d'expérimentation.
+[170.60s - 175.68s] | SPEAKER_03   | Ils en attendent un résultat d'ici 15 jours et si les chiffres restent dans le sens de la descente,
+[175.76s - 178.96s] | SPEAKER_03   | qui est actuellement le sens en Italie, il y aura une phase 3.
+[178.96s - 181.96s] | SPEAKER_03   | Et cette phase, c'est pratiquement la réouverture à la vie normale,
+[182.10s - 186.68s] | SPEAKER_03   | avec l'ouverture par exemple d'un maximum de commerce, mais également de structures de loisirs.
+[187.04s - 189.58s] | SPEAKER_03   | Et puis au mois de juin, des bars et des restaurants.
+[190.14s - 191.54s] | SPEAKER_03   | Voilà pour ce qui est prévu.
+[191.90s - 194.96s] | SPEAKER_03   | Évidemment, ça dépendra maintenant de la contagion en Italie.
+[198.72s - 204.52s] | SPEAKER_01   | Après 51 jours de confinement, Jason reprend le chemin du lycée pour la première fois à Luxembourg-Ville.
+[205.10s - 209.58s] | SPEAKER_01   | Une rentrée qu'il attendait avec impatience, mais qui reste un peu déroutante.
+[209.58s - 218.46s] | SPEAKER_05   | C'est bien de voir mes amis ici à l'école. Je suis content de rentrer, mais oui, c'est un peu bizarre de voir toutes les personnes avec la masque et tout ça.
+[218.74s - 225.14s] | SPEAKER_01   | Comme Jason et ses camarades, les 6000 lycéens luxembourgeois de Terminal ont pu reprendre les cours, mais l'école n'est plus la même.
+[225.64s - 230.10s] | SPEAKER_01   | Avec la crise sanitaire, toute l'organisation logistique et la pédagogie ont été revues.
+[230.62s - 238.82s] | SPEAKER_01   | Les classes sont divisées en deux groupes. Pour suivre ce cours, par exemple, une partie des élèves est face au professeur, l'autre moitié face à un écran vidéo.
+[239.46s - 241.86s] | SPEAKER_01   | Dans cet établissement, comme dans tous les lycées du pays,
+[242.38s - 245.20s] | SPEAKER_01   | les normes d'hygiène sont particulièrement strictes.
+[245.32s - 246.72s] | SPEAKER_13   | Nous avons pris beaucoup de mesures.
+[247.32s - 250.30s] | SPEAKER_13   | La désinfection des mains ou le lavage des mains dans les salles,
+[251.12s - 257.26s] | SPEAKER_13   | la mise à disposition de masques, de gants, de visières pour les enseignants.
+[257.88s - 261.36s] | SPEAKER_01   | Tout est fait pour que les lycéens puissent reprendre les cours en toute sécurité.
+[261.80s - 264.46s] | SPEAKER_01   | Car dans trois semaines, conformément au calendrier initial,
+[264.46s - 267.86s] | SPEAKER_01   | les élèves de terminale vont passer l'équivalent du baccalauréat.
+[267.86s - 271.76s] | SPEAKER_01   | Et ils sont plutôt rassurés d'arrêter les révisions et les cours à distance.
+[272.16s - 275.48s] | SPEAKER_04   | De revoir ses amis et tout, de revoir ses professeurs en personne et de pouvoir leur parler,
+[275.56s - 277.74s] | SPEAKER_04   | il n'y a rien de mieux que le contact social je trouve.
+[278.38s - 283.94s] | SPEAKER_04   | Et donc ça permet vraiment de poser des questions oralement qui parfois sont plus difficiles à poser, même à distance.
+[284.36s - 289.70s] | SPEAKER_01   | A l'inverse de la France, le gouvernement luxembourgeois a choisi de faire reprendre les lycéens en premier.
+[290.20s - 292.68s] | SPEAKER_01   | Les écoliers plus jeunes sont encore confinés.
+[292.68s - 307.84s] | SPEAKER_15   | On a décidé de faire entrer les plus grands en premier parce qu'on est d'avis qu'eux sont mieux adaptés à respecter toutes les consignes de sécurité et qu'ils pourront donner le bon exemple.
+[308.32s - 317.28s] | SPEAKER_01   | La reprise des cours dans l'enseignement secondaire au Luxembourg va s'étaler sur les deux prochaines semaines et le 25 mai, ce seront aux écoles et aux crèches de faire leur rentrée.
+[317.28s - 328.56s] | SPEAKER_09   | Le président Trump faisait son show hier soir sur sa chaîne préférée Fox News.
+[329.04s - 332.02s] | SPEAKER_09   | Titre de l'émission, l'Amérique retourne au travail.
+[332.40s - 336.16s] | SPEAKER_09   | Devant la statue d'Abraham Lincoln, le symbole de l'identité américaine,
+[336.62s - 342.40s] | SPEAKER_09   | Donald Trump a vanté son bilan face à l'épidémie, estimant qu'il avait sauvé des millions de vies.
+[342.62s - 347.20s] | SPEAKER_09   | Il a promis une année 2021 merveilleuse grâce à une nouvelle.
+[348.20s - 352.22s] | SPEAKER_09   | Nous pensons que nous aurons un vaccin d'ici la fin de cette année.
+[353.12s - 358.42s] | SPEAKER_09   | Après Renault, Air France est la deuxième entreprise française à recevoir un feu vert de l'Europe.
+[358.74s - 365.42s] | SPEAKER_09   | La compagnie aérienne pourra donc obtenir de la part de l'Etat français 7 milliards d'euros sous forme de prêts garantis.
+[366.08s - 374.34s] | SPEAKER_09   | Partenaires d'Air France, KLM, dont les avions sont également cloués au sol, recevra du gouvernement des Pays-Bas une aide de 2 à 4 milliards.
+[376.78s - 384.01s] | SPEAKER_08   | Ils reviennent au travail pour préparer le terrain. Dans cette start-up parisienne...
+[384.01s - 388.43s] | SPEAKER_06   | En 15-11, comme ça, on a le mètre 50 de décalage.
+[388.75s - 392.39s] | SPEAKER_08   | Les dirigeants organisent le déconfinement de leurs 24 salariés.
+[393.01s - 398.77s] | SPEAKER_08   | Certains, lassés du travail à distance, ont hâte de retrouver leurs collègues, mais chacun aura le choix.
+[398.87s - 404.61s] | SPEAKER_06   | À partir du 11 mai, on va pouvoir donner la possibilité à ceux qui éventuellement peuvent et veulent venir, de venir.
+[404.61s - 411.70s] | SPEAKER_06   | Et ceux qui préfèrent rester chez eux, on continuera à les inciter à télétravailler parce que ça reste la norme.
+[411.70s - 418.86s] | SPEAKER_08   | Les règles seront strictes, pas plus d'un salarié sur deux à la fois dans les locaux et masque obligatoire en réunion.
+[419.40s - 424.26s] | SPEAKER_08   | Ils ont pensé à tout, le plus dur c'est de trouver les fameux kits de protection.
+[424.54s - 431.52s] | SPEAKER_14   | C'est un vrai combat, les masques et les gels, la ressource reste extrêmement rare, les prix peuvent s'envoler rapidement et il faut être à l'affût.
+[431.52s - 439.52s] | SPEAKER_14   | On a eu la chance d'attraper trois cartons comme celui-ci, ce qui nous permet de fournir le bureau sans doute pendant quelques semaines.
+[440.24s - 447.38s] | SPEAKER_08   | Gels, masques, prises de température, les entreprises ont l'obligation de préserver la santé de leurs salariés.
+[448.08s - 450.40s] | SPEAKER_08   | Certains grands groupes vont encore plus loin.
+[450.88s - 455.76s] | SPEAKER_08   | Ils proposent des tests sanguins pour vérifier si vous avez déjà été en contact avec le virus.
+[456.32s - 460.44s] | SPEAKER_08   | D'autres envisagent de s'équiper de garde-fous, comme ces petits boîtiers...
+[460.44s - 464.80s] | SPEAKER_08   | ...qui sonnent si les salariés se rapprochent trop.
+[465.48s - 467.86s] | SPEAKER_08   | Plus de 10 000 appareils sont déjà commandés.
+[467.86s - 476.88s] | SPEAKER_10   | On est très sollicité dans les secteurs notamment du bâtiment, de l'industrie, dans tous les secteurs dans lesquels le télétravail n'est pas possible
+[476.88s - 481.80s] | SPEAKER_10   | et lorsqu'il est difficile aussi de mettre en place des mesures de marquage au sol pour la distanciation sociale.
+[482.89s - 489.31s] | SPEAKER_08   | Collecte de données médicales, traçage, sauf accord particulier, aujourd'hui le droit du travail l'interdit.
+[489.43s - 497.47s] | SPEAKER_00   | La réglementation elle est là, elle est bien présente, en revanche est-ce qu'elle s'appliquera dans ce contexte qui est tout à fait particulier et inédit ?
+[497.47s - 501.85s] | SPEAKER_00   | C'est la question effectivement qui se pose et à laquelle on ne peut pas tout à fait répondre aujourd'hui.
+[502.43s - 508.47s] | SPEAKER_08   | Ces jours-ci, de plus en plus d'entreprises négocient la mise en place de mesures sanitaires pour la reprise du travail.
+[511.88s - 514.64s] | SPEAKER_06   | On respecte les distances de sécurité s'il vous plaît, merci.
+[515.46s - 522.16s] | SPEAKER_02   | Patendia y fait ce qu'il peut, mais difficile de canaliser cette file d'attente qui s'étire sur près d'une centaine de mètres.
+[522.16s - 528.20s] | SPEAKER_11   | On a 500 masques à distribuer, on a 200 pour enfants et 300 pour adultes.
+[529.06s - 533.34s] | SPEAKER_02   | Devant la boutique Barakatou, spécialisée dans la vente de tissus africains,
+[533.82s - 538.90s] | SPEAKER_02   | les habitants du 18e arrondissement de Paris défilent les uns après les autres
+[538.90s - 544.14s] | SPEAKER_02   | et repartent chacun avec un masque en tissu pour se protéger du Covid-19.
+[546.87s - 547.59s] | SPEAKER_01   | Bonjour monsieur.
+[547.59s - 555.69s] | SPEAKER_02   | Une distribution entièrement gratuite, alors que ce genre de masque,
+[555.93s - 558.79s] | SPEAKER_02   | grand public selon l'appellation du gouvernement français,
+[559.27s - 561.99s] | SPEAKER_02   | est généralement vendu aux alentours de 5 euros.
+[562.17s - 563.41s] | SPEAKER_07   | Madame, vous êtes contente ?
+[563.41s - 564.75s] | SPEAKER_07   | Oui, merci, c'est gentil.
+[566.16s - 571.90s] | SPEAKER_06   | L'objectif, c'est d'équiper un maximum de personnes dans la limite du possible.
+[571.90s - 579.92s] | SPEAKER_02   | 400 masques ont déjà été distribués aux pompiers et policiers du quartier la semaine dernière.
+[580.64s - 585.18s] | SPEAKER_02   | Aux côtés de Patendiaï, le gérant de la boutique Barakatou Moussa Fati,
+[585.78s - 588.42s] | SPEAKER_02   | ce Sénégalais installé en France depuis 1998,
+[589.00s - 592.80s] | SPEAKER_02   | a ouvert ce petit commerce au cœur du quartier de la Goutte d'Or,
+[592.94s - 595.86s] | SPEAKER_02   | le plus africain de Paris, il y a un an et demi.
+[596.10s - 599.60s] | SPEAKER_11   | Il y a un mot qu'on disait au Sénégal, pays de la taranga.
+[599.84s - 602.73s] | SPEAKER_11   | Pays de la taranga, ça veut dire pays d'accueil.
+[602.73s - 605.28s] | SPEAKER_11   | Au Sénégal, il n'y a que la paix qu'on connaît.
+[605.52s - 607.10s] | SPEAKER_11   | En tant que Sénégalais, où est-ce qu'on est ?
+[607.10s - 608.92s] | SPEAKER_11   | La solidarité, ça fait partie de notre vie.
+[609.54s - 613.32s] | SPEAKER_11   | Donc depuis le président Macron, ou bien notre président aussi au Sénégal,
+[613.40s - 614.12s] | SPEAKER_11   | tout le monde a lancé.
+[614.50s - 615.34s] | SPEAKER_11   | Il faut donner la main.
+[615.74s - 618.16s] | SPEAKER_11   | Donc on a les tissus, on a la possibilité, on peut fondre.
+[618.44s - 620.86s] | SPEAKER_11   | Et on a la possibilité de le faire, il faut qu'on le fasse.
+[621.78s - 624.04s] | SPEAKER_02   | Une solidarité de quartier.
+[624.34s - 627.78s] | SPEAKER_02   | Ici, on s'entraide en famille, entre amis ou entre voisins.
+[628.30s - 631.76s] | SPEAKER_02   | La petite équipe de Barakatou a même fait sortir de sa retraite
+[631.76s - 637.70s] | SPEAKER_02   | M. Nyang, un ancien couturier qui travaille 6 heures par jour, même en plein ramadan,
+[638.24s - 639.44s] | SPEAKER_02   | pour fabriquer ses masques.
+[642.71s - 646.87s] | SPEAKER_07   | Ladies and gentlemen, damas y caballeros, mesdames et messieurs, bienvenue, vous êtes
+[646.87s - 652.43s] | SPEAKER_07   | en compagnie d'El Gato Negro pour TV5MONDE, en direct du ciel bleu et de l'herbe verte.
+[652.97s - 654.17s] | SPEAKER_07   | J'espère que ça vous fera du bien.
+[655.37s - 659.09s] | SPEAKER_07   | Tout d'abord, pour commencer ce petit programme, j'ai quelques conseils à vous donner.
+[660.35s - 663.43s] | SPEAKER_07   | Conseils de santé physique, mais surtout de santé mentale.
+[663.43s - 668.11s] | SPEAKER_07   | En cette période de confinement, je pense que c'est important d'essayer de muscler la tête
+[668.11s - 671.01s] | SPEAKER_07   | et de voyager à l'intérieur de soi-même
+[671.01s - 674.99s] | SPEAKER_07   | On peut voyager par exemple en se remémorant des bons souvenirs
+[674.99s - 678.33s] | SPEAKER_07   | mais on peut aussi voyager avec la lecture
+[678.33s - 684.13s] | SPEAKER_07   | Par exemple, j'ai choisi le livre de Jack Kerouac qui s'appelle Les Clochards Célestes
+[684.13s - 687.09s] | SPEAKER_07   | C'est un classique qui permet de faire une très bonne balade
+[687.09s - 692.40s] | SPEAKER_07   | A côté de ça, il y a aussi les albums, la musique qui peut vous faire voyager
+[692.40s - 696.78s] | SPEAKER_07   | cette semaine j'ai choisi pour vous le dernier album de David Walters qui
+[696.78s - 701.30s] | SPEAKER_07   | s'appelle Soleil créole qui est très très doux et qui emmène très loin comme
+[701.30s - 706.32s] | SPEAKER_07   | ça ça fait beaucoup de bien et puis il y a aussi l'album de Colinga une chanteuse
+[706.32s - 711.18s] | SPEAKER_07   | qui a une voix magnifique qui a notamment fait un featuring avec Gaëlle
+[711.18s - 715.40s] | SPEAKER_07   | Fay un morceau qui s'appelle Congo qui est divin je voulais vous chanter un
+[715.40s - 720.18s] | SPEAKER_07   | petit morceau de Bendita primavera un morceau qui vient de l'album ouvre la
+[720.18s - 726.06s] | SPEAKER_07   | porte. Bendita primavera, c'est une bienvenue au printemps, une chanson pour
+[726.06s - 732.30s] | SPEAKER_07   | accueillir le ciel bleu et l'herbe verte. Bon voyage à tous et à très bientôt sur
+[732.30s - 735.50s] | SPEAKER_07   | El Gato Negro Tropical.

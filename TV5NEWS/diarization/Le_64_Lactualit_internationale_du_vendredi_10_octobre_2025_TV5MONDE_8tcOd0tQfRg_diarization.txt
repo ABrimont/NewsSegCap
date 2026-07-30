@@ -1,0 +1,346 @@
+INTERVALLE           | LOCUTEUR     | TEXTE
+----------------------------------------------------------------------------------------------------
+[007.80s - 016.66s] | SPEAKER_02   | Bienvenue sur TV5MONDE, ravie de vous retrouver sur ce tout nouveau plateau avec nos chroniqueurs, nos invités et un tout nouveau rendez-vous dans 64 minutes.
+[017.14s - 019.06s] | SPEAKER_02   | Je vous en dis plus dans quelques instants.
+[019.30s - 025.74s] | SPEAKER_02   | A la une, des milliers de Gazaouis retournent chez eux, le cessez-le-feu est entré en vigueur à midi heure locale.
+[026.16s - 031.12s] | SPEAKER_02   | L'armée israélienne a achevé la première phase de retrait, un accord de paix qui se met en place.
+[031.28s - 033.86s] | SPEAKER_02   | Donc nous verrons comment dès le début de cette émission.
+[034.48s - 038.08s] | SPEAKER_02   | Et malgré cet accord, ce n'est pas Donald Trump qui a reçu le prix Nobel de la paix.
+[038.28s - 040.78s] | SPEAKER_02   | Le comité norvégien a choisi une femme.
+[041.18s - 044.72s] | SPEAKER_02   | Maria Corina Machado est une figure de l'opposition au Venezuela
+[044.72s - 048.52s] | SPEAKER_02   | à suivre le portrait de celle que l'on surnomme la libératrice.
+[049.22s - 052.68s] | SPEAKER_02   | La présidentielle au Cameroun a trois jours du scrutin, 64 minutes.
+[052.80s - 055.38s] | SPEAKER_02   | Je vous emmène à Mémé, c'est à la frontière avec le Nigeria.
+[055.86s - 059.40s] | SPEAKER_02   | Notre équipe a rencontré des familles qui ont fui la menace Boko Haram.
+[059.40s - 062.64s] | SPEAKER_02   | Elles ont tout perdu, elles tentent de se reconstruire.
+[062.64s - 067.28s] | SPEAKER_02   | La sécurité, c'est l'une des préoccupations majeures dans le nord du pays. Reportage.
+[068.02s - 070.98s] | SPEAKER_02   | Si je vous dis être ou ne pas être, telle est la question.
+[071.28s - 073.10s] | SPEAKER_02   | Vous me répondez Hamlet, bien sûr.
+[073.24s - 078.90s] | SPEAKER_02   | Le metteur en scène russe Kirill Serebrennikov nous propose une variation décapante de cette pièce.
+[079.08s - 084.12s] | SPEAKER_02   | C'est à voir au Théâtre du Châtelet à Paris avec dans le rôle titre Bertrand de Rofignac.
+[084.28s - 085.36s] | SPEAKER_02   | Il est notre invité.
+[086.60s - 089.80s] | SPEAKER_02   | Et nous sommes vendredi. C'est le jour d'Allons-y Franco.
+[089.80s - 091.96s] | SPEAKER_02   | Votre nouveau rendez-vous dans 64 minutes.
+[092.34s - 096.62s] | SPEAKER_02   | Toutes les semaines, nous verrons comment les francophones du monde entier réagissent à l'actualité.
+[097.06s - 099.28s] | SPEAKER_02   | Des journalistes venus de toute la francophonie.
+[099.54s - 103.70s] | SPEAKER_02   | Suisse, Belgique, Québec, Liban, République démocratique du Congo et j'en passe.
+[104.08s - 105.74s] | SPEAKER_02   | Se retrouveront sur notre plateau.
+[106.20s - 109.00s] | SPEAKER_02   | C'est Allons-y Franco et la première, c'est ce soir.
+[111.33s - 114.21s] | SPEAKER_02   | Et bien sûr, nous reviendrons sur cet accord de paix au Proche-Orient.
+[114.35s - 116.05s] | SPEAKER_02   | Un accord qui se met en place.
+[116.05s - 120.55s] | SPEAKER_02   | L'armée américaine confirme qu'Israël a achevé sa première phase de retrait.
+[120.79s - 124.89s] | SPEAKER_02   | Un cessez-le-feu est entré en vigueur à midi, heure locale, dans la bande de Gaza.
+[125.17s - 126.69s] | SPEAKER_02   | On fait le point avec Pascal Bourcourt.
+[127.83s - 130.81s] | SPEAKER_05   | Une marée humaine sur la route du retour.
+[131.53s - 133.71s] | SPEAKER_05   | Dès la confirmation du cessez-le-feu ce matin,
+[133.95s - 138.23s] | SPEAKER_05   | ils étaient des milliers de Palestiniens déplacés à tenter de rentrer chez eux.
+[138.89s - 141.47s] | SPEAKER_05   | Ce couple et leurs trois enfants ont retrouvé leur maison.
+[141.97s - 145.55s] | SPEAKER_05   | Mais avant de se réinstaller, plusieurs jours de déblayage les attendent.
+[146.39s - 148.79s] | SPEAKER_05   | Pour d'autres, le scénario est plus douloureux.
+[149.35s - 151.83s] | SPEAKER_05   | Fida vivait ici, au cœur de la ville de Gaza.
+[152.83s - 155.55s] | SPEAKER_15   | Dès le retrait, je suis venue ici pour retrouver ma maison.
+[155.77s - 159.25s] | SPEAKER_15   | Depuis ce matin, je marche dans les rues, mais je ne sais pas où aller car tout est détruit.
+[159.97s - 162.69s] | SPEAKER_15   | Je vous jure, je ne sais pas où est mon carrefour, où est ma maison.
+[163.37s - 166.51s] | SPEAKER_15   | Je savais qu'elle avait été bombardée, mais où est-elle ?
+[166.51s - 168.61s] | SPEAKER_15   | Qu'allons-nous devenir ? Où allons-nous vivre ?
+[168.61s - 172.45s] | SPEAKER_15   | C'était un immeuble à plusieurs étages et il ne reste plus rien.
+[173.97s - 176.73s] | SPEAKER_05   | Cette mère de famille résidait dans une rue avoisinante.
+[177.57s - 181.99s] | SPEAKER_05   | Tout ce qui reste de sa maison tient dans la bassine qu'elle porte sur la tête.
+[183.57s - 186.27s] | SPEAKER_02   | Je n'ai pas retrouvé notre maison, ni celle de mes voisins, rien.
+[186.77s - 189.17s] | SPEAKER_02   | Tous les proches qui vivaient à côté de chez moi ont perdu leur maison.
+[189.49s - 190.09s] | SPEAKER_02   | Tout est détruit.
+[191.03s - 196.27s] | SPEAKER_05   | Dans la nuit, l'armée israélienne a commencé son redéploiement le long des lignes prévues par le plan Trump.
+[196.87s - 205.89s] | SPEAKER_05   | Benyamin Netanyahou a remercié le président américain ainsi que son envoyé spécial Steve Whitcoff et son gendre Yared Kushner pour leur soutien.
+[206.73s - 213.25s] | SPEAKER_05   | Ce matin, le Premier ministre israélien a officiellement approuvé la première phase de l'accord de cesser le feu à Gaza.
+[213.67s - 216.35s] | SPEAKER_14   | Mais le défi le plus difficile reste à relever.
+[217.01s - 223.79s] | SPEAKER_14   | Ramenez chez eux tous les otages restants, 20 otages vivants et 28 qui ont été capturés et tués.
+[225.29s - 232.77s] | SPEAKER_05   | D'ici lundi, ces 48 otages devront être livrés par le Hamas, qui se montre très optimiste pour l'avenir.
+[232.77s - 240.81s] | SPEAKER_09   | Nous avons reçu des garanties de la part des frères médiateurs et de l'administration américaine qui confirment tous que la guerre est définitivement terminée.
+[242.67s - 251.21s] | SPEAKER_05   | Conformément au plan, des centaines de camions du programme alimentaire mondial se sont dirigés vers le point de passage avec l'Egypte pour charger l'aide humanitaire.
+[252.03s - 261.59s] | SPEAKER_05   | 200 militaires américains, égyptiens, qatari, émiratis et turcs, sous commandement des Etats-Unis, vont superviser les différentes phases de l'accord sur Gaza.
+[261.59s - 267.34s] | SPEAKER_02   | – Parmi les nombreuses initiatives populaires pour dénoncer la guerre à Gaza,
+[267.58s - 269.08s] | SPEAKER_02   | il y a eu ces flottilles pour la paix.
+[269.20s - 271.74s] | SPEAKER_02   | Elles ont toutes été arraisonnées par l'armée israélienne
+[271.74s - 273.78s] | SPEAKER_02   | et leurs passagers arrêtés dans la foulée.
+[273.98s - 277.98s] | SPEAKER_02   | 470 personnes interpellées les 1er et 2 octobre 2025.
+[278.46s - 280.58s] | SPEAKER_02   | Elles ont fini par être expulsées dans leur pays.
+[281.28s - 283.66s] | SPEAKER_02   | Bonsoir Alexis Dessoif, vous êtes avocat,
+[283.82s - 287.16s] | SPEAKER_02   | vice-président de la Fédération internationale pour les droits humains.
+[287.26s - 288.06s] | SPEAKER_02   | Merci d'être avec nous.
+[289.34s - 292.12s] | SPEAKER_02   | Vous faites partie des 470 membres de la flottille.
+[292.12s - 293.14s] | SPEAKER_02   | – Merci à vous, bonsoir.
+[293.26s - 296.62s] | SPEAKER_02   | – Vous aviez même entamé une grève de la faim.
+[297.12s - 299.18s] | SPEAKER_02   | Alors déjà, votre réaction à cet accord de paix,
+[299.34s - 304.10s] | SPEAKER_02   | est-ce que vous vous dites que vous aussi, vous avez contribué à cet espoir de paix
+[304.10s - 310.04s] | SPEAKER_02   | avec de telles initiatives ?
+[310.04s - 313.76s] | SPEAKER_00   | – Alors l'objectif de la flottie, c'était d'apporter de l'aide humanitaire à Gaza
+[313.76s - 316.86s] | SPEAKER_00   | et de briser le siège, ouvrir un couloir d'aide humanitaire.
+[317.70s - 322.54s] | SPEAKER_00   | Aujourd'hui, on apprend cet accord avec un immense soulagement pour les Gazaouis.
+[322.54s - 327.74s] | SPEAKER_00   | Il faut aussi que l'aide humanitaire puisse enfin entrer. C'était bloqué aux frontières.
+[328.46s - 338.10s] | SPEAKER_00   | Et évidemment, la nouvelle de la libération des otages israéliens et d'une libération de nombreux prisonniers palestiniens nous réjouit en tant que défenseurs des droits humains.
+[338.82s - 342.38s] | SPEAKER_00   | Mais votre reportage l'a montré, les défis restent immenses.
+[342.38s - 352.78s] | SPEAKER_00   | Tout doit être reconstruit et les phases suivantes de cet accord de paix doivent pouvoir être construites ensemble avec les Palestiniens qui sont les grands absents de cet accord de paix.
+[353.24s - 358.74s] | SPEAKER_00   | Il ne faut pas que les phases ultérieures reposent entièrement sur le bon vouloir du gouvernement israélien.
+[359.20s - 369.60s] | SPEAKER_02   | Alors Alexis de Soif, on va revenir donc sur ce qui vous est arrivé. Vous étiez à bord de cette flottille, vous avez été arrêté par Israël, vous avez été mis en prison, vous avez même entamé une grève de la faim.
+[369.60s - 377.05s] | SPEAKER_02   | Qu'est-ce qui vous est arrivé ? Quelles étaient les conditions de votre détention ?
+[377.05s - 380.25s] | SPEAKER_00   | Alors d'abord, cette flottie qui était la plus grande jamais organisée,
+[380.37s - 383.05s] | SPEAKER_00   | près de 50 bateaux, 500 personnes sur ces bateaux,
+[383.57s - 388.13s] | SPEAKER_00   | elle aurait pu réussir si les gouvernements des 44 nationalités représentées
+[388.13s - 394.97s] | SPEAKER_00   | avaient insisté en amont durant le mois de navigation depuis Barcelone, Tunis, la Sicile, la Grèce vers Gaza,
+[395.49s - 399.39s] | SPEAKER_00   | si on avait eu l'appui de nos gouvernements, parce que nous étions une mission civile
+[399.39s - 405.21s] | SPEAKER_00   | apportant de l'aide humanitaire à une population qui faisait face à une situation d'urgence humanitaire absolue.
+[405.69s - 408.31s] | SPEAKER_00   | Malheureusement, on n'a pas pu compter sur le soutien de nos gouvernements.
+[408.83s - 413.83s] | SPEAKER_00   | On s'est fait arrêter dans les eaux internationales totalement illégalement par l'armée israélienne.
+[414.27s - 417.37s] | SPEAKER_00   | Si n'importe quel autre pays avait attaqué une flottille humanitaire comme ça,
+[417.73s - 420.17s] | SPEAKER_00   | je pense que les protestations auraient été très fortes.
+[420.17s - 425.51s] | SPEAKER_00   | Ici, on a les regards détournés de nos gouvernements et puis on a été amenés de force.
+[425.97s - 429.75s] | SPEAKER_02   | – Oui, voilà, vous dénoncez aussi les conditions, vous dites, certains parlent même de torture.
+[430.07s - 435.66s] | SPEAKER_00   | – Oui, tout à fait, on a été emmené de force en Israël,
+[435.76s - 440.00s] | SPEAKER_00   | et puis le ministre de l'Intérieur et de la Sécurité, M. Ben Gvir,
+[440.46s - 444.14s] | SPEAKER_00   | fasciste du gouvernement visé par des sanctions de l'Union européenne,
+[444.60s - 449.44s] | SPEAKER_00   | n'avait pas menti sur ce point, il nous avait promis la détention dans la prison de Ketsiot,
+[449.44s - 452.20s] | SPEAKER_00   | une des plus grandes prisons au monde et une des pires d'Israël,
+[452.72s - 456.54s] | SPEAKER_00   | dans des conditions de terroristes, qu'on serait détenus avec des conditions très dures,
+[456.54s - 466.08s] | SPEAKER_00   | comme pour des terroristes et ça s'est avéré tout à fait exact avec des humiliations, des brutalités, manque d'accès aux soins, privation de sommeil,
+[466.80s - 474.78s] | SPEAKER_00   | des actes qui peuvent atteindre le degré de gravité, je suis juriste de le degré de gravité, d'actes équivalents à torture et certainement de traitement inhumain,
+[475.30s - 482.74s] | SPEAKER_00   | des conditions de détention extrêmement dures. Nous nous étions mis en grève de la faim dès notre arrestation, à la fois pour protester contre cette arrestation illégale
+[482.74s - 490.00s] | SPEAKER_00   | mais aussi pour ne pas accepter d'aliments d'un régime qui organisait par ailleurs une famine à Gaza
+[490.00s - 495.64s] | SPEAKER_00   | où la situation des Gazaouis est sans commune mesure avec ce que nous subissions dans cette prison.
+[496.04s - 499.60s] | SPEAKER_00   | Et je pense aussi aux prisonniers palestiniens dans cette immense prison
+[499.60s - 504.36s] | SPEAKER_00   | qui subissaient ce que nous on subit, mais au cube, au carré ou au cube.
+[504.78s - 508.14s] | SPEAKER_02   | Merci Alexis Dessoif d'avoir témoigné dans 64 minutes
+[508.14s - 511.46s] | SPEAKER_02   | et merci à notre partenaire la RTBF pour les moyens techniques.
+[512.42s - 514.52s] | SPEAKER_02   | Elle incarne l'opposition au Venezuela.
+[514.84s - 518.54s] | SPEAKER_02   | Maria Corina Machado a été sacrée prix Nobel de la paix aujourd'hui.
+[518.54s - 523.98s] | SPEAKER_02   | Cette femme politique, surnommée la libératrice en hommage au libertador Simon Bolivar,
+[524.34s - 528.32s] | SPEAKER_02   | s'est fait connaître en 2023, devenue favorite dans les sondages.
+[528.40s - 531.90s] | SPEAKER_02   | Elle a fait face aux menaces et depuis, elle vit dans la clandestinité.
+[532.22s - 534.64s] | SPEAKER_02   | Un combat que nous raconte Jules Lalanne-Larieux.
+[536.41s - 539.59s] | SPEAKER_10   | Debout, face à la foule, elle harangue les Vénézuéliens.
+[540.23s - 543.81s] | SPEAKER_10   | Maria Corina Machado est le symbole de l'opposition vénézuélienne.
+[544.31s - 546.91s] | SPEAKER_10   | La Libertadora, la Libératrice comme il la surnomme.
+[547.57s - 551.51s] | SPEAKER_10   | Une vie chapitrée par les luttes contre le pouvoir chaviste avant la consécration.
+[551.51s - 562.53s] | SPEAKER_08   | Le comité Nobel norvégien a décidé d'attribuer le prix Nobel de la paix 2025 à Maria Corina Machado.
+[562.53s - 571.38s] | SPEAKER_08   | Elle reçoit ce prix pour son travail inlassable en faveur des droits démocratiques du peuple vénézuélien.
+[575.34s - 582.28s] | SPEAKER_10   | Militante politique depuis 2002, elle devient rapidement le visage de la droite vénézuélienne et de l'opposition à Hugo Chavez.
+[582.94s - 588.30s] | SPEAKER_10   | Si elle se définit comme centriste, elle est surtout ultralibérale, fervente admiratrice de Javier Milei.
+[589.22s - 592.28s] | SPEAKER_10   | En 2020, elle avait notamment ratifié la Charte de Madrid,
+[592.82s - 597.12s] | SPEAKER_10   | une alliance qui avait pour but de rapprocher les droits radicals espagnols et d'Amérique latine
+[597.12s - 600.64s] | SPEAKER_10   | afin de contrer la montée du communisme et le crime organisé.
+[601.42s - 605.70s] | SPEAKER_10   | En 2010, elle intègre le Parlement vénézuélien au sein de la coalition d'opposition.
+[606.34s - 608.62s] | SPEAKER_10   | Son épopée politique ne fait que commencer.
+[610.08s - 614.60s] | SPEAKER_10   | Quinze ans plus tard, le mois d'octobre 2024 devient le point d'orgue de sa carrière.
+[614.60s - 617.82s] | SPEAKER_10   | Elle remporte les primaires en vue de l'élection présidentielle.
+[617.82s - 621.18s] | SPEAKER_10   | Mais le contrôleur général de la République en décide autrement.
+[621.62s - 625.44s] | SPEAKER_10   | Trois mois après sa victoire, elle se voit interdite d'exercer toute fonction publique.
+[625.92s - 630.18s] | SPEAKER_10   | Une décision dictée par le pouvoir, inacceptable et antidémocratique selon elle.
+[632.12s - 637.56s] | SPEAKER_03   | Il est clair que le régime veut fermer la voie du changement, la voie de la liberté pacifique.
+[637.90s - 642.94s] | SPEAKER_03   | Il veut la fermer parce qu'il sait qu'il est vaincu, parce qu'il n'y a aucune chance qu'il gagne des élections contre nous.
+[642.94s - 649.70s] | SPEAKER_03   | Il ne s'agit pas d'un processus électoral, mais d'une tentative honteuse de bloquer le processus électoral.
+[651.76s - 661.26s] | SPEAKER_10   | Dans une vidéo diffusée par l'agence Reuters, celle qui vit encore clandestinement au Venezuela a laissé exploser sa joie en vision conférence avec son allié Edmundo González.
+[662.36s - 664.34s] | SPEAKER_03   | Eh bien, je suis sous le choc.
+[665.98s - 669.50s] | SPEAKER_09   | Nous sommes tous sous le choc, mais c'est un choc de joie.
+[670.44s - 671.88s] | SPEAKER_03   | Je n'arrive pas à y croire.
+[673.64s - 677.16s] | SPEAKER_10   | Ce prix vient s'ajouter à sa liste de récompenses déjà bien fournie.
+[678.84s - 682.78s] | SPEAKER_10   | En 2024, le prix Vaclavavelle lui avait été décerné par le Conseil de l'Europe,
+[683.26s - 687.62s] | SPEAKER_10   | ainsi que le prix Sakharov, la plus haute distinction de l'Union européenne pour les droits humains.
+[689.05s - 694.81s] | SPEAKER_02   | Le comité norvégien qui a donc choisi en son âme et conscience alors qu'il était un peu beaucoup sous pression.
+[695.33s - 696.13s] | SPEAKER_02   | Bonsoir le bureau.
+[696.33s - 696.87s] | SPEAKER_11   | Bonsoir Estelle.
+[696.95s - 699.81s] | SPEAKER_02   | Et parce que Donald Trump, il le voulait ce prix et c'est raté.
+[699.91s - 701.53s] | SPEAKER_02   | Alors est-ce qu'il a réagi depuis ?
+[701.53s - 705.91s] | SPEAKER_11   | Eh bien non, Estelle, Donald Trump n'a pour le moment pas réagi et on pourrait penser que l'histoire s'arrête là.
+[706.25s - 710.17s] | SPEAKER_11   | Sauf que le président américain avait prévenu, s'il n'obtenait pas le prix Nobel de la paix,
+[710.47s - 712.49s] | SPEAKER_11   | il le prendrait personnellement comme une insulte.
+[712.59s - 714.37s] | SPEAKER_11   | Écoutez ce sonore, c'était il y a tout juste un mois.
+[715.83s - 719.31s] | SPEAKER_09   | Nous verrons ce qu'il se passe, mais ce serait une grande insulte à notre pays.
+[719.71s - 721.81s] | SPEAKER_09   | Je vous le dis, je veux que le pays l'obtienne.
+[722.61s - 724.85s] | SPEAKER_02   | Eh bien, le pays ne l'a pas obtenu, lui non plus.
+[724.97s - 728.93s] | SPEAKER_02   | Alors vers qui pourrait se déchaîner le courroux de Donald Trump ?
+[728.93s - 730.37s] | SPEAKER_11   | Eh bien, vers la Norvège. Pourquoi ?
+[730.37s - 737.05s] | SPEAKER_11   | Parce qu'il faut le savoir, c'est au Parlement norvégien à qui revient la charge de désigner les cinq membres du comité du prix Nobel de la paix.
+[737.15s - 741.75s] | SPEAKER_11   | C'est ce jury qui doit ensuite désigner le lauréat, un jury pourtant entièrement indépendant.
+[741.83s - 748.91s] | SPEAKER_11   | Le président du comité norvégien a déclaré ce matin « Nous basons notre décision sur le travail et la volonté d'Alfred Nobel ».
+[748.91s - 751.73s] | SPEAKER_11   | Mais il y a peu de chances que cet argument soit entendu par Donald Trump.
+[751.93s - 754.67s] | SPEAKER_02   | Mais qu'est-ce qu'il pourrait faire Donald Trump contre la Norvège ?
+[754.67s - 756.87s] | SPEAKER_11   | Alors Donald Trump dispose de plusieurs moyens de pression.
+[756.87s - 761.55s] | SPEAKER_11   | Selon des experts, le président américain pourrait décider par exemple d'imposer de nouveaux droits de douane,
+[761.91s - 764.75s] | SPEAKER_11   | d'exiger des contributions vers la Norvège plus élevées à l'OTAN
+[764.75s - 767.95s] | SPEAKER_11   | ou même de déclarer la Norvège tout simplement comme une nation ennemie.
+[768.27s - 771.27s] | SPEAKER_11   | Difficile de savoir tant le président américain est imprévisible.
+[771.43s - 776.27s] | SPEAKER_11   | Regardez la déclaration de Kirsti Bergstau, la chef du parti socialiste de gauche norvégien.
+[776.57s - 778.37s] | SPEAKER_11   | Elle a déclaré au journal britannique The Guardian,
+[778.81s - 783.73s] | SPEAKER_11   | quand le président est aussi instable et autoritaire, il faut bien sûr se préparer à tout.
+[783.73s - 787.57s] | SPEAKER_11   | c'est dire la pression qui pèse actuellement sur les épaules du gouvernement norvégien.
+[787.71s - 789.33s] | SPEAKER_02   | Ce sera peut-être l'année prochaine, on ne sait pas.
+[789.47s - 790.95s] | SPEAKER_02   | Merci Lou Bioro.
+[791.57s - 793.19s] | SPEAKER_02   | Crise politique maintenant au Pérou.
+[793.37s - 796.61s] | SPEAKER_02   | Une de plus dans ce pays qui a connu sept présidents en neuf ans.
+[796.95s - 799.73s] | SPEAKER_02   | Le Parlement a décidé de destituer Dina Boloarte.
+[800.69s - 806.11s] | SPEAKER_02   | Les principales forces du pays dénoncent une incapacité morale permanente à exercer la fonction.
+[806.61s - 809.19s] | SPEAKER_02   | Celle qui n'est plus chef d'État a donc perdu son immunité.
+[809.63s - 812.01s] | SPEAKER_02   | Elle pourrait être poursuivie devant la justice.
+[812.01s - 813.53s] | SPEAKER_02   | Les précisions de Grégory Fontana.
+[813.73s - 819.34s] | SPEAKER_07   | Lâchés par tous, y compris par la droite et l'extrême droite qui jusqu'à présent l'a soutené.
+[819.44s - 823.36s] | SPEAKER_07   | Après plusieurs tentatives, cette fois-ci la procédure de destitution a été la bonne.
+[823.98s - 828.06s] | SPEAKER_07   | Une session éclair, un départ voté à la quasi-unanimité.
+[828.06s - 829.78s] | SPEAKER_06   | Huit ministres de l'intérieur.
+[831.66s - 838.38s] | SPEAKER_06   | En deux ans et dix mois, il y a eu huit ministres de l'intérieur, tous plus inefficaces les uns que les autres.
+[838.70s - 842.96s] | SPEAKER_06   | Et maintenant, ils veulent nous convaincre avec un prétendu plan de sécurité globale.
+[844.30s - 850.30s] | SPEAKER_07   | Devenue de plus en plus impopulaire, Dina Bolluart pécontant un comportement jugé frivole à la tête d'un pays,
+[850.78s - 854.98s] | SPEAKER_07   | gangréné par la corruption et les violences, montres et bijoux de luxe non déclarés,
+[855.56s - 861.04s] | SPEAKER_07   | soupçons d'enrichissement illicite et surtout l'abandon de son poste de présidente pendant deux semaines,
+[861.60s - 867.12s] | SPEAKER_07   | sans en informer le Congrès, pour subir plusieurs interventions de chirurgie esthétique.
+[867.24s - 871.26s] | SPEAKER_07   | Ce qui lui vaut d'être destitué pour incapacité morale permanente,
+[871.84s - 875.50s] | SPEAKER_07   | Décision saluée par celles et ceux réunis devant le palais du gouvernement.
+[877.10s - 882.34s] | SPEAKER_09   | La situation actuelle est dramatique car le pays est à nouveau en train de se polariser.
+[883.14s - 889.36s] | SPEAKER_09   | La population est mécontente de ce que le gouvernement fait face à la crise, à la criminalité et à l'insécurité.
+[892.48s - 894.68s] | SPEAKER_07   | Et au Pérou, un président peut en cacher un autre.
+[894.68s - 898.52s] | SPEAKER_07   | S'il y a un autre, si tôt la destitution votée, le président du congrès péruvien prend le relais.
+[898.52s - 904.38s] | SPEAKER_07   | En prêtant serment, il devient le septième président en neuf ans et les engagements restent les mêmes.
+[904.84s - 912.42s] | SPEAKER_12   | Je promets de commencer à construire et à poser les fondations d'un pays propice à l'empathie et à la réconciliation entre tous les Péruviens.
+[912.72s - 914.84s] | SPEAKER_12   | Nous devons poser ces fondations dès aujourd'hui.
+[915.73s - 923.59s] | SPEAKER_07   | Président par intérim jusqu'aux élections générales d'avril prochain, à moins que comme ses prédécesseurs, il ne soit à son tour destitué.
+[923.59s - 927.81s] | SPEAKER_02   | – Un discours très attendu, celui de Mohamed VI au Maroc.
+[928.01s - 930.91s] | SPEAKER_02   | Le roi s'exprime en ce moment devant le Parlement arabe.
+[931.15s - 935.81s] | SPEAKER_02   | Tout le monde s'attend à ce qu'il évoque le mouvement Gen Z212 qui secoue le royaume.
+[936.19s - 938.73s] | SPEAKER_02   | Les jeunes réclament plus de justice sociale.
+[939.13s - 942.07s] | SPEAKER_02   | Nous sommes en direct avec Maude Ninov, notre correspondante.
+[942.57s - 948.69s] | SPEAKER_02   | Maude, au vu du contexte, je le disais, c'est vraiment un discours très suivi ?
+[948.69s - 951.73s] | SPEAKER_19   | – Alors oui, effectivement, c'est un discours très attendu aujourd'hui,
+[951.73s - 957.05s] | SPEAKER_19   | mais prévue, prévue, avant les manifestations, car en fait c'est une tradition au Maroc.
+[957.17s - 963.13s] | SPEAKER_19   | Le deuxième, vendredi du mois d'octobre, le roi s'exprime devant le Parlement pour ouvrir une session parlementaire.
+[963.27s - 965.69s] | SPEAKER_19   | Mais vous l'avez dit, le contexte est très particulier cette année,
+[965.91s - 969.31s] | SPEAKER_19   | et donc c'est de façon presque inédite qu'il a été suivi.
+[969.61s - 975.79s] | SPEAKER_19   | Deux semaines de manifestations, et pour ce discours, il faut savoir que le collectif GenZ212,
+[975.87s - 979.97s] | SPEAKER_19   | qui appelle à manifester, a suspendu ces manifestations spécialement aujourd'hui.
+[980.39s - 984.19s] | SPEAKER_19   | Pourquoi ? Il s'agit justement d'écouter le roi, de marquer son respect
+[984.19s - 987.71s] | SPEAKER_19   | et de rappeler qu'ils sont patriotes, comme ils le disent depuis deux semaines,
+[988.05s - 989.67s] | SPEAKER_19   | leur problème, c'est le gouvernement, pas le roi.
+[990.09s - 991.53s] | SPEAKER_19   | Alors qu'y a-t-il dans ce discours ?
+[991.53s - 993.07s] | SPEAKER_19   | Eh bien, ça vient juste de se terminer.
+[993.51s - 997.37s] | SPEAKER_19   | Le discours a commencé à 17h heure marocaine, il aura duré 10 minutes.
+[997.61s - 1001.11s] | SPEAKER_19   | Alors, de façon protocolaire, on commence par remercier le Parlement, bien sûr,
+[1001.53s - 1003.89s] | SPEAKER_19   | mais ensuite, les mots du roi vont résonner.
+[1003.89s - 1007.65s] | SPEAKER_19   | On verra ce qu'en pensent le collectif et la jeunesse tout à l'heure et ce soir.
+[1007.65s - 1016.47s] | SPEAKER_19   | En tout cas, il évoque le fait qu'il ne doit pas y avoir de contradictions entre tous les grands projets menés au Maroc, évidemment, et les avancées sociales.
+[1016.63s - 1021.45s] | SPEAKER_19   | Il rappelle qu'il veut un Maroc unifié, qu'il prône cela avec l'égalité des chances.
+[1021.61s - 1024.07s] | SPEAKER_19   | Ce sont des termes qu'il reprend systématiquement dans ses discours.
+[1024.63s - 1027.85s] | SPEAKER_19   | Il évoque la justice sociale, très importante pour lui.
+[1028.37s - 1033.69s] | SPEAKER_19   | Et enfin, il évoque un changement des mentalités qui viendra du développement du pays.
+[1033.79s - 1035.47s] | SPEAKER_19   | Alors, il ne va pas rentrer, évidemment, dans des réformes.
+[1035.47s - 1042.73s] | SPEAKER_19   | C'est au Parlement de le faire. Et il termine justement ce discours en disant au Parlement que de grands défis les attendent.
+[1042.81s - 1045.67s] | SPEAKER_19   | Il va falloir changer les lois et réformer. C'est leur travail.
+[1046.72s - 1048.94s] | SPEAKER_02   | Moninov en direct de Tangier. Merci.
+[1049.96s - 1054.52s] | SPEAKER_02   | Dimanche, les Camerounais élisent leur président Paul Biabrig un huitième mandat.
+[1054.66s - 1059.86s] | SPEAKER_02   | Un scrutin marqué par la question de la sécurité, surtout dans le nord du pays, à la frontière avec le Nigeria.
+[1060.46s - 1062.90s] | SPEAKER_02   | Les habitants vivent sous la menace de Boko Haram.
+[1062.90s - 1065.96s] | SPEAKER_02   | Beaucoup de familles ont fui, laissant tout derrière elles.
+[1066.30s - 1069.96s] | SPEAKER_02   | Notre équipe est allée à leur rencontre dans la ville de Mémé, à Boubacar-des-Oies,
+[1070.16s - 1073.16s] | SPEAKER_02   | avec Laure de Matos et Manuel Marti. Reportage.
+[1075.24s - 1080.78s] | SPEAKER_04   | Pendant des années, Malou Matapa et sa famille, 19 personnes en tout, ont tenu.
+[1081.40s - 1086.94s] | SPEAKER_04   | Ils sont restés à Walassa, leur village, situé à quelques kilomètres de la frontière nigériane.
+[1087.82s - 1089.80s] | SPEAKER_04   | Malgré les attaques récurrentes de Boko Haram,
+[1090.22s - 1092.98s] | SPEAKER_04   | qui sont au cœur des préoccupations des électeurs de la région.
+[1092.98s - 1116.35s] | SPEAKER_01   | Jusqu'au jour où, en 2018, les islamistes ont enlevé deux de ses neveux.
+[1116.87s - 1119.03s] | SPEAKER_04   | Il a alors tout laissé derrière lui.
+[1119.43s - 1121.21s] | SPEAKER_04   | Son champ, son bétail, ses souvenirs.
+[1121.21s - 1125.71s] | SPEAKER_04   | pour le village de Mémé, plus sûr, toujours dans le département de Mayosava,
+[1126.11s - 1127.43s] | SPEAKER_04   | dans l'extrême nord du Cameroun.
+[1127.99s - 1131.33s] | SPEAKER_01   | La première année, les ONG nous ont aidés.
+[1131.83s - 1136.29s] | SPEAKER_01   | Le Croix-Rouge nous a aidés, ils nous donnent le riz, les super céréales, comme ça.
+[1136.81s - 1142.43s] | SPEAKER_01   | À la fin, parce qu'ils ne prennent pas toutes les charges de ces gens, leur projet est fini.
+[1143.23s - 1147.53s] | SPEAKER_04   | Aujourd'hui, il se débrouille, va cueillir de quoi manger en brousse, vit de petits boulots.
+[1147.53s - 1153.55s] | SPEAKER_04   | En tout, quelques 4000 habitants de Wallassa se sont installés ici, près de 800 familles.
+[1154.27s - 1158.19s] | SPEAKER_04   | Les autorités de Mémé leur ont accordé des terrains pour qu'ils puissent bâtir des maisons.
+[1159.30s - 1163.00s] | SPEAKER_04   | Kamsouloum Blamamadi était le chef d'un quartier de Wallassa.
+[1163.76s - 1165.18s] | SPEAKER_04   | Lui aussi a quitté son fief.
+[1165.82s - 1170.82s] | SPEAKER_04   | Il s'attèle aujourd'hui à maintenir la cohésion entre les déplacés et les habitants de Mémé.
+[1172.80s - 1175.42s] | SPEAKER_08   | Nous vivons ici en paix avec nos frères de Mémé.
+[1176.02s - 1177.82s] | SPEAKER_08   | Mais je dis toujours qu'il faut rester vigilant.
+[1178.16s - 1181.90s] | SPEAKER_08   | Si quelqu'un voit une personne qu'il ne connaît pas ou observe un comportement suspect,
+[1182.34s - 1183.50s] | SPEAKER_08   | il faut qu'il vienne m'en parler.
+[1184.22s - 1186.06s] | SPEAKER_08   | C'est comme ça qu'on peut éviter le retour du mal.
+[1187.78s - 1190.32s] | SPEAKER_08   | Ce que nous voulons maintenant, c'est une paix durable,
+[1190.44s - 1194.66s] | SPEAKER_08   | pour pouvoir retourner un jour chez nous, cultiver nos champs et vivre comme avant.
+[1196.12s - 1199.46s] | SPEAKER_04   | Boko Haram a commencé à frapper le nord du Cameroun en 2014.
+[1199.94s - 1202.34s] | SPEAKER_04   | Selon les derniers chiffres du HCR,
+[1202.34s - 1206.14s] | SPEAKER_04   | Près de 500 000 personnes sont déplacées dans l'extrême nord du pays.
+[1207.71s - 1211.99s] | SPEAKER_02   | Une série de reportages à voir ou à revoir sur notre site tv5mondes.com.
+[1212.57s - 1217.07s] | SPEAKER_02   | Ce 10 octobre marque les 80 ans du Parti du Travail en Corée du Nord,
+[1217.23s - 1220.25s] | SPEAKER_02   | parti qui règne sans partage sur le pays depuis 1949.
+[1220.83s - 1224.59s] | SPEAKER_02   | Une date anniversaire célébrée avec Fast et avec des invités de marque.
+[1225.03s - 1228.29s] | SPEAKER_02   | J'ai nommé le Premier ministre chinois, Li Kang, Dimitri Medvedev,
+[1228.37s - 1230.11s] | SPEAKER_02   | le vice-président russe du Conseil de sécurité,
+[1230.11s - 1235.61s] | SPEAKER_02   | mais aussi le secrétaire général du parti communiste vietnamien ou encore le président du Laos.
+[1236.90s - 1239.88s] | SPEAKER_02   | Les Philippines, encore une fois frappées par un violent séisme.
+[1240.08s - 1241.98s] | SPEAKER_02   | Il était d'une magnitude de 7,4.
+[1242.04s - 1245.80s] | SPEAKER_02   | Ça s'est passé dans le sud, au large de Mané, sur la grande île de Mindanao.
+[1246.10s - 1247.84s] | SPEAKER_02   | Au moins 6 personnes sont mortes.
+[1247.84s - 1253.96s] | SPEAKER_02   | Voilà qui survient 11 jours après un tremblement de terre qui avait fait 74 morts dans le centre du pays.
+[1254.74s - 1259.86s] | SPEAKER_02   | L'inquiétude dans les Antilles où les habitants se préparent au passage de la tempête tropicale Géry.
+[1259.86s - 1264.54s] | SPEAKER_02   | La Guadeloupe est même passée en vigilance rouge, la Martinique reste en orange.
+[1264.96s - 1268.24s] | SPEAKER_02   | Les écoles sont fermées et un appel à la prudence a été lancé.
+[1268.44s - 1268.86s] | SPEAKER_02   | Peggy Mauger.
+[1269.38s - 1276.07s] | SPEAKER_17   | Tout un quartier de pointe à pitre, submergé, filmé cette nuit par un habitant depuis son balcon.
+[1277.47s - 1280.07s] | SPEAKER_17   | Partout, les voitures sont piégées par les eaux.
+[1282.86s - 1285.86s] | SPEAKER_17   | Dans toute la Guadeloupe, des rues inondées.
+[1287.06s - 1290.12s] | SPEAKER_17   | Ici, on ne distingue plus la chaussée, entièrement noyée.
+[1291.50s - 1293.48s] | SPEAKER_17   | Les Antilles françaises sont en alerte.
+[1293.66s - 1296.76s] | SPEAKER_17   | Orange pour la Martinique, rouge pour la Guadeloupe,
+[1297.60s - 1300.20s] | SPEAKER_17   | où la tempête tropicale d'Géry est arrivée par l'Est,
+[1300.62s - 1302.86s] | SPEAKER_17   | alors que la majorité des habitants dormaient encore.
+[1305.27s - 1307.77s] | SPEAKER_17   | Circuler en voiture devient périlleux.
+[1309.56s - 1313.04s] | SPEAKER_17   | Les pluies diluviennes s'abattent sur l'archipel depuis hier soir,
+[1313.68s - 1317.12s] | SPEAKER_17   | compliquant les déplacements, comme ici, au sud de Grande-Terre,
+[1317.64s - 1318.76s] | SPEAKER_17   | et ne cessent de s'amplifier.
+[1319.30s - 1323.95s] | SPEAKER_13   | Du vent, mais surtout des cumuls de pluies assez importants.
+[1323.95s - 1326.25s] | SPEAKER_13   | Et notamment en Guadeloupe, on a 200 millimètres.
+[1326.41s - 1327.55s] | SPEAKER_13   | Alors 200 millimètres, c'est quoi ?
+[1327.55s - 1329.83s] | SPEAKER_13   | C'est 200 litres d'eau par mètre carré en quelques heures.
+[1330.15s - 1333.11s] | SPEAKER_13   | Et pour vous faire une idée, ça correspond à deux mois de pluie.
+[1333.35s - 1334.75s] | SPEAKER_13   | Donc c'est quand même assez impressionnant.
+[1335.57s - 1338.67s] | SPEAKER_17   | La Guadeloupe redoute aussi le phénomène des vagues submersions.
+[1339.23s - 1342.27s] | SPEAKER_17   | Jusqu'à 4 mètres de creux ont été mesurés sur certaines côtes.
+[1343.17s - 1345.33s] | SPEAKER_17   | La préfecture appelle chacun à limiter ses déplacements
+[1345.33s - 1347.47s] | SPEAKER_17   | et les sorties en mer jusqu'à nouvel ordre.
+[1348.48s - 1350.80s] | SPEAKER_17   | Toutes les écoles resteront fermées aujourd'hui.
+[1350.80s - 1357.27s] | SPEAKER_02   | et place maintenant au monde de linda bonsoir linda bonsoir estelle alors ce 10 octobre c'est
+[1357.27s - 1361.23s] | SPEAKER_18   | la journée mondiale de la santé mentale et ça ne vous a pas échappé absolument c'est une journée
+[1361.23s - 1366.41s] | SPEAKER_18   | qui est en lien avec l'organisation mondiale de la santé l'om s et c'est une journée qui rappelle que
+[1366.41s - 1372.37s] | SPEAKER_18   | la santé mentale c'est un enjeu primordial pour nos sociétés parce que ce sont les jeunes les
+[1372.37s - 1378.51s] | SPEAKER_18   | futurs adultes de demain qui sont les premiers concernés les chiffres de l'om s sont inquiétants
+[1378.51s - 1385.41s] | SPEAKER_18   | est-elle un jeune sur sept un jeune sur sept âgés de 10 à 19 ans dans le monde souffre actuellement
+[1385.41s - 1391.75s] | SPEAKER_18   | d'un trouble mental ça représente 15% de la population ça peut prendre la forme de dépression
+[1391.75s - 1396.93s] | SPEAKER_18   | de troubles anxieux de troubles du comportement est ce que l'om est constat basse et qu'en général
+[1396.93s - 1403.31s] | SPEAKER_18   | ces troubles ne sont pas prises en charge par les autorités compétentes les conséquences de
+[1403.31s - 1409.17s] | SPEAKER_18   | ces désordres mentaux sont nombreuses les jeunes souffrent d'exclusion sociale de discrimination et
+[1409.17s - 1413.87s] | SPEAKER_18   | de problèmes de santé physique et ce qui est très inquiétant c'est que la dépression peut mener à la
+[1413.87s - 1420.17s] | SPEAKER_18   | mort oui absolument d'après les données dont dispose l'om s la deuxième cause de mortalité
+[1420.17s - 1427.25s] | SPEAKER_18   | chez les jeunes dans le monde actuellement c'est le suicide en france par exemple un jeune sur quatre
+[1427.25s - 1432.69s] | SPEAKER_18   | dit avoir eu des pensées suicidaires au cours des douze derniers mois c'est énorme et les experts
+[1432.69s - 1439.05s] | SPEAKER_18   | sont unanimes. La santé mentale des jeunes se dégrade, en particulier depuis la pandémie de
+[1439.05s - 1444.45s] | SPEAKER_18   | COVID-19 qui, pendant des mois, les a privés de liens sociaux. Je vous propose d'écouter la
+[1444.45s - 1450.95s] | SPEAKER_18   | jeune Sylvia. Son témoignage a été recueilli par l'émission Investigation de la RTBF. Sylvia qui
+[1450.95s - 1457.92s] | SPEAKER_16   | parle d'elle à la troisième personne. Déjà, la Sylvia, il y a un an, elle avait 10-15 kilos de
+[1457.92s - 1459.68s] | SPEAKER_16   | en plus à cause des médicaments qu'elle prenait.
+[1460.36s - 1462.46s] | SPEAKER_16   | Ça avait changé totalement mon train de vie.
+[1462.96s - 1465.82s] | SPEAKER_16   | Moi, je ne sortais plus pour me lever, pour aller à l'école.
+[1465.94s - 1467.08s] | SPEAKER_16   | C'était déjà une épreuve.
+[1467.54s - 1471.62s] | SPEAKER_16   | J'avais des crises qui m'ont littéralement paralysée, on va dire.
+[1471.74s - 1474.64s] | SPEAKER_16   | Comme si le sang n'arrivait pas partout, en fait.
+[1474.80s - 1476.08s] | SPEAKER_16   | Comme si tu étais sur le point de mourir.
+[1476.48s - 1481.98s] | SPEAKER_16   | Je pense que c'est à ce moment-là que j'ai vraiment été frappée par la dépression.
+[1482.42s - 1483.86s] | SPEAKER_16   | Un témoignage plutôt fort.
+[1484.20s - 1486.50s] | SPEAKER_02   | Comment on explique ce mal-être, Linda ?
+[1486.50s - 1492.30s] | SPEAKER_18   | Parmi les plus citées des causes par les jeunes, il y a la pression scolaire, la crise climatique également.
+[1492.46s - 1494.36s] | SPEAKER_18   | Et puis il y a les guerres, l'Ukraine, le Proche-Orient.
+[1494.68s - 1497.42s] | SPEAKER_18   | L'état du monde en général inquiète les jeunes.
+[1497.80s - 1502.94s] | SPEAKER_18   | On peut aussi ajouter à cette liste les risques créés par Internet et par les réseaux sociaux.
+[1503.40s - 1505.92s] | SPEAKER_18   | Et ce sont les filles qui sont les plus touchées.
+[1506.46s - 1510.62s] | SPEAKER_18   | Je vais conclure, Estelle, avec ce conseil des professionnels de la santé mentale.
+[1510.62s - 1513.96s] | SPEAKER_18   | La dépression est une maladie qui se soigne.
+[1513.96s - 1520.16s] | SPEAKER_18   | L'important, disent-ils, c'est d'en parler et surtout, surtout, de ne pas rester seul face à sa souffrance.
+[1520.58s - 1526.18s] | SPEAKER_02   | Merci Linda, Le Monde de Linda, un de nos rendez-vous récurrents dans 64 minutes.
+[1526.70s - 1530.86s] | SPEAKER_02   | Et on se retrouve dans la deuxième partie de votre émission avec notre nouveau rendez-vous, encore un.
+[1531.24s - 1532.80s] | SPEAKER_02   | Allons-y, Franco, à tout de suite.

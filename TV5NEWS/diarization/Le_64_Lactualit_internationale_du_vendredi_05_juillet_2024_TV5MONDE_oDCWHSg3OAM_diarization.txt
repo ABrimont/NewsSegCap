@@ -1,0 +1,304 @@
+INTERVALLE           | LOCUTEUR     | TEXTE
+----------------------------------------------------------------------------------------------------
+[000.00s - 002.70s] | SPEAKER_02   | Il faut le 64 minutes sur TV5MONDE.
+[003.44s - 006.30s] | SPEAKER_02   | J-2 avant le second tour des législatives en France.
+[006.44s - 008.86s] | SPEAKER_02   | L'extrême droite est aujourd'hui aux portes du pouvoir
+[008.86s - 012.90s] | SPEAKER_02   | avec un projet politique basé sur la préférence ou priorité nationale.
+[013.50s - 016.50s] | SPEAKER_02   | Un programme jugé dangereux par de nombreux historiens français.
+[017.04s - 020.48s] | SPEAKER_02   | Décryptage avec l'un d'entre eux, Gérard Noiriel, dans notre grand angle.
+[021.14s - 023.32s] | SPEAKER_02   | Et puis à suivre l'invité de Patrick Simonin.
+[023.40s - 027.06s] | SPEAKER_02   | Il reçoit aujourd'hui Pascal Boniface pour la sortie de Géostratégix,
+[027.06s - 030.12s] | SPEAKER_02   | la géopolitique mondiale de 1945.
+[030.46s - 034.26s] | SPEAKER_02   | À nos jours en bande dessinée, une interview à découvrir dans 50 minutes.
+[034.46s - 036.66s] | SPEAKER_02   | Mais d'abord, les principaux titres de l'actualité.
+[046.62s - 049.04s] | SPEAKER_02   | Le Royaume-Uni a un nouveau Premier ministre.
+[049.22s - 053.68s] | SPEAKER_02   | Le travailliste Keir Starmer vient d'être nommé à la tête du gouvernement britannique.
+[054.00s - 058.22s] | SPEAKER_02   | Son parti a remporté une victoire historique au législatif du 4 juillet,
+[058.80s - 063.16s] | SPEAKER_02   | début d'une nouvelle ère politique après 14 ans de gouvernement conservateur.
+[063.16s - 072.14s] | SPEAKER_02   | En Iran, second tour de la présidentielle, l'ultra-conservateur Saïd Jalili affronte le réformateur Massoud de Pézechkian.
+[072.34s - 079.64s] | SPEAKER_02   | 61 millions d'électeurs sont appelés aux urnes. Le taux de participation sera particulièrement suivi lors de ce scrutin.
+[080.50s - 084.20s] | SPEAKER_02   | Et puis nous reviendrons sur la visite controversée de Viktor Orban à Moscou.
+[084.36s - 089.34s] | SPEAKER_02   | Le Premier ministre hongrois a pris l'initiative d'aller rencontrer Vladimir Poutine.
+[089.34s - 096.52s] | SPEAKER_02   | Une visite en Russie pour parler de l'Ukraine au moment où la Hongrie prend la présidence tournante du Conseil de l'Union Européenne.
+[096.90s - 100.86s] | SPEAKER_02   | Le ton est donné et cela ne plaît pas du tout à ses voisins européens.
+[101.32s - 108.68s] | SPEAKER_02   | Il y a donc un nouveau Premier ministre, le travailliste Keir Starmer.
+[108.84s - 114.66s] | SPEAKER_02   | Il a été nommé aujourd'hui par le roi Charles III après l'écrasante victoire de son parti aux législatives.
+[115.22s - 118.96s] | SPEAKER_02   | C'est donc la fin de 14 ans de règne conservateur mévalo.
+[120.31s - 126.51s] | SPEAKER_22   | Directement venu de Buckingham Palace, Keir Starmer arrive à Downing Street, accompagné de son épouse.
+[128.07s - 132.05s] | SPEAKER_22   | Le travailliste vient d'être officiellement chargé par le roi de former un nouveau gouvernement.
+[133.91s - 139.19s] | SPEAKER_22   | Premier bain de foule en tant que Premier ministre et premier discours devant sa nouvelle résidence.
+[140.05s - 147.59s] | SPEAKER_15   | Si vous avez voté travailliste hier, nous porterons la responsabilité de votre confiance alors que nous reconstruisons notre pays.
+[147.59s - 158.31s] | SPEAKER_15   | Mais que vous ayez voté travailliste ou non, en fait, surtout si vous n'avez pas voté travailliste, je vous le dis directement, mon gouvernement sera à votre service.
+[162.23s - 164.69s] | SPEAKER_15   | Le pays d'abord, le parti ensuite.
+[165.88s - 171.62s] | SPEAKER_22   | Fort d'une victoire écrasante et d'une majorité absolue largement obtenue, le Labour revient en force.
+[171.62s - 176.90s] | SPEAKER_22   | et son chef se dit décidé à tourner la page de 14 ans de gouvernement conservateur,
+[177.62s - 179.80s] | SPEAKER_22   | sévèrement désavoué par les électeurs,
+[180.50s - 182.20s] | SPEAKER_22   | lassé des scandales à répétition,
+[182.80s - 185.28s] | SPEAKER_22   | fatigué par des années d'instabilité politique,
+[185.68s - 190.34s] | SPEAKER_22   | de récession, déçu d'une ère post-Brexit qui ne tient pas ses promesses.
+[190.78s - 194.42s] | SPEAKER_10   | Au pays, je voudrais dire avant tout que je suis désolé.
+[196.32s - 198.50s] | SPEAKER_16   | J'ai donné le meilleur de moi-même dans ce travail,
+[198.50s - 200.64s] | SPEAKER_16   | mais vous avez envoyé un signal clair.
+[200.64s - 213.86s] | SPEAKER_16   | Le gouvernement du Royaume-Uni doit changer. Et votre jugement est le seul qui compte. J'ai entendu votre colère, votre déception. Et j'assume la responsabilité de cette perte.
+[213.86s - 219.00s] | SPEAKER_22   | Rishi Sunak quitte Downing Street et la tête du parti conservateur.
+[219.78s - 222.64s] | SPEAKER_22   | Cette défaite historique des Tories profite aussi à la droite dure.
+[223.30s - 227.98s] | SPEAKER_22   | Le parti anti-migration et anti-système Reform UK rafle quatre sièges.
+[228.60s - 231.14s] | SPEAKER_22   | Nigel Farage fait son entrée au Parlement.
+[231.96s - 236.18s] | SPEAKER_07   | Il n'y a pas d'enthousiasme pour les travaillistes ni pour Starmer.
+[236.18s - 240.02s] | SPEAKER_07   | En fait, environ la moitié du vote est simplement un vote anti-conservateur.
+[240.02s - 244.04s] | SPEAKER_07   | Ce gouvernement travailliste sera très, très rapidement en difficulté.
+[246.08s - 253.36s] | SPEAKER_22   | Un gouvernement qui devra aussi compter sur les libéraux-démocrates, qui sortent largement renforcés de ces législatives anticipées.
+[256.55s - 261.41s] | SPEAKER_02   | Et nous sommes à présent en direct de Londres, où l'on retrouve notre correspondante Marie Billon.
+[261.57s - 266.01s] | SPEAKER_02   | Alors aussitôt nommée, le nouveau Premier ministre a promis de reconstruire le Royaume-Uni.
+[266.55s - 269.45s] | SPEAKER_02   | Quels sont, Marie, les défis qui attendent Kerstarmer ?
+[273.37s - 279.77s] | SPEAKER_24   | Déjà, c'est nommer son nouveau gouvernement, ce qui est en train de se faire pour consolider l'unité du parti.
+[279.89s - 285.17s] | SPEAKER_24   | Mais surtout, il faut mettre des gens compétents dans chacun des ministères parce que c'est terminé le copinage.
+[285.67s - 293.19s] | SPEAKER_24   | C'est déjà remplir l'une des missions que Keir Starmer s'est donnée, c'est-à-dire rétablir la confiance des Britanniques en la politique et en les politiques.
+[293.19s - 299.21s] | SPEAKER_24   | Fini l'ère des performances bruyantes, a dit Keir Starmer lors de son discours d'intention devant Downing Street.
+[299.21s - 301.13s] | SPEAKER_24   | un peu plus tôt aujourd'hui. La politique doit être
+[301.13s - 303.07s] | SPEAKER_24   | au service des Britanniques.
+[303.19s - 305.39s] | SPEAKER_24   | Donc, premier chantier, redresser les services
+[305.39s - 307.09s] | SPEAKER_24   | publics, que ce soit la santé,
+[307.47s - 309.11s] | SPEAKER_24   | les services à la personne ou bien l'éducation.
+[309.61s - 311.53s] | SPEAKER_24   | Tous ces systèmes sont exsangues.
+[311.75s - 313.23s] | SPEAKER_24   | Mais pour les remettre d'aplomb, cela
+[313.23s - 315.11s] | SPEAKER_24   | demande de l'argent. Or, l'économie
+[315.11s - 317.17s] | SPEAKER_24   | n'est pas en forme. La nouvelle ministre
+[317.17s - 319.63s] | SPEAKER_24   | des Finances compte investir
+[319.63s - 321.33s] | SPEAKER_24   | dans les énergies vertes
+[321.33s - 323.49s] | SPEAKER_24   | pour relancer la croissance et l'emploi.
+[323.57s - 325.59s] | SPEAKER_24   | Mais aussi, elle veut stimuler les investissements
+[325.59s - 327.37s] | SPEAKER_24   | privés. Et même si ça n'a pas beaucoup
+[327.37s - 335.35s] | SPEAKER_24   | L'international va rapidement s'insérer dans l'agenda de Keir Starmer avec plusieurs sommets qui sont prévus dans les premières semaines.
+[335.67s - 339.75s] | SPEAKER_24   | La tâche sera dure, a-t-il admis dès aujourd'hui, mais ça commence dès maintenant.
+[340.35s - 343.69s] | SPEAKER_02   | Merci beaucoup Marie Billon, correspondante au Royaume-Uni.
+[344.47s - 351.85s] | SPEAKER_02   | En France, les partis politiques jettent leur dernière force dans la bataille fin ce soir de la campagne pour le second tour des législatives.
+[351.85s - 358.57s] | SPEAKER_02   | Le scrutin se tient dimanche. Dernière ligne droite pour convaincre les électeurs.
+[359.17s - 364.85s] | SPEAKER_02   | Et une question, à quoi ressemblera le paysage politique après le 7 juillet 2024 ?
+[364.85s - 369.01s] | SPEAKER_02   | On fait le point sur les différents scénarios possibles avec Julien Nenny de France Télévisions.
+[369.57s - 371.79s] | SPEAKER_14   | Dernières heures de campagne et tout le monde s'interroge.
+[372.51s - 377.09s] | SPEAKER_14   | À quoi ressemblera dimanche soir notre nouvelle Assemblée nationale ?
+[377.09s - 379.83s] | SPEAKER_14   | Premier scénario possible, une majorité pour le RN.
+[379.83s - 382.83s] | SPEAKER_14   | Oui, mais majorité absolue ou relative.
+[383.57s - 390.45s] | SPEAKER_14   | D'après ce dernier sondage, le Rassemblement national serait assez loin des 289 sièges nécessaires à une majorité absolue.
+[390.99s - 392.99s] | SPEAKER_14   | Il n'en obtiendrait que 190 à 220.
+[393.59s - 397.91s] | SPEAKER_14   | Alors hier soir, sur notre antenne, Jordan Bardella interpelle directement ses électeurs.
+[398.11s - 401.81s] | SPEAKER_13   | Je propose une alternance raisonnable, responsable, respectable.
+[402.29s - 405.33s] | SPEAKER_13   | Et je suis prêt à conduire ce projet, mais je ne peux pas le faire sans les Français.
+[405.55s - 406.41s] | SPEAKER_13   | Donc j'ai besoin d'eux.
+[406.87s - 410.05s] | SPEAKER_14   | Deuxième scénario possible, construire une grande coalition.
+[410.67s - 417.67s] | SPEAKER_14   | Si le RN n'a pas de majorité nette, tous les autres partis, hors LFI, réfléchissent déjà à une sorte de gouvernement d'union nationale.
+[418.17s - 421.27s] | SPEAKER_14   | Ils rassembleraient des personnalités très différentes, de gauche comme de droite.
+[421.73s - 425.25s] | SPEAKER_14   | Fabien Roussel, Marine Tondelier, Olivier Faure ou encore Xavier Bertrand.
+[425.67s - 427.59s] | SPEAKER_14   | Sans oublier bien sûr la majorité sortante.
+[428.50s - 434.38s] | SPEAKER_08   | Chacun, voyant la situation de difficulté du pays, accepte de faire un pas vers l'autre.
+[434.38s - 438.26s] | SPEAKER_14   | Ces électeurs croisés ce matin à Toulouse ne croient pas vraiment à cette solution.
+[438.70s - 440.94s] | SPEAKER_08   | La gauche a du mal à se mettre d'accord entre eux.
+[441.26s - 445.14s] | SPEAKER_08   | Si en plus il faut qu'ils s'accordent avec la droite, ça paraît pas évident.
+[445.62s - 448.00s] | SPEAKER_13   | C'est les coalitions bancales qui sont pas réalistes.
+[448.24s - 450.34s] | SPEAKER_13   | C'est des circonstances, on va dire.
+[450.82s - 455.56s] | SPEAKER_14   | Mais sans accord entre partis, la France pourrait vivre un troisième scénario, le blocage.
+[456.14s - 458.08s] | SPEAKER_14   | Pas de majorité claire, donc pas de réforme.
+[458.36s - 462.00s] | SPEAKER_14   | Et un gouvernement technique qui expédie les affaires courantes pendant au moins un an.
+[462.00s - 466.14s] | SPEAKER_14   | Une hypothèse qui inquiète cette électrice qui ne réclame qu'une chose
+[466.14s - 469.30s] | SPEAKER_23   | Un gouvernement stable déjà et qui tienne leur parole
+[469.30s - 474.18s] | SPEAKER_23   | On a vraiment besoin d'un gouvernement qui cadre et qui soit carré
+[474.18s - 479.96s] | SPEAKER_14   | De 2019 à 2020, un pays voisin avait déjà connu une longue période de blocage politique
+[479.96s - 484.34s] | SPEAKER_14   | La Belgique, privée de gouvernement pendant 652 jours, un record
+[484.34s - 488.27s] | SPEAKER_02   | Et toujours au sujet de ces législatives en France
+[488.27s - 492.43s] | SPEAKER_02   | Intéressons-nous à présent à une figure qui s'est imposée dans l'entre-deux-tours
+[492.43s - 497.73s] | SPEAKER_02   | Marine Tondelier, secrétaire générale écologiste. Son portrait est signé Luc Hortel.
+[499.00s - 502.32s] | SPEAKER_06   | Très émue parce que ça fait dix ans que je vis dans une ville tenue par le Rassemblement national.
+[503.26s - 507.54s] | SPEAKER_15   | Lundi matin, Marine Tondelier laisse éclater sa colère sur France Inter.
+[508.24s - 515.38s] | SPEAKER_15   | Juste avant son interview, le ministre de l'économie a catégoriquement refusé d'inclure la France insoumise dans le barrage contre l'extrême droite.
+[515.38s - 520.32s] | SPEAKER_06   | Ce que vient de faire Bruno Le Maire, c'est un comportement de lâche et de privilégié.
+[520.84s - 525.38s] | SPEAKER_06   | De privilégié. C'est hors sol, c'est lunaire et c'est pas à la hauteur de l'histoire.
+[526.22s - 532.30s] | SPEAKER_06   | Est-ce que le Rassemblement National a la possibilité d'être en majorité absolue à l'Assemblée Nationale ?
+[532.30s - 534.24s] | SPEAKER_06   | La réponse est oui. Oui.
+[534.90s - 540.50s] | SPEAKER_06   | Est-ce que la France Insoumise a la capacité d'être à la majorité absolue à l'Assemblée Nationale ?
+[540.50s - 541.42s] | SPEAKER_06   | La réponse est non.
+[542.10s - 545.56s] | SPEAKER_15   | Partagé, commenté, en quelques heures le coup de gueule devient viral.
+[546.08s - 550.30s] | SPEAKER_15   | Depuis, la patronne des écologistes et son iconique veste verte sont partout.
+[550.94s - 554.38s] | SPEAKER_15   | Télé, radio, quotidien, nationaux, enchaînant les séquences fortes.
+[554.78s - 560.86s] | SPEAKER_15   | Sur BFM TV, elle refuse de saluer Jordan Bardella, le patron du RN, qui n'a pas voulu débattre avec elle.
+[562.14s - 566.84s] | SPEAKER_15   | Le lendemain sur TF1, elle appelle les électeurs du centre et de la droite à faire barrage.
+[566.84s - 569.82s] | SPEAKER_06   | – Je le dis aussi aux électeurs centristes de droite
+[569.82s - 572.08s] | SPEAKER_06   | qui vont devoir voter pour quelqu'un du nouveau Front populaire
+[572.08s - 574.68s] | SPEAKER_06   | et qui disent « mais voilà, j'ai pas envie ».
+[574.68s - 576.04s] | SPEAKER_06   | En fait, c'est normal qu'ils aient pas envie,
+[576.42s - 579.84s] | SPEAKER_06   | mais je pense que chacun doit bien comprendre que ce qui doit nous obséder,
+[579.94s - 583.42s] | SPEAKER_06   | c'est que peut-être on aura un Premier ministre du Rassemblement national dans six jours
+[583.42s - 585.24s] | SPEAKER_06   | et donc que tout ça est un cheminement.
+[585.50s - 586.46s] | SPEAKER_06   | Je leur dis, prenez le temps.
+[587.56s - 591.56s] | SPEAKER_15   | – Malgré le maigre score de son parti aux européennes, seulement 5%,
+[591.56s - 594.20s] | SPEAKER_15   | Marine Tondelier s'est imposée en trois semaines
+[594.20s - 596.10s] | SPEAKER_15   | comme une figure politique de premier plan.
+[596.62s - 602.48s] | SPEAKER_15   | Dès l'annonce de la dissolution le 9 juin, elle se serait battue nuit et jour pour former la nouvelle alliance à gauche.
+[603.65s - 609.75s] | SPEAKER_15   | Rompue au combat contre l'extrême droite au conseil municipal de sa ville d'Elin-Beaumont, la voilà au centre de la photo.
+[610.29s - 614.41s] | SPEAKER_15   | Certains la verraient même à Matignon, à la tête d'un gouvernement d'union nationale.
+[614.93s - 616.01s] | SPEAKER_15   | Elle dément absolument.
+[616.43s - 620.73s] | SPEAKER_15   | Battre l'extrême droite d'abord, dit-elle, former une coalition sera un autre combat.
+[624.38s - 627.40s] | SPEAKER_02   | Le couvre-feu, une nouvelle fois, a prolongé en Nouvelle-Calédonie.
+[627.40s - 632.46s] | SPEAKER_02   | La mesure restera en vigueur jusqu'au 15 juillet. Les rassemblements sont interdits ce week-end.
+[632.64s - 639.64s] | SPEAKER_02   | Un important dispositif de sécurité est prévu pour assurer le bon déroulement du second tour de ces législatives.
+[640.38s - 645.90s] | SPEAKER_02   | Bientôt la fin du suspense en Iran. Le pays organise aujourd'hui le second tour de sa présidentielle.
+[646.12s - 649.56s] | SPEAKER_02   | Duel entre un ultra-conservateur et un réformateur.
+[650.10s - 653.46s] | SPEAKER_02   | Les bureaux de vote ont ouvert ce matin à 8h, heure locale.
+[653.46s - 661.66s] | SPEAKER_02   | Alessia Vosghazi, vous êtes en direct de Téhéran, où le taux de participation sera particulièrement scruté lors de ce second tour.
+[663.02s - 670.54s] | SPEAKER_19   | Absolument, c'est le principal enjeu pour départager l'ultra-conservateur Saïd Jalili et le réformateur Massoud Pézechkian.
+[671.00s - 683.18s] | SPEAKER_19   | Selon un média conservateur proche du pouvoir, la participation à 19h, donc il y a à peu près une demi-heure, était seulement de 7% supérieure au premier tour.
+[683.18s - 691.04s] | SPEAKER_19   | un taux qui n'est pas très important. En tout cas, les bureaux de vote resteront ouverts jusqu'à 22 heures pour permettre aux électeurs d'aller voter.
+[691.52s - 697.56s] | SPEAKER_19   | Si la participation ne dépasse pas ce taux-là, ça sera difficile pour Massoud Pézechkian, le réformateur,
+[697.98s - 704.84s] | SPEAKER_19   | puisqu'au premier tour, il a obtenu seulement 10 millions de voix, alors que les deux conservateurs,
+[704.84s - 714.90s] | SPEAKER_19   | l'ultra-conservateur Saïd Jalili et le conservateur Mohamed Baïk Halibaf ont obtenu ensemble plus de 12,5 millions d'auvoires.
+[715.06s - 720.68s] | SPEAKER_19   | Donc le taux de participation est un enjeu important pour départager les deux.
+[721.06s - 727.60s] | SPEAKER_19   | Et donc il faut attendre les derniers électeurs qui iront voter jusqu'à 22h ou peut-être même minuit
+[727.60s - 732.74s] | SPEAKER_19   | pour savoir quel sera le taux de participation et quel sera le prochain président iranien
+[732.74s - 736.04s] | SPEAKER_19   | puisque les deux candidats sont au coude à coude jusqu'à maintenant.
+[736.42s - 739.12s] | SPEAKER_02   | Merci beaucoup, Siavosh Ghazi, en direct de Téhéran.
+[739.92s - 742.88s] | SPEAKER_02   | Un nouvel espoir pour les victimes du conflit au Proche-Orient.
+[743.02s - 746.62s] | SPEAKER_02   | Les négociations entre le Hamas et Israël ont repris à Doha, au Qatar.
+[746.88s - 752.08s] | SPEAKER_02   | Elles portent sur le sort des otages israéliens et sur un éventuel cessez-le-feu dans la bande de Gaza.
+[752.30s - 756.56s] | SPEAKER_02   | Une initiative du Hamas qui dit avoir de nouvelles idées pour un accord.
+[757.42s - 761.06s] | SPEAKER_02   | L'Ukraine, de son côté, multiplie les attaques de drones contre la Russie.
+[761.06s - 769.24s] | SPEAKER_02   | Un enfant a été tué, cinq autres personnes blessées aujourd'hui dans la région de Krasnodar, bilan communiqué par les autorités locales.
+[769.64s - 776.30s] | SPEAKER_02   | Le ministère russe de la Défense affirme par ailleurs avoir neutralisé un total de 50 drones ukrainiens dans plusieurs régions.
+[777.36s - 785.34s] | SPEAKER_02   | Son pays a repris il y a seulement quatre jours la présidence du Conseil de l'Union européenne et il donne déjà des sueurs froides à ses voisins.
+[785.34s - 791.22s] | SPEAKER_02   | Le Premier ministre hongrois, Viktor Orban, est à Moscou, en Russie, pour parler de l'Ukraine.
+[791.74s - 796.58s] | SPEAKER_02   | Une initiative personnelle puisqu'il n'a reçu aucun mandat de l'Union européenne pour cette visite.
+[796.90s - 799.76s] | SPEAKER_02   | Je vous propose d'écouter le récit de Jules-Alain Larilleux.
+[800.54s - 804.18s] | SPEAKER_17   | Deux poignées de main avec deux chefs de guerre à trois jours d'intervalle.
+[804.74s - 808.04s] | SPEAKER_17   | Depuis le début de sa présidence à la tête du Conseil de l'Union européenne,
+[808.50s - 810.88s] | SPEAKER_17   | Viktor Orban a un maître mot, l'apaisement.
+[811.32s - 815.16s] | SPEAKER_17   | Après un premier voyage officiel à Kiev mardi, dans son nouveau costume,
+[815.40s - 820.78s] | SPEAKER_17   | direction Moscou. Sauf que cette fois, le Premier ministre hongrois n'est pas sous mandat de l'Union européenne.
+[821.14s - 823.88s] | SPEAKER_17   | Une escapade qui n'a pas tardé à faire réagir Bruxelles.
+[824.44s - 829.98s] | SPEAKER_15   | Il est évident que, quel que soit le message véhiculé par les Hongrois et le Premier ministre Orban,
+[830.56s - 833.82s] | SPEAKER_15   | la nature de ce voyage n'est pas la plus appropriée.
+[836.34s - 838.90s] | SPEAKER_15   | Il s'agit d'apaisement, il ne s'agit pas de paix.
+[838.90s - 845.90s] | SPEAKER_15   | Et nous pensons que cela sape l'unité et la détermination dont nous devons faire preuve pour mettre fin à cette guerre.
+[848.08s - 851.40s] | SPEAKER_17   | Viktor Orban n'a jamais caché travailler main dans la main avec le Kremlin.
+[852.02s - 856.88s] | SPEAKER_17   | Désormais en position de force, il s'érige comme seul médiateur du conflit russo-ukrainien.
+[857.42s - 860.96s] | SPEAKER_17   | La Hongrie deviendra peu à peu le seul pays européen à pouvoir parler à tout le monde.
+[861.50s - 867.86s] | SPEAKER_17   | De son côté, le président russe a confirmé que cette rencontre au sommet n'était pas une simple visite de courtoisie hongroise.
+[868.90s - 873.34s] | SPEAKER_11   | Je comprends que cette fois-ci, vous êtes venu non seulement en tant que partenaire de longue date,
+[873.60s - 875.74s] | SPEAKER_11   | mais aussi en tant que président du Conseil européen.
+[876.94s - 881.84s] | SPEAKER_11   | Je m'attends à ce que vous me fassiez part de votre position sur l'Ukraine et de ses partenaires européens.
+[883.24s - 888.84s] | SPEAKER_17   | En février dernier, Viktor Orban s'était opposé au versement d'une aide de 50 milliards d'euros vers l'Ukraine,
+[889.26s - 890.52s] | SPEAKER_17   | avant de finalement se raviser.
+[891.08s - 893.26s] | SPEAKER_17   | La présidence hongroise ne fait que commencer.
+[896.25s - 899.33s] | SPEAKER_02   | Et notre éditorialiste Slimane Zeghidour nous a rejoint en plateau.
+[899.49s - 900.45s] | SPEAKER_02   | Bonsoir Slimane.
+[900.61s - 901.67s] | SPEAKER_18   | Bonsoir Clémentine.
+[901.75s - 906.37s] | SPEAKER_02   | Alors une première question, Slimane, le Hongrois Victor Orban, un coloncé proche du Kremlin,
+[906.57s - 911.67s] | SPEAKER_02   | est-ce qu'il a une carte à jouer dans la résolution du conflit entre l'Ukraine et la Russie d'abord ?
+[911.67s - 916.21s] | SPEAKER_18   | C'est la carte qu'il prétend jouer et en arrivant à Moscou,
+[916.73s - 922.81s] | SPEAKER_18   | il a déclaré que cette visite était le pendant de celle qu'il avait effectuée il y a quelques jours à Kiev.
+[922.81s - 925.33s] | SPEAKER_18   | Et en tant que messager de la paix.
+[925.61s - 930.21s] | SPEAKER_18   | Regardez le principal quotidien de Budapest, comment il titre ?
+[930.21s - 940.27s] | SPEAKER_18   | Orban arrive à Moscou comme un messager de la paix et il déclare que la continuation du conflit en Ukraine met en péril la paix de l'Europe.
+[940.67s - 943.85s] | SPEAKER_18   | Donc là, il est en train de jouer l'homme de paix.
+[944.53s - 951.31s] | SPEAKER_18   | Mais beaucoup d'observateurs ont noté qu'ils découvrent soudain cette carte, bien qu'il ait toujours été très proche de Moscou,
+[951.71s - 957.61s] | SPEAKER_18   | parce qu'ils sentent le vent tourner, en ce sens que depuis que la probabilité d'une élection de Trump,
+[957.61s - 961.65s] | SPEAKER_18   | qui, comme vous le savez, veut régler le problème de l'Ukraine en 24 heures,
+[962.07s - 965.57s] | SPEAKER_18   | et la montée du Rassemblement national en Europe,
+[966.01s - 969.09s] | SPEAKER_18   | il se dit que peut-être, à l'intérieur de l'Europe,
+[970.02s - 972.94s] | SPEAKER_18   | le destin du soutien de l'Europe vis-à-vis de l'Ukraine va changer,
+[973.16s - 976.42s] | SPEAKER_18   | et il aimerait en être un des promoteurs.
+[976.68s - 980.00s] | SPEAKER_02   | Alors, Viktor Orban, qui se rêve en homme de paix, c'est une chose.
+[980.44s - 983.42s] | SPEAKER_02   | Cela dit, il faut le rappeler, l'initiative, elle est absolument solitaire.
+[983.42s - 987.56s] | SPEAKER_02   | Il n'a obtenu aucun accord des autres États membres de l'Union européenne,
+[987.70s - 997.04s] | SPEAKER_02   | Pour se rendre en Russie, c'est inédit au sein de l'Union européenne, ce type d'initiative prise de façon absolument unilatérale ?
+[997.04s - 1006.08s] | SPEAKER_18   | Il y a juste une exception, c'est le chancelier autrichien qui s'était rendu à Moscou en avril 2022, c'est-à-dire deux mois après l'invasion de l'Ukraine.
+[1006.54s - 1010.00s] | SPEAKER_18   | Sinon, Orban reste fait cavalier seul.
+[1010.00s - 1021.90s] | SPEAKER_18   | C'est la troisième fois tout de même qu'il rencontre Vladimir Poutine depuis l'invasion de l'Ukraine et son propre ministre des Affaires étrangères était allé cinq fois à Moscou.
+[1022.06s - 1024.98s] | SPEAKER_18   | Il a d'ailleurs reçu une décoration de l'État russe.
+[1024.98s - 1042.22s] | SPEAKER_18   | Il faut rappeler que Corban, que la Hongrie dépend jusqu'à aujourd'hui à 75% pour son pétrole, pour son gaz, 80% pour son pétrole et 100% pour son combustible nucléaire de la Russie.
+[1042.34s - 1046.86s] | SPEAKER_18   | Donc c'est un pays qui est totalement dans une situation d'obligé vis-à-vis de la Russie.
+[1046.86s - 1056.14s] | SPEAKER_02   | Et pour conclure, Slimane, tout cela ne risque-t-il pas de renforcer les divisions déjà existantes, on le sait, au sein de l'Union européenne ?
+[1056.14s - 1065.46s] | SPEAKER_18   | Certainement. Certainement d'autant plus que maintenant il y a le chef du gouvernement slovaque qui lui-même est un pro-russe totalement décomplexé.
+[1065.46s - 1069.86s] | SPEAKER_18   | et donc d'une certaine manière ça commence à faire un peu tâche d'huile
+[1069.86s - 1073.92s] | SPEAKER_18   | dans des pays qui sont frontaliers ou en tout cas pas loin
+[1073.92s - 1077.06s] | SPEAKER_18   | et membres de l'ancienne orbite soviétique
+[1077.06s - 1079.42s] | SPEAKER_18   | et aujourd'hui qui sont des États qui se proclament
+[1079.42s - 1083.22s] | SPEAKER_18   | qui disent qu'il faut arrêter les sanctions contre la Russie
+[1083.22s - 1086.98s] | SPEAKER_18   | que la guerre n'est pas une solution, qu'il faut entamer des négociations
+[1086.98s - 1091.16s] | SPEAKER_18   | c'est-à-dire c'est ce que souhaite Moscou pour ensuite faire de l'obstruction
+[1091.16s - 1098.48s] | SPEAKER_18   | et ne négocier en fait que l'annexion déjà acquise sur le terrain de territoires ukrainiens.
+[1098.84s - 1103.00s] | SPEAKER_02   | Merci beaucoup Slimane Zeghidour, éditorialiste à TV5Monde.
+[1103.16s - 1107.66s] | SPEAKER_02   | Tout autre sujet à présent, l'insécurité au Tchad, dans le sud-ouest du pays.
+[1108.16s - 1111.32s] | SPEAKER_02   | Les kidnappings contre rançon sont devenus monnaie courante.
+[1111.48s - 1115.30s] | SPEAKER_02   | Ils obligent bien souvent les familles à s'endetter, à vendre leurs biens.
+[1115.78s - 1118.58s] | SPEAKER_02   | Un fléau qui mine le développement économique de la région.
+[1118.58s - 1122.02s] | SPEAKER_02   | C'est un reportage de Carole Valade auprès des victimes de Pala.
+[1122.85s - 1131.33s] | SPEAKER_21   | Un soir, des hommes en armes frappent à sa porte, exécutent son voisin, kidnappent Béatrice et la torture.
+[1131.77s - 1135.97s] | SPEAKER_21   | Deux semaines en forêt jusqu'à ce que son père s'acquitte de la rançon.
+[1136.73s - 1140.07s] | SPEAKER_12   | Maintenant, en tant qu'une fille en croix, j'ai perdu ma dignité.
+[1140.95s - 1145.39s] | SPEAKER_12   | Je ne sais quoi faire pour devenir une femme sans dignité.
+[1146.48s - 1147.32s] | SPEAKER_12   | Ça me fait mal.
+[1148.52s - 1153.28s] | SPEAKER_21   | Comme elle, des dizaines de personnes sont enlevées chaque année dans le sud-ouest du Tchad
+[1153.28s - 1158.78s] | SPEAKER_21   | par des bandes armées qui traversent la forêt pour trouver refuge aux Cameroun voisins.
+[1160.02s - 1166.98s] | SPEAKER_21   | Des associations comptabilisent les victimes, dont les séquelles sont autant financières que psychologiques.
+[1166.98s - 1175.60s] | SPEAKER_01   | J'ai peur. Parfois, quand les chiens aboient un peu, mon cœur tremble.
+[1175.94s - 1178.24s] | SPEAKER_01   | Moi, je pense que peut-être qu'ils vont revenir encore.
+[1178.38s - 1182.36s] | SPEAKER_21   | Mais la région ne compte aucun psychologue.
+[1183.34s - 1190.02s] | SPEAKER_21   | Face au phénomène qui, depuis deux décennies, perdure, l'impuissance laisse place à la colère.
+[1190.02s - 1194.38s] | SPEAKER_00   | L'État envoie même les forces de l'ordre pour aller s'écourir d'autres pays.
+[1194.58s - 1202.14s] | SPEAKER_00   | Combien de fois, quelques portions seulement de son territoire n'arrivent pas.
+[1203.10s - 1205.10s] | SPEAKER_00   | Il y a un manque de volonté de l'État.
+[1205.84s - 1208.60s] | SPEAKER_21   | Les autorités sont même accusées de complicité.
+[1208.60s - 1214.30s] | SPEAKER_21   | Des relevés téléphoniques montreraient des échanges entre ravisseurs et militaires, selon les ONG.
+[1215.14s - 1218.82s] | SPEAKER_21   | Depuis, toutes les autorités locales ont été relevées de leurs fonctions.
+[1221.42s - 1230.60s] | SPEAKER_21   | Les habitants se sentent abandonnés par l'État et s'organisent désormais seuls en formant des comités de vigilance qui patrouillent dans les villages.
+[1231.74s - 1234.04s] | SPEAKER_20   | C'est dangereux, mais on ne peut pas croiser le bras.
+[1234.42s - 1239.08s] | SPEAKER_20   | On a nos soeurs, on a nos frères, on a nos pères et nos mères que les gens viennent, ils enlèvent.
+[1239.08s - 1251.66s] | SPEAKER_20   | Donc on s'engage à lutter contre les malfrats, des grands chemins dans notre province pour mettre fin à cet événement d'enlèvement de personnes contre rançon. On a assez marre.
+[1252.14s - 1265.68s] | SPEAKER_21   | L'insécurité mine l'économie de la région. La pauvreté pousse même certains habitants à dénoncer leurs voisins pour de l'argent. Un cercle vicieux qui alarme les autorités religieuses.
+[1265.68s - 1283.68s] | SPEAKER_09   | Ma peur, c'est que si spontanément, dans les villages, les gens forment des groupes sans lien avec une formation au niveau de l'État, le risque de dérapage, le risque de mener des actions désordonnées est là.
+[1284.08s - 1288.18s] | SPEAKER_21   | Les autorités locales n'ont pas donné suite à nos demandes d'interview.
+[1288.82s - 1291.32s] | SPEAKER_21   | Des renforts militaires ont été déployés dans la zone.
+[1291.78s - 1293.84s] | SPEAKER_21   | Le chef d'un réseau arrêté cette année.
+[1294.40s - 1298.48s] | SPEAKER_21   | Mais un homme a été tué par ses ravisseurs pendant ce reportage.
+[1301.04s - 1304.36s] | SPEAKER_02   | Ils sont en quelque sorte des passeurs de mémoire au Rwanda,
+[1304.54s - 1308.38s] | SPEAKER_02   | 30 ans après le génocide de 1994 contre les Tutsis.
+[1308.86s - 1311.68s] | SPEAKER_02   | La nouvelle génération, qui n'a pas connu ces événements,
+[1311.68s - 1314.42s] | SPEAKER_02   | n'hésite pas à honorer la mémoire des morts.
+[1314.98s - 1318.70s] | SPEAKER_02   | Notre correspondante Mariam Kone a suivi un groupe de jeunes Kigalois
+[1318.70s - 1322.06s] | SPEAKER_02   | au mémorial de Guissosi, le plus important du pays.
+[1322.62s - 1323.14s] | SPEAKER_02   | Reportage.
+[1324.31s - 1328.57s] | SPEAKER_04   | Ce matin, Pierre et Blesia sont prêts de rejoindre leurs camarades
+[1328.57s - 1332.35s] | SPEAKER_04   | du même groupe WhatsApp, Homies Save for Life.
+[1332.69s - 1335.07s] | SPEAKER_04   | En français, les potes sauvent la vie.
+[1337.21s - 1339.57s] | SPEAKER_16   | J'ai compris que ceux qui ont tué durant le génocide
+[1339.57s - 1340.73s] | SPEAKER_16   | n'avaient pas d'humanité.
+[1341.99s - 1344.35s] | SPEAKER_16   | Du coup, maintenant, ça me donne envie de travailler dur
+[1344.35s - 1346.41s] | SPEAKER_16   | afin de protéger ce que nous avons accompli
+[1346.41s - 1347.95s] | SPEAKER_16   | et que ça ne se reproduise plus.
+[1348.87s - 1352.19s] | SPEAKER_04   | Groupe WhatsApp créé il y a trois ans lors des confinements.
+[1352.79s - 1358.81s] | SPEAKER_04   | Ils sont une vingtaine de membres à avoir fait le déplacement aujourd'hui pour visiter le mémorial de Guy Saussi.
+[1361.26s - 1364.28s] | SPEAKER_16   | Salut, comment ça va ?
+[1364.28s - 1373.78s] | SPEAKER_04   | C'est le plus important mémorial du pays où les corps de plus de 2500 personnes tuées pendant le génocide des Tutsis en 1994 reposent.
+[1374.70s - 1376.58s] | SPEAKER_17   | Pendant la visite, ne prenez pas de photos.
+[1377.38s - 1380.32s] | SPEAKER_04   | Après une introduction mentionnant les règles à respecter,
+[1380.88s - 1383.96s] | SPEAKER_04   | c'est le moment pour les jeunes de pénétrer à l'intérieur du mémorial.
+[1384.74s - 1387.30s] | SPEAKER_04   | Pendant cette visite d'une heure, les jeunes découvrent,
+[1387.46s - 1390.76s] | SPEAKER_04   | au travers d'archives vidéo et photo, l'histoire de leur pays,
+[1391.10s - 1393.12s] | SPEAKER_04   | de la colonisation au génocide.
+[1393.74s - 1396.46s] | SPEAKER_04   | Des récits crus qui ne laissent personne indifférent,
+[1396.98s - 1400.12s] | SPEAKER_04   | surtout ceux dont c'est la première visite dans un mémorial.
+[1402.78s - 1407.04s] | SPEAKER_03   | C'est difficile. En tant que jeunes, nous n'étions pas là pendant le génocide.
+[1407.32s - 1417.19s] | SPEAKER_03   | « Mais venir ici m'a permis de voir que ce qu'on disait dans les reportages télé et radio sur le génocide, c'était vrai. »
+[1417.19s - 1423.81s] | SPEAKER_16   | « Habituellement, on utilise ce groupe pour se rencontrer et passer du bon temps ensemble. »
+[1423.81s - 1431.87s] | SPEAKER_16   | « Mais aujourd'hui, on a décidé de se retrouver pour aller au mémorial, pour mieux connaître l'histoire du génocide. »
+[1431.87s - 1436.61s] | SPEAKER_04   | Pour la dernière étape de la visite, les jeunes se retrouvent dans les jardins du mémorial,
+[1436.61s - 1440.17s] | SPEAKER_04   | pour déposer des fleurs sur les tombeaux des défunts.
+[1441.53s - 1445.19s] | SPEAKER_05   | Faire cela, ça nous permet de montrer à nos bien-aimés que nous sommes toujours là pour eux.
+[1446.43s - 1450.37s] | SPEAKER_05   | C'est un moyen de créer une connexion avec eux, pour qu'ils se sentent aimés.
+[1452.65s - 1454.71s] | SPEAKER_04   | Leur faire savoir qu'on pense encore à eux.
+[1455.49s - 1460.23s] | SPEAKER_04   | Durant la période de commémoration qui commence le 7 avril et dure 100 jours,
+[1460.85s - 1467.33s] | SPEAKER_04   | Des centaines de milliers de jeunes vont visiter les plus de 200 sites mémoriaux du pays de leur propre chef
+[1467.33s - 1471.41s] | SPEAKER_04   | pour rendre hommage auprès d'un million de morts du génocide des Tutsis.
+[1473.18s - 1475.60s] | SPEAKER_02   | On marque une courte pause sur TV5Monde.
+[1475.70s - 1481.56s] | SPEAKER_02   | On se retrouve dans un instant pour notre grand angle consacré à la possible victoire de l'extrême droite en France
+[1481.56s - 1485.88s] | SPEAKER_02   | et son projet politique basé sur la préférence ou priorité nationale.
+[1485.88s - 1489.92s] | SPEAKER_02   | Nous serons avec l'historien Gérard Noiriel. A tout de suite sur TV5Monde.

@@ -1,0 +1,306 @@
+INTERVALLE           | LOCUTEUR     | TEXTE
+----------------------------------------------------------------------------------------------------
+[009.76s - 014.68s] | SPEAKER_06   | Bonsoir à tous, merci d'être avec nous sur TV5MONDE et bienvenue dans votre 64 minutes.
+[015.28s - 022.60s] | SPEAKER_06   | A la une de l'actualité de ce lundi 22 décembre, un haut-gradé de l'armée russe tué ce matin dans l'explosion d'une voiture à Moscou.
+[023.08s - 030.52s] | SPEAKER_06   | Une enquête pour meurtre a été ouverte. L'une des pistes étudiées est liée aux services spéciaux ukrainiens, selon la Russie.
+[030.52s - 039.18s] | SPEAKER_06   | A Madagascar, la jeunesse veut continuer à se faire entendre deux mois après la destitution du président Andriy Rajoyelina
+[039.18s - 041.24s] | SPEAKER_06   | et la prise de pouvoir des militaires.
+[041.34s - 045.72s] | SPEAKER_06   | Le mouvement Genze de Madagascar qui cherche un nouveau souffle pour poursuivre ses combats
+[045.72s - 048.02s] | SPEAKER_06   | et ce, le plus librement possible.
+[048.72s - 050.42s] | SPEAKER_06   | Reportage à suivre dans un instant.
+[051.26s - 053.84s] | SPEAKER_06   | On parlera aussi bien entendu de la Cannes.
+[053.96s - 057.92s] | SPEAKER_06   | Coup d'envoi de la grande fête du football africain hier soir à Rabat au Maroc.
+[057.92s - 064.30s] | SPEAKER_06   | Le Maroc qui démarre cette compétition par une victoire, alors que le Mali a été accroché par la Zambie.
+[064.44s - 068.62s] | SPEAKER_06   | Toute l'actu de la Cannes se sera avec Salah Eddinga Kou dans un petit instant.
+[069.96s - 073.42s] | SPEAKER_06   | Et puis 64 minutes débat avec cette question ce soir.
+[073.56s - 081.42s] | SPEAKER_06   | Faut-il avoir peur de l'intelligence artificielle ? Va-t-elle redéfinir notre rapport à la création, mais aussi aux autres ?
+[081.42s - 086.16s] | SPEAKER_06   | Notre invité, le philosophe Éric Sadin, lui tire la sonnette d'alarme.
+[086.16s - 089.42s] | SPEAKER_06   | Il faut agir avant que l'IA ne domine totalement nos vies.
+[089.88s - 093.94s] | SPEAKER_06   | On en discutera ensemble en deuxième partie de l'émission 64 minutes.
+[094.14s - 097.99s] | SPEAKER_06   | C'est parti !
+[097.99s - 100.63s] | SPEAKER_06   | C'était l'un des généraux les plus importants de l'armée russe.
+[100.81s - 104.61s] | SPEAKER_06   | Fanil Sarfarov a été tué ce matin dans l'explosion d'une voiture à Moscou.
+[105.09s - 107.99s] | SPEAKER_06   | Il jouait un rôle clé dans la planification militaire de la Russie.
+[108.07s - 110.01s] | SPEAKER_06   | Les autorités russes accusent Kiev.
+[110.41s - 112.43s] | SPEAKER_06   | Une enquête pour meurtre a été ouverte.
+[112.59s - 114.59s] | SPEAKER_06   | Les précisions de Philippine de Clermont-Tonnerre.
+[114.59s - 120.39s] | SPEAKER_02   | Il est 7h ce lundi quand une explosion retentit sur ce parking de Moscou.
+[121.47s - 126.65s] | SPEAKER_02   | A bord de cette voiture se trouve un haut-gradé, le lieutenant général Fanil Sarvarov,
+[126.99s - 130.09s] | SPEAKER_02   | en charge de la formation au sein de l'état-major russe.
+[130.59s - 132.77s] | SPEAKER_02   | Le militaire de carrière a été tué.
+[133.57s - 137.95s] | SPEAKER_02   | Ces dernières années, il avait participé aux principales opérations militaires du Kremlin.
+[138.67s - 142.63s] | SPEAKER_02   | Tchétchénie d'abord, Syrie et puis Ukraine depuis 2022.
+[142.63s - 150.43s] | SPEAKER_02   | Une guerre qui semblait au début lointaine, mais qui ce matin est venue se rappeler aux habitants de ce quartier résidentiel.
+[151.67s - 155.93s] | SPEAKER_15   | Au début, j'ai cru qu'un drone Shahed ou un drone ukrainien avait été abattu.
+[157.47s - 162.65s] | SPEAKER_24   | Je me suis réveillée en sursaut, paniquée. J'ai vu arriver des policiers, des pompiers et des ambulances.
+[163.09s - 167.17s] | SPEAKER_02   | Selon les autorités, un engin explosif était placé sous le véhicule.
+[167.89s - 171.21s] | SPEAKER_02   | Celui-ci a explosé quelques secondes après avoir démarré.
+[171.21s - 176.61s] | SPEAKER_03   | Des témoins oculaires sont interrogés et les enregistrements des caméras de surveillance sont en cours d'examen.
+[177.23s - 180.15s] | SPEAKER_03   | Différentes hypothèses concernant le meurtre sont étudiées,
+[180.23s - 184.81s] | SPEAKER_03   | dont une qui évoque le rôle possible des services de renseignement ukrainiens dans l'organisation du crime.
+[186.59s - 192.87s] | SPEAKER_02   | Ces dernières années, Kiev a revendiqué plusieurs assassinats de responsables et personnalités sur le territoire russe,
+[192.99s - 196.73s] | SPEAKER_02   | tandis que des drones ukrainiens ciblent de plus en plus fréquemment la capitale.
+[197.21s - 200.49s] | SPEAKER_02   | Cette explosion intervient après une nouvelle séquence diplomatique.
+[200.49s - 207.03s] | SPEAKER_02   | Ce week-end, en Floride, les négociateurs ukrainiens et russes ont tour à tour rencontré les émissaires américains.
+[207.91s - 212.35s] | SPEAKER_02   | Le représentant de Moscou, Kirill Dmitriev, évoque des échanges constructifs.
+[212.81s - 216.53s] | SPEAKER_02   | Mais jusqu'à présent, ces discussions n'ont connu aucune percée réelle.
+[217.52s - 221.48s] | SPEAKER_06   | La région ukrainienne d'Odessa a de nouveau visé par des frappes russes ce lundi.
+[221.56s - 223.94s] | SPEAKER_06   | Odessa, région portuaire très stratégique.
+[224.36s - 227.46s] | SPEAKER_06   | Des infrastructures énergétiques et maritimes ont été touchées.
+[227.46s - 237.50s] | SPEAKER_06   | Des frappes russes qui font suite à des attaques ukrainiennes sur des pétroliers liés à la Russie en mer Noire et en Méditerranée.
+[238.92s - 246.80s] | SPEAKER_06   | En Australie, huit jours après l'attentat de la plage de Bondi à Sydney, l'enquête se poursuit avec de nouveaux éléments sur les deux assaillants.
+[247.26s - 251.90s] | SPEAKER_06   | Un père et son fils qui avaient ouvert le feu lors d'une fête juive tuant 15 personnes.
+[251.90s - 258.00s] | SPEAKER_06   | On apprend notamment qu'ils se sont entraînés au maniement des armes et qu'ils avaient repéré les lieux.
+[258.10s - 259.50s] | SPEAKER_06   | Perrine Jouan nous en dit plus.
+[260.88s - 265.44s] | SPEAKER_20   | Une semaine après la fusillade de Bondi Beach, Anthony Albanese prend une nouvelle fois la parole.
+[265.84s - 271.38s] | SPEAKER_14   | Je suis désolé pour ce qu'ont vécu la communauté juive et notre nation dans son ensemble.
+[271.50s - 275.02s] | SPEAKER_14   | Le gouvernement travaillera chaque jour pour protéger les juifs australiens,
+[275.06s - 280.72s] | SPEAKER_14   | pour protéger leurs droits fondamentaux en tant qu'Australiens, d'être fiers de qui ils sont, de pratiquer leur foi.
+[280.72s - 285.38s] | SPEAKER_20   | « Depuis l'attaque, le chef du gouvernement est fortement critiqué.
+[285.96s - 288.62s] | SPEAKER_20   | Beaucoup lui reprochent son inaction face à l'antisémitisme.
+[289.18s - 291.78s] | SPEAKER_20   | Alors, ces derniers jours, le gouvernement a multiplié les annonces.
+[292.00s - 295.90s] | SPEAKER_20   | Port d'armes, importation de symboles extrémistes, la loi va être modifiée.
+[296.12s - 299.26s] | SPEAKER_02   | Cette radicalisation sans précédent de notre jeunesse doit cesser.
+[299.58s - 303.56s] | SPEAKER_02   | Nous ne laisserons pas les extrémistes endoctriner et laver le cerveau de nos enfants
+[303.56s - 306.08s] | SPEAKER_02   | pour les pousser à la haine ou au terrorisme. »
+[306.08s - 310.06s] | SPEAKER_20   | Le gouvernement fédéral australien a également annoncé une révision des services de police
+[310.06s - 312.54s] | SPEAKER_20   | et de renseignements accusés de négligence.
+[313.20s - 316.66s] | SPEAKER_20   | Car l'enquête progresse, de nouvelles images de la police parues ce lundi
+[316.66s - 319.48s] | SPEAKER_20   | montrent que les assaillants avaient prêté allégeance à l'État islamique.
+[320.10s - 322.08s] | SPEAKER_20   | Ils ont préparé leur attaque des mois à l'avance.
+[322.90s - 327.74s] | SPEAKER_20   | Ici, on les voit s'entraîner au tir dans une zone rurale isolée de l'État de Sydney.
+[328.72s - 332.92s] | SPEAKER_20   | Selon ces mêmes documents, Sajid et Navid Akram avaient même repéré les lieux
+[332.92s - 334.50s] | SPEAKER_20   | quelques jours avant de passer à l'acte.
+[335.18s - 337.64s] | SPEAKER_20   | Les deux hommes auraient aussi lancé sur la foule de Bondi Beach
+[337.64s - 341.50s] | SPEAKER_20   | quatre engins explosifs improvisés, dont l'un caché dans une balle de tennis.
+[342.08s - 343.36s] | SPEAKER_20   | Les bombes n'ont pas explosé.
+[344.08s - 349.50s] | SPEAKER_20   | Alors que le père a été abattu, le fils a été transféré de l'hôpital où il était soigné vers une prison.
+[350.16s - 352.72s] | SPEAKER_20   | Il a été inculpé pour terrorisme et pour 15 meurtres.
+[354.69s - 358.17s] | SPEAKER_06   | Au Nigeria, le soulagement après la libération de 130 écoliers.
+[358.27s - 361.23s] | SPEAKER_06   | Ils avaient été enlevés le 21 novembre dernier par des hommes armés
+[361.23s - 365.47s] | SPEAKER_06   | dans une école catholique située à Pipiri, dans le centre nord du pays.
+[366.03s - 370.07s] | SPEAKER_06   | Selon les autorités, tous les élèves en captivité ont été libérés.
+[371.30s - 372.92s] | SPEAKER_06   | Et puis, c'était ce samedi.
+[373.04s - 378.88s] | SPEAKER_06   | Les États-Unis signaient un accord avec le Nigeria dans le but de renforcer son système de santé.
+[378.88s - 382.36s] | SPEAKER_06   | Depuis plusieurs semaines, Washington multiplie les accords bilatéraux de ce type
+[382.36s - 386.52s] | SPEAKER_06   | avec des pays anciennement bénéficiaires de l'USAID,
+[386.76s - 391.88s] | SPEAKER_06   | l'Agence américaine pour le développement international, démantelée, je vous le rappelle, en début d'année.
+[392.14s - 393.30s] | SPEAKER_06   | Bonsoir, Lola Kondaba.
+[393.78s - 395.28s] | SPEAKER_06   | On va décrypter tout cela avec vous.
+[395.28s - 398.82s] | SPEAKER_06   | Alors expliquez-nous tout d'abord en quoi consiste cet accord.
+[399.14s - 405.72s] | SPEAKER_03   | Alors cet accord, il a vocation à s'étendre sur 5 ans et ce sont pas moins de 2,1 milliards de dollars
+[405.72s - 411.16s] | SPEAKER_03   | qui doivent être investis par les États-Unis dans des objectifs comme la prévention et le traitement du VIH,
+[411.36s - 413.70s] | SPEAKER_03   | de la tuberculose ou encore du paludisme.
+[414.20s - 419.34s] | SPEAKER_03   | Le Nigeria, quant à lui, dépensera sur cette même période 3 milliards de dollars supplémentaires
+[419.34s - 421.16s] | SPEAKER_03   | pour son propre système de santé.
+[421.60s - 426.06s] | SPEAKER_03   | Alors le département d'État américain vante le plus grand co-investissement jamais réalisé
+[426.06s - 429.16s] | SPEAKER_03   | dans le cadre de la politique sanitaire étrangère de Donald Trump.
+[429.68s - 434.58s] | SPEAKER_03   | Mais les financements américains restent tout de même moins importants qu'avant le démantèlement de l'USAID
+[434.58s - 441.40s] | SPEAKER_03   | puisque rien qu'en 2024, le Nigeria avait bénéficié de 763 millions de dollars de la part de l'agence.
+[441.40s - 446.64s] | SPEAKER_06   | Oui et globalement, Lola, cela s'inscrit dans le cadre de la refonte de l'aide étrangère américaine.
+[447.02s - 450.82s] | SPEAKER_03   | Exactement. Le premier accord bilatéral de ce genre, il a été signé avec le Kenya
+[450.82s - 454.78s] | SPEAKER_03   | début décembre et le mot d'ordre, il est clair, l'Amérique d'abord.
+[454.98s - 458.16s] | SPEAKER_03   | Et ça se traduit donc non seulement par une baisse des investissements,
+[458.32s - 461.22s] | SPEAKER_03   | mais aussi par une orientation politique de l'aide,
+[461.38s - 464.74s] | SPEAKER_03   | puisque ce nouveau texte prévoit notamment un budget dédié
+[464.74s - 467.60s] | SPEAKER_03   | au soutien des établissements de santé chrétiens.
+[468.06s - 469.94s] | SPEAKER_03   | Rappelons que les États-Unis dénoncent régulièrement
+[469.94s - 472.96s] | SPEAKER_03   | ce qu'ils estiment être des massacres de chrétiens au Nigeria.
+[473.42s - 477.18s] | SPEAKER_03   | L'administration Trump, elle dit attendre du pays qu'il poursuit ses efforts
+[477.18s - 481.22s] | SPEAKER_03   | pour, je cite, « lutter contre la violence religieuse extrémiste »,
+[481.22s - 485.60s] | SPEAKER_03   | alors même qu'Abuja affirme ne tolérer aucune persécution religieuse sur son territoire.
+[485.80s - 488.62s] | SPEAKER_06   | – Le décryptage de Lola Colomba. Merci beaucoup Lola.
+[490.16s - 491.70s] | SPEAKER_06   | Direction Madagascar.
+[491.88s - 496.34s] | SPEAKER_06   | À présent, il y a trois mois, l'ex-président Andriy Radzoel était renversé.
+[496.48s - 500.56s] | SPEAKER_06   | Et ce, après plusieurs semaines de mobilisation de milliers de jeunes malgaches,
+[500.72s - 506.22s] | SPEAKER_06   | le mouvement Gen Z Madagascar, mais aussi grâce au ralliement d'une partie de l'armée.
+[506.22s - 513.18s] | SPEAKER_06   | Et depuis, le mouvement de ces jeunes tente de se structurer, mais il alerte aussi contre une confiscation de leur lutte par les autorités.
+[513.34s - 516.18s] | SPEAKER_06   | Gaël Bordia, notre correspondante, les a rencontrés.
+[520.07s - 527.13s] | SPEAKER_23   | Salon feutré, lumière tamisée, on est loin de la rue où il y a trois mois à peine, balles et grenades lacrymogènes pleuvaient.
+[527.67s - 533.85s] | SPEAKER_23   | Le mouvement Gen Z Madagascar, à l'origine de la chute du président Radzouel, enregistre son tout premier podcast.
+[534.31s - 536.85s] | SPEAKER_23   | Une ONG locale leur prête la salle et du matériel.
+[537.15s - 541.77s] | SPEAKER_23   | Eliott complète avec le sien. Au sein du mouvement, mieux vaut être polyvalent.
+[541.77s - 549.77s] | SPEAKER_10   | « Non mais faites, j'arrange un peu, à peu près j'ai participé le temps qu'on trouve quelqu'un pour nous aider. »
+[549.77s - 558.15s] | SPEAKER_23   | Désormais, le mouvement a sa propre chaîne. Gen Z TV est un moyen de reprendre le contrôle sur leur narratif qu'ils accusent les médias de déformer.
+[558.15s - 560.47s] | SPEAKER_05   | « Là c'est vraiment une guerre de communication ce qui se passe.
+[560.47s - 574.45s] | SPEAKER_05   | Si nous n'arrivons pas à capitaliser cette force qu'on avait depuis le début, c'est sûr que nous n'arriverons pas à bien avancer par rapport à l'objectif final, c'est-à-dire une refondation effective, participative et inclusive.
+[575.88s - 582.80s] | SPEAKER_23   | Quelques jours plus tard, Mugiwara, Millard et Elliot figurent parmi ceux qui coordonnent la première assemblée citoyenne de l'AGENZ.
+[583.40s - 587.84s] | SPEAKER_23   | Société civile, associations étudiantes et influenceurs ont répondu à l'appel.
+[587.84s - 592.50s] | SPEAKER_23   | L'Assemblée est ouverte à tous, mais un visage inattendu s'est glissé dans l'assistance.
+[593.00s - 597.62s] | SPEAKER_23   | Le nouveau conseiller technique du président de la refondation, rapidement sous le feu des critiques.
+[598.76s - 601.72s] | SPEAKER_15   | Il y en a qui commencent à donner des ordres au Premier ministre.
+[602.46s - 604.60s] | SPEAKER_15   | Les conseillers ont déjà des gens derrière eux.
+[605.10s - 609.40s] | SPEAKER_15   | Il y a déjà beaucoup de riches qui agissent dans l'ombre et les incarcérations abusives recommencent.
+[609.40s - 623.35s] | SPEAKER_16   | « Est-ce que vous allez encore attendre qu'on descende dans la rue pour réclamer cette charte destinée à limiter dans le temps ce régime de transition ? »
+[623.35s - 629.75s] | SPEAKER_23   | Retour des pratiques du passé et des affairistes proches du pouvoir, jeunesse écartée des prises de décision, la liste est longue.
+[630.17s - 635.03s] | SPEAKER_23   | Le conseiller s'efforce de répondre point par point et met en garde contre une reprise des manifestations.
+[635.03s - 652.69s] | SPEAKER_14   | « Vous dites, vous attendez qu'on recommence les troubles et les grèves ? Je pense qu'on n'en est plus à ce stade, car concernant les grèves, l'homme d'affaires Avatemang et la bande de Radzoel ont encore en leur possession beaucoup d'argent détourné et ils vont payer des gens pour semer le chaos.
+[653.95s - 661.70s] | SPEAKER_14   | Mais moi, je ne peux pas vous en empêcher. Si le nouveau gouvernement ne fait pas bien les choses, il n'y a pas de problème, on peut le renverser. »
+[661.70s - 670.60s] | SPEAKER_23   | Un discours qui ne fait pas illusion auprès de la Gen Z, car dans les faits, leurs chartes, leurs feuilles de route et leur mise en garde n'ont eu aucun écho auprès des nouvelles autorités.
+[672.95s - 677.73s] | SPEAKER_06   | La grande fête du football africain, on ouvre à présent notre page Maroc 2025.
+[682.18s - 685.60s] | SPEAKER_07   | Voilà pour la fin de la première journée pour le groupe A, Salah Eddin.
+[685.60s - 690.52s] | SPEAKER_07   | C'est ça exactement, fin de la première journée, on connaît les résultats des deux premiers matchs de cette Cannes 2025.
+[690.98s - 695.94s] | SPEAKER_07   | Mali-Zambie, un but partout entre les deux équipes dans ce match qui se disputait du côté de Casablanca.
+[696.36s - 701.20s] | SPEAKER_07   | Et du côté de Rabat, Maroc-Comores, 2 à 0 pour les Lyons de l'Atlas contre les Sélacantes.
+[701.62s - 705.20s] | SPEAKER_07   | Au classement, les Lyons de l'Atlas sont en tête avec évidemment trois points.
+[705.72s - 708.14s] | SPEAKER_07   | Ils devancent le Mali et la Zambie.
+[708.48s - 711.30s] | SPEAKER_07   | Les Comores ferment la marche dans ce groupe A.
+[711.66s - 715.90s] | SPEAKER_06   | Et les aigles du Mali sont donc entrés dans la compétition à Casablanca face à la Zambie.
+[715.90s - 721.26s] | SPEAKER_06   | C'est un début de Cannes en demi-teinte pour les Maliens qui concèdent le match nul un but partout.
+[721.36s - 724.90s] | SPEAKER_06   | Le compte rendu avec nos envoyés spéciaux Lise Lorettia et Pierre Desorgues.
+[725.86s - 728.90s] | SPEAKER_19   | Le stade s'est forcément vidé ici à Casablanca.
+[730.02s - 733.84s] | SPEAKER_19   | Le Mali a été tenu en échec pour son entrée dans la compétition.
+[734.44s - 740.28s] | SPEAKER_19   | Pourtant en première mi-temps, les aigles du Mali dominent mais ratent un pénalty.
+[740.44s - 744.90s] | SPEAKER_19   | C'est Bilal El Touré qui voit son pénalty capté par le gardien zambien Mwanza.
+[744.90s - 746.78s] | SPEAKER_19   | Mwanza. En deuxième
+[746.78s - 748.66s] | SPEAKER_19   | mi-temps, ils reviennent avec de meilleures
+[748.66s - 750.94s] | SPEAKER_19   | intentions et c'est Sina Yoko, l'attaquante
+[750.94s - 752.44s] | SPEAKER_19   | d'Auxerre, qui va délivrer
+[752.44s - 754.60s] | SPEAKER_19   | les 1500 supporters maliens
+[754.60s - 757.14s] | SPEAKER_19   | présents dans ce stade de 48 000
+[757.14s - 758.18s] | SPEAKER_19   | places. Mais
+[758.18s - 760.76s] | SPEAKER_19   | égalisation des Chipolopolos
+[760.76s - 762.90s] | SPEAKER_19   | de Zambie dans le temps additionnel
+[762.90s - 764.58s] | SPEAKER_19   | grâce à leur star qui évolue à
+[764.58s - 766.52s] | SPEAKER_19   | Leicester, Patson, Daka,
+[766.88s - 768.94s] | SPEAKER_19   | les supporters sont forcément déçus.
+[769.58s - 770.70s] | SPEAKER_00   | C'est un peu la déception
+[770.70s - 772.88s] | SPEAKER_00   | en termes de valeur
+[772.88s - 774.42s] | SPEAKER_00   | sec, il n'y a pas photo.
+[774.90s - 777.48s] | SPEAKER_00   | Mais vous savez que Zambie, c'est une équipe très, très difficile.
+[777.68s - 782.00s] | SPEAKER_11   | On pressentait, on disait que si le Mali ne marque pas deux buts, on avait peur qu'ils puissent perdre.
+[782.36s - 784.84s] | SPEAKER_11   | Ils ont dominé le match, mais ils n'ont pas pu concrétiser.
+[785.24s - 789.66s] | SPEAKER_11   | Tant qu'il n'y a pas deux buts, c'était difficile qu'ils puissent en pressenter ça.
+[789.80s - 791.96s] | SPEAKER_11   | C'est un moment dommage, on va mal dormir.
+[792.56s - 797.10s] | SPEAKER_19   | Le Mali affrontera vendredi prochain le Maroc en tête du groupe.
+[797.10s - 802.78s] | SPEAKER_19   | Il faudra élever le niveau de jeu pour espérer bousculer les Lyons de l'Atlas,
+[802.78s - 809.86s] | SPEAKER_19   | qui espèrent enfin retrouver et aligner la star, le meilleur joueur africain, Achraf Hakimi.
+[811.15s - 813.35s] | SPEAKER_06   | Et justement, Salah Eddin, hier, les Lyons de l'Atlas,
+[813.71s - 816.37s] | SPEAKER_07   | eh bien, ils ont réussi leur entrée en matière dans la compétition.
+[816.63s - 820.59s] | SPEAKER_07   | Victoire convaincante des hommes de Walid Raghaghi devant près de 69 000 spectateurs.
+[820.97s - 825.41s] | SPEAKER_07   | Justement, les supporters, comment ont-ils vécu cette entrée en matière des Marocains ?
+[825.41s - 827.51s] | SPEAKER_07   | Élément de réponse avec ce sujet de Jules Largueux.
+[829.64s - 832.84s] | SPEAKER_04   | Au petit matin, Rabat se réveille dans le calme.
+[833.52s - 837.10s] | SPEAKER_04   | Il y a quelques heures pourtant, les Lyons de l'Atlas ont fait rêver leurs supporters.
+[838.32s - 841.46s] | SPEAKER_04   | Ils devaient faire face à la pression, ils ont réussi à la dompter.
+[841.80s - 844.64s] | SPEAKER_08   | Le match était un petit peu difficile, avec le stress,
+[845.14s - 849.30s] | SPEAKER_08   | avec plus partout le peuple marocain veut cette coupe-là.
+[850.35s - 852.27s] | SPEAKER_08   | Mais Alhamdoulilah, ça s'est très très bien passé.
+[852.71s - 854.59s] | SPEAKER_22   | Tous les Marocains nous sommes heureux.
+[855.42s - 857.62s] | SPEAKER_22   | Vous avez vu le match en famille ?
+[857.62s - 858.86s] | SPEAKER_22   | Oui, oui, formidable.
+[858.86s - 866.16s] | SPEAKER_04   | D'autres savourent aussi la victoire, mais n'ont pas pour autant été rassurés par la prestation des hommes de Walid Rehraghi,
+[866.58s - 870.20s] | SPEAKER_04   | affaibli notamment par la blessure précoce du défenseur Romain Saïs.
+[870.66s - 875.20s] | SPEAKER_12   | La première mi-temps, c'était très nul. Il n'y a pas d'occasion, il n'y a pas de jeu.
+[876.37s - 879.31s] | SPEAKER_12   | Mais le deuxième mi-temps, un petit peu moyen.
+[881.58s - 885.16s] | SPEAKER_04   | Le niveau de jeu, ce n'était pas la préoccupation de tous les supporters.
+[885.80s - 890.08s] | SPEAKER_04   | À l'unisson, le peuple marocain a célébré ses héros, jusque tard dans la nuit.
+[891.84s - 894.04s] | SPEAKER_04   | Partout dans Rabat, des scènes de liesse.
+[895.15s - 898.97s] | SPEAKER_04   | Une joie partagée par le sélectionneur en conférence de presse.
+[899.03s - 901.55s] | SPEAKER_09   | Un match comme prévu, un match d'ouverture.
+[902.48s - 906.54s] | SPEAKER_09   | Toujours difficile pour le pays organisateur parce que beaucoup d'attentes.
+[907.48s - 911.44s] | SPEAKER_09   | C'était la fête avant le match, beaucoup d'attentes aussi dans le vestiaire.
+[911.56s - 916.26s] | SPEAKER_09   | Ça fait deux ans qu'on travaille pour préparer aussi cette Coupe d'Afrique, donc beaucoup de tensions.
+[916.26s - 922.36s] | SPEAKER_04   | Un stade plein, une fête réussie, le Maroc a bel et bien lancé sa Coupe d'Afrique des Nations.
+[923.91s - 926.33s] | SPEAKER_06   | Et Slimane Zeguido nous a rejoint. Bonsoir Slimane.
+[926.35s - 926.69s] | SPEAKER_06   | Bonsoir.
+[926.93s - 934.83s] | SPEAKER_06   | Alors une absence significative est remarquée toutefois lors de ce match d'ouverture hier, celle du roi Mohamed VI.
+[935.63s - 940.11s] | SPEAKER_22   | Oui Nicolas, il s'est absenté, mais cet éclipse du roi n'est pas si surprenante que cela.
+[940.11s - 944.89s] | SPEAKER_22   | On le savait malade, affaibli, la royauté ne met pas à l'abri de la maladie.
+[944.89s - 955.59s] | SPEAKER_22   | Mais cet éclipse du roi n'a fait que mettre encore plus en valeur, sous la lumière, le prince héritier Moulay Hassan,
+[956.23s - 963.93s] | SPEAKER_22   | qui d'une certaine manière était de plus en plus actif, on le voyait de plus en plus sur le devant de la scène comme incarnation future du pouvoir.
+[964.93s - 972.89s] | SPEAKER_22   | Et là, dans cette manifestation sportive, une des plus spectaculaires, une des plus symboliquement importantes pour l'Afrique
+[972.89s - 974.75s] | SPEAKER_22   | et pour l'image internationale du Maroc,
+[975.17s - 978.27s] | SPEAKER_22   | c'est le prince héritier qui tient la vedette.
+[978.75s - 982.39s] | SPEAKER_22   | Et cela continue quand même d'assurer la continuité de l'État.
+[982.85s - 987.71s] | SPEAKER_06   | Et Slimane, le traditionnel baisement du roi a cédé la place à un bais-épaule.
+[987.85s - 989.17s] | SPEAKER_06   | Et ça, c'est une petite révolution.
+[989.81s - 992.21s] | SPEAKER_22   | Et oui, parce que le baisement ancestral,
+[993.09s - 997.39s] | SPEAKER_22   | qui était traditionnel dans la dynastie halawite qui règne sur le Maroc depuis des siècles,
+[998.69s - 1000.99s] | SPEAKER_22   | le prince héritier a montré suffisamment,
+[1000.99s - 1006.85s] | SPEAKER_22   | suffisamment d'abord à un moment donné une certaine gêne lorsqu'on tentait de lui embrasser la main qu'il retirait
+[1006.85s - 1016.85s] | SPEAKER_22   | prestement. Et là, aujourd'hui, on l'a vu saluer des joueurs et c'est un salut direct, frontal, où il y a un poignet de main
+[1016.85s - 1026.77s] | SPEAKER_22   | ferme et il a consenti, il consente à ce qu'on vienne embrasser son épaule. Donc sans se pencher, sans se plier en deux.
+[1026.77s - 1033.69s] | SPEAKER_22   | Et ça, d'une certaine manière, pour le nouveau, pour le futur roi du Maroc, qui est rapportnant à Sainte-Troie,
+[1034.29s - 1041.23s] | SPEAKER_22   | c'est une façon de marquer sa griffe, d'un certain nouveau rapport entre lui et ses sujets citoyens.
+[1041.57s - 1043.77s] | SPEAKER_06   | – À l'éclairage de Slimane Zeguido, merci beaucoup Slimane.
+[1044.47s - 1046.89s] | SPEAKER_06   | Allez, on revient sur les terrains de cette Cannes 2025.
+[1047.11s - 1050.19s] | SPEAKER_06   | Salah Eddin avec le score d'un match qui se joue actuellement.
+[1050.41s - 1054.27s] | SPEAKER_07   | – L'Afrique du Sud et l'Angola, au match du groupe B qui se joue à Marrakech,
+[1054.27s - 1058.75s] | SPEAKER_07   | Il y a 0 à 0 pour l'instant dans la première mi-temps dans ce match, dans cette belle affiche du groupe B.
+[1058.97s - 1061.75s] | SPEAKER_06   | Et à 20h, temps universel, le dernier match de la journée.
+[1062.19s - 1063.67s] | SPEAKER_06   | Match qui va se jouer à Agadir.
+[1063.81s - 1069.47s] | SPEAKER_07   | L'équipe la plus titrée de la compétition de l'Egypte affronte le Zimbabwe qui participe à sa sixième canne.
+[1069.75s - 1077.65s] | SPEAKER_07   | Et comment parler de l'Egypte sans évoquer Mohamed Salah, Mo Salah, le pharaon qui voulait devenir roi à un sujet de Dimitri Porte.
+[1080.22s - 1083.80s] | SPEAKER_16   | C'est un roi sans couronne, mais avec une aura mondiale.
+[1084.40s - 1088.60s] | SPEAKER_16   | Mohamed Salah règne sur la sélection des pharaons depuis plus d'une décennie.
+[1089.16s - 1093.90s] | SPEAKER_16   | A 33 ans, la star égyptienne aborde sa cinquième canne dans le doute.
+[1094.34s - 1098.14s] | SPEAKER_16   | La raison ? Des performances sportives insatisfaisantes en club.
+[1098.78s - 1101.62s] | SPEAKER_16   | Et une relation contrastée avec son coach à Liverpool.
+[1102.50s - 1104.32s] | SPEAKER_16   | Alors une question se pose au Maroc.
+[1104.90s - 1108.30s] | SPEAKER_16   | Mohamed Salah est-il toujours un leader pour sa sélection ?
+[1108.30s - 1111.18s] | SPEAKER_16   | Pour son sélectionneur, Mo en a vu d'autres.
+[1113.84s - 1120.76s] | SPEAKER_13   | Tous les footballeurs du monde traversent des périodes où ils peuvent avoir des divergences d'opinion avec le staff technique de leur club.
+[1122.30s - 1125.24s] | SPEAKER_13   | Cependant, la communication entre nous a toujours été ouverte.
+[1126.82s - 1130.30s] | SPEAKER_13   | Quand il a rejoint le stage d'entraînement, j'ai senti qu'il avait une grande ambition.
+[1132.04s - 1136.48s] | SPEAKER_16   | Être prophète en son pays, c'est gagner pour la nation. Mohamed Salah le sait.
+[1137.20s - 1139.98s] | SPEAKER_16   | Lui qui n'a jamais soulevé le trophée de la Coupe d'Afrique des Nations.
+[1140.62s - 1144.32s] | SPEAKER_16   | A deux reprises, pourtant, il a été finaliste, mais sans gloire.
+[1145.09s - 1152.21s] | SPEAKER_16   | Comme lui, d'autres champions ont couru après le statut d'icône au sommet de la pyramide nationale, continentale, mondiale.
+[1153.03s - 1154.99s] | SPEAKER_16   | Messi, finalement champion du monde.
+[1155.47s - 1158.13s] | SPEAKER_16   | Cristiano Ronaldo, finalement champion d'Europe.
+[1158.67s - 1163.93s] | SPEAKER_16   | Le sélectionneur du Zimbabwe n'a aucun doute sur l'adversaire qui le rend en face de lui ce soir.
+[1163.93s - 1172.97s] | SPEAKER_12   | « Salah, bien sûr, est un joueur capable de marquer trois buts contre le Real Madrid.
+[1173.61s - 1176.95s] | SPEAKER_04   | Donc si vous devez vous inquiéter, autant faire vos valises et rentrer chez vous.
+[1179.77s - 1185.15s] | SPEAKER_04   | Nous savons exactement à quel point l'Egypte est forte et Salah est l'un des joueurs de cette équipe fantastique.
+[1185.61s - 1192.37s] | SPEAKER_11   | Peu importe ce qu'il vit au niveau de son club, quand il s'agit de l'équipe nationale, c'est un joueur phare. »
+[1192.37s - 1198.79s] | SPEAKER_16   | Le sport a ceci de cruel que lorsque le soleil passe sous l'horizon, il annonce le crépuscule des champions.
+[1200.00s - 1206.08s] | SPEAKER_16   | Après plus de 100 sélections, Mohamed Salah, lui, n'a pas l'intention d'éteindre la lumière au Maroc.
+[1211.15s - 1216.45s] | SPEAKER_06   | Voilà Mohamed Salah, bien entendu, l'un des joueurs à suivre lors de cette Cannes 2025.
+[1216.95s - 1220.93s] | SPEAKER_06   | Demain, c'est l'entrée en liste d'un des favoris de la compétition, le Sénégal.
+[1220.93s - 1225.35s] | SPEAKER_07   | Les Lyons de la Teranga qui vont affronter à 15h le temps universel le Botswana.
+[1225.83s - 1227.89s] | SPEAKER_07   | Maths qui va disputer du côté de Tangier.
+[1228.17s - 1235.71s] | SPEAKER_07   | A cette occasion, notre correspondante Maud Ninov est allée à la rencontre de la communauté sénégalaise impatient de voir jouer ses Lyons.
+[1236.77s - 1238.75s] | SPEAKER_21   | Les Marocains affluent au cœur de Tangier.
+[1239.11s - 1241.21s] | SPEAKER_21   | La place des paresseux porte bien mal son nom.
+[1241.47s - 1242.35s] | SPEAKER_21   | Elle grouille de personnes.
+[1242.99s - 1244.79s] | SPEAKER_21   | Les supporters sénégalais sont arrivés.
+[1248.36s - 1251.58s] | SPEAKER_21   | Anna dirige le 12e Gaïndé, chef de file des fans de foot.
+[1251.58s - 1253.48s] | SPEAKER_21   | Des Lyons de la Teranga, évidemment.
+[1253.84s - 1266.46s] | SPEAKER_01   | Le Sénégal est en force à Tangier.
+[1266.74s - 1268.84s] | SPEAKER_21   | C'est ici que jouera l'équipe nationale ce mardi.
+[1269.26s - 1271.78s] | SPEAKER_21   | Alors de jour comme de nuit, le 12e Gaïndé répète.
+[1278.24s - 1280.46s] | SPEAKER_21   | A la veille du premier match, il faut maintenir le rythme.
+[1280.76s - 1282.28s] | SPEAKER_21   | Avec Anna toujours en première ligne.
+[1282.84s - 1286.17s] | SPEAKER_17   | Les femmes aiment les enfants, aiment le foot.
+[1286.17s - 1290.17s] | SPEAKER_17   | Au Sénégal, on aime le foot parce qu'on a des joueurs magnifiques.
+[1290.17s - 1296.11s] | SPEAKER_17   | Comme Sadia Mane, Ali Loukadidou, Krepin Yata.
+[1296.55s - 1298.09s] | SPEAKER_17   | Nous, on prie que Sénégal gagne.
+[1298.09s - 1299.47s] | SPEAKER_17   | Nous savons que Sénégal gagne.
+[1299.95s - 1302.15s] | SPEAKER_17   | Mais celui qui gagne aussi, c'est l'Afrique.
+[1302.61s - 1306.09s] | SPEAKER_21   | Voilà pourquoi le 12e Gaïndé a fait appel à des acrobates tangérois.
+[1306.45s - 1309.47s] | SPEAKER_21   | Ils feront partie du spectacle au stade avec les Sénégalais.
+[1311.05s - 1313.63s] | SPEAKER_14   | Tradition du Nord, Gnawa ou danse à rouache,
+[1314.01s - 1316.39s] | SPEAKER_14   | on fera le maximum pour partager la culture marocaine.
+[1316.39s - 1322.75s] | SPEAKER_21   | Le lendemain, pluie battante à l'aéroport de Tangier mais pas de repos pour les braves.
+[1323.11s - 1327.25s] | SPEAKER_21   | Le deuxième Gaïndé est toujours là pour accueillir l'équipe nationale qui arrive de Dakar.
+[1332.67s - 1336.11s] | SPEAKER_21   | Tant que les Sénégalais représentent la première communauté étrangère au Maroc
+[1336.11s - 1339.21s] | SPEAKER_21   | et que les supporters venant du Sénégal sont attendus en nombre.
+[1339.21s - 1345.58s] | SPEAKER_18   | Moi je connais une délégation déjà qui est constituée de 3000 Sénégalais déjà.
+[1346.12s - 1349.74s] | SPEAKER_18   | Sans parler des autres délégations qui vont venir de toutes les villes du Maroc
+[1349.74s - 1351.70s] | SPEAKER_18   | qui avoisine les 200 000 ans.
+[1353.48s - 1357.26s] | SPEAKER_21   | De quoi galvaniser une équipe déjà parmi les favorites pour cette Cannes 2025.
+[1359.08s - 1361.94s] | SPEAKER_06   | La ferveur des supporters sénégalais au Maroc.
+[1362.18s - 1366.62s] | SPEAKER_06   | Un dernier mot, Salah Eddin, avec un match du groupe B qui est en cours et le score évolué.
+[1366.80s - 1371.82s] | SPEAKER_07   | Le score évolué entre l'Afrique du Sud et l'Angola, c'est les Bafana Bafana qui ont ouvert le score grâce à un but d'Ossouine.
+[1372.26s - 1374.20s] | SPEAKER_07   | Apollis, ça fait 1-0, on joue la première mi-temps.
+[1374.46s - 1375.86s] | SPEAKER_07   | Merci beaucoup Salah Eddin Ghekou.
+[1375.86s - 1379.06s] | SPEAKER_06   | On se retrouve demain pour la suite de cette Cannes 2025.
+[1379.22s - 1379.68s] | SPEAKER_06   | Merci à vous.
+[1380.44s - 1385.46s] | SPEAKER_06   | Allez, pour refermer ce journal, une disparition, celle du chanteur britannique Chris Rea.
+[1385.62s - 1393.42s] | SPEAKER_06   | Chris Rea, rendu célèbre dans les années 80 avec des titres comme The Road to Hell, One, The Beach ou encore Driving Home for Christmas.
+[1393.94s - 1396.22s] | SPEAKER_06   | Chris Rea avait 74 ans.
+[1397.54s - 1401.06s] | SPEAKER_06   | On se retrouve dans un petit instant pour la deuxième partie de 64 minutes.
+[1401.06s - 1403.30s] | SPEAKER_06   | Notre invité ce soir, le philosophe Éric Sadin.
+[1403.82s - 1408.22s] | SPEAKER_06   | On parlera ensemble de l'intelligence artificielle et de ses dérives.
+[1408.42s - 1408.94s] | SPEAKER_06   | À tout de suite.

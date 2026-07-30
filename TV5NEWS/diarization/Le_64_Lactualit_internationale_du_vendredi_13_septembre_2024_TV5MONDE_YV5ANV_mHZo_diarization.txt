@@ -1,0 +1,327 @@
+INTERVALLE           | LOCUTEUR     | TEXTE
+----------------------------------------------------------------------------------------------------
+[000.06s - 004.40s] | SPEAKER_22   | Bienvenue dans votre grand rendez-vous d'info, le 64 minutes sur TV5Monde.
+[005.02s - 007.30s] | SPEAKER_22   | Au sommaire, le Venezuela toujours sous pression.
+[007.42s - 012.58s] | SPEAKER_22   | Les Etats-Unis ont annoncé une nouvelle salve de sanctions contre 16 proches du président Nicolas Maduro,
+[013.12s - 015.40s] | SPEAKER_22   | accusé de se maintenir au pouvoir par la force.
+[015.50s - 017.80s] | SPEAKER_22   | Mais le dirigeant tient bon et refuse de céder.
+[018.32s - 022.78s] | SPEAKER_22   | Alors jusqu'où ira la crise politique et quel avenir pour l'opposition vénézuélienne ?
+[022.78s - 024.56s] | SPEAKER_22   | Décryptage dans notre grand angle.
+[025.22s - 027.94s] | SPEAKER_22   | Notre page culture nous emmènera ensuite au festival d'automne,
+[027.94s - 031.74s] | SPEAKER_22   | Un événement artistique organisé chaque année à Paris et en Ile-de-France.
+[031.90s - 034.84s] | SPEAKER_22   | Il fait cette année la part belle à la création lituanienne.
+[035.24s - 037.18s] | SPEAKER_22   | Reportage à découvrir dans 45 minutes.
+[037.62s - 039.50s] | SPEAKER_22   | Mais d'abord, les principaux titres de l'actualité.
+[040.66s - 052.05s] | SPEAKER_22   | La Corée du Nord agite une nouvelle fois la menace nucléaire.
+[052.13s - 055.85s] | SPEAKER_22   | Pyongyang dévoile ses premières images d'installation d'uranium enrichie.
+[056.33s - 061.37s] | SPEAKER_22   | Une initiative qui soulève de nombreuses interrogations sur l'avancée du programme nucléaire nord-coréen.
+[061.37s - 066.25s] | SPEAKER_22   | 40 000 soldats ukrainiens combattent actuellement dans la région russe de Kursk
+[066.25s - 068.99s] | SPEAKER_22   | C'est le président Volodymyr Zelensky qui l'affirme
+[068.99s - 076.19s] | SPEAKER_22   | Le dirigeant accuse par ailleurs les occidentaux d'avoir peur d'évoquer la possibilité d'abattre les missiles et les drones russes visant l'Ukraine
+[076.19s - 079.55s] | SPEAKER_22   | Alors même, dit-il, qu'ils aident Israël à le faire
+[079.55s - 083.25s] | SPEAKER_22   | Et puis reportage dans le lagon de Wallis, dans le Pacifique
+[083.25s - 086.49s] | SPEAKER_22   | où la toute première aire marine protégée vient de voir le jour
+[086.49s - 090.97s] | SPEAKER_22   | L'occasion de sensibiliser aux enjeux environnementaux dès le plus jeune âge
+[090.97s - 103.20s] | SPEAKER_22   | C'est donc une première. La Corée du Nord a publié des images de ces installations d'enrichissement d'uranium, un composant nécessaire à la fabrication d'ogives nucléaires.
+[103.70s - 109.26s] | SPEAKER_22   | Un message fort envoyé au monde. Pyongyang dit maintenant vouloir aller encore plus loin. Sophie Goldstein.
+[110.50s - 118.44s] | SPEAKER_20   | Kim Jong-un inspectant ce qui est présenté comme un site d'enrichissement d'uranium. Jamais le régime nord-coréen n'avait communiqué à ce sujet.
+[118.80s - 122.84s] | SPEAKER_20   | De quand date la visite ? L'agence de presse officielle ne le précise pas.
+[123.40s - 126.16s] | SPEAKER_20   | De quelles installations nucléaires s'agit-il ?
+[126.16s - 128.92s] | SPEAKER_20   | Plusieurs experts évoquent Kangson ou Yongbyon.
+[129.48s - 132.64s] | SPEAKER_20   | Des centrifugeuses y auraient été installées depuis 2021,
+[133.24s - 135.68s] | SPEAKER_20   | selon les renseignements américains et sud-coréens.
+[137.26s - 142.04s] | SPEAKER_14   | L'usine montrée ici est en mesure de produire environ 20 à 25 kg d'uranium,
+[142.16s - 142.90s] | SPEAKER_14   | hautement enrichi.
+[143.90s - 146.26s] | SPEAKER_14   | A terme, le nombre d'installations en Corée du Nord
+[146.26s - 148.62s] | SPEAKER_14   | sera une mesure importante de sa capacité nucléaire.
+[149.48s - 151.80s] | SPEAKER_20   | Pour cet expert militaire sud-coréen,
+[151.80s - 158.68s] | SPEAKER_20   | L'objectif est de faire passer un message à Washington à l'approche de la présidentielle et du changement d'administration.
+[160.56s - 165.26s] | SPEAKER_14   | La Corée du Nord envoie régulièrement le message qu'elle est un état nucléaire et que c'est irréversible.
+[165.74s - 169.74s] | SPEAKER_14   | S'il y avait une négociation, cela lui permettrait de conclure un accord dans ce cadre-là.
+[170.64s - 173.72s] | SPEAKER_20   | Séoul s'est empressé de condamner la manœuvre.
+[173.72s - 181.86s] | SPEAKER_11   | Le développement illégal d'armes nucléaires par la Corée du Nord constitue une violation claire des nombreuses résolutions du Conseil de sécurité de l'ONU
+[181.86s - 186.70s] | SPEAKER_11   | et représente une menace sérieuse pour la paix de la péninsule coréenne et pour le monde.
+[186.98s - 192.22s] | SPEAKER_11   | Nous n'accepterons jamais que la Corée du Nord possède des armes nucléaires. La Corée du Nord doit l'intégrer.
+[192.90s - 201.30s] | SPEAKER_20   | Tout indique au contraire que Pyongyang a tenu à marquer le coup à l'occasion du 76e anniversaire de la fondation de la dynastie Kim,
+[201.30s - 203.86s] | SPEAKER_20   | accompagné de fleurs et de larmes,
+[205.46s - 209.08s] | SPEAKER_20   | mais aussi d'un long discours de son homme fort sur le besoin et le devoir
+[209.08s - 212.98s] | SPEAKER_20   | de consolider toujours davantage les capacités de défense nationale.
+[213.52s - 219.60s] | SPEAKER_20   | En raison, insiste Kim, des menaces posées par l'expansion du bloc militaire des Etats-Unis et de ses alliés.
+[220.14s - 223.30s] | SPEAKER_20   | Un discours qui rappelle celui de la Russie face à l'OTAN.
+[223.98s - 228.30s] | SPEAKER_20   | Au jeu des alliances, Pyongyang et Moscou ont d'ailleurs renforcé leur partenariat,
+[228.74s - 230.52s] | SPEAKER_20   | notamment militaire selon les experts.
+[231.14s - 238.86s] | SPEAKER_20   | Séoul estime ainsi que les missiles balistiques de courte portée lancés cette semaine pourraient avoir été testés en vue d'une exportation en Russie.
+[239.38s - 246.62s] | SPEAKER_20   | Ce vendredi justement, un invité de marque en Corée du Nord, Sergei Shoigu, le président du Conseil de sécurité russe.
+[247.04s - 251.12s] | SPEAKER_22   | Le premier ministre britannique est aux Etats-Unis.
+[251.30s - 256.84s] | SPEAKER_22   | Keir Starmer s'est rendu à l'ambassade britannique de Washington accompagné de son ministre des Affaires étrangères.
+[257.46s - 260.62s] | SPEAKER_22   | Il doit également s'entretenir avec le président américain Joe Biden.
+[260.62s - 267.40s] | SPEAKER_22   | Ensemble, ils doivent évoquer la guerre en Ukraine et la possibilité d'autoriser Kiev à utiliser des missiles de longue portée contre la Russie.
+[268.00s - 277.30s] | SPEAKER_22   | Une demande pressante du président ukrainien Volodymyr Zelensky alors que l'armée ukrainienne combatte actuellement l'armée russe sur le territoire russe dans la région de Kursk.
+[277.32s - 280.84s] | SPEAKER_22   | On fait le point sur la situation sécuritaire avec Jules Lalanne-Larilleux.
+[282.40s - 285.76s] | SPEAKER_09   | Volodymyr Zelensky a fait part hier de son impatience.
+[285.76s - 298.70s] | SPEAKER_10   | « Retarder le processus d'utilisation des armes à longue distance provoque un déficit important dans notre capacité à les utiliser à des fins militaires sur le territoire de la Fédération de Russie. »
+[298.70s - 305.96s] | SPEAKER_09   | L'insistance du président ukrainien s'explique par les difficultés de son armée sur le front et notamment dans la région de Kursk, en Russie.
+[306.54s - 310.18s] | SPEAKER_09   | Le 6 août dernier, les soldats ukrainiens attaquaient cette région frontalière.
+[310.18s - 316.04s] | SPEAKER_09   | En moins d'une semaine, les hommes de Volodymyr Zelensky avaient réussi à occuper près de 1300 km²,
+[316.56s - 320.00s] | SPEAKER_09   | forçant Moscou à envoyer des troupes et donc dégarnir les autres fronts.
+[321.00s - 325.32s] | SPEAKER_09   | Mais depuis mardi, après cinq semaines de silence, le Kremlin a pris les choses en main.
+[325.82s - 329.38s] | SPEAKER_09   | Près de 40 000 soldats ont été déployés dans le nord-ouest de la région.
+[329.94s - 334.36s] | SPEAKER_09   | En seulement trois jours, les Russes auraient déjà repris une dizaine de localités aux Ukrainiens.
+[334.74s - 338.74s] | SPEAKER_09   | Mais il est encore trop tôt pour juger de la pleine réussite de cette contre-offensive.
+[339.48s - 343.58s] | SPEAKER_09   | Interrogé aujourd'hui à ce propos, Volodymyr Zelensky s'est voulu rassurant.
+[344.56s - 347.36s] | SPEAKER_10   | Peut-être quelqu'un s'attendait-il à des résultats différents,
+[347.80s - 351.38s] | SPEAKER_10   | mais notre offensive a donné les résultats que, franchement, nous attendions.
+[351.78s - 356.98s] | SPEAKER_10   | L'ennemi a été stoppé dans la région de Kharkiv et sa progression dans la région de Donetsk a été ralentie,
+[357.18s - 358.94s] | SPEAKER_10   | même si la situation y est très difficile.
+[360.84s - 365.06s] | SPEAKER_09   | Difficile, c'est le terme. L'armée ukrainienne recule toujours plus dans le Donbass.
+[365.46s - 369.02s] | SPEAKER_09   | Cependant, Volodymyr Zelensky semble avoir son scénario en tête.
+[369.02s - 381.51s] | SPEAKER_09   | Le président ukrainien a annoncé aujourd'hui un voyage à Washington pour rencontrer le président américain afin de lui présenter un plan pour la victoire de l'Ukraine face à la Russie.
+[381.85s - 391.83s] | SPEAKER_22   | Et sachez par ailleurs que l'Ukraine et la Russie ont procédé aujourd'hui à un échange de prisonniers. Kiev dit avoir récupéré 49 hommes. Moscou n'a en revanche donné aucun détail sur cet échange.
+[392.61s - 396.87s] | SPEAKER_22   | Aux Etats-Unis, Donald Trump refuse un autre débat face à Kamala Harris.
+[397.01s - 399.31s] | SPEAKER_22   | Déclaration faite lors d'un meeting en Arizona.
+[399.87s - 406.71s] | SPEAKER_22   | L'ancien président et candidat républicain assure avoir remporté une victoire monumentale mardi face à sa rivale démocrate.
+[407.25s - 413.31s] | SPEAKER_22   | Donald Trump estime que ce débat et celui organisé en juin avec Joe Biden se sont déroulés avec succès.
+[413.63s - 418.57s] | SPEAKER_22   | En bref, également le typhon Yagi qui poursuit sa route dévastatrice en Asie du Sud-Est.
+[418.57s - 423.33s] | SPEAKER_22   | Il a fait au moins 33 morts en Birmanie et déplacé plus de 235 000 personnes.
+[423.99s - 428.35s] | SPEAKER_22   | Bilan annoncé par la junte au pouvoir alors que le pays fait face à de graves inondations.
+[429.53s - 432.33s] | SPEAKER_22   | Un soutien de poids pour l'Afrique aux Nations Unies.
+[432.55s - 439.55s] | SPEAKER_22   | Les Etats-Unis se disent favorables à l'ouverture de deux sièges permanents réservés au continent africain au sein du Conseil de sécurité.
+[439.97s - 443.21s] | SPEAKER_22   | Bonsoir Slimane Zeguido, éditorialiste à TV5Monde.
+[443.31s - 448.07s] | SPEAKER_22   | Alors d'abord, dites-nous Slimane, c'est une demande de longue date des Etats africains ?
+[448.07s - 457.23s] | SPEAKER_00   | Oui, et pas seulement des États africains, même des États européens comme l'Allemagne ou des alliés de l'Occident comme le Japon ou même l'Inde, le Brésil évidemment.
+[457.81s - 463.25s] | SPEAKER_00   | Alors c'est un serpent de mer en fait qui revient depuis toujours et qui est à chaque fois renvoyé au calendrier grec.
+[463.25s - 467.95s] | SPEAKER_00   | Pourquoi Biden l'annonce, les Américains l'annoncent maintenant ?
+[467.95s - 473.03s] | SPEAKER_00   | parce que le 22 septembre prochain s'ouvrira à l'ONU le sommet de l'avenir
+[473.03s - 479.55s] | SPEAKER_00   | qui devrait justement discuter de la représentativité des Nations unies
+[479.55s - 487.51s] | SPEAKER_00   | et de leur activité, et notamment de leur incapacité à faire aboutir leur résolution.
+[487.93s - 493.83s] | SPEAKER_00   | Voilà pourquoi les Américains choisissent cette date pour lancer un appel de phare aux Africains.
+[494.43s - 498.03s] | SPEAKER_00   | Que se passe-t-il ? En fait, il y a 15 membres du Conseil de sécurité.
+[498.19s - 503.99s] | SPEAKER_00   | Il y a les cinq permanents, États-Unis, Royaume-Uni, France, Russie et Chine.
+[504.07s - 506.95s] | SPEAKER_00   | Mais il y a aussi 10 autres qui sont élus pour deux ans.
+[507.57s - 512.59s] | SPEAKER_00   | Sur les 15, il y a actuellement, par exemple, trois pays africains, le Ghana, le Gabon et le Mozambique.
+[512.59s - 520.75s] | SPEAKER_00   | Mais ce dont il s'agit, c'est d'en faire des États membres permanents du Conseil de sécurité.
+[521.17s - 522.27s] | SPEAKER_00   | C'est ça la question.
+[522.27s - 531.75s] | SPEAKER_00   | Or, les Américains sont d'accord, mais sans droit de veto. Autrement dit, les cinq grands veulent garder jalousement le droit de veto.
+[532.27s - 539.67s] | SPEAKER_22   | Et très rapidement, Slimane, deux sièges permanents au sein du Conseil de sécurité de l'ONU, je vais arriver à le dire.
+[540.09s - 546.13s] | SPEAKER_22   | Ça veut dire donc deux pays africains choisis sur 54. Sur quels critères se ferait ce choix ?
+[546.13s - 553.11s] | SPEAKER_00   | Alors évidemment, ces deux pays seront des pays issus de l'Afrique, mais ils ne défendront pas pour autant une voie africaine, c'est tant et qu'il y en ait une.
+[553.41s - 559.09s] | SPEAKER_00   | Alors le critère, ce sera probablement l'économie, la démographie, la puissance militaire.
+[559.29s - 565.11s] | SPEAKER_00   | Voilà pourquoi on pense au Nigeria et à l'Égypte. D'autres pensent à l'Afrique du Sud et à l'Égypte.
+[565.57s - 569.69s] | SPEAKER_22   | Et l'avenir nous le dira. Merci beaucoup Slimane Zeguido, réditorialiste à TV5 Monde.
+[570.47s - 572.95s] | SPEAKER_22   | Le président du Sénégal a lui tranché.
+[573.05s - 576.71s] | SPEAKER_22   | Bassirou Diomayfaï a annoncé hier soir la dissolution de l'Assemblée nationale.
+[577.27s - 580.17s] | SPEAKER_22   | Décision qui donnera lieu à des législatives anticipées.
+[580.29s - 582.19s] | SPEAKER_22   | Elles se tiendront le 17 novembre prochain.
+[582.77s - 586.39s] | SPEAKER_22   | Objectif, renouveler le Parlement, jusqu'alors dominé par l'opposition,
+[586.51s - 589.27s] | SPEAKER_22   | à commencer par le camp de son prédécesseur, Macky Sall.
+[589.73s - 592.49s] | SPEAKER_22   | Bassirou Diomayfaï s'est exprimé hier soir à la télévision.
+[592.71s - 594.43s] | SPEAKER_22   | Écoutons un extrait de son allocution.
+[594.43s - 605.35s] | SPEAKER_01   | En vertu des pouvoirs qui me sont conférés par l'article 87 de la Constitution, et après avoir consulté le Conseil constitutionnel sur la bonne date,
+[606.11s - 613.53s] | SPEAKER_01   | le Premier ministre est le président de l'Assemblée nationale sur l'opportunité. Je dissous l'Assemblée nationale.
+[614.75s - 622.09s] | SPEAKER_01   | La date des élections législatives est ainsi fixée au dimanche 17 novembre 2024.
+[623.36s - 626.04s] | SPEAKER_22   | Dans l'actualité également, c'est renfort supplémentaire.
+[626.12s - 631.06s] | SPEAKER_22   | En Haïti, un contagion venant de Jamaïque et du Bélize est arrivé sur place hier.
+[631.18s - 635.36s] | SPEAKER_22   | 20 militaires et 4 policiers jamaïcains ainsi que 2 soldats bélisiens.
+[635.48s - 639.10s] | SPEAKER_22   | Ils viennent s'ajouter aux 400 officiers kényans déployés sur le terrain.
+[639.68s - 644.68s] | SPEAKER_22   | Ils doivent être prochainement rejoints par d'autres troupes de pays de la communauté des Caraïbes.
+[645.48s - 648.58s] | SPEAKER_22   | L'avionneur américain Boeing, une nouvelle fois dans la tourmente.
+[648.58s - 654.60s] | SPEAKER_22   | Les salariés de la région de Seattle, aux Etats-Unis, ont voté à une très large majorité en faveur d'une grève.
+[655.08s - 659.58s] | SPEAKER_22   | On cause un désaccord avec la direction sur leur rémunération. Le récit de Mevalov.
+[661.60s - 667.16s] | SPEAKER_06   | La direction de Boeing espérait que ses concessions sur les salaires et ses promesses suffiraient à apaiser la grogne.
+[667.70s - 669.26s] | SPEAKER_06   | C'est un désaveu sans appel.
+[669.62s - 676.06s] | SPEAKER_03   | C'est une question de respect. Il s'agit d'aborder le passé et il s'agit de lutter pour notre avenir.
+[676.06s - 680.68s] | SPEAKER_17   | nos membres ont rejeté l'accord à 94,6%.
+[680.68s - 685.86s] | SPEAKER_03   | Et ils ont voté en faveur de la grève à 96%.
+[685.86s - 689.84s] | SPEAKER_06   | L'accord dévoilé le week-end dernier, recommandé par les instances syndicales,
+[690.18s - 694.12s] | SPEAKER_06   | prévoyait entre autres des hausses de salaire de 25% au total sur 4 ans,
+[694.62s - 697.14s] | SPEAKER_06   | des augmentations jugées inadéquates face à l'inflation
+[697.14s - 700.04s] | SPEAKER_06   | et trop éloignées des demandes du syndicat des machinistes,
+[700.40s - 704.62s] | SPEAKER_06   | qui disait aussi vouloir la remise en place du régime de retraite abandonné il y a 10 ans.
+[704.62s - 709.72s] | SPEAKER_20   | « Nous voulons récupérer notre pension à une augmentation de 40%.
+[709.72s - 714.14s] | SPEAKER_20   | On a travaillé comme des chiens, de longues heures.
+[714.52s - 716.08s] | SPEAKER_20   | On s'est cassé le cul chez Boeing.
+[716.66s - 719.20s] | SPEAKER_20   | Et laissez-moi vous dire que Boeing est une bonne entreprise.
+[719.48s - 720.80s] | SPEAKER_20   | C'est une bonne entreprise.
+[721.24s - 723.06s] | SPEAKER_20   | Mais ça doit fonctionner dans les deux sens.
+[723.44s - 726.66s] | SPEAKER_20   | Ça ne peut pas fonctionner dans un seul sens. »
+[726.66s - 731.00s] | SPEAKER_06   | 33 000 salariés sont concernés, principalement dans l'Oregon et dans l'État de Washington,
+[731.32s - 733.18s] | SPEAKER_06   | siège historique de l'avionneur américain,
+[733.18s - 736.24s] | SPEAKER_06   | où les rassemblements se sont multipliés ces derniers jours
+[736.24s - 740.90s] | SPEAKER_06   | et où Boeing s'est engagé à produire son prochain avion, promettant de nouveaux emplois.
+[741.74s - 745.82s] | SPEAKER_06   | Ils disent toujours, si vous ne votez pas pour cet accord, nous retirons l'avion de l'État de Washington.
+[746.56s - 749.40s] | SPEAKER_06   | Il y a toujours une sorte de pression pour nous inciter à voter en leur faveur.
+[750.04s - 752.40s] | SPEAKER_06   | C'est la première grève que Boeing connaît depuis 16 ans.
+[752.84s - 756.02s] | SPEAKER_06   | Un nouveau coup dur pour le constructeur dans la tourmente depuis le début de l'année.
+[756.02s - 760.50s] | SPEAKER_06   | L'arrachage en plein vol d'une porte d'un 737 MAX 9 d'Alaska Airlines
+[760.50s - 763.80s] | SPEAKER_06   | et d'autres incidents techniques à répétition sur d'autres appareils
+[763.80s - 767.28s] | SPEAKER_06   | ont placé Boeing dans le viseur du régulateur américain de l'aviation.
+[768.68s - 772.60s] | SPEAKER_06   | En avril, quatre lanceurs d'alerte, dont d'anciens et actuels employés,
+[772.94s - 777.12s] | SPEAKER_06   | ont même témoigné devant le Sénat pour dénoncer de graves problèmes de qualité de production.
+[777.84s - 780.82s] | SPEAKER_06   | Un mois plus tard, le patron de Boeing, depuis remercié,
+[781.12s - 787.62s] | SPEAKER_06   | avait lui aussi été entendu en présence des proches des victimes des crashes de 737 MAX 8 en 2018 et 2019.
+[788.20s - 789.78s] | SPEAKER_06   | Il avait même présenté ses excuses.
+[790.88s - 797.52s] | SPEAKER_06   | Malgré le vote massif des salariés, la nouvelle direction de Boeing se dit engagée dans des négociations.
+[798.24s - 802.92s] | SPEAKER_06   | En bloquant la production des avions de ligne les plus vendus, la grève, entrée en vigueur vendredi à minuit,
+[803.34s - 806.40s] | SPEAKER_06   | pourrait faire perdre des milliards de dollars aux groupes déjà en difficulté.
+[806.96s - 810.58s] | SPEAKER_06   | En 2008, les salariés avaient cessé le travail pendant 57 jours.
+[811.02s - 814.42s] | SPEAKER_22   | Et place à présent à notre Une francophone.
+[819.81s - 824.53s] | SPEAKER_22   | En France, le nouveau Premier ministre poursuit ses consultations en vue de composer son gouvernement.
+[824.53s - 828.25s] | SPEAKER_22   | Michel Barnier indique que les noms seront dévoilés la semaine prochaine.
+[828.47s - 834.89s] | SPEAKER_22   | En attendant, le président Emmanuel Macron est élu au Havre où il a été interpellé par un sympathisant de gauche.
+[835.03s - 838.15s] | SPEAKER_22   | Et c'est effectivement toute la question, du moins l'une des questions,
+[838.35s - 842.71s] | SPEAKER_22   | y aura-t-il des personnalités de gauche au sein de la nouvelle équipe gouvernementale ?
+[842.71s - 845.87s] | SPEAKER_22   | Précision dans notre consoeur de France Télévisions, Astrid Mezmorian.
+[847.18s - 850.22s] | SPEAKER_05   | Aux côtés de son ancien Premier ministre qui aimerait lui succéder,
+[850.76s - 853.46s] | SPEAKER_05   | Emmanuel Macron prend un bain de foule hier au crépuscule
+[853.46s - 857.16s] | SPEAKER_05   | lorsqu'un électeur de gauche l'interpelle sur la situation politique.
+[857.62s - 859.84s] | SPEAKER_13   | Le résultat des élections, quand même, il faut la respecter.
+[860.00s - 861.08s] | SPEAKER_13   | C'est la moindre des choses.
+[861.66s - 864.36s] | SPEAKER_13   | Vous êtes l'otage du Rassemblement National.
+[864.60s - 866.32s] | SPEAKER_13   | Si on a fait ça une démocratie...
+[866.32s - 867.60s] | SPEAKER_13   | Il n'y a pas d'otage.
+[867.64s - 869.18s] | SPEAKER_13   | C'est une démocratie, on essaie d'écouter tout le monde.
+[869.42s - 871.32s] | SPEAKER_13   | Vous avez un prétexte qui est très fragmenté,
+[871.74s - 873.30s] | SPEAKER_13   | mais qui correspond aux opinions des gens.
+[874.06s - 876.92s] | SPEAKER_05   | Michel Barnier, lui, promet toujours un gouvernement élargi.
+[876.92s - 878.90s] | SPEAKER_05   | A droite, certains s'y voient déjà,
+[879.18s - 880.84s] | SPEAKER_05   | comme Laurent Wauquiez ou Bruno Retailleau.
+[880.84s - 884.16s] | SPEAKER_05   | A gauche, en revanche, les candidatures manquent cruellement à l'appel.
+[884.72s - 888.98s] | SPEAKER_05   | Ce matin encore, Stéphane Le Foll, ancien ministre socialiste, répond non merci.
+[889.74s - 895.84s] | SPEAKER_04   | Michel Barnier qui m'a appelé pour me proposer de rejoindre son équipe gouvernementale.
+[895.96s - 899.14s] | SPEAKER_04   | On a eu une petite discussion et je lui ai dit que non, je ne serai pas ministre.
+[900.40s - 904.76s] | SPEAKER_04   | Et en même temps, je lui ai souhaité quand même beaucoup de courage dans la période.
+[905.36s - 907.36s] | SPEAKER_05   | Qui, pour incarner la jambe gauche ?
+[907.36s - 912.46s] | SPEAKER_05   | D'autres socialistes, tels que Carole Delga ou Karim Bouamran, ont déjà écarté cette perspective.
+[913.18s - 917.80s] | SPEAKER_05   | Reçu hier à Annecy par les parlementaires LR, le Premier ministre leur glisse en aparté.
+[918.22s - 919.82s] | SPEAKER_05   | Matignon sera votre maison.
+[920.28s - 923.52s] | SPEAKER_05   | Formule qui fait bondir l'aile gauche de feu la majorité macroniste.
+[923.82s - 924.96s] | SPEAKER_05   | Elle redoute un virage à droite.
+[924.96s - 927.30s] | SPEAKER_03   | Je sais pourquoi je me suis engagé.
+[927.92s - 931.22s] | SPEAKER_03   | Ce n'est pas pour qu'on aille faire des emplettes dans le programme du Rassemblement national.
+[931.90s - 936.40s] | SPEAKER_03   | Évidemment, nous ne sommes pas majoritaires, mais je souhaite que cette ligne politique soit intégrée.
+[936.72s - 939.16s] | SPEAKER_03   | Et je suis sûr qu'il le fera. C'est son intérêt, c'est l'intérêt de la France.
+[939.58s - 944.28s] | SPEAKER_05   | Le gouvernement est promis pour la semaine prochaine, quelle que soit la composition de l'équipe finale,
+[944.64s - 947.40s] | SPEAKER_05   | Michel Barnier est toujours à la manœuvre pour éviter la censure.
+[948.94s - 951.92s] | SPEAKER_22   | Les suites à présent des accusations contre l'abbé Pierre en France.
+[952.24s - 956.86s] | SPEAKER_22   | Accusation d'agression sexuelle avec ses 17 nouveaux témoignages recueillis depuis juillet.
+[957.46s - 963.26s] | SPEAKER_22   | La déception, le traumatisme sont aujourd'hui à la hauteur de l'estime que les Français avaient pour l'abbé Pierre,
+[963.38s - 967.76s] | SPEAKER_22   | qui est par ailleurs venu au secours des mal logés et à œuvrer pour les protéger.
+[967.98s - 971.34s] | SPEAKER_22   | Certaines communes avaient donné son nom à des rues, à des bâtiments.
+[971.58s - 973.44s] | SPEAKER_22   | Elles n'ont pas tardé à les débaptiser.
+[973.68s - 975.86s] | SPEAKER_22   | Reportage signé Jules Longchamp et Antoine Morel.
+[976.98s - 979.48s] | SPEAKER_08   | Un bandeau noir pour gommer un héritage.
+[979.68s - 983.88s] | SPEAKER_08   | Si son visage ornait certains murs, son nom indiquait des dizaines de rues.
+[984.32s - 988.32s] | SPEAKER_08   | Depuis les accusations d'agression sexuelle, la figure de l'abbé Pierre est rejetée.
+[988.92s - 991.84s] | SPEAKER_21   | Cet homme-là doit être rayé des tablettes.
+[992.10s - 993.48s] | SPEAKER_21   | Ces gens-là, on ne peut pas les glorifier.
+[993.62s - 996.34s] | SPEAKER_21   | Je suis désolée, ce n'est pas en tout cas les valeurs que j'ai envie de donner à mes enfants.
+[996.34s - 999.18s] | SPEAKER_23   | L'abbé Pierre sera toujours l'abbé Pierre par rapport à Emmaüs.
+[999.72s - 1000.42s] | SPEAKER_23   | Voilà ce qu'il a fait.
+[1000.88s - 1003.50s] | SPEAKER_23   | Mais malheureusement, le côté négatif la ressort.
+[1003.78s - 1005.58s] | SPEAKER_23   | Donc on n'a pas à lui rendre hommage.
+[1006.10s - 1008.74s] | SPEAKER_08   | À Neuil, les objets communes de 5500 habitants,
+[1009.10s - 1011.94s] | SPEAKER_08   | le collège fait partie des 14 établissements scolaires de France
+[1011.94s - 1014.16s] | SPEAKER_08   | qui porte le nom du fondateur d'Emmaüs.
+[1014.62s - 1019.58s] | SPEAKER_08   | Une dénomination et une fresque à l'entrée dont la directrice veut absolument se débarrasser.
+[1019.92s - 1023.50s] | SPEAKER_05   | Je souhaite que le collège, le collège Abbé Pierre actuellement, change de nom.
+[1024.30s - 1029.68s] | SPEAKER_08   | Deux mois après les premières révélations, cette décision ne fait pourtant pas l'unanimité chez les parents.
+[1030.12s - 1032.56s] | SPEAKER_18   | Ça aurait pu rester en état, ça n'aurait pas posé de soucis.
+[1032.84s - 1037.94s] | SPEAKER_20   | Si les révélations sont vraies, effectivement, je trouve que ce serait judicieux de les retirer.
+[1037.94s - 1044.86s] | SPEAKER_08   | – À Nintré, dans la Vienne, c'est une statue sur un rond-point que la mairie veut déboulonner, malgré le refus de l'artiste.
+[1044.94s - 1052.00s] | SPEAKER_10   | – Le nom Abbé Pierre, pour moi, ça ne sonne plus comme quelqu'un d'honorable, ça ne sonne plus comme quelqu'un qu'on peut mettre en haut de l'affiche.
+[1052.67s - 1061.43s] | SPEAKER_08   | – Autrefois lieu de pèlerinage, le centre Abbé Pierre à Estville est désormais fermé jusqu'à nouvel ordre. Insuffisant pour ses militants.
+[1061.43s - 1063.27s] | SPEAKER_01   | – C'est nous qui s'envoient.
+[1063.91s - 1066.69s] | SPEAKER_03   | Jusqu'à nouvel ordre de quoi ? Est-ce que les victimes elles-mêmes, c'est jusqu'à nouvel ordre ?
+[1066.69s - 1069.81s] | SPEAKER_03   | Ou est-ce que c'est la vie quand on a été victime de violences sexuelles ?
+[1069.81s - 1075.41s] | SPEAKER_08   | La fondation Abbé Pierre, qui elle aussi changera de nom, a finalement décidé de fermer définitivement ce mémorial.
+[1075.99s - 1081.99s] | SPEAKER_08   | En France, des centaines de lieux comme des rues, des jardins ou des bâtiments portent encore le nom de l'Abbé Pierre.
+[1083.52s - 1088.68s] | SPEAKER_22   | Les langues se délient au Groenland entre la fin des années 60 et le début des années 90.
+[1088.68s - 1094.28s] | SPEAKER_22   | Plus de 4500 jeunes Inuits ont subi une campagne de contraception forcée au stérilet.
+[1094.80s - 1100.10s] | SPEAKER_22   | Une campagne orchestrée par la puissance coloniale de l'époque, le Danemark, dans le but de limiter les naissances.
+[1100.62s - 1104.30s] | SPEAKER_22   | Aujourd'hui, le Groenland demande réparation. Le récit d'Antoine Delpierre.
+[1105.57s - 1113.07s] | SPEAKER_16   | Naya Liebert a beau être la première à avoir parlé, à avoir décrit plusieurs fois depuis ce qu'elle avait subi, rien n'y fait.
+[1113.75s - 1118.25s] | SPEAKER_16   | Raconter ce jour où, adolescente, elle fut sommée avec plusieurs autres filles de sa classe,
+[1118.55s - 1121.71s] | SPEAKER_16   | de se rendre chez le médecin, c'est encore une épreuve.
+[1123.57s - 1127.93s] | SPEAKER_02   | C'était très inconfortable de se voir demander d'écarter les jambes,
+[1128.37s - 1133.15s] | SPEAKER_02   | alors que je pouvais clairement voir que les outils étaient beaucoup trop grands pour mon corps de petite fille.
+[1136.12s - 1139.70s] | SPEAKER_02   | Mais à l'époque, je n'avais pas réalisé que c'était pour les femmes adultes.
+[1139.70s - 1146.49s] | SPEAKER_02   | Oui, c'était une expérience très violente lorsqu'il a pénétré avec son instrument.
+[1148.51s - 1159.41s] | SPEAKER_16   | Naya est l'une des 4500 jeunes Inuits qui, entre la fin des années 60 et le début des années 90, ont subi, sans leur consentement, la pose forcée d'un stérilet.
+[1159.85s - 1164.27s] | SPEAKER_16   | Un traumatisme à grande échelle, pourtant justifié à l'époque pour le Danemark.
+[1164.27s - 1171.75s] | SPEAKER_16   | Le royaume s'inquiète alors du fort taux de natalité au Groenland, cette immense terre arctique, son ancienne colonie,
+[1172.09s - 1176.31s] | SPEAKER_16   | devenue territoire à part entière dans les années 50, mais toujours sous sa tutelle.
+[1177.98s - 1182.70s] | SPEAKER_02   | En 1953, nous sommes devenus une partie intégrante du Danemark, une sorte de comté.
+[1183.28s - 1189.64s] | SPEAKER_02   | Sur le papier, nous sommes devenus égaux, mais d'après mon expérience, c'est à ce moment-là que la colonisation a commencé,
+[1189.64s - 1193.28s] | SPEAKER_02   | avec l'occupation de mon corps, de nos corps.
+[1194.36s - 1198.50s] | SPEAKER_16   | Naya pourra finalement mettre au monde son enfant, un fils.
+[1198.96s - 1201.64s] | SPEAKER_16   | Mais toutes n'ont pas eu cette délivrance pour pallier le trauma.
+[1202.28s - 1206.64s] | SPEAKER_16   | Sur les quelques 150 femmes qui ont porté plainte contre Copenhague en mars dernier,
+[1207.06s - 1212.08s] | SPEAKER_16   | la moitié d'entre elles sont devenues stériles à la suite des campagnes de contraception menées par le Danemark.
+[1212.56s - 1215.88s] | SPEAKER_16   | Et la majorité souffre de séquelles physiques et psychologiques.
+[1215.88s - 1221.36s] | SPEAKER_21   | C'est l'histoire actuelle. C'est pourquoi lorsque je rencontre des politiciens ou d'autres personnes qui me disent
+[1221.36s - 1225.24s] | SPEAKER_21   | « Tout cela appartient au passé », je réponds « Non, c'est le présent ».
+[1225.24s - 1229.50s] | SPEAKER_21   | Il s'agit d'une violation actuelle des droits des femmes et du Groenland en tant que société.
+[1230.22s - 1233.86s] | SPEAKER_16   | Le procès intenté par les victimes pourrait avoir lieu dès l'an prochain.
+[1234.28s - 1236.70s] | SPEAKER_16   | Et depuis le premier témoignage public il y a cinq ans,
+[1237.02s - 1242.44s] | SPEAKER_16   | la première ministre danoise s'est engagée à ce que la lumière soit faite sur cette campagne de contraception
+[1242.44s - 1248.12s] | SPEAKER_16   | qui, avec le dossier des adoptions forcées, affecte depuis longtemps les relations entre le Danemark
+[1248.12s - 1250.60s] | SPEAKER_16   | et les habitants de la plus grande île du monde.
+[1252.58s - 1255.98s] | SPEAKER_22   | Et direction le lagon de Wallis, à présent dans le Pacifique.
+[1256.18s - 1260.02s] | SPEAKER_22   | Pour le protéger, une aire marine a vu le jour, la toute première de la zone.
+[1260.50s - 1263.76s] | SPEAKER_22   | Et vous allez le voir, la sensibilisation se fait dès le plus jeune âge.
+[1265.30s - 1268.94s] | SPEAKER_15   | Palme aux pieds, tuba dans la bouche, et c'est parti pour le grand plongeon.
+[1271.62s - 1276.14s] | SPEAKER_15   | Ces collégiens de Wallis découvrent les profondeurs de leur lagon et sa population.
+[1278.44s - 1282.98s] | SPEAKER_12   | C'était bien, on a bien vu des gros coraux avec des poissons.
+[1283.10s - 1284.60s] | SPEAKER_12   | Un poisson que tu as reconnu ?
+[1284.60s - 1286.06s] | SPEAKER_12   | Oui, le poisson perroquet.
+[1286.06s - 1289.72s] | SPEAKER_15   | Une plus grande variété d'espèces qu'ailleurs dans le lagon.
+[1290.22s - 1294.84s] | SPEAKER_15   | Logique puisque ces collégiens nagent dans la première aire marine protégée de Wallis et Futuna.
+[1295.46s - 1299.12s] | SPEAKER_15   | Une zone de 2 km2, un projet de 4 ans et un constat.
+[1299.64s - 1302.90s] | SPEAKER_17   | Nous avons remarqué la rareté des poissons dans le lagon.
+[1303.50s - 1308.14s] | SPEAKER_17   | Donc il fallait choisir une zone de façon à sensibiliser la population,
+[1308.14s - 1312.64s] | SPEAKER_17   | de s'abstenir de pêcher, de façon à laisser les poissons frayer tranquillement,
+[1312.74s - 1315.78s] | SPEAKER_17   | de façon à repeupler correctement le lagon.
+[1316.06s - 1321.66s] | SPEAKER_15   | Un long travail de collaboration entre pêcheurs, autorités coutumières et établissements scolaires.
+[1322.08s - 1324.92s] | SPEAKER_15   | Car cette sensibilisation commence dès le plus jeune âge.
+[1325.70s - 1332.72s] | SPEAKER_18   | Ça leur permet de découvrir la faune et la flore, pourquoi il est nécessaire de protéger, de poser des interdictions à un moment donné.
+[1332.94s - 1336.16s] | SPEAKER_18   | C'est plus compliqué de sensibiliser les parents, voire les grands-parents.
+[1336.16s - 1337.84s] | SPEAKER_18   | Donc il faut commencer par les enfants.
+[1338.44s - 1341.88s] | SPEAKER_18   | Parce que comme le chef de village nous a dit, c'est l'avenir du fait noir.
+[1342.46s - 1345.26s] | SPEAKER_18   | Et effectivement, c'est pour eux que tout ça est mis en place.
+[1346.06s - 1350.04s] | SPEAKER_15   | Malgré son appauvrissement, le lagon reste la principale richesse des walisiens.
+[1350.50s - 1355.16s] | SPEAKER_15   | Une gestion durable s'impose pour garantir la pérennité de sa biodiversité.
+[1357.61s - 1364.07s] | SPEAKER_22   | A suivre sur TV5MONDE, notre grand angle consacré au Venezuela, mais d'abord place au Focus, entreprise avec Démet Korkmaz.
+[1377.00s - 1381.14s] | SPEAKER_19   | Bonjour et bienvenue à tous. Cette semaine dans Focus, nous allons parler de l'or.
+[1381.38s - 1387.90s] | SPEAKER_19   | Valeur refuge qui atteint des sommets depuis plusieurs mois et qui ne connaît aucun concurrent en temps de crise pour lui faire de l'ombre.
+[1387.90s - 1392.78s] | SPEAKER_19   | Elle est d'autant plus convoitée que les économies semblent gripper et les perspectives moroses.
+[1393.42s - 1398.24s] | SPEAKER_19   | L'or se nourrit de l'instabilité, si bien que même les banques centrales constituent leur bas de laine.
+[1398.60s - 1401.76s] | SPEAKER_19   | D'après le FMI, 34 000 tonnes sont détenues par les pays.
+[1402.22s - 1407.12s] | SPEAKER_19   | En détenir en grande quantité permet aussi à la Chine ou la Russie d'être moins dépendant du dollar.
+[1407.64s - 1411.72s] | SPEAKER_19   | Laurent Schwartz, président du comptoir national de l'or, nous explique son fonctionnement.
+[1413.72s - 1418.10s] | SPEAKER_07   | Les taux d'intérêt baissent, l'or monte.
+[1418.82s - 1424.46s] | SPEAKER_07   | Quand les taux d'intérêt baissent, cela veut dire que les actifs sont moins rémunérateurs.
+[1424.90s - 1427.22s] | SPEAKER_07   | Et à mesure que les actifs sont moins rémunérateurs,
+[1427.62s - 1431.56s] | SPEAKER_07   | autant se tourner vers l'or qui n'est pas rémunérateur,
+[1431.68s - 1434.60s] | SPEAKER_07   | il ne produit pas d'intérêt, mais il ne comporte aussi aucun risque.
+[1434.60s - 1438.80s] | SPEAKER_07   | Donc, quitte à ne pas avoir de rendement, autant ne pas avoir de risque.
+[1438.90s - 1444.44s] | SPEAKER_07   | Et donc, on se tourne vers l'or, l'or étant concurrence avec la rentabilité des autres actifs,
+[1444.50s - 1445.18s] | SPEAKER_07   | il est en compétition.
+[1445.18s - 1460.96s] | SPEAKER_07   | On a beaucoup parlé du bitcoin comme rival potentiel. L'or numérique est dit certain. Je ne crois pas que ce soit encore un égal. Le bitcoin a une volatilité très très forte que l'or n'a pas.
+[1460.96s - 1474.02s] | SPEAKER_07   | Le bitcoin est positivement corrélé au marché technologique américain, notamment quand le Nasdaq chute, le bitcoin chute, alors que l'or augmente, a tendance à augmenter.
+[1474.44s - 1485.56s] | SPEAKER_07   | Quand les marchés baissent, l'or s'appuie sur une histoire millénaire, un imaginaire et un rôle monétaire qu'utilisent les banques centrales.
+[1485.56s - 1493.08s] | SPEAKER_07   | Les banquiers centraux ne s'y trompent pas, ils détiennent de l'or parce que c'est vecteur de stabilité aussi pour leur réserve,
+[1494.16s - 1497.46s] | SPEAKER_07   | avec, suivant les pays, un appétit plus ou moins marqué.
+[1497.46s - 1503.34s] | SPEAKER_07   | La Chine est devenue depuis 2012 le premier consommateur et producteur d'or dans le monde.
+[1504.78s - 1511.32s] | SPEAKER_07   | La Banque Centrale Américaine, la Réserve Fédérale Américaine détient plus de 8500 tonnes d'or,
+[1511.32s - 1520.60s] | SPEAKER_07   | Ce qui est le record, elle est numéro 1 dans le classement des détentions d'or par les banques centrales.
+[1520.74s - 1522.96s] | SPEAKER_07   | Sur les populations, c'est plus difficile à estimer.
+[1523.08s - 1529.48s] | SPEAKER_07   | On sait que la population indienne et chinoise sont des populations qui, culturellement, sont de grandes consommatrices d'or.
+[1530.02s - 1536.06s] | SPEAKER_07   | Elles consomment les deux tiers de la consommation de bijouterie joaillerie dans le monde.
+[1536.52s - 1539.96s] | SPEAKER_07   | Et la bijouterie joaillerie, c'est la moitié de la consommation d'or dans le monde.
+[1540.50s - 1543.54s] | SPEAKER_07   | Donc ce sont des pays et des cultures qui sont très consommateurs d'or.
+[1544.22s - 1548.14s] | SPEAKER_19   | Et puis sachez que le recyclage de l'or représente un quart de l'offre sur le marché,
+[1548.28s - 1553.60s] | SPEAKER_19   | une source non négligeable quand on sait que les teneurs contenues dans les gisements diminuent au fil des années.
+[1553.82s - 1555.62s] | SPEAKER_19   | Voilà, c'est la fin de ce Focus Entreprises.
+[1555.84s - 1556.72s] | SPEAKER_19   | Excellente suite de programme.
+[1556.90s - 1557.32s] | SPEAKER_19   | À vous tous.
+[1557.32s - 1587.49s] | SPEAKER_19   | Sous-titrage Société Radio-Canada

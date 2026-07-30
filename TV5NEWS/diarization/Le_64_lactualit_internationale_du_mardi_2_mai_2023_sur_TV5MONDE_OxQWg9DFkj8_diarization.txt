@@ -1,0 +1,320 @@
+INTERVALLE           | LOCUTEUR     | TEXTE
+----------------------------------------------------------------------------------------------------
+[000.82s - 003.64s] | SPEAKER_12   | Bienvenue sur TV5 Monde, ravie de vous retrouver.
+[004.74s - 007.50s] | SPEAKER_12   | Robert Badinter est notre invité exceptionnel.
+[007.62s - 013.88s] | SPEAKER_12   | L'ancien ministre français de la Justice nous dit pourquoi il faut traduire Vladimir Poutine en justice,
+[014.44s - 018.16s] | SPEAKER_12   | coupable de crimes d'agression pour avoir lancé la guerre en Ukraine.
+[019.62s - 026.12s] | SPEAKER_12   | Entre valeurs sûres et créations, le Canadien Alexandre Neff présente sa troisième saison à la tête de l'Opéra Garnier.
+[026.12s - 030.66s] | SPEAKER_12   | Il est l'invité de Patrick Simonin. Mais d'abord, l'info du 64.
+[031.49s - 045.53s] | SPEAKER_12   | D'après Washington, 20 000 combattants russes ont été tués en Ukraine au cours de ces 5 derniers mois.
+[045.69s - 048.67s] | SPEAKER_12   | La moitié de ces tués seraient issus des rangs du groupe Wagner.
+[048.95s - 051.85s] | SPEAKER_12   | Pour la plupart, ils étaient d'anciens prisonniers.
+[053.96s - 057.02s] | SPEAKER_12   | Chasse à l'homme au Texas pour retrouver un quintuple meurtrier.
+[057.30s - 061.46s] | SPEAKER_12   | Il a liquidé ses voisins qui se plaignaient du bruit de son fusil d'assaut dans le jardin.
+[061.92s - 066.16s] | SPEAKER_12   | Une prime de 80 000 dollars est offerte pour parvenir à le localiser.
+[066.16s - 074.04s] | SPEAKER_12   | lucas bressel devient le premier belge a remporté le titre de champion du monde de snooker et pourvu
+[074.04s - 079.04s] | SPEAKER_12   | qu'il ne soit pas français la presse britannique elle aussi s'extasie sur sa nouvelle idole qui
+[079.04s - 087.26s] | SPEAKER_12   | d'après elle boit autant qu'il joue au soudan une trêve du 4 au 11 mai est annoncé par les
+[087.26s - 091.68s] | SPEAKER_12   | autorités sud soudanaises les deux généraux auraient accepté de nommer chacun leurs
+[091.68s - 096.94s] | SPEAKER_12   | représentants pour ouvrir la voie des pourparlers de paye une information à prendre avec des
+[096.94s - 100.92s] | SPEAKER_12   | Des pincettes jusqu'à présent, les cessez-le-feu annoncés, n'ont jamais vraiment été respectés.
+[101.00s - 105.66s] | SPEAKER_12   | Ils ont permis tout juste à la population un peu de répit, le temps de fuir.
+[105.80s - 109.74s] | SPEAKER_12   | Pour ceux qui le peuvent, ils sont plus de 100 000 à avoir franchi la frontière.
+[110.08s - 111.72s] | SPEAKER_12   | Luna Gueye, pas d'en...
+[111.72s - 115.60s] | SPEAKER_12   | Sur ces images amateurs, le chaos est total.
+[116.26s - 120.08s] | SPEAKER_17   | À l'hôpital Alban Jadet de Khartoum, les civils affluent par dizaines.
+[120.08s - 124.58s] | SPEAKER_17   | Les médecins complètement débordés manquent de lits pour accueillir les nombreux blessés.
+[125.36s - 128.98s] | SPEAKER_17   | Preuve que la situation est devenue ingérable, cette autre vidéo.
+[129.28s - 131.90s] | SPEAKER_17   | On y voit des hommes quitter un bâtiment avec des liasses de billets.
+[132.42s - 133.98s] | SPEAKER_17   | Ils viennent de piller une banque.
+[134.92s - 138.92s] | SPEAKER_17   | Après deux semaines d'affrontements, les combats acharnés se poursuivent au Soudan,
+[139.32s - 141.84s] | SPEAKER_17   | en dépit d'une trêve constamment violée.
+[142.60s - 147.08s] | SPEAKER_17   | Face à cette situation, l'ONU s'inquiète de ce qu'elle qualifie de catastrophe humanitaire
+[147.08s - 149.60s] | SPEAKER_17   | et déplore le manque d'aide internationale.
+[149.60s - 163.68s] | SPEAKER_18   | « Aux côtés des gouvernements et des partenaires, le HCR, l'Agence des Nations Unies pour les Réfugiés, a établi un chiffre initial de plus de 800 000 réfugiés et rapatriés qui pourraient fuir le Soudan vers les pays voisins. »
+[163.68s - 170.98s] | SPEAKER_17   | Selon un bilan largement sous-évalué, ces combats meurtriers ont déjà fait plus de 500 morts, principalement à Khartoum et au Darfour.
+[171.38s - 178.76s] | SPEAKER_17   | Ils ont provoqué le déplacement de 330 000 personnes à l'intérieur même du pays et déjà poussé 100 000 autres à traverser la frontière.
+[180.48s - 184.76s] | SPEAKER_12   | Ukrainiens et Russes payent au prix fort le sort de la ville stratégique de Barkhmout,
+[184.86s - 186.04s] | SPEAKER_12   | qui n'est plus qu'une ruine.
+[186.30s - 189.96s] | SPEAKER_12   | Et toujours cette question, combien sont morts au combat ?
+[189.96s - 192.38s] | SPEAKER_12   | Côté Russes, ce sont des condamnés dans les rangs de Wagner,
+[192.54s - 196.52s] | SPEAKER_12   | qui auraient servi de chair à canon, d'après des informations délivrées par le Pentagone.
+[196.86s - 198.56s] | SPEAKER_12   | Lou Bureau nous donne plus de précisions.
+[201.00s - 204.04s] | SPEAKER_11   | Cette route est vitale pour l'armée ukrainienne.
+[204.04s - 207.96s] | SPEAKER_11   | C'est une des dernières pour accéder à la ville de Barkhmout.
+[207.96s - 212.36s] | SPEAKER_11   | Au loin, des colonnes de fumée, un paysage apocalyptique.
+[213.00s - 215.52s] | SPEAKER_11   | La ville est pilonnée nuit et jour.
+[216.51s - 219.35s] | SPEAKER_11   | Les Ukrainiens, retranchés dans les derniers quartiers ouest,
+[219.81s - 223.99s] | SPEAKER_11   | reçoivent la visite surprise du général Sersky, commandant des forces terrestres.
+[226.79s - 228.91s] | SPEAKER_06   | Nous continuons, malgré toutes les prévisions à tenir,
+[229.05s - 233.05s] | SPEAKER_06   | Barkhmout, détruisant Wagner et les unités les plus expérimentées de l'armée russe.
+[233.87s - 237.49s] | SPEAKER_06   | Et puis, nous donnons à nos réservistes du temps pour se préparer à d'autres actions.
+[238.05s - 244.49s] | SPEAKER_11   | La situation est difficile, mais Washington l'assure,
+[244.65s - 248.53s] | SPEAKER_11   | la Russie paie un prix très lourd pour ses offensives au succès limité.
+[249.13s - 253.21s] | SPEAKER_11   | Depuis décembre, près de 80 000 soldats russes auraient été blessés
+[253.21s - 257.61s] | SPEAKER_11   | et au moins 20 000 tués, dont plus de la moitié dans les rangs de Wagner.
+[258.47s - 262.33s] | SPEAKER_07   | La majorité étaient des condamnés russes qui ont été jetés au combat à Bakhmout
+[262.33s - 265.39s] | SPEAKER_07   | sans entraînement suffisant, sans leadership au combat
+[265.39s - 267.97s] | SPEAKER_07   | ou tout sens de commandement organisationnel.
+[269.03s - 273.47s] | SPEAKER_11   | Wagner, dont le chef, Yevgeny Prigozhin, est lui aussi près de Barmout.
+[273.75s - 278.55s] | SPEAKER_11   | Dans une vidéo relayée par son service de presse, il fait le tour des équipements militaires.
+[279.15s - 283.57s] | SPEAKER_11   | Et ce qui manque à sa milice, selon lui, ce ne sont pas les armes, mais les munitions.
+[284.05s - 289.73s] | SPEAKER_04   | Si nous prenons une armée hypothétique de 30 000 hommes, alors ça représente 300 tonnes de munitions.
+[289.73s - 295.25s] | SPEAKER_04   | Ça veut dire 10 kg par personne et par jour. On ne nous donne pas plus d'un tiers de cela.
+[295.85s - 299.95s] | SPEAKER_11   | Les munitions, c'est la bataille invisible qui se joue entre les deux armées.
+[300.43s - 303.65s] | SPEAKER_11   | Moscou en a cruellement besoin pour continuer ses attaques.
+[304.17s - 309.69s] | SPEAKER_11   | Et Kiev, de son côté, doit stocker en nombre suffisant avant de lancer sa grande contre-offensive.
+[310.31s - 313.53s] | SPEAKER_11   | Une opération que l'état-major ukrainien annonce imminente.
+[314.11s - 320.13s] | SPEAKER_11   | Sur le terrain, les soldats se disent prêts, mais aucun d'eux ne sait quand, ni où exactement, elle débutera.
+[322.67s - 324.79s] | SPEAKER_12   | Des tirs de roquettes entre Gaza et Israël.
+[324.93s - 330.61s] | SPEAKER_12   | Ces échanges font suite à la mort d'un haut responsable palestinien du djihad islamique, Kader Adnan.
+[330.77s - 333.15s] | SPEAKER_12   | 45 ans, il était emprisonné en Israël.
+[333.25s - 336.17s] | SPEAKER_12   | Il a succombé après 80 jours de grève de la faim.
+[336.85s - 339.09s] | SPEAKER_12   | Correspondance à Jérusalem, Claire Duhamel.
+[339.73s - 343.37s] | SPEAKER_15   | Pour les Palestiniens, Kader Adnan, c'était un symbole de leur résistance.
+[343.37s - 347.45s] | SPEAKER_15   | Un charismatique leader de 45 ans, affilié au djihad islamique,
+[347.79s - 350.95s] | SPEAKER_15   | un mouvement considéré comme terroriste par plusieurs pays.
+[350.95s - 355.07s] | SPEAKER_15   | Il est donc décédé ce matin des suites de 86 jours de grève de la faim.
+[355.53s - 358.95s] | SPEAKER_15   | Il avait aussi refusé des soins médicaux qui lui étaient proposés.
+[359.95s - 362.35s] | SPEAKER_15   | Il protestait contre sa détention administrative,
+[362.97s - 366.77s] | SPEAKER_15   | qui est une mesure qui permet aux Israéliens d'emprisonner des Palestiniens
+[366.77s - 372.43s] | SPEAKER_15   | sans inculpation et sans jugement, et ce pendant plusieurs mois, voire plusieurs années.
+[372.91s - 377.09s] | SPEAKER_15   | Le Premier ministre palestinien Mohamed Chitaïe parle d'un homicide volontaire.
+[377.37s - 378.29s] | SPEAKER_15   | On écoute sa déclaration.
+[378.29s - 389.85s] | SPEAKER_04   | « Le cabinet palestinien tient l'occupation israélienne, les autorités pénitentiaires et toutes ses agences entièrement responsables du martyr de Kader Hanan.
+[390.09s - 408.27s] | SPEAKER_04   | Et nous considérons qu'il s'agit d'un homicide volontaire en rejetant sa demande de libération, en le négligeant sur le plan médical et en le maintenant dans sa cellule malgré la gravité de son état de santé. »
+[408.27s - 415.11s] | SPEAKER_15   | Le ministre de la Sécurité nationale, Itamar Ben Gvir, a parlé d'une tolérance zéro envers les grèves de la faim.
+[415.59s - 422.01s] | SPEAKER_15   | Tandis que depuis Gaza, depuis le début de la journée, des dizaines de roquettes ont été tirées sur le territoire israélien.
+[422.43s - 428.13s] | SPEAKER_15   | Selon le porte-parole de la police, cinq d'entre elles ont atteint le sol, la plupart dans la ville de Sderot.
+[428.27s - 433.51s] | SPEAKER_15   | Il y a des dégâts matériels légers, un blessé selon les autorités israéliennes.
+[433.51s - 439.31s] | SPEAKER_15   | Et puis, depuis le début de la journée, les Palestiniens ont fait grève pour rendre hommage à Rader Adnan.
+[439.65s - 442.99s] | SPEAKER_15   | Il est le premier Palestinien à décéder des suites d'une grève de la faim.
+[444.26s - 448.04s] | SPEAKER_12   | L'État d'Israël va bientôt célébrer ses 75 ans d'existence.
+[448.16s - 454.98s] | SPEAKER_12   | La fin du mandat britannique, le 14 mai 1948, va profondément bouleverser le destin des personnes qui vivent sur cette terre.
+[455.40s - 459.94s] | SPEAKER_12   | Vous allez le voir, l'événement reste présent dans la mémoire collective palestinienne en tant que Nakba,
+[459.94s - 465.66s] | SPEAKER_12   | ce qui signifie le déplacement forcé de 700 000 Palestiniens à la création de l'État d'Israël.
+[466.00s - 466.88s] | SPEAKER_12   | Anaïs Furtad.
+[468.25s - 471.87s] | SPEAKER_16   | Un cri du cœur. Nous reviendrons, écrit en arabe.
+[472.53s - 477.37s] | SPEAKER_16   | Ibti Hache, 88 ans, tient dans sa main l'espoir d'un retour sur la terre qu'elle chérit.
+[478.17s - 481.63s] | SPEAKER_16   | Cette Palestinienne et sa famille ont fui leur maison à Jaffa,
+[482.27s - 487.91s] | SPEAKER_16   | aujourd'hui intégrée à la métropole de Tel Aviv, au moment de la proclamation de l'indépendance d'Israël.
+[487.91s - 494.27s] | SPEAKER_14   | « Nous avons été les premiers à vivre dans le camp d'Al-Shati en 1951 ou 1952.
+[494.63s - 498.51s] | SPEAKER_14   | Les portes et les fenêtres étaient faites de boîtes de gui, du beurre clarifié.
+[498.89s - 501.68s] | SPEAKER_14   | Il n'y avait ni eau ni électricité. »
+[501.68s - 505.28s] | SPEAKER_16   | En territoire palestinien, les habitants ne commémorent pas le 14,
+[505.70s - 511.56s] | SPEAKER_16   | mais le 15 mai 1948, gravés dans leur mémoire comme la Nakba, la catastrophe en arabe.
+[512.24s - 516.82s] | SPEAKER_16   | Pendant la guerre de 48-49, environ 760 000 Palestiniens
+[516.82s - 519.84s] | SPEAKER_16   | disent avoir été poussés sur les routes pour fuir les combats.
+[520.44s - 521.50s] | SPEAKER_16   | Ce qu'Israël dément.
+[522.26s - 524.16s] | SPEAKER_16   | Oum livre sa vérité.
+[525.05s - 528.55s] | SPEAKER_20   | Quand la Nakba a commencé, les Juifs ont attaqué le pays.
+[528.95s - 531.37s] | SPEAKER_20   | Et ils ont attaqué un village appelé Der Yassin.
+[531.61s - 536.41s] | SPEAKER_20   | Les personnes âgées, les jeunes femmes, les femmes enceintes et les enfants ont tous été tués.
+[537.52s - 539.24s] | SPEAKER_20   | La situation était déplorable.
+[539.54s - 541.34s] | SPEAKER_20   | Nous sommes partis au prix de notre sang.
+[541.34s - 546.20s] | SPEAKER_16   | Mais jusqu'à aujourd'hui, je n'ai oublié aucun morceau ou centimètre de mon pays.
+[546.20s - 552.69s] | SPEAKER_16   | Des terres convoitées, acquises par les Israéliens il y a près de 75 ans.
+[553.41s - 556.95s] | SPEAKER_16   | Aujourd'hui, le droit au retour reste une revendication palestinienne
+[556.95s - 560.15s] | SPEAKER_16   | qui se transmet de génération en génération.
+[561.11s - 564.75s] | SPEAKER_13   | Peut-être que je retournerai à Jaffa ou dans nos maisons à l'aide.
+[565.53s - 567.51s] | SPEAKER_13   | Peut-être mes petits-enfants ou mes enfants.
+[568.57s - 569.95s] | SPEAKER_13   | Mais nous reviendrons certainement.
+[570.47s - 573.19s] | SPEAKER_13   | Mais quand et comment, Dieu seul le sait.
+[573.19s - 581.30s] | SPEAKER_16   | Hier, près de 800 000. Les Arabes de Palestine sont aujourd'hui près de 6 millions de réfugiés, selon les Nations unies.
+[581.90s - 588.20s] | SPEAKER_16   | Répartis entre la Cisjordanie occupée, la bande de Gaza, la Jordanie, le Liban et la Syrie.
+[589.90s - 593.36s] | SPEAKER_12   | La police du Texas a lancé depuis hier une vaste chasse à l'homme.
+[593.48s - 597.94s] | SPEAKER_12   | Le suspect est accusé d'avoir tué cinq personnes, dont un enfant de 9 ans.
+[598.06s - 602.06s] | SPEAKER_12   | Il n'a pas supporté que ses voisins se plaignent du bruit de son fusil d'assaut.
+[602.06s - 613.30s] | SPEAKER_11   | C'est l'homme le plus recherché du Texas. Sa photo a déjà fait le tour des États-Unis. Francisco Ropesa est suspecté d'avoir tué cinq personnes.
+[613.30s - 623.30s] | SPEAKER_11   | La police et le FBI ont lancé une gigantesque chasse à l'homme car depuis deux jours, Francisco Ropesa est introuvable et il est considéré comme armé et dangereux.
+[623.30s - 636.76s] | SPEAKER_03   | « J'aimerais annoncer que le FBI offre 25 000 dollars supplémentaires pour l'appréhension de ce sujet. Ainsi, cela porte le montant total de la récompense à 80 000 dollars.
+[637.72s - 651.68s] | SPEAKER_03   | Si quelqu'un, que vous soyez ici, dans ce comté ou dans l'état du Texas ou dans le pays, a des informations, nous vous demandons de bien vouloir appeler le FBI. »
+[651.68s - 656.32s] | SPEAKER_11   | Les victimes sont des voisins du quartier de Cleveland, où Francisco Oropesa habitait.
+[656.88s - 663.96s] | SPEAKER_11   | Selon les premiers éléments de l'enquête, ce dernier s'exerçait au tir au fusil semi-automatique dans son jardin, en plein milieu de la nuit.
+[664.56s - 669.94s] | SPEAKER_11   | Ses voisins se seraient plaints du tapage nocturne. Il aurait alors froidement retourné son arme contre eux.
+[670.48s - 673.76s] | SPEAKER_11   | Wilson Garcia était là. Il a perdu sa femme et son fils.
+[676.96s - 679.72s] | SPEAKER_04   | Je n'ai pas de mots pour décrire ce qui s'est passé.
+[679.72s - 685.22s] | SPEAKER_04   | Nous sommes, c'est comme si ma femme était encore vivante, mais en même temps, elle ne l'est plus.
+[686.26s - 688.24s] | SPEAKER_04   | Ce qui s'est passé était horrible et effroyable.
+[689.24s - 693.86s] | SPEAKER_04   | J'ai survécu à ça juste parce que, miraculeusement, j'ai réussi à m'échapper.
+[696.54s - 698.76s] | SPEAKER_11   | Un drame dans ce quartier pourtant paisible.
+[699.28s - 705.38s] | SPEAKER_11   | La police a expliqué ne pas avoir de pistes solides sur l'endroit où Francisco Oropesa pourrait se cacher.
+[705.88s - 707.04s] | SPEAKER_11   | Les habitants sont inquiets.
+[709.94s - 714.90s] | SPEAKER_07   | C'est très boisé ici. Il y a des endroits abandonnés dans lesquels ils pourraient se trouver.
+[715.42s - 718.02s] | SPEAKER_07   | Ils pourraient avoir des amis ici qui le cachent.
+[718.42s - 722.98s] | SPEAKER_07   | C'est effrayant parce que l'école vient de commencer lundi et ils ne l'ont toujours pas retrouvé.
+[726.36s - 731.12s] | SPEAKER_11   | Près de 250 agents locaux et fédéraux sont à la recherche de Francisco Oropesa.
+[731.78s - 737.68s] | SPEAKER_11   | Depuis le début de l'année, d'après une ONG de contrôle des armes, 185 fusillades ont eu lieu aux Etats-Unis.
+[737.68s - 743.92s] | SPEAKER_12   | ces déclarations sont toujours scrutés à la loupe le président de la cop 28 a
+[743.92s - 747.76s] | SPEAKER_12   | présenté ses ambitions pour la transition énergétique le sultan ahmed
+[747.76s - 751.64s] | SPEAKER_12   | el jabber s'est exprimé ce mardi à berlin lors d'une rencontre sur le
+[751.64s - 759.31s] | SPEAKER_12   | climat il veut tripler la capacité des énergies renouvelables d'ici 2030
+[759.87s - 764.27s] | SPEAKER_09   | c'est un moment de clarté auquel nous devons tous faire face en toute honnêteté
+[764.27s - 768.39s] | SPEAKER_09   | nous constatons déjà les impacts de l'élévation du niveau de la mer
+[768.39s - 774.39s] | SPEAKER_09   | des récoltes gâchées de l'insécurité alimentaire de l'eau et de l'énergie
+[774.39s - 786.80s] | SPEAKER_09   | tout le monde est touché et les communautés les plus vulnérables du sud mondial ceux qui
+[786.80s - 796.26s] | SPEAKER_07   | ont le moins contribué au changement climatique sont les plus touchés le sud de l'espagne est
+[796.26s - 802.08s] | SPEAKER_12   | Connue pour être le potager de l'Europe, une agriculture en péril en raison des sécheresses à répétition.
+[802.32s - 804.06s] | SPEAKER_12   | Le tâche n'arrive plus à se remplir.
+[804.54s - 810.38s] | SPEAKER_12   | Depuis 40 ans, son eau sert à irriguer les exploitations où fruits et légumes poussent été comme hiver.
+[810.80s - 812.94s] | SPEAKER_12   | Mais ce modèle est désormais intenable.
+[813.12s - 814.26s] | SPEAKER_12   | Philippine de Claire-Montenayre.
+[815.91s - 821.06s] | SPEAKER_02   | Dans le sud-est de l'Espagne, des cultures intensives à perte de vue.
+[821.74s - 826.10s] | SPEAKER_02   | Cette région semi-désertique est la plus grande productrice de fruits et légumes en Europe.
+[826.10s - 831.06s] | SPEAKER_02   | Un miracle rendu possible par la construction de cette gigantesque infrastructure.
+[831.86s - 839.10s] | SPEAKER_02   | Le Trasvasé Tadjo Segura, un ouvrage long de 300 kilomètres où se mêlent canaux, tunnels, aqueducs et réservoirs.
+[839.88s - 844.54s] | SPEAKER_02   | Sa mission, dévier une partie des eaux du tâche vers les terres agricoles du Levant.
+[845.16s - 847.42s] | SPEAKER_02   | Un fonctionnement aujourd'hui remis en cause.
+[848.04s - 854.14s] | SPEAKER_02   | Pour lutter contre la sécheresse, le gouvernement a décidé en février de baisser de 30% les transferts d'eau du tâche.
+[854.14s - 861.16s] | SPEAKER_02   | Les agriculteurs sont inquiets. Francisco Abelaneda est propriétaire de 300 hectares de culture à Totana.
+[862.39s - 867.67s] | SPEAKER_09   | On ne sait pas si on pourra conserver ces emplois si on n'a pas d'eau et qu'on ne peut plus cultiver les terres.
+[868.21s - 870.21s] | SPEAKER_09   | Il faudra malheureusement réduire les effectifs.
+[872.11s - 878.45s] | SPEAKER_02   | La réforme pourrait entraîner l'abandon de 12 200 hectares de culture, soit une perte de 15 000 emplois.
+[879.03s - 882.97s] | SPEAKER_02   | Le plan du gouvernement doit permettre de faire remonter le niveau du tâche.
+[882.97s - 889.81s] | SPEAKER_02   | Le débit du fleuve a déjà baissé de 12% et pourrait chuter jusqu'à 40% à l'horizon 2050.
+[890.87s - 895.53s] | SPEAKER_02   | Alcocer est situé près des réservoirs où est pompée l'eau envoyée vers le sud-est.
+[896.05s - 901.63s] | SPEAKER_02   | Les habitants estiment que leur territoire a été sacrifié au profit des agriculteurs du Levant.
+[902.97s - 905.53s] | SPEAKER_07   | En regardant ici, on ne voit que la rivière.
+[906.03s - 909.65s] | SPEAKER_07   | Mais la terre est fissurée, fissurée comme si c'était un désert.
+[909.65s - 912.89s] | SPEAKER_07   | C'est une honte, parce que c'était la zone la plus fertile.
+[914.13s - 918.65s] | SPEAKER_02   | Comment maintenir une agriculture compétitive tout en préservant le fleuve ?
+[918.65s - 923.65s] | SPEAKER_02   | Le gouvernement promet de développer les alternatives, comme la désalinisation d'eau de mer.
+[924.15s - 928.77s] | SPEAKER_02   | Une solution coûteuse et gourmande en électricité qui laisse les agriculteurs sceptiques.
+[929.39s - 932.81s] | SPEAKER_02   | Pour les écologistes espagnols, c'est tout un système qu'il faut revoir.
+[932.81s - 938.71s] | SPEAKER_03   | Le fait de dépendre de ressources extérieures peut être une solution temporaire,
+[938.71s - 941.39s] | SPEAKER_11   | Mais sur le plan hydrologique, ce n'est pas viable.
+[942.33s - 947.21s] | SPEAKER_02   | L'Espagne, potager de l'Europe, une page qui pourrait bientôt se refermer.
+[948.81s - 953.29s] | SPEAKER_12   | Les hippopotames de Pablo Escobar, contrairement à leur maître, ils se portent comme un charme.
+[953.79s - 958.93s] | SPEAKER_12   | Depuis la mort du narcotrafiquant, il y a exactement 30 ans, ces animaux vivent en totale liberté.
+[959.13s - 964.99s] | SPEAKER_12   | Ils se sont beaucoup reproduits, au point de représenter désormais un danger pour la sécurité des habitants.
+[965.55s - 966.33s] | SPEAKER_12   | Anaïs Furtad.
+[967.67s - 972.35s] | SPEAKER_16   | Des silhouettes arrondies, des hippopotames dans les eaux du fleuve Magdalena.
+[973.13s - 976.59s] | SPEAKER_16   | Plus de 160 mammifères vivent en liberté dans le nord de la Colombie,
+[977.21s - 979.91s] | SPEAKER_16   | le plus grand troupeau hors du continent africain.
+[980.67s - 986.11s] | SPEAKER_16   | À la tombée de la nuit, ils suscitent la curiosité des riverains lorsqu'ils sortent pour s'alimenter.
+[987.76s - 991.42s] | SPEAKER_09   | Comme nous, ils font désormais partie de la ville.
+[991.42s - 994.42s] | SPEAKER_09   | Ils sont comme des mascottes.
+[994.42s - 1001.98s] | SPEAKER_02   | « C'est comme si nous étions en Afrique. C'est quelque chose que seules quelques personnes ont le privilège d'avoir. »
+[1001.98s - 1005.84s] | SPEAKER_16   | Un privilège dont il était le seul à pouvoir s'enorgueillir en Colombie.
+[1006.42s - 1016.46s] | SPEAKER_16   | À la fin des années 80, Pablo Escobar, célèbre baron de la drogue, avait agrémenté le zoo de son hacienda, au sud-est de Medellín, d'une poignée d'hippopotames.
+[1017.18s - 1023.00s] | SPEAKER_16   | Ces animaux, laissés en liberté depuis sa mort en 1993, se sont rapidement reproduits.
+[1023.00s - 1026.26s] | SPEAKER_16   | Un phénomène devenu attraction touristique.
+[1027.82s - 1032.54s] | SPEAKER_16   | Mais dans cette région, les imposantes herbivores sont adorées autant que redoutées.
+[1033.16s - 1038.92s] | SPEAKER_16   | Dangereux pour la faune locale, à l'instar du lamentin, une espèce menacée, mais aussi et surtout pour l'homme.
+[1039.62s - 1042.10s] | SPEAKER_16   | L'hippopotame défend son territoire coûte que coûte.
+[1042.54s - 1046.04s] | SPEAKER_16   | Il peut peser jusqu'à 3 tonnes et courir jusqu'à 30 km heure.
+[1046.66s - 1051.82s] | SPEAKER_16   | Ses divagations nocturnes le mènent parfois à causer des accidents sur les autoroutes colombiennes.
+[1051.82s - 1062.68s] | SPEAKER_11   | Il n'y a pas de solution définitive. Il y a des alternatives de gestion que nous avons proposées comme la possibilité de relocaliser les hippopotames dans des eaux nationaux et internationaux.
+[1063.50s - 1068.30s] | SPEAKER_16   | Une solution préférée à la stérilisation ou à la chasse par les autorités colombiennes.
+[1068.90s - 1077.30s] | SPEAKER_16   | Quelques 70 hippopotames pourraient être transférés vers l'Inde et le Mexique alors que l'espèce a été déclarée invasive dans le pays l'an dernier.
+[1078.04s - 1081.64s] | SPEAKER_16   | Selon les chercheurs, l'héritage encombrant de Pablo Escobar
+[1081.64s - 1085.80s] | SPEAKER_16   | pourrait atteindre le millier de spécimens d'ici à 2035.
+[1086.98s - 1090.94s] | SPEAKER_12   | En Afrique du Sud, les morsures de serpents font des milliers de victimes chaque année.
+[1091.06s - 1093.24s] | SPEAKER_12   | La plupart d'entre elles sont traitées à temps,
+[1093.40s - 1096.78s] | SPEAKER_12   | mais le pays connaît une pénurie de sérums anti-venins.
+[1096.96s - 1099.54s] | SPEAKER_12   | Reportage Gabriel Porometo et Joséphine Klockner.
+[1100.40s - 1102.46s] | SPEAKER_05   | C'est un chien qui a été mordu.
+[1103.16s - 1105.90s] | SPEAKER_05   | Le seul symptôme, c'est ses pas de bive qui sont très gonflés.
+[1106.32s - 1107.70s] | SPEAKER_10   | Ce chien a de la chance.
+[1107.78s - 1112.98s] | SPEAKER_10   | Après s'être fait mordre par une vipère heurtante, il a pu recevoir de l'antivénin.
+[1113.36s - 1117.36s] | SPEAKER_10   | Mais depuis plusieurs mois, la clinique vétérinaire peine à se fournir en sérum,
+[1117.76s - 1120.10s] | SPEAKER_10   | ce qui a entraîné la mort de dizaines de chiens.
+[1120.38s - 1122.94s] | SPEAKER_05   | Ils nous disent que l'antivenin va arriver.
+[1124.32s - 1125.64s] | SPEAKER_05   | On ne sait pas quand.
+[1125.76s - 1130.50s] | SPEAKER_05   | Dans le passé, nous avons eu des périodes de 3, 6 ou 7 mois sans rien.
+[1130.82s - 1134.12s] | SPEAKER_05   | En ce moment, il me reste seulement deux sérums antivenins.
+[1135.30s - 1137.64s] | SPEAKER_10   | Le risque est aussi réel pour les humains.
+[1137.78s - 1141.12s] | SPEAKER_10   | En Afrique du Sud, on décompte 4000 morts sur par an.
+[1141.50s - 1144.22s] | SPEAKER_10   | C'est l'un des pays avec les serpents les plus mortels au monde.
+[1144.48s - 1147.84s] | SPEAKER_10   | Mais grâce à l'antivenin, des vies sont sauvées chaque année.
+[1148.08s - 1150.14s] | SPEAKER_10   | Et seule une vingtaine de personnes meurent.
+[1150.30s - 1154.46s] | SPEAKER_10   | Face à une pénurie qui s'aggrave, les professionnels du secteur alertent.
+[1154.48s - 1159.48s] | SPEAKER_07   | De nombreux hôpitaux ne peuvent pas se procurer de l'antivenin en ce moment.
+[1160.06s - 1161.14s] | SPEAKER_07   | C'est catastrophique.
+[1161.78s - 1166.06s] | SPEAKER_07   | Récemment, nous savons qu'il y a eu des personnes qui ont été mordues par des serpents venimeux
+[1166.06s - 1168.50s] | SPEAKER_07   | qui ont dû changer d'hôpital deux ou trois fois.
+[1169.08s - 1170.70s] | SPEAKER_07   | Certains sont morts à cause de la pénurie.
+[1171.20s - 1173.86s] | SPEAKER_07   | Nous avons même écrit une lettre ouverte au ministre de la Santé
+[1173.86s - 1175.84s] | SPEAKER_07   | et ils ont dénié la pénurie.
+[1176.28s - 1177.34s] | SPEAKER_07   | Mais c'est un mensonge.
+[1177.72s - 1181.92s] | SPEAKER_10   | En Afrique du Sud, seule une usine de production publique produit du sérum.
+[1183.36s - 1185.36s] | SPEAKER_10   | Dans son centre de 900 serpents,
+[1185.60s - 1189.86s] | SPEAKER_10   | Mike Perry collecte du vénin pour ses laboratoires depuis plus de 20 ans.
+[1190.00s - 1192.40s] | SPEAKER_10   | Pour lui, la pénurie est due à plusieurs facteurs.
+[1192.40s - 1197.26s] | SPEAKER_13   | L'usine de production d'antivenins est trop petite pour la demande actuelle.
+[1197.86s - 1201.64s] | SPEAKER_13   | Avec le Covid-19, ils ont pris du retard et maintenant il y a les délestages.
+[1202.20s - 1204.80s] | SPEAKER_13   | La production d'antivenins doit respecter une chaîne du froid,
+[1205.38s - 1208.24s] | SPEAKER_13   | donc il va y avoir des produits qui ne vont pas être maintenus au froid.
+[1210.06s - 1212.34s] | SPEAKER_10   | L'usine n'a pas souhaité répondre à nos questions.
+[1212.82s - 1217.36s] | SPEAKER_10   | Alors qu'elle fournit aussi les pays voisins, l'inquiétude s'étend au-delà des frontières.
+[1217.36s - 1224.82s] | SPEAKER_10   | Le Botswana est à court d'anti-venins et au Mozambique, on enregistre chaque année au moins 8000 morts par morsure de serpent.
+[1226.46s - 1231.32s] | SPEAKER_12   | Et maintenant, ce tremblement de terre dans le monde so british du snooker, c'est la une francophone.
+[1236.09s - 1239.83s] | SPEAKER_12   | C'est un Belge, Lucas Bressel, qui devient champion du monde de snooker.
+[1239.99s - 1243.99s] | SPEAKER_12   | A chaque légende, son surnom, lui, a été baptisé de Belgian Bullet.
+[1244.23s - 1247.19s] | SPEAKER_12   | Le résumé de cette folle ascension avec Gérald Véry et Sybèle Ceylan.
+[1248.51s - 1250.87s] | SPEAKER_08   | Son club de bière à Masmekelon explose.
+[1250.87s - 1256.83s] | SPEAKER_08   | Le petit gars du coin est champion du monde, historique et tellement rock'n'roll dans l'approche et le style.
+[1257.51s - 1261.25s] | SPEAKER_08   | Lucas Bressel est arrivé à Sheffield il y a 15 jours sans grosse préparation.
+[1261.41s - 1268.89s] | SPEAKER_08   | Faisant la fête bien tard pendant le tournoi, il faut dire qu'il avait plutôt l'habitude d'être éliminé au premier tour lors de ses 5 dernières participations.
+[1269.01s - 1275.87s] | SPEAKER_08   | Alors oui, il fut à 17 ans le plus jeune participant au Mondiaux, mais il semblait cantonné au rôle d'éternel espoir.
+[1276.63s - 1279.89s] | SPEAKER_08   | Et puis il y eut l'étincelle d'une première victoire.
+[1279.89s - 1286.13s] | SPEAKER_08   | Le déclic du premier tour, la victoire en quart de finale contre le numéro 1, la légende du snooker Ossilivan,
+[1286.29s - 1290.01s] | SPEAKER_08   | et puis l'arrivée en finale, rien de tout ça n'était prévu.
+[1309.89s - 1314.89s] | SPEAKER_01   | Mes parents et mes amies m'ont dit que je n'allais pas gagner aujourd'hui.
+[1314.89s - 1317.89s] | SPEAKER_01   | Ce sont des choses que je ne dis jamais.
+[1317.89s - 1319.89s] | SPEAKER_01   | Je suis toujours très positif.
+[1319.89s - 1324.89s] | SPEAKER_01   | Cela dit assez sur la situation dans laquelle j'étais à ce moment-là.
+[1324.89s - 1329.89s] | SPEAKER_01   | Donc, de faire cette pause, c'est incroyable.
+[1339.89s - 1340.93s] | SPEAKER_08   | numéro 2 mondial.
+[1341.88s - 1344.20s] | SPEAKER_08   | Amas McKellen, on exulte car à 28 ans,
+[1344.44s - 1346.16s] | SPEAKER_08   | le Belgian Bullet, comme on le surnomme,
+[1346.68s - 1348.70s] | SPEAKER_08   | sort de l'ombre. Il était 10e joueur mondial,
+[1348.78s - 1351.40s] | SPEAKER_08   | le voici 2e avec un compte en banque
+[1351.40s - 1352.94s] | SPEAKER_08   | regarni
+[1352.94s - 1355.58s] | SPEAKER_08   | de 564 500 euros.
+[1356.14s - 1357.08s] | SPEAKER_08   | De quoi donner le frisson,
+[1357.22s - 1358.68s] | SPEAKER_08   | de quoi offrir de sacrés tournées
+[1358.68s - 1360.08s] | SPEAKER_08   | Amas McKellen aussi.
+[1362.02s - 1364.32s] | SPEAKER_12   | Et c'est à présent le rendez-vous éco du 64.
+[1364.48s - 1366.22s] | SPEAKER_12   | Je vous laisse avec Patrice Péreus.
+[1366.42s - 1368.10s] | SPEAKER_12   | Restez avec nous sur TV5 Monde.
+[1383.12s - 1385.16s] | SPEAKER_19   | De la dette, une nomination inédite
+[1385.16s - 1389.60s] | SPEAKER_19   | et une très probable nationalisation, ce sont aujourd'hui les mots-clés de ce journal de l'économie.
+[1390.28s - 1394.90s] | SPEAKER_19   | Bonjour à tous. D'abord, l'offre publique d'achat lancée par l'État français sur EDF
+[1394.90s - 1397.68s] | SPEAKER_19   | pour renationaliser l'opérateur en énergie est conforme.
+[1397.86s - 1400.06s] | SPEAKER_19   | C'est ce qu'a dit la Cour d'appel de Paris ce matin.
+[1400.42s - 1406.26s] | SPEAKER_19   | Les petits actionnaires d'EDF avaient contesté cette OPA car ils trouvaient que le prix de rachat des actions était trop bas.
+[1406.70s - 1410.44s] | SPEAKER_19   | Ils voulaient 15 euros minimum par action. L'État n'en proposait que 12.
+[1410.44s - 1415.74s] | SPEAKER_19   | Un vrai manque à gagner pour ces petits porteurs puisque rappelons qu'à l'ouverture du capital d'EDF en 2005,
+[1416.22s - 1422.04s] | SPEAKER_19   | l'action avait été vendue 32 euros avec une remise de 20% réservée aux seuls salariés d'EDF.
+[1422.36s - 1427.98s] | SPEAKER_19   | Dans ce contexte où le gaz russe fait défaut, le rachat complet d'EDF pour 9,7 milliards d'euros
+[1427.98s - 1434.30s] | SPEAKER_19   | permettra à l'État actionnaire de libérer EDF de la bourse pour ensuite relancer au plus vite le nucléaire
+[1434.30s - 1437.00s] | SPEAKER_19   | en finançant le renouvellement d'un parc vieillissant.
+[1438.01s - 1443.23s] | SPEAKER_19   | Pendant ce temps, ça se précise, aux États-Unis, le pays pourrait basculer en défaut de paiement dès le 1er juin.
+[1443.67s - 1446.95s] | SPEAKER_19   | Un chiffre à retenir aujourd'hui, 31 000 milliards de dollars.
+[1447.23s - 1450.55s] | SPEAKER_19   | C'est le plafond de la dette autorisé par le Congrès, un plafond quasiment atteint.
+[1450.99s - 1454.43s] | SPEAKER_19   | Il n'est donc pas suffisant pour couvrir toutes les dépenses fédérales.
+[1454.43s - 1459.77s] | SPEAKER_19   | C'est ce qu'a écrit Janet Yellen, la secrétaire au Trésor, dans une lettre adressée au leader du Congrès.
+[1459.91s - 1460.11s] | SPEAKER_19   | Écoutez.
+[1462.55s - 1468.73s] | SPEAKER_14   | Compte tenu des projections actuelles, le gouvernement fédéral pourrait manquer d'argent pour payer ses factures au mois de juin.
+[1468.99s - 1470.63s] | SPEAKER_14   | potentiellement dès le 1er.
+[1472.36s - 1477.08s] | SPEAKER_19   | Et la Maison-Blanche plaide pour que le relèvement du plafond soit réalisé sans condition.
+[1477.36s - 1481.78s] | SPEAKER_19   | Mais les Républicains exigent d'abord 4 800 milliards de dollars d'économie
+[1481.78s - 1483.94s] | SPEAKER_19   | avant de voter le renflouement du pays.
+[1484.36s - 1487.58s] | SPEAKER_19   | La réunion la semaine prochaine entre le président Joe Biden et Kevin McCarthy,
+[1487.68s - 1491.04s] | SPEAKER_19   | le président de la Chambre des représentants, s'annonce cruciale.
+[1491.04s - 1495.61s] | SPEAKER_19   | Joe Biden, qui par ailleurs a réagi à l'annonce du rachat par JP Morgan Chase
+[1495.61s - 1498.01s] | SPEAKER_19   | de la banque First Republic.
+[1498.49s - 1500.03s] | SPEAKER_19   | Les clients sont protégés, dit-il.
+[1500.45s - 1507.55s] | SPEAKER_19   | De son côté, Kristalina Georgieva, la patronne du FMI, estime qu'il pourrait y avoir bientôt d'autres menaces sur le secteur bancaire.
+[1509.14s - 1512.24s] | SPEAKER_00   | Cela ne veut pas dire qu'il n'y aura pas d'autres vulnérabilités à venir.
+[1512.24s - 1517.80s] | SPEAKER_00   | Je m'attends à une nouvelle réflexion en matière de réglementation et de divulgation sur la façon dont nous traitons ce problème.
+[1519.39s - 1527.75s] | SPEAKER_19   | Le marché français des voitures neuves a enregistré en avril 132 509 immatriculations, plus 22% par rapport aux ventes arrêtées il y a tout juste un an.
+[1527.75s - 1535.13s] | SPEAKER_19   | A noter que les immatriculations de véhicules électriques avec 14,8% de part de marché sur les 4 premiers mois de l'année
+[1535.13s - 1540.87s] | SPEAKER_19   | passent devant celles des véhicules diesel qui ne représentent que 11% des ventes sur la même période.
+[1541.93s - 1546.15s] | SPEAKER_19   | Et puis Vanessa Hudson est la nouvelle PDG de la compagnie aérienne Qantas.
+[1546.77s - 1550.73s] | SPEAKER_19   | Elle est la première femme à occuper un tel poste au sein de cette entreprise,
+[1550.89s - 1553.21s] | SPEAKER_19   | mais aussi plus largement dans l'industrie de l'aviation.
+[1553.63s - 1556.73s] | SPEAKER_19   | Madame Hudson a commencé sa carrière à Qantas il y a 28 ans.
+[1556.73s - 1561.57s] | SPEAKER_19   | Elle succède à Alan Joyce, en poste jusque-là depuis 15 ans.
+[1562.86s - 1565.42s] | SPEAKER_19   | Fin de ce journal de l'économie. Merci, à demain.

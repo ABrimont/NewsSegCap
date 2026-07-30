@@ -1,0 +1,311 @@
+INTERVALLE           | LOCUTEUR     | TEXTE
+----------------------------------------------------------------------------------------------------
+[000.20s - 003.84s] | SPEAKER_01   | Soyez les bienvenus dans 64 minutes, merci d'avoir choisi TV5MONDE.
+[004.40s - 008.80s] | SPEAKER_01   | Qui était l'homme au masque de fer ? Émile Zola a-t-il été assassiné ?
+[008.80s - 011.84s] | SPEAKER_01   | Pourquoi le général de Gaulle est-il allé à Baden-Baden ?
+[011.84s - 017.70s] | SPEAKER_01   | L'historien Jean-Christian Petitfils éclaire l'histoire de France à travers 40 épisodes mystérieux.
+[017.88s - 019.66s] | SPEAKER_01   | Il sera avec nous dans le Grand Angle.
+[020.02s - 022.98s] | SPEAKER_01   | Après un hommage à sa mère flamande dans son précédent ballet,
+[023.08s - 027.56s] | SPEAKER_01   | le chorégraphe belge Sidi Larbi Cherkawi nous emmène au Maroc sur les traces de son père.
+[027.56s - 033.18s] | SPEAKER_01   | Sa pièce s'appelle Ihsan. C'est à découvrir au Grand Théâtre de Genève en Suisse jusqu'au 19 janvier.
+[033.62s - 038.70s] | SPEAKER_01   | L'une de nos équipes a assisté aux répétitions. Reportage dans la page Culture. 64 minutes, c'est parti.
+[047.98s - 054.20s] | SPEAKER_01   | À la une de l'actualité, Human Rights Watch qui accuse Israël de crimes contre l'humanité, de nettoyage ethnique dans la bande de Gaza.
+[054.86s - 060.10s] | SPEAKER_01   | Israël rejette ce rapport et déclare que l'ONG n'a aucune base morale pour parler de ce qui se passe à Gaza
+[060.10s - 064.12s] | SPEAKER_01   | si elle ferme les yeux sur les souffrances et les droits de l'homme des Israéliens.
+[064.68s - 067.28s] | SPEAKER_01   | Le grand chelème de Donald Trump avec un tiercé gagnant.
+[067.42s - 071.98s] | SPEAKER_01   | Le parti républicain obtient finalement la majorité absolue à la Chambre des représentants.
+[072.42s - 076.70s] | SPEAKER_01   | Le président élu pourra aussi compter sur le Sénat et la Cour suprême acquis à sa cause.
+[077.12s - 080.66s] | SPEAKER_01   | Nous serons en direct de New York avec notre correspondante Elisabeth Guedel.
+[081.32s - 085.54s] | SPEAKER_01   | Et puis cap sur les îles Ferroé à la découverte de toitures 100% écologiques,
+[085.54s - 089.58s] | SPEAKER_01   | des toits végétaux qui luttent contre la chaleur, qui dépolluent l'air également
+[089.58s - 091.48s] | SPEAKER_01   | et qui préservent la biodiversité.
+[092.02s - 093.60s] | SPEAKER_01   | Reportage dans cette première partie.
+[094.12s - 099.85s] | SPEAKER_01   | human rights watch accuse donc israël de nettoyage ethnique et de crimes contre
+[099.85s - 103.03s] | SPEAKER_01   | l'humanité dans la bande de gaza l'organisation de défense des droits
+[103.03s - 106.75s] | SPEAKER_01   | humains basés aux états unis dénonce dans son rapport une politique de
+[106.75s - 111.41s] | SPEAKER_01   | déplacement forcé massif et délibéré des civils palestiniens les précisions de
+[111.41s - 115.61s] | SPEAKER_20   | mevalo mardi à l'entrée de la ville de gaza
+[115.61s - 119.93s] | SPEAKER_20   | une nouvelle colonne de réfugiés vient d'arriver des déplacés venus de
+[119.93s - 126.19s] | SPEAKER_20   | beytanoun situé à une douzaine de kilomètres plus au nord à l'aube ils
+[126.19s - 130.91s] | SPEAKER_21   | Ils ont distribué des tracts d'évacuation. Nous avons donc fui sous les tirs et les obus.
+[132.10s - 138.78s] | SPEAKER_20   | Si les autorités israéliennes affirment que les ordres d'évacuation sont donnés en raison d'impératifs militaires et pour la protection des civils,
+[139.44s - 146.14s] | SPEAKER_20   | ce rapport de l'ONG et Human Rights Watch assure qu'il mène à des déplacements forcés et relève du crime de guerre.
+[146.14s - 150.36s] | SPEAKER_16   | Ils ont émis des centaines d'ordonnances d'accusation.
+[150.36s - 157.30s] | SPEAKER_16   | Nous avons démontré comment 1,9 million de civils à Gaza, sur une population d'environ 2,2 millions,
+[157.74s - 162.40s] | SPEAKER_16   | se retrouvent déplacés dans des zones minuscules, sans nulle part où aller en toute sécurité.
+[163.12s - 166.78s] | SPEAKER_16   | Et pourtant, l'armée israélienne continue de donner des ordres d'évacuation.
+[167.28s - 173.26s] | SPEAKER_16   | Il est fondamental de démystifier l'affirmation israélienne selon laquelle les lois de la guerre sont respectées.
+[173.26s - 182.80s] | SPEAKER_20   | S'appuyant sur des entretiens avec des Gazaouis, des images satellites et des données publiques rassemblées jusqu'au mois d'août 2024,
+[183.36s - 188.88s] | SPEAKER_20   | le rapport démontre aussi comment les autorités israéliennes orchestrent, selon l'ONG, les déplacements
+[188.88s - 193.16s] | SPEAKER_20   | et s'assurent que certaines zones touchées restent en permanence vidées.
+[194.22s - 200.38s] | SPEAKER_16   | Tant d'infrastructures civiles ont été détruites qu'une grande partie de Gaza est devenue inhabitable,
+[200.38s - 208.30s] | SPEAKER_16   | Ce qui est incompatible avec l'obligation d'Israël de garantir que les civils puissent revenir une fois la fin des hostilités.
+[208.68s - 217.50s] | SPEAKER_16   | Au lieu de subvenir aux besoins de la population déplacée, les autorités ont délibérément limité l'aide humanitaire et utilisé la famine comme arme de guerre.
+[218.12s - 226.34s] | SPEAKER_16   | Le déplacement forcé est généralisé, systématique et intentionnel. Il fait partie d'une politique d'État et constitue un crime contre l'humanité.
+[227.26s - 229.24s] | SPEAKER_20   | Le rapport insiste sur deux zones tampons.
+[229.62s - 234.92s] | SPEAKER_20   | Le corridor de Nezarim qui coupe la bande de Gaza d'est en ouest, large aujourd'hui de 4 km.
+[235.38s - 239.68s] | SPEAKER_20   | Et celui de Philadelphie dont l'armée israélienne a repris le contrôle au mois de mai.
+[240.38s - 246.94s] | SPEAKER_16   | Dans les zones où l'armée a rasé, étendu et nettoyé des terres pour en faire des zones tampons et des couloirs de sécurité,
+[247.38s - 253.94s] | SPEAKER_16   | Human Rights Watch estime que ces actions des autorités israéliennes s'apparentent à un nettoyage ethnique.
+[253.94s - 256.98s] | SPEAKER_20   | Les accusations sont d'une extrême gravité.
+[257.74s - 262.68s] | SPEAKER_20   | Un autre rapport d'un comité spécial de l'ONU chargé d'enquêter sur les pratiques israéliennes à Gaza
+[262.68s - 265.84s] | SPEAKER_20   | doit être présenté lundi à l'Assemblée générale des Nations unies.
+[266.46s - 270.68s] | SPEAKER_20   | Selon lui, les méthodes de guerre employées par Israël dans l'enclave palestinienne
+[270.68s - 273.82s] | SPEAKER_20   | correspondent aux caractéristiques d'un génocide.
+[274.26s - 280.91s] | SPEAKER_01   | En Syrie, le ministère de la Défense annonce que 15 personnes ont été tuées dans des raids israéliens sur Damas et sa région.
+[280.91s - 289.03s] | SPEAKER_01   | Et au Liban, l'armée israélienne déclare avoir visé des entrepôts du Hezbollah et des infrastructures utilisées par le mouvement chiite libanais.
+[289.63s - 292.99s] | SPEAKER_01   | Balbek a aussi été visé par un bombardement dans l'est du pays.
+[293.11s - 297.75s] | SPEAKER_01   | Trois personnes ont été tuées dans cette ville selon le ministère libanais de la Santé.
+[298.85s - 301.63s] | SPEAKER_01   | Aux États-Unis, la Chambre des représentants n'a pas basculé.
+[301.77s - 308.43s] | SPEAKER_01   | Elle reste dominée par les Républicains avec au moins 218 sièges sur les 435 en jeu.
+[308.43s - 315.13s] | SPEAKER_01   | Le président élu Donald Trump et le camp conservateur réussissent un tiercé gagnant avec la Maison-Blanche et les deux chambres du Congrès.
+[315.63s - 318.73s] | SPEAKER_01   | On va retrouver en direct de New York notre correspondante Elisabeth Guedel.
+[318.89s - 319.79s] | SPEAKER_01   | Bonjour Elisabeth.
+[320.15s - 323.43s] | SPEAKER_01   | Donald Trump bénéficie-t-il désormais d'un pouvoir total ?
+[326.66s - 331.72s] | SPEAKER_17   | Écoutez, c'est la situation idéale pour tout nouveau locataire de la Maison-Blanche.
+[331.94s - 334.50s] | SPEAKER_17   | La majorité dans les deux chambres du Congrès.
+[334.50s - 340.76s] | SPEAKER_17   | Donc Donald Trump qui veut appliquer ses grandes promesses de campagne dans les 100 premiers jours de son mandat.
+[340.76s - 346.32s] | SPEAKER_17   | Et bien ce contrôle par les Républicains des deux chambres lui donne en tout cas toutes les chances de réussir.
+[346.44s - 353.62s] | SPEAKER_17   | Donald Trump qui veut faire des expulsions massives d'immigrés sans papier, les plus importantes de l'histoire des États-Unis,
+[353.78s - 365.16s] | SPEAKER_17   | qui promet aussi une dérégulation du système financier et fiscal, qui veut également vraiment changer complètement les institutions,
+[365.38s - 368.90s] | SPEAKER_17   | notamment le gouvernement, la taille du gouvernement, réduire la taille du gouvernement.
+[368.90s - 374.46s] | SPEAKER_17   | Donc tout ça, il va pouvoir compter sur le Congrès pour faire passer ces grandes réformes.
+[374.54s - 381.20s] | SPEAKER_17   | Et puis en politique étrangère, il ne faut pas oublier que s'il décide de donner une aide plus importante à Israël
+[381.20s - 386.42s] | SPEAKER_17   | ou au contraire supprimer l'aide militaire à l'Ukraine, il pourra compter sur le Congrès,
+[386.54s - 390.72s] | SPEAKER_17   | puisque c'est le Sénat qui notamment vote les enveloppes.
+[390.82s - 392.28s] | SPEAKER_17   | Donc c'est un pouvoir énorme.
+[392.28s - 395.78s] | SPEAKER_17   | Et jusqu'en 2026, jusqu'aux prochaines élections au Congrès,
+[396.20s - 400.98s] | SPEAKER_17   | Donald Trump va pouvoir bénéficier de ce soutien vraiment indispensable
+[400.98s - 402.52s] | SPEAKER_17   | pour appliquer toutes ces grandes réformes.
+[402.70s - 405.22s] | SPEAKER_01   | Et d'ici ces élections de mi-mandat en 2026, Elisabeth,
+[405.30s - 408.10s] | SPEAKER_01   | les démocrates, on le comprend, auront du mal à peser,
+[408.16s - 410.18s] | SPEAKER_01   | à contrer ce programme de Donald Trump.
+[410.58s - 413.40s] | SPEAKER_01   | Est-ce que les États qui ont un pouvoir exécutif,
+[413.48s - 416.56s] | SPEAKER_01   | avec des gouverneurs à leur tête, peuvent être des contre-pouvoirs ?
+[416.56s - 418.28s] | SPEAKER_01   | Rappelons que les États-Unis sont un pays fédéral.
+[418.34s - 420.28s] | SPEAKER_01   | Est-ce qu'ils ont un contre-pouvoir, ces États ?
+[420.28s - 428.26s] | SPEAKER_17   | C'est vrai qu'elle échec le local. Les démocrates pourront par exemple saisir les tribunaux. Ils l'ont déjà fait.
+[428.80s - 437.18s] | SPEAKER_17   | Mais toutes ces plaintes, si elles n'aboutissent pas en première instance puis en appel, elles aboutissent sur le bureau des juges de la Cour suprême.
+[437.30s - 443.14s] | SPEAKER_17   | La Cour suprême, vous le savez, depuis le premier mandat de Donald Trump, est à majorité conservatrice.
+[443.30s - 449.84s] | SPEAKER_17   | Donald Trump a eu la chance, parce que c'est très rare, de pouvoir nommer trois des neuf juges de la Cour suprême pendant son premier mandat.
+[449.84s - 455.16s] | SPEAKER_17   | Alors ça ne veut pas dire que ces juges conservateurs abondent toujours dans le sens du président.
+[455.40s - 458.58s] | SPEAKER_17   | On a vu qu'il y avait eu des petites discordances.
+[458.72s - 464.08s] | SPEAKER_17   | Mais enfin, les plaintes des démocrates ont plus de chances d'être jetées avec cette majorité conservatrice.
+[464.22s - 469.88s] | SPEAKER_17   | Et puis pour les gouverneurs démocrates, vous l'évoquiez, ça va être difficile aussi de contrer l'administration Trump.
+[470.28s - 476.20s] | SPEAKER_17   | Il peut y avoir des représailles, d'autant que Donald Trump a clairement annoncé qu'il partait en guerre contre les États bleus.
+[476.20s - 479.44s] | SPEAKER_17   | Donc ça veut dire moins de subventions pour ces États.
+[479.84s - 481.18s] | SPEAKER_17   | subvention de l'État fédéral.
+[481.28s - 485.26s] | SPEAKER_17   | Donc ça va être très difficile pour les démocrates de contrer toutes les actions,
+[485.38s - 486.46s] | SPEAKER_17   | toutes les volontés de Donald Trump.
+[486.70s - 488.00s] | SPEAKER_01   | Une dernière question, Elisabeth.
+[488.10s - 489.90s] | SPEAKER_01   | On sait que l'administration Trump se met en place.
+[490.00s - 490.68s] | SPEAKER_01   | On en parlait hier.
+[490.72s - 492.12s] | SPEAKER_01   | On entend beaucoup de noms qui circulent.
+[492.18s - 494.98s] | SPEAKER_01   | Elon Musk, Marco Rubio ou encore Matt Gaetz.
+[495.44s - 496.32s] | SPEAKER_01   | Comment ça se passe ?
+[496.32s - 501.82s] | SPEAKER_01   | Quel est le processus pour qu'il soit officiellement nommé ?
+[501.82s - 504.12s] | SPEAKER_17   | Alors normalement, ça passe par le Sénat.
+[504.26s - 504.98s] | SPEAKER_17   | Pas tous les postes.
+[505.06s - 507.28s] | SPEAKER_17   | Par exemple, pour Elon Musk, s'il décide, Donald Trump,
+[507.28s - 511.30s] | SPEAKER_17   | qu'il ne soit qu'un conseiller et pas vraiment un ministre,
+[511.82s - 521.10s] | SPEAKER_17   | Là, il peut se passer de la confirmation du Sénat, mais pour 1300 postes dits politiques, il faut que ça passe par la confirmation, l'audition et la confirmation au Sénat.
+[521.10s - 527.26s] | SPEAKER_17   | Or, Donald Trump a déjà fait savoir qu'il voulait passer outre ce processus traditionnel historique.
+[527.36s - 532.66s] | SPEAKER_17   | Il sait qu'il nomme des personnalités controversées comme Matt Gaetz, élu de Floride.
+[532.86s - 538.92s] | SPEAKER_17   | Il n'y a pas plus polémique comme personnalité pour un poste à la justice, ministre de la Justice.
+[538.92s - 546.92s] | SPEAKER_17   | Il est détesté y compris dans les rangs de son propre camp, des Républicains, aussi d'autres postes controversés.
+[547.68s - 556.58s] | SPEAKER_17   | Et donc là, Donald Trump sait que ça peut être difficile, même s'il y a une majorité au Sénat, 53 sénateurs républicains.
+[556.66s - 562.52s] | SPEAKER_17   | Il en suffit de quatre avec l'appui des démocrates pour ne pas confirmer le choix du président.
+[562.52s - 573.22s] | SPEAKER_17   | Donc, il voudrait passer outre. On va voir si c'est possible. En tout cas, c'est un gros travail pour les sénateurs de vérifier la validité des nominations, des choix du président.
+[573.48s - 578.62s] | SPEAKER_01   | Et on suivra tout cela, évidemment, avec vous, Elisabeth. Elisabeth Guedel, en direct de New York. Merci pour ces précisions.
+[579.14s - 587.50s] | SPEAKER_01   | Et neuf jours après cette victoire de Donald Trump, le président iranien, Massoud Peseshkian, a reçu Raphaël Grossi, le chef de l'Agence internationale de l'énergie atomique.
+[587.50s - 591.20s] | SPEAKER_01   | Les deux hommes cherchent à régler les différends liés au programme nucléaire iranien.
+[591.60s - 595.64s] | SPEAKER_01   | Rafael Grossi juge indispensable des résultats concrets avec Téhéran pour éviter la guerre.
+[595.72s - 600.04s] | SPEAKER_01   | Il affirme aussi que les installations nucléaires de l'Iran ne doivent pas être attaquées.
+[600.90s - 606.44s] | SPEAKER_07   | Je le dis à propos de l'Iran et je le dis aussi lorsque je dois m'adresser.
+[606.90s - 613.32s] | SPEAKER_07   | Vous m'avez peut-être vu au Conseil de sécurité des Nations Unies à propos de la situation en Ukraine et en Russie.
+[614.32s - 617.58s] | SPEAKER_07   | Les installations nucléaires ne doivent pas être attaquées.
+[617.62s - 625.34s] | SPEAKER_07   | Il y a tout un corpus de droits international qui s'y réfère et je n'ai pas besoin de le répéter.
+[627.30s - 631.64s] | SPEAKER_01   | Au Brésil, la police enquête sur une possible action terroriste à Brasilia.
+[632.06s - 637.28s] | SPEAKER_01   | Un homme portant sur lui des explosifs est mort après avoir tenté de s'introduire dans le bâtiment de la Cour suprême.
+[637.28s - 638.80s] | SPEAKER_01   | C'est la plus haute juridiction du pays.
+[639.30s - 643.00s] | SPEAKER_01   | Selon le premier des aimants de l'enquête, l'homme est un partisan de Jair Bolsonaro.
+[643.00s - 647.86s] | SPEAKER_01   | L'ex-président a très vite réagi. Il appelle au dialogue et à une pacification nationale.
+[647.98s - 649.06s] | SPEAKER_01   | Le récit de Karine Henry.
+[649.87s - 653.75s] | SPEAKER_18   | La place des trois pouvoirs, le cœur de la démocratie brésilienne.
+[654.29s - 659.99s] | SPEAKER_18   | Les policiers y sont déployés en force, au pied de la statue de la justice, incorgisant.
+[660.41s - 663.79s] | SPEAKER_18   | L'image a tourné en boucle sur les chaînes d'information du pays.
+[664.41s - 668.37s] | SPEAKER_18   | L'homme, bardé d'explosifs, a tenté de s'en prendre à la Cour suprême.
+[669.11s - 672.95s] | SPEAKER_18   | Laiana Costa, une fonctionnaire, l'avait croisée juste avant.
+[673.67s - 676.41s] | SPEAKER_18   | Les récits faits à la presse sont d'abord flous.
+[678.62s - 682.02s] | SPEAKER_13   | J'étais à l'arrêt de bus. Ce type m'a saluée sans rien dire.
+[682.42s - 685.62s] | SPEAKER_13   | Puis on a entendu un grand bruit. J'ai vu du feu, de la fumée.
+[686.28s - 690.54s] | SPEAKER_13   | Les agents de sécurité sont arrivés. Il a lancé quelque chose sur la statue de la justice.
+[691.00s - 692.52s] | SPEAKER_13   | Ça a explosé et il est tombé.
+[693.12s - 699.01s] | SPEAKER_18   | Il est environ 19h30 à Brasilia. Une voiture garée à proximité du tribunal explose.
+[699.01s - 703.67s] | SPEAKER_18   | Les juges de la Cour suprême, qui sont en fin de séance, sont rapidement évacués.
+[704.27s - 709.07s] | SPEAKER_18   | En pleine ronde, des agents de sécurité repèrent un individu qui tente d'entrer dans le bâtiment.
+[709.49s - 712.63s] | SPEAKER_18   | En vain, l'homme lance alors un projectile.
+[713.09s - 716.11s] | SPEAKER_18   | Seconde explosion, le suspect est tué sur le coup.
+[716.67s - 718.25s] | SPEAKER_18   | Il sera rapidement identifié.
+[718.73s - 721.55s] | SPEAKER_18   | Francisco Wanderley, Louis, 59 ans.
+[722.17s - 725.65s] | SPEAKER_18   | Les enquêteurs ont procédé aux constatations avec précaution.
+[725.65s - 730.83s] | SPEAKER_05   | « Le robot de la police militaire fouille le corps de l'individu qui a mené l'attaque.
+[731.15s - 734.61s] | SPEAKER_05   | Un chronomètre a été identifié. Il est peut-être lié à d'autres explosifs.
+[734.81s - 738.69s] | SPEAKER_05   | D'ailleurs, d'autres explosifs ont déjà été identifiés autour du corps. »
+[738.69s - 744.41s] | SPEAKER_18   | Connu sous le nom de Tio Franza, il avait été candidat en 2020 au poste de conseiller municipal
+[744.41s - 747.51s] | SPEAKER_18   | sous les couleurs du parti libéral de Jair Bolsonaro.
+[748.31s - 752.71s] | SPEAKER_18   | Sur les réseaux sociaux, il anticipait un attentat à la bombe ce 13 novembre.
+[752.71s - 758.21s] | SPEAKER_18   | Et en août dernier, lors d'une visite publique, il s'était pris en photo à l'intérieur de la Cour suprême.
+[758.61s - 761.81s] | SPEAKER_18   | Avec cette légende, il laisse entrer le renard dans le poulailler.
+[762.53s - 765.49s] | SPEAKER_18   | Les autorités locales évoquent la piste d'un loup solitaire.
+[766.15s - 768.79s] | SPEAKER_13   | À ce stade, il s'agirait d'un suicide.
+[769.91s - 777.77s] | SPEAKER_18   | Cette attaque survient à quelques jours d'un sommet du G20 qui doit se tenir à Rio et avant une visite d'État du président chinois Xi Jinping.
+[778.94s - 783.44s] | SPEAKER_01   | La Russie annonce la prise d'un village dans la région de Donetsk, dans l'est de l'Ukraine.
+[783.52s - 788.12s] | SPEAKER_01   | Un village situé à une dizaine de kilomètres au nord de Kourakoff, point le plus actif du front.
+[788.82s - 796.16s] | SPEAKER_01   | Et dans la région de Kharkiv, l'infanterie russe a brièvement réussi à pénétrer à Kupyansk avant d'être repoussée par l'armée ukrainienne.
+[796.26s - 798.56s] | SPEAKER_01   | Un peu de finesse dans le fracas de cette guerre.
+[798.96s - 805.48s] | SPEAKER_01   | 12 Ukrainiens de Mariupol, ville dévastée par les bombes, s'apprêtent à rentrer avec dans leur valise des munitions gastronomiques.
+[805.48s - 811.20s] | SPEAKER_01   | Un savoir-faire acquis lors d'une formation chez le chef étoilé Thierry Marx à Toulouse, dans le sud-ouest de la France.
+[811.30s - 813.80s] | SPEAKER_01   | La suite nous est racontée par Alexandre Malesson.
+[815.44s - 820.18s] | SPEAKER_11   | Derrière ces fourneaux, 12 Ukrainiens de Mariupol, villes dévastées par les bombes.
+[820.88s - 826.24s] | SPEAKER_11   | Terminée la violence de la guerre, ici, ces apprentis viennent chercher des munitions gastronomiques.
+[827.14s - 830.32s] | SPEAKER_20   | Bien sûr, la cuisine est très importante en tout temps.
+[830.88s - 834.20s] | SPEAKER_20   | Déjà parce qu'elle nous donne la force de vivre et d'avancer.
+[836.82s - 843.08s] | SPEAKER_20   | Et puis ensuite, parce qu'en période de guerre, malgré tout ce qui se passe, la plupart des établissements restent ouverts.
+[844.86s - 852.24s] | SPEAKER_11   | La cuisine devient donc malgré elle une arme de guerre, pour se nourrir, pour reprendre des forces, mais aussi pour créer des liens.
+[853.70s - 857.44s] | SPEAKER_04   | Il faut savoir où se rassembler, comment se rassembler, comment mieux manger.
+[857.56s - 863.26s] | SPEAKER_04   | Tout ça, ça a une importance, bien évidemment, de liens sociaux extrêmement exacerbés dans ces situations.
+[863.26s - 869.52s] | SPEAKER_11   | Une manière de se reconstruire après un lourd traumatisme est grâce à des recettes emblématiques de la gastronomie française.
+[870.08s - 873.88s] | SPEAKER_11   | Boeuf bourguignon, Paris-Brest, blanquette de veau, macarons à la violette,
+[874.40s - 879.84s] | SPEAKER_11   | de quoi ravir Vitaly Aiev, 24 ans, dont 6 dans l'armée et 2 de guerre.
+[880.38s - 884.30s] | SPEAKER_11   | Après 10 mois de captivité en Russie et de graves blessures dans le ventre et à la jambe,
+[884.80s - 888.26s] | SPEAKER_11   | découvrir la douceur et la subtilité de la cuisine tricolore l'enchante,
+[888.80s - 891.34s] | SPEAKER_11   | malgré quelques premiers doutes vite dissipés.
+[891.34s - 903.82s] | SPEAKER_09   | « En fait, quand tu commences à préparer un plat français, tu regardes la liste des ingrédients qu'il faut t'y ajouter et tu te demandes vraiment comment ils peuvent manger ça.
+[906.60s - 916.96s] | SPEAKER_09   | Mais ensuite, quand le plat est enfin sur la table ou dans l'assiette, tu te dis « waouh, mon Dieu, c'est vraiment délicieux ». »
+[916.96s - 920.86s] | SPEAKER_11   | Dans quelques jours, ces cuisiniers repartiront en Ukraine forts de cette formation.
+[920.86s - 924.56s] | SPEAKER_11   | pour servir leur pays autrement que sur le front.
+[926.75s - 929.77s] | SPEAKER_01   | Direction la Libye, à présent avec des déclarations qui font polémique.
+[929.87s - 934.35s] | SPEAKER_01   | Le ministre de l'Intérieur annonce vouloir imposer le voile islamique pour les femmes libyennes
+[934.35s - 938.77s] | SPEAKER_01   | et de préciser que celles et ceux qui refusent n'ont qu'à les vivre en Europe.
+[939.17s - 940.27s] | SPEAKER_01   | Les précisions de Luc Hortel.
+[941.32s - 945.84s] | SPEAKER_09   | Les femmes libyennes seront-elles bientôt obligées de porter le voile ?
+[945.84s - 950.32s] | SPEAKER_09   | Mercredi 6 novembre, en pleine réunion à Tripoli sur la crise du carburant et du gaz,
+[950.32s - 956.28s] | SPEAKER_09   | le ministre de l'Intérieur libyen s'est lancé dans un réquisitoire explosif sur les mœurs dans le pays.
+[957.90s - 961.08s] | SPEAKER_11   | La Libye est un pays de bonnes mœurs et nos femmes sont pudiques.
+[963.13s - 967.15s] | SPEAKER_11   | Mais il y a une petite minorité qui nous porte préjudice et nous allons nous en occuper.
+[967.77s - 971.77s] | SPEAKER_11   | Il faut que le chef du gouvernement et le ministre de l'Éducation imposent le voile complet,
+[971.97s - 974.55s] | SPEAKER_11   | pas uniquement le foulard, mais un vrai voile complet.
+[974.93s - 976.55s] | SPEAKER_11   | Il faut que la femme sorte voilée.
+[977.13s - 980.43s] | SPEAKER_09   | En Libye, la plupart des femmes portent déjà le voile ou le foulard,
+[980.43s - 984.01s] | SPEAKER_09   | Mais la déclaration du ministre est loin de faire l'unanimité.
+[985.93s - 989.31s] | SPEAKER_22   | Je suis pour le port du voile pour les femmes, mais pas avec un discours menaçant,
+[989.73s - 992.01s] | SPEAKER_22   | pas à travers la force et pas en usant du pouvoir.
+[992.61s - 996.43s] | SPEAKER_22   | Cela doit venir à travers les cours religieux et les conférences organisées
+[996.43s - 999.55s] | SPEAKER_22   | par le ministère des Affaires religieuses ou la maison des fatwas.
+[1000.49s - 1003.09s] | SPEAKER_09   | En plus du port obligatoire du voile dès 9 ans,
+[1003.37s - 1008.21s] | SPEAKER_09   | le ministère de l'Intérieur veut interdire aux Libyennes de voyager sans être accompagnées d'un homme,
+[1008.21s - 1013.17s] | SPEAKER_09   | L'interdiction de la mixité dans les cafés et les lieux publics a aussi été annoncée.
+[1013.65s - 1016.09s] | SPEAKER_09   | Des déclarations rejetées en bloc par l'opposition.
+[1016.73s - 1020.09s] | SPEAKER_08   | Nous sommes une société avec nos différences.
+[1020.59s - 1025.05s] | SPEAKER_08   | Et c'est quelque chose de normal car il n'y a pas de société unifiée dans tous les aspects.
+[1025.85s - 1029.75s] | SPEAKER_08   | Je ne crois pas que pousser les gens qui sont différents à partir ailleurs soit une solution.
+[1030.15s - 1032.67s] | SPEAKER_08   | Car la société est gérée par des lois bien définies.
+[1033.45s - 1037.09s] | SPEAKER_09   | Le ministre de l'Intérieur du gouvernement intérimaire de Tripoli
+[1037.09s - 1041.05s] | SPEAKER_09   | a annoncé la remise en place d'une police des mœurs à partir de décembre
+[1041.05s - 1043.51s] | SPEAKER_09   | pour faire appliquer les différentes mesures annoncées.
+[1044.96s - 1047.40s] | SPEAKER_01   | Vous regardez 64 minutes, place à la Une francophone.
+[1052.80s - 1054.18s] | SPEAKER_01   | C'est un coup de tonnerre politique.
+[1054.32s - 1059.52s] | SPEAKER_01   | Marine Le Pen pourrait être empêchée de se présenter à l'élection présidentielle de 2027 en France.
+[1059.88s - 1064.42s] | SPEAKER_01   | Le parquet a en effet requis 5 ans de prison, une lourde amende et 5 ans d'inéligibilité.
+[1064.80s - 1067.22s] | SPEAKER_01   | Ce qui provoque un tollé au sein du Rassemblement national.
+[1067.58s - 1070.36s] | SPEAKER_01   | Reportage de notre partenaire France 2, Caroline Mott.
+[1071.12s - 1072.86s] | SPEAKER_19   | Un coup de massue pour Marine Le Pen.
+[1073.38s - 1077.12s] | SPEAKER_19   | Le parquet a requis 5 ans d'inéligibilité avec application immédiate.
+[1077.46s - 1078.56s] | SPEAKER_19   | C'est tout ce qu'elle redoutait.
+[1079.10s - 1083.08s] | SPEAKER_19   | Si le tribunal suit ses réquisitions, la triple candidate à la présidentielle
+[1083.08s - 1087.46s] | SPEAKER_19   | pourrait être empêchée de se présenter en 2027, même si elle fait appel.
+[1088.14s - 1091.76s] | SPEAKER_19   | Marine Le Pen y voit une censure délibérément dirigée contre elle.
+[1092.34s - 1094.52s] | SPEAKER_02   | La seule chose qui intéressait le parquet, c'était Marine Le Pen.
+[1094.52s - 1107.50s] | SPEAKER_02   | Marine Le Pen pour pouvoir demander encore une fois son exclusion de la vie politique avec exécution provisoire et puis le Rassemblement National pour pouvoir ruiner le parti.
+[1107.92s - 1119.20s] | SPEAKER_19   | Acharnement, vengeance, les troupes lepénistes dénoncent un procès politique et contre toute attente, Gérald Darmanin, ancien ministre de l'Intérieur, lui apporte son soutien sur les réseaux sociaux.
+[1119.88s - 1122.76s] | SPEAKER_07   | Combattre Mme Le Pen se fait dans les urnes, pas ailleurs.
+[1123.42s - 1128.50s] | SPEAKER_19   | Mais l'avocat du Parlement européen tient à rappeler qu'il s'agit de détournement de fonds publics.
+[1128.50s - 1135.00s] | SPEAKER_03   | Je suis quand même pour ma part pour le Parlement européen à 4,5 millions de fonds qui ont été détournés.
+[1135.30s - 1140.58s] | SPEAKER_03   | C'est leur responsabilité, c'est pas la responsabilité du Parlement européen, c'est pas la responsabilité des procureurs.
+[1141.43s - 1145.07s] | SPEAKER_19   | Et Xavier Bertrand, l'opposant historique de Marine Le Pen, enfonce le clou.
+[1145.53s - 1149.49s] | SPEAKER_00   | On arrête avec le déni de démocratie que le Front National ne serait pas capable de présenter un candidat.
+[1149.97s - 1153.29s] | SPEAKER_00   | Ils ont un candidat de rechange, il s'appelle Bardella, qui n'attend que cela.
+[1153.75s - 1155.61s] | SPEAKER_00   | J'ai vu hier son tweet avec sa déclaration.
+[1156.11s - 1158.83s] | SPEAKER_00   | Tout ça, c'est effectivement un grand numéro d'hypocrisie.
+[1159.35s - 1162.77s] | SPEAKER_19   | Des peines d'inéligibilité ont été réclamées contre tous les prévenus.
+[1162.77s - 1167.43s] | SPEAKER_19   | À partir de la semaine prochaine et jusqu'à la fin du mois, place aux plaidoiries de la Défense.
+[1168.03s - 1170.91s] | SPEAKER_19   | Le jugement doit être rendu début 2025.
+[1172.21s - 1176.07s] | SPEAKER_01   | Cap sur les îles Ferroé, maintenant, où des toits végétalisés sont installés
+[1176.07s - 1178.41s] | SPEAKER_01   | pour lutter contre les effets du changement climatique.
+[1178.41s - 1181.47s] | SPEAKER_01   | C'est un reportage de Thibault Maillet et Valérie Astruc.
+[1183.67s - 1187.13s] | SPEAKER_10   | Tondre son toit, ici la Seine n'a rien d'inhabituel.
+[1190.66s - 1195.48s] | SPEAKER_15   | Ici il y a beaucoup de toits en tourbe, il faut les entretenir, c'est quelque chose de très normal.
+[1197.24s - 1201.52s] | SPEAKER_10   | Cette mère de famille habite dans ce petit village perché au sommet d'une falaise.
+[1202.36s - 1207.12s] | SPEAKER_10   | Autour d'elle, une dizaine de toits végétaux qu'il faut entretenir deux fois par an.
+[1207.90s - 1209.88s] | SPEAKER_15   | Les maisons se fondent dans la nature.
+[1210.58s - 1214.48s] | SPEAKER_15   | On essaye toujours d'avoir l'impact le plus faible possible sur notre environnement.
+[1215.46s - 1216.68s] | SPEAKER_15   | Et c'est sans doute un bon exemple.
+[1218.44s - 1223.66s] | SPEAKER_10   | Les toits en tourbe sont nés en Scandinavie et c'est aux îles Féroé qu'il y en a le plus.
+[1224.88s - 1234.96s] | SPEAKER_10   | Ici, on utilise l'herbe par tradition, mais aussi parce que c'est un matériau durable qui ne nécessite que peu d'entretien et qui permet de faire des économies d'énergie.
+[1236.32s - 1238.68s] | SPEAKER_10   | D'autant que la ressource est illimitée.
+[1239.34s - 1242.16s] | SPEAKER_10   | Pour peu que l'on possède un carré de terre, il n'y a qu'à se servir.
+[1242.40s - 1248.08s] | SPEAKER_06   | Voilà une tranche, on va la découper en morceaux et le tracteur va l'emmener sur le chantier.
+[1250.04s - 1256.68s] | SPEAKER_10   | Quelques kilomètres plus loin, la voilà prête à être installée sur le toit de ce restaurant que ces deux habitants rénovent.
+[1257.36s - 1260.68s] | SPEAKER_10   | A leurs yeux, la tourbe était une évidence pour plusieurs raisons.
+[1260.68s - 1269.77s] | SPEAKER_06   | Ce n'est pas que beau à regarder, c'est très bon pour l'isolation thermique et aussi phonique.
+[1272.27s - 1278.49s] | SPEAKER_06   | On n'entend rien quand il y a de la pluie, de la grêle ou des tempêtes de neige pendant l'hiver.
+[1280.15s - 1286.51s] | SPEAKER_10   | Mais il y a quelques contraintes. D'abord, son poids, plusieurs centaines de kilos par mètre carré.
+[1287.37s - 1292.89s] | SPEAKER_10   | Et comme l'herbe ne retient pas l'eau, il faut aussi une couche en plastique un peu moins écologique.
+[1294.17s - 1298.17s] | SPEAKER_06   | Il y a une première couche de plastique et deux couches d'herbe au-dessus.
+[1299.95s - 1301.57s] | SPEAKER_06   | Le toit pèse environ 40 tonnes.
+[1301.77s - 1305.97s] | SPEAKER_06   | Les jours de pluie, quand la tourbe est mouillée, ça monte jusqu'à 60 tonnes.
+[1306.88s - 1309.90s] | SPEAKER_10   | Les toits en tourbe sont nés il y a plus de 1000 ans.
+[1310.58s - 1314.62s] | SPEAKER_10   | C'est dans les archives des îles que cette historienne conserve la mémoire de ces techniques.
+[1314.62s - 1322.61s] | SPEAKER_10   | ça c'est un bâtiment très ancien une tradition dictée par les conditions naturelles un archipel
+[1322.61s - 1329.51s] | SPEAKER_10   | rocheux perdu dans l'atlantique il n'y a presque pas de végétation le climat est très dur il n'y
+[1329.51s - 1337.01s] | SPEAKER_23   | a pas beaucoup de matériaux on a pas d'arbres par contre il y à de l'herbe beaucoup d'air
+[1337.01s - 1343.26s] | SPEAKER_10   | aujourd'hui les féroé pourrait importer des matériaux modernes mais les toits en
+[1343.26s - 1349.20s] | SPEAKER_10   | en tourbe persiste raison du succès l'herbe absorbe la chaleur créer des îlots pour les
+[1349.20s - 1355.68s] | SPEAKER_10   | insectes et renvoie de l'humidité dans l'air idéal pour rafraîchir les villes avant envoyé
+[1355.68s - 1360.34s] | SPEAKER_15   | cela uniquement comme un simple matériau maintenant c'est devenu un outil contre le
+[1360.34s - 1366.52s] | SPEAKER_10   | changement climatique il y a tout de même une condition la tourbe a besoin de beaucoup d'eau
+[1366.52s - 1375.28s] | SPEAKER_10   | aux îles féroé ce n'est pas un problème il pleut plus de 300 jours par an place à l'économie avec
+[1375.28s - 1395.46s] | SPEAKER_12   | des maîtres corkmas les accusations du président alièvre à la cop 29 contre emmanuel macron
+[1395.46s - 1400.78s] | SPEAKER_12   | provoque l'indignation en france à paris ces attaques sont jugés indignes le dirigeant de
+[1400.78s - 1405.78s] | SPEAKER_12   | l'azérbaïdjan a accusé le président français d'être responsable des manifestants tué lors
+[1405.78s - 1410.04s] | SPEAKER_12   | des émeutes en nouvelle calédonie la ministre de la transition écologique annonce donc aujourd'hui
+[1410.04s - 1416.94s] | SPEAKER_14   | qu'elle renonce à se rendre à bakou il est par ailleurs ironique que l'azérbaïdjan régime
+[1416.94s - 1422.94s] | SPEAKER_14   | répressif et liberticide donnent des leçons de droit de l'homme. Les propos tenus par l'Azerbaïdjan
+[1422.94s - 1428.04s] | SPEAKER_14   | en faveur des énergies fossiles sont également inacceptables alors même que la diplomatie
+[1428.04s - 1434.18s] | SPEAKER_14   | française et européenne avait obtenu un accord universel sur la sortie progressive des énergies
+[1434.18s - 1440.70s] | SPEAKER_14   | fossiles à la COP 28. Cela est indigne d'une présidence de COP. Autre source de tension,
+[1440.70s - 1446.60s] | SPEAKER_12   | le financement du dérèglement climatique. En 2024, l'aide des pays riches a atteint 116 milliards de
+[1446.60s - 1451.56s] | SPEAKER_12   | dollars. C'est conforme aux objectifs fixés il y a 15 ans à la COP de Copenhague, mais les pays du
+[1451.56s - 1457.28s] | SPEAKER_12   | sud en réclament davantage. Cette bataille autour du financement est jugée humiliante par Muhammad
+[1457.28s - 1462.04s] | SPEAKER_12   | Younous, le père du microcrédit et depuis août dernier le chef du gouvernement intérimaire du
+[1462.04s - 1467.06s] | SPEAKER_07   | Bangladesh. Ce n'est pas une question de marchandage, c'est une question de négociation,
+[1467.06s - 1472.42s] | SPEAKER_07   | c'est une question de solution. Alors au lieu de résoudre, nous disons ah on vous donne ceci,
+[1472.42s - 1474.40s] | SPEAKER_07   | Si ça suffit, vous pouvez le gérer.
+[1475.04s - 1479.24s] | SPEAKER_07   | Je pense que c'est très humiliant pour les nations de venir demander de l'argent pour réparer des choses,
+[1479.60s - 1481.90s] | SPEAKER_07   | des problèmes que d'autres ont causés pour elles.
+[1482.76s - 1486.04s] | SPEAKER_12   | Entre la Chine, premier pollueur au monde qui refuse de payer plus,
+[1486.20s - 1489.14s] | SPEAKER_12   | Donald Trump qui a prévenu qu'il allait couper les financements,
+[1489.28s - 1493.36s] | SPEAKER_12   | et les Européens qui n'ont plus les moyens, il faut trouver d'autres sources de financement.
+[1493.74s - 1496.82s] | SPEAKER_12   | Plusieurs taxes sont à l'étude, celles sur les transactions financières.
+[1496.82s - 1504.88s] | SPEAKER_12   | À partir de 0,01% et jusqu'à 0,5%, cette hausse s'appliquerait sur les milliers de transactions réalisées chaque minute.
+[1505.12s - 1512.64s] | SPEAKER_12   | Il y a aussi la taxe Zucman. Il s'agit cette fois de prélever 2% sur le patrimoine des 3000 milliardaires que compte la planète
+[1512.64s - 1516.66s] | SPEAKER_12   | et qui échappent largement à l'impôt grâce aux nombreuses stratégies fiscales.
+[1517.14s - 1523.74s] | SPEAKER_12   | D'autres taxes sont encore imaginées sur le plastique, les crypto-monnaies ou encore sur l'extraction des énergies fossiles.
+[1523.74s - 1528.78s] | SPEAKER_12   | On s'arrête à présent sur ce rapport qui vient d'être publié par l'OCDE.
+[1529.00s - 1536.14s] | SPEAKER_12   | Les entrepreneurs immigrés ont créé 4 millions d'emplois au cours des 10 dernières années au sein des 38 pays de l'OCDE.
+[1536.76s - 1541.72s] | SPEAKER_12   | Confrontés aux difficultés à trouver un emploi, les migrants se tournent de plus en plus vers l'entrepreneuriat.
+[1541.72s - 1549.46s] | SPEAKER_12   | Ils étaient 11% à monter leur entreprise en 2006. Ils sont aujourd'hui 17%, ce qui représente un immigré sur 7.
+[1549.46s - 1556.14s] | SPEAKER_12   | Si l'entrepreneuriat relève souvent d'une nécessité, il est aussi rendu possible grâce au développement des plateformes numériques
+[1556.14s - 1560.02s] | SPEAKER_12   | qui permettent de démarrer une activité plus facilement et à moindre coût.
+[1560.56s - 1563.84s] | SPEAKER_12   | Voilà, c'est la fin de ce journal de l'éco. Très bonne suite de programme à vous tous.

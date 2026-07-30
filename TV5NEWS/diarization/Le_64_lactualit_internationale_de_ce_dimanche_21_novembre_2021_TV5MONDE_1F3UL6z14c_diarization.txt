@@ -1,0 +1,308 @@
+INTERVALLE           | LOCUTEUR     | TEXTE
+----------------------------------------------------------------------------------------------------
+[000.00s - 004.54s] | SPEAKER_18   | Soyez les bienvenus dans 64 minutes, ravie de vous retrouver pour notre grand rendez-vous d'information.
+[005.38s - 010.10s] | SPEAKER_18   | Un nuage de débris spatiaux s'est formé dans la foulée du tir de missiles anti-satellite russe lundi.
+[010.34s - 013.86s] | SPEAKER_18   | Et si le monde se dirigeait vers une guerre des étoiles, c'est notre grand angle.
+[014.48s - 019.78s] | SPEAKER_18   | Une politique d'immigration renforcée pour préserver le français, plusieurs démographes québécois y sont favorables.
+[020.14s - 021.78s] | SPEAKER_18   | On voit pourquoi dans la Une francophone.
+[022.54s - 026.78s] | SPEAKER_18   | La fille perpétue la mémoire de son père Jacques Brel dans un documentaire intimiste.
+[026.78s - 029.28s] | SPEAKER_18   | France Brel est l'invité de Patrick Simonin.
+[029.50s - 031.78s] | SPEAKER_18   | Mais tout d'abord, place à l'actualité de ce dimanche 21 novembre.
+[041.90s - 045.36s] | SPEAKER_18   | Au Soudan, le Premier ministre est de retour, mais la rue bouillonne encore.
+[045.64s - 049.58s] | SPEAKER_18   | Nous serons en direct de Khartoum avec notre envoyé spécial Jean-Luc Aiguesier.
+[051.56s - 053.80s] | SPEAKER_18   | Le Mondial démarre dans un an jour pour jour.
+[053.94s - 056.68s] | SPEAKER_18   | Les stades sont déjà prêts, mais doit à peine à faire taire les critiques
+[056.68s - 059.00s] | SPEAKER_18   | sur le bilan humain de cet événement planétaire.
+[059.56s - 062.20s] | SPEAKER_18   | Décryptage avec Slimane Zeguidour de retour du Qatar.
+[064.22s - 067.42s] | SPEAKER_18   | À l'approche du retrait américain, 64 minutes vous emmènent en opération
+[067.42s - 077.38s] | SPEAKER_18   | Avec les forces spéciales antiterroristes irakiennes, document exceptionnel, le nouveau visage de la lutte contre l'État islamique en Irak, c'est le grand format de ce dimanche.
+[080.77s - 088.93s] | SPEAKER_18   | Au Soudan, l'accord politique ne calme pas la contestation. La police a tiré des grenades lacrymogènes sur des milliers de manifestants massés aux abords du palais présidentiel.
+[089.41s - 097.11s] | SPEAKER_18   | C'est là que le Premier ministre Abdallah Hamdok a retrouvé son poste, pris par les militaires et rendu par les militaires. Le récit d'Alexandre Malesson.
+[097.11s - 104.25s] | SPEAKER_01   | Un mois après avoir voulu le chasser de son poste, le général Al-Burhan se présente aux côtés d'Abdallah Hamdok,
+[104.41s - 107.03s] | SPEAKER_01   | premier ministre depuis la révolution de 2019.
+[108.01s - 111.67s] | SPEAKER_01   | En signant ce document, les deux parties se mettent d'accord pour partager le pouvoir
+[111.67s - 115.69s] | SPEAKER_01   | et remettre la transition du pays vers la démocratie sur les rails.
+[117.67s - 122.71s] | SPEAKER_01   | Depuis le 25 octobre dernier et le coup d'état militaire, Abdallah Hamdok était en résidence surveillée.
+[122.71s - 125.33s] | SPEAKER_01   | Mais un accord de 14 points a été trouvé.
+[125.85s - 131.27s] | SPEAKER_01   | Parmi ces conditions, la libération des leaders civils et le retour d'Amdok au poste de Premier ministre.
+[133.46s - 135.90s] | SPEAKER_07   | Nous avons vécu cette crise pendant longtemps.
+[136.88s - 141.22s] | SPEAKER_06   | Et Dieu merci, nous sommes fiers aujourd'hui de montrer qu'en signant cet accord politique,
+[141.78s - 144.30s] | SPEAKER_06   | nous sommes en mesure de poser les vraies bases de la transition,
+[145.08s - 148.48s] | SPEAKER_06   | comme nous l'avons envisagé et comme le peuple soudanais l'a voulu.
+[150.88s - 152.92s] | SPEAKER_01   | Lorsqu'il est arrivé au pouvoir en 2019,
+[152.92s - 157.48s] | SPEAKER_01   | Abdallah Hamdok promettait la création d'un Parlement et des élections libres en 2023.
+[158.18s - 160.86s] | SPEAKER_01   | A l'écouté, ces deux mesures restent dans ses ambitions.
+[164.11s - 169.71s] | SPEAKER_09   | La signature de cet accord ouvre largement la porte à la résolution de tous les défis de la transition.
+[170.51s - 173.29s] | SPEAKER_09   | Les deux dernières années ont beaucoup apporté au pays.
+[173.81s - 179.33s] | SPEAKER_09   | Nous avons rompu avec l'isolement international, retiré le Soudan de la liste des pays parrainant le terrorisme,
+[179.81s - 182.81s] | SPEAKER_09   | obtenu une meilleure économie et la paix dans le pays.
+[182.81s - 185.37s] | SPEAKER_09   | Mais nous avons encore de grands défis à relever.
+[189.48s - 193.98s] | SPEAKER_01   | Dans la rue, des centaines de manifestants se sont rassemblés contre cet accord.
+[194.62s - 196.34s] | SPEAKER_01   | Les promesses obtenues ne leur suffisent pas.
+[196.86s - 200.80s] | SPEAKER_01   | Ils demandent le retrait complet des poutchistes du gouvernement de transition.
+[202.84s - 204.48s] | SPEAKER_18   | On retrouve nos envoyés spéciaux à Khartoum.
+[204.54s - 206.48s] | SPEAKER_18   | Mariam Kone et Jean-Luc Aiguesian viennent le voir.
+[206.56s - 211.49s] | SPEAKER_18   | Des milliers de Soudanais dans la rue ne sont pas convaincus par cet accord, Jean-Luc ?
+[211.49s - 215.59s] | SPEAKER_16   | Ah oui, le moins qu'on puisse dire, c'est que cet accord n'a pas convaincu les manifestants.
+[216.21s - 217.79s] | SPEAKER_16   | Déjà ce matin, ils n'y croyaient pas.
+[217.95s - 221.45s] | SPEAKER_16   | Ils affirmaient qu'il s'agissait d'une manœuvre pour les décourager de sortir dans la rue.
+[222.23s - 226.47s] | SPEAKER_16   | Et donc ce dimanche après-midi, on est allé les voir après la signature qui a été télévisée.
+[226.59s - 232.15s] | SPEAKER_16   | Ils étaient encore dehors, dans tous les quartiers, pour demander à un gouvernement composé de civils et seulement de civils.
+[232.83s - 238.11s] | SPEAKER_16   | On dirait bien qu'il y a une vraie rupture de confiance entre les militaires et une large frange de la population.
+[238.89s - 244.45s] | SPEAKER_16   | Les slogans qui reviennent, c'est « Burhan dégage », « gouvernement civil ».
+[244.45s - 249.33s] | SPEAKER_16   | Et puis bien sûr, ces Soudanais ne pardonnent pas les 40 morts, les 41 maintenant,
+[249.47s - 251.75s] | SPEAKER_16   | puisqu'on signale un mort de plus ce soir, un adolescent.
+[252.75s - 256.11s] | SPEAKER_16   | Ils ont été le plus souvent tués par balle au cours des différentes manifestations
+[256.11s - 258.97s] | SPEAKER_16   | depuis le coup d'État du 25 octobre.
+[260.15s - 263.51s] | SPEAKER_16   | Et à l'image de la population, les deux principales coalitions de la société civile,
+[263.65s - 266.25s] | SPEAKER_16   | qui s'appellent les Forces pour la liberté et le changement,
+[266.25s - 270.51s] | SPEAKER_16   | et l'Association des professionnels soudanais refusent catégoriquement cet accord.
+[271.05s - 275.23s] | SPEAKER_16   | Cette dernière parle de l'accord des traîtres qui n'engage que ses signataires.
+[276.19s - 280.23s] | SPEAKER_16   | Dans ces conditions, on voit mal avec quel soutien va gouverner Abdelhamdok, le Premier ministre,
+[280.33s - 286.61s] | SPEAKER_16   | avec qui il va former son gouvernement, puisqu'un nouveau gouvernement de technocrates, c'est le terme, doit être formé.
+[287.47s - 291.25s] | SPEAKER_16   | Et combien de temps peut durer encore cette transition dans la transition ?
+[291.93s - 294.83s] | SPEAKER_18   | Merci Jean-Luc Gégozier depuis Khartoum.
+[296.08s - 299.24s] | SPEAKER_18   | La nuit a une nouvelle fois été émaillée de violences en Guadeloupe.
+[299.58s - 302.78s] | SPEAKER_18   | Incendies et pillages ont débouché sur 38 interpellations.
+[302.92s - 306.42s] | SPEAKER_18   | Les forces de l'ordre et les pompiers ont essuyé des coups de feu, d'après la préfecture.
+[307.02s - 309.76s] | SPEAKER_18   | Paris envoie des renforts de policiers et de gendarmes.
+[310.14s - 315.48s] | SPEAKER_18   | Depuis plusieurs jours, la contestation contre l'obligation vaccinale des soignants dégénère en blocage et en violence.
+[316.24s - 321.86s] | SPEAKER_18   | A Bruxelles, il était 35 000 d'après la police à défiler contre les nouvelles mesures sanitaires décidées mercredi.
+[322.34s - 324.16s] | SPEAKER_18   | Des heurts ont éclaté pendant le rassemblement.
+[324.16s - 332.92s] | SPEAKER_18   | La police a fait usage de canons à eau et de gaz lacrymogènes contre un groupe de manifestants portant des cagoules et brandissant des drapeaux nationalistes flamands.
+[334.53s - 340.67s] | SPEAKER_18   | C'est la deuxième attaque à Jérusalem cette semaine. Cette fois, fait rare dans la vieille ville, elle a été perpétrée par arme à feu.
+[341.05s - 344.63s] | SPEAKER_18   | Le bilan est d'un mort et de trois blessés. Des images commentées par Maëva Defroyen.
+[346.87s - 352.96s] | SPEAKER_10   | La confusion règne. Des détonations retentissent dans la vieille ville de Jérusalem.
+[352.96s - 358.02s] | SPEAKER_10   | Il est environ 9h du matin quand un homme ouvre le feu et blesse 4 personnes.
+[359.16s - 361.46s] | SPEAKER_10   | Transportée à l'hôpital, l'une d'elles est décédée.
+[362.20s - 366.96s] | SPEAKER_10   | L'assaillant a été tué par la police et évacué par les forces de l'ordre, utilisées en masse.
+[368.61s - 370.87s] | SPEAKER_01   | Deux policiers ont été légèrement blessés.
+[371.37s - 377.27s] | SPEAKER_01   | Nous sommes actuellement déployés dans tous les alentours, y compris le Mont du Temple, la Vieille Ville et d'autres endroits.
+[377.87s - 380.29s] | SPEAKER_01   | Il ne fait aucun doute qu'il s'agit d'un événement grave
+[380.29s - 384.85s] | SPEAKER_01   | et la réponse précise et appropriée des policiers a permis d'éviter d'autres blessés.
+[386.81s - 390.23s] | SPEAKER_10   | L'assaillant, identifié comme un membre du Hamas,
+[390.79s - 394.37s] | SPEAKER_10   | se serait déguisé en juif orthodoxe pour dissimuler son arme,
+[394.57s - 396.99s] | SPEAKER_10   | selon le ministre israélien de la Sécurité publique.
+[398.61s - 402.15s] | SPEAKER_09   | Il y a moins d'une heure, nous avons eu une situation très difficile ici.
+[402.61s - 407.61s] | SPEAKER_09   | Un palestinien qui fait partie du groupe terroriste Hamas est venu et a tiré sur deux civils.
+[408.35s - 413.71s] | SPEAKER_10   | Dans un communiqué, la direction du Hamas a confirmé qu'il était bien un membre de l'organisation,
+[414.47s - 416.99s] | SPEAKER_10   | sans toutefois revendiquer directement cette attaque,
+[417.63s - 422.09s] | SPEAKER_10   | perpétrée six mois jour pour jour après la fin de la dernière guerre entre le Hamas et Israël,
+[422.77s - 424.59s] | SPEAKER_10   | laissant craindre un regain de tension.
+[425.76s - 431.30s] | SPEAKER_10   | Mercredi déjà, des heurts ont éclaté à Jérusalem-Est après la mort d'un palestinien de 16 ans.
+[431.90s - 435.12s] | SPEAKER_10   | Il avait mené une attaque au couteau contre les forces israéliennes,
+[435.12s - 439.06s] | SPEAKER_10   | Avant d'être abattu par la police, deux personnes ont été blessées.
+[439.92s - 446.04s] | SPEAKER_10   | En réponse, le Premier ministre israélien a demandé de renforcer le dispositif de sécurité à Jérusalem
+[446.04s - 450.74s] | SPEAKER_10   | et a appelé la population à la vigilance à l'approche des faits juifs de Ranouka.
+[451.24s - 457.75s] | SPEAKER_18   | Le président du comité international olympique dit avoir parlé par vidéo avec la joueuse de tennis Peng Shuai.
+[458.21s - 462.21s] | SPEAKER_18   | Elle était portée disparue depuis ses accusations de viol contre un haut dignitaire chinois.
+[462.21s - 467.49s] | SPEAKER_18   | Peng Shui est réapparu en public. Le pouvoir la montre notamment à un tournoi dans la capitale.
+[467.93s - 472.21s] | SPEAKER_18   | Des photos officielles, deux vidéos. Les documents sont accueillis avec prudence par la communauté internationale.
+[473.09s - 474.23s] | SPEAKER_18   | Explications au Médialo.
+[475.52s - 479.50s] | SPEAKER_22   | Serait-ce la première apparition publique de Peng Shui ?
+[479.50s - 485.40s] | SPEAKER_22   | Sur ces images partagées sur Twitter par le rédacteur en chef du Global Times, un journal proche du pouvoir,
+[485.40s - 489.68s] | SPEAKER_22   | la star du tennis, vêtue d'une veste bleue foncée et d'un jogging blanc,
+[490.18s - 495.40s] | SPEAKER_22   | assiste à un tournoi à Pékin et se prête apparemment volontiers à l'exercice des autographes.
+[496.34s - 500.32s] | SPEAKER_22   | Un peu plus tôt, une autre vidéo avait été diffusée sur les réseaux sociaux.
+[500.88s - 504.42s] | SPEAKER_22   | On y voit Peng Shui en blanc, entouré de jeunes gens au restaurant,
+[504.86s - 506.68s] | SPEAKER_22   | dans ce qui ressemble à une mise en scène.
+[509.18s - 514.62s] | SPEAKER_12   | Cette année, c'est un peu différent de l'an dernier, à cause de l'épidémie.
+[515.40s - 521.72s] | SPEAKER_12   | Nous devrions faire 10 matchs en moins de 3 mois. Demain, ce sera le 20 novembre.
+[522.58s - 524.40s] | SPEAKER_22   | Non, non, le 21 novembre.
+[524.74s - 526.14s] | SPEAKER_12   | Ah oui, oui, le 21 novembre.
+[526.70s - 532.14s] | SPEAKER_22   | Interrogée par une journaliste, une femme présentée comme la propriétaire du restaurant en question témoigne.
+[532.94s - 537.44s] | SPEAKER_10   | Donc ce que vous dites, c'est qu'hier, les amis de Peng Shui l'ont amené ici pour manger ?
+[537.44s - 544.87s] | SPEAKER_03   | Oui. Ils étaient 7 ou 8 au total, je pense. 7 personnes, mais seulement 5 sont venues quand je suis entrée pour servir.
+[545.49s - 548.69s] | SPEAKER_03   | Ils n'avaient pas de demande spéciale et ils étaient décontractés.
+[549.39s - 559.33s] | SPEAKER_22   | C'est une énième publication en ligne concernant l'ex numéro un mondial, disparu depuis ses accusations de viol début novembre, contre un haut responsable du parti communiste.
+[559.81s - 563.69s] | SPEAKER_22   | A chaque fois, les postes ne sont pas d'elle et la championne ne s'exprime pas.
+[564.19s - 567.03s] | SPEAKER_22   | Ce samedi, l'ONU a exigé des réponses claires de Pékin.
+[568.49s - 574.71s] | SPEAKER_20   | Il est crucial d'avoir des preuves concernant le lieu où Peng Shuang se trouve et de savoir si elle va bien.
+[574.71s - 581.71s] | SPEAKER_20   | et nous demandons instantanément qu'une enquête soit menée en toute transparence sur ces allégations d'agressions sexuelles.
+[582.86s - 588.84s] | SPEAKER_22   | De son côté, Pékin tente d'éteindre l'incendie et nie en bloc toute accusation de violation des droits humains.
+[589.86s - 595.12s] | SPEAKER_05   | Les États-Unis ont porté des accusations contre la Chine sur d'autres questions relatives aux droits de l'homme,
+[595.46s - 598.92s] | SPEAKER_05   | ce qui ne correspond pas à la vérité et est totalement infondé.
+[598.92s - 610.92s] | SPEAKER_22   | De Novak Djokovic à Serena Williams, en passant par Naomi Osaka, sous le mot dièse « Where is Peng Shui ? » ou « Et Peng Shui ? » en français, plusieurs grands noms du tennis ont exprimé leur inquiétude.
+[612.80s - 621.16s] | SPEAKER_18   | Dans pile un an, le 21 novembre 2022, le Qatar donnera le coup d'envoi de sa Coupe du monde de football, un mondial entouré de polémiques.
+[621.22s - 621.88s] | SPEAKER_18   | Bonsoir Slimane.
+[622.08s - 622.48s] | SPEAKER_22   | Bonsoir.
+[622.66s - 625.48s] | SPEAKER_18   | Les huit stands sont livrés, le sont même avec un an d'avance.
+[625.48s - 630.48s] | SPEAKER_18   | Vous avez eu l'opportunité de les visiter récemment. Est-ce que ça donne une idée de ce à quoi va ressembler ce mondial ?
+[631.26s - 635.76s] | SPEAKER_00   | Oui, alors du point de vue déjà urbanistique et architectural, c'est vraiment futuriste.
+[635.90s - 643.02s] | SPEAKER_00   | Il y a huit stades, tous climatisés. Certains sont d'ailleurs démontables en kit et éventuellement exportables à l'extérieur.
+[643.74s - 651.52s] | SPEAKER_00   | Et donc la ville s'est développée grâce aux 200 milliards de dollars que le gouvernement a mis sur la table pour les infrastructures.
+[651.52s - 658.58s] | SPEAKER_00   | Il y a un métro futuriste qui travaille la mégapole de Doha de bout en bout, dessert beaucoup de stades.
+[659.00s - 668.52s] | SPEAKER_00   | Il y a des villes olympiques qui sont fin prêts, clés en main, que j'ai pu découvrir parce qu'une partie des évacués afghans y ont été provisoirement accueillis.
+[669.44s - 676.96s] | SPEAKER_00   | L'aéroport a été élargi. Bref, Doha, du point de vue des infrastructures, est fin prête pour le mondial.
+[676.96s - 684.40s] | SPEAKER_18   | Ce qui est un petit peu plus compliqué, je le disais, ce sont les polémiques, d'où à peine à faire taire les critiques sur le coût environnemental et surtout humain de ce mondial, Slimane.
+[685.12s - 695.20s] | SPEAKER_00   | Oui, alors depuis que le Qatar a été choisi pour ce mondial, les polémiques ont enflé et la plupart des polémiques ont tourné sur le sort des travailleurs immigrés.
+[695.20s - 708.60s] | SPEAKER_00   | Donc sur les 2 millions d'immigrés qu'il y a au Qatar pour une population de 2,5 millions d'habitants, à peu près 2%, quelques 30 000 ouvriers ont participé au chantier, notamment pour les 8 stades.
+[709.38s - 719.50s] | SPEAKER_00   | Alors le Mondial a servi d'accélérateur à la fois pour les infrastructures, mais surtout de catalyseur pour les réformes, pour le statut des travailleurs étrangers,
+[719.50s - 724.74s] | SPEAKER_00   | qui était un statut, d'ailleurs, et c'est vrai pour tous les pays du Golfe, un statut indigne.
+[725.24s - 731.42s] | SPEAKER_00   | Donc, le gouvernement qatarien a supprimé la tutelle qu'exerçait l'employeur sur son employé.
+[731.50s - 737.06s] | SPEAKER_00   | Donc, aujourd'hui, un employé étranger peut changer de travail, rentrer chez lui ou revenir quand il veut.
+[737.46s - 739.24s] | SPEAKER_00   | Un salaire minimum a été établi.
+[739.90s - 745.48s] | SPEAKER_00   | Et donc, de ce côté-là, le gouvernement travaille avec l'organisation internationale du travail sur place.
+[745.72s - 748.14s] | SPEAKER_18   | Merci beaucoup, Slimane, de retour du Qatar.
+[748.14s - 753.66s] | SPEAKER_18   | Donc dimanche électoral en Amérique du Sud, les Chiliens choisissent leur président.
+[753.90s - 756.16s] | SPEAKER_18   | Deux favoris aux deux extrêmes de l'élection politique.
+[756.34s - 760.28s] | SPEAKER_18   | Il y a Gabriel Boric, candidat de la coalition gauche qui comprend notamment les communistes.
+[760.74s - 763.66s] | SPEAKER_18   | Et il y a José Antonio Cast du mouvement d'extrême droite.
+[764.12s - 767.04s] | SPEAKER_18   | Le scrutin se déroule en pleine rédaction d'une nouvelle constitution.
+[767.28s - 771.38s] | SPEAKER_18   | Une nouvelle constitution née du soulèvement social sans précédent il y a deux ans.
+[772.22s - 776.14s] | SPEAKER_18   | Au Venezuela, les élections sont municipales et régionales mais à portée nationale.
+[776.14s - 784.20s] | SPEAKER_18   | Nationale, après quatre années de boycott contre le régime Maduro, l'opposition a décidé de reprendre le chemin des urnes, mais en ordre dispersé.
+[784.42s - 785.60s] | SPEAKER_18   | Les explications d'Oumidialo.
+[786.57s - 789.73s] | SPEAKER_22   | Depuis hier, ces scènes se multiplient dans le pays.
+[790.33s - 796.19s] | SPEAKER_22   | Dans les bureaux de vote, des soldats livrent le matériel électoral pendant que les autres assurent la sécurité.
+[796.95s - 804.73s] | SPEAKER_22   | Ce dimanche, 21 millions de Vénézuéliens sont attendus aux urnes pour élire leur maire, conseillers municipaux et gouverneurs de région.
+[804.73s - 811.47s] | SPEAKER_22   | Face à une opposition divisée, le PSUV, le parti socialiste au pouvoir, est favori du scrutin.
+[811.93s - 819.55s] | SPEAKER_22   | Mais selon plusieurs observateurs, après des années de boycott des élections, l'opposition pourrait créer la surprise dans 6 des 23 États.
+[820.54s - 824.72s] | SPEAKER_08   | Le 21 novembre, nous allons donner une grande leçon de dignité au gouvernement.
+[825.22s - 832.68s] | SPEAKER_08   | Ce gouvernement a profité du contrôle social par l'appauvrissement des gens et l'absence d'une opposition proche du peuple et qui s'implique dans la communauté.
+[833.87s - 836.75s] | SPEAKER_22   | Toujours frappé par des sanctions économiques américaines,
+[837.15s - 841.93s] | SPEAKER_22   | le président Nicolas Maduro entend desserrer l'étau en donnant des gages de démocratie.
+[842.57s - 847.27s] | SPEAKER_22   | Après avoir réformé le Conseil national électoral pour y inclure entre autres des opposants,
+[847.69s - 851.95s] | SPEAKER_22   | c'est la première fois en 15 ans que le scrutin se fait sous le regard de l'Union européenne.
+[853.02s - 855.36s] | SPEAKER_04   | Nous sommes en quelque sorte des surveillants.
+[855.36s - 858.76s] | SPEAKER_04   | Nous cherchons, nous observons et nous n'interférons jamais.
+[859.22s - 860.44s] | SPEAKER_04   | Nous voulons être clairs à ce sujet.
+[860.44s - 867.68s] | SPEAKER_22   | Mais pour beaucoup, la présence de ces observateurs est vécue comme une ingérence, à commencer par le chef de l'État.
+[868.78s - 871.66s] | SPEAKER_05   | Descendez de votre piédestal, membres de la Commission européenne.
+[872.24s - 874.42s] | SPEAKER_05   | Soyez humbles et respectez la loi du Venezuela.
+[875.44s - 882.06s] | SPEAKER_05   | Ce sont les vieux complexes de supériorité colonialiste qui prétendent se substituer aux autres pays et les humilier.
+[883.44s - 888.24s] | SPEAKER_22   | Si les spécialistes saluent l'utilisation de machines de vote contre la fraude électorale,
+[888.68s - 894.36s] | SPEAKER_22   | Ils assurent que des pressions, des persécutions et même des achats de voies pourraient influencer les résultats.
+[896.02s - 900.46s] | SPEAKER_18   | Après l'Afghanistan cet été, les Etats-Unis s'apprêtent à quitter l'Irak à la fin de l'année.
+[900.94s - 904.28s] | SPEAKER_18   | La lutte contre Daesh va bientôt reposer sur les forces de sécurité irakiennes.
+[904.82s - 910.70s] | SPEAKER_18   | Nous avons pu avoir accès, et c'est rare, à une opération militaire des forces spéciales antiterroristes.
+[911.14s - 915.18s] | SPEAKER_18   | Le nouveau visage de la lutte contre l'Etat islamique en Irak, c'est le grand format de ce dimanche.
+[915.56s - 917.50s] | SPEAKER_18   | Il est signé de notre correspondante Perrine Jouan.
+[919.26s - 922.20s] | SPEAKER_02   | Nous sommes sur la base aérienne de Qayyara, dans le nord-ouest du pays.
+[922.86s - 925.80s] | SPEAKER_02   | Ce soir-là, la division d'or se prépare à mener une opération terrestre.
+[926.36s - 929.92s] | SPEAKER_02   | Ce corps d'élite, de lutte contre le terrorisme, est connu dans le monde entier
+[929.92s - 933.00s] | SPEAKER_02   | pour avoir joué un rôle décisif dans la reprise de Mossoul à l'État islamique.
+[933.68s - 935.26s] | SPEAKER_02   | Ils ont été formés par l'armée américaine.
+[942.52s - 946.18s] | SPEAKER_06   | Il y a un très fort niveau de danger dans la zone où nous nous préparons à intervenir,
+[947.22s - 949.18s] | SPEAKER_06   | parce que ce sont des champs et des collines.
+[951.18s - 955.28s] | SPEAKER_02   | Les soldats attendent le feu vert de leur capitaine.
+[957.98s - 960.12s] | SPEAKER_19   | Nous allons maintenant nous diriger vers la cible.
+[960.66s - 962.42s] | SPEAKER_19   | Notre mission est basée sur les snipers.
+[964.10s - 965.78s] | SPEAKER_19   | Nous agirons en tant que force de soutien.
+[966.50s - 969.54s] | SPEAKER_19   | Une fois l'objectif atteint contre Daesh, nous examinerons la zone
+[969.54s - 973.18s] | SPEAKER_19   | et chercherons d'éventuels combattants qui peuvent se cacher parmi la population.
+[975.82s - 977.08s] | SPEAKER_02   | Soudain, l'ordre est donné.
+[982.30s - 991.38s] | SPEAKER_02   | Des dizaines de soldats en véhicules blindés se mettent en route.
+[996.75s - 998.47s] | SPEAKER_02   | En première ligne, c'est tireurs d'élite.
+[998.91s - 1001.67s] | SPEAKER_02   | Toutes les nuits, ils surveillent la zone et portent des tirs de longue distance.
+[1004.40s - 1008.12s] | SPEAKER_02   | Ils sont isolés dans un désert où les membres de l'État islamique se déplacent facilement.
+[1010.46s - 1015.22s] | SPEAKER_05   | En tant que force antiterroriste, nous devons nous approcher du point le plus proche de la cible
+[1015.22s - 1019.44s] | SPEAKER_05   | afin d'observer ses mouvements, le nombre de combattants et ses armements.
+[1022.32s - 1027.44s] | SPEAKER_05   | et essayer de nous infiltrer pour avoir une meilleure vision et être capable de tuer du premier coup.
+[1030.24s - 1032.58s] | SPEAKER_02   | Par sécurité, cette nuit-là, nous n'irons pas plus loin.
+[1033.00s - 1036.24s] | SPEAKER_02   | Les snipers, eux, continueront d'avancer grâce à des lunettes de vision nocturne.
+[1036.68s - 1038.50s] | SPEAKER_02   | La mission se poursuivra jusqu'au lendemain.
+[1039.81s - 1044.09s] | SPEAKER_06   | Hier soir, nos hommes ont pris leur position. Nous allons les rejoindre au poste de surveillance.
+[1044.87s - 1048.07s] | SPEAKER_06   | Opération numéro 2, vous m'entendez ? Je vous entends bien ?
+[1048.07s - 1050.85s] | SPEAKER_06   | Situation, situation ? La situation est bonne.
+[1051.65s - 1055.83s] | SPEAKER_02   | Une frappe aérienne de la coalition aurait tué un terroriste dans le secteur il y a quelques jours à peine.
+[1056.35s - 1059.39s] | SPEAKER_02   | Dans cette zone désertique qui s'étend sur plusieurs centaines de kilomètres,
+[1059.81s - 1064.39s] | SPEAKER_02   | de l'ouest de l'Irak à l'est de la Syrie, les forces de sécurité ont du mal à exercer leur contrôle.
+[1065.57s - 1067.65s] | SPEAKER_01   | Le danger n'est pas le même que par le passé.
+[1068.21s - 1072.09s] | SPEAKER_01   | Cette zone frontalière entre les forces kurdes et arabes est utilisée par Daesh
+[1072.09s - 1074.99s] | SPEAKER_08   | parce qu'elle n'est contrôlée par aucune des deux forces,
+[1074.99s - 1079.13s] | SPEAKER_08   | ni par les forces irakiennes, ni par les pêche-mergats kurdes de l'autre côté.
+[1079.77s - 1082.85s] | SPEAKER_08   | Donc Daesh en profite pour l'utiliser comme une ligne de transport.
+[1083.63s - 1087.73s] | SPEAKER_08   | Nous ne la considérons pas comme très dangereuse, mais c'est une ligne stratégique pour eux,
+[1088.15s - 1093.47s] | SPEAKER_08   | où ils perpétuent parfois des horreurs, comme la pose d'engins explosifs improvisés, ou même des meurtres.
+[1094.53s - 1099.73s] | SPEAKER_02   | La coalition, dirigée par les Américains, compte retirer d'Irak toutes ses troupes combattantes d'ici à la fin de l'année.
+[1100.29s - 1104.59s] | SPEAKER_02   | La dernière fois que les États-Unis ont quitté le terrain, l'État islamique avait proclamé son califat.
+[1104.59s - 1109.65s] | SPEAKER_02   | C'était en 2014. Mais pour le commandant, impossible que le scénario se répète cette fois-ci.
+[1111.26s - 1118.48s] | SPEAKER_08   | Nous n'ignorons pas l'aide apportée par les forces de la coalition qui ont effectué de nombreuses missions, en particulier grâce à leur soutien aérien.
+[1118.94s - 1124.08s] | SPEAKER_08   | Nous espérons que nous sommes capables en tant que force, comme vous le voyez, d'agir sans le soutien de la coalition.
+[1124.72s - 1130.06s] | SPEAKER_08   | Nos forces sont capables de prendre leurs responsabilités. Nous avons l'armée de l'air irakienne, l'aviation irakienne.
+[1130.06s - 1132.48s] | SPEAKER_08   | Nous devrions être en mesure d'assurer cette mission.
+[1133.02s - 1137.56s] | SPEAKER_08   | Désormais, le rôle des forces de la coalition sera seulement de nous conseiller et de soutenir.
+[1138.64s - 1142.00s] | SPEAKER_02   | Une partie des 2500 soldats américains encore déployés
+[1142.00s - 1144.62s] | SPEAKER_02   | devraient rester pour former et conseiller l'armée irakienne,
+[1145.22s - 1149.56s] | SPEAKER_02   | leur fournissant un appui aérien et des renseignements pour démanteler les réseaux du groupe terroriste.
+[1150.10s - 1155.02s] | SPEAKER_02   | Des renseignements que les forces spéciales irakiennes obtiennent également grâce aux civils dans les villages à proximité.
+[1155.02s - 1161.43s] | SPEAKER_07   | Il y a toujours une forte présence de l'État islamique dans cette région.
+[1164.41s - 1166.85s] | SPEAKER_05   | Et nous n'avons toujours pas trouvé de solution.
+[1169.69s - 1173.47s] | SPEAKER_02   | Il y aurait encore plusieurs milliers de militants du groupe État islamique en Irak.
+[1173.81s - 1178.39s] | SPEAKER_02   | La plupart restent discrets et tentent de trouver des failles de sécurité pour lancer des attaques à petite échelle.
+[1180.35s - 1182.93s] | SPEAKER_09   | Daesh utilise toujours le même mode opératoire qu'auparavant.
+[1182.93s - 1188.15s] | SPEAKER_09   | Il y a un mois, ils ont posé une bombe artisanale près de ce village, comme vous voyez ici sur la route.
+[1188.83s - 1191.35s] | SPEAKER_07   | Elle a explosé sur une voiture de police quand ils sont passés.
+[1193.05s - 1195.47s] | SPEAKER_09   | Un officier du poste de police local est mort.
+[1195.99s - 1198.05s] | SPEAKER_09   | Ce sont les pièces et les fragments que vous voyez ici.
+[1200.58s - 1204.58s] | SPEAKER_02   | Sur place, plusieurs civils nous confient être menacés par des militants du groupe terroriste
+[1204.58s - 1206.32s] | SPEAKER_02   | qui leur demanderaient de payer des taxes.
+[1207.02s - 1210.26s] | SPEAKER_02   | Impossible pour eux de parler devant notre caméra, par peur des représailles.
+[1210.86s - 1214.40s] | SPEAKER_02   | Ici, Daesh se cache parmi la population, parfois même dans leur famille.
+[1216.14s - 1218.32s] | SPEAKER_02   | Le mari de cette femme est mort il y a deux semaines.
+[1218.88s - 1220.62s] | SPEAKER_02   | L'assassin serait un membre de l'État islamique.
+[1221.18s - 1222.94s] | SPEAKER_02   | C'est en tout cas ce que lui ont dit les forces de sécurité.
+[1224.97s - 1226.53s] | SPEAKER_21   | Nous sommes rentrés à la maison.
+[1226.79s - 1230.15s] | SPEAKER_21   | Je me suis dit, allons voir dans la maison, peut-être qu'il se cache.
+[1230.55s - 1232.33s] | SPEAKER_21   | Je l'ai appelé, mais il n'était pas là.
+[1232.69s - 1234.51s] | SPEAKER_21   | On a commencé à le chercher partout.
+[1235.03s - 1236.23s] | SPEAKER_21   | Que Dieu nous garde !
+[1236.23s - 1239.07s] | SPEAKER_21   | Je l'ai trouvé allongé sur le sol avec son fusil à la main,
+[1239.07s - 1241.85s] | SPEAKER_21   | sa torche dans l'autre main et des balles dans la poitrine.
+[1245.53s - 1249.43s] | SPEAKER_02   | Comme elle, de nombreux autres civils sont encore victimes des horreurs perpétrées par Daesh.
+[1250.30s - 1254.52s] | SPEAKER_02   | Le service antiterroriste irakien affirme avoir arrêté plus de 400 militants
+[1254.52s - 1258.54s] | SPEAKER_02   | et tué plus de 200 autres cette année au cours d'opérations militaires ou de raids nocturnes.
+[1261.14s - 1264.44s] | SPEAKER_18   | Certains l'appellent la solastalgie ou encore la collapsalgie.
+[1264.80s - 1269.28s] | SPEAKER_18   | L'éco-anxiété serait-elle le nouveau mal du siècle, l'avenir de notre planète,
+[1269.28s - 1272.26s] | SPEAKER_18   | le changement climatique, les catastrophes naturelles à répétition
+[1272.26s - 1275.62s] | SPEAKER_18   | provoquent chez certaines personnes une vraie souffrance psychologique.
+[1276.12s - 1280.02s] | SPEAKER_18   | Sarah Fins-Charpentier a suivi Sixtine, jeune française co-anxieuse,
+[1280.42s - 1282.24s] | SPEAKER_18   | qui a réussi à transformer sa peur en action.
+[1282.54s - 1284.84s] | SPEAKER_18   | Reportage réalisé avec Clément Alline et Séverine André.
+[1290.82s - 1295.28s] | SPEAKER_14   | Ça, c'était l'Assemblée de la Cité Générale qu'on a interrompue.
+[1296.92s - 1298.44s] | SPEAKER_14   | C'est moi qui pose une question qui dérange.
+[1299.86s - 1304.84s] | SPEAKER_15   | On vous dit que l'avenir que vous nous prévoyez nous tétalise.
+[1304.84s - 1311.67s] | SPEAKER_15   | Vous ne mettez rien en place de concret et à la hauteur du dérèglement climatique qui arrive.
+[1311.77s - 1314.61s] | SPEAKER_15   | Ça te fait quoi de revoir cette image ?
+[1314.61s - 1324.07s] | SPEAKER_14   | En vrai, ça m'émeut un peu parce que c'était une période où ça me faisait vraiment peur et où je ne me sentais pas bien par rapport à tout ça.
+[1324.81s - 1331.59s] | SPEAKER_13   | Son écho-anxiété, Sixtine Danault, 25 ans, l'a portée comme un poids pendant de nombreuses années.
+[1331.59s - 1339.79s] | SPEAKER_14   | Ce qui est surtout difficile, c'est de se rendre compte vraiment qu'il y a plein de gens autour de nous qui ne pensent pas du tout pareil, qui ne sont pas du tout inquiets, qui n'ont pas du tout peur.
+[1340.93s - 1343.47s] | SPEAKER_14   | L'éco-anxiété, c'est le mal de l'époque.
+[1344.74s - 1352.38s] | SPEAKER_14   | Risque d'immersion complète, ports et usines menacés par les inondations, les crues, les fleuves. Paris, je pense que ça va monter.
+[1353.34s - 1359.46s] | SPEAKER_13   | Pour Sixtine, il est impossible de se projeter dans l'avenir tant les menaces climatiques semblent s'accélérer.
+[1359.46s - 1369.46s] | SPEAKER_14   | Je fais du cinéma d'animation, je dessine des Mickey, je dessine des petits personnages mignons et à côté le monde est en train de se détruire et je me demande est-ce que c'est utile ce que je fais, est-ce que ça a du sens ?
+[1369.46s - 1374.32s] | SPEAKER_14   | Donc il y a cette perte de sens qui est hyper douloureuse, on questionne toute notre vie en fait.
+[1375.10s - 1382.84s] | SPEAKER_13   | Une perte de sens, surtout le sentiment d'impuissance de ne pas pouvoir inverser les choses ni compter sur la classe politique.
+[1383.66s - 1387.70s] | SPEAKER_13   | De guerre lasse, Sixtine a donc choisi le militantisme.
+[1387.70s - 1399.22s] | SPEAKER_13   | Elle participe à des actions écologistes coup de poing, des actions illégales, comme ici, à l'aéroport de Roissy.
+[1400.04s - 1404.30s] | SPEAKER_13   | Des dizaines de militants du mouvement citoyen Alternatiba ont envahi le tarmac.
+[1404.58s - 1409.20s] | SPEAKER_14   | Nous sommes tous et toutes des victimes des conséquences du dérèglement climatique.
+[1410.04s - 1414.26s] | SPEAKER_13   | Sixtine et ses amis militants protestent contre le projet d'agrandissement de l'aéroport.
+[1414.26s - 1424.12s] | SPEAKER_14   | Quand j'ai découvert qu'il y avait un moyen d'agir collectivement et politiquement, j'ai vraiment retrouvé espoir.
+[1424.36s - 1425.36s] | SPEAKER_14   | C'était vraiment incroyable.
+[1425.54s - 1431.88s] | SPEAKER_14   | Déjà de me rendre compte qu'il y avait plein de gens qui pensaient la même chose, qui avaient les mêmes peurs et qui agissaient.
+[1432.92s - 1437.42s] | SPEAKER_13   | Agir est une manière pour Sixtine de contenir sa peur face au changement climatique.
+[1438.49s - 1441.19s] | SPEAKER_13   | Angoissée, Sixtine n'est pas la seule dans ce cas.
+[1441.77s - 1445.79s] | SPEAKER_13   | Depuis plusieurs années, l'inquiétude environnementale grandit chez les citoyens.
+[1446.27s - 1456.33s] | SPEAKER_13   | 80% des plus de 65 ans et 93% des 18-24 ans classent l'environnement comme source d'inquiétude principale devant l'économie, le travail ou la santé.
+[1456.33s - 1465.48s] | SPEAKER_11   | Ça peut se traduire par des insomnies, des longues heures à cogiter pour essayer de savoir comment on peut changer les choses.
+[1465.48s - 1473.98s] | SPEAKER_11   | ou alors au contraire se recroqueviller sur soi en se sentant beaucoup trop petit pour changer quoi que ce soit.
+[1474.60s - 1478.70s] | SPEAKER_13   | Célie Massini a écrit un livre sur les émotions liées au dérèglement climatique.
+[1479.66s - 1484.16s] | SPEAKER_13   | Elle encourage notamment au passage à l'action pour trouver un peu d'apaisement, mais prévient.
+[1484.66s - 1492.32s] | SPEAKER_17   | Le fait de passer à l'action, c'est quitter cette posture passive pour avoir retrouvé son pouvoir d'action.
+[1492.32s - 1502.34s] | SPEAKER_17   | Souvent, quand on s'engage dans un parcours militant, le risque, c'est que cet engagement prenne progressivement toute la place dans notre espace psychique.
+[1502.72s - 1509.20s] | SPEAKER_17   | Et en fait, du fait de cet engagement plein et entier, il n'y a plus d'espace de soupape de décompression.
+[1509.92s - 1515.98s] | SPEAKER_13   | Ce 12 novembre, Sixtine doit se présenter au tribunal de Bobigny suite à l'envahissement de l'aéroport de Roissy.
+[1516.66s - 1519.72s] | SPEAKER_13   | Elle fait partie des sept militants dont le jugement doit être rendu.
+[1519.72s - 1524.54s] | SPEAKER_13   | Tous risquent entre un et trois mois de prison et des milliers d'euros d'amende.
+[1524.54s - 1527.78s] | SPEAKER_14   | Nous on est presque à 90 000 euros d'amende pour cette action.
+[1527.78s - 1533.34s] | SPEAKER_14   | Donc pour une association qui fonctionne sur la base de subventions et de dons, c'est une vraie catastrophe.
+[1533.34s - 1538.20s] | SPEAKER_13   | Une heure plus tard, à la sortie du tribunal, c'est le soulagement.
+[1538.20s - 1543.45s] | SPEAKER_13   | Aucun chef d'inculpation n'a été finalement retenu contre Sixtine.
+[1543.45s - 1546.75s] | SPEAKER_14   | Il y a encore des extensions d'aéroports qui se construisent partout en France.
+[1546.75s - 1549.49s] | SPEAKER_14   | Plein de projets climaticides sans concertation avec les riverains.
+[1549.49s - 1554.35s] | SPEAKER_14   | et l'accord de paris n'est toujours pas respecté alors le combat va continuer ça
+[1554.35s - 1557.53s] | SPEAKER_14   | c'est sûr et avec d'autant plus d'entrain parce que on se sent encore
+[1557.53s - 1564.25s] | SPEAKER_14   | plus légitime ce combat pour sixtine c'est aussi une véritable thérapie
+[1565.25s - 1570.63s] | SPEAKER_18   | on se retrouve dans un instant pour la deuxième partie de 60

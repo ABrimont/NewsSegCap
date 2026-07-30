@@ -1,0 +1,318 @@
+INTERVALLE           | LOCUTEUR     | TEXTE
+----------------------------------------------------------------------------------------------------
+[001.17s - 005.65s] | SPEAKER_10   | Vous êtes bien sûr TV5MONDE, nous sommes ensemble pour 64 minutes.
+[006.25s - 012.09s] | SPEAKER_10   | La Coupe du Monde au Qatar, 105 arbitres sélectionnés parmi eux Clément Turpin et Stéphanie Frappard,
+[012.49s - 018.01s] | SPEAKER_10   | deux stars françaises de l'arbitrage, leur parole est rare, un grand temps de football à ne pas rater.
+[018.63s - 021.93s] | SPEAKER_10   | Bon baiser de Pékin avec la James Bond Girl de 64 minutes,
+[022.35s - 027.21s] | SPEAKER_10   | Pascal Bourgault nous présente cette exposition qui revient sur 10 ans d'échanges culturels franco-chinois.
+[027.21s - 031.41s] | SPEAKER_10   | Elle a invité celle qui a créé Yishuba, j'ai nommé Christine Cailleul.
+[031.81s - 035.97s] | SPEAKER_10   | Rencontre enfin avec Patrick Sabatier, cet animateur français très populaire,
+[036.07s - 040.61s] | SPEAKER_10   | publie son premier roman, La lettre, un récit largement autobiographique.
+[041.05s - 053.23s] | SPEAKER_10   | Xi Jinping en marche vers un troisième mandat inédit en Chine.
+[053.59s - 058.09s] | SPEAKER_10   | Le 20e congrès du parti communiste chinois assoit encore un peu plus son autorité
+[058.09s - 062.75s] | SPEAKER_10   | avec un comité central largement remanié, décryptage à suivre.
+[062.75s - 066.59s] | SPEAKER_10   | Voici la photo de famille du nouveau gouvernement italien
+[066.59s - 068.63s] | SPEAKER_10   | 24 ministres dont 6 femmes
+[068.63s - 072.57s] | SPEAKER_10   | La chef de l'exécutif Giorgia Meloni donne des gages à Bruxelles
+[072.57s - 074.15s] | SPEAKER_10   | avec la nomination d'Eurofil
+[074.15s - 077.15s] | SPEAKER_10   | mais reste fidèle à ses valeurs post-fascistes
+[077.15s - 080.83s] | SPEAKER_10   | Valérie Dupont, correspondante de la RTBF et de la RTS
+[080.83s - 082.59s] | SPEAKER_10   | est en direct de Rome à tout à l'heure
+[082.59s - 086.52s] | SPEAKER_10   | Nous reviendrons aussi sur ce projet scientifique étonnant
+[086.52s - 089.24s] | SPEAKER_10   | Une pince géante pour nettoyer l'espace
+[089.24s - 090.78s] | SPEAKER_10   | Son surnom, la griffe
+[090.78s - 094.60s] | SPEAKER_10   | Il y a de quoi faire au vu de tous les déchets qui gravitent autour de la planète.
+[094.94s - 096.78s] | SPEAKER_10   | Lancement prévu en 2026.
+[099.98s - 105.14s] | SPEAKER_10   | Mandat après mandat, Xi Jinping étend son contrôle sur le pays et sur le parti.
+[105.46s - 112.74s] | SPEAKER_10   | Lors de la clôture de ce 20e congrès, le parti communiste chinois a intégré dans sa charte le rôle central de Xi Jinping.
+[113.20s - 115.90s] | SPEAKER_10   | Une résolution qui assoit encore un peu plus son autorité.
+[116.34s - 121.20s] | SPEAKER_10   | Une cérémonie minimétrée marquée par l'évacuation de l'ex-président Wu Jintao.
+[121.20s - 123.38s] | SPEAKER_10   | On voit tout cela avec Antoine Delpierre et Oumy Diallo.
+[124.32s - 132.02s] | SPEAKER_00   | Je déclare maintenant la clôture victorieuse du 20e congrès du Parti communiste chinois.
+[133.64s - 147.11s] | SPEAKER_15   | Au son de l'international, Xi Jinping surplombe les 2300 délégués réunis à huis clos depuis une semaine au palais du peuple, Place Tiananmen.
+[148.01s - 152.23s] | SPEAKER_15   | Leur mission, tracer l'avenir politique de la deuxième puissance mondiale.
+[152.23s - 165.04s] | SPEAKER_15   | À l'issue de ce congrès, 20e depuis la création du parti en 1921, le président chinois devrait sans surprise être reconduit au poste de secrétaire général du parti.
+[165.82s - 171.12s] | SPEAKER_15   | Une formalité prélude à son couronnement pour un troisième mandat en mars prochain.
+[173.92s - 180.04s] | SPEAKER_15   | Car après avoir modifié la constitution en 2018, le maître de Pékin peut désormais régner à vie.
+[180.04s - 188.72s] | SPEAKER_15   | Pas de désignation de dauphin donc, mais un comité central, sorte de parlement interne au Parti communiste chinois, en partie renouvelé.
+[189.60s - 197.82s] | SPEAKER_15   | Autre réforme, l'inscription dans la charte du Parti communiste chinois d'une mention sur l'opposition de Pékin à l'indépendance de Taïwan.
+[197.82s - 212.85s] | SPEAKER_15   | Dans cette cérémonie très chorégraphiée, un seul faux pas, l'ancien président Hu Jintao, 79 ans, incitait à se lever de son siège situé à côté de celui de Xi Jinping, visiblement contre son gré.
+[213.51s - 225.13s] | SPEAKER_15   | Celui qui a dirigé la Chine de 2003 à 2013 est ensuite escorté vers la sortie. La version officielle est parvenue quelques heures plus tard. Hu Jintao ne se sentait pas bien, selon les médias chinois.
+[228.23s - 230.13s] | SPEAKER_10   | Sur ce plateau, Claude Meyer, bienvenue.
+[230.86s - 231.34s] | SPEAKER_10   | Bonsoir.
+[231.44s - 235.30s] | SPEAKER_10   | Vous êtes conseiller au Centre Asie de l'Institut français des relations internationales,
+[235.36s - 239.12s] | SPEAKER_10   | auteur entre autres du renouveau éclatant du spirituel en Chine aux éditions Bayard
+[239.12s - 242.34s] | SPEAKER_10   | ou encore l'Occident face à la renaissance de la Chine.
+[242.72s - 246.06s] | SPEAKER_10   | Alors, premier constat, Xi Jinping sort renforcé de ce congrès.
+[246.42s - 249.96s] | SPEAKER_10   | Il a même fait modifier les statuts du parti pour asseoir sa légitimité.
+[250.30s - 253.08s] | SPEAKER_10   | En fait, c'est une façon de rester au pouvoir à vie ?
+[253.08s - 256.98s] | SPEAKER_01   | Oui, alors déjà, la possibilité de rester à vie, c'était le précédent compte.
+[256.98s - 267.36s] | SPEAKER_01   | Il y a le précédent congrès, le 19e, en 2017, qui donc a fait sauter la limite de deux mandats qui avaient été imposés après la mort de Mao par Deng Xiaoping.
+[268.42s - 273.54s] | SPEAKER_01   | Donc, d'une part, effectivement, il s'achemine vers un troisième, un quatrième mandat.
+[274.20s - 282.72s] | SPEAKER_01   | Mais surtout, il a fait rentrer cette fois-ci dans les statuts du Parti communiste l'obligation, d'une certaine façon, pour les membres du parti
+[282.72s - 294.30s] | SPEAKER_01   | de suivre sa ligne, sa propre ligne, et d'une certaine façon, toute opposition à Xi Jinping deviendrait effectivement susceptible de menaces.
+[294.30s - 306.30s] | SPEAKER_01   | D'ailleurs, il n'a pas attendu d'inscrire ça dans le parti pour se livrer à la campagne anticorruption qui, effectivement, a touché un certain nombre de responsables et de concurrents.
+[307.04s - 309.78s] | SPEAKER_10   | Alors le comité central a été remanié à 65%.
+[309.78s - 311.58s] | SPEAKER_10   | C'est beaucoup, comment vous l'expliquez ?
+[311.58s - 314.92s] | SPEAKER_10   | Justement là aussi, c'est une remise, une mise au point.
+[315.14s - 318.64s] | SPEAKER_10   | Il décide que ce ne sera que des personnes acquises à sa cause ?
+[318.64s - 319.26s] | SPEAKER_01   | Non, pas vraiment.
+[319.42s - 322.98s] | SPEAKER_01   | Parce que là, pour le coup, la limite d'âge s'applique aux autres.
+[323.70s - 326.18s] | SPEAKER_01   | Et donc il y a une limite d'âge de 68 ans.
+[326.80s - 332.30s] | SPEAKER_01   | Et donc ceux qui ont été remplacés sont effectivement atteints par la limite d'âge.
+[332.30s - 349.24s] | SPEAKER_01   | C'est demain qu'on verra effectivement dans le renouvellement du bureau politique d'une part et surtout du comité permanent, véritablement ceux qui sont écartés, on en connaît déjà, et ceux qui vont apparaître.
+[349.34s - 351.92s] | SPEAKER_10   | Oui, le comité permanent très important puisque c'est vraiment les 7 personnes.
+[351.92s - 358.02s] | SPEAKER_01   | C'est le cœur du pouvoir, c'est en principe 7 personnes, mais ça a varié au fil du temps, ça peut être neuf, on verra demain.
+[358.02s - 362.58s] | SPEAKER_10   | – Vous dites que c'est la limite d'âge, mais il y a Wang Yong qui a été présenté
+[362.58s - 365.36s] | SPEAKER_10   | comme un Premier ministre potentiel, qui lui aussi a été écarté.
+[365.72s - 365.98s] | SPEAKER_01   | – Oui.
+[366.30s - 367.52s] | SPEAKER_10   | – C'est un rival aussi ?
+[367.52s - 371.80s] | SPEAKER_01   | – Alors là, les relations entre les deux, je ne les connais pas dans le détail, vous savez.
+[374.08s - 377.04s] | SPEAKER_01   | Comme le Kremlin, c'est pire que le Kremlin, je veux dire,
+[377.14s - 380.44s] | SPEAKER_01   | pour connaître effectivement ce qui se passe entre tous les apparatchiks chinois.
+[381.22s - 385.18s] | SPEAKER_01   | Donc je ne sais pas, ou je ne peux pas porter du jugement sur leurs relations mutuelles.
+[385.18s - 390.88s] | SPEAKER_10   | – Et la sortie un peu étonnante du prédécesseur de Xi Jinping,
+[391.04s - 393.16s] | SPEAKER_10   | je veux dire Hu Jintao, ça vous a surpris ?
+[393.16s - 395.46s] | SPEAKER_01   | – Alors ça c'est quelque chose d'extrêmement surprenant.
+[396.04s - 398.96s] | SPEAKER_01   | Évidemment les auditeurs peuvent voir ça en ligne, ce qui est incroyable.
+[399.40s - 402.76s] | SPEAKER_01   | Évidemment c'est l'AFP qui a tourné ces images.
+[403.30s - 406.84s] | SPEAKER_01   | C'est le silence radio, en deux mots pour les auditeurs,
+[407.34s - 412.94s] | SPEAKER_01   | le prédécesseur Hu Jintao, qui a pendant 10 ans dirigé la Chine avant Xi Jinping,
+[412.94s - 417.60s] | SPEAKER_01   | a été pas si aimablement que ça, prié et accompagné à la sortie.
+[417.74s - 418.60s] | SPEAKER_01   | Voilà, très bien.
+[419.66s - 422.94s] | SPEAKER_01   | Donc, est-ce que c'est une manière peu élégante,
+[423.02s - 425.46s] | SPEAKER_01   | parce que c'est une humiliation majeure,
+[425.94s - 430.00s] | SPEAKER_01   | de faire comprendre ce qu'il a dit, d'ailleurs, dans son discours d'ouverture,
+[430.36s - 433.42s] | SPEAKER_01   | à savoir, je lis, est-ce que j'ai le texte,
+[433.42s - 437.54s] | SPEAKER_01   | « La direction du parti, les précédents, était affaiblie,
+[437.94s - 440.12s] | SPEAKER_01   | vidée de son contenu et diluée. »
+[440.12s - 443.86s] | SPEAKER_10   | Donc vous ne croyez pas vraiment au fait qu'il se soit senti mal, M. Oujintao ?
+[443.86s - 446.94s] | SPEAKER_01   | Non, surtout qu'il marche très droit et qu'il résiste.
+[447.54s - 449.68s] | SPEAKER_01   | Il ne donne pas du tout l'impression d'avoir un malaise.
+[450.16s - 454.06s] | SPEAKER_10   | On va parler de Taïwan, évidemment, et aussi de la montée en puissance de la Chine qui inquiète,
+[454.34s - 458.98s] | SPEAKER_10   | notamment dans la région indo-pacifique, devenue l'épicentre de la rivalité chino-américaine.
+[459.36s - 461.42s] | SPEAKER_10   | Alors chacun revoit ses alliances ou les conforte.
+[461.88s - 465.84s] | SPEAKER_10   | L'Australie et le Japon ont renouvelé un pacte de sécurité vieux de 15 ans.
+[465.84s - 470.04s] | SPEAKER_10   | L'époque a changé, les menaces aussi. Les explications d'Antoine Delpierre.
+[471.72s - 475.56s] | SPEAKER_15   | Leur regard était depuis longtemps déjà tourné dans la même direction.
+[475.96s - 479.58s] | SPEAKER_15   | Mais jamais, japonais et australien ne l'avaient aligné de la sorte.
+[480.00s - 483.84s] | SPEAKER_15   | Au terme d'une visite inédite, la première depuis 4 ans pour un Premier ministre nippon,
+[484.20s - 487.50s] | SPEAKER_15   | Tokyo et Canberra ont signé un nouveau pacte de sécurité.
+[487.90s - 493.10s] | SPEAKER_15   | Un accord stratégique et militaire qui, sans le dire, répond à l'escalade belliqueuse de la Chine
+[493.10s - 496.66s] | SPEAKER_15   | et dans une moindre mesure au ressentir de missiles nord-coréens.
+[496.66s - 509.20s] | SPEAKER_13   | « Cette déclaration confirme qu'en cas d'urgence, susceptible d'influencer les intérêts en termes de sécurité régionale, nous nous consulterons et étudierons les réponses possibles. »
+[509.20s - 515.58s] | SPEAKER_15   | Le précédent accord entre Tokyo et Canberra datait de 2007. Pékin était alors militairement plus faible.
+[515.98s - 524.24s] | SPEAKER_15   | Mais depuis l'arrivée de Xi Jinping au pouvoir, la Chine a amassé un arsenal nucléaire et balistique et fait de son armée l'une des plus puissantes du monde.
+[524.24s - 533.58s] | SPEAKER_15   | Avec leur nouvel accord, japonais et australiens devraient désormais concentrer leurs échanges autour du partage des signaux et des renseignements glanés à partir de leurs satellites d'écoute.
+[534.12s - 539.10s] | SPEAKER_15   | Les deux premiers ministres se sont aussi engagés à renforcer leur coopération énergétique.
+[541.18s - 549.60s] | SPEAKER_03   | Nous nous sommes engagés à renforcer la chaîne d'approvisionnement minérocritique, ces matières premières nécessaires à la construction des technologies vertes du futur.
+[549.60s - 557.44s] | SPEAKER_03   | Cela signifie construire des chaînes d'approvisionnement sûres, promouvoir les investissements, développer le secteur intérieur australien
+[557.44s - 562.68s] | SPEAKER_03   | et s'assurer que les fabricants japonais disposent des matériaux essentiels dont ils ont besoin.
+[565.86s - 571.40s] | SPEAKER_15   | Si les koalas ne sont pas prêts d'abandonner leurs endémiques eucalyptus au profit des cerisiers japonais,
+[571.76s - 575.52s] | SPEAKER_15   | Tokyo est d'ores et déjà un partenaire énergétique de choix pour Canberra.
+[575.52s - 582.60s] | SPEAKER_15   | Le Japon est un important acheteur de son gaz et a largement parié sur le développement de l'industrie hydrogène en Australie.
+[583.86s - 590.02s] | SPEAKER_10   | Claude Meyer, revenons sur Taïwan. Le statut de Taïwan, donc sa non-indépendance, est inscrite dans la charte du parti.
+[590.18s - 596.12s] | SPEAKER_10   | Là aussi, c'est ce qui a été décidé aujourd'hui. Taïwan qui a répondu en disant que la Chine doit renoncer à son ancienne mentalité.
+[596.20s - 600.80s] | SPEAKER_10   | En fait, c'est un vœu pieux de la part de Taïwan ? On sent bien que ça cristallise les tensions.
+[600.80s - 615.72s] | SPEAKER_01   | C'est un vœu pieux, enfin avec toute énergie dont la présidente de Taïwan fait preuve. C'est-à-dire qu'à la rhétorique de Xi Jinping, la présidente chinoise affirme absolument l'autonomie, sinon l'indépendance de Taïwan.
+[615.72s - 631.50s] | SPEAKER_01   | Et évidemment, l'exemple de Hong Kong ne va pas inciter les Taïwanais à suivre cet exemple et à accepter, les yeux fermés, un rattachement à ce que Xi Jinping appelle la mère patrie,
+[631.62s - 636.40s] | SPEAKER_01   | et qui pour eux est effectivement un régime autoritaire dont ils ne veulent absolument pas.
+[636.96s - 644.46s] | SPEAKER_01   | Alors pourquoi est-ce si important pour effectivement figurer dans la charte à ce moment précis ?
+[644.46s - 650.78s] | SPEAKER_01   | c'est-à-dire aujourd'hui, ça a été inscrit, avalisé, il va y avoir différents éléments.
+[650.78s - 655.84s] | SPEAKER_01   | L'élément central, de mon point de vue, c'est la volonté absolue de Xi Jinping,
+[656.10s - 662.12s] | SPEAKER_01   | et c'est ça qui est assez dangereux, d'être celui qui aura effectivement, entre guillemets, réunifié Taïwan.
+[663.18s - 669.02s] | SPEAKER_01   | Alors, est-ce que ça voudrait dire son premier mandat, le troisième mandat qui vient, 5 ans ?
+[669.02s - 671.58s] | SPEAKER_01   | Ce qui donne un peu des sueurs froides à tous les analystes.
+[671.58s - 674.12s] | SPEAKER_01   | Mais on peut imaginer aussi qu'il ait un quatrième mandat.
+[674.26s - 676.18s] | SPEAKER_01   | Il n'aura que 74 ans en 2027.
+[676.88s - 681.50s] | SPEAKER_01   | Mais il y a une volonté pour lui d'être, entre guillemets, l'empereur
+[681.50s - 685.82s] | SPEAKER_01   | qui aura effectivement réuni l'ensemble de son empire.
+[686.36s - 687.36s] | SPEAKER_01   | Ça, c'est le premier point.
+[687.72s - 691.38s] | SPEAKER_01   | Le second, c'est essentiel pour la légitimité du parti,
+[692.08s - 695.06s] | SPEAKER_01   | pour laver toutes les traces des humiliations passées.
+[695.50s - 697.60s] | SPEAKER_01   | Hong Kong, ça a été fait. Macao, ça a été fait.
+[697.60s - 701.76s] | SPEAKER_10   | – Donc maintenant, c'est Taïwan qui focalise l'attention.
+[702.22s - 705.32s] | SPEAKER_10   | Merci, merci beaucoup Claude Meilleur d'avoir accepté notre invitation.
+[705.98s - 709.04s] | SPEAKER_10   | Xi Jinping, donc, il devrait, vous l'avez dit, recondu pour un troisième mandat demain,
+[709.16s - 711.28s] | SPEAKER_10   | on le saura demain, peut-être un quatrième, vous nous l'avez dit.
+[711.56s - 714.56s] | SPEAKER_10   | Et pour plus d'informations, je revois nos téléspectateurs à vos livres,
+[714.80s - 716.88s] | SPEAKER_10   | mais aussi à notre site internet tv50.com.
+[716.98s - 717.46s] | SPEAKER_10   | Merci encore.
+[717.68s - 717.90s] | SPEAKER_10   | – De rien.
+[718.08s - 722.86s] | SPEAKER_10   | – L'autre actualité politique du week-end, c'est bien sûr ce nouveau gouvernement en Italie
+[722.86s - 726.14s] | SPEAKER_10   | et cette photo de famille, Giorgia Meloni et ses 24 ministres,
+[726.14s - 731.32s] | SPEAKER_10   | dont 6 femmes, 100 ans après Mussolini, un parti post-fasciste et donc au pouvoir.
+[731.68s - 734.38s] | SPEAKER_10   | Tout le monde se dit prêt à travailler avec Giorgia Meloni,
+[734.46s - 737.40s] | SPEAKER_10   | à commencer par Joe Biden ou encore Ursula von der Leyen.
+[737.80s - 740.42s] | SPEAKER_10   | Fine politique, la chef du gouvernement italien est allée vite
+[740.42s - 742.56s] | SPEAKER_10   | et elle a opté pour une coalition unie.
+[742.68s - 744.82s] | SPEAKER_10   | Nous allons à Rome retrouver Valérie Dupont.
+[745.26s - 747.54s] | SPEAKER_10   | Giorgia Meloni envoie des messages très clairs à Bruxelles
+[747.54s - 750.10s] | SPEAKER_10   | tout en assumant en fait ses valeurs d'extrême droite.
+[753.74s - 756.32s] | SPEAKER_06   | – Oui absolument, c'est la même stratégie qu'elle avait assumée
+[756.32s - 763.18s] | SPEAKER_06   | pendant sa campagne électorale, donc des messages en interne tout à fait idéologiques et conservateurs post-fascistes
+[763.18s - 767.88s] | SPEAKER_06   | ou en tous les cas d'extrême droite. Et puis pour l'extérieur, des messages rassurants.
+[768.28s - 774.26s] | SPEAKER_06   | Et ici aussi avec la nomination du ministre des Affaires étrangères, Tayani, qui est de Fort Saita,
+[774.70s - 779.26s] | SPEAKER_06   | mais qui a surtout été l'ancien président du Parlement européen, donc bien connu à Bruxelles,
+[779.56s - 784.48s] | SPEAKER_06   | ou bien même à la Défense, proche de Giorgia Meloni, mais à qui on ne peut certainement pas critiquer
+[784.48s - 790.94s] | SPEAKER_06   | sa position atlantiste. Donc on le voit, Giorgia Meloni veut s'inscrire très fortement dans l'Occident
+[790.94s - 797.12s] | SPEAKER_06   | contre la Russie de Poutine et pour l'Ukraine de Zelensky. C'est d'ailleurs un des premiers voyages
+[797.12s - 803.06s] | SPEAKER_06   | qu'elle veut faire et ça c'est pour rassurer. Par contre sur le plan interne, on le voit, son idéologie
+[803.06s - 808.08s] | SPEAKER_06   | est tout à fait claire puisqu'elle a renommé certains ministères, le ministère de l'instruction
+[808.08s - 813.14s] | SPEAKER_06   | qui devient l'instruction et le mérite, l'agriculture pour la souveraineté alimentaire
+[813.14s - 816.00s] | SPEAKER_06   | ou encore l'écologie, pour la sécurité énergétique.
+[816.38s - 820.46s] | SPEAKER_06   | Et là, elle a mis des colonels, c'est-à-dire vraiment les proches de son parti.
+[820.86s - 825.20s] | SPEAKER_06   | Elle veut montrer à tout le monde que c'est bien elle qui tient en main ce gouvernement d'extrême droite.
+[825.60s - 828.92s] | SPEAKER_10   | Et l'autre question Valérie, c'est de savoir vers qui elle va se tourner finalement en Europe.
+[829.10s - 836.43s] | SPEAKER_10   | Est-ce que ce sera plutôt vers la France, l'Allemagne ou plutôt la Pologne, la Hongrie ?
+[836.43s - 840.23s] | SPEAKER_06   | Alors on sait qu'elle a beaucoup d'affinités avec le gouvernement polonais actuel
+[840.23s - 842.65s] | SPEAKER_06   | ou encore avec Viktor Orban en Hongrie.
+[842.65s - 848.91s] | SPEAKER_06   | Je vous l'ai dit, son premier voyage, elle espère que ce sera à Kiev, évidemment, missiles et bombes permettant.
+[849.33s - 853.25s] | SPEAKER_06   | Alors, on le sait qu'elle ira sans doute très vite à Varsovie.
+[853.63s - 856.43s] | SPEAKER_06   | Mais l'Italie, c'est aussi la troisième économie de la zone euro.
+[856.55s - 859.93s] | SPEAKER_06   | Elle ne peut pas faire, je dirais, elle ne peut pas s'en faire.
+[860.03s - 862.23s] | SPEAKER_06   | Elle doit aller vraiment à Paris et à Berlin.
+[862.79s - 867.45s] | SPEAKER_06   | Alors, le président Macron sera demain à Rome pour un agenda tout à fait différent.
+[867.61s - 870.85s] | SPEAKER_06   | Il sera avec le président de la République et il va voir le pape lundi.
+[870.85s - 875.01s] | SPEAKER_06   | Il a déjà mis les mains en avant, il ne rencontrera pas Giorgia Meloni.
+[875.41s - 878.95s] | SPEAKER_06   | Il a dit qu'il la verra au prochain sommet de l'Union européenne.
+[879.45s - 885.07s] | SPEAKER_06   | Donc on le voit, Giorgia Meloni devra d'abord, elle peut-être, aller à Paris pour rencontrer Emmanuel Macron.
+[885.45s - 887.69s] | SPEAKER_10   | Valérie Dupont en direct de Rome, merci.
+[888.89s - 895.83s] | SPEAKER_10   | Volodymyr Zelensky accuse Moscou d'une attaque massive, pas moins de 36 tirs de roquettes la nuit dernière, selon le président ukrainien.
+[895.83s - 898.89s] | SPEAKER_10   | Des frappes russes qui mettent à mal le réseau électrique du pays.
+[899.27s - 901.85s] | SPEAKER_10   | Plus d'un million de foyers seraient sans électricité.
+[902.29s - 904.85s] | SPEAKER_10   | La population s'organise tant bien que mal, mais l'hiver est là.
+[905.01s - 909.25s] | SPEAKER_10   | Il fait parfois 0 degré et la température va chuter dans les semaines à venir.
+[909.35s - 910.31s] | SPEAKER_10   | Le récit de l'Aubureau.
+[911.69s - 916.25s] | SPEAKER_03   | La ville de Kiev, 3 millions d'habitants, plongée dans le noir total.
+[916.91s - 919.89s] | SPEAKER_03   | Depuis plusieurs jours, le réseau électrique du pays vacille.
+[920.45s - 925.29s] | SPEAKER_03   | En cause, une campagne massive de frappes russes contre les infrastructures énergétiques.
+[925.89s - 932.93s] | SPEAKER_03   | Les coupures s'intensifient, le gouvernement ukrainien demande à tous d'économiser l'énergie et chacun tente de s'équiper.
+[934.20s - 937.76s] | SPEAKER_13   | On a quelques lampes torches pour pouvoir au moins lire.
+[938.38s - 940.14s] | SPEAKER_13   | Je pense que ça peut tenir quelques heures.
+[940.26s - 943.82s] | SPEAKER_13   | On a aussi une cuisinière à gaz, il sera possible de cuisiner.
+[944.34s - 946.71s] | SPEAKER_03   | L'hiver s'annonce compliqué.
+[947.23s - 952.53s] | SPEAKER_03   | Ce matin encore, plusieurs missiles russes ont touché des installations électriques dans l'ouest et le centre du pays.
+[952.53s - 956.31s] | SPEAKER_03   | Au moins 30% des centrales sont endommagées ou hors d'état.
+[956.83s - 959.31s] | SPEAKER_03   | Le gouvernement ukrainien tente de les réparer.
+[959.83s - 964.35s] | SPEAKER_03   | Les infrastructures critiques, comme les hôpitaux, ont été équipées de générateurs électriques.
+[968.00s - 973.78s] | SPEAKER_13   | Actuellement, les appareils médicaux avancés et coûteux sont équipés d'une source d'alimentation indépendante,
+[974.14s - 976.52s] | SPEAKER_13   | de batteries à la fois internes et externes.
+[977.02s - 980.46s] | SPEAKER_15   | Il existe plusieurs niveaux de sécurité qui garantissent que, par exemple,
+[980.46s - 986.86s] | SPEAKER_15   | un patient sous respirateur ou un patient en intervention chirurgicale ne soient pas affectés par une coupure de courant.
+[988.60s - 993.24s] | SPEAKER_03   | Irina vient tout juste d'accoucher d'une petite fille. Elle aussi a prévu un plan.
+[993.92s - 1001.12s] | SPEAKER_07   | Quand on va revenir à la maison, il est possible qu'il y ait des coupures, mais nous sommes prêts, nous nous y sommes préparés.
+[1001.56s - 1006.28s] | SPEAKER_07   | Chez mes parents, il y a des poêles et une cheminée, donc il fera chaud et j'ai acheté des batteries externes.
+[1006.28s - 1016.12s] | SPEAKER_03   | Après cette nouvelle attaque, les autorités ukrainiennes ont de nouveau demandé aux Occidentaux la livraison de systèmes de défense anti-aérien.
+[1016.68s - 1021.56s] | SPEAKER_03   | La seule manière, selon eux, de les protéger contre les missiles russes et les drones iraniens.
+[1023.68s - 1026.66s] | SPEAKER_10   | D'une guerre à l'autre, nous partons en Amérique centrale, au Salvador.
+[1026.92s - 1029.50s] | SPEAKER_10   | Le président Bukele a décidé d'en finir avec les gangs.
+[1029.50s - 1035.18s] | SPEAKER_10   | Il y a huit mois, il a lancé une offensive avec à la clé des milliers d'arrestations, parfois arbitraires.
+[1035.18s - 1040.16s] | SPEAKER_10   | L'état d'urgence vient d'être reconduit. Ces mesures radicales sont soutenues par la population.
+[1040.54s - 1043.86s] | SPEAKER_10   | Sont-elles pour autant efficaces ? Éléments de réponse avec Kevin Berg.
+[1045.64s - 1051.56s] | SPEAKER_02   | En pleine nuit, dans un bidonville de San Marcos, une unité spéciale de la police avance.
+[1052.64s - 1054.64s] | SPEAKER_13   | C'est la police. Ouvrez la porte.
+[1055.56s - 1059.50s] | SPEAKER_02   | Les policiers pénètrent dans cette maison. L'homme recherché est lié à un gang.
+[1059.50s - 1066.37s] | SPEAKER_02   | À terre. Il est mis en joue et arrêté avant d'être conduit en prison.
+[1066.81s - 1070.52s] | SPEAKER_02   | Huit mois que cette scène est quotidienne au Salvador.
+[1071.32s - 1074.44s] | SPEAKER_14   | Entre janvier et mars dernier, le pays connaît une escalade de meurtres.
+[1074.94s - 1076.38s] | SPEAKER_02   | 87 en seulement trois mois.
+[1077.37s - 1081.29s] | SPEAKER_02   | En réponse, le président Nayib Bukele déclare le 27 mars dernier
+[1081.29s - 1086.85s] | SPEAKER_02   | la guerre aux plus célèbres grandes du pays, la Mara Salvatrucha et le Barrio 18.
+[1089.83s - 1094.53s] | SPEAKER_13   | Les forces armées disposeront de 40 000 soldats en plus des forces de police.
+[1094.53s - 1099.25s] | SPEAKER_13   | Nous allons gagner cette guerre contre les gangs avec des mesures courageuses.
+[1102.15s - 1104.27s] | SPEAKER_02   | Un régime d'exception est mis en place.
+[1104.81s - 1110.01s] | SPEAKER_02   | Plus besoin de mandats pour arrêter les membres des gangs et tous ceux qui profitent de cette économie souterraine.
+[1110.91s - 1112.61s] | SPEAKER_02   | Les résultats sont spectaculaires.
+[1113.03s - 1119.87s] | SPEAKER_02   | 55 600 arrestations en 8 mois seulement et des conditions de détention de plus en plus drastiques.
+[1121.04s - 1125.38s] | SPEAKER_02   | Osiris Luna, directeur des prisons du Salvador, ne cache pas ses intentions.
+[1126.80s - 1133.46s] | SPEAKER_15   | Ces criminels vont savoir qu'ils vont souffrir de toutes les douleurs
+[1133.46s - 1137.60s] | SPEAKER_15   | que leur semblable inflige à la population honnête de ce pays.
+[1139.96s - 1143.60s] | SPEAKER_02   | Des prisonniers malmenés, agenouillés, visages baissés.
+[1147.90s - 1151.52s] | SPEAKER_02   | Aujourd'hui, nous allons jeter tout ce qu'ils ont dans leurs cellules,
+[1151.52s - 1155.02s] | SPEAKER_15   | tous leurs matelas, nous allons prendre tout ce qu'ils possèdent.
+[1156.94s - 1161.84s] | SPEAKER_02   | Si la méthode est rude, elle est approuvée par près de 75% de la population,
+[1162.56s - 1165.24s] | SPEAKER_02   | convaincue par l'efficacité des résultats.
+[1168.56s - 1172.00s] | SPEAKER_11   | Je suis d'accord avec le président, parce qu'il doit sévir contre les gangs.
+[1172.42s - 1175.32s] | SPEAKER_11   | Sinon, il y aura plus de meurtres et nos familles seront en danger.
+[1175.62s - 1176.48s] | SPEAKER_11   | Je suis d'accord avec lui.
+[1176.48s - 1182.19s] | SPEAKER_02   | Méthode efficace mais contestée, critiquée aussi,
+[1182.61s - 1184.65s] | SPEAKER_02   | comme en mai dernier par ces femmes de détenus,
+[1185.19s - 1189.49s] | SPEAKER_02   | venues dormir devant cette prison pour dénoncer des conditions qu'elles jugent humaines.
+[1190.87s - 1195.69s] | SPEAKER_07   | Nous sommes là à dormir, allongés sur le sol, à souffrir pour notre famille,
+[1196.05s - 1198.81s] | SPEAKER_07   | parce que nous l'aimons et nous voulons l'avoir dans notre maison,
+[1199.29s - 1200.71s] | SPEAKER_07   | parce que nous ne voulons pas qu'il souffre.
+[1201.29s - 1202.85s] | SPEAKER_07   | Nous souffrons et il souffre.
+[1202.85s - 1207.43s] | SPEAKER_02   | Rarement des rues n'avaient été nettoyées des gangs aussi rapidement.
+[1208.01s - 1211.13s] | SPEAKER_02   | Les troupes de Bukele ralentissent désormais les arrestations massives
+[1211.13s - 1213.25s] | SPEAKER_02   | pour se concentrer sur les derniers homeboys,
+[1213.83s - 1217.79s] | SPEAKER_02   | noms donnés aux membres actifs et importants de la Mara Salvatrucha.
+[1218.27s - 1222.50s] | SPEAKER_10   | Vous n'en avez peut-être pas conscience, et moi non plus,
+[1222.62s - 1226.00s] | SPEAKER_10   | mais des milliers de déchets s'amoncèlent au-dessus de nos têtes.
+[1226.10s - 1230.54s] | SPEAKER_10   | Une pollution spatiale qui met en danger les équipages ou même les satellites en orbite.
+[1230.54s - 1236.34s] | SPEAKER_10   | Alors pour s'en débarrasser, des chercheurs mettent au point une sorte de pince géante, son surnom, la GRIF.
+[1236.54s - 1238.54s] | SPEAKER_10   | La suite avec Elsa Hassanit.
+[1239.54s - 1243.67s] | SPEAKER_12   | Ce serait une première dans l'histoire spatiale européenne.
+[1244.11s - 1246.95s] | SPEAKER_12   | Une immense pince articulée envoyée dans l'espace.
+[1247.71s - 1251.69s] | SPEAKER_12   | Son surnom, la GRIF, sa mission, nettoyer l'orbite de la Terre.
+[1252.33s - 1258.91s] | SPEAKER_12   | Un robot développé par l'entreprise suisse Clear Space qui prévoit d'envoyer son premier prototype d'ici 2026.
+[1259.53s - 1264.27s] | SPEAKER_03   | Nous fabriquons des robots qui vont aller à la rencontre de morceaux de débris ou de satellites morts.
+[1265.01s - 1268.99s] | SPEAKER_03   | Ils s'approcheront, navigueront près d'eux, puis s'attacheront, s'accrocheront à eux,
+[1269.53s - 1272.75s] | SPEAKER_14   | leur feront un gros câlin grâce à nos compétences robotiques,
+[1273.07s - 1277.49s] | SPEAKER_14   | puis les tireront vers le bas et les laisseront se consumer en toute sécurité dans l'atmosphère.
+[1278.21s - 1280.93s] | SPEAKER_12   | La mission est commandée par l'Agence spatiale européenne
+[1280.93s - 1284.71s] | SPEAKER_12   | et constitue une première étape vers un environnement spatial plus propre,
+[1284.71s - 1287.87s] | SPEAKER_12   | car l'orbite de la Terre est polluée par des millions d'objets
+[1287.87s - 1291.61s] | SPEAKER_12   | accumulés depuis le début de la conquête spatiale en 1957.
+[1292.45s - 1294.65s] | SPEAKER_12   | On y trouve des restes de propulseurs de fusées
+[1294.65s - 1297.27s] | SPEAKER_12   | ou encore des vestiges d'explosions accidentelles.
+[1297.41s - 1300.93s] | SPEAKER_14   | On estime qu'on a à peu près 36 000 objets de la taille du poing,
+[1301.31s - 1302.33s] | SPEAKER_14   | 10 cm ou plus.
+[1302.71s - 1304.87s] | SPEAKER_14   | Si on diminue un peu, après, au point de vue taille,
+[1304.87s - 1309.95s] | SPEAKER_14   | on a grosso modo 300 000 objets de 1 cm ou plus.
+[1310.23s - 1312.69s] | SPEAKER_14   | On a 150 millions d'objets de 1 mm.
+[1312.69s - 1317.17s] | SPEAKER_14   | Alors un millimètre, ce n'est pas beaucoup, mais quand on a une collision avec un objet d'un millimètre,
+[1317.51s - 1322.23s] | SPEAKER_14   | c'est la même énergie qu'une boule de bowling lancée à 100 km à l'heure.
+[1322.53s - 1326.01s] | SPEAKER_14   | Donc ça fait des dégâts terribles, ça tue n'importe quel satellite.
+[1326.63s - 1331.23s] | SPEAKER_12   | Au total, ce serait plus de 9000 tonnes de débris spatiaux qui tourneraient au-dessus de nos têtes.
+[1331.85s - 1338.23s] | SPEAKER_12   | Des débris parfois incontrôlables qui constituent pour les satellites et pour les missions spatiales une menace bien réelle.
+[1340.48s - 1345.16s] | SPEAKER_10   | Notre chronique terrienne a présent une émission spéciale sans femmes de la culture en France.
+[1345.34s - 1350.12s] | SPEAKER_10   | Un événement en partenariat avec TV5MONDE. Isabelle Mourger était sur place, bien sûr.
+[1369.17s - 1373.19s] | SPEAKER_05   | Bienvenue dans Terrienne pour cette chronique spéciale sans femmes de culture.
+[1373.43s - 1376.39s] | SPEAKER_05   | Un événement dont TV5MONDE et Terrienne étaient partenaires.
+[1376.53s - 1379.31s] | SPEAKER_05   | Cette association met en lumière sans femmes.
+[1379.63s - 1386.03s] | SPEAKER_05   | Artistes, entrepreneurs, directrices de musées, toutes sont des actrices majeures du monde culturel français.
+[1386.53s - 1392.03s] | SPEAKER_05   | Une quatrième édition dont la comédienne et réalisatrice Agnès Jaoui était cette année la marraine.
+[1392.45s - 1401.33s] | SPEAKER_05   | L'occasion pour elle de dresser ce constat, même s'il y a des progrès, le monde de la culture reste aujourd'hui le théâtre de profondes inégalités entre les femmes et les hommes.
+[1401.77s - 1411.75s] | SPEAKER_08   | Oui, c'est étonnant, mais quand on regarde les chiffres, même si les choses progressent un peu, c'est-à-dire qu'on passe de 5% à 10% ou de 10% à 20%.
+[1411.75s - 1416.71s] | SPEAKER_08   | C'est assez hallucinant, en vérité, c'est pour ça que les études chiffrées sont importantes,
+[1417.23s - 1424.37s] | SPEAKER_08   | de se rendre compte d'à quel point, non, la place des femmes dans la culture est encore pire qu'ailleurs.
+[1424.49s - 1426.87s] | SPEAKER_08   | C'est pour ça que j'ai parlé de l'armée, qu'il vaut mieux s'engager dans l'armée
+[1426.87s - 1429.37s] | SPEAKER_08   | si on veut monter les échelons de la hiérarchie.
+[1430.51s - 1436.43s] | SPEAKER_08   | Eh bien, ça reste encore un combat à mener et ça reste encore une chasse gardée des hommes,
+[1436.55s - 1438.53s] | SPEAKER_08   | mais de façon très inconsciente.
+[1438.73s - 1440.63s] | SPEAKER_08   | C'est pour ça que les chiffres sont importants.
+[1440.63s - 1453.91s] | SPEAKER_08   | Dans des tas de domaines, les chefs d'orchestre, n'en parlons pas, on a du mal à se rendre compte à quel point les femmes ont à lutter pour exister, pour avoir le même salaire, pour avoir des postes de pouvoir.
+[1454.29s - 1456.87s] | SPEAKER_08   | C'est assez ahurissant en fait.
+[1457.68s - 1463.42s] | SPEAKER_05   | Et pour la présidente de 100 femmes de culture, Hélène Fulgen, c'est au niveau des directions que ça coince.
+[1463.42s - 1465.42s] | SPEAKER_05   | Vous savez, le fameux plafond de verre.
+[1466.24s - 1470.80s] | SPEAKER_09   | Clairement, à chaque fois qu'il y a non seulement une dimension artistique,
+[1470.94s - 1474.80s] | SPEAKER_09   | mais aussi la dimension de direction, donc la dimension managériale,
+[1474.92s - 1478.28s] | SPEAKER_09   | c'est le cas du chef d'orchestre, c'est le cas de la metteur en scène, de la chorégraphe,
+[1478.74s - 1481.82s] | SPEAKER_09   | les chiffres sont très bas, c'est-à-dire généralement inférieurs à 20%.
+[1481.82s - 1486.34s] | SPEAKER_09   | Et puis quand il y a plus d'autonomie et qu'on est dans une pratique artistique
+[1486.34s - 1492.02s] | SPEAKER_09   | comme plasticienne, sculptrice, écrivaine, autrice, journaliste,
+[1492.02s - 1498.22s] | SPEAKER_09   | où là, il est question plus de travailler solitaire et de réussir à tuer ça avec sa vie privée.
+[1498.60s - 1499.92s] | SPEAKER_09   | Les statistiques sont meilleures.
+[1500.94s - 1506.62s] | SPEAKER_05   | Et parmi les 100 femmes récompensées cette année, la violoniste et musicologue Marina Chiche,
+[1507.12s - 1513.12s] | SPEAKER_05   | saluée pour son talent bien sûr, mais aussi pour son engagement à rendre la musique classique accessible à tous,
+[1513.52s - 1518.16s] | SPEAKER_05   | mais aussi pour son travail de mise en lumière des musiciennes de légende, c'est d'ailleurs le titre de son livre.
+[1518.74s - 1522.74s] | SPEAKER_05   | Pour elle, la prise de conscience de l'inégalité doit être une priorité.
+[1523.83s - 1527.39s] | SPEAKER_04   | Beaucoup de gens dans le milieu de la culture n'ont même pas conscience
+[1527.39s - 1534.39s] | SPEAKER_04   | que la question d'égalité et de représentativité, de mixité et de diversité se pose vraiment au présent.
+[1534.81s - 1536.65s] | SPEAKER_04   | Et que c'est vraiment une décision politique.
+[1537.29s - 1539.39s] | SPEAKER_04   | C'est quelque chose qui se joue au quotidien.
+[1539.85s - 1542.35s] | SPEAKER_04   | Il n'y a pas un panel qui doit être 100% masculin.
+[1542.51s - 1544.41s] | SPEAKER_04   | C'est une question d'éthique.
+[1544.81s - 1546.89s] | SPEAKER_04   | Vraiment, c'est un engagement, je le répète, au quotidien.
+[1546.89s - 1564.11s] | SPEAKER_05   | Voilà et bravo encore aux 100 femmes de culture 2022. Un dossier à retrouver sur notre site en attendant de nous retrouver la semaine prochaine.

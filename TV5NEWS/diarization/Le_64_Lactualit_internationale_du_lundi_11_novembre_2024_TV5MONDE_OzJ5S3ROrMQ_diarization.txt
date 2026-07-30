@@ -1,0 +1,289 @@
+INTERVALLE           | LOCUTEUR     | TEXTE
+----------------------------------------------------------------------------------------------------
+[000.26s - 003.88s] | SPEAKER_11   | Soyez les bienvenus dans 64 minutes, merci d'avoir choisi TV5MONDE.
+[004.24s - 009.30s] | SPEAKER_11   | Au sommaire de votre grande édition, le coup d'envoi de la COP29 à Bakou en Azerbaïdjan.
+[009.74s - 012.76s] | SPEAKER_11   | Quel est l'enjeu de cette conférence de l'ONU sur le climat ?
+[012.76s - 015.72s] | SPEAKER_11   | On en parle dès le début de ce journal et dans le grand angle.
+[016.32s - 020.56s] | SPEAKER_11   | Qui a hacké Garoutia ? C'est le titre d'une pièce de théâtre qui nous fait réfléchir avec humour
+[020.56s - 023.02s] | SPEAKER_11   | sur la place de l'intelligence artificielle dans nos vies.
+[023.44s - 026.20s] | SPEAKER_11   | C'est à voir au théâtre de la Seine-Parisienne jusqu'au 31 décembre.
+[026.20s - 031.76s] | SPEAKER_11   | Un spectacle co-réalisé par Laurence De Villers qui sera avec nous dans la page culture. 64 minutes, c'est parti.
+[041.05s - 048.65s] | SPEAKER_11   | À la une de l'actualité, les financements, priorité des priorités à la COP 29, la 29e conférence des Nations unies sur les changements climatiques.
+[048.81s - 055.25s] | SPEAKER_11   | C'est donc ouvert à Bakou. Nous serons en direct de la capitale de l'Azerbaïdjan dans quelques instants avec Anne-Sophie Pierry.
+[055.87s - 060.61s] | SPEAKER_11   | Emmanuel Macron et Keir Starmer côte à côte devant la tombe du soldat inconnu à Paris.
+[060.61s - 068.29s] | SPEAKER_11   | Le président français Emmanuel Macron et le premier ministre britannique Keir Starmer ont commémoré le 106e anniversaire de l'armistice de 1918.
+[068.87s - 073.59s] | SPEAKER_11   | Une manière de célébrer aussi les 120 ans de l'entente cordiale entre la France et le Royaume-Uni.
+[074.55s - 078.71s] | SPEAKER_11   | Et en cette journée de commémoration du 11 novembre, Paris accueille un forum dédié à la paix.
+[078.91s - 083.85s] | SPEAKER_11   | L'ombre de Donald Trump va sans doute planer sur les nombreux débats qui se tiennent pendant deux jours.
+[084.07s - 089.43s] | SPEAKER_11   | Nous serons dans du plex du palais de Chaillot avec Justin Weiss, fondateur et directeur général de ce forum.
+[090.03s - 096.62s] | SPEAKER_11   | On commence donc avec la COP 29 qui s'est ouverte à Bakou en Azerbaïdjan.
+[096.92s - 100.94s] | SPEAKER_11   | Mevalo nous relate les premières heures de cette conférence de l'ONU sur le climat.
+[100.94s - 107.54s] | SPEAKER_05   | C'est donc ici que la santé de notre planète sera discutée pendant les dix prochains jours.
+[108.20s - 109.80s] | SPEAKER_05   | Bakou prend le relais de Dubaï.
+[110.48s - 114.22s] | SPEAKER_05   | De grands exportateurs d'énergie fossile se succèdent pour accueillir la COP.
+[114.74s - 119.30s] | SPEAKER_05   | Et en guise d'ouverture des discussions, le même constat et la même urgence qu'il y a un an.
+[119.30s - 136.35s] | SPEAKER_10   | « Chers collègues, nous sommes sur le chemin de la ruine et il ne s'agit pas de problèmes futurs. Le changement climatique est déjà là. La COP 29 est le moment à ne pas manquer pour tracer une nouvelle voie pour tous. »
+[136.35s - 142.11s] | SPEAKER_05   | Alors que les températures mondiales battent cette année encore tous les records et que les catastrophes climatiques s'enchaînent,
+[142.65s - 147.59s] | SPEAKER_05   | l'argent est au cœur de cette 29e édition du Sommet des Nations unies sur le climat.
+[148.23s - 154.13s] | SPEAKER_05   | Avec pour enjeu principal fixer le montant de l'aide climatique des États développés pour les pays en développement.
+[154.85s - 160.65s] | SPEAKER_05   | Jusqu'à présent, les pays riches avaient promis une aide de 100 milliards de dollars par an entre 2020 et 2025,
+[161.35s - 164.51s] | SPEAKER_05   | une promesse qui n'a pas été tenue dans les temps et jugée insuffisante.
+[164.51s - 168.77s] | SPEAKER_05   | Les besoins estimés s'élèveraient désormais à 1 000 milliards de dollars par an.
+[170.82s - 172.36s] | SPEAKER_08   | Aucun pays n'est à l'abri.
+[172.94s - 178.06s] | SPEAKER_08   | Laissons donc de côté l'idée selon laquelle le financement climatique est une œuvre de charité.
+[178.64s - 184.46s] | SPEAKER_08   | Un nouvel objectif ambitieux en matière de financement climatique est entièrement dans l'intérêt de chaque nation,
+[184.94s - 188.18s] | SPEAKER_08   | y compris la plus grande et la plus riche.
+[189.20s - 192.56s] | SPEAKER_05   | Pas de pays nommément visé, mais à Bakou, le nom de Donald Trump,
+[192.56s - 197.02s] | SPEAKER_05   | ouvertement climato-sceptique et réélu il y a moins d'une semaine président des Etats-Unis
+[197.02s - 198.40s] | SPEAKER_05   | est bien dans tous les esprits.
+[198.94s - 202.34s] | SPEAKER_05   | Le spectre d'un retrait de l'accord historique sur le climat de Paris en 2015,
+[202.86s - 206.58s] | SPEAKER_05   | aussi, l'émissaire américain s'est tout de même voulu rassurant.
+[207.56s - 211.08s] | SPEAKER_07   | Même si le gouvernement fédéral des Etats-Unis sous Donald Trump
+[211.08s - 213.04s] | SPEAKER_07   | pourrait mettre en cause l'action climatique,
+[213.62s - 217.08s] | SPEAKER_07   | le travail visant à contenir le changement climatique va se poursuivre aux Etats-Unis
+[217.08s - 219.84s] | SPEAKER_07   | avec engagement, passion et conviction.
+[219.84s - 228.58s] | SPEAKER_05   | Des États-Unis toujours sous l'administration de Joe Biden, qui s'illustrera encore cette année par son absence mardi au sommet des dirigeants.
+[229.10s - 234.08s] | SPEAKER_05   | Tout comme les chefs d'État chinois, indiens, russes, brésiliens ou encore français et allemands.
+[234.54s - 237.06s] | SPEAKER_05   | De quoi éloigner toute perspective d'accord.
+[238.18s - 241.46s] | SPEAKER_11   | Et on retrouve en direct de Bakou Anne-Sophie Pierry. Bonsoir Anne-Sophie.
+[241.52s - 245.52s] | SPEAKER_11   | L'Azerbaïdjan qui, malgré les critiques, veut se montrer sous un jour positif.
+[245.96s - 253.25s] | SPEAKER_00   | Oui, le pays se prépare depuis un moment à cet événement.
+[253.25s - 259.67s] | SPEAKER_00   | Alors ce que l'on a vu depuis notre arrivée à l'aéroport hier, c'est que tout un dispositif a été mis en place.
+[259.77s - 268.57s] | SPEAKER_00   | Des centaines de personnes sont mobilisées pour les participants, qui seraient 67 000 selon une source d'un média local.
+[268.95s - 272.89s] | SPEAKER_00   | Alors 67 000 pour une ville, Bakou, qui compte 3 millions d'habitants.
+[273.25s - 277.63s] | SPEAKER_00   | On comprend donc que c'est un défi à la fois logistique et sécuritaire.
+[277.63s - 283.01s] | SPEAKER_00   | Il n'est pas étonnant donc de voir à la fois des agents de sécurité et de police à tous les coins de rue.
+[283.25s - 290.13s] | SPEAKER_00   | Alors pour faciliter la circulation et les déplacements, les écoles ont été fermées et ce pendant deux semaines.
+[290.75s - 294.41s] | SPEAKER_00   | Donc la ville paraît un peu bouclée et paraît surtout vivre au rythme de la COP.
+[294.71s - 298.03s] | SPEAKER_00   | Alors l'Azerbaïdjan, vous l'avez dit, a fait l'objet de nombreuses critiques,
+[298.15s - 304.61s] | SPEAKER_00   | notamment sur son statut de pays pétrolier et sur ce qui a été dénoncé par des ONG, l'arrestation d'opposants politiques.
+[305.03s - 311.99s] | SPEAKER_00   | Mais il semblerait qu'avec l'organisation de cette COP, le pays veut montrer une image d'un État qui sait recevoir,
+[311.99s - 316.99s] | SPEAKER_00   | d'un État responsable et d'un État qui veut faciliter, au moins en apparence, la négociation de cette COP.
+[317.29s - 320.09s] | SPEAKER_11   | Alors justement, Anne-Sophie, vous parlez de faciliter les négociations.
+[320.21s - 324.85s] | SPEAKER_11   | Visiblement, les discussions commencent difficilement dans la douleur avec quelques points de blocage.
+[325.45s - 334.44s] | SPEAKER_00   | Alors il faut savoir que ce matin, le discours de lancement avait semblé être très apprécié,
+[334.50s - 338.38s] | SPEAKER_00   | en tout cas par les personnes que nous avons rencontrées, notamment des ministres africains.
+[338.70s - 343.28s] | SPEAKER_00   | La COP semblait bien lancée, mais effectivement, des premiers points de blocage sont apparus.
+[343.28s - 347.02s] | SPEAKER_00   | Alors il faut savoir que le programme a pris plusieurs heures de retard.
+[347.52s - 353.20s] | SPEAKER_00   | Alors le problème étant que les États n'ont pas réussi à se mettre d'accord sur l'ordre du jour,
+[353.46s - 356.84s] | SPEAKER_00   | qui est le point de départ pour toutes les négociations de la journée.
+[357.20s - 362.14s] | SPEAKER_00   | Alors ce retard, il est dû à plusieurs pays, notamment la Chine et l'Inde, qui ont freiné les discussions.
+[362.62s - 369.66s] | SPEAKER_00   | Il faut savoir que la COP 28, donc celle de l'année dernière à Dubaï, avait fixé comme objectif la sortie des énergies fossiles.
+[369.66s - 377.86s] | SPEAKER_00   | Or, la Chine et l'Inde ne veulent discuter de l'application de cet accord que sous l'angle du développement de la finance climatique.
+[378.28s - 384.00s] | SPEAKER_00   | Autre point de discorde, la Chine exige au nom de l'Afrique du Sud, du Brésil et de l'Inde,
+[384.38s - 390.20s] | SPEAKER_00   | d'ajouter le sujet des barrières commerciales unilatérales liées au climat visant principalement l'Union européenne.
+[390.50s - 392.82s] | SPEAKER_11   | Anne-Sophie Pierry, en direct de Bakou pour TV5.
+[392.90s - 397.60s] | SPEAKER_11   | Merci beaucoup Anne-Sophie. On suivra la suite de ces négociations avec vous en Azerbaïdjan.
+[398.48s - 402.32s] | SPEAKER_11   | Pendant ce temps, un air irrespirable à Lahore, la deuxième ville du Pakistan,
+[402.46s - 404.52s] | SPEAKER_11   | étouffe à cause de la pollution atmosphérique.
+[404.76s - 406.26s] | SPEAKER_11   | Récit signé Séraphine Charpentier.
+[407.97s - 414.05s] | SPEAKER_04   | Yeux rougis, difficulté à respirer, tous dans cette salle sont victimes du smog.
+[414.73s - 419.03s] | SPEAKER_04   | Voilà une semaine que ce mélange de brouillard et d'émissions polluantes, comme le dit Ezel,
+[419.03s - 422.57s] | SPEAKER_04   | s'est abattu sur la deuxième plus grande ville du pays, Lahore,
+[422.57s - 425.17s] | SPEAKER_04   | en plissant les services d'urgence.
+[426.11s - 430.25s] | SPEAKER_04   | Accidents vasculaires cérébraux, maladies cardiaques et respiratoires,
+[430.75s - 434.25s] | SPEAKER_04   | cancers du poumon, le smog pakistanais tue.
+[434.89s - 437.09s] | SPEAKER_04   | Et cette année, le pic de pollution est extrême.
+[437.69s - 441.97s] | SPEAKER_04   | Dans la ville, l'indice de qualité de l'air a presque tous les jours dépassé la barre des milles.
+[442.67s - 445.73s] | SPEAKER_04   | À 300, l'air est considéré dangereux pour l'homme.
+[446.61s - 448.25s] | SPEAKER_04   | Pour les parents, c'est un casse-tête.
+[448.93s - 451.73s] | SPEAKER_04   | Les écoles demeurent fermées jusqu'au 17 novembre au moins.
+[451.73s - 457.91s] | SPEAKER_04   | les sorties doivent être consignées au strict minimum et même en intérieur le risque n'est
+[457.91s - 464.96s] | SPEAKER_04   | pas zéro le smog se glisse dans la moindre fente on ne peut pas sortir on ne peut emmener les
+[464.96s - 469.86s] | SPEAKER_03   | enfants de nulle part on ne peut même pas ouvrir les portes et les fenêtres car le smog entre alors
+[469.86s - 476.84s] | SPEAKER_10   | et c'est terrible il ya l'option des purificateurs d'air mais ce n'est pas un article de tous les
+[476.84s - 483.22s] | SPEAKER_04   | que tout le monde peut acheter pour un purificateur d'air compter une centaine d'euros soit le salaire
+[483.22s - 490.12s] | SPEAKER_04   | d'un fonctionnaire mais au pakistan 40% de la population est pauvre et donc vulnérable face
+[490.12s - 495.70s] | SPEAKER_04   | aux nuages les enfants des quartiers pauvres sont d'ailleurs les premières victimes du smog n'ayant
+[495.70s - 504.08s] | SPEAKER_04   | pas appris à reconnaître dans l'épée brouillard le visage d'un ennemi mortel les pays arabes et
+[504.08s - 508.88s] | SPEAKER_11   | musulmans sont réunis à riad en arabie saoudite pour un sommet sur le proche orient le prince
+[508.88s - 512.66s] | SPEAKER_11   | Un séritier d'Arabie saoudite appelle à un cessez-le-feu à Gaza et au Liban.
+[512.88s - 516.88s] | SPEAKER_11   | Il condamne, je cite, ce qu'il appelle le génocide commis à Gaza.
+[517.14s - 522.18s] | SPEAKER_11   | Il appelle aussi Israël à respecter la souveraineté de l'Iran et à s'abstenir d'attaques sur son territoire.
+[522.26s - 523.52s] | SPEAKER_11   | On écoute Mohamed Ben Salman.
+[524.42s - 529.92s] | SPEAKER_02   | Nous appelons la communauté internationale à assumer sa responsabilité pour le maintien de la paix et de la sécurité
+[529.92s - 534.64s] | SPEAKER_02   | en mettant immédiatement fin à l'agression israélienne contre nos frères en Palestine et au Liban.
+[534.64s - 539.08s] | SPEAKER_02   | à veiller à ce qu'Israël respecte la souveraineté de l'Iran et s'abstienne d'attaquer son territoire.
+[540.73s - 545.77s] | SPEAKER_11   | Une question à présent que nous avons décidé de poser ce soir, six jours après l'élection de Donald Trump.
+[545.93s - 552.53s] | SPEAKER_11   | Quel impact et quelles conséquences pour l'Afrique, notamment en matière d'aide au développement, en matière de santé également ?
+[552.53s - 554.33s] | SPEAKER_11   | Lou Bureau nous apporte des éléments de réponse.
+[555.70s - 559.00s] | SPEAKER_08   | Elle a été la grande absente de la campagne présidentielle.
+[559.40s - 564.00s] | SPEAKER_08   | Ignorée des débats, l'Afrique n'a quasiment jamais été citée par Donald Trump.
+[564.48s - 570.06s] | SPEAKER_08   | Seule exception lorsque le désormais président élu évoquait l'immigration illégale aux Etats-Unis.
+[571.12s - 575.36s] | SPEAKER_10   | Ces gens sont parmi les pires du monde. Ils viennent du Congo, en Afrique.
+[575.88s - 580.04s] | SPEAKER_10   | Beaucoup de gens viennent du Congo. Je ne sais pas comment, mais ils sortent des prisons du Congo.
+[581.26s - 588.48s] | SPEAKER_10   | Ils empoisonnent le sang du pays. Ils empoisonnent les institutions psychiatriques et les prisons partout dans le monde.
+[588.90s - 591.18s] | SPEAKER_10   | Ils viennent dans notre pays depuis l'Afrique.
+[591.18s - 597.38s] | SPEAKER_08   | Des propos outranciers et un désintérêt déjà marqué durant son premier mandat.
+[597.84s - 602.70s] | SPEAKER_08   | En quatre ans au pouvoir, pas une seule fois, Donald Trump ne s'est déplacé dans un pays africain.
+[603.12s - 607.70s] | SPEAKER_08   | Pourtant, son retour aujourd'hui à la Maison-Blanche pourrait avoir des conséquences sur le continent.
+[608.26s - 613.24s] | SPEAKER_08   | Sur le plan militaire, les États-Unis y possèdent toujours un poste de commandement, l'Africom.
+[613.66s - 617.22s] | SPEAKER_08   | Quelques 1500 hommes dédiés à la lutte contre le terrorisme.
+[617.66s - 622.58s] | SPEAKER_08   | Concernant la santé et le développement, les experts prévoient des coupes dans l'aide américaine
+[622.58s - 626.00s] | SPEAKER_08   | qui s'élèvent actuellement à environ 8 milliards de dollars par an.
+[626.54s - 629.54s] | SPEAKER_08   | Des millions de personnes, en particulier les femmes et les enfants,
+[630.06s - 636.10s] | SPEAKER_08   | deviendraient encore plus vulnérables à l'insécurité alimentaire, à la pénurie d'eau et aux catastrophes climatiques.
+[636.70s - 642.16s] | SPEAKER_08   | Des prédictions inquiétantes qui n'ont pas empêché de nombreux présidents africains de saluer la victoire de Donald Trump.
+[642.64s - 644.70s] | SPEAKER_08   | Certains espèrent un revirement politique.
+[644.70s - 653.70s] | SPEAKER_09   | « Aujourd'hui, il veut travailler avec l'Afrique. Si vous voulez travailler avec l'Afrique en tant qu'amis de l'Afrique, nous vous accueillerons et travaillerons avec vous.
+[654.24s - 666.74s] | SPEAKER_09   | S'il ne veut pas travailler avec l'Afrique, bien sûr, l'Afrique a d'autres amis. Nous ne serons donc pas partiaux et nous ne condamnerons pas M. Trump avant qu'il ne se soit prononcé. »
+[666.74s - 670.60s] | SPEAKER_08   | Beaucoup restent prudents car Donald Trump a effectivement des cartes à jouer.
+[671.06s - 677.18s] | SPEAKER_08   | Sa rivalité avec la Chine, pierre angulaire de sa politique extérieure, pourrait l'amener à investir en Afrique.
+[677.76s - 682.84s] | SPEAKER_08   | Et puis, son approche idéologique ultra-conservatrice pourrait aussi séduire sur le continent
+[682.84s - 686.78s] | SPEAKER_08   | où de nombreux chefs d'État se sont montrés irrités ces dernières années
+[686.78s - 691.68s] | SPEAKER_08   | parce qu'ils estimaient être une attitude moraliste des Occidentaux en matière des droits de l'homme.
+[692.54s - 697.03s] | SPEAKER_11   | En Haïti, le conseil de transition a limogé le Premier ministre Gary Coney.
+[697.31s - 702.75s] | SPEAKER_11   | Il avait été nommé il y a cinq mois pour tenter de résoudre la crise économique et sécuritaire.
+[702.91s - 707.39s] | SPEAKER_11   | Il sera remplacé par Alex Didier, fils aimé selon le journal officiel haïtien.
+[707.99s - 714.23s] | SPEAKER_11   | La France commémore les 106 ans de l'armistice du 11 novembre 1918 avec une cérémonie placée sous le signe de l'amitié.
+[714.23s - 719.65s] | SPEAKER_11   | Entre la France et le Royaume-Uni, le président Emmanuel Macron et le Premier ministre britannique Keir Starmer
+[719.65s - 722.85s] | SPEAKER_11   | ont ravivé ensemble la flamme sur la tombe du soldat inconnu,
+[722.89s - 724.25s] | SPEAKER_11   | du jamais vu depuis 80 ans.
+[724.63s - 727.43s] | SPEAKER_11   | La dernière fois, c'était Winston Churchill en 1944,
+[727.59s - 729.05s] | SPEAKER_11   | aux côtés du général de Gaulle.
+[729.23s - 730.95s] | SPEAKER_11   | Image commentée par Séraphine Charpentier.
+[731.43s - 734.79s] | SPEAKER_04   | L'instant est symbolique et historique.
+[735.71s - 737.53s] | SPEAKER_04   | Face à la statue de Winston Churchill,
+[738.23s - 740.65s] | SPEAKER_04   | l'artisan britannique de la libération de la France
+[740.65s - 742.13s] | SPEAKER_04   | lors de la Seconde Guerre mondiale.
+[743.62s - 747.54s] | SPEAKER_04   | Voilà 80 ans depuis la venue de celui que l'ont surnommé le Vieux Lion,
+[747.54s - 751.62s] | SPEAKER_04   | qu'un premier ministre britannique n'avait pas rendu hommage en France
+[751.62s - 755.40s] | SPEAKER_04   | à la paix et aux morts tombées lors de la Première Guerre mondiale.
+[757.15s - 759.69s] | SPEAKER_04   | Kirchner meurt chef du gouvernement britannique
+[759.69s - 762.95s] | SPEAKER_04   | et Emmanuel Macron, président français côte à côte,
+[763.53s - 766.99s] | SPEAKER_04   | célèbre aussi et surtout 120 ans d'amitié franco-britannique,
+[767.63s - 772.41s] | SPEAKER_04   | 120 ans d'entente cordiale entre deux alliés partenaires lors des deux guerres mondiales.
+[773.40s - 777.00s] | SPEAKER_04   | Sur leur veste, deux fleurs pour un même symbole,
+[777.74s - 780.56s] | SPEAKER_04   | Le bleu est français et le popy britannique,
+[781.48s - 784.88s] | SPEAKER_04   | deux hommages au sang des soldats qui a coulé sur le champ de bataille.
+[786.20s - 791.96s] | SPEAKER_04   | Autour de l'arc de triomphe, les élèves des écoles de formation de toutes les armées françaises.
+[792.84s - 797.16s] | SPEAKER_04   | Kerch-Tarmer et Emmanuel Macron déposent une gerbe au pied de la flamme du soldat inconnu,
+[797.92s - 803.08s] | SPEAKER_04   | une flamme jamais éteinte depuis le 11 novembre 1923, même sous l'occupation nazie.
+[804.11s - 808.11s] | SPEAKER_04   | Elles représentent tous les combattants français tombés au champ d'honneur lors de la Grande Guerre.
+[808.77s - 816.49s] | SPEAKER_04   | Ils étaient près d'un demi-million de morts côté français, côté britannique, près de 800 000 hommes morts pour la France.
+[818.23s - 825.19s] | SPEAKER_04   | En leur honneur et sous un crachin bien anglais, le cœur de l'armée française entonne un God Save the King.
+[826.01s - 838.93s] | SPEAKER_04   | Après avoir salué les officiels des deux armées, la cavalerie de la garde républicaine fait son entrée, suivie des motocyclistes.
+[839.07s - 849.76s] | SPEAKER_04   | Une escorte exceptionnelle, habituellement visible uniquement le 14 juillet. Un bel hommage pour saluer le Premier ministre britannique, Kerstar Mohr.
+[851.29s - 858.07s] | SPEAKER_11   | Et en cette journée de commémoration du 11 novembre, Paris accueille un forum dédié à la paix dans le monde. C'est la Une francophone de ce journal.
+[864.24s - 872.64s] | SPEAKER_11   | À la Une, la 7e édition du Forum de Paris sur la paix. L'ombre de Donald Trump va sans doute planer sur les nombreux débats qui se tiennent pendant deux jours.
+[872.64s - 876.40s] | SPEAKER_11   | Avec nous pour en parler, Justin Weiss. Merci d'être avec nous sur TV5MONDE.
+[876.82s - 881.88s] | SPEAKER_11   | Vous êtes le fondateur et directeur général de cet événement diplomatique qui se déroule donc au Palais de Chaillot à Paris.
+[881.98s - 887.02s] | SPEAKER_11   | Vous êtes spécialiste des États-Unis, ce qui va aider bien entendu pour cet entretien puisque j'évoquais Donald Trump.
+[887.08s - 894.65s] | SPEAKER_11   | Mais d'abord pour commencer, en quelques mots, est-ce que vous pouvez nous rappeler quelle est l'ambition de ce forum de Paris sur la paix ?
+[894.65s - 900.09s] | SPEAKER_12   | L'ambition c'est d'essayer de rassembler les acteurs de la communauté internationale, pas seulement les États, parce que pour ça il y a l'ONU,
+[900.09s - 907.33s] | SPEAKER_12   | mais aussi la société civile, les ONG, les fondations, les entreprises, les banques de développement, etc.,
+[907.33s - 910.25s] | SPEAKER_12   | pour essayer de travailler ensemble sur les sujets de gouvernance globale,
+[910.43s - 915.09s] | SPEAKER_12   | c'est-à-dire sur les problèmes de santé mondiale, de climat, de technologie,
+[915.35s - 917.15s] | SPEAKER_12   | la régulation de l'intelligence artificielle par exemple.
+[917.47s - 920.41s] | SPEAKER_12   | Et donc chaque année d'avoir ce moment où on peut travailler ensemble pour ensuite,
+[920.77s - 923.05s] | SPEAKER_12   | tout au long de l'année, essayer de faire apparaître des consensus
+[923.05s - 927.21s] | SPEAKER_12   | et essayer de régler certains des problèmes auxquels on doit faire face collectivement.
+[927.21s - 933.45s] | SPEAKER_11   | – Alors vous dites santé, climat, Donald Trump s'était retiré de l'OMS lors de son premier mandat,
+[933.91s - 939.21s] | SPEAKER_11   | il s'était retiré de l'accord de Paris sur le climat, la COP21, il compte faire de même désormais.
+[939.63s - 942.37s] | SPEAKER_11   | Est-ce que le retour au pouvoir de Donald Trump en janvier prochain
+[942.37s - 946.90s] | SPEAKER_11   | va sonner le glas de ce qu'on appelle le multilatéralisme selon vous ?
+[946.90s - 953.02s] | SPEAKER_12   | – Alors en fait, l'origine même du forum est un peu liée à ce constat-là qu'on faisait déjà en 2018
+[953.02s - 956.86s] | SPEAKER_12   | quand on a créé le forum, parce que Trump était là pendant son premier mandat.
+[956.86s - 968.28s] | SPEAKER_12   | Mais il ne faudrait pas rejeter toute la faute sur Trump. Le multilatéralisme ne se portait pas très bien. On pourrait dire Trump méprisait l'ONU, Xi Jinping contournait l'ONU et Poutine bloquait l'ONU.
+[968.58s - 975.74s] | SPEAKER_12   | Donc en fait, cette pauvre organisation des Nations unies était quand même bien mal en point déjà. Évidemment, le retour de Trump maintenant ne va rien arranger.
+[975.74s - 982.82s] | SPEAKER_12   | mais raison de plus pour essayer, avec tous ceux qui veulent continuer à au moins se coordonner et idéalement coopérer entre eux,
+[983.12s - 987.68s] | SPEAKER_12   | de les rassembler et d'essayer de faire avancer les dossiers qui touchent notre vie quotidienne.
+[988.02s - 990.26s] | SPEAKER_12   | Mais l'arrivée de Trump est une mauvaise nouvelle, ça c'est certain.
+[990.50s - 999.36s] | SPEAKER_11   | Le thème cette année, à la recherche d'un ordre mondial qui fonctionne, quelle piste selon vous, en sachant en effet que l'ordre mondial et les institutions qui vont avec,
+[999.36s - 1004.02s] | SPEAKER_11   | et qui sont hérités de la Seconde Guerre mondiale, sont remis en question dorénavant.
+[1004.22s - 1008.36s] | SPEAKER_11   | Comment en tenir compte ? Comment l'Europe et les États-Unis, l'Occident notamment, peuvent en tenir compte ?
+[1011.21s - 1016.62s] | SPEAKER_12   | Intégrer davantage les pays émergents, certainement.
+[1016.74s - 1021.36s] | SPEAKER_12   | Il y a tout de même un intérêt commun des pays européens et d'un certain nombre de pays émergents
+[1021.36s - 1027.10s] | SPEAKER_12   | à échapper à l'étau sino-américain, en quelque sorte.
+[1027.18s - 1030.66s] | SPEAKER_12   | C'est-à-dire à cette tension entre Chine et Amérique qui force chacun à choisir.
+[1030.66s - 1039.44s] | SPEAKER_12   | Or, que ce soit l'Inde, le Brésil, l'Afrique du Sud ou d'autres, il n'y a pas de raison qu'ils aient parti liés avec un pays comme la Russie, par exemple,
+[1039.54s - 1044.82s] | SPEAKER_12   | qui n'est pas un pays émergent et qui est un pays qui a attaqué un autre pays et violé la Charte des Nations Unies,
+[1045.12s - 1049.66s] | SPEAKER_12   | ou avec, par exemple, la Chine, qui n'est pas non plus dans la même catégorie.
+[1049.76s - 1055.98s] | SPEAKER_12   | Et donc je pense qu'il y a une convergence assez naturelle avec ces acteurs-là, qu'il faut, à mon avis, cultiver,
+[1055.98s - 1062.90s] | SPEAKER_12   | afin de pouvoir essayer de faire reculer les crises, et notamment les crises géopolitiques, qui nous empêchent de régler les problèmes de long terme.
+[1062.90s - 1074.04s] | SPEAKER_12   | Si vous voulez, c'est un des défis auxquels on fait face au Forum. On essaye de traiter le long terme et toutes ces questions de climat, de santé, de réfugiés, de technologie, etc.
+[1074.54s - 1084.90s] | SPEAKER_12   | Sauf qu'on est toujours happé par le court terme, par les crises chaudes. C'est pour ça qu'on s'en occupe aussi. On a aussi des panels sur Gaza, sur l'Ukraine, sur le Soudan, notamment, qui sont pour nous très importants.
+[1084.90s - 1093.38s] | SPEAKER_11   | – Alors justement, ces conflits, on y vient, Justin Weiss, Donald Trump a promis de mettre fin en 24 heures au conflit ukrainien.
+[1093.44s - 1101.20s] | SPEAKER_11   | Je vous propose d'écouter à ce sujet le ministre français de l'Europe et des Affaires étrangères, Jean-Noël Barraud, qui participe à votre forum. C'était ce matin.
+[1101.20s - 1107.88s] | SPEAKER_06   | – L'Ukraine compte de nombreux et solides amis et soutiens parmi les membres du parti républicain aux États-Unis.
+[1108.84s - 1114.06s] | SPEAKER_06   | Le président Zelensky a rencontré le président élu Donald Trump à de nombreuses reprises.
+[1114.06s - 1124.34s] | SPEAKER_06   | « Je ne doute pas qu'une relation forte sera établie avec la nouvelle administration, ni de notre capacité à préserver l'unité transatlantique sur les enjeux de la guerre en Ukraine ».
+[1124.34s - 1126.86s] | SPEAKER_11   | – Voilà, juste un veille, cette déclaration, vous l'avez sans doute entendue.
+[1126.94s - 1133.78s] | SPEAKER_11   | On sent quand même pointer une petite inquiétude chez le chef de la diplomatie française, notamment quand il dit miser sur le soutien aussi d'élus républicains.
+[1133.78s - 1146.76s] | SPEAKER_12   | — Oui, forcément. Enfin on sait bien que l'Ukraine ne jouit pas du même soutien chez Trump que celui dont elle pouvait disposer chez Biden.
+[1147.16s - 1151.90s] | SPEAKER_12   | Et donc il y a forcément une inquiétude. Et l'inquiétude est d'abord l'inquiétude existentielle des Ukrainiens.
+[1152.56s - 1160.72s] | SPEAKER_12   | Et c'est certain que l'arrivée de Trump n'est pas une bonne nouvelle. Cela dit, je pense que là où le ministre a raison, c'est qu'il n'est pas dans l'intérêt de Trump
+[1160.72s - 1169.54s] | SPEAKER_12   | de simplement solder les intérêts ukrainiens, de solder les intérêts européens et de renoncer à avoir un règlement, je ne dirais pas une paix,
+[1169.78s - 1176.70s] | SPEAKER_12   | mais au moins un armistice, un cessez-le-feu et une sorte de début de règlement qui ne soit pas trop en défaveur des Ukrainiens.
+[1176.80s - 1182.12s] | SPEAKER_12   | Simplement parce que le risque pour lui, c'est d'apparaître comme faible. Or, Donald Trump a horreur d'apparaître comme faible,
+[1182.60s - 1188.24s] | SPEAKER_12   | d'autant plus que ça affaiblirait sa main également vis-à-vis de la Chine. S'il donne l'impression de tout céder à Poutine,
+[1188.82s - 1192.40s] | SPEAKER_12   | Alors qu'est-ce qu'on dira sur ses rapports avec Xi Jinping ?
+[1192.40s - 1195.58s] | SPEAKER_12   | Du coup, évidemment, c'est une assez mauvaise nouvelle pour les Ukrainiens.
+[1195.70s - 1201.96s] | SPEAKER_12   | Et en même temps, il y a des limites à ce que Trump pourrait faire en termes de solder les intérêts ukrainiens et européens.
+[1202.16s - 1204.48s] | SPEAKER_11   | Il résonne souvent en termes de bilatéral.
+[1204.62s - 1206.40s] | SPEAKER_11   | Alors l'autre interrogation, c'est le Proche-Orient.
+[1206.80s - 1212.76s] | SPEAKER_11   | Donald Trump n'est pas un vatanguerre, c'est un soutien, un fervent soutien du gouvernement israélien.
+[1212.76s - 1218.32s] | SPEAKER_11   | Est-ce qu'il pourrait avoir pris sur Benyamin Netanyahou pour obtenir un cessez-le-feu à Gaza et au Liban notamment,
+[1218.50s - 1223.78s] | SPEAKER_11   | où l'armée israélienne affronte le Hamas d'un côté, le Hezbollah de l'autre ?
+[1223.78s - 1227.98s] | SPEAKER_12   | Alors il pourrait, ça je pense que s'il le souhaitait vraiment, il pourrait.
+[1228.12s - 1234.50s] | SPEAKER_12   | Et si Netanyahou, disons, se place du mauvais côté de Trump, en quelque sorte, c'est évidemment le danger pour lui,
+[1234.86s - 1238.78s] | SPEAKER_12   | parce qu'on a vu qu'il avait une main relativement libre avec Biden,
+[1239.02s - 1242.34s] | SPEAKER_12   | et que d'ailleurs c'est une des raisons qui faisait apparaître Biden comme faible,
+[1242.34s - 1246.42s] | SPEAKER_12   | c'est-à-dire qu'il disait des choses à Netanyahou et qu'on avait l'impression que Netanyahou n'en tenait pas compte.
+[1246.88s - 1252.48s] | SPEAKER_12   | Pour Trump, évidemment, il s'agira de ne pas le faire apparaître comme étant le jouet de Netanyahou.
+[1252.50s - 1257.44s] | SPEAKER_11   | – Une dernière question, Justin Weiss, dans ce forum de Paris sur la paix que vous avez fondé, que vous précisez.
+[1257.84s - 1261.62s] | SPEAKER_11   | Il est notamment question de méfiance Nord-Sud. On en parlait il y a quelques instants.
+[1261.70s - 1267.64s] | SPEAKER_11   | On entend beaucoup parler du Sud global et notamment de dirigeants, de citoyens de cette partie du Sud
+[1267.64s - 1271.68s] | SPEAKER_11   | qui disent qu'il y a un double standard dans les conflits qu'on vient d'évoquer.
+[1272.16s - 1275.12s] | SPEAKER_11   | L'Europe et les États-Unis doivent-ils revoir leur copie ?
+[1275.12s - 1278.58s] | SPEAKER_11   | Comment c'est abordé concrètement dans votre forum pour finir sur cela ?
+[1278.58s - 1281.04s] | SPEAKER_11   | Ce sont des tables rondes, ce sont différents intervenants,
+[1281.16s - 1285.45s] | SPEAKER_11   | notamment de la société civile, qui ont aussi leur mot à dire ?
+[1285.45s - 1288.13s] | SPEAKER_12   | – Absolument, c'est un sujet central pour nous, ce lien Nord-Sud.
+[1288.25s - 1292.09s] | SPEAKER_12   | Et d'ailleurs, le forum est régi par une association,
+[1292.33s - 1293.81s] | SPEAKER_12   | loi 1901, classique en France,
+[1294.25s - 1298.63s] | SPEAKER_12   | qui elle-même est dirigée pour moitié par des organisations du Nord
+[1298.63s - 1300.05s] | SPEAKER_12   | et pour moitié par des organisations du Sud.
+[1300.33s - 1302.29s] | SPEAKER_12   | Alors évidemment, personne n'aime l'expression Sud global.
+[1303.03s - 1312.47s] | SPEAKER_12   | Moi, pas plus que les autres, mais elle est commode pour désigner les pays, en gros, d'Afrique, d'Amérique latine, certains pays d'Asie, etc.
+[1312.47s - 1320.09s] | SPEAKER_12   | Et donc, ce qu'on essaye de faire au Forum, c'est non seulement, évidemment, d'avoir une grande présence de ces voix du Sud dans les panels,
+[1320.61s - 1327.85s] | SPEAKER_12   | mais plus encore dans le travail qu'on fait quand, par exemple, on travaille sur les minéraux de transition, où on a formé une commission,
+[1327.85s - 1335.87s] | SPEAKER_12   | Ou alors quand on travaille sur la question du risque climatique, du risque de dépassement climatique dans cette commission-là, on a autant de gens du Nord que du Sud.
+[1335.95s - 1344.97s] | SPEAKER_12   | Autrement dit, dans le travail politique, en quelque sorte d'ingénierie politique que fait le Forum, on travaille à parité avec les gens du Sud parce que c'est la réalité du monde actuel.
+[1344.97s - 1357.65s] | SPEAKER_12   | Et qu'un des dangers qui nous guettent, c'est peut-être moins ce danger Est-Ouest, disons, que le danger d'un fossé Nord-Sud qui, à terme, marginaliserait en réalité l'Occident et ferait un monde plus divisé et moins pacifique.
+[1357.85s - 1363.29s] | SPEAKER_11   | – Merci beaucoup Justin Weiss d'avoir répondu à nos questions dans 64 minutes et en direct sur TV5MONDE.
+[1363.57s - 1368.71s] | SPEAKER_11   | Je rappelle donc que ce forum de Paris sur la paix est au Palais de Chaillot et que c'est jusqu'à demain soir.
+[1368.81s - 1369.29s] | SPEAKER_11   | Merci à vous.
+[1371.01s - 1371.77s] | SPEAKER_11   | – Merci à vous.
+[1373.58s - 1375.32s] | SPEAKER_11   | – Place à l'économie avec Démet Korkmaz.
+[1375.32s - 1392.79s] | SPEAKER_01   | – Vladimir Poutine promet un soutien total aux pays africains dans leur développement économique.
+[1393.15s - 1396.67s] | SPEAKER_01   | Quelle est donc la réalité de cet intérêt pour le continent ?
+[1396.67s - 1399.61s] | SPEAKER_01   | Le président russe a organisé une rencontre ce week-end à Sochi.
+[1399.87s - 1406.13s] | SPEAKER_01   | Cette conférence sur les bords de la mer Noire fait suite à deux sommets qui se sont tenus en 2019 puis en 2023.
+[1406.59s - 1415.19s] | SPEAKER_01   | La rhétorique anticolonialiste et le thème de la multipolarité trouvent un écho auprès d'une grande partie des dirigeants africains et pas seulement au sein de l'Afrique francophone.
+[1416.21s - 1421.63s] | SPEAKER_02   | Vous parlez de l'Union européenne, des États-Unis. Ce qu'ils nous donnent n'est pas ce dont nous avons besoin aujourd'hui.
+[1421.63s - 1428.07s] | SPEAKER_02   | Ils ont fait ce qu'ils voulaient faire avant, mais ce dont nous avons besoin aujourd'hui, c'est d'un partenariat mondial pour la liberté économique.
+[1428.53s - 1431.67s] | SPEAKER_02   | Et quand je parle de liberté économique, je ne parle pas de ce que fait le FMI.
+[1432.61s - 1436.35s] | SPEAKER_02   | Nous ne parlons pas d'empire, nous ne parlons pas de prêt, nous ne parlons pas d'un soutien de votre part.
+[1437.17s - 1438.69s] | SPEAKER_02   | Nous parlons de faire du commerce ensemble.
+[1441.74s - 1446.64s] | SPEAKER_01   | Dans ses échanges avec l'Afrique, la Russie est particulièrement présente dans deux secteurs.
+[1446.64s - 1453.58s] | SPEAKER_01   | L'armement d'abord. Entre 2018 et 2022, la Russie a été le premier exportateur d'armes avec 40% de parts de marché.
+[1453.74s - 1457.18s] | SPEAKER_01   | C'est loin devant les États-Unis qui ne représentaient que 16%.
+[1457.18s - 1460.48s] | SPEAKER_01   | Ces livraisons représentent près de 5 milliards de dollars.
+[1460.80s - 1463.80s] | SPEAKER_01   | Ce sont principalement des équipements de seconde main.
+[1464.12s - 1466.78s] | SPEAKER_01   | L'Algérie et le Mali sont les premiers bénéficiaires.
+[1467.24s - 1472.34s] | SPEAKER_01   | Autre secteur important, les céréales. Ils représentent 20% des exportations russes.
+[1472.34s - 1477.08s] | SPEAKER_01   | Les plus gros acheteurs sont le Kenya, 84% de son blé provient de Russie.
+[1477.52s - 1480.64s] | SPEAKER_01   | Cette part s'élève aussi à 57% pour l'Egypte.
+[1480.90s - 1485.36s] | SPEAKER_01   | En dehors de ces deux segments, la Russie reste finalement un très petit partenaire.
+[1485.70s - 1489.04s] | SPEAKER_01   | Le total de ses exportations s'élève à 18 milliards de dollars.
+[1489.30s - 1496.50s] | SPEAKER_01   | Mais l'Afrique ne profite pas vraiment de cette relation puisque ses biens exportés vers la Russie ne totalisent que 2 milliards de dollars.
+[1496.50s - 1507.46s] | SPEAKER_01   | En comparaison, les échanges entre l'Union européenne et le continent africain représentent un total de 367 milliards d'euros, un montant en hausse de 27% en 10 ans.
+[1507.78s - 1511.86s] | SPEAKER_01   | Mais peut-être que l'avenir du commerce africain se fera sur le continent.
+[1512.30s - 1522.54s] | SPEAKER_01   | Grâce à l'ASDECAF, un accord de libre-échange lancé officiellement le 1er janvier 2021, son objectif est de favoriser la libre circulation des biens, des capitaux, des personnes.
+[1523.08s - 1532.86s] | SPEAKER_01   | 48 pays ont déjà ratifié l'accord et l'objectif est de tripler le commerce intra-africain qui est actuellement limité à 15% du commerce total.
+[1533.36s - 1538.36s] | SPEAKER_01   | Pour l'heure, seuls quelques pays ont commencé à commercer entre eux dans le cadre de la ZLECAF.
+[1538.36s - 1543.96s] | SPEAKER_01   | On peut citer le Cameroun, l'Egypte, le Ghana, le Kenya, le Rwanda ou encore la Tanzanie et la Tunisie.
+[1544.32s - 1547.46s] | SPEAKER_01   | Et pour l'instant, cela ne concerne que 96 produits.
+[1548.04s - 1551.56s] | SPEAKER_01   | Voilà, c'est la fin de ce journal de l'écho. Très bonne suite de programme. A vous tous.
+[1552.73s - 1553.17s] | UNKNOWN      | Sous-titrage Société Radio-Canada

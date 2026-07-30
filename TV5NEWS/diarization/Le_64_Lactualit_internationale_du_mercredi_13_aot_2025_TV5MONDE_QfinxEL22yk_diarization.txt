@@ -1,0 +1,285 @@
+INTERVALLE           | LOCUTEUR     | TEXTE
+----------------------------------------------------------------------------------------------------
+[007.59s - 013.11s] | SPEAKER_05   | Bonsoir, bonsoir à tous, merci d'être avec nous sur TV5MONDE et bienvenue dans votre 64 minutes.
+[013.93s - 019.21s] | SPEAKER_05   | A la une de l'actualité de ce mercredi 18 août, objectif, obtenir un cessez-le-feu.
+[019.55s - 024.21s] | SPEAKER_05   | Européens et Américains se disent unis dans leurs efforts pour mettre fin à la guerre en Ukraine.
+[024.71s - 029.49s] | SPEAKER_05   | C'est ce qui ressort d'une réunion à Berlin en présence de Volodymyr Zelensky, le président ukrainien.
+[029.99s - 034.17s] | SPEAKER_05   | Réunion au moment où l'armée russe gagne de plus en plus de terrain en Ukraine, vous le verrez.
+[034.17s - 041.53s] | SPEAKER_05   | Aux Etats-Unis, le FBI met à prix la tête de Barbecue, le chef de gang le plus puissant d'Haïti.
+[041.91s - 046.89s] | SPEAKER_05   | Il offre 5 millions de dollars en échange d'informations permettant son arrestation.
+[047.39s - 052.67s] | SPEAKER_05   | Barbecue est accusé d'avoir illégalement levé des fonds auprès de la diaspora haïtienne aux Etats-Unis.
+[053.09s - 054.85s] | SPEAKER_05   | Les détails dans un instant.
+[055.86s - 060.78s] | SPEAKER_05   | Et puis en Nouvelle-Calédonie, le FLNKS, principal mouvement indépendantiste de l'île,
+[060.78s - 065.82s] | SPEAKER_05   | rejette finalement l'accord de Bougival, accord qu'il avait signé il y a un mois
+[065.82s - 070.46s] | SPEAKER_05   | et qui prévoit notamment la création d'un état de Nouvelle-Calédonie incompréhensible
+[070.46s - 073.30s] | SPEAKER_05   | pour Manuel Valls, le ministre français des Outre-mer.
+[074.49s - 079.85s] | SPEAKER_05   | Dans la deuxième partie de ce 64 minutes, notre grand angle, deux invités et deux témoignages poignants,
+[080.37s - 084.83s] | SPEAKER_05   | ceux de Léa Vigier et de Charlotte Tionga, toutes deux atteintes de bipolarité,
+[085.29s - 089.23s] | SPEAKER_05   | ce trouble mental qui provoque des phases d'euphorie et des phases dépressives.
+[089.23s - 096.45s] | SPEAKER_05   | Aujourd'hui, elles veulent briser le silence et les tabous autour de cette maladie pour mieux la faire connaître et ne plus avoir honte.
+[097.52s - 102.30s] | SPEAKER_05   | Et puis dans notre page culture, direction le Gabon ce soir, au cœur de la forêt équatoriale,
+[102.72s - 107.36s] | SPEAKER_05   | des archéologues tentent de reconstituer la préhistoire de l'Afrique centrale.
+[107.84s - 112.60s] | SPEAKER_05   | Leur objectif, faire émerger de la terre des vestiges d'un passé disparu.
+[112.60s - 121.76s] | SPEAKER_05   | Cette image, pour commencer, celle du président ukrainien Volodymyr Zelensky à Berlin en Allemagne.
+[121.88s - 127.76s] | SPEAKER_05   | Réunion ce mercredi avec ses homologues européens dont l'allemand Friedrich Merz et le français Emmanuel Macron.
+[128.22s - 131.24s] | SPEAKER_05   | Donald Trump participait de son côté par visioconférence.
+[131.82s - 135.80s] | SPEAKER_05   | Des participants unis pour mettre fin à la guerre en Ukraine ont-ils dit.
+[136.00s - 138.30s] | SPEAKER_05   | Objectif pronommer selon eux un cessez-le-feu.
+[138.74s - 141.16s] | SPEAKER_05   | La balle est désormais dans le camp de Poutine.
+[141.66s - 147.64s] | SPEAKER_05   | Vladimir Zelensky lui appelle à une réunion tripartite avec Donald Trump et Vladimir Poutine. On l'écoute.
+[148.30s - 156.32s] | SPEAKER_02   | J'ai dit au président américain et à tous nos collègues européens que Poutine bluffait, qu'il essayait de faire pression sur tout le front ukrainien.
+[158.28s - 167.88s] | SPEAKER_02   | Le président américain l'a répété à plusieurs reprises. Après cette réunion en Alaska, nous resterons en contact et nous déterminerons ensemble les prochaines étapes.
+[168.74s - 173.02s] | SPEAKER_05   | Des discussions qui interviennent au moment où les troupes russes gagnent de plus en plus de terrain en Ukraine,
+[173.18s - 176.24s] | SPEAKER_05   | notamment dans l'est du pays, une zone stratégique.
+[176.76s - 180.20s] | SPEAKER_05   | Cela fait plus d'un an même qu'elle n'avait pas avancé aussi rapidement.
+[180.64s - 182.20s] | SPEAKER_05   | On fait le point avec Florent Krebseg.
+[183.42s - 188.30s] | SPEAKER_02   | Voici le village d'Alexandro Kalinov, non loin de Donetsk, dans l'est de l'Ukraine.
+[188.72s - 193.92s] | SPEAKER_02   | Sur l'artère principale, au milieu des maisons ravagées, deux soldats tendent le drapeau russe.
+[193.92s - 196.24s] | SPEAKER_02   | Ils célèbrent la prise d'un nouveau territoire.
+[196.24s - 199.44s] | SPEAKER_02   | L'avancée russe de ces derniers jours ne s'est pas arrêtée là.
+[200.33s - 205.89s] | SPEAKER_02   | A 15 kilomètres, à Bilozerské, à l'image de cet immeuble d'habitation, les destructions sont énormes.
+[207.09s - 210.33s] | SPEAKER_02   | Il y a quelques semaines, cette commune se trouvait à plusieurs kilomètres du front.
+[210.53s - 212.17s] | SPEAKER_02   | Aujourd'hui, ce front est ici.
+[212.99s - 216.25s] | SPEAKER_02   | Pour les populations civiles, il est donc temps de tout quitter.
+[218.10s - 221.24s] | SPEAKER_12   | Cela fait trois jours qu'ils nous bombardent aussi lourdement.
+[221.72s - 224.22s] | SPEAKER_12   | Avant, c'était normal. Nous étions là, c'était calme.
+[224.22s - 229.88s] | SPEAKER_12   | C'est très difficile de tout laisser derrière soi et d'aller dans un endroit inconnu.
+[231.28s - 236.50s] | SPEAKER_02   | Ces populations sont victimes d'une nouvelle donne, l'avancée de l'armée russe dans le territoire ukrainien.
+[236.68s - 240.22s] | SPEAKER_02   | Une tactique en lien avec ces tractations entre Moscou et Washington.
+[241.08s - 247.18s] | SPEAKER_02   | Dans ce contexte, l'ambition de Vladimir Poutine est claire, devenir le maître du terrain et donc des horloges.
+[247.18s - 255.36s] | SPEAKER_10   | « Il voit les négociations comme un moyen de consolider ce qu'il considère comme son avantage sur le terrain.
+[256.40s - 267.70s] | SPEAKER_10   | Poutine croit que le temps joue en sa faveur, qu'avec le temps, l'opinion publique américaine et européenne et leur gouvernement se lasseront de la guerre
+[267.70s - 277.16s] | SPEAKER_10   | et qu'il lui suffit d'attendre assez longtemps pour obtenir l'accord qu'il souhaite. »
+[277.16s - 292.20s] | SPEAKER_02   | Vladimir Poutine tentera d'obtenir cet accord, prévoyant la souveraineté de la Russie sur des territoires qu'elle a conquis, la garantie que l'Ukraine ne rejoindra jamais l'OTAN et la mise hors jeu de Volodymyr Zelensky, qui sera d'ailleurs absent de cette rencontre.
+[292.20s - 295.82s] | SPEAKER_02   | Si vous n'êtes pas invité à table, c'est que vous risquez de figurer au menu.
+[297.54s - 303.86s] | SPEAKER_05   | Les frappes israéliennes se poursuivent à Gaza. Selon la défense civile, au moins 18 Palestiniens ont été tués ce mercredi.
+[303.86s - 311.16s] | SPEAKER_05   | L'armée israélienne de son côté a approuvé le plan de Benyamin Netanyahou pour l'extension des opérations militaires dans l'enclave.
+[311.72s - 313.86s] | SPEAKER_05   | Le Hamas dénonce une escalade dangereuse.
+[315.06s - 318.86s] | SPEAKER_05   | Le Hamas dont une délégation est arrivée hier au Caire en Égypte.
+[319.44s - 325.76s] | SPEAKER_05   | L'Égypte qui oeuvre avec le Qatar et les États-Unis pour parvenir à un accord de cessez-le-feu de 60 jours à Gaza.
+[325.76s - 338.72s] | SPEAKER_09   | Nous discutons avec le Hamas, avec les Israéliens et œuvrons pour parvenir à un accord, vous savez, basé sur la proposition Whitgoff,
+[338.72s - 348.38s] | SPEAKER_09   | l'envoyé américain au Moyen-Orient, afin de progresser et bien sûr, nous nous opposons catégoriquement à toute intention d'expansion de l'intervention militaire à Gaza.
+[348.38s - 354.79s] | SPEAKER_05   | on le surnomme barbecue il est devenu le chef de gang le plus puissant de poro prince en haïti
+[354.79s - 360.21s] | SPEAKER_05   | l'un des plus violents aussi jimmy chérisier de son vrai nom est désormais dans le viseur de la
+[360.21s - 365.79s] | SPEAKER_05   | justice américaine et ce pour une affaire de transfert de fonds illégaux entre les états
+[365.79s - 372.25s] | SPEAKER_05   | unis et haïti en cas d'arrestation à la clé une récompense de 5 millions de dollars on voit cela
+[372.25s - 379.67s] | SPEAKER_17   | avec mes valeurs il est le chef de gang le plus célèbre d'ahiti est considéré par beaucoup comme
+[379.67s - 385.25s] | SPEAKER_17   | le plus puissant il est aussi le plus recherché dans le viseur des états unis la tête de jimmy
+[385.25s - 391.79s] | SPEAKER_17   | chérisier est mise à prix le fbi promet 5 millions de dollars de récompenses contre toute information
+[391.79s - 399.05s] | SPEAKER_16   | permettant son arrestation je tiens à informer le public que toute personne en voyant de l'argent
+[399.05s - 404.15s] | SPEAKER_16   | à chérisier également connu sous le nom de barbecue en raison de ces actes violents dans
+[404.15s - 410.33s] | SPEAKER_16   | son pays d'origine ne pourra pas dire je ne savais pas je ne savais pas qu'il était sanctionné par les
+[410.33s - 415.97s] | SPEAKER_16   | états unis ces personnes seront poursuivies et sanctionnés car elle soutienne un individu
+[415.97s - 421.77s] | SPEAKER_17   | impliqué dans des violations des droits humains le gangster est un complice basil richardson un
+[421.77s - 426.73s] | SPEAKER_17   | américain naturalisé d'origine haïtienne sont accusés d'avoir sollicité des transferts d'argent
+[426.73s - 431.39s] | SPEAKER_17   | auprès des membres de la diaspora haïtienne afin de financer les activités du gang de
+[431.39s - 441.40s] | SPEAKER_17   | chérisier en haïti il a immédiatement réagi dans une vidéo si le fbi me veut je suis là
+[441.40s - 449.30s] | SPEAKER_11   | je suis prêt à collaborer avec eux à une condition aucun mensonge ne sera perdu basil
+[449.30s - 456.00s] | SPEAKER_11   | richardson alias fredo est innocent il ne m'a jamais envoyé d'argent pour financer quoi que
+[456.00s - 460.48s] | SPEAKER_11   | que ce soit en Haïti, arrêtez tous ces mensonges et nous pourrons collaborer.
+[463.64s - 466.58s] | SPEAKER_17   | Ancien policier licencié en 2018, c'est Jimmy Chérisier,
+[466.70s - 470.54s] | SPEAKER_17   | créé en 2020 le gang des forces révolutionnaires de la famille du G9 et alliés.
+[471.06s - 473.86s] | SPEAKER_17   | En septembre 2023, il s'associe à ses principaux rivaux,
+[474.38s - 476.82s] | SPEAKER_17   | prend la tête d'une fédération de gangs appelée Vivansam,
+[477.12s - 481.88s] | SPEAKER_17   | vivre ensemble en français, et provoque la démission du Premier ministre de l'époque, Ariel Henry.
+[481.88s - 488.20s] | SPEAKER_11   | « Ces armes que nous possédons ne sont pas là pour blesser nos frères, qui viennent du même milieu que nous.
+[488.60s - 493.54s] | SPEAKER_11   | Les pauvres descendent dans la rue et nous font confiance. Ces armes sont notre symbole de liberté. »
+[493.54s - 498.78s] | SPEAKER_17   | Surnommé « barbecue » en raison selon certains de son penchant à brûler les maisons et les cadavres de ses ennemis,
+[498.92s - 505.20s] | SPEAKER_17   | ce qu'il dément, Jimmy Chérisier et sa fédération de gangs s'emparent de communes et de quartiers entiers de la capitale Port-au-Prince.
+[505.68s - 509.84s] | SPEAKER_17   | Le déploiement il y a un peu plus d'un an d'une force multinationale menée par le Kenya n'y change rien.
+[510.38s - 515.72s] | SPEAKER_17   | Déjà sous sanction des Nations Unies, la récompense du FBI est la plus élevée promise pour un chef de gang haïtien.
+[517.51s - 519.83s] | SPEAKER_05   | Ce nouveau coup de théâtre au Mali.
+[520.19s - 526.09s] | SPEAKER_05   | L'ex-premier ministre Shogel Maïga et plusieurs de ses anciens collaborateurs ont été placés en garde à vue.
+[526.25s - 530.27s] | SPEAKER_05   | Garde à vue dans le cadre d'une enquête sur des allégations d'atteinte aux biens publics.
+[530.27s - 535.59s] | SPEAKER_05   | Selon son avocat, Shogel Maïga avait critiqué les militaires au pouvoir dont le président Aïssi Bigoïta.
+[536.13s - 539.65s] | SPEAKER_05   | C'était en novembre dernier. Il avait ensuite été limogé.
+[540.89s - 544.27s] | SPEAKER_05   | C'est un tournant historique dans les relations entre la France et le Cameroun.
+[544.45s - 549.63s] | SPEAKER_05   | Dans une lettre adressée à son homologue camerounais, Emmanuel Macron le reconnaît officiellement.
+[549.87s - 552.95s] | SPEAKER_05   | La France a bel et bien mené une guerre au Cameroun.
+[553.33s - 556.39s] | SPEAKER_05   | Jamais le mot guerre n'avait été prononcé auparavant.
+[556.95s - 562.01s] | SPEAKER_05   | Une déclaration qui brise donc des décennies de silence officiel, comme nous le raconte Anne-Fleur Lespio.
+[562.43s - 567.16s] | SPEAKER_03   | C'est une première dans l'histoire coloniale française au Cameroun.
+[567.16s - 574.02s] | SPEAKER_03   | En janvier 2025, une commission de chercheurs franco-camerounais remettait à Paul Billat un rapport très attendu.
+[574.86s - 583.54s] | SPEAKER_03   | Une enquête qui révèle le rôle de la France contre les mouvements indépendantistes et l'opposition camerounaise entre 1945 et 1971.
+[584.86s - 588.56s] | SPEAKER_03   | Une guerre qui s'est poursuivie après l'indépendance du Cameroun en 1960.
+[589.58s - 595.38s] | SPEAKER_03   | Ce sont les propres mots d'Emmanuel Macron dans une lettre envoyée à son homologue camerounais six mois plus tard.
+[595.38s - 602.07s] | SPEAKER_13   | « Les historiennes et historiens de la commission ont clairement fait ressortir qu'une guerre avait eu lieu au Cameroun,
+[602.55s - 612.47s] | SPEAKER_13   | au cours de laquelle les autorités coloniales et l'armée française ont exercé des violences répressives de nature multiple dans certaines régions du pays. »
+[612.47s - 620.63s] | SPEAKER_03   | Ce devoir de mémoire était déjà au cœur des discussions entre les deux chefs d'État lors de la dernière visite d'Emmanuel Macron à Yaoundé en 2022.
+[620.63s - 630.47s] | SPEAKER_03   | Dans ses travaux de recherche, la commission s'est également penchée sur la mort de leader indépendantiste camerounais, tué lors d'opérations militaires françaises.
+[631.52s - 636.06s] | SPEAKER_03   | S'il s'agit d'un premier pas vers la reconnaissance des victimes, certaines zones d'ombre persistent.
+[636.70s - 642.02s] | SPEAKER_13   | Concernant le cas de Félix Roland Moumié, assassiné à Genève le 3 novembre 1960,
+[642.68s - 648.68s] | SPEAKER_13   | l'absence d'éléments suffisants dans les archives françaises et le non-lieu rendu par la justice suisse en 1980
+[648.68s - 655.52s] | SPEAKER_13   | n'ont semble-t-il pas permis d'apporter un nouvel éclairage sur les responsabilités et la nature des faits qui entourent sa mort.
+[656.36s - 659.82s] | SPEAKER_03   | Pourtant, d'après plusieurs documentaires historiens et sources camerounaises,
+[660.32s - 664.92s] | SPEAKER_03   | le leader indépendantiste serait mort après avoir été empoisonné par William Bechtel,
+[665.44s - 669.00s] | SPEAKER_03   | un agent secret français du SDEC, ancêtre de la DGSE.
+[669.68s - 674.30s] | SPEAKER_03   | Face aux pressions politiques suscitées par ce cas, un enlieu avait finalement été rendu.
+[674.82s - 678.02s] | SPEAKER_03   | Emmanuel Macron demande aujourd'hui la poursuite de ses travaux
+[678.02s - 685.10s] | SPEAKER_03   | et espèrent que leur aboutissement permettra d'entamer un travail de réconciliation pour renforcer la coopération entre les deux pays.
+[685.80s - 690.82s] | SPEAKER_03   | Concernant une éventuelle réparation pour les victimes, le courrier ne fait pas mention de ce volet.
+[692.39s - 693.97s] | SPEAKER_05   | Direction la Nouvelle-Calédonie.
+[694.15s - 697.45s] | SPEAKER_05   | À présent, ce territoire français d'outre-mer situé dans le Pacifique Sud.
+[698.01s - 702.59s] | SPEAKER_05   | Avec cette annonce du FLNKS, le principal mouvement indépendantiste de l'île,
+[702.59s - 708.75s] | SPEAKER_05   | Il rejette finalement l'accord de Bougival qui prévoit notamment la création d'un État de Nouvelle-Calédonie,
+[708.97s - 713.07s] | SPEAKER_05   | accord pourtant signé il y a un mois avec les non-indépendantistes et l'État français.
+[713.65s - 714.63s] | SPEAKER_05   | Et c'est notre une francophone.
+[720.38s - 724.44s] | SPEAKER_05   | Et cet accord, il prévoyait également la création d'une nationalité calédonienne,
+[724.64s - 730.60s] | SPEAKER_05   | mais pas de nouveau référendum sur l'indépendance, l'une des revendications majeures du FLNKS.
+[731.04s - 735.80s] | SPEAKER_05   | Le FLNKS qui souhaite désormais rencontrer le ministre des Outre-mer français, Manuel Valls.
+[735.80s - 738.76s] | SPEAKER_05   | C'est un sujet signé de nos confrères d'outre-mer, la première.
+[739.50s - 745.08s] | SPEAKER_15   | C'est un rejet en bloc de tout ce qui va être appris au projet de Bougival.
+[746.66s - 756.14s] | SPEAKER_15   | Par contre, on met en garde l'État contre toute tentative, nouvelle tentative de passage en force.
+[756.92s - 760.38s] | SPEAKER_19   | Le FLNKS ne participera pas au comité de rédaction sur l'accord,
+[760.50s - 763.82s] | SPEAKER_19   | ni à aucune discussion en relation avec la mise en œuvre de cet accord.
+[764.40s - 767.66s] | SPEAKER_19   | Le Front veut rencontrer Manuel Valls en réunion bilatérale uniquement.
+[782.71s - 786.81s] | SPEAKER_19   | L'objectif du Front est l'accession à la pleine souveraineté le 24 septembre prochain
+[786.81s - 792.55s] | SPEAKER_19   | et l'organisation d'élections provinciales avant le mois de novembre pour établir la légitimité de chaque parti.
+[792.87s - 796.15s] | SPEAKER_06   | Organisons les élections provinciales. Pourquoi on tarde ?
+[796.15s - 798.94s] | SPEAKER_06   | Ça fait deux ans qu'il n'y a pas eu d'élections provinciales.
+[798.94s - 804.88s] | SPEAKER_06   | Donc organisons pour voir, pour vérifier la légitimité des gens qui veulent discuter sur l'avenir du pays.
+[804.88s - 814.98s] | SPEAKER_19   | En l'absence du Palika et de l'UPM qui ont quitté la coalition, le FLNKS tente de rassembler toutes les structures opposées à l'accord de Bougival pour asseoir sa légitimité.
+[816.32s - 822.22s] | SPEAKER_05   | Sur le front des incendies en Europe à présent, situation toujours compliquée en Grèce, au Portugal et en Espagne,
+[822.64s - 828.20s] | SPEAKER_05   | où plusieurs feux persistent, des incendies favorisés par une vague de chaleur intense et par la sécheresse.
+[828.20s - 835.12s] | SPEAKER_05   | Incendie également en Turquie, dans l'ouest du pays notamment, où plusieurs centaines de personnes ont dû être évacuées de zones à risque.
+[835.12s - 837.08s] | SPEAKER_05   | On fait le point avec Antoine Joubeau.
+[838.26s - 842.22s] | SPEAKER_14   | Ce quartier de Kanakale est complètement carbonisé.
+[843.18s - 846.84s] | SPEAKER_14   | Certains résidents reviennent déjà sur les lieux après avoir été évacués.
+[847.60s - 849.36s] | SPEAKER_14   | C'est le cas de Toukba Goulgoulgoun.
+[849.86s - 854.04s] | SPEAKER_14   | Avec son enfant, elle tente de récupérer ce qu'elle peut dans sa maison de vacances.
+[854.90s - 858.50s] | SPEAKER_00   | Le salon n'a pas l'air trop détruit, mais tout a explosé autour.
+[858.96s - 860.32s] | SPEAKER_00   | On dirait qu'on peut encore entrer.
+[860.80s - 862.18s] | SPEAKER_00   | Beaucoup de nos affaires ont brûlé.
+[862.18s - 868.40s] | SPEAKER_14   | À quelques kilomètres d'ici, dans cet autre village, tout a brûlé.
+[869.42s - 871.14s] | SPEAKER_14   | Les bâtiments ne sont plus que des ruines.
+[871.70s - 874.48s] | SPEAKER_14   | Cette éleveuse a également perdu tout son troupeau.
+[877.36s - 878.78s] | SPEAKER_01   | Le feu est arrivé jusqu'ici.
+[878.92s - 881.36s] | SPEAKER_01   | On a couru pour sauver les moutons et les chèvres,
+[881.44s - 883.72s] | SPEAKER_01   | mais ils se sont échappés dans les flammes. Je n'ai plus rien.
+[884.86s - 887.40s] | SPEAKER_14   | Sur ces images satellites de la province de Kanakale,
+[887.96s - 891.48s] | SPEAKER_14   | c'est toute une zone végétale qui a disparu en seulement quelques jours.
+[892.24s - 895.94s] | SPEAKER_14   | Izmir, Bursa, Antalya, Bilesik.
+[896.68s - 901.30s] | SPEAKER_14   | Au total, plus de 3800 incendies ont ravagé la Turquie depuis le début de l'été,
+[901.96s - 905.06s] | SPEAKER_14   | l'une des pires saisons après les immenses feux de 2021.
+[906.00s - 910.66s] | SPEAKER_14   | Pour lutter contre les flammes, les habitants s'organisent pour aider les pompiers déployés.
+[913.06s - 915.06s] | SPEAKER_09   | Si on ne le fait pas, personne ne le fera.
+[915.06s - 918.88s] | SPEAKER_09   | On veut en livrer le plus possible de l'eau, de l'airane, des gouttes pour les yeux,
+[918.88s - 921.90s] | SPEAKER_09   | des bandages, de la pommade pour brûlure, de la nourriture.
+[923.90s - 927.48s] | SPEAKER_14   | Le mois de juillet 2025 aura été le plus chaud de la Turquie
+[927.48s - 930.08s] | SPEAKER_14   | depuis le début des relevés météorologiques.
+[931.37s - 934.43s] | SPEAKER_05   | La dernière ligne droite dans les négociations à Genève en Suisse
+[934.43s - 937.51s] | SPEAKER_05   | où près de 180 pays sont réunis depuis mardi dernier
+[937.51s - 941.95s] | SPEAKER_05   | pour tenter d'élaborer le premier traité mondial contre la pollution plastique,
+[942.07s - 943.21s] | SPEAKER_05   | y compris en milieu marin.
+[943.85s - 945.45s] | SPEAKER_05   | Mais pour l'instant, ça coince.
+[945.45s - 949.11s] | SPEAKER_05   | Un nouveau projet de traité a été présenté en plénière aujourd'hui.
+[949.27s - 951.55s] | SPEAKER_05   | Il a été immédiatement rejeté par plusieurs pays.
+[951.95s - 955.07s] | SPEAKER_05   | Sachez que la réunion se termine demain en ligne avec nous.
+[955.21s - 960.37s] | SPEAKER_05   | Depuis Genève, Henri Bourgeois-Costa, bonsoir, vous êtes de la fondation Tara Océan.
+[960.69s - 964.43s] | SPEAKER_05   | Vous participez à toutes ces réunions cruciales des Nations Unies.
+[965.13s - 967.75s] | SPEAKER_05   | Henri Bourgeois-Costa, je le disais, pas de consensus pour l'instant.
+[968.33s - 976.09s] | SPEAKER_05   | Où est-ce que ça coince, notamment en ce qui concerne ce traité qui a été présenté aujourd'hui ?
+[976.09s - 979.77s] | SPEAKER_08   | Ça coince essentiellement entre deux visions radicalement opposées
+[979.77s - 983.03s] | SPEAKER_08   | qui semblent très impossibles à réconcilier de la problématique.
+[983.47s - 985.97s] | SPEAKER_08   | Une vision qui est basée sur les faits scientifiques,
+[986.11s - 988.23s] | SPEAKER_08   | sur le fait que la pollution, ce n'est pas qu'une question de déchet.
+[988.61s - 992.37s] | SPEAKER_08   | La pollution, elle est intrinsèquement liée à la production de plastique.
+[992.51s - 994.51s] | SPEAKER_08   | Elle est dès l'origine de l'extraction pétrolière
+[994.51s - 996.57s] | SPEAKER_08   | qui contribue aux émissions de gaz à effet de serre,
+[996.85s - 998.85s] | SPEAKER_08   | à hauteur déjà de 4 à 5 % aujourd'hui,
+[998.93s - 1001.39s] | SPEAKER_08   | et qui pourrait monter jusqu'à 15 % dans quelques temps.
+[1001.89s - 1005.27s] | SPEAKER_08   | Et puis, des émissions très importantes de produits chimiques,
+[1005.35s - 1007.49s] | SPEAKER_08   | de produits toxiques, qui affectent la santé,
+[1007.49s - 1008.57s] | SPEAKER_08   | qui affectent l'environnement,
+[1008.57s - 1015.37s] | SPEAKER_08   | Et enfin, évidemment, une question de déchets, mais pas seulement que de gros déchets, que de macro-déchets comme on les imagine en général,
+[1015.49s - 1019.83s] | SPEAKER_08   | mais également de petits déchets, ce qu'on appelle les micro-plastiques, qui vont avoir d'autres effets délétères sur l'environnement.
+[1020.15s - 1024.13s] | SPEAKER_08   | Donc, on a d'un côté les pays qui ont acté de cette réalité scientifique et qui en tirent les conclusions,
+[1024.39s - 1030.91s] | SPEAKER_08   | c'est-à-dire qu'en fait, il n'y a pas de solution à cette crise plastique si on ne s'attaque pas à la question de la production mondiale de plastique.
+[1031.03s - 1034.49s] | SPEAKER_08   | Il devrait être peut-être multiplié par trois si on ne fait rien dans le cadre de ce traité.
+[1034.49s - 1039.65s] | SPEAKER_08   | et de l'autre côté, des pays qui sont en général évidemment des pays producteurs de plastique
+[1039.65s - 1043.85s] | SPEAKER_08   | ou même encore mieux des pays producteurs de pétrole, la matière première qui sert à fabriquer les plastiques
+[1043.85s - 1049.57s] | SPEAKER_08   | et qui eux finalement par différents arguments vont essayer de minimiser la problématique
+[1049.57s - 1052.79s] | SPEAKER_08   | et vont essayer d'obtenir que le traité n'ait pas lieu, disons les choses très clairement.
+[1053.05s - 1058.65s] | SPEAKER_05   | Quels sont les principaux pays qui bloquent actuellement parmi ce groupe de réfractaires ?
+[1060.98s - 1064.76s] | SPEAKER_08   | Alors on va trouver essentiellement les pays du Golfe, l'Arabie Saoudite en tête,
+[1064.76s - 1076.06s] | SPEAKER_08   | On va trouver également l'Iran, on va trouver l'Irak, on va trouver des pays producteurs comme l'Inde qui sont très très vocaux sur ce truc-là, sur cette position-là.
+[1076.32s - 1082.00s] | SPEAKER_08   | Et puis on va trouver également la Russie et les États-Unis qui font obstruction aussi assez fortement.
+[1082.32s - 1091.80s] | SPEAKER_08   | Et de l'autre côté, on a des pays du Sud, ce qu'on appelle le Grand Sud, qu'ils soient des pays africains d'Asie ou des pays d'Amérique du Sud, et puis les pays occidentaux démocratiques.
+[1091.80s - 1096.38s] | SPEAKER_05   | – Est-ce que vous avez espoir qu'on arrive à un texte avant la date butoir ?
+[1096.38s - 1101.11s] | SPEAKER_05   | Ou là, c'est assez compliqué, selon vous ?
+[1101.11s - 1102.85s] | SPEAKER_08   | – On ne va pas se mentir, ça va être compliqué.
+[1103.01s - 1105.05s] | SPEAKER_08   | Il nous reste une trentaine d'heures pour arriver à un texte,
+[1105.11s - 1107.95s] | SPEAKER_08   | en partant d'un brouillon qui a été très massivement rejeté,
+[1108.37s - 1110.39s] | SPEAKER_08   | un brouillon que personne n'arrive à comprendre,
+[1111.17s - 1114.05s] | SPEAKER_08   | que le président de séance ait pu le proposer,
+[1114.15s - 1117.91s] | SPEAKER_08   | tellement il est antinomique par rapport aux propositions des pays ambitieux.
+[1118.47s - 1120.57s] | SPEAKER_08   | Donc il y a vraiment quelque chose qui va être difficile,
+[1120.73s - 1121.97s] | SPEAKER_08   | c'est de l'ordre du challenge,
+[1121.97s - 1126.15s] | SPEAKER_08   | Mais on garde toujours espoir, évidemment, parce que finalement, ces dix jours, ils n'ont pas été vains.
+[1126.43s - 1131.43s] | SPEAKER_08   | Ces dix jours sur lesquels les pays volontaires, eux, se sont très fortement mobilisés, où il y a eu des propositions de rédaction.
+[1131.89s - 1136.55s] | SPEAKER_08   | Donc, ce n'est pas ce qui est retenu comme un texte global qui reçoit l'assentiment de toutes les parties, évidemment.
+[1137.01s - 1141.65s] | SPEAKER_08   | Mais il faut aujourd'hui, je pense, clairement faire le deuil d'un texte qui reçoive l'assentiment de toutes les parties.
+[1141.85s - 1143.43s] | SPEAKER_08   | Et il faut aller vers un vote.
+[1143.55s - 1145.51s] | SPEAKER_08   | C'est vraiment quelque chose qui est important pour nous.
+[1145.51s - 1153.61s] | SPEAKER_08   | et puis un vote qui pourrait aujourd'hui rassembler une très très large majorité de pays volontaires,
+[1154.09s - 1156.03s] | SPEAKER_08   | largement les deux tiers sans aucun doute aujourd'hui.
+[1156.03s - 1159.99s] | SPEAKER_05   | Est-ce que justement s'il y a un grand nombre de pays qui votent ce texte,
+[1160.25s - 1163.79s] | SPEAKER_05   | est-ce que ça mettrait indirectement la pression sur les pays qui n'ont pas signé
+[1163.79s - 1167.03s] | SPEAKER_05   | et donc on aurait peut-être un espoir en deuxième partie ?
+[1169.22s - 1172.50s] | SPEAKER_08   | Oui bien sûr, c'est quelque chose qui est important, rien n'est jamais perdu
+[1172.50s - 1174.82s] | SPEAKER_08   | et cette pression-là elle serait également significative
+[1174.82s - 1180.06s] | SPEAKER_08   | Et c'est même plus qu'une pression, je pense que ça serait un message qui est important à un pays qui est clé, dont on parle assez peu,
+[1180.54s - 1186.78s] | SPEAKER_08   | qui est plutôt un pays contre aujourd'hui dans les négociations, un pays qui est difficile, qui est la Chine, qui est un vrai producteur de plastique,
+[1187.12s - 1189.90s] | SPEAKER_08   | mais qui n'est pas un pays qui tire de son économie de l'extraction du pétrole.
+[1190.18s - 1194.86s] | SPEAKER_08   | Et donc qui pourrait voir aujourd'hui dans un traité finalement des opportunités différentes.
+[1195.34s - 1202.58s] | SPEAKER_08   | C'est aussi important de souligner que ce pays-là, il est clé parce que c'est un pays qui a une production scientifique qui est très importante,
+[1202.58s - 1207.54s] | SPEAKER_08   | qui est très significative et cette production scientifique, elle est tout à fait en accord,
+[1207.74s - 1211.48s] | SPEAKER_08   | en tout cas pour une grande partie d'entre elles, avec ce que les scientifiques occidentaux disent.
+[1212.08s - 1215.68s] | SPEAKER_08   | Les mêmes constats sur le climat, les mêmes constats sur la santé et les mêmes constats sur l'environnement.
+[1216.20s - 1219.16s] | SPEAKER_08   | Et donc c'est quelque chose qui pourrait effectivement, s'il y avait un grand mouvement de fond,
+[1219.48s - 1224.48s] | SPEAKER_08   | je pense que la Chine aurait du mal à se positionner comme le pays qui fait échouer le traité
+[1224.48s - 1228.08s] | SPEAKER_08   | et bien au contraire, elle aurait tout à gagner à montrer ce qu'elle ne cesse de dire,
+[1228.08s - 1233.52s] | SPEAKER_08   | qui est là à cœur, on va dire, cette forme de gouvernance internationale
+[1233.52s - 1237.84s] | SPEAKER_08   | qui est très importante aujourd'hui dans un temps où tout est assez bousculé
+[1237.84s - 1240.44s] | SPEAKER_08   | par des conflits et d'autres réalités géopolitiques.
+[1240.64s - 1242.12s] | SPEAKER_05   | Merci beaucoup Henri Bourgeois-Costa.
+[1242.22s - 1245.74s] | SPEAKER_05   | Et puis on vous laisse aller travailler puisque je crois que vous avez une plénière dans quelques minutes.
+[1245.88s - 1249.38s] | SPEAKER_05   | Merci beaucoup en tout cas d'avoir été notre invité sur TV5MONDE.
+[1249.90s - 1254.48s] | SPEAKER_05   | Allez, on part en Somalie à présent à la rencontre d'une mécanicienne à Mogadiscio,
+[1254.48s - 1258.48s] | SPEAKER_05   | une des rares femmes dans ce secteur très masculin dans le pays.
+[1258.62s - 1260.06s] | SPEAKER_05   | On voit cela avec Golnouch Barzékar.
+[1261.33s - 1266.01s] | SPEAKER_20   | Dans un garage à Mogadiscio, on s'attend à voir des mécaniciens, pas des mécaniciennes.
+[1266.53s - 1270.75s] | SPEAKER_20   | Mais ici, c'est une femme, Ouba Mohamoud, qui travaille sur des moteurs.
+[1271.19s - 1272.95s] | SPEAKER_20   | Les mains fermes et expertes.
+[1274.97s - 1278.51s] | SPEAKER_21   | Lorsque j'ai commencé à travailler dans le garage, j'ai fait face à plusieurs problèmes.
+[1279.07s - 1282.97s] | SPEAKER_21   | A commencer par une réaction aux huiles, qui me provoquait des démangeaisons aux mains.
+[1283.61s - 1286.43s] | SPEAKER_21   | Avec le temps, j'ai réussi à m'adapter et à m'y habituer.
+[1287.97s - 1291.95s] | SPEAKER_21   | Être mécanicienne dans ce secteur est difficile, mais malgré les difficultés,
+[1292.53s - 1297.81s] | SPEAKER_21   | je suis heureuse d'exercer ce métier exigeant car je n'ai actuellement pas d'autres options viables.
+[1298.91s - 1303.25s] | SPEAKER_20   | D'abord exercée par contrainte, la mécanique est depuis devenue une source de fierté.
+[1303.89s - 1307.61s] | SPEAKER_20   | Ouba est l'une des deux seules femmes à exercer ce métier dans la capitale somalienne.
+[1307.61s - 1312.37s] | SPEAKER_20   | Avec comme mentor Abdirizak Abdi, un mécanicien chevronné.
+[1312.97s - 1320.49s] | SPEAKER_04   | « Je travaille depuis environ 30 ans et je n'ai encore jamais vu des filles prêtes à apprendre des compétences telles que la mécanique, à l'exception d'Uba.
+[1321.07s - 1326.67s] | SPEAKER_04   | Je suis heureux d'aider une femme qui est prête à étudier. Je lui enseignerai du mieux que je peux tant que je serai en vie. »
+[1326.67s - 1334.61s] | SPEAKER_20   | Mais dans ce secteur très masculin, les stéréotypes perdurent et certains mécaniciens restent sceptiques quant à la capacité des femmes à faire le métier.
+[1334.61s - 1339.25s] | SPEAKER_06   | C'est du métal lourd, c'est ce qui empêche les femmes de faire ce travail.
+[1339.91s - 1343.51s] | SPEAKER_06   | Un moteur et d'autres pièces métalliques doivent être déchargées et démontées.
+[1344.23s - 1346.47s] | SPEAKER_06   | Je ne pense pas que les femmes puissent faire un travail aussi difficile.
+[1347.62s - 1351.16s] | SPEAKER_20   | Ce qui est certain, c'est que les Somaliennes n'étudient pas pour exercer ce métier.
+[1351.62s - 1356.62s] | SPEAKER_20   | A l'Institut de formation technique, aucune femme ne s'est inscrite à ce jour au cours de mécanique,
+[1356.80s - 1360.94s] | SPEAKER_20   | même si rien ne les empêche, ni leur capacité physique, ni les lois du pays.
+[1360.94s - 1371.38s] | SPEAKER_07   | « Le premier défi est celui posé par la culture somalienne, où normalement, seuls les hommes s'inscrivent aux formations éducatives, techniques et pratiques, en particulier en mécanique.
+[1371.78s - 1374.22s] | SPEAKER_07   | Cela dissuade les filles de s'inscrire aux cours de mécanique.
+[1375.52s - 1382.29s] | SPEAKER_07   | Il n'y a pas de modèle féminin dans ce domaine qui pourrait encourager d'autres filles à s'y lancer. Et ça, c'est un autre défi. »
+[1382.29s - 1387.21s] | SPEAKER_20   | Ouba, elle, incarne justement ce modèle féminin, y compris aux yeux de ses clients au garage.
+[1387.21s - 1393.29s] | SPEAKER_14   | A la maison, on encourage les filles à suivre l'exemple d'Uba et à acquérir des compétences pratiques.
+[1394.23s - 1395.69s] | SPEAKER_14   | Je suis très satisfait de son travail.
+[1396.71s - 1399.43s] | SPEAKER_20   | Et Uba prévoit d'aller plus loin pour parfaire ses connaissances.
+[1400.45s - 1404.87s] | SPEAKER_21   | Dans un avenir proche, je vais m'inscrire à un programme d'ingénierie mécanique à l'université.
+[1406.55s - 1409.47s] | SPEAKER_21   | Comme j'acquiers actuellement des connaissances et des compétences pratiques,
+[1409.89s - 1412.91s] | SPEAKER_21   | j'aspire à travailler pour des usines industrielles de premier plan.
+[1412.91s - 1416.87s] | SPEAKER_21   | Mon objectif est de devenir un modèle pour les femmes somaliennes.
+[1417.21s - 1421.81s] | SPEAKER_21   | en leur montrant qu'elles peuvent poursuivre n'importe quelle carrière sans dépendre de qui que ce soit.
+[1423.09s - 1429.87s] | SPEAKER_20   | Selon la Banque mondiale, seules 21% des femmes prennent une part active dans l'économie en Somalie contre 47% des hommes.
+[1430.33s - 1434.85s] | SPEAKER_20   | Mais ces dernières années, elles exercent de plus en plus des métiers considérés comme réservés aux hommes.
+[1435.84s - 1439.90s] | SPEAKER_05   | On se retrouve dans un instant pour la deuxième partie de 64 minutes et notre grand angle.

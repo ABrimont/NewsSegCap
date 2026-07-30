@@ -1,0 +1,330 @@
+INTERVALLE           | LOCUTEUR     | TEXTE
+----------------------------------------------------------------------------------------------------
+[011.28s - 015.72s] | SPEAKER_02   | Soyez les bienvenus dans 64 minutes. Merci d'avoir choisi TV5 Monde à la une de l'actualité.
+[015.86s - 023.34s] | SPEAKER_02   | Volodymyr Zelensky à nouveau reçu à l'Elysée par Emmanuel Macron et c'était un moment crucial pour les négociations sur le plan de paix des Etats-Unis.
+[023.82s - 033.20s] | SPEAKER_02   | Les deux dirigeants ont eu un échange à distance avec l'émissaire américain Steve Witkoff et le négociateur ukrainien Rustem Umerov qui sont tous les deux réunis en Floride.
+[033.74s - 035.90s] | SPEAKER_02   | Le pape Léon XIV poursuit sa visite au Liban.
+[036.02s - 040.78s] | SPEAKER_02   | Il s'est recueilli aujourd'hui sur la tombe de Saint Charbel-Marclouf au monastère Saint-Maroune,
+[040.86s - 043.64s] | SPEAKER_02   | considéré comme le plus grand saint catholique du pays.
+[044.10s - 050.12s] | SPEAKER_02   | Il s'est ensuite rendu à Arissa pour prier dans le second haut lieu de la spiritualité libanaise, Notre-Dame du Liban.
+[050.64s - 056.30s] | SPEAKER_02   | Au Cameroun, l'opposant à Nicée, Ekané, est mort en prison un peu plus d'un mois après son incarcération.
+[056.30s - 059.88s] | SPEAKER_02   | L'homme âgé de 74 ans avait été arrêté le 24 octobre à Douala,
+[059.88s - 064.54s] | SPEAKER_02   | puis placé en détention dans les cellules du secrétariat d'État à la Défense à Yaoundé.
+[064.94s - 067.60s] | SPEAKER_02   | Vous entendrez son avocat, Emmanuel Syme.
+[068.10s - 073.00s] | SPEAKER_02   | Escale solidaire ce soir au Théâtre du Châtelet à Paris, à l'initiative de SOS Méditerranée.
+[073.38s - 076.46s] | SPEAKER_02   | Un événement exceptionnel pour sensibiliser à l'urgence humanitaire
+[076.46s - 078.98s] | SPEAKER_02   | et financer aussi deux journées de sauvetage en mer.
+[079.12s - 081.38s] | SPEAKER_02   | Nous serons sur place avec Pascal Achard.
+[081.80s - 085.84s] | SPEAKER_02   | 64 débats, la fin du sida, est-elle possible dans les années qui viennent ?
+[085.84s - 087.58s] | SPEAKER_02   | Si oui, à quelles conditions ?
+[087.58s - 091.86s] | SPEAKER_02   | décryptage avec nos invités en ce 1er décembre, journée mondiale de lutte contre le SIDA.
+[092.02s - 093.08s] | SPEAKER_02   | 64 minutes, c'est parti.
+[099.42s - 103.40s] | SPEAKER_02   | L'armée russe a accompli sa plus grosse progression en Ukraine depuis un an,
+[103.50s - 105.30s] | SPEAKER_02   | lors du mois de novembre qui vient de s'achever.
+[105.76s - 109.54s] | SPEAKER_02   | Une donnée qui émane de l'Institut pour l'étude de la guerre basée aux Etats-Unis.
+[110.02s - 114.00s] | SPEAKER_02   | C'est dans ce contexte donc que se poursuivent les négociations en vue d'un règlement du conflit.
+[114.40s - 115.38s] | SPEAKER_02   | Le récit de Luc Hortel.
+[118.08s - 122.98s] | SPEAKER_08   | Deux semaines après sa dernière visite, Volodymyr Zelensky est déjà de retour à Paris.
+[122.98s - 126.24s] | SPEAKER_08   | Mais cette fois, pas question d'acheter des avions de combat.
+[127.16s - 133.62s] | SPEAKER_08   | Fragilisé par les affaires de corruption autour de lui, mis de côté par un plan de paix américain plus favorable à Moscou,
+[134.08s - 136.54s] | SPEAKER_08   | le président ukrainien vit un enquête de soutien.
+[137.12s - 144.07s] | SPEAKER_03   | Nous, depuis février dernier, on s'est préparé, en particulier sur la question des garanties de sécurité, qui est importante à deux titres.
+[144.57s - 152.58s] | SPEAKER_03   | Le premier, c'est pour que cette paix soit durable pour l'Ukraine et qu'à nouveau, elle n'ait pas une agression comme en 2014 et 2022.
+[152.58s - 159.84s] | SPEAKER_03   | Et pour nous, Européens, pour cantonner la puissance russe et éviter qu'elle ne se rapproche.
+[160.83s - 166.95s] | SPEAKER_08   | Car la veille, 5 heures de Pourparler ont réuni en Floride les délégations américaines et ukrainiennes.
+[167.39s - 171.49s] | SPEAKER_08   | Des discussions qualifiées de productives, mais qui restent extrêmement sensibles,
+[172.05s - 175.63s] | SPEAKER_08   | à commencer par une demande à l'Ukraine de céder des territoires à la Russie.
+[176.49s - 179.87s] | SPEAKER_08   | Après presque 4 ans de guerre, c'est une ligne difficile à franchir
+[179.87s - 185.91s] | SPEAKER_08   | pour un Volodymyr Zelensky affaibli par les récentes tempêtes de corruption qui secouent son entourage proche.
+[186.55s - 192.23s] | SPEAKER_08   | Le scandale a déjà emporté deux ministres et forcé la démission de son chef de cabinet, Andriy Yermak.
+[192.97s - 200.25s] | SPEAKER_08   | Dimanche, à bord du Air Force One, le président américain n'a pas hésité à ironiser sur la situation de son homologue ukrainien.
+[200.99s - 203.61s] | SPEAKER_16   | L'Ukraine a quelques petits problèmes difficiles.
+[205.31s - 208.15s] | SPEAKER_16   | C'est la corruption qui sévit actuellement, ce qui n'aide pas.
+[209.03s - 214.35s] | SPEAKER_08   | Face au durcissement de ton de l'allié américain, l'Europe entend reprendre sa place dans la discussion.
+[216.19s - 219.95s] | SPEAKER_11   | Je crains que toute la pression soit exercée sur la partie la plus faible,
+[220.35s - 224.31s] | SPEAKER_11   | car c'est le moyen le plus simple de mettre fin à cette guerre si l'Ukraine capitule.
+[224.99s - 228.21s] | SPEAKER_11   | Mais cela n'est dans l'intérêt de personne, ni dans l'intérêt de l'Ukraine,
+[228.21s - 233.47s] | SPEAKER_11   | ni dans celui de l'Union européenne, ni dans celui de la sécurité mondiale en général.
+[233.47s - 240.35s] | SPEAKER_08   | paris assure avoir obtenu que les alliés européens de l'ukraine soit réintégré au pourparler prochain
+[240.35s - 245.11s] | SPEAKER_08   | rendez vous diplomatique attendu ce mardi à moscou où l'envoyé spécial de donald trump
+[245.11s - 252.38s] | SPEAKER_08   | steve whitkoff doit être reçu par vladimir poutine nicolas maduro dénonce une agression
+[252.38s - 256.82s] | SPEAKER_02   | en préparation face au déploiement militaire des états unis qui disent lutter depuis des
+[256.82s - 260.72s] | SPEAKER_02   | semaines contre les cartels de la drogue de son côté donald trump déclare avoir eu un
+[260.72s - 262.84s] | SPEAKER_02   | un échange téléphonique avec le président
+[262.84s - 265.12s] | SPEAKER_02   | du Venezuela, le récit de Grégory Fontana.
+[266.73s - 267.89s] | SPEAKER_06   | Officiellement, cette base
+[267.89s - 269.49s] | SPEAKER_06   | navale américaine est toujours fermée
+[269.49s - 271.51s] | SPEAKER_06   | depuis 20 ans. C'est l'une des plus grandes
+[271.51s - 273.59s] | SPEAKER_06   | au monde. Porto Rico, le pivot
+[273.59s - 275.69s] | SPEAKER_06   | essentiel pour tout déploiement de force
+[275.69s - 277.05s] | SPEAKER_06   | en Amérique latine,
+[277.55s - 279.57s] | SPEAKER_06   | à 850 km seulement
+[279.57s - 281.13s] | SPEAKER_06   | de Caracas. Et entre deux,
+[281.73s - 283.41s] | SPEAKER_06   | une demi-douzaine de navires de guerre
+[283.41s - 285.29s] | SPEAKER_06   | et leurs avions de chasse qui prennent position
+[285.29s - 287.53s] | SPEAKER_06   | dans le plus grand porte-avions du monde,
+[287.63s - 289.55s] | SPEAKER_06   | l'USS Gerald Ford.
+[289.55s - 294.91s] | SPEAKER_05   | et ce message aux allures d'ultimatum publié dans la nuit par le commandement américain.
+[294.95s - 300.13s] | SPEAKER_05   | Les forces militaires américaines sont déployées dans les Caraïbes dans le cadre de l'opération Lance du Sud.
+[300.65s - 301.97s] | SPEAKER_05   | Autrement dit, tout est prêt.
+[302.15s - 308.89s] | SPEAKER_06   | Message sans équivoque adressé au président vénézuélien à qui Washington aurait proposé l'exil vers la Russie ou ailleurs.
+[309.49s - 311.95s] | SPEAKER_06   | Une information que ne commande pas Donald Trump
+[311.95s - 317.69s] | SPEAKER_06   | qui confirme cependant un échange téléphonique avec Nicolas Maduro sans plus de précision.
+[317.69s - 321.59s] | SPEAKER_05   | Je ne dirais pas si cela s'est bien ou mal passé. C'était un appel téléphonique.
+[322.09s - 328.71s] | SPEAKER_06   | Nicolas Maduro, accusé d'être derrière le trafic de drogue qui inonde les Etats-Unis, appelle les Vénézuéliens à la résistance
+[328.71s - 333.87s] | SPEAKER_06   | et accuse Washington de convoiter ses réserves de pétrole les plus grandes au monde.
+[334.05s - 337.15s] | SPEAKER_06   | Et c'est donc vers l'OPEP que Caracas cherche maintenant un soutien.
+[338.03s - 345.17s] | SPEAKER_09   | Le Venezuela restera ferme dans la défense de ses ressources naturelles et énergétiques et ne cédera à aucun chantage ni à aucune menace.
+[345.17s - 355.81s] | SPEAKER_09   | Monsieur le secrétaire général de l'OPEP, je compte sur votre engagement total pour mettre un terme à cette agression qui se développe avec une force croissante et menace gravement l'équilibre du marché international de l'énergie.
+[356.93s - 367.49s] | SPEAKER_06   | Donald Trump ce week-end mettait un nouveau tour de vis en estimant qu'il fallait considérer l'espace aérien vénézuélien comme étant fermé, généralement le prélude à toute intervention militaire.
+[368.27s - 371.83s] | SPEAKER_06   | Six compagnies aériennes ont déjà suspendu leur liaison avec le Vénézuéla.
+[371.83s - 380.00s] | SPEAKER_02   | À Gaza, Israël affirme avoir tué plus de 40 combattants du Hamas dans des tunnels à Rafah, dans le sud de l'enclave palestinienne.
+[380.24s - 386.34s] | SPEAKER_02   | Plusieurs sources indiquent à l'agence France Presse que des négociations sont en cours sur le sort de dizaines d'hommes du Hamas,
+[386.76s - 392.46s] | SPEAKER_02   | coincés depuis plusieurs semaines dans ces tunnels, dans le secteur contrôlé par l'armée israélienne.
+[393.30s - 399.98s] | SPEAKER_02   | Sur le plan intérieur, le Premier ministre Benyamin Netanyahou a adressé une demande officielle de grâce au président israélien,
+[399.98s - 401.96s] | SPEAKER_02   | alors qu'il est jugé pour corruption depuis six ans.
+[402.48s - 406.28s] | SPEAKER_02   | Isaac Herzog a réagi. Il affirme qu'il ne tiendra compte que du bien de l'État.
+[406.76s - 411.66s] | SPEAKER_02   | Une demande de grâce déclenchée, qui a déclenché une vague de manifestations à Tel Aviv,
+[411.76s - 413.88s] | SPEAKER_02   | comme nous le montrent ces images commentées par Perrine Juran.
+[415.34s - 421.36s] | SPEAKER_09   | Des masques du Premier ministre Benjamin Netanyahou et du président Isaac Herzog,
+[421.92s - 425.16s] | SPEAKER_09   | des combinaisons orange de prisonniers et des slogans anticorruption.
+[425.86s - 429.64s] | SPEAKER_09   | Ce lundi matin, alors que Benjamin Netanyahou arrive au tribunal de Tel Aviv,
+[429.64s - 432.52s] | SPEAKER_09   | des dizaines de manifestants sont venus crier leur colère.
+[433.52s - 441.48s] | SPEAKER_01   | Hier, Benyamin Netanyahou, le soi-disant premier ministre d'Israël, a demandé à être blanchi de toutes les charges qui pèsent contre lui.
+[442.46s - 447.40s] | SPEAKER_01   | Il est un criminel et devrait être jugé comme tout autre citoyen israélien.
+[449.82s - 455.72s] | SPEAKER_09   | Jugé depuis 2020, le chef du gouvernement nie les accusations de corruption, de fraude et d'abus de confiance.
+[456.38s - 462.66s] | SPEAKER_09   | Pour les manifestants, si la grâce était accordée, le message serait clair. Il existe des personnes au-dessus des lois.
+[463.52s - 467.86s] | SPEAKER_10   | Nous trouvons cela inacceptable. Il y a toujours la loi en Israël.
+[467.86s - 474.96s] | SPEAKER_10   | Et c'est très bien ainsi qu'il avoue ses crimes, qu'il reconnaît sa culpabilité et ses responsabilités et qu'ensuite il demande la grâce.
+[477.16s - 484.16s] | SPEAKER_09   | Si une partie des Israéliens s'oppose fermement à cette démarche, d'autres estiment au contraire que ce procès fragilise le pays.
+[486.20s - 492.58s] | SPEAKER_08   | Si l'intérêt du pays pousse Netanyahou à demander un sursis au procès, alors je le soutiens.
+[493.52s - 500.02s] | SPEAKER_09   | Le président américain Donald Trump a lui aussi écrit à son homologue israélien plus tôt ce mois-ci
+[500.02s - 502.76s] | SPEAKER_09   | pour lui demander d'accorder une grâce à Netanyahou.
+[503.60s - 509.36s] | SPEAKER_09   | Dans une vidéo publiée ce dimanche, le chef de l'opposition, Yair Lapid, demande la démission du Premier ministre.
+[509.36s - 512.92s] | SPEAKER_12   | Je m'adresse dès maintenant au président Herzog.
+[513.14s - 517.40s] | SPEAKER_12   | Vous ne pouvez pas accorder une grâce à Netanyahou sans une reconnaissance de culpabilité,
+[517.70s - 521.10s] | SPEAKER_12   | une expression de remords et un retrait immédiat de la vie politique.
+[521.10s - 526.56s] | SPEAKER_09   | Ce lundi, le président israélien Isaac Herzog a déclaré qu'il ne tiendra compte que du bien de l'État.
+[527.78s - 534.16s] | SPEAKER_09   | À 76 ans, Benyamin Netanyahou est le premier ministre israélien ayant passé le plus grand nombre d'années en exercice.
+[534.74s - 536.68s] | SPEAKER_09   | 18 ans depuis 1996.
+[537.58s - 543.22s] | SPEAKER_09   | Il a d'ores et déjà annoncé qu'il se présenterait aux prochaines élections qui auront lieu avant la fin de l'année 2026.
+[545.64s - 549.82s] | SPEAKER_02   | Restons au Proche-Orient avec la suite de la visite du pape Léon XIV au Liban.
+[549.82s - 556.26s] | SPEAKER_02   | Il s'est recueilli sur la tombe de Saint Charbel Mahlouf au monastère Saint-Maroun, considéré comme le saint patron du pays.
+[556.46s - 563.52s] | SPEAKER_02   | Il s'est ensuite rendu dans un autre lieu symbolique du christianisme, Notre-Dame du Liban, récit signé Luc Hortel.
+[566.58s - 574.48s] | SPEAKER_08   | Entouré à chaque instant de sa visite, c'est un accueil à l'image de la tente suscitée par la visite de Léon XIV au pays du Cèdre.
+[574.48s - 580.50s] | SPEAKER_08   | Le pape se recueille au monastère Saint-Maron devant le tombeau de Saint-Charbel
+[580.50s - 584.74s] | SPEAKER_08   | Entouré du président Joseph Aoun et du patriarche Bechara Rai
+[584.74s - 590.38s] | SPEAKER_08   | Un moment solennel ponctué d'un message direct pour la paix et la conversion des cœurs
+[590.38s - 594.42s] | SPEAKER_14   | Et pour le monde nous demandons la paix
+[594.42s - 598.54s] | SPEAKER_14   | Mais nous savons bien et les saints nous le rappellent
+[598.54s - 603.00s] | SPEAKER_14   | Qu'il n'y a pas de paix sans conversion des cœurs
+[604.93s - 612.93s] | SPEAKER_08   | Puis direction Arissa, où chrétiens, familles, religieux, jeunes et personnes âgées se pressent pour apercevoir le souverain pontife.
+[613.51s - 620.89s] | SPEAKER_08   | Dans un Liban éprouvé par des années de crise et sous la menace de tensions régionales, la visite de Léon XIV agit comme un réconfort.
+[622.15s - 630.49s] | SPEAKER_11   | Nous sommes ravis de la visite du pape. Son voyage nous a redonné le sourire. Nous sourions enfin après avoir traversé tant d'épreuves.
+[630.49s - 636.95s] | SPEAKER_11   | Nous gardons espoir et foi en la paix et espérons que le Liban restera un phare et un lieu de rencontre.
+[638.61s - 643.09s] | SPEAKER_08   | La dimension symbolique est forte. Le pape ne reçoit plus, il se déplace.
+[643.61s - 646.95s] | SPEAKER_08   | Et pour beaucoup, ce geste dépasse la seule communauté chrétienne.
+[649.44s - 652.66s] | SPEAKER_09   | Tout le monde se rend à Rome pour voir le pape, mais lui, il est venu à nous.
+[653.26s - 657.02s] | SPEAKER_09   | C'est la plus grande bénédiction, la plus grande grâce et le plus grand espoir pour le Liban.
+[657.02s - 665.66s] | SPEAKER_08   | – Surplombé par la statue de Notre-Dame du Liban, le sanctuaire de Harissa devient, le temps d'une matinée, un carrefour de ferveur.
+[666.20s - 676.02s] | SPEAKER_08   | Léon XIV appelle les Libanais à continuer à espérer. Un message reçu ici comme un rappel. Malgré les crises, le pays du Cèdre n'a pas renoncé à la paix.
+[677.59s - 680.53s] | SPEAKER_02   | – Notre éditorialiste Slimane Zeguidour nous a rejoint. Bonsoir Slimane.
+[680.61s - 681.05s] | SPEAKER_02   | – Bonsoir madame.
+[681.05s - 684.53s] | SPEAKER_02   | Une visite spirituelle, évidemment, éminemment politique aussi.
+[684.73s - 686.35s] | SPEAKER_02   | Commençons par la dimension religieuse.
+[686.49s - 688.61s] | SPEAKER_02   | Quelle est la portée de cette visite du pape au Liban?
+[689.68s - 693.30s] | SPEAKER_00   | Alors, la portée, on dit officiellement, c'est un voyage apostolique.
+[693.42s - 697.16s] | SPEAKER_00   | C'est-à-dire le pape se rend sur place pour s'enquérir de la situation
+[697.16s - 699.30s] | SPEAKER_00   | et des conditions de vie des chrétiens.
+[699.86s - 704.62s] | SPEAKER_00   | Néanmoins, le fait qu'il ait choisi le Liban comme premier voyage au Moyen-Orient,
+[705.46s - 708.58s] | SPEAKER_00   | secoué par toutes sortes de conflits, n'est pas insignifiant.
+[708.58s - 719.90s] | SPEAKER_00   | Parce que le Liban, un, c'est d'abord le pays arabe où il y a la plus grande proportion de chrétiens, à peu près un tiers de la population sur 5-6 millions, sans parler de la diaspora.
+[720.44s - 722.62s] | SPEAKER_00   | Ensuite, le Liban fait partie de la Terre sainte.
+[723.04s - 730.84s] | SPEAKER_00   | Selon l'évangile, Jésus et Pierre sont allés au Liban prêcher jusqu'à Tyre en passant par Sidon, c'est-à-dire Saïda.
+[731.82s - 738.84s] | SPEAKER_00   | Donc, tous les papes depuis Paul VI en 1965 ont tenu à faire le voyage au Liban.
+[739.16s - 743.34s] | SPEAKER_00   | Et d'ailleurs, chacun de ces voyages a donné lieu à un timbre officiel commémoratif.
+[743.40s - 744.84s] | SPEAKER_02   | On voit celui du pape Léon XIV.
+[745.16s - 749.08s] | SPEAKER_00   | Voilà, donc le pape Léon XIV n'est que le cinquième pape qui y va.
+[749.08s - 756.42s] | SPEAKER_00   | Mais celui qui a laissé vraiment un message très fort, c'est en 1997, le pape Jean-Paul II qui a dit,
+[756.42s - 760.22s] | SPEAKER_00   | après dans une longue homilie que le Liban n'était pas seulement un pays,
+[760.88s - 764.02s] | SPEAKER_00   | mais qu'il était surtout un message pour tout le Moyen-Orient.
+[764.18s - 767.42s] | SPEAKER_02   | Voilà pour la dimension religieuse. Qu'en est-il de la portée politique ?
+[768.22s - 771.88s] | SPEAKER_00   | Justement, c'est le sens du mot « message » de Jean-Paul II.
+[772.34s - 779.24s] | SPEAKER_00   | C'est que dans un Moyen-Orient qui est livré à la fièvre de la purification ethnique,
+[779.50s - 783.08s] | SPEAKER_00   | de la pureté religieuse, de l'exclusion, de l'intolérance,
+[783.90s - 789.18s] | SPEAKER_00   | Le Liban reste, malgré tout, malgré toutes ses faiblesses, ses tards, la corruption de la classe politique,
+[789.82s - 794.42s] | SPEAKER_00   | un modèle de coexistence, de communauté religieuse très différente,
+[794.42s - 799.56s] | SPEAKER_00   | mais qui jouissent des mêmes droits et surtout, par chance, qui partagent la même culture,
+[799.66s - 803.24s] | SPEAKER_00   | la culture arabe, la langue, la cuisine, la tradition, la littérature.
+[803.72s - 807.82s] | SPEAKER_00   | De ce côté-là, c'est un exemple qui pourrait servir pour tout le Moyen-Orient,
+[807.94s - 811.78s] | SPEAKER_00   | parce que tous les alentours, il suffit de regarder l'Irak, la Syrie, Israël,
+[811.78s - 817.72s] | SPEAKER_00   | sont déchirés par l'intolérance et la soif d'établir des États purement ethniques.
+[818.40s - 823.10s] | SPEAKER_00   | Alors, autre chose aussi pour le Liban, c'est que c'est le seul des 22 États arabes
+[823.10s - 828.12s] | SPEAKER_00   | où le président est non seulement un chrétien, mais il doit être un chrétien et catholique
+[828.12s - 833.60s] | SPEAKER_00   | et personne ne proteste, pas même le Hezbollah, alors que les chiites sont probablement la communauté majoritaire.
+[833.96s - 839.20s] | SPEAKER_00   | Et d'ailleurs, au cours de ce voyage, la direction politique du Hezbollah a fait porter une lettre au pape
+[839.20s - 844.86s] | SPEAKER_00   | en lui demandant même de jouer de son influence pour faire arrêter les bombardements israéliens.
+[844.98s - 847.36s] | SPEAKER_02   | Merci beaucoup Slimane pour cet éclairage.
+[848.04s - 852.16s] | SPEAKER_02   | Une partie du continent asiatique en proie à des inondations meurtrières et dévastatrices.
+[852.50s - 854.04s] | SPEAKER_02   | Plus de 1000 personnes ont perdu la vie.
+[854.22s - 857.42s] | SPEAKER_02   | Le Sri Lanka et la grande île indonésienne de Sumatra sont durement touchées,
+[857.50s - 860.98s] | SPEAKER_02   | tout comme aussi le sud de la Thaïlande et le nord de la Malaisie.
+[861.04s - 865.60s] | SPEAKER_02   | L'Indonésie a dépêché trois navires militaires pour apporter de l'aide dans les zones sinistrées.
+[865.94s - 867.48s] | SPEAKER_02   | Image commentée par Grégory Fontana.
+[868.81s - 874.05s] | SPEAKER_06   | Rechercher des victimes jusque dans le lit des rivières si la tempête tropicale a fini par s'éloigner,
+[874.75s - 877.99s] | SPEAKER_06   | l'Indonésie continue de compter ses morts et ses disparus par centaines.
+[878.13s - 882.65s] | SPEAKER_06   | Et partout, les mêmes témoignages, pluies diluviennes, glissements de terrain,
+[882.91s - 885.37s] | SPEAKER_06   | ont brutalement pris de court les plus vulnérables.
+[886.80s - 889.54s] | SPEAKER_01   | Je n'ai rien pu sauver, juste mes vêtements.
+[890.08s - 892.48s] | SPEAKER_01   | L'eau m'arrivait à la tête, je ne tenais plus debout.
+[892.94s - 894.28s] | SPEAKER_01   | J'étais emportée par les flots.
+[894.28s - 901.00s] | SPEAKER_06   | L'urgence, trouver un refuge, se nourrir, compter sur l'entraide en attendant les premiers secours,
+[901.56s - 906.52s] | SPEAKER_06   | pendant que les autorités font ce qu'elles peuvent pour dégager les routes, prendre en charge les blessés.
+[907.12s - 909.74s] | SPEAKER_06   | Les gestes les plus simples sont à réinventer.
+[910.24s - 912.66s] | SPEAKER_04   | Dans ma maison, on ne peut même plus se tenir debout.
+[913.22s - 915.40s] | SPEAKER_04   | On peut aller sur le toit, mais il est recouvert debout.
+[915.96s - 918.14s] | SPEAKER_04   | Si on veut la retirer, on ne sait même pas où la jeter.
+[918.80s - 921.02s] | SPEAKER_04   | On ne peut plus rentrer dormir. C'est impossible.
+[921.02s - 930.14s] | SPEAKER_06   | Sur l'île de Sumatra, deux villes sont toujours inaccessibles et les autorités font l'objet d'une pression croissante pour que soit déclaré l'état d'urgence.
+[930.40s - 940.78s] | SPEAKER_06   | Une étape que vient de franchir le Sri Lanka voisin qui mobilise ses soldats dans les opérations de secours où la situation est sans précédent depuis le tsunami de 2004.
+[941.72s - 945.18s] | SPEAKER_05   | L'opération de sauvetage que nous menons est la plus dure de notre histoire.
+[946.54s - 949.76s] | SPEAKER_05   | C'est la première fois que l'ensemble du pays est frappé par une telle catastrophe.
+[951.02s - 956.66s] | SPEAKER_06   | Avec plus d'un million de sinistrés, le président Sri Lankais en appelle à l'aide internationale.
+[957.30s - 962.66s] | SPEAKER_06   | La situation est tout aussi chaotique en Malaisie et en Thaïlande.
+[962.66s - 965.26s] | SPEAKER_02   | La nouvelle a provoqué une onde de choc au Cameroun.
+[965.56s - 971.08s] | SPEAKER_02   | L'opposant historique à Nice et Canet est mort en prison 38 jours seulement après son incarcération.
+[971.52s - 978.68s] | SPEAKER_02   | Il avait été arrêté le 24 octobre à Douala et placé en détention dans les cellules du secrétariat d'État à la Défense à Yaoundé.
+[978.68s - 982.76s] | SPEAKER_02   | avec nous ce soir en direct de Yaoundé, l'un de ses avocats, Emmanuel Syme.
+[982.82s - 985.48s] | SPEAKER_02   | Bonsoir maître, merci beaucoup d'être avec nous sur TV5MONDE.
+[985.54s - 988.04s] | SPEAKER_02   | Anissa Ekane avait 74 ans.
+[988.42s - 992.68s] | SPEAKER_02   | Quelles sont vos informations concernant son décès et les circonstances de ce décès ?
+[994.20s - 996.91s] | SPEAKER_15   | Je vais faire une invitation.
+[997.23s - 1002.95s] | SPEAKER_15   | J'ai été effectivement ce matin moi-même dans les services de Jean-Beret et Yaoundé.
+[1003.75s - 1009.29s] | SPEAKER_15   | J'ai pu assister au travail des légistes qui sont venus constater la mort
+[1009.29s - 1011.11s] | SPEAKER_15   | de M. Anissé et Canet.
+[1011.99s - 1013.11s] | SPEAKER_15   | Ils étaient deux légistes.
+[1013.73s - 1014.91s] | SPEAKER_15   | Il est effectivement mort
+[1014.91s - 1017.57s] | SPEAKER_15   | dans une chambre de sécurité
+[1017.57s - 1020.37s] | SPEAKER_15   | au sein de ce CED,
+[1020.79s - 1021.83s] | SPEAKER_15   | qu'on appelle à Yaoundé.
+[1022.57s - 1023.65s] | SPEAKER_15   | Et après, donc,
+[1024.33s - 1026.07s] | SPEAKER_15   | le constat de mort par les légistes,
+[1026.25s - 1027.83s] | SPEAKER_15   | nous l'avons rapidement
+[1027.83s - 1030.25s] | SPEAKER_15   | ramené à la morgue
+[1030.25s - 1031.75s] | SPEAKER_15   | de l'hôpital central de Yaoundé.
+[1032.27s - 1034.15s] | SPEAKER_15   | Alors, il était malade.
+[1034.15s - 1035.59s] | SPEAKER_15   | Quels sont les causes de son décès, maître ?
+[1035.59s - 1036.41s] | SPEAKER_15   | M. Anissé et Canet.
+[1039.54s - 1040.50s] | SPEAKER_15   | Je n'ai pas entendu.
+[1040.50s - 1047.68s] | SPEAKER_02   | Quelles sont les causes du décès d'Anissé et Canet ?
+[1047.68s - 1055.68s] | SPEAKER_15   | Alors, il a été convenu qu'une autopsie serait faite dans les jours qui viennent.
+[1055.88s - 1062.72s] | SPEAKER_15   | De manière certaine, la cause directe et définitive du décès de M. Anissé et Canet.
+[1062.98s - 1068.56s] | SPEAKER_02   | En tout cas, il y a son parti politique, pardonnez-moi de vous couper, Manidem,
+[1068.56s - 1070.50s] | SPEAKER_02   | inquiet de la dégradation de son état de santé,
+[1070.60s - 1072.36s] | SPEAKER_02   | a appelé dans un communiqué à son
+[1072.36s - 1074.06s] | SPEAKER_02   | transferment de toute urgence
+[1074.06s - 1076.40s] | SPEAKER_02   | dans une autre formation hospitalière
+[1076.40s - 1078.52s] | SPEAKER_02   | pour un suivi médical. Il précisait
+[1078.52s - 1080.50s] | SPEAKER_02   | le parti politique du défunt
+[1080.50s - 1082.22s] | SPEAKER_02   | qu'il tiendrait pour responsable
+[1082.22s - 1084.54s] | SPEAKER_02   | les autorités camerounaises en cas de décès.
+[1085.16s - 1086.84s] | SPEAKER_02   | Les autorités sont-elles, selon vous,
+[1087.34s - 1088.40s] | SPEAKER_02   | avocats responsables
+[1088.40s - 1090.40s] | SPEAKER_02   | de la mort de l'opposant historique ?
+[1093.54s - 1094.70s] | SPEAKER_15   | À côté de
+[1094.70s - 1096.86s] | SPEAKER_15   | l'article en EDM, il faut signaler que nous,
+[1096.92s - 1098.86s] | SPEAKER_15   | les avocats, avons également formulé
+[1098.86s - 1100.70s] | SPEAKER_15   | la même demande que les autorités
+[1100.70s - 1110.60s] | SPEAKER_15   | c'est-à-dire prendre M. Nisei Kané et l'interdire dans un hôpital de référence dans lequel il pourra avoir des soins appropriés.
+[1110.74s - 1118.58s] | SPEAKER_15   | Malheureusement, ni la demande des avocats, ni celle de sa famille, ni celle de Jimani Deme n'a été prise en compte.
+[1118.98s - 1126.62s] | SPEAKER_15   | Et nous pensons sincèrement que peut-être que s'il avait eu des soins meilleurs dans un endroit approprié,
+[1126.62s - 1143.34s] | SPEAKER_15   | Peut-être qu'il sera encore en vie. Il n'est pas inutile de préciser que pendant presque un mois, un appareil qu'on appelle extracteur d'oxygène, qui lui appartenait, a été gardé pendant tout ce mois-là à la légion de Znamenia Douala.
+[1143.64s - 1150.42s] | SPEAKER_15   | On a dû revendiquer longuement avant que cet appareil ne lui soit remis. Et il était déjà d'ailleurs défectueux.
+[1150.88s - 1153.74s] | SPEAKER_15   | Peut-être que M. Anissé-Ekane aurait survécu.
+[1154.12s - 1158.67s] | SPEAKER_15   | Mais je tiens à dire, parce qu'il y a un communiqué du ministère...
+[1158.67s - 1162.51s] | SPEAKER_02   | Justement, j'allais lire ce communiqué puisque vous alliez le donner.
+[1162.97s - 1165.81s] | SPEAKER_02   | Le ministère camionnier de la Défense indique qu'une enquête a été ouverte
+[1165.81s - 1169.89s] | SPEAKER_02   | afin d'établir, je cite, avec précision les circonstances du décès.
+[1170.27s - 1172.65s] | SPEAKER_02   | Le ministère estime qu'Anissé-Ekane était prise en charge
+[1172.65s - 1174.87s] | SPEAKER_02   | de manière appropriée par le corps médical militaire.
+[1174.87s - 1178.11s] | SPEAKER_02   | On a bien compris que vous n'étiez pas d'accord avec cela.
+[1178.11s - 1184.83s] | SPEAKER_02   | Donc, Maître Emmanuel Sim, merci d'avoir été avec nous en direct sur TV5MONDE.
+[1185.49s - 1189.21s] | SPEAKER_02   | L'actualité en Afrique nous emmène aussi ce soir au Niger.
+[1189.55s - 1192.99s] | SPEAKER_02   | Le Niger qui va mettre son uranium sur le marché international.
+[1193.23s - 1196.51s] | SPEAKER_02   | Voilà qui acte définitivement la rupture avec le groupe français Orano.
+[1196.95s - 1200.37s] | SPEAKER_02   | La Somaïr, une filiale d'Orano, a été nationalisée au mois de juin dernier.
+[1200.79s - 1206.73s] | SPEAKER_02   | Ce qui prive le groupe français de son permis d'exploitation, d'écriptage avec Hugo Barbieu dans 64 Échos.
+[1212.19s - 1216.79s] | SPEAKER_02   | Bonsoir Hugo. Pour commencer, dites-nous ce qu'est au juste la Somaïr.
+[1217.03s - 1226.37s] | SPEAKER_18   | La Somaïr, Mohamed, pour Société des mines de l'Aïr, est une filiale du géant français nucléaire Orano, implantée dans le nord du Niger depuis 1968.
+[1226.63s - 1238.03s] | SPEAKER_18   | La Somaïr était détenue à 36,6% par l'État du Niger et à 63,4% par Orano, elle-même détenue à 90% par l'État français.
+[1238.03s - 1244.95s] | SPEAKER_18   | Mais après le coup d'État de 2023, la France a progressivement perdu le contrôle de ses implantations minières au Niger.
+[1245.55s - 1252.57s] | SPEAKER_18   | L'année passée, les militaires au pouvoir ont même pris le contrôle de la Somaïr avant de la nationaliser en juin dernier.
+[1252.91s - 1254.75s] | SPEAKER_18   | Écoutez le Premier ministre nigérien.
+[1256.12s - 1263.62s] | SPEAKER_07   | En effet, un demi-siècle d'exploitation, l'uranium n'a apporté aux Nigériens que misère.
+[1263.62s - 1269.45s] | SPEAKER_07   | pour la pollution, la rébellion, la corruption, la désolation
+[1269.45s - 1273.29s] | SPEAKER_07   | et aux Français, la prospérité et la puissance.
+[1274.47s - 1277.29s] | SPEAKER_18   | Et de fait maintenant, les actions et le patrimoine de la Somaïr
+[1277.29s - 1280.31s] | SPEAKER_18   | sont intégralement transférées à l'État du Niger
+[1280.31s - 1283.29s] | SPEAKER_18   | et désormais c'est donc la production d'uranium
+[1283.29s - 1285.33s] | SPEAKER_18   | qui va être mise sur le marché au plus offrant,
+[1285.71s - 1287.79s] | SPEAKER_18   | au bénéfice donc des militaires nigériens.
+[1287.95s - 1289.65s] | SPEAKER_18   | Et le plus offrant, c'est la Russie ?
+[1289.65s - 1293.33s] | SPEAKER_18   | Eh bien oui Mohamed, Moscou n'a jamais caché son intérêt
+[1293.33s - 1296.11s] | SPEAKER_18   | d'exploiter l'uranium du Niger en juillet dernier.
+[1296.59s - 1301.17s] | SPEAKER_18   | Le ministre russe de l'énergie était invité à Niamey en visite officielle, vous le voyez.
+[1301.81s - 1304.53s] | SPEAKER_18   | Et au terme de sa rencontre avec le général Tianyi,
+[1304.75s - 1310.27s] | SPEAKER_18   | un accord de coopération est signé avec Rosatom, le géant du nucléaire civil russe.
+[1310.75s - 1315.29s] | SPEAKER_18   | Point important, selon plusieurs sources étatiques françaises citées par le journal Le Monde,
+[1315.73s - 1320.15s] | SPEAKER_18   | un autre accord a été conclu le mois dernier entre les militaires et Rosatom
+[1320.15s - 1326.55s] | SPEAKER_18   | pour l'acquisition de 1 000 tonnes de concentré d'uranium pour une valeur de 170 millions de dollars.
+[1326.91s - 1329.63s] | SPEAKER_18   | Information démentie par Rosatom et le Niger.
+[1330.01s - 1331.89s] | SPEAKER_18   | Et l'uranium est d'ailleurs déjà en route ?
+[1331.89s - 1337.61s] | SPEAKER_18   | Eh bien oui Mohamed, selon le site d'investigation WAMAPS, spécialiste de l'Afrique de l'Ouest,
+[1338.15s - 1343.93s] | SPEAKER_18   | un convoi d'une quarantaine de camions a récemment pris la route direction le port de Lomé au Togo.
+[1343.93s - 1350.09s] | SPEAKER_18   | Un voyage qui n'est pas sans risque car, vous le voyez, il faut emprunter des routes dégradées
+[1350.09s - 1353.97s] | SPEAKER_18   | et passer par les zones contrôlées par des groupes de l'État islamique.
+[1354.07s - 1358.49s] | SPEAKER_18   | Et c'est pourquoi la cargaison était, dit-on, encadrée par l'armée nigérienne
+[1358.49s - 1361.61s] | SPEAKER_18   | et les mercenaires russes de l'Afrika Korps.
+[1361.77s - 1364.03s] | SPEAKER_18   | Toujours selon des sources officielles françaises,
+[1364.35s - 1368.95s] | SPEAKER_18   | l'uranium concentré devrait embarquer dans ce vrac qui est russe,
+[1369.15s - 1372.41s] | SPEAKER_18   | qui mouille depuis une quinzaine de jours dans le port de l'Omé.
+[1372.79s - 1375.07s] | SPEAKER_02   | Alors, que va faire Orano ? Hugo, c'est la grande question.
+[1375.17s - 1376.53s] | SPEAKER_18   | Quelle est la stratégie ?
+[1376.53s - 1380.85s] | SPEAKER_18   | Orano prend acte de la perte de contrôle des sites qu'elle exploitait au Niger.
+[1381.31s - 1385.97s] | SPEAKER_18   | L'État français a aussi engagé plusieurs procédures d'arbitrage international contre Niamey.
+[1386.43s - 1390.05s] | SPEAKER_18   | Mais signe que ces procédures n'auront probablement pas beaucoup d'effet,
+[1390.05s - 1397.81s] | SPEAKER_18   | Orano diversifie ses lieux d'exploitation au Canada, au Kazakhstan et depuis un an en Mongolie.
+[1398.21s - 1403.75s] | SPEAKER_02   | Merci beaucoup Hugo pour toutes ces précisions concernant l'uranium du Niger.
+[1404.59s - 1409.43s] | SPEAKER_02   | Après la faille logicielle qui a cloué au sol près de 6000 avions ce week-end,
+[1409.49s - 1411.69s] | SPEAKER_02   | un nouveau problème pour les A320 d'Airbus.
+[1412.05s - 1417.25s] | SPEAKER_02   | L'avionneur confirme avoir découvert des défauts au niveau du fuselage de plusieurs dizaines d'avions A320.
+[1417.65s - 1421.75s] | SPEAKER_02   | Airbus précise avoir identifié ce problème chez un fournisseur de panneaux métalliques.
+[1421.75s - 1425.09s] | SPEAKER_02   | Un nombre limité d'avions serait concerné.
+[1425.17s - 1426.79s] | SPEAKER_02   | Voilà pour cette information.
+[1428.13s - 1434.11s] | SPEAKER_02   | Les images maintenant d'une opération spectaculaire qui s'est déroulée à plus de 3800 m d'altitude.
+[1434.13s - 1440.39s] | SPEAKER_02   | direction l'aiguille du Midi en France, où une passerelle devait être remplacée pour les décennies qui viennent.
+[1440.91s - 1443.25s] | SPEAKER_02   | Vas-y signer Gaspard de Florival et Morgane Bouvier.
+[1445.02s - 1446.78s] | SPEAKER_17   | Un chantier hors normes.
+[1447.26s - 1451.62s] | SPEAKER_17   | Une opération extrême à 3 800 m d'altitude face au Mont Blanc.
+[1452.52s - 1455.94s] | SPEAKER_17   | Le remplacement d'une passerelle au sommet de l'aiguille du Midi.
+[1457.17s - 1462.23s] | SPEAKER_17   | L'opération est inédite et chaque geste compte encore un peu plus au-dessus du vide.
+[1462.23s - 1466.59s] | SPEAKER_07   | Un, deux, trois, quatre, cinq et six.
+[1468.09s - 1474.76s] | SPEAKER_17   | À flanc de montagne, huit hommes araignées surentraînés chargés de remplacer une passerelle vétuste vieille de 70 ans.
+[1475.48s - 1482.90s] | SPEAKER_17   | Avec le gel et les températures qui frôlent les moins 20 degrés, l'intervention est délicate et rien n'est laissé au hasard, pas même le moindre souffle d'air.
+[1483.02s - 1488.98s] | SPEAKER_17   | Le vent, il est à peu près 20 km heure au niveau de la terrasse orientée nord-est.
+[1489.48s - 1491.64s] | SPEAKER_17   | Et il n'y a pas que le panorama qui laisse sans voix.
+[1492.22s - 1497.06s] | SPEAKER_17   | L'acheminement par hélicoptère du nouveau monstre d'acier, long de 16 mètres, donne lui aussi des frissons.
+[1497.66s - 1499.92s] | SPEAKER_17   | Plus de 2 tonnes d'alliage métallique à maîtriser.
+[1500.98s - 1502.46s] | SPEAKER_17   | Chantier hors du commun.
+[1503.98s - 1507.24s] | SPEAKER_17   | 4 mois de préparation pour une heure d'intervention.
+[1507.70s - 1513.76s] | SPEAKER_13   | Il faut savoir que là qu'on a hélicopté la passerelle, on était sur des températures de moins de 18 degrés.
+[1513.88s - 1515.90s] | SPEAKER_13   | En même temps, ça resterait maîtrisé.
+[1516.34s - 1517.38s] | SPEAKER_13   | Il y a beaucoup de logistique.
+[1517.54s - 1519.82s] | SPEAKER_13   | Il faut savoir que des chantiers comme ça, c'est un vrai iceberg.
+[1520.30s - 1522.88s] | SPEAKER_13   | On a une grosse préparation en amont.
+[1523.74s - 1528.16s] | SPEAKER_17   | Cette nouvelle passerelle est conçue pour résister à des vents jusqu'à 254 km heure.
+[1528.82s - 1532.94s] | SPEAKER_17   | Objectif désormais, finir ses travaux le 15 décembre pour que tout soit prêt
+[1532.94s - 1536.58s] | SPEAKER_17   | pour la réouverture de l'observatoire le 20 décembre prochain.
+[1537.94s - 1541.36s] | SPEAKER_02   | La fin du sida est-elle possible dans les années qui viennent ?
+[1541.36s - 1542.84s] | SPEAKER_02   | On en parle dans 64 débats.
+[1542.92s - 1545.20s] | SPEAKER_02   | Après une courte pause, restez avec nous sur TV5 Monde.

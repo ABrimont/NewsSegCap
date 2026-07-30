@@ -1,0 +1,320 @@
+INTERVALLE           | LOCUTEUR     | TEXTE
+----------------------------------------------------------------------------------------------------
+[000.87s - 005.27s] | SPEAKER_18   | Bienvenue dans votre grand rendez-vous d'info le 64 minutes sur TV5Monde.
+[005.93s - 008.79s] | SPEAKER_18   | C'est officiel, la France fait partie des cancres de l'Europe.
+[008.93s - 010.77s] | SPEAKER_18   | Son déficit est bien plus élevé que prévu.
+[010.91s - 013.21s] | SPEAKER_18   | Le gouvernement doit faire des économies et vite.
+[013.75s - 019.23s] | SPEAKER_18   | Alors cette situation va-t-elle pénaliser le camp présidentiel aux élections européennes de juin prochain ?
+[019.23s - 021.17s] | SPEAKER_18   | Décryptage dans notre grand angle politique.
+[022.03s - 026.03s] | SPEAKER_18   | Notre page culture nous emmènera au théâtre avec la pièce « Passport » d'Alexis Michaly
+[026.03s - 031.05s] | SPEAKER_18   | Elle retrace le parcours semé d'embûches d'un jeune migrant laissé pour mort dans la jungle de Calais.
+[031.53s - 036.91s] | SPEAKER_18   | Et puis Patrick Simionin recevra le photographe des stars, Tony Frank, mais d'abord les principaux titres de l'actualité.
+[038.18s - 049.54s] | SPEAKER_18   | La Bulgarie entre partiellement dans l'espace Schengen.
+[050.20s - 053.82s] | SPEAKER_18   | Leurs ressortissants ne seront plus contrôlés aux frontières aériennes et maritimes.
+[054.24s - 058.40s] | SPEAKER_18   | Une victoire symbolique pour ces deux pays, membres de l'Union européenne depuis 2007.
+[059.12s - 063.30s] | SPEAKER_18   | Le pape François a prononcé aujourd'hui sa traditionnelle bénédiction de Pâques,
+[063.46s - 067.48s] | SPEAKER_18   | Urbi et Orbi, l'occasion d'adresser au monde plusieurs messages de paix
+[067.48s - 069.46s] | SPEAKER_18   | et de montrer à ses fidèles qu'il va bien.
+[069.92s - 072.76s] | SPEAKER_18   | Avant-hier, sa participation au chemin de croix avait été annulée,
+[073.12s - 076.06s] | SPEAKER_18   | ce qui avait relancé les interrogations sur son état de santé.
+[076.52s - 078.42s] | SPEAKER_18   | Nous serons en direct avec Valérie Dupont.
+[079.28s - 083.40s] | SPEAKER_18   | Et puis, reportage à Cuba, le pays mise sur le tourisme pour relancer son économie.
+[084.18s - 087.56s] | SPEAKER_18   | Il cherche à attirer une nouvelle clientèle en faisant, vous le verrez,
+[087.56s - 089.74s] | SPEAKER_18   | le pari de l'authenticité.
+[093.27s - 096.77s] | SPEAKER_18   | C'est donc officiel, après 13 ans d'attente, la Roumanie et la Bulgarie
+[096.77s - 100.67s] | SPEAKER_18   | entrent dans l'espace Schengen, cette zone qui permet une libre circulation
+[100.67s - 103.29s] | SPEAKER_18   | des personnes et des marchandises en Europe.
+[103.79s - 107.01s] | SPEAKER_18   | Il s'agit cependant d'une entrée partielle puisqu'elle ne concerne pas
+[107.01s - 110.75s] | SPEAKER_18   | les frontières terrestres, seulement les aéroports et les ports maritimes.
+[110.87s - 113.27s] | SPEAKER_18   | Explication d'Antoine Delpierre.
+[113.63s - 116.85s] | SPEAKER_03   | Jusqu'alors, ces ressortissants bulgares n'étaient pas tout à fait
+[116.85s - 118.47s] | SPEAKER_03   | des Européens comme les autres.
+[118.47s - 122.79s] | SPEAKER_03   | Au moment d'entrer dans l'Union, il leur fallait passer un contrôle à la frontière.
+[123.13s - 128.45s] | SPEAKER_03   | Mais depuis minuit, la nuit dernière, c'est terminé, du moins dans les ports et les aéroports.
+[128.97s - 132.45s] | SPEAKER_21   | C'est très facile maintenant aux frontières, c'est très bien, je n'ai eu aucun problème.
+[133.39s - 135.53s] | SPEAKER_02   | Bien sûr, ça rend les choses plus faciles.
+[135.99s - 138.15s] | SPEAKER_02   | Le vol est beaucoup plus agréable sans contrôle.
+[138.41s - 140.01s] | SPEAKER_02   | Mais c'est arrivé un peu tard.
+[140.33s - 144.53s] | SPEAKER_02   | Et surtout, j'espère qu'après l'air et la mer, ce sera également le cas sur Terre,
+[144.83s - 146.91s] | SPEAKER_02   | afin que l'économie bulgare s'améliore.
+[148.47s - 158.57s] | SPEAKER_03   | L'exception est en effet de taille. L'adhésion de la Roumanie et de la Bulgarie à l'espace Schengen exclut les frontières terrestres, où les contrôles seront bien maintenus.
+[158.93s - 169.27s] | SPEAKER_03   | Après 13 ans d'attente, et lorsqu'on sait que 97% des marchandises bulgares, par exemple, sont acheminées par camion, voilà qui met en colère en premier lieu les transporteurs routiers.
+[169.85s - 176.73s] | SPEAKER_13   | Vous perdrez au moins une journée avec ces deux frontières, Bulgarie-Roumanie, puis Bulgarie-Hongrie. Vous avez au minimum 24 heures d'attente.
+[177.65s - 180.21s] | SPEAKER_11   | J'espère que dans le courant de l'année, nous irons de l'avant
+[180.21s - 182.89s] | SPEAKER_11   | et que nous rejoindrons l'espace Schengen par voie terrestre.
+[183.59s - 185.85s] | SPEAKER_11   | Lorsque nous entrerons dans l'espace Schengen par là,
+[186.23s - 187.97s] | SPEAKER_11   | il sera plus facile de franchir les frontières.
+[188.43s - 191.81s] | SPEAKER_11   | Ne restera plus que la frontière avec la Turquie, d'où provient le flux de migrants.
+[192.47s - 196.63s] | SPEAKER_03   | C'est cette peur d'un afflux de demandeurs d'asile qui a conduit l'Autriche,
+[196.63s - 201.89s] | SPEAKER_03   | seul pays réfractaire, à mettre son veto sur la libre circulation par voie terrestre.
+[202.27s - 209.45s] | SPEAKER_03   | Visiblement, cette démonstration en octobre dernier à la frontière entre la Bulgarie et la Turquie n'aura pas suffi pour rassurer Vienne.
+[209.85s - 214.21s] | SPEAKER_03   | Et sur fond de montée de l'extrême droite à l'approche des élections législatives autrichiennes,
+[214.55s - 219.51s] | SPEAKER_03   | voilà qui vient quelque peu ternir la photo de la famille Schengen et de ses 29 membres.
+[219.93s - 227.15s] | SPEAKER_03   | 25 des 27 États de l'Union européenne ainsi que leurs voisins associés, la Suisse, la Norvège, l'Islande et le Liechtenstein,
+[227.61s - 231.69s] | SPEAKER_03   | Tous constituent cet espace de libre circulation, le plus grand au monde,
+[232.05s - 236.49s] | SPEAKER_03   | avec en son sein plus de 400 millions de personnes qui peuvent y voyager librement.
+[238.17s - 242.37s] | SPEAKER_18   | Jour de vote en Turquie, le pays organise ses élections municipales.
+[242.47s - 245.21s] | SPEAKER_18   | Un scrutin clé pour le président Recep Tayyip Erdogan,
+[245.73s - 251.13s] | SPEAKER_18   | déterminé à reconquérir Istanbul, la capitale économique, aux mains de l'opposition depuis 2019.
+[251.89s - 255.59s] | SPEAKER_18   | Nous retrouvons Céline Pierre-Magnani en direct d'Ankara, la capitale.
+[256.15s - 259.09s] | SPEAKER_18   | Céline, les bureaux de vote ont fermé à 17h, heure locale.
+[259.27s - 262.82s] | SPEAKER_18   | Comment s'est déroulée cette journée électorale ?
+[262.82s - 265.54s] | SPEAKER_01   | Alors, il y a eu quelques incidents dans le sud-est,
+[265.66s - 269.42s] | SPEAKER_01   | mais globalement, le scrutin s'est déroulé dans le calme sur l'ensemble du territoire.
+[270.12s - 273.74s] | SPEAKER_01   | Il faut dire que la priorité des Turcs est plus financière.
+[274.26s - 277.54s] | SPEAKER_01   | Le pays est touché par une grave crise économique ces dernières années
+[277.54s - 279.50s] | SPEAKER_01   | que le gouvernement ne parvient pas à enrayer.
+[279.96s - 282.68s] | SPEAKER_01   | Et les Turcs sont également fatigués de se rendre aux urnes.
+[282.68s - 285.98s] | SPEAKER_01   | Il s'agit de la cinquième consultation populaire en sept ans.
+[286.42s - 290.94s] | SPEAKER_01   | Les élections législatives et présidentielles se sont déroulées il y a moins d'un an.
+[291.44s - 296.98s] | SPEAKER_01   | Elles avaient consacré la domination de la coalition islamo-nationaliste du président Recep Tayyip Erdogan au pouvoir.
+[297.64s - 302.70s] | SPEAKER_01   | Et les espoirs de la coalition, jusqu'à la dernière minute, l'électorat avait espéré une victoire.
+[303.50s - 308.64s] | SPEAKER_01   | La défaite avait créé d'autant plus de la déception dans les rangs de l'opposition.
+[309.40s - 312.90s] | SPEAKER_01   | Beaucoup ces dernières semaines me confiaient d'ailleurs être tentée par l'abstention.
+[312.90s - 319.62s] | SPEAKER_01   | Un comportement plutôt rare en Turquie, puisque le taux de participation électorale est généralement très élevé.
+[320.46s - 323.20s] | SPEAKER_01   | En général, au-dessus de 80% du corps électoral.
+[323.84s - 327.44s] | SPEAKER_01   | On connaîtra les résultats un peu plus tard dans la soirée, après 9h, heure locale.
+[328.48s - 331.58s] | SPEAKER_18   | Merci beaucoup Céline Pierre-Magnani, en direct d'Ankara.
+[331.68s - 335.32s] | SPEAKER_18   | Et concernant ces incidents ce matin dans les régions kurdes du sud-ouest,
+[335.54s - 341.00s] | SPEAKER_18   | sachez qu'au moins une personne a été tuée, 12 autres blessées lors d'affrontements en marge du scrutin.
+[341.00s - 347.06s] | SPEAKER_18   | En Albanie à présent, coup d'envoi des travaux de construction de centres d'accueil pour migrants.
+[347.28s - 350.70s] | SPEAKER_18   | Nouvelle étape après un accord controversé signé avec l'Italie.
+[350.90s - 356.28s] | SPEAKER_18   | Pour rappel, Rome compte envoyer en Albanie une partie des migrants secourus en mer Méditerranée.
+[356.50s - 357.36s] | SPEAKER_18   | Antoine Nelpierre.
+[358.56s - 365.26s] | SPEAKER_03   | Non loin de la côte adriatique, Djader sera bientôt un morceau d'Italie en terre albanaise.
+[365.60s - 370.16s] | SPEAKER_03   | Une ancienne base militaire où devraient bientôt voir le jour deux centres d'accueil.
+[370.16s - 376.66s] | SPEAKER_03   | nécessaires à l'hébergement des migrants secourus en Méditerranée par les autorités italiennes.
+[377.20s - 380.46s] | SPEAKER_03   | Ces deux centres seront gérés par Rome et selon le droit italien,
+[380.84s - 384.98s] | SPEAKER_03   | tandis que Tirana restera responsable du maintien de l'ordre à l'extérieur.
+[385.54s - 387.78s] | SPEAKER_02   | On ne sait pas comment cela va se passer.
+[388.26s - 389.90s] | SPEAKER_02   | Tout sera entouré d'une clôture.
+[390.46s - 392.14s] | SPEAKER_02   | Je ne sais pas non plus qui sont ces gens.
+[392.14s - 397.14s] | SPEAKER_02   | On nous dit qu'il s'agira surtout d'Africains qui fuient leur problème, la pauvreté.
+[398.02s - 402.78s] | SPEAKER_03   | À Djader, l'un des sites servira à la vérification des conditions pour obtenir l'asile,
+[402.88s - 406.88s] | SPEAKER_03   | tandis que l'autre servira de centre de détention avant le rapatriement.
+[407.30s - 410.86s] | SPEAKER_03   | À cela s'ajoute cet autre site plus proche de la côte, à Shenzhen,
+[411.26s - 414.36s] | SPEAKER_03   | considéré comme un hotspot, un centre de premier accueil.
+[414.74s - 419.86s] | SPEAKER_03   | Trois structures qui pourront accueillir environ 3000 migrants à l'issue d'une sélection.
+[419.86s - 423.58s] | SPEAKER_03   | Les mineurs, les femmes seules, les personnes malades ou victimes de torture
+[423.58s - 426.66s] | SPEAKER_03   | ne pourront pas être transférées dans ces centres albanais.
+[427.14s - 432.44s] | SPEAKER_03   | Le projet, adopté par le Parlement en février dernier, est le fruit d'un accord entre Rome et Tirana,
+[432.66s - 435.56s] | SPEAKER_03   | qui entend ainsi démontrer à Bruxelles sa bonne volonté.
+[437.48s - 439.98s] | SPEAKER_09   | Ce que fait l'Albanie est très clair.
+[440.76s - 445.58s] | SPEAKER_09   | Nous sommes un pays qui veut devenir membre de l'Union européenne.
+[446.02s - 451.58s] | SPEAKER_09   | Nous avons fait des réformes très fortes pour nous conformer aux normes de l'Union européenne
+[451.58s - 456.90s] | SPEAKER_09   | et nous montrons que nous sommes prêts à prendre nos responsabilités.
+[457.14s - 463.52s] | SPEAKER_03   | La construction et le fonctionnement de ces centres, censés ouvrir le 20 mai prochain,
+[463.96s - 469.80s] | SPEAKER_03   | est évaluée entre 650 et 750 millions d'euros qui seront payés à 100% par l'Italie.
+[470.78s - 473.67s] | SPEAKER_18   | Les fidèles chrétiens peuvent être rassurés.
+[473.73s - 478.51s] | SPEAKER_18   | Le pape François, 87 ans, a prononcé aujourd'hui sa traditionnelle bénédiction de Pâques,
+[478.51s - 480.37s] | SPEAKER_18   | « Urbi et Orbi ».
+[480.37s - 483.73s] | SPEAKER_18   | Avant-hier, sa participation au chemin de croix avait été annulée,
+[483.73s - 487.45s] | SPEAKER_18   | Ce qui avait relancé les interrogations sur son état de santé.
+[487.57s - 489.69s] | SPEAKER_18   | Valérie Dupont, vous êtes en direct de Rome.
+[490.11s - 495.21s] | SPEAKER_18   | Valérie, malgré ses 87 ans, le souverain pontife n'a pas montré de signe de fatigue particulier.
+[497.98s - 502.12s] | SPEAKER_16   | En effet, il a présidé la messe ce matin plutôt en bonne forme.
+[502.20s - 507.04s] | SPEAKER_16   | En effet, même s'il a encore semblé un peu fatigué, il avait un petit peu la voix défaillante par moment.
+[507.44s - 511.30s] | SPEAKER_16   | Mais dans l'ensemble, il s'est montré plutôt en meilleure forme que jeudi.
+[511.30s - 517.96s] | SPEAKER_16   | En tous les cas, il faut croire que l'absence au chemin de croix de vendredi, en effet, a été bénéfique pour ce long week-end de Pâques.
+[518.34s - 521.98s] | SPEAKER_16   | Le pape s'est même offert un tour en papamobile parmi les fidèles.
+[522.06s - 527.02s] | SPEAKER_16   | De quoi rassurer les 60 000 personnes qui étaient présentes ce matin à la messe de Pâques.
+[527.06s - 529.22s] | SPEAKER_16   | Et pour le message, Urbi est Orbi.
+[529.60s - 533.46s] | SPEAKER_16   | Bien sûr, il faudra voir dans les prochains mois comment l'état de santé du pape va évoluer.
+[533.70s - 537.08s] | SPEAKER_16   | Puisqu'on le sait, son calendrier est plutôt chargé en cette année 2024.
+[537.86s - 544.00s] | SPEAKER_18   | Et cette année encore, Valérie, le message de Pâques du pape François était centré sur les guerres et les appels à la paix.
+[546.26s - 550.50s] | SPEAKER_16   | En effet, un message plutôt précis cette année avec des appels vraiment concrets,
+[550.70s - 554.74s] | SPEAKER_16   | comme par exemple l'échange de tous les prisonniers entre l'Ukraine et la Russie,
+[555.04s - 558.34s] | SPEAKER_16   | ou encore la libération des otages toujours aux mains de Hamas.
+[558.68s - 562.60s] | SPEAKER_16   | Et puis bien sûr, l'aide humanitaire à Gaza, une aide urgente, dit le pape.
+[562.96s - 566.80s] | SPEAKER_16   | Alors c'est vrai que le pape François a martelé ces appels à la paix.
+[566.80s - 575.90s] | SPEAKER_16   | Il a dit que ce n'était pas une solution, le réarmement, la course à l'armement et qu'il fallait absolument trouver des solutions pour arrêter les guerres en cours.
+[576.26s - 580.52s] | SPEAKER_16   | Un message qui peut sembler un peu naïf pour certains dans ce monde extrêmement polarisé.
+[580.92s - 588.12s] | SPEAKER_16   | Le pape ne prend jamais position par rapport à l'agresseur ou à l'agressé et cela peut sembler un petit peu facile en quelque sorte.
+[588.52s - 596.56s] | SPEAKER_16   | Mais c'est vrai qu'ici les fidèles le répètent, le pape fait à la fin son métier de pape, c'est-à-dire qu'il doit se poser en modérateur, en appel à la paix.
+[596.56s - 603.28s] | SPEAKER_16   | Et puis, bien sûr, l'histoire fort à le reste. On l'a vu dans le passé, parfois les papes sont parfois critiqués pour ce genre de prise de position.
+[603.42s - 607.48s] | SPEAKER_16   | Mais le pape François n'en démord pas. Il a répété ses appels à la paix aujourd'hui.
+[607.78s - 610.24s] | SPEAKER_18   | Merci beaucoup Valérie Dupont en direct de Rome.
+[611.18s - 614.40s] | SPEAKER_18   | Cette disparition avait provoqué un vif émoi en France.
+[614.56s - 622.00s] | SPEAKER_18   | Des ossements du petit Émile, deux ans et demi disparus il y a neuf mois, ont été retrouvés dans les Alpes de Haute-Provence.
+[622.20s - 625.18s] | SPEAKER_18   | L'annonce a été faite aujourd'hui par le parquet d'Aix-en-Provence.
+[625.18s - 628.98s] | SPEAKER_18   | Les derniers éléments de cette affaire avec Eric Pelletier pour France Télévisions.
+[629.63s - 638.95s] | SPEAKER_22   | Hier, un promeneur a découvert des ossements tout près du Haut-Vernay, le hameau où avait disparu le petit Emile, deux ans et demi en juillet dernier.
+[639.77s - 643.99s] | SPEAKER_22   | Un secteur pourtant ratissé à de nombreuses reprises par les enquêteurs.
+[645.13s - 653.71s] | SPEAKER_22   | Une expertise ADN réalisée en urgence dans ce laboratoire de la gendarmerie a permis de conclure formellement qu'il s'agit bien du corps de l'enfant.
+[654.43s - 657.39s] | SPEAKER_22   | Le procureur de la République l'a confirmé dans un communique.
+[658.21s - 659.89s] | SPEAKER_22   | Accident, enlèvement.
+[660.75s - 664.49s] | SPEAKER_22   | Cette semaine encore, les juges d'instruction ont réalisé une mise en situation
+[664.49s - 670.79s] | SPEAKER_22   | pour tenter de préciser les propos de 17 témoins clés, membres de la famille d'Emile ou habitants.
+[671.71s - 677.37s] | SPEAKER_22   | Notamment deux voisins qui disent avoir aperçu l'enfant dans l'unique rue en pente du village.
+[677.89s - 681.13s] | SPEAKER_22   | La dernière fois où Emile a été vu vivant.
+[681.13s - 684.69s] | SPEAKER_22   | Il était environ 17h15 le 8 juillet dernier.
+[685.55s - 689.83s] | SPEAKER_22   | Les médecins légistes vont maintenant tenter de déterminer les causes précises du décès du petit Emile.
+[691.25s - 693.41s] | SPEAKER_18   | Les évacuations se poursuivent en Haïti.
+[693.89s - 697.65s] | SPEAKER_18   | 243 ressortissants étrangers ont pu quitter le pays en fin de semaine.
+[697.77s - 703.83s] | SPEAKER_18   | La plupart d'entre eux sont français, mais certains sont toujours bloqués sur place au milieu des violences des gangs armés.
+[704.35s - 709.03s] | SPEAKER_18   | C'est le cas de ce français, Philippe Martigny, un témoignage recueilli par le Cortel.
+[710.03s - 717.17s] | SPEAKER_15   | Oublié par l'État français, le sentiment de Philippe Martigny après le départ de 163 de ses compatriotes.
+[717.89s - 724.37s] | SPEAKER_15   | Installé en Haïti depuis cinq ans, le Samaritain souhaitait lui aussi être évacué face à la montée des violences sur l'île.
+[725.01s - 728.93s] | SPEAKER_15   | Il dit ne pas avoir été informé du départ par l'ambassade française.
+[728.93s - 731.69s] | SPEAKER_00   | J'appelle l'ambassade de France trois fois par jour.
+[732.51s - 733.59s] | SPEAKER_00   | Trois fois par jour.
+[734.43s - 738.77s] | SPEAKER_00   | Là, je dis sincèrement, c'est parce que j'ai envie d'être chez moi.
+[739.19s - 752.48s] | SPEAKER_00   | Finalement, ils m'ont dit que le bateau a pris la route le mardi matin à 6h du matin en Guadeloupe et en Martinique.
+[752.96s - 754.28s] | SPEAKER_00   | Ils vont voir ce qu'ils vont faire pour moi.
+[754.82s - 763.06s] | SPEAKER_00   | Mais quand même, il faut attendre simplement quand il y aura des avions qui vont reprendre leur service sur Haïti.
+[763.52s - 765.54s] | SPEAKER_00   | Il y a des fois, je serai découragé quand même.
+[765.54s - 772.67s] | SPEAKER_15   | A l'incompréhension du français s'ajoute le stress d'une situation qui se dégrade jour après jour.
+[773.35s - 777.89s] | SPEAKER_15   | Depuis début mars, la spirale de la violence des gangs rend le quotidien imprévisible.
+[777.89s - 791.38s] | SPEAKER_00   | On peut se faire attaquer par des bandits, par des voleurs. Ils m'ont attaqué, ils ont mis un cartouche là-dedans et ils m'ont dit qu'ils vont m'exploser si je ne donne pas.
+[792.12s - 796.48s] | SPEAKER_15   | Philippe Martini n'a pas d'autre choix que celui d'attendre la reprise des vols commerciaux,
+[797.06s - 800.56s] | SPEAKER_15   | une attente rendue difficile par des conditions précaires sur place.
+[801.36s - 808.18s] | SPEAKER_00   | En Haïti, tu ne retrouves pas les sommeils, tu manges mal, tu bois mal,
+[808.18s - 812.00s] | SPEAKER_00   | tu ne peux pas sortir quand tu veux, tu ne peux pas t'exprimer,
+[812.28s - 814.88s] | SPEAKER_00   | quelle que soit la chose que tu as à t'exprimer en Haïti.
+[815.26s - 820.92s] | SPEAKER_15   | Selon l'ambassade française, il resterait environ 900 ressortissants français sur le sol haïtien.
+[821.38s - 826.26s] | SPEAKER_18   | Et on part maintenant en Équateur, pays frappé par une nouvelle vague de violence.
+[826.58s - 832.30s] | SPEAKER_18   | Illustration avec l'assassinat cette semaine de cinq touristes à Ayompe, dans le sud-ouest du pays.
+[832.74s - 836.34s] | SPEAKER_18   | Cinq touristes, vous allez le voir, tués par erreur par des trafiquants de drogue.
+[837.34s - 840.64s] | SPEAKER_15   | Un match de volée transformé en bain de sang.
+[841.38s - 844.84s] | SPEAKER_15   | Au moins sept morts et dix blessés dans un drive-by samedi soir.
+[845.36s - 848.64s] | SPEAKER_15   | Une attaque à l'arme automatique aux allures de règlement de compte.
+[849.40s - 853.48s] | SPEAKER_15   | La veille, un commando armé s'introduisait dans un hôtel du sud-ouest du pays,
+[854.02s - 859.80s] | SPEAKER_15   | kidnappant 11 touristes et exécutant 5 d'entre eux, après les avoir confondus avec une bande rivale.
+[860.80s - 865.70s] | SPEAKER_15   | La guerre des gangs continue d'enflammer l'équateur, sur fond de trafic de cocaïne.
+[866.32s - 868.04s] | SPEAKER_15   | Les élus ne sont pas épargnés.
+[868.62s - 873.30s] | SPEAKER_15   | Plus tôt dans la semaine, la mère d'un village était retrouvée assassinée dans sa voiture.
+[874.20s - 878.86s] | SPEAKER_15   | Un crime qui survient alors que le gouvernement a prolongé le 8 mars dernier l'état d'urgence.
+[880.24s - 883.88s] | SPEAKER_04   | Le président ne fait rien pour tout ce qui se passe ici en Équateur.
+[884.52s - 888.00s] | SPEAKER_04   | Elle était gentille, humble, c'était une fille du peuple.
+[889.51s - 892.59s] | SPEAKER_15   | Ici filmé en train de superviser une opération de l'armée,
+[892.59s - 897.69s] | SPEAKER_15   | le chef de l'état Daniel Noboa a déployé plus de 20 000 militaires sur le terrain.
+[899.06s - 906.40s] | SPEAKER_15   | Fito, l'ennemi public numéro un, est toujours en cavale depuis son évasion en janvier dernier de la prison de Guayaquil.
+[908.13s - 913.71s] | SPEAKER_15   | Jeudi, les détenus de cette prison déclenchaient une mutinerie pour dénoncer les mauvais traitements qui leur seraient infligés.
+[913.71s - 920.07s] | SPEAKER_17   | Pourquoi ne nous aident-ils pas ? Pourquoi laissent-ils les militaires les nourrir, même avec des asticots ?
+[920.07s - 924.47s] | SPEAKER_17   | Pourquoi permettent-ils tant d'humiliation ? Pourquoi ont-ils suspendu nos visites ?
+[924.47s - 930.13s] | SPEAKER_15   | Principal port maritime de l'équateur, Guayaquil est un endroit stratégique pour les narcotrafiquants.
+[930.69s - 936.89s] | SPEAKER_15   | Les gangs cherchent à utiliser les navires marchands transportant des conteneurs à destination de l'Europe et des Etats-Unis.
+[937.55s - 946.05s] | SPEAKER_03   | Les petits endroits, comme par exemple là-bas où ce canoë entre, sont les endroits où les narcos stockent normalement des armes, du carburant, des bateaux, de la drogue,
+[946.43s - 950.13s] | SPEAKER_03   | afin de continuer après que le navire marchand ait pris la mer pour l'utiliser.
+[950.13s - 958.83s] | SPEAKER_15   | Autrefois considéré comme un îlot de paix en Amérique latine, l'Équateur est aujourd'hui classé comme le pays le plus violent de la région
+[958.83s - 967.77s] | SPEAKER_18   | En Russie, dix jours après l'attentat du Crocus City Hall, les rumeurs et fausses informations continuent d'agiter les réseaux sociaux
+[967.77s - 973.13s] | SPEAKER_18   | On démêle le vrai du faux dans notre chronique de vérification de l'info, elle est signée Nina Soyei
+[977.14s - 984.86s] | SPEAKER_12   | Le vendredi 22 mars au soir, au moins 139 personnes ont perdu la vie lors de l'attaque terroriste de la salle de concert Crocus City Hall
+[984.86s - 986.56s] | SPEAKER_12   | située dans la banlieue de Moscou.
+[987.16s - 989.28s] | SPEAKER_12   | Un attentat revendiqué par l'État islamique.
+[990.06s - 993.22s] | SPEAKER_12   | Si beaucoup d'éléments autour de cet événement restent à vrai dire à clarifier,
+[993.66s - 997.30s] | SPEAKER_12   | les réseaux sociaux ont été ces derniers jours le théâtre de toutes les hypothèses.
+[997.72s - 999.74s] | SPEAKER_12   | Tout d'abord, sur l'identité des assaillants.
+[1000.46s - 1004.14s] | SPEAKER_12   | Les profils de ces hommes ont été largement relayés sur le réseau social X.
+[1004.76s - 1008.06s] | SPEAKER_12   | Les commentaires stipulent qu'il s'agit des terroristes à l'origine de l'attaque.
+[1009.77s - 1011.35s] | SPEAKER_12   | Mais il s'agit d'une fausse information.
+[1012.03s - 1015.81s] | SPEAKER_12   | Ces hommes sont en réalité des militants de la région russe musulmane d'Ingouchi.
+[1016.33s - 1018.91s] | SPEAKER_12   | Ils ont été tués début mars par les forces de l'ordre russe,
+[1019.23s - 1021.27s] | SPEAKER_12   | après avoir été recherchés pour d'autres motifs.
+[1022.68s - 1025.34s] | SPEAKER_12   | Ensuite, la préméditation de l'attentat par les Russes.
+[1025.86s - 1029.66s] | SPEAKER_12   | Cette vidéo, issue d'un compte pro-ukrainien, vu plus d'un million de fois sur X,
+[1030.10s - 1033.30s] | SPEAKER_12   | montre des soldats armés menaçant le public dans une salle de spectacle.
+[1033.90s - 1037.38s] | SPEAKER_12   | Ils semblent même capturer un individu jusqu'à lui mettre un sac sur la tête.
+[1037.96s - 1043.62s] | SPEAKER_12   | Le commentaire qui accompagne la vidéo explique qu'il s'agit d'un exercice militaire réalisé par des soldats russes
+[1043.62s - 1045.48s] | SPEAKER_12   | se faisant passer pour un commando ukrainien.
+[1046.12s - 1049.80s] | SPEAKER_12   | Il sous-entend ici que l'attentat de Moscou aurait été prémédité par le Kremlin.
+[1050.46s - 1054.36s] | SPEAKER_12   | Mais cette vidéo reprend en réalité un reportage d'une télévision locale russe
+[1054.36s - 1059.16s] | SPEAKER_12   | qui montre une pièce de théâtre immersive des opérations militaires dans la guerre contre l'Ukraine.
+[1059.88s - 1063.16s] | SPEAKER_12   | Rien à voir donc avec une préparation anticipée de l'attaque.
+[1063.94s - 1066.36s] | SPEAKER_12   | Enfin, l'Ukraine responsable de l'attentat ?
+[1066.36s - 1074.18s] | SPEAKER_12   | Dans cette vidéo relayée par ce compte pro-russe, on peut voir le secrétaire ukrainien à la Sécurité nationale, Alexei Danilov, en interview.
+[1075.83s - 1083.29s] | SPEAKER_12   | Dans l'extrait, le commandant dit alors « On rigole bien à Moscou, moi je pense qu'on rigole bien », insinuant ici une participation de l'Ukraine dans l'attentat.
+[1084.17s - 1085.93s] | SPEAKER_12   | Or la vidéo est montée de toutes pièces.
+[1086.67s - 1090.65s] | SPEAKER_12   | A gauche, les journalistes sont issus d'une toute autre interview, sans lien avec l'attaque.
+[1091.19s - 1093.81s] | SPEAKER_12   | Tandis qu'à droite, le commandant fait l'objet d'un deepfake,
+[1094.33s - 1098.95s] | SPEAKER_12   | un processus qui permet d'apposer une partie du visage sur un autre de manière très réaliste.
+[1099.47s - 1103.53s] | SPEAKER_12   | Le but recherché est de faire tenir des propos à un individu qu'il n'a jamais tenu.
+[1104.09s - 1107.71s] | SPEAKER_12   | Toutes ces informations, bien que fallacieuses, ont été vues des millions de fois.
+[1108.39s - 1113.67s] | SPEAKER_12   | Ce qui souligne l'importance de redoubler de vigilance face aux contenus relayés sur les réseaux sociaux.
+[1118.66s - 1123.80s] | SPEAKER_18   | Précisons que selon le dernier bilan officiel, l'attentat du Crocus City Hall à Moscou
+[1123.80s - 1125.58s] | SPEAKER_18   | a fait 143 morts.
+[1125.74s - 1128.08s] | SPEAKER_18   | Prenons à présent la direction de Cuba,
+[1128.30s - 1130.72s] | SPEAKER_18   | pays en proie à une profonde crise économique.
+[1131.26s - 1133.42s] | SPEAKER_18   | Alors pour tenter de redresser son économie,
+[1133.62s - 1135.10s] | SPEAKER_18   | il mise sur le tourisme.
+[1135.30s - 1138.16s] | SPEAKER_18   | L'île tente notamment d'attirer une nouvelle clientèle
+[1138.16s - 1141.34s] | SPEAKER_18   | en misant plus spécifiquement sur l'authenticité.
+[1141.46s - 1144.48s] | SPEAKER_18   | Reportage de Julien Cholin à Cayo Routias,
+[1144.64s - 1146.22s] | SPEAKER_18   | à 5h de route de la Havane.
+[1146.70s - 1153.79s] | SPEAKER_07   | On croirait que jamais personne n'a foulé le sable fin de cette île-eau.
+[1153.79s - 1158.08s] | SPEAKER_07   | ni préserver, ni plonger dans cette eau claire,
+[1158.98s - 1161.36s] | SPEAKER_07   | un paradis isolé du monde,
+[1162.40s - 1164.74s] | SPEAKER_07   | dans lequel a grandi Rémi Hernández-Liore,
+[1165.34s - 1167.52s] | SPEAKER_07   | un pêcheur cubain de 31 ans,
+[1168.92s - 1173.10s] | SPEAKER_07   | qui vient ici chaque matin au guidon de son vieux vélo.
+[1173.66s - 1176.74s] | SPEAKER_10   | Je pêche depuis que j'ai 15 ans.
+[1177.64s - 1180.58s] | SPEAKER_10   | Je pars de là, je nage à 2 km au large.
+[1180.58s - 1183.98s] | SPEAKER_10   | Je longe le récif durant 1 km plus ou moins,
+[1184.46s - 1185.14s] | SPEAKER_10   | et je reviens.
+[1185.48s - 1189.82s] | SPEAKER_10   | Je vends le poisson que je pêche et ça me permet de nourrir ma famille.
+[1193.12s - 1195.48s] | SPEAKER_07   | Quelquefois, d'autres pêcheurs font la route avec lui.
+[1195.78s - 1202.86s] | SPEAKER_07   | Mais les touristes ne sont pas nombreux à venir découvrir ce petit havre de paix à 5 heures de route de la Havane.
+[1205.04s - 1208.36s] | SPEAKER_10   | Les gens qui viennent ici et qui ne connaissent pas sont subjugués par la plage.
+[1208.92s - 1210.28s] | SPEAKER_10   | Pour moi, c'est normal.
+[1210.28s - 1217.66s] | SPEAKER_07   | Il faut dire qu'après 200 kilomètres à bord d'une de ces vieilles américaines, Caillot-Routillat s'apparaît comme un mirage.
+[1218.48s - 1225.32s] | SPEAKER_07   | Ce couple venu de Pologne n'en croit toujours pas ses yeux, séduit à distance par une carte postale devenue bien réelle.
+[1225.74s - 1229.04s] | SPEAKER_12   | Pour moi, c'est un paradis. C'est vraiment très beau.
+[1230.08s - 1235.76s] | SPEAKER_07   | Si les Caillots ont gardé leur allure paradisiaque, c'est parce que les Cubains n'y ont bâti que le nécessaire.
+[1235.76s - 1242.24s] | SPEAKER_07   | un restaurant au bord de plages à proximité d'un phare métallique construit par un ingénieur
+[1242.24s - 1248.30s] | SPEAKER_06   | français il y a plus d'un siècle c'était surtout pour éviter que les navires se prennent dans les
+[1248.30s - 1253.64s] | SPEAKER_06   | récifs mais cet endroit on a toujours fait en sorte qu'il reste le plus naturel possible mais
+[1253.64s - 1259.10s] | SPEAKER_06   | bon tous les îlots à cuba ne sont pas aussi préservés en cuisine on s'affaire à préparer
+[1259.10s - 1266.42s] | SPEAKER_07   | la spécialité cubaine des langoustes pêchés à quelques kilomètres de là nous ici on le
+[1266.42s - 1273.04s] | SPEAKER_05   | prépare comme ça avec seulement du sel et du poivre vous êtes la propriétaire
+[1273.04s - 1282.86s] | SPEAKER_05   | non la cuisinière seulement ici tout appartient à l'état donc vous êtes fonctionnaire oui on est
+[1282.86s - 1288.64s] | SPEAKER_07   | les travailleurs de ce lieu vendu 7 euros la pièce grillée au naturel de quoi parfaire le
+[1288.64s - 1296.76s] | SPEAKER_07   | rêve de nos polonais c'est la première fois c'est alors c'est comment c'est savoureux très bon
+[1296.76s - 1305.50s] | SPEAKER_07   | isolé sous embargo américain depuis 62 cuba n'a pas eu d'autre choix que de cultiver son
+[1305.50s - 1311.34s] | SPEAKER_07   | authenticité elle en a même fait sa marque de fabrique attirant l'année dernière deux
+[1311.34s - 1316.72s] | SPEAKER_07   | millions et demi de visiteurs étrangers deux fois moins qu'avant le coc vide pas un problème
+[1316.72s - 1322.66s] | SPEAKER_07   | Au contraire, pour ces Français, ravis de se retrouver un peu seul au milieu de ces champs cultivés à l'ancienne.
+[1323.36s - 1326.34s] | SPEAKER_07   | Fascinés par ce voyage dans le temps, décrits par leur guide.
+[1326.78s - 1333.96s] | SPEAKER_20   | Ça te fait voir que même si on n'a rien, on peut s'en sortir et on peut faire les choses avec les mains.
+[1334.88s - 1337.86s] | SPEAKER_20   | Pas comme ailleurs qui c'est tellement mécanisé, industrialisé.
+[1338.90s - 1343.34s] | SPEAKER_07   | Ce jour-là, Yohani Morales Garcia leur fait découvrir sa région à cheval.
+[1343.34s - 1345.78s] | SPEAKER_07   | le meilleur moyen de parcourir les champs de tabac
+[1345.78s - 1350.34s] | SPEAKER_07   | pour comprendre ce qui a fait la renommée de Cuba, le cigare.
+[1352.10s - 1355.28s] | SPEAKER_07   | On utilise le miel comme col naturel.
+[1357.16s - 1360.30s] | SPEAKER_07   | Du tabac roulé sous leurs yeux.
+[1360.76s - 1361.96s] | SPEAKER_07   | C'est vite fait quand même, un cigare.
+[1362.56s - 1363.86s] | SPEAKER_07   | Et testé aussitôt.
+[1364.34s - 1366.68s] | SPEAKER_07   | Un privilège pour cet oenologue du sud-ouest.
+[1367.76s - 1368.34s] | SPEAKER_10   | C'est agréable.
+[1370.30s - 1373.90s] | SPEAKER_08   | Avec des amis, un verre de rhum, encore mieux.
+[1373.90s - 1374.70s] | SPEAKER_08   | Et de la musique.
+[1376.24s - 1378.88s] | SPEAKER_07   | Derrière la carte postale se joue l'avenir de Cuba.
+[1379.42s - 1381.30s] | SPEAKER_07   | Il ne te manque plus que la machette et les bottes.
+[1382.52s - 1388.96s] | SPEAKER_07   | Traversé par une crise économique profonde, l'île communiste espère plus que jamais le retour de ses touristes.
+[1391.38s - 1393.84s] | SPEAKER_18   | L'événement attire des milliers de spectateurs.
+[1393.98s - 1398.88s] | SPEAKER_18   | Le festival Jazz in the Lights était de retour hier à Johannesbourg en Afrique du Sud.
+[1399.38s - 1402.44s] | SPEAKER_18   | Un festival qui met à l'honneur le jazz sud-africain.
+[1402.44s - 1407.36s] | SPEAKER_18   | un style musical qui s'est imposé durant l'apartheid au reportage de Joséphine Klöckner.
+[1408.04s - 1413.34s] | SPEAKER_19   | Pour ces habitants de Johannesburg, la meilleure façon de passer le week-end de Pâques est d'écouter du jazz en famille.
+[1416.68s - 1420.74s] | SPEAKER_19   | Ils sont plus de 6000 à ce festival qui met à l'honneur le jazz sud-africain.
+[1420.90s - 1424.80s] | SPEAKER_13   | C'est un genre à part, il est unique dans le monde.
+[1425.20s - 1428.06s] | SPEAKER_13   | Quand on l'écoute, on sait tout de suite que c'est du jazz sud-africain.
+[1428.38s - 1431.64s] | SPEAKER_21   | On n'aurait jamais pensé quand on était petit qu'on irait écouter du jazz,
+[1431.64s - 1435.12s] | SPEAKER_21   | Parce que c'était la musique de nos parents. Mais nous voilà et on adore.
+[1435.52s - 1438.68s] | SPEAKER_19   | Si cela fait des dizaines d'années que le jazz a du succès en Afrique du Sud,
+[1439.12s - 1444.68s] | SPEAKER_19   | la fin de l'apartheid a vu l'apparition de ces grands festivals familiaux qui attirent de plus en plus de jeunes.
+[1445.24s - 1452.12s] | SPEAKER_19   | Celui-ci invite chaque année depuis 30 ans à découvrir de nouveaux artistes ou à écouter des célébrités comme Duduzo Makatini.
+[1461.52s - 1467.46s] | SPEAKER_14   | Aujourd'hui, le jazz connaît une croissance phénoménale car certains de ces jeunes musiciens vont puiser dans leurs racines.
+[1467.46s - 1474.92s] | SPEAKER_06   | Par exemple, un musicien du groupe ethnique Xhosa va s'inspirer de la tradition musicale Xhosa.
+[1475.12s - 1481.90s] | SPEAKER_06   | Un Pédi va faire la même chose et ainsi il rassemble toute cette riche tradition dans le répertoire du jazz.
+[1484.76s - 1491.18s] | SPEAKER_19   | Pendant l'apartheid, pas de festival mais des petites salles comme celle-ci dans le quartier de Sofayatan à Johannesburg,
+[1491.66s - 1497.16s] | SPEAKER_19   | un quartier multiculturel qui fut une place forte du jazz et qui fut rasée par le régime
+[1497.16s - 1501.26s] | SPEAKER_19   | car cette musique cultivée dans les townships était une voie de la contestation.
+[1504.73s - 1506.95s] | SPEAKER_08   | Le jazz a beaucoup combattu contre l'apartheid,
+[1506.97s - 1510.07s] | SPEAKER_08   | parce que le jazz, c'est une forme d'expression, comme chacun sait.
+[1510.81s - 1513.17s] | SPEAKER_08   | Donc nous nous exprimions beaucoup à travers le jazz.
+[1513.27s - 1515.49s] | SPEAKER_08   | Nous n'étions pas autorisés dans les écoles de musique,
+[1515.99s - 1518.19s] | SPEAKER_08   | donc nous n'avions aucune notion théorique.
+[1518.65s - 1521.57s] | SPEAKER_08   | Nous apprenions principalement en écoutant la radio et avec les disques.
+[1521.57s - 1534.64s] | SPEAKER_19   | C'est à la radio que Mlungisi, comme tant d'autres, découvre les mélodies d'icônes en exil,
+[1535.06s - 1539.22s] | SPEAKER_19   | comme Yuma Sekela et Myriam Makeba, les voix de la résistance.
+[1539.80s - 1544.34s] | SPEAKER_19   | Aujourd'hui, c'est sans contrainte que le jazz peut résonner dans toutes les rues de Johannesburg.

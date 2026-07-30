@@ -1,0 +1,260 @@
+INTERVALLE           | LOCUTEUR     | TEXTE
+----------------------------------------------------------------------------------------------------
+[004.90s - 009.34s] | SPEAKER_04   | Merci d'avoir choisi TV5MONDE, soyez les bienvenus dans 64 minutes à la une de l'actualité.
+[009.42s - 014.88s] | SPEAKER_04   | Une prise de parole très attendue, le dirigeant syrien Ahmad El-Sharah va s'exprimer à la tribune des Nations Unies.
+[015.40s - 024.24s] | SPEAKER_04   | L'ex-chef djihadiste arrivé au pouvoir après la chute de Bachar el-Assad est le premier chef d'état syrien à s'exprimer devant l'Assemblée Générale de l'ONU depuis 1967.
+[024.90s - 028.84s] | SPEAKER_04   | Retour sur l'ascension d'un homme qui avait été emprisonné en Irak par les Américains.
+[029.44s - 033.08s] | SPEAKER_04   | Des Vénézuéliens dans les rues de Caracas pour dénoncer les propos de Donald Trump.
+[033.08s - 042.12s] | SPEAKER_04   | Le chef de la Maison Blanche accuse Nicolas Maduro d'orchestrer le trafic de drogue vers les Etats-Unis et promet de continuer à bombarder des bateaux de narcotrafiquants dans les Caraïbes.
+[042.52s - 044.70s] | SPEAKER_04   | Le président vénézuélien rejette ces accusations.
+[045.48s - 049.56s] | SPEAKER_04   | Les hommages se multiplient au lendemain de la mort de Claudia Cardinal, légende du cinéma.
+[050.02s - 061.74s] | SPEAKER_04   | Connue pour ses rôles dans Le Guépard, il était une fois dans l'Ouest où encore 8000 actrices franco-italiennes nées en Tunisie inspira les plus grands noms du cinéma italien Visconti, Fellini mais aussi Sergio Leone.
+[061.74s - 063.82s] | SPEAKER_04   | Claudia Cardinal avait 87 ans.
+[064.46s - 068.90s] | SPEAKER_04   | Le saviez-vous, l'écart géographique que nous avons, y compris à l'école,
+[069.02s - 071.04s] | SPEAKER_04   | déforme la superficie des pays et des continents.
+[071.16s - 074.02s] | SPEAKER_04   | L'Afrique est par exemple 14 fois plus grande que le Groenland,
+[074.12s - 077.52s] | SPEAKER_04   | mais sur le planisphère, les deux territoires ont quasiment la même taille.
+[077.90s - 080.84s] | SPEAKER_04   | Notre perception de la planète est donc biaisée et erronée,
+[080.96s - 082.36s] | SPEAKER_04   | décryptage dans le grand angle.
+[083.40s - 085.88s] | SPEAKER_04   | Et puis la page culture avec Pascal Bourgault,
+[086.00s - 088.72s] | SPEAKER_04   | qui a rencontré Germaine Acconi, qui danse Joséphine Becker
+[088.72s - 090.40s] | SPEAKER_04   | sur la scène du Théâtre des Champs-Élysées.
+[090.40s - 096.20s] | SPEAKER_04   | La chorégraphe revisite la vie de la danseuse, chanteuse et résistante à l'occasion des 100 ans de son arrivée en France,
+[096.64s - 099.76s] | SPEAKER_04   | des 50 ans de sa disparition également.
+[100.40s - 102.20s] | SPEAKER_04   | C'est à découvrir dans la chroniculture.
+[105.08s - 108.38s] | SPEAKER_04   | La Syrie est donc de retour dans le giron des Nations Unies.
+[108.86s - 111.36s] | SPEAKER_04   | Ahmad El-Sharas apprête à monter à la tribune de l'ONU.
+[111.46s - 115.70s] | SPEAKER_04   | Avant cela, retour sur son parcours, sur cette ascension politique avec Grégory Fontana.
+[117.21s - 121.09s] | SPEAKER_12   | Tout commence par un bonjour, monsieur le président, en langue arabe.
+[121.09s - 139.81s] | SPEAKER_12   | « Quand le général 4 étoiles reçoit l'ancien terroriste islamiste Multicart, confession parfois surréaliste d'un ancien prisonnier face à son ancien geôlier, le héros de guerre américain manifeste à la fois curiosité et forme d'admiration. »
+[139.81s - 146.41s] | SPEAKER_05   | Vous avez été détenu par les forces américaines pendant environ 5 ans, y compris lorsque j'étais le chef d'état-major 4 étoiles.
+[146.89s - 152.39s] | SPEAKER_05   | Vous voilà aujourd'hui président de la Syrie, que vos forces ont libéré du régime meurtrier de Bachar el-Assad.
+[153.21s - 157.95s] | SPEAKER_05   | Vous participez à votre première assemblée générale des Nations Unies en tant que président de votre pays.
+[158.71s - 165.57s] | SPEAKER_05   | Aidez-nous à comprendre comment vous êtes passé d'Al-Qaïda en Irak il y a 20 ans à votre position actuelle, à la tête de l'état syrien.
+[165.57s - 171.91s] | SPEAKER_12   | – Ahmed Al-Shara, dont la tête était mise à prix jusqu'à très récemment par les États-Unis,
+[172.55s - 176.99s] | SPEAKER_12   | 10 millions de dollars pour avoir rejoint les rangs d'Al-Qaïda en Irak dès 2003,
+[177.29s - 182.13s] | SPEAKER_12   | puis ceux de l'État islamique, avant de fonder le front Al-Nusra en Syrie.
+[182.45s - 185.31s] | SPEAKER_12   | Un passé qu'il tente de faire oublier aux yeux du monde entier
+[185.31s - 187.97s] | SPEAKER_12   | depuis qu'il a chassé du pouvoir Bachar Al-Assad
+[187.97s - 191.61s] | SPEAKER_12   | et promet d'engager la Syrie dans une transition pacifique,
+[191.77s - 194.33s] | SPEAKER_12   | promettant que toutes les minorités religieuses et ethniques
+[194.33s - 197.17s] | SPEAKER_12   | seront respectés, ainsi que les droits des femmes.
+[197.39s - 201.05s] | SPEAKER_12   | Depuis, il fait tout pour rassurer la communauté internationale.
+[201.47s - 204.33s] | SPEAKER_12   | Alors à la question, qu'est-ce qui a changé en vous ?
+[205.15s - 207.09s] | SPEAKER_03   | Nous sommes passés de la guerre au discours.
+[207.61s - 211.81s] | SPEAKER_03   | Celui qui a traversé la guerre est celui qui connaît le mieux l'importance de la paix.
+[212.35s - 214.81s] | SPEAKER_03   | Nous ne pouvons pas juger le passé avec les règles d'aujourd'hui,
+[215.19s - 217.59s] | SPEAKER_03   | ni juger celle d'aujourd'hui avec celle du passé.
+[218.23s - 221.35s] | SPEAKER_12   | Et pour les deux hommes, le passé est visiblement bien derrière.
+[221.35s - 226.99s] | SPEAKER_12   | Au-delà de leurs souvenirs de guerre, ils évoquent ensemble l'avenir de la Syrie ou bien les relations avec Israël.
+[227.39s - 231.91s] | SPEAKER_12   | Et l'ancien commandant des forces américaines en Irak et ancien directeur de la CIA.
+[232.27s - 242.92s] | SPEAKER_12   | De conclure, je cite, « Cette conversation m'a rempli d'un immense espoir. Nous espérons votre réussite, car au final, ce sera aussi la nôtre. »
+[242.92s - 248.68s] | SPEAKER_04   | Ahmad El-Sharra qui répète donc qu'un accord avec Israël est indispensable pour son pays, mais aussi pour tout le Proche-Orient.
+[248.68s - 253.52s] | SPEAKER_04   | et ce alors que la Syrie est la cible de bombardements et d'incursions répétées d'Israël
+[253.52s - 255.44s] | SPEAKER_04   | depuis le départ de Bachar el-Assad.
+[255.88s - 257.60s] | SPEAKER_04   | Le récit de Philippine de Claire Montonner.
+[258.86s - 263.94s] | SPEAKER_13   | Mohamed Al-Ali a la malchance de vivre à quelques kilomètres de la frontière avec Israël.
+[264.38s - 268.06s] | SPEAKER_13   | Il y a trois mois, sa maison a été détruite pour, assure-t-il,
+[268.38s - 270.94s] | SPEAKER_13   | faciliter le passage des chars israéliens.
+[273.12s - 276.82s] | SPEAKER_03   | Maintenant, ma maison se trouve sur une route utilisée par l'armée israélienne.
+[276.82s - 285.24s] | SPEAKER_03   | Ils sont entrés avec leur équipement en profitant de l'obscurité vers 21h30 et à 5h du matin, ils avaient démoli ma maison ainsi que 15 autres maisons.
+[286.62s - 293.78s] | SPEAKER_13   | Depuis la chute de l'ancien régime en décembre 2024, les forces israéliennes multiplient les incursions dans le sud syrien.
+[294.52s - 297.50s] | SPEAKER_13   | Leur but, créer une zone tampon, démilitarisée.
+[298.12s - 304.34s] | SPEAKER_13   | Human Watch accuse Israël d'avoir déplacé deux forces des habitants, détruit des maisons et des bouts de forêt
+[304.34s - 310.96s] | SPEAKER_13   | afin d'ériger des installations militaires, que l'on aperçoit entourées en jaune sur ces images satellites.
+[311.52s - 318.84s] | SPEAKER_01   | Les récentes interventions d'Israël dans le sud de la Syrie ne sont pas des actes légitimes dictés par la nécessité militaire,
+[319.12s - 323.78s] | SPEAKER_01   | mais des exemples issus du manuel déjà utilisé dans les territoires palestiniens occupés
+[323.78s - 330.04s] | SPEAKER_01   | et dans d'autres parties de la région visant à priver les habitants de leurs libertés et droits fondamentaux.
+[330.04s - 336.18s] | SPEAKER_13   | L'organisation dénonce également des arrestations arbitraires et le transfert de personnes en Israël.
+[337.52s - 342.52s] | SPEAKER_11   | Il y a de la peur. Ils font des incursions, ils prennent des gens, ils font des raids sur notre territoire.
+[342.68s - 343.34s] | SPEAKER_11   | Ça nous effraie.
+[345.10s - 352.34s] | SPEAKER_10   | Nous voulons la stabilité et nous demandons au gouvernement qui s'est rendu aux Etats-Unis pour négocier un accord de sécuriser la vie des gens.
+[352.84s - 359.02s] | SPEAKER_13   | Selon les autorités syriennes, le pays a subi ces derniers mois plus de 1000 raids, frappes et incursions israéliens.
+[359.76s - 366.04s] | SPEAKER_13   | Consciente qu'elle ne fait pas le poids, Damas se garde de riposter, préférant la voie de la négociation.
+[367.17s - 370.63s] | SPEAKER_04   | Donald Trump retourne à nouveau sa veste sur la guerre en Ukraine.
+[370.85s - 378.27s] | SPEAKER_04   | Le président des Etats-Unis qui a rencontré Volodymyr Zelensky à New York change du tout au tout son discours sur la résolution du conflit.
+[378.27s - 382.87s] | SPEAKER_04   | Il estime désormais que l'Ukraine peut regagner l'intégralité de son territoire face à la Russie.
+[382.97s - 385.43s] | SPEAKER_04   | Il a qualifié la Russie de « tigre de papier ».
+[385.43s - 389.85s] | SPEAKER_04   | Et on écoute le chef de la Maison-Blanche qui s'en prend donc dans des termes inhabituels à la Russie.
+[390.69s - 395.79s] | SPEAKER_03   | Le plus gros progrès, c'est que l'économie russe est minable en ce moment, comme vous le savez.
+[396.33s - 401.23s] | SPEAKER_03   | Elle s'effondre. Et franchement, l'Ukraine fait un très bon travail pour arrêter cette très grande armée.
+[401.77s - 405.65s] | SPEAKER_03   | C'est assez incroyable. C'est une guerre qui aurait dû se terminer en trois ou quatre jours.
+[406.27s - 410.29s] | SPEAKER_03   | Les gens disaient que ça serait très rapide. Il faut saluer les soldats ukrainiens.
+[410.29s - 417.07s] | SPEAKER_04   | Et Moscou a réagi à cette charge de Donald Trump, notamment sur la fameuse expression « tigre de papier ».
+[417.07s - 422.43s] | SPEAKER_04   | La Russie n'est pas un tigre. La Russie est davantage associée à un ours et les ours de papier n'existent pas.
+[422.51s - 425.57s] | SPEAKER_04   | Voilà ce qu'a déclaré le porte-parole du Kremlin, Dmitry Peskov.
+[425.81s - 428.49s] | SPEAKER_04   | Notre éditorialiste Slimane Zegidour est avec nous. Bonsoir Slimane.
+[428.57s - 428.95s] | SPEAKER_04   | Bonsoir.
+[428.99s - 435.62s] | SPEAKER_04   | Donald Trump dit que l'Ukraine peut regagner l'intégralité de son territoire face à la Russie. Comment l'interpréter ?
+[435.62s - 439.96s] | SPEAKER_10   | D'abord, c'est un souhait qui est destiné pour rassurer les Ukrainiens.
+[440.62s - 444.66s] | SPEAKER_10   | Il dit que l'Ukraine peut récupérer son territoire, c'est-à-dire l'équivalent du Portugal,
+[445.22s - 448.28s] | SPEAKER_10   | mais il ne dit pas quand, comment, avec quoi.
+[449.02s - 452.78s] | SPEAKER_10   | Ce que nous savons, c'est qu'il l'a dit mille fois, et Biden, avant lui, l'avait dit,
+[453.20s - 457.08s] | SPEAKER_10   | il n'y aura aucun soldat américain sur le sol ukrainien.
+[457.78s - 460.78s] | SPEAKER_10   | Les Allemands et les Polonais ont dit la même chose.
+[461.52s - 471.44s] | SPEAKER_10   | Donc, ce qui est nouveau, c'est qu'avant, il incitait Zelensky à accepter, à faire le deuil des territoires occupés par les Russes,
+[471.66s - 474.46s] | SPEAKER_10   | notamment la Crimée, en disant qu'il faut oublier.
+[474.92s - 477.44s] | SPEAKER_10   | Maintenant, il dit que les Ukrainiens peuvent les récupérer.
+[478.22s - 480.46s] | SPEAKER_10   | Mais ça ne mange pas de pain jusqu'ici.
+[481.04s - 490.28s] | SPEAKER_10   | Néanmoins, je remarque que jusqu'ici, il épargne toujours la personne de Vladimir Poutine, qui le lui rend bien d'ailleurs.
+[490.78s - 496.10s] | SPEAKER_10   | Il épargne Poutine, il tape sur le système, sur l'économie, etc.
+[496.74s - 500.50s] | SPEAKER_10   | Ce qui veut dire qu'il ne veut pas couper les ponts avec la Russie
+[500.50s - 505.18s] | SPEAKER_10   | et qu'il estime encore, comme il est tenace, qu'il peut encore, par la fléchition,
+[506.00s - 508.94s] | SPEAKER_10   | avoir, comme il dit, un deal avec la Russie.
+[508.94s - 510.12s] | SPEAKER_04   | Merci beaucoup Slimane.
+[510.18s - 514.48s] | SPEAKER_04   | Et à l'instant, déclaration d'Emmanuel Macron qui salue le message très fort, selon lui,
+[514.96s - 520.24s] | SPEAKER_04   | de Donald Trump qui déclare que l'Ukraine peut regagner l'intégralité de son territoire
+[520.24s - 521.20s] | SPEAKER_04   | face à la Russie.
+[522.02s - 524.36s] | SPEAKER_04   | Des Vénézuéliens sont descendus dans les rues de Caracas
+[524.36s - 526.58s] | SPEAKER_04   | pour dénoncer les propos de Donald Trump.
+[526.68s - 530.14s] | SPEAKER_04   | Le chef de la Maison-Blanche accuse le président Nicolas Maduro
+[530.14s - 533.52s] | SPEAKER_04   | d'orchestrer le trafic de drogue vers les Etats-Unis à travers des bateaux.
+[533.98s - 536.20s] | SPEAKER_04   | Deux d'entre eux ont été bombardés ces dernières semaines.
+[536.62s - 539.24s] | SPEAKER_04   | Des bateaux de narcotrafiquants, selon Donald Trump.
+[539.30s - 540.54s] | SPEAKER_04   | Les précisions de Florent Krebsaig.
+[541.00s - 547.34s] | SPEAKER_11   | À New York, au siège des Nations Unies ou ailleurs, qu'on se le dise,
+[547.68s - 552.08s] | SPEAKER_11   | rien, pas même une panne d'escalator, ne va empêcher Donald Trump
+[552.08s - 554.92s] | SPEAKER_11   | de s'en prendre une nouvelle fois au Venezuela.
+[556.32s - 563.14s] | SPEAKER_03   | Nous avons commencé à utiliser la puissance suprême de l'armée américaine
+[563.14s - 568.82s] | SPEAKER_03   | pour détruire les terroristes vénézuéliens et les réseaux de trafic dirigés par Nicolas Maduro.
+[570.26s - 575.28s] | SPEAKER_03   | À tous les terroristes qui font passer des drogues aux États-Unis d'Amérique,
+[575.88s - 577.56s] | SPEAKER_03   | sachez que nous vous anéantirons.
+[577.56s - 589.98s] | SPEAKER_11   | À 4 500 kilomètres de New York, très peu de temps après l'intervention du président américain, cabinet de crise à Caracas et la réponse de Nicolas Maduro lui-même.
+[591.58s - 605.14s] | SPEAKER_16   | Ce récit mensonger cherche à imposer un climat de violence dans les Caraïbes et en Amérique du Sud et menace de dégénérer en une guerre catastrophique sur notre continent.
+[606.78s - 611.28s] | SPEAKER_11   | Un discours suivi d'un nouveau rassemblement dans les rues de la capitale vénézuélienne.
+[611.48s - 613.26s] | SPEAKER_11   | Un énième déploiement de force.
+[614.42s - 620.20s] | SPEAKER_11   | Les civils, cette fois, ont été appelés à venir grossir les rangs avec leurs propres armes à la main.
+[623.52s - 628.24s] | SPEAKER_12   | Ici, dans les Caraïbes, ils se sont donnés pour tâche d'exécuter des pêcheurs, des hommes et des femmes.
+[632.48s - 638.58s] | SPEAKER_12   | Qu'ils aient commis des actes illégaux ou non, ils ont été exécutés au lieu d'être traduits en justice.
+[638.88s - 645.75s] | SPEAKER_11   | Ce que le ministre vénézuélien de la Défense appelle des pêcheurs,
+[646.33s - 649.03s] | SPEAKER_11   | Donald Trump les qualifie de trafiquants de drogue.
+[649.59s - 654.91s] | SPEAKER_11   | Il y a dix jours, en publiant cette vidéo d'un des trois bateaux détruits par son armée dans les eaux internationales,
+[654.91s - 659.67s] | SPEAKER_11   | le président américain ouvrait un cycle de tensions qui ne s'arrête pas à Caracas.
+[660.61s - 664.67s] | SPEAKER_11   | Il y a quelques heures, à l'ONU, le président de la Colombie a pris à son tour la parole
+[664.67s - 667.77s] | SPEAKER_11   | pour réclamer des poursuites judiciaires contre Donald Trump
+[667.77s - 671.63s] | SPEAKER_11   | à cause de ses tirs de missiles contre ses bateaux dans les Caraïbes.
+[672.13s - 677.97s] | SPEAKER_11   | La semaine dernière, Washington a retiré à la Colombie sa certification de partenaire antidrogue.
+[679.82s - 683.18s] | SPEAKER_04   | Jimmy Kimmel de retour à l'antenne sur la chaîne ABC.
+[683.50s - 688.10s] | SPEAKER_04   | Il avait été suspendu la semaine dernière en raison de ses propos sur l'assassinat de Charlie Kirk.
+[688.28s - 691.00s] | SPEAKER_04   | Une mise à l'écart qui avait provoqué un tollé aux Etats-Unis
+[691.00s - 694.04s] | SPEAKER_04   | où beaucoup y ont vu un prétexte pour se débarrasser de l'animateur.
+[694.04s - 703.36s] | SPEAKER_04   | Critique inlassable du chef de la Maison Blanche. Pour rappel, Jimmy Kimmel avait accusé l'administration Trump de récupérer politiquement la mort de l'influenceur conservateur.
+[703.46s - 709.56s] | SPEAKER_04   | On retrouve en direct de New York notre correspondante Elisabeth Guedel. Bonjour Elisabeth. Un retour à l'antenne très attendu.
+[712.93s - 716.75s] | SPEAKER_00   | Oui, vous l'avez dit, son retrait avait suscité une vague d'indignation aux Etats-Unis.
+[717.35s - 725.89s] | SPEAKER_00   | Des centaines de célébrités, personnalités, Robert De Niro, Meryl Streep et plein d'autres stars avaient apporté publiquement leur soutien.
+[725.89s - 749.87s] | SPEAKER_00   | A Jamie Kemmel, l'animateur de l'une des émissions les plus regardées en fin de soirée, c'est une tradition aux Etats-Unis ce genre d'émission, avait effectivement osé critiquer au moment de l'assassinat, juste après l'assassinat de Charlie Kirk, le conservateur qui a été assassiné tout à fait récemment.
+[749.87s - 751.99s] | SPEAKER_00   | et donc il avait été suspendu pendant une semaine.
+[752.19s - 757.31s] | SPEAKER_00   | Donc le propriétaire Disney avait décidé de le retirer de l'antenne
+[757.31s - 761.63s] | SPEAKER_00   | parce que le président de l'agence américaine des communications,
+[761.79s - 765.59s] | SPEAKER_00   | qui est un proche de Donald Trump, avait été outré et avait menacé
+[765.59s - 769.01s] | SPEAKER_00   | de suspendre les licences de diffusion de l'émission.
+[769.19s - 771.51s] | SPEAKER_00   | C'est aux échelles locales.
+[771.85s - 775.15s] | SPEAKER_00   | Donc Disney avait cédé à la menace dans un premier temps
+[775.15s - 777.61s] | SPEAKER_00   | avant de revenir sur sa décision.
+[777.61s - 788.11s] | SPEAKER_00   | On disait que c'était le temps d'apaiser la situation. Je vous propose d'entendre un extrait de l'émission. On entend donc Jimmy Kimmel qui fait en quelque sorte amende honorable et défend la liberté d'expression.
+[789.08s - 799.76s] | SPEAKER_16   | Je ne pense pas que ce que j'ai à dire changera grand chose. Si vous m'appréciez, vous m'appréciez. Si vous ne m'appréciez pas, vous ne m'appréciez pas. Je n'ai aucune illusion quant à la possibilité de faire changer d'avis qui que ce soit.
+[799.76s - 807.58s] | SPEAKER_16   | Mais je tiens à clarifier une chose car c'est important pour moi en tant qu'être humain. Il n'a jamais été dans mon intention de minimiser le meurtre d'un jeune homme.
+[807.90s - 815.08s] | SPEAKER_16   | Ce spectacle n'a pas d'importance. Ce qui est important, c'est que nous vivions dans un pays qui nous permet d'avoir un spectacle comme celui-là.
+[820.23s - 832.37s] | SPEAKER_00   | Alors c'est un retour pas tout à fait complet pour Jimmy Kamel, parce que plusieurs chaînes locales ont décidé de continuer le boycott de la diffusion de l'émission,
+[832.37s - 840.51s] | SPEAKER_00   | comme à Washington, comme à la Nouvelle-Orléans. Donald Trump lui a déploré ce retour. Évidemment, il menace de mener une nouvelle action en justice.
+[840.51s - 848.23s] | SPEAKER_00   | Il dit que la dernière fois qu'il a poursuivi ABC, il a obtenu une bonne somme, 16 millions de dollars.
+[848.39s - 850.45s] | SPEAKER_00   | C'était une somme pour régler un précédent litige.
+[850.65s - 852.75s] | SPEAKER_00   | Donc ce n'est pas tout à fait terminé pour Jimmy Kimmel.
+[853.07s - 854.29s] | SPEAKER_04   | Merci beaucoup Elisabeth.
+[854.39s - 857.03s] | SPEAKER_04   | Elisabeth Guedel en direct de New York pour TV5 Monde.
+[857.51s - 863.57s] | SPEAKER_04   | Le super typhon baptisé Ragasas s'est abattu sur Hong Kong et le sud de la Chine après avoir durement touché Taïwan.
+[863.97s - 866.15s] | SPEAKER_04   | Une digue a cédé sous la pression des fortes pluies.
+[866.23s - 868.27s] | SPEAKER_04   | Le bilan provisoire est d'au moins 17 morts.
+[868.27s - 872.32s] | SPEAKER_04   | L'image commentée par Philippine de Clermont-Tonnerre.
+[872.34s - 876.32s] | SPEAKER_13   | La petite localité de Hualien accuse l'ampleur des dégâts.
+[876.82s - 879.78s] | SPEAKER_13   | La veille, des torrents d'eau boueuse ont déferlé sur la ville.
+[880.34s - 882.44s] | SPEAKER_13   | Pas un recoin n'a été épargné.
+[885.08s - 888.34s] | SPEAKER_04   | Mon réfrigérateur flottait à l'intérieur du magasin, comme un voilier.
+[889.02s - 890.34s] | SPEAKER_04   | Ma voiture aussi, comme un jouet.
+[892.16s - 895.18s] | SPEAKER_13   | Le rez-de-chaussée était inondé et les fenêtres étaient recouvertes de boue.
+[895.62s - 896.82s] | SPEAKER_13   | Impossible d'ouvrir la porte.
+[897.26s - 899.56s] | SPEAKER_13   | Alors mon frère a brisé la vitre pour sauver ma mère.
+[900.98s - 903.20s] | SPEAKER_13   | Mais beaucoup n'ont pas pu se mettre à l'abri.
+[903.70s - 905.66s] | SPEAKER_13   | Plus d'une quinzaine de personnes sont mortes.
+[906.16s - 910.82s] | SPEAKER_13   | Un bilan provisoire alors qu'on dénombre aussi plus d'une centaine de disparus.
+[911.74s - 915.48s] | SPEAKER_13   | A l'origine de la catastrophe, la rupture de la digue de ce lac.
+[916.42s - 920.42s] | SPEAKER_13   | Le super typhon a ensuite frappé plusieurs villes sur la côte chinoise,
+[920.42s - 924.42s] | SPEAKER_13   | dont celle de Hong Kong, où la population s'est confinée.
+[925.32s - 929.16s] | SPEAKER_13   | Dans certaines zones, le niveau de la mer est monté de plus de 3 mètres.
+[931.40s - 938.26s] | SPEAKER_13   | Les vitres de ce restaurant sont pulvérisées par les vagues qui emportent ensuite cet employé.
+[939.49s - 943.13s] | SPEAKER_13   | Plus de 700 personnes ont trouvé refuge dans 50 centres temporaires.
+[943.67s - 946.01s] | SPEAKER_13   | Les vents ont finalement faibli mercredi matin.
+[946.25s - 952.15s] | SPEAKER_13   | Mais de nombreuses activités restent suspendues, dont le trafic aérien, fermé jusqu'à jeudi.
+[954.00s - 959.60s] | SPEAKER_04   | En Thaïlande, c'est une route qui s'est effondrée, une route très fréquentée de Bangkok, ce qui a laissé un immense gouffre.
+[959.68s - 963.18s] | SPEAKER_04   | Les images sont spectaculaires, mais aucune victime n'est à déplorer à ce stade.
+[963.60s - 964.82s] | SPEAKER_04   | Le récit de Grégory Fontana.
+[967.38s - 969.70s] | SPEAKER_12   | Tout s'est effondré en un instant.
+[970.16s - 976.86s] | SPEAKER_12   | Un cratère d'une cinquantaine de mètres de profondeur sur cette route très fréquentée de la capitale thaïlandaise
+[976.86s - 980.64s] | SPEAKER_12   | qui passe au pied d'un hôpital et d'un commissariat de police.
+[980.64s - 984.88s] | SPEAKER_12   | Et au vu des images, le bilan est tout simplement miraculeux.
+[985.86s - 992.02s] | SPEAKER_11   | Pour l'instant, la situation est un peu plus sûre, mais il faut colmater la faille pour empêcher le sol de continuer à s'effondrer.
+[992.38s - 995.14s] | SPEAKER_11   | Je pense que dans cette situation, personne n'a été blessé.
+[996.14s - 998.34s] | SPEAKER_12   | Reste à connaître les raisons d'un tel effondrement.
+[998.48s - 1002.96s] | SPEAKER_12   | Tout indique, selon les premiers éléments, qu'à cet endroit précis, la rue est un véritable gruyère,
+[1003.08s - 1007.00s] | SPEAKER_12   | avec une ligne de métro en construction et une énorme canalisation.
+[1010.24s - 1014.80s] | SPEAKER_05   | Après les pluies qui ont provoqué une accumulation d'eau, il y a eu un léger affaissement de la chaussée.
+[1015.28s - 1018.12s] | SPEAKER_05   | Puis l'effondrement s'est aggravé à cause d'une canalisation d'eau cassée.
+[1018.86s - 1023.60s] | SPEAKER_12   | Le quartier a été immédiatement bouclé. Les personnes à proximité ont dû être évacuées.
+[1025.24s - 1029.74s] | SPEAKER_04   | L'actualité en Afrique. J-3 au Gabon avant les élections législatives et locales.
+[1029.74s - 1031.42s] | SPEAKER_04   | Premier tour, le vote a lieu samedi.
+[1031.84s - 1035.74s] | SPEAKER_04   | Scrutin qui survient cinq mois après la victoire à la présidentielle de Brice Oliguinguema,
+[1036.38s - 1038.70s] | SPEAKER_04   | l'auteur du coup d'État qui a renversé Ali Bongo.
+[1039.18s - 1041.88s] | SPEAKER_04   | Reportage Yves-Laurent Goma, Simon Rodier, Béthine Macosso.
+[1043.07s - 1049.07s] | SPEAKER_17   | Dans les rues de Libreville, personne ne peut échapper au collage sauvage de l'UDB, l'Union démocratique des bâtisseurs.
+[1049.21s - 1053.93s] | SPEAKER_17   | C'est le parti fondé par le chef de l'État et ses troupes veulent la majorité la plus large possible au Parlement.
+[1054.37s - 1061.23s] | SPEAKER_17   | Même si le président Oligine Guéma, par la Constitution édictée en novembre 2024, est aussi le chef du gouvernement.
+[1061.61s - 1068.77s] | SPEAKER_06   | Il n'y a pas de volonté d'avoir un Parlement monocolore, mais nous souhaitons que la majorité des élus qui seront au Parlement
+[1068.77s - 1075.71s] | SPEAKER_06   | soit des élus de l'union démocratique, des bâtisseurs, de façon à ce que le président puisse s'appuyer sur son parti politique
+[1075.71s - 1083.19s] | SPEAKER_06   | et des gens qui partagent complètement sa vision pour le Gabon pour les sept prochaines années et bien plus.
+[1084.01s - 1089.25s] | SPEAKER_17   | 145 sièges de députés sont en jeu, en plus des milliers de postes de conseillers municipaux et départementaux.
+[1089.65s - 1092.69s] | SPEAKER_17   | Mais pour cet analyste politique, il manque une réelle opposition.
+[1092.69s - 1100.59s] | SPEAKER_07   | Si dans un État comme le Gabon, au sorti d'un coup d'État dans lequel nous avons décidé désormais de conjuguer démocratiquement
+[1100.59s - 1111.07s] | SPEAKER_07   | et nous constatons que toutes les franges sont autour du président de la République, cela nous ramène au Parlement soviétique de l'époque.
+[1111.71s - 1118.59s] | SPEAKER_17   | Et pourtant, elle existe, cette opposition, avec notamment Ensemble pour le Gabon, parti créé par l'ancien Premier ministre Alain-Claude Bilibinze.
+[1118.59s - 1125.29s] | SPEAKER_17   | Il présentera une vingtaine de candidats aux législatives, mais il ne se fait aucune illusion sur la transparence du scrutin.
+[1125.47s - 1133.91s] | SPEAKER_08   | Au regard des nombreuses violations de la loi, à l'heure où nous parlons, beaucoup de gens découvrent à peine qu'ils vont pouvoir être candidats.
+[1134.55s - 1143.13s] | SPEAKER_08   | Au regard des délais qui ne sont pas respectés par le gouvernement, au regard du fait que les candidats n'ont pas reçu de la part de l'État un accompagnement pour faire campagne,
+[1143.77s - 1147.13s] | SPEAKER_08   | il est peu probable que ce scrutin soit crédible et transparent.
+[1147.13s - 1150.77s] | SPEAKER_08   | je crains qu'il y ait beaucoup de contestation à l'issue du scrutin.
+[1151.05s - 1154.11s] | SPEAKER_17   | Une position bien entendu réfutée par le ministre de l'Intérieur
+[1154.11s - 1158.41s] | SPEAKER_17   | qui organise désormais toutes les élections politiques en lieu et place d'une commission électorale.
+[1158.73s - 1162.15s] | SPEAKER_09   | Ce sont près de 1500 observateurs électoraux déjà enregistrés.
+[1163.10s - 1169.54s] | SPEAKER_09   | Une nuit électorale sera organisée afin de garantir une diffusion continue et publique des résultats provisoires.
+[1170.04s - 1173.24s] | SPEAKER_17   | A Libreville, le parti le RPM battait campagne la semaine dernière.
+[1173.24s - 1175.04s] | SPEAKER_17   | Il est classé proche de celui du président.
+[1175.68s - 1178.46s] | SPEAKER_17   | Alexandre Barreau-Chambrier brigue le poste de maire de la ville.
+[1178.94s - 1184.90s] | SPEAKER_17   | Il est aussi vice-président du gouvernement, l'équivalent dans la nouvelle constitution de l'ancien poste de Premier ministre.
+[1186.77s - 1191.77s] | SPEAKER_04   | Elle est devenue actrice sans le vouloir et elle a illuminé le cinéma pendant des dizaines d'années.
+[1191.87s - 1194.35s] | SPEAKER_04   | Claudia Cardinal nous a quitté à l'âge de 87 ans.
+[1194.53s - 1196.59s] | SPEAKER_04   | Éric Ornay revient sur son immense carrière.
+[1199.18s - 1202.70s] | SPEAKER_02   | À chacune de ses apparitions à l'écran, il se passait quelque chose.
+[1203.14s - 1205.70s] | SPEAKER_14   | Pardon, je vous demande pardon, j'ai appris que...
+[1205.70s - 1212.85s] | SPEAKER_02   | Une façon bien à elle de capter la lumière, d'imprimer la pellicule.
+[1213.99s - 1219.74s] | SPEAKER_02   | Claudia Cardinal était une star, de celle qui vous marque des générations de spectateurs.
+[1220.62s - 1224.02s] | SPEAKER_11   | Elle était tellement souriante, tellement solaire.
+[1225.39s - 1226.81s] | SPEAKER_11   | C'est une merveilleuse actrice.
+[1227.97s - 1230.15s] | SPEAKER_05   | C'est les Pétroleuses avec Brigitte Bardot.
+[1231.64s - 1234.12s] | SPEAKER_03   | Elle s'inscrit quand même dans quelque chose qui a marqué le cinéma.
+[1234.12s - 1240.06s] | SPEAKER_01   | Elle était élégante, elle était rigolote, elle était sexy, elle était tout, une vraie star.
+[1240.76s - 1246.36s] | SPEAKER_02   | Ce matin, des fleurs ont été déposées devant sa propriété en Seine-et-Marne, où elle a vécu ces dernières années.
+[1247.41s - 1254.49s] | SPEAKER_15   | Je dois dire que ma mère, elle a eu la chance tout au long de sa vie de provoquer le respect.
+[1254.77s - 1257.07s] | SPEAKER_15   | Les gens ont toujours eu beaucoup d'amour envers elle.
+[1257.92s - 1261.74s] | SPEAKER_02   | D'origine sicilienne, Claudia Cardinal a grandi à Tunis, où l'on parle français.
+[1261.74s - 1268.13s] | SPEAKER_02   | elle veut être institutrice c'est un concours de beauté qui va bousculer son destin et on
+[1268.13s - 1273.05s] | SPEAKER_14   | m'a poussé tout d'un coup sur sur l'estrade et j'ai été élue la plus belle italienne de tunisie
+[1273.05s - 1279.81s] | SPEAKER_14   | et on m'a offert un voyage pendant le festival de venise et tout a commencé comme ça repéré par des
+[1279.81s - 1285.75s] | SPEAKER_02   | réalisateurs des producteurs elle voit dans le cinéma l'occasion de s'assumer financièrement à
+[1285.75s - 1293.40s] | SPEAKER_02   | l'aube des années 60 elle tourne avec les plus grands sergio leone felini ou encore visconti
+[1293.40s - 1300.16s] | SPEAKER_02   | ces rôles avec alain delon dans le guépard et sa scène de balle entrée dans la légende ou encore
+[1300.16s - 1307.54s] | SPEAKER_02   | jean paul belmondo la font connaître du public français que désire tu en rien du tout je peux
+[1307.54s - 1313.99s] | SPEAKER_14   | tout donner tout à voir et face à brigitte bardot je suis le docteur miller elle n'a pas froid aux
+[1313.99s - 1322.66s] | SPEAKER_14   | yeux drôle d'endroit pour ouvrir un cabinet vous avez une spécialité oui et dingue la comédienne
+[1322.66s - 1327.58s] | SPEAKER_02   | n'a jamais mis sa carrière en pause jouant dans plus de 150 films mais elle attendra les années
+[1327.58s - 1336.30s] | SPEAKER_02   | 2000 pour s'essayer au théâtre suis une légende vivante les monstres la peau dure sans jamais
+[1336.30s - 1340.90s] | SPEAKER_02   | se départir de son éternel sourire claudia cardinal aura mené sa carrière comme elle
+[1340.90s - 1348.82s] | SPEAKER_02   | l'entendait refusant la nudité comme la chirurgie esthétique libre tout simplement l'économie

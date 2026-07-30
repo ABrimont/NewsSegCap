@@ -1,0 +1,312 @@
+INTERVALLE           | LOCUTEUR     | TEXTE
+----------------------------------------------------------------------------------------------------
+[000.98s - 004.68s] | SPEAKER_03   | Et les bienvenus dans 64 minutes, merci d'avoir choisi TV5MONDE.
+[004.78s - 008.36s] | SPEAKER_03   | Au sommaire de ce journal, la peur du vide chez les démocrates américains.
+[008.76s - 012.40s] | SPEAKER_03   | Une semaine après la lourde défaite de Kamala Harris face à Donald Trump,
+[012.44s - 017.34s] | SPEAKER_03   | le parti démocrate doit trouver de nouvelles figures pour incarner l'opposition aux républicains.
+[017.78s - 019.18s] | SPEAKER_03   | Décryptage dans le grand angle.
+[019.66s - 023.06s] | SPEAKER_03   | C'est l'histoire d'une jeune femme noire qui rêve de ressembler à Beyoncé.
+[023.60s - 027.30s] | SPEAKER_03   | Le spectacle Choco, écrit et joué par la comédienne Olivia Mabunga,
+[027.30s - 030.78s] | SPEAKER_03   | est à voir dès ce soir et jusqu'à samedi au Théâtre 13 à Paris.
+[030.98s - 036.68s] | SPEAKER_03   | Une pièce qui parle d'un sujet rarement abordé, le chocotage ou dépigmentation volontaire de la peau.
+[037.06s - 038.24s] | SPEAKER_03   | 64 minutes, c'est parti.
+[047.73s - 056.75s] | SPEAKER_03   | À l'âge de l'actualité, la promesse du Royaume-Uni qui s'engage à réduire ses émissions de gaz à effet de serre de 81% d'ici 2035 par rapport à 1990,
+[057.07s - 062.03s] | SPEAKER_03   | annonce faite par le Premier ministre Keir Starmer qui participe à la COP 29 en Azerbaïdjan.
+[062.03s - 068.51s] | SPEAKER_03   | Nous verrons avec notre correspondante à Londres, Marie Billon, comment le gouvernement britannique compte atteindre cet objectif.
+[069.07s - 074.61s] | SPEAKER_03   | En Israël, deux personnes tuées par des tirs de roquettes du Hezbollah sur la ville de Naharia, dans le nord du pays.
+[075.09s - 082.25s] | SPEAKER_03   | Au Liban, les bombardements de l'armée israélienne ont fait 11 morts aujourd'hui à travers le pays, dont le maire de la ville de Nabakieh.
+[082.67s - 085.97s] | SPEAKER_03   | Nous verrons également comment cette guerre impacte le monde de l'éducation.
+[086.05s - 089.53s] | SPEAKER_03   | Les universités libanaises fonctionnent au ralenti quand elles ne sont pas fermées.
+[089.65s - 094.19s] | SPEAKER_03   | Aux États-Unis, Donald Trump place ses fidèles au poste clé de sa future administration.
+[094.81s - 098.77s] | SPEAKER_03   | Elie Stéphanie, qui a été nommée future ambassadrice à l'ONU.
+[098.85s - 102.79s] | SPEAKER_03   | Tom Oman sera chargé d'organiser le plan d'expulsion des migrants illégaux.
+[102.85s - 107.93s] | SPEAKER_03   | Et Marco Rubio est fortement pressenti pour prendre les rênes de la diplomatie américaine.
+[108.69s - 115.89s] | SPEAKER_03   | Peut-on faire l'éloge du gaz et du pétrole quand on accueille la conférence de l'ONU sur le climat ?
+[115.89s - 119.19s] | SPEAKER_03   | Pour le président de l'Azerbaïdjan, Ilham Aliyev, la réponse est oui.
+[119.55s - 120.13s] | SPEAKER_03   | Écoutez plutôt.
+[120.13s - 133.84s] | SPEAKER_18   | « C'est un don de Dieu. Toutes les ressources naturelles, qu'il s'agisse du pétrole, du gaz, du vent, du soleil, de l'or, de l'argent, du cuivre, sont toutes des ressources naturelles.
+[134.20s - 146.12s] | SPEAKER_18   | Et les pays ne devraient pas être blâmés pour avoir ces ressources, ni pour les avoir mises sur le marché, parce que le marché en a besoin et que les gens en ont besoin. »
+[146.12s - 157.70s] | SPEAKER_03   | D'autres pays, eux, s'engagent à faire des efforts à l'image du Royaume-Uni qui s'engage à réduire ses émissions de CO2 de plus de 80% d'ici 2035 et ce par rapport aux chiffres de 1990.
+[158.30s - 165.86s] | SPEAKER_03   | Promesse tenue, vous le voyez, par Keir Starmer qui a pris la direction de Bakou après avoir participé aux commémorations du 11 novembre.
+[166.02s - 170.06s] | SPEAKER_03   | On va prendre la direction de Londres, nous, pour retrouver Marie Billon. Bonsoir Marie.
+[170.54s - 181.82s] | SPEAKER_03   | Comment concrètement le gouvernement britannique espère-t-il atteindre cette ambition ?
+[181.82s - 182.90s] | SPEAKER_03   | Petit souci de...
+[182.90s - 190.80s] | SPEAKER_23   | Il a dit ce qu'il n'allait pas faire. Il a dit et il a dit plusieurs fois, je ne veux pas dire aux gens comment ils doivent se comporter.
+[191.48s - 199.72s] | SPEAKER_23   | En fait, ce qu'il veut dire, c'est qu'il ne veut pas demander trop de sacrifices aux Britanniques pour les emmener avec lui dans son objectif de net zéro.
+[200.22s - 206.30s] | SPEAKER_23   | Mais tous les experts sont d'accord pour dire que pour atteindre cette cible ambitieuse, il va falloir le concours des Britanniques.
+[206.30s - 213.24s] | SPEAKER_23   | Il va falloir notamment qu'ils mangent moins de viande, qu'ils consomment moins de produits laitiers, moins 20% en 5 ans, disent les experts.
+[213.38s - 219.26s] | SPEAKER_23   | Il faut aussi rouler avec moins de voitures à moteur thermique, il faut prendre moins souvent l'avion.
+[219.74s - 221.68s] | SPEAKER_23   | Tout ça sera nécessaire pour atteindre cet objectif.
+[221.78s - 225.26s] | SPEAKER_23   | Mais évidemment, le gouvernement a aussi son rôle à remplir.
+[225.38s - 231.40s] | SPEAKER_23   | Il faut qu'il investisse dans l'énergie renouvelable en particulier pour produire l'électricité dont la nation a besoin.
+[231.40s - 241.06s] | SPEAKER_23   | Il faut investir dans des transports qui soient moins polluants et plus efficaces, construire des logements qui soient mieux isolés et puis moderniser le parc immobilier actuel.
+[241.74s - 250.20s] | SPEAKER_23   | Tout cela, le gouvernement dit que cela devrait offrir aux Britanniques la possibilité de faire des choix plus naturellement écologiques.
+[250.66s - 254.58s] | SPEAKER_23   | Le Premier ministre Keir Starmer a des ambitions mais ne veut pas brusquer les Britanniques.
+[255.00s - 257.42s] | SPEAKER_03   | Marie Billon en direct de Londres pour TV5.
+[257.46s - 259.16s] | SPEAKER_03   | Merci beaucoup Marie pour ces précisions.
+[259.70s - 262.66s] | SPEAKER_03   | Autre annonce importante au deuxième jour de cette COP 29,
+[262.82s - 266.06s] | SPEAKER_03   | le Canada s'engage à aider financièrement les régions vulnérables,
+[266.14s - 269.58s] | SPEAKER_03   | les pays en voie de développement à faire face au réchauffement de la planète.
+[270.10s - 274.10s] | SPEAKER_03   | C'est Stephen Guibault, le ministre de l'Environnement et du Changement climatique du Canada
+[274.10s - 275.10s] | SPEAKER_03   | qui a fait cette annonce.
+[275.20s - 278.50s] | SPEAKER_03   | Les précisions sur place à Bakou, en Azerbaïdjan, d'Anne-Sophie Pierry.
+[279.66s - 283.06s] | SPEAKER_00   | Ça y est, la COP 29 est lancée, on est au deuxième jour du sommet
+[283.06s - 286.40s] | SPEAKER_00   | et ce matin, les chefs d'État ont commencé les négociations officielles.
+[286.88s - 288.88s] | SPEAKER_00   | Chaque pays veut montrer qu'il met la main à la pâte,
+[288.88s - 300.68s] | SPEAKER_00   | Chacun y va de ses annonces, comme le premier ministre britannique qui, cet après-midi, a annoncé la réduction des émissions de gaz à effet de serre de 81% d'ici 2035 pour son pays.
+[301.24s - 312.40s] | SPEAKER_00   | Alors c'était il y a une heure à peine, le ministre de l'Environnement et du Changement climatique canadien, de son côté, Stephen Guibault, a annoncé, lui, le lancement d'une nouvelle plateforme de financement climatique. On l'écoute.
+[312.40s - 324.16s] | SPEAKER_14   | Ce nouvelle plateforme qui se nomme GAIA, qui est un partenariat entre le gouvernement du Canada, des représentants du secteur privé, des organisations internationales comme le Fonds vert pour le climat,
+[324.56s - 338.52s] | SPEAKER_14   | qui va mobiliser 1,4 milliard de dollars américains pour des projets dans 25 pays. 25 % de ces projets-là seront dans des petits pays insulaires et 70 % des projets qui seront financés seront des projets en adaptation.
+[338.52s - 348.20s] | SPEAKER_14   | Il est très clair pour nous que le financement public à lui seul ne peut pas arriver à rencontrer les besoins à la fois de la transition dans les pays du Sud, l'adaptation et les pertes et préjudices.
+[348.66s - 359.24s] | SPEAKER_14   | Alors, il faut trouver des modèles de financement innovants. Il faut mettre à contribution les banques multilatérales, le Fonds mondial, la Banque mondiale et les autres.
+[359.36s - 362.76s] | SPEAKER_14   | Et il faut aussi trouver des façons de mettre à contribution le secteur privé.
+[362.76s - 367.51s] | SPEAKER_03   | – Et on poursuit cette page consacrée à l'environnement autour de cette COP 29.
+[367.93s - 371.33s] | SPEAKER_03   | Rendons-nous en France où un agriculteur et son épouse sont devenus
+[371.33s - 374.83s] | SPEAKER_03   | les premiers déplacés climatiques du département de la Manche.
+[375.21s - 378.53s] | SPEAKER_03   | Un reportage de notre partenaire France 2, il est signé Mathilde Gracia.
+[379.74s - 383.46s] | SPEAKER_06   | – David Lecordier s'apprête à dire au revoir à la terre de son enfance,
+[384.20s - 386.24s] | SPEAKER_06   | qu'aujourd'hui, il reconnaît à peine.
+[387.89s - 391.59s] | SPEAKER_06   | En 20 ans, la mer a déjà grignoté plus d'un hectare de ses champs.
+[392.67s - 396.59s] | SPEAKER_04   | On a toujours dit qu'elle reprendrait ses droits de toute façon, mais bon, c'était pas un sujet qui nous préoccupait.
+[397.59s - 401.85s] | SPEAKER_04   | La dune qu'on voit en face de nous se prolongeait encore de 500-600 mètres de toute façon.
+[402.37s - 405.75s] | SPEAKER_04   | Il y avait un passage de voiture, on allait jusqu'au bout en voiture, on faisait demi-tour.
+[406.19s - 408.49s] | SPEAKER_04   | Bon, ça a commencé en 99, une première brèche.
+[409.03s - 412.95s] | SPEAKER_04   | Et puis dans les 5-6-10 ans qu'on suivit, toute cette dune-là a disparu.
+[413.72s - 418.00s] | SPEAKER_06   | La montée des eaux est inexorable. La mer gagne du terrain vers la ferme.
+[418.62s - 421.32s] | SPEAKER_06   | Régulièrement inondée, celle-ci est aujourd'hui menacée.
+[422.00s - 423.88s] | SPEAKER_06   | David et sa femme Claudine doivent partir.
+[424.26s - 427.04s] | SPEAKER_06   | Ils seront les premiers déplacés climatiques de la Manche.
+[427.58s - 428.56s] | SPEAKER_04   | Pas le choix de toute façon.
+[429.14s - 429.88s] | SPEAKER_04   | Ça fait une raison.
+[430.14s - 432.92s] | SPEAKER_04   | Et puis voilà, c'est une nouvelle page qui se tourne.
+[433.64s - 435.68s] | SPEAKER_04   | Une page qui se tourne et une nouvelle qui va commencer.
+[436.30s - 439.60s] | SPEAKER_06   | Le couple va reprendre un camping plus loin du bord de mer.
+[440.28s - 443.90s] | SPEAKER_06   | C'est le conservatoire du littoral qui va racheter la ferme et les dédommager.
+[444.74s - 448.76s] | SPEAKER_06   | Quitter sa maison, ses souvenirs, mais aussi son métier d'agriculteur.
+[449.32s - 454.62s] | SPEAKER_06   | Après 31 ans d'activité, David et Claudine ont vendu leur matériel agricole et leurs animaux.
+[458.68s - 460.86s] | SPEAKER_04   | On était éleveurs de toute façon, donc on s'attache à ces animaux.
+[460.86s - 468.86s] | SPEAKER_04   | Après, le troupeau de moutons est reparti en bonne main chez un éleveur qui a agrandi son troupeau.
+[469.08s - 471.62s] | SPEAKER_04   | Donc là, c'est déjà une satisfaction.
+[472.54s - 474.94s] | SPEAKER_06   | La ferme, elle, sera rasée.
+[475.52s - 480.94s] | SPEAKER_06   | En laissant la mer se déverser dans cet espace, les autorités espèrent protéger les autres maisons.
+[480.94s - 488.94s] | SPEAKER_03   | En Israël, deux personnes ont été tuées par des tirs de roquettes du Hezbollah sur la ville de Nahariya, dans le nord du pays.
+[489.56s - 494.04s] | SPEAKER_03   | Au Liban, cinq personnes ont été tuées par un bombardement de l'armée israélienne à l'est de Beyrouth.
+[494.12s - 499.00s] | SPEAKER_03   | Des raids également ont visé le sud de la capitale libanaise, faisant également cinq victimes.
+[499.00s - 505.96s] | SPEAKER_03   | Et puis on apprend que le maire de la ville de Nabatieh a été tué dans un bombardement de l'armée israélienne.
+[506.06s - 508.74s] | SPEAKER_03   | Une guerre qui impacte le monde de l'éducation libanais.
+[508.74s - 517.62s] | SPEAKER_03   | La rentrée scolaire avait été reportée au 4 novembre. De nombreuses écoles ont été transformées en abris pour les réfugiés. Le récit de Mevalo.
+[518.92s - 526.38s] | SPEAKER_24   | Patrick Sadre est professeur de physique. Ses élèves sont attentifs. Pouvoir suivre un cours dans un pays en guerre n'est pas donné à tout le monde.
+[527.48s - 532.44s] | SPEAKER_25   | Bien sûr, maintenant tout le monde est mentalement épuisé. Après tout, cette guerre nous concerne tous.
+[533.10s - 536.60s] | SPEAKER_25   | Bien sûr, cela affecte davantage ceux qui ont dû être déplacés et venir ici.
+[537.12s - 539.76s] | SPEAKER_25   | Mais la pression à laquelle nous sommes confrontés nous affecte aussi.
+[540.54s - 545.04s] | SPEAKER_24   | L'école publique d'Amchit, ville balnéaire située à une quarantaine de kilomètres au nord de Beyrouth,
+[545.50s - 548.44s] | SPEAKER_24   | s'est transformée en refuge pour les déplacés il y a plus de deux mois.
+[549.06s - 550.84s] | SPEAKER_24   | Mais elle reprend peu à peu du service.
+[551.34s - 555.28s] | SPEAKER_24   | Dans un bâtiment adjacent et compte désormais 300 étudiants inscrits,
+[555.62s - 557.64s] | SPEAKER_24   | ayant fui les bombardements israéliens ou non.
+[557.86s - 559.12s] | SPEAKER_24   | Le rythme est soutenu.
+[559.60s - 563.54s] | SPEAKER_24   | 3 jours de cours par semaine et pas moins de 7 matières étudiées quotidiennement.
+[563.84s - 566.88s] | SPEAKER_22   | Le Liban est en guerre, mais l'éducation ne s'arrêtera pas.
+[567.12s - 570.24s] | SPEAKER_22   | Nous poursuivrons nos études afin de pouvoir poursuivre nos rêves.
+[571.10s - 573.94s] | SPEAKER_15   | Maintenant, c'est 3 jours par semaine, mais c'est pas grave, on peut apprendre.
+[574.30s - 576.28s] | SPEAKER_15   | Ce sont les conditions et on peut étudier malgré elles.
+[576.84s - 578.96s] | SPEAKER_24   | Initialement prévue pour la première semaine d'octobre,
+[579.30s - 583.02s] | SPEAKER_24   | la rentrée scolaire du secteur public avait finalement été repoussée au 4 novembre.
+[583.02s - 587.32s] | SPEAKER_24   | Une reprise progressive qui doit permettre à 175 000 élèves,
+[587.32s - 590.56s] | SPEAKER_24   | dont 38 000 déplacés, de retrouver le chemin de l'école.
+[592.30s - 597.44s] | SPEAKER_07   | Nous avons créé un environnement propice pour offrir un niveau d'éducation élevé
+[597.44s - 600.10s] | SPEAKER_07   | dans des conditions éducatives adaptées à la crise.
+[600.80s - 605.12s] | SPEAKER_07   | On peut dire que nous avons réussi à créer un équilibre au niveau humanitaire
+[605.12s - 607.24s] | SPEAKER_07   | et sur le plan du devoir éducatif.
+[608.04s - 612.86s] | SPEAKER_24   | Depuis 2019, marqué par une succession de crises accentuées par la pandémie qui a suivi,
+[613.28s - 615.12s] | SPEAKER_24   | le niveau d'éducation est en chute libre.
+[615.12s - 618.84s] | SPEAKER_24   | Une situation encore aggravée par la guerre entre Israël et le Hezbollah.
+[619.62s - 624.98s] | SPEAKER_24   | Sur les plus de 1200 écoles publiques au Liban, près de la moitié ont été transformées en abris temporaires.
+[626.48s - 633.84s] | SPEAKER_03   | Et sur le front diplomatique, les dirigeants arabes et musulmans réunis en sommet à Riyad réitèrent leur appel à un cessez-le-feu à Gaza et au Liban.
+[634.40s - 642.44s] | SPEAKER_03   | Ils déclarent également que le retrait israélien des territoires palestiniens occupés est une condition sine qua non pour parvenir à la paix au Proche-Orient
+[642.44s - 646.04s] | SPEAKER_03   | et en vue d'une reconnaissance de l'État d'Israël par ses voisins arabes.
+[646.44s - 649.82s] | SPEAKER_03   | On écoute le ministre saoudien des Affaires étrangères, Faisal Ben Farhan.
+[650.08s - 655.74s] | SPEAKER_08   | Il y a un consensus fort de la communauté internationale,
+[656.20s - 658.42s] | SPEAKER_08   | une majorité des pays membres des Nations unies,
+[658.90s - 661.14s] | SPEAKER_08   | un nombre important des plus grands pays du monde
+[661.14s - 664.06s] | SPEAKER_08   | qui soutiennent fermement la solution à deux États.
+[664.70s - 666.70s] | SPEAKER_08   | Il y a eu des progrès considérables,
+[667.02s - 669.64s] | SPEAKER_08   | étant donné que plusieurs pays reconnaissent l'État de la Palestine
+[669.64s - 676.64s] | SPEAKER_20   | et d'autres qui réfléchissent maintenant sérieusement à cette reconnaissance, dont certains pays très très importants.
+[683.30s - 687.96s] | SPEAKER_03   | Aux États-Unis, Donald Trump met en place son équipe une semaine après sa large victoire.
+[688.18s - 692.16s] | SPEAKER_03   | Le président place ses fidèles au poste clé de sa future administration.
+[692.36s - 698.24s] | SPEAKER_03   | Parmi les noms qui reviennent avec insistance, Elise Stéphanie, qui obtiendrait le poste d'ambassadrice à l'ONU.
+[698.24s - 705.78s] | SPEAKER_03   | Tom Oman serait en charge de l'immigration et Marco Rubio serait pressenti pour prendre les rênes de la politique étrangère des Etats-Unis.
+[706.20s - 707.56s] | SPEAKER_03   | Le récit d'Alexandre Malesson.
+[708.84s - 711.38s] | SPEAKER_15   | Ces six figures ont toutes deux points communs.
+[711.98s - 717.02s] | SPEAKER_15   | Être des proches de Donald Trump et figurer parmi les premiers noms de sa nouvelle administration.
+[718.10s - 723.24s] | SPEAKER_15   | Certains sont détenants d'une ligne dure face à la Chine, Marco Rubio et Michael Waltz.
+[723.72s - 727.52s] | SPEAKER_15   | Le premier plaide en faveur d'un renforcement des sanctions américaines contre l'Iran.
+[727.52s - 730.80s] | SPEAKER_15   | il devrait se retrouver chef de la diplomatie américaine.
+[731.66s - 735.56s] | SPEAKER_15   | Le second décrocherait le poste de conseiller à la sécurité nationale.
+[736.36s - 739.14s] | SPEAKER_15   | Deux personnages clés de la politique étrangère de Donald Trump,
+[739.68s - 743.12s] | SPEAKER_15   | lui qui a promis de mettre fin aux guerres en Ukraine et au Proche-Orient.
+[744.02s - 748.34s] | SPEAKER_15   | Concernant ce dernier conflit justement, le président élu a choisi Elise Stefanik
+[748.34s - 751.96s] | SPEAKER_15   | pour devenir ambassadrice des États-Unis auprès des Nations Unies.
+[752.58s - 755.34s] | SPEAKER_15   | Elle représente un soutien très appuyé de l'État d'Israël,
+[755.34s - 761.48s] | SPEAKER_15   | allant même jusqu'à accuser mi-octobre l'ONU de, je cite, « croupir dans l'antisémitisme ».
+[761.48s - 764.10s] | SPEAKER_15   | Élise Stéphanik n'a jamais laissé tomber Donald Trump,
+[764.42s - 766.96s] | SPEAKER_15   | elle n'a jamais reconnu les résultats de l'élection de 2020
+[766.96s - 771.10s] | SPEAKER_15   | et a été l'une des figures de sa campagne en 2024, comme ici en juin dernier.
+[772.04s - 774.40s] | SPEAKER_22   | Le président Trump s'efforce non seulement de gagner,
+[774.50s - 779.44s] | SPEAKER_22   | mais aussi d'apporter le succès au peuple américain en revenant aux politiques efficaces de son premier mandat.
+[779.92s - 783.48s] | SPEAKER_22   | Sécuriser la frontière, libérer l'indépendance énergétique américaine,
+[783.48s - 788.24s] | SPEAKER_22   | défendre le travail acharné des familles qui ont été écrasées par l'inflation de Joe Biden
+[788.24s - 790.82s] | SPEAKER_22   | à cause des milliards de dollars de dépenses inconsidérées.
+[792.32s - 794.86s] | SPEAKER_15   | Parmi ces thèmes chers à Donald Trump, l'immigration.
+[795.46s - 800.18s] | SPEAKER_15   | Il devrait confier ce dossier à Tom Homan, réputé pour tenir une ligne dure sur ce sujet.
+[800.82s - 803.96s] | SPEAKER_15   | Il sera chargé de mettre en application la promesse du candidat
+[803.96s - 809.46s] | SPEAKER_15   | de réaliser la plus grande opération d'expulsion de migrants illégaux de l'histoire des États-Unis.
+[809.84s - 812.60s] | SPEAKER_15   | Autre poste d'envergure, celui concernant l'environnement.
+[812.60s - 815.72s] | SPEAKER_15   | Donald Trump a choisi l'ancien représentant, Lee Zeldin.
+[816.34s - 821.46s] | SPEAKER_07   | Lee Zeldin va s'assurer d'une prise de décision rapide et juste de déréglementation
+[821.46s - 824.76s] | SPEAKER_07   | qui vont permettre de doper la force des entreprises américaines
+[824.76s - 828.20s] | SPEAKER_07   | tout en conservant les plus hautes normes environnementales.
+[829.26s - 832.48s] | SPEAKER_15   | Ces cinq personnes devraient donc rejoindre la nouvelle administration Trump
+[832.48s - 836.16s] | SPEAKER_15   | et Suzy Wiles, tout juste nommée chef de cabinet de Donald Trump.
+[836.78s - 839.04s] | SPEAKER_15   | Des noms censés être validés par les sénateurs,
+[839.04s - 844.04s] | SPEAKER_15   | Mais le futur président américain a déjà annoncé qu'il souhaitait contourner ce processus.
+[845.78s - 850.90s] | SPEAKER_03   | En Russie, la justice vient de condamner à 5 ans et demi de prison ferme une pédiatre,
+[851.48s - 856.70s] | SPEAKER_03   | une femme qui a été accusée par la maire d'un de ses patients d'avoir critiqué la guerre en Ukraine
+[856.70s - 860.40s] | SPEAKER_03   | et l'offensive russe en cours lors d'une consultation.
+[862.47s - 867.51s] | SPEAKER_03   | En Haïti, un avion de ligne à destination de Port-au-Prince a été touché par des tirs à l'atterrissage.
+[867.51s - 870.73s] | SPEAKER_03   | L'appareil a dû être dérouté en République dominicaine voisine.
+[871.13s - 873.25s] | SPEAKER_03   | Une hôtesse de l'air a été légèrement blessée.
+[873.67s - 876.31s] | SPEAKER_03   | C'est dans ce contexte que le nouveau Premier ministre haïtien,
+[876.41s - 880.37s] | SPEAKER_03   | Alix Didier Fissemé, a prêté serment les précisions de Grégory Fontana.
+[881.56s - 884.08s] | SPEAKER_13   | En Haïti, un Premier ministre en chasse à notre.
+[884.22s - 887.72s] | SPEAKER_13   | Et c'est un homme d'affaires, Alix Didier Fissemé, qui a été appelé au secours
+[887.72s - 890.30s] | SPEAKER_13   | pour prendre les rênes d'un pays en plein chaos.
+[890.52s - 893.34s] | SPEAKER_13   | Une cérémonie d'investiture pour le poste de Premier ministre,
+[893.86s - 898.10s] | SPEAKER_13   | organisée en urgence 24 heures après le limogéage de son prédécesseur,
+[898.18s - 904.46s] | SPEAKER_13   | Garry Conny, à qui il a été reproché de s'opposer à plusieurs nominations ministérielles,
+[904.60s - 909.02s] | SPEAKER_13   | dont les portefeuilles très sensibles de la Défense ou bien de la Justice.
+[909.20s - 914.52s] | SPEAKER_13   | Limogé, cinq mois après sa nomination par le Conseil présidentiel de transition.
+[915.06s - 920.66s] | SPEAKER_10   | Nous avons opté pour des changements au niveau du gouvernement sur la base de l'expérience des derniers mois.
+[921.66s - 924.32s] | SPEAKER_10   | Il n'y a pas eu que des difficultés et des obstacles.
+[924.32s - 928.70s] | SPEAKER_10   | Nous avons franchi des étapes importantes avec le Premier ministre Kony
+[928.70s - 932.52s] | SPEAKER_10   | et je salue son courage et sa détermination.
+[932.78s - 934.66s] | SPEAKER_13   | Haïti, où l'histoire d'une crise sans fin.
+[934.88s - 937.80s] | SPEAKER_13   | Le pays est gangréné par la violence des gangs armés
+[937.80s - 940.26s] | SPEAKER_13   | qui font régner la terreur sur cette île des Caraïbes.
+[940.82s - 944.28s] | SPEAKER_13   | Ils contrôlent 80% de la capitale Port-au-Prince.
+[944.88s - 948.90s] | SPEAKER_13   | L'ONU va jusqu'à qualifier la situation de cataclysmique.
+[949.02s - 952.12s] | SPEAKER_13   | Si le rétablissement de la sécurité reste la priorité des priorités,
+[952.12s - 965.34s] | SPEAKER_13   | Les dossiers sont encore très nombreux sur le bureau du nouveau Premier ministre, dans un pays où près de 5 millions d'habitants, soit près de la moitié de la population, souffrent d'insécurité alimentaire aiguë.
+[965.34s - 973.98s] | SPEAKER_05   | Mon gouvernement aura pour beau sol la transparence et la bonne gouvernance dans la gestion des affaires publiques.
+[975.06s - 985.32s] | SPEAKER_05   | Nous travaillerons à la cohésion sociale, conditions nécessaires au rétablissement de l'État et à la réalisation d'élections inclusives.
+[985.70s - 992.40s] | SPEAKER_13   | Rétablir la paix pour pouvoir enfin organiser des élections alors qu'Haïti est privé de président depuis maintenant trois ans.
+[993.68s - 998.24s] | SPEAKER_03   | Partons à présent en Inde où s'est ouvert aujourd'hui un procès très attendu, très médiatique aussi.
+[998.48s - 1004.76s] | SPEAKER_03   | Un homme accusé d'avoir violé puis tué une interne en médecine comparé devant un tribunal de l'état du Bengale occidental.
+[1005.38s - 1009.50s] | SPEAKER_03   | La jeune femme âgée de 31 ans avait été retrouvée morte le 9 août dans un amphithéâtre.
+[1009.88s - 1014.80s] | SPEAKER_03   | Un double crime qui a suscité une vague d'indignation et des manifestations de colère à travers l'Inde.
+[1015.40s - 1016.64s] | SPEAKER_03   | Les précisions de Luc Hortel.
+[1016.64s - 1028.81s] | SPEAKER_18   | A l'intérieur de ce fourgon cellulaire, le principal suspect, un volontaire civique auprès de la police qui, depuis son arrestation le 9 août dernier, ne cesse de clamer son innocence.
+[1029.49s - 1036.91s] | SPEAKER_18   | Le viol puis le meurtre d'une jeune médecin de 22 ans, ce n'est pas lui, crie-t-il au journaliste présent avant de rejoindre le box des accusés.
+[1038.84s - 1045.34s] | SPEAKER_18   | Je vous dis que c'est l'ancien commissaire de police de Calcutta qui a organisé le viol et le meurtre du médecin et il m'a piégé.
+[1046.04s - 1050.14s] | SPEAKER_18   | À Calcutta, comme dans le reste du pays, l'affaire provoque colère et indignation,
+[1050.48s - 1054.08s] | SPEAKER_18   | avec des rassemblements réguliers de plusieurs dizaines de milliers de personnes,
+[1054.50s - 1056.86s] | SPEAKER_18   | parfois très violents, pour réclamer justice,
+[1057.40s - 1061.28s] | SPEAKER_18   | après la découverte en août dernier du corps mutilé de la jeune interne
+[1061.28s - 1063.78s] | SPEAKER_18   | dans le centre hospitalier universitaire de la ville.
+[1064.72s - 1069.24s] | SPEAKER_10   | D'autant que l'enquête suscite de nombreux doutes,
+[1069.48s - 1071.70s] | SPEAKER_18   | un seul et unique suspect est aujourd'hui jugé,
+[1071.70s - 1075.46s] | SPEAKER_18   | avec pour seul élément de preuve la découverte sur les lieux du crime
+[1075.46s - 1078.30s] | SPEAKER_18   | d'une oreillette de téléphone portable lui appartenant.
+[1078.94s - 1083.04s] | SPEAKER_18   | Une seule arrestation pour un crime qui semble avoir été commis par plusieurs personnes.
+[1086.49s - 1089.95s] | SPEAKER_18   | Plus largement, c'est la complicité ou le laxisme des forces de l'ordre
+[1089.95s - 1094.59s] | SPEAKER_18   | dans les violences faites aux femmes qui est une nouvelle fois pointé du doigt à travers ce procès.
+[1095.25s - 1096.33s] | SPEAKER_18   | Tout cela doit cesser.
+[1096.73s - 1102.59s] | SPEAKER_18   | Les sanctions doivent être exemplaires, déclaré en août dernier le Premier ministre indien dans un pays révolté.
+[1104.44s - 1107.94s] | SPEAKER_17   | Les crimes contre les femmes doivent faire l'objet d'une enquête rapide.
+[1111.42s - 1116.16s] | SPEAKER_17   | Les comportements monstrueux à l'égard des femmes doivent être sévèrement et rapidement punis.
+[1117.40s - 1120.96s] | SPEAKER_17   | C'est essentiel pour créer la dissuasion et la confiance dans la société.
+[1121.89s - 1125.69s] | SPEAKER_17   | Les violences sexuelles à l'encontre des femmes sont très répandues en Inde,
+[1125.69s - 1131.45s] | SPEAKER_18   | qui comptabilisent en moyenne 90 viols par jour, sachant que beaucoup ne sont jamais signalés.
+[1133.09s - 1137.23s] | SPEAKER_03   | J-5 avant les législatives anticipées au Sénégal, le vote a lieu dimanche.
+[1137.23s - 1144.33s] | SPEAKER_03   | Près de 7,5 millions d'électeurs vont devoir choisir les 165 députés qui composent l'Assemblée nationale pour le parti au pouvoir.
+[1144.59s - 1148.39s] | SPEAKER_03   | Un objectif, obtenir une majorité pour appliquer son programme.
+[1148.85s - 1155.11s] | SPEAKER_03   | Notre correspondant à Dakar, Clément Bonnero, a rencontré des partisans du PASTEF, le parti au pouvoir, pour savoir quel était leur état d'esprit.
+[1155.57s - 1156.49s] | SPEAKER_03   | Voici son reportage.
+[1157.77s - 1162.35s] | SPEAKER_16   | Comme chaque semaine, le collectif New Lank se réunit pour discuter de l'actualité.
+[1162.95s - 1166.19s] | SPEAKER_16   | Né de la lutte contre la hausse des prix de l'électricité en 2019,
+[1166.81s - 1171.11s] | SPEAKER_16   | il s'est battu aux côtés du parti au pouvoir pour un Sénégal souverain et plus juste.
+[1171.69s - 1176.85s] | SPEAKER_16   | Mais huit mois après l'élection de Bassirou Diomayfaye, certains de ses membres s'interrogent.
+[1176.85s - 1183.59s] | SPEAKER_12   | C'est comme par exemple les questions de souveraineté monétaire, les questions de souveraineté militaire en fait.
+[1183.73s - 1185.71s] | SPEAKER_12   | Nous n'avons toujours pas encore tranché sur ces questions.
+[1185.81s - 1189.43s] | SPEAKER_09   | Le régime actuel vient de faire atteindre 8 millions de dollars.
+[1189.43s - 1192.47s] | SPEAKER_09   | Mais c'est lui qui nous a dit qu'il ne nous donne pas huit mois, donne-moi deux mois.
+[1192.73s - 1197.57s] | SPEAKER_09   | On constate le premier ministre, Ousmane Sonko, il se croit jusque-là être un opposant.
+[1197.97s - 1200.99s] | SPEAKER_16   | Engagement non tenu, lenteur des réformes.
+[1201.47s - 1206.43s] | SPEAKER_16   | Pour le coordonnateur général de Niolang, la rupture tant promise n'est toujours pas confirmée.
+[1206.77s - 1211.01s] | SPEAKER_09   | Il y a certaines questions qui ne peuvent même pas attendre l'Assemblée nationale.
+[1211.01s - 1215.65s] | SPEAKER_09   | L'appel à la candidature, mon frère, la suivi de la baisse des données, ça ne peut pas attendre.
+[1215.65s - 1221.39s] | SPEAKER_09   | Nous voyons des choses bien, mais nous voyons des choses qu'ils pouvaient faire et qu'ils ne l'ont pas fait.
+[1222.25s - 1228.95s] | SPEAKER_16   | Répondre aux doutes des électeurs et gagner une nouvelle fois leur confiance, c'est l'un des défis de PASTEF pendant cette campagne.
+[1229.51s - 1235.91s] | SPEAKER_16   | En plus des caravanes organisées à travers le pays, les militants multiplient les opérations de porte à porte, comme ici à Anne.
+[1236.39s - 1242.09s] | SPEAKER_16   | Dans ce quartier situé en bordure de l'océan, de nombreux pêcheurs attendent toujours une solution à leurs problèmes.
+[1242.09s - 1246.41s] | SPEAKER_14   | « Il n'y a pas assez de poissons, mais tout le monde se renvoie la balle.
+[1246.79s - 1250.13s] | SPEAKER_14   | Certains nous accusent, nous, d'autres disent que c'est la faute des bateaux étrangers.
+[1250.57s - 1254.35s] | SPEAKER_21   | Personne ne fait rien. »
+[1254.35s - 1255.99s] | SPEAKER_11   | « Ce que vous dites, c'est tellement important.
+[1256.61s - 1259.71s] | SPEAKER_11   | Il faut une proposition de loi à l'Assemblée pour revoir les accords de pêche.
+[1260.03s - 1263.69s] | SPEAKER_11   | Et il n'y a qu'avec une majorité qu'on pourra faire ça. »
+[1263.69s - 1269.81s] | SPEAKER_16   | Face à chaque électeur, Mamadou Dien, candidat départemental à Dakar, met l'accent sur la pédagogie.
+[1269.81s - 1275.65s] | SPEAKER_21   | Nous les répondons de sorte qu'ils tiennent compte de la réalité de l'État.
+[1276.61s - 1283.01s] | SPEAKER_21   | Un État ne peut pas venir en moins d'un an, avoir une baguette magique et changer tout en un clic.
+[1283.41s - 1284.39s] | SPEAKER_21   | Ça, c'est impossible.
+[1284.75s - 1290.73s] | SPEAKER_16   | Un appel à la patience, d'autant que le parti au pouvoir affirme avoir trouvé le Sénégal dans un état critique.
+[1291.57s - 1295.09s] | SPEAKER_19   | Il y a eu un temps où il fallait faire les évaluations, cela a été fait.
+[1295.09s - 1301.45s] | SPEAKER_19   | D'ailleurs, vous avez vu ce qu'on a pu prouver au Sénégalais, cette faillite énorme des finances publiques.
+[1301.77s - 1305.13s] | SPEAKER_19   | Ensuite, il y a ce projet politique qui a été élaboré et présenté au Sénégalais.
+[1305.55s - 1312.31s] | SPEAKER_19   | Les promesses seront tenues. Il nous faut simplement ce nouveau levier ou ce levier supplémentaire de l'Assemblée nationale pour les grandes réformes attendues.
+[1312.73s - 1318.43s] | SPEAKER_16   | Pour obtenir une majorité, Pastel devra remporter 83 sièges à l'Assemblée nationale le 17 novembre.
+[1318.85s - 1321.07s] | SPEAKER_16   | En 2022, il en avait obtenu 26.
+[1321.07s - 1325.35s] | SPEAKER_03   | – Place à l'actualité économique avec Demet Korkmaz.
+[1325.47s - 1328.57s] | SPEAKER_03   | On se retrouve juste après pour la deuxième partie de 64 minutes.
+[1328.81s - 1330.21s] | SPEAKER_03   | Restez avec nous sur TV5MONDE.
+[1330.63s - 1348.98s] | SPEAKER_01   | – On ouvre ce journal sur le Web Summit de Lisbonne.
+[1349.24s - 1352.40s] | SPEAKER_01   | Pharrell Williams a donné le coup d'envoi de ce Davos des geeks.
+[1352.80s - 1356.58s] | SPEAKER_01   | Il fait partie de la longue liste des célébrités attendues dans la capitale portugaise.
+[1356.94s - 1360.34s] | SPEAKER_01   | Durant trois jours, 3000 start-up, essentiellement dans l'intelligence artificielle,
+[1361.00s - 1362.30s] | SPEAKER_01   | vont présenter leurs innovations.
+[1362.70s - 1365.78s] | SPEAKER_01   | Le chanteur américain est venu lui présenter sa nouvelle structure.
+[1365.78s - 1368.82s] | SPEAKER_01   | destinée à accompagner les jeunes entrepreneurs noirs.
+[1372.10s - 1377.10s] | SPEAKER_02   | Nous avons donc créé Black Ambition pour encourager les idées de personnes noires et métisses
+[1377.10s - 1378.82s] | SPEAKER_02   | et mettre en place un mentorat.
+[1379.18s - 1381.28s] | SPEAKER_02   | Vous savez, un échauffe-audage autour des entreprises
+[1381.28s - 1385.22s] | SPEAKER_02   | pour leur apprendre à construire leur entreprise, à construire leur start-up.
+[1390.50s - 1393.38s] | SPEAKER_02   | Et souvent, comme vous le savez, vous êtes toujours en train d'essayer,
+[1393.38s - 1397.36s] | SPEAKER_02   | Et vous êtes en train de rivaliser pour obtenir un siège à la table.
+[1397.68s - 1402.88s] | SPEAKER_02   | Notre philosophie est que si vous construisez votre propre table, vous pouvez y inviter qui vous voulez.
+[1404.24s - 1407.96s] | SPEAKER_01   | Et depuis l'élection de Donald Trump, le bitcoin ne cesse de grimper.
+[1408.08s - 1411.26s] | SPEAKER_01   | La crypto-monnaie a pris 30% en une semaine.
+[1411.48s - 1415.72s] | SPEAKER_01   | Et ce mardi, le bitcoin s'est approché d'un record de 90 000 dollars.
+[1416.24s - 1420.40s] | SPEAKER_01   | En revanche, la guerre commerciale à venir fait chuter l'euro et le yuan.
+[1420.40s - 1427.64s] | SPEAKER_01   | Les investisseurs sont encore dans l'attente des nominations de la future administration américaine afin d'ajuster leur prise de position.
+[1428.38s - 1433.88s] | SPEAKER_01   | Après des négociations serrées, Lufthansa et Ita Airways sont parvenus à surmonter leur divergence.
+[1434.18s - 1437.32s] | SPEAKER_01   | Il a fallu se mettre d'accord sur le prix final de cession.
+[1437.80s - 1447.08s] | SPEAKER_01   | Lufthansa va acquérir dans un premier temps 41% de la compagnie publique italienne pour 325 millions d'euros, avec l'option de monter à 100% à moyen terme.
+[1447.08s - 1451.04s] | SPEAKER_01   | Et puis, il a fallu aussi trouver des garanties pour le maintien de la concurrence.
+[1451.20s - 1457.82s] | SPEAKER_01   | Et ça, c'est pour Bruxelles qui réclame aux deux compagnies des restrictions sur certaines destinations pour donner son feu vert.
+[1458.82s - 1462.78s] | SPEAKER_01   | Le nouveau furtif chinois était très très attendu par les experts.
+[1462.94s - 1469.46s] | SPEAKER_01   | Eh bien, le voilà qui voltige dans le ciel du Airshow China, le salon de l'aéronautique organisé tous les deux ans à Zhuhai.
+[1469.46s - 1476.52s] | SPEAKER_01   | Le J-35A est décrit comme un furtif polyvalent de taille moyenne, très semblable au F-35 américain.
+[1476.90s - 1481.32s] | SPEAKER_01   | Son dévoilement est le signe que le chasseur arrive bientôt à ses derniers vols d'essai.
+[1481.54s - 1488.58s] | SPEAKER_01   | Et lorsqu'il sera opérationnel, la Chine sera le deuxième pays au monde à détenir deux furtifs en action après les États-Unis.
+[1490.16s - 1494.26s] | SPEAKER_01   | Cette compétition entre les deux puissances va aussi se manifester au Pérou,
+[1494.26s - 1500.20s] | SPEAKER_01   | qui accueille cette semaine le sommet de l'APEC, la coopération économique des pays de l'Asie-Pacifique.
+[1500.54s - 1507.44s] | SPEAKER_01   | Pékin va profiter de ce forum pour inaugurer un gigantesque port de marchandises à 80 km au nord de la capitale.
+[1507.74s - 1516.40s] | SPEAKER_01   | Un port à 4 quais où près de 1500 ouvriers ont travaillé 24h sur 24 depuis 2021 pour faire sortir de terre ce mastodonte
+[1516.40s - 1520.14s] | SPEAKER_01   | qui symbolise à lui tout seul le recul de l'influence américaine.
+[1520.50s - 1525.54s] | SPEAKER_01   | Shanghai, qui est le premier port chinois en Amérique du Sud, sera la porte d'entrée des produits made in China.
+[1526.00s - 1532.18s] | SPEAKER_01   | Le port va accueillir des géants des mers de plus de 400 mètres de long, capables de transporter jusqu'à 24 000 conteneurs.
+[1532.62s - 1536.64s] | SPEAKER_01   | Le Pérou met sur un flux d'un million de navires par an.
+[1536.64s - 1544.32s] | SPEAKER_01   | Quant à la Chine, elle espère bien écouler ses voitures électriques qui sont maintenant taxées à 100% en Amérique du Nord et jusqu'à 35% en Europe.
+[1544.84s - 1548.20s] | SPEAKER_01   | Voilà, c'est la fin de ce journal de l'éco. Très bonne suite de programme à vous tous.
+[1551.90s - 1581.88s] | UNKNOWN      | Sous-titrage ST' 501

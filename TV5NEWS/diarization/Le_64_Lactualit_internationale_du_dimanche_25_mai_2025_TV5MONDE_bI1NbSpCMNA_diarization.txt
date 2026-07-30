@@ -1,0 +1,341 @@
+INTERVALLE           | LOCUTEUR     | TEXTE
+----------------------------------------------------------------------------------------------------
+[000.22s - 004.30s] | SPEAKER_08   | Vous regardez 64 minutes, bienvenue sur TV5MONDE.
+[004.56s - 012.00s] | SPEAKER_08   | Nouvelle frappe sur Gaza, nouvelle victime, l'Espagne qui milite pour accentuer la pression internationale sur Israël.
+[012.42s - 014.50s] | SPEAKER_08   | Est-ce que cela peut changer la donne ?
+[014.50s - 019.22s] | SPEAKER_08   | Le journaliste palestinien Rami Aboujamous témoignera en direct de Gaza ville.
+[019.58s - 025.34s] | SPEAKER_08   | Et Elie Barnavi, historien, ancien diplomate, figure de la gauche israélienne, est notre invité.
+[025.58s - 028.20s] | SPEAKER_08   | Un peu de musique pour ne pas désespérer.
+[028.20s - 034.60s] | SPEAKER_08   | Avec un duo solaire, Dje Djoa et le lieutenant Nicholson viennent nous présenter leur dernier album, Danse divine.
+[035.00s - 038.80s] | SPEAKER_08   | Ils nous préparent même une petite surprise. 64 minutes, c'est parti.
+[048.48s - 053.80s] | SPEAKER_08   | L'Ukraine, encore une fois attaquée dans la nuit. Des centaines de drones et de missiles se sont abattus sur le pays.
+[054.06s - 056.46s] | SPEAKER_08   | Il y a au moins 12 morts et des dizaines de blessés.
+[056.84s - 061.48s] | SPEAKER_08   | Une attaque massive suivie d'un échange de 303 prisonniers russes et ukrainiens.
+[061.82s - 064.20s] | SPEAKER_08   | La troisième phase de cet échange est terminée.
+[064.20s - 071.52s] | SPEAKER_08   | Le sacre de Jafar Panaï à Cannes, le réalisateur et dissident iranien a reçu la palme d'or.
+[071.84s - 074.76s] | SPEAKER_08   | Un discours engagé, une détermination sans faille.
+[075.14s - 077.40s] | SPEAKER_08   | Il va rentrer dans son pays malgré les risques.
+[077.86s - 079.54s] | SPEAKER_08   | Téhéran réagit à l'instant.
+[079.84s - 081.42s] | SPEAKER_08   | Page spéciale dans ce journal.
+[082.44s - 089.20s] | SPEAKER_08   | C'était il y a 5 ans, jour pour jour, George Floyd mourait asphyxié lors de son arrestation aux Etats-Unis.
+[089.60s - 093.42s] | SPEAKER_08   | Une vaste mobilisation s'en était suivie avec l'émergence d'un mouvement citoyen.
+[093.42s - 095.30s] | SPEAKER_08   | citoyen, Black Lives Matter.
+[095.64s - 097.12s] | SPEAKER_08   | Qu'en est-il aujourd'hui ?
+[097.12s - 100.32s] | SPEAKER_08   | Marjorie Payon, spécialiste des Etats-Unis, est notre invitée.
+[103.76s - 106.88s] | SPEAKER_08   | Au moins 22 morts, dont des femmes et des enfants.
+[107.00s - 110.14s] | SPEAKER_08   | Le décompte macabre des victimes se poursuit à Gaza.
+[110.58s - 113.38s] | SPEAKER_08   | Un bilan donné par la défense civile palestinienne.
+[113.76s - 116.26s] | SPEAKER_08   | Israël poursuit son offensive dans l'enclave.
+[116.62s - 119.90s] | SPEAKER_08   | Des frappes qui laissent derrière elle un paysage de désolation.
+[120.16s - 120.56s] | SPEAKER_08   | Fanny Noir.
+[122.85s - 124.79s] | SPEAKER_06   | Au milieu des décombres encore fumants,
+[124.79s - 127.31s] | SPEAKER_06   | les secouristes cherchent le moindre signe de vie.
+[128.12s - 134.03s] | SPEAKER_06   | Il y a-t-il des survivants ? Il y a quelqu'un ?
+[134.03s - 137.39s] | SPEAKER_06   | Mais la frappe d'une extrême violence ne leur a laissé aucune chance.
+[138.33s - 146.41s] | SPEAKER_06   | Dans ces sacs blancs, les corps de neuf enfants issus d'une même fratrie, tués ce vendredi par des frappes israéliennes selon la défense civile palestinienne.
+[148.20s - 153.24s] | SPEAKER_06   | Neuf enfants d'un couple de médecins palestiniens que l'on voit sur ces photos partagées par la famille.
+[154.04s - 156.90s] | SPEAKER_06   | Sur l'une d'elles, Hamdi Al-Najjar, le père de famille.
+[157.52s - 162.32s] | SPEAKER_06   | Présent lui aussi au moment de la frappe, il a été transporté à l'hôpital Nasser dans un état critique.
+[162.90s - 166.38s] | SPEAKER_06   | Tout comme le seul enfant survivant de la fratrie, Adam, 10 ans.
+[169.70s - 174.52s] | SPEAKER_14   | La femme de mon oncle, la docteure Allah Amir Al-Najjar, est pédiatre.
+[175.10s - 176.10s] | SPEAKER_14   | Elle soigne les enfants.
+[177.50s - 181.64s] | SPEAKER_14   | Et en un instant, ses filles et ses fils sont morts entre ses mains.
+[183.24s - 187.86s] | SPEAKER_06   | La mère, elle, était de service à l'hôpital au moment de la frappe.
+[188.30s - 189.90s] | SPEAKER_06   | Elle a immédiatement couru chez elle.
+[191.86s - 195.18s] | SPEAKER_03   | L'un des agents de la défense civile me tendait l'un des corps.
+[195.84s - 198.92s] | SPEAKER_03   | Allah, qui se tenait à côté de moi, a reconnu son enfant.
+[200.12s - 201.84s] | SPEAKER_03   | Elle m'a dit, c'est rival, donnez-la-moi.
+[202.34s - 204.00s] | SPEAKER_03   | Comme si sa fille était encore en vie.
+[205.10s - 206.70s] | SPEAKER_03   | Elle a demandé à la prendre dans ses bras.
+[206.96s - 209.58s] | SPEAKER_03   | Vous voyez, elle voulait la prendre dans ses bras,
+[209.96s - 212.36s] | SPEAKER_03   | oubliant que sa fille avait été brûlée sous ses yeux.
+[213.24s - 218.62s] | SPEAKER_06   | L'armée israélienne a indiqué que la frappe faisait l'objet d'un examen,
+[219.06s - 226.82s] | SPEAKER_06   | tout en affirmant avoir éliminé des terroristes et démantelé des infrastructures terroristes ces dernières 48 heures dans la bande de Gaza.
+[227.90s - 232.08s] | SPEAKER_08   | L'Espagne qui se mobilise pour Gaza, le groupe de Madrid, se réunit ce dimanche.
+[232.08s - 236.08s] | SPEAKER_08   | Une vingtaine de pays ont répondu à l'invitation du gouvernement espagnol.
+[236.44s - 239.62s] | SPEAKER_08   | Henri Delaguerrie, bonsoir, vous êtes notre correspondant à Madrid.
+[239.62s - 243.98s] | SPEAKER_08   | L'objectif est clair, l'Espagne veut accentuer la pression sur Israël.
+[246.45s - 254.17s] | SPEAKER_16   | Oui, effectivement, et il faut noter ce soir parmi les 20 États présents à Madrid, des pays européens et des pays du Proche-Orient,
+[254.27s - 261.09s] | SPEAKER_16   | il y a la France, l'Allemagne et l'Italie, trois pays qui n'ont pas toujours été aussi critiques vis-à-vis d'Israël que l'Espagne.
+[261.17s - 265.73s] | SPEAKER_16   | Et leur présence donne plus de poids à cette conférence internationale.
+[265.73s - 274.17s] | SPEAKER_16   | Vous l'avez dit, l'Espagne veut faire plier Benjamin Netanyahou et veut l'obliger à mettre fin à son offensive militaire sur la bande de Gaza.
+[274.77s - 278.65s] | SPEAKER_16   | Le gouvernement espagnol plaide pour une solution à deux États.
+[279.05s - 285.49s] | SPEAKER_16   | 150 pays ont reconnu l'État de Palestine, parmi lesquels l'Espagne il y a un an.
+[285.63s - 290.13s] | SPEAKER_16   | Le gouvernement espagnol appelle notamment ses homologues européens à faire de même.
+[290.13s - 297.63s] | SPEAKER_16   | L'Espagne qui réclame également des sanctions contre Israël et un embargo sur la vente d'armes à destination d'Israël.
+[298.05s - 302.31s] | SPEAKER_16   | Des positions qui ne sont pas exprimées de cette façon par l'Allemagne, l'Italie et la France.
+[302.45s - 307.13s] | SPEAKER_16   | Mais le gouvernement socialiste de Pedro Sánchez espère convaincre ses partenaires européens.
+[308.13s - 313.99s] | SPEAKER_16   | En tout cas, cette réunion qui se tient à l'instant, elle aboutira sans doute au moins à un point d'accord.
+[313.99s - 322.35s] | SPEAKER_16   | Tous les États membres présents à Madrid sont d'accord sur le fait qu'Israël ne doit pas bloquer l'entrée de l'aide humanitaire dans la bande de Gaza.
+[322.71s - 327.49s] | SPEAKER_08   | Henri Delaguerrie en direct de Madrid. Merci à suivre, vous le savez, notre grand angle.
+[327.89s - 332.93s] | SPEAKER_08   | Nous serons en direct de Gaza Ville et Elie Barnaville, figure de la gauche israélienne, est notre invité.
+[333.61s - 340.53s] | SPEAKER_08   | La pression internationale sur la Russie, cette fois, doit être plus forte, assure la chef de la diplomatie européenne, Kajakalas.
+[340.53s - 348.67s] | SPEAKER_08   | C'est aussi le message lancé par Volodymyr Zelensky alors que son pays, vous le voyez, vient de vivre une deuxième nuit sous les drones et autres missiles russes.
+[349.03s - 354.37s] | SPEAKER_08   | Kiev a encore une fois été ciblée. Au moins 12 personnes ont été tuées dans ces frappes.
+[355.21s - 359.21s] | SPEAKER_08   | Et dans le même temps, les échanges de prisonniers entre Kiev et Moscou se sont poursuivis.
+[359.53s - 361.61s] | SPEAKER_08   | 303 personnes échangées dans chaque camp.
+[362.13s - 366.65s] | SPEAKER_08   | C'est la troisième et dernière phase d'un échange record de prisonniers entre les deux pays.
+[367.03s - 369.69s] | SPEAKER_08   | Accord qui prévoyait 1000 pour 1000.
+[371.42s - 375.98s] | SPEAKER_08   | On vote ce dimanche au Venezuela, un scrutin boycotté par une grande partie de l'opposition.
+[376.58s - 385.06s] | SPEAKER_08   | Et sous haute sécurité, le pouvoir devrait en sortir renforcé alors que la réélection du président Nicolas Maduro reste vivement contestée.
+[385.36s - 391.18s] | SPEAKER_08   | Des figures de l'opposition ont été arrêtées, le contexte est électrique. On voit tout cela avec Grégory Fontana.
+[391.72s - 397.50s] | SPEAKER_10   | Si vous regardez cette vidéo, c'est parce que j'ai été arrêté, kidnappé par la dictature de Nicolas Maduro.
+[398.02s - 402.58s] | SPEAKER_10   | Cet opposant emblématique incarne à lui seul le climat dans lequel se déroule ce scrutin.
+[403.14s - 411.56s] | SPEAKER_10   | Interpellé à l'avant-veille de l'ouverture des bureaux de vote, le ministre de l'Intérieur l'accusait dans la foulée d'être lié à un réseau qualifié de terroriste,
+[411.94s - 413.94s] | SPEAKER_10   | cherchant à saboter les élections.
+[413.94s - 422.54s] | SPEAKER_10   | L'occasion pour le président Nicolas Maduro, dont la réélection il y a dix mois est vivement contestée, de chauffer à blanc ses partisans.
+[423.04s - 424.44s] | SPEAKER_10   | C'était lors de son dernier meeting.
+[424.44s - 434.32s] | SPEAKER_03   | Le fascisme agonisant a tenté de faire venir des mercenaires.
+[434.32s - 442.32s] | SPEAKER_03   | Et aujourd'hui, nous avons déjà capturé plus de 50 d'entre eux qui étaient venus pour poser des bombes ou lancer des attaques violentes dans le pays.
+[443.52s - 448.34s] | SPEAKER_10   | Des mercenaires censés venir de la Colombie voisine. Résultat, la frontière est depuis fermée.
+[448.50s - 455.04s] | SPEAKER_10   | Les vols suspens du 400 000 membres des forces de sécurité sont mobilisés sur l'ensemble du Venezuela
+[455.04s - 461.50s] | SPEAKER_10   | à l'occasion de ce scrutin, dont les candidats du parti présidentiel font figure de grands favoris dans les sondages,
+[461.96s - 469.60s] | SPEAKER_10   | face à une opposition désunie qui alterne entre boycott des élections et voter coûte que coûte, même si tout semble perdu d'avance.
+[471.62s - 478.18s] | SPEAKER_09   | Les gens sont plus que découragés, ils sont fatigués, mais nous continuons d'avancer, nous devons lutter.
+[479.34s - 482.66s] | SPEAKER_10   | Dans ce pays à l'économie exsangue, aux inégalités criantes,
+[482.74s - 485.82s] | SPEAKER_10   | qui dispose pourtant des plus grandes réserves de pétrole au monde,
+[486.46s - 492.80s] | SPEAKER_10   | eh bien inflation, chômage, violences endémiques font que bon nombre d'électeurs ne croient plus du tout en la politique.
+[494.32s - 496.28s] | SPEAKER_14   | Je ne suis pas du tout au courant des élections.
+[496.52s - 500.68s] | SPEAKER_14   | Ce n'est qu'hier, à cause des embouteillages, que j'ai réalisé que la campagne était terminée.
+[501.30s - 504.40s] | SPEAKER_10   | Des élections législatives et régionales au pas de charge,
+[504.60s - 507.68s] | SPEAKER_10   | dans la foulée d'une réélection vivement critiquée,
+[507.68s - 515.64s] | SPEAKER_10   | dont la prochaine étape annoncée doit être une réforme de la Constitution, soumise à référendum, toujours dans ce même climat.
+[516.94s - 521.20s] | SPEAKER_08   | Sa mort avait choqué le monde entier et entraîné une forte mobilisation aux Etats-Unis.
+[521.40s - 525.08s] | SPEAKER_08   | Il y a cinq ans, George Floyd mourait, asphyxié par un policier blanc.
+[525.56s - 529.46s] | SPEAKER_08   | Cet Afro-Américain est devenu un symbole des brutalités policières sur la communauté noire.
+[529.92s - 532.46s] | SPEAKER_08   | Un hommage a eu lieu à Minneapolis. Le récit de l'Oubureau.
+[532.46s - 540.16s] | SPEAKER_04   | Un nom, un visage, un souffle brisé.
+[540.72s - 543.76s] | SPEAKER_13   | Cinq ans après, l'émotion est toujours intacte à Minneapolis.
+[544.58s - 549.88s] | SPEAKER_13   | C'est ici, sur cette place devenue un symbole, que George Floyd a prononcé ses derniers mots
+[549.88s - 555.28s] | SPEAKER_13   | « I can't breathe », « je ne peux pas respirer » avant de mourir étouffé sous le genou d'un policier américain.
+[555.90s - 560.20s] | SPEAKER_13   | Des mots gravés dans les mémoires, dont l'écho résonne encore aujourd'hui dans le monde entier
+[560.20s - 563.50s] | SPEAKER_13   | et plus que jamais pour sa famille venue lui rendre hommage.
+[564.54s - 579.50s] | SPEAKER_12   | C'est si proche et si lointain à la fois. Mais rien que de voir les gens, surtout dans ce climat politique, qui continue à venir, cela montre combien ce changement a vraiment touché le cœur des gens.
+[581.84s - 586.16s] | SPEAKER_13   | Et c'est peu dire combien la mort de George Floyd a bouleversé l'Amérique.
+[586.90s - 592.39s] | SPEAKER_13   | Elle a déclenché l'une des plus grandes mobilisations de l'histoire du pays
+[592.39s - 597.87s] | SPEAKER_13   | sur les pas du mouvement Black Lives Matter contre les violences policières et le racisme systémique.
+[598.41s - 602.35s] | SPEAKER_13   | Mais aujourd'hui, pour beaucoup d'Américains, cette dynamique s'est essoufflée.
+[602.91s - 606.73s] | SPEAKER_13   | Le mouvement a perdu en ampleur et les inégalités restent profondément ancrées.
+[607.27s - 610.33s] | SPEAKER_09   | On a eu l'impression pour la première fois à l'époque,
+[611.05s - 615.29s] | SPEAKER_09   | notamment au sein des communautés noires américaines et plus particulièrement à Minneapolis,
+[615.29s - 621.23s] | SPEAKER_09   | qu'il semblait y avoir une volonté sincère des institutions pour tenter de remédier aux inégalités.
+[621.71s - 627.19s] | SPEAKER_09   | Je m'en voudrais de ne pas vous dire que lorsque je discute avec des membres de la communauté noire et des familles,
+[627.67s - 631.39s] | SPEAKER_09   | beaucoup ont le sentiment que ces promesses initiales sonnent creux aujourd'hui.
+[632.39s - 635.03s] | SPEAKER_13   | Des promesses fragilisées aussi par Donald Trump.
+[635.57s - 641.07s] | SPEAKER_13   | Avec son retour au pouvoir, le ministère de la Justice a mis fin à toutes les enquêtes liées aux droits civiques.
+[641.07s - 645.45s] | SPEAKER_13   | Les initiatives en faveur de la diversité ont également été stoppées.
+[646.11s - 653.37s] | SPEAKER_02   | Cette semaine, je mettrai fin à la politique gouvernementale qui vise à intégrer la race et le genre dans tous les aspects de la vie publique et privée.
+[654.55s - 661.77s] | SPEAKER_13   | Et certains soutiens du président ont même appelé à Amnistie Derek Chauvin, le policier condamné à 22 ans de prison pour avoir tué George Floyd.
+[662.41s - 666.15s] | SPEAKER_13   | Si les réformes promises n'ont pas tout abouti, l'espoir demeure.
+[666.15s - 672.89s] | SPEAKER_13   | Pour des millions d'Américains, le mouvement continue de vivre et de faire évoluer le débat sur l'injustice raciale aux Etats-Unis.
+[674.78s - 678.56s] | SPEAKER_08   | Black Lives Matter, que reste-t-il de ce mouvement ? Bienvenue Marjorie Payon.
+[678.72s - 679.26s] | SPEAKER_08   | Bonjour Estelle.
+[679.34s - 681.74s] | SPEAKER_08   | Vous êtes journaliste, spécialiste des Etats-Unis.
+[681.92s - 686.66s] | SPEAKER_08   | Alors cette fresque que l'on vient de voir, elle a disparu, elle n'est plus à Washington.
+[687.08s - 688.86s] | SPEAKER_05   | C'est vraiment un symbole fort ?
+[688.86s - 695.74s] | SPEAKER_05   | C'est un symbole extrêmement fort, d'abord parce que c'était des inscriptions qui étaient écrites à quelques mètres près de Pennsylvania Avenue.
+[695.74s - 698.48s] | SPEAKER_05   | Vous le savez, c'est là où se trouve la Maison-Blanche à Washington.
+[699.06s - 705.32s] | SPEAKER_05   | Et une des premières décisions de l'administration Trump en arrivant à nouveau au pouvoir en janvier dernier,
+[705.44s - 711.42s] | SPEAKER_05   | ça a été de programmer finalement le fait d'enlever ses inscriptions sur les pavés de Washington.
+[711.88s - 714.04s] | SPEAKER_05   | Et ça s'est fait le 10 mars dernier.
+[714.58s - 722.16s] | SPEAKER_05   | Donc finalement, une quelque part, je vais dire presque, personne ne s'en est vraiment aperçu,
+[722.28s - 724.04s] | SPEAKER_05   | même la maire de Washington à ce moment-là.
+[724.04s - 724.92s] | SPEAKER_05   | Qui est démocrate.
+[724.92s - 725.70s] | SPEAKER_05   | qui est démocrate absolument.
+[725.70s - 728.96s] | SPEAKER_05   | Elle aurait pu dire non ? Ou alors, est-ce qu'elle a eu des pressions ?
+[728.96s - 732.14s] | SPEAKER_05   | Je pense que là, en l'occurrence, vraiment, le message qui était passé,
+[732.24s - 733.86s] | SPEAKER_05   | notamment pour la mairie de Washington, c'était de dire
+[733.86s - 737.08s] | SPEAKER_05   | qu'il faut s'occuper de choses beaucoup plus préoccupantes là, maintenant, tout de suite,
+[737.16s - 740.70s] | SPEAKER_05   | qui sont notamment les coupes budgétaires réalisées par l'administration Trump
+[740.70s - 743.06s] | SPEAKER_05   | et son nouveau département d'État, Doge,
+[743.36s - 747.20s] | SPEAKER_05   | qui s'adressent contre les habitants de Washington
+[747.20s - 752.88s] | SPEAKER_05   | et notamment contre énormément d'employés fédéraux qui sont localisés à Washington d'ici.
+[752.88s - 766.14s] | SPEAKER_05   | Mais c'est vrai que cette indifférence quasi générale dans laquelle ont été enlevées ces inscriptions, Black Lives Matter, la vie des Noirs compte, est assez étonnante 5 ans après ce drame qu'a été l'assassinat de George Floyd.
+[766.24s - 773.06s] | SPEAKER_08   | Oui, il y avait eu une énorme mobilisation, un hashtag qui avait fait le tour du monde, des millions de reprises.
+[773.34s - 781.86s] | SPEAKER_08   | Et on se demande ce qu'il en reste aujourd'hui, puisque même le projet de loi George Floyd, qui prévoyait des réformes dans le maintien de l'ordre, a échoué au Congrès en 2021.
+[781.86s - 784.26s] | SPEAKER_08   | C'est un échec notamment pour Joe Biden ?
+[784.26s - 786.96s] | SPEAKER_05   | Absolument, ça avait été une des grandes promesses de campagne de Joe Biden.
+[787.26s - 788.66s] | SPEAKER_05   | On va revenir un petit peu en arrière.
+[789.08s - 793.22s] | SPEAKER_05   | En mai 2020, lorsque George W. Bush est assassiné par Derek Chauvin à Minneapolis,
+[793.64s - 797.04s] | SPEAKER_05   | on est en pleine administration Trump, première du nom.
+[797.18s - 801.12s] | SPEAKER_05   | Et puis peu à peu, ce nom-là, Black Lives Matter, va revenir,
+[801.44s - 806.70s] | SPEAKER_05   | va être à nouveau pris comme un cri de ralliement par les manifestants
+[806.70s - 813.70s] | SPEAKER_05   | qui réclament de la justice sociale, de la justice raciale et la fin des violences policières et du racisme systémique.
+[814.00s - 818.68s] | SPEAKER_05   | Alors que Black Lives Matter, c'est un mot de ralliement qui avait déjà été vu en 2013,
+[818.90s - 825.36s] | SPEAKER_05   | au moment de l'assassinat de Trayvon Martin, un jeune adolescent en Floride, par un latino-américain à l'époque.
+[826.00s - 831.26s] | SPEAKER_05   | Et ça va revenir. On va vraiment s'emparer de ce mot-là et le faire émerger dans les bas.
+[831.26s - 843.48s] | SPEAKER_05   | Alors, à ce moment-là, Joe Biden, qui est en campagne contre Donald Trump, s'empare du sujet, dit on va faire voter une loi, si vous m'élisez, pour pouvoir justement revenir sur ces violences policières,
+[843.48s - 854.46s] | SPEAKER_05   | les encadrer justement, l'utilisation notamment de la prise d'étranglement qui a causé la mort de George Floyd et aussi revenir sur ce statut d'immunité caractérisé pour les policiers,
+[854.62s - 860.82s] | SPEAKER_05   | essayer de mieux l'encadrer pour éviter que cette immunité ne soit prononcée à chaque fois qu'il y a une bavure policière.
+[860.82s - 868.36s] | SPEAKER_05   | Sauf que les midterms de 2022 vont avoir raison de ce projet de loi, puisqu'en 2022, c'est une nouvelle majorité républicaine qui s'installe au Sénat.
+[868.80s - 875.90s] | SPEAKER_05   | Le projet de loi va échouer et Joe Biden va devoir finalement se résoudre à prendre un décret présidentiel qui n'a rien à voir avec l'ambition de cette loi au départ.
+[876.24s - 880.50s] | SPEAKER_05   | Puis n'oubliez pas qu'aux États-Unis, en réalité, il y a plusieurs couches administratives qui se succèdent.
+[880.82s - 886.94s] | SPEAKER_05   | Il y a l'administration fédérale, mais c'est surtout au niveau des États, en réalité, que ces réformes policières peuvent avoir lieu.
+[886.94s - 891.60s] | SPEAKER_05   | et le plus progressiste a été la Californie qui a notamment réussi à interdire les prises d'étranglement.
+[891.88s - 898.54s] | SPEAKER_08   | Donc un échec. En septembre 2020, il ne sont plus que 55% des Américains à encourager ce mouvement.
+[898.84s - 903.04s] | SPEAKER_08   | Aujourd'hui, ils sont 52% avec ce sondage qui est paru récemment.
+[903.48s - 907.42s] | SPEAKER_08   | Plus de la moitié, alors on peut se dire c'est bien, c'est pas bien. Comment vous l'analysez ?
+[907.42s - 910.70s] | SPEAKER_05   | Alors ce que je trouve le plus intéressant dans les chiffres que vous citez du Pure Research Center,
+[910.86s - 915.94s] | SPEAKER_05   | qui est un des centres de recherche les plus factuels aux Etats-Unis et les moins partisans,
+[915.94s - 925.40s] | SPEAKER_05   | C'est surtout que 27% seulement aujourd'hui des Américains se disent que ce mouvement a réussi à changer réellement la vie des Noirs américains aux Etats-Unis.
+[925.66s - 934.28s] | SPEAKER_05   | Et ça, c'est très peu. Parce qu'on était parti d'un héritage de 1960, un héritage du combat pour les droits civiques qui avait vraiment fait progresser ce débat-là.
+[934.38s - 941.50s] | SPEAKER_05   | Et on se rend compte que finalement, 2024, pendant la campagne qui a opposé Joe Biden, puis Kamala Harris à Donald Trump,
+[941.50s - 946.92s] | SPEAKER_05   | finalement, l'électorat noir, en tout cas jeune et masculin, s'est plutôt tourné vers Donald Trump.
+[947.10s - 955.76s] | SPEAKER_05   | Alors, ne nous méprenons pas, 4 Noirs américains dans cet électorat sur 5 a voté pour Kamala Harris et restait fidèle aux démocrates.
+[956.22s - 960.50s] | SPEAKER_05   | Mais on sent qu'il y a eu une progression quand même parmi les jeunes hommes noirs américains.
+[960.64s - 964.46s] | SPEAKER_05   | Ça avait fait l'objet d'ailleurs de grands débats pendant cette campagne.
+[964.58s - 969.32s] | SPEAKER_05   | Et dans Barack Obama, qui en ayant défendu la campagne de Kamala Harris en Pennsylvanie,
+[969.32s - 972.18s] | SPEAKER_05   | on était pris à cette électorat-là, à cette frange à l'électorat, en leur disant
+[972.18s - 977.88s] | SPEAKER_05   | « si vous ne votez pas Kamala Harris parce que c'est une femme, vous vous trompez totalement ».
+[977.88s - 980.58s] | SPEAKER_05   | Donc on sent qu'il y a une fracture qui est en train de s'installer.
+[980.98s - 982.86s] | SPEAKER_05   | Les violences policières continuent à progresser.
+[983.30s - 988.28s] | SPEAKER_05   | 18% d'augmentation des crimes commis par des policiers depuis 5 ans.
+[988.68s - 990.88s] | SPEAKER_05   | Et ce débat, il va falloir pouvoir le trancher.
+[990.94s - 993.32s] | SPEAKER_05   | Mais on verra si c'est la vérité de l'administration Trump.
+[993.88s - 997.38s] | SPEAKER_08   | Merci Marjorie Payon d'avoir accepté notre invitation.
+[998.10s - 999.70s] | SPEAKER_08   | Une palme d'or très politique.
+[999.94s - 1005.76s] | SPEAKER_08   | Hier soir, Juliette Binoche et le jury du Festival de Cannes ont sacré Jafar Panahi, cinéaste iranien et dissident.
+[1005.98s - 1010.66s] | SPEAKER_08   | Son film, Un simple accident, tourné en clandestinité, reçoit la plus haute distinction.
+[1011.08s - 1012.92s] | SPEAKER_08   | Un moment fort, un discours engagé.
+[1016.94s - 1018.86s] | SPEAKER_04   | Mettons de côté tous nos différents.
+[1019.90s - 1023.42s] | SPEAKER_04   | Aujourd'hui, ce qui compte le plus, c'est notre pays.
+[1023.42s - 1028.36s] | SPEAKER_04   | son unité et l'espoir que l'on arrive au plus vite à la liberté.
+[1039.70s - 1043.84s] | SPEAKER_04   | Joignons nos forces pour que plus personne n'ose nous dire
+[1043.84s - 1049.46s] | SPEAKER_04   | « fais ceci, ne fais pas cela, habille-toi comme ceci, habille-toi comme cela ».
+[1056.96s - 1059.68s] | SPEAKER_04   | Et concernant le cinéma, qui est notre passion,
+[1060.38s - 1064.74s] | SPEAKER_04   | que personne ne nous dise ce qu'on doit réaliser ou ce qu'on ne doit pas réaliser.
+[1064.74s - 1070.99s] | SPEAKER_08   | – Jaffar Panaï qui a décidé de rentrer chez lui à Téhéran,
+[1071.11s - 1074.21s] | SPEAKER_08   | lui qui a déjà été incarcéré, mis en résidence, surveillé.
+[1074.55s - 1078.07s] | SPEAKER_08   | Nous allons y revenir avec vous, Pascal Bourgaud du service Culture.
+[1078.27s - 1078.73s] | SPEAKER_08   | Bonsoir.
+[1079.17s - 1082.61s] | SPEAKER_08   | Mais d'abord, partons à Téhéran, retrouver notre correspondant,
+[1082.83s - 1083.45s] | SPEAKER_08   | Siavoche Gazi.
+[1083.83s - 1089.55s] | SPEAKER_08   | Siavoche, Téhéran vient de réagir en dénonçant des propos insultants de la France.
+[1089.83s - 1093.01s] | SPEAKER_08   | Donc une réaction aux propos du chef de la diplomatie française,
+[1093.01s - 1096.83s] | SPEAKER_08   | mais pas à cette palme d'or et pas non plus sur Jaffar Panaï.
+[1097.21s - 1117.66s] | SPEAKER_00   | Absolument. Le ministère iranien des Affaires étrangères a convoqué le chargé d'affaires français à Téhéran pour dénoncer vigoureusement ce que Téhéran appelle les propos qualifiés d'ingérence flagrante dans les affaires intérieures de l'Iran de Jean-Noël Barrault.
+[1117.66s - 1120.32s] | SPEAKER_00   | qui a salué
+[1120.32s - 1122.96s] | SPEAKER_00   | cette palme d'or
+[1122.96s - 1124.18s] | SPEAKER_00   | obtenue par Jafar Panaï
+[1124.18s - 1126.72s] | SPEAKER_00   | en affirmant que c'est un geste de résistance
+[1126.72s - 1128.78s] | SPEAKER_00   | contre l'oppression du régime iranien
+[1128.78s - 1130.48s] | SPEAKER_00   | donc c'est comme ça que
+[1130.48s - 1132.40s] | SPEAKER_00   | Téhéran a réagi officiellement
+[1132.40s - 1133.52s] | SPEAKER_00   | pour la première fois
+[1133.52s - 1136.12s] | SPEAKER_00   | en visant directement la diplomatie
+[1136.12s - 1138.06s] | SPEAKER_00   | française. Jafar Panaï
+[1138.06s - 1139.94s] | SPEAKER_00   | et son équipe sont en route
+[1139.94s - 1141.04s] | SPEAKER_00   | vers Téhéran
+[1141.04s - 1143.74s] | SPEAKER_00   | selon des photos qui ont été publiées
+[1143.74s - 1145.62s] | SPEAKER_00   | sur sa page Instagram
+[1145.62s - 1147.06s] | SPEAKER_00   | dans un aéroport
+[1147.06s - 1152.16s] | SPEAKER_00   | qu'on n'a pas encore réussi à localiser, mais ils sont en route vers Téhéran
+[1152.16s - 1154.30s] | SPEAKER_00   | et devraient arriver dans les prochaines heures.
+[1154.78s - 1159.42s] | SPEAKER_00   | On ne sait pas comment Téhéran va réagir contre l'occident dissident
+[1159.42s - 1164.30s] | SPEAKER_00   | qui a non seulement réalisé ce film clandestinement sans autorisation
+[1164.30s - 1167.32s] | SPEAKER_00   | et l'a envoyé à l'étranger sans autorisation toujours,
+[1167.32s - 1173.08s] | SPEAKER_00   | on ne sait pas comment Téhéran va réagir lorsque Parahi et son équipe
+[1173.08s - 1175.54s] | SPEAKER_00   | seront à Téhéran, à l'aéroport de Téhéran.
+[1175.54s - 1179.84s] | SPEAKER_08   | Merci, Siavosh Ghazi, pour ces toutes dernières informations depuis Téhéran.
+[1179.94s - 1182.88s] | SPEAKER_08   | Et bien sûr, on va suivre ce retour de Jaffar Panaï.
+[1182.98s - 1187.02s] | SPEAKER_08   | Mais revenons sur cette palme d'or, effectivement, avec vous, Pascal Bourgault.
+[1187.24s - 1191.92s] | SPEAKER_08   | Jaffar Panaï, un cinéaste engagé, militant, un dissident aussi.
+[1192.26s - 1194.02s] | SPEAKER_07   | Absolument. Alors, on le voit sur les images.
+[1194.20s - 1201.74s] | SPEAKER_07   | Il est littéralement scotché à son fauteuil, puisque la palme d'or, c'est le dernier prix qui lui manquait à son palmarès.
+[1202.16s - 1204.98s] | SPEAKER_07   | Lyon d'or à Venise en 2000 pour Le Cercle.
+[1205.14s - 1208.48s] | SPEAKER_07   | Ours d'or à la Berlinane en 2015 pour Taxi Téhéran.
+[1208.60s - 1210.46s] | SPEAKER_07   | Et plein d'autres, je ne les mentionne pas.
+[1211.08s - 1214.96s] | SPEAKER_07   | C'est pas mal. 14 ans assignés à résidence, en tout cas assignés en Iran.
+[1215.14s - 1219.10s] | SPEAKER_07   | Et puis il arrive sur la croisette, il reçoit la palme d'or des mains de Juliette Binoche.
+[1219.16s - 1219.98s] | SPEAKER_07   | C'est même mieux que pas mal.
+[1219.98s - 1224.54s] | SPEAKER_07   | Ah bah oui, c'est la consécration de son combat à lui, mais aussi de son combat à elle.
+[1224.82s - 1227.72s] | SPEAKER_07   | Parce que Juliette Binoche n'a jamais oublié Jaffar Panaï.
+[1228.04s - 1230.84s] | SPEAKER_07   | Vous allez le voir, en 2010 à Cannes,
+[1230.84s - 1236.16s] | SPEAKER_07   | elle reçoit le prix la palme de la meilleure actrice et qu'est ce qu'elle
+[1236.16s - 1239.36s] | SPEAKER_07   | fait le monde sur le peu le sur la sur la scène elle remercie tout le monde
+[1239.36s - 1243.18s] | SPEAKER_07   | c'était un film déjà d'un iranien le seul le célèbre abbas kiorostami et elle
+[1243.18s - 1248.06s] | SPEAKER_07   | tient un carton jafar panayy pourquoi parce que cette même année cannes 2010
+[1248.06s - 1249.86s] | SPEAKER_07   | et bien il était censé être dans le jury
+[1249.86s - 1255.30s] | SPEAKER_07   | voilà et il venait d'être incarcéré donc autre photo très célèbre la chasse
+[1255.30s - 1260.22s] | SPEAKER_07   | vide paris sont laissés le jury a laissé sa place pour bien signifier au monde et
+[1260.22s - 1263.58s] | SPEAKER_07   | et à l'Iran, bien sûr, leur protestation.
+[1263.90s - 1268.18s] | SPEAKER_08   | – Et là, Jaffar Panaï était là, il a été consacré avec cette palme d'or.
+[1268.28s - 1270.42s] | SPEAKER_07   | Que raconte son film, Un simple accident ?
+[1270.42s - 1273.36s] | SPEAKER_07   | – Alors, on vient de le rappeler, il faut bien vous mettre dans l'idée
+[1273.36s - 1278.04s] | SPEAKER_07   | que ce film a été filmé clandestinement, c'est-à-dire sans aucune autorisation,
+[1278.48s - 1280.62s] | SPEAKER_07   | sans aucune aide, évidemment, du ministère.
+[1281.00s - 1283.12s] | SPEAKER_07   | Et il s'est inspiré de ses mois en prison,
+[1283.22s - 1284.68s] | SPEAKER_07   | parce qu'il a passé quand même 7 mois en prison,
+[1284.78s - 1285.90s] | SPEAKER_07   | il a fait une grève de la faim, notamment.
+[1286.64s - 1289.22s] | SPEAKER_07   | Et il raconte l'histoire d'un homme qui vient de sortir de prison
+[1289.22s - 1294.86s] | SPEAKER_07   | et qui tombe par hasard sur son geôlier, il le kidnappe et puis il se demande que faire avec lui,
+[1295.34s - 1298.14s] | SPEAKER_07   | le tuer, le maintenir en kidnapping.
+[1298.28s - 1303.38s] | SPEAKER_07   | Alors il organise un débat, et c'est évidemment un débat comme ce cinéaste iranien a le secret,
+[1303.50s - 1306.86s] | SPEAKER_07   | du huis clos, le huis clos dans une camionnette et puis dans ce désert,
+[1307.30s - 1312.78s] | SPEAKER_07   | un débat entre la justice et la vengeance, que faire avec cet ancien geôlier qui nous a fait tant souffrir.
+[1313.02s - 1317.52s] | SPEAKER_08   | Et certains experts, certains critiques de cinéma disent que cette palme d'or,
+[1317.52s - 1323.74s] | SPEAKER_08   | C'est aussi pour rattraper celle qui aurait dû revenir à un autre cinéaste iranien, à savoir Mohamed Rasouloff.
+[1323.84s - 1329.78s] | SPEAKER_07   | Oui, alors rappelez-vous, Estelle, l'année dernière, cette fuite rocambolesque de Rasouloff dans les montagnes de son pays.
+[1330.26s - 1335.14s] | SPEAKER_07   | Quelques jours avant Cannes, il venait d'apprendre qu'il était condamné à 8 ans de prison.
+[1335.30s - 1339.48s] | SPEAKER_07   | Et donc, il fuit à travers les montagnes, il arrive en Allemagne et puis il arrive sur la croisette.
+[1339.54s - 1346.38s] | SPEAKER_07   | Et on le voit sur ces images, il tient les photos des proches et des membres de son équipe qui, eux, ont été évidemment ennuyés.
+[1346.74s - 1349.38s] | SPEAKER_07   | Alors c'est vrai que beaucoup pensaient qu'il allait avoir la palme d'or,
+[1349.48s - 1351.84s] | SPEAKER_07   | puisque cette histoire est absolument rocambolesque.
+[1352.18s - 1356.56s] | SPEAKER_07   | Bon, il a quand même eu un prix spécial, plus quatre autres prix annexes de Cannes,
+[1356.62s - 1359.24s] | SPEAKER_07   | donc on ne peut pas dire qu'il a été complètement oublié.
+[1359.56s - 1361.78s] | SPEAKER_07   | Ce qu'il y a, c'est que Rasoulof n'est jamais rentré en Iran,
+[1361.88s - 1363.90s] | SPEAKER_07   | parce qu'il savait qu'il avait cette épée de Damoclès sur lui,
+[1363.90s - 1369.76s] | SPEAKER_07   | il savait qu'il était condamné, et qu'au premier pas posé sur le sol iranien, il valsait en prison.
+[1370.12s - 1375.62s] | SPEAKER_07   | Là, vous l'avez dit, Panahi a décidé de rentrer en Iran, il est en route.
+[1376.00s - 1378.80s] | SPEAKER_07   | Bon, après, il a déclaré, il aurait déclaré à Cannes, à une journaliste,
+[1378.86s - 1381.10s] | SPEAKER_07   | il a dit, voilà, ne considère pas ça comme du courage.
+[1381.42s - 1385.54s] | SPEAKER_07   | En fait, je ne peux pas vivre dans aucun autre pays que mon pays, l'Iran.
+[1386.56s - 1389.74s] | SPEAKER_07   | Pendant ces quatre mois de post-production que j'ai dû passer en France,
+[1390.18s - 1392.18s] | SPEAKER_07   | on a dû me donner des cachets pour me calmer,
+[1392.30s - 1394.06s] | SPEAKER_07   | parce que je ne supporte pas la vie dans un autre pays.
+[1394.16s - 1396.22s] | SPEAKER_07   | Bon, en tout cas, ce qui est sûr, c'est que la conclusion,
+[1396.22s - 1399.62s] | SPEAKER_07   | c'est que le cinéma iranien est extrêmement présent,
+[1399.62s - 1403.00s] | SPEAKER_07   | créatifs, résistants
+[1403.00s - 1404.94s] | SPEAKER_07   | contre le diktat
+[1404.94s - 1406.64s] | SPEAKER_07   | des Mollahs
+[1406.64s - 1408.08s] | SPEAKER_07   | et de la République islamique des Mollahs
+[1408.08s - 1410.02s] | SPEAKER_08   | Merci beaucoup Pascal Bourgault
+[1410.02s - 1412.08s] | SPEAKER_08   | et on l'a dit, un Jafar Panaï en route vers Téhéran
+[1412.08s - 1414.22s] | SPEAKER_08   | il a posté des photographies
+[1414.22s - 1415.68s] | SPEAKER_08   | de saut dans un aéroport
+[1415.68s - 1417.38s] | SPEAKER_08   | on ne sait pas s'il va être arrêté
+[1417.38s - 1420.10s] | SPEAKER_08   | en arrivant à Téhéran, merci à vous
+[1420.10s - 1422.54s] | SPEAKER_08   | Il fut le seul cinéaste arabe
+[1422.54s - 1424.12s] | SPEAKER_08   | et africain couronné à Cannes
+[1424.12s - 1425.88s] | SPEAKER_08   | c'était en 1975
+[1425.88s - 1427.92s] | SPEAKER_08   | pour Chroniques des années de Brèze
+[1428.36s - 1432.10s] | SPEAKER_08   | Mohamed Lagdar Amina est mort à l'âge de 95 ans chez lui à Alger.
+[1432.24s - 1434.12s] | SPEAKER_08   | Vous voyez ici ses funérailles.
+[1434.42s - 1441.08s] | SPEAKER_08   | Le président algérien a exprimé sa profonde tristesse et douleur, saluant un géant du cinéma mondial.
+[1442.58s - 1446.92s] | SPEAKER_08   | Le coup d'envoi de Roland Garros, c'est aujourd'hui, et c'est notre Une francophone.
+[1452.16s - 1455.66s] | SPEAKER_08   | Les internationaux de France de tennis sont donc lancés sur terre battue.
+[1455.66s - 1459.24s] | SPEAKER_08   | Une saison marquée par de nouveaux talents à l'image de ce duel francophone.
+[1459.24s - 1464.20s] | SPEAKER_08   | Le français Giovanni Péricard a battu le belge Zizou Bergs en 4-7.
+[1464.56s - 1467.28s] | SPEAKER_08   | Les belges, justement, qui sont les joueuses en lice ?
+[1467.28s - 1469.42s] | SPEAKER_08   | Présentation avec Quentin Vecuyssen.
+[1470.84s - 1474.64s] | SPEAKER_15   | Duel franco-belge chez les filles avec notre meilleure représentante, Elise Mertens.
+[1475.02s - 1479.92s] | SPEAKER_15   | La Louvainiste, elle, lancera son tournoi face à la française Loïs Boisson qui a bénéficié d'une invitation.
+[1480.42s - 1483.38s] | SPEAKER_15   | Mertens qui rêve cette fois de passer les huitièmes de finale à Paris.
+[1483.94s - 1488.06s] | SPEAKER_11   | Je me sens bien, je suis vraiment motivée de continuer ici.
+[1488.06s - 1490.56s] | SPEAKER_11   | C'est déjà la dixième fois que je suis ici.
+[1490.70s - 1496.10s] | SPEAKER_11   | Je fais un quart de finale à Stuttgart, troisième et quatrième tour la semaine passée.
+[1496.66s - 1498.02s] | SPEAKER_11   | Donc je suis motivée.
+[1498.72s - 1502.68s] | SPEAKER_15   | Et ce Roland-Garros aura une saveur de tournée d'adieu pour Janina Wittmeyer.
+[1502.88s - 1508.04s] | SPEAKER_15   | L'anversoise de 35 ans a annoncé mettre un terme à sa carrière après le tournoi de Wimbledon dans quelques semaines.
+[1508.28s - 1512.40s] | SPEAKER_01   | Je sentais bien que mon corps et surtout mon dos étaient presque à ses limites.
+[1513.00s - 1516.10s] | SPEAKER_01   | Très heureuse et très contente d'être ici aujourd'hui sans douleur.
+[1516.10s - 1522.74s] | SPEAKER_01   | et que mon dos me donne le cadeau d'encore pouvoir jouer sur le terrain et avoir pas mal.
+[1522.96s - 1525.74s] | SPEAKER_01   | Donc ça c'est un grand cadeau, donc très contente d'être ici.
+[1526.34s - 1530.36s] | SPEAKER_15   | Wittmeyer devra par contre se farcir l'ancienne numéro 1 mondiale, Victoria Azarenka.
+[1530.76s - 1533.44s] | SPEAKER_15   | Et puis enfin, la quatrième Belge engagée, Grit Mignonelle,
+[1533.78s - 1538.38s] | SPEAKER_15   | espère enfin passer le premier tour pour sa quatrième participation aux Internationaux de France.
+[1538.68s - 1539.30s] | SPEAKER_15   | À suivre lundi.
+[1540.10s - 1542.74s] | SPEAKER_08   | En football, le PSG remporte la Coupe de France.
+[1542.74s - 1548.40s] | SPEAKER_08   | Les Franciliens ont battu Reims 3-0, un doublé coupe championnat, pourquoi pas un triplé samedi prochain.
+[1548.50s - 1552.08s] | SPEAKER_08   | Vous le savez, c'est la finale de la Ligue des champions contre l'Inter de Milan.
+[1552.38s - 1553.38s] | SPEAKER_08   | 64 minutes se poursuit.

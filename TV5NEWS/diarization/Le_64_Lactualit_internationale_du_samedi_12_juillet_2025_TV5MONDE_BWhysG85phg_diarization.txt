@@ -1,0 +1,280 @@
+INTERVALLE           | LOCUTEUR     | TEXTE
+----------------------------------------------------------------------------------------------------
+[005.97s - 009.89s] | SPEAKER_03   | Vous êtes sur TV5MONDE, vous regardez 64 minutes, bienvenue.
+[010.37s - 012.95s] | SPEAKER_03   | A la une, l'épopée d'une touriste allemande.
+[013.09s - 016.91s] | SPEAKER_03   | Elle a erré seule dans le bouche australien pendant 12 jours.
+[017.25s - 018.35s] | SPEAKER_03   | Elle a été retrouvée vivante.
+[018.71s - 020.21s] | SPEAKER_03   | La jeune femme est légèrement blessée.
+[020.31s - 022.73s] | SPEAKER_03   | Les policiers ont salué sa bravoure.
+[023.57s - 026.23s] | SPEAKER_03   | Un nouvel avenir pour la Nouvelle-Calédonie.
+[026.45s - 031.13s] | SPEAKER_03   | Un accord entre indépendantistes et non-indépendantistes a été trouvé à l'arraché ce matin.
+[031.63s - 035.53s] | SPEAKER_03   | Double nationalité, plus grande autonomie dégèlent du corps électoral.
+[035.53s - 041.79s] | SPEAKER_03   | Bref, un État dans l'État. Vous entendrez Nicolas Metzdorff, député néo-calédonien.
+[042.94s - 047.36s] | SPEAKER_03   | Le sort des Gazaouis au cœur d'une décision de justice inédite en France.
+[047.64s - 050.98s] | SPEAKER_03   | Tous les exilés pourront prétendre au statut de réfugiés.
+[051.34s - 055.34s] | SPEAKER_03   | La Cour nationale du droit d'asile reconnaît qu'ils sont victimes de persécutions.
+[055.74s - 062.92s] | SPEAKER_03   | Décryptage avec notre invitée Evelyne Sirmarin, vice-présidente de la Ligue des droits de l'homme, magistrate honorée.
+[062.92s - 065.84s] | SPEAKER_03   | Et enfin, un duo dans notre grand angle.
+[065.98s - 070.82s] | SPEAKER_03   | Et quel duo ? La présidente de l'Assemblée nationale française et son homologue au Sénat,
+[071.24s - 075.44s] | SPEAKER_03   | Yael Brunpibé et Gérard Larcher, défendent une francophonie politique.
+[075.66s - 076.26s] | SPEAKER_03   | Vous les entendrez.
+[079.86s - 082.86s] | SPEAKER_03   | Tout est bien qui finit bien pour Carolina Wilga.
+[083.26s - 088.86s] | SPEAKER_03   | Cette touriste allemande de 26 ans a survécu après 12 jours dans le bush australien.
+[089.38s - 093.08s] | SPEAKER_03   | Un environnement très hostile, comme nous le raconte Philippine de Clermont-Tonnerre.
+[094.02s - 098.22s] | SPEAKER_14   | Épuisée, affamée et déshydratée, mais saine et sauve.
+[098.88s - 101.28s] | SPEAKER_14   | Après 12 jours d'errance dans la brousse australienne,
+[101.80s - 104.78s] | SPEAKER_14   | Carolina Vilga a pu retrouver la civilisation.
+[105.54s - 110.84s] | SPEAKER_14   | La démarche hésitante, l'Allemande de 26 ans est montée vendredi à bord de cet avion.
+[111.50s - 113.70s] | SPEAKER_14   | Direction l'hôpital de Perth.
+[114.26s - 118.76s] | SPEAKER_10   | Elle va bien, elle est très fatiguée.
+[119.22s - 121.78s] | SPEAKER_13   | Elle a bien dormi et pris une douche, on lui a donné à manger.
+[121.78s - 123.92s] | SPEAKER_13   | ce qui l'a énormément soulagée.
+[125.42s - 129.84s] | SPEAKER_10   | Elle n'en revient toujours pas d'avoir survécu.
+[131.92s - 134.78s] | SPEAKER_13   | Dans son esprit, elle s'était convaincue qu'elle ne serait pas retrouvée.
+[136.08s - 138.74s] | SPEAKER_14   | Ce dénouement aurait pu être dramatique.
+[139.40s - 143.78s] | SPEAKER_14   | Fin juin, Carolina Vilga, qui voyage depuis deux ans sac au dos en Australie,
+[144.66s - 146.12s] | SPEAKER_14   | s'enfonce dans le bouche.
+[146.62s - 151.18s] | SPEAKER_14   | Le 29, elle est aperçue pour la dernière fois à Beacon, dans ce magasin.
+[151.18s - 154.58s] | SPEAKER_14   | Mais après plusieurs jours sans nouvelles, l'alerte est lancée.
+[155.10s - 158.30s] | SPEAKER_14   | Jeudi, son van est retrouvé en Bourbée.
+[159.02s - 163.24s] | SPEAKER_14   | La jeune femme a visiblement tenté sans succès de le dégager,
+[163.80s - 166.72s] | SPEAKER_14   | avant de reprendre son chemin à pied.
+[167.38s - 169.48s] | SPEAKER_14   | Pendant de longues heures, elle demeure introuvable,
+[170.20s - 175.24s] | SPEAKER_14   | jusqu'à ce vendredi, où elle est localisée à 24 km de son véhicule
+[175.24s - 177.68s] | SPEAKER_14   | par une femme qui marchait sur un sentier.
+[178.42s - 180.92s] | SPEAKER_04   | Je pense que lorsque nous connaîtrons son histoire,
+[181.18s - 185.14s] | SPEAKER_04   | Elle sera unique. Elle a manifestement fait face à des conditions incroyables.
+[185.62s - 189.32s] | SPEAKER_04   | L'environnement est très hostile, tant du point de vue de la flore que de la faune.
+[189.80s - 192.54s] | SPEAKER_04   | C'est un environnement très, très difficile à gérer.
+[193.56s - 198.50s] | SPEAKER_14   | Dévorée par les moustiques, la jeune femme aura du brave et des nuits glaciales.
+[198.50s - 202.30s] | SPEAKER_14   | Et boire de l'eau de pluie ainsi que des flaques d'eau pour survivre.
+[203.02s - 207.34s] | SPEAKER_14   | Désormais en sécurité, elle souffre de quelques blessures sans gravité.
+[207.88s - 212.56s] | SPEAKER_03   | Ils sont attendus en ce moment même à l'Elysée.
+[212.76s - 217.92s] | SPEAKER_03   | Les indépendantistes et les non-indépendantistes de la Nouvelle-Calédonie ont trouvé un accord.
+[218.36s - 221.28s] | SPEAKER_03   | C'est l'avenir institutionnel de l'archipel français qui se joue.
+[221.74s - 224.58s] | SPEAKER_03   | Un territoire secoué par des émeutes il y a un an.
+[224.68s - 226.22s] | SPEAKER_03   | Les explications de Muriel Janss.
+[227.53s - 230.59s] | SPEAKER_11   | C'est une nouvelle page qui se dessine pour la Nouvelle-Calédonie.
+[231.09s - 236.57s] | SPEAKER_11   | Un accord historique trouvé tôt ce matin par l'ensemble des partis en région parisienne.
+[236.57s - 240.11s] | SPEAKER_11   | La création d'un État de la Nouvelle-Calédonie est actée.
+[240.69s - 246.21s] | SPEAKER_11   | Un État intégré à la République française, une sorte d'État dans l'État aux compétences accrues.
+[247.26s - 252.04s] | SPEAKER_11   | Si les Calédoniens restent français, une nationalité calédonienne sera créée.
+[253.74s - 259.54s] | SPEAKER_08   | Nous avons consenti à ce qu'il y ait à côté de la nationalité française qui persiste pour tous les Calédoniens,
+[260.10s - 261.44s] | SPEAKER_08   | une nationalité calédonienne.
+[262.37s - 265.39s] | SPEAKER_08   | Une nationalité française et calédonienne étant indissociables l'une de l'autre.
+[265.39s - 275.27s] | SPEAKER_00   | C'est un compromis qui nous permet de dérouler devant nous un accord politique qui soit équilibré et qui nous permet de construire ensemble.
+[276.53s - 281.93s] | SPEAKER_11   | Il y a dix jours, face au blocage des négociations, Emmanuel Macron avait ouvert une nouvelle séquence de discussion.
+[282.71s - 289.21s] | SPEAKER_11   | Un sommet de la dernière chance, lancé au palais de l'Elysée et organisé dans un hôtel à Bougival, près de Paris.
+[290.21s - 297.33s] | SPEAKER_11   | Après les émeutes de mai 2024, faisant 14 morts et plus de 2 milliards d'euros de dégâts, les attentes étaient immenses.
+[298.72s - 305.14s] | SPEAKER_11   | Ce matin, sur les réseaux sociaux, le Premier ministre a exprimé sa fierté d'un accord à hauteur d'histoire.
+[306.16s - 311.22s] | SPEAKER_11   | De son côté, Manuel Valls salue un engagement majeur, fruit d'un long travail de négociation.
+[312.07s - 316.11s] | SPEAKER_11   | Un référendum local doit maintenant venir valider ce nouvel accord.
+[317.33s - 320.31s] | SPEAKER_03   | Il a participé à ces discussions et à cet accord.
+[320.55s - 325.21s] | SPEAKER_03   | Nicolas Metzdorf, député de Nouvelle-Calédonie, groupe Ensemble pour la République,
+[325.77s - 329.83s] | SPEAKER_03   | fait partie des non-indépendantistes et il se dit optimiste pour la suite.
+[330.69s - 335.87s] | SPEAKER_07   | À partir du moment où toutes les formations politiques de Nouvelle-Calédonie ont signé l'accord,
+[336.51s - 340.37s] | SPEAKER_07   | elles doivent appeler maintenant la population calédonienne à soutenir cet accord.
+[340.37s - 342.27s] | SPEAKER_07   | Je pense que c'est la logique des choses.
+[342.43s - 346.25s] | SPEAKER_07   | C'est comme ça que ça s'est passé en 1998 avec l'accord de Nouméa.
+[346.25s - 348.23s] | SPEAKER_07   | donc il n'y a pas de raison que ça ne se reproduise pas.
+[348.61s - 355.15s] | SPEAKER_07   | On crée un nouveau statut pour un territoire français, c'est un État sui generis dans la constitution française,
+[355.29s - 360.29s] | SPEAKER_07   | on sera le premier État dans l'État, un État de Nouvelle-Calédonie dans la République française.
+[360.85s - 366.25s] | SPEAKER_07   | On fait évoluer le cadre institutionnel pour qu'il corresponde un peu plus à son époque.
+[367.57s - 370.81s] | SPEAKER_07   | Vous savez, auparavant on disait les dom-toms, et puis maintenant il y a des drômes,
+[370.97s - 374.11s] | SPEAKER_07   | après il y a eu des pays d'outre-mer, après il y a eu des collectivités d'outre-mer,
+[374.11s - 382.25s] | SPEAKER_07   | Donc on voit que les Outre-mer sont toujours à la pointe de l'innovation juridique, mais il y a toujours un fil conducteur à tout ça, c'est qu'on reste des Français.
+[382.59s - 389.31s] | SPEAKER_07   | La victoire collective, c'est que pour la Nouvelle-Calédonie, indépendantistes et non-indépendantistes se sont mis d'accord.
+[389.57s - 396.97s] | SPEAKER_07   | Et ça, je crois que c'est ce que les Calédoniens attendaient, qu'on leur remette un pays sur la voie du développement et de la paix plutôt que sur la guerre civile.
+[396.97s - 405.46s] | SPEAKER_03   | Des propos recueillis par Karine Henry et dans notre grand angle, vous aurez la réaction des présidents de l'Assemblée nationale et du Sénat français.
+[406.16s - 411.52s] | SPEAKER_03   | Toujours en France, le 12 juillet devient la journée nationale à la mémoire d'Alfred Dreyfus.
+[411.94s - 417.18s] | SPEAKER_03   | Cet officier juif avait été injustement accusé de trahison à la fin du 19e siècle.
+[417.18s - 425.76s] | SPEAKER_03   | La première cérémonie aura lieu en 2026 pour le 120e anniversaire de la reconnaissance de l'innocence du capitaine par la justice.
+[425.76s - 433.08s] | SPEAKER_03   | Sergueï Lavrov est à Pyongyang. Le chef de la diplomatie russe a même été reçu par Kim Jong-un.
+[433.44s - 440.76s] | SPEAKER_03   | La Corée du Nord, alliée militaire de Moscou, lui fournit des armes et des troupes pour soutenir l'assaut russe contre l'Ukraine.
+[440.86s - 449.22s] | SPEAKER_03   | L'Ukraine qui a connu une nouvelle nuit de frappes massives, 623 drones et missiles lancés, plus de la moitié a été abattue.
+[449.22s - 456.18s] | SPEAKER_03   | La Russie a intensifié ses frappes ces dernières semaines et Donald Trump semble infléchir sa position envers Kiev.
+[456.46s - 458.08s] | SPEAKER_03   | Philippine de Clermont-Tonnerre.
+[458.80s - 462.76s] | SPEAKER_14   | C'est une menace mortelle et permanente venue du ciel.
+[463.48s - 468.86s] | SPEAKER_14   | De jour comme de nuit, missiles et drones tentent de percer les défenses aériennes ukrainiennes.
+[469.64s - 472.72s] | SPEAKER_14   | L'un d'entre eux est tombé dans ce quartier de Lviv.
+[475.33s - 477.55s] | SPEAKER_12   | À 2h du matin, une alarme a retenti.
+[477.55s - 481.05s] | SPEAKER_12   | Puis à 3h du matin, j'ai entendu un fort bourdonnement.
+[481.05s - 485.53s] | SPEAKER_12   | J'ai agrippé mon oreiller, j'ai eu peur et puis il y a eu plein d'explosions.
+[487.00s - 489.64s] | SPEAKER_12   | J'ai eu du mal à parler car je suis dans un tel état.
+[490.28s - 493.26s] | SPEAKER_12   | La porte et la fenêtre ont été soufflées, tout a été détruit.
+[493.70s - 495.18s] | SPEAKER_12   | C'est la deuxième fois que ça arrive.
+[495.97s - 504.03s] | SPEAKER_14   | Au total, plus de 620 projectiles russes ont encore été lancés dans la nuit de vendredi à samedi sur les grandes villes d'Ukraine.
+[504.03s - 514.73s] | SPEAKER_14   | Lviv, mais également Tchernivtsi et Lutsk, trois localités de l'Ouest accueillant de nombreux déplacés en temps normal, relativement épargnés.
+[515.33s - 518.65s] | SPEAKER_14   | Des bombardements ont également eu lieu à Kharkiv.
+[519.39s - 523.27s] | SPEAKER_14   | Depuis le début de l'été, la guerre ne cesse de s'intensifier.
+[524.07s - 529.59s] | SPEAKER_14   | 232 morts et 1343 blessés rien que pour le mois de juin d'après l'ONU.
+[529.59s - 535.11s] | SPEAKER_14   | L'ampleur des frappes a même poussé la chef de la diplomatie européenne à réagir.
+[535.88s - 540.74s] | SPEAKER_09   | La Russie a intensifié ses attaques contre les civils afin de causer le plus de souffrance possible.
+[541.32s - 547.96s] | SPEAKER_09   | C'est inacceptable. C'est pourquoi le 18e paquet de sanctions, ainsi que les négociations en cours sur le plafonnement des prix du pétrole,
+[548.40s - 552.26s] | SPEAKER_09   | priveraient la Russie des moyens de financer cette guerre.
+[552.26s - 560.02s] | SPEAKER_14   | De son côté, Volodymyr Zelensky appelle ses alliés occidentaux à prendre des décisions rapides pour stopper la Russie.
+[563.02s - 570.02s] | SPEAKER_03   | Donald Trump s'est rendu au Texas. Le président américain a été allé sur les lieux des inondations meurtrières qui ont frappé cet État.
+[570.40s - 576.88s] | SPEAKER_03   | C'était le week-end dernier. Il a balayé d'un revers de main les critiques envers le système d'alerte et de secours.
+[577.22s - 581.16s] | SPEAKER_03   | Donald Trump visiblement choqué par l'ampleur des dévastations.
+[581.92s - 584.34s] | SPEAKER_01   | Nous venons de faire un petit tour dans la région.
+[585.48s - 587.08s] | SPEAKER_01   | La dévastation est dure à croire.
+[587.84s - 590.82s] | SPEAKER_01   | Des arbres centenaires qui ont simplement été arrachés du sol.
+[591.24s - 592.38s] | SPEAKER_01   | Je n'ai jamais rien vu de tel.
+[592.38s - 595.46s] | SPEAKER_01   | J'en ai vu beaucoup de mauvaises catastrophes naturelles.
+[595.88s - 598.14s] | SPEAKER_01   | J'ai assisté à beaucoup d'ouragans, beaucoup de tornades.
+[598.56s - 599.88s] | SPEAKER_01   | Je n'ai jamais rien vu de tel.
+[600.58s - 604.38s] | SPEAKER_03   | Et dans le sud-ouest des Etats-Unis, ce sont les feux qui inquiètent.
+[604.78s - 609.54s] | SPEAKER_03   | Plusieurs centaines de touristes et des habitants ont été évacués d'une zone du Grand Canyon,
+[609.74s - 611.16s] | SPEAKER_03   | célèbre site touristique.
+[611.56s - 613.64s] | SPEAKER_03   | Deux incendies se sont déclarés.
+[613.70s - 616.62s] | SPEAKER_03   | Le plus vaste a été déclenché par la foudre en milieu de semaine.
+[616.98s - 620.58s] | SPEAKER_03   | Il a ravagé plus de 3500 hectares de broussailles.
+[622.34s - 623.98s] | SPEAKER_03   | Toujours pas de trêve en vue à Gaza.
+[624.18s - 628.40s] | SPEAKER_03   | Les négociations indirectes achoppent sur la question du retrait de l'armée israélienne.
+[628.76s - 630.78s] | SPEAKER_03   | L'enclave palestinienne manque de tout.
+[631.18s - 634.86s] | SPEAKER_03   | La pénurie de carburant atteint même un niveau critique selon l'ONU.
+[634.86s - 638.68s] | SPEAKER_03   | Dans de telles conditions, être enceinte est un acte de bravoure.
+[638.76s - 639.68s] | SPEAKER_03   | Christina Mollehova.
+[639.68s - 644.89s] | SPEAKER_12   | C'est un rendez-vous qui inquiète de plus en plus Fatima Arafat.
+[645.31s - 649.17s] | SPEAKER_12   | Comme la plupart des femmes qui se rendent à l'hôpital de Gaza pour leurs examens prénataux,
+[649.71s - 655.57s] | SPEAKER_12   | cette palestinienne souffre de malnutrition provoquée par les pénuries liées à la guerre et craint pour sa grossesse.
+[658.43s - 662.69s] | SPEAKER_13   | Il n'y a pas d'alimentation du tout et la situation économique est très mauvaise.
+[663.27s - 664.83s] | SPEAKER_13   | Je ne peux même pas nourrir mes enfants.
+[664.83s - 674.04s] | SPEAKER_13   | Je suis enceinte de 6 mois et je ne suis pas en mesure de subvenir aux besoins essentiels pour mener à bien cette grossesse.
+[675.39s - 682.15s] | SPEAKER_12   | Fatigue, perte de poids brutale, carence en vitamines et en minéraux, tous ces symptômes sont présents chez Fatima Arafa.
+[682.73s - 687.93s] | SPEAKER_12   | Pour l'aider dans les derniers mois de sa grossesse, le personnel de santé préconise une mesure d'urgence.
+[687.93s - 695.73s] | SPEAKER_13   | « Le médecin m'a dit qu'il me ferait une transfusion sanguine parce que je n'ai pas mangé depuis longtemps.
+[699.71s - 702.55s] | SPEAKER_13   | Et lorsque je veux acheter de la nourriture, il n'y a rien à manger.
+[702.89s - 709.21s] | SPEAKER_13   | Je vis dans un endroit qui n'est pas adapté pour ma famille, qui compte sept personnes. »
+[709.21s - 714.69s] | SPEAKER_12   | Après 21 mois de guerre et un long blocus humanitaire imposé au territoire palestinien par Israël,
+[714.69s - 719.15s] | SPEAKER_12   | les pénuries de vivres et d'eau potable affectent particulièrement les femmes enceintes.
+[719.61s - 723.31s] | SPEAKER_12   | Selon un rapport de l'ONG Human Rights Watch publié en début d'année,
+[723.77s - 728.89s] | SPEAKER_12   | le nombre de fausses couches a augmenté de 300% dans la bande de Gaza depuis le début du conflit.
+[730.87s - 733.87s] | SPEAKER_06   | Il y a 8 à 9 fausses couches par jour dans la ville de Gaza
+[733.87s - 740.05s] | SPEAKER_06   | et nous ignorons si cela est dû aux effets de la guerre, aux explosifs ou bien au manque de nutrition et d'immunité.
+[740.77s - 743.87s] | SPEAKER_12   | Les nouveau-nés survivent eux dans des conditions précaires
+[743.87s - 745.55s] | SPEAKER_12   | et avec une santé fragile.
+[746.21s - 749.23s] | SPEAKER_12   | Les maternités Gazaouis manquent de nourriture, de médicaments
+[749.23s - 751.15s] | SPEAKER_12   | et de couveuses pour les prendre en charge.
+[754.46s - 757.54s] | SPEAKER_04   | Ici, il y a trois ou quatre nouveaux-nés dans une couveuse,
+[757.98s - 759.04s] | SPEAKER_00   | souvent des prématurés.
+[759.68s - 761.24s] | SPEAKER_04   | Notre situation est catastrophique.
+[761.86s - 765.12s] | SPEAKER_04   | L'entassement des enfants favorise la propagation des maladies
+[765.12s - 767.26s] | SPEAKER_04   | et l'incapacité à les prendre en charge,
+[767.70s - 769.88s] | SPEAKER_04   | ce qui représente un danger direct pour eux.
+[771.72s - 773.78s] | SPEAKER_12   | Selon le rapport de Human Rights Watch,
+[773.94s - 777.70s] | SPEAKER_12   | Au moins 34 bébés sont morts de malnutrition depuis le début de la guerre.
+[780.98s - 785.62s] | SPEAKER_03   | Les exilés gazaouis qui pourront tous prétendre au statut de réfugiés en France.
+[786.04s - 790.34s] | SPEAKER_03   | Une décision rendue par la Cour nationale du droit d'asile ce vendredi qui fera date.
+[790.78s - 792.16s] | SPEAKER_03   | Bonsoir Evelyne Thiermarin.
+[792.20s - 792.58s] | SPEAKER_03   | Bonsoir.
+[792.58s - 795.96s] | SPEAKER_03   | Vous êtes magistrate honoraire, vice-présidente de la Ligue des droits de l'homme.
+[796.44s - 799.88s] | SPEAKER_03   | Cet court acte que tous les exilés gazaouis pourront prétendre,
+[800.00s - 803.62s] | SPEAKER_02   | donc je disais au statut de réfugiés en France, qui n'était pas le cas avant.
+[803.62s - 808.50s] | SPEAKER_02   | – Absolument, donc ça c'est à la requête des intéressés, bien sûr, une mère et son fils,
+[808.68s - 813.68s] | SPEAKER_02   | une mère victime de bombardements dont la maison est détruite, et puis son fils qui a été blessé,
+[814.14s - 817.26s] | SPEAKER_02   | et puis aussi de la Ligue des droits de l'homme et d'associants de droits des étrangers
+[817.26s - 819.66s] | SPEAKER_02   | comme le Gisti, la CIMAD et l'ENA.
+[820.02s - 826.46s] | SPEAKER_02   | Et donc, pour vous répondre exactement, pas tous, vraiment tous les réfugiés palestiniens,
+[826.56s - 831.42s] | SPEAKER_02   | il faut prouver évidemment qu'on a été persécutés, c'est le cas de cette mère et de son fils,
+[831.42s - 834.82s] | SPEAKER_02   | et qu'on est Gazaoui.
+[834.94s - 838.14s] | SPEAKER_02   | C'est-à-dire que ce qui est très nouveau, c'est que la Cour dit,
+[838.66s - 843.04s] | SPEAKER_02   | dans un arrêt rendu dans une formation extrêmement solennelle de neuf juges,
+[843.48s - 849.14s] | SPEAKER_02   | elle dit que le fait d'appartenir à un groupe social,
+[849.60s - 856.64s] | SPEAKER_02   | une nationalité en fonction de son ethnie, sa religion, etc.,
+[856.64s - 859.02s] | SPEAKER_02   | ça, notamment la nationalité pour les Gazaouis,
+[859.02s - 863.18s] | SPEAKER_02   | Ça, ça entraîne le statut de réfugié, c'est-à-dire une protection de 10 ans.
+[863.60s - 866.98s] | SPEAKER_02   | Et ce qui est très intéressant, c'est que donc la nationalité...
+[867.50s - 872.38s] | SPEAKER_02   | Oui, la nationalité, parce qu'on rappelle que les Palestiniens sont considérés comme apatrides, ils n'ont pas d'État.
+[872.86s - 875.24s] | SPEAKER_02   | Donc ça, c'est un signal fort, selon vous, qui est donné.
+[875.70s - 880.46s] | SPEAKER_02   | C'est la jurisprudence, de toute façon, en matière de droit d'asile, mais c'est la nationalité au sens de la Révolution française.
+[881.06s - 883.08s] | SPEAKER_02   | C'est-à-dire, c'est le fait d'appartenir à un peuple.
+[883.56s - 887.08s] | SPEAKER_02   | Vous voyez, les Palestiniens sont un peuple, les Kurdes sont un peuple, etc.
+[887.62s - 891.56s] | SPEAKER_02   | Et ça, la Cour nous dit, les Palestiniens étant un peuple,
+[891.98s - 896.26s] | SPEAKER_02   | donc implicitement, elle ne le dit pas, mais il pourrait y avoir un État palestinien,
+[896.58s - 900.38s] | SPEAKER_02   | mais on est un peuple si on est Gazaoui, même s'il n'y a pas d'État-nation.
+[900.70s - 902.58s] | SPEAKER_02   | Et ça, c'est extrêmement intéressant.
+[902.96s - 908.18s] | SPEAKER_02   | Mais il faut prouver, évidemment, qu'on a été persécuté, qu'on a un risque si on revient à Gaza.
+[908.58s - 910.92s] | SPEAKER_02   | C'est le cas pour la majorité des Gazaouis.
+[910.92s - 916.62s] | SPEAKER_02   | Voilà, c'est ça. Est-ce que ce n'est pas acté de fait que de venir de Gaza, on est victime de persécution ?
+[916.62s - 921.46s] | SPEAKER_02   | Il faudra quand même demander à l'OFPRA le statut de réfugié politique de la Convention de Genève.
+[921.48s - 923.36s] | SPEAKER_02   | L'Office français de protection des réfugiés et la patrie.
+[923.36s - 929.96s] | SPEAKER_02   | Et qui est quand même indépendant, mais qui donnera a priori le statut de demandeur d'asile.
+[930.22s - 932.30s] | SPEAKER_02   | A priori, qui le donnera ?
+[932.30s - 937.08s] | SPEAKER_02   | Et ça, c'est très intéressant que ce soit en fonction de la nationalité que la Cour dise
+[937.08s - 940.26s] | SPEAKER_02   | « Oui, on a le statut de réfugié ».
+[940.26s - 943.38s] | SPEAKER_03   | Donc on va avoir un petit extrait de ce verbatim,
+[943.38s - 947.84s] | SPEAKER_03   | où il avait effectivement nommé les méthodes de guerre des forces israéliennes dans la bande de Gaza
+[947.84s - 950.86s] | SPEAKER_03   | étaient suffisamment graves pour être regardées comme des méthodes de persécution,
+[951.26s - 953.64s] | SPEAKER_03   | ce que l'OFPRA n'avait pas retenu.
+[953.80s - 959.08s] | SPEAKER_02   | Alors, l'OFPRA, finalement, était en gros sur cette position,
+[959.72s - 963.26s] | SPEAKER_02   | mais ce qui est très important, c'est de voir les enjeux et les conséquences.
+[963.46s - 968.06s] | SPEAKER_02   | C'est-à-dire que pour toutes les personnes qui peuvent prouver qu'elles sont palestiniennes,
+[968.46s - 972.32s] | SPEAKER_02   | qui vivent à Gaza, elles vont obtenir le droit d'asile.
+[972.90s - 978.84s] | SPEAKER_02   | Par exemple, hier, il y a eu 30 étudiants qui ont été reçus à Roissy, Gazaoui.
+[979.22s - 981.94s] | SPEAKER_02   | Tout le système éducatif est détruit, comme les hôpitaux.
+[982.00s - 983.20s] | SPEAKER_02   | Donc, elles ont ce statut ?
+[983.20s - 987.00s] | SPEAKER_02   | Elles vont demander, ces personnes vont demander effectivement le statut
+[987.00s - 991.08s] | SPEAKER_02   | et le FRA, a priori, leur donnera si elles remplissent les conditions de prouver
+[991.08s - 994.66s] | SPEAKER_02   | qu'elles sont dans un endroit de Gaza où elles sont persécutées,
+[994.74s - 996.36s] | SPEAKER_02   | ce qui est le cas de pratiquement tout le monde.
+[996.36s - 1000.50s] | SPEAKER_02   | Et politiquement, c'est très important parce que c'est l'idée effectivement
+[1000.50s - 1008.12s] | SPEAKER_02   | d'État palestinien et aussi la Cour dit dans sa décision, en gros, du moment qu'on est Gazaoui pour Israël,
+[1008.20s - 1014.54s] | SPEAKER_02   | on est considéré comme complice du Hamas et c'est pour ça aussi qu'on est protégé maintenant en France.
+[1014.88s - 1020.58s] | SPEAKER_02   | Et la Cour dit aussi, elle vise tous les rapports internationaux de l'ONU, de la commission indépendante de l'ONU,
+[1020.84s - 1026.58s] | SPEAKER_02   | de la commission spéciale de l'ONU qui dit à Gaza, il y a un risque de génocide.
+[1026.58s - 1030.62s] | SPEAKER_02   | Donc ces gens sont persécutés au sens d'ils doivent avoir le statut.
+[1030.94s - 1035.84s] | SPEAKER_02   | Oui, et c'est un statut important parce que sur 10 ans, ça protège.
+[1035.94s - 1044.90s] | SPEAKER_02   | Ça permet effectivement d'être en foyer universitaire ou d'être dans un foyer d'accueil des demandeurs d'asile.
+[1045.28s - 1046.62s] | SPEAKER_02   | Ça permet d'avoir une allocation.
+[1047.20s - 1053.20s] | SPEAKER_02   | Ça permet effectivement ensuite d'avoir des prestations sociales comme les Français,
+[1053.20s - 1057.80s] | SPEAKER_02   | de poursuivre des études, d'avoir un travail à terme, de pouvoir travailler.
+[1058.26s - 1062.36s] | SPEAKER_02   | Donc c'est extrêmement important et c'est beaucoup mieux que ce qu'avaient ces deux personnes
+[1062.36s - 1066.94s] | SPEAKER_02   | qui sont à l'origine de cette décision, qui avaient une protection dite subsidiaire.
+[1067.28s - 1070.94s] | SPEAKER_02   | C'est-à-dire la protection subsidiaire, c'est quatre ans et c'est montrer qu'on appartient
+[1070.94s - 1074.18s] | SPEAKER_02   | à un groupe social persécuté.
+[1074.50s - 1078.18s] | SPEAKER_02   | Les femmes en Guinée qui sont excisés, les homosexuels, etc.
+[1078.72s - 1082.02s] | SPEAKER_02   | Là, c'est plus, c'est un statut de réfugié politique.
+[1082.02s - 1089.20s] | SPEAKER_02   | C'est beaucoup mieux. Et c'est beaucoup mieux que les Ukrainiens, par exemple, qui ont un statut d'un an de protection temporaire. Un an seulement.
+[1089.42s - 1097.06s] | SPEAKER_03   | Donc c'est une victoire, entre guillemets, pour les Gazaouis qui vont pouvoir demander ce statut et être accompagnés.
+[1097.34s - 1101.74s] | SPEAKER_03   | Est-ce que vous espérez que l'Union européenne va suivre le mouvement comme la France ?
+[1101.74s - 1104.94s] | SPEAKER_02   | Bien sûr, comme l'a fait l'Assemblée générale des Nations unies.
+[1104.94s - 1113.80s] | SPEAKER_02   | Je vous rappelle que la majorité des États de l'ONU ont considéré que la Palestine devait avoir le statut d'observatoire
+[1113.80s - 1117.48s] | SPEAKER_02   | parce qu'elle remplissait les conditions d'être membre de l'ONU
+[1117.48s - 1125.72s] | SPEAKER_02   | et que la majorité de l'Assemblée générale des Nations unies considérait qu'il devait y avoir un État palestinien.
+[1125.92s - 1130.04s] | SPEAKER_02   | Donc c'est une avancée du droit international en droit interne français.
+[1130.04s - 1139.24s] | SPEAKER_03   | Merci Evelyne Sirmarin d'être venue nous expliquer ce statut de réfugié qui est accordé aux Gazaouis, exilés Gazaouis en France.
+[1139.68s - 1146.26s] | SPEAKER_03   | Encore faut-il qu'ils apportent la preuve, comme vous l'avez dit, qu'ils sont bien persécutés et qu'ils arrivent de Gaza.
+[1146.42s - 1146.86s] | SPEAKER_03   | Merci encore.
+[1147.75s - 1151.53s] | SPEAKER_03   | La prestigieuse liste du patrimoine mondial s'enrichit encore.
+[1151.65s - 1157.97s] | SPEAKER_03   | L'UNESCO dévoile depuis hier les heureux élus et les mégalithes de Karnak en font désormais partie.
+[1157.97s - 1164.09s] | SPEAKER_03   | Ce site préhistorique situé en Bretagne, dans l'ouest de la France, couvre un territoire de 1000 km2.
+[1164.47s - 1169.27s] | SPEAKER_03   | On y trouve, vous le voyez, des menhirs, des dolmens, des tumulus qui remontent à 6000 ans.
+[1169.83s - 1171.73s] | SPEAKER_03   | Les lieux de mémoire ne sont pas oubliés.
+[1171.95s - 1179.03s] | SPEAKER_03   | Deux anciennes prisons des Khmer Rouge au Cambodge ainsi que le mémorial de Chuang Huc sont entrés dans ce patrimoine mondial.
+[1179.43s - 1182.59s] | SPEAKER_03   | Une décision saluée par les survivants du génocide loup-bion.
+[1182.59s - 1191.14s] | SPEAKER_05   | Sur les murs de la célèbre et funeste prison S21, des visages des victimes du génocide.
+[1191.48s - 1199.40s] | SPEAKER_05   | Entre 1975 et 1979, près de 2 millions de personnes ont été tuées par le régime des Khmer Rouges.
+[1199.78s - 1204.54s] | SPEAKER_05   | Une histoire sanglante et une cicatrice encore vive dans la mémoire collective cambodgienne.
+[1205.14s - 1210.50s] | SPEAKER_05   | Depuis hier, trois anciens centres de répression ont été inscrits au patrimoine mondial de l'UNESCO.
+[1210.50s - 1215.38s] | SPEAKER_05   | Une reconnaissance internationale nécessaire, selon le Premier ministre du Cambodge.
+[1216.28s - 1223.84s] | SPEAKER_06   | Cette inscription envoie un message universel selon lequel, même après des tragédies indicibles,
+[1224.04s - 1232.64s] | SPEAKER_06   | les nations peuvent se relever, non pas en oubliant, mais en se souvenant et en transformant les souvenirs en une force pour la paix.
+[1233.14s - 1240.20s] | SPEAKER_05   | Jadis symbole de terreur, ces anciens centres de répression sont aujourd'hui devenus des lieux de mémoire, d'éducation et d'espoir.
+[1240.20s - 1244.50s] | SPEAKER_05   | Des espaces où les jeunes générations peuvent comprendre le prix de la paix.
+[1245.20s - 1252.80s] | SPEAKER_05   | Après la chute du régime de Pol Pot, le Cambodge se reconstruit en nation pacifique, portée par une jeunesse tournée vers la réconciliation.
+[1253.68s - 1262.00s] | SPEAKER_05   | En septembre 2022, les tribunaux cambodgiens, épaulés par les Nations Unies, ont rendu leur dernier verdict dans le dossier du génocide des Khmer Rouges.
+[1262.46s - 1268.76s] | SPEAKER_05   | Mais pour de nombreux survivants et pour une large part de la population, le travail de mémoire est loin d'être terminé.
+[1270.20s - 1282.58s] | SPEAKER_04   | « Cela fait 50 ans que je ne peux pas oublier la cruauté commise par les Khmer Rouges, qui ont tué tant de gens après avoir pris le pouvoir. »
+[1282.58s - 1289.12s] | SPEAKER_05   | Le Cambodge espère que cette inscription au patrimoine mondial de l'UNESCO viendra renforcer ses efforts en matière de mémoire,
+[1289.62s - 1295.38s] | SPEAKER_05   | afin que cette effroyable page de l'histoire ne sombre jamais dans l'oubli et surtout qu'elle ne se répète pas.
+[1296.47s - 1300.59s] | SPEAKER_03   | Le Tour de France, une huitième étape remportée par l'Italien Jonathan Milan.
+[1300.81s - 1303.55s] | SPEAKER_03   | Il a franchi la ligne d'arrivée au sprint à Laval.
+[1304.09s - 1306.49s] | SPEAKER_03   | Une étape au parcours assez plat.
+[1307.73s - 1312.83s] | SPEAKER_03   | Vous avez des projets, des idées pour développer ou monter des entreprises sur le continent africain.
+[1313.25s - 1317.27s] | SPEAKER_03   | TV5 Monde lance un grand concours pour mettre en valeur ce que vous faites.
+[1317.27s - 1321.11s] | SPEAKER_03   | Les inscriptions sont ouvertes et se terminent le 20 juillet.
+[1321.11s - 1326.13s] | SPEAKER_03   | Alors n'hésitez plus, lancez-vous toutes les informations sur ce QR code qui vient de disparaître.
+[1326.53s - 1329.59s] | SPEAKER_03   | On se retrouve dans quelques minutes avec nos deux invités,
+[1329.81s - 1332.59s] | SPEAKER_03   | Yael Brown-Pivet, présidente de l'Assemblée nationale française,
+[1333.03s - 1334.99s] | SPEAKER_03   | et Gérard Larcher, son blog.

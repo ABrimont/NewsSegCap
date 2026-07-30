@@ -1,0 +1,300 @@
+INTERVALLE           | LOCUTEUR     | TEXTE
+----------------------------------------------------------------------------------------------------
+[000.00s - 001.62s] | SPEAKER_08   | Merci d'avoir choisi TV5MONDE.
+[002.02s - 006.86s] | SPEAKER_08   | Au sommaire de votre grande édition, une plongée édifiante dans les coulisses de l'agence de renseignement
+[006.86s - 011.32s] | SPEAKER_08   | la plus puissante du monde, Antoine Mariotti, a enquêté sur la CIA.
+[011.62s - 013.36s] | SPEAKER_08   | Il sera avec nous dans le Grand Angle.
+[013.88s - 017.14s] | SPEAKER_08   | Plus que trois jours avant le sommet de la francophonie à Villers-Cotterêts en France,
+[017.22s - 020.22s] | SPEAKER_08   | on continue de célébrer la langue française à travers différents lieux,
+[020.38s - 023.98s] | SPEAKER_08   | à Paris notamment, à la Gaîté Lyrique, qui accueille Refaire le Monde,
+[024.06s - 028.20s] | SPEAKER_08   | le festival de la francophonie, avec, en guise de coup d'envoi, un défilé de mode.
+[028.20s - 032.28s] | SPEAKER_08   | Vous entendrez Jenkeh Ahmed Taï, directeur artistique de ce défilé.
+[032.46s - 033.64s] | SPEAKER_08   | 64 minutes, c'est parti.
+[034.88s - 044.96s] | SPEAKER_08   | À la une de l'actualité, le Proche-Orient.
+[045.08s - 049.54s] | SPEAKER_08   | Israël annonce avoir commencé à mener des opérations terrestres limitées dans le sud du Liban.
+[049.76s - 056.10s] | SPEAKER_08   | Le Hezbollah dément toute incursion et affirme avoir visé la principale base de renseignements militaires israéliennes près de Tel Aviv.
+[056.56s - 063.88s] | SPEAKER_08   | Le grand oral de Michel Barnier, le Premier ministre français, a prononcé son discours de politique générale devant les députés face à un hémicycle sans majorité.
+[064.32s - 068.90s] | SPEAKER_08   | Plusieurs mesures à retenir. Nous serons en direct de l'Assemblée nationale avec Alexandre Malesson.
+[069.40s - 073.98s] | SPEAKER_08   | Et puis nous continuerons de célébrer la langue française dans cette édition, mais aussi les langues régionales.
+[074.42s - 083.68s] | SPEAKER_08   | Le créole réunionnais est à l'honneur. L'une de nos équipes a rencontré Keanel Richard, une enseignante qui fait tout pour sauvegarder cette richesse multiculturelle de la Réunion.
+[083.96s - 084.84s] | SPEAKER_08   | Reportage à suivre.
+[085.46s - 093.71s] | SPEAKER_08   | L'armée israélienne poursuit ses bombardements sur le Liban avec un nouveau raid aérien sur Beyrouth cet après-midi.
+[093.71s - 101.07s] | SPEAKER_08   | Concernant la situation dans le sud du pays, le Hezbollah dément toute incursion de l'armée israélienne, tout comme d'ailleurs les casques bleus de la finule.
+[101.53s - 105.73s] | SPEAKER_08   | Il s'agit de la force d'interposition des Nations unies. Le récit d'Antoine Delpierre.
+[107.33s - 114.05s] | SPEAKER_01   | Israël avait prévenu. Son offensive contre le Hezbollah ne s'arrêterait pas avec la mort de son chef Hassan Nasrallah.
+[114.75s - 122.63s] | SPEAKER_01   | Appuyé par des tirs d'artillerie et son aviation, dès la nuit dernière, son armée dit avoir mené des raids à la frontière avec le Liban
+[122.63s - 130.39s] | SPEAKER_01   | et prévoir des opérations terrestres limitées, localisées et ciblées contre la milice chiite, selon les mots de l'état-major.
+[131.09s - 136.45s] | SPEAKER_09   | Ces raids terrestres localisés viseront les bastions du Hezbollah qui menacent les villes,
+[136.73s - 140.85s] | SPEAKER_09   | les kiboutz et les communautés israéliennes le long de notre frontière.
+[141.71s - 147.71s] | SPEAKER_09   | Le Hezbollah a transformé les villages libanais avoisinants en bases militaires prêtes à attaquer Israël.
+[147.71s - 153.65s] | SPEAKER_01   | Si le Hezbollah, comme la force intérimaire des Nations unies, la finule,
+[153.99s - 157.17s] | SPEAKER_01   | ont démenti toute incursion israélienne au sol, au Liban,
+[157.59s - 160.81s] | SPEAKER_01   | l'armée israélienne a fait état de violents combats dans le sud du pays,
+[161.19s - 164.05s] | SPEAKER_01   | en joignant les Libanais à ne pas se rendre dans cette zone.
+[164.59s - 167.91s] | SPEAKER_01   | L'état-major a aussi annoncé avoir mené des frappes de précision
+[167.91s - 171.91s] | SPEAKER_01   | sur plusieurs sites de fabrication d'armes et d'autres infrastructures du Hezbollah.
+[172.41s - 175.79s] | SPEAKER_01   | À la mi-journée, des colonnes de fumée s'élevaient de part et d'autre
+[175.79s - 180.13s] | SPEAKER_01   | de la frontière israélo-libanaise et de son côté, le mouvement chiite libanais
+[180.13s - 184.73s] | SPEAKER_01   | a affirmé avoir visé des soldats dans le nord d'Israël, avec des roquettes notamment.
+[186.58s - 189.28s] | SPEAKER_01   | Après une nouvelle nuit de frappe sur sa banlieue sud,
+[189.68s - 193.46s] | SPEAKER_01   | Beyrouth s'est de son côté réveillée aussi maussade qu'inquiète.
+[193.86s - 198.58s] | SPEAKER_01   | Malgré les appels internationaux à la désescalade face au risque de guerre totale dans la région,
+[199.06s - 201.38s] | SPEAKER_01   | les Libanais redoutent un scénario comme à Gaza.
+[201.90s - 205.16s] | SPEAKER_01   | Dans ce pays, exsangue aussi bien sur un plan économique qu'humain,
+[205.16s - 207.58s] | SPEAKER_01   | l'ONU alerte sur le risque humanitaire.
+[208.22s - 211.40s] | SPEAKER_13   | La violence armée entre Israël et l'OSBOLA ayant dégénéré,
+[211.56s - 214.32s] | SPEAKER_13   | les conséquences pour les civils ont déjà été terribles
+[214.32s - 218.06s] | SPEAKER_13   | et nous craignons qu'une invasion terrestre de grande ampleur d'Israël au Liban
+[218.06s - 219.66s] | SPEAKER_13   | ne fasse qu'aggraver les souffrances.
+[220.26s - 223.04s] | SPEAKER_01   | Les responsables libanais, comme ici le Premier ministre,
+[223.40s - 227.04s] | SPEAKER_01   | ont d'ores et déjà demandé à l'ONU d'établir un corridor aérien
+[227.04s - 230.18s] | SPEAKER_01   | pour acheminer l'aide à près d'un million de personnes
+[230.18s - 234.12s] | SPEAKER_01   | déplacées par la campagne de frappes israéliennes sur le pays.
+[234.12s - 241.26s] | SPEAKER_01   | D'après le Premier ministre Najib Mikati, le Liban fait face à l'une des phases les plus dangereuses de son histoire.
+[243.42s - 245.46s] | SPEAKER_08   | Le bruit des armes encore et toujours en Ukraine.
+[245.70s - 250.86s] | SPEAKER_08   | Six civils ont été tués dans un bombardement russe près d'un marché de Kherson, dans le sud du pays.
+[251.32s - 256.74s] | SPEAKER_08   | Annonce faite par les autorités locales et sur le front est, les troupes russes continuent d'avancer dans le Donbass.
+[256.88s - 260.18s] | SPEAKER_08   | La guerre en Ukraine, il en était question aujourd'hui à Bruxelles, au siège de l'OTAN.
+[260.66s - 263.70s] | SPEAKER_08   | Marc Rutte a pris ses fonctions à la tête de l'Alliance Atlantique.
+[263.70s - 270.26s] | SPEAKER_08   | L'ex-premier ministre néerlandais succède au Norvégien Jens Stoltenberg. On écoute Marc Rutte.
+[272.02s - 279.60s] | SPEAKER_11   | N'oublions pas que l'Ukraine mène une guerre d'autodéfense, ce qui signifie qu'elle a le droit de se défendre.
+[279.90s - 284.10s] | SPEAKER_11   | Et comme nous le savons, le droit international ne s'arrête pas à la frontière.
+[286.18s - 289.38s] | SPEAKER_06   | Cela signifie donc qu'en soutenant le droit de l'Ukraine à l'autodéfense,
+[289.38s - 293.64s] | SPEAKER_06   | il lui est également possible de frapper des cibles légitimes sur le territoire de l'agresseur.
+[294.18s - 306.04s] | SPEAKER_08   | La politique en France à présent, Michel Barnier a prononcé son discours de politique générale devant les députés ce mardi 1er octobre
+[306.04s - 308.18s] | SPEAKER_08   | et ce face à un hémicycle sans majorité.
+[308.74s - 312.46s] | SPEAKER_08   | Il a exhorté les partis à dépasser leur division et querelles.
+[312.64s - 317.34s] | SPEAKER_08   | Plusieurs annonces à retenir, on va retrouver sans plus attendre Alexandre Malesson en direct de l'Assemblée nationale.
+[317.46s - 320.68s] | SPEAKER_08   | Bonsoir Alexandre, Michel Barnier était très attendu.
+[322.60s - 327.32s] | SPEAKER_10   | Oui, très attendu par l'ensemble de l'hémicycle, évidemment, mais en particulier par les oppositions.
+[327.78s - 333.76s] | SPEAKER_10   | Et ce, dès les premières secondes de son discours, puisque la France insoumise n'a pas ménagé Michel Barnier.
+[334.16s - 339.36s] | SPEAKER_10   | Des députés ont brandi des cartes électorales qui ont très vite été retirées par les huissiers sur place.
+[339.90s - 344.88s] | SPEAKER_10   | Au niveau du fond, maintenant, on a pu distinguer une priorité très rapidement dans le discours de Michel Barnier.
+[344.88s - 347.42s] | SPEAKER_10   | Je vous propose d'écouter le Premier ministre français.
+[347.42s - 362.71s] | SPEAKER_00   | — J'ai entendu parler, mesdames et messieurs, d'une épée de Damoclès qui pèserait au-dessus de la tête du gouvernement. Mais la véritable épée de Damoclès est là, sur la tête de la France et des Français, dès aujourd'hui.
+[362.71s - 376.56s] | SPEAKER_00   | Et faute d'action, faute de courage maintenant, je suis sûr d'une chose, c'est que cette épée de Damoclès pèsera beaucoup plus gravement demain sur nos enfants et nos petits-enfants.
+[377.36s - 392.05s] | SPEAKER_00   | La véritable épée de Damoclès, c'est notre dette financière colossale. 3 228 milliards d'euros. Et si on y prend garde, elle placera notre pays au bord du précipice.
+[392.05s - 398.35s] | SPEAKER_10   | Voilà et pour éviter cela, Michel Barnier a avancé plusieurs propositions
+[398.35s - 400.75s] | SPEAKER_10   | On peut citer la réduction des dépenses de l'Etat
+[400.75s - 405.93s] | SPEAKER_10   | L'effort demandé aux grandes et aux très grandes entreprises qui réalisent d'importants profits
+[405.93s - 409.33s] | SPEAKER_10   | Et la contribution exceptionnelle des plus fortunés en France
+[409.33s - 413.65s] | SPEAKER_10   | Même si Michel Barnier n'a pas expliqué ce qu'il entendait par les plus fortunés en France
+[413.65s - 417.35s] | SPEAKER_10   | On a senti que le Premier ministre français souhaitait parler à tous les missis
+[417.35s - 419.91s] | SPEAKER_10   | Qu'il a longuement évoqué la question de l'immigration en France
+[419.91s - 423.21s] | SPEAKER_10   | Il a également annoncé une hausse du SMIC
+[423.21s - 427.23s] | SPEAKER_10   | et a assuré qu'il était prêt à dialoguer sur la question des retraites.
+[427.47s - 434.45s] | SPEAKER_10   | Enfin, dernière annonce au niveau français, c'est le report des élections provinciales en Nouvelle-Calédonie à fin 2025.
+[434.95s - 441.01s] | SPEAKER_10   | Et pour terminer, Michel Barnier a évoqué la question internationale, notamment la guerre en Ukraine, la situation au Proche-Orient.
+[441.35s - 445.05s] | SPEAKER_10   | Il a affirmé, je le cite, que la France devait maintenir son rang en Europe.
+[445.77s - 450.15s] | SPEAKER_08   | Alexandre Malesson, en direct de l'Assemblée nationale à Paris, avec Lola Colomba à la caméra.
+[450.15s - 452.53s] | SPEAKER_08   | Merci à tous les deux pour ces précisions.
+[453.41s - 455.95s] | SPEAKER_08   | J'ai plaidé, coupable d'avoir fait du journalisme.
+[456.17s - 460.69s] | SPEAKER_08   | Les mots sont de Julian Assange, le lanceur d'Alerte Australien, fondateur de Wikileaks,
+[460.77s - 463.25s] | SPEAKER_08   | a été auditionné par une commission du Conseil de l'Europe.
+[463.43s - 468.31s] | SPEAKER_08   | C'est sa première prise de parole publique depuis sa libération il y a un peu plus de trois mois.
+[468.55s - 469.55s] | SPEAKER_08   | Le récit d'Omidialo.
+[471.21s - 475.01s] | SPEAKER_02   | Le point levé, Julian Assange arrive au Conseil de l'Europe.
+[477.88s - 481.76s] | SPEAKER_02   | Le fondateur de Wikileaks s'y exprime pour la première fois depuis sa libération.
+[482.70s - 485.02s] | SPEAKER_02   | visiblement fatigué et à mots choisis.
+[488.87s - 492.01s] | SPEAKER_07   | Je ne suis pas libre aujourd'hui parce que le système a fonctionné.
+[492.59s - 495.07s] | SPEAKER_07   | Je suis libre aujourd'hui après des années d'incarcération
+[495.07s - 497.65s] | SPEAKER_07   | parce que j'ai plaidé coupable d'avoir fait du journalisme.
+[500.52s - 504.04s] | SPEAKER_02   | Une commission composée d'élus des 46 États membres,
+[504.28s - 507.22s] | SPEAKER_02   | pays signataires de la Convention européenne des droits de l'homme,
+[507.22s - 510.82s] | SPEAKER_02   | est chargée d'étudier les effets dissuasifs sur les droits humains
+[510.82s - 513.14s] | SPEAKER_02   | de sa condamnation et de sa détention.
+[513.58s - 524.70s] | SPEAKER_02   | Cette commission se réunit sur la base d'un rapport porté par l'élu islandaise Torildur Suna Avarstotir du parti pirate qui considère Julian Assange comme un prisonnier politique.
+[528.80s - 537.80s] | SPEAKER_07   | J'ai plaidé coupable d'avoir obtenu des informations auprès d'une source et j'ai plaidé coupable d'avoir informé le public de la nature de ces informations.
+[537.80s - 557.74s] | SPEAKER_07   | « Je n'ai plaidé coupable d'aucun autre chef d'accusation. J'espère que mon témoignage aujourd'hui pourra servir à mettre en évidence les faiblesses des garde-fous existants et à aider ceux dont les cas sont moins visibles mais qui sont tout aussi vulnérables. »
+[557.74s - 565.36s] | SPEAKER_02   | À ses côtés, l'Islandais Christine Raffensund, un de ses plus anciens compagnons de route, et son épouse Stella Assange.
+[565.36s - 571.74s] | SPEAKER_02   | Après avoir passé les 14 dernières années, d'abord cloîtré dans l'ambassade d'Équateur à Londres,
+[572.08s - 574.70s] | SPEAKER_02   | puis en détention dans la prison britannique de Bellemarche,
+[574.98s - 581.18s] | SPEAKER_02   | l'Australien de 53 ans a regagné son pays à la suite d'un accord de plaidé coupable passé avec les États-Unis.
+[581.60s - 587.68s] | SPEAKER_02   | La justice américaine réclamait son extradition pour avoir publié, en partenariat avec de grands médias internationaux,
+[588.04s - 591.36s] | SPEAKER_02   | à partir de 2010, des centaines de milliers de documents classifiés,
+[591.36s - 597.40s] | SPEAKER_02   | classifié, ayant mis en danger des sources de l'armée et de la diplomatie américaine sur le terrain, selon Washington.
+[597.94s - 602.76s] | SPEAKER_02   | D'après plusieurs observateurs, la prise de parole de Julian Assange au Conseil de l'Europe ce mardi
+[602.76s - 607.12s] | SPEAKER_02   | pourrait compromettre la demande de grâce présidentielle qu'il a faite à Joe Biden.
+[609.19s - 613.61s] | SPEAKER_08   | Le démocrate Tim Walz face au républicain J.D. Vance aux Etats-Unis.
+[613.61s - 619.57s] | SPEAKER_08   | Les colistiers de Kamala Harris et de Donald Trump s'affrontent ce soir dans un débat télévisé à 35 jours de la présidentielle.
+[619.57s - 626.25s] | SPEAKER_08   | Cinq semaines tout juste. Notre correspondante Elisabeth Guedel est en direct de New York. Bonjour Elisabeth. Un duel qui intrigue les Américains.
+[629.62s - 638.14s] | SPEAKER_15   | Ah oui, il y a une curiosité ici. Tant tout semble opposer ces deux hommes qui sont pourtant tous les deux issus du Midwest.
+[638.32s - 648.02s] | SPEAKER_15   | Ils ont été désignés pour conquérir un électorat des petites villes ou des campagnes. Mais que ce soit le caractère comme les convictions, tout semble les opposer.
+[648.02s - 653.18s] | SPEAKER_15   | J.D. Vance, le républicain, a une rhétorique plutôt virulente, comme Donald Trump,
+[653.38s - 660.18s] | SPEAKER_15   | alors que Tim Walz, le démocrate, passe pour un homme affable, mais qui n'est pas à l'abri de faire des gaffes.
+[660.30s - 663.68s] | SPEAKER_15   | Donc tous les deux se préparent depuis des semaines pour cet exercice.
+[663.80s - 667.78s] | SPEAKER_15   | Ils n'en ont pas l'habitude. Ils auront 90 minutes pour se faire mieux connaître.
+[668.22s - 671.76s] | SPEAKER_15   | Ils sont plutôt encore méconnus des électeurs américains.
+[672.42s - 677.02s] | SPEAKER_15   | Ce sera un débat ici à New York, dans les studios de la chaîne CBS.
+[677.02s - 687.52s] | SPEAKER_15   | S'il n'y aura pas de public, les deux hommes devront répondre aux questions des deux journalistes sans note, sans pouvoir consulter leur conseiller durant les pauses publicitaires.
+[687.80s - 694.86s] | SPEAKER_15   | Petite différence avec les autres débats entre candidats présidentiels qu'on a pu vivre jusqu'à présent, c'est que les micros resteront ouverts en permanence.
+[694.86s - 702.56s] | SPEAKER_15   | Donc Tim Walz et Jay Devens pourront s'interrompre l'un et l'autre. Ce sera un débat avec un petit peu plus de liberté.
+[702.56s - 711.72s] | SPEAKER_15   | En tout cas, c'est à suivre pour les Américains, puisqu'a priori, ce sera le dernier débat de cette campagne, juste avant le scrutin présidentiel, vous l'avez dit, dans cinq semaines.
+[712.00s - 716.14s] | SPEAKER_08   | Elisabeth, on sait que le duel est très serré dans les sondages, en tout cas entre Donald Trump et Kamala Harris.
+[716.18s - 722.25s] | SPEAKER_08   | Est-ce que ce débat, ce soir, peut peser dans la course à la présidentielle ?
+[722.25s - 731.37s] | SPEAKER_15   | Alors, généralement, les débats entre candidats présidentiels ou vice-présidentiels ne changent pas grand-chose, sauf cas exceptionnels, comme on l'a vu au mois de juin,
+[731.37s - 736.63s] | SPEAKER_15   | entre Joe Biden et Donald Trump, puisque le président américain a fait une très mauvaise performance
+[736.63s - 739.11s] | SPEAKER_15   | et ça l'a poussé à quitter la campagne.
+[739.57s - 742.69s] | SPEAKER_15   | Là, ça peut jouer sur quelques points de popularité.
+[742.83s - 745.21s] | SPEAKER_15   | Pour le moment, selon le dernier sondage New York Times,
+[745.37s - 752.57s] | SPEAKER_15   | Tim Walz devance de deux points son concurrent démocrate, 44% contre 42%.
+[752.57s - 757.05s] | SPEAKER_15   | Ça se joue à vraiment très peu, mais ça peut en tout cas les faire connaître.
+[757.19s - 760.49s] | SPEAKER_15   | Encore une fois, ce sera le dernier débat a priori de toute la campagne,
+[760.49s - 766.95s] | SPEAKER_15   | puisque Donald Trump a refusé un second débat avec Kamala Harris.
+[767.89s - 775.11s] | SPEAKER_15   | Donc, ce sera vraiment la dernière fois qu'on pourra entendre, pendant 90 minutes, l'exposé des propositions des deux tickets.
+[775.43s - 777.77s] | SPEAKER_08   | Elisabeth Guedel en direct de New York pour TV5.
+[777.85s - 778.67s] | SPEAKER_08   | Merci Elisabeth.
+[778.81s - 780.85s] | SPEAKER_08   | Tiens, à propos de politique américaine, regardez cette image.
+[780.93s - 782.87s] | SPEAKER_08   | Jimmy Carter fête ses 100 ans.
+[782.99s - 788.11s] | SPEAKER_08   | Le démocrate 39e président des États-Unis de 1977 à 1981.
+[788.11s - 796.31s] | SPEAKER_08   | a été l'artisan des accords de Camp David qui ont abouti en 1979 à la signature du traité de paix entre Israël et l'Egypte.
+[796.61s - 799.89s] | SPEAKER_08   | Il avait reçu le prix Nobel de la paix en 2002.
+[801.37s - 807.35s] | SPEAKER_08   | Shigeru Ishiba, officiellement nommé Premier ministre du Japon par le Parlement, ce n'est pas une surprise.
+[807.49s - 813.37s] | SPEAKER_08   | L'homme avait remporté la semaine dernière la tête, la présidence du Parti libéral-démocrate, formation de droite conservatrice,
+[813.37s - 815.81s] | SPEAKER_08   | qui règne sans partage depuis la pré-guerre sur le Japon.
+[815.81s - 822.97s] | SPEAKER_08   | La sécurité de notre pays n'a jamais été aussi menacée depuis la fin de la guerre, a déclaré Shigeru Ishiba,
+[823.03s - 829.13s] | SPEAKER_08   | qui a convoqué des législatives anticipées le 27 octobre pour asseoir, dit-il, la légitimité de son gouvernement.
+[829.77s - 834.13s] | SPEAKER_08   | Partons à présent au Népal, où les chances de retrouver des survivants sont désormais très minces,
+[834.19s - 835.87s] | SPEAKER_08   | mais les secouristes sont toujours mobilisés.
+[836.43s - 840.77s] | SPEAKER_08   | Après les inondations et les glissements terrain dévastateurs, en particulier à Katmandou et sa région,
+[841.33s - 844.75s] | SPEAKER_08   | 209 personnes ont perdu la vie, image commentée par Alexandre Malesso.
+[846.71s - 850.79s] | SPEAKER_10   | Depuis plusieurs jours, Tekba Aduroli ne quitte plus ses bottes.
+[851.61s - 855.95s] | SPEAKER_10   | Seul moyen pour lui d'accéder à nouveau à son logement, ravagé par les inondations.
+[859.13s - 863.35s] | SPEAKER_01   | Tout est ruiné pour nous. Les inondations nous ont aussi enlevé notre argent.
+[864.01s - 866.67s] | SPEAKER_01   | Que dire ? Le temps de payer le loyer approche.
+[867.09s - 869.79s] | SPEAKER_01   | Il est temps aussi de payer les frais de scolarité des enfants.
+[870.63s - 874.19s] | SPEAKER_01   | Qui écoute notre douleur ? Même les dirigeants politiques ne nous écoutent pas.
+[874.19s - 879.74s] | SPEAKER_10   | Lundi, plus de 400 personnes ont été secourues dans différents districts.
+[880.14s - 883.42s] | SPEAKER_10   | 4000 au total depuis le début de la catastrophe selon les autorités.
+[884.36s - 889.70s] | SPEAKER_10   | 240 mm de pluie se sont abattus sur le Népal, le plus haut niveau depuis plus de 20 ans.
+[890.97s - 894.21s] | SPEAKER_01   | Nous n'avons jamais été touchés par des inondations de cette ampleur.
+[894.53s - 895.43s] | SPEAKER_01   | C'est dévastateur.
+[896.07s - 900.15s] | SPEAKER_01   | Il y a tellement de problèmes que nous sommes bloqués sur les routes avec nos enfants et nos familles.
+[901.37s - 904.05s] | SPEAKER_10   | Un désarroi que de très nombreux Népalais partagent.
+[904.05s - 907.87s] | SPEAKER_10   | mais comment éviter qu'une telle situation se reproduise ?
+[907.87s - 913.39s] | SPEAKER_10   | Selon les experts, le changement climatique et l'urbanisation non régulée pourraient être responsables.
+[916.28s - 918.82s] | SPEAKER_10   | À l'avenir, les événements extrêmes devraient se multiplier.
+[919.42s - 925.62s] | SPEAKER_10   | Pour y faire face, nous devons renforcer les prévisions et les projections à court, moyen et long terme.
+[926.44s - 931.92s] | SPEAKER_10   | Mais avant de penser aux éventuelles prochaines intempéries, l'urgence reste le retour à la normale.
+[932.68s - 937.08s] | SPEAKER_10   | La paralysie du réseau routier a provoqué dans la capitale les premières pénuries de légumes.
+[939.52s - 942.08s] | SPEAKER_08   | Vous regardez 64 minutes, place à la une francophone.
+[947.74s - 949.76s] | SPEAKER_08   | Elle est surnommée la couronne du Christ.
+[949.76s - 956.42s] | SPEAKER_08   | La cantastère pourprête une étoile de mer carnivore qui ravage les récifs coralliens sur les côtes de la Nouvelle-Calédonie.
+[956.50s - 960.68s] | SPEAKER_08   | Des chercheurs tentent de comprendre et de mesurer l'ampleur des dégâts sur le corail.
+[961.10s - 964.14s] | SPEAKER_08   | Marion Tellier et David Sigal ont suivi ces scientifiques en mission.
+[964.42s - 965.34s] | SPEAKER_08   | Voici leur reportage.
+[965.34s - 972.19s] | SPEAKER_04   | Sous la surface turquoise du lagon, une étrange créature s'agrippe au corail.
+[972.93s - 978.11s] | SPEAKER_04   | Autour d'elle, une partie du récif aux couleurs autrefois vibrantes est entièrement blanchie,
+[978.59s - 981.41s] | SPEAKER_04   | comme lessivée par la voracité de son prédateur.
+[982.15s - 986.77s] | SPEAKER_04   | Son nom, la cantastère, une espèce d'étoile de mer dont la prolifération
+[986.77s - 989.67s] | SPEAKER_04   | constitue une menace pour les écosystèmes coralliens.
+[991.12s - 995.44s] | SPEAKER_12   | La cantastère n'est certainement pas une espèce invasive puisqu'elle est native de la zone pacifique.
+[995.44s - 997.94s] | SPEAKER_12   | Donc on en trouve dans tous les pays, y compris en Calédonie.
+[998.42s - 1003.52s] | SPEAKER_12   | Par contre, elle peut être nuisible pour le récif quand elle est en quantité trop importante.
+[1003.74s - 1005.82s] | SPEAKER_12   | Donc c'est la petite nuance, c'est une espèce locale,
+[1006.28s - 1010.16s] | SPEAKER_12   | mais qui potentiellement peut devenir dangereuse pour le corail si elle se multiplie.
+[1011.34s - 1016.44s] | SPEAKER_04   | Il y a quelques jours, les scientifiques de l'IRD ont enregistré le signalement d'un plongeur
+[1016.44s - 1018.44s] | SPEAKER_04   | sur leur réseau de surveillance Orianet.
+[1019.00s - 1022.08s] | SPEAKER_04   | De nombreux acanthastères ont été aperçus sur le récif à Boré.
+[1022.08s - 1025.44s] | SPEAKER_04   | L'équipe y mènera ce matin une mission d'observation.
+[1025.76s - 1026.58s] | SPEAKER_04   | et de comptage.
+[1026.90s - 1029.38s] | SPEAKER_12   | Le pont est à 400 mètres sur la route.
+[1029.74s - 1032.22s] | SPEAKER_12   | Je vais pouvoir aller jusqu'au bord.
+[1032.24s - 1032.68s] | SPEAKER_12   | Approche-toi au bas.
+[1034.52s - 1036.02s] | SPEAKER_04   | Une nage d'approche
+[1036.02s - 1037.60s] | SPEAKER_04   | dans moins d'un mètre d'eau.
+[1038.32s - 1039.88s] | SPEAKER_04   | Les plongeurs doivent faire preuve
+[1039.88s - 1041.70s] | SPEAKER_04   | de vigilance pour compter ces étoiles
+[1041.70s - 1043.84s] | SPEAKER_04   | de mer carnivores recouvertes
+[1043.84s - 1044.82s] | SPEAKER_04   | d'épines vénimeuses.
+[1045.46s - 1048.06s] | SPEAKER_04   | Leur piqûre est particulièrement douloureuse.
+[1048.64s - 1054.27s] | SPEAKER_04   | Une progression
+[1054.27s - 1057.01s] | SPEAKER_04   | que Magali Bouchon suit attentivement
+[1057.01s - 1057.93s] | SPEAKER_04   | à l'aide d'un drone.
+[1057.93s - 1060.25s] | SPEAKER_04   | L'assistante ingénieure est chargée
+[1060.25s - 1065.49s] | SPEAKER_04   | de capturer des images de patchs blancs, ces zones mortes ravagées par les acanthastères.
+[1071.85s - 1076.97s] | SPEAKER_04   | Selon le seuil établi par l'IRD, il faut observer au moins 5 spécimens en 10 minutes
+[1076.97s - 1079.55s] | SPEAKER_04   | pour considérer qu'un récif corallien est infesté.
+[1080.17s - 1084.69s] | SPEAKER_04   | Après plus d'une heure de recensement, le constat est sans appel pour ces spécialistes.
+[1084.69s - 1088.61s] | SPEAKER_12   | On a fait deux comptages, moi j'en ai eu 53 sur mon comptage de 10 minutes
+[1088.61s - 1092.97s] | SPEAKER_12   | et mon collègue en a eu une trentaine, donc effectivement on est à 10 fois le seuil à peu près.
+[1093.33s - 1095.69s] | SPEAKER_12   | On ne sait pas ce qu'elles deviennent puisqu'on n'est pas capable de les suivre.
+[1096.21s - 1099.49s] | SPEAKER_12   | Donc on sait que très probablement elles vont continuer à consommer le corail ici.
+[1099.65s - 1104.99s] | SPEAKER_12   | Il est probable qu'elles en consomment une grande partie, voire la majorité ou la totalité, on ne peut pas le prévoir.
+[1105.45s - 1107.91s] | SPEAKER_12   | Et ensuite, bien malin qui peut dire où est-ce qu'elles iront.
+[1108.81s - 1115.93s] | SPEAKER_04   | Les données collectées permettront d'alerter les autorités du danger que les agantastères peuvent faire peser sur les écosystèmes sous-marins.
+[1116.53s - 1120.95s] | SPEAKER_04   | Pour l'heure, l'IRD poursuit ses efforts de sensibilisation auprès du grand public.
+[1121.51s - 1128.71s] | SPEAKER_04   | Un spécimen prélevé lors de cette mission sera présenté à l'occasion du festival Sublimage du 30 septembre au 6 octobre.
+[1129.25s - 1134.05s] | SPEAKER_04   | Un moyen de rappeler la vulnérabilité des récifs coralliens et de les protéger.
+[1134.57s - 1141.04s] | SPEAKER_08   | À trois jours du sommet de la francophonie, nous poursuivons notre série de reportages pour célébrer la langue française,
+[1141.12s - 1144.02s] | SPEAKER_08   | mais aussi les langues régionales, comme par exemple le créole réunionnais.
+[1144.44s - 1149.84s] | SPEAKER_08   | Direction Saint-André, dans le nord-est de Lille, dans une salle de classe où l'enseignante Kéanel Richard fait tout,
+[1150.22s - 1155.52s] | SPEAKER_08   | vous allez voir, pour sauvegarder ce patrimoine multiculturel de la Réunion Reportage à Nabélicens.
+[1157.15s - 1158.23s] | SPEAKER_03   | Bonjour !
+[1158.23s - 1161.29s] | SPEAKER_03   | Kénael Richard est professeur de lettres et de créole.
+[1162.07s - 1165.31s] | SPEAKER_03   | Dans sa classe, le bilinguisme se pratique dès que l'on passe la porte.
+[1166.15s - 1166.87s] | SPEAKER_05   | Bonjour !
+[1166.87s - 1172.91s] | SPEAKER_05   | On a deux possibilités, soit ils me disent bonjour, soit ils me disent adieu, qui est aussi la salutation en créole.
+[1172.91s - 1178.89s] | SPEAKER_03   | Cela ne fait qu'une vingtaine d'années que la valeur de sa langue maternelle est reconnue par les institutions à La Réunion.
+[1180.99s - 1184.79s] | SPEAKER_03   | Alors qu'elle est parlée par 80% des habitants de l'île.
+[1190.79s - 1197.01s] | SPEAKER_05   | On pense souvent que le créole n'est que tiré du français et que c'est un français mal parlé,
+[1197.01s - 1204.11s] | SPEAKER_05   | alors que pas du tout enseigner le créole à l'école, c'est surtout pour ça, pour apprendre aux enfants à distinguer les deux langues,
+[1204.19s - 1207.83s] | SPEAKER_05   | à bien parler autant le français que le créole, pour pas que ça se perde aussi.
+[1208.05s - 1214.05s] | SPEAKER_03   | Car la langue de ses ancêtres est son héritage culturel, originaire d'Europe, d'Afrique, d'Asie, comme elle.
+[1214.61s - 1216.75s] | SPEAKER_03   | Kenael est riche de ses multiples racines.
+[1216.93s - 1221.49s] | SPEAKER_05   | Mon arrière-grand-mère portait en nom de famille Oum Chouikien, on ne peut pas faire plus chinois.
+[1221.85s - 1224.39s] | SPEAKER_05   | Et mon arrière-grand-père venait de Calcutta, lui.
+[1225.07s - 1230.45s] | SPEAKER_03   | Intéresser les lycéens à la francophonie dans sa diversité, c'est le défi qu'elle prend plaisir à relever.
+[1230.61s - 1233.99s] | SPEAKER_05   | Je fais lire à mes secondes « Petit pays » de Gaëlle Fay que j'aime beaucoup,
+[1234.59s - 1238.65s] | SPEAKER_05   | que le lycée nous permet d'avoir en nombre.
+[1238.77s - 1241.61s] | SPEAKER_05   | Ce qu'on a à faire à une génération qui n'aime plus lire,
+[1241.91s - 1244.83s] | SPEAKER_05   | si ce n'est que lire des légendes Instagram ou des vidéos TikTok.
+[1245.25s - 1246.75s] | SPEAKER_05   | C'est pour ça que j'aime bien mon travail.
+[1246.75s - 1251.59s] | SPEAKER_05   | On essaie de faire lire à cette jeunesse un peu plus de bouquins et d'ouvrir un peu leur esprit.
+[1251.59s - 1255.97s] | SPEAKER_03   | Malgré son succès dans la transmission de sa passion pour la littérature,
+[1255.97s - 1259.09s] | SPEAKER_03   | l'enseignement n'était pas forcément un rêve d'enfant.
+[1259.09s - 1262.55s] | SPEAKER_05   | C'est vrai que moi je suis plus attirée par les métiers manuels, artistiques,
+[1262.55s - 1265.51s] | SPEAKER_05   | mais remarque que ça reste de l'art de gérer une classe.
+[1265.51s - 1272.47s] | SPEAKER_03   | Kenaëlle avait déjà un autre métier passion avant de devenir professeur.
+[1272.47s - 1279.96s] | SPEAKER_03   | Sa carrière de chanteuse démarre en flèche alors qu'elle a à peine 20 ans,
+[1279.96s - 1282.96s] | SPEAKER_03   | avec le titre bondier, une ode à la tolérance.
+[1282.96s - 1294.28s] | SPEAKER_05   | j'ai beaucoup été rejeté dans mon enfance et c'est vrai que maintenant c'est une petite revanche moi
+[1294.28s - 1300.04s] | SPEAKER_05   | mes profs m'ont sauvé j'aimerais être ce genre de prof là et aider ceux qui en ont besoin entre sa
+[1300.04s - 1305.76s] | SPEAKER_03   | vie d'artiste et de professeur il n'y a qu'un pas rythmé qu'elle écrit tantôt en français tantôt en
+[1305.76s - 1332.98s] | SPEAKER_05   | créole la chanteuse comme l'enseignante transmettre dans les deux langues pour viser plus loin voilà
+[1332.98s - 1337.22s] | SPEAKER_08   | pour la musique l'actualité économique à présent avec vicky bogart on se retrouve juste après pour
+[1337.22s - 1356.63s] | SPEAKER_08   | la deuxième partie de 64 minutes restez avec nous sur tv 5 bonjour à tous et merci d'être avec nous
+[1356.63s - 1362.09s] | SPEAKER_14   | à la une de l'actualité économique aux états unis une grève historique touche les ports de la côte
+[1362.09s - 1368.73s] | SPEAKER_14   | est et du golfe du mexique depuis ce 1er octobre 14 sites sont paralysés plusieurs dizaines de
+[1368.73s - 1373.55s] | SPEAKER_14   | milliers de dockers sont cessés le travail en cause des désaccords sur les salaires et
+[1373.55s - 1375.57s] | SPEAKER_14   | et l'automatisation des zones portuaires.
+[1376.11s - 1381.45s] | SPEAKER_14   | Leur syndicat exige des hausses de revenus de 60 à 80% sur les six prochaines années,
+[1381.91s - 1385.55s] | SPEAKER_14   | ce qui met la pression sur les employeurs et sur l'administration Biden
+[1385.55s - 1387.57s] | SPEAKER_14   | à un mois de l'élection présidentielle.
+[1387.99s - 1389.19s] | SPEAKER_14   | On écoute un gréviste.
+[1389.91s - 1392.21s] | SPEAKER_06   | Nous allons faire cela aussi longtemps qu'il le faudra.
+[1393.79s - 1396.11s] | SPEAKER_06   | Nous sommes peut-être 60 000 membres du Maine au Texas,
+[1396.43s - 1400.47s] | SPEAKER_06   | mais ce que nous contrôlons dans l'économie, ce sont des milliards et des milliards de dollars chaque jour.
+[1400.47s - 1409.25s] | SPEAKER_06   | Ce que nous voulons, c'est qu'ils partagent, nos demandes portent sur le partage, et qu'ils ne nous remplacent pas par automatisation.
+[1412.25s - 1419.25s] | SPEAKER_14   | En effet, si cette grève dure plus d'une semaine, elle pourrait coûter 5 milliards de dollars par jour à l'économie américaine.
+[1419.25s - 1422.71s] | SPEAKER_14   | Les ports touchés représentent plus de la moitié des importations.
+[1423.29s - 1425.89s] | SPEAKER_14   | Des alternatives existent, mais elles sont limitées,
+[1426.05s - 1431.21s] | SPEAKER_14   | comme le détournement des marchandises vers le Canada ou des solutions aériennes beaucoup plus coûteuses.
+[1432.12s - 1434.70s] | SPEAKER_14   | Total Energy lorgne toujours sur Wall Street.
+[1434.90s - 1440.68s] | SPEAKER_14   | Patrick Pouyane est le PDG du groupe, doit se rendre à New York ce mercredi pour rencontrer des investisseurs américains.
+[1441.16s - 1447.80s] | SPEAKER_14   | En point d'orgue, un projet qui lui tient à cœur, la cotation du groupe à la bourse de Wall Street, en plus de celle de Paris.
+[1447.80s - 1455.26s] | SPEAKER_14   | Il faut savoir que la multinationale est déjà en partie cotée aux Etats-Unis, mais elle n'est pas facilement accessible aux investisseurs particuliers.
+[1455.70s - 1460.90s] | SPEAKER_14   | C'est un dossier très polémique en France qui va se retrouver sur le bureau du nouveau Premier ministre Michel Barnier.
+[1462.12s - 1468.00s] | SPEAKER_14   | En Allemagne, le directeur de l'usine Tesla en visite surprise chez ses employés malades pour les contrôler.
+[1468.48s - 1472.06s] | SPEAKER_14   | Cette initiative a déclenché une polémique au sein de l'entreprise et dans le pays.
+[1472.20s - 1478.08s] | SPEAKER_14   | Un syndicat dénonce une culture de la peur avec une surcharge de travail et une pression sur les malades.
+[1478.28s - 1484.00s] | SPEAKER_14   | Le taux d'absentéisme atteint 17%. C'est trois fois plus que la moyenne nationale dans ce secteur.
+[1484.48s - 1486.98s] | SPEAKER_14   | Cela a même attiré l'attention du patron de la marque.
+[1487.38s - 1491.20s] | SPEAKER_14   | Elon Musk se dit déterminé à résoudre ce problème d'absentéisme.
+[1492.60s - 1495.22s] | SPEAKER_14   | On termine ce journal avec cette étude.
+[1495.44s - 1500.84s] | SPEAKER_14   | Plus une femme gagne de l'argent, plus le risque de séparation augmente dans un couple.
+[1500.84s - 1510.86s] | SPEAKER_14   | Si elle contribue à plus de la moitié des revenus du foyer, le risque de rupture augmente de 11 à 40% par rapport aux couples aux revenus égaux.
+[1511.42s - 1520.84s] | SPEAKER_14   | Selon les auteurs de l'étude, même en France où l'emploi des femmes est bien établi, les normes traditionnelles sembleraient encore jouer un rôle important dans la stabilité des relations.
+[1521.56s - 1528.12s] | SPEAKER_14   | Autre explication possible, des revenus plus élevés offriraient aux femmes plus de liberté pour envisager une séparation.
+[1529.70s - 1531.02s] | SPEAKER_14   | Et c'est la fin de ce journal de l'économie.
+[1531.14s - 1533.02s] | SPEAKER_14   | Merci à vous pour votre fidélité et à demain.

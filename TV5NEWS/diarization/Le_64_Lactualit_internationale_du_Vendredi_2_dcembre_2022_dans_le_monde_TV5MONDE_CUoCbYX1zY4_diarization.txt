@@ -1,0 +1,351 @@
+INTERVALLE           | LOCUTEUR     | TEXTE
+----------------------------------------------------------------------------------------------------
+[000.00s - 006.30s] | SPEAKER_10   | Bienvenue sur TV5MONDE, 64 minutes, c'est votre grand journal, toute l'actualité francophone et internationale.
+[007.14s - 013.30s] | SPEAKER_10   | Ouzbékistan, Kazakhstan, deux pays de l'Asie centrale, deux anciennes républiques soviétiques qui intéressent beaucoup Paris,
+[013.48s - 021.08s] | SPEAKER_10   | mais pas seulement, Moscou, Pékin, Ankara ou Bruxelles sont sur les rangs, mais pourquoi donc décryptage dans notre grand angle ?
+[021.08s - 025.56s] | SPEAKER_10   | Elle fut la fiancée de Fantomas, Mylène de Mongeau était une actrice pétillante, une femme libre.
+[025.56s - 031.74s] | SPEAKER_10   | Elle nous a quitté hier à l'âge de 87 ans, retrouvée là dans l'invité, un entretien accordé il y a 7 ans.
+[032.32s - 037.96s] | SPEAKER_10   | Après le Maroc, le Sénégal qualifié, c'est mal parti pour le Ghana qui est mené par l'Uruguay.
+[038.34s - 042.48s] | SPEAKER_10   | Que fera le Cameroun ? Le continent africain vibre pour ses équipes.
+[042.76s - 045.78s] | SPEAKER_10   | Le journal de la Coupe du monde de football, c'est avec Lise Loreca.
+[046.20s - 058.65s] | SPEAKER_10   | Une amitié sans concession, surtout sur le plan économique.
+[058.91s - 062.33s] | SPEAKER_10   | Joe Biden et Emmanuel Macron ont affiché leur entente cordiale.
+[062.71s - 068.35s] | SPEAKER_10   | Retour sur cette visite d'État de trois jours avec une dernière étape francophone pour le président français, la Louisiane.
+[069.29s - 073.55s] | SPEAKER_10   | Des chefs autochtones guyanais en campagne contre une centrale électrique.
+[073.81s - 078.23s] | SPEAKER_10   | Roland Jaber, le Yopoto du village Prospérité, dénonce l'accord qu'il a passé.
+[078.39s - 082.23s] | SPEAKER_10   | Il est à Paris pour obtenir gain de cause. Il s'en explique sur notre plateau.
+[082.77s - 087.09s] | SPEAKER_10   | Le 25 juin à Glastonbury. Prenez date si vous aimez Elton John.
+[087.09s - 091.47s] | SPEAKER_10   | Ce sera le dernier concert de Rocketman à domicile, son adieu aux Britanniques.
+[091.85s - 094.75s] | SPEAKER_10   | Océane Gohanec nous en dit plus dans sa chronique Culture.
+[098.30s - 102.88s] | SPEAKER_10   | Quand une session parlementaire tourne au pugilat, ça se passe au Sénégal.
+[103.04s - 107.22s] | SPEAKER_10   | Une députée a été giflée par un autre élu et la bagarre a continué.
+[107.54s - 109.52s] | SPEAKER_10   | Les images ont fait le tour des réseaux sociaux.
+[109.66s - 111.58s] | SPEAKER_10   | Elles sont commentées par Anaïs Hurtad.
+[112.77s - 114.21s] | SPEAKER_14   | Tension dans l'hémicycle.
+[114.85s - 118.11s] | SPEAKER_14   | Massata Samb, élue de l'opposition, interrompt son discours.
+[118.11s - 120.99s] | SPEAKER_14   | pour gifler cette parlementaire de la majorité.
+[121.94s - 124.88s] | SPEAKER_14   | Amine Diaye en jaune réplique en lançant une chaise.
+[125.66s - 128.78s] | SPEAKER_14   | Cohu général, impuissance du président de l'Assemblée.
+[128.78s - 135.06s] | SPEAKER_14   | Je suspends la séance. La séance est suspendue.
+[136.02s - 137.72s] | SPEAKER_14   | La députée est hors d'elle.
+[138.26s - 142.80s] | SPEAKER_14   | Son tort, avoir accusé l'influent marabout Sérine Moustapha Sialmaktoum,
+[143.18s - 146.10s] | SPEAKER_14   | lui aussi de l'opposition, de ne pas tenir parole.
+[146.10s - 158.74s] | SPEAKER_19   | « Quand j'ai entendu les propos d'amis que je considère comme ma sœur, je suis allé la voir pour lui dire qu'ils étaient vraiment déplacés. »
+[158.74s - 162.20s] | SPEAKER_14   | Une provocation selon les chefs de la coalition Yehoui Askanoui.
+[162.72s - 167.06s] | SPEAKER_14   | Ils ont exhorté publiquement leurs sympathisants à attaquer physiquement la députée.
+[167.84s - 174.94s] | SPEAKER_14   | Du côté de la majorité Benobok Yacar, les femmes parlementaires condamnent un acte odieux et menacent de s'en remettre à la justice.
+[175.97s - 180.59s] | SPEAKER_13   | Nous, femmes députées du groupe Bénaud, nous réservons le droit d'ester en justice
+[180.59s - 186.79s] | SPEAKER_13   | si nos collègues de l'opposition ne présentent pas d'excuses publiques à notre honorable collègue et sœur Amine Diaye.
+[188.11s - 193.25s] | SPEAKER_14   | Amine Diaye, enceinte de moins de trois mois, a reçu un coup de pied dans le ventre pendant la bagarre.
+[195.58s - 199.06s] | SPEAKER_14   | Après une reprise de cette session consacrée au budget du ministère de la Justice,
+[199.84s - 202.46s] | SPEAKER_14   | elle a fait un malaise et a dû être évacuée.
+[202.74s - 207.78s] | SPEAKER_10   | Que retenir de la visite d'Etat d'Emmanuel Macron aux Etats-Unis ?
+[207.78s - 210.78s] | SPEAKER_10   | Un pas de deux, réussi devant les caméras, un dîner fastueux.
+[211.16s - 213.94s] | SPEAKER_10   | Mais au final, le président américain est resté droit dans ses bottes,
+[214.26s - 218.62s] | SPEAKER_10   | taclé sur son plan de lutte contre l'inflation, jugé trop protectionniste par Paris.
+[219.08s - 221.22s] | SPEAKER_10   | Joe Biden n'a fait aucune concession.
+[221.56s - 223.84s] | SPEAKER_10   | Le récit de Louisa Abritt avec Anaïs Surtad.
+[226.23s - 232.65s] | SPEAKER_14   | La diplomatie est parfois simple, comme un verre de l'amitié avec ses formules de politesse.
+[233.01s - 235.23s] | SPEAKER_00   | Vive la France et Dieu bénisse l'Amérique.
+[235.23s - 247.10s] | SPEAKER_01   | « Et laisse-moi dire, vive les États-Unis d'Amérique, vive la France et vive l'amitié entre nos deux pays. »
+[247.10s - 253.32s] | SPEAKER_14   | Mais derrière les sourires et les accolades, Emmanuel Macron avait décidé de parler franc à son ami américain.
+[253.46s - 259.48s] | SPEAKER_10   | « Oui, veuillez nous excuser pour ce problème de son sur ce sujet, sur la visite d'État d'Emmanuel Macron aux États-Unis.
+[259.84s - 264.20s] | SPEAKER_10   | Emmanuel Macron qui est attendu en Nouvelle-Orléans, en Louisiane, terre francophone.
+[264.20s - 267.20s] | SPEAKER_10   | Le président français doit annoncer une initiative ambitieuse.
+[267.20s - 272.96s] | SPEAKER_10   | le fonds french for all le français pour tous objectif soutenir l'apprentissage du français
+[272.96s - 278.48s] | SPEAKER_10   | partout où il est en jeu aux états unis emmanuel macron dit vouloir renouveler l'image du français
+[278.48s - 283.10s] | SPEAKER_10   | aux états unis qui est parfois peut être vu comme élitiste alors la louisiane bastion de la langue
+[283.10s - 288.86s] | SPEAKER_10   | française une langue nourrie de cajun de créole d'acadiens une langue qui s'apprend grâce à tv
+[288.86s - 294.70s] | SPEAKER_10   | cinq mondes mais aussi grâce à télé louisiane reportage à la nouvelle orléans aviva fried et
+[294.70s - 296.09s] | SPEAKER_10   | et Christelle Gemme.
+[296.45s - 298.07s] | SPEAKER_09   | Ces adolescents de la Nouvelle-Orléans
+[298.07s - 300.63s] | SPEAKER_09   | sont plongés dans les aventures du magicien Boudini,
+[301.11s - 303.11s] | SPEAKER_09   | un dessin animé, entièrement en français.
+[303.31s - 305.01s] | SPEAKER_07   | On n'est pas chanceux aujourd'hui.
+[306.34s - 307.84s] | SPEAKER_09   | Leur mère, qui ne parle pas français,
+[307.92s - 309.42s] | SPEAKER_09   | a droit à une traduction simultanée.
+[309.96s - 312.40s] | SPEAKER_09   | Rien d'étonnant, ces enfants sont tous les deux scolarisés
+[312.40s - 313.72s] | SPEAKER_09   | dans des classes d'immersion.
+[315.82s - 320.68s] | SPEAKER_22   | On fait tous les sujets, sauf anglais, en français,
+[320.68s - 324.04s] | SPEAKER_22   | leur histoire, science, maths.
+[324.04s - 332.82s] | SPEAKER_09   | S'ils apprennent le français, c'est pour affirmer leur attachement à la culture et à l'histoire de la Louisiane, un endroit où ils ont leurs racines.
+[333.96s - 337.90s] | SPEAKER_09   | La Louisiane compte 26 écoles d'immersion pour environ 5000 élèves scolarisés.
+[338.50s - 344.96s] | SPEAKER_09   | Et les aventures de Boudini sont l'une des initiatives les plus récentes pour accroître encore plus l'apprentissage de la langue française.
+[344.96s - 355.88s] | SPEAKER_09   | A l'origine du projet Boudini, on retrouve Télé-Louisiane, une chaîne francophone fondée fin 2018 par deux Louisianais amoureux de leur culture, Will McGrew et Drake Leblanc.
+[356.75s - 367.15s] | SPEAKER_09   | L'anglicisation forcée du début du XXe siècle a beaucoup nuit aux franco-louisianais, mais avec ses émissions regardées par 200 000 personnes, Télé-Louisiane remet la francophonie au cœur de l'État.
+[367.15s - 387.75s] | SPEAKER_16   | Notre idée est qu'avec les contenus que nous produisons, c'est éducatif pour tout le monde, mais c'est aussi des ressources concrètes que les profs d'immersion ou même des profs de français langue étrangère peuvent utiliser pour montrer aux élèves, ah oui, le français c'est intéressant parce que c'est lié à ton histoire et à ton héritage.
+[388.49s - 394.03s] | SPEAKER_09   | Il y aurait plus de 250 000 francophones en Louisiane aujourd'hui, une augmentation de 25% en 20 ans.
+[394.53s - 397.31s] | SPEAKER_09   | Et à Télé-Louisiane, on espère que ce n'est qu'un début.
+[399.70s - 404.56s] | SPEAKER_10   | Des députés québécois, personne à n'en gratter dans leur propre assemblée, c'est notre une francophone.
+[411.06s - 413.70s] | SPEAKER_10   | Québécois n'ont pas eu le droit de siéger à l'Assemblée.
+[413.70s - 418.78s] | SPEAKER_10   | Ils sont exclus pour avoir refusé de prêter serment au roi d'Angleterre, comme le veut la Constitution.
+[419.28s - 421.28s] | SPEAKER_10   | Une bataille de perdus, mais pas la guerre.
+[421.28s - 425.28s] | SPEAKER_10   | ces députés ont déposé un projet de loi pour en finir avec cette profession de foi.
+[425.70s - 428.70s] | SPEAKER_10   | Véronique Prince a suivi cette journée parlementaire agitée.
+[429.06s - 430.96s] | SPEAKER_10   | C'est un reportage de Radio-Canada.
+[431.58s - 432.58s] | SPEAKER_03   | Tout ça est nouveau pour toi.
+[433.00s - 438.28s] | SPEAKER_11   | Paul Saint-Pierre Plamondon est émotif devant les caméras qui attendent de le voir essayer d'entrer au Salon Bleu.
+[438.64s - 441.36s] | SPEAKER_11   | Joël Arsenault regarde sa montre. C'est plutôt long.
+[441.62s - 445.26s] | SPEAKER_11   | Les travaux débutent en retard ce matin, les obligeant à faire le pied de grue.
+[446.22s - 450.00s] | SPEAKER_11   | Tous les autres élus du Mans à Sermenté se rejoignent dans le Salon Bleu.
+[450.00s - 457.36s] | SPEAKER_12   | Moi, je pense que la priorité actuellement, c'est de travailler à aider les Québécois à faire face à l'inflation.
+[458.06s - 461.60s] | SPEAKER_12   | Si, pour le Parti québécois, il y a d'autres priorités, bien c'est leur choix.
+[461.84s - 465.74s] | SPEAKER_11   | Certains ne se gênent pas pour critiquer le geste médiatisé du PQ.
+[466.16s - 469.98s] | SPEAKER_04   | Ça ne m'a pas fait particulièrement plaisir de prêter serment au roi, moi non plus,
+[470.48s - 475.54s] | SPEAKER_04   | mais on l'a fait pour pouvoir siéger, pour pouvoir débattre, pour que je puisse aujourd'hui poser des questions en matière de santé.
+[475.54s - 479.84s] | SPEAKER_04   | C'est à ce moment-là, nous, qu'on a fini par décider de se boucher le nez et d'aller prêter serment.
+[480.00s - 482.84s] | SPEAKER_05   | Je pense que c'est un geste qui a une signification,
+[482.90s - 484.14s] | SPEAKER_05   | une portée historique.
+[484.20s - 487.08s] | SPEAKER_05   | Tous les médias veulent voir ce que fera la sergente d'armes,
+[487.14s - 489.44s] | SPEAKER_11   | gardienne de l'Assemblée nationale.
+[489.50s - 492.52s] | SPEAKER_11   | En fait, j'ai eu un ordre clair qui me disait que vous deviez
+[492.58s - 495.48s] | SPEAKER_11   | pas rentrer parce que vous avez pas prêté le serment.
+[495.54s - 496.78s] | SPEAKER_11   | Pour remettre la parole.
+[496.84s - 498.12s] | SPEAKER_11   | Exactement.
+[498.18s - 500.68s] | SPEAKER_20   | La nouvelle présidente, Nathalie Roy, maintient la
+[500.76s - 501.96s] | SPEAKER_11   | décision de son prédécesseur.
+[502.02s - 504.96s] | SPEAKER_11   | La Constitution exige un serment au roi pour siéger.
+[505.02s - 506.50s] | SPEAKER_11   | Cette décision est finale.
+[506.50s - 507.96s] | SPEAKER_11   | au roi pour siéger.
+[508.04s - 510.24s] | SPEAKER_07   | PAULE-SAINT-PIERRE PLAMONDON, présidente, Québec solidaire
+[510.30s - 512.00s] | SPEAKER_07   | et présidente du Québec solidaire
+[512.08s - 514.24s] | SPEAKER_07   | Cette décision est finale et sans appel et ne peut être
+[514.30s - 515.38s] | SPEAKER_11   | mise en question.
+[515.44s - 517.38s] | SPEAKER_11   | Paul-Saint-Pierre Plamondon n'a d'autre choix que de tourner
+[517.44s - 518.62s] | SPEAKER_11   | les talons.
+[518.68s - 520.32s] | SPEAKER_05   | PAUL-SAINT-PIERRE PLAMONDON, présidente, Québec solidaire
+[520.38s - 521.78s] | SPEAKER_05   | et présidente du Québec solidaire
+[521.84s - 523.38s] | SPEAKER_05   | On fait avancer les choses en l'espace d'une semaine
+[523.44s - 524.98s] | SPEAKER_05   | seulement. On a réussi à rallier tous les partis
+[525.04s - 526.12s] | SPEAKER_05   | politiques pour que ça change.
+[526.18s - 528.12s] | SPEAKER_05   | Hier, le Parti libéral du Québec a dit qu'il voulait
+[528.18s - 529.32s] | SPEAKER_11   | que ça change.
+[529.38s - 531.38s] | SPEAKER_11   | À l'intérieur, les péquistes ont brillé par leur absence.
+[531.46s - 533.46s] | SPEAKER_11   | Québec solidaire a déposé ce matin son projet de loi
+[533.46s - 536.46s] | SPEAKER_11   | Le gouvernement déposera le sien la semaine prochaine.
+[536.54s - 539.54s] | SPEAKER_11   | Mais seront-ils vraiment pressés de l'adopter et faire entrer
+[539.60s - 542.54s] | SPEAKER_11   | plus vite leurs adversaires au Salon bleu?
+[542.60s - 545.60s] | SPEAKER_11   | Ici Véronique Prince, Radio-Canada, Québec.
+[545.68s - 548.84s] | SPEAKER_11   | Les autochtones guyanais sont en guerre, en guerre contre
+[548.90s - 551.84s] | SPEAKER_10   | une énorme centrale solaire à stockage avec stockage
+[551.90s - 552.88s] | SPEAKER_10   | à l'hydrogène, le projet Céog.
+[552.94s - 554.94s] | SPEAKER_10   | Ils sabotent les machines, ils ont même monté une mini-zade.
+[555.00s - 556.04s] | SPEAKER_10   | Roland Jaber, bonsoir.
+[556.10s - 559.14s] | SPEAKER_10   | Vous êtes le chef, on dit le Yopoto, de Prospérité.
+[559.14s - 565.44s] | SPEAKER_10   | Jaber, bonsoir. Vous êtes le chef, on dit le Yopoto de prospérité. Votre village est l'un des premiers concernés.
+[565.54s - 571.04s] | SPEAKER_10   | Vous avez été placé en garde à vue en protestant contre ce projet. Alors aujourd'hui, vous êtes en France.
+[571.42s - 575.14s] | SPEAKER_10   | Qui voulez-vous rencontrer ? Emmanuel Macron. Qu'est-ce que vous allez lui demander ?
+[578.05s - 590.78s] | SPEAKER_21   | Bonjour à tous. Je me présente Roland Jaber, le chef coutumier du Yopoto.
+[590.80s - 595.66s] | SPEAKER_21   | village de prospérité en guienne française et proposer mon lieu poto comme on dit c'est le
+[595.66s - 603.27s] | SPEAKER_21   | chef rapidement voilà du peuple calais donc pour revenir qu'est ce que j'attends suis venu c'est
+[603.27s - 609.88s] | SPEAKER_21   | mais justement pour aborder ces problématiques et qui se passent en guyane entre le peuple autochtone
+[609.88s - 618.83s] | SPEAKER_21   | et puis l'état donc du coup c'est pour ça qu'aujourd'hui je suis amené un message que
+[618.83s - 623.97s] | SPEAKER_21   | que nous, le peuple autochtone anglais et français, nous sommes toujours là, on existe.
+[625.01s - 628.01s] | SPEAKER_21   | Donc là, j'ai amené ce message, d'accord ?
+[628.01s - 634.01s] | SPEAKER_21   | Nous, le peuple Kalinia, la racine de cette terre-là, nous sommes toujours là.
+[635.05s - 640.13s] | SPEAKER_10   | – Vous avez signé un accord pour ce projet, pour cette centrale.
+[640.13s - 643.29s] | SPEAKER_10   | D'ailleurs, le président de HDF Énergie, Damien Havard,
+[643.33s - 646.97s] | SPEAKER_10   | dit qu'il ne comprend pas pourquoi vous ne tenez plus parole.
+[647.21s - 648.13s] | SPEAKER_10   | Que lui répondez-vous ?
+[648.13s - 658.97s] | SPEAKER_21   | Je veux dire aujourd'hui que oui, depuis 2019, j'ai vu Damien Amphard, le directeur d'AGTF, à l'hôpital quand j'étais ici sur Métropole.
+[659.57s - 665.09s] | SPEAKER_21   | Donc à ce moment-là, je lui ai dit déjà que ce projet, ce sera vraiment difficile.
+[665.65s - 670.29s] | SPEAKER_21   | Installer un tel projet dans cette forêt-là, ce sera impossible.
+[671.16s - 673.68s] | SPEAKER_10   | Et quand vous avez signé l'accord, vous étiez au courant ?
+[673.68s - 677.52s] | SPEAKER_10   | parce qu'il y a un accord financier, il y a aussi un accès à la CRIQ,
+[677.80s - 681.26s] | SPEAKER_10   | il y a beaucoup de points qui ont été signés entre vous et cette société.
+[681.88s - 684.90s] | SPEAKER_10   | Vous le regrettez cet accord ? Vous voulez le dénoncer ?
+[684.90s - 687.56s] | SPEAKER_21   | – Le regretter, non, d'accord ?
+[687.56s - 698.18s] | SPEAKER_21   | Parce que là, en 2019, encore une fois, je dis que sans le consentement d'une population,
+[698.56s - 700.28s] | SPEAKER_21   | donc ce n'est pas possible.
+[701.24s - 702.76s] | SPEAKER_21   | Donc là, ça a été très rapidement.
+[703.76s - 706.62s] | SPEAKER_21   | Il y a eu une enquête publique, mais pour moi, ce n'était pas une enquête publique,
+[706.72s - 707.74s] | SPEAKER_21   | c'était juste une information.
+[708.42s - 712.38s] | SPEAKER_21   | D'accord ? Donc, une consultation ou une information, ce n'est pas du tout pareil.
+[712.78s - 714.54s] | SPEAKER_21   | C'est pour ça qu'aujourd'hui, j'ai dit ça.
+[715.10s - 721.98s] | SPEAKER_21   | Malgré notre négation en 2019, et malgré ça, venir derrière moi,
+[722.50s - 728.60s] | SPEAKER_21   | malgré notre négation, venir derrière le chef, l'influencer tous les jours...
+[728.60s - 731.18s] | SPEAKER_21   | Vous avez été influencé ? Vous trouvez que vous avez eu des pressions ?
+[731.18s - 733.78s] | SPEAKER_21   | – Oui, il y a eu des pressions, d'accord, ça, il ne faut pas se mentir,
+[733.84s - 738.04s] | SPEAKER_21   | parce que moi, en tant que chef, je l'ai senti au fond de moi.
+[738.42s - 741.23s] | SPEAKER_21   | Ça a été très vite, ça a été très vite,
+[742.41s - 746.40s] | SPEAKER_21   | le président a vraiment dit « on ne peut pas, je l'ai senti au fond de moi ».
+[746.40s - 749.72s] | SPEAKER_10   | – Mais ce qui est compliqué, c'est qu'aujourd'hui, il y a eu des recours judiciaires,
+[749.92s - 753.84s] | SPEAKER_10   | la justice vous a débouté, donc vous comptez sur l'État, c'est ça,
+[754.00s - 756.70s] | SPEAKER_10   | ou Emmanuel Macron pour revenir en arrière ?
+[756.70s - 761.28s] | SPEAKER_21   | – Non, j'ai dit aujourd'hui, le projet en est le même, d'accord,
+[761.28s - 764.14s] | SPEAKER_21   | pour dire que les Amérindiens sont contre ce projet-là.
+[764.86s - 765.48s] | SPEAKER_21   | Non, pas du tout.
+[765.62s - 766.38s] | SPEAKER_21   | C'est l'emplacement.
+[766.66s - 768.06s] | SPEAKER_21   | Aujourd'hui, je l'ai dit, c'est l'emplacement.
+[769.06s - 770.70s] | SPEAKER_21   | La Guyane, d'accord, aujourd'hui,
+[771.18s - 775.16s] | SPEAKER_21   | j'ai dit au président de la République,
+[776.44s - 778.54s] | SPEAKER_21   | j'ai tout le respect pour tout le monde
+[778.54s - 779.76s] | SPEAKER_21   | comme en Guyane, comme ici.
+[780.28s - 783.16s] | SPEAKER_21   | Mais aussi, lorsqu'on a quelque chose à dire,
+[783.60s - 785.46s] | SPEAKER_21   | si on a notre moitié sur notre terre,
+[785.46s - 788.64s] | SPEAKER_21   | donc il faut nous écouter.
+[789.28s - 791.04s] | SPEAKER_21   | D'accord, on a un projet en Guyane française,
+[791.04s - 794.98s] | SPEAKER_21   | On dit Guyane française. Donc on ne sait pas ce qui se passe en Guyane.
+[795.38s - 798.58s] | SPEAKER_21   | Même en Guyane, on ne sait pas ce qui se passe dans l'ouest guyanais.
+[799.10s - 803.74s] | SPEAKER_21   | Alors qu'est-ce que vous demandez ? C'est que ce projet soit délocalisé ? Il est trop près de votre village ?
+[803.74s - 807.72s] | SPEAKER_21   | Ce projet doit être déplacé.
+[807.84s - 808.70s] | SPEAKER_21   | Et déplacé où ?
+[808.70s - 811.02s] | SPEAKER_21   | Hors de notre zone de vie.
+[812.26s - 818.32s] | SPEAKER_21   | Comme j'ai dit, la commune de Manat, la troisième commune plus grande en France, c'est la commune de Manat.
+[818.32s - 822.62s] | SPEAKER_21   | Donc, il y a vraiment, vraiment beaucoup de terre en Guyane.
+[824.70s - 828.14s] | SPEAKER_10   | Est-ce que vous vous sentez soutenu par toute la population ?
+[828.14s - 832.70s] | SPEAKER_10   | Or, effectivement, les autochtones, il y a beaucoup de problèmes d'énergie, de coupure d'électricité.
+[833.10s - 837.96s] | SPEAKER_10   | Il y a eu des incidents à Maripasoula. Est-ce que vous vous sentez soutenu ?
+[837.96s - 842.06s] | SPEAKER_21   | Aujourd'hui, oui, parce que la majorité, les chefs coutumiers déjà,
+[842.16s - 847.94s] | SPEAKER_21   | parce qu'on est en communication avec les autres chefs, les autres Yopoto de l'ouest guyanais.
+[848.70s - 855.56s] | SPEAKER_21   | Et puis oui, je ne suis pas seul, je suis soutenu par le chef coutumier, les Yopoto et la population.
+[856.02s - 860.14s] | SPEAKER_10   | Et le reste de la population, je veux parler de ceux qui ne sont pas des autochtones ?
+[860.14s - 866.20s] | SPEAKER_21   | Justement, là aussi, je suis soutenu parce que, comme on dit, on ne savait pas ce qui s'est passé dans l'ouest guyanais.
+[866.20s - 873.68s] | SPEAKER_21   | Donc maintenant, on a mis en avant, on travaille sur ce projet-là pour ce qui se passe dans notre territoire.
+[873.68s - 875.76s] | SPEAKER_21   | à nous. Et en ce moment, la population
+[875.76s - 877.64s] | SPEAKER_21   | voit la problématique
+[877.64s - 879.60s] | SPEAKER_21   | et la population en ce moment
+[879.60s - 881.50s] | SPEAKER_21   | qui se réveille, le monde de Caligna,
+[881.62s - 883.66s] | SPEAKER_21   | je parle, et puis les autres
+[883.66s - 885.10s] | SPEAKER_21   | peuples aussi. Parce que ce n'est plus
+[885.10s - 887.42s] | SPEAKER_21   | aujourd'hui le projet
+[887.42s - 889.48s] | SPEAKER_21   | des imparts qui vient en ce moment,
+[890.34s - 891.72s] | SPEAKER_21   | ce n'est plus une question des
+[891.72s - 893.42s] | SPEAKER_21   | Amérindiens non plus. On parle de
+[893.42s - 895.58s] | SPEAKER_21   | changement climatique, mais ça rentre
+[895.58s - 897.24s] | SPEAKER_21   | là-dedans. C'est pour ça que notre terre à nous,
+[897.78s - 899.34s] | SPEAKER_21   | c'est notre territoire à nous. Donc,
+[899.34s - 901.28s] | SPEAKER_21   | on le protège. Vous venez le défendre,
+[901.42s - 903.36s] | SPEAKER_10   | donc vous avez fait ce long voyage depuis la Guyane
+[903.36s - 909.90s] | SPEAKER_10   | françaises jusqu'à Paris. Que vous ont répondu les autorités françaises ? Je parlais d'Emmanuel
+[909.90s - 917.18s] | SPEAKER_10   | Macron. Est-ce que vous avez déjà pris langue avec l'exécutif ? Non, mais justement, là, en ce
+[917.18s - 926.60s] | SPEAKER_21   | moment, on a encore pas mal de rendez-vous à faire passer ce message-là. Et alors, le 8 décembre,
+[926.74s - 931.34s] | SPEAKER_10   | il y a une réunion avec les maires, notamment l'association des maires en Guyane française.
+[931.34s - 934.78s] | SPEAKER_10   | Sur ce projet, vous y serez. Qu'est-ce que vous allez demander ?
+[934.78s - 940.88s] | SPEAKER_21   | Parce que là, si l'association de maires de la Guyane, si c'est pour une consultation, pour trouver un dialogue,
+[941.28s - 944.20s] | SPEAKER_21   | pour trouver un dialogue, oui, pour le déplacement, oui, je serai là.
+[944.66s - 948.26s] | SPEAKER_21   | Sinon, ce n'est même pas la peine de tenir compte de cette réunion-là.
+[948.52s - 951.96s] | SPEAKER_21   | Si on parle de déplacement, OK, je pense que je serai là.
+[952.42s - 957.14s] | SPEAKER_10   | Et si vous n'obtenez pas gain de cause ? On a vu que vous étiez prêt à aller très loin.
+[957.14s - 961.94s] | SPEAKER_10   | On parle de guerre, de sabotage. Vous êtes prêts à aller jusqu'où ?
+[961.94s - 965.30s] | SPEAKER_21   | Comme j'ai toujours dit, nous, on va aller jusqu'au bout.
+[965.92s - 966.28s] | SPEAKER_21   | C'est-à-dire ?
+[966.28s - 970.72s] | SPEAKER_21   | C'est-à-dire qu'il faut que le projet soit déplacé.
+[972.43s - 977.43s] | SPEAKER_21   | Voilà, donc nous sommes déterminés et on va défendre coûte que coûte notre territoire à nous.
+[977.61s - 980.93s] | SPEAKER_21   | Donc défendre, vous êtes prêts à aller très loin pour défendre votre territoire ?
+[980.93s - 981.45s] | SPEAKER_21   | Bien sûr.
+[981.57s - 984.93s] | SPEAKER_21   | Jusqu'où ? Des actions violentes ?
+[984.93s - 986.13s] | SPEAKER_21   | Non, pas dans l'action violente.
+[986.13s - 991.23s] | SPEAKER_21   | Mais nous allons jusqu'au bout. Comme j'ai toujours dit, je ne sais pas ce qui va se passer.
+[992.67s - 996.33s] | SPEAKER_10   | Merci Roland Jaber d'avoir témoigné sur notre plateau.
+[996.47s - 1001.25s] | SPEAKER_10   | Et nous suivrons effectivement ce qui se passe en Guyane française par rapport à ce projet Céog.
+[1001.31s - 1001.83s] | SPEAKER_10   | Merci encore.
+[1002.60s - 1007.10s] | SPEAKER_10   | Kenny West suspendu de Twitter, décision justifiée par Elon Musk en personne.
+[1007.24s - 1010.78s] | SPEAKER_10   | Le patron du réseau social se veut un chantre de la liberté d'expression.
+[1011.16s - 1014.14s] | SPEAKER_10   | Mais là, il est catégorique. Trop c'est trop, comme nous l'explique Mathieu Sarfati.
+[1014.14s - 1022.07s] | SPEAKER_20   | Compte suspendu, un message laconique qu'ont pu lire les 30 millions d'abonnés du rappeur américain Kanye West
+[1022.07s - 1025.37s] | SPEAKER_20   | Pour les explications, il a fallu attendre quelques heures
+[1025.37s - 1029.03s] | SPEAKER_20   | Et c'est le patron de Twitter en personne qui s'est justifié dans un message
+[1029.03s - 1034.33s] | SPEAKER_17   | Simplement pour clarifier que son compte a été suspendu pour incitation à la violence
+[1034.33s - 1038.79s] | SPEAKER_17   | Pas pour une photo peu flatteuse de moi se faisant arroser par Harry
+[1038.79s - 1044.42s] | SPEAKER_17   | Honnêtement, j'ai trouvé que ces photos étaient une motivation utile pour perdre du poids
+[1045.48s - 1050.16s] | SPEAKER_20   | Entre Kanye West et Elon Musk, les échanges d'amabilité via Twitter ne datent pas d'hier.
+[1050.76s - 1055.18s] | SPEAKER_20   | Le rappeur américain avait récemment publié sur le réseau social une photo du milliardaire torsemu,
+[1055.68s - 1059.86s] | SPEAKER_20   | mais ce qui a motivé la décision du nouveau patron de Twitter, c'est une autre photo,
+[1060.40s - 1062.46s] | SPEAKER_20   | retirée depuis du compte du rappeur américain,
+[1063.00s - 1067.16s] | SPEAKER_20   | montrant une croix gammée entrelacée d'une étoile de David, symbole du judaïsme.
+[1067.16s - 1072.87s] | SPEAKER_20   | La publication de cette image s'ajoute aux nombreuses provocations du rappeur américain.
+[1072.87s - 1083.83s] | SPEAKER_20   | Kanye West, qui se fait désormais appeler « Yee » et d'y souffrir de troubles bipolaires, a de nouveau fait scandale ce jeudi, en confiant son admiration pour Hitler et les nazis dans une interview télévisée.
+[1086.31s - 1094.89s] | SPEAKER_20   | Après la suspension du compte Twitter de la star américaine, des fans ont envoyé des messages à Elon Musk, le priant de revenir sur sa décision. En vain.
+[1094.89s - 1103.47s] | SPEAKER_17   | « J'ai fait de mon mieux. Malgré cela, il a une nouvelle fois violé les règles d'incitation à la violence. Son compte sera suspendu. »
+[1103.47s - 1109.77s] | SPEAKER_20   | Le patron et nouveau propriétaire de la plateforme depuis octobre prenait jusqu'à présent une vision absolue de la liberté d'expression.
+[1110.51s - 1115.37s] | SPEAKER_20   | Il avait même récemment rétabli plusieurs comptes suspendus, dont celui de l'ancien président Donald Trump.
+[1117.29s - 1122.95s] | SPEAKER_10   | Et vous l'avez peut-être vu sur Twitter, Indiana Jones est de retour avec Harrison Ford,
+[1122.95s - 1128.89s] | SPEAKER_10   | mais sans Steven Spielberg. La bande-annonce vient de sortir, on en parle avec Océane Gouanec, mais d'abord, on regarde.
+[1129.39s - 1137.52s] | SPEAKER_02   | Ça me manque de me réveiller chaque matin en me demandant quelle belle aventure cette nouvelle journée nous réserve.
+[1141.64s - 1144.12s] | SPEAKER_03   | Ces jours-là sont derrière nous.
+[1144.44s - 1146.51s] | SPEAKER_03   | Peut-être, peut-être pas.
+[1149.84s - 1151.12s] | SPEAKER_03   | Je ne crois pas à la magie.
+[1153.72s - 1161.34s] | SPEAKER_03   | Il m'est arrivé dans ma vie de voir des choses, des choses inexplicables.
+[1161.34s - 1166.56s] | SPEAKER_03   | Et j'en suis venu à penser que l'essentiel n'est pas tant ce que l'on croit
+[1166.56s - 1172.99s] | SPEAKER_03   | C'est à quel point on y croit
+[1172.99s - 1179.30s] | SPEAKER_10   | Cette petite musique, bonsoir Océane
+[1179.30s - 1181.50s] | SPEAKER_10   | Avec vous c'est tous les jours un grand retour
+[1181.50s - 1182.80s] | SPEAKER_08   | Donc là c'est Indy qui revient
+[1182.80s - 1185.16s] | SPEAKER_08   | Ma spécialité, notre archéologue préférée
+[1185.16s - 1187.50s] | SPEAKER_08   | On l'avait pas vu depuis 15 ans tout de même Harrison Ford
+[1187.50s - 1189.22s] | SPEAKER_08   | Alors on a découvert cette bande-annonce
+[1189.22s - 1191.42s] | SPEAKER_08   | Mais on découvre aussi le titre de ce cinquième opus
+[1191.42s - 1193.90s] | SPEAKER_08   | C'est Indiana Jones et le cadran de la destinée.
+[1194.08s - 1198.22s] | SPEAKER_08   | Donc, en effet, vous l'avez dit, ce n'est pas Steven Spielberg qui le réalise, mais James Mangold.
+[1198.34s - 1201.54s] | SPEAKER_08   | Alors, Harrison Ford, il a 80 ans aujourd'hui et on l'a un peu découvert dans la bande-annonce.
+[1201.64s - 1202.90s] | SPEAKER_08   | Ils vont jouer là-dessus, forcément.
+[1203.30s - 1206.00s] | SPEAKER_08   | Mais on l'a aussi lu, je ne sais pas si vous avez fait attention, Rajeuni.
+[1206.36s - 1211.36s] | SPEAKER_08   | En fait, ça a été fait avec des effets spéciaux et ils vont jouer sur deux époques différentes.
+[1211.54s - 1216.36s] | SPEAKER_08   | Donc, une dans les années 60 et une autre en 1944 où il va retrouver ses ennemis de toujours, les nazis.
+[1216.86s - 1222.46s] | SPEAKER_08   | Forcément, Harrison Ford sera accompagné de l'actrice britannique aussi, Phoebe Waller-Bridge et Mads Mikkelsen en grand méchant.
+[1222.82s - 1226.56s] | SPEAKER_08   | Ça promet un film sorti qui sera prévu le 28 juin 2023 en France.
+[1226.90s - 1227.98s] | SPEAKER_08   | Bon, ça donne envie, j'avoue.
+[1228.28s - 1231.82s] | SPEAKER_08   | Alors, on va retourner dans les années 80, mais cette fois avec une idée originale du Spectrum.
+[1231.96s - 1235.38s] | SPEAKER_08   | Oui, alors c'était à l'occasion de la journée mondiale contre le sida.
+[1235.78s - 1242.86s] | SPEAKER_08   | Ils ont proposé à des interprètes français de reprendre leur tube des années 80 en changeant les paroles afin de faire passer des messages de prévention.
+[1242.86s - 1251.64s] | SPEAKER_08   | Alors pourquoi des tubes des années 80 ? Car c'est un sondage qui a révélé que plus de 20% des personnes qui apprennent qu'ils sont séropositifs ont plus de 50 ans.
+[1251.96s - 1258.60s] | SPEAKER_08   | Donc c'est un message qui leur est destiné. Résultat, il y a Lio, Jean-Pierre Madère, Dave ou encore le groupe Émile et Images qui sont repartis en studio.
+[1258.78s - 1259.80s] | SPEAKER_08   | Et c'est assez à nous en regarder.
+[1260.54s - 1267.35s] | SPEAKER_15   | C'est en plastique et prophylactique, rassurons ces cirrhoses.
+[1304.75s - 1310.23s] | SPEAKER_10   | Océane, vous avez fait plaisir au rédacteur en chef de cette émission, Nicolas Dudoué. Il est fan, il danse en régie actuellement.
+[1310.23s - 1314.25s] | SPEAKER_10   | alors on va parler d'un autre artiste très connu vraiment très connu et aussi il s'est
+[1314.25s - 1320.61s] | SPEAKER_10   | beaucoup investi contre le vih il s'agit d'elton john oui tout à fait il a annoncé son la date de
+[1320.61s - 1326.49s] | SPEAKER_08   | son ultime concert au royaume uni alors ce sera le 25 juin prochain pour clore le célèbre festival de
+[1326.49s - 1331.41s] | SPEAKER_08   | glastonbury ce festival qui a vu passer beaucoup de personnalités britanniques il a annoncé donc
+[1331.41s - 1336.15s] | SPEAKER_08   | il n'avait pas de meilleure façon pour lui de dire adieu à son public britannique car en effet il est
+[1336.15s - 1341.49s] | SPEAKER_08   | en tournée d'adieu son ultime tournée la firewall yellow brick road depuis un moment il ya 300 dates
+[1341.49s - 1347.85s] | SPEAKER_08   | qui était annoncé depuis 2018 il vient de clore sa tournée en amérique du nord en france il sera
+[1347.85s - 1353.73s] | SPEAKER_08   | en juin à l'accord arena alors l'artiste il a 75 ans aujourd'hui la plus 50 ans de carrière il a
+[1353.73s - 1358.63s] | SPEAKER_08   | fait des tubes comme on l'entend avec rock'n'man ou encore tiny dancer il a vendu plus de 300
+[1358.63s - 1363.95s] | SPEAKER_08   | millions de disques dans le monde un grand artiste il pourrait faire comme harrison ford un 80 ans et
+[1363.95s - 1365.15s] | SPEAKER_10   | et continuer encore et encore.
+[1365.59s - 1366.97s] | SPEAKER_10   | Non, c'est sûr, never more.
+[1367.15s - 1368.37s] | SPEAKER_10   | La dernière, l'ultime.
+[1369.05s - 1369.75s] | SPEAKER_10   | A bientôt, Céane.
+[1370.23s - 1373.23s] | SPEAKER_10   | Et maintenant, le Focus Entreprise est avec Mée Vallaud.
+[1373.29s - 1373.97s] | SPEAKER_10   | On se retrouve juste après.
+[1387.03s - 1389.25s] | SPEAKER_06   | Bonjour et bienvenue dans Focus Entreprise.
+[1389.41s - 1391.57s] | SPEAKER_06   | Cette semaine, nous allons parler d'une solution digitale
+[1391.57s - 1393.27s] | SPEAKER_06   | qui facilite la vie des entrepreneurs.
+[1393.95s - 1397.55s] | SPEAKER_06   | En 2021, presque un million de nouvelles entreprises ont été créées en France.
+[1397.87s - 1401.01s] | SPEAKER_06   | C'est un chiffre en hausse de 17% par rapport à l'année précédente.
+[1401.41s - 1403.23s] | SPEAKER_06   | Créer une société, la gérer au quotidien,
+[1403.23s - 1406.43s] | SPEAKER_06   | faire le suivi administratif et juridique peut s'avérer complexe.
+[1406.53s - 1414.31s] | SPEAKER_06   | chronophage et même anxiogène. Depuis quelques années, Legal Start propose avec succès un parcours simplifié et un accompagnement personnalisé.
+[1414.65s - 1416.63s] | SPEAKER_06   | Timothée Rambaud en est le cofondateur.
+[1417.51s - 1429.79s] | SPEAKER_00   | Un entrepreneur va venir sur Legal Start, il va créer sa structure, sa SAS, sa SARL, en quelques minutes, en remplissant un petit questionnaire en ligne,
+[1429.79s - 1438.33s] | SPEAKER_00   | en payant en ligne, en complétant son dossier en ligne. Et toutes les démarches sont ensuite télétransmises aux bons organismes, à l'administration.
+[1438.33s - 1442.53s] | SPEAKER_00   | De son point de vue, lui, il a uniquement rempli un petit questionnaire en ligne en quelques minutes et sa structure est créée.
+[1442.99s - 1449.71s] | SPEAKER_00   | Et ce type d'expérience utilisateur, on le retrouve pour tout un tas de démarches de la vie courante de l'entreprise,
+[1449.95s - 1456.19s] | SPEAKER_00   | que ce soit la modification de la mise à jour des statuts lors d'un déménagement, d'une augmentation de capital,
+[1456.93s - 1463.31s] | SPEAKER_00   | la rédaction d'un contrat de travail, la rédaction d'un contrat de prestation de service ou les conditions générales.
+[1463.31s - 1474.03s] | SPEAKER_00   | Nous avons des experts à disposition de nos utilisateurs, pas H24, mais si je ne dis pas de bêtises, de 8h à 20h tous les jours,
+[1474.41s - 1477.67s] | SPEAKER_00   | et qui répondent à toutes les questions de nos utilisateurs.
+[1477.97s - 1487.99s] | SPEAKER_00   | Et ça, c'est extrêmement important et extrêmement apprécié, parce que les thématiques que l'on couvre sont particulièrement anxiogènes.
+[1487.99s - 1494.06s] | SPEAKER_00   | On démocratise et on simplifie la gestion des services juridiques et administratifs.
+[1494.90s - 1498.66s] | SPEAKER_00   | Là, on est en train de sortir une nouvelle offre d'accompagnement juridique administratif,
+[1498.70s - 1504.14s] | SPEAKER_00   | vraiment autour du suivi, du calendrier, de tout ce qui est obligations juridiques administratives,
+[1504.24s - 1507.42s] | SPEAKER_00   | un peu un assistant personnel juridique administratif.
+[1507.84s - 1514.10s] | SPEAKER_00   | Ça répond à une très forte demande de nos utilisateurs qui, quand on les interrogeait,
+[1514.10s - 1516.78s] | SPEAKER_00   | elles disaient c'est génial les gastes, mais en gros vous nous accompagnez au début,
+[1516.94s - 1518.48s] | SPEAKER_00   | vous nous accompagnez de manière ponctuelle,
+[1518.98s - 1521.80s] | SPEAKER_00   | mais en fait des problèmes ou des besoins, on en a,
+[1522.30s - 1524.50s] | SPEAKER_00   | et parfois on ne sait même pas qu'on les a.
+[1524.94s - 1526.98s] | SPEAKER_00   | Donc on a besoin de quelqu'un pour nous prendre la main,
+[1527.34s - 1529.82s] | SPEAKER_00   | pour nous tenir la main et nous accompagner au quotidien.
+[1530.32s - 1532.22s] | SPEAKER_00   | Et c'est à ça que répond cette nouvelle offre.
+[1532.58s - 1534.50s] | SPEAKER_00   | Les early adopters qui sont déjà arrivés chez nous,
+[1535.02s - 1538.40s] | SPEAKER_00   | maintenant il faut qu'on franchisse une étape
+[1538.40s - 1543.70s] | SPEAKER_00   | et qu'on aille adresser un marché qui naturellement est moins enclin
+[1543.70s - 1545.46s] | SPEAKER_00   | à se tourner vers des solutions digitales.
+[1545.60s - 1550.72s] | SPEAKER_00   | Donc ça, c'est vraiment aller adresser le mass market, le gros du marché.
+[1551.84s - 1554.62s] | SPEAKER_06   | En progression constante depuis sa création en 2014,
+[1554.84s - 1557.40s] | SPEAKER_06   | LegalStart accompagne plus de 300 000 entreprises.
+[1557.80s - 1559.20s] | SPEAKER_06   | C'est la fin de ce Focus Entreprises.
+[1559.38s - 1560.26s] | SPEAKER_06   | Merci de votre fidélité.

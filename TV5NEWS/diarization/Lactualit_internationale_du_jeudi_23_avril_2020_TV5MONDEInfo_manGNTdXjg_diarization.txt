@@ -1,0 +1,149 @@
+INTERVALLE           | LOCUTEUR     | TEXTE
+----------------------------------------------------------------------------------------------------
+[009.46s - 013.96s] | SPEAKER_09   | Bienvenue, nous sommes le 23 avril, voici le 12 minutes de TV5MONDE.
+[013.96s - 019.07s] | SPEAKER_09   | Plus d'un milliard de personnes dans le monde, comme ces universitaires ici à Bagdad,
+[019.07s - 022.13s] | SPEAKER_09   | sont dans l'attente de l'apparition du croissant de la nouvelle lune.
+[022.13s - 027.29s] | SPEAKER_09   | Son arrivée marquera le début du ramadan, il devrait débuter demain.
+[027.29s - 032.13s] | SPEAKER_09   | Un mois de jeûne particulier cette année, en raison de la pandémie.
+[032.13s - 036.45s] | SPEAKER_09   | L'Organisation mondiale de la santé, dans ses recommandations, a indiqué que le fait de jeûner
+[036.45s - 039.51s] | SPEAKER_09   | ne représentaient aucun risque d'infection au coronavirus,
+[040.13s - 044.25s] | SPEAKER_09   | mais recommandent en revanche aux fidèles atteints de ne pas suivre le ramadan.
+[045.12s - 048.80s] | SPEAKER_09   | Toujours saisissante, c'est l'image du plus gros avion du monde en pleine action.
+[049.28s - 053.80s] | SPEAKER_09   | Le message est clair, la Chine vole au secours des pays touchés par le coronavirus.
+[054.38s - 057.78s] | SPEAKER_09   | Cette Antoneuf Mriya, se posant sur l'aéroport de Kiev en Ukraine,
+[058.28s - 062.12s] | SPEAKER_09   | transporte du matériel médical et de protection en provenance de Pékin.
+[062.50s - 064.38s] | SPEAKER_09   | Le ministère des Affaires étrangères chinois,
+[064.38s - 067.66s] | SPEAKER_09   | qui vient d'annoncer le versement d'une aide supplémentaire à l'OMS.
+[068.06s - 071.62s] | SPEAKER_09   | 30 millions de dollars, 50 millions au total,
+[071.78s - 075.40s] | SPEAKER_09   | versés après l'annonce du désengagement américain dans l'institution.
+[076.70s - 079.72s] | SPEAKER_09   | Dans ce cimetière de Manaus, dans la forêt amazonienne,
+[079.84s - 084.34s] | SPEAKER_09   | on ne cesse de creuser pour placer les corps des victimes présumées et confirmées de la pandémie.
+[085.06s - 088.66s] | SPEAKER_09   | Le maire de la ville compare la situation à un film d'horreur.
+[089.10s - 091.56s] | SPEAKER_09   | Selon un dernier bilan, bientôt 3000 décès
+[091.56s - 094.38s] | SPEAKER_09   | et un pic attendu seulement pour la fin du mois de mai.
+[094.76s - 099.54s] | SPEAKER_09   | Pourtant, le nouveau ministre de la Santé évoque déjà une stratégie de déconfinement.
+[099.74s - 103.64s] | SPEAKER_09   | Et les autorités de Sao Paulo ont annoncé une date, le 11 mai.
+[104.30s - 109.78s] | SPEAKER_09   | A Rio, inspiré par les propos du président Bolsonaro, les anticonfinements font entendre leur voix.
+[116.23s - 120.59s] | SPEAKER_11   | Ils réclament la réouverture des commerces, fermée à la demande du gouverneur.
+[121.09s - 125.83s] | SPEAKER_11   | Ces files de voitures qui envahissent les rues sont devenues régulières dans la banlieue de Rio de Janeiro.
+[127.12s - 128.72s] | SPEAKER_11   | Tous dénoncent la quarantaine.
+[130.27s - 132.61s] | SPEAKER_11   | Rogerio est patron d'une entreprise d'événementiel.
+[133.98s - 137.20s] | SPEAKER_10   | Nous avons organisé un cortège de voitures avec les commerçants du quartier
+[137.20s - 140.94s] | SPEAKER_10   | pour voir si on arrive à changer cette situation, car ils ont tout fermé.
+[141.22s - 143.28s] | SPEAKER_10   | Donc on est tous sans travail depuis plus d'un mois.
+[143.66s - 146.56s] | SPEAKER_10   | Les gens n'ont pas peur de la pandémie, les gens ont peur de mourir de faim.
+[148.04s - 150.68s] | SPEAKER_11   | Rogerio et ses amis dirigent de petites entreprises.
+[151.20s - 153.86s] | SPEAKER_11   | A cause du confinement, ils craignent la faillite.
+[155.68s - 158.62s] | SPEAKER_02   | J'ai 44 salariés qui n'ont pas touché de salaire en mars,
+[158.62s - 160.94s] | SPEAKER_02   | et la banque ne me donne pas de crédit.
+[161.24s - 164.00s] | SPEAKER_10   | Et moi, je risque de rester sans travailler pendant des mois.
+[165.00s - 168.58s] | SPEAKER_11   | Ils bravent la quarantaine car ils ont reçu le soutien de leur président.
+[169.24s - 172.54s] | SPEAKER_11   | Jair Bolsonaro ne cesse de répéter qu'il faut redémarrer l'économie.
+[173.18s - 175.10s] | SPEAKER_11   | Il n'hésite pas à prendre des bains de foule.
+[176.81s - 179.51s] | SPEAKER_11   | Maintenant, c'est Brésil au-dessus de tout et Dieu au-dessus de tous.
+[184.13s - 187.57s] | SPEAKER_11   | Jair Bolsonaro est appuyé par les petits entrepreneurs brésiliens.
+[187.99s - 192.07s] | SPEAKER_11   | Rogerio, le patron de l'entreprise d'événementiel, voit les charges s'accumuler.
+[192.07s - 200.44s] | SPEAKER_10   | « Voilà ma salle des fêtes. On en profite pour faire des travaux. Ça fait 40 jours qu'on est fermé à cause de la pandémie. »
+[200.44s - 205.74s] | SPEAKER_11   | À la fin du mois, il devra payer 4000 euros de loyer et le salaire d'une douzaine d'employés.
+[206.44s - 212.90s] | SPEAKER_10   | « Il faut qu'ils rouvrent les commerces, lentement mais sûrement, avec des mesures de sécurité, que les gens se protègent avec l'alcool.
+[213.28s - 218.86s] | SPEAKER_10   | Mais je sais que je vais être le dernier à rouvrir, car j'organise des fêtes de plus de 200 personnes. »
+[218.86s - 222.62s] | SPEAKER_11   | Il compte sur Jair Bolsonaro pour mettre fin aux mesures de quarantaine.
+[223.48s - 227.00s] | SPEAKER_10   | Il ne serait pas faux au point de mettre la vie de 200 millions de personnes en danger
+[227.00s - 229.38s] | SPEAKER_10   | s'il n'était pas sûr de ce qu'il est en train de faire.
+[229.74s - 232.20s] | SPEAKER_10   | Donc nous, on croit en lui. Le Brésil va gagner.
+[232.48s - 236.14s] | SPEAKER_10   | Et Bolsonaro aussi, si Dieu le veut. C'est le guerrier qu'on attendait tous.
+[236.92s - 242.52s] | SPEAKER_11   | Malgré les risques de contagion, lui et ses amis ont promis d'aller de nouveau manifester dans les prochains jours.
+[247.32s - 252.16s] | SPEAKER_03   | Derrière les murs de cet abattoir, le plus grand foyer de coronavirus aux Etats-Unis.
+[252.16s - 260.44s] | SPEAKER_03   | Bienvenue chez le numéro 1 mondial de la transformation de viande de porc, plongée en quelques semaines au cœur d'un véritable scandale sanitaire.
+[260.86s - 267.94s] | SPEAKER_03   | Plus de 700 salariés sur les 3700 que compte l'entreprise ont été testés positifs au Covid-19.
+[268.44s - 274.08s] | SPEAKER_02   | Beaucoup de personnes étaient malades, donc j'ai voulu me faire dépister et j'ai pris rendez-vous.
+[274.44s - 281.58s] | SPEAKER_02   | On m'a testé et on m'a dit après 3 ou 5 jours que j'étais positif, que je n'avais plus à sortir, à aller travailler et que je devais rester à la maison.
+[283.82s - 291.92s] | SPEAKER_03   | Ici se côtoient des milliers de salariés au quotidien, en grande majorité des immigrés et réfugiés d'Amérique latine, d'Asie ou bien d'Afrique,
+[292.40s - 296.88s] | SPEAKER_03   | venus chercher le rêve américain, attirés par des emplois sans qualification.
+[297.20s - 304.58s] | SPEAKER_03   | Mais faute de mesures de protection sanitaire, en pleine pandémie, le rêve a tourné au cauchemar pour les employés et leurs proches.
+[304.58s - 309.50s] | SPEAKER_03   | C'est le cas de ce prêtre venu d'Ethiopie dont l'épouse travaille dans l'abattoir.
+[309.50s - 314.68s] | SPEAKER_10   | Mon message pour cette entreprise, c'est qu'elle doit toujours prendre soin de ses employés.
+[315.22s - 317.74s] | SPEAKER_10   | On sait qu'elle doit faire des profits, qu'elle doit faire de l'argent.
+[317.98s - 320.96s] | SPEAKER_10   | C'est une bonne chose, mais elle doit se préoccuper des gens, vous savez.
+[321.44s - 323.00s] | SPEAKER_03   | Sans les gens, pas de bénéfice.
+[323.98s - 327.02s] | SPEAKER_03   | Rien de véritablement étonnant pour les représentants des salariés
+[327.02s - 330.86s] | SPEAKER_03   | qui affirment avoir alerté de la situation dès le début du mois de mars.
+[332.56s - 336.88s] | SPEAKER_02   | La direction n'a simplement pas pris la situation au sérieux, jusqu'à ce qu'il soit trop tard.
+[336.88s - 340.10s] | SPEAKER_02   | L'usine a fini par mettre en place les changements réclamés par les travailleurs,
+[340.54s - 343.90s] | SPEAKER_02   | mais entre-temps, plusieurs dizaines d'employés avaient déjà été testés positifs.
+[344.58s - 346.80s] | SPEAKER_02   | Et l'usine était déjà devenue un foyer de contagion.
+[347.85s - 350.77s] | SPEAKER_03   | Trop tard, beaucoup trop tard, sous la pression des autorités,
+[351.33s - 356.99s] | SPEAKER_03   | le plus grand abattoir du pays a dû fermer ses portes le 12 avril dernier jusqu'à nouvel ordre,
+[357.07s - 362.91s] | SPEAKER_03   | avec pour autre conséquence directe la désorganisation de toute la production de porc aux Etats-Unis.
+[362.91s - 372.26s] | SPEAKER_05   | La promiscuité d'une pièce avec au milieu 7 enfants et 2 petits-enfants.
+[372.78s - 375.48s] | SPEAKER_05   | Kseil Al-Khatib craint pour la santé de sa famille.
+[376.08s - 382.38s] | SPEAKER_05   | L'ombre du coronavirus plane partout au milieu des tentes dans ce camp de déplacés de la province d'Idleb.
+[382.64s - 385.66s] | SPEAKER_07   | Au sein du camp, nous sommes toujours en contact les uns avec les autres.
+[386.24s - 390.48s] | SPEAKER_07   | Nous partageons l'eau et la nourriture, donc nous avons très peur que la pandémie se propage.
+[391.42s - 394.56s] | SPEAKER_05   | Par précaution, Kseil ne laisse rien au hasard.
+[394.56s - 397.64s] | SPEAKER_05   | Elles lavent tout au savon le plus souvent possible.
+[398.10s - 400.16s] | SPEAKER_05   | Une lutte avec les moyens du bord.
+[402.20s - 407.34s] | SPEAKER_05   | Face au risque de propagation du virus, certains ont fait le choix de rentrer dans leur ville natale.
+[407.86s - 410.58s] | SPEAKER_05   | Hassan Raibi est conducteur de camions-citernes.
+[411.02s - 412.84s] | SPEAKER_05   | Il a décidé de revenir à Aria.
+[414.18s - 418.42s] | SPEAKER_03   | Les camps de déplacés sont bondés et on a eu peur de la propagation du coronavirus.
+[419.18s - 420.10s] | SPEAKER_03   | On a décidé de rentrer.
+[420.74s - 423.88s] | SPEAKER_03   | Même si nos maisons sont détruites, nous préférons vivre sur les décombres.
+[423.88s - 428.78s] | SPEAKER_05   | Des centaines de familles ont elles aussi fait le choix du retour,
+[429.18s - 433.74s] | SPEAKER_05   | profitant de la calmie à la suite d'une trêve négociée par Moscou et Ankara.
+[434.36s - 439.40s] | SPEAKER_05   | A ce jour, aucun cas de Covid-19 n'est officiellement recensé dans la province d'Idleb.
+[440.10s - 443.98s] | SPEAKER_05   | Désormais, au milieu des ruines, le nouvel ennemi est invisible.
+[445.22s - 448.42s] | SPEAKER_09   | C'est un jour très attendu pour les victimes du régime de Bachar el-Assad.
+[448.42s - 454.20s] | SPEAKER_09   | Et une première, l'ouverture à Coblence en Allemagne du procès de deux hommes suspectés de crimes contre l'humanité.
+[454.70s - 460.34s] | SPEAKER_09   | Ils devront répondre de l'exécution de 58 personnes et de sévices infligés à plus de 4000 autres.
+[461.56s - 466.94s] | SPEAKER_09   | La Cour africaine des droits de l'homme ordonne aux autorités ivoiriennes d'annuler le mandat d'arrêt contre Guillaume Soro.
+[467.36s - 471.08s] | SPEAKER_09   | Le candidat à l'élection présidentielle ivoirienne faisait l'objet de ce mandat d'arrêt
+[471.08s - 475.84s] | SPEAKER_09   | pour une tentative présumée d'insurrection et de détournement de fonds publics.
+[475.84s - 484.27s] | SPEAKER_09   | Retour des écoliers à Madagascar. La grande île, peu touchée par le coronavirus, assouplit ses mesures de confinement, mais elle est secouée par une polémique.
+[484.71s - 493.35s] | SPEAKER_09   | Les autorités distribuent cette bouteille, un traitement à base de feuilles d'artemisia qui aurait des vertus curatives contre le Covid-19.
+[493.35s - 502.59s] | SPEAKER_09   | C'est le président malgache qui l'assure. L'académie de médecine de Madagascar affirme que les preuves scientifiques de ce traitement ne sont absolument pas avérées.
+[502.59s - 509.27s] | SPEAKER_09   | De Madagascar au Venezuela, en passant par le Cameroun, les potions magiques ont tendance ces jours-ci à se multiplier.
+[509.97s - 513.89s] | SPEAKER_01   | Sur le bord de cet artère de Douala, un comptoir aux allures de pharmacie.
+[514.61s - 521.51s] | SPEAKER_01   | Ici, on trouve de soi-disant médicaments traditionnels, des plantes, mais aussi des écorces très recherchées en ces temps de Covid-19.
+[521.95s - 524.23s] | SPEAKER_01   | C'est ça la co-autisme, on appelle ça le cinquona.
+[524.43s - 530.13s] | SPEAKER_01   | Le cinquona, l'autre nom scientifique du quinquennat, un arbre devenu le produit phare proposé par François.
+[530.95s - 536.07s] | SPEAKER_01   | Une écorce vendue à bas prix qui contiendrait la quinine avec laquelle est fabriquée la fameuse chloroquine.
+[536.67s - 541.17s] | SPEAKER_01   | Cette molécule, dont l'efficacité contre le virus, alimente la controverse scientifique.
+[541.95s - 546.99s] | SPEAKER_00   | On essaie de sensibiliser le monde pour qu'il vienne au moins découvrir ce que nous avons.
+[547.23s - 550.71s] | SPEAKER_00   | Depuis le début du coronavirus, beaucoup de gens viennent au marché demander cela.
+[550.71s - 557.97s] | SPEAKER_01   | Le Covid-19 devenu un filon économique pour des promoteurs de traitements non reconnus par la communauté médicale.
+[557.97s - 561.67s] | SPEAKER_01   | Certains ont même pignon sur eux, comme celui qui se fait appeler Dr. Hobson.
+[562.33s - 565.19s] | SPEAKER_01   | Sur ses affiches, il prétend soigner toutes les maladies.
+[565.49s - 571.25s] | SPEAKER_01   | Et depuis quelques jours, voici sa nouvelle trouvaille, une potion miracle supposée agir contre le coronavirus.
+[572.34s - 575.56s] | SPEAKER_06   | Stop coronavirus, qui est une forme de gérule.
+[576.16s - 580.58s] | SPEAKER_06   | C'est un produit qui est composé de plantes médicinales et des algues.
+[580.68s - 583.88s] | SPEAKER_01   | Un produit opportunément fabriqué en 7 ans de crise sanitaire
+[583.88s - 589.32s] | SPEAKER_01   | et dont il prétend pouvoir soigner le Covid-19 sans toutefois fournir la moindre preuve scientifique.
+[589.72s - 595.62s] | SPEAKER_06   | Le produit n'est pas encore homologué, il est actuellement en cours d'essai au ministère de la Recherche scientifique.
+[596.12s - 603.16s] | SPEAKER_06   | À l'IMPM en particulier, c'est l'Institut de Recherche Médicale et de Plantes Médicinales.
+[603.16s - 609.36s] | SPEAKER_01   | En attendant, ces produits constituent un trop grand risque médical pour des épidémiologistes comme le Dr Roger Etoile,
+[609.86s - 613.86s] | SPEAKER_01   | d'où sa mise en garde contre ces soi-disant remèdes miracles contre le Covid-19.
+[613.88s - 626.60s] | SPEAKER_04   | Il faut faire plus attention à d'autres potions, des décoctions, des écorces et un certain nombre d'autres traitements dont on ne maîtrise pas toujours la composition.
+[627.08s - 636.82s] | SPEAKER_01   | Des réserves médicales contre de faux espoirs de guérison suscité par ces produits dits naturels, dans un pays où le nombre de décès liés au Covid-19 a doublé ces derniers jours.
+[636.82s - 642.98s] | SPEAKER_07   | Salut TV5, c'est Camélia, Jordana et Mohamed Menjra
+[642.98s - 646.36s] | SPEAKER_07   | On était en résidence il y a très peu de temps à Bayonne
+[646.36s - 648.12s] | SPEAKER_07   | Pour un spectacle qui s'appelle Andando
+[648.12s - 650.10s] | SPEAKER_07   | Mis en scène par Daniel San Pedro
+[650.10s - 654.02s] | SPEAKER_07   | Et dont la musique et les compositions sont du formidable Pascal Sangla
+[654.02s - 657.02s] | SPEAKER_07   | Et étant donné qu'on s'est retrouvés en confinement ensemble
+[657.02s - 659.88s] | SPEAKER_07   | On en a profité pour vous faire un enregistrement d'un de ses extraits
+[659.88s - 663.88s] | SPEAKER_07   | Ce morceau s'appelle Berdé, c'est un texte très connu de Lorca
+[663.88s - 665.02s] | SPEAKER_07   | On vous embrasse très fort
+[665.02s - 667.62s] | SPEAKER_07   | et on vous souhaite plein d'amour
+[667.62s - 668.46s] | SPEAKER_07   | plein de joie
+[668.46s - 670.14s] | SPEAKER_07   | un bon confinement
+[670.14s - 672.64s] | SPEAKER_07   | et vu qu'on nous a demandé un ou deux conseils
+[672.64s - 674.90s] | SPEAKER_07   | si vous êtes avec votre amoureuse, votre amoureux
+[674.90s - 676.34s] | SPEAKER_07   | ou vos amants et amantes
+[676.34s - 678.44s] | SPEAKER_07   | faites l'amour
+[678.44s - 679.48s] | SPEAKER_07   | c'est vachement bien
+[679.48s - 680.92s] | SPEAKER_07   | et si pas, faites de la musique
+[680.92s - 681.90s] | SPEAKER_07   | c'est vachement bien aussi
+[681.90s - 683.50s] | SPEAKER_07   | on vous embrasse très fort
+[683.50s - 684.70s] | SPEAKER_00   | salut
+[720.46s - 734.63s] | SPEAKER_08   | j'aime vert et sous la lune bretagne les choses la regardent elle qui ne peut les voir

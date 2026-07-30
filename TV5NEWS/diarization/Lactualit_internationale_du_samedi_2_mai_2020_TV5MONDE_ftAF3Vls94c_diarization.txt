@@ -1,0 +1,139 @@
+INTERVALLE           | LOCUTEUR     | TEXTE
+----------------------------------------------------------------------------------------------------
+[009.03s - 012.89s] | SPEAKER_13   | Bienvenue, nous sommes le 2 mai, voici le 12 minutes de TV5MONDE.
+[013.78s - 017.26s] | SPEAKER_13   | Sous les acclamations des personnels de santé qui plient bagage,
+[017.46s - 021.86s] | SPEAKER_13   | à Madrid en Espagne, l'hôpital de campagne IFEMA, érigé au début de l'épidémie,
+[022.36s - 023.72s] | SPEAKER_13   | commence à être démantelé.
+[024.12s - 027.16s] | SPEAKER_13   | Avec près de 25 000 morts, le pays a été durement touché,
+[027.60s - 031.60s] | SPEAKER_13   | mais la pandémie ralentit avec 280 décès ces dernières 24 heures.
+[032.06s - 036.16s] | SPEAKER_13   | Des Espagnols qui ont de nouveau le droit de se promener et de faire du sport
+[036.16s - 038.18s] | SPEAKER_13   | pour la première fois en 48 jours.
+[038.38s - 042.47s] | SPEAKER_13   | En Russie, le pic de l'épidémie n'a pas été atteint.
+[042.63s - 046.39s] | SPEAKER_13   | 10 000 nouveaux cas viennent d'être recensés en une journée, un record.
+[046.85s - 050.17s] | SPEAKER_13   | A Moscou, 2% des habitants sont touchés par la maladie.
+[050.65s - 056.25s] | SPEAKER_13   | Le Premier ministre Mikhail Mishustin a été testé positif et hospitalisé à l'isolement.
+[056.81s - 059.65s] | SPEAKER_13   | Le président Poutine juge la situation difficile,
+[060.11s - 064.37s] | SPEAKER_13   | mais prévoit néanmoins un déconfinement à partir du 12 mai, selon les régions.
+[064.37s - 075.41s] | SPEAKER_13   | L'état d'urgence sanitaire prolongé en France jusqu'au 24 juillet, c'est ce qu'annonce le ministre de la Santé Olivier Véran au sortir d'un Conseil des ministres extraordinaire.
+[075.89s - 079.61s] | SPEAKER_13   | Une prolongation qui doit être approuvée par le Parlement la semaine prochaine.
+[080.13s - 087.89s] | SPEAKER_13   | Le gouvernement prévoit notamment la création d'un fichier recensant les personnes infectées pour pouvoir les tracer. Une mesure controversée.
+[087.89s - 098.11s] | SPEAKER_05   | A San Francisco, Kyle, actuellement sans emploi, cherche un test de dépistage du Covid-19 abordable.
+[098.55s - 102.51s] | SPEAKER_17   | J'ai quelques symptômes aujourd'hui, je tousse un peu et j'ai un peu de fièvre.
+[102.77s - 106.11s] | SPEAKER_17   | Je vais aller sur Internet pour voir comment je peux me faire tester.
+[106.83s - 110.53s] | SPEAKER_05   | Sur la toile, Kyle trouve un test gratuit proposé par la ville.
+[111.33s - 116.41s] | SPEAKER_05   | La technologie médicale est signée Color, un laboratoire de tests partenaire de Verily,
+[116.41s - 119.85s] | SPEAKER_05   | une filiale de Google spécialisée dans les données de santé.
+[119.85s - 125.77s] | SPEAKER_17   | « Ils demandent mes informations personnelles, mon nom, ma date de naissance,
+[125.77s - 128.29s] | SPEAKER_17   | mon appartenance ethnique, mon sexe. »
+[128.29s - 133.39s] | SPEAKER_05   | En échange de données très privées, le rendez-vous est pris le jour même.
+[133.39s - 140.08s] | SPEAKER_05   | À l'est de San Francisco, sur ce parking, Kyle n'aura même pas besoin de sortir de
+[140.08s - 144.62s] | SPEAKER_05   | sa voiture pour se faire tester. Le site est mieux gardé que les données,
+[144.62s - 147.14s] | SPEAKER_05   | Mais les caméras sont ici interdites.
+[147.80s - 149.60s] | SPEAKER_05   | Le test ne va durer que quelques minutes.
+[150.00s - 152.88s] | SPEAKER_17   | Le test s'est bien passé.
+[153.36s - 154.74s] | SPEAKER_13   | Je suis content d'avoir pu le faire,
+[155.04s - 158.90s] | SPEAKER_17   | mais je suis déçu que la ville ait dû faire appel à ces grosses entreprises de la tech
+[158.90s - 160.90s] | SPEAKER_13   | pour que ce soit gratuit pour nous,
+[161.14s - 166.16s] | SPEAKER_17   | car ça ne l'est pas vraiment s'ils collectent toutes nos données et nos informations personnelles.
+[166.82s - 168.34s] | SPEAKER_05   | Depuis le début de la pandémie,
+[168.90s - 172.68s] | SPEAKER_05   | les entreprises de la tech ont lancé une offensive sur les données de santé.
+[172.68s - 175.86s] | SPEAKER_05   | À l'Institut de recherche Scripps de San Diego,
+[176.44s - 180.76s] | SPEAKER_05   | Jennifer Radin est en charge d'une étude qui utilise la technologie des bracelets connectés
+[180.76s - 183.78s] | SPEAKER_05   | pour surveiller géographiquement l'évolution de l'épidémie.
+[184.04s - 189.22s] | SPEAKER_04   | Nous allons collecter les données depuis un grand nombre d'objets connectés,
+[189.56s - 196.72s] | SPEAKER_04   | comme Fitbit, Apple Watch, en gros tous les objets qui peuvent se connecter à Apple Health Care Kit ou Google Fit.
+[196.86s - 200.34s] | SPEAKER_04   | Nous espérons recruter des centaines de milliers, si ce n'est des millions de participants.
+[200.34s - 208.18s] | SPEAKER_05   | Ces données, utiles pour les chercheurs, sont surtout précieuses pour les entreprises d'objets connectés qui les récupèrent automatiquement.
+[208.60s - 212.24s] | SPEAKER_05   | La course aux données de santé est lancée entre les grandes entreprises de la tech.
+[213.17s - 218.25s] | SPEAKER_05   | Google n'a pas hésité à mettre sur la table 2,5 milliards de dollars pour acheter Fitbit.
+[218.83s - 224.23s] | SPEAKER_05   | La start-up spécialisée dans les bracelets connectés recueille déjà les données de 27 millions d'Américains.
+[227.00s - 231.00s] | SPEAKER_12   | Mon nom est Chris Morse. J'étais employé chez Amazon à New York.
+[231.00s - 236.26s] | SPEAKER_11   | Il entend porter la voix de centaines de milliers d'employés d'Amazon à travers le monde.
+[236.42s - 247.38s] | SPEAKER_11   | Chris Smalls, figure emblématique de la contestation, récemment licencié pour avoir, dit-il, joué les lanceurs d'alerte sur le manque de protection des salariés en ces temps de pandémie.
+[247.60s - 253.62s] | SPEAKER_12   | Nous avons eu des cas positifs dans le bâtiment. J'ai vu des gens tomber malades les uns après les autres, l'effet domino.
+[254.22s - 258.70s] | SPEAKER_12   | Et j'ai fait part de mes inquiétudes et quand j'ai commencé à faire part de mes craintes, il ne s'est rien passé.
+[258.70s - 263.68s] | SPEAKER_12   | Quand j'ai commencé à manifester ici, il n'y avait qu'une dizaine de cas, voire moins.
+[264.36s - 267.12s] | SPEAKER_12   | Aujourd'hui, ils en ont peut-être 50 à 60.
+[267.74s - 269.56s] | SPEAKER_12   | Nous avons reçu un autre message ce matin.
+[270.18s - 273.70s] | SPEAKER_12   | Chaque jour, ou un jour sur deux, il y a un nouveau cas dans ce bâtiment.
+[274.48s - 279.88s] | SPEAKER_11   | Pour le géant du commerce en ligne, le risque de contagion du Covid-19 dans ses entrepôts à travers le monde
+[279.88s - 283.48s] | SPEAKER_11   | est devenu un défi tout aussi majeur qu'inattendu.
+[283.48s - 291.74s] | SPEAKER_11   | Les pressions sont multiples, comme en France, où la justice a ordonné la fermeture de tous les sites, le temps d'évaluer le risque sanitaire.
+[292.08s - 298.84s] | SPEAKER_16   | Le jugement me laisse perplexe parce qu'évidemment, il a d'énormes conséquences sur à la fois nos clients,
+[299.56s - 304.48s] | SPEAKER_16   | il a des conséquences sur des PME et des TPE françaises, et puis il a des conséquences sur nos employés.
+[305.14s - 307.98s] | SPEAKER_11   | L'activité devrait reprendre en France le 5 mai.
+[307.98s - 315.74s] | SPEAKER_11   | Avec des millions de consommateurs confinés un peu partout dans le monde, Amazon engrange depuis ces dernières semaines des bénéfices records.
+[315.90s - 323.78s] | SPEAKER_11   | 4 milliards de dollars qui n'iront pas dans les poches des actionnaires a déjà prévenu, sous la pression, son fondateur Jeff Bezos.
+[324.24s - 327.96s] | SPEAKER_11   | Il affirme que tout sera investi dans la protection des salariés.
+[332.36s - 337.84s] | SPEAKER_03   | Lunguilé est son nom d'emprunt. Quand elle évoque sa situation, elle a les larmes aux yeux. La douleur est ancrée.
+[338.38s - 340.84s] | SPEAKER_03   | Pendant 14 ans, Lunguile a été victime d'abus.
+[341.34s - 344.68s] | SPEAKER_03   | Aujourd'hui, elle a trouvé refuge dans une maison sécurisée de Johannesburg.
+[345.94s - 350.32s] | SPEAKER_06   | Depuis que je suis ici, j'ai le sentiment que ce fardeau qui pèse sur mes épaules,
+[350.50s - 354.52s] | SPEAKER_06   | que ce fardeau qui pèse sur mon cœur, s'est allégé par rapport à avant.
+[355.36s - 360.10s] | SPEAKER_03   | Lunguile a à sa charge 10 enfants, une responsabilité qu'il a longtemps contrainte à subir.
+[360.50s - 364.72s] | SPEAKER_03   | Si elle a enfin osé partir, la peur de l'après-confinement la tenaille.
+[364.72s - 369.56s] | SPEAKER_03   | Il a promis qu'il allait me tuer, me tirer dessus ou me brûler dans ma maison.
+[370.61s - 377.51s] | SPEAKER_03   | Les associations d'aide aux victimes ont signalé une augmentation des incidents liés à la violence contre les femmes depuis le début du confinement.
+[378.11s - 381.23s] | SPEAKER_03   | La ligne téléphonique officielle pour appeler à l'aide est saturée.
+[381.85s - 386.51s] | SPEAKER_03   | La promiscuité, l'absence de travail, la crainte de l'avenir exacerbe les tensions.
+[387.13s - 389.03s] | SPEAKER_03   | Le huis clos peut devenir dangereux.
+[389.03s - 397.19s] | SPEAKER_02   | N'oubliez pas que les femmes sont isolées, qu'elles sont bloquées avec leurs partenaires et donc il est très difficile pour elles de chercher de l'aide ou d'y accéder.
+[397.65s - 401.87s] | SPEAKER_02   | Nous savons qu'en Afrique du Sud, trois femmes sont tuées chaque jour.
+[402.75s - 407.83s] | SPEAKER_03   | Dans cette maison, des femmes et leurs enfants trouvent auprès de Mamie Macheline sécurité et réconfort.
+[408.25s - 412.05s] | SPEAKER_03   | La gardienne du refuge conseille aux femmes de réagir avant qu'il ne soit trop tard.
+[413.78s - 419.04s] | SPEAKER_08   | Beaucoup de personnes sont mortes alors qu'elles étaient assises là en pensant que tout irait bien.
+[419.44s - 424.62s] | SPEAKER_08   | Peut-être que cela va changer, mais il ne change jamais.
+[425.18s - 426.82s] | SPEAKER_08   | Au contraire, vous perdez la vie.
+[428.62s - 433.88s] | SPEAKER_03   | En cette période de pandémie, les violences domestiques ne sont pas l'apanage de l'Afrique du Sud.
+[434.26s - 437.10s] | SPEAKER_03   | L'ONU a lancé un appel mondial pour la paix à la maison.
+[440.27s - 445.65s] | SPEAKER_17   | Dans cette salle de prière de Bamako, impossible de respecter la distanciation.
+[446.23s - 449.47s] | SPEAKER_17   | En ce mois de Ramadan, les fidèles sont tous les jours nombreux.
+[449.47s - 454.03s] | SPEAKER_17   | Au Mali, tous les rassemblements de plus de 50 personnes sont interdits.
+[454.45s - 456.09s] | SPEAKER_17   | Et pourtant les mosquées restent ouvertes.
+[456.49s - 458.71s] | SPEAKER_17   | Décision du Haut Conseil islamique.
+[458.97s - 462.11s] | SPEAKER_10   | On suit en tout cas l'instruction de nos éléments.
+[463.00s - 467.84s] | SPEAKER_10   | Donc aussi ils ont décidé en tout cas que les mosquées soient ouvertes en ces périodes-là.
+[468.14s - 472.02s] | SPEAKER_10   | Donc nous on n'a fait qu'exécuter en tout cas leurs ordres.
+[472.44s - 476.90s] | SPEAKER_17   | Entre chaque prière, l'imam l'assure, la salle est entièrement désinfectée.
+[477.52s - 483.86s] | SPEAKER_17   | Les fidèles se lavent les mains avant d'y accéder et doivent quitter les lieux petit à petit pour éviter un attroupement.
+[484.58s - 487.06s] | SPEAKER_17   | Mais ces dispositions suffisent-elles ?
+[487.06s - 493.60s] | SPEAKER_17   | Le prêcheur Al-Fusseini Diakité, lui aussi membre du Haut Conseil islamique, préfère ne prendre aucun risque.
+[494.04s - 500.20s] | SPEAKER_01   | Moi personnellement, je respecte les mesures sanitaires de mon pays.
+[500.42s - 502.26s] | SPEAKER_01   | Je reste à la maison, je fais mes prières à la maison.
+[502.76s - 506.24s] | SPEAKER_01   | Un musulman est connecté à Dieu, il n'est pas connecté à la mosquée, il est connecté à Dieu.
+[506.24s - 508.50s] | SPEAKER_01   | et peut trouver Dieu n'importe où.
+[509.08s - 511.40s] | SPEAKER_17   | Une gestion de la crise sanitaire qui divise.
+[511.94s - 515.38s] | SPEAKER_17   | Pour cet analyste, c'est un aveu de faiblesse du gouvernement.
+[516.04s - 519.40s] | SPEAKER_00   | Ce Haut Conseil islamique a été créé juste pour être une interface
+[519.40s - 522.28s] | SPEAKER_00   | entre l'État et la communauté musulmane.
+[522.38s - 525.74s] | SPEAKER_00   | Mais aujourd'hui, ce Haut Conseil islamique monopolise,
+[525.86s - 527.50s] | SPEAKER_00   | c'est-à-dire souvent même déchaîne l'État.
+[527.64s - 529.84s] | SPEAKER_00   | Et même si l'État veut faire certains choses, il faut qu'il passe par ce groupe.
+[529.84s - 533.10s] | SPEAKER_00   | On trouve que l'État est un peu puissant par rapport à ça.
+[533.10s - 537.38s] | SPEAKER_17   | A ce jour, plus de 500 personnes auraient été contaminées par le virus.
+[537.88s - 543.16s] | SPEAKER_17   | 26 en seraient mortes et d'après les sources hospitalières, deux d'entre elles sont des imams.
+[547.12s - 554.80s] | SPEAKER_13   | Il s'appelait Mitro Martignouk, ce brigadier de l'opération Barkhane est décédé vendredi à l'hôpital militaire de Clamart près de Paris.
+[555.28s - 561.14s] | SPEAKER_13   | Il avait été blessé au Mali le 23 avril dernier par l'explosion d'un engin au passage de son convoi.
+[561.14s - 565.90s] | SPEAKER_13   | C'était lors d'une opération dans le Liptako, zone frontalière à l'est du pays.
+[566.30s - 581.58s] | SPEAKER_13   | Les armes d'assaut désormais bannies au Canada. Le Premier ministre Justin Trudeau en a fait l'annonce solennelle ce samedi, moins de deux semaines après la pire tuerie de l'histoire du pays. Un tireur déguisé en policier avait tué 22 personnes en Nouvelle-Écosse.
+[581.58s - 599.22s] | SPEAKER_12   | « Ces armes n'ont été conçues qu'à une seule et unique fin. Tuer le plus grand nombre de personnes le plus rapidement possible. Elles n'ont aucune utilité et n'ont pas leur place au Canada. »
+[599.22s - 606.06s] | SPEAKER_13   | Les armes de guerre devront donc être rendues. Leurs propriétaires ont deux ans pour se conformer à cette nouvelle législation.
+[607.07s - 612.79s] | SPEAKER_13   | La réapparition en chair et en os de Kim Jong-un après trois semaines de rumeurs sur sa santé.
+[613.31s - 618.79s] | SPEAKER_13   | La télévision d'État nord-coréenne diffuse ce samedi ses images hautes en couleurs du grand timonier
+[618.79s - 621.63s] | SPEAKER_13   | inaugurant en grande pompe une usine d'engrais.
+[622.15s - 626.37s] | SPEAKER_13   | Le dirigeant nord-coréen n'était pas apparu en public depuis le 11 avril dernier.
+[626.85s - 632.75s] | SPEAKER_09   | Les corps à corps sont désormais solitaires.
+[633.43s - 636.35s] | SPEAKER_09   | Le tango vit lui aussi au rythme du confinement à Buenos Aires.
+[636.87s - 638.77s] | SPEAKER_09   | Maria Plazola est professeure de danse.
+[639.37s - 643.35s] | SPEAKER_09   | C'est par écran interposé qu'elle donne ses cours à ses élèves depuis le 20 mars dernier.
+[644.71s - 647.45s] | SPEAKER_09   | Au-delà de s'assurer que la connexion Internet marche,
+[647.63s - 650.35s] | SPEAKER_09   | il faut vérifier que le son fonctionne parfaitement avec la musique,
+[650.81s - 652.75s] | SPEAKER_04   | qu'il n'y ait pas de délai entre l'image et le reste.
+[654.03s - 656.81s] | SPEAKER_09   | Carolina Antonin espère au plus vite un retour à la normale.
+[658.91s - 663.59s] | SPEAKER_09   | En attendant, cette élève exécute avec minutie chaque pas de tango.
+[663.59s - 668.64s] | SPEAKER_07   | Danser à la maison n'est pas comparable à se rendre à la milonga
+[668.64s - 676.24s] | SPEAKER_07   | La magie d'arriver dans une milonga, de retrouver ses amis danseurs, d'écouter la musique dans la salle, d'entrer sur la piste de danse
+[676.24s - 681.36s] | SPEAKER_07   | L'attente de savoir quel partenaire sera présent, avec qui je vais danser cette nuit-là
+[681.36s - 690.96s] | SPEAKER_09   | Pour l'heure, difficile de savoir quand les amoureux du tango pourront enfin se retrouver et s'étreindre
+[690.96s - 696.52s] | SPEAKER_09   | En Argentine, les rassemblements sont interdits et les autorités maintiennent le confinement.
+[723.90s - 726.06s] | SPEAKER_14   | C'est de nouveau bisous.

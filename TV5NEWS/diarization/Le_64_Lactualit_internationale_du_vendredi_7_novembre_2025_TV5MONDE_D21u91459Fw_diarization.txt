@@ -1,0 +1,340 @@
+INTERVALLE           | LOCUTEUR     | TEXTE
+----------------------------------------------------------------------------------------------------
+[000.54s - 011.80s] | SPEAKER_02   | Vous regardez TV5MONDE, bienvenue, nous sommes vendredi, ravie de vous retrouver.
+[012.26s - 016.32s] | SPEAKER_02   | A la une, cette question, comment lutter contre le réchauffement climatique ?
+[016.32s - 020.40s] | SPEAKER_02   | Cet objectif est au cœur de la COP30 qui s'ouvrira lundi à Belém au Brésil.
+[020.86s - 023.76s] | SPEAKER_02   | Plus question de le limiter à 2 degrés, on n'y arrivera pas.
+[023.98s - 027.68s] | SPEAKER_02   | C'est pourtant ce que préconisait l'accord de Paris, c'était il y a 10 ans.
+[028.04s - 030.16s] | SPEAKER_02   | Est-ce un échec collectif ?
+[030.16s - 034.02s] | SPEAKER_02   | Nous serons en direct avec Laurent Fabius, ancien président de cette COP.
+[034.82s - 038.68s] | SPEAKER_02   | Un concert émaillé d'incidents, c'était hier soir à la Philharmonie de Paris.
+[038.82s - 042.38s] | SPEAKER_02   | Vous le voyez avec des fumigènes, il y a eu des coups, des insultes.
+[042.48s - 047.06s] | SPEAKER_02   | En fait, les fauteurs de troubles voulaient protester contre la venue d'un orchestre israélien.
+[047.30s - 049.32s] | SPEAKER_02   | Quatre personnes ont été placées en garde à vue.
+[050.20s - 052.60s] | SPEAKER_02   | Scène de pagaille dans les aéroports américains.
+[052.78s - 055.38s] | SPEAKER_02   | Ces voyageurs se retrouvent pris au piège du shutdown.
+[055.38s - 057.72s] | SPEAKER_02   | Près de 1000 vols ont été annulés.
+[058.14s - 062.84s] | SPEAKER_02   | Conséquence de cette paralysie budgétaire qui touche de nombreux secteurs de l'économie.
+[063.68s - 066.84s] | SPEAKER_02   | Découvrez aussi un artiste belgo-mexicain-français.
+[066.98s - 068.12s] | SPEAKER_02   | Il s'appelle Ilan Weiss.
+[068.28s - 074.46s] | SPEAKER_02   | Il a inventé la peinture imprimée, une technique unique qui mêle peinture, photographie et matière.
+[074.88s - 079.66s] | SPEAKER_02   | 64 minutes vous emmène dans son atelier à Bruxelles Reportage.
+[080.30s - 083.83s] | SPEAKER_02   | Que dit l'affaire Cheyne de notre dépendance à la Chine ?
+[083.83s - 084.93s] | SPEAKER_02   | Allons-y franco !
+[084.93s - 087.55s] | SPEAKER_02   | Notre bande de journalistes francophones s'interroge ce soir.
+[087.95s - 090.21s] | SPEAKER_02   | Est-ce que le commerce chinois va tout rafler ?
+[090.21s - 093.01s] | SPEAKER_02   | Est-ce que la France et l'Union européenne peuvent lutter ?
+[093.01s - 096.45s] | SPEAKER_02   | Comment ? Rendez-vous dans la deuxième partie de 64 minutes.
+[097.71s - 103.10s] | SPEAKER_02   | C'est un peu la COP avant la COP, celle des chefs d'État.
+[103.24s - 108.18s] | SPEAKER_02   | Emmanuel Macron, Keir Starmer, le président Lula se sont retrouvés à Belém au Brésil
+[108.18s - 111.60s] | SPEAKER_02   | quelques jours avant le coup d'envoi de cette grande messe sur le climat.
+[112.04s - 115.84s] | SPEAKER_02   | La COP 30 s'ouvre lundi en Amazonie. Le récit de Loubureau.
+[117.64s - 120.86s] | SPEAKER_16   | 10 ans après l'accord de Paris, le constat est amer.
+[121.36s - 123.86s] | SPEAKER_16   | Réunis à Belém au Brésil pour la COP 30,
+[123.86s - 129.16s] | SPEAKER_16   | De nombreux dirigeants internationaux ont reconnu que le monde n'a pas tenu ses promesses.
+[129.66s - 133.98s] | SPEAKER_16   | Le réchauffement climatique se poursuit, loin de l'objectif fixé en 2015.
+[134.48s - 140.12s] | SPEAKER_16   | L'ONU appelle à redoubler d'efforts pour maintenir la hausse des températures sous la barre des 1,5 degrés.
+[140.94s - 146.80s] | SPEAKER_15   | Chaque fraction de degré supplémentaire signifie plus de fins, de déplacements et de pertes,
+[147.52s - 149.94s] | SPEAKER_15   | en particulier pour ceux qui en sont le moins responsables.
+[149.94s - 153.40s] | SPEAKER_15   | C'est une faillite morale et une négligence mortelle.
+[153.40s - 160.67s] | SPEAKER_16   | Au Brésil, terre de l'Amazonie qu'on surnomme le poumon vert de la planète, les enjeux de la lutte pour le climat sont bien connus.
+[161.27s - 165.13s] | SPEAKER_16   | Pourtant ici comme dans d'autres pays, le combat devient de plus en plus politique.
+[165.69s - 169.83s] | SPEAKER_16   | De nouveaux dirigeants populistes ou démagogues tournent le dos aux efforts internationaux.
+[170.31s - 172.77s] | SPEAKER_16   | Donald Trump en est l'exemple le plus emblématique.
+[173.35s - 178.91s] | SPEAKER_16   | Après avoir retiré les Etats-Unis de l'accord de Paris, il ignore à nouveau les discussions de cette COP à Belém.
+[178.91s - 196.01s] | SPEAKER_13   | « Nous devons donc convoquer à nouveau l'esprit qui a présidé à l'adoption de l'accord de Paris. Le choix du multilatéralisme face au repli sur soi, de la science face à l'idéologie et de l'action face au fatalisme. »
+[196.01s - 203.45s] | SPEAKER_16   | Seulement une trentaine de chefs d'État et de gouvernement ont fait le voyage à Belém pour cette réunion préparatoire de la COP avant son ouverture lundi.
+[203.45s - 211.15s] | SPEAKER_16   | Le président du Brésil, Lula, ne vise pas de grands effets d'annonce mais veut des engagements concrets et un suivi des promesses passées.
+[211.69s - 219.29s] | SPEAKER_16   | L'ONU a confirmé en même temps pendant la COP que l'année 2025 serait la deuxième ou troisième année la plus chaude jamais enregistrée.
+[220.92s - 228.12s] | SPEAKER_02   | Et oui, c'était il y a 10 ans. La COP de Paris se terminait avec un objectif ambitieux, limiter le réchauffement climatique à 2 degrés.
+[228.52s - 232.80s] | SPEAKER_02   | Une volonté marquée par un coup de marteau déterminé qui scellait cet accord.
+[232.80s - 240.53s] | SPEAKER_07   | je regarde la salle je vois que la réaction est positive je n'entends pas d'objection l'accord
+[240.53s - 253.40s] | SPEAKER_02   | de paris et nous sommes justement en direct avec laurent fabius depuis bélène bonsoir le brésil
+[253.40s - 258.62s] | SPEAKER_02   | vous a confié la présidence des anciens présidents de cope alors quand vous voyez ces images quand
+[258.62s - 263.24s] | SPEAKER_02   | vous vous voyez on sent qu'il ya un enthousiasme il ya dix ans pour cet accord de paris aujourd'hui
+[263.24s - 264.90s] | SPEAKER_02   | Aujourd'hui, on n'en est plus là.
+[265.10s - 267.06s] | SPEAKER_02   | Est-ce que c'est un échec collectif ?
+[268.52s - 271.94s] | SPEAKER_07   | Non, mais c'est un paradoxe absolument gigantesque.
+[272.50s - 276.36s] | SPEAKER_07   | D'un côté, l'accord de Paris est célébré partout.
+[276.94s - 279.10s] | SPEAKER_07   | Mais de l'autre, lorsqu'on regarde son application,
+[279.90s - 281.74s] | SPEAKER_07   | il est très insuffisamment appliqué.
+[282.28s - 284.42s] | SPEAKER_07   | Alors, on connaît les raisons.
+[285.24s - 287.42s] | SPEAKER_07   | Il y a des pays qui disent, on n'a pas d'argent,
+[287.78s - 289.22s] | SPEAKER_07   | notre argent doit aller à défense.
+[289.22s - 301.44s] | SPEAKER_07   | il y a le comportement inadmissible de Donald Trump, il y a certaines entreprises dans le secteur pétrolier ou gazier qui sont très réticentes.
+[301.54s - 308.88s] | SPEAKER_07   | Bon, il y a toute une série de causes, mais il faut passer au-dessus, parce que c'est les conditions de vie de l'humanité qui sont en cause.
+[309.36s - 316.52s] | SPEAKER_07   | Donc la raison pour laquelle moi je suis là en tant que père de l'accord de Paris, c'est pour dire,
+[316.52s - 320.62s] | SPEAKER_07   | écoutez, mesdames et messieurs, les gouvernants, les maires,
+[320.76s - 323.18s] | SPEAKER_07   | les responsables d'entreprise, débrouillez-vous comme vous voulez,
+[323.26s - 325.82s] | SPEAKER_07   | mais il faut appliquer l'accord de Paris, parce que sinon,
+[325.96s - 327.24s] | SPEAKER_07   | on va absolument dans le mur.
+[327.46s - 330.74s] | SPEAKER_02   | – Mais quand vous voyez que Donald Trump n'est pas là,
+[331.08s - 334.84s] | SPEAKER_02   | et qu'il est sorti de l'accord de Paris, c'est compliqué
+[334.84s - 337.16s] | SPEAKER_02   | quand certains acteurs ne veulent plus jouer le jeu.
+[339.00s - 343.90s] | SPEAKER_07   | – Bien sûr que c'est compliqué, mais la pression des populations est là.
+[344.40s - 346.06s] | SPEAKER_07   | D'autre part, s'agissant des entreprises,
+[346.06s - 349.44s] | SPEAKER_07   | et elles doivent comprendre que leur compétitivité à long terme,
+[349.92s - 354.38s] | SPEAKER_07   | ça consiste à aller vers les énergies renouvelables et pas vers les énergies polluantes.
+[354.94s - 358.42s] | SPEAKER_07   | Et les gouvernements, ils doivent regarder un peu plus loin que le bout de leur nez
+[358.42s - 362.28s] | SPEAKER_07   | parce que c'est le sort de nos enfants et le nôtre qui est en jeu.
+[362.70s - 366.60s] | SPEAKER_07   | Donc l'accord de Paris a quand même permis, il ne faut pas l'oublier, des améliorations.
+[367.00s - 373.84s] | SPEAKER_07   | Au moment où je l'ai présidé, on prévoyait que l'augmentation de la température à la fin du siècle,
+[373.84s - 375.52s] | SPEAKER_07   | ce serait 4 degrés ou 5 degrés.
+[375.96s - 379.50s] | SPEAKER_07   | Aujourd'hui, on n'en est plus qu'à 2,5 degrés, mais c'est encore beaucoup trop.
+[379.96s - 382.66s] | SPEAKER_07   | Et donc, il faut, si je puis dire, passer la surmultipliée.
+[382.96s - 385.26s] | SPEAKER_07   | Et c'est ça qu'on attend de la COP de Bélème.
+[385.66s - 388.72s] | SPEAKER_07   | Et donc, moi, j'ai mis l'accent dans mon intervention en disant,
+[388.82s - 392.86s] | SPEAKER_07   | écoutez, mesdames et messieurs les gouvernants, il faut maintenant mettre en application,
+[393.42s - 395.82s] | SPEAKER_07   | j'allais dire, arrêter le baratin.
+[395.98s - 400.82s] | SPEAKER_02   | Oui, arrêter le baratin. Je pense que vous avez bien dit le mot.
+[400.82s - 405.72s] | SPEAKER_02   | C'est-à-dire qu'en fait, même les Européens ont eu du mal à trouver un accord.
+[405.82s - 406.68s] | SPEAKER_02   | Ça a été à l'arraché.
+[406.76s - 411.14s] | SPEAKER_02   | On sent bien que les climato-sceptiques prennent de plus en plus le pas.
+[411.22s - 413.20s] | SPEAKER_02   | Vous êtes inquiet, vous ?
+[413.20s - 416.60s] | SPEAKER_07   | – Oui, mais je garde espoir parce qu'encore une fois,
+[417.28s - 419.96s] | SPEAKER_07   | c'est des conditions de vie de l'humanité qu'il s'agit.
+[420.32s - 422.98s] | SPEAKER_07   | Alors, vous avez raison de dire que l'Europe, ça n'a pas été facile.
+[423.66s - 425.94s] | SPEAKER_07   | Finalement, on est quand même arrivé à Bélème
+[425.94s - 431.24s] | SPEAKER_07   | avec un objectif pour les années 2035-2040.
+[431.30s - 435.94s] | SPEAKER_07   | Donc ça, c'est une bonne chose. Mais ce n'est pas essentiellement l'Europe qui pose problème.
+[436.44s - 442.48s] | SPEAKER_07   | C'est surtout un certain nombre de pays pétroliers. C'est évidemment la présidence américaine.
+[443.84s - 447.62s] | SPEAKER_07   | C'est aussi d'autres pays et puis un certain nombre d'entreprises.
+[448.28s - 454.68s] | SPEAKER_07   | Donc c'est tout ça par rapport auquel il faut que la COP apporte des solutions.
+[454.68s - 457.82s] | SPEAKER_07   | Pas des choses mirifiques, mais vraiment des choses concrètes.
+[457.82s - 464.10s] | SPEAKER_07   | Et moi, j'ai dit à tous les congressistes, la priorité, c'est la mise en œuvre.
+[464.52s - 469.78s] | SPEAKER_07   | Alors pour ça, il faut mettre dans le coup peut-être davantage les entreprises, les mairies, les gouverneurs, etc.
+[470.26s - 478.18s] | SPEAKER_07   | Et puis, il faut aussi trouver des solutions pour vérifier que vraiment l'accord de Paris est appliqué.
+[480.62s - 481.80s] | SPEAKER_07   | C'est ça l'essentiel.
+[481.80s - 488.24s] | SPEAKER_02   | C'est essentiel. Mais Laurent Fabius, que dire aux pays du Sud qui sont partis quand même très déçus de la dernière COP de Bakou ?
+[488.24s - 494.48s] | SPEAKER_02   | Ils espéraient une aide financière qui a été en deçà de leur attente. On se rappelle de la colère de la déléguée indienne.
+[494.78s - 501.66s] | SPEAKER_02   | Là, ils demandent au moins 300 milliards par an à partir de 2035. Ça sera une des priorités de cette COP. Il faut entendre les pays du Sud.
+[502.30s - 508.38s] | SPEAKER_07   | Ça doit l'être. Et vous avez tout à fait raison de citer les pays en développement parce qu'eux, ils ont, si je puis dire, la double peine.
+[508.38s - 513.98s] | SPEAKER_07   | D'une part, par leur situation géographique, ils sont encore plus soumis à la chaleur que nous.
+[514.34s - 518.26s] | SPEAKER_07   | Et d'autre part, ils sont assez peu responsables de l'élévation de la température.
+[518.74s - 520.80s] | SPEAKER_07   | Donc c'est une histoire de gros sous, comme souvent.
+[521.30s - 524.20s] | SPEAKER_07   | Mais il faut là aussi dire les choses scientifiquement.
+[524.78s - 530.02s] | SPEAKER_07   | On est sûr que le coût de l'inaction sera beaucoup plus fort que le coût de l'action.
+[530.42s - 535.10s] | SPEAKER_07   | Parce que si on n'agit pas, ça veut dire des canicules partout, ça veut dire des catastrophes,
+[535.10s - 537.78s] | SPEAKER_07   | ça veut dire des incendies, ça veut dire des submersions.
+[538.30s - 541.28s] | SPEAKER_07   | Et donc, encore une fois, auprès des dirigeants,
+[541.38s - 543.74s] | SPEAKER_07   | que ce soit les dirigeants de gouvernement ou les dirigeants d'entreprise,
+[544.18s - 548.52s] | SPEAKER_07   | il faut expliquer, c'est le rôle, c'est notre rôle aux uns et aux autres,
+[548.94s - 553.84s] | SPEAKER_07   | que vraiment, il faut agir, parce que sinon, avec myopie,
+[554.20s - 556.32s] | SPEAKER_07   | on va aller vraiment vers des catastrophes.
+[556.58s - 558.16s] | SPEAKER_07   | Vous me demandez si j'ai encore de l'espoir.
+[558.32s - 560.64s] | SPEAKER_07   | Oui, j'ai de l'espoir, mais il faut se battre.
+[561.40s - 564.32s] | SPEAKER_02   | – Il faut se battre, voilà, ce sera le mot de la fin, effectivement.
+[564.46s - 567.02s] | SPEAKER_02   | En tout cas, merci Laurent Fabius d'avoir été avec nous.
+[567.02s - 570.94s] | SPEAKER_02   | Et c'est vrai que c'était dans des conditions climatiques assez particulières,
+[571.02s - 574.94s] | SPEAKER_02   | vu cette pluie battante en Amazonie, puisque vous étiez en direct de Bélen.
+[575.06s - 579.20s] | SPEAKER_02   | Mais pour tout savoir sur cette COP30, évidemment, notre site tv5monde.com.
+[579.72s - 582.98s] | SPEAKER_02   | Le typhon Kalmaegi, lui, poursuit sa route meurtrière en Asie.
+[583.12s - 587.20s] | SPEAKER_02   | Il s'est abattu sur le Vietnam, semant la désolation sur son passage.
+[587.42s - 588.64s] | SPEAKER_02   | Cinq personnes sont mortes.
+[589.00s - 594.44s] | SPEAKER_02   | Et aux Philippines, je vous le rappelle, le bilan est extrêmement lourd, 188 morts.
+[595.38s - 597.86s] | SPEAKER_02   | Peut-on espérer un cessez-le-feu au Soudan ?
+[597.86s - 602.26s] | SPEAKER_02   | Hier, les paramilitaires ont donné leur accord pour une proposition de trêve humanitaire.
+[602.72s - 604.26s] | SPEAKER_02   | Mais l'armée n'a pas répondu.
+[604.38s - 606.48s] | SPEAKER_02   | Son chef promet même de défaire l'ennemi.
+[606.88s - 610.88s] | SPEAKER_02   | Quant à l'ONU, elle met en garde contre des préparatifs manifestes, je cite,
+[611.16s - 613.98s] | SPEAKER_02   | en vue de nouveaux combats dans la région du Cordofan.
+[614.06s - 615.26s] | SPEAKER_02   | On fait le point avec Sophie Goldstein.
+[616.92s - 618.94s] | SPEAKER_03   | Taouila, ouest du Soudan.
+[619.54s - 623.34s] | SPEAKER_03   | Des milliers de déplacés de la guerre civile ont trouvé refuge dans ce camp.
+[623.94s - 630.16s] | SPEAKER_03   | Certains récemment arrivés et toujours sous le choc des violences meurtrières d'Al-Fasher à plusieurs jours de marche.
+[630.72s - 638.72s] | SPEAKER_03   | Des crimes de masse selon l'ONU, perpétrés fin octobre par les paramilitaires qui ont délogé l'armée régulière de la capitale du Darfour Nord.
+[640.46s - 644.42s] | SPEAKER_04   | Si vous allez à Al-Fasher, vous n'aimerez pas ce que vous verrez, j'en suis sûre.
+[645.94s - 651.20s] | SPEAKER_04   | Nous voulons un accord. Nous ne voulons pas que notre Soudan soit un pays fracturé et de déplacés.
+[651.20s - 655.82s] | SPEAKER_03   | Elle a entendu parler d'un accord qui n'existe pas pour l'instant.
+[656.38s - 661.68s] | SPEAKER_03   | Ici, comme à Omdurman, un millier de kilomètres plus loin, près de Khartoum, la capitale,
+[662.22s - 668.10s] | SPEAKER_03   | la plupart des Soudanais doutent d'un cessez-le-feu proche entre factions rivales, en guerre depuis plus de deux ans.
+[668.10s - 676.70s] | SPEAKER_11   | Que les paramilitaires FSR soient d'accord ou non pour un cessez-le-feu, ils ne le respecteront pas. Ce sera comme avant.
+[676.70s - 684.20s] | SPEAKER_03   | Haïfa va plus loin. Les FSR, les forces de soutien rapide, cherchent à gagner du temps.
+[686.20s - 691.04s] | SPEAKER_04   | Avec ce cessez-le-feu, ils veulent acquérir plus de matériel et prendre contrôle du Darfour.
+[692.14s - 695.30s] | SPEAKER_03   | Les paramilitaires ont bel et bien fait une annonce jeudi soir.
+[696.18s - 701.48s] | SPEAKER_14   | Les forces de soutien rapide confirment leur approbation de la traite humanitaire proposée par les pays du Quad.
+[701.48s - 706.48s] | SPEAKER_14   | Les Etats-Unis, les Émirats Arabes Unis, l'Arabie Saoudite et l'Égypte.
+[706.70s - 712.72s] | SPEAKER_03   | Une proposition de trêve humanitaire donc sur trois mois selon un haut responsable saoudien.
+[713.28s - 721.26s] | SPEAKER_03   | Des efforts seraient déployés dans le même temps pour tenter de réunir les parties belligérantes en Arabie Saoudite en vue de négocier un accord de paix permanent.
+[721.98s - 729.22s] | SPEAKER_03   | Mais ce vendredi matin, nouvelles explosions près de Khartoum, la capitale, reprises par l'armée régulière depuis mars.
+[729.22s - 735.34s] | SPEAKER_03   | Et aucune réaction officielle à l'offre de trêve des FSR, des rebelles à éliminer.
+[735.74s - 738.42s] | SPEAKER_03   | affirmait récemment le chef de l'armée soudanaise.
+[739.38s - 744.52s] | SPEAKER_02   | En bref, Paris recommande aux Français de quitter temporairement le Mali dès que possible.
+[744.90s - 750.48s] | SPEAKER_02   | Les autorités maliennes sont sous la pression des djihadistes, Bamako, la capitale, et même sous blocus.
+[751.50s - 755.24s] | SPEAKER_02   | Ils n'étaient pas venus assister à un spectacle, non, ils étaient là pour le perturber.
+[755.44s - 757.78s] | SPEAKER_02   | Usage de fumigène, insultes, coups.
+[757.78s - 761.22s] | SPEAKER_02   | Hier soir, le concert donné à la Philharmonie de Paris a été agité.
+[761.22s - 765.98s] | SPEAKER_02   | Les fauteurs de troubles entendaient dénoncer la présence de l'orchestre israélien programmé.
+[766.36s - 768.48s] | SPEAKER_02   | Quatre personnes ont été placées en garde à vue.
+[768.58s - 770.20s] | SPEAKER_02   | Les précisions de Christina Molehova.
+[773.42s - 777.56s] | SPEAKER_04   | De la fumée rouge et des cris en plein concerto pour piano de Beethoven.
+[780.74s - 784.90s] | SPEAKER_04   | Fumigènes à la main, des manifestants pro-palestiniens tentent à plusieurs reprises
+[784.90s - 789.22s] | SPEAKER_04   | d'interrompre le concert de l'orchestre philharmonique d'Israël à la Philharmonie de Paris
+[789.22s - 793.94s] | SPEAKER_04   | avant d'être pris à partie par des spectateurs, puis interpellés par les forces de l'ordre.
+[794.52s - 797.82s] | SPEAKER_04   | Le ministre de l'Intérieur dénonce des actes graves et irresponsables.
+[799.39s - 802.25s] | SPEAKER_01   | Il n'y a rien qui justifie qu'on procède de la sorte.
+[802.35s - 804.77s] | SPEAKER_01   | Il n'y a rien qui justifie qu'on veuille interrompre un cancer.
+[805.19s - 808.87s] | SPEAKER_01   | A fortiori, de cette façon-là, avec un fumigène, c'est dangereux, un fumigène dans une enceinte.
+[809.27s - 811.63s] | SPEAKER_01   | Il aurait pu y avoir des mouvements de foule, il aurait pu y avoir des blessés.
+[812.09s - 813.69s] | SPEAKER_01   | Il n'y a aucune cause qui justifie ça.
+[814.47s - 817.37s] | SPEAKER_04   | Ce concert faisait polémique depuis plusieurs semaines déjà.
+[817.37s - 823.93s] | SPEAKER_04   | Le syndicat CGT Spectacle a publié un communiqué demandant de rappeler les accusations contre Israël
+[823.93s - 824.83s] | SPEAKER_04   | dans la guerre à Gaza.
+[825.43s - 828.15s] | SPEAKER_04   | D'autres organisations ont appelé à la déprogrammation
+[828.15s - 831.57s] | SPEAKER_04   | de la représentation, tout en dénonçant l'impunité d'Israël
+[831.57s - 834.61s] | SPEAKER_04   | face au droit international et l'instrumentalisation
+[834.61s - 835.81s] | SPEAKER_04   | de la musique classique.
+[836.45s - 839.65s] | SPEAKER_04   | Le président du Conseil représentatif des institutions juives de France
+[839.65s - 842.59s] | SPEAKER_04   | y voit, lui, une prise d'otage d'un événement culturel.
+[845.09s - 848.57s] | SPEAKER_10   | Stigmatiser les arts et la culture lorsqu'ils proviennent d'Israéliens,
+[848.73s - 851.47s] | SPEAKER_10   | de Juifs, indépendamment de leurs opinions politiques,
+[851.47s - 855.77s] | SPEAKER_10   | C'est de l'essentialisation et c'est quelque chose qui n'est pas acceptable.
+[856.25s - 857.57s] | SPEAKER_10   | Non, non, pas du tout, je ne condamne pas.
+[857.65s - 862.11s] | SPEAKER_04   | De son côté, la France insoumise rappelle les crimes commis par Israël dans la bande de Gaza.
+[863.07s - 867.11s] | SPEAKER_04   | Ce n'est pas la première fois que des concerts de musiciens israéliens sont au cœur de polémiques.
+[867.63s - 871.87s] | SPEAKER_04   | En septembre dernier, l'Araf Shani, qui dirige l'orchestre philharmonique d'Israël,
+[872.23s - 876.85s] | SPEAKER_04   | a vu sa représentation avec l'orchestre de Munich déprogrammée au festival de Gans en Belgique.
+[877.39s - 881.51s] | SPEAKER_04   | Une mesure critiquée aussi bien par les autorités locales que par d'autres pays européens.
+[882.65s - 887.99s] | SPEAKER_02   | Une force internationale déployée à Gaza, c'est l'un des volets de l'accord de paix américain.
+[888.33s - 893.13s] | SPEAKER_02   | Washington vient de présenter un projet de résolution au Conseil de sécurité de l'ONU sur cette force.
+[893.45s - 894.39s] | SPEAKER_02   | Bonsoir Slimane Zeguidou.
+[894.41s - 894.63s] | SPEAKER_02   | Bonsoir.
+[895.01s - 898.09s] | SPEAKER_02   | Alors que contient ce texte ? Est-ce qu'on en sait un peu plus ?
+[898.09s - 901.25s] | SPEAKER_12   | Alors ce texte est soumis aux 15 membres du Conseil de sécurité.
+[901.25s - 910.65s] | SPEAKER_12   | Et c'est une résolution, cette fois-ci américaine, qui propose de mettre sur pied une force internationale de stabilisation de Gaza,
+[910.91s - 916.39s] | SPEAKER_12   | qui serait présidée par un comité de la paix, lui-même présidé par Donald Trump.
+[916.51s - 919.61s] | SPEAKER_12   | Donc on est dans une affaire complètement américaine.
+[919.99s - 924.09s] | SPEAKER_12   | Et cette force de stabilisation comprendrait évidemment des militaires.
+[924.09s - 934.95s] | SPEAKER_12   | Ces militaires viendraient des partenaires américains, arabes et musulmans, notamment la Turquie, le Qatar, la Jordanie, devraient fournir des troupes ou former des policiers palestiniens.
+[935.27s - 945.33s] | SPEAKER_12   | Tout cela reste très, très vague. Ce qui est intéressant dans cette histoire, c'est les Américains qui reviennent au Conseil de sécurité de l'ONU.
+[945.47s - 949.47s] | SPEAKER_12   | Effectivement, on peut se demander pourquoi avoir ce tampon, si j'ose dire, onusien.
+[949.47s - 965.11s] | SPEAKER_12   | Ben oui. Pendant toute la guerre à Gaza, les Américains sont revenus à cinq reprises pour paralyser le Conseil de sécurité de l'ONU, le mettre hors d'état de servir. Cinq vétos contre des demandes de cesser le feu.
+[965.11s - 982.93s] | SPEAKER_12   | Et voilà que maintenant qu'ils ont besoin de consolider le cessez-le-feu qu'ils avaient refusé jusqu'ici de faire endosser par l'ONU, ils reviennent vers l'ONU pour, d'une certaine manière, enteriner leur propre volonté d'instaurer ce cessez-le-feu. Est-ce que cela est faisable ?
+[982.93s - 988.23s] | SPEAKER_12   | Bon, s'agissant d'un cessez-le-feu, évidemment, les 15 membres du Conseil de sécurité vont y aller.
+[988.63s - 990.81s] | SPEAKER_12   | Mais il faut qu'il y ait un minimum de neuf qui votent.
+[991.53s - 996.41s] | SPEAKER_12   | Le problème, c'est que les pays musulmans qui devraient envoyer des troupes,
+[996.63s - 1000.53s] | SPEAKER_12   | notamment la Turquie, contre laquelle Israël a mis un veto, ce qui est déjà un problème,
+[1001.15s - 1005.81s] | SPEAKER_12   | ces pays-là demandent que s'ils participent à la force de stabilisation de Gaza,
+[1005.81s - 1010.81s] | SPEAKER_12   | ils voudraient que l'autorité palestinienne et les Palestiniens y soient associés,
+[1010.81s - 1017.77s] | SPEAKER_12   | afin que, disent-ils, les Palestiniens ne passent pas de l'occupation israélienne à une gestion internationale.
+[1018.01s - 1024.03s] | SPEAKER_02   | Merci Slimane et on suivra donc effectivement cette proposition américaine. Merci à vous.
+[1024.39s - 1030.43s] | SPEAKER_02   | Le Conseil de sécurité de l'ONU qui a levé les sanctions contre le président syrien par intérim, Ahmed Al-Shara,
+[1030.63s - 1036.45s] | SPEAKER_02   | décision qui survient quelques jours avant une visite historique de l'ancien djihadiste à la Maison-Blanche.
+[1037.37s - 1042.49s] | SPEAKER_02   | Et maintenant, cette mise en garde du ministre allemand de la Défense, Boris Pistorius, va droit au but.
+[1042.61s - 1046.43s] | SPEAKER_02   | Pour lui, la Russie est une menace et il serait temps de prendre les devants.
+[1047.82s - 1052.48s] | SPEAKER_06   | Nous n'avons pas de temps à perdre. Il faut appeler un chat un chat.
+[1053.30s - 1059.10s] | SPEAKER_06   | L'Europe est au bord de la guerre, dans une situation que nous aurions jugée impossible il y a encore quelques années.
+[1059.62s - 1066.74s] | SPEAKER_06   | La Russie l'amène avec une brutalité, un cynisme et une cruauté extrême et emploie des tactiques hybrides.
+[1067.16s - 1069.90s] | SPEAKER_06   | Militaire, numérique et économique.
+[1071.20s - 1074.40s] | SPEAKER_02   | La guerre en Ukraine qui voit arriver des mercenaires dans les deux camps.
+[1074.56s - 1078.44s] | SPEAKER_02   | Parmi eux, il y a des recrues africaines, sud-africaines même.
+[1078.80s - 1081.32s] | SPEAKER_02   | Ces hommes appellent à l'aide leur gouvernement aujourd'hui.
+[1081.78s - 1083.56s] | SPEAKER_02   | Bonsoir Philippine de Clermont-Tonnerre.
+[1083.80s - 1084.40s] | SPEAKER_02   | Bonsoir Estelle.
+[1084.54s - 1087.18s] | SPEAKER_02   | Alors Philippine, qui sont ces hommes ?
+[1087.18s - 1090.90s] | SPEAKER_18   | Oui Estelle, la présidence sud-africaine l'a annoncé jeudi.
+[1091.06s - 1094.68s] | SPEAKER_18   | 17 Sud-Africains combattant en Ukraine demandent à être rapatriés.
+[1094.68s - 1098.88s] | SPEAKER_18   | Ils ont entre 20 et 39 ans et se trouvent actuellement dans le Donbass.
+[1099.24s - 1105.14s] | SPEAKER_18   | Selon Pretoria, ces hommes se seraient vus proposer des contrats lucratifs pour rejoindre des forces mercenaires.
+[1105.52s - 1108.06s] | SPEAKER_18   | S'agit-il de contingents russes ou ukrainiens ?
+[1108.06s - 1110.24s] | SPEAKER_18   | Les autorités sud-africaines ne le précisent pas.
+[1110.62s - 1113.18s] | SPEAKER_18   | Elles disent enquêter sur les circonstances de leur recrutement.
+[1113.60s - 1117.34s] | SPEAKER_18   | Et en parallèle, l'Afrique du Sud a su oeuvrer au retour de ses ressortissants.
+[1117.64s - 1120.48s] | SPEAKER_02   | Alors Philippe Inès, comment c'est plus sur ces combattants étrangers ?
+[1120.48s - 1123.51s] | SPEAKER_02   | Combien sont-ils ? D'où viennent-ils ?
+[1123.51s - 1128.99s] | SPEAKER_18   | Alors, il serait plusieurs milliers au sein de l'armée russe, c'est selon les renseignements ukrainiens,
+[1129.33s - 1133.01s] | SPEAKER_18   | majoritairement issus des ex-républiques soviétiques voisines,
+[1133.39s - 1137.77s] | SPEAKER_18   | Ouzbékistan, Tadjikistan, Kazakhstan, Bélarus ou encore Serbie.
+[1138.09s - 1145.75s] | SPEAKER_18   | Mais aussi, dans une moindre mesure, d'autres pays plus lointains, Cuba, la Syrie, le Népal et certains pays africains.
+[1145.99s - 1147.51s] | SPEAKER_02   | Et comment sont-ils recrutés ces hommes ?
+[1148.38s - 1151.10s] | SPEAKER_18   | Eh bien Estelle, j'ai envie de dire, tout est permis.
+[1151.10s - 1156.40s] | SPEAKER_18   | Cela va de l'enrôlement de force, des descentes ont eu lieu dans des foyers de migrants notamment.
+[1156.98s - 1160.76s] | SPEAKER_18   | Des combattants se disant repentis assurent également avoir été leurrés,
+[1161.12s - 1163.72s] | SPEAKER_18   | comme ce Kenyan capturé par l'armée ukrainienne.
+[1164.14s - 1167.74s] | SPEAKER_18   | Dans une vidéo diffusée en septembre, il raconte s'être fait piéger.
+[1169.27s - 1171.89s] | SPEAKER_08   | Je ne savais pas que c'était un travail militaire.
+[1173.27s - 1174.67s] | SPEAKER_08   | Il m'a dit signe-la.
+[1175.93s - 1179.87s] | SPEAKER_08   | Après il a pris mon passeport et mon téléphone et m'a dit qu'il me les rendrait.
+[1181.87s - 1189.53s] | SPEAKER_08   | « En fin de compte, je me suis retrouvé dans un camp militaire. J'ai demandé pourquoi j'étais là. Ils m'ont répondu que j'avais signé un contrat de travail.
+[1189.97s - 1196.05s] | SPEAKER_08   | J'ai dit que je ne voulais pas de travail militaire. Il a répété que j'avais signé le contrat et que je ne pouvais rien faire.
+[1196.61s - 1201.11s] | SPEAKER_08   | J'ai dit non, je ne veux pas. Ils m'ont dit que je n'avais pas d'autre choix. »
+[1201.11s - 1204.59s] | SPEAKER_18   | De nombreux témoignages similaires ont été rapportés.
+[1205.13s - 1210.43s] | SPEAKER_18   | Enfin, des combattants nord-coréens, pas moins de 12 000, se battent aussi sur le sol ukrainien,
+[1210.75s - 1214.41s] | SPEAKER_18   | mobilisés eux par leur propre gouvernement aux côtés de la Russie.
+[1214.63s - 1217.31s] | SPEAKER_18   | Et qu'en est-il dans l'armée ukrainienne cette fois ?
+[1217.31s - 1220.79s] | SPEAKER_18   | Alors, comme Moscou, Kiev encourage aussi la venue de mercenaires étrangers.
+[1221.13s - 1222.83s] | SPEAKER_18   | Mais le phénomène est moins important.
+[1222.83s - 1227.63s] | SPEAKER_18   | Il s'agit surtout d'Occidentaux, des Américains, des Suédois, des Polonais ou des Français,
+[1228.09s - 1230.65s] | SPEAKER_18   | rejoignant la Légion internationale ukrainienne.
+[1230.65s - 1238.69s] | SPEAKER_02   | Merci, Philippines, pour cet état de lieu des mercenaires qui s'engagent au sein des armées russes et ukrainiennes.
+[1239.64s - 1242.72s] | SPEAKER_02   | Guerre en Ukraine et course à l'armement mondialisé.
+[1242.92s - 1249.72s] | SPEAKER_02   | La Chine dévoile son troisième porte-avions, son premier équipé d'un système de catapultes électromagnétiques.
+[1250.04s - 1255.48s] | SPEAKER_02   | Voilà qui marque une étape cruciale dans la modernisation de sa marine face aux États-Unis.
+[1255.48s - 1259.85s] | SPEAKER_02   | Les Etats-Unis où les conséquences du shutdown se font sentir
+[1259.85s - 1263.09s] | SPEAKER_02   | 38 jours de paralysie budgétaire, c'est un record
+[1263.09s - 1265.47s] | SPEAKER_02   | Plus de 1000 vols ont été annulés dans tout le pays
+[1265.47s - 1269.55s] | SPEAKER_02   | Des annulations liées à la pénurie de personnel dans les tours de contrôle
+[1269.55s - 1272.17s] | SPEAKER_02   | Voilà qui a surpris bon nombre de voyageurs
+[1272.17s - 1275.07s] | SPEAKER_02   | Reportage Diane Schlinger et Léana Bonas
+[1275.07s - 1280.47s] | SPEAKER_05   | Oh mon Dieu, c'est quoi ça ?
+[1281.20s - 1285.40s] | SPEAKER_05   | Des files ininterrompues jusqu'à l'extérieur de l'aéroport au Texas
+[1285.90s - 1290.32s] | SPEAKER_05   | Des heures et des heures d'attente, faute de suffisamment d'employés présents à la sécurité.
+[1291.06s - 1293.88s] | SPEAKER_17   | Je ne savais pas à quel point le shutdown était sérieux.
+[1294.18s - 1296.44s] | SPEAKER_17   | Eh bien je m'en rends compte à l'aéroport, c'est n'importe quoi.
+[1297.65s - 1301.63s] | SPEAKER_05   | Ça fait quatre heures que j'attends ici, j'ai mal aux jambes, au dos, je suis fatiguée.
+[1302.57s - 1306.51s] | SPEAKER_05   | Il y a déjà de nombreux vols retardés chaque jour, mais cela va encore empirer.
+[1306.95s - 1310.07s] | SPEAKER_05   | 10% des vols seront annulés dans 40 aéroports du pays.
+[1310.07s - 1314.75s] | SPEAKER_05   | La raison, pas d'accord au Capitole sur le budget depuis maintenant 37 jours.
+[1314.75s - 1318.27s] | SPEAKER_05   | Avec ce shutdown, des milliers d'employés fédéraux au chômage.
+[1318.57s - 1323.53s] | SPEAKER_05   | D'autres doivent travailler sans être payés, comme les agents de sécurité ou les contrôleurs aériens.
+[1324.71s - 1328.01s] | SPEAKER_17   | On reçoit zéro dollar sur notre feuille de paie.
+[1328.77s - 1331.15s] | SPEAKER_17   | Vous imaginez comme c'est stressant ?
+[1331.15s - 1333.69s] | SPEAKER_05   | Résultat, certains préfèrent se faire porter pâle.
+[1334.01s - 1338.49s] | SPEAKER_05   | Il n'y a plus assez de contrôleurs aériens pour garantir la sécurité de tous les vols.
+[1339.19s - 1341.03s] | SPEAKER_17   | Certains ont pris des petits boulots à côté.
+[1341.73s - 1344.35s] | SPEAKER_17   | Bien sûr, on leur demande de venir travailler, mais on n'est pas naïf.
+[1344.35s - 1347.35s] | SPEAKER_17   | On comprend qu'ils essayent de payer leurs factures quotidiennes.
+[1349.82s - 1354.36s] | SPEAKER_05   | Ce matin, à l'aéroport Reagan à Washington, certains ont anticipé leur voyage.
+[1354.92s - 1357.64s] | SPEAKER_05   | Ce consultant, lui, part sans savoir quand il pourra rentrer.
+[1357.96s - 1361.14s] | SPEAKER_05   | Il a reçu un mail de la compagnie. Son vol retour risque d'être annulé.
+[1361.78s - 1363.86s] | SPEAKER_17   | Je suis en train de réfléchir à un plan B.
+[1364.26s - 1365.68s] | SPEAKER_17   | Louer une voiture, trouver un train.
+[1366.32s - 1368.54s] | SPEAKER_17   | Mais je suis vraiment inquiet de ne pas pouvoir rentrer chez moi.
+[1368.54s - 1374.84s] | SPEAKER_05   | Des associations organisent même des distributions de nourriture dans l'enceinte des aéroports
+[1374.84s - 1376.80s] | SPEAKER_05   | pour tenter d'aider les employés fédéraux.
+[1377.70s - 1379.78s] | SPEAKER_05   | Donald Trump a convoqué les élus républicains.
+[1379.88s - 1383.54s] | SPEAKER_05   | Il leur a demandé de trouver une solution pour passer en force au Congrès
+[1383.54s - 1384.88s] | SPEAKER_05   | et ainsi mettre fin au shutdown.
+[1385.32s - 1388.54s] | SPEAKER_05   | Mais il se refuse toujours au moindre compromis avec les démocrates.
+[1389.88s - 1392.18s] | SPEAKER_02   | Direction la Belgique pour découvrir un artiste.
+[1392.26s - 1395.92s] | SPEAKER_02   | Ilan Weiss a inventé ce qu'il appelle la peinture imprimée.
+[1396.10s - 1397.26s] | SPEAKER_02   | Reportage France Vaillant.
+[1397.26s - 1405.21s] | SPEAKER_09   | « Je pense que ce que je viens de créer pourrait être le début d'une école. »
+[1405.21s - 1409.49s] | SPEAKER_00   | Ilan Weiss est un artiste belgo-mexicain-français installé à Bruxelles.
+[1410.15s - 1412.57s] | SPEAKER_00   | Il a inventé ce qu'il appelle la peinture imprimée.
+[1413.75s - 1417.89s] | SPEAKER_00   | Ces images ne sont ni prises ni peintes, elles sont reprises, réinventées,
+[1418.27s - 1421.73s] | SPEAKER_00   | comme si le réel, une fois photographié, ne suffisait plus à lui-même.
+[1422.71s - 1429.05s] | SPEAKER_09   | « C'est le fruit d'une recherche personnelle de 5-6 ans, très très très intensive dans mon atelier,
+[1429.05s - 1440.39s] | SPEAKER_09   | où j'ai réussi à découvrir en fait par moi-même une façon d'allier photographie et peinture d'une façon organique.
+[1440.81s - 1445.89s] | SPEAKER_00   | Mais pour en arriver là, à ce monde recomposé, il lui faut endosser la panoplie de l'apprenti sorcier.
+[1448.62s - 1453.06s] | SPEAKER_00   | Première étape, préparer le papier, le faire chauffer doucement, puis choisir la photo.
+[1453.60s - 1458.84s] | SPEAKER_00   | Une fois le papier digéré par l'imprimante, et si le résultat fait bonne impression, faire vite, très vite,
+[1458.84s - 1461.04s] | SPEAKER_00   | car les encres utilisées sèchent rapidement.
+[1461.66s - 1465.18s] | SPEAKER_00   | L'oeuvre n'a qu'une minute pour obéir à l'oeil et aux doigts de son créateur.
+[1466.25s - 1470.37s] | SPEAKER_09   | Je suis confronté constamment à des curateurs au milieu de l'art,
+[1470.51s - 1473.19s] | SPEAKER_09   | aux concours et aux institutions spécialisées
+[1473.19s - 1476.29s] | SPEAKER_09   | qui vont mettre de côté mon travail
+[1476.29s - 1480.49s] | SPEAKER_09   | parce que ça ne correspond pas à leurs critères
+[1480.49s - 1483.37s] | SPEAKER_09   | de ce que ça doit être une photo ou de ce que ça doit être une parture.
+[1484.85s - 1488.17s] | SPEAKER_09   | Et du coup, je suis souvent écarté du milieu institutionnel.
+[1488.17s - 1493.31s] | SPEAKER_00   | Et pour nourrir son geste, Ilan Weiss se ressource régulièrement au Musée national de Belgique.
+[1493.65s - 1495.45s] | SPEAKER_00   | Il y retrouve les grands maîtres de la peinture.
+[1495.53s - 1499.77s] | SPEAKER_09   | C'est la peinture vraiment qui m'a donné envie d'être artiste.
+[1501.27s - 1502.83s] | SPEAKER_09   | Par contre, j'ai fait des études en photo.
+[1503.55s - 1507.89s] | SPEAKER_09   | D'une certaine façon, je cherche cette palette, je cherche ce symbolisme en général.
+[1507.89s - 1519.69s] | SPEAKER_09   | Je cherche cette texture picturale qui me semble beaucoup plus intéressante que celle de la photo qui enregistre la réalité seulement.
+[1520.17s - 1526.79s] | SPEAKER_00   | Comme chez les impressionnistes, Ilan Weiss suggère plus qu'il ne montre. Il évoque plus qu'il ne décrit.
+[1527.55s - 1533.49s] | SPEAKER_00   | Il y a dans son œuvre une tension douce, une respiration entre deux gestes, celui qui capture et celui qui invente.
+[1534.15s - 1536.69s] | SPEAKER_00   | Photographe, il saisit la lumière, peintre, il la prolonge.
+[1536.69s - 1541.37s] | SPEAKER_00   | Chaque oeuvre semble née d'un combat tendre, celui du rêve contre la précision
+[1541.37s - 1545.16s] | SPEAKER_02   | Et on se retrouve pour Allons-y Franco, à tout de suite

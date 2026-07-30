@@ -1,0 +1,327 @@
+INTERVALLE           | LOCUTEUR     | TEXTE
+----------------------------------------------------------------------------------------------------
+[000.00s - 009.02s] | SPEAKER_10   | TV5 Monde. Bachar Al-Assad est-il menacé ? La prise d'Alep par les djihadistes marque en tout cas un revers très important pour le pouvoir syrien à Damas.
+[009.62s - 015.20s] | SPEAKER_10   | La Russie et l'Iran pourront-ils une nouvelle fois sauver le dirigeant syrien ? Décryptage dans le grand angle.
+[015.70s - 025.64s] | SPEAKER_10   | Il est l'un des quatre organistes de Notre-Dame de Paris. Le compositeur Thierry Escaïche va réveiller samedi dans quatre jours la plus grande orgue de France lors de la réouverture de la cathédrale.
+[026.00s - 027.24s] | SPEAKER_10   | 64 minutes, c'est parti.
+[036.96s - 041.86s] | SPEAKER_10   | À la lune de l'actualité, l'heure de la sentence pour le Premier ministre français Michel Barnier et son gouvernement.
+[042.18s - 048.68s] | SPEAKER_10   | L'Assemblée nationale examine depuis deux heures l'émotion de censure déposée par le Nouveau Front populaire et par le Rassemblement national.
+[049.12s - 052.40s] | SPEAKER_10   | On fait le point sur cette crise politique dans un instant avec Richard Verli.
+[053.40s - 057.92s] | SPEAKER_10   | En Corée du Sud, le coup de force constitutionnel raté de Yoon Sung-yeol.
+[058.00s - 062.62s] | SPEAKER_10   | Le président sud-coréen a réussi à faire l'unanimité contre lui en instaurant la loi martiale.
+[062.62s - 067.26s] | SPEAKER_10   | Le conservateur a dû faire marche arrière, mais il se retrouve sous le coup d'une destitution.
+[067.44s - 070.40s] | SPEAKER_10   | L'opposition et son propre camp réclament sa démission.
+[070.60s - 074.30s] | SPEAKER_10   | Une manifestation devant le palais présidentiel de Séoul s'est dispersée sans violence.
+[074.88s - 079.42s] | SPEAKER_10   | Et puis l'armée syrienne lance une contre-offensive pour repousser les djihadistes qui se sont approchés de Hama,
+[079.90s - 081.64s] | SPEAKER_10   | ville stratégique du centre de la Syrie.
+[081.78s - 086.94s] | SPEAKER_10   | Après avoir pris au nord la majeure partie d'Alep, des centaines de morts sont à déplorer.
+[087.02s - 090.04s] | SPEAKER_10   | L'ONU dénonce des attaques extrêmement préoccupantes contre les civils.
+[092.66s - 100.26s] | SPEAKER_10   | La France fait face à l'une des pires crises politiques de son histoire, de la Ve République en tout cas, pour la première fois depuis 1962.
+[100.52s - 102.80s] | SPEAKER_10   | Et la chute du gouvernement de Georges Pompidou.
+[103.24s - 105.50s] | SPEAKER_10   | Un gouvernement est sur le point de tomber à son tour.
+[105.64s - 109.10s] | SPEAKER_10   | Deux motions de censure de l'opposition sont soumises au vote des députés.
+[109.20s - 111.48s] | SPEAKER_10   | Cela devrait intervenir dans un peu plus d'une heure.
+[111.56s - 112.82s] | SPEAKER_10   | Avec nous pour en parler, Richard Verli.
+[112.88s - 113.44s] | SPEAKER_10   | Bonsoir Richard.
+[113.54s - 113.84s] | SPEAKER_10   | Bonsoir.
+[113.94s - 117.50s] | SPEAKER_10   | Vous êtes le correspondant en France du quotidien du média suisse Blic.
+[118.28s - 122.74s] | SPEAKER_10   | Est-ce qu'on peut considérer que c'est quasiment fait, la chute de Michel Barnier ?
+[122.74s - 127.64s] | SPEAKER_17   | – Sur la base de ce qu'ont déclaré successivement Éric Coquerel au nom de la gauche
+[127.64s - 130.36s] | SPEAKER_17   | et Marine Le Pen au nom du Rassemblement national,
+[130.56s - 132.16s] | SPEAKER_17   | c'est fait, c'est terminé pour Michel Barnier,
+[132.30s - 137.26s] | SPEAKER_17   | puisque Marine Le Pen a déclaré que son parti voterait la motion de censure.
+[137.38s - 139.92s] | SPEAKER_17   | Les deux motions de censure, vous savez qu'elles seront débattues,
+[139.94s - 142.96s] | SPEAKER_17   | elles sont débattues en même temps et elles seront votées en même temps.
+[143.36s - 144.60s] | SPEAKER_17   | Donc a priori c'est fait.
+[144.60s - 151.60s] | SPEAKER_17   | Et Marine Le Pen n'a donc pas hésité à pactiser avec ceux qu'elle appelle les « Che Guevaristes de Carnaval »,
+[151.60s - 153.50s] | SPEAKER_17   | à savoir la France insoumise de Jean-Luc Mélenchon.
+[153.86s - 158.00s] | SPEAKER_17   | C'est le budget de la Sécurité sociale qui est en train de précipiter la chute de Michel Barnier ?
+[158.00s - 161.34s] | SPEAKER_17   | Non, non. Le budget de la Sécurité sociale est un prétexte.
+[161.42s - 163.36s] | SPEAKER_17   | Évidemment, il y avait un désaccord politique.
+[164.34s - 168.32s] | SPEAKER_17   | Marine Le Pen estime que Michel Barnier n'est pas allé assez loin dans les concessions.
+[168.52s - 169.50s] | SPEAKER_17   | C'est ce qu'elle a expliqué.
+[169.84s - 173.70s] | SPEAKER_17   | Mais l'arrière-plan, c'est la situation politique en France, c'est Emmanuel Macron,
+[173.70s - 177.52s] | SPEAKER_17   | On sait le fait que Marine Le Pen veut une élection présidentielle anticipée.
+[177.84s - 180.38s] | SPEAKER_17   | Et comme par hasard, c'est ce que veut aussi Jean-Luc Mélenchon.
+[180.52s - 185.76s] | SPEAKER_17   | Donc en réalité, derrière Michel Barnier, qui était assis sur le banc des ministres avec une mine extrêmement grave,
+[185.90s - 187.40s] | SPEAKER_17   | il y avait le fantôme d'Emmanuel Macron.
+[187.42s - 191.32s] | SPEAKER_10   | Et d'ailleurs, il y a cette phrase d'Éric Coquerel, président de la Commission des finances, la France insoumise.
+[191.32s - 196.06s] | SPEAKER_10   | Avec l'ascension, nous sonnons le glas d'un mandat, celui du président Emmanuel Macron.
+[196.44s - 199.32s] | SPEAKER_10   | Le RN, vous l'avez dit, acteur central de ces événements.
+[199.80s - 202.54s] | SPEAKER_10   | Et après, qu'est-ce que ça change, cette crise politique ?
+[202.54s - 205.24s] | SPEAKER_10   | on a le sentiment que pour les Français, elle est interminable.
+[205.52s - 207.32s] | SPEAKER_17   | Oui, et je pense qu'elle va continuer,
+[207.52s - 211.78s] | SPEAKER_17   | parce qu'on ne voit pas de personnalité politique française aujourd'hui
+[211.78s - 216.64s] | SPEAKER_17   | capable de réunir ce qu'on appelle la coalition de la non-censure aujourd'hui.
+[216.64s - 221.36s] | SPEAKER_17   | C'est-à-dire, au fond, une coalition qui s'engagerait à ne pas voter la censure
+[221.36s - 225.46s] | SPEAKER_17   | et qui devrait aller de la droite traditionnelle, c'est-à-dire les Républicains,
+[225.88s - 227.30s] | SPEAKER_17   | jusqu'au Parti Socialiste.
+[227.58s - 231.32s] | SPEAKER_17   | Ça paraît extrêmement peu probable, vu les différences politiques entre ces partis.
+[231.32s - 236.40s] | SPEAKER_10   | Alors il y a quand même deux propositions. L'écologiste Yannick Jadot qui plaide pour une coalition de gauche, le NFP donc,
+[236.50s - 243.86s] | SPEAKER_10   | arrivant en tête aux législatives avec des ministres issus de ce qu'on appelle le centre, en tous les cas, la coalition.
+[245.00s - 248.84s] | SPEAKER_10   | Et de l'autre côté, on a Gabriel Attal qui lui dit DLR jusqu'au PS.
+[249.16s - 252.72s] | SPEAKER_17   | Oui, effectivement, c'est ce que je vous dis. Dans les deux cas, c'est quand même à peu près la même chose.
+[253.06s - 258.04s] | SPEAKER_17   | C'est-à-dire qu'on va de la droite traditionnelle et on espère rallier jusqu'aux socialistes.
+[258.04s - 264.80s] | SPEAKER_17   | Mais pour cela, encore faudrait-il d'abord un homme ou une femme capable de mener ces discussions et capable d'incarner ce projet.
+[265.22s - 271.08s] | SPEAKER_17   | Il faudrait un projet politique. Au fond, un programme commun. Mais quel programme commun ? Prenez un sujet comme l'immigration.
+[271.50s - 276.56s] | SPEAKER_17   | On a vu la tournure que ça prenait avec Michel Barnier. C'est incompatible avec une partie de la gauche.
+[276.88s - 281.96s] | SPEAKER_17   | Donc pour l'instant, la crise, elle est là pour durer. Et moi, j'ai quand même l'impression, comme beaucoup d'observateurs,
+[281.96s - 285.68s] | SPEAKER_17   | que l'hypothèse d'un gouvernement technique, un gouvernement de hauts fonctionnaires
+[285.68s - 290.26s] | SPEAKER_17   | qui accompagnerait le budget, voire exécuter, vous savez, les lois spéciales
+[290.26s - 293.46s] | SPEAKER_17   | qui prévoient la reconduction du budget 2024 en cas de crise,
+[293.82s - 298.90s] | SPEAKER_17   | ça paraît aujourd'hui plus probable, à moins qu'Emmanuel Macron ait encore un tour de passe-passe dans son sac.
+[299.16s - 302.34s] | SPEAKER_17   | Mais on a tous l'impression que le sac de Macron, il est vraiment vide en ce moment.
+[302.40s - 304.66s] | SPEAKER_10   | Et que peut-il se passer d'ici la fin de l'année ?
+[304.66s - 307.36s] | SPEAKER_10   | Il va devoir, Emmanuel Macron, renommer un Premier ministre.
+[307.84s - 310.48s] | SPEAKER_10   | François Bayrou, vous n'y croyez pas ?
+[310.48s - 317.48s] | SPEAKER_17   | Écoutez, première hypothèse, il pourrait, en théorie c'est possible, c'est ce qui s'était passé en 1962, renommer Michel Barnier.
+[317.84s - 318.80s] | SPEAKER_17   | Et donc il transformerait...
+[318.80s - 320.00s] | SPEAKER_17   | J'avais dernier dit qu'il n'était pas pour.
+[320.96s - 325.02s] | SPEAKER_17   | On verra. Mais il transformerait un Premier ministre politique en un Premier ministre technique.
+[325.16s - 328.04s] | SPEAKER_17   | C'est très peu probable et ce ne serait pas dans l'intérêt de Michel Barnier.
+[328.42s - 333.86s] | SPEAKER_17   | Ensuite, il y a l'hypothèse du gouvernement technique et dans les personnalités politiques, il y a le nom effectivement de François Bayrou.
+[333.86s - 343.92s] | SPEAKER_17   | Mais François Bayrou peut-il, je dirais, être suffisamment convaincant pour tenir les deux bouts de ce spectre, c'est-à-dire de la droite à la gauche socialiste ?
+[343.92s - 348.40s] | SPEAKER_17   | Peut-être a-t-il mené des négociations cachées ? On en saura plus bientôt.
+[348.84s - 355.36s] | SPEAKER_17   | Moi, j'ai l'impression que pour l'instant, rappelons-le quand même, le nouveau Front populaire tient toujours à sa candidate d'origine, Lucie Casté.
+[355.76s - 361.64s] | SPEAKER_17   | Personne au sein du NFP n'a dit qu'il serait prêt à participer à un gouvernement dirigé par une personnalité de droite,
+[361.64s - 365.22s] | SPEAKER_17   | parce que François Bayrou est quand même une personnalité issue de la droite centriste.
+[365.40s - 368.66s] | SPEAKER_10   | Merci beaucoup Richard, Richard Verlis pour votre éclairage ce soir.
+[368.86s - 372.36s] | SPEAKER_10   | Donc on attend ce vote qui devrait intervenir d'ici un peu plus d'une heure.
+[372.46s - 373.76s] | SPEAKER_10   | La crise politique également.
+[374.44s - 379.62s] | SPEAKER_10   | En Corée du Sud, il a tenté un coup de force constitutionnelle en l'instaurant la loi martiale.
+[379.78s - 384.14s] | SPEAKER_10   | Hier, le président sud-coréen se retrouve désormais face à une motion de destitution.
+[384.44s - 385.84s] | SPEAKER_10   | Le récit d'Antoine Delpierre.
+[385.84s - 394.16s] | SPEAKER_14   | Aux manifestations spontanées de la veille a fait écho la démonstration de force des responsables de l'opposition.
+[394.60s - 403.86s] | SPEAKER_14   | Au premier rang desquels, Li Yamyong, le chef du parti démocrate qui avait perdu de justesse l'élection présidentielle contre Yun Suk-yeol en mai 2022.
+[405.65s - 417.09s] | SPEAKER_18   | Si les citoyens n'avaient pas encerclé l'Assemblée nationale, celle-ci aurait été prise d'assaut par les forces de la loi martiale qui ont brisé les vitres et escaladé les fenêtres.
+[417.09s - 425.78s] | SPEAKER_18   | « Grâce aux citoyens qui ont risqué leur vie, prêts à affronter les balles, les parlementaires n'ont pas été arrêtés. »
+[425.78s - 437.54s] | SPEAKER_14   | Résumé d'une nuit de crise politique, débutée tard dans la soirée, lorsqu'à la télévision, le président sud-coréen Yoon Suk-yeol annonçait décréter la loi martiale.
+[437.70s - 443.40s] | SPEAKER_14   | Une mesure nécessaire à ses yeux pour protéger le pays de la menace communiste nord-coréenne
+[443.40s - 448.38s] | SPEAKER_14   | associée aux forces anti-étatiques pro-Pyongyang présentes à Séoul, selon lui.
+[448.78s - 451.78s] | SPEAKER_14   | Aussitôt, des troupes se déployaient autour du Parlement.
+[452.14s - 458.50s] | SPEAKER_14   | Si l'assaut a d'abord provoqué l'incrédulité, la dernière imposition de la loi martiale remontant à plus de 40 ans,
+[458.92s - 465.38s] | SPEAKER_14   | ces images, inconcevables pour de nombreux Sud-Coréens, les jeunes notamment, ont déclenché des manifestations spontanées.
+[465.38s - 472.58s] | SPEAKER_02   | « Lorsque je suis arrivée ici et que je me suis dirigée vers la porte de l'Assemblée nationale, j'ai vu des soldats rassemblés.
+[473.00s - 483.98s] | SPEAKER_02   | J'ai vu ces soldats et des hélicoptères surgir. Je suis vraiment désolée que ces situations, que je n'ai vues que dans les manuels scolaires, se soient produites de la sorte en 2024. »
+[483.98s - 494.84s] | SPEAKER_14   | D'après l'opposition, ces manifestations ont permis à plusieurs députés d'accéder in extremis au Parlement et de voter en catastrophe une motion exigeant l'abrogation de la loi martiale.
+[494.84s - 499.04s] | SPEAKER_14   | Dans la nuit, sous la pression, le président Youn annonçait lever la mesure.
+[499.40s - 503.76s] | SPEAKER_14   | Une nuit de crise qui s'explique aussi par le contexte politique interne tendu.
+[506.63s - 510.31s] | SPEAKER_23   | Je pense que la baisse de sa cote de popularité en tant que président,
+[510.85s - 514.43s] | SPEAKER_23   | les scandales auxquels il a été confronté avec des membres de son administration,
+[514.81s - 518.81s] | SPEAKER_23   | ainsi qu'avec sa femme, et les désaccords qu'il a eus avec l'Assemblée nationale,
+[518.81s - 523.63s] | SPEAKER_23   | qui encore une fois a été contrôlée pendant toute sa présidence par le parti d'opposition,
+[523.63s - 526.41s] | SPEAKER_23   | suggèrent qu'il a ressenti une frustration grandissante.
+[529.41s - 534.59s] | SPEAKER_14   | Le parti démocrate a annoncé qu'il allait porter plainte contre le président et plusieurs de ses ministres
+[534.59s - 540.11s] | SPEAKER_14   | et même son propre parti a estimé que le locataire de la Maison Bleue devrait rendre des comptes.
+[540.11s - 544.51s] | SPEAKER_14   | Les forces d'opposition ont par ailleurs déposé une motion en destitution
+[544.51s - 547.23s] | SPEAKER_14   | qui pourrait être débattue en séance dès vendredi.
+[548.72s - 551.94s] | SPEAKER_10   | Au Proche-Orient, l'armée syrienne a lancé une contre-offensive aujourd'hui
+[551.94s - 554.98s] | SPEAKER_10   | pour tenter de repousser les djihadistes qui se sont rapprochés de Hama,
+[555.14s - 557.04s] | SPEAKER_10   | ville stratégique du centre de la Syrie.
+[557.56s - 562.32s] | SPEAKER_10   | Rappelons que les insurgés islamistes ont déjà pris Alep, deuxième ville du pays,
+[562.42s - 564.44s] | SPEAKER_10   | la semaine dernière. Le récit de Luc Hortel.
+[565.84s - 568.84s] | SPEAKER_19   | Menée par les islamistes du groupe Hayat Tahrir al-Sham,
+[569.18s - 572.12s] | SPEAKER_19   | la coalition rebelle continue sa percée vers le sud,
+[572.54s - 575.02s] | SPEAKER_19   | jusqu'aux portes de Hama, dans le centre du pays.
+[575.58s - 577.78s] | SPEAKER_19   | Face à eux, une armée syrienne à la peine,
+[578.14s - 580.70s] | SPEAKER_19   | qui vient ce mercredi de lancer une contre-offensive.
+[580.70s - 584.56s] | SPEAKER_19   | et à mesure qu'elle recule, les forces du régime de Bachar Al-Assad
+[584.56s - 587.18s] | SPEAKER_19   | laissent derrière toujours plus d'armes et de véhicules.
+[589.55s - 591.29s] | SPEAKER_19   | Tout ce butin vient de la grâce de Dieu.
+[591.57s - 593.69s] | SPEAKER_19   | C'est un vrai butin militaire, Dieu merci.
+[594.57s - 596.99s] | SPEAKER_19   | De quoi renforcer la puissance de feu des islamistes
+[596.99s - 599.03s] | SPEAKER_19   | qui multiplient les prisonniers de guerre,
+[599.41s - 601.31s] | SPEAKER_19   | à l'instar de ce jeune soldat pro-régime,
+[601.65s - 605.69s] | SPEAKER_19   | tenu par les cheveux, interrogé par un rebelle sur son footballeur préféré.
+[606.25s - 607.39s] | SPEAKER_19   | C'est qui le plus grand ?
+[607.39s - 607.93s] | SPEAKER_19   | Cristiano.
+[608.59s - 609.55s] | SPEAKER_19   | Et Messi ?
+[609.55s - 610.07s] | SPEAKER_19   | Au diable.
+[610.77s - 619.59s] | SPEAKER_19   | Appuyée par la Turquie, la coalition rebelle de HTS menace aussi les territoires au nord-est de la Syrie, sous contrôle des forces démocratiques syriennes.
+[620.21s - 624.93s] | SPEAKER_19   | Essentiellement composées de groupes armés kurdes, eux aussi sont opposés au régime syrien.
+[625.37s - 630.21s] | SPEAKER_19   | Avec la prise d'Alep par HTS, des milliers de civils kurdes sont contraints à l'exil.
+[631.24s - 638.68s] | SPEAKER_19   | Cette vidéo publiée sur les réseaux sociaux montrerait un Hadis Warthog américain fournir un appui aérien rapproché aux combattants kurdes.
+[639.46s - 643.72s] | SPEAKER_19   | Avec le dégel du conflit syrien, on assiste au grand retour d'une guerre par proxy
+[643.72s - 646.70s] | SPEAKER_19   | entre des acteurs majeurs aux intérêts fluctuants.
+[647.16s - 648.82s] | SPEAKER_15   | Chaque acteur majeur doit tenir ses chiens.
+[649.32s - 653.34s] | SPEAKER_15   | C'était le verbatim de James Baker, ancien secrétaire d'État de Georges Boucher.
+[654.12s - 659.02s] | SPEAKER_15   | En l'occurrence, justement, c'est compliqué aussi pour les parrains
+[659.02s - 665.02s] | SPEAKER_15   | parce qu'il y a une marge de manœuvre de facto de leur proxy.
+[665.02s - 669.24s] | SPEAKER_15   | La pression, elle visait spécifiquement les forces de Bachar el-Assad.
+[669.62s - 675.30s] | SPEAKER_15   | Mais la question est posée justement avec, tout simplement, avec les impératifs stratégiques turcs
+[675.30s - 679.24s] | SPEAKER_15   | de savoir ce qu'il va devenir, s'il va y avoir une confrontation directe, ouverte,
+[679.36s - 683.86s] | SPEAKER_15   | entre HTS et ses alliés et puis les forces kurdes.
+[684.30s - 688.98s] | SPEAKER_19   | Du côté du régime syrien, l'emprise de Bachar el-Assad apparaît plus fragile que jamais
+[688.98s - 692.50s] | SPEAKER_19   | chez une population déjà aux trois quarts sous le seuil de pauvreté.
+[692.50s - 707.20s] | SPEAKER_19   | Le clan du chef de l'État joue désormais sa survie. Selon des experts, sans engagement majeur de la part de ses alliés russes et iraniens, il sera impossible pour le régime de reprendre le territoire qu'il continue pour l'heure de perdre face à la coalition rebelle.
+[707.98s - 715.49s] | SPEAKER_10   | En Iran, on a appris la libération de Narges Mohamedi, prix Nobel de la paix, libéré temporairement de prison pour raison médicale.
+[716.27s - 720.35s] | SPEAKER_10   | Son avocat précise que cette sortie de détention est prévue pour durer trois semaines.
+[720.47s - 725.79s] | SPEAKER_10   | La militante est engagée contre la peine de mort et contre le voile obligatoire pour les femmes en Iran.
+[726.83s - 731.41s] | SPEAKER_10   | C'est toujours un cessez-le-feu très fragile qui règne au Liban entre l'armée israélienne et le Hezbollah.
+[731.89s - 737.99s] | SPEAKER_10   | Le mouvement libanais profite de la relative accalmie dans le sud du pays pour enterrer ses combattants, comme nous le précise Mevalo.
+[738.33s - 747.02s] | SPEAKER_12   | Dans ces cercueils recouverts du drapeau du Hezbollah, les dépouilles de cinq combattants tués avant le cessez-le-feu.
+[747.60s - 753.78s] | SPEAKER_12   | Les hommes d'un côté, les femmes de l'autre, villageois et proches des défunts sont venus leur rendre un dernier hommage.
+[754.42s - 761.63s] | SPEAKER_03   | Je suis la mère du martyr Hamza Hamedeh. Je continuerai à sourire parce que mon fils me disait,
+[762.09s - 767.81s] | SPEAKER_03   | maman ne pleure pas si jamais on t'informe de ma mort, je sais maman que tu la célébreras avec joie.
+[768.79s - 774.47s] | SPEAKER_12   | Ici, malgré le chagrin qui se lit sur nombre de visages, résilience et résistance priment.
+[775.19s - 780.31s] | SPEAKER_12   | Le village d'Al-Sawana, dans le sud du Liban, a été la cible de l'armée israélienne lors de son offensive.
+[781.03s - 783.53s] | SPEAKER_12   | Une armée accusée de violer la trêve.
+[785.75s - 792.03s] | SPEAKER_14   | Nous considérons que le Liban a le droit de se défendre et que le peuple libanais a le droit de répondre à ses attaques,
+[792.03s - 796.65s] | SPEAKER_14   | à toute agression, tout acte hostile qui cible des civils.
+[799.03s - 804.05s] | SPEAKER_14   | L'objectif de l'accord de cesser le feu est le retrait israélien et non une avancée dans les villages.
+[804.47s - 810.97s] | SPEAKER_12   | L'accord prévoit aussi le retrait du Hezbollah du sud du pays et le redéploiement de l'armée libanaise.
+[811.37s - 818.75s] | SPEAKER_12   | Dans les zones où est implanté le mouvement de feu Hassan Nasrallah ou ses alliés du mouvement Hamal, c'est Israël qui cristallise la colère.
+[819.33s - 827.49s] | SPEAKER_12   | Comme à Kirbet Silem, qui n'a visiblement pas été épargné, voici le bâtiment de la municipalité avant et après la guerre.
+[827.49s - 837.15s] | SPEAKER_20   | « Cela prouve la barbarie de l'ennemi israélien et son non-engagement envers les cadres et conventions humanitaires, internationaux et juridiques.
+[838.15s - 843.05s] | SPEAKER_20   | C'est un ennemi brutal, un ennemi criminel qui ne fait pas de différence entre les pierres et les humains.
+[843.69s - 848.51s] | SPEAKER_20   | Ici en est la meilleure preuve, le bâtiment de la municipalité. »
+[848.51s - 855.55s] | SPEAKER_12   | Un ennemi qui a promis mardi de frapper encore plus fort si le cessez-le-feu n'était, selon lui, pas respecté.
+[855.55s - 862.34s] | SPEAKER_10   | – En Géorgie, des policiers cagoulés ont brutalisé un responsable de l'opposition avant de l'arrêter.
+[862.96s - 866.08s] | SPEAKER_10   | Le pays se prépare à une septième nuit de manifestations et d'affrontements
+[866.08s - 869.06s] | SPEAKER_10   | avec les forces anti-émeutes dans la capitale de Bilici.
+[869.58s - 874.02s] | SPEAKER_10   | Le pouvoir est accusé de tourner le dos à l'Union européenne pour se rapprocher de la Russie.
+[874.56s - 880.72s] | SPEAKER_10   | Et on apprend à l'instant que sept organisateurs des violences lors des manifestations ont été arrêtés.
+[881.22s - 883.48s] | SPEAKER_10   | C'est le communiqué de la police géorgienne.
+[884.08s - 886.66s] | SPEAKER_10   | Vous regardez 64 minutes, place à la Une francophone.
+[891.70s - 895.52s] | SPEAKER_10   | Il était encore commissaire européen à la justice il y a quelques jours.
+[895.76s - 901.12s] | SPEAKER_10   | L'ancien ministre belge des Affaires étrangères, Didier Renders, a été perquisitionné, puis auditionné par la police.
+[901.78s - 905.38s] | SPEAKER_10   | Information du journal Le Soir et du média d'investigation Follow the Money.
+[905.96s - 912.24s] | SPEAKER_10   | L'homme politique libéral est suspecté d'avoir blanchi de l'argent via des jeux de hasard, en l'occurrence en jouant à la loterie nationale.
+[912.42s - 915.10s] | SPEAKER_10   | La période visée s'étend sur plusieurs années.
+[915.10s - 920.90s] | SPEAKER_10   | Alors, blanchir de l'argent par le biais des jeux de hasard en Belgique, une pratique qui n'est pas rare, pour ne pas dire courante.
+[921.06s - 923.28s] | SPEAKER_10   | Comment fonctionne ce système frauduleux ?
+[923.28s - 927.10s] | SPEAKER_10   | Vous voyez ce reportage de notre partenaire, la RTBF. Il est signé Laurent Vandenberghe.
+[927.64s - 936.88s] | SPEAKER_21   | En librairie, il est possible d'acheter des jeux à gratter, mais également des e-tickets, autrement dit, du crédit pour jouer en ligne sur le site de la Loterie Nationale.
+[936.98s - 941.88s] | SPEAKER_16   | Dès que je le sors, je donne directement au client. Et le client me paye soit en bon contact, soit en cash.
+[941.88s - 949.26s] | SPEAKER_16   | L'étiquette ne peut pas gratter, il peut juste introduire son code PIN qui est introduit dans l'étiquette sur la plateforme de la Haute-Réationale.
+[949.44s - 953.58s] | SPEAKER_21   | Le paiement peut donc avoir lieu en cash, l'argent devient numérique.
+[954.10s - 961.00s] | SPEAKER_21   | Pour une personne qui souhaiterait blanchir de l'argent, l'idée n'est pas de décrocher le jackpot, mais de récupérer une partie de la mise de départ.
+[961.56s - 963.40s] | SPEAKER_21   | Le rendement de certains jeux le permet.
+[963.68s - 968.26s] | SPEAKER_22   | Alors en fait on sait que les jeux de hasard sont un moyen potentiel de blanchir de l'argent.
+[968.26s - 980.12s] | SPEAKER_22   | Et en fait, on peut prendre un exemple très simple. Si vous avez 100 euros d'argent noir et que vous le jouez au jeu de hasard et que vous en récupérez en gains 70 ou 80 euros,
+[980.60s - 987.62s] | SPEAKER_22   | ça voudra dire que vous avez obtenu 80 euros d'argent propre en donnant 100 euros d'argent sale.
+[987.72s - 995.26s] | SPEAKER_21   | Dans cette librairie, l'achat de e-tickets est très rare. De son côté, la Loterie nationale est chargée de contrôler les flux d'argent.
+[995.88s - 998.22s] | SPEAKER_21   | Certains profils sont plus contrôlés que d'autres.
+[998.38s - 1003.40s] | SPEAKER_13   | On sait qu'il y a une vigilance normalement accrue par rapport à ce qu'on va appeler les personnes politiquement exposées,
+[1003.48s - 1004.90s] | SPEAKER_13   | parce qu'on sait qu'elles peuvent être à risque.
+[1005.36s - 1009.46s] | SPEAKER_13   | Et bien à ce moment-là, tous ceux qui sont soumis à la loi doivent émettre des déclarations de soupçon
+[1009.46s - 1013.98s] | SPEAKER_13   | qui arrivent à la cellule de renseignement financier qu'on va trouver dans tous les pays,
+[1014.04s - 1015.10s] | SPEAKER_13   | qui s'appelle chez nous la CETIF.
+[1015.58s - 1018.84s] | SPEAKER_13   | Et la CETIF traite ce dossier et éventuellement transmet au parquet,
+[1019.44s - 1022.72s] | SPEAKER_13   | qui va diligenter s'il estime opportun une enquête.
+[1022.72s - 1029.36s] | SPEAKER_21   | Une fois le ticket joué, les gains peuvent être reversés sur un compte bancaire, presque comme si de rien n'était.
+[1030.82s - 1034.68s] | SPEAKER_10   | Donald Trump sera dans quelques jours à la réouverture de Notre-Dame de Paris.
+[1034.78s - 1038.06s] | SPEAKER_10   | En attendant, le président élu des États-Unis peaufine son équipe.
+[1038.16s - 1040.26s] | SPEAKER_10   | On s'intéresse ce soir à la sécurité nationale.
+[1040.88s - 1046.90s] | SPEAKER_10   | Cette sécurité nationale est-elle menacée avec des nominations controversées à des postes stratégiques ?
+[1046.90s - 1049.54s] | SPEAKER_10   | On va retrouver en direct de New York notre correspondante Elisabeth Guedel.
+[1049.54s - 1054.46s] | SPEAKER_10   | bonjour élisabeth pourquoi pose-t-on cette question aujourd'hui pourquoi la sécurité
+[1054.46s - 1061.82s] | SPEAKER_10   | nationale serait-elle remise en question parce que les dernières nominations effectivement sont
+[1061.82s - 1067.70s] | SPEAKER_00   | loin de faire l'unanimité surtout au sénat américain le sénat qui doit confirmer ses
+[1067.70s - 1072.56s] | SPEAKER_00   | nominations notamment pour diriger le fbi vous savez c'est une agence cruciale pour la sécurité
+[1072.56s - 1076.86s] | SPEAKER_00   | intérieure des états unis et bien donald trump a choisi cache pas tel alors c'est infidèle de
+[1076.86s - 1082.20s] | SPEAKER_00   | la première heure mais surtout un très grand critique du fbi il a promis de démanteler cette
+[1082.20s - 1087.04s] | SPEAKER_00   | agence de réduire au maximum le nombre d'agents qui travaillent et puis surtout plus inquiétant
+[1087.04s - 1093.58s] | SPEAKER_00   | il a promis de venger donald trump d'ouvrir des enquêtes pour enquêter donc sur les personnes qui
+[1093.58s - 1099.18s] | SPEAKER_00   | ont pu attaquer le président élu sa patronne ça devrait être tulsi gabbard là aussi nomination
+[1099.18s - 1104.16s] | SPEAKER_00   | controversée non seulement elle a aucune expérience en matière de renseignement or elle va diriger
+[1104.16s - 1110.18s] | SPEAKER_00   | l'ensemble toutes les agences du renseignement américain mais surtout elle s'est illustrée ces
+[1110.18s - 1116.22s] | SPEAKER_00   | dernières années en défendant des régimes pourtant considérés comme ennemis des états unis le régime
+[1116.22s - 1121.72s] | SPEAKER_00   | syrien de bachar al assad ou encore celui du président russe vladimir poutine donc vraiment
+[1121.72s - 1125.82s] | SPEAKER_00   | des nominations qui pose problème et puis dans un tout autre registre les militaires eux s'inquiètent
+[1125.82s - 1132.78s] | SPEAKER_00   | de la nomination du prochain ministre de la défense le chef du pentagone donald trump a choisi pitt ex
+[1132.78s - 1136.92s] | SPEAKER_00   | EXEF, qui est un ancien présentateur de la chaîne de télévision Fox News,
+[1137.02s - 1141.60s] | SPEAKER_00   | mais lui, il est empêtré dans des affaires et des accusations d'agressions sexuelles.
+[1141.74s - 1146.18s] | SPEAKER_00   | Alors là, Donald Trump pourrait nommer plutôt son ancien rival des primaires,
+[1146.26s - 1148.18s] | SPEAKER_00   | Ron DeSantis, gouverneur de Floride.
+[1148.26s - 1150.52s] | SPEAKER_00   | Lui, c'est un ancien militaire qui, en revanche,
+[1150.58s - 1154.36s] | SPEAKER_00   | aurait davantage la confiance du monde des armées aux États-Unis.
+[1154.80s - 1157.06s] | SPEAKER_10   | Elisabeth Guedel, en direct des États-Unis.
+[1157.16s - 1158.44s] | SPEAKER_10   | Merci pour toutes ces précisions.
+[1158.44s - 1164.20s] | SPEAKER_10   | Elisabeth, l'actualité en Afrique, J-3 avant la présidentielle et les législatives au Ghana.
+[1164.78s - 1168.38s] | SPEAKER_10   | On va s'intéresser ce soir à la situation économique pour les Ghanéens.
+[1168.48s - 1170.84s] | SPEAKER_10   | Le quotidien est rude après deux ans de crise économique.
+[1171.28s - 1173.82s] | SPEAKER_10   | L'inflation dépasse toujours les 20%.
+[1173.82s - 1177.58s] | SPEAKER_10   | C'est un reportage de l'une de nos équipes sur place à Mokkola.
+[1177.76s - 1179.44s] | SPEAKER_10   | Il est signé ce reportage. Victor Cariou.
+[1180.52s - 1184.38s] | SPEAKER_09   | C'est dans le marché de Mokkola qu'elle travaille depuis une dizaine d'années.
+[1184.38s - 1191.08s] | SPEAKER_09   | En plus d'y vendre des ustensiles de cuisine, Pearl Poku, syndicaliste, prend chaque jour des nouvelles des commerçants voisins.
+[1191.62s - 1196.92s] | SPEAKER_09   | Dans ses allées marchandes, la préoccupation principale depuis le début de la crise économique en 2022,
+[1197.44s - 1203.12s] | SPEAKER_09   | c'est la très forte dépréciation du CDI ghanéen face au dollar. Près de 25% juste pour cette année.
+[1203.32s - 1209.14s] | SPEAKER_07   | Pour nous qui achetons nos produits à l'étranger, même pour ceux qui se fournissent sur le marché local,
+[1209.14s - 1213.74s] | SPEAKER_07   | mais qui ont besoin d'acheter leur machine à l'étranger, nous utilisons tous le dollar.
+[1213.74s - 1218.62s] | SPEAKER_07   | Si le taux du dollar est trop haut, cela impacte le coût de nos affaires ici au Ghana.
+[1219.74s - 1225.18s] | SPEAKER_09   | Grand pays importateur, le Ghana a vu son taux d'inflation exploser au début de la crise économique.
+[1225.74s - 1231.08s] | SPEAKER_09   | Plus de 54% en décembre 2022, il dépassait encore les 20% en août de cette année.
+[1231.66s - 1237.60s] | SPEAKER_09   | Une augmentation des prix qui a plongé Baoya Al-Hassan, 42 ans, dans une grande précarité.
+[1238.34s - 1241.98s] | SPEAKER_09   | Mère de trois enfants, voilà deux ans qu'elle ne parvient plus à retrouver d'emploi.
+[1241.98s - 1245.92s] | SPEAKER_09   | le taux de chômage des femmes ayant augmenté encore plus fortement que la moyenne.
+[1246.50s - 1250.86s] | SPEAKER_09   | Le salaire de son mari, non indexé sur l'inflation, est très loin de suffire aujourd'hui.
+[1252.16s - 1255.32s] | SPEAKER_08   | Je prie juste pour que la prochaine personne qui arrive au pouvoir
+[1255.32s - 1257.50s] | SPEAKER_08   | fasse en sorte que les choses changent pour moi.
+[1260.02s - 1263.08s] | SPEAKER_08   | Pour que je puisse aider financièrement mon mari, même un tout petit peu.
+[1265.62s - 1268.60s] | SPEAKER_08   | Parce qu'être une femme au foyer, avec juste le mari qui travaille
+[1268.60s - 1270.90s] | SPEAKER_08   | et trois enfants à charge, c'est très compliqué.
+[1270.90s - 1272.48s] | SPEAKER_08   | Ça me donne mal à la tête.
+[1275.32s - 1280.70s] | SPEAKER_09   | Création de millions d'emplois, stabilisation des prix, voire même allègement des impôts.
+[1281.08s - 1285.10s] | SPEAKER_09   | Pour lutter contre cette pauvreté croissante, les promesses des candidats sont nombreuses.
+[1285.72s - 1290.26s] | SPEAKER_09   | Prérequis à toutes ces réformes selon les experts, l'assainissement des finances publiques,
+[1290.72s - 1294.78s] | SPEAKER_09   | un enjeu crucial dans un pays en défaut de paiement de sa dette depuis 2022.
+[1294.78s - 1306.52s] | SPEAKER_19   | Quand on regarde les propositions des deux principaux candidats vis-à-vis des finances publiques, on constate un message contradictoire.
+[1306.68s - 1313.64s] | SPEAKER_19   | D'un côté, ils s'engagent sur le papier à régler le problème, mais de l'autre, ils promettent des dépenses très importantes.
+[1314.94s - 1317.32s] | SPEAKER_09   | Un problème largement perçu par les Ghanéens.
+[1317.32s - 1325.18s] | SPEAKER_09   | Selon le dernier sondage d'Afrobarometer, 80% d'entre eux estimeraient que le gouvernement sortant a échoué dans sa gestion de l'économie.
+[1326.33s - 1328.63s] | SPEAKER_10   | On y consacrait hier notre grand angle.
+[1328.83s - 1332.99s] | SPEAKER_10   | Il y a 10 ans, la minorité yézidi était victime d'un génocide en Irak et en Syrie.
+[1333.41s - 1336.25s] | SPEAKER_10   | 5000 personnes avaient été tuées par Daesh, selon les Nations Unies.
+[1336.33s - 1339.05s] | SPEAKER_10   | Plus de 6000 femmes et enfants réduites en esclavage.
+[1339.45s - 1345.81s] | SPEAKER_10   | Un génocide reconnu par la France qui accueille en 2019, il y a quelques années, des centaines de veuves et leurs enfants mineurs.
+[1346.43s - 1349.61s] | SPEAKER_10   | Marie Poupinel est allée à la rencontre de deux rescapés en France.
+[1349.87s - 1350.79s] | SPEAKER_10   | Voici son reportage.
+[1352.96s - 1358.50s] | SPEAKER_05   | Bien loin du Sinjar, en pleine campagne française, Nadia recommence sa vie.
+[1359.60s - 1362.38s] | SPEAKER_05   | Daesh a assassiné son mari et ses proches sont en Irak.
+[1363.04s - 1364.32s] | SPEAKER_05   | Elle craint encore pour leur sécurité.
+[1365.00s - 1368.02s] | SPEAKER_05   | Et pas précaution, elle témoigne sans dévoiler son identité.
+[1368.02s - 1370.92s] | SPEAKER_05   | Tout le monde très gentil avant nous.
+[1371.14s - 1373.54s] | SPEAKER_05   | Ils ont parlé d'un peu de la village.
+[1373.54s - 1377.68s] | SPEAKER_05   | Un village qui les aime en retour.
+[1378.30s - 1383.32s] | SPEAKER_05   | Les liens se nouent dès 2019, lorsque le ministère de l'Intérieur demande à la commune de les accueillir.
+[1383.90s - 1388.30s] | SPEAKER_05   | Aujourd'hui, ces trois enfants sont scolarisés et Nadia travaille dans une cantine locale.
+[1389.10s - 1394.30s] | SPEAKER_05   | Malgré ses victoires, la santé mentale de Nadia, déjà fragilisée, est en jeu chaque jour.
+[1396.02s - 1401.28s] | SPEAKER_05   | Avec Nicole, une bénévole devenue son amie, elle documente les conditions de vie de ses proches,
+[1401.72s - 1404.90s] | SPEAKER_05   | parqués dans un camp kurde comme 200 000 autres déplacés.
+[1407.53s - 1410.71s] | SPEAKER_04   | Cette année, leur tente a été détruite deux fois par des incendies.
+[1411.51s - 1414.07s] | SPEAKER_04   | Les affaires que les gens essaient de rassembler,
+[1414.41s - 1416.61s] | SPEAKER_04   | les sauver, les matelas regardés.
+[1418.15s - 1420.85s] | SPEAKER_06   | C'est exactement comme le jour où nous avons fui le Sinjar.
+[1421.33s - 1422.87s] | SPEAKER_06   | La famille a perdu tout ce qu'elle possédait.
+[1426.06s - 1427.74s] | SPEAKER_06   | Dieu merci, ils ont eu la vie sauve,
+[1427.98s - 1429.62s] | SPEAKER_06   | mais la situation reste très difficile.
+[1430.06s - 1431.70s] | SPEAKER_06   | C'est dur d'être dans des camps depuis 10 ans.
+[1432.46s - 1435.56s] | SPEAKER_06   | On nous a dit qu'ils allaient fermer les camps et qu'ils réduiraient l'aide humanitaire.
+[1435.82s - 1438.50s] | SPEAKER_06   | Il n'y a pas beaucoup de nourriture, pas de gaz, pas d'électricité.
+[1439.02s - 1440.52s] | SPEAKER_00   | Et il n'y a plus d'opportunité de travail.
+[1442.02s - 1444.58s] | SPEAKER_06   | Ça fait cinq ans que je suis ici et je pense tout le temps à eux.
+[1446.38s - 1447.14s] | SPEAKER_06   | Je m'oublie parfois.
+[1448.80s - 1451.66s] | SPEAKER_06   | Parfois, les choses que je fais le matin, je ne m'en souviens même pas l'après-midi.
+[1453.14s - 1457.26s] | SPEAKER_05   | La famille de Nadia ne retournera sans doute jamais dans la région du Sinjar.
+[1457.94s - 1463.10s] | SPEAKER_05   | Là-bas, les infrastructures manquent, les milices armées font la loi et les relations avec les Kurdes s'enveniment.
+[1473.69s - 1477.49s] | SPEAKER_05   | Depuis deux ans, Nicole se bat pour faire venir toute la famille en France.
+[1477.49s - 1488.35s] | SPEAKER_04   | Le dossier est complet. Selon moi, selon nous, ils remplissent tous les critères pour un asile.
+[1488.35s - 1500.80s] | SPEAKER_04   | Et on se demande si, avec ces dispositions, avec ces critères-là, si cette famille ne reçoit pas ce visa, qui va recevoir ?
+[1500.80s - 1504.62s] | SPEAKER_05   | Ainsi, la main tendue par le gouvernement en 2019 se referme.
+[1505.50s - 1509.66s] | SPEAKER_05   | L'année dernière, les autorités françaises à Erbil ont reçu la famille pour un entretien.
+[1510.65s - 1512.21s] | SPEAKER_05   | Depuis, plus rien.
+[1513.32s - 1516.06s] | SPEAKER_05   | Aujourd'hui, la famille réfléchit à rejoindre Nadia clandestinement.
+[1516.80s - 1521.82s] | SPEAKER_05   | Un constat d'échec pour Fahad Chamoroto, lui aussi, survivant du massacre de 2014.
+[1523.52s - 1530.54s] | SPEAKER_11   | Depuis dix ans, le comportement de la communauté internationale face au génocide des yézidis aide Daesh à mener à bien son programme.
+[1533.66s - 1536.92s] | SPEAKER_11   | Les familles restent séparées, les déplacés sont encore dans les camps.
+[1537.26s - 1538.66s] | SPEAKER_11   | La région n'a pas été reconstruite.
+[1539.40s - 1542.44s] | SPEAKER_11   | Les fosses communes sont toujours là et les yézidis sont toujours en danger.
+[1543.63s - 1546.17s] | SPEAKER_05   | Soutenir les survivants passe aussi par la justice.
+[1546.79s - 1551.65s] | SPEAKER_05   | Aux côtés de ses avocates, Farhad cherche à identifier des yézidis victimes de djihadistes français.
+[1552.35s - 1555.75s] | SPEAKER_05   | Leur bourreau pourrait alors être condamné pour crime contre l'humanité.
+[1556.85s - 1562.43s] | SPEAKER_05   | Aujourd'hui, en France, une dizaine de dossiers sur les crimes commis contre les yézidis sont déjà en cours d'instruction.
+[1563.13s - 1565.71s] | SPEAKER_05   | Les premiers procès devraient avoir lieu d'ici 2025.
+[1567.19s - 1571.99s] | SPEAKER_10   | Voilà pour cette première partie. On se retrouve après une courte pause pour la deuxième partie de 64 minutes.
+[1572.15s - 1573.43s] | SPEAKER_10   | Restez avec nous sur TV5.

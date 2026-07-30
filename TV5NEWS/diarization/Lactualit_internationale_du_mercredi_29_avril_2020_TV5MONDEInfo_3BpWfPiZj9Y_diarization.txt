@@ -1,0 +1,157 @@
+INTERVALLE           | LOCUTEUR     | TEXTE
+----------------------------------------------------------------------------------------------------
+[009.83s - 013.89s] | SPEAKER_10   | Bienvenue, nous sommes le 29 avril, voici le 12 minutes de TV5MONDE.
+[014.89s - 018.51s] | SPEAKER_10   | Des avions de chasse dans le ciel de New York, un hommage au personnel soignant.
+[019.05s - 024.81s] | SPEAKER_10   | Les Thunderbirds de l'US Air Force et l'US Navy ont survolé la région avant de mettre le cap vers Philadelphie.
+[025.17s - 031.85s] | SPEAKER_10   | D'autres villes du pays seront ainsi survolées dans les jours à venir dans le cadre de cette opération dénommée America Strong.
+[032.29s - 035.63s] | SPEAKER_10   | Une Amérique forte toujours ébranlée à cause de la pandémie.
+[035.87s - 039.85s] | SPEAKER_10   | 60 000 décès à ce jour et plus d'un million de cas recensés.
+[040.41s - 047.51s] | SPEAKER_10   | Donald Trump, il y a quelques heures, a expliqué les raisons pour lesquelles il a dans un premier temps minimisé les conséquences du Covid-19.
+[048.39s - 049.21s] | SPEAKER_10   | Ça ne vient pas de lui.
+[050.73s - 055.05s] | SPEAKER_08   | Beaucoup de très bons experts, des gens très bien, ont dit que cela ne toucherait jamais les Etats-Unis,
+[055.23s - 059.05s] | SPEAKER_08   | que cela ne toucherait pas l'Europe, que cela ne toucherait personne en dehors de la Chine.
+[059.49s - 063.85s] | SPEAKER_08   | Donc nous avons écouté les experts, mais les experts se sont trompés. Beaucoup de gens se sont trompés.
+[063.85s - 071.41s] | SPEAKER_10   | Un trou d'air pour l'industrie aéronautique. Boeing confirme la suppression de 10% de ses effectifs.
+[071.67s - 077.57s] | SPEAKER_10   | Cette cure d'austérité due à la réduction du trafic et des commandes devrait toucher 7000 employés.
+[078.21s - 081.03s] | SPEAKER_10   | Situation tout aussi inquiétante pour le rival Airbus.
+[081.03s - 091.71s] | SPEAKER_10   | L'avionneur européen, qui avait affiché un bénéfice de 40 millions d'euros en 2019, annonce une perte de plus de 480 millions pour le premier trimestre de l'année.
+[091.71s - 097.83s] | SPEAKER_10   | L'arrêt de l'activité ayant débuté court en mars, le deuxième trimestre s'annonce catastrophique.
+[099.46s - 102.94s] | SPEAKER_10   | En France, un mini conseil des ministres aujourd'hui autour du chef du gouvernement.
+[103.58s - 107.08s] | SPEAKER_10   | Face à Edouard Philippe, sur ses écrans, les associations d'élus.
+[107.66s - 113.20s] | SPEAKER_10   | Les maires et les préfets qui auront des choix à faire pour le 11 mai sur les questions économiques et sociales.
+[113.88s - 118.84s] | SPEAKER_10   | Dès confinement ou pas, une carte de France, département par département, sera dévoilée le 7 mai.
+[118.84s - 122.74s] | SPEAKER_10   | Une chose est sûre, les petits écoliers devraient revenir en classe.
+[123.20s - 127.34s] | SPEAKER_10   | La question fait débat auprès des élus, justement, auprès des familles aussi.
+[127.82s - 133.40s] | SPEAKER_10   | Voici comment la Norvège, cette semaine, a géré sa rentrée des classes post-confinement.
+[133.84s - 138.59s] | SPEAKER_04   | On se croirait à la rentrée des classes.
+[138.93s - 142.17s] | SPEAKER_04   | Les Norvégiens de 6 à 10 ans ont repris le chemin de l'école.
+[142.67s - 147.59s] | SPEAKER_04   | Après six semaines de confinement, les enfants sont excités et les parents inquiets.
+[147.59s - 150.61s] | SPEAKER_03   | C'était comme la première journée d'école.
+[150.61s - 153.47s] | SPEAKER_03   | Elle était prête à 6h ce matin avec 3h d'avance.
+[155.77s - 160.41s] | SPEAKER_03   | S'il ne tenait qu'à moi, j'aurais probablement attendu quelques semaines.
+[162.87s - 166.73s] | SPEAKER_04   | Difficile d'imaginer des enfants jouer ensemble, éloignés les uns des autres.
+[167.15s - 172.01s] | SPEAKER_04   | Ici, des fleurs ont été peintes dans la cour de récré pour déterminer la distance à adopter.
+[172.45s - 177.33s] | SPEAKER_04   | A 300 km au sud-ouest de la capitale, à Agder, on s'éloigne de l'arrivée.
+[177.33s - 180.01s] | SPEAKER_04   | Et en classe, c'est 15 élèves, pas plus.
+[180.43s - 184.07s] | SPEAKER_04   | Les plus âgés n'ont pas encore repris, ce qui permet d'utiliser leur salle.
+[184.51s - 187.55s] | SPEAKER_04   | Quant au lavabo, c'est devenu un passage obligé.
+[189.47s - 193.63s] | SPEAKER_05   | On se lave les mains en arrivant, on se lave les mains en sortant, avant de manger, après manger.
+[193.85s - 198.19s] | SPEAKER_05   | Et quand on est ternu, l'infirmière scolaire voit tout le monde pour expliquer les mesures de protection.
+[198.91s - 204.15s] | SPEAKER_04   | Les enfants, eux, n'ont pas l'air vraiment préoccupés, mais comme les grands, sont partagés sur cette reprise.
+[204.15s - 210.11s] | SPEAKER_04   | C'est un peu étrange car c'était long et puis c'est un peu stupide aussi car j'aimais bien l'école à la maison.
+[210.89s - 213.21s] | SPEAKER_04   | C'est joli d'être revenue, j'ai hâte d'être à la récré.
+[214.74s - 218.82s] | SPEAKER_04   | En Norvège, l'épidémie recule mais comme ailleurs, la crainte d'un rebond reste présente.
+[219.82s - 226.52s] | SPEAKER_04   | Surtout que des employés de jardins d'enfants ont été testés positifs au Covid-19 après la réouverture la semaine passée.
+[231.98s - 236.00s] | SPEAKER_02   | Depuis le début de l'épidémie, on a mis les bouchées doubles chez Moisson Montréal.
+[236.00s - 239.44s] | SPEAKER_02   | Cet organisme est la plus grosse banque alimentaire du Canada.
+[240.00s - 245.14s] | SPEAKER_02   | Chaque jour, des tonnes de denrées alimentaires, données par des entreprises et des supermarchés,
+[245.82s - 251.22s] | SPEAKER_02   | sortent de cet immense entrepôt à destination d'associations communautaires montréalaises.
+[251.36s - 253.46s] | SPEAKER_09   | On est comme un levier économique, si vous voulez.
+[253.74s - 260.10s] | SPEAKER_09   | On a 250 organismes à Montréal qui sont répartis partout sur l'île, qui offrent des services aux personnes précarisées.
+[260.10s - 266.20s] | SPEAKER_09   | Dans les dernières années, nous avons donné 15 millions de kilogrammes aux organismes de Montréal.
+[266.52s - 269.90s] | SPEAKER_09   | 15 millions de kilogrammes qui avaient une valeur de 85 millions de dollars.
+[271.63s - 275.99s] | SPEAKER_02   | Depuis la mi-mars, l'organisme a réorganisé les activités dans l'entrepôt
+[275.99s - 280.04s] | SPEAKER_02   | pour respecter les règles de distanciation sociale
+[280.04s - 283.88s] | SPEAKER_02   | et offrir des conditions sécuritaires à la cinquantaine d'employés
+[283.88s - 286.72s] | SPEAKER_02   | et aux quelques 80 bénévoles qui y travaillent.
+[286.72s - 292.01s] | SPEAKER_02   | Surtout, la distribution d'aides a été augmentée de 30 %.
+[292.01s - 294.71s] | SPEAKER_02   | Une aide plus que nécessaire.
+[295.19s - 298.29s] | SPEAKER_02   | Cette épidémie a plongé beaucoup de gens dans la précarité.
+[299.29s - 303.99s] | SPEAKER_02   | Au Canada, depuis la mi-mars, plus de 2 millions de personnes se sont inscrites au chômage.
+[304.41s - 308.31s] | SPEAKER_02   | Et les 2000 dollars par mois de prestations d'urgence allouées par le gouvernement
+[308.31s - 314.17s] | SPEAKER_02   | à plus de 8 millions de Canadiens n'ont pas empêché les queues de s'allonger devant les comptoirs alimentaires.
+[314.17s - 321.25s] | SPEAKER_06   | Pendant cette pandémie, il y a énormément de gens qui souffrent, qui ont besoin d'aide.
+[321.37s - 324.27s] | SPEAKER_02   | Là encore, le gouvernement canadien a pris des mesures.
+[324.71s - 330.17s] | SPEAKER_02   | Justin Trudeau a débloqué 350 millions de dollars pour soutenir les organismes communautaires.
+[330.45s - 332.17s] | SPEAKER_09   | C'est eux autres qui changent la vie des gens.
+[332.53s - 336.31s] | SPEAKER_09   | C'est dans les petits organismes de quartier que la pauvreté et la misère se vivent.
+[336.47s - 339.57s] | SPEAKER_09   | C'est là que c'est important de supporter ces organismes.
+[339.57s - 344.87s] | SPEAKER_02   | Chaque jour, une cinquantaine d'organismes viennent chercher des denrées chez Moissons Montréal.
+[346.28s - 353.04s] | SPEAKER_02   | Et chaque mois, plus de 400 000 repas et collations sont servis grâce à cette chaîne de distribution alimentaire.
+[357.97s - 363.09s] | SPEAKER_07   | Des dizaines de fois par jour, c'est le même balai devant l'Institut Pasteur de Dakar.
+[363.09s - 367.93s] | SPEAKER_07   | Dans ces ambulances du ministère de la Santé en provenance de toutes les régions du Sénégal,
+[368.47s - 373.53s] | SPEAKER_07   | se trouvent les prélèvements réalisés sur des personnes suspectées d'être positives au Covid-19.
+[373.53s - 378.63s] | SPEAKER_07   | Sous haute surveillance, cette glaciaire rouge est convoyée jusqu'au laboratoire.
+[379.21s - 387.63s] | SPEAKER_07   | A l'intérieur, des bâtonnets qui contiennent des échantillons de salive et qui vont maintenant être analysés par Ndongo Dia, le responsable du laboratoire.
+[389.07s - 394.35s] | SPEAKER_01   | Les laboratoires de l'Institut Pasteur de Dakar peuvent tester entre 500 et 1000 tests.
+[394.71s - 400.51s] | SPEAKER_01   | Si on recevait 1000 prélèvements dans une journée, on peut donner les résultats avant la fin de la journée.
+[400.51s - 407.23s] | SPEAKER_01   | On a des tests qui peuvent durer entre 35 minutes et jusqu'à 1h50.
+[408.27s - 412.28s] | SPEAKER_07   | Mais aujourd'hui, la pandémie est en route et il faut aller vite.
+[412.54s - 417.42s] | SPEAKER_07   | En partenariat avec un laboratoire britannique, les équipes de Pasteur développent donc de nouveaux tests.
+[417.90s - 423.06s] | SPEAKER_07   | Ils mesureront les défenses du système immunitaire au lieu de rechercher le génome du virus.
+[423.62s - 430.36s] | SPEAKER_07   | Ces kits, appelés tests sérologiques, seront 10 fois plus rapides et 10 fois moins chers, explique le docteur Ousmane Fay.
+[430.36s - 434.88s] | SPEAKER_07   | Moins de 3 euros l'unité contre plus de 25 euros pour le système actuel.
+[436.02s - 437.82s] | SPEAKER_00   | Le principe c'est vraiment une bandelette.
+[438.14s - 441.08s] | SPEAKER_00   | Donc en fait juste, qui peut se déplacer, tu peux aller sur le terrain,
+[441.22s - 444.40s] | SPEAKER_00   | même en fait on peut mettre ça à la disposition effectivement des cliniciens sur le terrain.
+[444.76s - 446.62s] | SPEAKER_00   | Il faut juste prendre le prélèvement et le poser.
+[447.08s - 451.88s] | SPEAKER_00   | Et donc il y aura effectivement une bande qui va sortir, deux bandes en fonction effectivement du résultat.
+[452.16s - 456.46s] | SPEAKER_00   | C'est une fierté quand même de pouvoir aider son pays, de pouvoir également aider les pays voisins.
+[456.46s - 460.40s] | SPEAKER_07   | Pour les chercheurs, c'est une course contre la montre qui se joue.
+[460.52s - 464.50s] | SPEAKER_07   | Le test n'est pas encore fiable à 100%, mais les équipes de Pasteur
+[464.50s - 467.62s] | SPEAKER_07   | tablent sur une disponibilité dès le courant du mois de juin.
+[471.19s - 474.49s] | SPEAKER_10   | Un millier de personnes fuyant les violences dans le centre du Mali
+[474.49s - 479.21s] | SPEAKER_10   | avaient trouvé refuge ici, dans le principal camp de déplacés de Bamako.
+[479.71s - 483.63s] | SPEAKER_10   | Aucune victime à déplorer, l'origine de l'incendie est inconnue.
+[484.66s - 486.72s] | SPEAKER_10   | L'origine ici est clairement criminelle.
+[486.72s - 492.94s] | SPEAKER_10   | Le dernier bilan de l'attentat aux camions-citernes hier à Afrin, dans le nord de la Syrie, est de plus de 40 morts.
+[493.46s - 500.24s] | SPEAKER_10   | Située dans la province d'Alep, la région kurde d'Afrin est tenue depuis deux ans par les forces turques et des renforts syriens.
+[503.86s - 509.72s] | SPEAKER_13   | De nouvelles banques en feu, des affrontements parfois violents, la contestation est de retour dans les rues du Liban.
+[510.26s - 515.26s] | SPEAKER_13   | Malgré l'épidémie de Covid-19 et les restrictions de circulation liées à l'urgence sanitaire,
+[515.26s - 519.38s] | SPEAKER_13   | les difficultés économiques ont ramené dans la rue des centaines de jeunes gens.
+[520.06s - 523.00s] | SPEAKER_13   | Tripoli, la grande ville du nord du pays, est le point le plus chaud.
+[523.48s - 528.34s] | SPEAKER_13   | Mais depuis le début de la semaine, des manifestations ont eu lieu également à Beyrouth et Saïda.
+[529.78s - 533.34s] | SPEAKER_03   | Le dollar vaut maintenant 4000 livres libanaises, parfois 4200.
+[533.64s - 537.56s] | SPEAKER_03   | Tout est devenu cher. La nourriture est devenue plus chère, tous les prix ont augmenté.
+[537.72s - 541.92s] | SPEAKER_03   | Et pour être honnête, on n'a rien. On ne peut même pas acheter de la nourriture ou du pain.
+[542.26s - 544.14s] | SPEAKER_03   | On n'a pas les moyens d'acheter quoi que ce soit.
+[545.79s - 548.61s] | SPEAKER_13   | Une grave crise économique touche le pays depuis des mois.
+[548.61s - 556.67s] | SPEAKER_13   | En octobre dernier, elle avait été le déclencheur d'un soulèvement inédit contre la classe politique, accusée de corruption et d'incompétence.
+[557.23s - 558.47s] | SPEAKER_13   | Il n'a jamais vraiment cessé.
+[559.19s - 563.83s] | SPEAKER_13   | Mardi, une immense foule a pris part au funérail de Fawaz Fouad Al-Samman à Tripoli.
+[564.35s - 570.47s] | SPEAKER_13   | D'après la famille, ce mécanicien de 26 ans a été tué par un tir à balles réelles alors qu'il était sorti manifester.
+[572.61s - 577.11s] | SPEAKER_05   | Nos enfants meurent à cause des députés. Si les gens n'avaient pas faim, ils ne descendraient pas dans la rue.
+[577.11s - 583.61s] | SPEAKER_05   | Que Dieu maudisse ces députés un par un. C'est de leur faute si Fawaz est mort. Fawaz est le martyr de la révolution.
+[587.09s - 594.99s] | SPEAKER_13   | Le Premier ministre Hassan Diab a reconnu une aggravation à une vitesse record de la crise sociale, assurant comprendre le cri des gens.
+[595.59s - 600.21s] | SPEAKER_13   | En mars, il a déclaré le Liban en cessation de paiement, une première dans l'histoire du pays.
+[604.09s - 607.61s] | SPEAKER_10   | Emploi du temps, quelque peu chargé ces jours-ci pour Boris Johnson.
+[607.61s - 612.71s] | SPEAKER_10   | Après un passage aux soins intensifs, un confinement, le retour aux affaires du pays lundi,
+[613.21s - 616.03s] | SPEAKER_10   | nouveau passage à l'hôpital pour le Premier ministre britannique
+[616.03s - 618.65s] | SPEAKER_10   | où il annonçait ce matin la naissance de son fils.
+[618.89s - 621.29s] | SPEAKER_10   | La maman, le bébé et le père vont bien.
+[624.61s - 630.27s] | SPEAKER_12   | Salut tout le monde, ici Yael Devers, je suis dans mon bureau en confinement depuis maintenant plusieurs semaines.
+[630.93s - 634.51s] | SPEAKER_12   | Tout va plutôt bien parce que j'ai eu la chance d'avoir une grande maison et un accès au jardin,
+[634.65s - 636.85s] | SPEAKER_12   | ce qui est un luxe en cette période.
+[636.85s - 642.73s] | SPEAKER_12   | et donc voilà je partage mes activités entre animateur de crèche puisque j'ai trois enfants en bas âge
+[642.73s - 647.69s] | SPEAKER_12   | et auteur compositeur comme je peux comme en ce moment voilà travailler ici dans ce bureau
+[647.69s - 650.81s] | SPEAKER_12   | je suis très fan de bande dessinée donc j'ai quelques BD à vous présenter n'est-ce pas
+[650.81s - 655.41s] | SPEAKER_12   | à commencer par cette bande dessinée qui s'appelle Stop Work
+[655.41s - 661.61s] | SPEAKER_12   | voilà c'est sur les joies de l'entreprise et surtout le côté absurde de certaines boîtes
+[661.61s - 665.15s] | SPEAKER_12   | sur les process et les choses comme ça c'est très intéressant et hyper drôle
+[665.15s - 669.51s] | SPEAKER_12   | Jackie Schwarzman avec qui j'étais en 6e, 5e, 4e et 3e
+[669.51s - 670.23s] | SPEAKER_12   | Un copain de collège
+[670.23s - 672.33s] | SPEAKER_12   | Quoi d'autre ?
+[672.33s - 675.37s] | SPEAKER_12   | Un classique de Roald Dahl revisité par Pénélope Baguio
+[675.37s - 677.73s] | SPEAKER_12   | Vous savez c'est celui qui a écrit Charlie et la chocolaterie
+[677.73s - 679.03s] | SPEAKER_12   | Entre autres et puis Pénélope Baguio
+[679.03s - 680.53s] | SPEAKER_12   | Plus besoin de la présenter
+[680.53s - 682.29s] | SPEAKER_12   | Donc voilà c'est un truc complètement intemporel
+[682.29s - 685.57s] | SPEAKER_12   | Qu'on peut lire à 85 ans et à 5 ans aussi je pense
+[685.57s - 687.41s] | SPEAKER_12   | C'est vraiment super sublime
+[687.41s - 688.35s] | SPEAKER_12   | Hyper drôle
+[688.35s - 692.05s] | SPEAKER_12   | En tout cas je vous souhaite à tous bien du courage pour ce confinement
+[692.05s - 694.27s] | SPEAKER_12   | On pense évidemment aux gens malades
+[694.27s - 696.67s] | SPEAKER_12   | et à tous les acteurs
+[696.67s - 698.95s] | SPEAKER_12   | du médical
+[698.95s - 700.23s] | SPEAKER_12   | qui sont sur le front
+[700.23s - 703.13s] | SPEAKER_12   | je vous dis à très bientôt, merci TV5Monde
+[703.13s - 704.89s] | SPEAKER_12   | je vous propose une petite chanson en live
+[704.89s - 706.85s] | SPEAKER_12   | ici même dans ce bureau, c'était il y a quelques jours
+[706.85s - 708.91s] | SPEAKER_12   | j'étais un peu moins barbu
+[708.91s - 710.41s] | SPEAKER_12   | salut, bisous, ciao
+[724.27s - 729.27s] | SPEAKER_11   | Prédire quels jours nous serons demain Le droit d'y être mort sur les coccinelles
+[729.27s - 734.27s] | SPEAKER_11   | Tout le monde se marre On se moque, on me charrie
+[734.27s - 738.27s] | SPEAKER_11   | Car mes super pouvoirs Sont super pourris
+[738.27s - 741.27s] | SPEAKER_11   | Mais c'est ainsi nanana nanana Ouais c'est ainsi
+[741.27s - 744.27s] | SPEAKER_11   | Super super super super Pourri
+[744.27s - 746.36s] | SPEAKER_11   | Ouais c'est ainsi

@@ -1,0 +1,298 @@
+INTERVALLE           | LOCUTEUR     | TEXTE
+----------------------------------------------------------------------------------------------------
+[000.68s - 014.36s] | SPEAKER_09   | Soyez les bienvenus dans 64 minutes. Merci d'avoir choisi TV5MONDE à la une de l'actualité.
+[014.64s - 022.06s] | SPEAKER_09   | L'Iran cerné par l'armada américaine. Le porte-avions américain Abraham Lincoln est désormais prêt à intervenir.
+[022.46s - 025.98s] | SPEAKER_09   | Washington dispose aussi de nombreuses bases dans cette région du Moyen-Orient.
+[026.10s - 030.74s] | SPEAKER_09   | Téhéran met en garde contre toute agression. Les monarchies du Golfe retiennent leur souffle.
+[030.94s - 035.70s] | SPEAKER_09   | Leur souffle a commencé par les Émirats arabes unis qui rejettent toute attaque depuis leur territoire.
+[036.38s - 040.40s] | SPEAKER_09   | Des agents fédéraux de l'Aïs qui quittent Minneapolis sous la neige, vous le voyez.
+[040.56s - 046.34s] | SPEAKER_09   | Le chef de cette même agence fédérale de l'immigration très controversée, écartée de cette ville du Minnesota.
+[046.88s - 053.20s] | SPEAKER_09   | Donald Trump semble clairement jouer la carte de l'apaisement après la vague d'indignation suite à la mort d'Alex Preti.
+[053.68s - 059.56s] | SPEAKER_09   | Et nous allons le voir, on apprend que l'Aïs sera présent aux Jeux olympiques d'hiver en Italie dès le mois prochain.
+[059.62s - 063.44s] | SPEAKER_09   | Nous serons en direct de Rome avec notre correspondante Valérie Dupont.
+[063.44s - 069.32s] | SPEAKER_09   | Il y a tout juste un an, la ville de Goma tombait aux mains du groupe armé M23 soutenu par le Rwanda.
+[069.82s - 073.28s] | SPEAKER_09   | Avec un bilan humain très lourd dans cette ville de l'Est de la RD Congo.
+[073.46s - 079.70s] | SPEAKER_09   | Au moins 3000 morts selon l'ONU, des dizaines de femmes violées et une situation humanitaire catastrophique.
+[080.74s - 086.20s] | SPEAKER_09   | Il est l'un des plus grands acteurs français, l'un des plus populaires aussi du cinéma français.
+[086.32s - 090.30s] | SPEAKER_09   | Jean-Pierre Daroussin revient sur les planches dans la pièce Dans le couloir.
+[090.30s - 092.60s] | SPEAKER_09   | Le comédien sera avec nous dans la page culture.
+[093.16s - 095.84s] | SPEAKER_09   | 64 débats, que risque le Sénégal ?
+[095.84s - 099.46s] | SPEAKER_09   | La commission discipline de la Confédération africaine de football est réunie en ce moment même,
+[099.92s - 104.58s] | SPEAKER_09   | 9 jours après la finale chaotique face au Maroc et la victoire des Lyons de la Teranga.
+[105.04s - 106.20s] | SPEAKER_09   | 64 minutes, c'est parti.
+[111.29s - 114.29s] | SPEAKER_09   | 7 mois après avoir bombardé les sites nucléaires iraniens,
+[114.43s - 118.47s] | SPEAKER_09   | les États-Unis vont-ils à nouveau intervenir militairement contre Téhéran ?
+[118.47s - 123.33s] | SPEAKER_09   | L'arsenal américain déployé dans la région conforte en tout cas la possibilité d'une opération
+[123.33s - 127.99s] | SPEAKER_09   | Et Donald Trump se réjouit, dit-il, de l'arrivée d'une grande armada aux portes de l'Iran.
+[128.33s - 129.49s] | SPEAKER_09   | Le récit de Sophie Goldstein.
+[131.09s - 136.03s] | SPEAKER_00   | En route depuis plusieurs jours, il serait à présent arrivé à portée d'Iran,
+[136.19s - 139.77s] | SPEAKER_00   | selon CENCOM, le commandement militaire américain pour le Moyen-Orient.
+[140.31s - 145.45s] | SPEAKER_00   | L'USS Abraham Lincoln, ses avions et ses hélicoptères de combat et son imposante escorte.
+[146.39s - 150.79s] | SPEAKER_00   | Objectif déclaré, promouvoir la sécurité et la stabilité régionale.
+[150.79s - 158.27s] | SPEAKER_00   | Une armada qui vient renforcer les forces américaines présentes au Moyen-Orient, dont la base d'Al-Huideid, au Qatar.
+[159.37s - 166.37s] | SPEAKER_00   | Intervenir ou pas en Iran ? Donald Trump l'a promis aux Iraniens confrontés à une répression meurtrière du régime islamique.
+[166.79s - 173.13s] | SPEAKER_00   | Mais il laisse depuis planer le doute. Une intervention n'est pas sans risque pour Washington comme pour ses alliés.
+[173.13s - 181.09s] | SPEAKER_14   | Nous avons une flotte massive qui se dirige dans cette direction. Peut-être que nous n'aurons pas à l'utiliser, nous verrons bien.
+[181.63s - 189.07s] | SPEAKER_00   | Rien n'est arrêté, affirmait-il lundi encore, ajoutant dans la presse américaine que l'Iran voulait un accord et qu'il voulait parler.
+[189.59s - 194.97s] | SPEAKER_00   | Le chaud et le froid donc, alors que plusieurs scénarios ont été évoqués côté américain.
+[195.83s - 200.11s] | SPEAKER_00   | Cibler les gardiens de la révolution, bras idéologiques armés du régime des Molins,
+[200.71s - 204.13s] | SPEAKER_00   | cibler le guide suprême lui-même, l'ayatollah Khamenei,
+[204.51s - 207.17s] | SPEAKER_00   | disparu de la scène publique depuis le 17 janvier,
+[207.69s - 210.27s] | SPEAKER_00   | il se cacherait à plusieurs dizaines de mètres sous terre.
+[210.83s - 215.51s] | SPEAKER_11   | L'objectif des Etats-Unis, je le dis avec plus de 40 ans d'expérience,
+[215.89s - 218.43s] | SPEAKER_11   | l'objectif des Etats-Unis est d'avaler l'Iran.
+[219.21s - 224.18s] | SPEAKER_00   | Alors que la tension repart, Téhéran mobilise ses soutiens et ses proxys,
+[224.18s - 227.70s] | SPEAKER_00   | eux-mêmes affaiblis par plusieurs mois de bombardements israéliens,
+[228.18s - 230.54s] | SPEAKER_00   | à commencer par le Hezbollah libanais.
+[230.86s - 234.00s] | SPEAKER_00   | Cette fois, une guerre contre l'Iran embrasera la région.
+[234.66s - 238.78s] | SPEAKER_00   | Mobilisés en soutien également les chiites irakiens et les houthis du Yémen.
+[239.38s - 240.80s] | SPEAKER_00   | Et Téhéran averti.
+[241.62s - 244.56s] | SPEAKER_03   | L'arrivée d'un bateau de guerre n'ébranlera pas la volonté
+[244.56s - 247.80s] | SPEAKER_14   | ou la détermination de défendre le pays de toutes nos forces.
+[249.06s - 252.72s] | SPEAKER_00   | Une certitude, le régime islamique donnera tout ce qu'il a
+[252.72s - 254.36s] | SPEAKER_00   | pour garantir ses survies.
+[255.66s - 258.30s] | SPEAKER_09   | Voilà pour ce point militaire, direction Téhéran,
+[258.44s - 260.44s] | SPEAKER_09   | où nous attend notre correspondant Siavosh Gazi.
+[260.52s - 262.62s] | SPEAKER_09   | Bonsoir Siavosh, la question est simple,
+[262.78s - 265.92s] | SPEAKER_09   | quelle est l'atmosphère ce soir dans la capitale iranienne ?
+[265.92s - 293.42s] | SPEAKER_08   | Écoutez, ici tout le monde est inquiet,
+[293.54s - 307.14s] | SPEAKER_08   | parmi les manifestants des dernières semaines,
+[310.08s - 318.81s] | SPEAKER_08   | le mouvement de contestation s'affaiblit depuis deux semaines.
+[319.09s - 323.38s] | SPEAKER_08   | Stigne de ces inquiétudes, la bourse de Téhéran est libre depuis quatre jours,
+[323.38s - 326.65s] | SPEAKER_08   | de la semaine iranienne samedi dernier,
+[326.65s - 334.03s] | SPEAKER_08   | et aussi l'Orient l'Iranien a perdu 10% de sa valeur depuis trois jours à l'euro,
+[334.59s - 338.96s] | SPEAKER_08   | ce qui montre qu'il y a beaucoup d'actualité chez les Iraniens quant à une attaque américaine.
+[339.50s - 341.76s] | SPEAKER_09   | Siavosh Ghazi en direct de Téhéran pour TV5.
+[341.82s - 344.00s] | SPEAKER_09   | Merci beaucoup Siavosh pour toutes ces précisions.
+[344.54s - 350.34s] | SPEAKER_09   | Il est toujours difficile voire impossible à l'heure qu'il est de connaître le bilan exact de la répression des manifestations en Iran.
+[350.74s - 354.50s] | SPEAKER_09   | Sans doute des dizaines de milliers de morts disait-il hier la rapporteuse de l'ONU.
+[354.50s - 359.74s] | SPEAKER_09   | À Londres, au Royaume-Uni, une chaîne d'opposition tente de montrer l'ampleur de cette répression.
+[360.18s - 361.48s] | SPEAKER_09   | Les précisions de Florent Krebseg.
+[361.94s - 365.78s] | SPEAKER_10   | Pour s'informer, les Iraniens dans le pays ont deux choix.
+[367.35s - 372.51s] | SPEAKER_10   | Les chaînes d'État, qui relaissent repuleusement le point de vue et les messages du régime des Mollahs,
+[372.51s - 378.55s] | SPEAKER_10   | avec des débats sans contradicteurs et des reportages sur des manifestations pro-régime.
+[379.46s - 382.94s] | SPEAKER_10   | Ou les chaînes indépendantes, comme Iran International.
+[382.94s - 387.44s] | SPEAKER_10   | Cette chaîne est l'organe de presse privée le plus suivi par les Iraniens.
+[387.62s - 389.98s] | SPEAKER_10   | 40 millions de téléspectateurs par semaine.
+[390.24s - 394.28s] | SPEAKER_10   | La plupart captent ces émissions en toute discrétion grâce aux satellites.
+[394.90s - 400.22s] | SPEAKER_10   | Iran International ces dernières semaines a raconté, documenté le mouvement de protestation,
+[400.44s - 406.90s] | SPEAKER_10   | affichant même les points de tension, heure par heure, entre manifestants et forces de l'ordre dans Téhéran.
+[407.60s - 412.78s] | SPEAKER_10   | Voici les studios de cette chaîne, situés dans un immeuble ultra sécurisé de Londres.
+[412.94s - 415.76s] | SPEAKER_10   | On ne verra que l'intérieur pour des raisons de sécurité.
+[416.50s - 418.04s] | SPEAKER_10   | Les menaces sont réelles.
+[420.04s - 423.72s] | SPEAKER_03   | Nous avons toujours été la cible de menaces de la part des autorités iraniennes.
+[424.04s - 428.52s] | SPEAKER_03   | Et elles montent d'un cran à mesure que nous grandissons et que la situation du pays empire.
+[430.14s - 437.02s] | SPEAKER_10   | Il y a deux ans, Iran international a fermé ses portes pendant sept mois sur les conseils de la police antiterroriste britannique.
+[437.74s - 440.54s] | SPEAKER_10   | 200 journalistes travaillent dans les locaux de cette chaîne
+[440.54s - 444.82s] | SPEAKER_10   | dont le credo est « La vérité est dans votre voix ».
+[444.82s - 448.20s] | SPEAKER_10   | Farnouche Farage est chargée d'authentifier et de sourcer
+[448.20s - 451.12s] | SPEAKER_10   | les nombreuses vidéos amateurs que cette rédaction reçoit.
+[451.60s - 456.50s] | SPEAKER_10   | Certaines d'entre elles, ces derniers jours, ont été particulièrement dures à supporter.
+[459.13s - 463.15s] | SPEAKER_10   | Comme cet enchevêtrement de sacs plastiques renfermant des corps.
+[464.10s - 465.48s] | SPEAKER_10   | Des dizaines de corps.
+[465.48s - 476.67s] | SPEAKER_07   | « Honnêtement, c'est horrible. On a du mal à y croire. Quand j'ai regardé cette vidéo, je me suis dit « Oh non, ce n'est pas vrai, c'est peut-être l'IA ».
+[476.67s - 486.08s] | SPEAKER_07   | Parfois, je suis tellement triste que j'ai envie de pleurer, mais je me suis promis d'être forte. Je dois aider mon peuple. Cela fait partie de mon travail. »
+[486.08s - 494.30s] | SPEAKER_10   | Cette chaîne, qui vit grâce à un investisseur britannico-saoudien, a été classée comme « organisation terroriste » par Téhéran il y a quatre ans.
+[495.08s - 499.84s] | SPEAKER_10   | Un mensonge de plus, une raison supplémentaire pour continuer le combat.
+[502.25s - 506.81s] | SPEAKER_09   | À Minneapolis, des agents fédéraux de l'Aïs ont commencé à plier bagage.
+[506.93s - 510.99s] | SPEAKER_09   | Donald Trump joue la carte de l'apaisement face à la vague d'indignation
+[510.99s - 513.31s] | SPEAKER_09   | suscitée dans le pays après la mort d'Alex Préti,
+[513.73s - 515.65s] | SPEAKER_09   | tuée par cette police des frontières controversées.
+[515.71s - 518.63s] | SPEAKER_09   | C'est la deuxième victime de cette police.
+[518.63s - 521.53s] | SPEAKER_09   | Après René Goud, il y a trois semaines, le chef de la Maison-Blanche
+[521.53s - 524.71s] | SPEAKER_09   | a aussi décidé d'écarter de Minneapolis Grégory Bovino.
+[525.19s - 526.63s] | SPEAKER_09   | Cet homme était au cœur des critiques.
+[526.93s - 530.61s] | SPEAKER_09   | Le chef de cette agence est devenu le visage de la répression migratoire aux Etats-Unis.
+[531.11s - 532.37s] | SPEAKER_09   | Le récit de Grégory Fontana.
+[534.09s - 537.99s] | SPEAKER_12   | Sifflet criait sous les fenêtres de cet hôtel dans la banlieue de Minneapolis
+[537.99s - 542.87s] | SPEAKER_12   | comme pour mieux accompagner le départ annoncé de certains agents fédéraux.
+[543.29s - 548.89s] | SPEAKER_12   | Dans l'une de ces chambres se trouverait celui qui incarne la répression brutale des policiers de l'immigration,
+[549.67s - 553.69s] | SPEAKER_12   | Grégory Bovino, dont la presse américaine annonce qu'il aurait été démis de ses fonctions
+[553.69s - 557.29s] | SPEAKER_12   | et devrait bientôt prendre sa retraite dans la ville meurtrie.
+[557.51s - 561.65s] | SPEAKER_12   | Pour ceux qui se mobilisent depuis plusieurs semaines, la vigilance reste de mise.
+[563.26s - 568.70s] | SPEAKER_13   | Il y a beaucoup de peur autour des violences et des représailles possibles lorsqu'ils partent.
+[570.34s - 575.04s] | SPEAKER_13   | Je sais qu'ils ne partent pas tous, mais le fait qu'ils perdent une part importante de leur effectif est déjà un soulagement.
+[577.06s - 581.48s] | SPEAKER_12   | Un départ annoncé par le maire de la ville au terme d'une discussion avec Donald Trump
+[581.48s - 587.74s] | SPEAKER_12   | sans qu'il soit précisé combien d'hommes parmi les 3000 agents fédéraux déployés seraient sur le point de partir.
+[587.86s - 593.06s] | SPEAKER_12   | À neuf mois des élections de mi-mandat où il est donné battu, une cote de popularité au plus bas,
+[593.24s - 597.04s] | SPEAKER_12   | Donald Trump est critiqué pour ses méthodes au sein même de son propre parti.
+[597.74s - 602.20s] | SPEAKER_12   | Après la mort des deux citoyens américains, le ton change à la Maison-Blanche.
+[603.54s - 609.60s] | SPEAKER_00   | Personne à la Maison-Blanche, y compris le président Trump, ne souhaite voir des gens blessés ou tués dans les rues d'Amérique.
+[610.42s - 613.72s] | SPEAKER_12   | Changement de ton également à l'égard du gouverneur démocrate du Minnesota.
+[614.12s - 620.80s] | SPEAKER_12   | Jusqu'à présent, au cœur de toutes les attaques, Donald Trump parle même d'échanges respectueux.
+[621.20s - 625.00s] | SPEAKER_13   | Cet appel s'est très bien passé et nous partageons effectivement le même point de vue.
+[625.60s - 628.48s] | SPEAKER_13   | J'ai indiqué au gouverneur Walz que Tom Oman le contacterait.
+[629.22s - 634.84s] | SPEAKER_12   | Tom Oman, l'homme-clé de la politique migratoire de Donald Trump, dépêché sur place pour éteindre le brasier.
+[634.84s - 641.88s] | SPEAKER_12   | Mais l'ancien patron de la police de l'immigration reste un personnage très contesté, partisan de la ligne dure.
+[642.56s - 644.58s] | SPEAKER_12   | Il est surnommé le tsar des frontières.
+[646.24s - 650.42s] | SPEAKER_09   | Et cette police controversée va-t-elle bientôt opérer au cœur de l'Europe ?
+[650.42s - 659.18s] | SPEAKER_09   | La question peut paraître improbable et pourtant, on apprend que l'Aïs participera à la sécurisation des Jeux Olympiques d'hiver 2026 de Milan Cortina en Italie,
+[659.52s - 661.38s] | SPEAKER_09   | dès le mois prochain du 6 au 22 février.
+[661.38s - 666.30s] | SPEAKER_09   | Très exactement, voilà qui mérite un éclairage. Direction Rome, où l'on retrouve notre correspondante Valérie Dupont.
+[666.38s - 675.96s] | SPEAKER_09   | Bonsoir Valérie. Que vient donc faire cette police fédérale de l'immigration américaine en Italie en pleine tempête polémique aux États-Unis ?
+[675.96s - 682.72s] | SPEAKER_05   | Alors ce ne sont pas les hommes munis d'un passe-montagne qui portent une mitraillette qu'on vient de voir dans le reportage qui arrive en Italie.
+[682.84s - 690.68s] | SPEAKER_05   | A préciser le ministre des Affaires étrangères Antonio Tajani ce matin, qui a même provoqué en disant que ce ne sont pas les SS qui arrivent,
+[690.68s - 700.10s] | SPEAKER_05   | Mais ce sont bien des agents du département de la sécurité nationale des Etats-Unis, dont fait partie ICE, qui vont venir pour les Jeux Olympiques avec trois missions.
+[700.50s - 709.04s] | SPEAKER_05   | Celle de protéger les athlètes américains, celle de seconder l'escorte de J.D. Vance et de Marco Rubio qui viennent pour la cérémonie des Jeux.
+[709.38s - 716.66s] | SPEAKER_05   | Et puis, troisièmement, faire des missions d'enquête sur des risques terroristes liés à des organisations criminelles transnationales.
+[716.66s - 732.26s] | SPEAKER_05   | Donc ces agents ne vont pas faire d'activités anti-migratoires, anti-immigration et sûrement pas des activités de maintien de l'ordre, précise-t-on, depuis le ministère des Affaires intérieures en Italie et la communication de la sécurité nationale des États-Unis.
+[732.62s - 740.44s] | SPEAKER_09   | Et ces agents, Valérie, ces agents fédéraux américains, est-ce qu'ils sont les bienvenus ou pas ? Quelles sont les réactions en Italie ?
+[740.44s - 747.24s] | SPEAKER_05   | Ils ne sont pas vraiment les bienvenus. L'opposition politique, d'abord, estime que c'est une offense à la souveraineté nationale
+[747.24s - 756.78s] | SPEAKER_05   | et estime surtout que l'Italie n'aura pas vraiment son mot à dire sur le nom qui seront sur la liste de ces agents qui viennent de cette agence controversée.
+[757.30s - 766.54s] | SPEAKER_05   | Ensuite, même les organismes antiterroristes ici en Italie estiment que cela pourrait provoquer un risque supplémentaire de manifestations violentes,
+[766.54s - 772.00s] | SPEAKER_05   | Des gens qui voudront montrer leur opposition à la présence de ces hommes pendant les Jeux olympiques,
+[772.30s - 777.54s] | SPEAKER_05   | ce qui pourrait provoquer des tensions supplémentaires liées à la situation politique et aux sentiments anti-américains.
+[778.48s - 782.88s] | SPEAKER_05   | Plusieurs citoyens ont déjà dit sur les réseaux sociaux qu'ils n'étaient absolument pas d'accord.
+[783.22s - 790.66s] | SPEAKER_05   | Et même le maire de Milan, ce matin, a précisé qu'il était absolument contre la présence de cette milice sur le territoire de sa ville.
+[790.96s - 792.36s] | SPEAKER_05   | Je vous propose de l'écouter.
+[792.36s - 808.34s] | SPEAKER_03   | « Je suis assez surpris par l'attitude du ministre de l'Intérieur. D'abord, il dit quel est le problème. Puis il ajoute, nous faisons toute une histoire pour rien. Non, ce n'est pas rien.
+[808.94s - 814.26s] | SPEAKER_03   | Il s'agit d'une force de police qui opère dans l'illégalité totale, outre le fait qu'elle tue des gens.
+[814.66s - 820.18s] | SPEAKER_03   | Mais dans tous les cas, l'illégalité signifie également pénétrer dans les domiciles des citoyens sans aucun mandat.
+[820.60s - 826.12s] | SPEAKER_03   | Ils rédigent leur propre mandat, ce qui est totalement incompatible avec notre façon de gérer la sécurité.
+[826.62s - 828.86s] | SPEAKER_09   | C'est donc vraiment étonnant d'entendre quel est le problème.
+[830.02s - 831.72s] | SPEAKER_09   | Voilà pour la réaction du maire de Milan.
+[831.82s - 833.82s] | SPEAKER_09   | Merci beaucoup Valérie d'avoir été avec nous.
+[833.86s - 836.56s] | SPEAKER_09   | Valérie Dupont en direct de Rome pour TV5Monde.
+[836.56s - 842.56s] | SPEAKER_09   | L'Inde et l'Union européenne officialisent un vaste accord de libre-échange après 20 ans de négociations.
+[843.34s - 852.66s] | SPEAKER_09   | Narendra Modi et ses deux invités, le président du Conseil européen Antonio Costa et la chef de la commission Ursula von der Leyen, rivalisent de superlatifs pour célébrer ce traité.
+[852.78s - 856.52s] | SPEAKER_09   | On écoute cette courte déclaration du ministre indien Narendra Modi.
+[858.92s - 862.14s] | SPEAKER_04   | Partout dans le monde, on le qualifie d'accord de tous les accords.
+[867.26s - 873.78s] | SPEAKER_04   | Ce pacte va offrir de nombreuses opportunités aux 1,4 milliard d'Indiens et aux millions d'habitants de l'UE.
+[875.87s - 879.59s] | SPEAKER_09   | L'accord de tous les accords réduit les droits de douane dans de nombreux secteurs.
+[879.69s - 887.49s] | SPEAKER_09   | New Delhi pourrait par exemple s'ouvrir un peu plus aux voitures et aux vins européens en échange d'un meilleur accès en Europe pour ses textiles et ses médicaments.
+[887.49s - 891.63s] | SPEAKER_09   | Cela n'a pas échappé à l'œil de Demet Korkmaz. 64 échos, c'est parti.
+[896.62s - 900.64s] | SPEAKER_09   | Bonsoir Demet. Il était tant attendu ce traité par les deux parties.
+[900.64s - 907.00s] | SPEAKER_09   | C'est donc fait cet accord. Est-ce qu'il suscite les mêmes réticences que le Mercosur qui a fait la une de l'actualité ces derniers jours ?
+[907.00s - 912.42s] | SPEAKER_06   | Alors il y a peu de chances car les produits sensibles issus de l'agriculture ont été écartés.
+[912.58s - 920.32s] | SPEAKER_06   | Les AOP et les IG, vous savez, tous ces produits qui relèvent d'une méthode de fabrication et de terroir spécifique ne sont pas concernés.
+[920.44s - 924.00s] | SPEAKER_06   | D'ailleurs l'Inde n'y tient pas non plus car elle veut aussi protéger son agriculture.
+[924.56s - 928.34s] | SPEAKER_06   | Alors pourquoi Narendra Modi parle de l'accord de tous les accords ?
+[928.34s - 935.94s] | SPEAKER_06   | D'abord parce que l'Inde, sous Narendra Modi, c'est un marché réputé fermé, axé sur la souveraineté économique, teinté de nationalisme.
+[935.94s - 945.96s] | SPEAKER_06   | Et pour la première fois, les droits de douane vont être très fortement abaissés sur 90% des biens échangés et notamment sur les véhicules européens.
+[946.08s - 951.48s] | SPEAKER_06   | Les taxes vont passer de 110% à 10%. Imaginez la joie de l'Allemagne.
+[951.82s - 958.22s] | SPEAKER_06   | Les taxes sur les vins vont passer de 150% à 20%. Un bonheur pour les viticulteurs français et italiens.
+[958.34s - 963.72s] | SPEAKER_06   | Et des taxes sur des produits divers, actuellement à 50 %, seront totalement supprimées.
+[964.10s - 971.94s] | SPEAKER_06   | Alors, la réduction de ces taxes devrait permettre à l'Union européenne d'économiser l'équivalent de 4 milliards d'euros chaque année.
+[972.08s - 979.54s] | SPEAKER_06   | De quoi réduire un peu son déficit commercial avec l'Inde qui est autour de 22 milliards d'euros.
+[979.54s - 986.54s] | SPEAKER_06   | Et ce déficit s'est creusé notamment ces dernières années avec l'achat de pétrole affiné d'origine russe qui est renvoyé en Europe.
+[986.54s - 991.14s] | SPEAKER_09   | Est-ce que c'est un accord gagnant-gagnant ? Est-ce que l'Inde va en profiter aussi ?
+[991.14s - 997.96s] | SPEAKER_06   | De son côté, l'Inde s'attend à écouler son textile, ses médicaments, ses pierres précieuses, son cuir.
+[998.38s - 1003.10s] | SPEAKER_06   | Un autre volet important, cet accord va faciliter les échanges des travailleurs saisonniers,
+[1003.46s - 1008.68s] | SPEAKER_06   | va faciliter la mobilité des étudiants, des chercheurs ou encore des travailleurs à forte qualification.
+[1009.26s - 1014.06s] | SPEAKER_06   | Cet accord est d'autant plus important pour l'Europe que l'Inde est devenue un poids lourd en passe
+[1014.06s - 1018.82s] | SPEAKER_06   | de ravir la quatrième place au Japon en tant que puissance économique mondiale.
+[1019.58s - 1022.20s] | SPEAKER_09   | Et Démeth, est-ce que cet accord qui est en négociation depuis presque 20 ans,
+[1022.36s - 1027.92s] | SPEAKER_09   | c'était en 2007 que ça a commencé, est-ce que cette signature a accéléré à une explication ?
+[1027.92s - 1032.40s] | SPEAKER_06   | Eh bien, tout simplement, le contact géopolitique actuel, la guerre tarifaire de Donald Trump,
+[1032.56s - 1033.72s] | SPEAKER_06   | mais aussi la Chine.
+[1033.72s - 1038.96s] | SPEAKER_06   | À titre d'exemple, l'Inde, ce n'est que 2,5 % du commerce avec l'UE.
+[1039.40s - 1041.38s] | SPEAKER_06   | La Chine, c'est 15 %.
+[1041.38s - 1045.96s] | SPEAKER_06   | Imaginez le potentiel énorme à exploiter pour limiter la dépendance chinoise.
+[1046.46s - 1051.24s] | SPEAKER_06   | Ensemble, l'Inde et l'Europe pourraient former 25% du PIB mondial.
+[1051.58s - 1053.08s] | SPEAKER_06   | Ce serait vraiment dommage de s'en passer.
+[1053.46s - 1055.16s] | SPEAKER_09   | En effet, vu comme ça, c'est impressionnant.
+[1055.22s - 1058.42s] | SPEAKER_09   | Merci beaucoup, Démeth, pour ce point complet sur ce traité historique
+[1058.42s - 1061.76s] | SPEAKER_09   | entre l'Union européenne et l'Inde, pays le plus peuplé du monde.
+[1062.86s - 1064.96s] | SPEAKER_09   | Partons à présent dans l'est de la RDCongo.
+[1065.76s - 1068.36s] | SPEAKER_09   | Il y a tout juste un an, la ville de Goma sombrait.
+[1068.36s - 1079.64s] | SPEAKER_09   | Elle tombait aux mains du groupe armé M23 soutenu par l'armée rwandaise avec un bilan humain terrible, au moins 3000 morts selon les Nations Unies, des dizaines de femmes violées et une situation humanitaire catastrophique.
+[1080.04s - 1081.54s] | SPEAKER_09   | Le récit d'Antoine Elpierre.
+[1083.94s - 1091.14s] | SPEAKER_11   | 26 janvier 2025. Après plusieurs jours de combat, les hommes de l'AFC M23 entrent dans Goma.
+[1091.86s - 1094.80s] | SPEAKER_11   | Leur offensive éclaire et la chute de la ville surprennent.
+[1094.80s - 1104.26s] | SPEAKER_11   | Ni les forces armées de la RDC et leur supplétive Foisalendo, environ 15 000 hommes, ni les casques bleus des Nations Unies ne sont parvenus à les contenir.
+[1104.88s - 1110.86s] | SPEAKER_11   | Sur place, ONG, journalistes et populations constatent la présence importante de soldats rwandais.
+[1111.28s - 1117.12s] | SPEAKER_11   | Un tournant dans le conflit qui agite l'équivaut depuis le réveil du M23 en novembre 2021.
+[1118.50s - 1122.92s] | SPEAKER_11   | Une fois installé, le groupe armé démantèle les camps de réfugiés autour de Goma.
+[1123.30s - 1126.70s] | SPEAKER_11   | Des déplacés obligés de rentrer chez eux pour ceux qui le peuvent.
+[1127.32s - 1130.06s] | SPEAKER_11   | Il met aussi en place une administration parallèle,
+[1130.44s - 1134.02s] | SPEAKER_11   | notamment un système de taxes qui paralyse l'économie de la ville
+[1134.02s - 1137.14s] | SPEAKER_11   | depuis que la fonction publique est à l'arrêt, tout comme l'aéroport,
+[1137.50s - 1140.82s] | SPEAKER_11   | et que les banques géraient depuis Kinshasa où l'étranger sont fermés.
+[1141.40s - 1144.18s] | SPEAKER_03   | Avant la guerre, on était bien, on travaillait bien.
+[1144.58s - 1146.38s] | SPEAKER_03   | Moi, j'avais des clients de l'aéroport tous les jours.
+[1146.38s - 1151.58s] | SPEAKER_03   | À la banque aussi. Et les fonctionnaires de l'État étaient payés. Et ça permettait d'avoir du cash dans la ville.
+[1151.96s - 1156.30s] | SPEAKER_03   | Mais maintenant que tout est à l'arrêt, on souffre énormément. Plus rien n'est comme avant.
+[1157.12s - 1161.58s] | SPEAKER_11   | 200 kilomètres au sud de Goma, trois semaines plus tard environ, le 16 février.
+[1162.00s - 1170.24s] | SPEAKER_11   | C'est Bukavu, le chef lieu du sud Kivu, qui tombe à son tour, avec là aussi des déplacements massifs de population et des exactions contre les civils.
+[1170.24s - 1181.64s] | SPEAKER_01   | L'avancée du M23, soutenue par le Rwanda dans le sud Kivu, a plongé la région dans une crise sécuritaire et humanitaire complexe, provoquant des déplacements de population.
+[1182.78s - 1189.60s] | SPEAKER_01   | Notre bureau a confirmé des cas d'exécution sommaire d'enfants par le M23 après son entrée dans la ville de Bukavu la semaine dernière.
+[1190.26s - 1193.92s] | SPEAKER_01   | Nous savons également que des enfants étaient en possession d'armes.
+[1193.92s - 1207.84s] | SPEAKER_11   | Dans l'équivou, l'objectif du M23 est clair. S'emparer des minerais critiques et stratégiques dont regorge le sol congolais, éteint, or ou encore coltan, afin de financer sa guerre dans l'Est et peut-être plus loin.
+[1208.52s - 1219.02s] | SPEAKER_11   | Le 10 décembre, le groupe armé, soutenu par 5000 à 7000 soldats rwandais, selon l'ambassadeur américain aux Nations Unies, s'empare d'Ouvira, la ville frontalière du Burundi.
+[1219.02s - 1230.33s] | SPEAKER_11   | L'ONU craint un embrasement régional, les Etats-Unis sermonnent Kigali qui retirera finalement ses troupes et les hommes de l'AFC M23 à la mi-janvier 2026.
+[1230.87s - 1243.05s] | SPEAKER_11   | Il y a quelques jours, le Rwanda a admis entretenir une coopération en matière de sécurité avec l'AFC M23, reconnaissant par là, à demi-mot, mais pour la première fois, son soutien aux groupes armés.
+[1244.61s - 1249.79s] | SPEAKER_09   | En Algérie, cela fait maintenant 7 mois que le journaliste sportif français Christophe Gleize est incarcéré.
+[1250.27s - 1254.13s] | SPEAKER_09   | Il a été condamné, on le rappelle, par la cour d'appel de Tizi Ouzou à 7 ans de prison,
+[1254.31s - 1257.39s] | SPEAKER_09   | notamment pour apologie du terrorisme, ce qu'il a toujours nié.
+[1257.91s - 1260.01s] | SPEAKER_09   | Avec nous pour en parler, Antoine Bernard, bonsoir.
+[1260.25s - 1260.55s] | SPEAKER_09   | Bonsoir.
+[1260.57s - 1261.91s] | SPEAKER_09   | Soyez le bienvenu sur TV5MONDE.
+[1261.95s - 1265.15s] | SPEAKER_09   | Vous êtes directeur du plaidoyer de l'assistance de RSF, Reporters sans frontières,
+[1265.43s - 1270.09s] | SPEAKER_09   | qui organise après-demain, jeudi 29 janvier, à 20h, une soirée de soutien au Bataclan.
+[1270.45s - 1272.31s] | SPEAKER_09   | Quelques mots pour commencer sur cette initiative.
+[1272.31s - 1277.31s] | SPEAKER_02   | quel est le programme et le but de cette soirée merci d'abord de votre invitation alex boupin
+[1277.31s - 1284.09s] | SPEAKER_02   | mathilda malik judy et les fans youksek jeanne chéral beaucoup d'artistes beaucoup d'amis des
+[1284.09s - 1288.63s] | SPEAKER_02   | sportifs aussi le président de la fédération française de football philippe diallo la
+[1288.63s - 1293.89s] | SPEAKER_02   | présidente du comité national olympique et sportif français amélie odéa castera qui seront là qui
+[1293.89s - 1301.59s] | SPEAKER_02   | prendront la parole des sportives des artistes c'est une soirée de mobilisation pour marquer
+[1301.59s - 1309.19s] | SPEAKER_02   | ce septième mois derrière les barreaux du journaliste sportif christophe glaise spécialiste
+[1309.19s - 1313.71s] | SPEAKER_02   | de foot il est derrière les barreaux au terme d'une condamnation à sept ans de prison vous
+[1313.71s - 1320.91s] | SPEAKER_02   | l'avez dit une condamnation sans aucun fondement sur la base d'un dossier vide de sens vide de
+[1320.91s - 1327.87s] | SPEAKER_02   | preuves encore plus et donc il faut qu'il sorte de prison nous en appelons à toutes et à tous
+[1328.21s - 1329.71s] | SPEAKER_02   | Rejoignez-nous si vous êtes à Paris.
+[1330.11s - 1331.39s] | SPEAKER_02   | Il reste quelques places.
+[1331.89s - 1332.65s] | SPEAKER_02   | Soyez avec nous.
+[1333.17s - 1337.77s] | SPEAKER_02   | Lançons avec sa famille un appel que Christophe entende derrière les barreaux.
+[1338.11s - 1338.97s] | SPEAKER_02   | Nous sommes avec lui.
+[1339.49s - 1340.91s] | SPEAKER_02   | Et au président Teboun, un appel.
+[1341.61s - 1345.81s] | SPEAKER_02   | Signez la grâce que la maman de Christophe vous a adressée.
+[1345.95s - 1348.29s] | SPEAKER_09   | Est-ce que vous avez des nouvelles de Christophe Glaise ?
+[1348.29s - 1349.51s] | SPEAKER_09   | Quelles sont ses conditions d'étention ?
+[1349.51s - 1351.79s] | SPEAKER_09   | Est-ce qu'elles sont toujours les mêmes ou est-ce qu'elles ont changé ?
+[1351.79s - 1354.87s] | SPEAKER_02   | Non, les conditions de Christophe restent les mêmes.
+[1354.97s - 1356.55s] | SPEAKER_02   | Elles sont les moins mauvaises possibles.
+[1356.55s - 1378.61s] | SPEAKER_02   | Nous avons en effet des nouvelles. Il garde le moral comme depuis le début. Christophe est debout. Il lit, il fait du sport. Il souffre particulièrement d'être coupé du monde par définition et encore plus en tant que journaliste, de ne pas avoir accès à l'information.
+[1378.61s - 1383.15s] | SPEAKER_09   | – Est-ce que vous redoutez des conséquences négatives pour Christophe Gleize
+[1383.15s - 1386.79s] | SPEAKER_09   | après les nouvelles tensions liées à la diffusion la semaine dernière sur France 2
+[1386.79s - 1388.43s] | SPEAKER_09   | de compléments d'enquête ?
+[1388.43s - 1393.33s] | SPEAKER_02   | – Nous faisons le constat, et on a beaucoup poussé à ça,
+[1393.85s - 1397.09s] | SPEAKER_02   | que le dossier de Christophe est un dossier très autonome.
+[1397.91s - 1400.73s] | SPEAKER_02   | C'est un journaliste sportif, ce n'est qu'un journaliste sportif.
+[1401.67s - 1404.93s] | SPEAKER_02   | Il a été condamné à 7 ans de prison, alors tout ce qu'il a fait,
+[1404.99s - 1407.65s] | SPEAKER_02   | c'est rencontrer des sources, pratiquer le journalisme.
+[1408.13s - 1411.01s] | SPEAKER_02   | Le dossier est vide, il est accusé d'apologie du terrorisme,
+[1411.15s - 1414.25s] | SPEAKER_02   | il n'a jamais fait l'apologie de quoi que ce soit, encore moins du terrorisme.
+[1414.35s - 1418.65s] | SPEAKER_09   | Est-ce que ses parents, qui l'ont déjà vu dans sa cellule, vont pouvoir à nouveau le rencontrer ?
+[1418.65s - 1423.65s] | SPEAKER_09   | Parce qu'hier, notre correspondant en Algérie nous disait qu'un chroniqueur de la chaîne Al24 News
+[1424.21s - 1429.89s] | SPEAKER_09   | avait déclaré que par réciprocité, parce que la France empêchait la famille d'un diplomate algérien
+[1429.89s - 1433.89s] | SPEAKER_09   | emprisonné en France de lui rendre visite, par réciprocité, ce serait le cas aussi pour les proches de Christophe.
+[1433.99s - 1436.55s] | SPEAKER_09   | Est-ce que c'est une information que vous avez ?
+[1436.55s - 1445.21s] | SPEAKER_02   | Ça n'est pas avéré. En effet, on a entendu nous aussi ces affirmations qui ne sont pas vérifiées aujourd'hui.
+[1445.95s - 1452.97s] | SPEAKER_02   | On jugera en pratique au prochain séjour des parents de Christophe en Algérie et à la prochaine visite, dans les prochaines semaines.
+[1454.67s - 1459.67s] | SPEAKER_02   | Aucun signe aujourd'hui ne vient confirmer ces affirmations.
+[1459.67s - 1467.71s] | SPEAKER_02   | Et nous espérons vraiment qu'une issue positive puisse être trouvée rapidement, rapidement dans l'intérêt de tout le monde.
+[1467.81s - 1472.71s] | SPEAKER_09   | Vous avez évoqué la demande de la mère de Christophe Gleize au président algérien Abdelmajid Tebboune d'une grâce présidentielle.
+[1473.15s - 1479.61s] | SPEAKER_09   | Emmanuel Daoud et Amirouche Bakouri, les avocats de Christophe Gleize, ont interjeté un pourvoi en cassation.
+[1479.85s - 1481.85s] | SPEAKER_09   | Est-ce qu'il y aura un nouveau procès ?
+[1481.85s - 1489.05s] | SPEAKER_02   | Il y a surtout depuis le 10 décembre 2025 une lettre de demande de grâce de Sylvie Godard, la maman de Christophe,
+[1489.05s - 1491.73s] | SPEAKER_02   | sur le bureau du président de la République, Théboune.
+[1492.37s - 1496.93s] | SPEAKER_02   | Et il y a surtout un appel d'une mère au président Théboune
+[1496.93s - 1500.63s] | SPEAKER_02   | d'entendre son appel pour une grâce humanitaire.
+[1501.07s - 1502.05s] | SPEAKER_02   | C'est ça l'important.
+[1502.53s - 1506.75s] | SPEAKER_02   | Le pourvoi permet à Christophe de continuer de recevoir la visite de son avocat
+[1506.75s - 1510.03s] | SPEAKER_02   | sans devoir passer par le juge des libertés.
+[1510.47s - 1515.15s] | SPEAKER_02   | Le pourvoi sera retiré immédiatement au greffe de la prison de Tizi Ouzou
+[1515.15s - 1518.09s] | SPEAKER_02   | si ça devait être un obstacle à l'aboutissement d'une grâce.
+[1518.09s - 1522.15s] | SPEAKER_02   | Celle-ci peut être décidée n'importe quand par le président de la République.
+[1522.37s - 1523.99s] | SPEAKER_09   | Merci beaucoup Antoine Bernard.
+[1524.13s - 1527.45s] | SPEAKER_09   | Soirée de soutien à Christophe Gleize après-demain au Bataclan à Paris.
+[1527.57s - 1529.11s] | SPEAKER_09   | Coup d'envoi à 20h. Merci à vous.
+[1529.37s - 1529.67s] | SPEAKER_02   | Merci.
+[1529.97s - 1531.21s] | SPEAKER_09   | Vous regardez 64 minutes.
+[1531.33s - 1534.17s] | SPEAKER_09   | On se retrouve après une courte pause pour 64 débats.
+[1534.33s - 1537.19s] | SPEAKER_09   | Que risque le Sénégal, la sélection sénégalaise ?
+[1537.19s - 1540.81s] | SPEAKER_09   | La commission de discipline de la Confédération africaine de football est réunie en ce moment,
+[1540.97s - 1545.83s] | SPEAKER_09   | neuf jours après la victoire des Lyons de la Teranga en finale de la Cannes contre le Maroc
+[1545.83s - 1548.21s] | SPEAKER_09   | au terme d'une soirée chaotique.
+[1548.33s - 1549.59s] | SPEAKER_09   | Nos invités s'apprêtent à nous rejoindre.
+[1549.73s - 1551.21s] | SPEAKER_09   | Restez avec nous sur TV5MONDE.

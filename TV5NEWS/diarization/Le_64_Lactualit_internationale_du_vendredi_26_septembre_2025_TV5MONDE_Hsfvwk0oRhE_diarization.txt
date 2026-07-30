@@ -1,0 +1,341 @@
+INTERVALLE           | LOCUTEUR     | TEXTE
+----------------------------------------------------------------------------------------------------
+[007.63s - 011.65s] | SPEAKER_11   | Vous regardez TV5MONDE, bienvenue. 64 minutes, c'est votre grand rendez-vous.
+[011.75s - 013.91s] | SPEAKER_11   | Ravie de vous retrouver à la une de l'actualité.
+[014.37s - 017.43s] | SPEAKER_11   | Un ex-président français bientôt sous les verrous, c'est du jamais vu.
+[017.87s - 020.81s] | SPEAKER_11   | Beaucoup, beaucoup de réactions après la condamnation de Nicolas Sarkozy,
+[020.91s - 023.55s] | SPEAKER_11   | reconnu coupable d'association de malfaiteurs.
+[023.97s - 025.69s] | SPEAKER_11   | Il ne devrait pas échapper à la prison.
+[025.91s - 027.57s] | SPEAKER_11   | Ses soutiens dénoncent un procès politique.
+[028.11s - 031.61s] | SPEAKER_11   | Ludovic Fria, président de l'union syndicale des magistrats, est notre invité.
+[031.81s - 032.27s] | SPEAKER_11   | A tout de suite.
+[033.33s - 035.19s] | SPEAKER_11   | Benyamin Netanyahou ne désarme pas.
+[035.19s - 039.95s] | SPEAKER_11   | Le Premier ministre israélien s'est exprimé à la tribune des Nations Unies devant une audience clairsemée.
+[040.33s - 042.01s] | SPEAKER_11   | Il reste campé sur ses positions.
+[042.41s - 043.61s] | SPEAKER_11   | Les pays ont cédé au Hamas.
+[043.95s - 045.89s] | SPEAKER_11   | Il n'y aura pas d'État palestinien.
+[045.99s - 048.77s] | SPEAKER_11   | Ce serait même un suicide national, je le cite.
+[049.57s - 053.89s] | SPEAKER_11   | Un ancien directeur du FBI inculpé aux États-Unis, le président américain exulte.
+[053.99s - 056.33s] | SPEAKER_11   | Il espère que d'autres inculpations suivront.
+[056.71s - 059.19s] | SPEAKER_11   | James Comey est l'une des bêtes noires de Donald Trump.
+[059.19s - 064.41s] | SPEAKER_11   | Il avait enquêté sur les ingérences russes dans la présidentielle américaine en 2016.
+[065.19s - 071.01s] | SPEAKER_11   | Et dans la deuxième partie de 64 minutes, on s'interroge sur cet appel à déserter le marché du travail,
+[071.11s - 077.49s] | SPEAKER_11   | mais pas seulement. Deux invités, deux femmes, Jeanne Mermet, ancienne élève de Polytechnique et déserteuse en chef.
+[077.89s - 083.81s] | SPEAKER_11   | Avec elle, Fanny Michaelis, dessinatrice dans son dernier album, L'Insurrection gronde.
+[084.95s - 093.71s] | SPEAKER_11   | Elle aussi est anticonformiste à sa façon. Rencontre avec Anousha Nazari, cette mezzo-soprano iranienne a choisi l'exil pour pouvoir chanter librement.
+[093.71s - 097.31s] | SPEAKER_11   | Elle nous raconte son parcours. 64 minutes, c'est parti.
+[100.60s - 105.78s] | SPEAKER_11   | Un choc, une déflagration. Les réactions sont nombreuses au lendemain de la condamnation de Nicolas Sarkozy.
+[106.04s - 108.40s] | SPEAKER_11   | Cinq ans de prison ferme avec mandat de dépôt.
+[108.80s - 112.50s] | SPEAKER_11   | Pour la première fois, un ancien président français va dormir en prison.
+[112.66s - 114.78s] | SPEAKER_11   | Il sera fixé sur son sort le 13 octobre.
+[115.20s - 117.58s] | SPEAKER_11   | Une décision de justice commentée à travers le monde.
+[117.92s - 120.48s] | SPEAKER_11   | Revue de presse internationale avec Grégory Fontana.
+[120.48s - 129.02s] | SPEAKER_18   | Vu d'ailleurs à commencer par la Belgique, un ancien président bientôt en prison, c'est tout simplement historique.
+[129.14s - 132.46s] | SPEAKER_14   | Ce sera une grande première et c'est ce qui attend Nicolas Sarkozy.
+[132.86s - 134.52s] | SPEAKER_14   | Il a été condamné à 5 ans de prison.
+[135.32s - 137.86s] | SPEAKER_18   | Et partout, la même réaction qui est reprise en boucle.
+[138.20s - 142.90s] | SPEAKER_18   | Et s'ils veulent absolument que je dorme en prison, je dormirai en prison.
+[142.90s - 149.62s] | SPEAKER_18   | Et la Libre Belgique, de son côté, évoque une affaire faite de mensonges, de témoins pour le moins douteux, aux mains entachées de sang.
+[149.62s - 150.76s] | SPEAKER_15   | « Je suis innocent ».
+[150.76s - 153.90s] | SPEAKER_18   | Nicolas Sarkozy, c'était le poison pour la démocratie,
+[154.06s - 156.96s] | SPEAKER_18   | sur en chérie de son côté le quotidien conservateur allemand,
+[157.38s - 159.48s] | SPEAKER_18   | dit Frankfurter Allgemeine Zeitung.
+[160.04s - 162.46s] | SPEAKER_18   | Fini, le bing-bling, conclut le quotidien.
+[164.90s - 168.22s] | SPEAKER_19   | Un ancien président derrière les barreaux, l'annonce cause un choc
+[168.22s - 170.56s] | SPEAKER_19   | dans un pays déjà ébranlé par la crise politique.
+[171.06s - 173.96s] | SPEAKER_18   | Le choc, c'est le deuxième mot qui vient directement à l'esprit.
+[174.40s - 177.50s] | SPEAKER_05   | Et c'est une vraie surprise, d'autant plus que selon les juges,
+[177.60s - 180.74s] | SPEAKER_05   | des flux d'argent sont effectivement partis de Libye.
+[180.74s - 189.72s] | SPEAKER_18   | 5 ans, c'est un autre quinquennat titre Le Quotidien Suisse, le temps pour qui ce jugement condamne toute une époque, celle de l'impunité des politiciens.
+[190.32s - 200.44s] | SPEAKER_18   | Au Royaume-Uni, le Télégraphe retient que c'est la première fois depuis la fin de la Seconde Guerre mondiale qu'un ancien président est coupable d'un complot criminel avec un gouvernement étranger.
+[201.10s - 207.24s] | SPEAKER_18   | En Espagne, Le Quotidien Alpais s'estime qu'il est fort probable que Nicolas Sarkozy passe très peu de temps en prison.
+[207.24s - 217.64s] | SPEAKER_18   | Si Nicolas Sarkozy ne fait pas la une au Canada, on retient notamment dans cette affaire les vives critiques venues de la droite à l'égard de la justice.
+[218.00s - 222.10s] | SPEAKER_07   | Selon la défense, ces condamnations sont non fondées et honteuses.
+[222.40s - 225.52s] | SPEAKER_02   | Les juges ne résistent pas à l'opinion publique, c'est comme ça.
+[225.72s - 231.62s] | SPEAKER_18   | Chez le voisin américain, le New York Times parle du coup le plus dur porté à l'héritage de Nicolas Sarkozy.
+[232.30s - 235.58s] | SPEAKER_18   | La justice lui a tout de même épargné l'humiliation d'être arrêté à la barre,
+[235.74s - 238.14s] | SPEAKER_18   | constate de son côté le Washington Post.
+[240.40s - 243.06s] | SPEAKER_11   | Et nous sommes avec Ludovic Fria, bonsoir.
+[243.30s - 245.88s] | SPEAKER_11   | Vous êtes vice-président adjoint du tribunal de Paris,
+[246.02s - 248.08s] | SPEAKER_11   | président de l'union syndicale des magistrats,
+[248.62s - 252.82s] | SPEAKER_11   | un président en prison, un ancien président, c'est du jamais vu en France.
+[253.22s - 256.46s] | SPEAKER_11   | Une peine historique, l'adjectif est-il galvaudé selon vous ?
+[256.46s - 260.76s] | SPEAKER_03   | C'est clairement du jamais vu, c'est clairement effectivement la première fois
+[260.76s - 266.96s] | SPEAKER_03   | qu'en France, la justice, on va dire, condamne quelqu'un d'aussi haut placé,
+[267.26s - 270.58s] | SPEAKER_03   | mais pour des faits d'une telle gravité.
+[271.10s - 274.14s] | SPEAKER_03   | À les supposer, bien évidemment, établis contre Nicolas Sarkozy,
+[274.24s - 275.30s] | SPEAKER_03   | puisque je rappelle qu'il a fait appel.
+[275.76s - 280.48s] | SPEAKER_11   | – Et l'association de malfaiteurs, on rappelle, c'est ce qui a été retenu contre lui,
+[280.62s - 283.64s] | SPEAKER_11   | et ce qui explique cette peine très sévère.
+[283.98s - 287.46s] | SPEAKER_03   | – En fait, il était poursuivi pour quatre chefs d'infraction,
+[287.46s - 289.30s] | SPEAKER_03   | dont cette association de malfaiteurs.
+[289.84s - 293.74s] | SPEAKER_03   | Et clairement, l'association de malfaiteurs, on va dire, c'est l'infraction racine.
+[294.22s - 296.24s] | SPEAKER_03   | C'est l'origine de tout ce qui s'est passé.
+[296.68s - 300.54s] | SPEAKER_03   | Nicolas Sarkozy, avec ses proches collaborateurs,
+[300.66s - 303.08s] | SPEAKER_03   | à un moment donné, lorsque ceux-ci ont évoqué,
+[303.24s - 305.56s] | SPEAKER_03   | si on en croit les explications du tribunal,
+[305.92s - 310.68s] | SPEAKER_03   | ont évoqué l'idée d'aller se faire financer en Libye par un dictateur
+[310.68s - 313.52s] | SPEAKER_03   | et par quelqu'un qui avait du sang de Français sur les mains,
+[313.58s - 315.64s] | SPEAKER_03   | puisque je rappelle qu'il y avait eu l'attentat du décédiste du TA,
+[315.64s - 322.64s] | SPEAKER_03   | À ce moment-là, Nicolas Sarkozy aurait pu arrêter ce qui s'est passé après en disant à ses collaborateurs
+[322.64s - 327.04s] | SPEAKER_03   | « c'est une mauvaise idée, on ne peut pas aller dans ce chemin-là ».
+[327.04s - 333.08s] | SPEAKER_03   | En fait, c'est ce que dit le tribunal, il n'y a pas mis fin, il a laissé ses collaborateurs faire sous son autorité,
+[333.24s - 341.68s] | SPEAKER_03   | donc il est condamné comme étant quelque part celui qui aurait pu mettre fin dès l'origine, tuer dans l'œuf ce qui s'est passé.
+[341.68s - 348.30s] | SPEAKER_11   | – Alors voilà qui fait beaucoup réagir à l'international, on l'a vu, mais aussi en France, on va écouter quelques réactions de Français, justement.
+[349.92s - 356.79s] | SPEAKER_12   | – La justice, ce n'est pas la même pour les grands que pour les faibles, ça, ça a toujours été, sauf dans des cas exceptionnels.
+[357.07s - 367.72s] | SPEAKER_12   | Mais en règle générale, un homme politique, c'est rare qu'il fasse la peine qu'on lui a donnée, parce que ça va être aménagé,
+[367.72s - 371.46s] | SPEAKER_12   | et puis ils ont des avocats qui savent bien les défendre, etc.
+[372.12s - 375.36s] | SPEAKER_12   | Alors que le petit délinquant moyen, lui, on ne le rate pas.
+[375.80s - 381.02s] | SPEAKER_13   | Donc je trouve que c'est une injustice et c'est la politique des juges d'extrême-gauche
+[381.02s - 386.64s] | SPEAKER_13   | comme les contre-pouvoirs actuellement injustes et dictatoriaux.
+[387.28s - 388.86s] | SPEAKER_11   | Voilà la politique des juges, on va y revenir.
+[389.28s - 393.40s] | SPEAKER_11   | Mais d'abord, est-ce que c'est un point de bascule politique, judiciaire aussi ?
+[393.40s - 394.54s] | SPEAKER_11   | C'est les deux ?
+[394.54s - 398.88s] | SPEAKER_03   | C'est une décision qui est avant tout une décision, on va dire, judiciaire.
+[399.42s - 401.82s] | SPEAKER_03   | Il n'y a pas en France de justice politique.
+[402.46s - 406.84s] | SPEAKER_03   | Ce que les procureurs, et je rappelle qu'en France, les procureurs sont des magistrats, ont poursuivi.
+[407.58s - 412.08s] | SPEAKER_03   | Ce que les magistrats ont jugé et ont finalement condamné,
+[412.62s - 417.74s] | SPEAKER_03   | ce sont des faits, des faits délictueux commis par un homme, en l'espèce Nicolas Sarkozy.
+[417.74s - 422.94s] | SPEAKER_03   | À aucun moment, le tribunal n'a jugé les idées de Nicolas Sarkozy
+[422.94s - 426.68s] | SPEAKER_03   | ou à juger Nicolas Sarkozy pour son action en tant que président.
+[427.26s - 428.44s] | SPEAKER_03   | Dire ça, c'est une fable.
+[428.56s - 432.90s] | SPEAKER_11   | – Ce que ça dit, c'est qu'un ancien président français est injusticiable comme les autres.
+[434.16s - 441.38s] | SPEAKER_03   | – On a depuis 200 ans en France ce vieux rêve d'égalité, de liberté, de fraternité.
+[441.56s - 443.04s] | SPEAKER_03   | C'est inscrit sur le fronton de nos mairies.
+[443.58s - 447.06s] | SPEAKER_03   | C'est une égalité, c'est une traduction judiciaire de l'égalité.
+[447.52s - 451.16s] | SPEAKER_03   | Ce que j'ai entendu aussi dans les deux témoignages que vous avez pu passer,
+[451.16s - 457.39s] | SPEAKER_03   | c'est que, clairement, certains de nos concitoyens pensent que c'est une bonne chose,
+[457.71s - 461.15s] | SPEAKER_03   | c'est l'égalité judiciaire, l'égalité de tous devant la loi,
+[461.33s - 463.45s] | SPEAKER_03   | qui est un des piliers de l'État de droit qui s'applique,
+[463.57s - 465.99s] | SPEAKER_03   | donc on va dire ceux qui soutiennent en gros l'État de droit.
+[466.53s - 470.15s] | SPEAKER_03   | Et en face, nous avons certains de nos concitoyens qui sont plus dans une idée
+[470.15s - 472.75s] | SPEAKER_03   | qu'il faut soutenir, on va dire, une raison d'État.
+[473.09s - 477.77s] | SPEAKER_03   | La justice devrait effectivement marquer le pas devant la puissance,
+[477.97s - 479.77s] | SPEAKER_03   | on va dire, politique et devant la raison d'État.
+[479.99s - 480.93s] | SPEAKER_03   | Il faut trouver le bon équilibre.
+[480.93s - 486.85s] | SPEAKER_11   | Il y a beaucoup de soutien pour Nicolas Sarkozy du côté de son camp politique, à droite notamment.
+[487.03s - 491.53s] | SPEAKER_11   | Henri Guénaud, son proche collaborateur, parle lui-même d'un coup d'État judiciaire.
+[491.95s - 497.23s] | SPEAKER_11   | Marine Le Pen, du Rassemblement national, estime que les magistrats ont un tableau de chasse.
+[497.35s - 499.21s] | SPEAKER_11   | On va l'écouter, c'était hier soir sur le plateau de LCI.
+[500.21s - 504.75s] | SPEAKER_04   | D'abord, je n'ai pas été extrêmement étonnée, parce que j'ai bien compris quand même qu'un certain nombre de magistrats
+[504.75s - 511.13s] | SPEAKER_04   | ou une sorte de tableau de chasse où ils essayent d'épingler un maximum de politiques.
+[511.29s - 516.19s] | SPEAKER_04   | Alors vous imaginez bien un ancien président de la République, il est tout en haut du tableau.
+[516.98s - 524.52s] | SPEAKER_04   | Ce qui est sûr, c'est que cette décision qui intervient après la mienne pose tout de même un problème majeur
+[524.52s - 530.18s] | SPEAKER_04   | qui est qu'un certain nombre de juridictions aujourd'hui font totalement fi du double degré de juridiction.
+[530.82s - 534.12s] | SPEAKER_04   | C'est-à-dire qu'en France, on a le droit à un double degré de juridiction.
+[534.12s - 536.84s] | SPEAKER_04   | C'est dans notre état de droit, c'est-à-dire qu'on a le droit de faire appel.
+[537.30s - 541.94s] | SPEAKER_04   | Et on est considéré comme présumé innocent jusqu'à ce qu'on soit condamné de manière définitive.
+[542.38s - 546.42s] | SPEAKER_11   | Alors on va revenir aussi là sur l'exécution provisoire qui est vraiment créée au pilori.
+[546.82s - 551.16s] | SPEAKER_11   | Mais cette petite musique sur l'indépendance de la justice en France, est-ce qu'elle vous inquiète ?
+[551.16s - 559.92s] | SPEAKER_03   | Je voudrais d'abord dire que c'est totalement insultant et méprisant pour tous les magistrats du parquet comme du siège
+[559.92s - 562.06s] | SPEAKER_03   | qui ont travaillé sur cette affaire-là.
+[562.06s - 571.46s] | SPEAKER_03   | Et je rappelle que ce dossier a été porté devant les juridictions et a pu être débattu contradictoirement dans les règles qui sont nos règles d'état de droit.
+[571.90s - 576.06s] | SPEAKER_03   | La justice, c'est un débat ritualisé où chacun peut s'exprimer.
+[576.58s - 587.94s] | SPEAKER_03   | Ce qui me pose problème aussi et ce qui me choque, c'est cette musique qu'on connaît bien maintenant, des politiques qui n'acceptent pas au final la responsabilité de leurs actes,
+[587.94s - 594.60s] | SPEAKER_03   | pour plus qu'ils soient condamnés en appel, et qui, plutôt que de parler de ces actes-mêmes qui leur vaut ces difficultés,
+[595.04s - 603.18s] | SPEAKER_03   | préfèrent dire « si je suis poursuivi, si je suis condamné, c'est parce que les procureurs et les juges sont au mieux des idiots utiles
+[603.18s - 611.38s] | SPEAKER_03   | qui sont manipulés par nos ennemis politiques, au pire, au pire, les magistrats sont des ennemis politiques qui veulent nous abattre ».
+[611.38s - 618.12s] | SPEAKER_03   | C'est terrible. Je pense qu'il y a un biais du politique qui voit la justice sous l'angle du politique
+[618.12s - 623.92s] | SPEAKER_03   | où on doit être forcément pour ou contre. La justice, c'est beaucoup plus subtil que cela.
+[624.48s - 628.76s] | SPEAKER_11   | L'exécution provisoire des peines, c'est ce qui va conduire Nicolas Sarkozy en prison.
+[629.14s - 635.58s] | SPEAKER_11   | Il y a un débat. Est-ce qu'il faut qu'il y ait ce débat sur cette exécution provisoire des peines ?
+[635.58s - 639.16s] | SPEAKER_11   | Même Gérard Larcher, qui est le président du Sénat, s'interroge.
+[639.16s - 643.04s] | SPEAKER_03   | – Alors je suis toujours moi, à titre personnel, en tant que citoyen et en tant que magistrat,
+[643.40s - 648.00s] | SPEAKER_03   | un peu surpris de voir nos politiques être eux-mêmes surpris,
+[648.38s - 651.88s] | SPEAKER_03   | faire semblant de découvrir des lois qu'ils ont eux-mêmes votées.
+[652.04s - 653.28s] | SPEAKER_03   | Bon, ça mise à part.
+[654.90s - 661.76s] | SPEAKER_03   | En fait, ce qui s'applique à Nicolas Sarkozy, c'est ce qui s'applique dans 80, 90% des cas dans les juridictions.
+[662.32s - 666.32s] | SPEAKER_03   | Tous les jours dans les tribunaux, vous avez des gens qui partent en détention
+[666.32s - 669.68s] | SPEAKER_03   | sur des mandats de dépôt prononcés à la barre.
+[669.80s - 672.22s] | SPEAKER_11   | – Mais là, il n'y a pas vraiment de menace qui s'en aille,
+[672.30s - 674.70s] | SPEAKER_11   | ou alors aussi qui soit dangereux ?
+[674.70s - 677.60s] | SPEAKER_11   | Est-ce que pour autant, il faut qu'il aille en prison ?
+[677.60s - 679.60s] | SPEAKER_03   | – En fait, la loi nous dit, nous magistrats,
+[680.20s - 682.90s] | SPEAKER_03   | en dessous d'un an de prison ferme, vous devez aménager.
+[683.50s - 687.08s] | SPEAKER_03   | Au-dessus d'un an, vous devez faire en sorte que la peine soit exécutée.
+[687.24s - 691.84s] | SPEAKER_03   | Et quand on regarde les statistiques, on s'aperçoit que sur les peines de prison ferme,
+[691.84s - 697.92s] | SPEAKER_03   | des peines d'enfermement, vous avez à peu près 60-70% de ces peines-là
+[697.92s - 701.00s] | SPEAKER_03   | qui sont exécutées immédiatement à la barre.
+[701.46s - 704.14s] | SPEAKER_03   | Et ce taux monte, plus la peine est haute, plus le taux monte.
+[704.50s - 710.98s] | SPEAKER_03   | Sur les peines de 5 années d'emprisonnement, on est à 85-86% d'emprisonnement immédiat.
+[711.18s - 713.96s] | SPEAKER_03   | Donc on se rend compte finalement que ce qui arrive à M. Sarkozy,
+[714.02s - 715.98s] | SPEAKER_03   | et je comprends que ça le choque, je n'ai pas de difficulté avec ça,
+[716.34s - 718.72s] | SPEAKER_03   | mais ce qui lui arrive, c'est ce qui arrive tous les jours à la justice.
+[718.94s - 720.62s] | SPEAKER_03   | Faut-il réformer la justice ? C'est un autre débat.
+[720.62s - 724.90s] | SPEAKER_03   | Mais faut-il faire une justice spéciale pour les politiques ? C'est vraiment la difficulté.
+[725.02s - 730.62s] | SPEAKER_11   | Alors ça va peut-être être difficile, mais juste, des élus républicains appellent à une grâce du président Emmanuel Macron.
+[730.74s - 732.32s] | SPEAKER_11   | Est-ce que c'est possible ?
+[732.32s - 733.52s] | SPEAKER_03   | Ce n'est pas possible tout de suite.
+[734.28s - 735.18s] | SPEAKER_03   | Parce qu'il y a appel ?
+[735.18s - 738.62s] | SPEAKER_03   | La grâce, effectivement, ne peut s'appliquer qu'à une décision définitive.
+[739.40s - 741.66s] | SPEAKER_03   | Là, il a fait appel, la décision n'est pas définitive.
+[742.30s - 745.38s] | SPEAKER_11   | Ludovic Friard, merci d'avoir accepté notre invitation.
+[746.37s - 749.47s] | SPEAKER_11   | Quelques applaudissements, des sifflets, une audience clairsemée.
+[749.57s - 752.95s] | SPEAKER_11   | Benyamin Netanyahou s'est exprimé au siège des Nations Unies à New York.
+[753.33s - 756.59s] | SPEAKER_11   | Certaines délégations ont attendu qu'il monte à la tribune pour partir.
+[756.99s - 760.39s] | SPEAKER_11   | Le Premier ministre israélien a déployé des cartes, un QR code.
+[760.99s - 764.41s] | SPEAKER_11   | Benyamin Netanyahou déterminé, campé sur ses positions.
+[764.85s - 767.11s] | SPEAKER_11   | Pas question pour lui de reconnaître un État palestinien.
+[770.99s - 775.21s] | SPEAKER_18   | Savez-vous quel message les dirigeants qui ont reconnu un État palestinien cette semaine
+[775.21s - 779.72s] | SPEAKER_18   | ont envoyé aux Palestiniens, c'est un message très clair.
+[780.18s - 781.86s] | SPEAKER_18   | Ça paye de tuer des Juifs.
+[784.22s - 787.66s] | SPEAKER_18   | Maintenant, je voudrais vous poser une question simple, une question logique.
+[789.30s - 792.32s] | SPEAKER_18   | Un pays génocidaire supplierait-il la population civile
+[792.32s - 795.04s] | SPEAKER_18   | qu'il est censé viser de se mettre à l'abri ?
+[795.04s - 798.28s] | SPEAKER_18   | Lui dirait-on de partir si nous voulons commettre un génocide ?
+[798.28s - 800.26s] | SPEAKER_18   | Nous essayons de les faire sortir.
+[800.42s - 802.56s] | SPEAKER_18   | Et le Hamas essaie de les maintenir à l'intérieur.
+[802.56s - 805.52s] | SPEAKER_18   | Cette accusation est totalement infondée.
+[805.88s - 810.48s] | SPEAKER_11   | Une allocution que vous avez écoutée avec attention, Slimane Zeguidor, bonsoir.
+[810.62s - 811.00s] | SPEAKER_11   | Bonsoir.
+[811.00s - 818.66s] | SPEAKER_11   | Alors ce qui frappe, c'est donc cette audience, Claire Semé, et ce discours offensif de Benyamin Netanyahou avec une mise en scène en fait.
+[819.48s - 822.26s] | SPEAKER_00   | Oui, d'abord, il y a le décor, vous le disiez.
+[823.10s - 832.31s] | SPEAKER_00   | Les délégués ont attendu, la plupart des délégués ont attendu expressément qu'ils viennent pour sortir au vu et au su de tout le monde,
+[832.47s - 835.01s] | SPEAKER_00   | donc d'exprimer un désaveu public.
+[835.51s - 842.65s] | SPEAKER_00   | Cela montre à quel point Benjamin Netanyahou, à quel point d'isolement a mis son pays sur la scène internationale.
+[842.79s - 845.39s] | SPEAKER_00   | Ensuite, son discours, il ne s'est pas laissé démonter.
+[846.09s - 849.29s] | SPEAKER_00   | Il a présenté des pancartes, celles par exemple que nous voyons maintenant.
+[849.81s - 852.97s] | SPEAKER_00   | Regardez par exemple la Palestine-Israël, la Cisjordanie n'y figure pas.
+[853.35s - 856.87s] | SPEAKER_00   | C'est-à-dire que du fleuve à la mer, il n'y a qu'un seul pays, c'est Israël.
+[856.87s - 861.27s] | SPEAKER_00   | Alors qu'il reprochait aux Palestiniens ou aux pro-Palestiniens de considérer que c'était un seul pays.
+[861.27s - 868.27s] | SPEAKER_00   | Bon, le discours maintenant, ce qui est intéressant dans le discours, c'est qu'il s'est beaucoup focalisé sur le 7 octobre.
+[869.19s - 871.29s] | SPEAKER_11   | Il a éprimé les noms des otages.
+[871.31s - 876.05s] | SPEAKER_00   | Le nombre d'Israéliens tués, massacrés.
+[876.21s - 877.13s] | SPEAKER_11   | Et avec ce QR code.
+[877.25s - 885.55s] | SPEAKER_00   | Le QR code qui donne à voir les scènes de violence commises par le Hamas, les noms des otages.
+[885.55s - 891.97s] | SPEAKER_00   | Et tout cela a été diffusé par haut-parleurs dans les bordures de Gaza pour que les otages puissent l'entendre.
+[892.55s - 895.97s] | SPEAKER_00   | Ce qui a mis en ronde le chef de l'opposition israélienne, Yair Lapid,
+[896.39s - 902.27s] | SPEAKER_00   | qui a parlé d'une décision paranoïaque, mégalomaniaque, qui fait penser au président de la Corée du Nord.
+[902.39s - 905.65s] | SPEAKER_11   | Oui, on voit ces immenses, effectivement, haut-parleurs.
+[905.93s - 906.89s] | SPEAKER_11   | Pour arroser Gaza.
+[907.27s - 909.25s] | SPEAKER_11   | Et pour faire entendre aux otages.
+[909.69s - 913.43s] | SPEAKER_00   | Et on a même dit que les téléphones de tous les Palestiniens de Gaza, ceux qui en ont un,
+[913.43s - 918.31s] | SPEAKER_00   | ont automatiquement reçu le discours et donc probablement les otages.
+[918.67s - 920.09s] | SPEAKER_00   | Ça reste à démontrer, mais ça a été dit.
+[920.47s - 921.39s] | SPEAKER_00   | Je reviens au discours.
+[922.01s - 924.43s] | SPEAKER_00   | Le discours, donc, est resté sur le 7 octobre,
+[924.99s - 928.81s] | SPEAKER_00   | et rien ne s'était passé après le 7 octobre.
+[929.25s - 930.13s] | SPEAKER_00   | Ça, c'est le premier point.
+[930.21s - 934.65s] | SPEAKER_00   | Le deuxième point, c'est qu'il y a un discours maintenant israélien officiel
+[934.65s - 936.49s] | SPEAKER_00   | de la coalition au pouvoir,
+[936.87s - 939.83s] | SPEAKER_00   | qui est complètement formaté avec des éléments de langage précis,
+[939.83s - 945.45s] | SPEAKER_00   | et qui consiste à totalement dépolitiser le conflit avec les Palestiniens.
+[945.79s - 951.31s] | SPEAKER_00   | C'est-à-dire, à écouter Benjamin Netanyahou, nous ne sommes pas dans un conflit qui dure depuis un siècle,
+[951.81s - 957.53s] | SPEAKER_00   | c'est-à-dire entre deux peuples pour un territoire, un discours, un conflit politique
+[957.53s - 963.45s] | SPEAKER_00   | qui met en scène deux peuples, deux combats, chacun utilisant des méthodes plus ou moins contestables.
+[963.85s - 967.03s] | SPEAKER_00   | Non, il a fait du combat, du conflit israélo-palestinien.
+[967.03s - 978.35s] | SPEAKER_00   | Il l'a présenté, on a un Israël et en face, on a des gens qui sont mus par une haine irraisonnée du juif et qui n'ont qu'une seule passion dans leur vie, c'est de tuer du juif.
+[978.61s - 984.11s] | SPEAKER_00   | Il n'y a pas de revendication nationale, il n'y a pas de droit international, il n'y a pas de reconnaissance de l'État palestinien.
+[984.41s - 986.21s] | SPEAKER_00   | Il a dit qu'il n'en voulait pas, vous l'aviez dit.
+[986.51s - 995.51s] | SPEAKER_00   | Et en plus, il réprimande les pays qui ont reconnu l'État d'Israël en leur disant, vous êtes des coupables et vous donnez l'autorisation.
+[995.51s - 999.13s] | SPEAKER_00   | Vous dites aux terroristes, maintenant, vous pouvez tuer du gifle.
+[999.55s - 1004.47s] | SPEAKER_11   | Merci, Slimane, pour ce décryptage de cette allocution de Benyamin Netanyahou.
+[1004.89s - 1006.47s] | SPEAKER_11   | Et quel avenir pour la Cisjordanie ?
+[1006.47s - 1010.49s] | SPEAKER_11   | Donald Trump a prévenu Israël, pas question d'annexer ce territoire palestinien,
+[1010.83s - 1013.03s] | SPEAKER_11   | ce que réclame l'extrême droite israélienne.
+[1013.39s - 1017.01s] | SPEAKER_11   | Le principe point de passage avec la Jordanie a été rouvert ce vendredi.
+[1017.25s - 1018.29s] | SPEAKER_11   | Les précisions de Méval.
+[1020.23s - 1023.71s] | SPEAKER_07   | La file est interminable et il faut s'armer de patience.
+[1024.27s - 1031.79s] | SPEAKER_07   | Beaucoup sont arrivés la veille, dès l'annonce de la réouverture ce vendredi du poste frontière entre la Cisjordanie occupée et la Jordanie.
+[1033.39s - 1039.07s] | SPEAKER_01   | Nous sommes arrivés hier à 21h. Il est presque 9h du matin et nous attendons l'ouverture du pont.
+[1040.31s - 1042.63s] | SPEAKER_01   | J'ai des passagers avec moi et ils attendent dans mon taxi.
+[1042.95s - 1051.71s] | SPEAKER_07   | Le WD départ est aussi de nouveau bondé. Les candidats n'ont que quelques heures dans la matinée pour passer la frontière et seuls les voyageurs y sont autorisés.
+[1051.71s - 1066.25s] | SPEAKER_16   | « Le mariage de ma fille a lieu aujourd'hui en Jordanie à 19h. Depuis lundi, nous essayons de passer. Je veux assister à son mariage, j'essaie, mais trop de monde attend. »
+[1066.25s - 1080.35s] | SPEAKER_07   | Voyageurs, travailleurs, camions de marchandises, le point de passage nommé Al-Enbi par les Israéliens, pont du roi Hussein par les Jordaniens, est crucial et le seul permettant aux Palestiniens de Cisjordanie de quitter le territoire sans avoir à passer par Israël.
+[1080.35s - 1091.33s] | SPEAKER_07   | Il avait été fermé la semaine dernière après qu'un chauffeur de camion jordanien transportant de l'aide humanitaire vers Gaza a ouvert le feu du côté tenu par l'armée israélienne tuant deux soldats.
+[1092.07s - 1104.93s] | SPEAKER_07   | Après l'avoir brièvement rouvert lundi, les autorités israéliennes avaient annoncé sa fermeture pour une durée indéterminée, faisant craindre à beaucoup une prochaine annexion du territoire palestinien réclamée par des ministres israéliens d'extrême droite.
+[1104.93s - 1111.39s] | SPEAKER_07   | et Benyamin Netanyahou en représailles à la reconnaissance d'un État palestinien par plusieurs pays occidentaux.
+[1111.71s - 1116.83s] | SPEAKER_07   | Interrogé sur la question jeudi, Donald Trump a pris pour la première fois position publiquement.
+[1117.37s - 1121.65s] | SPEAKER_03   | Je ne permettrai pas à Israël d'annexer la Cisjordanie, non, je ne le permettrai pas.
+[1121.97s - 1125.85s] | SPEAKER_07   | Connu pour ses volte-faces, le président américain restera-t-il sur cette ligne ?
+[1125.85s - 1130.25s] | SPEAKER_07   | La guerre à Gaza déborde sur la Cisjordanie, la colonisation illégale s'accélère,
+[1130.65s - 1134.17s] | SPEAKER_07   | plus d'un demi-million de colons vivent aujourd'hui en Cisjordanie.
+[1135.22s - 1142.30s] | SPEAKER_11   | La justice britannique abandonne ses poursuites contre Liam O'Hanna, le rappeur de Niqab, un groupe nord-irlandais.
+[1142.40s - 1147.36s] | SPEAKER_11   | Il était poursuit pour infraction terroriste après avoir brandi un drapeau du Hezbollah sur scène.
+[1147.74s - 1152.72s] | SPEAKER_11   | Liam O'Hanna qui a déclaré à la sortie du tribunal, les tentatives pour nous faire taire ont échoué.
+[1154.22s - 1158.28s] | SPEAKER_11   | C'est l'une des bêtes noires de Donald Trump, James Comey, ancien directeur du FBI,
+[1158.28s - 1162.54s] | SPEAKER_11   | vient d'être inculpé pour entrave à la justice et fausse déclaration aux Etats-Unis.
+[1162.54s - 1168.30s] | SPEAKER_11   | Il avait été limogé en 2017 pour avoir enquêté sur les ingérences russes dans la présidentielle américaine.
+[1168.38s - 1172.80s] | SPEAKER_11   | En 2016, l'ancien chef de la police fédérale encourt jusqu'à 50 prisons.
+[1172.92s - 1173.46s] | SPEAKER_11   | Sophie Goldstein.
+[1176.28s - 1179.58s] | SPEAKER_09   | C'est une affaire qui remonte au premier mandat de Trump.
+[1180.08s - 1184.38s] | SPEAKER_09   | Le directeur du FBI d'alors, James Comey, l'un de ses plus féroces critiques,
+[1184.82s - 1189.60s] | SPEAKER_09   | a lancé une enquête sur l'ingérence présumée de la Russie dans l'élection présidentielle de 2016.
+[1189.60s - 1198.08s] | SPEAKER_09   | Il s'agit d'enquêter sur d'éventuels liens, voire une coordination entre l'équipe de campagne de Trump et le gouvernement russe.
+[1198.46s - 1207.06s] | SPEAKER_09   | Colère du président républicain qui le fait limoger en 2017, alors même que Comey a opéré avec le feu vert du département de la justice.
+[1207.76s - 1217.22s] | SPEAKER_09   | En 2019, l'enquête conclut à l'insuffisance de preuves entre Moscou et l'équipe de campagne de Trump, tout en notant des pressions troublantes du président.
+[1217.96s - 1226.78s] | SPEAKER_09   | Six ans plus tard, James Comey vient d'être formellement inculpé pour entrave à la justice liée à la divulgation d'informations sensibles.
+[1227.26s - 1228.84s] | SPEAKER_09   | Il risque cinq ans de prison.
+[1230.24s - 1235.36s] | SPEAKER_19   | Ma famille et moi savons depuis des années ce qu'il en coûte de s'opposer à Donald Trump.
+[1237.98s - 1241.60s] | SPEAKER_19   | Nous ne vivrons pas à genoux et vous ne devriez pas le faire non plus.
+[1242.52s - 1246.98s] | SPEAKER_19   | Une personne que j'aime beaucoup a récemment dit que la peur était l'arme d'un tyran et elle a raison.
+[1248.44s - 1251.44s] | SPEAKER_19   | Mais je n'ai pas peur et j'espère que vous non plus.
+[1251.98s - 1258.46s] | SPEAKER_09   | Je suis innocent, ajoute James Comey, tandis que Donald Trump, lui, salue la décision de justice.
+[1260.30s - 1265.46s] | SPEAKER_01   | Je peux seulement vous dire que Comey est une mauvaise personne. C'est un malade. Il a fait des choses terribles au FBI.
+[1266.32s - 1270.56s] | SPEAKER_09   | Un président accusé de dérive autoritaire par ses opposants aux Etats-Unis
+[1270.56s - 1276.00s] | SPEAKER_09   | et qui ne cache pas sa volonté de vengeance depuis son retour à la Maison-Blanche en janvier
+[1276.00s - 1281.32s] | SPEAKER_09   | contre tous ceux qu'ils considèrent comme des adversaires politiques, magistrats inclus.
+[1281.80s - 1286.00s] | SPEAKER_09   | Plusieurs ont d'ailleurs démissionné plus tôt que de se plier à ces pressions.
+[1287.15s - 1288.89s] | SPEAKER_11   | Place à notre une francophone.
+[1294.80s - 1300.32s] | SPEAKER_11   | Pourcent de droits de douane sur les médicaments produits hors des Etats-Unis, l'annonce est fracassante.
+[1300.42s - 1305.06s] | SPEAKER_11   | Elle est signée Donald Trump. Comment les entreprises pharmaceutiques suisses ont-elles réagi ?
+[1305.06s - 1307.28s] | SPEAKER_11   | On voit cela avec ce reportage de la RTS.
+[1308.59s - 1312.83s] | SPEAKER_08   | 100% de taxes sur les médicaments, la nouvelle est tombée dans la nuit.
+[1313.88s - 1320.56s] | SPEAKER_02   | A partir du 1er octobre 2025, nous imposerons un tarif douanier de 100% sur tout produit pharmaceutique de marque ou breveté,
+[1320.94s - 1324.88s] | SPEAKER_02   | à moins qu'une entreprise ne construise son usine de fabrication pharmaceutique aux Etats-Unis.
+[1325.50s - 1331.50s] | SPEAKER_08   | En Suisse, les géants de la pharma qui possèdent des usines aux Etats-Unis seraient donc en principe épargnés.
+[1331.92s - 1336.98s] | SPEAKER_08   | C'est le cas de la plupart d'entre eux, d'autant qu'ils ont annoncé des investissements importants sur place.
+[1337.74s - 1343.38s] | SPEAKER_08   | La pharmacie suisse avait jusqu'à fin septembre pour faire baisser le prix de ses médicaments vendus aux Etats-Unis.
+[1343.88s - 1346.72s] | SPEAKER_08   | Faute de quoi Donald Trump avait menacé de taxes massives.
+[1346.96s - 1348.74s] | SPEAKER_08   | L'annonce n'est donc pas une surprise.
+[1349.97s - 1354.89s] | SPEAKER_10   | Il est difficile de réagir à cette annonce diffusée uniquement sur les réseaux sociaux, mais nous sommes préoccupés.
+[1355.35s - 1358.73s] | SPEAKER_10   | La branche pharmaceutique représente 40% de la croissance suisse.
+[1359.13s - 1360.11s] | SPEAKER_10   | C'est un signal d'alarme.
+[1360.72s - 1365.56s] | SPEAKER_08   | Ce matin, les valeurs du secteur pharma cotées à la bourse suisse résistaient plutôt bien.
+[1365.56s - 1368.66s] | SPEAKER_08   | L'action Novartis cédait à peine 0,2%.
+[1368.66s - 1370.44s] | SPEAKER_08   | Celle de Roche restait stable.
+[1370.80s - 1374.18s] | SPEAKER_08   | Mais cette mesure pourrait créer des obstacles dans les chaînes d'approvisionnement,
+[1374.60s - 1377.22s] | SPEAKER_08   | rendant plus difficile et plus coûteux l'accès aux médicaments.
+[1378.36s - 1380.76s] | SPEAKER_11   | Et maintenant, notre Focus Entreprise. A tout de suite.
+[1394.64s - 1395.82s] | SPEAKER_06   | Bonjour et bienvenue à tous.
+[1395.96s - 1398.78s] | SPEAKER_06   | Cette semaine dans Focus, nous allons parler de la transition numérique
+[1398.78s - 1401.26s] | SPEAKER_06   | comme levier de croissance et d'inclusion en Afrique.
+[1401.86s - 1407.10s] | SPEAKER_06   | Simplon Africa a pour mission d'intégrer les jeunes en situation de vulnérabilité au métier du digital.
+[1407.70s - 1415.86s] | SPEAKER_06   | Présent dans une vingtaine de pays sur le continent, l'entreprise de l'économie sociale et solidaire a formé déjà plus de 40 000 personnes en 8 ans d'existence.
+[1416.34s - 1423.72s] | SPEAKER_06   | Fier de son bilan, Simplon Africa lance maintenant un institut, l'ISAN, cette fois pour former des talents à fort potentiel,
+[1423.72s - 1428.98s] | SPEAKER_06   | ceux qui occuperont des postes à responsabilité. On écoute tout de suite son président, Bounakane.
+[1433.08s - 1437.52s] | SPEAKER_15   | La valeur ajoutée, le cœur du réacteur de l'activité de Simplon, c'est l'insertion professionnelle.
+[1438.18s - 1440.42s] | SPEAKER_15   | On est dans une dynamique d'égalité des chances.
+[1440.54s - 1443.28s] | SPEAKER_15   | On va chercher des personnes vulnérables, des personnes sans emploi.
+[1443.84s - 1447.22s] | SPEAKER_15   | On essaie de les former dans le digital et on les accompagne en lien avec les entreprises.
+[1447.86s - 1450.56s] | SPEAKER_15   | Donc l'idée étant d'analyser bien les besoins des entreprises
+[1450.56s - 1453.48s] | SPEAKER_15   | et de mettre en face des compétences des jeunes
+[1453.48s - 1455.70s] | SPEAKER_15   | qui puissent permettre à ces entreprises-là de les recruter.
+[1456.24s - 1457.94s] | SPEAKER_15   | On n'est pas du tout dans l'académique pour le coup.
+[1458.38s - 1460.50s] | SPEAKER_15   | On est vraiment dans la pédagogie par projet.
+[1460.50s - 1462.94s] | SPEAKER_15   | On essaie de transformer la salle de formation en entreprise
+[1462.94s - 1467.20s] | SPEAKER_15   | avec des projets hyper concrets, des projets même que nous confient les entreprises
+[1467.20s - 1469.50s] | SPEAKER_15   | sur lesquelles les jeunes vont commencer déjà à travailler.
+[1470.06s - 1474.36s] | SPEAKER_15   | Et après, derrière, c'est qu'il faut faciliter leur connaissance du monde de l'entreprise.
+[1474.42s - 1477.02s] | SPEAKER_15   | Parce qu'on a un vrai problème en Afrique, un peu partout d'ailleurs,
+[1477.60s - 1481.94s] | SPEAKER_15   | c'est qu'un jeune peut faire tout un cursus sans jamais mettre les pieds dans une entreprise.
+[1482.24s - 1485.80s] | SPEAKER_15   | Chez Simplon, c'est zéro critère en termes de technicité ou de diplôme.
+[1486.04s - 1490.62s] | SPEAKER_15   | Pour le coup, c'est comme un peu au McDo, venez comme vous êtes, et nous on fait le reste.
+[1490.62s - 1496.44s] | SPEAKER_15   | C'est des personnes prioritairement au chômage, en quête d'emploi,
+[1497.24s - 1499.76s] | SPEAKER_15   | Mais la sociologie, elle change dès lors qu'on parle d'Afrique.
+[1499.98s - 1505.97s] | SPEAKER_15   | En Afrique, le public qu'on a, c'est très souvent des jeunes qui sont diplômés, mais à la recherche d'emploi.
+[1506.61s - 1512.67s] | SPEAKER_15   | Et donc du coup, quand tu vois l'opportunité de Saint-Blanc, ils se disent, j'ai là une opportunité de me reconvertir.
+[1513.19s - 1514.33s] | SPEAKER_15   | On a tout type d'entreprise.
+[1514.33s - 1518.55s] | SPEAKER_15   | Ça va de la petite start-up à une grande entreprise comme Orange.
+[1519.01s - 1521.63s] | SPEAKER_15   | Parce que l'aventure a démarré avec Orange quand même, ici en France.
+[1522.17s - 1524.97s] | SPEAKER_15   | L'aventure, elle a démarré en Afrique avec Orange, au Sénégal.
+[1524.97s - 1530.23s] | SPEAKER_15   | et c'est à partir du Sénégal qu'on a commencé à irriguer un peu la région.
+[1530.57s - 1534.89s] | SPEAKER_15   | Nous sommes en train de lancer l'Institut international des sciences et des arts du numérique
+[1534.89s - 1536.89s] | SPEAKER_15   | qui répond à vrais besoins.
+[1537.21s - 1541.03s] | SPEAKER_15   | Aujourd'hui, au moment où tous les gouvernements ont leur stratégie de transformation numérique,
+[1541.39s - 1546.15s] | SPEAKER_15   | on a considéré qu'il y avait un besoin de formation d'un capital humain fort
+[1546.15s - 1550.43s] | SPEAKER_15   | sur des sujets pointus tels que l'intelligence artificielle, la cybersécurité,
+[1550.61s - 1553.21s] | SPEAKER_15   | la gestion des données, l'Internet industriel des objets.
+[1553.21s - 1565.23s] | SPEAKER_15   | On va aussi prendre en charge des jeunes bacheliers à qui on va proposer un accompagnement plus long vers les bachelors, vers l'ingénierie, pour leur permettre d'occuper aussi des postes stratégiques dans ces entreprises-là.
+[1566.23s - 1573.61s] | SPEAKER_06   | Et surtout fier de sa panafricanité, Saint-Plon recrute ses professeurs directement sur place. Ils sont formés et labellisés à sa pédagogie.
+[1574.05s - 1576.77s] | SPEAKER_06   | Voilà, c'est la fin de ce Focus Entreprises. Très bonne suite de programme.

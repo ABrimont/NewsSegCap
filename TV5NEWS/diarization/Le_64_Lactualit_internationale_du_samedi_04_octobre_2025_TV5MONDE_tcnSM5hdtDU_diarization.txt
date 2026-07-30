@@ -1,0 +1,305 @@
+INTERVALLE           | LOCUTEUR     | TEXTE
+----------------------------------------------------------------------------------------------------
+[000.60s - 011.20s] | SPEAKER_09   | Vous êtes bien sur TV5MONDE, bienvenue, vous regardez 64 minutes à la une de l'actualité.
+[011.72s - 015.68s] | SPEAKER_09   | Un espoir, celui de la paix à Gaza, celui du retour des otages en Israël.
+[016.06s - 019.64s] | SPEAKER_09   | Voilà qui suscite de nombreuses réactions, positives mais prudentes,
+[019.96s - 023.32s] | SPEAKER_09   | à trois jours maintenant des commémorations du massacre du 7 octobre.
+[023.66s - 026.36s] | SPEAKER_09   | Est-ce qu'une solution va voir le jour ?
+[026.36s - 030.12s] | SPEAKER_09   | Le Hamas a dit oui au plan de paix proposé par Donald Trump.
+[030.52s - 032.86s] | SPEAKER_09   | Un oui mais, qu'est-ce que cela implique ?
+[032.86s - 037.62s] | SPEAKER_09   | Nous allons revenir sur ces concessions demandées par le mouvement islamiste palestinien,
+[037.94s - 040.92s] | SPEAKER_09   | mais aussi sur la pression de Donald Trump et des pays arabes.
+[041.32s - 043.42s] | SPEAKER_09   | Page spéciale avec nos invités.
+[045.59s - 048.75s] | SPEAKER_09   | Madagascar sous tension, dixième jour de mobilisation de la Gen Z.
+[049.09s - 052.39s] | SPEAKER_09   | Qui sont ces jeunes qui manifestent malgré la répression ?
+[052.39s - 053.99s] | SPEAKER_09   | Nous sommes allés à leur rencontre.
+[054.17s - 058.45s] | SPEAKER_09   | Ces étudiants témoignent de leur précarité, de leur envie de changement.
+[058.95s - 060.05s] | SPEAKER_09   | Reportage à suivre.
+[061.05s - 063.21s] | SPEAKER_09   | La Gen Z qui est sème dans le monde entier,
+[063.39s - 065.75s] | SPEAKER_09   | Népal, Madagascar et maintenant le Maroc.
+[066.09s - 068.93s] | SPEAKER_09   | Les méthodes sont les mêmes, les revendications aussi.
+[069.33s - 071.67s] | SPEAKER_09   | Ces jeunes veulent plus de justice sociale.
+[072.15s - 075.69s] | SPEAKER_09   | Nous consacrons notre grand angle à la Gen Z 212.
+[077.61s - 079.27s] | SPEAKER_09   | Et enfin, dans notre rendez-vous culture,
+[079.51s - 081.41s] | SPEAKER_09   | rencontre avec Dieudonné Nyanguna,
+[081.41s - 084.87s] | SPEAKER_09   | ce dramaturge congolais dynamite les codes du théâtre.
+[085.19s - 088.57s] | SPEAKER_09   | Opération Roomba, sa dernière création, revient à l'affiche.
+[088.57s - 091.97s] | SPEAKER_09   | Il remonte aux origines de ce courant musical et politique.
+[095.36s - 099.28s] | SPEAKER_09   | Un espoir de paix pour Gaza, un espoir aussi pour les familles des otages israéliens.
+[099.42s - 102.30s] | SPEAKER_09   | Le Hamas a donné son accord sous certaines conditions.
+[102.86s - 105.26s] | SPEAKER_09   | Avant de revenir plus en détail sur ces annonces,
+[105.50s - 109.66s] | SPEAKER_09   | voyons comment elles ont été accueillies à Gaza et en Israël avec Loubureau.
+[111.84s - 115.16s] | SPEAKER_12   | C'est une lueur d'espoir, mince mais bien réelle.
+[115.70s - 119.16s] | SPEAKER_12   | Depuis la bande de Gaza, assiégée et détruite par l'armée israélienne,
+[119.16s - 122.46s] | SPEAKER_12   | l'annonce d'un accord suscita à la fois prudence et intérêt.
+[123.00s - 126.36s] | SPEAKER_12   | La population veut croire à un tournant, une chance peut-être,
+[126.74s - 129.58s] | SPEAKER_12   | que les combats cessent enfin après deux ans de guerre totale.
+[131.10s - 134.08s] | SPEAKER_02   | Nous attendions cette nouvelle depuis longtemps, car comme vous le voyez,
+[134.56s - 135.90s] | SPEAKER_02   | le pays est plongé dans le chaos.
+[136.72s - 138.00s] | SPEAKER_02   | Il n'y a plus aucune sécurité.
+[138.94s - 141.38s] | SPEAKER_02   | Il y a de l'horreur, de la peur, de la faim.
+[142.28s - 145.58s] | SPEAKER_02   | Et trop de personnes ont été déplacées de chez elles, jetées à la rue.
+[145.58s - 152.28s] | SPEAKER_02   | C'est une bonne nouvelle, qu'il sauve ceux qui sont encore en vie et Dieu merci, le Hamas a accepté.
+[153.34s - 156.76s] | SPEAKER_12   | De l'autre côté, en Israël, la population reste sceptique.
+[157.34s - 163.02s] | SPEAKER_12   | A plusieurs reprises ces dernières semaines, des libérations d'otages avaient été annoncées sans jamais se concrétiser.
+[164.16s - 168.60s] | SPEAKER_02   | J'espère sincèrement qu'ils ne jouent pas avec nous et j'espère voir tout le monde rentrer à la maison.
+[169.28s - 173.80s] | SPEAKER_02   | Ça aurait dû arriver bien plus tôt, mais je veux vraiment voir tout le monde revenir.
+[173.80s - 181.00s] | SPEAKER_12   | Une prudence d'autant plus forte chez les familles des otages, dont la vie est en suspens depuis près de deux ans.
+[181.48s - 185.38s] | SPEAKER_12   | Pour ce père de famille, rien n'est encore acquis, l'accord n'est pas finalisé.
+[187.94s - 191.52s] | SPEAKER_06   | Le Hamas a dit oui à des négociations, il n'a pas dit oui au plan.
+[192.18s - 193.90s] | SPEAKER_06   | Cela signifie qu'il va y avoir des discussions.
+[194.60s - 201.06s] | SPEAKER_06   | Bien sûr, le président américain Trump a interprété cela comme un oui, en disant que tout devait s'arrêter immédiatement.
+[202.20s - 206.60s] | SPEAKER_12   | Le plus dur reste donc peut-être à faire, passer des mots aux actes sur le terrain
+[206.60s - 212.68s] | SPEAKER_12   | et mettre fin aux nombreux points de désaccord qui subsistent autour du plan de paix proposé par Donald Trump.
+[214.56s - 218.34s] | SPEAKER_09   | Page spéciale dans 64 minutes, nous sommes en direct avec David Sprescher.
+[218.46s - 224.92s] | SPEAKER_09   | Vous êtes avocat responsable en France, en Belgique et dans l'Union européenne du Forum des familles d'otages israéliens retenus à Gaza.
+[224.92s - 229.56s] | SPEAKER_09   | Vous nous parlez depuis Jérusalem. Nous sommes aussi en direct avec David Rigoulet-Rose.
+[229.56s - 233.70s] | SPEAKER_09   | Bonsoir, vous êtes chercheur à l'Institut français d'analyse stratégique,
+[233.80s - 236.04s] | SPEAKER_09   | rédacteur en chef de la revue Orient stratégique.
+[236.40s - 238.58s] | SPEAKER_09   | Et enfin, en plateau, Dimitri Krier, bonsoir.
+[238.70s - 239.06s] | SPEAKER_09   | Bonsoir.
+[239.28s - 241.40s] | SPEAKER_09   | Journaliste au Nouvel Observateur, vous signez ce livre,
+[241.56s - 244.88s] | SPEAKER_09   | Nos cœurs invincibles, une correspondance entre deux jeunes femmes,
+[245.06s - 247.12s] | SPEAKER_09   | l'une est israélienne, l'autre gazaoui.
+[247.48s - 251.56s] | SPEAKER_09   | David Sprecher, cet espoir de paix à Gaza, c'est aussi celui d'un retour,
+[251.84s - 254.60s] | SPEAKER_09   | celui des otages israéliens, 22 sont encore en vie.
+[254.88s - 259.00s] | SPEAKER_09   | Est-ce que vous êtes optimiste ce soir ?
+[259.00s - 268.82s] | SPEAKER_01   | Si je n'étais pas optimiste, ça ne ferait pas deux ans que je m'occupe de ces otages, puisque je suis depuis deux ans extrêmement actif pour les otages.
+[268.94s - 272.18s] | SPEAKER_01   | Et donc, nous avons toujours, toujours cette lueur d'espoir.
+[272.68s - 279.40s] | SPEAKER_09   | Vous avez cette lueur d'espoir, mais est-ce qu'aujourd'hui, vous y croyez en cet accord ?
+[279.40s - 284.18s] | SPEAKER_01   | On y croit, mais quand même avec du questionnement.
+[284.84s - 292.70s] | SPEAKER_01   | Parce que d'une part, d'abord, rien n'a été dit en ce qui concerne le fait que le Hamas déposerait ses armes, voire rendrait ses armes,
+[292.98s - 298.10s] | SPEAKER_01   | ce qui est une demande expresse de la part des autorités israéliennes, c'est la première chose.
+[298.48s - 301.46s] | SPEAKER_01   | Une deuxième chose également, c'est l'après-guerre.
+[301.78s - 304.60s] | SPEAKER_01   | Qu'est-ce qui se passera à Gaza ? Qui va le diriger ?
+[304.60s - 308.70s] | SPEAKER_01   | Et ça, c'est également une question importante qui doit être négociée immédiatement.
+[308.70s - 310.78s] | SPEAKER_09   | – Effectivement, on va y revenir dans quelques minutes.
+[311.22s - 314.66s] | SPEAKER_09   | David Rigoulet-Rose, là c'est à l'expert, au chercheur que je m'adresse.
+[314.76s - 318.20s] | SPEAKER_09   | Est-ce que vous pensez que là, le moment est venu que cet accord de paix,
+[318.30s - 321.26s] | SPEAKER_09   | on en a beaucoup parlé d'accord de paix à chaque fois,
+[321.72s - 324.64s] | SPEAKER_09   | ils n'ont pas eu lieu, ils n'ont pas été conclus.
+[325.00s - 326.10s] | SPEAKER_09   | Est-ce que vous y croyez cette fois ?
+[326.10s - 332.28s] | SPEAKER_14   | – Oui, alors, accord de paix, pour l'instant, l'enjeu c'est d'un cessez-le-feu.
+[332.86s - 334.96s] | SPEAKER_14   | Puisqu'il y a une suspension des opérations militaires,
+[334.96s - 349.68s] | SPEAKER_14   | L'accord de paix, c'est à l'issue d'un processus qui risque d'être relativement long. Dans l'immédiat, c'est d'abord, avec un cessez-le-feu, la libération des otages, qui était prévue dans les 72 heures.
+[349.78s - 362.52s] | SPEAKER_14   | Et il se trouve qu'un des membres du Hamas, Abou Marzouk, a dit que ça allait être très compliqué, que c'était irréaliste compte tenu de la dispersion des otages et de leur localisation pour les libérer.
+[363.50s - 367.20s] | SPEAKER_14   | Mais ce qui est en revanche, c'est le paradigme effectivement à changer,
+[367.62s - 372.16s] | SPEAKER_14   | parce qu'il y a une notion d'urgence pour toutes les parties qui ne peuvent pas se défausser aujourd'hui,
+[372.56s - 375.66s] | SPEAKER_14   | au risque de porter la responsabilité d'un échec.
+[376.04s - 379.02s] | SPEAKER_14   | C'est pour ça que le Hamas, compte tenu de l'ultimatum de Donald Trump,
+[379.46s - 382.70s] | SPEAKER_14   | était contraint de répondre oui, même si c'était un oui-mais, c'est quand même un oui.
+[383.22s - 384.36s] | SPEAKER_14   | Il ne peut pas faire autrement.
+[384.36s - 389.10s] | SPEAKER_14   | Et du côté israélien, ça va être très difficile de ne pas cesser les opérations militaires,
+[389.10s - 396.92s] | SPEAKER_14   | en plus avec l'échéance de la commémoration du 7 octobre, qui est justement dans la perspective de faire entrer les otages.
+[397.32s - 404.54s] | SPEAKER_14   | Donc on va dire qu'il y a une logique vertueuse minimale qui s'impose, et c'est parce que le président Trump met tout son poids.
+[404.92s - 413.66s] | SPEAKER_14   | Donc la garantie du succès n'est pas totale, mais il faut faire preuve d'optimisme raisonnable.
+[413.66s - 422.26s] | SPEAKER_09   | Un optimisme raisonnable. Vous restez avec nous. Cet espoir a été ravivé par une déclaration d'un cadre du Hamas hier soir.
+[422.60s - 430.12s] | SPEAKER_09   | Le mouvement islamiste pose ses conditions. On a parlé de ce oui mais. Quelles sont-elles alors que la pression s'intensifie ? On voit tout cela avec Pascal Bourgo.
+[431.25s - 436.91s] | SPEAKER_11   | Après quatre jours de réflexion, le Hamas a dit oui au plan américain. Un oui avec des conditions.
+[436.91s - 443.05s] | SPEAKER_06   | « Si nous libérons tous les prisonniers, la guerre doit s'arrêter.
+[444.25s - 448.19s] | SPEAKER_06   | La deuxième condition, c'est que les Israéliens doivent se retirer de la bande de Gaza.
+[450.59s - 459.47s] | SPEAKER_06   | La troisième condition, autoriser l'aide humanitaire pour les habitants de Gaza. »
+[459.47s - 462.99s] | SPEAKER_11   | Le président américain a salué ce pas historique et pour la première fois,
+[462.99s - 466.51s] | SPEAKER_11   | il a appelé son allié israélien à un cessez-le-feu immédiat.
+[466.51s - 473.41s] | SPEAKER_13   | Israël doit immédiatement cesser les bombardements sur Gaza afin que nous puissions libérer les otages rapidement et en toute sécurité.
+[474.05s - 478.73s] | SPEAKER_11   | La libération des 22 otages israéliens encore vivants pourrait avoir lieu dans les prochains jours.
+[478.99s - 486.51s] | SPEAKER_11   | En revanche, le Hamas demande un délai pour retrouver les 25 corps ensovelis sous les décombres des immeubles bombardés.
+[487.23s - 492.95s] | SPEAKER_11   | Si l'accord se concrétise, ce serait une victoire diplomatique pour Donald Trump et les parrains des négociations.
+[492.95s - 496.81s] | SPEAKER_13   | « Je tiens à remercier les pays qui m'ont aidé à parvenir à cet accord.
+[497.19s - 500.65s] | SPEAKER_13   | Le Qatar, la Turquie, l'Arabie Saoudite, l'Egypte, la Jordanie.
+[500.91s - 505.73s] | SPEAKER_13   | Tout le monde est uni par la même volonté d'en finir avec cette guerre et instaurer la paix au Moyen-Orient.
+[506.17s - 507.63s] | SPEAKER_13   | Nous sommes très proches de le réaliser.
+[508.01s - 512.83s] | SPEAKER_13   | Merci à tous et tout le monde sera traité de manière équitable. »
+[512.83s - 516.05s] | SPEAKER_11   | Mais il reste plusieurs points de désaccord et non des moindres.
+[516.39s - 522.15s] | SPEAKER_11   | Le Hamas refuse catégoriquement que la future administration de Gaza soit confiée à des Occidentaux.
+[522.15s - 528.59s] | SPEAKER_06   | Nous n'accepterons jamais qu'un non-palestinien contrôle les Palestiniens.
+[530.21s - 534.85s] | SPEAKER_06   | Le Hamas n'est pas le seul à le dire. L'autorité palestinienne aussi est de cet avis.
+[536.13s - 541.03s] | SPEAKER_06   | On ne peut pas nous imposer un Tony Blair, par exemple, comme gouverneur de Gaza.
+[543.59s - 545.89s] | SPEAKER_11   | L'autre point de désaccord est militaire.
+[546.41s - 551.01s] | SPEAKER_11   | Le Hamas refuse de déposer les armes avant le retrait des troupes israéliennes de Gaza.
+[552.15s - 559.15s] | SPEAKER_06   | Nous le disons depuis le début, nous n'avons plus besoin d'armes s'il n'y a plus d'occupation.
+[559.75s - 566.09s] | SPEAKER_11   | Selon la presse israélienne, l'armée a cessé son avancée dans Gaza, se concentrant sur des actions d'autodéfense.
+[568.13s - 571.45s] | SPEAKER_09   | Et nous sommes toujours en direct de Jérusalem avec vous David Sprescher.
+[571.61s - 579.39s] | SPEAKER_09   | Qui vous inquiète le plus aujourd'hui ? C'est le Hamas ou Benyamin Netanyahou pour la poursuite des négociations ?
+[579.39s - 587.35s] | SPEAKER_01   | D'abord et avant tout, bien évidemment, le Hamas, c'est un mouvement terroriste et c'est ce mouvement qui détient toujours nos otages à Gaza.
+[587.91s - 592.03s] | SPEAKER_01   | Et donc la responsabilité principale incombe bien évidemment au Hamas.
+[592.73s - 598.03s] | SPEAKER_01   | J'espère simplement maintenant que le gouvernement israélien se dirigera vraiment vers des négociations,
+[598.43s - 603.43s] | SPEAKER_01   | de manière d'une part à avoir la libération de nos otages et d'autre part également à mettre fin aux hostilités.
+[604.11s - 610.23s] | SPEAKER_09   | David Rigoulet-Rose, une délégation américaine est donc en partance ou est arrivée au Caire.
+[610.33s - 614.03s] | SPEAKER_09   | Des négociations indirectes vont commencer demain dimanche.
+[614.59s - 618.37s] | SPEAKER_09   | Comment vous voyez la suite ? Est-ce que le Hamas peut vraiment se passer des otages ?
+[618.37s - 621.51s] | SPEAKER_09   | C'est son seul moyen de pression ?
+[621.51s - 626.91s] | SPEAKER_14   | Il a demandé des garanties en réalité, effectivement, parce qu'il sait que là, il est à la croisée des chemins.
+[627.17s - 632.07s] | SPEAKER_14   | Donc il n'a pas de choix. La question de la libération des otages est un point essentiel.
+[632.07s - 644.89s] | SPEAKER_14   | Et donc la contrepartie attendue, évidemment, c'est des engagements, des garanties des médiateurs, mais surtout de Donald Trump, d'un retrait effectif de l'armée israélienne, avant même d'envisager un quelconque désarmement.
+[644.89s - 652.09s] | SPEAKER_14   | Et donc c'est ce qui fait l'objet de négociations très soutenues, au dire même du président américain,
+[652.45s - 657.45s] | SPEAKER_14   | qui parle de détails non encore réglés, mais qui font l'objet de négociations justement étroites.
+[657.89s - 665.67s] | SPEAKER_14   | D'où l'envoi évidemment de Steve Whitcoff et de Jared Kushner sur place pour accélérer le calendrier
+[665.67s - 672.01s] | SPEAKER_14   | et faire qu'il n'y ait pas de retour en arrière et que les deux parties qui ont accepté le principe du plan
+[672.01s - 676.01s] | SPEAKER_14   | dans ces grandes lignes, respectent effectivement ce qui a été annoncé.
+[676.85s - 679.71s] | SPEAKER_14   | Et de ce point de vue-là, Donald Trump a fait savoir notamment au Hamas
+[679.71s - 685.25s] | SPEAKER_14   | qu'il ne tolérerait pas de retard, sous-entendu notamment dans la libération des otages.
+[685.69s - 686.85s] | SPEAKER_14   | Donc c'est une pression supplémentaire.
+[686.95s - 688.73s] | SPEAKER_14   | Mais elle existe aussi sur le gouvernement israélien,
+[689.19s - 694.27s] | SPEAKER_14   | qui ne peut pas se permettre de relancer des opérations de sa propre initiative
+[694.27s - 700.41s] | SPEAKER_14   | au risque de passer pour celui justement qui empêche la résolution du conflit.
+[700.41s - 707.41s] | SPEAKER_09   | – David Sprescher, est-ce que les familles des otages peuvent, vont faire pression pour que ça aboutisse ?
+[707.41s - 713.11s] | SPEAKER_01   | – Bien évidemment, et de toutes les manières, il y a des manifestations qui ont encore lieu,
+[713.25s - 717.19s] | SPEAKER_01   | comme une très très grande manifestation avec des dizaines de milliers de personnes
+[717.19s - 719.73s] | SPEAKER_01   | qui est prévue encore ce soir dans les rues de Tel Aviv,
+[720.17s - 725.07s] | SPEAKER_01   | et également d'autres manifestations dans le monde entier, je pense aux capitales européennes,
+[725.13s - 728.61s] | SPEAKER_01   | je pense par exemple même à Bruxelles, où une grande manifestation aura lieu le 12 octobre.
+[728.61s - 740.73s] | SPEAKER_09   | Voilà la pression populaire. David Rigoleros qui pour gérer Gaza, c'était un petit peu tôt, mais ça nous rappelle l'importance de la pression des pays arabes, mais aussi turcs. Je pense à l'Egypte et l'Arabie saoudite évidemment.
+[740.73s - 746.67s] | SPEAKER_14   | – Oui, c'est un autre point central, effectivement, qui a été évoqué par Moussa Boumarzouk,
+[747.07s - 754.55s] | SPEAKER_14   | c'est l'angle mort du plan Trump, c'est l'absence de représentation palestinienne,
+[754.73s - 761.73s] | SPEAKER_14   | même s'il est prévu un comité de gestion d'une quinzaine de technocrates palestiniens,
+[761.83s - 765.27s] | SPEAKER_14   | mais qui serait sous l'autorité d'un conseil de gestion dirigé par Tony Blair,
+[765.27s - 771.69s] | SPEAKER_14   | et lui-même supervisé par un conseil de gouvernance présidé par le président Donald Trump.
+[771.75s - 779.75s] | SPEAKER_14   | Donc avec un système emboîté et évidemment une supervision directe du président américain et de ceux qu'il a choisis.
+[780.69s - 788.51s] | SPEAKER_14   | Mais l'enjeu, c'est la gouvernance immédiate parce qu'évidemment, à terme, il y a l'idée d'un transfert, mais pas tout de suite.
+[789.15s - 793.51s] | SPEAKER_14   | C'est la question évidemment de cette représentation palestinienne qui pose problème.
+[793.97s - 800.69s] | SPEAKER_14   | Et c'est pour ça d'ailleurs que ce n'est pas anodin qu'Abu Marzouk ait dit que c'était aussi l'avis de l'autorité palestinienne
+[800.69s - 806.27s] | SPEAKER_14   | quand on sait que les deux mouvements sont quasiment des mouvements ennemis.
+[806.99s - 809.77s] | SPEAKER_14   | On voit à quel point cette question est importante.
+[810.47s - 813.13s] | SPEAKER_14   | Mais dans le plan, de toute façon, c'est ce qui a été prévu.
+[813.69s - 818.47s] | SPEAKER_14   | C'est qu'il y ait une structure ad hoc pour administrer avec des compétences élargies
+[818.47s - 822.99s] | SPEAKER_14   | dans un premier temps et permettre l'arrivée d'une force internationale
+[822.99s - 825.53s] | SPEAKER_14   | avec des contributions certainement de pays arabes.
+[825.79s - 828.01s] | SPEAKER_09   | Et c'est ça l'enjeu à moyen terme.
+[828.49s - 830.25s] | SPEAKER_09   | Effectivement, beaucoup de questions encore en suspens.
+[830.25s - 833.29s] | SPEAKER_09   | Merci à vous deux d'avoir accepté notre invitation.
+[833.53s - 836.05s] | SPEAKER_09   | Et nous allons poursuivre avec vous, Dimitri Krier,
+[836.41s - 838.27s] | SPEAKER_09   | puisque vous avez réussi l'impossible,
+[838.39s - 841.13s] | SPEAKER_09   | c'est-à-dire faire dialoguer une jeune Gazaoui avec une jeune Israélienne,
+[841.43s - 842.09s] | SPEAKER_09   | Tala Michel.
+[842.33s - 844.63s] | SPEAKER_09   | Elles vivaient à quelques dizaines de kilomètres seulement l'une de l'autre,
+[845.29s - 847.37s] | SPEAKER_09   | mais elles ne se parlaient pas, évidemment.
+[848.11s - 850.35s] | SPEAKER_09   | Il en résulte donc une relation épistolaire, un livre,
+[850.51s - 852.35s] | SPEAKER_09   | Nos cœurs inversibles, paru chez Flammarion.
+[852.93s - 854.57s] | SPEAKER_09   | Est-ce que vous les avez eues depuis cette annonce ?
+[854.57s - 856.49s] | SPEAKER_09   | Est-ce qu'elles reprennent espoir ?
+[856.49s - 858.11s] | SPEAKER_03   | Elles ont un petit peu d'espoir, évidemment.
+[858.11s - 862.45s] | SPEAKER_03   | Elles ont suivi toutes ces annonces-là des derniers jours, mais elles restent quand même très méfiantes,
+[862.59s - 866.97s] | SPEAKER_03   | puisqu'elles savent que Donald Trump avait déjà annoncé un plan de paix au mois de janvier,
+[867.39s - 871.55s] | SPEAKER_03   | que la première phase d'un cessez-le-feu avait été enclenchée, mais il n'y avait pas eu de deuxième phase.
+[871.65s - 874.81s] | SPEAKER_03   | L'armée israélienne avait bombardé, avait rompu le cessez-le-feu au mois de mars,
+[874.85s - 879.95s] | SPEAKER_03   | et ça avait mené à une catastrophe humanitaire, avec une famine, comme nous avait dit l'ONU.
+[880.25s - 883.75s] | SPEAKER_03   | Donc elles sont très méfiantes. Elles ne s'attendent pas à une paix dès demain.
+[884.01s - 887.19s] | SPEAKER_09   | Comment vous les avez convaincues ? D'ailleurs, elle l'explique dans le livre, finalement.
+[887.19s - 893.41s] | SPEAKER_09   | Elles ne voulaient même pas trop en parler à leurs proches parce que, comme le dit Tala, à Gaza, on est élevé pour vous haïr.
+[893.77s - 895.23s] | SPEAKER_09   | Et pourtant, elles sont acceptées.
+[895.61s - 901.37s] | SPEAKER_03   | Elles ont accepté. Michel a accepté assez rapidement puisqu'elle habitait dans la ville israélienne la plus proche de Gaza.
+[901.99s - 903.57s] | SPEAKER_03   | Et elle n'avait jamais parlé à quelqu'un de Gaza.
+[903.75s - 908.43s] | SPEAKER_03   | Donc, elle souhaitait vraiment connaître leur vie, leur histoire, notamment depuis le 7 octobre.
+[908.91s - 914.85s] | SPEAKER_03   | Et Tala, effectivement, elle a pris quelques jours, quelques heures de réflexion quand même pour prendre la vie de ses proches, de sa famille.
+[914.85s - 920.57s] | SPEAKER_03   | et son père qui a toujours favorisé le dialogue, qui avait déjà rencontré des Israéliens dans son histoire,
+[920.91s - 921.97s] | SPEAKER_03   | l'a finalement convaincue.
+[922.37s - 925.99s] | SPEAKER_09   | Et elles se sont rencontrées pour la première fois, alors c'est assez incroyable, en fait à Paris.
+[927.07s - 934.63s] | SPEAKER_03   | Effectivement, Tala a pu sortir de Gaza à la fin du mois d'août puisqu'elle a obtenu une bourse dans une université en Irlande.
+[934.89s - 939.39s] | SPEAKER_03   | Et elles sont venues toutes les deux à Paris pour la promotion de ce livre, Nos cœurs invincibles.
+[939.43s - 941.73s] | SPEAKER_03   | Et elles se sont rencontrées lundi soir pour la première fois.
+[941.73s - 945.87s] | SPEAKER_03   | Elles se sont très bien entendues et elles ont poursuivi le dialogue, mais dans la vraie vie cette fois-ci.
+[946.17s - 949.13s] | SPEAKER_09   | Et ce qui est vraiment très touchant, c'est qu'effectivement, on sent la méfiance,
+[949.21s - 951.89s] | SPEAKER_09   | puis après l'amitié qui se crée au fil des lettres.
+[951.97s - 953.23s] | SPEAKER_09   | Et puis c'est un journal de bord aussi.
+[953.89s - 957.65s] | SPEAKER_03   | Absolument, absolument. C'est vraiment une vitrine de cette guerre.
+[957.65s - 961.93s] | SPEAKER_03   | Elles racontent toutes les deux, du côté israélien, du côté palestinien à Gaza,
+[962.35s - 966.29s] | SPEAKER_03   | la vie sous les bombes, le 7 octobre, la famine à Gaza.
+[966.43s - 968.43s] | SPEAKER_03   | Tout ce qui s'est passé en fait dans cette guerre, elles en discutent.
+[968.43s - 978.23s] | SPEAKER_03   | Elles racontent leur quotidien. C'est vraiment un document presque historique qu'on pourrait relire même d'ici plusieurs années, puisqu'elles témoignent directement de cette guerre.
+[978.45s - 982.65s] | SPEAKER_09   | Et pourquoi le choix de la lettre qui est un petit peu surannée, je vais dire ?
+[982.65s - 987.09s] | SPEAKER_03   | Déjà parce que par les réseaux sociaux, par les téléphones, il y a quand même des contrôles dans la région.
+[987.41s - 990.13s] | SPEAKER_03   | Donc ça pouvait être un peu dangereux pour elles.
+[990.57s - 995.05s] | SPEAKER_03   | Et puisqu'on avait besoin d'une forme écrite aux nouvelles OPS et ensuite pour en faire un livre.
+[995.47s - 996.85s] | SPEAKER_03   | Donc je leur ai proposé cette idée de lettre.
+[996.99s - 1003.47s] | SPEAKER_03   | Ça permet aussi de leur laisser le temps de réfléchir, d'analyser et puis d'écrire aussi, bien sûr, sur ce qu'elles voulaient dire.
+[1003.67s - 1009.65s] | SPEAKER_09   | Et ce livre, c'est un peu l'espoir, effectivement, même beaucoup l'espoir que les deux peuples puissent se retrouver.
+[1009.87s - 1011.11s] | SPEAKER_09   | C'est ce qu'elles ont fait, en fait.
+[1011.79s - 1017.61s] | SPEAKER_03   | Elles l'ont réussi. Elles ont commencé leur dialogue en toutes les deux imposant un peu leurs conditions.
+[1017.61s - 1019.53s] | SPEAKER_03   | Elles voulaient que l'une et l'autre condamnent certaines choses.
+[1020.29s - 1023.57s] | SPEAKER_03   | Tala, à Gaza, voulait que Michel condamne ce qui se passait à Gaza.
+[1023.57s - 1026.43s] | SPEAKER_03   | Et Michel voulait que Tala condamne ce qui s'était passé le 7 octobre.
+[1027.13s - 1031.89s] | SPEAKER_03   | Et finalement, une fois les condamnations faites, le dialogue s'est poursuivi.
+[1032.23s - 1035.79s] | SPEAKER_03   | Et il a duré pendant un an et demi, de mars 2024 à juillet 2025.
+[1036.45s - 1040.57s] | SPEAKER_03   | Donc si elles l'ont réussi, elles imaginent que d'autres puissent également le faire.
+[1040.89s - 1047.11s] | SPEAKER_09   | Et Michel explique aussi que l'information n'est pas exactement la bonne, même en Israël.
+[1047.35s - 1052.83s] | SPEAKER_03   | Absolument. En Israël, à la télévision, il n'y a pas de photos des enfants de Gaza qui meurent sous les bombes.
+[1052.83s - 1055.69s] | SPEAKER_03   | il n'y a pas eu des images de la famine, on dit que c'est un mensonge.
+[1056.15s - 1060.85s] | SPEAKER_03   | Donc les lettres de Tala lui ont aussi permis d'avoir directement des informations
+[1060.85s - 1062.05s] | SPEAKER_03   | sur ce qui se passait sur place.
+[1062.55s - 1065.91s] | SPEAKER_03   | Et pareil pour Tala, évidemment, qui n'avait pas entendu toutes ces histoires
+[1065.91s - 1068.83s] | SPEAKER_03   | également du 7 octobre 2023 et qui n'avait pas d'informations directes
+[1068.83s - 1070.79s] | SPEAKER_03   | aussi sur les otages qui étaient encore présents à Gaza.
+[1070.95s - 1073.99s] | SPEAKER_03   | Donc les lettres de l'une et l'autre leur ont permis aussi de s'informer
+[1073.99s - 1075.59s] | SPEAKER_03   | et d'en apprendre l'une sur l'autre.
+[1075.59s - 1077.61s] | SPEAKER_09   | Et c'est un témoignage extrêmement touchant.
+[1077.73s - 1079.77s] | SPEAKER_09   | Merci Dimitri Crier d'avoir accepté notre invitation.
+[1079.95s - 1080.23s] | SPEAKER_09   | Merci.
+[1080.37s - 1082.63s] | SPEAKER_09   | Le Coeur Invincible, c'est paru chez Flammarion.
+[1082.83s - 1086.85s] | SPEAKER_09   | Un train ukrainien en feu après une attaque de drone russe.
+[1086.91s - 1089.61s] | SPEAKER_09   | Ces images ont été postées par la présidence ukrainienne.
+[1089.97s - 1091.57s] | SPEAKER_09   | Ça s'est passé dans la région de Soumy.
+[1091.73s - 1093.61s] | SPEAKER_09   | Au moins 30 personnes ont été blessées.
+[1094.11s - 1097.59s] | SPEAKER_09   | Volodymyr Zelensky dénonce un acte de barbare.
+[1098.72s - 1101.26s] | SPEAKER_09   | Ce triple féminicide avait choqué l'Argentine.
+[1101.46s - 1104.48s] | SPEAKER_09   | Trois jeunes filles avaient été torturées et tuées en direct.
+[1104.92s - 1106.92s] | SPEAKER_09   | Des assassinats liés au narcotrafic.
+[1106.92s - 1110.44s] | SPEAKER_09   | Une semaine après les faits, le commanditaire présumé a été arrêté.
+[1110.44s - 1114.96s] | SPEAKER_09   | sont au profil avec Philippine de Clermont-Tonnerre.
+[1114.96s - 1119.90s] | SPEAKER_08   | Le visage toujours impassible, Tony Valverde, dit petit J,
+[1120.36s - 1122.84s] | SPEAKER_08   | est arrivé vendredi dans cette prison péruvienne.
+[1123.84s - 1126.72s] | SPEAKER_00   | Le placement en détention de la personne recherchée est ordonné
+[1126.72s - 1129.98s] | SPEAKER_00   | pour une durée maximale de 9 mois, conformément au principe
+[1129.98s - 1132.38s] | SPEAKER_00   | de réciprocité avec la République argentine.
+[1133.06s - 1137.88s] | SPEAKER_08   | Le Péruvien y restera jusqu'à sa possible extradition vers l'Argentine.
+[1137.88s - 1144.22s] | SPEAKER_08   | Il est suspecté d'avoir organisé la torture puis le meurtre de ces trois jeunes femmes.
+[1144.82s - 1150.48s] | SPEAKER_08   | Un supplice retransmis en direct et vu par 45 membres d'un compte fermé de réseaux sociaux.
+[1151.08s - 1158.14s] | SPEAKER_08   | Le 24 septembre, les corps mutilés des victimes sont retrouvés enterrés près de cette maison dans la banlieue de Buenos Aires.
+[1158.82s - 1161.02s] | SPEAKER_08   | Une vague d'émotions s'empare alors du pays.
+[1161.72s - 1165.96s] | SPEAKER_08   | Morena Verdi et Brenda del Castillo, deux cousines âgées de 20 ans,
+[1165.96s - 1173.40s] | SPEAKER_08   | ainsi que Lara Morena Guterres, âgée de 15 ans, vivait dans un quartier défavorisé de la capitale argentine.
+[1174.16s - 1178.42s] | SPEAKER_08   | Toutes trois étaient, selon leur famille, contraintes de se prostituer pour vivre.
+[1179.90s - 1186.16s] | SPEAKER_08   | Mardi dernier, Tony Valverde est finalement arrêté au sud de Lima, dans un camion transportant du poisson.
+[1186.96s - 1190.74s] | SPEAKER_08   | Âgé de 20 ans, le Péruvien est soupçonné d'être un narcotrafiquant.
+[1191.38s - 1194.84s] | SPEAKER_12   | Nous n'avons aucune information sur ses antécédents dans notre pays.
+[1194.84s - 1197.96s] | SPEAKER_12   | Nous savons seulement que son père a été assassiné en 2018.
+[1198.44s - 1205.14s] | SPEAKER_08   | Son complice présumé, l'argentin Mathias Osorio, est interpellé le même jour, puis expulsé dans son pays.
+[1205.88s - 1209.14s] | SPEAKER_08   | Neuf autres personnes ont également été arrêtées dans cette affaire.
+[1210.19s - 1218.11s] | SPEAKER_08   | Selon les premiers éléments de l'enquête, le sort subi par les trois victimes devait permettre au chef d'un groupe criminel d'intimider ses membres.
+[1218.11s - 1229.26s] | SPEAKER_09   | L'attention reste vive à Madagascar. Forces de sécurité et camions militaires ont sillonné les rues de la capitale alors que la mobilisation de la Gen Z ne faiblit pas.
+[1229.34s - 1233.48s] | SPEAKER_09   | Cela fait 10 jours maintenant, au moins 22 tués, des centaines de blessés selon l'ONU.
+[1233.88s - 1240.80s] | SPEAKER_09   | De jeunes militants et étudiants ont accepté de nous ouvrir leurs portes. Ils nous racontent leur quotidien. Reportage Gaël Borja.
+[1242.99s - 1250.05s] | SPEAKER_07   | Vu de haut, le célèbre campus de l'école supérieure polytechnique d'Antananarive ressemble à un établissement ordinaire et fonctionnel.
+[1250.59s - 1253.35s] | SPEAKER_07   | A hauteur d'homme, le tableau est beaucoup moins reluisant.
+[1253.87s - 1257.61s] | SPEAKER_07   | Fani Rtsou, très engagé dans le mouvement Gen Z, nous ouvre ses portes.
+[1258.21s - 1263.01s] | SPEAKER_05   | Voilà les toilettes. On vit avec ce qu'on a.
+[1263.71s - 1266.71s] | SPEAKER_07   | Dans ce bâtiment, deux salles de bain pour 70 personnes.
+[1268.67s - 1270.61s] | SPEAKER_04   | On doit attendre notre tour longtemps.
+[1271.75s - 1273.61s] | SPEAKER_04   | Notre chambre est juste à côté de la douche.
+[1274.53s - 1277.03s] | SPEAKER_04   | Mais parfois, on a l'impression que c'est nous qui galérons le plus.
+[1278.35s - 1279.73s] | SPEAKER_04   | Parfois, on n'arrive pas à se doucher.
+[1280.05s - 1284.37s] | SPEAKER_04   | « Concernant l'eau, il y a des moments où elle est coupée le matin.
+[1285.65s - 1290.03s] | SPEAKER_05   | Du coup, on remplit les bidons très tard le soir pour pouvoir se laver le matin. »
+[1290.03s - 1293.59s] | SPEAKER_07   | Insalubrité, vétusté, des infrastructures d'un autre âge,
+[1293.87s - 1297.67s] | SPEAKER_07   | auxquelles s'ajoutent des coupures d'eau et d'électricité jusqu'à 12 heures par jour.
+[1298.23s - 1302.01s] | SPEAKER_07   | Jean-Joseph vit dans cette chambre d'à peine 20 mètres carrés avec 5 autres étudiants.
+[1302.47s - 1305.99s] | SPEAKER_07   | En raison des coûts élevés, ils se sont cotisés pour l'achat de lits superposés.
+[1306.45s - 1309.13s] | SPEAKER_07   | Pour le dîner aussi, chacun met la même somme sur la table.
+[1309.55s - 1312.43s] | SPEAKER_07   | Avec 50 centimes ou 1 euro récoltés dans les bons jours,
+[1312.79s - 1316.11s] | SPEAKER_07   | ils peuvent cuisiner pour 6 personnes grâce à ce réchaud électrique.
+[1318.13s - 1320.23s] | SPEAKER_06   | Quand il n'y a pas de courant, tu ne peux pas cuisiner.
+[1321.17s - 1325.01s] | SPEAKER_06   | Quand il y a une coupure, tu dois racheter du charbon et ça devient une grosse dépense pour nous.
+[1325.65s - 1327.73s] | SPEAKER_06   | Donc quand il y a une coupure, on ne mange pas.
+[1327.73s - 1331.63s] | SPEAKER_06   | On a faim mais on tient le coup. C'est à cause de ça qu'on fait la grève.
+[1332.65s - 1335.59s] | SPEAKER_07   | Sarik a aussi suivi le mouvement Gen Z depuis le début.
+[1336.07s - 1339.03s] | SPEAKER_07   | Pour elle, si le campus est dans cet état, c'est volontaire.
+[1339.13s - 1342.93s] | SPEAKER_10   | C'est de la corruption, je crois. Je suis désolée, je suis directe, mais c'est ça.
+[1342.93s - 1349.21s] | SPEAKER_10   | Ils détournent les fonds, ils obtiennent toutes les aides, ils détournent tout.
+[1349.77s - 1357.95s] | SPEAKER_10   | Et nous, on ne reçoit rien. Nous, on ne veut pas d'argent, on veut juste être en paix, en fait, avec le courant et l'eau.
+[1358.35s - 1361.73s] | SPEAKER_07   | Sarika et ses amis ont réuni 50 centimes d'euros pour le dîner.
+[1362.21s - 1365.43s] | SPEAKER_07   | De quoi accompagner le riz d'une sauce tomate et de feuilles de patates douces.
+[1365.43s - 1369.55s] | SPEAKER_10   | Ce qui compte, c'est juste manger, pas avoir faim et juste être là.
+[1370.89s - 1375.05s] | SPEAKER_07   | Fanirtsoua, Jean-Joseph ou Sarik, aucun d'eux ne mangera de viande ce jour-là.
+[1375.47s - 1377.19s] | SPEAKER_07   | Luxe qu'ils ne retrouvent que chez leurs parents.
+[1377.67s - 1380.47s] | SPEAKER_07   | Un vide qui ne fait que renforcer leur détermination.
+[1382.74s - 1384.74s] | SPEAKER_07   | La chaîne 7, on en reparle dans quelques minutes.

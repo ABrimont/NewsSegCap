@@ -1,0 +1,323 @@
+INTERVALLE           | LOCUTEUR     | TEXTE
+----------------------------------------------------------------------------------------------------
+[000.00s - 003.32s] | SPEAKER_11   | Le grand rendez-vous d'info, le 64 minutes sur TV5MONDE.
+[003.94s - 009.44s] | SPEAKER_11   | Au sommaire, les Jeux Paralympiques de Paris 2024, J-5, avant le coup d'envoi de la compétition.
+[009.58s - 015.66s] | SPEAKER_11   | Plus de 4000 athlètes sont attendus dans la capitale française, avec plus de 500 épreuves sportives au programme.
+[016.16s - 021.70s] | SPEAKER_11   | Alors les spectateurs seront-ils au rendez-vous ? L'engouement sera-t-il le même que pour les Jeux Olympiques ?
+[021.70s - 023.44s] | SPEAKER_11   | Décryptage dans notre grand angle.
+[024.16s - 026.10s] | SPEAKER_11   | Et puis à suivre, l'invité de Patrick Simonin.
+[026.10s - 028.20s] | SPEAKER_11   | Il reçoit aujourd'hui l'écrivain Bernard Minier.
+[028.40s - 030.32s] | SPEAKER_11   | Interview à découvrir dans 50 minutes.
+[030.48s - 032.42s] | SPEAKER_11   | Mais d'abord, les principaux titres de l'actualité.
+[033.86s - 044.73s] | SPEAKER_11   | Fin de la Convention démocrate aux Etats-Unis.
+[044.91s - 052.45s] | SPEAKER_11   | Dans une ambiance électrique, Kamala Harris a officiellement accepté d'être la candidate du parti à la présidentielle du 5 novembre.
+[052.95s - 057.99s] | SPEAKER_11   | Elle promet, si elle l'emporte face à Donald Trump, d'être la présidente de tous les Américains.
+[058.79s - 061.61s] | SPEAKER_11   | C'est une première. Le Premier ministre indien est à Kiev.
+[061.61s - 067.95s] | SPEAKER_11   | Il a rencontré le président Volodymyr Zelensky. Narendra Modi se dit résolument favorable à la paix.
+[068.43s - 073.01s] | SPEAKER_11   | Son objectif, parvenir à un règlement pacifique de l'invasion russe en Ukraine.
+[074.03s - 083.11s] | SPEAKER_11   | Et puis nous parlerons politique. En France et en Belgique, deux pays européens en pleine consultation pour tenter de mettre sur pied leur nouveau gouvernement respectif.
+[083.59s - 087.11s] | SPEAKER_11   | Le politologue belge Pascal Delwitt sera en direct avec nous.
+[087.11s - 099.08s] | SPEAKER_11   | Elle promet d'être la présidente de tous les Américains. Kamala Harris a officiellement accepté l'investiture démocrate à la présidentielle du 5 novembre.
+[099.52s - 106.38s] | SPEAKER_11   | C'était hier soir à Chicago, au terme de la convention du parti. Convention organisée dans une ambiance survoltée. Luc Hortel.
+[109.56s - 120.46s] | SPEAKER_15   | Le ticket démocrate est enfin validé. Au terme de cinq jours de show, Kamala Harris a officiellement accepté l'investiture de son parti pour l'élection présidentielle.
+[120.46s - 128.63s] | SPEAKER_05   | Je serai une présidente qui nous unit autour de nos plus grandes ambitions.
+[129.47s - 138.73s] | SPEAKER_05   | Une présidente qui dirige et écoute, qui est réaliste, pragmatique et pleine de bon sens,
+[140.23s - 143.91s] | SPEAKER_05   | et qui se bat toujours pour le peuple américain.
+[144.69s - 150.81s] | SPEAKER_15   | Dans un discours souvent solennel, Kamala Harris n'a pas hésité à prendre des accents patriotiques.
+[152.35s - 163.71s] | SPEAKER_05   | Avec cette élection, notre nation a une occasion précieuse et fugace de dépasser l'amertume, le cynisme et les batailles du passé qui ont semé la discorde.
+[164.39s - 173.55s] | SPEAKER_05   | Une chance de tracer un nouveau chemin vers l'avenir, non pas en tant que membre d'un parti ou d'une faction, mais en tant qu'Américain.
+[174.27s - 177.31s] | SPEAKER_15   | Parmi les promesses formulées par l'ancienne procureure de Californie,
+[177.57s - 182.17s] | SPEAKER_15   | la réforme du système d'immigration, la garantie du droit à l'avortement dans tout le pays
+[182.17s - 185.91s] | SPEAKER_15   | ou encore une économie qui permettrait à chacun de réussir,
+[186.57s - 189.13s] | SPEAKER_15   | pour certains démocrates, c'est un moment particulier.
+[190.99s - 195.45s] | SPEAKER_08   | Nous venons d'entrer dans l'histoire en désignant la première femme de couleur d'un grand parti
+[195.45s - 197.95s] | SPEAKER_08   | comme candidate à la présidence.
+[198.51s - 201.49s] | SPEAKER_08   | Maintenant, nous allons entrer dans l'histoire une deuxième fois en les lisant
+[201.49s - 203.65s] | SPEAKER_08   | Et très bientôt, elle sera Madame la Présidente.
+[205.81s - 214.54s] | SPEAKER_15   | À 73 jours du scrutin qui l'opposera à Donald Trump, les sondages donnent à Kamala Harris une légère avance dans les intentions de vote au niveau national.
+[216.52s - 220.36s] | SPEAKER_11   | Et nous sommes à présent en direct de Chicago avec Elisabeth Guedel.
+[220.70s - 223.80s] | SPEAKER_11   | Elisabeth, vous avez suivi cette convention démocrate.
+[223.88s - 229.88s] | SPEAKER_11   | Kamala Harris a montré qu'elle était prête à diriger en abordant également les questions de politique étrangère.
+[231.72s - 235.00s] | SPEAKER_04   | C'était important qu'elle précise ses positions sur l'international.
+[235.78s - 239.78s] | SPEAKER_04   | Elle ne l'avait pas fait depuis qu'elle a remplacé Joe Biden dans la course à la Maison-Blanche.
+[239.92s - 244.70s] | SPEAKER_04   | Alors sur l'Ukraine, sans surprise, elle a confirmé le soutien à Kiev des États-Unis,
+[244.82s - 250.44s] | SPEAKER_04   | leur engagement au sein de l'OTAN, la même politique que celle de Joe Biden, sur le Proche-Orient.
+[251.20s - 256.18s] | SPEAKER_04   | C'était important puisqu'il y a eu beaucoup de manifestations pro-palestiniennes à Chicago.
+[256.18s - 258.86s] | SPEAKER_04   | En tout cas, elles mettent la pression sur Washington depuis des mois.
+[258.86s - 272.62s] | SPEAKER_04   | Elle a confirmé le soutien aux côtés d'Israël, mais elle a aussi reconnu les souffrances à Gaza et le droit à l'autodétermination pour le peuple palestinien, le droit à être libre.
+[272.72s - 275.52s] | SPEAKER_04   | Et là, c'est une position plus équilibrée que celle de Joe Biden.
+[275.72s - 285.22s] | SPEAKER_04   | Et puis, attaque ciblant directement Donald Trump, elle a dit que si elle était présidente, elle ne se ferait pas ami-ami avec les tyrans et les dictateurs.
+[285.22s - 294.90s] | SPEAKER_04   | Allusion aux relations de l'ancien président républicain avec le président russe Vladimir Poutine et puis le dirigeant nord-coréen Kim Jong-un.
+[295.50s - 301.48s] | SPEAKER_11   | Alors on a vu Elisabeth beaucoup de ferveur pendant ces quatre jours mais il reste, il faut le rappeler, deux mois et demi de campagne.
+[301.96s - 306.32s] | SPEAKER_11   | Et maintenant, il va bien falloir transformer cet enthousiasme en vote dans les urnes.
+[308.26s - 314.04s] | SPEAKER_04   | Oui, Kamala Harris le sait. Même si les sondages lui sont favorables, rien n'est gagné.
+[314.22s - 319.60s] | SPEAKER_04   | Il faut aller chercher les voix des électeurs indécis, déjà les inciter à aller voter.
+[320.08s - 324.74s] | SPEAKER_04   | Les sondages nationaux lui la donnent légèrement en tête devant Donald Trump.
+[324.74s - 329.12s] | SPEAKER_04   | Mais dans les États-clés, c'est là où tout va se jouer. Dans les swing states, ça reste très serré.
+[329.18s - 332.74s] | SPEAKER_04   | Donc elle va continuer à sillonner le pays pour aller à la rencontre des Américains,
+[333.38s - 337.00s] | SPEAKER_04   | puis se préparer au grand rendez-vous du 10 septembre à Philadelphie.
+[337.00s - 346.34s] | SPEAKER_04   | Ce sera le débat face à Donald Trump. Elle n'a pas fait de débat depuis 4 ans, Kamala Harris. Donald Trump, lui, il y a à peine 2 mois, il en faisait un.
+[346.48s - 354.68s] | SPEAKER_04   | On s'en souvient. Évidemment, c'était face à Joe Biden, un débat qui a bouleversé la campagne présidentielle et qui a amené le président américain à jeter l'éponge.
+[355.08s - 360.02s] | SPEAKER_11   | Merci beaucoup, Elisabeth Guedel, en direct de Chicago avec les images de Fanny Chauvin.
+[360.74s - 365.58s] | SPEAKER_11   | Kamala Harris qui pourrait bien à 59 ans devenir la première femme présidente des Etats-Unis.
+[366.14s - 369.82s] | SPEAKER_11   | Elle qui accumule les titres de pionnière depuis le début de sa carrière.
+[370.26s - 372.78s] | SPEAKER_11   | Son portrait est signé Antoine Delpierre.
+[372.78s - 375.40s] | SPEAKER_05   | We did it, we did it, Joe.
+[376.59s - 379.03s] | SPEAKER_00   | C'est le dernier plafond de verre qu'elle a brisé.
+[379.51s - 386.79s] | SPEAKER_00   | C'était en 2020 lorsqu'elle devenait la première femme vice-présidente des Etats-Unis après une longue série d'autres premières.
+[386.79s - 391.87s] | SPEAKER_00   | En 2003, elle était déjà la première femme à devenir procureure de San Francisco.
+[392.31s - 398.73s] | SPEAKER_00   | En 2017, elle était élue sénatrice de Californie, une autre première à ce poste pour une femme noire.
+[399.15s - 404.83s] | SPEAKER_00   | De cette époque reste sa réputation d'être dure, avec ce ton habilement ferme et incisif.
+[405.27s - 410.05s] | SPEAKER_00   | Joe Biden, un temps son rival dans la primaire démocrate il y a cinq ans, en fera l'expérience.
+[410.87s - 414.05s] | SPEAKER_00   | Pour ses amis et partisans réunis ces derniers jours à San Francisco,
+[414.05s - 422.69s] | SPEAKER_13   | ce parler vrai franc c'est sa marque de fabrique c'est une vraie personne avec de vrais amis de
+[422.69s - 427.43s] | SPEAKER_13   | vrais liens de vraies convictions et une vraie communauté elle n'a pas commencé la politique
+[427.43s - 432.81s] | SPEAKER_13   | pour devenir politicienne elle arrive aujourd'hui à cette nomination avec plus de 30 ans d'expérience
+[432.81s - 440.61s] | SPEAKER_00   | au service de la communauté la californie c'est là que kamala harris n'est en 1964 à
+[440.61s - 446.89s] | SPEAKER_00   | à Auckland. Son père, jamaïcain, économiste, et sa mère, indienne et oncologue, sont arrivés
+[446.89s - 452.07s] | SPEAKER_00   | tous deux aux États-Unis au début des années 60 pour y poursuivre leurs études. La démocrate
+[452.07s - 456.37s] | SPEAKER_00   | aime à rappeler que ses parents se sont connus lors d'une manifestation pour les droits civiques.
+[456.37s - 461.89s] | SPEAKER_00   | Elle a 7 ans lorsqu'ils divorcent. La jeune Kamala passera son adolescence au Québec,
+[461.89s - 466.81s] | SPEAKER_00   | où sa mère a trouvé un travail, et fréquentera cet établissement de Montréal, avant de
+[466.81s - 469.67s] | SPEAKER_00   | de revenir aux Etats-Unis pour étudier à Howard,
+[469.99s - 473.35s] | SPEAKER_00   | connue comme une université prestigieuse à majorité noire.
+[473.73s - 475.75s] | SPEAKER_00   | C'est là aussi qu'elle affine ses convictions,
+[476.27s - 477.95s] | SPEAKER_00   | qui feront d'elle, quelques années plus tard,
+[478.23s - 481.33s] | SPEAKER_00   | une fervente défenseuse du droit des Afro-Américains.
+[482.03s - 485.03s] | SPEAKER_14   | Elle trouve de la joie dans la poursuite de la justice.
+[485.91s - 488.47s] | SPEAKER_14   | Elle aime voir les gens réussir,
+[488.53s - 490.85s] | SPEAKER_14   | mais déteste qu'ils soient traités injustement.
+[491.31s - 493.73s] | SPEAKER_14   | Elle pense que ce travail nécessite d'être curieux,
+[493.73s - 496.11s] | SPEAKER_01   | de vouloir savoir comment les gens vont.
+[496.11s - 497.97s] | SPEAKER_14   | Son empathie est sa force.
+[500.87s - 506.25s] | SPEAKER_00   | Aussi à l'aise en basket qu'en tailleur, Kamala Harris entretient son image de femme accessible,
+[506.71s - 510.51s] | SPEAKER_00   | proche de cette Amérique de la classe moyenne qu'elle prétend incarner.
+[511.03s - 514.05s] | SPEAKER_00   | Une Amérique métisse, optimiste et décontractée,
+[514.53s - 519.21s] | SPEAKER_00   | résolument opposée au discours apocalyptique et décliniste du camp républicain.
+[520.94s - 525.42s] | SPEAKER_11   | Une visite historique à présent, celle du Premier ministre indien en Ukraine.
+[525.42s - 530.04s] | SPEAKER_11   | Narendra Modi est à Kiev. Il a été accueilli par le président Volodymyr Zelensky.
+[530.56s - 534.78s] | SPEAKER_11   | Un déplacement pour tenter de faire avancer l'épineux dossier de l'invasion russe.
+[534.90s - 537.06s] | SPEAKER_11   | Explication de Jullalane Larieux.
+[537.74s - 540.42s] | SPEAKER_02   | C'est une visite d'ores et déjà historique.
+[540.92s - 546.58s] | SPEAKER_02   | Le premier ministre indien Narendra Modi est à Kiev pour rencontrer le président Volodymyr Zelensky.
+[547.16s - 550.66s] | SPEAKER_02   | C'est la première fois qu'un chef de gouvernement indien se rend sur le sol ukrainien.
+[551.30s - 556.44s] | SPEAKER_02   | Depuis le début de la guerre, Narendra Modi évite de condamner officiellement les agissements de Moscou.
+[556.92s - 558.66s] | SPEAKER_02   | Il s'y était même rendu début juillet.
+[559.12s - 563.92s] | SPEAKER_02   | Une visite qualifiée de « coup dévastateur pour les efforts de paix » par Volodymyr Zelensky.
+[564.34s - 568.52s] | SPEAKER_02   | Le président ukrainien s'était agacé des longues embrassades entre les deux dirigeants.
+[569.10s - 572.46s] | SPEAKER_02   | Aujourd'hui, Narendra Modi a tenu à clarifier la situation.
+[573.61s - 578.51s] | SPEAKER_14   | Lorsque j'ai rencontré le président Poutine à Samarkand, je l'ai regardé dans les yeux devant les médias
+[578.51s - 581.07s] | SPEAKER_14   | et je lui ai dit que ce n'était pas le moment de faire la guerre.
+[581.67s - 584.13s] | SPEAKER_14   | Récemment, je me suis rendu en Russie pour une réunion.
+[584.67s - 588.63s] | SPEAKER_14   | Là aussi, je l'ai dit clairement, un problème ne se résout jamais sur le champ de bataille.
+[589.11s - 592.11s] | SPEAKER_14   | La voie de la solution passe par le dialogue, par la diplomatie
+[592.11s - 595.19s] | SPEAKER_14   | et nous devrions avancer dans cette direction sans perdre de temps.
+[596.26s - 599.94s] | SPEAKER_02   | Un accord de cesser le feu semble pourtant bien loin d'être ratifié.
+[600.46s - 602.94s] | SPEAKER_02   | Moscou a annoncé que des négociations n'étaient possibles
+[602.94s - 606.76s] | SPEAKER_02   | qu'à la condition que l'Ukraine cède définitivement les régions annexées.
+[606.76s - 611.04s] | SPEAKER_02   | L'offensive ukrainienne dans la région de Kursk a amenué les espoirs de paix.
+[612.17s - 617.67s] | SPEAKER_02   | Cependant, l'Inde semble avoir revu sa copie et se dit aujourd'hui prête à jouer les intermédiaires.
+[617.89s - 624.65s] | SPEAKER_14   | Si nous sommes restés avec une grande conviction à l'écart de la guerre, cela ne veut pas dire que nous étions indifférents.
+[625.17s - 628.57s] | SPEAKER_14   | Nous n'avons pas été neutres depuis le premier jour.
+[629.11s - 632.95s] | SPEAKER_14   | Nous avons pris parti et nous sommes résolument favorables à la paix.
+[633.55s - 638.81s] | SPEAKER_02   | Hautement symbolique, cette rencontre est un petit pas de plus dans la quête d'une paix durable entre Kiev et Moscou.
+[639.31s - 641.71s] | SPEAKER_02   | En parallèle, l'Inde n'est pas venue les mains vides.
+[642.11s - 647.39s] | SPEAKER_02   | Le pays a annoncé mettre en place un soutien humanitaire à l'Ukraine, une première depuis le début du conflit.
+[649.51s - 654.73s] | SPEAKER_11   | Et pendant ce temps, les forces ukrainiennes poursuivent leur offensive dans la région russe de Kursk,
+[654.77s - 657.95s] | SPEAKER_11   | une offensive dont le Kremlin cherche à minimiser la portée.
+[658.51s - 661.79s] | SPEAKER_11   | Et les autorités russes peuvent compter, vous allez le voir, sur certains artistes
+[661.79s - 666.59s] | SPEAKER_11   | pour rassurer la population et relayer la propagande officielle du cortège.
+[667.71s - 674.75s] | SPEAKER_15   | Sur la place rouge, chamanes s'agitent aux couleurs de la Russie, devant des milliers de personnes.
+[675.51s - 681.57s] | SPEAKER_15   | Le chanteur pro-Kremlin chante pour la victoire, objectif galvaniser le sentiment patriotique,
+[681.95s - 684.79s] | SPEAKER_15   | alors que l'incursion ukrainienne à Koursk se poursuit.
+[686.85s - 691.95s] | SPEAKER_03   | Il est certain que le concert d'aujourd'hui est un soutien non seulement pour les habitants de la région de Koursk,
+[691.95s - 694.13s] | SPEAKER_03   | mais aussi pour tous les habitants de notre pays.
+[694.75s - 697.81s] | SPEAKER_03   | Tout ce que fait Chaman, toutes ses actions, c'est pour le bien de la Russie.
+[698.21s - 704.63s] | SPEAKER_15   | Depuis plus de deux semaines, l'attaque surprise lancée par l'Ukraine dans la région de Kursk continue de progresser en territoire russe.
+[705.13s - 708.63s] | SPEAKER_15   | Jeudi, Vladimir Poutine a agité la menace d'une catastrophe nucléaire.
+[708.99s - 712.45s] | SPEAKER_15   | Il accuse l'Ukraine d'avoir essayé de frapper la centrale de Kursk.
+[713.57s - 717.11s] | SPEAKER_10   | L'ennemi a tenté de frapper la centrale nucléaire pendant la nuit,
+[717.71s - 720.77s] | SPEAKER_10   | a-t-on appris auprès de l'Agence internationale de l'énergie atomique.
+[720.77s - 725.57s] | SPEAKER_15   | Ils promettent d'envoyer des spécialistes et de venir eux-mêmes évaluer la situation.
+[725.93s - 729.09s] | SPEAKER_15   | L'Ukraine a réaffirmé sa capacité à rendre les coups.
+[729.17s - 733.11s] | SPEAKER_15   | Jeudi, les autorités russes ont annoncé qu'un ferry chargé de carburant
+[733.11s - 736.35s] | SPEAKER_15   | avait été frappé par un drone ukrainien au large de la Crimée.
+[737.30s - 741.80s] | SPEAKER_15   | Kiev dit aujourd'hui contrôler près de 1300 km2 de territoire russe à Kursk.
+[742.42s - 747.04s] | SPEAKER_15   | Des conquêtes qui pourraient être utilisées comme monnaie d'échange lors de futures négociations de paix.
+[747.64s - 750.80s] | SPEAKER_15   | Mais dans le Donbass, où l'armée russe gagne quotidiennement du terrain,
+[751.32s - 753.48s] | SPEAKER_15   | la question des pourparlers divise les Ukrainiens.
+[755.24s - 757.50s] | SPEAKER_07   | Je comprends les mères dont les enfants meurent.
+[758.30s - 762.00s] | SPEAKER_07   | Peut-être que pour empêcher mon fils de mourir, j'aurais accepté ces négociations.
+[762.46s - 766.68s] | SPEAKER_07   | Mais pourquoi alors tant de pertes, tant de morts et tant de sang ?
+[766.68s - 771.98s] | SPEAKER_07   | Pourquoi faire ? Pour finalement abandonner des territoires et s'asseoir à la table des négociations ?
+[771.98s - 774.70s] | SPEAKER_15   | Olena habite à moins de 10 km de la ligne de front.
+[775.30s - 778.70s] | SPEAKER_15   | Quelle que soit l'issue de la guerre, elle souhaiterait continuer à vivre ici.
+[781.02s - 784.28s] | SPEAKER_05   | Si ce village est pris par les Russes et qu'il y a des pourparlers de paix,
+[784.72s - 786.42s] | SPEAKER_05   | j'aimerais certainement rentrer chez moi.
+[786.92s - 790.18s] | SPEAKER_05   | Mais si ce village est détruit, il n'y aura nulle part où retourner.
+[790.76s - 793.68s] | SPEAKER_05   | Comme le montrent les pratiques sur le terrain, il n'y a plus de village, tout est démoli.
+[795.02s - 799.54s] | SPEAKER_15   | Pour se préparer à une contre-attaque russe, de nouvelles fortifications ont été érigées.
+[799.54s - 807.68s] | SPEAKER_15   | L'incursion à Kursk a permis à l'Ukraine d'enregistrer ses plus importants gains sur le champ de bataille depuis 2022, après des mois de recul.
+[809.32s - 815.82s] | SPEAKER_11   | Nouveau balai diplomatique au Caire, la capitale égyptienne accueille en ce moment des négociateurs israéliens.
+[816.36s - 821.08s] | SPEAKER_11   | Des discussions pour tenter d'obtenir une trêve dans la bande de Gaza et des libérations d'otages.
+[821.54s - 825.34s] | SPEAKER_11   | Ces pourparlers interviennent une semaine après ceux de Doha au Qatar.
+[825.34s - 832.12s] | SPEAKER_11   | Mais pour l'instant, les discussions bloquent autour de cette zone que l'on appelle le corridor de Philadelphie.
+[832.46s - 836.08s] | SPEAKER_11   | De quoi s'agit-il précisément ? On fait le point avec Séraphine Charpentier.
+[836.76s - 844.98s] | SPEAKER_10   | Ce n'est qu'un étroit ruban de terre et pourtant il est devenu le principal point d'achoppement dans les négociations pour une trêve à Gaza.
+[846.12s - 855.20s] | SPEAKER_10   | Situé à la frontière entre l'Egypte et la bande de Gaza, le couloir de Philadelphie ou couloir de Saladin s'étend sur 14 km de long.
+[855.20s - 857.52s] | SPEAKER_10   | une centaine de mètres de large.
+[858.58s - 861.46s] | SPEAKER_10   | Le chemin de patrouille est tracé par l'armée israélienne
+[861.46s - 865.00s] | SPEAKER_10   | après les accords de Camp David en 1978.
+[865.90s - 869.08s] | SPEAKER_10   | La triple poignée de main marque la fin d'un conflit
+[869.08s - 871.80s] | SPEAKER_10   | de plus de 30 années entre Israël et l'Égypte.
+[872.78s - 875.58s] | SPEAKER_10   | Le texte accorde à Israël le contrôle de ce bout de terre
+[875.58s - 878.38s] | SPEAKER_10   | situé le long de la frontière avec la bande de Gaza.
+[879.26s - 882.26s] | SPEAKER_10   | Clôture et fil barbelé y sont installés par l'État israélien.
+[882.68s - 885.24s] | SPEAKER_10   | Le principe du corridor est établi.
+[886.34s - 888.90s] | SPEAKER_10   | Tel Aviv contrôle la circulation des Palestiniens,
+[889.72s - 895.42s] | SPEAKER_10   | tente d'empêcher l'acheminement dans les tunnels d'armes et de matériaux entre l'enclave palestinienne et le Caire.
+[896.34s - 901.92s] | SPEAKER_10   | En 2005, Israël se retire de la bande de Gaza, le corridor devient une zone tampon,
+[902.62s - 905.16s] | SPEAKER_10   | son contrôle passe entièrement aux mains des Égyptiens.
+[905.58s - 912.98s] | SPEAKER_10   | 18 ans plus tard, le 7 octobre dernier, le Hamas, le mouvement islamiste palestinien qui contrôle la bande de Gaza,
+[912.98s - 919.24s] | SPEAKER_10   | lance une attaque sanglante contre Israël qui répond en coopération avec l'Egypte.
+[919.42s - 924.68s] | SPEAKER_10   | L'armée israélienne pénètre dans la zone tampon du corridor de Philadelphie et compte bien y rester.
+[925.52s - 931.24s] | SPEAKER_10   | Benyamin Netanyahou, le premier ministre israélien, exige de récupérer le contrôle exclusif du couloir.
+[931.86s - 937.08s] | SPEAKER_10   | Sans cette condition, il n'y aurait pas de trêve possible entre Israël et le Hamas.
+[938.88s - 941.08s] | SPEAKER_11   | Au Venezuela, coup dur pour l'opposition.
+[941.22s - 946.90s] | SPEAKER_11   | La Cour suprême valide la réélection contestée de Nicolas Maduro à la présidentielle du 28 juillet.
+[947.46s - 949.14s] | SPEAKER_11   | Cette décision n'est pas vraiment une surprise.
+[949.50s - 952.56s] | SPEAKER_11   | Beaucoup considèrent la juridiction comme inféodée au pouvoir.
+[953.22s - 959.14s] | SPEAKER_11   | L'Espagne réclame de son côté la publication de l'ensemble des procès verbaux des bureaux de vote.
+[959.14s - 966.72s] | SPEAKER_11   | Quant aux Etats-Unis et dix pays d'Amérique latine, sachez qu'ils rejettent toujours la validation de la victoire de Nicolas Maduro.
+[967.30s - 969.48s] | SPEAKER_11   | Place à présent à notre Une francophone.
+[975.08s - 977.86s] | SPEAKER_11   | C'est une rentrée très politique qui se prépare en France.
+[977.98s - 980.68s] | SPEAKER_11   | Le chef de l'État doit choisir son nouveau Premier ministre.
+[980.88s - 983.68s] | SPEAKER_11   | Cela fait presque deux mois que le gouvernement est démissionnaire.
+[984.12s - 987.18s] | SPEAKER_11   | Mais l'heure est pour l'instant aux consultations pour Emmanuel Macron.
+[987.60s - 990.18s] | SPEAKER_11   | Le récit de cette journée est signé Jules-Alain Larieuf.
+[991.38s - 994.82s] | SPEAKER_02   | C'est un emploi du temps de ministre qui attendait Emmanuel Macron.
+[995.38s - 998.24s] | SPEAKER_02   | Ce vendredi, c'était jour de consultation à l'Élysée.
+[998.82s - 1002.54s] | SPEAKER_02   | Un objectif, avancer sur la nomination du futur Premier ministre.
+[1003.18s - 1009.98s] | SPEAKER_02   | C'est le nouveau front populaire qui a ouvert le bal avec en chef de file Lucie Casté, sa candidate désignée pour Matignon.
+[1010.46s - 1012.84s] | SPEAKER_09   | Nous sommes venus proposer une solution de stabilité.
+[1013.66s - 1021.50s] | SPEAKER_09   | Nous avons fait le choix aujourd'hui d'être tous ensemble, les quatre chefs de parti, les représentants, les présidents de groupe à l'Assemblée et au Sénat.
+[1021.50s - 1027.80s] | SPEAKER_09   | Nous témoignons du fait que nous sommes soudés et que nous sommes fidèles au mandat qui nous a été donné.
+[1028.24s - 1029.22s] | SPEAKER_09   | par les électeurs.
+[1030.14s - 1032.80s] | SPEAKER_02   | À leur sortie, les cadres du nouveau Front populaire
+[1032.80s - 1036.04s] | SPEAKER_02   | semblaient satisfaits, évoquant des discussions constructives
+[1036.04s - 1036.78s] | SPEAKER_02   | avec le président.
+[1037.36s - 1041.14s] | SPEAKER_01   | Le président a reconnu très clairement que la stabilité
+[1041.14s - 1044.76s] | SPEAKER_01   | qu'il appelle de ses voeux ne signifie pas la continuité
+[1044.76s - 1048.98s] | SPEAKER_01   | de la politique qui a été jusqu'ici conduite par le chef de l'État lui-même.
+[1049.62s - 1051.10s] | SPEAKER_01   | Et c'est donc un signal important.
+[1051.68s - 1055.52s] | SPEAKER_02   | À l'heure du déjeuner, c'était au tour de l'ancienne majorité présidentielle
+[1055.52s - 1057.00s] | SPEAKER_02   | d'être conviée autour de la table.
+[1057.00s - 1060.30s] | SPEAKER_02   | L'arrivée des différents membres s'est faite en ordre dispersé.
+[1060.78s - 1065.42s] | SPEAKER_02   | Edouard Philippe, François Bayrou et le Premier ministre des missionnaires, Gabriel Attal.
+[1066.04s - 1071.00s] | SPEAKER_02   | Fin de l'entretien, tous affichent de larges sourires, mais aucun ne s'est arrêté pour parler aux journalistes.
+[1072.54s - 1079.36s] | SPEAKER_02   | Selon plusieurs participants, le président aurait reconnu que les résultats des législatives avaient envoyé un message d'alternance,
+[1079.74s - 1082.00s] | SPEAKER_02   | sans pour autant qu'il reconnaisse un désaveu complet.
+[1082.00s - 1088.32s] | SPEAKER_02   | En fin d'après-midi, Emmanuel Macron a reçu les représentants des Républicains, Laurent Wauquiez et Bruno Retailleau.
+[1088.88s - 1094.44s] | SPEAKER_02   | Lundi, ces consultations prendront fin. C'est l'ERN qui va clore ce tour de l'échiquier politique.
+[1094.96s - 1097.96s] | SPEAKER_02   | Le nom du futur Premier ministre pourrait lui être connu mardi.
+[1100.15s - 1102.93s] | SPEAKER_11   | Situation politique également incertaine en Belgique.
+[1103.15s - 1108.65s] | SPEAKER_11   | Deux mois après les législatives, le premier round de négociations pour former un gouvernement a échoué.
+[1108.65s - 1113.01s] | SPEAKER_11   | Le négociateur en chef choisi par le roi Philippe a lui-même jeté l'éponge.
+[1113.51s - 1115.93s] | SPEAKER_11   | Les discussions devaient donc reprendre sans lui.
+[1116.19s - 1118.75s] | SPEAKER_11   | Aujourd'hui, nous sommes en direct avec Pascal Deluit.
+[1119.31s - 1120.95s] | SPEAKER_11   | Bonsoir et merci d'être avec nous.
+[1121.05s - 1123.85s] | SPEAKER_11   | Vous êtes politologue à l'Université libre de Bruxelles.
+[1124.43s - 1128.85s] | SPEAKER_11   | Pascal Deluit, d'abord, pourquoi ce premier round de négociation n'a pas abouti ?
+[1128.85s - 1131.88s] | SPEAKER_11   | Qu'est-ce qui a concrètement bloqué ?
+[1131.88s - 1135.64s] | SPEAKER_12   | C'est la diversité des partenaires assis autour de la table.
+[1135.84s - 1139.96s] | SPEAKER_12   | Vous avez des partis de droite et un parti de gauche néerlandophone,
+[1139.96s - 1146.56s] | SPEAKER_12   | les socialistes flamands, et ça a capoté sur des questions socio-économiques,
+[1146.64s - 1152.76s] | SPEAKER_12   | et en particulier l'introduction ou la non-introduction d'une levée d'impôts sur les plus-values d'action.
+[1153.14s - 1157.90s] | SPEAKER_12   | Les libéraux francophones n'ont mis leur veto, les socialistes flamands le voulaient,
+[1158.20s - 1161.88s] | SPEAKER_12   | et à partir du moment où les uns et les autres campaient sur leur position,
+[1162.62s - 1167.12s] | SPEAKER_12   | le formateur a dû abandonner sa charge et a remis sa démission en roi.
+[1167.12s - 1176.36s] | SPEAKER_11   | – Alors justement, Barthes de Wever, le chef du parti conservateur flamand, vous le disiez, a remis son mandat de négociateur en chef au roi Philippe.
+[1176.84s - 1183.06s] | SPEAKER_11   | Ce rôle de négociateur en chef, il est généralement attribué à celui qui est pressenti pour devenir Premier ministre.
+[1183.54s - 1191.56s] | SPEAKER_11   | Est-ce que ce scénario est remis en cause aujourd'hui ou est-ce que Barthes de Wever est de fait écarté de la primature ou pas nécessairement ?
+[1191.56s - 1197.10s] | SPEAKER_12   | – Non, pas nécessairement. Je dirais qu'il y a deux possibilités.
+[1197.10s - 1202.02s] | SPEAKER_12   | La première, c'est qu'on relance la dynamique entre les cinq partenaires assis autour de la table,
+[1202.10s - 1206.28s] | SPEAKER_12   | donc les chrétiens démocrates, néerlandophones et francophones, les libéraux francophones,
+[1206.36s - 1209.56s] | SPEAKER_12   | les conservateurs nationalistes flamands et les socialistes flamands.
+[1210.46s - 1213.10s] | SPEAKER_12   | C'est le scénario le plus vraisemblable.
+[1213.88s - 1219.58s] | SPEAKER_12   | Et d'ailleurs, le roi vient de nommer comme médiateur royal le président des centristes francophones.
+[1220.24s - 1223.78s] | SPEAKER_12   | Mais en même temps, il y a d'autres scénarios qui circulent.
+[1223.78s - 1232.10s] | SPEAKER_12   | Et on pourrait revoir la majorité et éventuellement avoir d'autres partenaires, même si aucune coalition n'émerge d'évidence.
+[1232.46s - 1243.32s] | SPEAKER_12   | Il reste que trouver un point de synthèse entre les socialistes flamands qui souhaitent marquer des points et les libéraux francophones qui souhaitent marquer des points ne sera pas simple.
+[1243.50s - 1249.30s] | SPEAKER_12   | D'autant que nous avons en Belgique des élections locales et provinciales le 13 octobre.
+[1249.30s - 1255.94s] | SPEAKER_12   | Et on sait bien qu'en période préélectorale, ce n'est pas le moment le plus facile pour trouver des compromis entre partis.
+[1256.38s - 1259.48s] | SPEAKER_11   | Et justement, vous disiez à l'instant que ça ne va pas être facile.
+[1259.62s - 1270.11s] | SPEAKER_11   | Comment est-ce qu'on relance cette dynamique si chaque parti campe sur ses positions et notamment sur ces questions fiscales qui aujourd'hui posent problème ?
+[1270.11s - 1274.33s] | SPEAKER_12   | Je dirais qu'on a l'habitude en Belgique d'avoir des négociations difficiles.
+[1274.33s - 1296.83s] | SPEAKER_12   | Quand vous avez un point d'achoppement, je dirais qu'il faut essayer de rebattre, soit de mettre le dossier au frigo et de le reprendre par la suite et d'avancer suffisamment pour qu'on ne puisse pas reculer, soit de rebattre un peu les cartes et éventuellement de satisfaire l'un ou l'autre sur le point de la fiscalité et de trouver un autre point de satisfaction pour l'autre partenaire.
+[1297.69s - 1300.69s] | SPEAKER_12   | Pour autant, bien évidemment, et c'est une question qui est ouverte,
+[1300.85s - 1305.17s] | SPEAKER_12   | que les cinq parties autour de la table souhaitent vraiment une coalition entre eux.
+[1305.29s - 1307.39s] | SPEAKER_12   | Et ça, c'est en fait la vraie question aujourd'hui.
+[1308.34s - 1313.18s] | SPEAKER_11   | Pascal Deluit, on a aujourd'hui deux pays aux situations politiques différentes
+[1313.18s - 1315.84s] | SPEAKER_11   | et pourtant le résultat est à peu près le même.
+[1316.08s - 1318.08s] | SPEAKER_11   | Je pense évidemment à la France et à la Belgique,
+[1318.08s - 1321.52s] | SPEAKER_11   | deux pays qui sont aujourd'hui en pleine consultation politique
+[1321.52s - 1323.96s] | SPEAKER_11   | pour essayer de mettre sur pied leur gouvernement respectif.
+[1323.96s - 1328.81s] | SPEAKER_11   | Est-ce qu'il est pertinent, selon vous, de comparer les deux situations ?
+[1328.81s - 1330.47s] | SPEAKER_12   | Je crois que c'est peu pertinent.
+[1330.69s - 1337.63s] | SPEAKER_12   | C'est-à-dire qu'en France, on est dans un parlementarisme qui se rapproche très fort d'une dynamique présidentielle,
+[1338.15s - 1340.89s] | SPEAKER_12   | alors qu'en Belgique, on est dans un parlementarisme pur.
+[1341.09s - 1344.93s] | SPEAKER_12   | Et la dynamique de négociation après les élections est une dynamique assez classique.
+[1345.77s - 1352.19s] | SPEAKER_12   | Le fait qu'il faille plusieurs semaines, voire parfois plusieurs mois pour former un gouvernement est désormais quelque chose d'assez classique.
+[1352.19s - 1361.43s] | SPEAKER_12   | En France, en principe, et en particulier depuis que les législatives étaient alignées sur le scrutin présidentiel, vous aviez surtout une dynamique présidentielle.
+[1361.53s - 1365.65s] | SPEAKER_12   | Les législatives étaient censées confirmer la victoire électorale aux élections présidentielles.
+[1366.29s - 1372.69s] | SPEAKER_12   | Et donc, on voit que quand il y a un détachement de l'élection législative par rapport aux présidentielles, ça crée désormais des perturbations.
+[1373.39s - 1378.37s] | SPEAKER_12   | Mais le régime institutionnel français est quand même très, très différent du régime institutionnel belge.
+[1378.37s - 1383.37s] | SPEAKER_12   | Et par ailleurs, la dynamique de la vie politique belge est très différente de la dynamique de la vie politique française.
+[1383.65s - 1392.07s] | SPEAKER_12   | Donc on peut voir en France, en Belgique et ailleurs en Europe d'ailleurs, une certaine difficulté à former les gouvernements.
+[1392.23s - 1398.27s] | SPEAKER_12   | Ça, c'est un point commun. Mais institutionnellement, c'est quand même deux situations assez différentes.
+[1398.37s - 1403.43s] | SPEAKER_11   | Deux situations très différentes. Merci beaucoup à vous, Pascal Delouitte, politologue à l'Université libre de Bruxelles.
+[1403.87s - 1405.51s] | SPEAKER_11   | Merci d'avoir répondu à nos questions.
+[1405.51s - 1411.17s] | SPEAKER_11   | On prend maintenant la direction du Canada, où le gouvernement impose la reprise du frais de ferroviaire.
+[1411.31s - 1416.99s] | SPEAKER_11   | Le transport de marchandises par train est à l'arrêt depuis jeudi matin, en raison d'un conflit social sans précédent.
+[1417.43s - 1419.75s] | SPEAKER_11   | Une situation dévastatrice pour l'économie.
+[1420.23s - 1425.81s] | SPEAKER_11   | Illustration chez les producteurs de grains, avec notre consoeur de la radio-télévision canadienne, Anne Levasseur.
+[1427.91s - 1433.97s] | SPEAKER_06   | Sur sa terre, à une cinquantaine de kilomètres d'Edmonton, Scott Jesperson gère une première récolte de pois.
+[1433.97s - 1439.47s] | SPEAKER_06   | Mais ses principaux clients, en Inde, devront attendre.
+[1439.55s - 1442.57s] | SPEAKER_06   | Sans transport ferroviaire, les pois, le blé, l'orge,
+[1442.65s - 1445.49s] | SPEAKER_06   | le canola, tout ce qui sort des champs albertains est condamné
+[1445.55s - 1446.85s] | SPEAKER_06   | à rester dans les silos.
+[1446.91s - 1449.75s] | SPEAKER_06   | Pour chaque jour où les trains sont à l'arrêt, il en faudra
+[1449.81s - 1452.43s] | SPEAKER_06   | de trois à cinq pour récupérer les retards de livraison
+[1452.49s - 1455.13s] | SPEAKER_06   | accumulés. En pleine saison des récoltes, c'est le genre
+[1455.19s - 1458.13s] | SPEAKER_06   | de délai qui coûte cher aux agriculteurs d'un bout à l'autre
+[1458.19s - 1459.23s] | SPEAKER_06   | des prairies.
+[1459.23s - 1461.23s] | SPEAKER_06   | d'un bout à l'autre des prairies.
+[1461.29s - 1467.33s] | SPEAKER_13   | Certains croient que le transport ferroviaire devrait
+[1467.41s - 1471.41s] | SPEAKER_06   | dorénavant être considéré comme un service essentiel pour éviter
+[1471.47s - 1475.45s] | SPEAKER_06   | que ce genre de situation ne se reproduise dans le futur.
+[1475.51s - 1483.55s] | SPEAKER_06   | Au Canada, plus de 80 % de la production de grains est
+[1483.63s - 1485.55s] | SPEAKER_06   | transportée par train. Et dans l'Ouest canadien, le train,
+[1485.63s - 1487.55s] | SPEAKER_06   | c'est la ligne de vie de plusieurs secteurs de la
+[1487.55s - 1492.93s] | SPEAKER_06   | de vie de plusieurs secteurs vitaux pour l'économie.
+[1492.99s - 1495.99s] | SPEAKER_06   | Une partie du secteur pétrolier et forestier dépend aussi
+[1496.05s - 1497.19s] | SPEAKER_06   | du transport ferroviaire.
+[1497.27s - 1500.23s] | SPEAKER_06   | En Alberta seulement, le gouvernement estime que
+[1500.29s - 1503.17s] | SPEAKER_06   | 55 millions de dollars d'exportations sont transportés
+[1503.23s - 1504.47s] | SPEAKER_06   | quotidiennement par train.
+[1504.53s - 1508.20s] | SPEAKER_06   | Après la grève au port de Vancouver, WestJet et le spectre
+[1508.26s - 1511.20s] | SPEAKER_06   | d'une grève à Air Canada, le ministre albertain du transport
+[1511.28s - 1514.20s] | SPEAKER_06   | blâme le gouvernement fédéral pour les dommages causés
+[1514.28s - 1517.20s] | SPEAKER_06   | à la réputation de l'économie ferroviaire.
+[1517.20s - 1520.20s] | SPEAKER_06   | à la réputation du Canada par ce genre de conflit de travail.
+[1520.26s - 1527.24s] | SPEAKER_01   | Dans les prairies, les producteurs de blé voient
+[1527.32s - 1529.28s] | SPEAKER_06   | déjà certains de leurs clients se défiler. Difficile de retenir
+[1529.34s - 1531.38s] | SPEAKER_06   | ceux qui décident de se tourner vers de nouveaux fournisseurs.
+[1531.44s - 1533.48s] | SPEAKER_06   | Et puis ces images aussi belles qu'impressionnantes.
+[1533.54s - 1535.68s] | SPEAKER_06   | En Islande, un volcan est entré en éruption dans le sud-ouest
+[1535.76s - 1538.11s] | SPEAKER_11   | du pays après une série de séismes. À noter qu'il s'agit
+[1538.17s - 1540.15s] | SPEAKER_11   | de la sixième éruption de la pandémie.
+[1540.15s - 1544.97s] | SPEAKER_11   | Un volcan est entré en éruption dans le sud-ouest du pays après une série de séismes.
+[1545.41s - 1549.17s] | SPEAKER_11   | A noter qu'il s'agit de la sixième éruption dans la région depuis décembre.
+[1549.27s - 1551.93s] | SPEAKER_11   | La dernière avait duré plus de trois semaines.
+[1552.65s - 1559.57s] | SPEAKER_11   | On marque une courte pause sur TV5MONDE et on se retrouve dans un instant pour notre grand angle consacré aux Jeux paralympiques de Paris 2024.
+[1559.93s - 1560.39s] | SPEAKER_11   | A tout de suite.

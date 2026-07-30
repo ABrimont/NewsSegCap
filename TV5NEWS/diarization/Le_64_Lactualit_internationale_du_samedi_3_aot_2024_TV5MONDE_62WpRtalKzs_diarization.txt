@@ -1,0 +1,343 @@
+INTERVALLE           | LOCUTEUR     | TEXTE
+----------------------------------------------------------------------------------------------------
+[000.00s - 002.72s] | SPEAKER_22   | Votre grand rendez-vous d'information quotidien.
+[003.40s - 007.46s] | SPEAKER_22   | On a tous dans un coin de la tête un expo sportif qui nous a fait vibrer,
+[007.66s - 010.30s] | SPEAKER_22   | mais aussi ce geste d'un athlète qui nous a marqué,
+[010.68s - 014.02s] | SPEAKER_22   | que ce soit une célébration, un mouvement inventé, voire un coup de folie.
+[014.48s - 016.78s] | SPEAKER_22   | L'auteur Thierry Griez en a fait un livre,
+[016.98s - 020.18s] | SPEAKER_22   | il sera l'invité du Grand Angle dans une trentaine de minutes.
+[021.31s - 024.21s] | SPEAKER_22   | Direction Kigali, au Rwanda, dans notre page culture
+[024.21s - 027.89s] | SPEAKER_22   | pour un étonnant festival de culture itinérant
+[027.89s - 035.21s] | SPEAKER_22   | Au programme de cet événement cinéma, projections de films, mais aussi rencontres avec des réalisateurs, reportages à suivre.
+[035.89s - 041.23s] | SPEAKER_22   | Et puis face à Patrick Simonin ce soir, l'écrivain et académicien Dani Laferrière.
+[041.37s - 043.13s] | SPEAKER_22   | 64 minutes, c'est parti !
+[043.13s - 059.23s] | SPEAKER_22   | À la une de l'actualité de ce samedi 3 août, nouvelle soirée de violence en marge de manifestation ce vendredi à Sunderland en Angleterre.
+[059.37s - 062.81s] | SPEAKER_22   | Des troubles qui surviennent après le meurtre de trois fillettes en début de semaine.
+[063.31s - 066.69s] | SPEAKER_22   | De nouvelles mobilisations étaient prévues dans plusieurs villes du pays ce samedi.
+[066.69s - 070.99s] | SPEAKER_22   | Nous ferons le point dans un instant avec notre correspondante Sarah Menaille.
+[072.04s - 074.86s] | SPEAKER_22   | Climat de forte tension également au Venezuela.
+[075.12s - 079.58s] | SPEAKER_22   | Nouvelle mobilisation ce samedi contre la réélection contestée de Nicolas Maduro.
+[079.98s - 086.30s] | SPEAKER_22   | Nicolas Maduro qui dénonce de son côté un coup d'État mené par les États-Unis et l'extrême droite internationale.
+[087.30s - 089.66s] | SPEAKER_22   | Et puis dans notre page consacrée aux Jeux Olympiques de Paris,
+[089.78s - 094.00s] | SPEAKER_22   | coup de projecteur sur les fan zones situées au sein des maisons olympiques.
+[094.48s - 096.52s] | SPEAKER_22   | Plusieurs pays y ont pris leur quartier d'été.
+[096.52s - 102.40s] | SPEAKER_22   | Visite guidée des pavillons belges, canadiens, français et suisses avec un public déjà conquis, vous le verrez.
+[104.99s - 110.99s] | SPEAKER_22   | Mais pour commencer, direction Sunderland en Angleterre où les dernières heures ont de nouveau été marquées par de violentes manifestations.
+[111.77s - 117.11s] | SPEAKER_22   | Manifestation suite au meurtre de trois fillettes ce lundi dans la ville de Southport, c'est dans le nord-est du pays.
+[117.65s - 122.15s] | SPEAKER_22   | Des heures ont éclaté avec la police. La population, elle, redoute un embrasement de la situation.
+[122.65s - 124.27s] | SPEAKER_22   | Les détails avec Louisa Abrit.
+[127.60s - 130.52s] | SPEAKER_14   | Vendredi soir, Sunderland, au sud de Newcastle.
+[130.88s - 133.18s] | SPEAKER_14   | Une manifestation d'extrême droite dégénère.
+[133.82s - 136.72s] | SPEAKER_14   | Un bâtiment est incendié, trois policiers sont hospitalisés.
+[137.16s - 139.26s] | SPEAKER_14   | Le gouvernement assure qu'il sera intraitable.
+[140.53s - 144.05s] | SPEAKER_21   | Nous allons établir un contingent policier à l'échelle nationale
+[144.05s - 147.15s] | SPEAKER_21   | pour s'attaquer à ces violents troubles à l'ordre public.
+[148.55s - 151.57s] | SPEAKER_21   | Je tiens aussi à rappeler quelque chose aux géants du numérique.
+[152.17s - 154.89s] | SPEAKER_21   | Le désordre violent a clairement été provoqué en ligne.
+[155.53s - 156.77s] | SPEAKER_21   | C'est également un délit.
+[156.77s - 164.42s] | SPEAKER_14   | Sur les réseaux sociaux circule une liste de 35 rassemblements anti-musulmans prévus ce week-end.
+[165.02s - 167.58s] | SPEAKER_14   | Ils font suite à l'attaque au couteau de Southport ce lundi,
+[167.96s - 173.24s] | SPEAKER_14   | où trois fillettes ont été tuées et plusieurs personnes blessées par un suspect supposé être issu de l'immigration.
+[173.80s - 179.24s] | SPEAKER_14   | La tragédie a été récupérée par les groupuscules d'extrême droite afin d'appuyer leur discours anti-immigrants.
+[180.16s - 184.04s] | SPEAKER_14   | À Liverpool, ils avaient prévu d'attaquer sept mosquées ce vendredi après-midi,
+[184.54s - 186.86s] | SPEAKER_14   | Mais ils se sont retrouvés débordés par les habitants.
+[188.46s - 192.32s] | SPEAKER_00   | Nous sommes ici aujourd'hui en signe de solidarité avec la communauté musulmane.
+[192.56s - 195.60s] | SPEAKER_00   | Nous sommes terrifiés par les menaces qui sont proférées en ce moment.
+[196.00s - 197.92s] | SPEAKER_00   | Je pense que ce n'est pas ce que cette ville représente.
+[199.52s - 201.48s] | SPEAKER_02   | Je ne veux pas voir de fascistes dans nos rues.
+[201.66s - 203.06s] | SPEAKER_02   | C'est pourquoi je suis ici ce soir.
+[203.44s - 206.12s] | SPEAKER_02   | Les gens qui sont venus l'autre soir, c'était tellement irrespectueux.
+[206.56s - 208.18s] | SPEAKER_02   | Trois petites filles ont été assassinées.
+[208.54s - 209.86s] | SPEAKER_02   | Des tas de gens ont été poignardés.
+[209.86s - 212.46s] | SPEAKER_02   | Et ils viennent, ils veulent tuer des gens et brûler une mosquée.
+[212.86s - 214.20s] | SPEAKER_02   | Ils ne sont pas les bienvenus dans nos rues.
+[215.04s - 219.50s] | SPEAKER_14   | À travers le pays, les forces de l'ordre et les responsables de la communauté musulmane font front commun.
+[220.04s - 224.24s] | SPEAKER_14   | L'objectif, renforcer la sécurité, à l'aube d'un week-end sous haute tension.
+[226.90s - 230.78s] | SPEAKER_22   | Et bonsoir Sarah Benahi, vous êtes correspondante à Londres pour TV5MONDE.
+[230.78s - 236.44s] | SPEAKER_22   | On vient de l'entendre, plusieurs rassemblements et manifestations étaient prévus de nouveau ce samedi dans différentes villes du pays.
+[236.94s - 239.78s] | SPEAKER_22   | Sarah, comment se sont déroulées ces manifestations ?
+[239.78s - 245.95s] | SPEAKER_06   | Alors pour l'instant, écoutez, la situation en tout cas dans la capitale britannique, ici à Londres, est relativement calme.
+[246.05s - 252.65s] | SPEAKER_06   | Il y avait des craintes, puisqu'aujourd'hui, comme tous les samedis, il y a la traditionnelle marche pour la Palestine dans le cœur de Londres.
+[252.77s - 257.11s] | SPEAKER_06   | Donc les autorités craignaient effectivement que les manifestants se heurtent à des contre-manifestants.
+[257.21s - 259.47s] | SPEAKER_06   | Pour l'instant, à Londres, il n'en est rien. La situation est plutôt calme.
+[259.51s - 266.11s] | SPEAKER_06   | En revanche, des manifestations ont, elles, dégénéré dans le nord du pays, notamment du côté de la ville de Leeds ou encore de Christophe,
+[266.11s - 270.67s] | SPEAKER_06   | Vraiment, dans le nord de l'Angleterre, là, on sait qu'il y a plusieurs blessés parmi les forces de l'ordre,
+[270.75s - 274.19s] | SPEAKER_06   | mais pas seulement parmi les manifestants également, puisque des contre-manifestants,
+[274.41s - 277.21s] | SPEAKER_06   | ce serait mêlé effectivement à ces rassemblements d'extrême droite,
+[277.33s - 280.39s] | SPEAKER_06   | ce qui donne lieu à des scènes de violence, comme vous le voyez sur ces images,
+[280.49s - 285.11s] | SPEAKER_06   | des voitures carbonisées, notamment des policiers blessés et des manifestants également,
+[285.19s - 289.39s] | SPEAKER_06   | qui auraient été emmenés dans les hôpitaux, puisque vraiment, cette situation dans le nord de l'Angleterre,
+[289.47s - 291.59s] | SPEAKER_06   | pour l'instant, elle a dégénéré. Vous savez comment c'est, vous l'avez dit.
+[291.87s - 294.49s] | SPEAKER_06   | Mardi soir, à Southport, dans cette ville du nord-ouest de l'Angleterre,
+[294.49s - 299.97s] | SPEAKER_06   | cette ville portuaire endeuillée par le meurtre de trois fillettes suite à cette attaque au couteau.
+[300.09s - 304.51s] | SPEAKER_06   | Et donc le mot finalement s'est répandu sur les réseaux sociaux, notamment dans les groupuscules d'extrême droite,
+[304.63s - 309.83s] | SPEAKER_06   | notamment l'English Defense League, ce parti pour la défense anglaise, c'est comme ça qu'il s'appelle,
+[310.19s - 315.01s] | SPEAKER_06   | mené par un personnage qui s'appelle Tommy Robinson et qui a lancé des appels toute cette semaine sur les réseaux sociaux
+[315.01s - 318.83s] | SPEAKER_06   | pour que les gens se réunissent et manifestent, notamment des mosquées ont été attaquées,
+[318.95s - 323.27s] | SPEAKER_06   | donc les forces de l'ordre britannique ont renforcé la sécurité ce week-end à travers tout le pays,
+[323.27s - 328.19s] | SPEAKER_06   | renforcer la sécurité également devant les lieux de culte musulman devant les mosquées du pays ici
+[328.19s - 332.81s] | SPEAKER_06   | puisque la communauté musulmane et bien risque enfin craint évidemment d'être attaqué ici au
+[332.81s - 337.01s] | SPEAKER_06   | royaume uni alors pierre starmer le premier ministre britannique a dénoncé effectivement
+[337.01s - 341.81s] | SPEAKER_06   | un embrasement provoqué par l'extrême droite même discours du côté de la ministre britannique de
+[341.81s - 345.69s] | SPEAKER_06   | l'intérieur il est coup peur qui elle aussi dénonce le rôle de l'extrême droite dans ses
+[345.69s - 350.69s] | SPEAKER_06   | débarques de banque en revanche et bien le dirigeant du parti mais formule qui est un
+[350.69s - 355.43s] | SPEAKER_06   | parti considéré ici à la droite de la droite conservatrice à l'extrême droite son leader
+[355.43s - 359.87s] | SPEAKER_06   | nigel farage a répondu à kershterner en disant qu'il était trop facile d'accuser l'extrême
+[359.87s - 363.89s] | SPEAKER_06   | droite mais que cette réaction de la société britannique finalement et bien c'était une
+[363.89s - 368.43s] | SPEAKER_06   | réaction de peur à l'encontre notamment de l'immigration de masse alors ce ne sont que
+[368.43s - 371.75s] | SPEAKER_06   | des centaines de manifestants à chaque fois ce ne sont pas des manifestations en grand nombre
+[371.75s - 375.29s] | SPEAKER_06   | mais ce sont malheureusement et bien depuis mardi soir des manifestations qui dégénèrent
+[375.29s - 379.07s] | SPEAKER_06   | à chaque fois avec notamment et bien plus d'une trentaine de policiers pour l'instant qui sont
+[379.07s - 384.75s] | SPEAKER_22   | été qui ont été blessés les toutes dernières précisions depuis l'autre de sarah menaï merci
+[384.75s - 390.17s] | SPEAKER_22   | beaucoup sarah climat de fortes tensions également au venezuela alors qu'une nouvelle journée de
+[390.17s - 396.41s] | SPEAKER_22   | mobilisation contre l'élection de nicolas maduro est prévu ce samedi à l'appel de l'opposition
+[396.41s - 403.49s] | SPEAKER_22   | vous allez le voir dans ce reportage les habitants d'un quartier pauvre de caracas redoute la
+[403.49s - 410.85s] | SPEAKER_12   | violence c'est un sujet signé may valo le venezuela est une terre de grâce ne vous
+[410.85s - 418.37s] | SPEAKER_27   | laissez pas décourager écoutez moi un serment pour donner du courage et renforcer la foi face
+[418.37s - 423.41s] | SPEAKER_27   | aux pasteurs des dizaines de fidèles réunis vendredi soir pour une veillée de prière en
+[423.41s - 430.45s] | SPEAKER_27   | pleine rue johanna mère au foyer peine à retenir ses larmes c'est la bonne chose de mettre notre
+[430.45s - 432.99s] | SPEAKER_27   | notre confiance en Dieu, de croire que tout ira mieux.
+[433.69s - 436.87s] | SPEAKER_13   | Espérons que notre vote et la décision de chaque Vénézuélien
+[436.87s - 440.11s] | SPEAKER_13   | et même de ceux qui ont voté à l'étranger seront respectés.
+[441.54s - 443.72s] | SPEAKER_27   | À la veille d'une nouvelle grande journée de manifestation
+[443.72s - 445.92s] | SPEAKER_27   | prévue ce samedi à l'appel de l'opposition,
+[446.50s - 450.34s] | SPEAKER_27   | les habitants de ce quartier pauvre de Caracas redoutent aussi la violence.
+[452.42s - 454.02s] | SPEAKER_27   | Situé dans l'est de la capitale,
+[454.42s - 458.48s] | SPEAKER_27   | Petare abrite le plus grand bidonville du pays et jadis d'Amérique latine.
+[460.77s - 462.69s] | SPEAKER_27   | Traditionnellement et longtemps acquis au chavisme,
+[463.07s - 469.13s] | SPEAKER_27   | Nombreux de ses habitants sont descendus dans la rue pour manifester leur colère au lendemain de l'annonce de la victoire du président sortant.
+[470.03s - 473.87s] | SPEAKER_27   | Des affrontements ont éclaté. Le poste de police a été incendié.
+[474.73s - 478.83s] | SPEAKER_27   | Depuis, le calme est revenu, mais pas la tranquillité des esprits.
+[480.06s - 484.66s] | SPEAKER_25   | Nous ne savons pas ce qui peut arriver. Nous vivons toujours dans un pays d'incertitude.
+[484.66s - 489.98s] | SPEAKER_25   | Mais jusqu'à présent, les gens achètent, font des réserves, parce que c'est ce qui est normal en ce moment.
+[490.44s - 491.74s] | SPEAKER_25   | On ne sait pas ce qui peut arriver.
+[493.62s - 497.08s] | SPEAKER_27   | Ici comme ailleurs, on redoute la répression des manifestations,
+[497.30s - 500.70s] | SPEAKER_27   | notamment celle de ce qu'on appelle au Venezuela los colectivos,
+[501.44s - 503.26s] | SPEAKER_27   | des groupes armés à la solde du pouvoir.
+[504.00s - 507.50s] | SPEAKER_27   | Cette vidéo, qui date du 30 juillet, montre certains de ces hommes
+[507.50s - 510.84s] | SPEAKER_27   | tirant lors d'un rassemblement près du palais présidentiel.
+[511.92s - 516.14s] | SPEAKER_27   | Créés par Hugo Chavez, ces unités paramilitaires avaient aussi un rôle social.
+[516.92s - 520.40s] | SPEAKER_27   | Arrivé au pouvoir en 2013, Nicolas Maduro les a utilisés
+[520.40s - 523.80s] | SPEAKER_27   | pour réprimer les grandes manifestations de 2014 et 2017.
+[523.90s - 532.58s] | SPEAKER_27   | Le jour même du scrutin présidentiel, des membres de ces milices ont cherché à intimider les électeurs pour les dissuader de donner leur voix à l'opposition.
+[533.58s - 540.72s] | SPEAKER_27   | Dans un communiqué publié mardi, le haut-commissaire des Nations Unies aux droits de l'homme s'est dit alarmé par les agissements de ses collectivos.
+[541.79s - 548.69s] | SPEAKER_27   | 11 civils ont perdu la vie au Venezuela du fait de la répression des manifestations spontanées contre la réélection de Nicolas Maduro.
+[550.81s - 555.15s] | SPEAKER_22   | Aux Etats-Unis, Donald Trump se dit prêt à débattre avec Kamala Harris.
+[555.15s - 558.67s] | SPEAKER_22   | Il a convenu avec la chaîne Fox News que ce serait le 4 septembre prochain.
+[559.23s - 562.49s] | SPEAKER_22   | L'équipe de Kamala Harris n'a pas accepté l'invitation pour le moment.
+[562.61s - 568.37s] | SPEAKER_22   | La vice-présidente américaine est désormais assurée d'être la candidate du Parti démocrate pour l'élection présidentielle.
+[568.85s - 574.19s] | SPEAKER_22   | Elle a réuni suffisamment de soutien dans son camp pour valider sa candidature et elle leur donne déjà rendez-vous écoutés.
+[576.34s - 584.12s] | SPEAKER_08   | Bien entendu, j'accepterai officiellement votre nomination la semaine prochaine, une fois que la période de vote virtuel sera terminée.
+[584.12s - 590.74s] | SPEAKER_08   | Mais d'ores et déjà, je suis heureuse de savoir que nous disposons d'un nombre suffisant de délégués pour tenir l'investiture.
+[590.94s - 598.80s] | SPEAKER_08   | A la fin du mois, nous nous réunirons à Chicago, unis dans un même parti, où nous aurons l'occasion de célébrer ensemble ce moment historique.
+[600.58s - 604.28s] | SPEAKER_22   | En Somalie, au moins 32 morts dans un attentat attribué au Shebab.
+[604.42s - 608.66s] | SPEAKER_22   | Cela s'est passé ce vendredi soir sur la plage du Lido, à Mogadiscio, la capitale.
+[608.66s - 614.02s] | SPEAKER_22   | Un kamikaze s'est fait exploser, puis des assaillants ont ensuite ouvert le feu sur la plage.
+[614.02s - 616.80s] | SPEAKER_22   | Il y aurait également plus d'une soixantaine de blessés.
+[618.26s - 621.16s] | SPEAKER_22   | Voilà pour l'essentiel de l'actualité internationale de ce samedi.
+[621.36s - 629.04s] | SPEAKER_22   | Place à notre page Jeux olympiques à présent avec tout d'abord l'épreuve de cyclisme sur route qui s'est terminée il y a quelques petites minutes
+[629.04s - 635.06s] | SPEAKER_22   | avec la domination des francophones avec un Belge en or, Remco Evenpoel.
+[635.38s - 639.74s] | SPEAKER_22   | Il avait déjà remporté il y a une semaine le contre-la-montre lors de CGO.
+[639.74s - 646.12s] | SPEAKER_22   | Et puis deuxième et troisième place pour des Français, de l'argent pour Valentin Madouas et du bronze pour Christophe Laporte.
+[646.72s - 654.08s] | SPEAKER_22   | Sachez qu'actuellement les judokas français emmenés par Teddy Rayner sont en finale de l'épreuve par équipe mixte face au Japon.
+[654.52s - 657.88s] | SPEAKER_22   | Et puis on va suivre ce soir de nouveau les exploits de l'on marchant.
+[657.98s - 665.56s] | SPEAKER_22   | Déjà quatre médailles d'or durant CGO et ce soir elle tentera d'en décrocher une cinquième en équipe, cette fois dans le relais 4x104 nage.
+[666.26s - 670.76s] | SPEAKER_22   | Au programme également de ce samedi, il y a bien entendu de l'athlétisme.
+[671.28s - 674.22s] | SPEAKER_22   | Ce sera dans un Stade de France chaud, chaud bouillant.
+[674.40s - 675.98s] | SPEAKER_22   | On voit cela avec Simon Rodier.
+[676.90s - 680.02s] | SPEAKER_23   | Un plateau de reines et de rois aujourd'hui au Stade de France
+[680.02s - 682.50s] | SPEAKER_23   | pour cette deuxième journée des épreuves d'athlétisme.
+[682.66s - 686.80s] | SPEAKER_23   | Les reines d'abord sur 100 mètres puisque vous suivrez ce soir les demi-finales
+[686.80s - 689.74s] | SPEAKER_23   | et la finale qui va s'enchaîner sur la distance reine, le 100 mètres.
+[689.74s - 692.88s] | SPEAKER_23   | Toutes les favorites sont là, à commencer par la petite bombe américaine,
+[692.96s - 695.50s] | SPEAKER_23   | Richardson, facilement qualifiée lors des séries.
+[695.50s - 703.26s] | SPEAKER_23   | Mais pensons aussi à Shelly-Anne Fraser-Price, 37 ans, championne olympique en 2008 et 2012 et qui a réalisé un chrono exceptionnel de 10'92.
+[703.84s - 708.32s] | SPEAKER_23   | Moins bon que celui de Marie-Josée Taloux, l'ivoirienne 10'87, le meilleur temps des séries.
+[708.84s - 712.52s] | SPEAKER_23   | Une distance très très ouverte qui sera championne olympique, vous le suivrez ce soir.
+[712.72s - 716.76s] | SPEAKER_23   | Le 100 mètres masculin, c'était ce matin avec l'entrée en lice des superstars du sprint.
+[717.14s - 722.18s] | SPEAKER_23   | Noah Lyles en particulier, l'américain, très facile même s'il ne s'est qualifié qu'en deuxième position.
+[722.18s - 727.58s] | SPEAKER_23   | Ben Narek, Curley, Thompson, Seville, c'est Amérique contre Jamaïque avec l'Afrique là aussi en arbitre
+[727.58s - 734.50s] | SPEAKER_23   | Une distance exceptionnelle, un temps exceptionnel de 9,98 pour Emmanuel Essémé, le Camerounais, très très solide
+[734.50s - 738.44s] | SPEAKER_23   | Et puis on pense à Omaniala, à Tebogo, bref les Africains qui seront là en arbitre
+[738.44s - 741.90s] | SPEAKER_23   | On suivra donc ce 100 mètres féminin, c'est la course reine de la soirée
+[741.90s - 746.48s] | SPEAKER_23   | Et attention aussi à la fin du décathlon masculin, c'est vrai qu'il n'y a pas le français Kevin Mayer
+[746.48s - 750.52s] | SPEAKER_23   | Mais pourquoi pas Mackenson-Gletti qui est très très soutenu par les 80 000 personnes.
+[750.64s - 752.18s] | SPEAKER_23   | Il pourrait décrocher une médaille.
+[752.90s - 755.98s] | SPEAKER_22   | Voilà pour le programme de l'athlétisme ce samedi.
+[756.08s - 758.76s] | SPEAKER_22   | C'est l'un des plus grands exploits tricolores de tous les temps.
+[758.92s - 760.14s] | SPEAKER_22   | Un triplé durant ces JO.
+[760.58s - 761.18s] | SPEAKER_22   | C'était hier.
+[761.34s - 763.16s] | SPEAKER_22   | Voilà 100 ans que ce n'était plus arrivé.
+[763.66s - 765.68s] | SPEAKER_22   | Et c'est dans l'épreuve de BMX Racing.
+[765.80s - 771.50s] | SPEAKER_22   | Les Français, Joris Daudet, Sylvain André et Romain Mailleu sont montés sur les trois marches du podium.
+[771.64s - 774.52s] | SPEAKER_22   | Car Hénori est allé à la rencontre du trio magique.
+[774.52s - 780.48s] | SPEAKER_09   | Et un, et deux, et trois, un triplé tricolore olympique en BMX.
+[780.84s - 783.78s] | SPEAKER_09   | Les Français n'ont laissé aucune marche à leur adversaire.
+[783.98s - 791.94s] | SPEAKER_09   | Alors tout de suite on voit Joris Daudet en or, Sylvain André en argent et puis Romain Maillot en bronze.
+[792.42s - 797.20s] | SPEAKER_09   | C'est un exploit que la France n'avait jamais connu depuis 100 ans dans les Jeux d'été.
+[797.20s - 804.66s] | SPEAKER_09   | Alors beaucoup de monde vous voyez quand même très favori. Quelle est la saveur de cette médaille ?
+[804.66s - 811.66s] | SPEAKER_17   | Exceptionnel, forcément. C'est sûr qu'on était les favoris, mais entre favoris et gagnés, il y a une grosse marche.
+[811.84s - 818.44s] | SPEAKER_17   | On a réussi à le faire hier soir, moi personnellement, mais l'équipe aussi, en gagnant toutes les marches du podium.
+[818.74s - 819.38s] | SPEAKER_17   | Donc, exceptionnel.
+[820.78s - 826.22s] | SPEAKER_09   | Alors, vous, argent, bronze, comment vous vivez cette médaille ?
+[826.22s - 827.48s] | SPEAKER_16   | Moins bien que lui.
+[827.48s - 834.33s] | SPEAKER_16   | non oui mais on venait les trois pour gagner mais au final quand tu passes la ligne et que
+[834.33s - 839.55s] | SPEAKER_16   | tu as une médaille olympique c'est différent donc je prendrai le bronze tous les jours si
+[839.55s - 843.99s] | SPEAKER_16   | il y avait les jeux tous les jours et je serai content de très content de cette médaille est
+[843.99s - 848.31s] | SPEAKER_15   | ce que tu es un peu jaloux du coup non je fais des petites vannes mais non on est super heureux
+[848.31s - 853.75s] | SPEAKER_15   | parce que on est très heureux que joris gagne déjà parce qu'il le mérite depuis une paire
+[853.75s - 859.93s] | SPEAKER_15   | d'année déjà et voilà et chacun grâce à médaille et tout le monde est très content j'imagine que
+[859.93s - 865.13s] | SPEAKER_09   | vous voyez beaucoup pendant la saison vous êtes toujours ensemble toujours pas forcément toujours
+[865.13s - 870.39s] | SPEAKER_09   | mais très régulièrement est ce que c'est vraiment une victoire d'équipe ou si on le dit pour les
+[870.39s - 875.77s] | SPEAKER_09   | coups sport collectif mais est ce que du coup d'être tous les trois sur le podium ça a une
+[875.77s - 880.75s] | SPEAKER_17   | valeur encore plus plus forte forcément et comme a dit sylvain c'est vrai que si c'était pour lui
+[880.75s - 882.89s] | SPEAKER_17   | Lui, si c'était quelqu'un d'autre qui avait gagné, ça n'aurait pas eu la même saveur.
+[882.97s - 885.31s] | SPEAKER_17   | Et pour moi, si c'était d'autres personnes, ça n'aurait pas eu la même saveur.
+[885.69s - 889.07s] | SPEAKER_17   | Là, on a pu profiter tous ensemble du public français, d'aller célébrer tous ensemble.
+[889.61s - 891.63s] | SPEAKER_17   | Et c'était magique.
+[892.09s - 895.80s] | SPEAKER_09   | Qu'est-ce qui a fait que vous êtes tellement au-dessus des autres ?
+[895.80s - 900.36s] | SPEAKER_15   | Notre ancien ministre, David Douillet, dirait qu'on avait davantage parce qu'on connaissait la piste.
+[900.48s - 901.74s] | SPEAKER_15   | Mais on ne la connaissait pas plus que les autres.
+[902.70s - 906.26s] | SPEAKER_15   | Non, mais en fait, ce qu'il y a de plus que les autres, c'est que les deux copains à côté de moi,
+[906.66s - 909.48s] | SPEAKER_15   | ils ont gagné 90% des Coupes du Monde depuis deux ans déjà.
+[909.48s - 914.88s] | SPEAKER_15   | donc en fait c'est pas une surprise qu'ils soient devant et moi je suis pas mauvais et quand je
+[915.48s - 917.48s] | SPEAKER_15   | quand je m'énerve bien j'arrive à être
+[918.04s - 919.84s] | SPEAKER_15   | à côté d'eux donc
+[919.84s - 924.68s] | SPEAKER_09   | voilà il n'y a pas de secret. Alors il y a une image, une photo très mignonne qui circule sur les réseaux sociaux
+[925.26s - 931.02s] | SPEAKER_15   | C'est pas un moment où Joris il passe la ligne, moi je suis le main, je suis derrière et on regarde Romain
+[931.02s - 933.02s] | SPEAKER_15   | On ne sait pas si il arrive
+[933.80s - 938.12s] | SPEAKER_09   | Alors qu'est ce qu'il s'est passé à ce moment là pour tous les deux ? Est ce que vous vouliez voir si le copain était derrière vous
+[938.12s - 944.06s] | SPEAKER_09   | qui complétaient le podium qu'est ce que ce regard ça veut dire quoi mais ça veut dire joris avait
+[944.06s - 947.56s] | SPEAKER_15   | aucune idée forcément puisqu'ils étaient devant mais moi dans le premier virage en fait je passe
+[947.56s - 954.44s] | SPEAKER_15   | en dessous de romain donc j'entends pas de bruit il aurait pu m'accrocher la roue autre et je me
+[954.44s - 959.54s] | SPEAKER_15   | dis ben il ya de grandes chances soit lui derrière quoi et donc on fait la course et à la fin on passe
+[959.54s - 965.98s] | SPEAKER_15   | ta vie et putain espère qu'il est derrière quoi et vous comme on l'a vécu quand vous avez vu les
+[965.98s - 968.22s] | SPEAKER_09   | les copains se retournaient pour savoir si vous étiez le troisième.
+[969.08s - 971.60s] | SPEAKER_16   | Je sentais qu'ils n'étaient pas sûrs si j'étais troisième.
+[971.72s - 973.84s] | SPEAKER_16   | Du coup, j'ai dû leur confirmer que j'étais bien troisième.
+[974.54s - 979.10s] | SPEAKER_16   | Et après, c'était juste une course où je les voyais devant.
+[979.44s - 981.76s] | SPEAKER_16   | Et voilà, mon job, c'était d'être troisième et de ne pas me faire doubler
+[981.76s - 983.40s] | SPEAKER_16   | et de ramener les trois médailles.
+[984.10s - 984.86s] | SPEAKER_09   | En tout cas, félicitations.
+[985.24s - 987.74s] | SPEAKER_09   | Et puis, on doit dire quand même qu'il y a une belle histoire aussi pour vous, Romain.
+[987.80s - 991.80s] | SPEAKER_09   | Je crois que votre compagne qui est australienne est championne olympique en BMX.
+[991.84s - 993.28s] | SPEAKER_09   | On ne va pas dire ce qui va se passer par la suite.
+[993.98s - 998.32s] | SPEAKER_09   | En tout cas, on va pour l'instant juste dire que Paris, effectivement, c'est la ville de l'amour.
+[1000.58s - 1002.44s] | SPEAKER_22   | Et voilà pour ce superbe exploit des Français.
+[1002.56s - 1004.54s] | SPEAKER_22   | Un coup d'œil sur le tableau des médailles.
+[1004.54s - 1010.48s] | SPEAKER_22   | Regardez, la Chine est toujours en tête devant l'Australie, les États-Unis et la France.
+[1010.68s - 1015.32s] | SPEAKER_22   | Et quatrième avec 11 médailles d'or, 40 au total.
+[1016.34s - 1020.72s] | SPEAKER_22   | Une chose est certaine, on peut décerner une médaille d'or pour le public de ces Jeux.
+[1020.80s - 1022.58s] | SPEAKER_22   | Ambiance de folie dans chaque fanzone.
+[1023.08s - 1025.72s] | SPEAKER_22   | Certains pays ont installé leur maison olympique à Paris.
+[1025.86s - 1029.20s] | SPEAKER_22   | C'est le cas de la Belgique, de la Suisse, du Canada et de la France, bien entendu.
+[1029.70s - 1034.48s] | SPEAKER_22   | Notre équipe Pascal Bourgaud et Mohamed Alchico ont fait le tour de ces maisons francophones.
+[1034.64s - 1036.18s] | SPEAKER_22   | Ambiance garantie, vous allez le voir.
+[1037.67s - 1042.75s] | SPEAKER_10   | Dans le parc de la Villette, la cité des sciences et de l'industrie abrite la maison olympique du Canada.
+[1043.57s - 1045.99s] | SPEAKER_10   | Chaque jour, il y a des célébrations d'athlètes.
+[1047.47s - 1052.55s] | SPEAKER_10   | Sur scène, deux gymnastes québécois sont acclamés par leurs proches et leurs supporters.
+[1052.55s - 1055.79s] | SPEAKER_18   | la plus grande leçon que tu en tires de ces Jeux?
+[1055.85s - 1058.53s] | SPEAKER_18   | Honnêtement, comme je l'ai dit, je pense que les petits moments,
+[1058.59s - 1059.73s] | SPEAKER_18   | ils comptent énormément.
+[1059.79s - 1061.63s] | SPEAKER_18   | Il faut vraiment les apprécier, il faut vraiment les savourer
+[1061.69s - 1062.73s] | SPEAKER_18   | lorsqu'ils se présentent.
+[1062.79s - 1064.79s] | SPEAKER_10   | C'est la première fois que le Canada est qualifié
+[1064.87s - 1066.83s] | SPEAKER_10   | aux Jeux olympiques en gymnastique artistique
+[1066.89s - 1070.21s] | SPEAKER_10   | depuis 2008. Et nous allons donc demander à ces athlètes
+[1070.27s - 1072.47s] | SPEAKER_10   | comment ils ont passé leur compétition et comment
+[1072.53s - 1073.53s] | SPEAKER_10   | ils se sentent.
+[1073.61s - 1078.51s] | SPEAKER_10   | De porter les couleurs de son pays sur les épaules.
+[1078.57s - 1082.71s] | SPEAKER_18   | Ça fait très fier. On se sent très fier. On se sent honoré
+[1082.71s - 1084.71s] | SPEAKER_18   | d'avoir la chance justement de représenter le pays,
+[1084.77s - 1086.71s] | SPEAKER_18   | de représenter la nation, que ce soit les Québécois
+[1086.79s - 1088.71s] | SPEAKER_18   | ou les Canadiens. On fait tous partie d'un groupe.
+[1088.79s - 1090.71s] | SPEAKER_18   | Et vraiment, je veux dire, moi, je me sens très chanceux,
+[1090.79s - 1092.71s] | SPEAKER_18   | très chanceux d'être ici aujourd'hui.
+[1092.79s - 1094.89s] | SPEAKER_18   | De l'autre côté du Parc de la Villette, le gigantesque
+[1094.95s - 1096.89s] | SPEAKER_10   | Club France. 40 hectares de terrain de sport pour les grands
+[1096.95s - 1098.89s] | SPEAKER_10   | et les petits et une immense fan zone. Les familles y passent
+[1098.95s - 1100.89s] | SPEAKER_10   | la journée. Pour ceux qui n'ont pas les moyens d'acheter
+[1100.95s - 1102.89s] | SPEAKER_10   | des billets dans des stades, c'est une manière festive
+[1102.95s - 1108.60s] | SPEAKER_10   | et économique de vivre autant de temps avec leur famille
+[1108.66s - 1110.60s] | SPEAKER_10   | et de se réunir dans la vie.
+[1110.68s - 1112.60s] | SPEAKER_10   | C'est un moment très important pour les familles
+[1112.68s - 1114.60s] | SPEAKER_10   | et pour ceux qui n'ont pas les moyens d'acheter
+[1114.60s - 1117.96s] | SPEAKER_10   | et économique de vivre autrement ces Jeux Olympiques.
+[1118.90s - 1123.32s] | SPEAKER_10   | A l'intérieur de la grande halle, les visiteurs sont invités à découvrir le handisport.
+[1124.18s - 1127.34s] | SPEAKER_10   | Léon Marchand, la nouvelle star mondiale de la natation française,
+[1127.48s - 1129.78s] | SPEAKER_10   | se prépare pour sa nouvelle compétition du jour.
+[1130.24s - 1133.70s] | SPEAKER_10   | Et au fond de la salle, devant l'écran, le public est de plus en plus nombreux.
+[1135.57s - 1139.07s] | SPEAKER_10   | Ces deux soeurs franco-malgaches sont devenues de véritables fans.
+[1139.59s - 1142.54s] | SPEAKER_03   | On ne le connaissait pas vraiment avant ces JO.
+[1142.54s - 1151.12s] | SPEAKER_03   | Et il est splendide, vraiment, il nous impressionne et on est très très fiers de lui, très très fiers de ce qu'il fait.
+[1152.31s - 1157.47s] | SPEAKER_10   | Nous quittons le parc de la Villette pour rejoindre le cœur historique de la ville à côté de la Seine.
+[1158.89s - 1161.03s] | SPEAKER_10   | Nous sommes devant l'ambassade de Suisse à Paris.
+[1161.45s - 1164.67s] | SPEAKER_10   | C'est dans les jardins de l'ambassade que la maison olympique a été installée.
+[1165.09s - 1171.31s] | SPEAKER_10   | Comme vous le voyez derrière moi, il y a du monde et l'affluence est particulièrement importante en ce jour de fête nationale.
+[1171.75s - 1175.39s] | SPEAKER_10   | Les supporters suisses ne perdent pas une minute de cette finale de natation.
+[1178.82s - 1182.88s] | SPEAKER_10   | Le nageur suisse Roman Mityukov vient de remporter la médaille de bronze.
+[1183.60s - 1187.54s] | SPEAKER_19   | C'est un grand jour parce que c'est la troisième médaille suisse sur un jour un peu spécial, le premier route.
+[1187.54s - 1191.28s] | SPEAKER_19   | Je pense que c'est plutôt une bonne nouvelle pour la Suisse.
+[1191.62s - 1193.16s] | SPEAKER_19   | En plus, on l'attendait celle-ci, donc c'est cool.
+[1194.04s - 1214.21s] | SPEAKER_10   | Au cœur des Jeux, on a un jardin magnifique, une ambassade magnifique.
+[1214.33s - 1219.69s] | SPEAKER_01   | Ça peut surprendre les gens. Pourquoi aller ailleurs ?
+[1219.69s - 1228.75s] | SPEAKER_10   | A deux pas de l'Arc de Triomphe, dans la très chic avenue Hoche, ces salons de mariage et réception hébergent la Belgian House, comme on l'appelle ici.
+[1231.00s - 1235.00s] | SPEAKER_10   | Les basketteuses belges viennent de marquer face aux redoutables américaines.
+[1235.66s - 1241.20s] | SPEAKER_10   | Marie-Isabelle, ancienne championne olympique de judo, se réjouit de voir les Belges unis dans le sport.
+[1241.94s - 1244.88s] | SPEAKER_07   | Ici, tu as autant les athlètes que monsieur et madame tout le monde.
+[1244.88s - 1248.62s] | SPEAKER_07   | Donc en fait, il y a aussi les francophones, les bruxellois, les wallons.
+[1249.20s - 1251.16s] | SPEAKER_07   | On est tous unis, donc c'est ça qui est vraiment chouette.
+[1251.40s - 1253.00s] | SPEAKER_07   | C'est vrai qu'au niveau politique, parfois ils ne s'entendent pas,
+[1253.10s - 1258.18s] | SPEAKER_07   | mais là, nous, on crée l'ambiance avec les athlètes, les entraîneurs et le grand public.
+[1258.86s - 1260.74s] | SPEAKER_07   | Et voilà, c'est vraiment un bon noyau, c'est un cocon.
+[1261.24s - 1265.12s] | SPEAKER_07   | Il faut vraiment être ici pour le sentir et vivre l'expérience olympique.
+[1265.32s - 1270.58s] | SPEAKER_10   | Comme dans chaque maison olympique, les Français, les Canadiens, les Suisses et les Belges
+[1270.58s - 1276.64s] | SPEAKER_10   | se rassemblent pour voir leurs athlètes jouer, se réjouir et parfois pleurer.
+[1278.10s - 1282.82s] | SPEAKER_10   | L'ancienne médaillée de bronze se prépare à filmer le triomphe de la nouvelle.
+[1298.65s - 1303.29s] | SPEAKER_07   | C'était vraiment moi il y a 28 ans, donc c'est les mêmes émotions, c'est la même surprise
+[1303.29s - 1305.49s] | SPEAKER_07   | et c'est comme ça que le sport est beau.
+[1305.89s - 1311.97s] | SPEAKER_07   | C'est quand tu vas au jeu en allant un peu juste pour l'expérience et que tu ramènes une médaille.
+[1311.97s - 1314.57s] | SPEAKER_07   | C'est ce qu'il y a de plus beau pour le public, les parents et pour toi-même.
+[1314.57s - 1320.65s] | SPEAKER_10   | Entourée de gardes du corps, pas évident pour Gabi de gérer son nouveau statut de star du judo belge.
+[1320.65s - 1329.77s] | SPEAKER_20   | Je suis judo 4, je ne suis pas une star, mais c'est une expérience unique et je suis très contente d'être là.
+[1331.29s - 1337.69s] | SPEAKER_20   | J'ai reçu beaucoup d'émotions ces jours-ci et je m'en rappellerai toute ma vie, comme j'ai dit, c'est incroyable.
+[1338.76s - 1343.84s] | SPEAKER_10   | Les maisons olympiques de chaque pays sont aussi l'occasion pour les supporters de voir de près
+[1343.84s - 1345.10s] | SPEAKER_10   | leurs nouvelles idoles.
+[1346.62s - 1349.42s] | SPEAKER_22   | Et si vous avez envie de venir voir ces JO à Paris
+[1349.42s - 1351.52s] | SPEAKER_22   | ou si vous n'avez pas encore réservé vos vacances,
+[1351.66s - 1353.78s] | SPEAKER_22   | c'est le moment de réaliser des bonnes affaires
+[1353.78s - 1354.98s] | SPEAKER_22   | du côté des billets d'avion.
+[1355.54s - 1357.62s] | SPEAKER_22   | Et oui, car ils sont moins chers actuellement.
+[1357.76s - 1360.98s] | SPEAKER_22   | Mais attention, cela risque sans doute de ne pas durer.
+[1361.16s - 1363.30s] | SPEAKER_22   | Explication signée Léa Zulewicz.
+[1364.13s - 1366.85s] | SPEAKER_13   | En pleine saison, est-ce bien le moment
+[1366.85s - 1369.17s] | SPEAKER_13   | pour faire des bonnes affaires ?
+[1369.17s - 1370.93s] | SPEAKER_13   | Après trois ans de flambées des prix
+[1370.93s - 1372.59s] | SPEAKER_13   | à la sortie de la crise sanitaire,
+[1373.17s - 1377.01s] | SPEAKER_13   | Plusieurs transporteurs annoncent qu'ils n'atteindront pas leurs objectifs de résultat.
+[1377.43s - 1379.73s] | SPEAKER_13   | Alors les tarifs des billets d'avion diminuent.
+[1380.25s - 1387.39s] | SPEAKER_13   | Moins 15% en un an pour Ryanair et moins 4,4% en moyenne pour les vols internationaux depuis la France.
+[1387.99s - 1394.75s] | SPEAKER_13   | En cause, des compagnies aériennes qui ont voulu s'adapter à la forte demande après le Covid, quittent à en faire trop.
+[1394.75s - 1400.49s] | SPEAKER_26   | Dans les premières années, les compagnies aériennes n'ont pas réussi à suivre toute cette explosion de la demande.
+[1400.49s - 1409.05s] | SPEAKER_26   | Sauf que depuis lors, les compagnies aériennes se sont mis à nouveau à augmenter la taille de leur flotte, à augmenter les recrutements, à augmenter le nombre de vols disponibles.
+[1409.57s - 1413.21s] | SPEAKER_26   | Et finalement, aujourd'hui, elles s'aperçoivent qu'elles ont peut-être eu les yeux plus gros que le ventre.
+[1413.39s - 1418.65s] | SPEAKER_13   | Ces bonnes affaires ne devraient en revanche pas durer puisque la demande n'augmente pas aussi vite que prévu.
+[1419.17s - 1425.91s] | SPEAKER_13   | Les compagnies aériennes devraient réduire le nombre d'appareils et de vols disponibles pour mieux les remplir sans baisser les prix.
+[1425.91s - 1430.78s] | SPEAKER_22   | et on vous propose de partir à présent la découverte d'un lieu magique en france
+[1430.78s - 1440.57s] | SPEAKER_22   | la grotte chauvet c'est dans notre une francophone la grotte chauvet dans le
+[1440.57s - 1444.21s] | SPEAKER_22   | département de l'ardèche site inscrit au patrimoine mondial de l'unesco et qui
+[1444.21s - 1448.41s] | SPEAKER_22   | rassemble des dessins d'une qualité exceptionnelle daté il y à 36 mille ans
+[1448.41s - 1452.33s] | SPEAKER_22   | le site de la grotte chauvet bien il se visite aussi de nuit grâce à un parcours
+[1452.33s - 1457.05s] | SPEAKER_22   | lumineux époustouflant reportage signé auxelaine une al
+[1457.73s - 1466.85s] | SPEAKER_11   | Se balader la nuit à la grotte Chauvet, c'est avoir la surprise de tomber sur un mégacéros, l'ancêtre du règne.
+[1469.35s - 1476.79s] | SPEAKER_04   | C'est féerique, c'est incroyable de voir des animaux comme ça dans la nature, ça donne une ambiance un peu magique.
+[1479.10s - 1483.64s] | SPEAKER_11   | Plongés dans le noir, les visiteurs se laissent guider par les sons et lumières.
+[1483.64s - 1492.70s] | SPEAKER_11   | Un voyage hors du temps, cette famille parisienne est émerveillée par les animaux presque réels et le ciel étoilé a des choix.
+[1493.50s - 1499.38s] | SPEAKER_24   | On a profité de l'occasion d'être en vacances pour venir voir les illuminations parce que c'est quelque chose qui est quand même assez unique.
+[1499.72s - 1505.60s] | SPEAKER_11   | Prendre le temps, la tête dans les étoiles avant de profiter du clou du spectacle.
+[1506.48s - 1513.54s] | SPEAKER_11   | Cette fresque lumineuse géante raconte le passage des hommes et animaux du monde souterrain au monde extérieur.
+[1515.89s - 1517.59s] | SPEAKER_05   | Franchement, c'était vraiment magnifique.
+[1518.75s - 1522.33s] | SPEAKER_05   | Beaucoup de couleurs et ça retracait bien toute l'histoire.
+[1522.33s - 1529.53s] | SPEAKER_11   | Les nocturnes qui se déroulent les lundis et jeudis soirs permettent aussi aux touristes et visiteurs d'échapper à la chaleur.
+[1530.96s - 1535.40s] | SPEAKER_22   | On se retrouve dans un instant pour la deuxième partie de 64 minutes et notre grand angle.
+[1535.40s - 1537.18s] | SPEAKER_22   | A tout de suite sur TV5MONDE.

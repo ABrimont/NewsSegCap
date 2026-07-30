@@ -1,0 +1,295 @@
+INTERVALLE           | LOCUTEUR     | TEXTE
+----------------------------------------------------------------------------------------------------
+[000.00s - 001.42s] | SPEAKER_19   | sur TV5Monde.
+[002.08s - 007.06s] | SPEAKER_19   | Rallumons les lumières, c'est le titre d'un ouvrage à paraître le 23 août aux éditions de l'Aube.
+[007.14s - 011.52s] | SPEAKER_19   | Un ouvrage consacré à l'éducation en France, ses défis et dysfonctionnements.
+[011.94s - 014.76s] | SPEAKER_19   | Son auteur, Philippe Mérieux, sera l'invité de notre Grand Angle.
+[015.14s - 016.44s] | SPEAKER_19   | Rendez-vous dans 30 minutes.
+[017.24s - 023.10s] | SPEAKER_19   | Ils savent à peine écrire et parler et pourtant, leurs tableaux se vendent déjà plusieurs milliers d'euros ces derniers mois.
+[023.58s - 026.70s] | SPEAKER_19   | Des enfants ont fait une entrée fracassante sur le marché de l'art.
+[027.08s - 030.52s] | SPEAKER_19   | Portrait de ces artistes en culottes courtes dans notre reportage culture.
+[031.40s - 033.28s] | SPEAKER_19   | Et puis à suivre, l'invité de Patrick Simonin.
+[033.38s - 034.94s] | SPEAKER_19   | Il reçoit aujourd'hui le chanteur Dave.
+[035.12s - 038.00s] | SPEAKER_19   | Interview à découvrir ou redécouvrir dans 50 minutes.
+[038.46s - 040.40s] | SPEAKER_19   | Mais d'abord, les principaux titres de l'actualité.
+[050.48s - 052.44s] | SPEAKER_19   | Les médecins ne décolèrent pas en Inde.
+[052.58s - 054.94s] | SPEAKER_19   | Ils ont lancé aujourd'hui un mouvement de grève nationale.
+[055.26s - 059.26s] | SPEAKER_19   | Ils dénoncent le viol et l'assassinat barbare d'une de leurs collègues de 31 ans.
+[059.70s - 061.76s] | SPEAKER_19   | Un crime largement dénoncé dans le pays.
+[062.18s - 065.62s] | SPEAKER_19   | Au Proche-Orient, les négociations pour une trêve dans la bande de Gaza
+[065.62s - 069.74s] | SPEAKER_19   | Toujours au point mort, les médiateurs réunis à Doha ne parviennent pas à s'entendre.
+[070.20s - 072.88s] | SPEAKER_19   | Le Hamas dénonce des tentatives de dictat américain.
+[073.28s - 076.90s] | SPEAKER_19   | Israël poursuit de son côté le bombardement de l'enclave palestinienne.
+[077.64s - 081.62s] | SPEAKER_19   | Et puis aux Etats-Unis, le programme économique de Kamala Harris se dessine.
+[081.72s - 085.32s] | SPEAKER_19   | La vice-présidente et candidate démocrate en a dévoilé les contours.
+[085.50s - 088.54s] | SPEAKER_19   | C'était hier soir lors d'un meeting en Caroline du Nord.
+[088.90s - 092.16s] | SPEAKER_19   | Nous serons en direct avec Jean-Éric Brana, spécialiste des Etats-Unis.
+[092.16s - 104.25s] | SPEAKER_19   | Le rêve national des médecins en Inde, le mouvement, a débuté aujourd'hui en réaction au viol et au meurtre d'une jeune praticienne de 31 ans.
+[104.75s - 108.35s] | SPEAKER_19   | Son corps a été retrouvé le 9 août dans un hôpital de Calcutta.
+[108.91s - 113.63s] | SPEAKER_19   | L'affaire indigne dans un pays où les violences faites aux femmes restent un problème chronique.
+[113.77s - 115.97s] | SPEAKER_19   | Explication d'Antoine Delpierre.
+[116.63s - 124.27s] | SPEAKER_06   | Depuis une semaine, les bougies qu'allument chaque soir ces manifestants tiennent autant de la flamme du souvenir que du brasier de la colère
+[124.27s - 127.21s] | SPEAKER_06   | qui s'est emparé du personnel soignant à travers le pays.
+[127.97s - 132.77s] | SPEAKER_06   | À Calcutta, New Delhi ou encore Bombay, des dizaines de milliers d'Indiens ont rejoint le mouvement
+[132.77s - 140.43s] | SPEAKER_06   | Reclaim the Night, réapproprions-nous la nuit, après un fait divers, sordide et révélateur d'un phénomène endémique.
+[140.97s - 147.45s] | SPEAKER_06   | Le 9 août dernier, le corps mutilé d'une interne de 31 ans était retrouvé dans cet hôpital public de Calcutta.
+[147.89s - 151.21s] | SPEAKER_06   | C'est là, dans une salle où elle s'était endormie après 36 heures de garde,
+[151.21s - 156.51s] | SPEAKER_06   | qu'elle a été violemment agressée, violée, puis étranglée et étouffée.
+[157.23s - 161.01s] | SPEAKER_06   | La lenteur de l'enquête menée par la police locale a amplifié l'indignation.
+[161.51s - 164.11s] | SPEAKER_06   | Un homme bénévole dans l'établissement a été arrêté,
+[164.59s - 167.13s] | SPEAKER_06   | mais la famille de la victime soupçonne un viol collectif.
+[169.10s - 173.24s] | SPEAKER_08   | Ma fille est partie, mais des millions de fils et de filles sont désormais avec moi.
+[173.76s - 177.18s] | SPEAKER_08   | Cela m'a donné beaucoup de force et je pense que nous obtiendrons quelque chose.
+[179.06s - 181.00s] | SPEAKER_06   | Mais tout le monde ne semble pas de cet avis.
+[181.00s - 188.46s] | SPEAKER_06   | Ce jeudi, entre 40 et 50 individus sont entrés dans l'hôpital pour y détruire les caméras de surveillance et saccager du matériel.
+[189.22s - 198.28s] | SPEAKER_06   | La police a arrêté 19 personnes et les investigations sur le meurtre de l'interne sont désormais confiées au bureau central d'enquête, une agence fédérale d'élite.
+[198.68s - 201.70s] | SPEAKER_06   | Rien qui ne suffise à apaiser les protestataires.
+[202.50s - 206.44s] | SPEAKER_18   | J'ai très peur en ce moment parce que la plupart du temps, nous sommes en service de nuit.
+[206.44s - 211.44s] | SPEAKER_18   | Nous travaillons 24h sur 24, les gardes de 36h c'est pour nous aussi.
+[212.14s - 219.44s] | SPEAKER_18   | Donc si ces atrocités se produisent à l'intérieur de l'hôpital, qui est comme une deuxième maison pour nous, où sommes-nous en sécurité désormais ?
+[220.32s - 227.20s] | SPEAKER_06   | L'arsenal juridique contre les crimes à caractère sexuel avait déjà été renforcé en 2012 après une autre affaire.
+[227.42s - 234.08s] | SPEAKER_06   | Celle d'une jeune femme surnommée Nirbaya, tuée après avoir été violée à bord d'un bus à New Delhi par six hommes,
+[234.08s - 236.68s] | SPEAKER_06   | dont 4 avaient été condamnés à la pendaison.
+[238.14s - 241.38s] | SPEAKER_06   | 10 ans plus tard, cette politique répressive semble avoir échoué.
+[241.76s - 246.56s] | SPEAKER_06   | En 2022, les crimes contre les femmes ont augmenté de 4% par rapport à l'année précédente,
+[246.98s - 249.86s] | SPEAKER_06   | avec près de 90 viols signalés chaque jour.
+[250.58s - 254.62s] | SPEAKER_15   | Alourdir la peine, la rendre beaucoup plus sévère ne changerait pas grand-chose.
+[255.28s - 259.00s] | SPEAKER_15   | Ça ne marcherait que si nous parvenions à une réelle amélioration sociétale,
+[259.18s - 263.92s] | SPEAKER_15   | avec de profonds changements des mentalités, de nous-mêmes et de la sécurité.
+[264.68s - 269.53s] | SPEAKER_06   | L'affaire révèle aussi les conditions dans lesquelles exercent les médecins indiens.
+[269.87s - 276.55s] | SPEAKER_06   | Ce samedi, sauf urgence, ils ont lancé une grève nationale des hôpitaux publics pour une durée indéterminée.
+[278.30s - 280.82s] | SPEAKER_19   | Un cas de polio détecté dans la bande de Gaza.
+[281.08s - 285.26s] | SPEAKER_19   | Cela faisait 25 ans que la maladie n'était pas apparue dans l'enclave palestinienne.
+[285.82s - 290.98s] | SPEAKER_19   | L'ONU réclame aujourd'hui des pauses humanitaires afin de pouvoir vacciner plus de 640 000 enfants.
+[290.98s - 295.66s] | SPEAKER_19   | Un appel lancé par le secrétaire général de l'organisation, Antonio Guterres.
+[295.84s - 306.96s] | SPEAKER_09   | J'appelle toutes les parties à fournir immédiatement des assurances concrètes garantissant des pauses humanitaires pour la campagne.
+[308.32s - 315.40s] | SPEAKER_09   | Soyons clairs, le vaccin ultime contre la polio est la paix et un cessez-le-feu humanitaire immédiat.
+[315.40s - 321.12s] | SPEAKER_09   | Mais dans tous les cas, une pause dans la lutte contre la polio est nécessaire.
+[321.94s - 327.02s] | SPEAKER_09   | Il est impossible de mener une campagne de vaccination contre la polio au milieu de la guerre.
+[329.10s - 332.96s] | SPEAKER_19   | Et pendant ce temps, les négociations pour une trêve dans la bande de gaz à piétine.
+[333.18s - 336.26s] | SPEAKER_19   | Aucun accord n'est pour l'instant en vue selon le Hamas.
+[336.44s - 338.94s] | SPEAKER_19   | Et Israël bombarde toujours l'enclave palestinienne.
+[339.44s - 342.12s] | SPEAKER_19   | Ce matin encore, une famille entière a été décimée.
+[342.54s - 343.98s] | SPEAKER_19   | Le récit de Lola Colomba.
+[345.43s - 349.43s] | SPEAKER_18   | Dès l'aube, ces Palestiniens cherchent leur disparu sous les décombres.
+[350.33s - 353.77s] | SPEAKER_18   | À Al-Zawahida, les forces israéliennes ont frappé une maison,
+[354.41s - 358.37s] | SPEAKER_18   | causant la mort de 15 membres d'une même famille, selon la défense civile de Gaza.
+[359.51s - 365.01s] | SPEAKER_18   | Au même moment, les États-Unis, le Qatar et l'Égypte tentent toujours de décrocher une trêve.
+[365.73s - 368.89s] | SPEAKER_18   | Washington vient de proposer un nouvel accord de cesser le feu.
+[368.89s - 372.63s] | SPEAKER_05   | Nous n'avons jamais été aussi proches.
+[372.63s - 379.55s] | SPEAKER_05   | Je ne veux pas porter la poisse, mais comme le disait mon grand-père, avec la grâce de Dieu, nous tenons peut-être quelque chose.
+[381.03s - 385.57s] | SPEAKER_05   | Nous n'y sommes pas. Nous sommes beaucoup plus proches qu'il y a trois jours. Croisons les doigts.
+[386.76s - 394.78s] | SPEAKER_18   | Mais selon une déclaration à l'AFP de Samia Bouzouri, membre du bureau politique du Hamas, dire que l'accord de Trèves est proche serait une illusion.
+[395.50s - 401.26s] | SPEAKER_18   | Le haut responsable du mouvement islamiste estime que le projet américain impose les dictates de Washington.
+[402.24s - 404.20s] | SPEAKER_18   | Mais Joe Biden se dit optimiste.
+[404.84s - 412.02s] | SPEAKER_18   | Et les Etats-Unis ? Le Qatar et l'Egypte annoncent d'ores et déjà la reprise des pourparlers la semaine prochaine, cette fois-ci au Caire.
+[412.02s - 421.50s] | SPEAKER_16   | L'Egypte, en coopération avec le Qatar et les Etats-Unis, met tout en oeuvre pour parvenir rapidement à un accord qui conduise à un cessez-le-feu immédiat,
+[421.98s - 426.30s] | SPEAKER_16   | qui met fin aux meurtres de civils et conduise à l'échange de prisonniers et des otages.
+[427.00s - 431.36s] | SPEAKER_18   | Ce samedi, le secrétaire d'Etat Antony Blinken doit s'envoler pour Israël
+[431.36s - 435.22s] | SPEAKER_18   | afin de chercher à conclure un accord sur la base de la nouvelle proposition.
+[436.91s - 439.33s] | SPEAKER_19   | Et les violences se poursuivent également dans le sud du Liban.
+[439.43s - 442.41s] | SPEAKER_19   | Une frappe israélienne a tué 10 personnes la nuit dernière.
+[442.91s - 447.71s] | SPEAKER_19   | En réaction, le Hezbollah annonce avoir tiré aujourd'hui des salves de roquettes vers le nord d'Israël.
+[448.25s - 453.55s] | SPEAKER_19   | Alors jusqu'où peut aller cette escalade et que sait-on des intentions du mouvement chiite libanais ?
+[453.55s - 455.41s] | SPEAKER_19   | On fait le point tout de suite avec Antoine Jobo.
+[456.51s - 458.81s] | SPEAKER_08   | Le conflit s'embrase au Proche-Orient.
+[459.33s - 465.13s] | SPEAKER_08   | Le 30 juillet, un haut responsable du Hezbollah chiite est éliminé par Tel Aviv au sein même de Beyrouth.
+[465.73s - 469.17s] | SPEAKER_08   | L'opération envenime les relations entre Israël et le Liban.
+[469.83s - 476.55s] | SPEAKER_08   | Vendredi, le parti publie cette vidéo de propagande à l'image des tunnels et des lanceurs de missiles.
+[477.03s - 480.23s] | SPEAKER_08   | On y entend le chef de la milice Hassan Nasrallah menaçant.
+[480.23s - 488.91s] | SPEAKER_09   | La résistance possède désormais des missiles de précision et de non-précision ainsi que
+[488.91s - 494.29s] | SPEAKER_09   | des capacités d'armement, de sorte que si Israël impose une guerre au Liban, il sera
+[494.29s - 498.89s] | SPEAKER_09   | confronté à un destin et à une réalité auquel il ne s'attendait pas un seul jour.
+[498.89s - 504.09s] | SPEAKER_08   | Quelques semaines après les attaques du 7 octobre, Hassan Nasrallah prévenait déjà.
+[504.09s - 510.75s] | SPEAKER_09   | On craint que ce front ne s'intensifie davantage ou ne se transforme en une guerre totale.
+[510.75s - 517.79s] | SPEAKER_09   | L'ennemi doit calculer et prendre en compte toutes les possibilités, tout comme nous calculons et prenons en compte toutes les possibilités.
+[519.07s - 526.85s] | SPEAKER_08   | Mouvement de résistance à l'occupation israélienne du Liban, le Hezbollah naît en 1982, soutenu par la révolution iranienne.
+[527.41s - 531.93s] | SPEAKER_08   | D'abord clandestin, le groupe s'organise en 1985 autour d'une charte.
+[532.37s - 535.75s] | SPEAKER_08   | Parmi ses membres, une figure émerge, Hassan Nasrallah.
+[535.75s - 541.27s] | SPEAKER_08   | L'homme accède à la tête du groupe en 1992 et développe la stratégie de la libanisation.
+[541.97s - 545.95s] | SPEAKER_08   | Le projet ? Que le Hezbollah devienne une force essentielle dans le pays.
+[547.04s - 549.22s] | SPEAKER_08   | Aujourd'hui, son influence est indéniable.
+[549.62s - 560.16s] | SPEAKER_08   | La milice contrôle plusieurs zones du pays, la plaine de la Beka, toute la frontière avec l'Iran, la capitale Beyrouth et enfin le sud-Liban, lieu de tension avec Israël.
+[560.92s - 565.18s] | SPEAKER_08   | Après sa guerre contre Tel Aviv en 2006, le Hezbollah change d'échelle.
+[565.18s - 570.84s] | SPEAKER_08   | D'une guérilla de 10 000 hommes, la milice se transforme en une armée estimée à 50 000 soldats.
+[571.44s - 575.72s] | SPEAKER_08   | Parmi eux de nombreux éléments d'élite, l'artillerie est aussi beaucoup plus conséquente.
+[576.26s - 581.16s] | SPEAKER_08   | Depuis, le parti renforce ses liens avec l'Iran et soutient même en Syrie Bachar el-Assad.
+[581.68s - 585.38s] | SPEAKER_08   | En quatre décennies, le Hezbollah est devenu une puissance régionale
+[585.38s - 590.60s] | SPEAKER_08   | et une arme de dissuasion à la disposition de Téhéran dans sa confrontation avec Israël.
+[591.08s - 595.58s] | SPEAKER_19   | La suite de la campagne pour la présidentielle du 5 novembre aux Etats-Unis
+[595.58s - 601.32s] | SPEAKER_19   | la vice-présidente et candidate démocrate Kamala Harris a dévoilé les contours de son programme économique.
+[601.90s - 604.58s] | SPEAKER_19   | C'était hier soir lors d'un meeting en Caroline du Nord.
+[604.70s - 610.02s] | SPEAKER_19   | Kamala Harris qui doit être officiellement investie la semaine prochaine par son parti à Chicago.
+[610.58s - 615.66s] | SPEAKER_19   | Nous sommes en direct avec Jean-Éric Branat, maître de conférence à l'université Paris-Panthéon-Assas,
+[616.10s - 619.02s] | SPEAKER_19   | chercheur au centre TUCIDI des spécialistes des États-Unis.
+[619.54s - 621.30s] | SPEAKER_19   | Bonsoir et merci d'être avec nous.
+[621.30s - 626.04s] | SPEAKER_19   | Alors d'abord, Jean-Éric Branat, que faut-il retenir du programme économique de Kamala Harris ?
+[626.04s - 630.72s] | SPEAKER_19   | Quelles seront finalement ses grandes priorités pour la nation si elle est élue présidente ?
+[630.72s - 637.80s] | SPEAKER_04   | Écoutez, on a eu avec Kamala Harris une vraie surprise et un sentiment que la campagne partait sur de nouveaux rails
+[637.80s - 644.90s] | SPEAKER_04   | avec deux oppositions qui étaient assez fortes entre Donald Trump et Kamala Harris.
+[644.90s - 658.62s] | SPEAKER_04   | Ça se retrouve sur l'économie où on va avoir des clivages que l'on connaît sur l'économie entre les Républicains et les Démocrates pour Kamala Harris qui fait véritablement un virage à gauche alors qu'elle était plutôt centriste.
+[658.62s - 661.48s] | SPEAKER_04   | on va avoir de la redistribution au programme.
+[662.06s - 665.74s] | SPEAKER_04   | Donc ça veut dire beaucoup d'argent qui va être distribué,
+[665.88s - 668.18s] | SPEAKER_04   | notamment aux classes moyennes et aux plus pauvres,
+[668.48s - 671.52s] | SPEAKER_04   | que ce soit pour la santé, que ce soit pour le logement,
+[672.22s - 676.22s] | SPEAKER_04   | que ce soit pour les gardes d'enfants, donc les familles.
+[676.74s - 679.92s] | SPEAKER_04   | Tout cela est un peu une surprise, il faut quand même le dire,
+[680.00s - 683.62s] | SPEAKER_04   | sur le logement par exemple, elle propose une...
+[683.62s - 688.80s] | SPEAKER_19   | – La construction de 3 millions de nouveaux logements supplémentaires.
+[689.20s - 694.68s] | SPEAKER_19   | Jean-Éric Branat, ce virage à gauche, comment est-ce qu'il est perçu globalement chez les démocrates ?
+[694.68s - 699.62s] | SPEAKER_04   | – Alors il est perçu avec surprise, mais pas négativement.
+[700.54s - 703.82s] | SPEAKER_04   | Il était attendu de la part des progressistes, c'est-à-dire l'aile gauche
+[703.82s - 707.42s] | SPEAKER_04   | qui en voulait beaucoup à Joe Biden pour Gaza.
+[707.68s - 711.98s] | SPEAKER_04   | Et donc Kamala Harris espère les avoir convaincus sur l'économie.
+[711.98s - 717.62s] | SPEAKER_04   | Ils avaient beaucoup à gagner à voter pour elle et qu'il fallait arrêter de mettre cette question de Gaza en avant.
+[717.84s - 728.04s] | SPEAKER_04   | Je pense que le pari sera réussi. Il est plus difficile à avaler pour l'aile centriste puisqu'on attendait notamment des aides PMI, PME et qu'ils n'y sont pas.
+[728.62s - 734.48s] | SPEAKER_04   | Les Républicains d'ailleurs attaquent déjà très très fort en faisant remarquer que son programme va être très très cher.
+[734.48s - 737.52s] | SPEAKER_04   | Elle, elle le situe autour de 1 000 milliards de dollars.
+[737.74s - 739.06s] | SPEAKER_04   | Eux disent que ce sera le double.
+[739.56s - 743.72s] | SPEAKER_04   | Donc ça va être désormais la bagarre jusqu'à l'élection sur ces chiffres.
+[744.18s - 749.92s] | SPEAKER_04   | Et puis pour convaincre que ce soit bon ou mauvais, je précise sur le logement,
+[750.14s - 756.48s] | SPEAKER_04   | c'est des réductions d'impôts qui vont jusqu'à des aides, pardon, jusqu'à 25 000 dollars.
+[756.92s - 763.36s] | SPEAKER_04   | Mais il y a également, par exemple, pour les familles qui vont avoir un bébé, 6 000 dollars de réduction d'impôts.
+[763.36s - 773.64s] | SPEAKER_04   | Et puis la grande, grande chose, c'est que les dépenses de santé seront limitées à 2000 dollars par personne pour les médicaments sur ordonnance.
+[773.98s - 775.36s] | SPEAKER_04   | Ça, c'est une véritable révolution.
+[775.60s - 782.72s] | SPEAKER_19   | Et pour résumer, parce que le temps nous rattrape un petit peu, Eric Brana, effectivement, vous le disiez, un programme extrêmement cher.
+[782.92s - 786.22s] | SPEAKER_19   | Un journal américain, l'Atlantique, titrait aujourd'hui, un de ses éditos,
+[786.78s - 793.08s] | SPEAKER_19   | ainsi le programme économique de Harris est stupide sur le plan économique, mais intelligent sur le plan politique.
+[793.08s - 795.36s] | SPEAKER_19   | Est-ce que vous êtes d'accord avec cette analyse ?
+[795.36s - 800.02s] | SPEAKER_04   | J'ai lu cette analyse et je dois dire qu'effectivement, ça fait un électrochoc.
+[800.18s - 805.46s] | SPEAKER_04   | Alors pourquoi est-ce qu'il serait stupide sur le plan financier, parce qu'il coûterait cher ?
+[805.46s - 808.56s] | SPEAKER_04   | Pourquoi est-ce qu'il est bon sur le plan politique ?
+[808.56s - 812.18s] | SPEAKER_04   | Tout simplement parce qu'il va convaincre les électeurs de Trump,
+[812.44s - 817.44s] | SPEAKER_04   | c'est-à-dire cette base qui est rurale et souvent désargentée et qui vote pour Trump,
+[817.58s - 820.82s] | SPEAKER_04   | qu'à mal à risque, finalement, c'est peut-être un bien meilleur pari.
+[820.82s - 824.04s] | SPEAKER_19   | Merci beaucoup Jean-Éric Brana, spécialiste des États-Unis.
+[824.16s - 826.24s] | SPEAKER_19   | Merci d'avoir répondu à nos questions.
+[827.16s - 830.70s] | SPEAKER_19   | Tout autre sujet, la bataille qui continue au Venezuela.
+[830.94s - 838.88s] | SPEAKER_19   | Journée de manifestation à l'appel de l'opposition, des rassemblements pour revendiquer la victoire à la présidentielle de fin juillet.
+[838.98s - 843.04s] | SPEAKER_19   | Un scrutin officiellement remporté par le président sortant Nicolas Maduro.
+[843.60s - 848.60s] | SPEAKER_19   | Une journée suivie jusqu'en Australie, comme vous pouvez le voir sur ces images, en provenance de Sydney.
+[848.60s - 852.48s] | SPEAKER_19   | En Algérie à présent, la campagne présidentielle est lancée.
+[852.62s - 854.30s] | SPEAKER_19   | Scrutin prévu le 7 septembre.
+[854.42s - 858.86s] | SPEAKER_19   | Trois candidats sont en lice, parmi lesquels le président sortant Abdelmajid Tebboune
+[858.86s - 860.52s] | SPEAKER_19   | qui brigue un deuxième mandat.
+[860.64s - 863.66s] | SPEAKER_19   | Reportage signé Kamel Zahid, Luc Hortel et Véronique Pérez.
+[864.61s - 870.15s] | SPEAKER_10   | La capitale algérienne vient de connaître les premiers bruissements de la campagne présidentielle.
+[870.77s - 874.07s] | SPEAKER_10   | Il reste moins d'un mois aux trois candidats en lice pour convaincre.
+[874.57s - 876.85s] | SPEAKER_10   | Et pour ce premier jour de bataille électorale,
+[876.85s - 881.35s] | SPEAKER_10   | le candidat du principal parti islamiste MSP, Abdel Ali Hassani,
+[881.83s - 886.01s] | SPEAKER_10   | a déposé une gerbe de fleurs en mémoire des martyrs de la révolution algérienne.
+[887.95s - 891.95s] | SPEAKER_07   | Nous avons fait le choix de commencer notre campagne avec des symboles forts
+[891.95s - 897.61s] | SPEAKER_07   | qui expriment notre identité, reflètent nos orientations et confirment notre authenticité.
+[898.91s - 901.95s] | SPEAKER_07   | Cette campagne sera l'occasion de convaincre les citoyens
+[901.95s - 904.91s] | SPEAKER_07   | que cette élection est une véritable opportunité pour nous.
+[907.11s - 916.15s] | SPEAKER_10   | Le Front des forces socialistes, plus ancien parti d'opposition, a décidé de participer au scrutin en présentant comme candidat Youssef Aouchiche.
+[916.81s - 921.41s] | SPEAKER_10   | La dernière participation du mouvement à une élection présidentielle remonte à 1999.
+[922.41s - 928.67s] | SPEAKER_10   | Dans une tenue décontractée, le président du FFS est allé faire campagne dans les quartiers populaires de la capitale.
+[929.79s - 933.83s] | SPEAKER_09   | Je me suis présenté à cette élection pour être à l'écoute des classes défavorisées.
+[933.83s - 941.35s] | SPEAKER_09   | C'est pour cette raison que j'ai choisi de visiter les quartiers populaires, comme la Casbah, Bab el-Wed et Sgarra.
+[942.37s - 946.29s] | SPEAKER_09   | Nous sommes là pour porter un message à tous les Algériens que le changement est possible,
+[947.01s - 951.35s] | SPEAKER_09   | à condition de se serrer les coudes et de choisir les bonnes personnes à la tête du pays.
+[953.35s - 956.99s] | SPEAKER_10   | Mais pour ce premier jour de campagne, un candidat était aux abonnés absents.
+[956.99s - 963.37s] | SPEAKER_10   | Le président Abdelmajid Tebboune, grand favori du scrutin, a préféré laisser ses soutiens le représenter.
+[963.83s - 967.03s] | SPEAKER_10   | Parmi eux, son ancien concurrent Abdelkader Bengrina.
+[967.59s - 971.23s] | SPEAKER_10   | Durant l'élection de 2019, il était arrivé en deuxième position.
+[971.85s - 976.33s] | SPEAKER_10   | Aujourd'hui, le président du parti islamiste El Bina vante le bilan du président sortant.
+[977.57s - 980.11s] | SPEAKER_13   | Notre candidat ne va pas venir faire des promesses.
+[980.47s - 984.87s] | SPEAKER_13   | Il ne va pas dire qu'il va construire une ligne de chemin de fer ou ouvrir une mine à Tindouf.
+[985.37s - 986.83s] | SPEAKER_13   | Car Tebboune l'a déjà fait.
+[986.83s - 995.19s] | SPEAKER_13   | « La mine Rarj-e-Bilet, qui était fermée depuis plus de 60 ans, depuis la fin de la colonisation française, a été rouverte.
+[995.69s - 1000.49s] | SPEAKER_13   | Un projet qui a coûté environ 20 milliards de dollars américains. »
+[1000.49s - 1002.59s] | SPEAKER_10   | Les candidats ont peu de temps pour se démarquer.
+[1002.91s - 1008.03s] | SPEAKER_10   | L'élection aura lieu le 7 septembre avec une grande inconnue, celle du taux de participation.
+[1008.71s - 1015.31s] | SPEAKER_10   | En 2019, il s'élevait à 40%, une faible affluence dans la foulée du mouvement pro-démocratie Irak.
+[1015.31s - 1023.65s] | SPEAKER_19   | C'est la première maladie génétique au monde. La drépanocytose touche plus de 12% de la population au Côte d'Ivoire.
+[1024.05s - 1028.69s] | SPEAKER_19   | Mais bonne nouvelle, un centre de dépistage et de prise en charge a ouvert ses portes à Yopougon.
+[1029.13s - 1032.77s] | SPEAKER_19   | C'est un reportage de Cléophas Moussala, Fanny Noirau-Cabré et Véronique Pérez.
+[1033.56s - 1042.20s] | SPEAKER_02   | Tous les trois mois, Makemé Doumbia doit faire plus de trois heures de route pour les soins de sa fille, âgée de 18 ans et atteinte de drépanocytose.
+[1043.28s - 1046.52s] | SPEAKER_00   | La maladie, c'est maintenant, nous on sait qu'il y a une maladie de Drépanocytose.
+[1046.62s - 1047.80s] | SPEAKER_00   | Si on avait, on ne connaissait pas.
+[1048.72s - 1056.02s] | SPEAKER_00   | Si on connaissait, on n'aurait pas fait des enfants jusqu'à 7 comme ça, puis 3 est décédé, ça me reste 4.
+[1057.18s - 1058.44s] | SPEAKER_00   | Donc, ce n'est pas facile.
+[1059.45s - 1063.37s] | SPEAKER_02   | La Drépanocytose est une maladie qui affecte l'hémoglobine des globules rouges.
+[1063.37s - 1067.57s] | SPEAKER_02   | Elle provoque des crises de douleurs aiguës, souvent extrêmement violentes.
+[1067.57s - 1071.16s] | SPEAKER_14   | La maladie de la maladie de la maladie, il faut dire, beaucoup même.
+[1072.04s - 1074.16s] | SPEAKER_14   | Souvent la nuit même, ça commence la nuit.
+[1075.65s - 1079.39s] | SPEAKER_14   | Tout mon corps me fait mal, mon dos, mon ventre, mon bras.
+[1080.27s - 1081.95s] | SPEAKER_14   | Les yeux ne peuvent pas marcher même.
+[1082.61s - 1084.23s] | SPEAKER_14   | C'est ma mère qui fait tout pour moi.
+[1084.97s - 1087.89s] | SPEAKER_02   | Avec la fermeture du CHU de Youpougon en 2019,
+[1088.51s - 1093.47s] | SPEAKER_02   | plus de 12 000 drépanocytaires ont été réorientés vers d'autres structures sanitaires d'Abidjan.
+[1093.47s - 1098.61s] | SPEAKER_02   | Mais selon les estimations, moins de 60% d'entre eux ont continué la prise en charge.
+[1099.21s - 1105.39s] | SPEAKER_02   | Pour combler ce vide, un centre flambant neuf a ouvert ses portes il y a un mois, toujours à Youpougon.
+[1105.99s - 1108.69s] | SPEAKER_01   | Ici, on a dit au niveau de la commune de Youpougon, il y a au moins 12 000.
+[1109.07s - 1110.91s] | SPEAKER_01   | Là, c'est des patients déjà adultes et autres.
+[1111.37s - 1117.49s] | SPEAKER_01   | Au niveau des enfants, en considérant le taux de prévalence de la maladie qui est autour de 3 à 5%,
+[1117.49s - 1121.83s] | SPEAKER_01   | on espère à Youpougon qu'il y a 2 millions d'habitants imaginés en fonction du nombre de naissances.
+[1121.83s - 1126.85s] | SPEAKER_01   | C'est vraiment des centaines, voire des milliers de naissances que ce projet va arriver à sauver.
+[1127.63s - 1137.35s] | SPEAKER_02   | D'une capacité de prise en charge de 200 à 500 personnes par jour, ce centre mise sur une nouveauté, le dépistage précoce qui se fait dès la naissance.
+[1138.33s - 1145.61s] | SPEAKER_12   | 90% des enfants qui ont des formes graves de drépanosie qui naissent ne dépassent pas l'âge de 5 ans.
+[1145.61s - 1161.46s] | SPEAKER_12   | Et aujourd'hui, avec les nouvelles molécules qui sont sorties, avec la possibilité de faire un dépistage tôt, dès la naissance, nous pouvons améliorer la qualité de vie de ces enfants et leur donner une chance de vivre comme les enfants normaux.
+[1162.28s - 1168.66s] | SPEAKER_02   | Première maladie génétique au monde, la drépanocytose touche plus de 12% de la population en Côte d'Ivoire.
+[1168.66s - 1183.12s] | SPEAKER_19   | – Les forces de sécurité du Bangladesh, dans le viseur de l'ONU, l'organisation les accuse d'avoir fait un usage injustifié et disproportionné de la force lors des troubles ayant conduit à la chute de la première ministre.
+[1183.42s - 1192.96s] | SPEAKER_19   | Pour rappel, plus de 450 personnes, dont une quarantaine de membres des forces de l'ordre, ont perdu la vie. Une équipe de l'ONU est attendue sur place la semaine prochaine.
+[1192.96s - 1198.07s] | SPEAKER_19   | Jour de fête en Indonésie, le pays célèbre aujourd'hui son indépendance
+[1198.07s - 1204.05s] | SPEAKER_19   | L'occasion pour le président sortant, Joko Widodo, d'inaugurer la future nouvelle capitale
+[1204.05s - 1206.87s] | SPEAKER_19   | A l'avenir, ce ne sera plus Jakarta sur l'île de Java
+[1206.87s - 1210.11s] | SPEAKER_19   | Mais désormais Nusantara sur l'île de Borneo
+[1210.11s - 1215.59s] | SPEAKER_19   | Un déménagement pharaonique destiné à fuir la montée des eaux qui menace Jakarta
+[1215.59s - 1220.77s] | SPEAKER_19   | Le projet a été lancé en 2019, il a coûté l'équivalent de 29 milliards d'euros
+[1220.77s - 1224.05s] | SPEAKER_19   | C'est un grand format signé Nejda Bentrad pour Arte.
+[1225.84s - 1232.82s] | SPEAKER_17   | Dans ce quartier pauvre situé au nord de Jakarta, Taming est l'une des innombrables victimes de la montée des eaux.
+[1233.44s - 1236.66s] | SPEAKER_17   | La mer menace d'engloutir la maison de ce pêcheur.
+[1239.82s - 1244.08s] | SPEAKER_03   | Durant la saison des pluies, tout est inondé. L'eau arrive jusque là.
+[1244.68s - 1250.30s] | SPEAKER_03   | Quand j'étais plus jeune, ce mur était très bas, mais il a été rehaussé au fil des années jusqu'à atteindre ce niveau.
+[1251.20s - 1253.06s] | SPEAKER_03   | Ce mur est devenu notre ultime protection.
+[1256.06s - 1261.34s] | SPEAKER_17   | 40% de la superficie de Jakarta se trouve déjà sous le niveau de la mer.
+[1261.82s - 1265.70s] | SPEAKER_17   | Une urgence qui pousse le pays à déplacer la capitale.
+[1266.50s - 1274.94s] | SPEAKER_17   | C'est à 1200 km de là, à l'est de Borneo, que la nouvelle capitale indonésienne a élu domicile, surnommée Nusantara.
+[1275.66s - 1281.62s] | SPEAKER_17   | Sortie de terre en à peine trois ans, elle devrait accueillir 2 millions d'habitants d'ici 2045.
+[1281.62s - 1287.92s] | SPEAKER_17   | Un méga projet de 250 000 hectares, imaginé par le président sortant Joko Widodo.
+[1288.50s - 1294.04s] | SPEAKER_17   | À quelques jours de l'inauguration de la première phase, seuls les bâtiments présidentiels sont terminés,
+[1294.38s - 1297.92s] | SPEAKER_17   | comme le palais, un immense aigle noir, l'emblème du pays.
+[1298.82s - 1305.02s] | SPEAKER_17   | Nusantara incarne un contre-modèle à la capitale javanaise conçue par l'architecte Sofiane Sibarani.
+[1306.36s - 1314.52s] | SPEAKER_11   | Une grande partie de notre projet est consacrée à la façon dont nous pouvons entremêler et faire cohabiter les zones urbaines et les bâtiments avec la nature.
+[1315.44s - 1319.12s] | SPEAKER_11   | Nous avons également prévu des voitures autonomes, des drones livreurs.
+[1319.76s - 1324.12s] | SPEAKER_11   | Bien sûr, nous comptons utiliser ce projet pour transformer d'autres villes dans le futur.
+[1324.12s - 1331.30s] | SPEAKER_17   | Nusantara porte l'ambition de devenir la première Smart Forest City au monde.
+[1331.78s - 1337.92s] | SPEAKER_17   | Une ville high-tech, verte à 75%, est développée entièrement à partir d'énergie propre.
+[1339.03s - 1342.37s] | SPEAKER_17   | Des promesses qui font rêver la population de cette région minière.
+[1342.87s - 1345.91s] | SPEAKER_17   | Tous s'attendent à un boom économique sans précédent.
+[1346.37s - 1348.75s] | SPEAKER_17   | Et certains ont même déjà vu la différence.
+[1350.22s - 1354.70s] | SPEAKER_17   | Comme tous les hôtels affichent déjà complet, les habitants se mettent à louer leur chambre.
+[1355.66s - 1358.90s] | SPEAKER_02   | Moi aussi, j'ai transformé mon logement en maison d'hôte.
+[1361.40s - 1365.68s] | SPEAKER_03   | On s'en sortait bien avant, mais là, économiquement, c'est beaucoup mieux.
+[1367.08s - 1369.16s] | SPEAKER_03   | J'ai pu embaucher 5 employés.
+[1371.33s - 1378.21s] | SPEAKER_17   | A l'origine peuplée par les communautés autochtones, l'Est de Borneo est d'abord tombée entre les mains des industriels,
+[1378.63s - 1382.83s] | SPEAKER_17   | transformant les terres en monocultures de palmiers et chassant les indigènes.
+[1383.57s - 1385.85s] | SPEAKER_17   | Fandi craint que l'histoire ne se répète.
+[1386.33s - 1392.35s] | SPEAKER_17   | Cet autochtone va perdre son accès à la rivière, qui deviendra l'un des cinq réservoirs d'eau de Nusantara.
+[1393.44s - 1401.10s] | SPEAKER_11   | Ma maison se trouve juste à côté. Ils ont prévu de construire un mur de 5 mètres juste là, près du rivage, qui s'étendra tout le long.
+[1401.84s - 1407.16s] | SPEAKER_11   | À la saison des pluies, nous serons coincés entre un mur et une route rehaussée. Nous serons inondés.
+[1408.90s - 1414.00s] | SPEAKER_17   | En Indonésie, la plupart des autochtones ne possèdent aucun titre de propriété officielle.
+[1414.56s - 1418.82s] | SPEAKER_17   | Impossible pour eux de recevoir une compensation financière en échange de leur terrain.
+[1421.00s - 1426.49s] | SPEAKER_11   | Ce registre, c'est la preuve que nos terres existaient déjà avant l'arrivée des industriels.
+[1427.35s - 1430.69s] | SPEAKER_11   | Je me demande parfois si nous sommes vraiment les citoyens de l'Indonésie.
+[1431.23s - 1434.33s] | SPEAKER_11   | Car si c'était le cas, le gouvernement respecterait nos droits.
+[1435.77s - 1440.30s] | SPEAKER_17   | A quelques kilomètres de là, les expropriations s'intensifient.
+[1440.86s - 1444.68s] | SPEAKER_17   | Il y a deux mois, cette vaste plaine défrichée était couverte de verdure.
+[1445.08s - 1450.04s] | SPEAKER_17   | Elle accueille désormais le chantier d'un nouveau port et d'un aéroport réservé au gouvernement.
+[1450.74s - 1456.64s] | SPEAKER_17   | Comme de nombreux habitants, Haji a perdu ses deux hectares d'arbres fruitiers arrachés par les autorités.
+[1458.78s - 1462.74s] | SPEAKER_03   | Personne ici ne s'oppose au projet de Nusantara, mais nous demandons un partage juste.
+[1463.24s - 1465.62s] | SPEAKER_03   | Derrière ces arbres, toute la plaine appartient à ma communauté.
+[1466.00s - 1467.38s] | SPEAKER_03   | Ces terres, c'est l'héritage de mes parents.
+[1467.94s - 1470.34s] | SPEAKER_03   | Mais maintenant, comment faire ? Je laisse ça entre les mains de Dieu.
+[1473.18s - 1475.28s] | SPEAKER_17   | Nusantara est régulièrement pointée du doigt.
+[1475.98s - 1485.94s] | SPEAKER_17   | Parmi les critiques, la baisse des investissements privés, alors même que le secteur est supposé financer 80% des 32 milliards d'euros nécessaires au projet.
+[1486.97s - 1492.59s] | SPEAKER_17   | Pour l'auteur Dhilal Mardani, l'hésitation des entreprises étrangères s'explique par le manque de perspective.
+[1494.35s - 1503.07s] | SPEAKER_11   | Quel type de rendement Nusantara offrira-t-elle à ses investisseurs ? Quels seront leurs intérêts ? Je pense que c'est ça le plus gros problème.
+[1503.07s - 1516.06s] | SPEAKER_11   | « On compte sur des investisseurs, ce qui signifie que la ville va maintenant devoir trouver quelque chose à leur vendre si elle souhaite obtenir leur soutien. »
+[1516.06s - 1523.98s] | SPEAKER_17   | Le déménagement de la capitale ne sera officialisé qu'après l'investiture du nouveau président Prabowo Subianto, prévue en octobre.
+[1524.40s - 1527.86s] | SPEAKER_17   | D'ici là, 10 000 fonctionnaires devraient s'installer à Nusantara.
+[1530.06s - 1539.62s] | SPEAKER_19   | Et enfin, un mot du Tour de France cycliste féminin, c'est la belge Justine Guéquière qui s'est imposée ce samedi en solitaire au Grand Bornand dans la 7e et avant-dernière étape.
+[1539.62s - 1549.58s] | SPEAKER_19   | La polonaise Katarzyna Nievadoma reste, elle, en jaune, dernière étape ce dimanche avec un final prévu au terme de l'ascension mythique de l'Alpe d'Huez.
+[1550.08s - 1554.70s] | SPEAKER_19   | On marque une courte pause sur TV5Monde et on se retrouve dans un instant pour notre Grand Angle. A tout de suite.

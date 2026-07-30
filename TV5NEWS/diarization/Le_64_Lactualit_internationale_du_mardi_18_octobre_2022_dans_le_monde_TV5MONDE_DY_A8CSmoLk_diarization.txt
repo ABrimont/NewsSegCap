@@ -1,0 +1,297 @@
+INTERVALLE           | LOCUTEUR     | TEXTE
+----------------------------------------------------------------------------------------------------
+[000.00s - 001.48s] | SPEAKER_10   | Décryptage dans le grand angle.
+[001.98s - 003.58s] | SPEAKER_10   | Nicolas Georges nous fait découvrir ce soir
+[003.58s - 005.46s] | SPEAKER_10   | Alléluia, les mots de Léonard Cohen,
+[005.58s - 007.40s] | SPEAKER_10   | un documentaire sur l'incroyable destin
+[007.40s - 009.88s] | SPEAKER_10   | de cette chanson devenue universelle.
+[010.20s - 011.88s] | SPEAKER_10   | Le cinéma et Sylvie Testu,
+[012.08s - 013.22s] | SPEAKER_10   | dans la peau de Valérie Bacot,
+[013.52s - 015.74s] | SPEAKER_10   | une femme victime de violences conjugales
+[015.74s - 017.74s] | SPEAKER_10   | et qui finit par tuer son mari incestueux.
+[018.06s - 020.04s] | SPEAKER_10   | La comédienne est l'invité de Patrick Simonin.
+[020.20s - 021.42s] | SPEAKER_10   | 64 minutes, c'est parti.
+[030.50s - 031.44s] | SPEAKER_10   | À la ligne de l'actualité,
+[031.60s - 033.94s] | SPEAKER_10   | journée de grève interprofessionnelle en France.
+[034.08s - 035.64s] | SPEAKER_10   | La contestation dans les raffineries
+[035.64s - 038.82s] | SPEAKER_10   | C'est temps à EDF, au transport et à l'éducation notamment.
+[039.34s - 043.30s] | SPEAKER_10   | Y a-t-il un malaise social plus profond derrière la revendication salariale ?
+[043.30s - 044.66s] | SPEAKER_10   | On en parlera avec nos invités.
+[045.22s - 047.92s] | SPEAKER_10   | Le péril des drones kamikazes dans le ciel ukrainien.
+[048.08s - 050.52s] | SPEAKER_10   | Kiev accuse l'Iran d'avoir livré ses armes à Moscou.
+[050.94s - 052.58s] | SPEAKER_10   | Téhéran dément ses livraisons.
+[052.94s - 054.74s] | SPEAKER_10   | Les nouveaux raids ont fait trois morts aujourd'hui.
+[054.86s - 058.04s] | SPEAKER_10   | Plus de 1100 localités sont privées d'électricité en Ukraine.
+[058.50s - 062.04s] | SPEAKER_10   | Et puis le gazoduc Nord Stream 1 amputé d'un tronçon d'au moins 50 mètres.
+[062.04s - 065.50s] | SPEAKER_10   | C'est ce que révèlent ces vidéos inédites publiées par un média suédois.
+[065.64s - 071.02s] | SPEAKER_10   | Des dégâts causés par des puissantes explosions selon les premiers éléments de l'enquête danoise.
+[071.52s - 080.60s] | SPEAKER_10   | On commence donc avec une large page consacrée à la mobilisation sociale en France avec Guillaume Villadier au cœur de la manifestation parisienne.
+[081.08s - 089.22s] | SPEAKER_10   | Démetre Korkmaz du service économique de TV5, monde en plateau et nos invités, l'économiste Philippe Deffet et le sociologue Louis Chauvel.
+[089.22s - 092.90s] | SPEAKER_10   | Des milliers de personnes sont en ce moment en train de défiler à Paris
+[092.90s - 094.84s] | SPEAKER_10   | pour réclamer des augmentations de salaires,
+[095.02s - 097.70s] | SPEAKER_10   | dénoncer aussi des réquisitions du gouvernement,
+[098.12s - 101.86s] | SPEAKER_10   | réquisition de grévistes des raffineries qui mènent la fronde depuis trois semaines.
+[101.96s - 104.12s] | SPEAKER_10   | Guillaume Villadier, vous êtes au cœur du cortège parisien.
+[104.44s - 107.27s] | SPEAKER_10   | Est-ce qu'il y a du monde à cette manifestation ?
+[107.27s - 111.07s] | SPEAKER_14   | Alors, il est un peu difficile encore de faire un bilan de la mobilisation.
+[111.27s - 114.31s] | SPEAKER_14   | En tout cas, plusieurs milliers, même plusieurs dizaines de milliers de personnes
+[114.31s - 116.23s] | SPEAKER_14   | ont manifesté ici à Paris.
+[116.23s - 119.29s] | SPEAKER_14   | La manifestation est en train d'arriver ici, place des Invalides.
+[119.39s - 125.31s] | SPEAKER_14   | Il y a eu quelques incidents un peu en amont entre des groupes de Black Bloc et les forces de l'ordre.
+[126.17s - 131.79s] | SPEAKER_14   | Pour le reste, vous le disiez, les revendications restent la hausse des salaires et la défense des retraites,
+[131.89s - 136.65s] | SPEAKER_14   | mais aussi la défense du droit de grève, non à la répression syndicale.
+[136.65s - 143.09s] | SPEAKER_14   | On a plusieurs fois répété les manifestants qui trouvent inadmissible la réquisition des grévistes
+[143.09s - 147.85s] | SPEAKER_14   | demandée par le gouvernement dans les raffineries qui sont bloquées depuis la fin du mois de septembre.
+[148.19s - 152.25s] | SPEAKER_14   | Écoutez à ce sujet le secrétaire général de la CGT, Philippe Martinez.
+[153.19s - 157.41s] | SPEAKER_11   | C'est une atteinte au droit de grève et je le réaffirme.
+[158.05s - 164.13s] | SPEAKER_11   | Quand on va chercher des grévistes à la maison par les forces de l'ordre et qu'on les oblige à aller travailler,
+[164.33s - 165.65s] | SPEAKER_11   | c'est une remise en cause des droits de grève.
+[165.65s - 171.03s] | SPEAKER_11   | Je le redis puisque j'entends beaucoup de ministres, même le président du MEDEF qui dit
+[171.03s - 173.51s] | SPEAKER_11   | qu'il y a à peine 100 grévistes dans les raffineries,
+[173.63s - 177.17s] | SPEAKER_11   | quand il n'y a que 100 grévistes, on doit bien trouver des non-grévistes pour faire le boulot.
+[177.95s - 179.09s] | SPEAKER_11   | C'est donc un mensonge.
+[179.41s - 181.27s] | SPEAKER_11   | Cette grève, elle est populaire, majoritaire.
+[181.85s - 184.57s] | SPEAKER_11   | Et puis, on veut remettre en cause le droit de grève.
+[186.03s - 191.09s] | SPEAKER_14   | Voilà le patron de la CGT qui a dit qu'il souhaitait que le mouvement s'inscrive dans la durée.
+[191.69s - 193.93s] | SPEAKER_14   | Certains secteurs pourraient reconduire la grève,
+[194.11s - 197.69s] | SPEAKER_14   | notamment les cheminots à la SNCF qui, à trois jours des vacances scolaires,
+[197.69s - 201.67s] | SPEAKER_14   | ont un moyen de pression non négligeable pour négocier des hausses de salaires.
+[202.23s - 205.17s] | SPEAKER_10   | Merci Guillaume Villadier, merci également à Louisa Abrit.
+[205.27s - 208.93s] | SPEAKER_10   | Avec vous donc au cœur de cette manifestation parisienne,
+[209.11s - 211.39s] | SPEAKER_10   | il y a les pour, il y a les contre, une chose est sûre,
+[211.47s - 214.71s] | SPEAKER_10   | ce mouvement dans les raffineries de Total Energy a mis sur le devant de la scène
+[214.71s - 217.33s] | SPEAKER_10   | la question des salaires en pleine inflation.
+[217.49s - 219.95s] | SPEAKER_10   | Démeth Korkmaz du service Économie TV5, on est avec nous.
+[219.99s - 220.53s] | SPEAKER_10   | Bonsoir Démeth.
+[220.55s - 220.79s] | SPEAKER_10   | Bonsoir.
+[221.05s - 223.47s] | SPEAKER_10   | Quelle est l'ampleur de cette inflation en France au juste ?
+[223.47s - 226.41s] | SPEAKER_00   | L'inflation, elle est toujours assez élevée en France.
+[226.41s - 230.29s] | SPEAKER_00   | En septembre, sur un an, elle est de 6,2%.
+[230.29s - 233.57s] | SPEAKER_00   | La moyenne européenne est toujours à 10%.
+[233.57s - 237.47s] | SPEAKER_00   | Mais alors, il faut quand même savoir que dans la zone euro,
+[237.63s - 240.73s] | SPEAKER_00   | la France a le taux d'inflation le moins élevé,
+[240.83s - 243.35s] | SPEAKER_00   | donc sur les 19 pays de la zone euro.
+[243.71s - 247.05s] | SPEAKER_00   | Mais alors, ça peut grimper jusqu'à 24%, par exemple, pour l'Estonie,
+[247.27s - 249.97s] | SPEAKER_00   | 12% pour l'Espagne, 11% pour l'Allemagne.
+[250.31s - 251.87s] | SPEAKER_00   | Ça reste toujours très, très difficile.
+[252.13s - 253.53s] | SPEAKER_10   | Il y a des disparités, vous le dites.
+[253.53s - 267.59s] | SPEAKER_10   | Dans la zone euro, il y a des disparités au sein même d'un pays comme la France, puisque très loin de la métropole, il y a par exemple la Polynésie où l'inflation impacte encore plus, sans doute le budget des ménages, particulièrement celui de ceux qui touchent une petite retraite.
+[268.05s - 276.35s] | SPEAKER_10   | Mélodie Ouhila, Moa Fassionné et Païta Saéva sont à la rencontre de personnes âgées qui perçoivent seulement le minimum vieillesse à la fin du mois. Reportage.
+[278.06s - 283.50s] | SPEAKER_03   | Tehio et Johanna perçoivent le minimum vieillesse chaque mois, soit 140 000 francs.
+[283.58s - 286.52s] | SPEAKER_03   | La seule rentrée d'argent dans ce foyer de 4 personnes.
+[287.30s - 290.00s] | SPEAKER_03   | Alors pour s'en sortir, ils cherchent des solutions.
+[290.62s - 295.24s] | SPEAKER_03   | Mais cela reste très compliqué avec la flambée des prix partout en Polynésie.
+[295.24s - 297.95s] | SPEAKER_02   | C'est trop cher la vie maintenant.
+[299.08s - 302.72s] | SPEAKER_02   | Le gaz s'est augmenté, le couloir s'est augmenté.
+[302.72s - 311.43s] | SPEAKER_02   | Il faut augmenter, il faut payer l'eau, il faut payer les poubelles, il faut payer les coulottes, payer tout le mal.
+[312.28s - 315.08s] | SPEAKER_02   | J'arrive plus à économiser.
+[315.58s - 320.22s] | SPEAKER_03   | À quelques kilomètres de là, Hélène Wilmot, 82 ans, habite avec sa nièce et son mari.
+[320.92s - 328.64s] | SPEAKER_03   | Depuis le décès de son époux, Hélène reçoit une pension de réversion de 65 000 francs et 35 000 francs de minimum vieillesse.
+[329.56s - 332.66s] | SPEAKER_03   | Les dépenses contraintes représentent plus de la moitié de son budget.
+[333.32s - 337.30s] | SPEAKER_03   | Alors les courses, elle les fait une seule fois dans le mois, quand c'est possible.
+[337.48s - 339.32s] | SPEAKER_04   | Ça ne va pas pour tout le monde.
+[340.62s - 343.94s] | SPEAKER_04   | Là, il y a des gens, peut-être, je ne sais pas comment ils mangent.
+[344.84s - 347.66s] | SPEAKER_04   | Mais moi, je bois le café, des fois je mange.
+[349.08s - 350.32s] | SPEAKER_03   | C'est tout.
+[350.32s - 354.10s] | SPEAKER_03   | Pour aider ces foyers, les ménages vulnérables dans ce contexte difficile,
+[354.10s - 360.12s] | SPEAKER_03   | le gouvernement a annoncé plusieurs mesures, dont la revalorisation du minimum vieillesse de 5 000 francs.
+[361.60s - 364.34s] | SPEAKER_10   | Voilà donc pour la Polynésie française avec nous.
+[364.40s - 365.84s] | SPEAKER_10   | Louis Chauvel, bonsoir.
+[366.26s - 368.96s] | SPEAKER_10   | Vous êtes sociologue, professeur à l'Université de Luxembourg,
+[369.06s - 373.94s] | SPEAKER_10   | auteur notamment des livres « Les classes moyennes à la dérive » ou encore « La spirale du déclassement ».
+[373.94s - 376.82s] | SPEAKER_10   | Alors au-delà de cette inflation qu'on vient de voir, avec des effets concrets,
+[376.90s - 380.80s] | SPEAKER_10   | vous vous mettez l'accent sur la lente paupérisation des classes moyennes.
+[381.14s - 382.40s] | SPEAKER_10   | Qu'en est-il au juste ?
+[382.40s - 393.13s] | SPEAKER_01   | En fait, c'est un très très long mouvement où à la fois l'inflation de différents biens et en même temps l'arrivée de tout un ensemble de nouveaux phénomènes,
+[393.61s - 403.21s] | SPEAKER_01   | en particulier la stagnation au long terme des salaires, maintenant en plus l'inflation sur les biens de consommation courante que sont l'énergie, l'alimentation et tout un ensemble d'autres choses.
+[403.57s - 411.19s] | SPEAKER_01   | C'est un ensemble de nouveaux phénomènes qui pèsent bien évidemment sur les capacités de progression des classes moyennes.
+[411.19s - 424.37s] | SPEAKER_01   | Le point important qu'on voit au long terme, c'est l'accumulation de tout un ensemble de tensions économiques qui avaient commencé avant l'inflation dont on parle aujourd'hui, qui avaient commencé par l'inflation sur les biens immobiliers.
+[424.75s - 429.67s] | SPEAKER_01   | C'est-à-dire que depuis une trentaine d'années, les biens immobiliers ont vu leur prix multiplié par trois.
+[429.67s - 436.51s] | SPEAKER_01   | C'est une très bonne nouvelle pour les personnes qui étaient propriétaires depuis les années 1980-1990,
+[436.79s - 440.89s] | SPEAKER_01   | mais c'était une très mauvaise nouvelle pour les nouvelles générations de classe moyenne
+[440.89s - 447.65s] | SPEAKER_01   | qui doivent payer trois fois plus cher ce que leurs parents avaient acheté trois fois moins cher dans les années 90.
+[448.05s - 453.41s] | SPEAKER_01   | Le phénomène supplémentaire, qui est très typique de la modernité telle qu'on la connaît,
+[453.83s - 455.33s] | SPEAKER_01   | ce sont les dépenses contraintes.
+[455.33s - 459.35s] | SPEAKER_01   | C'est vrai en Polynésie, c'est aussi vrai en métropole,
+[459.67s - 469.13s] | SPEAKER_01   | Une partie croissante du budget des gens sont des factures, des locations, des remboursements de prêts qu'il faut honorer, qu'il faut payer.
+[469.13s - 484.67s] | SPEAKER_01   | Et en fait, le reste à vivre, c'est-à-dire la part du budget de consommation qui sert au bien-être, au développement de la culture, du savoir, mais aussi du loisir, est compressé.
+[484.67s - 499.87s] | SPEAKER_01   | Et effectivement, autant pour les classes moyennes, partir deux semaines en vacances en hiver au ski et quatre ou cinq semaines en été faisait partie de l'ordre des possibles dans les années 1980.
+[500.65s - 507.23s] | SPEAKER_01   | Aujourd'hui, la situation est de plus en plus difficile et un très grand nombre de ménages voient se réduire ce reste à vivre.
+[507.23s - 510.23s] | SPEAKER_10   | Et d'où le sentiment et la réalité du déclassement et la peur du déclassement.
+[510.31s - 512.95s] | SPEAKER_10   | Pardonnez-moi, on va juste faire tourner la parole, vous allez m'excuser, Louis Chauvel,
+[513.43s - 517.51s] | SPEAKER_10   | Démetre Korkmaz, avant de retrouver notre autre invité, Philippe Defeuille, qui nous attend en Belgique.
+[517.85s - 521.29s] | SPEAKER_10   | Les salaires en France, ce n'est pas la première fois qu'on en parle, c'est un vrai problème ?
+[521.29s - 526.33s] | SPEAKER_00   | Non, on va juste donner encore une fois quelques repères pour nous situer aussi au niveau européen.
+[526.33s - 530.91s] | SPEAKER_00   | En France, le salaire médian est de 21 726 euros.
+[530.99s - 535.31s] | SPEAKER_00   | Le salaire médian, ça veut dire qu'il y a autant de personnes qui gagnent plus que de personnes qui gagnent moins.
+[535.31s - 541.73s] | SPEAKER_00   | Il faut aussi savoir qu'il n'y a que 9 pays européens qui sont au-dessus de la France.
+[542.13s - 549.43s] | SPEAKER_00   | L'Allemagne, par exemple, c'est 23 460 et la Belgique, c'est 25 672 euros.
+[549.85s - 552.29s] | SPEAKER_00   | Donc, on n'est pas si mal placé que ça.
+[552.55s - 555.01s] | SPEAKER_10   | Alors, il y a aussi une autre question, justement, en temps d'inflation.
+[555.13s - 557.79s] | SPEAKER_10   | Demette, on le sait, c'est faut-il indexer ?
+[557.79s - 561.65s] | SPEAKER_10   | Et si oui, à quelle hauteur les salaires sur l'inflation ?
+[561.65s - 564.21s] | SPEAKER_10   | Philippe Defeide, vous êtes économiste, spécialiste du pouvoir d'achat.
+[564.21s - 567.81s] | SPEAKER_10   | Alors comment ça se passe en Belgique ? On vient de voir que le salaire médian était plus élevé.
+[568.15s - 572.57s] | SPEAKER_10   | Est-ce que les salaires sont automatiquement indexés à l'inflation en Belgique ?
+[572.57s - 579.81s] | SPEAKER_13   | Alors effectivement, les travailleurs belges ont depuis très longtemps la chance d'avoir une indexation automatique des salaires.
+[580.23s - 581.09s] | SPEAKER_13   | Dans tous les pays...
+[581.09s - 585.70s] | SPEAKER_10   | Ça veut dire que si l'inflation est de 6%, le salaire va prendre 6% ?
+[585.70s - 592.10s] | SPEAKER_13   | Effectivement. Et donc, par exemple, il y a des travailleurs, c'est un essai en Belgique, qui ont vu leur salaire augmenter de 10%.
+[592.10s - 605.10s] | SPEAKER_13   | Mais la caractéristique principale, c'est que c'est un système automatique, soit prévu par la loi, y compris d'ailleurs pour les allocations sociales et les pensions, soit par des conventions paritaires pour les travailleurs du secteur privé.
+[605.80s - 619.86s] | SPEAKER_13   | Il n'y a donc pas besoin de faire une menace de grève ou de partir en grève comme les travailleurs de Total Énergie pour obtenir une liaison entre l'augmentation des prix et l'augmentation des salaires.
+[619.86s - 636.10s] | SPEAKER_13   | Ce système a l'avantage de préserver la cohésion sociale. Il a l'avantage aussi d'alimenter le pouvoir d'achat intérieur, c'est-à-dire que les ménages belges ont réussi à préserver mieux leur pouvoir d'achat que des ménages dans d'autres pays européens et en France notamment.
+[636.10s - 650.68s] | SPEAKER_13   | Et donc tout ça a des vertus. Il y a cependant un prix à payer. C'est que la contrepartie de cette indexation automatique, c'est un certain contrôle des salaires au-delà de l'indexation.
+[651.24s - 657.10s] | SPEAKER_13   | Et d'autre part, il y a toujours un risque de mettre en route une spirale salaire-prix-salaire.
+[657.10s - 666.82s] | SPEAKER_00   | Alors c'est la raison précisément pour laquelle la France a mis un terme à cette indexation puisque finalement ça fait que depuis 40 ans que la France a cessé d'indexer.
+[666.96s - 674.36s] | SPEAKER_00   | C'était pour éviter d'alimenter cette spirale de l'inflation. Mais aujourd'hui, est-ce que le contexte n'est pas un peu différent ?
+[674.36s - 681.10s] | SPEAKER_00   | Aujourd'hui, on risque une récession. La plupart des pays européens en 2023 pensent que les économies vont entrer en récession.
+[681.10s - 687.38s] | SPEAKER_00   | Il y a aussi, par exemple, pour le cas de la France, une dette commerciale qui est colossale, 156 milliards d'euros.
+[687.74s - 695.34s] | SPEAKER_00   | Est-ce que les entreprises, les PME particulièrement, vont être en mesure, par exemple, de payer davantage leurs salariés ?
+[695.34s - 702.44s] | SPEAKER_13   | Alors effectivement, c'est le problème. Cela dit, aujourd'hui, au vu de la structure de l'économie belge,
+[702.62s - 707.04s] | SPEAKER_13   | le plus gros problème, c'est l'augmentation de la facture énergétique. Ce n'est pas l'augmentation des salaires.
+[707.04s - 714.98s] | SPEAKER_13   | Par exemple, dans l'industrie cellulurgique avant la crise, les salaires représentaient 12 % des coûts d'exploitation.
+[715.34s - 724.04s] | SPEAKER_13   | Vous augmentez même de 10 % ces 12 %, ça vous amène à un peu plus de 13 %, mais ce qui a gonflé de manière insupportable, c'est la facture énergétique.
+[724.70s - 729.32s] | SPEAKER_13   | C'est la raison pour laquelle certains économistes en Belgique pensent qu'il faut non seulement encadrer des salaires,
+[729.32s - 735.80s] | SPEAKER_13   | j'insiste bien, au-delà de l'indexation automatique, mais aussi, en quelque sorte, encadrer les prix énergétiques.
+[736.16s - 739.92s] | SPEAKER_13   | Parce que sinon, effectivement, il y a des entreprises qui sont viables à moyen terme,
+[740.28s - 743.68s] | SPEAKER_13   | mais qui risquent de passer à la trappe au travers de cette prise énergétique.
+[743.70s - 748.44s] | SPEAKER_10   | Une réaction peut-être, Louis Chauvel, puisque vous êtes économiste et puisque vous êtes sociologue.
+[748.68s - 750.36s] | SPEAKER_10   | Louis Chauvel ?
+[750.36s - 753.12s] | SPEAKER_01   | Je suis un peu les deux, c'est ça l'enjeu.
+[753.56s - 758.78s] | SPEAKER_01   | La difficulté, c'est bien évidemment pour les nouvelles générations qui, aujourd'hui, se présentent devant le monde du travail.
+[758.78s - 773.46s] | SPEAKER_01   | C'est de se retrouver devant un monde de plus en plus cher et où en même temps, à cause de la place que prend l'énergie dans l'ensemble des budgets des entreprises, mais aussi des administrations publiques, la réduction du nombre d'embauches se repère déjà.
+[773.46s - 793.68s] | SPEAKER_01   | Et effectivement, vous parliez de récession. C'est un vrai risque devant nous. Vous parliez aussi d'une inflation plus faible en France, notamment grâce à la ristourne de 30 centimes, de ristourne Macron, si vous voulez, dès lors qu'elle est retirée ou avec le temps, bien évidemment, ses effets se réduiront.
+[793.68s - 803.50s] | SPEAKER_01   | beaucoup de salariés se retrouvent face, et de futurs salariés parmi les jeunes, se trouvent face à une situation où, à l'évidence, l'abondance a l'air d'être finie.
+[803.80s - 814.68s] | SPEAKER_01   | Effectivement, c'est en termes d'interprétation, le président Macron a certainement raison à court terme, mais la difficulté, c'est qui va payer pour ça ?
+[814.68s - 820.02s] | SPEAKER_01   | Et les jeunes salariés peuvent craindre, effectivement, de voir s'accroître le chômage à court terme,
+[820.42s - 826.78s] | SPEAKER_01   | simplement parce que ces budgets énergie pèsent énormément dans tout un ensemble de secteurs d'activité.
+[827.26s - 831.54s] | SPEAKER_01   | Et, comme on dit, accrochez-vous, ça va tanguer.
+[831.54s - 838.48s] | SPEAKER_00   | Monsieur Chauvel, est-ce qu'aujourd'hui, les jeunes peuvent encore rêver à une ascension sociale ?
+[838.48s - 841.90s] | SPEAKER_00   | Est-ce que l'ascenseur social n'est pas bloqué aujourd'hui ?
+[841.90s - 849.32s] | SPEAKER_01   | Il y a un vrai problème d'ascenseur social, en particulier pour les jeunes qui n'ont pas recours à l'expatriation.
+[849.76s - 860.90s] | SPEAKER_01   | C'est-à-dire que passer d'un pays A à un pays B un peu plus riche est effectivement une solution pour connaître une ascension économique certaine.
+[861.74s - 868.28s] | SPEAKER_01   | Mais effectivement, pour les personnes qui restent dans leur région, qui restent dans leur pays et qui restent dans le secteur de leurs parents,
+[868.28s - 883.64s] | SPEAKER_01   | le risque est très fort de connaître un niveau de vie très inférieur et une surface, un nombre de mètres carrés à l'achat du logement deux fois moindre potentiellement que celle qu'avaient connu leurs parents 30 ans plus tôt.
+[883.98s - 890.72s] | SPEAKER_01   | Simplement parce que c'est cette taille de budget qui stagne ou se réduit dans un monde où les prix s'accroissent très rapidement.
+[891.22s - 897.28s] | SPEAKER_01   | On l'a vu avec le logement depuis 30 ans et on le voit maintenant avec l'ensemble des aspects de la vie et de la consommation de tous les jours.
+[897.28s - 900.30s] | SPEAKER_10   | Notamment, vous l'avez dit, voilà, c'est ça, de la connectivité.
+[900.40s - 904.76s] | SPEAKER_01   | Notamment la bouffe, l'alimentation et l'explosion qui est en train de venir.
+[904.84s - 907.48s] | SPEAKER_10   | Il nous reste une petite minute à peine juste pour vous, Philippe.
+[907.54s - 910.78s] | SPEAKER_10   | De fait, il y a le mouvement des Gilets jaunes qu'on a connu en France.
+[911.14s - 917.02s] | SPEAKER_10   | Est-ce que vous diriez que ce mouvement-là, que la France vit aujourd'hui, peut durer ?
+[917.02s - 918.40s] | SPEAKER_13   | Alors, je crains fort que oui.
+[918.56s - 923.02s] | SPEAKER_13   | Et c'est toujours cette différence qui existe entre la Belgique et la France et d'autres pays européens.
+[923.76s - 925.06s] | SPEAKER_13   | C'est le caractère automatique.
+[925.06s - 933.64s] | SPEAKER_13   | On ne doit pas se mettre en route, on ne doit pas se mettre en grève pour obtenir une péréquation des salaires en fonction de l'évolution des prix.
+[933.86s - 938.84s] | SPEAKER_13   | Juste un petit mot, si vous permettez, pour terminer. Le dilemme des gouvernements européens est aujourd'hui terrible.
+[939.46s - 946.94s] | SPEAKER_13   | Baisser les prix de manière artificielle, c'est bon pour le social à court terme, mais ça a des implications énormes sur la dette publique plus tard.
+[947.54s - 951.92s] | SPEAKER_13   | Et ça compromet la transition écologique, la transition climatique.
+[951.92s - 956.80s] | SPEAKER_13   | On ne va pas construire une transition climatique avec des prix artificiellement abaissés.
+[956.86s - 958.92s] | SPEAKER_10   | C'est le quoi qu'il en coûte notamment d'Emmanuel Macron.
+[959.02s - 960.40s] | SPEAKER_10   | Merci beaucoup Philippe Deffet.
+[960.48s - 964.62s] | SPEAKER_10   | Merci à vous d'avoir été avec nous, Louis Chauvel également avec en plateau.
+[964.74s - 965.76s] | SPEAKER_10   | Démeth Korkmaz, merci.
+[966.64s - 972.44s] | SPEAKER_10   | Démeth, un pays plongé dans le noir, non pas à cause de pénuries, mais à cause de la guerre.
+[972.56s - 975.88s] | SPEAKER_10   | 30% des centrales électriques ukrainiennes ont été détruites en une semaine.
+[976.00s - 978.60s] | SPEAKER_10   | C'est en tout cas ce qu'avance Volodymyr Zelensky.
+[978.60s - 983.18s] | SPEAKER_10   | Nouvelle frappe ce mardi sur les infrastructures énergétiques dans plusieurs villes, dont Kiev.
+[983.46s - 987.56s] | SPEAKER_10   | La ville de Mykolaïf, elle aussi, a été visée. Un missile a touché un immeuble.
+[988.00s - 991.40s] | SPEAKER_10   | Et la place du marché aux fleurs, un civil est mort d'après les autorités ukrainiennes.
+[991.46s - 994.60s] | SPEAKER_10   | Dans la capitale, ce sont deux victimes qui sont à déplorer.
+[995.08s - 1002.04s] | SPEAKER_10   | Depuis plusieurs jours, l'Ukraine est visée par des raids aériens, notamment via ce qu'on appelle des drones kamikazes.
+[1002.14s - 1004.96s] | SPEAKER_10   | Kiev accuse l'Iran d'avoir fourni à la Russie ses armes.
+[1005.36s - 1008.04s] | SPEAKER_10   | Téhéran dément les précisions de Sophie Goldstein.
+[1010.84s - 1014.86s] | SPEAKER_07   | Dans Kiev, sous les bombes, les Ukrainiens les reconnaissent entre tous.
+[1015.16s - 1018.80s] | SPEAKER_07   | Les drones iraniens, dits kamikazes ou suicides, qui ne servent qu'une fois.
+[1020.68s - 1024.20s] | SPEAKER_07   | Un bourdonnement caractéristique leur vaut le surnom de mobilettes volantes.
+[1024.78s - 1026.18s] | SPEAKER_07   | Il en fait une cible désignée.
+[1028.14s - 1033.46s] | SPEAKER_07   | Les Ukrainiens en auraient abattu plusieurs dizaines depuis leur apparition dans le ciel de la capitale.
+[1035.39s - 1037.93s] | SPEAKER_07   | Récupérés parfois en pièces détachées.
+[1038.57s - 1041.69s] | SPEAKER_07   | Ici, c'est signé selon ces experts militaires.
+[1041.69s - 1046.91s] | SPEAKER_07   | pour Belgorod, la région russe frontalière avec l'Ukraine, bombardée dimanche.
+[1050.27s - 1056.07s] | SPEAKER_07   | Ces drones Shahed 136 de moyenne dimension, sans pilote et d'une portée d'environ 2000 km,
+[1056.53s - 1058.61s] | SPEAKER_07   | tuent et terrorisent la population.
+[1060.72s - 1061.54s] | SPEAKER_07   | C'est l'objectif.
+[1062.55s - 1067.21s] | SPEAKER_07   | Armes de destruction, armes psychologiques pour 20 000 dollars pièce.
+[1068.27s - 1071.65s] | SPEAKER_07   | Plusieurs morts sorties des décombres depuis le début de la semaine.
+[1072.76s - 1078.30s] | SPEAKER_07   | Des drones iraniens utilisés par les Russes en Ukraine, Moscou garde le silence, Téhéran dément.
+[1081.12s - 1088.30s] | SPEAKER_12   | Comme elle l'a dit un nombre incalculable de fois, la République islamique d'Iran n'est d'aucun côté de la guerre entre la Russie et l'Ukraine.
+[1090.06s - 1093.34s] | SPEAKER_12   | L'Iran n'a exporté aucune arme à aucun protagoniste de cette guerre.
+[1096.30s - 1102.54s] | SPEAKER_07   | Faux selon les renseignements occidentaux, Téhéran livre bien des armes, notamment des drones à la Russie.
+[1102.58s - 1106.02s] | SPEAKER_07   | Qui plus est, l'Iran forme les Russes à leur utilisation.
+[1106.54s - 1113.64s] | SPEAKER_07   | Des instructeurs iraniens se sont récemment déplacés dans la région de Kherson et en Crimée, selon le gouvernement ukrainien.
+[1114.28s - 1118.82s] | SPEAKER_07   | Entre partenaires militaires, Téhéran et Moscou, sous sanctions internationales,
+[1119.14s - 1123.84s] | SPEAKER_07   | y trouvent chacun leur compte, drones et missiles contre avions de combat russes.
+[1125.18s - 1130.84s] | SPEAKER_10   | On poursuit sur ce conflit russo-ukrainien avec les fuites sur les gazoducs Nord Stream 1 et 2.
+[1130.84s - 1133.72s] | SPEAKER_10   | Ils ont été provoqués par de puissantes explosions.
+[1134.18s - 1136.86s] | SPEAKER_10   | C'est ce qui ressort de l'enquête préliminaire menée par le Danemark.
+[1137.24s - 1140.92s] | SPEAKER_10   | Et puis il y a ces images inédites que nous commente Séraphine Charpentier.
+[1142.25s - 1146.99s] | SPEAKER_05   | Trois semaines plus tard, la mer Baltique semble avoir retrouvé son calme.
+[1147.79s - 1151.67s] | SPEAKER_05   | Cet homme descend un drone submersible à 80 mètres de profondeur.
+[1152.45s - 1154.53s] | SPEAKER_05   | Sur le fond marin désertique, une large entaille.
+[1155.21s - 1159.31s] | SPEAKER_05   | Le robot tombe sur le gazoduc Nord Stream 1, ou plutôt ce qu'il en reste.
+[1160.07s - 1163.27s] | SPEAKER_05   | Des morceaux de métal déchiquetés, le conduit est coupé net.
+[1164.18s - 1168.10s] | SPEAKER_05   | Plus de 50 mètres de gazoducs ont été détruits ou ensevelis par les fonds marins.
+[1168.90s - 1173.10s] | SPEAKER_05   | Ce sont les premières images de l'une des explosions des gazoducs Nord Stream 1 et 2.
+[1173.94s - 1177.20s] | SPEAKER_05   | Elles viennent d'être diffusées par le quotidien suédois Expressen.
+[1177.88s - 1181.52s] | SPEAKER_05   | Le 26 septembre dernier, au large de l'île danoise de Bornholm,
+[1181.52s - 1185.36s] | SPEAKER_05   | les gazoducs Nord Stream 1 et 2, reliant la Russie à l'Allemagne,
+[1185.74s - 1188.32s] | SPEAKER_05   | sont impactés par au moins deux violentes explosions.
+[1189.24s - 1194.30s] | SPEAKER_05   | Très vite, le gouvernement danois penche non pas pour un accident, mais pour un sabotage.
+[1194.30s - 1197.82s] | SPEAKER_06   | Nous ne savons pas encore qui est derrière tout cela.
+[1198.32s - 1206.28s] | SPEAKER_06   | Et nous avons décidé hier de mettre en place une coopération très étroite entre l'Allemagne, la Suède et le Danemark pour enquêter sur ce qui s'est réellement passé.
+[1210.20s - 1214.16s] | SPEAKER_05   | Ce mardi, les autorités russes réaffirment ce qu'elles ont toujours défendu.
+[1214.74s - 1216.86s] | SPEAKER_05   | La Russie n'est fautive en aucune mesure.
+[1218.38s - 1223.04s] | SPEAKER_15   | Cette enquête internationale a été mise en place pour rejeter la faute sur la Russie.
+[1223.66s - 1224.38s] | SPEAKER_15   | C'est absurde.
+[1224.90s - 1230.14s] | SPEAKER_15   | C'est absurde et notre service de renseignement a toutes les preuves pour prouver le contraire.
+[1230.86s - 1238.82s] | SPEAKER_15   | De plus, une simple logique élémentaire est nécessaire pour comprendre qu'un tel sabotage nuit aux intérêts russes à grande échelle.
+[1241.06s - 1245.81s] | SPEAKER_05   | À ce jour, l'Allemagne, tout comme la Suède, ont collecté des pièces à conviction.
+[1246.55s - 1250.99s] | SPEAKER_05   | Les deux pays affirment qu'il s'agit bien d'un acte de sabotage sur Nord Stream 1 et 2,
+[1251.57s - 1254.21s] | SPEAKER_05   | mais aucun ne se hasarde à désigner un responsable.
+[1255.84s - 1260.68s] | SPEAKER_10   | Londres convoque le chargé d'affaires chinois au lendemain du passage à tabac d'un manifestant hongkongais
+[1260.68s - 1262.22s] | SPEAKER_10   | devant le consulat de Chine à Manchester.
+[1262.82s - 1267.44s] | SPEAKER_10   | Pékin accuse de son côté les manifestants d'être entrés illégalement dans son enceinte diplomatique.
+[1267.88s - 1272.16s] | SPEAKER_10   | Une affirmation mise à mal par les images et le déroulé des faits, comme nous le précise Guillaume Villadier.
+[1273.75s - 1278.73s] | SPEAKER_14   | Les manifestants avaient prévenu la police de Manchester et le rassemblement était autorisé.
+[1279.35s - 1284.97s] | SPEAKER_14   | Devant le consulat chinois dans le quartier de Victoria Park, une poignée de militants déroulent des banderoles.
+[1285.55s - 1288.31s] | SPEAKER_14   | En ce jour d'ouverture du congrès du parti communiste à Pékin,
+[1288.77s - 1293.61s] | SPEAKER_14   | ils protestent contre un troisième mandat de Xi Jinping et contre la répression à Hong Kong.
+[1294.74s - 1298.22s] | SPEAKER_14   | Soudain, des hommes sortent du consulat pour arracher les affiches.
+[1298.56s - 1301.44s] | SPEAKER_14   | Le rassemblement pacifique tourne à la bousculade.
+[1307.95s - 1312.63s] | SPEAKER_15   | Lorsque nous avons essayé de les arrêter, j'ai été traîné à l'intérieur et attaqué.
+[1313.37s - 1316.31s] | SPEAKER_15   | C'est totalement inadmissible. Ils n'auraient pas dû faire cela.
+[1317.07s - 1319.51s] | SPEAKER_15   | Heureusement, des officiers de police m'ont traîné dehors.
+[1320.15s - 1323.97s] | SPEAKER_15   | Nous avons la liberté d'exprimer notre opinion. C'est pour cela que nous manifestons.
+[1325.08s - 1329.16s] | SPEAKER_14   | Largement relayé sur les réseaux sociaux, l'incident fait grand bruit au Royaume-Uni.
+[1329.58s - 1334.18s] | SPEAKER_14   | Des députés réclament aussitôt une enquête et le gouvernement se dit très préoccupé.
+[1334.18s - 1341.68s] | SPEAKER_14   | Mais en Chine, malgré des images assez flagrantes, le ministère des Affaires étrangères a eu une toute autre version des faits.
+[1342.20s - 1347.04s] | SPEAKER_09   | Des fauteurs de troubles sont entrés illégalement dans le consulat général de Chine à Manchester.
+[1347.80s - 1350.32s] | SPEAKER_09   | Ils ont mis en danger la sécurité de l'enceinte diplomatique.
+[1350.84s - 1358.58s] | SPEAKER_09   | Les missions diplomatiques étrangères de tous les pays ont le droit de prendre les mesures nécessaires pour préserver la paix et la dignité des lieux.
+[1358.58s - 1365.44s] | SPEAKER_14   | Pékin appelle Londres à prendre des mesures efficaces pour renforcer la protection du consulat et de son personnel.
+[1366.04s - 1369.94s] | SPEAKER_14   | En guise de réponse, la police de Manchester a publié un communiqué.
+[1370.32s - 1378.86s] | SPEAKER_14   | Elle confirme que ses agents ont exfiltré le manifestant du consulat pour lui éviter toute blessure supplémentaire et qu'une enquête est bien en cours.
+[1380.80s - 1388.78s] | SPEAKER_10   | Emmanuel Macron a présidé aux Invalides une cérémonie en hommage aux soldats français qui ont combattu pendant la guerre d'Algérie entre 1954 et 1962.
+[1388.78s - 1396.66s] | SPEAKER_10   | Le choix du 18 octobre correspond à la date anniversaire de la loi reconnaissant officiellement cette guerre d'Algérie, loi de 1999.
+[1397.02s - 1402.94s] | SPEAKER_10   | Et c'est dans ce contexte que le New York Times fait des révélations potentiellement explosives sur cette question mémorielle.
+[1403.02s - 1403.76s] | SPEAKER_10   | Bonsoir Slimane.
+[1404.08s - 1404.32s] | SPEAKER_10   | Bonsoir.
+[1404.34s - 1407.18s] | SPEAKER_10   | Que dit l'enquête du journal américain ?
+[1407.18s - 1415.14s] | SPEAKER_08   | Eh bien d'abord, rappelez-vous le 3 juillet 2020, jour de l'indépendance, du 58e anniversaire de l'indépendance de l'Algérie.
+[1415.14s - 1425.22s] | SPEAKER_08   | la France accepte de restituer à l'Algérie 24 crânes de résistants algériens qui avaient été battus et décapités,
+[1425.34s - 1428.28s] | SPEAKER_08   | et dont les crânes ont été déposés au musée de l'Homme à Paris.
+[1429.12s - 1437.36s] | SPEAKER_08   | Eh bien, la France a décidé, dans un geste de réconciliation, d'amélioration, d'apaisement de ces relations avec l'Algérie...
+[1437.36s - 1437.96s] | SPEAKER_08   | De les restituer.
+[1438.08s - 1441.74s] | SPEAKER_08   | ...geste accueilli favorablement par l'Algérie, qui a envoyé un avion spécial.
+[1441.74s - 1448.44s] | SPEAKER_08   | Donc l'avion est parti, accueilli par des avions de chasse, un saut de parachutistes, et donc dans une ambiance patriotique.
+[1449.00s - 1450.90s] | SPEAKER_10   | C'est rémunéré en grande pompe, donc que dit le journal américain ?
+[1450.90s - 1461.48s] | SPEAKER_08   | Le journal américain nous dit que ces 24 crânes, parmi eux, seuls 6 correspondent à d'authentiques crânes de résistants algériens.
+[1461.84s - 1467.60s] | SPEAKER_08   | Tous les autres, c'est-à-dire 18, sont de provenance incertaine et va même plus loin.
+[1467.60s - 1485.08s] | SPEAKER_08   | Deux d'entre eux seraient les crânes d'anciens supplétifs algériens de l'armée française qui ont combattu ces combattants qui ont été décapités et qui se retrouvent aujourd'hui enterrés dans le carré des martyrs du cimetière d'El Alia à Alger.
+[1485.34s - 1489.60s] | SPEAKER_10   | Merci Slimane pour cette information sur les révélations du New York Times.
+[1490.24s - 1493.24s] | SPEAKER_10   | Une dernière image, Karim Benzema sur le toit du monde.
+[1493.44s - 1498.42s] | SPEAKER_10   | L'attaquant français du Real Madrid décroche le Ballon d'Or à 34 ans et à un mois de la Coupe du Monde au Qatar.
+[1498.82s - 1503.54s] | SPEAKER_10   | Premier Français à recevoir cette prestigieuse distinction depuis Zidane en 1998.
+[1504.08s - 1510.64s] | SPEAKER_10   | Chez les joueuses, c'est la star du Barça, Alexia Poutelas, qui devient la première à conserver son Ballon d'Or.
+[1510.88s - 1513.26s] | SPEAKER_10   | Voilà pour cette première partie, on se retrouve après une courte pause.

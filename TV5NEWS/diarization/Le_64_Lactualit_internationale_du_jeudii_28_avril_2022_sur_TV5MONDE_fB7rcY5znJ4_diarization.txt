@@ -1,0 +1,304 @@
+INTERVALLE           | LOCUTEUR     | TEXTE
+----------------------------------------------------------------------------------------------------
+[000.00s - 001.82s] | SPEAKER_08   | Merci d'avoir choisi TV5MONDE.
+[002.08s - 007.10s] | SPEAKER_08   | Alliés mais pas vassals, vous découvrirez l'histoire secrète et édifiante du conflit
+[007.10s - 009.80s] | SPEAKER_08   | qui a opposé la France du général de Gaulle aux Etats-Unis.
+[010.30s - 013.14s] | SPEAKER_08   | Une guerre de 30 ans que raconte l'historien Eric Branca.
+[013.58s - 015.14s] | SPEAKER_08   | Il sera avec nous dans Le Grand Angle.
+[015.58s - 018.96s] | SPEAKER_08   | On les a vus récemment en spectacle à Paris pour soutenir leur pays meurtri.
+[019.36s - 023.56s] | SPEAKER_08   | Les danseurs du ballet national de Kiev sont en exil en France depuis le début de la guerre en Ukraine.
+[023.96s - 025.64s] | SPEAKER_08   | Nous les avons rencontrés en Bretagne.
+[025.82s - 028.48s] | SPEAKER_08   | Reportage dans la chronique culture de Marjorie Adelson.
+[028.48s - 033.54s] | SPEAKER_08   | Côté cinéma, Le médecin imaginaire, une comédie positive et bienveillante qui fait du bien.
+[033.88s - 039.54s] | SPEAKER_08   | Patrick Simonat reçoit le réalisateur Ahmed Hamidi et le rédacteur Fatsa Bouyamed.
+[039.66s - 040.96s] | SPEAKER_08   | 64 minutes, c'est parti.
+[050.57s - 053.53s] | SPEAKER_08   | À la ligne de l'actualité, Antonio Guterres en Ukraine.
+[053.67s - 059.07s] | SPEAKER_08   | Le numéro 1 de l'ONU s'est rendu à Boucha et Borodyanka, théâtre d'exaction pendant l'occupation russe.
+[059.59s - 065.29s] | SPEAKER_08   | Le secrétaire général de l'ONU appelle Moscou à coopérer avec la Cour pénale internationale sur de possibles crimes de guerre.
+[065.29s - 069.85s] | SPEAKER_08   | Le nombre de réfugiés ukrainiens pourrait atteindre 10 millions si la guerre se poursuit.
+[070.21s - 071.77s] | SPEAKER_08   | Un véritable défi pour l'Europe.
+[071.89s - 076.61s] | SPEAKER_08   | Les 27 viennent d'ailleurs de présenter une proposition pour développer une migration légale.
+[077.11s - 081.45s] | SPEAKER_08   | Paul Germain sera avec nous en direct de Bruxelles dans cette première partie.
+[081.57s - 082.99s] | SPEAKER_08   | Et puis une spirale d'autodestruction.
+[083.49s - 087.89s] | SPEAKER_08   | C'est le constat alarmant que dresse l'ONU dans un rapport sur l'impact de l'homme sur la planète
+[087.89s - 092.53s] | SPEAKER_08   | en insistant sur un danger rarement médiatisé, la surexploitation du sable.
+[092.53s - 099.06s] | SPEAKER_08   | L'armée russe accélère son offensive au 64e jour de la guerre en Ukraine.
+[099.20s - 104.56s] | SPEAKER_08   | La bataille du Donbass ferrage notamment à Slobozanské, Edonetsk et à Mariupol.
+[104.68s - 107.56s] | SPEAKER_08   | Dans le sud, le siège de l'usine Azovstal se poursuit.
+[107.98s - 109.46s] | SPEAKER_08   | Images commentées par Mylène Girardot.
+[111.56s - 118.90s] | SPEAKER_04   | Dans les sous-sols éclairés à la seule lampe frontale, un homme dégage les décombres, un autre tremble comme une feuille.
+[119.54s - 124.68s] | SPEAKER_04   | D'après le régiment Azov qui diffuse ces images, nous sommes dans l'hôpital militaire d'Azovstal.
+[124.68s - 130.50s] | SPEAKER_04   | Dans les tunnels de l'immense aciérie de Marioupol, sans cesse pilonnés par l'armée russe.
+[131.06s - 135.50s] | SPEAKER_04   | Il serait près d'un millier de combattants et de civils reclus ici, dans le noir,
+[136.00s - 139.24s] | SPEAKER_04   | dans l'attente d'une éventuelle évacuation réclamée par l'ONU.
+[142.22s - 145.79s] | SPEAKER_04   | À Kharkiv, aucun répit pour les secours.
+[146.29s - 150.55s] | SPEAKER_04   | Ils évacuent à la chaîne les victimes, vivantes ou mortes.
+[151.05s - 152.03s] | SPEAKER_04   | Leur nombre est inconnu.
+[152.71s - 156.69s] | SPEAKER_04   | Ici, plus de 2000 bâtiments seraient endommagés ou détruits par les flammes.
+[158.56s - 164.38s] | SPEAKER_02   | Ce n'est pas juste effrayant. Vous avez l'estomac qui se contracte jusqu'à la douleur.
+[164.38s - 168.76s] | SPEAKER_02   | Quand la nuit vient, c'est encore pire.
+[169.60s - 176.68s] | SPEAKER_04   | Selon l'état-major ukrainien, l'armée russe tente d'empêcher le transfert des forces du nord vers le front à l'est du pays.
+[178.67s - 182.87s] | SPEAKER_07   | L'ennemi augmente le rythme de l'offensive dans presque toutes les directions.
+[182.87s - 185.75s] | SPEAKER_01   | les occupants russes exercent des tirs intenses.
+[186.65s - 191.87s] | SPEAKER_01   | La plus grande activité est observée dans le secteur de Zlobozensk et Donetsk.
+[192.91s - 197.54s] | SPEAKER_04   | À Kersone, au sud, la seule grande ville entièrement contrôlée par les Russes,
+[197.98s - 201.10s] | SPEAKER_04   | des Ukrainiens manifestent leur opposition à l'occupation.
+[202.18s - 205.98s] | SPEAKER_04   | Ici, Moscou veut imposer le rouble comme monnaie dès dimanche.
+[206.54s - 211.08s] | SPEAKER_04   | Moscou qui accuse l'armée ukrainienne de viser les civils restés dans la ville.
+[211.08s - 221.22s] | SPEAKER_15   | « Les forces armées ukrainiennes ont conduit un tir massif de missiles balistiques Toshka et des tirs de roquettes multiples vers les zones résidentielles du centre de Kherson.
+[221.80s - 226.84s] | SPEAKER_15   | Les unités de défense aérienne russes ont repoussé cette attaque. »
+[226.84s - 232.26s] | SPEAKER_04   | Moscou accuse aussi l'Ukraine d'avoir effectué des frappes sur le sol russe dans la zone frontalière mi-avril.
+[233.28s - 238.84s] | SPEAKER_04   | Kiev ne confirme pas, mais laisse entendre que cibler des bases arrière de l'agresseur n'est pas exclu.
+[239.68s - 244.10s] | SPEAKER_08   | Et on retrouve en direct de Kiev, la capitale ukrainienne, notre envoyé spécial Antoine Delpierre.
+[244.12s - 249.78s] | SPEAKER_08   | Bonsoir Antoine. Une journée marquée à Kiev par la visite d'Antonio Guterres, notamment à Boucha.
+[252.65s - 257.45s] | SPEAKER_09   | Oui Mohamed, à Boucha, mais aussi Borodienka ou bien encore Irpin.
+[257.45s - 263.81s] | SPEAKER_09   | Pour sa première visite depuis l'invasion russe en Ukraine, Antonio Guterres est venu constater par lui-même
+[263.81s - 270.33s] | SPEAKER_09   | les dégâts, l'intensité des destructions, mais aussi des exactions imputées aux Russes contre des civils.
+[270.33s - 274.61s] | SPEAKER_09   | des civils pour lesquels le secrétaire général de l'ONU a eu ses mots.
+[274.95s - 277.21s] | SPEAKER_09   | Je vous propose de l'écouter au micro de Marion Lompageux.
+[279.13s - 284.13s] | SPEAKER_10   | Les civils paient toujours le prix le plus fort.
+[284.93s - 286.81s] | SPEAKER_10   | Des civils innocents vivaient dans ces immeubles.
+[289.31s - 295.97s] | SPEAKER_10   | Ils ont payé un lourd tribut pour une guerre dont ils ne sont en rien responsables.
+[295.97s - 300.29s] | SPEAKER_10   | C'est quelque chose dont le monde entier devrait se souvenir.
+[300.81s - 305.41s] | SPEAKER_10   | Dans toute guerre, le prix fort est toujours payé par les civils.
+[306.35s - 308.59s] | SPEAKER_08   | Et restez avec nous Antoine, avec Marion Lompageux.
+[308.73s - 311.29s] | SPEAKER_08   | Vous vous êtes rendu à Ozéra, à quelques encablures de Kiev.
+[311.51s - 313.59s] | SPEAKER_08   | On regarde votre reportage et on vous retrouve juste après.
+[315.70s - 324.32s] | SPEAKER_09   | Sur la route de Borodyanka, Butcha, Rostomel, les villes martyrs et les traces de l'occupation russe se succèdent.
+[325.12s - 329.16s] | SPEAKER_09   | Au détour d'un virage, plus isolé, le village d'Ozera.
+[329.84s - 331.98s] | SPEAKER_09   | Genia habite ici depuis 15 ans.
+[334.50s - 336.24s] | SPEAKER_10   | Ça, c'est l'école du village.
+[337.92s - 339.50s] | SPEAKER_10   | C'était en travaux l'automne dernier.
+[340.36s - 342.46s] | SPEAKER_10   | On avait refait la façade, le toit.
+[343.46s - 346.22s] | SPEAKER_10   | Et maintenant, vous voyez ce que c'est devenu avec les Russes.
+[346.22s - 349.70s] | SPEAKER_10   | Il faudra beaucoup d'argent pour refaire cette école.
+[349.70s - 361.00s] | SPEAKER_09   | Avant la guerre, Ozerat vivait grâce à son usine de fabrication de briques, le plus gros pourvoyeur d'emploi et de financement pour le village.
+[361.48s - 369.66s] | SPEAKER_10   | En ce moment, l'usine ne fonctionne pas et ça manque dans les finances du village.
+[371.66s - 378.58s] | SPEAKER_10   | Là, on s'approche de l'entrée principale et là, vous voyez comment les Russes ont occupé le site.
+[378.58s - 383.81s] | SPEAKER_09   | Impossible d'aller plus loin, la zone n'a pas été entièrement déminée.
+[384.97s - 392.35s] | SPEAKER_09   | Des traces concrètes de l'occupation du territoire par l'armée russe qui ne saurait cacher les crimes commis par les soldats de Moscou.
+[393.49s - 395.91s] | SPEAKER_09   | Genia tient à nous emmener chez Ivan.
+[396.81s - 404.23s] | SPEAKER_09   | Dès le début de l'invasion, ce secouriste garde le contact sur place avec un ami, Andrei, resté au village.
+[404.23s - 419.79s] | SPEAKER_07   | « Andrei nous aidait, il nous tenait au courant. Il aidait les gens sur place et en plus, il informait l'armée ukrainienne sur la position et le mouvement des ennemis. »
+[419.79s - 425.31s] | SPEAKER_09   | Mais le 21 mars, près de trois semaines avant le départ des Russes, Andrei disparaît.
+[425.31s - 433.00s] | SPEAKER_15   | « Quand le village a été libéré, je suis arrivé ici avec l'aide humanitaire.
+[433.54s - 439.34s] | SPEAKER_07   | Et la première chose que j'ai fait, c'est aller chez lui pour voir s'il était encore en vie.
+[441.46s - 452.60s] | SPEAKER_07   | J'ai appris qu'il avait été enlevé, torturé et enterré dans une fosse commune dans le village d'à côté. »
+[452.60s - 456.66s] | SPEAKER_09   | Un crime qui devrait bientôt faire l'objet d'une enquête des services ukrainiens,
+[456.86s - 461.22s] | SPEAKER_09   | comme celles qui ont déjà commencé dans les villes voisines de Boucha ou encore Borodyanka.
+[461.86s - 466.90s] | SPEAKER_09   | Dans le village d'Ozera, les habitants attendent beaucoup, eux aussi, des autorités de leur pays.
+[467.72s - 474.30s] | SPEAKER_08   | Et justement Antoine, juste après votre reportage, on apprenait que 10 soldats russes étaient inculpés par le procureur ukrainien.
+[477.10s - 483.52s] | SPEAKER_09   | Oui, des soldats identifiés appartenant à la 64e brigade des fusillés motorisés de l'armée russe.
+[483.52s - 493.32s] | SPEAKER_09   | La procureure générale d'Ukraine, Irina Venediktova, les a mis en examen en lien avec le traitement cruel de civils et d'autres violations de la loi et des coutumes de la guerre.
+[493.42s - 502.58s] | SPEAKER_09   | D'après l'enquête de la procureure, les soldats russes à Boucha ont pris en otage des civils, les ont ligotés, leur ont bandé les yeux et procédé à des simulacres d'exécution.
+[502.98s - 511.20s] | SPEAKER_09   | Pour rappel, à Boucha aussi, l'ONU affirme avoir documenté là-bas le meurtre de 50 civils, dont certains par exécution sommaire.
+[511.88s - 517.52s] | SPEAKER_08   | Antoine Delpierre à Kiev. Merci Antoine. Merci aussi à Marion Lompageux qui vous accompagne à la caméra.
+[517.74s - 525.86s] | SPEAKER_08   | On poursuit cette page consacrée à la guerre en Ukraine avec d'abord peut-être ces déclarations de Joe Biden qui veut accentuer la pression sur Moscou.
+[525.94s - 531.00s] | SPEAKER_08   | Le président américain va demander au Congrès à Washington une colossale rallonge budgétaire.
+[531.00s - 537.76s] | SPEAKER_08   | Cette fois, il n'est pas question d'une enveloppe de 800 millions, mais de 33 milliards de dollars pour livrer toujours plus d'armes à Kiev.
+[537.76s - 541.82s] | SPEAKER_08   | Il propose également, le chef de la Maison-Blanche, de liquider les avoirs d'oligarques russes
+[541.82s - 547.08s] | SPEAKER_08   | et de les transférer à l'Ukraine pour compenser les dégâts causés par l'armée russe.
+[547.20s - 550.26s] | SPEAKER_08   | Voilà pour cette information en provenance de Washington.
+[550.72s - 554.50s] | SPEAKER_08   | On va maintenant poursuivre cette page avec le Canada.
+[554.88s - 559.62s] | SPEAKER_08   | Le Canada qui, on ne le sait pas forcément, accueille la plus grande diaspora ukrainienne.
+[559.62s - 564.50s] | SPEAKER_08   | Au monde, 1,4 million de personnes, beaucoup tentent de faire venir des membres de leur famille.
+[564.50s - 567.60s] | SPEAKER_08   | C'est le cas par exemple d'une jeune montréalaise d'origine ukrainienne
+[567.60s - 571.46s] | SPEAKER_08   | qui a réussi à faire venir son oncle ainsi que sa femme et leurs trois enfants.
+[571.86s - 573.74s] | SPEAKER_08   | Catherine François les a rencontrés. Reportage.
+[575.71s - 579.29s] | SPEAKER_17   | Les enfants de Yuri et d'Olena s'amusent dans un parc.
+[579.81s - 584.37s] | SPEAKER_17   | Cette famille, originaire de Mariupol, a quitté l'Ukraine dès le début de la guerre,
+[584.81s - 586.17s] | SPEAKER_17   | en laissant tout derrière elle.
+[586.77s - 589.91s] | SPEAKER_17   | Yuri a pu partir parce qu'il est père de trois jeunes enfants.
+[590.23s - 596.77s] | SPEAKER_14   | Faire le choix, venir ici et s'installer ici.
+[596.77s - 603.70s] | SPEAKER_17   | Ils sont arrivés à Montréal le 28 mars dernier, après avoir passé plus de trois semaines en Pologne.
+[604.34s - 608.90s] | SPEAKER_17   | C'est la nièce de Yuri, Yana, qui a piloté toutes les démarches pour les visas.
+[609.52s - 612.90s] | SPEAKER_17   | La jeune fille avait 11 ans quand elle est arrivée au Québec avec ses parents.
+[613.50s - 618.12s] | SPEAKER_17   | Elle a déjà recueilli plus de 40 000 dollars via une campagne de socio-financement
+[618.12s - 621.34s] | SPEAKER_17   | pour payer des billets d'avion et les frais liés aux visas,
+[621.80s - 625.82s] | SPEAKER_17   | car elle essaye de faire venir d'Ukraine tous ses proches, soit 40 personnes.
+[625.82s - 630.26s] | SPEAKER_17   | Son oncle Youri, une de ses tantes et sa grand-mère sont déjà là.
+[630.72s - 634.44s] | SPEAKER_12   | Il faut faire ça parce que c'est comme chacun a son rôle.
+[634.68s - 638.98s] | SPEAKER_12   | Moi, je vois mon rôle en étant quelqu'un qui va aider,
+[639.26s - 644.90s] | SPEAKER_12   | premièrement ma famille, qui est immédiate, d'arriver dans un endroit sécure.
+[646.17s - 651.85s] | SPEAKER_17   | Depuis leur arrivée, Youri et Oléna sont hébergés par de bons Samaritains en banlieue de Montréal.
+[651.85s - 654.39s] | SPEAKER_17   | Ils se disent reconnaissants et heureux d'être maintenant
+[654.45s - 655.75s] | SPEAKER_17   | en sécurité au Canada.
+[655.83s - 658.53s] | SPEAKER_17   | Mais la guerre les a suivis jusqu'ici. Ils sont en contact
+[658.59s - 661.25s] | SPEAKER_17   | quotidien avec leurs proches en Ukraine et regardent avec
+[661.33s - 664.33s] | SPEAKER_17   | effroi les images de destruction de leur pays et de leur ville
+[664.39s - 666.27s] | SPEAKER_17   | d'origine.
+[666.33s - 669.33s] | SPEAKER_17   | Mariupol, où Nikolai, le frère de Yuri, a été tué par une frappe
+[669.41s - 671.33s] | SPEAKER_17   | russe.
+[671.33s - 673.33s] | SPEAKER_17   | a été tué par une frappe russe.
+[673.33s - 701.68s] | SPEAKER_12   | russe.
+[701.68s - 705.32s] | SPEAKER_17   | Oui, ingénieur de formation a déjà des entretiens professionnels.
+[705.74s - 708.58s] | SPEAKER_17   | Le programme spécial mis en place par le gouvernement canadien
+[708.58s - 711.88s] | SPEAKER_17   | permet aux réfugiés ukrainiens de rester trois ans au Canada
+[711.88s - 714.74s] | SPEAKER_17   | avec un permis de travail ou un permis d'études.
+[715.20s - 718.66s] | SPEAKER_14   | Je vais apprendre le français, ma femme aussi.
+[719.16s - 721.48s] | SPEAKER_17   | Et les deux petits garçons vont aller à l'école.
+[721.92s - 725.54s] | SPEAKER_17   | Pour le jeune couple, aucun doute, leur vie est ici maintenant.
+[726.06s - 731.45s] | SPEAKER_08   | Et le nombre de réfugiés ukrainiens pourrait atteindre 10 millions
+[731.45s - 737.41s] | SPEAKER_08   | Si cette guerre se poursuit, ce qui pose un véritable défi pour l'Europe, alors même que la crise migratoire a toujours divisé les 27.
+[737.97s - 740.31s] | SPEAKER_08   | Mais les lignes sont, semble-t-il, en train de bouger.
+[740.73s - 747.53s] | SPEAKER_08   | La Commission européenne vient de présenter une proposition pour développer une migration légale pour ouvrir à des voies d'entrée en Europe,
+[747.69s - 750.15s] | SPEAKER_08   | comme beaucoup de pays africains le réclament.
+[750.23s - 751.51s] | SPEAKER_08   | Paul Germain est à Bruxelles.
+[751.61s - 755.45s] | SPEAKER_08   | Paul, si cette proposition surgit aujourd'hui, c'est qu'il y a un bon alignement des planètes ?
+[755.45s - 765.04s] | SPEAKER_11   | – Bien vu Mohamed. D'abord, ça ne vous a pas échappé que cette proposition est formulée après la présidentielle en France.
+[765.16s - 769.52s] | SPEAKER_11   | La Commission européenne ne voulait pas donner du grain à Moudre à Marine Le Pen.
+[769.86s - 773.14s] | SPEAKER_11   | Et puis la guerre en Ukraine a bousculé quelques tabous.
+[773.30s - 780.02s] | SPEAKER_11   | Vous savez, la Pologne, qui a plutôt une politique anti-migrants, accueille quand même pour le moment 2,5 millions de réfugiés ukrainiens.
+[780.14s - 784.24s] | SPEAKER_11   | Alors vous allez me dire, ce ne sont pas des Syriens ou des Afghans musulmans.
+[784.24s - 787.82s] | SPEAKER_11   | Mais comme vous le dites, on le voit, les lignes sont en train de bouger.
+[787.94s - 794.08s] | SPEAKER_11   | Et puis la Pologne et l'Europe se rendent compte qu'elles ont besoin de main-d'œuvre étrangère.
+[794.18s - 802.28s] | SPEAKER_11   | Alors à la Commission européenne, on s'est dit que c'était peut-être le bon moment de proposer un plan de migration régulière.
+[802.40s - 812.44s] | SPEAKER_11   | L'idée, c'est de faire venir en Europe des travailleurs jeunes et compétents, compétents dans des secteurs comme celui de la santé ou celui des nouvelles technologies.
+[812.44s - 817.92s] | SPEAKER_11   | Bien sûr, les Ukrainiens cochent plusieurs cases et risquent d'être les premiers servis.
+[818.04s - 826.16s] | SPEAKER_11   | Mais l'idée, le principe, c'est aussi d'établir des partenariats avec des pays comme le Maroc, la Tunisie ou le Sénégal.
+[826.40s - 831.32s] | SPEAKER_11   | Et au passage, on demandera à ces pays de surveiller un petit peu mieux leurs frontières.
+[831.48s - 839.48s] | SPEAKER_11   | Bref, le plan de migration légale va aussi permettre de mieux lutter contre la migration irrégulière.
+[839.48s - 847.02s] | SPEAKER_11   | C'est comme cela, en tout cas, que la Commission européenne va vendre les choses aux 27 qui doivent encore donner leur accord.
+[847.18s - 849.98s] | SPEAKER_11   | Mais on n'attire pas les mouches avec du vinaigre.
+[850.50s - 853.98s] | SPEAKER_08   | Paul Germain à Bruxelles. Merci, Paul, pour toutes ces précisions.
+[854.26s - 857.08s] | SPEAKER_08   | Voilà pour cette page consacrée à la guerre en Ukraine.
+[857.24s - 861.82s] | SPEAKER_08   | En France, maintenant, la politique est le premier conseil des ministres depuis la réélection d'Emmanuel Macron.
+[862.42s - 868.78s] | SPEAKER_08   | Ce n'était pas le dernier conseil des ministres de ce gouvernement, a déclaré le porte-parole de l'exécutif Gabriel Attal.
+[868.78s - 873.02s] | SPEAKER_08   | Il a d'ailleurs semé le doute quant à une éventuelle démission rapide du gouvernement de Jean Castex.
+[873.48s - 877.30s] | SPEAKER_08   | Le quinquennat qui s'ouvre sera collectif, a-t-il simplement précisé.
+[878.15s - 880.57s] | SPEAKER_08   | On en revient à cette nouvelle crise entre Bamako et Paris.
+[880.75s - 883.15s] | SPEAKER_08   | Tout est parti de la découverte d'un charnier à Gossy.
+[883.25s - 884.07s] | SPEAKER_08   | On vous en parlait hier.
+[884.13s - 887.41s] | SPEAKER_08   | L'armée française affirme avoir filmé des mercenaires russes du groupe Wagner
+[887.41s - 890.63s] | SPEAKER_08   | en train d'enterrer des corps pour mettre en accusation la force Barkhane.
+[891.17s - 893.41s] | SPEAKER_08   | C'est faux, ont rétorqué hier les militaires au pouvoir.
+[893.61s - 896.33s] | SPEAKER_08   | Et concernant les accusations d'espionnage,
+[896.33s - 899.55s] | SPEAKER_08   | La France vient de réagir via le colonel Pascal Yannis.
+[899.89s - 904.95s] | SPEAKER_08   | On écoute le porte-parole d'état-major des armées françaises interrogé par Ndari Kaling, Lopi et Camille Balland.
+[905.47s - 911.51s] | SPEAKER_06   | Non, nous n'espionnons pas. Nous avons effectivement des différents capteurs qui sont en l'air, qui sont dans le ciel malien,
+[911.91s - 917.03s] | SPEAKER_06   | essentiellement pour renseigner, pour renseigner d'abord pour neutraliser des groupes armés terroristes.
+[917.37s - 922.81s] | SPEAKER_06   | Et nous le faisons dans le cadre des accords qui ont été passés entre les autorités maliennes et les autorités françaises.
+[922.81s - 927.33s] | SPEAKER_06   | Je pense notamment aux accords qui datent de 2013 et qui sont toujours en vigueur.
+[927.63s - 928.45s] | SPEAKER_06   | Donc en fait, nous avions le choix.
+[928.87s - 932.51s] | SPEAKER_06   | Soit nous ne disions rien et donc nous étions accusés d'avoir commis des crimes de guerre
+[932.51s - 933.95s] | SPEAKER_06   | et des pires exactions qu'ils soient.
+[934.43s - 940.07s] | SPEAKER_06   | Soit nous diffusions les images que nous avions captées pour montrer notre bonne foi
+[940.07s - 944.59s] | SPEAKER_06   | et pour montrer que nous ne nous étions pas rendus coupables de crimes de guerre.
+[944.95s - 948.69s] | SPEAKER_06   | D'après les éléments dont nous disposons, le groupe Wagner, les mercenaires Wagner,
+[948.87s - 951.05s] | SPEAKER_06   | seraient derrière l'organisation de ce charnier au Mali.
+[951.05s - 961.63s] | SPEAKER_06   | Le but est assez simple, c'est d'écrédibiliser les forces armées françaises, c'est porter des accusations contre les forces armées françaises pour alimenter le sentiment anti-français au Mali et ailleurs dans la BSS.
+[962.49s - 973.63s] | SPEAKER_08   | La BSS pour bande sahélo-sahélienne. L'actualité en Amérique du Sud, dominée par des aveux sans précédent d'anciens militaires colombiens, des soldats viennent de reconnaître le massacre de plus de 100 civils.
+[973.63s - 979.29s] | SPEAKER_08   | C'était il y a 15 ans. A l'époque, l'armée avait présenté ses victimes comme des guerriers héros tués au combat.
+[979.77s - 982.07s] | SPEAKER_08   | Anaïs Furtad revient pour nous sur ce procès historique.
+[983.19s - 986.81s] | SPEAKER_03   | Un procès historique au tribunal spécial colombien.
+[987.51s - 993.09s] | SPEAKER_03   | Devant les familles de victimes, dix militaires à la retraite reconnaissent publiquement avoir commis l'indicible.
+[993.97s - 997.27s] | SPEAKER_03   | Des meurtres, crimes de guerre et crimes contre l'humanité.
+[997.27s - 1005.94s] | SPEAKER_10   | « Nous avons fait un théâtre pour montrer un prétendu combat.
+[1006.58s - 1016.29s] | SPEAKER_10   | À cause de la pression du haut commandement militaire, j'ai exécuté, j'ai tué des proches de ceux qui sont ici. »
+[1016.29s - 1020.71s] | SPEAKER_03   | Des crimes commis il y a 15 ans dans la ville de Cagna, dans le nord de la Colombie.
+[1021.29s - 1024.57s] | SPEAKER_03   | 120 civils ont été assassinés de sang-froid par les militaires,
+[1024.57s - 1030.21s] | SPEAKER_03   | Les victimes, des paysans séquestrés ou des jeunes trompés par des promesses de travail.
+[1032.43s - 1037.73s] | SPEAKER_16   | Ils ont systématiquement tué des civils pour les présenter comme de fausses victimes de combat
+[1037.73s - 1042.19s] | SPEAKER_16   | afin de renforcer leurs résultats opérationnels.
+[1042.79s - 1049.44s] | SPEAKER_03   | Une pratique dite des faux positifs, dans le but d'atteindre les objectifs fixés à l'époque dans la lutte contre les guérillas.
+[1049.98s - 1052.62s] | SPEAKER_03   | En échange, les bourreaux étaient récompensés.
+[1053.34s - 1058.30s] | SPEAKER_03   | Des exactions toujours démenties par le président Uribe au pouvoir de 2002 à 2008.
+[1059.14s - 1062.20s] | SPEAKER_03   | Les familles, meurtries, demandent réparation.
+[1062.68s - 1070.12s] | SPEAKER_04   | Aujourd'hui, j'exige qu'ils réhabilitent leur nom un par un, pour qu'ils disent qu'ils n'étaient pas des combattants, qu'ils n'étaient pas des guerriers héros.
+[1071.13s - 1075.03s] | SPEAKER_03   | Les premières sentences doivent être prononcées dans le courant de l'année.
+[1075.73s - 1083.75s] | SPEAKER_03   | Selon l'accord de paix signé en 2016 avec les Farc, les auteurs de crimes passés aux aveux pourraient bénéficier de peines alternatives à la prison.
+[1084.19s - 1089.47s] | SPEAKER_08   | Le Sri Lanka paralysé par une grève générale à l'appel d'une centaine de syndicats.
+[1089.59s - 1098.85s] | SPEAKER_08   | Le mot d'ordre est clair, le départ du président Gautabaya Rajapaksa et de son clan accusé d'être responsable de la pire crise économique de l'histoire du pays.
+[1099.23s - 1100.61s] | SPEAKER_08   | Les précisions de Mathieu Sarfati.
+[1101.59s - 1105.65s] | SPEAKER_13   | Gare déserte, école fermée, le Sri Lanka vit au ralenti ce jeudi.
+[1106.21s - 1110.61s] | SPEAKER_13   | Après les agriculteurs, les employés du chemin de fer, du secteur bancaire et les professeurs
+[1110.61s - 1114.77s] | SPEAKER_13   | ont rejoint le vaste mouvement de protestation qui agite l'île depuis plusieurs semaines.
+[1115.73s - 1119.47s] | SPEAKER_04   | Aujourd'hui, les trains sont en grève. Je suis venue vendre mes friandises,
+[1119.63s - 1122.89s] | SPEAKER_04   | mais les employés sont en grève. Du coup, je ne vais rien gagner aujourd'hui.
+[1123.63s - 1126.99s] | SPEAKER_13   | La colère de la population ne cesse de grandir en même temps que son désarroi.
+[1127.61s - 1130.27s] | SPEAKER_13   | Le Sri Lanka subit la pire crise économique de son histoire.
+[1130.93s - 1132.27s] | SPEAKER_13   | Colombo manque de devises.
+[1132.71s - 1136.25s] | SPEAKER_13   | Les pénuries dans tous les secteurs ont conduit à des manifestations quotidiennes.
+[1136.83s - 1140.19s] | SPEAKER_13   | Les Sri-Lankais jugent le gouvernement responsable de la situation.
+[1141.45s - 1145.65s] | SPEAKER_01   | Tous les syndicats à travers le pays exigent d'une seule voie la démission de ce gouvernement.
+[1146.33s - 1151.11s] | SPEAKER_13   | Rendez-nous l'argent volé, peut-on lire sur une pancarte affichée par des manifestants devant le bureau du président.
+[1151.89s - 1155.27s] | SPEAKER_13   | C'est là que des milliers d'entre eux ont décidé de planter leur tente depuis dimanche.
+[1155.85s - 1158.97s] | SPEAKER_13   | Ils n'en partiront qu'après sa démission et celle de son gouvernement.
+[1158.97s - 1165.33s] | SPEAKER_08   | – Une spirale d'autodestruction, c'est le constat alarmant que dressent les Nations Unies
+[1165.33s - 1167.63s] | SPEAKER_08   | dans un rapport sur l'impact de l'homme sur la planète,
+[1167.71s - 1171.61s] | SPEAKER_08   | en insistant sur un danger rarement médiatisé que nous dévoile Louisa Abrit.
+[1172.95s - 1179.55s] | SPEAKER_18   | – Béton, asphalte, verre, des matériaux essentiels dans la construction du monde moderne.
+[1180.21s - 1183.81s] | SPEAKER_18   | Leur point commun, ils sont tous produits à partir de sable.
+[1184.53s - 1188.49s] | SPEAKER_18   | Mais mardi 26 avril, l'ONU tire la sonnette d'alarme.
+[1188.49s - 1195.53s] | SPEAKER_15   | « Le problème est que le sable est produit grâce à un processus d'érosion très lent.
+[1195.61s - 1201.33s] | SPEAKER_15   | Il faut des centaines de milliers d'années pour qu'un rocher se transforme en grain de sable.
+[1201.77s - 1206.85s] | SPEAKER_15   | Chaque année, l'humanité utilise 50 milliards de tonnes de sable et de gravier par an.
+[1208.61s - 1215.35s] | SPEAKER_15   | Pour donner une idée, vous pourriez construire un mur de 27 mètres de haut et 27 mètres de large tout autour de la planète Terre.
+[1215.35s - 1217.95s] | SPEAKER_15   | C'est la quantité de sable que nous utilisons chaque année.
+[1218.49s - 1225.21s] | SPEAKER_18   | Prendre un volume de sable aussi élevé dans la nature a un impact très important sur l'environnement.
+[1225.95s - 1230.55s] | SPEAKER_18   | Mais pour construire les villes de demain, l'extraction de sable n'est pas toujours encadrée.
+[1231.29s - 1234.43s] | SPEAKER_18   | Et pour cause, il suffit de se baisser pour en ramasser.
+[1234.99s - 1237.13s] | SPEAKER_18   | Ce vide juridique pose de nombreux problèmes.
+[1237.13s - 1243.43s] | SPEAKER_15   | Dans le fleuve Mekong, par exemple, il y a tellement de sable prélevé que le delta lui-même s'enfonce.
+[1243.43s - 1248.89s] | SPEAKER_15   | Le niveau de la mer s'élève, on perd donc du terrain sur l'océan et des sols fertiles sont salinisés.
+[1249.31s - 1253.33s] | SPEAKER_15   | Il y a donc beaucoup d'impact. Une crise se profile et nous voudrions l'éviter.
+[1253.89s - 1257.37s] | SPEAKER_15   | Il est encore temps de faire quelque chose, mais n'attendons pas qu'il soit trop tard.
+[1258.77s - 1264.31s] | SPEAKER_18   | La crise du sable affecterait les sols, la biodiversité et donc le climat.
+[1265.23s - 1269.39s] | SPEAKER_18   | Alors pour éviter le pire, les Nations Unies encouragent les nouvelles pratiques.
+[1270.21s - 1272.43s] | SPEAKER_18   | Interdiction de l'enfouissement des déchets minéraux,
+[1273.09s - 1276.27s] | SPEAKER_18   | utilisation de sable recyclé par les marchés publics
+[1276.27s - 1281.11s] | SPEAKER_18   | et généralisation des alternatives comme le minerai sable ou la roche concassée.
+[1281.87s - 1285.01s] | SPEAKER_18   | Mais selon l'ONU, pour avoir un impact décisif,
+[1285.59s - 1289.21s] | SPEAKER_18   | la création de nouvelles institutions et de structures juridiques est nécessaire.
+[1291.18s - 1294.94s] | SPEAKER_08   | 46 degrés à New Delhi, 50 degrés à Jacobabad.
+[1295.10s - 1297.64s] | SPEAKER_08   | Une vague de chaleur extrême touche l'Inde et le Pakistan.
+[1297.64s - 1300.28s] | SPEAKER_08   | Le phénomène est d'autant plus inquiétant qu'il est précoce.
+[1300.42s - 1301.86s] | SPEAKER_08   | L'été n'a même pas encore commencé.
+[1302.32s - 1305.74s] | SPEAKER_08   | Les décharges géantes de la capitale indienne s'embrassent depuis plusieurs jours.
+[1305.82s - 1310.96s] | SPEAKER_08   | Un véritable enfer sur terre pour les pompiers qui tentent de maîtriser les flammes.
+[1311.42s - 1313.66s] | SPEAKER_08   | C'est des températures caniculaires donc.
+[1313.88s - 1316.58s] | SPEAKER_08   | Et ce serait dû, selon les scientifiques, aussi à l'activité humaine.
+[1316.62s - 1318.50s] | SPEAKER_08   | À moins que ce ne soit à cause du soleil.
+[1318.64s - 1320.40s] | SPEAKER_08   | À vrai dire, c'est maintenant avec Patrice Ferrus.
+[1320.44s - 1321.12s] | SPEAKER_08   | Bonsoir Patrice.
+[1321.22s - 1321.44s] | SPEAKER_08   | Bonsoir.
+[1321.62s - 1325.80s] | SPEAKER_08   | Le soleil serait donc le principal responsable du réchauffement climatique ?
+[1325.80s - 1329.24s] | SPEAKER_05   | Oui, c'est une vieille théorie qui remonte occasionnellement à la surface.
+[1329.40s - 1333.54s] | SPEAKER_05   | Elle n'a pas été démontrée, mais on la retrouve dans un article intitulé
+[1333.54s - 1339.00s] | SPEAKER_05   | « Soleil, température et CO2 » publié le 25 mars 2022 sur un blog belge.
+[1339.08s - 1340.80s] | SPEAKER_05   | Et voilà ce qu'il dit en substance.
+[1341.98s - 1347.38s] | SPEAKER_00   | Le GIEC ignore complètement la variation climatique liée aux variations d'intensité du rayonnement solaire,
+[1347.78s - 1353.20s] | SPEAKER_00   | un phénomène qui a toujours existé, et ne cherche qu'à prouver, conformément à ses statuts et à son mandat,
+[1353.20s - 1356.72s] | SPEAKER_00   | que l'activité humaine est la seule cause du réchauffement climatique.
+[1357.52s - 1361.30s] | SPEAKER_08   | C'est donc, Patrice, un texte qui critique le GIEC, ce groupe d'experts internationaux,
+[1361.50s - 1365.38s] | SPEAKER_08   | qui, dans ce texte, fait référence sur l'évolution du climat depuis plus de 30 ans, c'est ça ?
+[1365.38s - 1369.56s] | SPEAKER_05   | Oui, et la critique portée par deux ingénieurs, dont un ingénieur chimiste
+[1369.56s - 1372.72s] | SPEAKER_05   | qui a travaillé en tant que professeur à l'université d'Anvers,
+[1372.86s - 1376.66s] | SPEAKER_05   | consiste à dire que l'impact du soleil dans le réchauffement climatique
+[1376.66s - 1382.48s] | SPEAKER_05   | est bien plus important que ne le dit le GIEC, voire plus important que notre activité humaine.
+[1382.48s - 1386.92s] | SPEAKER_05   | Or, en réalité, le GIEC n'ignore pas le rôle du soleil dans l'équation.
+[1387.06s - 1387.20s] | SPEAKER_05   | Écoutez.
+[1387.62s - 1390.58s] | SPEAKER_01   | Le soleil est un des régisseurs principaux du climat.
+[1390.80s - 1391.24s] | SPEAKER_01   | Ce n'est pas le seul.
+[1391.80s - 1395.46s] | SPEAKER_01   | Le climat, il est le résultat d'une part de ce qui chauffe, ça c'est le soleil,
+[1395.54s - 1398.34s] | SPEAKER_01   | mais aussi de la façon dont ça se refroidit, ça c'est les gaz à effet de serre.
+[1398.42s - 1400.60s] | SPEAKER_16   | On sait aujourd'hui que cette activité solaire,
+[1400.68s - 1404.44s] | SPEAKER_16   | elle induit des petites variations sur la température de l'atmosphère,
+[1404.86s - 1410.18s] | SPEAKER_16   | mais elle explique en aucun cas le réchauffement de 1,1 degré pour la dernière décennie.
+[1410.18s - 1422.30s] | SPEAKER_16   | On sait que cette augmentation des teneurs en gaz à effet de serre est-elle liée à nos activités et en premier lieu à l'exploitation et à l'utilisation des combustibles fossiles,
+[1422.46s - 1424.18s] | SPEAKER_16   | donc le pétrole, le gaz, le charbon.
+[1425.00s - 1436.02s] | SPEAKER_05   | Ce pétrole, ce gaz, ce charbon, c'est la source de dioxyde de carbone issue de l'activité humaine, mais il y a aussi le dioxyde de carbone issue de la biosphère, les océans, les volcans, etc.
+[1436.02s - 1442.26s] | SPEAKER_05   | À partir de là, chaque CO2 possède sa propre signature atomique, qu'une analyse chimique permet de bien mettre en évidence.
+[1442.64s - 1447.86s] | SPEAKER_05   | Et c'est donc grâce à cette signature atomique qu'on sait que le CO2 qui occupe aujourd'hui la plus grande place dans l'atmosphère
+[1447.86s - 1452.14s] | SPEAKER_05   | est celui qui provient de la combustion, du pétrole et du charbon en clair.
+[1452.58s - 1458.20s] | SPEAKER_05   | Celui qui vient de l'activité humaine est le principal responsable du réchauffement climatique et pas le soleil.
+[1459.48s - 1464.52s] | SPEAKER_08   | CQFD, merci Patrice pour cette démonstration toujours aussi limpide et comme toujours pour aller plus loin.
+[1464.52s - 1468.10s] | SPEAKER_08   | À vrai dire, version intégrale, ce sera tout à l'heure sur les réseaux sociaux de TV5.
+[1468.12s - 1469.38s] | SPEAKER_08   | Merci Patrice, à la semaine prochaine.
+[1470.16s - 1471.36s] | SPEAKER_08   | Voilà pour cette première partie.
+[1471.44s - 1476.14s] | SPEAKER_08   | On se retrouve juste après pour une question qu'on va tenter de résoudre avec un historien.
+[1476.78s - 1483.12s] | SPEAKER_08   | Pourquoi les États-Unis ont-ils mené une guerre secrète contre la France du général de Gaulle pendant 30 ans ?
+[1483.12s - 1486.42s] | SPEAKER_08   | Pourquoi les États-Unis ont-ils voulu faire de la France un vassal ?
+[1486.42s - 1488.14s] | SPEAKER_08   | Est-ce que la question est encore de mise aujourd'hui ?
+[1488.14s - 1491.66s] | SPEAKER_08   | En 2022, on répondra à ces questions avec un éminent historien.
+[1491.76s - 1493.10s] | SPEAKER_08   | Restez avec nous sur TV5.

@@ -1,0 +1,332 @@
+INTERVALLE           | LOCUTEUR     | TEXTE
+----------------------------------------------------------------------------------------------------
+[002.25s - 006.59s] | SPEAKER_16   | Bienvenue dans votre grand rendez-vous d'info, le 64 minutes sur TV5Monde.
+[007.17s - 010.73s] | SPEAKER_16   | Pas d'avancée diplomatique mais un premier pas sur le plan humanitaire.
+[010.83s - 018.97s] | SPEAKER_16   | La conférence internationale de soutien au Liban, organisée hier à Paris, a permis de mobiliser 1 milliard de dollars de promesses de dons.
+[019.15s - 023.45s] | SPEAKER_16   | La somme doit aider le pays à faire face en pleine offensive israélienne contre le Hezbollah.
+[023.93s - 028.17s] | SPEAKER_16   | Décryptage dans 30 minutes, nous serons avec des représentants d'ONG humanitaires.
+[028.85s - 031.65s] | SPEAKER_16   | Et puis juste après, nous parlerons de piratage littéraire.
+[031.77s - 037.29s] | SPEAKER_16   | Vous le verrez, sur Internet, des sites illégaux proposent gratuitement des dizaines de milliers d'ouvrages volés en ligne.
+[037.73s - 039.91s] | SPEAKER_16   | Un phénomène qui inquiète les maisons d'édition.
+[040.29s - 042.47s] | SPEAKER_16   | Mais d'abord, les principaux titres de l'actualité.
+[043.09s - 058.73s] | SPEAKER_16   | « Q accuse Israël d'atrocité criminelle et de possibles crimes contre l'humanité dans le nord de la bande de Gaza »,
+[058.73s - 062.69s] | SPEAKER_16   | déclaration du haut commissaire des Nations Unies au droit de l'homme Volker Turk.
+[063.19s - 065.91s] | SPEAKER_16   | La Jordanie dénonce de son côté un nettoyage ethnique.
+[065.91s - 072.91s] | SPEAKER_16   | Le ton monte également au Liban où le Premier ministre accuse l'armée israélienne de crimes de guerre après la mort de trois journalistes.
+[073.91s - 081.67s] | SPEAKER_16   | C'est officiel, en Russie, les députés ont ratifié le traité de défense conclu avec la Corée du Nord, un partenariat qui inquiète les Ukrainiens.
+[082.17s - 089.53s] | SPEAKER_16   | D'après le président Volodymyr Zelensky, les soldats nord-coréens déployés en Russie combattront les forces ukrainiennes à partir de dimanche.
+[090.01s - 093.93s] | SPEAKER_16   | Il appelle ses alliés occidentaux à faire pression sur Moscou et Pyongyang.
+[094.81s - 096.75s] | SPEAKER_16   | Et puis ce changement de cap au Canada.
+[096.99s - 101.97s] | SPEAKER_16   | Le pays prévoit de réduire de 21% l'an prochain le nombre de nouveaux résidents permanents.
+[102.45s - 106.57s] | SPEAKER_16   | Le Canada était pourtant traditionnellement perçu comme une terre d'accueil pour les immigrants.
+[107.11s - 109.93s] | SPEAKER_16   | Nous serons en direct avec Catherine François à Montréal.
+[110.55s - 117.28s] | SPEAKER_16   | Les Nations Unies très préoccupées par la situation dans le nord de la bande de Gaza.
+[117.28s - 122.30s] | SPEAKER_16   | D'après le haut commissaire de l'ONU aux droits de l'homme, la zone vit ses heures les plus sombres de la guerre.
+[122.86s - 126.62s] | SPEAKER_16   | Volker Turk accuse Israël de possibles crimes contre l'humanité.
+[127.14s - 132.76s] | SPEAKER_16   | Il s'en prend aussi aux groupes armés palestiniens qui se servent, selon lui, de lieux abritant des civils.
+[133.14s - 136.66s] | SPEAKER_16   | Attention, certaines images peuvent choquer. Le récit est signé Grégory Fontana.
+[138.46s - 148.42s] | SPEAKER_02   | Fuir à pied au milieu des ruines avec le peu qu'il reste comme bagage, sous la menace des chars, sous la surveillance des drones de l'armée israélienne qui fournit ces images.
+[148.42s - 156.64s] | SPEAKER_02   | L'ordre a été donné par Israël d'évacuer Jabalia, qui a payé encore il y a quelques semaines plus de 400 000 personnes, selon l'ONU.
+[158.82s - 162.10s] | SPEAKER_05   | Le matin, ils nous ont dit de partir parce que les maisons allaient être détruites.
+[162.22s - 165.02s] | SPEAKER_05   | Mais où allons-nous maintenant ? Nous courons depuis ce matin.
+[165.64s - 169.22s] | SPEAKER_05   | J'ai plus de 60 ans et je ne peux pas marcher. Je suis tellement fatiguée.
+[169.22s - 178.76s] | SPEAKER_02   | La ville, totalement encerclée depuis le 6 octobre dernier, est au cœur d'une offensive de grande ampleur menée par l'armée israélienne.
+[178.90s - 182.68s] | SPEAKER_02   | Les bombardements sont incessants, les opérations terrestres quotidiennes.
+[183.34s - 188.62s] | SPEAKER_02   | Cette secouriste palestinienne est restée piégée 16 jours dans un abri sans eau ni nourriture.
+[189.16s - 191.62s] | SPEAKER_02   | Aujourd'hui, à Gaza, elle témoigne.
+[194.04s - 198.04s] | SPEAKER_03   | Il n'y a pas de journalistes dans le nord, en particulier dans le camp de Jabalia.
+[198.04s - 203.28s] | SPEAKER_03   | Alors j'ai pris mon téléphone et j'ai filmé les blessures et je les ai soignées pendant que les personnes étaient au sol.
+[203.74s - 205.56s] | SPEAKER_03   | Il y a eu des cas d'amputation et de martyr.
+[207.34s - 212.92s] | SPEAKER_03   | Lorsque nous nous déplaçions, les Israéliens nous disaient de rentrer chez nous et nous disaient que nous méritions d'être battus.
+[213.34s - 217.32s] | SPEAKER_03   | Ils ont répété cela plus de 100 fois du haut du char et nous avons eu très peur.
+[217.66s - 222.00s] | SPEAKER_03   | Ils ont arrêté un grand nombre d'hommes qui avaient été déplacés du centre d'hébergement du camp de Jabalia.
+[222.84s - 227.88s] | SPEAKER_02   | Tous les hôpitaux de la région sont à la réelle. Le personnel lui aussi a reçu ordre d'évacuer.
+[228.99s - 234.43s] | SPEAKER_10   | Les forces d'occupation israéliennes ont ordonné aux équipes de la défense civile et au personnel paramédical
+[234.43s - 239.91s] | SPEAKER_10   | de cesser complètement leurs activités, de quitter le nord et de se rendre dans la ville de Gaza.
+[240.73s - 245.47s] | SPEAKER_02   | Et le responsable de l'Organisation mondiale de la santé déclare avoir perdu ce vendredi
+[245.47s - 251.45s] | SPEAKER_02   | le contact avec le personnel du dernier hôpital qui fonctionnait encore dans le nord de la bande de Gaza
+[251.45s - 254.55s] | SPEAKER_02   | à la suite d'un raid mené par l'armée israélienne.
+[254.55s - 262.51s] | SPEAKER_02   | Une évolution, je cite, profondément inquiétante au vu du nombre de patients soignés et de personnes qui y ont trouvé refuge.
+[265.48s - 272.84s] | SPEAKER_16   | Et selon les services de secours palestiniens, au moins 770 personnes auraient été tuées dans cette zone de Jabalia,
+[273.28s - 275.86s] | SPEAKER_16   | dans le nord de la bande de Gaza, depuis le 6 octobre.
+[276.50s - 279.52s] | SPEAKER_16   | Sur le front diplomatique à présent, peut-être un nouvel espoir.
+[279.68s - 284.28s] | SPEAKER_16   | Israël a annoncé l'envoi d'une délégation au Qatar pour négocier un accord sur Gaza.
+[284.70s - 287.60s] | SPEAKER_16   | Bonsoir Slimane Zeghidour, éditorialiste à TV5MONDE.
+[288.10s - 293.15s] | SPEAKER_16   | Alors les négociations, Slimane, sur une éventuelle trêve à Gaza ont repris ?
+[293.15s - 298.43s] | SPEAKER_11   | Elles vont reprendre. Les Israéliens vont renvoyer une délégation au Qatar.
+[299.31s - 301.19s] | SPEAKER_11   | Les Qatariennes, eux, ont le dossier.
+[301.87s - 308.11s] | SPEAKER_11   | Il y a des représentants du Hamas qui sont au Qatar et qui sont habitués à négocier,
+[308.23s - 313.53s] | SPEAKER_11   | qui négocient déjà depuis des mois avec les Israéliens, qui sont donc prêts à reprendre l'angle.
+[313.53s - 321.03s] | SPEAKER_11   | Et ils l'ont dit pour négocier. Et alors, si jamais il négocie, il y a une hypothèque qui est levée pour le Hamas.
+[321.47s - 332.28s] | SPEAKER_11   | C'est que la décision que pourrait prendre la direction du Hamas, direction non encore nommée au Doha, n'aura plus besoin d'attendre la validation de la direction qui est à Gaza,
+[332.82s - 340.78s] | SPEAKER_11   | ce qui demandait des procédures de sécurité extrêmement contraignantes et donc retarder le retour de la décision.
+[340.78s - 345.88s] | SPEAKER_11   | Donc en principe, de ce côté-là, il y a une petite facilité. Restent maintenant les conditions.
+[346.36s - 350.78s] | SPEAKER_16   | Alors justement, quelles sont aujourd'hui les exigences d'une part d'Israël et d'autre part du Hamas ?
+[351.60s - 357.02s] | SPEAKER_11   | Alors les deux camps campent sur leur position et elles sont tout simplement irréconciliables,
+[357.42s - 365.02s] | SPEAKER_11   | ne serait-ce que parce que aussi bien Benjamin Netanyahou et sa coalition que le Hamas ou ce qu'il en reste jouent leur survie.
+[365.02s - 377.02s] | SPEAKER_11   | Alors, l'exposition, c'est qu'Israël veut bien faire une trêve ponctuelle, provisoire, le temps que le Hamas libère tous les otages israéliens.
+[377.94s - 389.08s] | SPEAKER_11   | Et se réserve donc le droit de reprendre les hostilités pour aboutir à la promesse faite par Netanyahou, c'est-à-dire détruire le Hamas et libérer les otages.
+[389.08s - 394.94s] | SPEAKER_11   | Donc, une fois que les otages sont libérés, reste le deuxième volet de la promesse, c'est-à-dire continuer à démolir le Hamas.
+[395.02s - 406.55s] | SPEAKER_11   | Le Hamas, lui, exige, un, une trêve permanente, le retrait total et définitif de l'armée israélienne de tout le territoire de Gaza
+[406.55s - 414.33s] | SPEAKER_11   | et la libération des prisonniers, auquel cas il libérerait tous les otages vivants ou morts.
+[414.89s - 421.71s] | SPEAKER_11   | Et donc on le voit avec de telles prémices, c'est très difficile de trouver une solution.
+[421.71s - 425.77s] | SPEAKER_16   | – Merci beaucoup Slimane Zeghido, réditorialiste à TV5 Monde.
+[426.51s - 429.91s] | SPEAKER_16   | Le Premier ministre libanais accuse Israël de crimes de guerre.
+[430.01s - 433.61s] | SPEAKER_16   | Najib Mikati, actuellement en déplacement à Londres, a fait part de sa colère
+[433.61s - 438.49s] | SPEAKER_16   | après la frappe israélienne qui a tué trois journalistes à Hasbaya, dans le sud du Liban.
+[438.95s - 444.87s] | SPEAKER_16   | Le Premier ministre dénonce une attaque délibérée visant à dissimuler les crimes et les destructions mévalos.
+[445.39s - 450.34s] | SPEAKER_03   | – Transportés dans un hôpital de la banlieue sud de Beyrouth,
+[450.84s - 453.00s] | SPEAKER_03   | les corps des journalistes sont accueillis en héros.
+[453.78s - 459.00s] | SPEAKER_03   | Mais rapidement, les applaudissements laissent place aux cris et aux larmes de proches effondrés.
+[460.38s - 465.80s] | SPEAKER_03   | À l'image de ce père qui se faufile au milieu des ambulanciers pour donner un baiser à son fils.
+[466.70s - 469.90s] | SPEAKER_10   | Que puis-je dire que Dieu ait pitié de toi, mon fils.
+[470.72s - 475.66s] | SPEAKER_10   | Il avait quatre enfants, l'aîné à 7 ans et sa plus jeune fille à 4 mois.
+[476.60s - 480.04s] | SPEAKER_03   | Wissam Kassem était caméraman pour la chaîne du Hezbollah Al-Manar.
+[480.04s - 485.26s] | SPEAKER_03   | Il a été tué dans une frappe à Asbaya, située à une cinquantaine de kilomètres au sud de Beyrouth.
+[485.78s - 491.76s] | SPEAKER_03   | L'attaque a visé en pleine nuit la chambre d'hôte où il dormait, comme deux autres confrères qui ont aussi perdu la vie.
+[492.20s - 497.34s] | SPEAKER_03   | Un ingénieur de radiodiffusion, Mohamed Reda, et un autre caméraman, Hassan Nijar.
+[497.74s - 501.04s] | SPEAKER_03   | Tous deux travaillaient pour la chaîne pro-iranienne Al Mayadeen.
+[501.78s - 508.70s] | SPEAKER_03   | Plusieurs autres journalistes, couvrant la guerre et basés dans le même complexe hôtelier, ont été blessés et certains hospitalisés.
+[508.70s - 516.06s] | SPEAKER_17   | « Vers 3h, 3h30 du matin, il y a eu un grand bruit. Je ne l'ai pas entendu clairement, mais je l'ai bien senti.
+[516.32s - 521.94s] | SPEAKER_17   | J'étais allongé sur le côté gauche quand quelque chose de très louré soudain tombait sur moi et je ne pouvais plus bouger.
+[523.78s - 527.04s] | SPEAKER_17   | Ce qui nous a sauvés, c'est la présence des voitures entre les habitations.
+[527.58s - 533.80s] | SPEAKER_17   | Le bâtiment touché était juste à côté d'une autre, à environ 4 mètres de distance. »
+[533.80s - 536.84s] | SPEAKER_03   | La région en majorité de ruse avait été jusque-là épargnée.
+[536.84s - 541.50s] | SPEAKER_03   | Le premier ministre libanais dénonce une frappe délibérée visant à terroriser les médias.
+[541.96s - 543.60s] | SPEAKER_03   | Il accuse Israël de crimes de guerre.
+[544.14s - 549.08s] | SPEAKER_03   | La Croix-Rouge rappelle que la protection des journalistes, quelle qu'il soit, doit être respectée.
+[549.60s - 554.60s] | SPEAKER_05   | Les journalistes sont des personnes protégées tant qu'ils ne participent pas directement à des activités militaires.
+[555.26s - 560.50s] | SPEAKER_05   | Et vous savez, dire qu'ils font de la propagande, cela n'élimine pas cette protection.
+[561.16s - 564.34s] | SPEAKER_03   | Six journalistes sont morts au Liban depuis le début du conflit à Gaza.
+[564.90s - 572.80s] | SPEAKER_03   | Parmi eux, Issam Abdallah, vidéaste pour Reuters, tué le 13 octobre 2023 dans une frappe à côté de la frontière avec Israël.
+[573.24s - 580.62s] | SPEAKER_16   | En Russie, les députés ont officiellement ratifié le traité sur le partenariat stratégique avec la Corée du Nord.
+[580.72s - 583.10s] | SPEAKER_16   | Le texte a été voté hier à l'unanimité.
+[583.62s - 588.60s] | SPEAKER_16   | Il prévoit notamment une aide militaire immédiate en cas d'agression armée d'un pays tiers.
+[589.06s - 592.70s] | SPEAKER_16   | Un partenariat qui inquiète les Occidentaux dans le contexte de la guerre en Ukraine.
+[593.18s - 595.66s] | SPEAKER_16   | Écoutons ce qu'en dit le président russe Vladimir Poutine.
+[597.30s - 604.14s] | SPEAKER_09   | Nous sommes en contact avec nos amis nord-coréens et lorsque nous devrons prendre une décision, nous le ferons sans aucun doute.
+[604.64s - 606.70s] | SPEAKER_09   | Nos amis nord-coréens ont le même point de vue.
+[607.14s - 613.22s] | SPEAKER_09   | Mais je tiens à dire que c'est notre décision souveraine de savoir si nous agissons ou non, où et comment.
+[613.22s - 621.40s] | SPEAKER_09   | Si nous en avons besoin ou si nous menons seulement des exercices, un entraînement, un partage d'expérience, c'est notre affaire.
+[622.70s - 630.92s] | SPEAKER_16   | Et nous sommes à présent en direct avec Ulrich Bouna, analyste géopolitique spécialiste de la Russie, de la communauté des États indépendants et des Balkans,
+[631.06s - 639.46s] | SPEAKER_16   | chercheur associé chez Open Diplomatie. Ulrich Bouna, l'Ukraine affirme aujourd'hui que les soldats nord-coréens ont été déployés dans la région russe de Kursk,
+[639.90s - 646.94s] | SPEAKER_16   | où on le sait les troupes ukrainiennes contrôlent plusieurs centaines de kilomètres carrés. Peut-on aujourd'hui confirmer cette information ?
+[646.94s - 652.14s] | SPEAKER_16   | Y a-t-il des éléments qui nous permettent de confirmer cette présence, ce déploiement nord-coréen ?
+[652.70s - 655.78s] | SPEAKER_08   | Alors, il y a des troupes nord-coréennes en Russie, ça c'était une certitude.
+[656.18s - 659.20s] | SPEAKER_08   | Il y a au moins 3000 hommes, donc ça a été confirmé par des images satellites
+[659.20s - 661.54s] | SPEAKER_08   | et aussi par des vidéos tournées sur place.
+[661.82s - 665.30s] | SPEAKER_08   | Donc environ 3000 hommes nord-coréens ont été transférés en bateau
+[665.30s - 668.70s] | SPEAKER_08   | et qui sont a priori ces derniers jours en cours de formation
+[668.70s - 674.10s] | SPEAKER_08   | dans des bases militaires russes situées à l'extrême-est, Kabarovsk, Vladivostok.
+[674.44s - 676.22s] | SPEAKER_08   | Donc effectivement, c'est les images que l'on voit.
+[677.08s - 679.56s] | SPEAKER_08   | Mais en revanche, le déploiement à court, ce qui reste à confirmer,
+[679.56s - 685.06s] | SPEAKER_08   | mais rentrerait parfaitement dans le cadre, si vous voulez, de l'accord de partenariat sécuritaire dont vous avez parlé,
+[685.48s - 690.38s] | SPEAKER_08   | qui justement spécifie que si un des deux pays est envahi, à ce moment-là, l'autre peut envoyer des troupes pour le soutenir.
+[691.03s - 697.05s] | SPEAKER_16   | Ulrich Bouna, ces troupes nord-coréennes, elles peuvent donner à la Russie un avantage significatif sur le champ de bataille
+[697.05s - 702.79s] | SPEAKER_16   | ou elles vont simplement finalement combler le manque de main-d'œuvre militaire russe ?
+[702.79s - 707.75s] | SPEAKER_08   | Effectivement, je pense que l'objectif principal est vraiment un objectif, on va dire, symbolique,
+[707.75s - 711.19s] | SPEAKER_08   | de montrer que la Russie n'est pas toute seule, que la Russie dispose d'alliés.
+[712.01s - 714.71s] | SPEAKER_08   | Il faut bien comprendre que les troupes nord-coréennes n'ont jamais véritablement…
+[714.71s - 718.03s] | SPEAKER_08   | Alors, on parle de forces spéciales, mais encore une fois, les forces spéciales nord-coréennes,
+[718.23s - 721.63s] | SPEAKER_08   | c'est à prendre avec un petit peu de recul, ce sont surtout des forces très loyales,
+[721.69s - 726.59s] | SPEAKER_08   | on va dire, aux leaders nord-coréens, plutôt qu'une véritable compétence,
+[726.75s - 729.37s] | SPEAKER_08   | hormis sans doute des compétences de close combat et d'art martial.
+[729.37s - 732.37s] | SPEAKER_08   | Mais finalement, ce sont des troupes qui n'ont pas combattu depuis 1953,
+[733.17s - 737.13s] | SPEAKER_08   | ce sont des troupes qui n'ont jamais connu le feu extrêmement violent
+[737.13s - 738.63s] | SPEAKER_08   | qui a lieu en Ukraine,
+[739.23s - 741.19s] | SPEAKER_08   | dans les combats entre l'Ukraine et la Russie.
+[741.71s - 743.45s] | SPEAKER_08   | Donc effectivement, et puis il faudrait
+[743.45s - 744.95s] | SPEAKER_08   | également aussi former ces troupes,
+[745.05s - 747.55s] | SPEAKER_08   | former aussi ces troupes à travailler avec des troupes russes,
+[747.63s - 748.49s] | SPEAKER_08   | c'est pas forcément simple.
+[748.95s - 750.53s] | SPEAKER_08   | Donc effectivement, c'est pas des troupes qui vont
+[750.53s - 752.63s] | SPEAKER_08   | véritablement renverser la situation.
+[752.85s - 754.77s] | SPEAKER_08   | On parle au maximum d'environ 10 000 hommes.
+[755.25s - 757.01s] | SPEAKER_08   | Il faut savoir que les troupes russes recueillent
+[757.01s - 759.13s] | SPEAKER_08   | environ 20 000 hommes par mois, donc on voit bien que
+[759.13s - 761.33s] | SPEAKER_08   | c'est pas ces troupes-là qui vont faire la différence sur le terrain.
+[761.33s - 763.41s] | SPEAKER_08   | En revanche, c'est effectivement une façon
+[763.41s - 764.71s] | SPEAKER_08   | pour les Russes de montrer qu'ils ne sont pas seuls,
+[764.71s - 769.73s] | SPEAKER_08   | Et c'est aussi une façon pour les Russes de combler, comme vous l'avez dit, une partie des manques de troupes et des difficultés à recruter.
+[770.44s - 776.36s] | SPEAKER_16   | Et effectivement, les États-Unis évoquent aujourd'hui jusqu'à 3 000 soldats nord-coréens déployés en Russie.
+[776.46s - 779.54s] | SPEAKER_16   | Leur nombre pourrait monter à terme à 10 000 hommes.
+[779.70s - 785.28s] | SPEAKER_16   | Ces troupes, est-ce qu'elles pourraient, selon vous, être dans un second temps envoyées sur le territoire ukrainien ?
+[785.28s - 790.10s] | SPEAKER_08   | C'est une vraie question. Et je pense que cette réponse va aussi dépendre beaucoup de la réponse des Occidentaux.
+[790.10s - 796.58s] | SPEAKER_08   | On voit que les Américains sont effectivement extrêmement, on va dire, précautions par rapport à ce qu'ils disent,
+[796.68s - 799.88s] | SPEAKER_08   | les informations qu'ils donnent sur l'utilisation des troupes nord-coréennes.
+[800.02s - 805.42s] | SPEAKER_08   | Même côté russe, on a vu des discours et même le discours de Vladimir Poutine est finalement assez flou.
+[805.78s - 811.74s] | SPEAKER_08   | On a vu une interview aussi d'un général russe, finalement, qui disait que ces troupes allaient simplement servir à garder des centres logistiques
+[811.74s - 814.20s] | SPEAKER_08   | et des centres de dépôt d'armes en arrière du front.
+[814.86s - 818.28s] | SPEAKER_08   | L'un des risques, en fait, que l'on peut voir, c'est que si jamais ces troupes sont déployées sur le front,
+[818.28s - 824.52s] | SPEAKER_08   | Il n'est pas exclu qu'une partie déserte, pour toute simple raison, parce que simplement, être nord-coréen, c'est très compliqué.
+[825.32s - 833.88s] | SPEAKER_08   | Et donc effectivement, le risque de voir beaucoup de ces troupes mourir pourrait provoquer potentiellement des soucis en interne de la Corée du Nord.
+[834.08s - 837.90s] | SPEAKER_08   | Donc à voir, mais effectivement, de ces déploiements, on défendra beaucoup la réponse occidentale.
+[837.92s - 843.52s] | SPEAKER_16   | La réponse occidentale. Merci beaucoup Ulrich Bouna, spécialiste de la Russie et chercheur associé chez Open Diplomatie.
+[843.90s - 845.56s] | SPEAKER_16   | Merci d'avoir répondu à nos questions.
+[846.20s - 849.20s] | SPEAKER_16   | On en vient à ce procès historique en Ouganda.
+[849.36s - 855.24s] | SPEAKER_16   | La justice a condamné aujourd'hui un ancien rebelle à 40 ans de prison pour crimes de guerre et crimes contre l'humanité.
+[855.74s - 860.88s] | SPEAKER_16   | Il s'agit de Thomas Koyelo, ex-commandant de la LRA, l'armée de résistance du Seigneur.
+[861.32s - 867.90s] | SPEAKER_16   | Un groupe rebelle ougandais fondé dans les années 80 et responsable de dizaines de milliers d'assassinats et d'enlèvements.
+[868.38s - 870.36s] | SPEAKER_16   | Prenons maintenant la direction du Canada.
+[870.58s - 874.46s] | SPEAKER_16   | Le pays a décidé d'accueillir moins d'immigrants au cours des prochaines années.
+[874.46s - 877.18s] | SPEAKER_16   | L'annonce a été faite par le Premier ministre Justin Trudeau.
+[877.56s - 880.06s] | SPEAKER_16   | Catherine François, vous êtes en direct de Montréal.
+[880.20s - 883.58s] | SPEAKER_16   | Et il faut le dire, Catherine, c'est un changement de cap pour le gouvernement Trudeau.
+[887.80s - 889.24s] | SPEAKER_06   | Effectivement, tout un changement de cap.
+[889.42s - 892.58s] | SPEAKER_06   | Parce qu'il y a un an, le ministre de l'Immigration du Canada, Marc Miller,
+[892.80s - 897.70s] | SPEAKER_06   | annonçait que le Canada était prêt à accueillir 500 000 immigrants ici.
+[898.72s - 906.46s] | SPEAKER_06   | Et bien finalement, ce chiffre-là va tomber à 395 000 l'an prochain et à 365 000 en 2027.
+[906.46s - 914.60s] | SPEAKER_06   | Donc c'est une réduction de 21%. Le Canada va également réduire le nombre de permis accordés à des immigrants temporaires.
+[914.84s - 920.56s] | SPEAKER_06   | Alors ça, ce sont des travailleurs saisonniers, ce sont des étudiants également.
+[921.02s - 925.70s] | SPEAKER_06   | Donc réduction de 15%. Ils sont actuellement 3 millions au Canada.
+[926.24s - 931.18s] | SPEAKER_06   | Le Premier ministre Trudeau dit qu'il faut ajuster le système d'immigration du Canada
+[931.18s - 937.76s] | SPEAKER_06   | au défi que de la société canadienne doit relever pour les prochaines années notamment offrir des
+[937.76s - 943.30s] | SPEAKER_06   | soins de santé accessible à toute la population et aussi construire le plus de logements possible
+[943.30s - 949.60s] | SPEAKER_06   | parce qu'il ya une crise du logement qui sévit ici d'un bout à l'autre du pays et alors catherine
+[949.60s - 957.67s] | SPEAKER_06   | quelles sont les réactions à cette annonce alors pour le gouvernement du québec et bien c'est
+[957.67s - 963.27s] | SPEAKER_06   | insuffisant en fait cette question d'immigration c'est une querelle permanente entre le premier
+[963.27s - 966.27s] | SPEAKER_06   | François Legault réclame depuis des années, en fait, que le
+[966.33s - 969.31s] | SPEAKER_06   | Canada réduise le nombre d'immigrants sur son territoire.
+[969.37s - 972.31s] | SPEAKER_06   | Et Justin Trudeau, lui, il dit que finalement, il attend encore
+[972.37s - 975.31s] | SPEAKER_06   | le plan du Québec pour réduire le nombre de résidents
+[975.39s - 976.35s] | SPEAKER_06   | temporaires sur son territoire.
+[976.41s - 979.35s] | SPEAKER_06   | Donc, on s'envoie la balle d'un côté et de l'autre.
+[979.41s - 982.35s] | SPEAKER_06   | Pour le chef de l'opposition officielle, le chef conservateur
+[982.43s - 985.35s] | SPEAKER_06   | Pierre Poilièvre, ses annonces, eh bien, c'est la preuve d'un
+[985.43s - 986.43s] | SPEAKER_06   | échec de l'immigrantité.
+[986.49s - 988.43s] | SPEAKER_06   | C'est un échec de l'immigrantité.
+[988.43s - 990.43s] | SPEAKER_06   | C'est la preuve d'un échec, de l'aveu d'un échec de la part de
+[990.49s - 992.47s] | SPEAKER_06   | Justin Trudeau et la preuve que le Canada a perdu le contrôle
+[992.53s - 993.51s] | SPEAKER_06   | de son système d'immigration.
+[993.57s - 995.51s] | SPEAKER_06   | En fait, il y a beaucoup d'inquiétude, surtout au niveau
+[995.57s - 997.51s] | SPEAKER_06   | des milieux d'affaires, parce qu'ils craignent que ce moins
+[997.57s - 999.51s] | SPEAKER_06   | d'immigrants, eh bien, ça va avoir un impact sur la pénurie
+[999.57s - 1001.55s] | SPEAKER_06   | de main-d'oeuvre qui persiste au Canada depuis la pandémie.
+[1001.61s - 1003.55s] | SPEAKER_06   | Il y aurait actuellement un peu plus de 500 000 postes qui
+[1003.61s - 1004.61s] | SPEAKER_06   | seraient en train de se dérouler.
+[1004.67s - 1006.61s] | SPEAKER_06   | C'est une question qui est très importante.
+[1006.69s - 1008.65s] | SPEAKER_06   | C'est une question qui est très importante.
+[1008.71s - 1010.69s] | SPEAKER_06   | C'est une question qui est très importante.
+[1010.75s - 1012.75s] | SPEAKER_06   | C'est une question qui est très importante.
+[1012.75s - 1017.97s] | SPEAKER_06   | au canada depuis la pandémie il y aurait actuellement un peu plus de 500 mille postes
+[1017.97s - 1024.09s] | SPEAKER_16   | qui n'ont toujours pas été comblés merci beaucoup catherine françois correspondante au canada aux
+[1024.09s - 1029.87s] | SPEAKER_16   | états unis kamala harris poursuit sa campagne au texas vendredi la démocrate tiendra un meeting à
+[1029.87s - 1035.37s] | SPEAKER_16   | houston elle devrait notamment y évoquer le droit à l'avortement elle devrait aussi être rejointe
+[1035.37s - 1040.71s] | SPEAKER_16   | sur scène par la superstar beyoncé au lendemain d'un rassemblement à atlanta en présence de la
+[1040.71s - 1048.14s] | SPEAKER_16   | légende du rock bruce springsteen explications de grégory fontaine the boss le patron celui que
+[1048.14s - 1053.00s] | SPEAKER_02   | l'on ne présente plus sur scène pour rappeler de ses voeux à voter kamala harris pour qu'elle
+[1053.00s - 1060.86s] | SPEAKER_10   | devienne la prochaine patronne des états unis donald trump se présente pour être un tyran
+[1060.86s - 1067.72s] | SPEAKER_10   | américain il ne comprend pas ce pays son histoire ni ce que signifie être profondément américain
+[1067.72s - 1077.30s] | SPEAKER_10   | j'invite tous ceux qui croient en l'amérique à se joindre à moi je vous remercie cette
+[1077.30s - 1087.10s] | SPEAKER_02   | chanson s'appelle pays d'espoir et de rêve d'espoir et le rêve américain il l'a incarné
+[1087.10s - 1092.92s] | SPEAKER_02   | quand il était lui même le patron de la première puissance mondiale raison de plus à ses yeux pour
+[1092.92s - 1099.64s] | SPEAKER_02   | qu'elle ne finisse pas entre les mains de donald trump il agit de manière si folle et c'est devenu
+[1099.64s - 1105.30s] | SPEAKER_18   | si courant que les gens ne le prennent plus au sérieux je suis ici pour vous expliquer
+[1105.30s - 1108.60s] | SPEAKER_18   | que ce n'est pas parce qu'il agit de manière loufoque que sa présidence ne serait pas
+[1108.60s - 1116.52s] | SPEAKER_02   | dangereuse et l'actuel vice président des états unis aux origines indiennes et jamaïcaines n'oublie
+[1116.52s - 1122.10s] | SPEAKER_02   | pas la voix tracée par le premier président noir américain quand elle faisait campagne pour lui
+[1122.10s - 1129.50s] | SPEAKER_04   | c'était il ya 17 des millions d'américains ont été stimulés et inspirés non seulement par le
+[1129.50s - 1133.16s] | SPEAKER_04   | le message de Barack Obama, mais aussi par sa façon de diriger,
+[1133.62s - 1136.22s] | SPEAKER_04   | en cherchant à nous unir plutôt qu'à nous séparer.
+[1138.70s - 1142.45s] | SPEAKER_02   | Et dans cette campagne démocrate, qui se veut donc porteuse d'espoir,
+[1142.63s - 1147.55s] | SPEAKER_02   | ne manque plus qu'au tableau celui qui incarne la défense de la communauté afro-américaine,
+[1148.01s - 1150.89s] | SPEAKER_02   | dont le vote est un enjeu majeur dans cette élection.
+[1150.89s - 1157.77s] | SPEAKER_09   | Vous voulez arrêter l'autre type ? Je ne l'appelle pas par son nom, je l'appelle l'agent orange.
+[1157.77s - 1161.75s] | SPEAKER_09   | Vous comprenez ? Alors maintenant, nous ne pouvons pas être trompés.
+[1163.81s - 1170.77s] | SPEAKER_02   | Ne pas être trompé par Trump, c'est aussi le message que devrait délivrer la superstar et très influente Beyoncé,
+[1171.43s - 1175.91s] | SPEAKER_02   | dont sa venue est annoncée ce vendredi aux côtés de Kamala Harris dans un meeting au Texas.
+[1177.61s - 1182.49s] | SPEAKER_16   | Et Donald Trump est lui aussi au Texas ce vendredi. Le républicain s'exprimera à Austin.
+[1183.05s - 1185.75s] | SPEAKER_16   | Il prévoit notamment d'évoquer la crise migratoire.
+[1186.47s - 1190.17s] | SPEAKER_16   | En bref, l'Asie du Sud-Est confrontée à des phénomènes climatiques extrêmes.
+[1190.31s - 1194.05s] | SPEAKER_16   | Le cyclone Dana a touché terre ce matin sur la côte est de l'Inde.
+[1194.27s - 1196.11s] | SPEAKER_16   | Aucune victime n'est pour l'instant à déplorer.
+[1196.67s - 1200.93s] | SPEAKER_16   | En revanche, aux Philippines, le bilan de la tempête Trami monte à 60 morts.
+[1201.01s - 1203.25s] | SPEAKER_16   | Des villes entières sont actuellement sous les eaux.
+[1204.32s - 1206.36s] | SPEAKER_16   | Place à présent à notre Une francophone.
+[1212.31s - 1216.13s] | SPEAKER_16   | C'est une réouverture très attendue, celle de la cathédrale Notre-Dame de Paris.
+[1216.13s - 1218.51s] | SPEAKER_16   | Une réouverture prévue le 8 décembre prochain.
+[1218.51s - 1227.63s] | SPEAKER_16   | Mais avec peut-être un changement, la ministre française de la Culture, Rachida Dati, propose de faire payer son entrée pour financer l'entretien du patrimoine religieux.
+[1228.05s - 1233.21s] | SPEAKER_16   | Un argument qui ne couvre pas vraiment les fidèles. Reportage de notre consoeur de France Télévisions, Caroline Sainz.
+[1234.05s - 1238.87s] | SPEAKER_07   | Elle attire tous les regards et les touristes attendent sa réouverture avec impatience.
+[1239.37s - 1242.33s] | SPEAKER_07   | L'entrée dans la cathédrale Notre-Dame pourrait devenir payante.
+[1242.75s - 1247.93s] | SPEAKER_07   | 5 euros, comme le propose la ministre de la Culture. Une idée qui divise touristes et fidèles.
+[1248.45s - 1254.15s] | SPEAKER_12   | Je pense que ça serait tout à fait logique et 5 euros c'est dérisoire par rapport au monument que c'est.
+[1255.57s - 1257.75s] | SPEAKER_06   | Je trouve ça bien, c'est pas une mauvaise idée.
+[1259.23s - 1264.27s] | SPEAKER_01   | Le véhicule doit être gratuit et puis la France est assez riche pour financer la culture.
+[1265.03s - 1268.73s] | SPEAKER_07   | Avant l'incendie, près de 15 millions de touristes visitaient Notre-Dame.
+[1268.73s - 1273.17s] | SPEAKER_07   | Les faire payer 5 euros rapporterait 75 millions d'euros par an.
+[1273.17s - 1278.25s] | SPEAKER_07   | La solution, selon la ministre, pour sauver toutes les églises de France qui se dégradent.
+[1278.25s - 1283.67s] | SPEAKER_07   | Une idée également défendue par Stéphane Bern, chargé d'une mission pour la sauvegarde
+[1283.67s - 1284.67s] | SPEAKER_07   | du patrimoine.
+[1284.67s - 1289.11s] | SPEAKER_00   | « Celui qui veut prier, celui qui veut entrer dans la maison de Dieu, il y entre gratuitement.
+[1289.11s - 1293.87s] | SPEAKER_00   | Et celui qui veut faire des photos, visiter, etc., eh bien, il prend une autre entrée
+[1293.87s - 1296.37s] | SPEAKER_00   | et il paye un droit d'entrée.
+[1296.37s - 1301.05s] | SPEAKER_07   | » Notre-Dame appartient à l'État, mais c'est le diocèse de Paris qui la gère.
+[1301.05s - 1305.69s] | SPEAKER_07   | Celui-ci rappelle la loi de 1905 qui garantit un accès au culte gratuit.
+[1306.25s - 1308.05s] | SPEAKER_07   | Il s'oppose à faire payer l'entrée.
+[1308.63s - 1312.55s] | SPEAKER_01   | Taxer les visiteurs conduirait des personnes à renoncer à visiter une cathédrale,
+[1312.93s - 1315.19s] | SPEAKER_01   | par nature ouverte largement à tous.
+[1315.95s - 1320.21s] | SPEAKER_07   | À l'étranger, l'entrée de la plupart des églises est payante, comme ici à Londres.
+[1320.59s - 1324.89s] | SPEAKER_07   | Pour visiter l'abbaye de Westminster, un adulte doit débourser 36 euros
+[1324.89s - 1327.63s] | SPEAKER_07   | qui serviront à l'entretien de l'édifice.
+[1327.63s - 1330.91s] | SPEAKER_07   | Un prix pas toujours bien compris par les touristes.
+[1330.91s - 1335.05s] | SPEAKER_05   | 30 pounds, ça fait cher à 4. Enfin, pour une famille, c'est hors de prix, quoi.
+[1336.05s - 1339.41s] | SPEAKER_18   | On vient des Etats-Unis et dans tous les musées, on doit payer.
+[1340.35s - 1340.79s] | SPEAKER_18   | Ça peut aider.
+[1341.67s - 1345.89s] | SPEAKER_13   | On a dit, si on sait pour rester une demi-heure, ça fait cher l'heure.
+[1346.11s - 1347.55s] | SPEAKER_13   | Non, on s'est dit que ça ne valait pas le coup.
+[1348.27s - 1352.37s] | SPEAKER_07   | En France, l'accès à certains édifices religieux est déjà en partie payant,
+[1352.73s - 1354.35s] | SPEAKER_07   | comme l'abbaye du Mont-Saint-Michel.
+[1354.35s - 1358.25s] | SPEAKER_07   | Mais l'entrée reste gratuite pour les fidèles qui assistent aux offices.
+[1359.48s - 1360.92s] | SPEAKER_16   | Et tout de suite, le Focus Entreprise.
+[1375.48s - 1382.12s] | SPEAKER_14   | Bonjour et bienvenue à tous. Cette semaine, on s'intéresse à l'espadrille, chaussure typique de la paysannerie du sud de la France.
+[1382.62s - 1387.88s] | SPEAKER_14   | Un jeune entrepreneur vend sa voiture il y a quelques années parce qu'aucune banque ne croit à ce produit passer de mode.
+[1388.32s - 1392.16s] | SPEAKER_14   | Olivier Gély, lui, y croit dur comme fer et se lance à fond dans cette aventure.
+[1392.48s - 1396.24s] | SPEAKER_14   | Et au passage, il innove sur les procédés de fabrication pour les rendre plus durables.
+[1396.24s - 1400.80s] | SPEAKER_14   | Les modèles en cuir sont issus des déchets de raisin et le plastique devenu fibre.
+[1400.80s - 1402.00s] | SPEAKER_14   | pour de la semelle.
+[1402.22s - 1403.22s] | SPEAKER_14   | Ça s'appelle Payotte.
+[1403.36s - 1407.16s] | SPEAKER_14   | Olivier Gély, qui est un autodidacte complet, nous raconte son histoire.
+[1411.01s - 1412.67s] | SPEAKER_15   | On s'est aperçu qu'il y a 30 ans en arrière,
+[1412.83s - 1418.57s] | SPEAKER_15   | quand les espadrilles made in Bangladesh ou made in China sont arrivées en France,
+[1418.65s - 1423.13s] | SPEAKER_15   | elles ont cassé le marché avec des prix défiant toute concurrence.
+[1423.57s - 1426.39s] | SPEAKER_15   | Et nous, on s'est dit, c'est quoi, moi je vais relancer le projet
+[1426.39s - 1428.63s] | SPEAKER_15   | et de leur dire, aujourd'hui, si on fabrique en France,
+[1428.63s - 1431.41s] | SPEAKER_15   | c'est parce qu'on sait qui fabrique, où on fabrique et comment on fabrique.
+[1431.75s - 1433.85s] | SPEAKER_15   | Je me suis aperçu qu'il y avait 14 étapes de fabrication.
+[1434.07s - 1439.41s] | SPEAKER_15   | Donc c'était énorme, pourtant il y a deux morceaux de tissu, une semelle en caoutchouc avec de la jute.
+[1439.91s - 1442.23s] | SPEAKER_15   | Et je me suis intéressé parce que j'étais passionné par ce produit-là.
+[1442.73s - 1445.75s] | SPEAKER_15   | Et c'est quelque chose qui était, pour moi c'est une source de motivation de me dire,
+[1445.87s - 1447.69s] | SPEAKER_15   | c'est tellement excitant de se lever le matin et de me dire,
+[1447.77s - 1451.89s] | SPEAKER_15   | qu'est-ce que je vais faire pour améliorer mon espadrille, pour qu'elle soit plus durable, plus confortable.
+[1452.05s - 1454.09s] | SPEAKER_15   | Par exemple, on ne fait pas de cuir mais on fait du mar de raisin.
+[1454.65s - 1459.01s] | SPEAKER_15   | Donc en fait, après la vinification, on récupère la peau et les pépins, on le mélange à de l'huile végétale,
+[1459.45s - 1462.47s] | SPEAKER_15   | On laisse sécher et on le coupe et on le colle sur le toit de coton.
+[1462.85s - 1465.57s] | SPEAKER_15   | Et ça nous permet d'avoir une espadrille fabriquée à partir de mâres de raisin.
+[1465.99s - 1467.99s] | SPEAKER_15   | Donc ça me touche encore plus parce que mes parents sont vignerons.
+[1468.13s - 1470.25s] | SPEAKER_15   | On fait aussi des espadrilles à partir de bouteilles plastiques.
+[1470.81s - 1476.61s] | SPEAKER_15   | Donc aussi ça, c'est assez cool parce que c'est quelque chose où on peut sensibiliser à notre petit niveau.
+[1477.09s - 1479.23s] | SPEAKER_15   | Sachant que la mer Méditerranée est la mer la plus polluée du monde.
+[1479.23s - 1484.79s] | SPEAKER_15   | Donc c'est vrai que si je pouvais sensibiliser avec mes espadrilles, c'était vraiment quelque chose qui était intéressant pour moi.
+[1485.25s - 1486.79s] | SPEAKER_15   | Avec des collectes de déchets.
+[1487.43s - 1490.87s] | SPEAKER_15   | Donc voilà, on a fait une sorte de collaboration avec une usine qui s'appelle Sequal,
+[1490.99s - 1495.47s] | SPEAKER_15   | qui est basée à Géronne, donc franchement à les 40 kilomètres de chez moi.
+[1495.63s - 1499.67s] | SPEAKER_15   | Ils récupèrent en fait tout le plastique qu'il y a dans la Méditerranée en envoyant des pêcheurs.
+[1500.05s - 1501.57s] | SPEAKER_15   | Et après, ils le trient, le classent et le recyclent.
+[1502.03s - 1504.33s] | SPEAKER_15   | Et en font du fil de haute qualité qu'ils tissent.
+[1504.55s - 1507.13s] | SPEAKER_15   | Et nous, on le sublime, on en fait des espadrilles avec.
+[1507.25s - 1509.29s] | SPEAKER_15   | Cette année, j'ai eu 3 millions de commandes à travers le monde,
+[1509.55s - 1511.11s] | SPEAKER_15   | sachant que je ne peux fabriquer que 80 paires.
+[1511.51s - 1515.29s] | SPEAKER_15   | Donc aujourd'hui, en fait, on a vraiment, nous, un énorme problème dans notre entreprise.
+[1515.29s - 1521.05s] | SPEAKER_15   | c'est qu'on n'arrive pas à répondre à toute la demande étape par étape en train de monter une usine pour fabriquer un million d'espadrilles
+[1521.35s - 1526.07s] | SPEAKER_15   | donc ça c'est voilà ça y est c'est pas que ce n'est pas parce que vous avez de l'argent que vous allez le faire c'est juste
+[1526.07s - 1530.25s] | SPEAKER_15   | qu'il faut former il faut prendre du temps et je trouve que moi j'y vais petit à petit
+[1530.67s - 1534.15s] | SPEAKER_15   | parce que comme je vous expliquais je suis parti de rien j'avais rien donc
+[1534.41s - 1538.71s] | SPEAKER_15   | chaque jour compte et chaque sous compte donc j'y vais progressivement parce que j'ai pas envie que l'aventure s'arrête
+[1538.97s - 1544.71s] | SPEAKER_15   | et c'est pour ça que ben voilà après au niveau international on a énormément de demandes aux états unis au canada
+[1544.71s - 1551.67s] | SPEAKER_15   | la belgique la suisse le mexique le japon j'ai une chance d'avoir trouvé ce produit là et de me
+[1551.67s - 1556.59s] | SPEAKER_15   | dire en plus il est chez moi j'ai l'accent et c'est un produit qui avec qui j'ai grandi donc
+[1556.59s - 1562.35s] | SPEAKER_15   | et de le performer de le d'innover dans ce produit là je trouve que c'est hyper intéressant et c'est
+[1562.35s - 1567.45s] | SPEAKER_14   | ça qui m'excite tous les jours quoi voilà et fort de son succès payotte multiplie les collaborations
+[1567.45s - 1573.25s] | SPEAKER_14   | avec notamment la warner bros pour des modèles à l'effigie de ces héros de fiction fin de ce
+[1573.25s - 1576.63s] | SPEAKER_14   | focus merci de l'avoir suivi

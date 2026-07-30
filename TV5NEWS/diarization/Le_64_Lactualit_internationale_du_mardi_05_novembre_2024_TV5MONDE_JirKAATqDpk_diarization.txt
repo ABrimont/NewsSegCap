@@ -1,0 +1,310 @@
+INTERVALLE           | LOCUTEUR     | TEXTE
+----------------------------------------------------------------------------------------------------
+[001.10s - 013.21s] | SPEAKER_15   | Vous êtes sur TV5MONDE, soyez les bienvenus dans 64 minutes, édition en grande partie consacrée à la présidentielle américaine.
+[013.21s - 020.09s] | SPEAKER_15   | Qui de Kamala Harris ou de Donald Trump l'emportera ? Qui deviendra 47e présidente ou président des États-Unis ?
+[020.09s - 027.35s] | SPEAKER_15   | Le suspense reste entier. 160 millions d'électeurs sont appelés aux urnes. 82 millions d'Américains ont déjà voté.
+[027.41s - 031.81s] | SPEAKER_15   | On va vous faire vivre cette journée électorale avec nos correspondants sur place.
+[031.81s - 037.47s] | SPEAKER_15   | C'est Elisabeth Guedel en direct de Washington. Richard Verli, envoyé spécial à West Palm Beach en Floride.
+[037.57s - 039.59s] | SPEAKER_15   | On vous retrouve tous les deux dans quelques instants.
+[039.97s - 045.45s] | SPEAKER_15   | Mais avant donc les dernières images qui nous parviennent de cette journée, présentées d'ores et déjà comme historiques, c'est le jour J.
+[045.99s - 047.31s] | SPEAKER_15   | Récit signé Mèvalo.
+[048.57s - 055.98s] | SPEAKER_07   | Comme le veut la tradition, le bureau de vote de Dixville Notch a ouvert ses portes à minuit.
+[056.70s - 064.34s] | SPEAKER_07   | Depuis plus de 60 ans, ce hameau perdu de New Hampshire est le premier de tous les États-Unis à accueillir les électeurs le jour du scrutin.
+[064.96s - 069.20s] | SPEAKER_07   | La toute petite commune n'en compte que six et tous ont fait le déplacement.
+[070.20s - 076.22s] | SPEAKER_07   | Je pense que le New Hampshire est un État indécis et très divisé. Je crois que même nous six sommes divisés.
+[077.74s - 081.60s] | SPEAKER_07   | Ici, le dépouillement effectué dans la foulée ne prend que quelques minutes.
+[082.08s - 085.10s] | SPEAKER_07   | Il y a quatre ans, la totalité des suffrages étaient allés à Joe Biden.
+[085.74s - 090.70s] | SPEAKER_07   | Cette fois, Kamala Harris remporte trois voix, exactement comme son rival républicain.
+[091.58s - 097.70s] | SPEAKER_07   | Un résultat à l'image des sondages, mais qui ne risque pas de faire basculer la situation pour ou contre un camp.
+[098.40s - 103.38s] | SPEAKER_07   | Comme ici, dans le Michigan, l'un des sept États pivots, âprement disputés pendant toute la campagne.
+[104.72s - 106.14s] | SPEAKER_07   | Je ne suis pas pour Trump.
+[107.52s - 111.64s] | SPEAKER_10   | On pourrait en dire beaucoup sur Kamala. Pour moi, c'est une femme noire phénoménale.
+[112.02s - 114.88s] | SPEAKER_10   | Elle marquera l'histoire si elle gagne. Elle marquera l'histoire du monde.
+[115.16s - 124.40s] | SPEAKER_07   | En 2016, Donald Trump avait remporté de justesse le Michigan, récupéré difficilement quatre ans plus tard par Joe Biden.
+[124.96s - 127.66s] | SPEAKER_07   | La Pennsylvanie et le Wisconsin ont connu le même scénario.
+[128.22s - 134.40s] | SPEAKER_07   | Ces trois États de la Rust Belt, la ceinture de rouille dans le nord-est des États-Unis en déclin industriel et démographique,
+[134.74s - 139.10s] | SPEAKER_07   | cumulent à eux seuls 44 grands électeurs. Ils sont aussi cruciaux qu'indécis.
+[139.78s - 142.86s] | SPEAKER_07   | Comme la Géorgie, où la bataille se joue dans une poignée de districts,
+[143.32s - 146.36s] | SPEAKER_07   | sur des thèmes extrêmement sensibles, tels que le droit à l'avortement.
+[146.90s - 150.30s] | SPEAKER_07   | Ce couple a voté pour Donald Trump, et quand on leur demande pourquoi...
+[150.30s - 154.70s] | SPEAKER_16   | Parce que c'est un homme d'affaires qui est un peu sale et un peu brutal.
+[155.08s - 157.46s] | SPEAKER_16   | Je pense que c'est ce dont nous avons besoin en ce moment.
+[158.64s - 162.66s] | SPEAKER_07   | En Arizona, à la frontière avec le Mexique, où rien non plus n'est encore joué,
+[162.66s - 166.76s] | SPEAKER_07   | les deux candidats à la Maison Blanche ont fait notamment campagne sur le thème de l'immigration,
+[167.08s - 168.36s] | SPEAKER_07   | cher à Donald Trump.
+[168.36s - 173.68s] | SPEAKER_07   | Sur les 240 millions d'électeurs américains, plus de 80 millions ont déjà voté par anticipation.
+[174.38s - 178.64s] | SPEAKER_07   | Ils doivent également renouveler la Chambre des représentants et une partie des sièges du Sénat.
+[179.26s - 181.78s] | SPEAKER_07   | 11 des 50 États éliront de nouveaux gouverneurs.
+[182.20s - 185.92s] | SPEAKER_07   | La question de l'avortement fait aussi l'objet de plusieurs référendums locaux.
+[187.63s - 190.63s] | SPEAKER_15   | Et en direct de Washington, notre correspondante Elisabeth Guedel.
+[190.75s - 194.85s] | SPEAKER_15   | Bonjour Elisabeth. Il est un peu plus de midi dans la capitale fédérale des États-Unis.
+[195.01s - 199.76s] | SPEAKER_15   | Comment se déroule le vote ?
+[199.76s - 203.48s] | SPEAKER_05   | Écoutez, pour les Washingtoniens, comme d'ailleurs l'ensemble des Américains,
+[203.58s - 206.22s] | SPEAKER_05   | il était temps que cette campagne électorale s'arrête.
+[206.74s - 210.08s] | SPEAKER_05   | Ils attendaient ce moment avec impatience, une campagne qui était pleine de rombondissements,
+[210.22s - 214.46s] | SPEAKER_05   | très longue et qui a fini sur un ton assez virulent entre les deux camps.
+[214.64s - 216.58s] | SPEAKER_05   | Donc là, je me trouve devant un bureau de vote.
+[216.70s - 217.40s] | SPEAKER_05   | C'est assez calme.
+[217.48s - 222.32s] | SPEAKER_05   | Vous l'avez dit, il y a 82 millions d'Américains ont déjà voté,
+[222.46s - 226.56s] | SPEAKER_05   | que ce soit par correspondance ou alors ils sont venus poser leur bulletin
+[226.56s - 229.98s] | SPEAKER_05   | dans une des boîtes que vous voyez derrière moi ou alors au bureau de vote lui-même.
+[230.62s - 234.32s] | SPEAKER_05   | Ça correspond à 44% des électeurs inscrits cette année.
+[234.62s - 238.24s] | SPEAKER_05   | C'est beaucoup, même si c'était plus en 2020, on était en pleine pandémie de Covid.
+[238.42s - 241.08s] | SPEAKER_05   | Ça montre un changement d'habitude chez les Américains pour voter.
+[241.22s - 245.30s] | SPEAKER_05   | Alors habituellement, ce sont plutôt les démocrates qui préfèrent voter en avance,
+[245.42s - 248.82s] | SPEAKER_05   | mais les deux camps, on l'a entendu dans les meetings, Kamala Harris comme Donald Trump,
+[248.90s - 253.78s] | SPEAKER_05   | ils ont appelé à voter plus tôt pour éviter justement que le dernier jour,
+[253.78s - 256.64s] | SPEAKER_05   | il y a un problème, une panne de voiture ou un enfant malade.
+[256.74s - 262.20s] | SPEAKER_05   | Même Donald Trump qui avait beaucoup dénigré ce vote par correspondance ou par anticipation
+[262.20s - 266.26s] | SPEAKER_05   | parce qu'il disait qu'il y avait des fraudes, il a déjà commencé à le faire,
+[266.34s - 269.68s] | SPEAKER_05   | mais il a rétropédalé parce qu'il s'est aperçu que ça favorisait les démocrates.
+[269.74s - 275.26s] | SPEAKER_05   | Donc on verra au dépouillement si cette année ça favorise davantage les démocrates que les républicains,
+[275.32s - 277.34s] | SPEAKER_05   | si chacun a pu mobiliser ses électeurs.
+[277.64s - 282.46s] | SPEAKER_15   | Et à propos de dépouillement justement Elisabeth, une question que se posent tous les Américains évidemment,
+[282.46s - 288.63s] | SPEAKER_15   | mais pas seulement. Quand connaîtra-t-on les résultats ?
+[288.63s - 292.03s] | SPEAKER_05   | Écoutez, c'est très difficile à dire. D'habitude, dans le passé aux États-Unis,
+[292.53s - 300.17s] | SPEAKER_05   | deux à trois heures après la fermeture du dernier bureau de vote, on savait le nom du président des États-Unis.
+[300.57s - 307.45s] | SPEAKER_05   | Là, Donald Trump, en 2016, a dû attendre 2h45 heure locale en pleine nuit, 8h45 à Paris.
+[307.91s - 311.77s] | SPEAKER_05   | Et Joe Biden, vous en souvenez, il a fallu attendre quatre jours avant de savoir que c'était lui
+[311.77s - 316.09s] | SPEAKER_05   | qui allaient à la Maison-Blanche et occuper le bureau Oval.
+[316.19s - 320.09s] | SPEAKER_05   | Donc il faut avoir de la patience, c'est tellement serré, Mohamed, qu'il faut vraiment être patient.
+[320.25s - 322.87s] | SPEAKER_05   | Ça peut aller vite, comme sur plusieurs jours.
+[323.35s - 324.99s] | SPEAKER_15   | Elisabeth Guedel en direct de Washington.
+[325.19s - 331.47s] | SPEAKER_15   | Merci Elisabeth, on vous retrouve dans une petite heure pour faire le point sur l'évolution de cette journée électorale aux États-Unis.
+[332.03s - 336.87s] | SPEAKER_15   | Jusqu'au bout, en tout cas, Donald Trump et Kamala Harris ont mené campagne en se rendant coup pour coup.
+[337.41s - 339.53s] | SPEAKER_15   | Voyez ces images commentées par Clara de Antony.
+[339.53s - 346.67s] | SPEAKER_04   | Des milliers de partisans gonflés à bloc, Lady Gaga au piano, un parterre de stars.
+[348.23s - 353.55s] | SPEAKER_04   | Mais la vedette, celle qu'ils espèrent voir endosser le costume de présidente, c'est elle.
+[359.00s - 364.74s] | SPEAKER_04   | Pour son dernier meeting, Kamala Harris a choisi la Pennsylvanie, l'état-clé entre tous.
+[365.46s - 372.44s] | SPEAKER_04   | Très fragmentée entre territoires ruraux, zones industrielles et centres urbains, c'est ici que pourrait se jouer l'élection.
+[372.44s - 384.81s] | SPEAKER_10   | « Parlez à vos amis, à votre famille et à vos voisins. Encouragez-les à faire entendre leur voix, car nous avons besoin que tout le monde vote en Pennsylvanie.
+[385.31s - 393.21s] | SPEAKER_10   | Et c'est vous, la Pennsylvanie, qui allez décider de l'issue de cette élection. »
+[393.21s - 396.45s] | SPEAKER_04   | Lui veut sa revanche après sa défaite de 2020.
+[396.45s - 400.83s] | SPEAKER_04   | Donald Trump a décidé de terminer sa campagne au même endroit qu'en 2016,
+[400.83s - 406.07s] | SPEAKER_04   | quand il avait remporté l'élection, grand rapide. Dans le Michigan, un autre
+[406.07s - 409.91s] | SPEAKER_04   | est à clé. Dernières promesses et dernières insultes.
+[409.91s - 414.75s] | SPEAKER_03   | Si vous votez pour la menteuse Kamala, vous aurez quatre années supplémentaires de misère,
+[414.75s - 419.61s] | SPEAKER_03   | d'échecs et de désastres dont notre pays ne se remettra peut-être jamais.
+[419.61s - 425.37s] | SPEAKER_04   | Quelques heures plus tôt, à Pittsburgh, il l'a assuré, l'élection est à portée de main.
+[426.90s - 432.76s] | SPEAKER_03   | Lorsque nous aurons gagné les élections dans seulement un jour, ça me fait vraiment plaisir. Dans un jour.
+[434.82s - 439.46s] | SPEAKER_03   | Cela fait quatre ans que nous attendons. Quatre ans.
+[441.07s - 449.73s] | SPEAKER_04   | Au jour J du scrutin, et alors que 78 millions d'Américains ont déjà voté par anticipation, les sondages annoncent une élection au coude à coude.
+[451.55s - 453.55s] | SPEAKER_15   | Et regardez à présent ces images qui nous parviennent.
+[453.55s - 459.21s] | SPEAKER_15   | À l'instant, c'est du direct Donald Trump dans un bureau de vote après avoir voté.
+[459.31s - 464.29s] | SPEAKER_15   | Il est dans son QG, son bastion politique aux côtés de son épouse.
+[464.35s - 468.43s] | SPEAKER_15   | On va justement se rendre sans plus attendre à West Palm Beach en Floride
+[468.43s - 473.17s] | SPEAKER_15   | où l'on retrouve l'envoyé spécial du média suisse Blic en collaboration avec TV5Monde.
+[473.77s - 477.13s] | SPEAKER_15   | Bonjour Richard, vous avez lâché votre camping-car désormais.
+[477.31s - 479.05s] | SPEAKER_15   | Vous êtes à deux pas de Donald Trump.
+[479.49s - 483.53s] | SPEAKER_15   | Quelle est l'atmosphère ? Est-ce que les Républicains sont galvanisés en cette journée électorale ?
+[485.23s - 487.67s] | SPEAKER_17   | Alors écoutez, ce qui est intéressant, c'est qu'ici à West Palm Beach,
+[487.75s - 491.85s] | SPEAKER_17   | les autorités ont tout fait pour calmer les partisans de Donald Trump.
+[492.09s - 494.53s] | SPEAKER_17   | Il y en a beaucoup en ville, on les a vus arriver hier.
+[495.21s - 499.41s] | SPEAKER_17   | Toute la nuit, ils avaient mis des panneaux dans le jardin du palais des congrès
+[499.41s - 500.37s] | SPEAKER_17   | qui se trouve derrière moi.
+[500.51s - 503.49s] | SPEAKER_17   | C'est là où Donald Trump tiendra son QG électoral ce soir.
+[503.87s - 506.53s] | SPEAKER_17   | Eh bien, ce matin, tous les panneaux avaient été enlevés
+[506.53s - 509.27s] | SPEAKER_17   | parce que ce que veulent les autorités de West Palm Beach,
+[509.27s - 512.57s] | SPEAKER_17   | c'est montrer un visage démocratique.
+[512.57s - 519.61s] | SPEAKER_17   | Ce n'est pas la capitale du trumpisme ici, c'est une ville comme une autre qui vote et où chacun peut choisir de voter pour le candidat à son choix.
+[519.95s - 526.95s] | SPEAKER_17   | C'est-à-dire soit Donald Trump qui vient le faire, pas très loin d'ici, à quelques minutes, ou bien Kamala Harris qui, elle, se doute.
+[527.98s - 532.16s] | SPEAKER_15   | Richard, on a vu Donald Trump il y a quelques instants, on va peut-être revoir l'image.
+[532.28s - 537.30s] | SPEAKER_15   | Le visage, mine de rien, va commencer peut-être à se crisper au fur et à mesure que les heures passent.
+[537.56s - 539.50s] | SPEAKER_15   | Ce sera le cas aussi évidemment pour Kamala Harris.
+[539.94s - 544.88s] | SPEAKER_15   | Quel est le programme pour Donald Trump ? Est-ce qu'on sait ce qu'il va faire ces prochaines heures ?
+[544.88s - 549.12s] | SPEAKER_17   | Absolument. Donald Trump, après avoir voté, d'ailleurs, ce doit être terminé maintenant,
+[549.56s - 556.18s] | SPEAKER_17   | il va passer l'après-midi dans son golf de Mar-a-Lago, qui est juste de l'autre côté du bras de rivière.
+[556.34s - 559.82s] | SPEAKER_17   | C'est sur une presqu'île Mar-a-Lago. On ne sait pas s'il va jouer au golf.
+[560.14s - 563.24s] | SPEAKER_17   | Mais en tout cas, c'est là qu'il attendra la fermeture des bureaux de vote.
+[563.24s - 568.10s] | SPEAKER_17   | Et ensuite, avec son cortège, il arrivera ici même à West Palm Beach, en ville, encore une fois,
+[568.10s - 571.42s] | SPEAKER_17   | juste le dernier mois dans ce palais des congrès qui est cerné de grillages.
+[571.74s - 576.02s] | SPEAKER_17   | Et c'est là qu'il donnera sa première déclaration, qu'il commentera les premiers résultats
+[576.02s - 581.96s] | SPEAKER_17   | avec bien évidemment, vous l'avez dit Mohamed, on attend de savoir si d'aventure ces résultats lui étaient défavorables.
+[582.28s - 585.58s] | SPEAKER_17   | Qu'est-ce qu'il dira ? Qu'est-ce qu'il fera ? Parce qu'il a promis de contester.
+[585.58s - 588.82s] | SPEAKER_17   | Et de toute manière, il l'a dit clairement, il ne peut que gagner.
+[589.44s - 592.78s] | SPEAKER_17   | Perdre pour Donald Trump, c'est impossible.
+[592.78s - 599.12s] | SPEAKER_15   | – Merci beaucoup Richard. Le réseau a tenu, on sait qu'il est beaucoup sollicité en cette journée électorale aux États-Unis.
+[599.22s - 606.18s] | SPEAKER_15   | La connexion a tenu. Merci Richard. On peut d'ailleurs vous lire sur notre site internet et sur les réseaux sociaux TV5MONDE.
+[606.28s - 612.78s] | SPEAKER_15   | Votre dernière contribution s'intitule « Trump n'est pas Dieu mais il est envoyé pour sauver notre Amérique ».
+[612.78s - 618.24s] | SPEAKER_15   | Il n'y a pas que Donald Trump et Kamala Harris qui briguent la Maison-Blanche, la fonction suprême aux États-Unis.
+[618.24s - 621.70s] | SPEAKER_15   | Il y a aussi ceux que l'on appelle les petits candidats, les petites candidates.
+[621.78s - 628.12s] | SPEAKER_15   | Ils n'ont aucune chance de gagner, disons-le, mais ils pourraient bien peser au final, dans l'issue du vote, le récit de Golnouch-Bardégar.
+[642.78s - 648.22s] | SPEAKER_06   | Celle qui parle, c'est Jill Stein, médecin diplômée de Harvard et chef du Parti vert américain.
+[648.24s - 658.71s] | SPEAKER_06   | Un visage peu connu à l'international. Mais candidate en 2012 et 2016, elle en est à sa troisième campagne présidentielle, avec un programme résolument à gauche.
+[658.71s - 672.85s] | SPEAKER_18   | Candidate pacifiste et écolo, Jill Stein n'est pas la seule à se présenter contre Kamala Harris et Donald Trump.
+[673.49s - 679.49s] | SPEAKER_06   | Toujours à gauche et très proche dans le spectre politique, il y a aussi le philosophe et intellectuel Cornel West.
+[680.01s - 687.23s] | SPEAKER_06   | Grande figure de la communauté afro-américaine, militant historique des causes antiracistes et antifascistes, il se présente en indépendant.
+[689.03s - 703.41s] | SPEAKER_01   | Un système bipartite que ces deux candidats dénoncent
+[703.47s - 704.75s] | SPEAKER_06   | pour prôner une troisième voie.
+[704.81s - 707.19s] | SPEAKER_06   | Tout comme Chase Oliver, candidat libertarien,
+[707.25s - 709.49s] | SPEAKER_06   | autoproclamé gay et armé, qui se présente dans les 50 États
+[709.55s - 714.55s] | SPEAKER_06   | du pays.
+[719.03s - 726.55s] | SPEAKER_06   | Face aux mastodontes démocrates et républicains, les chances des petits candidats de gagner
+[726.55s - 727.55s] | SPEAKER_06   | le scrutin sont nulles.
+[727.55s - 730.43s] | SPEAKER_06   | Mais c'est sans compter leur pouvoir de nuisance.
+[730.43s - 735.39s] | SPEAKER_06   | Si Chase Oliver pourrait disperser les voix de Donald Trump, ce dernier a limité les
+[735.39s - 739.97s] | SPEAKER_06   | dégâts en ralliant à son camp le candidat indépendant et complotiste Robert Kennedy
+[739.97s - 741.10s] | SPEAKER_06   | Junior.
+[741.10s - 746.08s] | SPEAKER_06   | Le camp démocrate, par contre, risque de voir Jill Stein siphonner des voix décisives
+[746.08s - 746.94s] | SPEAKER_06   | à Kamala Harris.
+[747.24s - 749.82s] | SPEAKER_06   | Comme en 2016, lorsque les démocrates l'ont accusée
+[749.82s - 752.38s] | SPEAKER_06   | d'avoir fait perdre Hillary Clinton face à Donald Trump
+[752.38s - 755.16s] | SPEAKER_06   | dans trois États-clés, le Wisconsin, le Michigan
+[755.16s - 756.40s] | SPEAKER_06   | et la Pennsylvanie.
+[756.86s - 760.00s] | SPEAKER_06   | Alors pour le camp Harris, Jill Stein est devenue une ennemie,
+[760.30s - 762.52s] | SPEAKER_06   | à tel point que le Parti démocrate a financé
+[762.52s - 763.72s] | SPEAKER_06   | une campagne contre elle.
+[763.72s - 774.40s] | SPEAKER_06   | Une publicité coup de poing pour discréditer Jill Stein,
+[774.40s - 778.84s] | SPEAKER_06   | notamment dans le Michigan, où sa campagne séduit de nombreux Arabes américains
+[778.84s - 782.70s] | SPEAKER_06   | très sensibles à ses positions contre les frappes israéliennes à Gaza et au Liban
+[782.70s - 785.28s] | SPEAKER_06   | et contre les ventes d'armes américaines à Israël.
+[787.53s - 790.99s] | SPEAKER_08   | Dans les États-clés, le vote démocrate est vraiment en danger
+[790.99s - 795.31s] | SPEAKER_08   | parce que les démocrates ont perdu le vote des musulmans et des Arabes américains.
+[795.93s - 799.19s] | SPEAKER_08   | C'est surtout la communauté musulmane, arabo-américaine et les jeunes
+[799.19s - 802.29s] | SPEAKER_08   | qui ne vont pas accepter ce génocide sans réagir.
+[802.29s - 806.19s] | SPEAKER_08   | Les démocrates peuvent régler le problème s'ils le veulent, mais ils ne le veulent pas.
+[808.12s - 812.66s] | SPEAKER_06   | La politique de Joe Biden au Proche-Orient joue sur la popularité de sa vice-présidente.
+[812.88s - 819.62s] | SPEAKER_06   | Alors Bernie Sanders, un ancien petit candidat rallié au camp Harris, milite inlassablement pour convaincre les mécontents.
+[821.58s - 829.28s] | SPEAKER_03   | Je vous promets, après la victoire de Kamala, ensemble, on va faire tout ce qu'on peut pour changer la politique américaine vis-à-vis de Netanyahou.
+[829.28s - 837.28s] | SPEAKER_06   | La grande crainte des démocrates est que Kamala Harris connaisse le même sort qu'un autre vice-président démocrate.
+[837.80s - 843.72s] | SPEAKER_06   | En l'an 2000, Al Gore a perdu la Floride et donc la présidentielle face au républicain George W. Bush.
+[844.20s - 851.56s] | SPEAKER_06   | Cette année-là, le candidat écologiste Ralph Nader avait réussi à rassembler 16% des voix en grande partie démocrate.
+[852.04s - 855.75s] | SPEAKER_15   | On poursuit cette page consacrée à la présidentielle américaine.
+[855.75s - 859.01s] | SPEAKER_15   | le prochain chef de la Maison-Blanche ou la prochaine chef de la Maison-Blanche
+[859.01s - 862.65s] | SPEAKER_15   | prendra ses fonctions au mois de janvier prochain, comme le veut la traduction.
+[863.09s - 867.21s] | SPEAKER_15   | Ce qui laisse tout de même plusieurs semaines pour savoir qui au juste dirige le pays.
+[867.31s - 869.35s] | SPEAKER_15   | Un laps de temps qui crée une certaine apesanteur.
+[869.81s - 871.73s] | SPEAKER_15   | Slimane Zeguidour nous a rejoint. Bonsoir Slimane.
+[871.85s - 872.03s] | SPEAKER_00   | Bonsoir.
+[872.37s - 877.39s] | SPEAKER_15   | Est-ce qu'il peut y avoir un blocage diplomatique au fond entre ce 5 novembre et début janvier,
+[878.27s - 882.53s] | SPEAKER_15   | date de la prise de fonction et de l'investiture du prochain ou de la prochaine présidente américaine ?
+[882.53s - 895.17s] | SPEAKER_14   | Je dirais plutôt que c'est une période de latence où le président sortant, comme le président ou la présidente qui devrait lui succéder le 20 janvier, ne peut plus exercer sa fonction de président.
+[895.67s - 905.85s] | SPEAKER_14   | Elle est suspendue. C'est-à-dire qu'il ne peut pas signer de décret, ne peut pas paraffer des traités internationaux, ne peut pas recevoir les lettres de créance d'ambassadeur.
+[905.85s - 911.23s] | SPEAKER_14   | Bref, toute la fonction classique d'un président, elle est suspendue d'ici là.
+[911.91s - 914.07s] | SPEAKER_14   | Donc, qui gouverne dans ce cas-là ?
+[914.07s - 920.65s] | SPEAKER_14   | C'est l'administration qui va expédier les affaires courantes en fonction des lois existantes.
+[921.11s - 928.43s] | SPEAKER_14   | Mais par exemple, dans le cas de l'Ukraine, le gouvernement des États-Unis ne pourra pas prendre de décision,
+[928.43s - 935.43s] | SPEAKER_14   | par exemple, de livrer des armes importantes, de livrer des sommes d'argent, des lignes de crédit.
+[935.81s - 939.92s] | SPEAKER_14   | Pour tout cela, il faudra attendre le 20 janvier.
+[939.92s - 947.32s] | SPEAKER_15   | Il y a bien entendu une région qui scrute cette présidentielle, c'est le Proche-Orient, qu'il s'agisse des Israéliens, des Palestiniens, des Libanais.
+[947.78s - 953.78s] | SPEAKER_15   | Prenons justement le Proche-Orient et la bande de Gaza. Quelles conséquences pourrait avoir cette transition ?
+[953.78s - 961.54s] | SPEAKER_14   | Alors là, il pourrait y avoir une conséquence. C'est que rappelez-vous, il y a une quinzaine de jours, plus une vingt-trois semaines,
+[961.54s - 969.88s] | SPEAKER_14   | les Américains avaient adressé, fait sans précédent, une lettre ouverte, publiée, rendue publique au gouvernement israélien.
+[969.92s - 975.36s] | SPEAKER_14   | lui intimant, dans un délai d'un mois, donc il s'achève le 13 novembre,
+[976.00s - 980.16s] | SPEAKER_14   | d'ouvrir les frontières pour que la nourriture et les médicaments entrent à Gaza.
+[980.90s - 983.28s] | SPEAKER_14   | Et s'ils ne le faisaient pas après un délai d'un mois,
+[983.62s - 988.20s] | SPEAKER_14   | les Américains réagiraient par une restriction sur les livraisons d'armes.
+[988.60s - 992.96s] | SPEAKER_14   | Et là, c'est là où l'administration pourrait mettre en avant des lois,
+[992.96s - 999.90s] | SPEAKER_14   | comme par exemple la loi Léhi, qui porte le nom du sénateur qui l'a fait élire en 1997,
+[999.92s - 1005.72s] | SPEAKER_14   | qui stipule que si les forces armées d'un pays donné ne respectent pas les droits de l'homme,
+[1005.90s - 1007.94s] | SPEAKER_14   | on doit suspendre les livraisons d'armes.
+[1008.22s - 1012.50s] | SPEAKER_14   | Cette loi a été appliquée à la Turquie, à l'Australie même, éternelle alliée,
+[1012.96s - 1017.52s] | SPEAKER_14   | à la Colombie, au Mexique, mais pas à Israël.
+[1017.60s - 1021.64s] | SPEAKER_14   | La dernière fois où des ONG américaines et des organisations des droits de l'homme
+[1021.64s - 1026.40s] | SPEAKER_14   | l'avaient présentée au Congrès, Antony Blinken avait posé son veto.
+[1026.40s - 1039.49s] | SPEAKER_14   | Mais cette fois-ci, il est possible que le 13 novembre, l'administration puisse mettre en avant cette loi pour suspendre ou restreindre en tout cas les livraisons d'armes.
+[1039.61s - 1044.15s] | SPEAKER_15   | Merci Slimane pour cet éclairage. Voilà pour cette page consacrée à la présidentielle américaine.
+[1044.21s - 1048.25s] | SPEAKER_15   | On y reviendra évidemment longuement d'ici la fin de ce journal.
+[1048.35s - 1052.23s] | SPEAKER_15   | Vous parliez du Proche-Orient. Pas de cessez-le-feu en vue à Gaza.
+[1052.23s - 1056.57s] | SPEAKER_15   | L'armée israélienne a mené de nouveaux bombardements hier à Beit Laïa, dans le nord de l'enclave.
+[1057.07s - 1058.47s] | SPEAKER_15   | 16 Palestiniens ont été tués.
+[1058.57s - 1062.09s] | SPEAKER_15   | Bilan communiqué par des médecins à l'agence de presse britannique Reuters.
+[1062.69s - 1070.43s] | SPEAKER_15   | Le ministère de la Santé du Hamas annonce de son côté un nouveau bilan de 43 391 morts depuis 13 mois maintenant.
+[1071.62s - 1074.22s] | SPEAKER_15   | Les images sont devenues virales sur les réseaux sociaux.
+[1074.56s - 1076.82s] | SPEAKER_15   | Une étudiante iranienne s'est déshabillée.
+[1077.10s - 1081.60s] | SPEAKER_15   | Elle a marché en sous-vêtements, en public, pour protester contre la police des mœurs.
+[1082.04s - 1085.98s] | SPEAKER_15   | Amnesty International exprime ce soir sa préoccupation après son arrestation
+[1085.98s - 1088.38s] | SPEAKER_15   | et appelle à sa libération immédiate.
+[1088.50s - 1089.98s] | SPEAKER_15   | Les précisions de Christina Moleova.
+[1090.93s - 1094.19s] | SPEAKER_09   | Déjà quatre jours et aucune nouvelle d'Aou Darieh,
+[1094.51s - 1097.75s] | SPEAKER_09   | dont l'acte de courage enflamme les réseaux sociaux depuis samedi.
+[1098.45s - 1101.69s] | SPEAKER_09   | Sur ces images, filmées discrètement par un groupe d'étudiantes,
+[1102.05s - 1106.17s] | SPEAKER_09   | la jeune femme déambulait en sous-vêtements dans le campus de l'université Azad,
+[1106.17s - 1109.49s] | SPEAKER_09   | en plein centre de Téhéran, à la stupéfaction de tous.
+[1109.49s - 1113.83s] | SPEAKER_09   | avant d'être brutalement emmenée par les forces de sécurité en civil.
+[1115.02s - 1117.74s] | SPEAKER_09   | Sur Internet, les premières informations circulent.
+[1118.22s - 1122.90s] | SPEAKER_09   | Selon de multiples sources, elle étudierait la langue française à l'unité de sciences et de recherche
+[1122.90s - 1128.42s] | SPEAKER_09   | et aurait été agressée par un gardien de l'université parce que son voile n'était pas conforme.
+[1128.42s - 1133.74s] | SPEAKER_09   | Ses vêtements déchirés, elle aurait alors décidé de les enlever complètement en signe de protestation.
+[1134.38s - 1138.12s] | SPEAKER_09   | Une image de résistance qui fait immédiatement le tour du monde.
+[1138.70s - 1142.60s] | SPEAKER_09   | Plusieurs ONG, dont Amnesty International, ont réclamé sa libération.
+[1143.24s - 1147.98s] | SPEAKER_09   | De nombreuses personnalités politiques ont-elles salué la bravoure de la jeune femme ?
+[1147.98s - 1151.84s] | SPEAKER_13   | Je salue le courage de cette jeune femme qui fait un acte de résistance
+[1151.84s - 1156.42s] | SPEAKER_13   | et qui s'est hissée au rang d'icône pour le combat des femmes en Iran,
+[1156.82s - 1160.22s] | SPEAKER_13   | pour le combat des femmes partout où leurs droits sont menacés.
+[1160.52s - 1165.36s] | SPEAKER_09   | Les médias proches du gouvernement et les responsables de l'université disent autre chose.
+[1165.36s - 1169.22s] | SPEAKER_09   | D'après eux, l'étudiante souffrirait de troubles psychiatriques.
+[1170.24s - 1175.80s] | SPEAKER_11   | Contrairement aux rumeurs et aux fantasmes virtuels, il n'y a pas eu d'affrontement entre la sécurité et l'étudiante.
+[1176.38s - 1180.62s] | SPEAKER_11   | Et après de nombreux avertissements, la jeune femme égarée a été présentée aux policiers.
+[1180.84s - 1186.32s] | SPEAKER_11   | L'enquête montre que l'étudiante subissait une forte pression et souffrait de problèmes mentaux.
+[1187.66s - 1194.58s] | SPEAKER_09   | Après son interpellation, Aoud Harieyé aurait été conduite dans un commissariat, puis internée dans un hôpital psychiatrique.
+[1195.00s - 1200.60s] | SPEAKER_09   | comme c'est souvent le cas pour les Iraniennes qui refusent de se conformer aux lois du régime de la République islamique.
+[1201.83s - 1208.93s] | SPEAKER_15   | En Espagne maintenant, Pedro Sánchez annonce un premier plan d'aide de plus de 10 milliards et demi d'euros pour les régions sinistrées des inondations.
+[1209.43s - 1213.23s] | SPEAKER_15   | Les effectifs militaires sur le terrain vont être doublés à près de 15 000 hommes,
+[1213.23s - 1220.11s] | SPEAKER_15   | alors que certaines zones de la région de Valence restent inaccessibles une semaine tout juste après les crues et les inondations dévastatrices
+[1220.11s - 1222.85s] | SPEAKER_15   | qui ont fait au moins 217 morts et 1900 disparus.
+[1223.27s - 1227.57s] | SPEAKER_15   | Les communes touchées par la catastrophe ressemblent toujours à un gigantesque champ de boue.
+[1227.61s - 1231.33s] | SPEAKER_15   | Les autorités espagnoles redoutent d'ailleurs désormais une crise sanitaire.
+[1231.47s - 1235.17s] | SPEAKER_15   | On retrouve notre correspondant et envoyé spécial à Valence, Henri Delaguerrie.
+[1235.25s - 1243.08s] | SPEAKER_15   | Bonsoir Henri. Comment sont accueillies ces mesures annoncées par le chef du gouvernement espagnol ?
+[1243.08s - 1249.02s] | SPEAKER_12   | C'est vrai que les gens que j'ai rencontrés ici à Altafar ont du mal à prendre au sérieux ces mesures.
+[1249.02s - 1258.20s] | SPEAKER_12   | Beaucoup me disaient qu'on ne verra pas cet argent avant longtemps et de toute façon, cet argent ne compensera pas toutes ces familles qui vont se retrouver au chômage.
+[1258.68s - 1263.02s] | SPEAKER_12   | C'est vrai qu'ici, tout le monde est surtout concentré à nettoyer les maisons, à déblayer les rues.
+[1263.44s - 1266.84s] | SPEAKER_12   | Et donc, ces annonces semblent un peu lointaines.
+[1267.34s - 1271.36s] | SPEAKER_12   | Concernant les effectifs, beaucoup m'ont dit ici, mais cela fait une semaine que personne n'est venu.
+[1271.98s - 1276.42s] | SPEAKER_12   | On voit bien sûr, on croise parfois des militaires, on croise la police.
+[1276.42s - 1285.06s] | SPEAKER_12   | Mais c'est vrai que dans beaucoup d'endroits, ces effectifs ne sont pas venus, notamment par exemple chez ce patron d'un immense entrepôt de joie.
+[1285.16s - 1290.36s] | SPEAKER_12   | Il a tout perdu et depuis une semaine, personne n'est venu chez lui. Et donc il a tout nettoyé avec des volontaires.
+[1290.46s - 1297.32s] | SPEAKER_12   | Ils sont encore des milliers à venir, à travailler toute la journée dans la boue. Dans cette ville où je me trouve, juste à côté de Valence,
+[1297.76s - 1304.68s] | SPEAKER_12   | certaines rues sont complètement dégagées et dans d'autres, on se retrouve avec la même image que celle qu'on a vue il y a déjà une semaine
+[1304.68s - 1306.66s] | SPEAKER_12   | avec ses voitures un peu partout.
+[1307.40s - 1310.54s] | SPEAKER_12   | En tout cas, le bilan n'a pas énormément évolué.
+[1310.62s - 1316.02s] | SPEAKER_12   | Depuis quelques jours, 217 victimes, dont 211 morts pour la seule province de Valence.
+[1316.50s - 1317.84s] | SPEAKER_12   | Est-ce bon signe ? C'est difficile à dire.
+[1317.90s - 1322.60s] | SPEAKER_12   | Le bilan reste provisoire, mais il y a des signes positifs,
+[1322.70s - 1325.38s] | SPEAKER_12   | puisque ce soir, par exemple, alors qu'on craignait le pire,
+[1325.78s - 1331.50s] | SPEAKER_12   | on n'a retrouvé aucun cadavre dans les sous-sols du parking du centre commercial de Bonaera.
+[1331.50s - 1337.00s] | SPEAKER_12   | Et pourtant, on pensait, il y avait certaines rumeurs folles qui disaient qu'il pouvait y avoir plusieurs centaines de victimes.
+[1337.10s - 1342.44s] | SPEAKER_12   | Ce n'est pas le cas. C'est au moins une bonne nouvelle ce soir, une semaine après le début de cette catastrophe climatique.
+[1342.92s - 1347.34s] | SPEAKER_15   | Henri Delaguerrie en direct de Valence en Espagne. Merci beaucoup Henri pour ces précisions.
+[1347.78s - 1351.94s] | SPEAKER_15   | L'économie à présent d'Emmanuel Korkmaz revient notamment sur les États-Unis en cette journée électorale.
+[1352.02s - 1356.80s] | SPEAKER_15   | On se retrouve juste après pour la deuxième partie de cette édition en grande partie consacrée donc aux États-Unis.
+[1369.41s - 1374.07s] | SPEAKER_02   | Pétrole contre cuivre, c'est aussi un peu ce qui se joue aujourd'hui dans cette élection américaine.
+[1374.19s - 1375.85s] | SPEAKER_02   | La question énergétique est centrale.
+[1376.25s - 1381.83s] | SPEAKER_02   | C'est la condition de la puissance américaine, mais les moyens d'y parvenir divergent entre les deux candidats.
+[1382.31s - 1384.53s] | SPEAKER_02   | Donald Trump penche pour les énergies fossiles.
+[1384.71s - 1386.85s] | SPEAKER_02   | L'or noir est d'ailleurs en légère hausse ce mardi.
+[1387.45s - 1394.13s] | SPEAKER_02   | Devenu premier producteur de pétrole, les États-Unis sortent chaque jour de terre 13 millions de barils par jour.
+[1394.13s - 1397.45s] | SPEAKER_02   | C'est loin devant l'Arabie saoudite qui en produit 9 millions.
+[1397.45s - 1404.31s] | SPEAKER_02   | L'extraction pétrolière et gazière représente 1,2% du PIB américain et 4,8 millions d'emplois.
+[1404.75s - 1409.57s] | SPEAKER_02   | La Pennsylvanie, qui fait partie des swing states et donc qui est capable de faire basculer le scrutin,
+[1409.73s - 1412.97s] | SPEAKER_02   | est le deuxième État producteur de gaz aux États-Unis.
+[1413.29s - 1418.97s] | SPEAKER_02   | Mais pour aller plus loin et produire davantage, Donald Trump veut lever toutes les barrières réglementaires et environnementales.
+[1419.89s - 1425.27s] | SPEAKER_02   | En revanche, pour la candidate démocrate, cette puissance énergétique passe par les métaux critiques.
+[1425.27s - 1429.75s] | SPEAKER_02   | Kamala Harris veut constituer un stock stratégique, un peu comme pour le pétrole.
+[1430.11s - 1434.25s] | SPEAKER_02   | Il faut donc s'attendre, si elle est élue, à un risque de tension sur certains métaux
+[1434.25s - 1436.67s] | SPEAKER_02   | et donc de provoquer de nouvelles hausses de prix.
+[1436.93s - 1438.33s] | SPEAKER_02   | On pense au cuivre notamment.
+[1438.83s - 1443.95s] | SPEAKER_02   | La demande pourrait tripler dans un avenir très proche en raison de la transition énergétique.
+[1444.51s - 1448.77s] | SPEAKER_02   | Kamala Harris devra donc porter une attention toute particulière à l'Afrique.
+[1449.09s - 1454.15s] | SPEAKER_02   | D'après une étude du FMI, le continent possède 30% des réserves de minerais essentiels.
+[1454.15s - 1461.73s] | SPEAKER_02   | Dans le détail, l'Afrique, c'est 85% de manganèse, 80% de platine, 47% de cobalt et 11% de cuivre.
+[1462.17s - 1466.83s] | SPEAKER_02   | L'Afrique n'est pas seulement convoitée, elle est aussi au cœur de la compétition entre Washington et Pékin.
+[1466.99s - 1468.87s] | SPEAKER_02   | Il suffit de regarder sur cette carte pour le comprendre.
+[1469.29s - 1474.71s] | SPEAKER_02   | La Chine finance la remise à niveau du réseau de chemin de fer qui relie la Tanzanie à la Zambie.
+[1474.87s - 1480.89s] | SPEAKER_02   | Il s'agit du corridor Tadzara, tandis que les Américains envisagent de relier le port ongolais de Lobito
+[1480.89s - 1484.85s] | SPEAKER_02   | sur la façade d'Atlantique, au nord de la Zambie et au sud de la RDC,
+[1485.27s - 1489.77s] | SPEAKER_02   | afin de sécuriser justement cet approvisionnement en cuivre, en cobalt, en manganèse.
+[1490.09s - 1492.73s] | SPEAKER_02   | Un projet à plus de 600 millions de dollars.
+[1493.73s - 1498.59s] | SPEAKER_02   | Cette concurrence chinoise chez Michelin se traduit en France par la fermeture de deux usines.
+[1498.79s - 1502.23s] | SPEAKER_02   | Les salariés des sites Havane et Cholet ont immédiatement voté la grève.
+[1502.23s - 1509.05s] | SPEAKER_02   | La direction qui annonce la suppression de 1250 postes met aussi en avant la hausse des coûts en Europe
+[1509.05s - 1510.89s] | SPEAKER_02   | pour expliquer ses difficultés.
+[1511.37s - 1514.28s] | SPEAKER_02   | Des machinistes de Boeing ont voté la fin de la grève.
+[1514.46s - 1519.64s] | SPEAKER_02   | Pour parvenir à un accord, la direction a proposé une hausse salariale de 38% sur 4 ans.
+[1520.10s - 1525.18s] | SPEAKER_02   | Ce bras de fer de cette semaine signe le mouvement social le plus coûteux de l'histoire des États-Unis.
+[1525.62s - 1530.20s] | SPEAKER_02   | L'impact est estimé à 11 milliards de dollars pour l'avionneur et aussi ses fournisseurs.
+[1530.64s - 1534.96s] | SPEAKER_02   | Pour combler sa fuite de trésorerie, Boeing a réussi à lever 21 milliards de dollars
+[1534.96s - 1537.46s] | SPEAKER_02   | par le biais d'actions et d'obligations.
+[1537.96s - 1545.28s] | SPEAKER_02   | Autre coup de pouce bienvenu chez Air Canada prévoit d'acheter 90 nouveaux Boeing et notamment des 767 d'ici 2029.
+[1545.56s - 1548.26s] | SPEAKER_02   | Fin de ce journal de l'écho. Très bonne suite de programme à vous tous.

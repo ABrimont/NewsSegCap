@@ -1,0 +1,324 @@
+INTERVALLE           | LOCUTEUR     | TEXTE
+----------------------------------------------------------------------------------------------------
+[000.06s - 006.26s] | SPEAKER_12   | L'année 2024 qui s'achève l'a encore confirmé, les liens entre la France et l'Afrique francophone sont au plus mal.
+[006.82s - 011.04s] | SPEAKER_12   | Dernier exemple en date, le Sénégal et le Tchad qui ont demandé le départ des troupes françaises.
+[011.16s - 015.78s] | SPEAKER_12   | Quelles sont les raisons de ce désamour ? Réponse de Jean-Pierre Dozon dans le Grand Angle.
+[016.36s - 019.22s] | SPEAKER_12   | L'inanga, c'est l'un des instruments les plus anciens du Rwanda.
+[019.40s - 022.38s] | SPEAKER_12   | Pendant des siècles, cette harpe traditionnelle a été la chasse gardée des hommes.
+[022.80s - 027.20s] | SPEAKER_12   | Après des années de combat, la société commence à accepter les femmes qui jouent de l'inanga.
+[027.96s - 030.44s] | SPEAKER_12   | Reportage dans la page culture, 64 minutes, c'est parti.
+[039.89s - 044.93s] | SPEAKER_12   | À la une de l'actualité, l'Asie du Sud-Est qui commémore les 20 ans du tsunami, le plus destructeur de l'histoire.
+[045.21s - 052.69s] | SPEAKER_12   | Le 26 décembre 2004, un séisme de magnitude 9,1 au large de l'île indonésienne de Sumatra avait engendré des gigantesques vagues.
+[052.77s - 058.03s] | SPEAKER_12   | Plus de 220 000 personnes sont mortes en l'espace de quelques heures, dont plus de 160 000 en Indonésie.
+[058.75s - 062.41s] | SPEAKER_12   | La Syrie loin d'être apaisée. Près de trois semaines après le départ de Bachar al-Assad,
+[062.51s - 068.49s] | SPEAKER_12   | des manifestations de la minorité halawite dont était issu Bachar al-Assad ont eu lieu dans plusieurs villes du pays.
+[068.93s - 071.27s] | SPEAKER_12   | Nous verrons ce qui a déclenché ce mouvement de colère.
+[071.35s - 074.93s] | SPEAKER_12   | Ce soir, on a appris l'arrestation d'un important responsable du pouvoir déchu.
+[075.55s - 078.77s] | SPEAKER_12   | Et puis les interrogations au lendemain de l'accident d'avion survenu au Kazakhstan.
+[079.47s - 083.03s] | SPEAKER_12   | Plusieurs impacts visibles sur les dépris du fuselage sèment le doute.
+[083.03s - 087.19s] | SPEAKER_12   | L'appareil qui reliait Bakou à Gros-Nice est écrasé avec 67 personnes à bord.
+[087.19s - 092.15s] | SPEAKER_12   | Le bilan s'élève à 38 morts. La boîte noire a été retrouvée et une enquête ouverte.
+[093.49s - 099.84s] | SPEAKER_12   | On commence donc avec l'hommage aux victimes du séisme et du tsunami survenu il y a tout juste 20 ans.
+[100.02s - 104.98s] | SPEAKER_12   | Plusieurs pays commémorent cette catastrophe, de la Thaïlande au Sri Lanka en passant par l'Indonésie.
+[105.16s - 106.34s] | SPEAKER_12   | Le récit de Sophie Goldstein.
+[109.92s - 116.72s] | SPEAKER_18   | Trois minutes d'une sirène retentissante en mémoire des victimes du tsunami dévastateur il y a 20 ans, jour pour jour.
+[117.68s - 120.92s] | SPEAKER_18   | 220 000 personnes ont péri dans les pays de l'océan Indien.
+[121.44s - 124.66s] | SPEAKER_18   | Plus de 100 000 ici dans la province d'Ache en Indonésie.
+[125.12s - 129.88s] | SPEAKER_18   | C'est ici donc que les commémorations de la catastrophe ont été lancées ce 26 décembre.
+[131.56s - 136.98s] | SPEAKER_17   | Je suis une rescapée du tsunami. J'ai perdu ma mère à Melabo, mais la fosse commune est assez loin de la ville.
+[137.36s - 140.30s] | SPEAKER_17   | Nous ne savons pas si ma mère, mon frère et ma soeur ont été enterrés.
+[140.74s - 143.62s] | SPEAKER_17   | Je pense que oui, mais je ne sais pas où. Je prie pour eux.
+[144.74s - 151.94s] | SPEAKER_18   | 20 ans après, des enfants et des parents arpentent les lieux où des milliers de personnes ont été enterrées dans des fosses communes.
+[154.42s - 163.68s] | SPEAKER_04   | À ce jour, ils n'ont pas été retrouvés. On ne sait pas où ils sont, mais chaque année, nous allons prier pour eux sur les lieux des fosses communes de Ouliloué et de Sironne.
+[167.04s - 170.80s] | SPEAKER_18   | Environ 14 000 personnes reposent ici, dans la fosse commune d'Ouliloué.
+[170.80s - 177.22s] | SPEAKER_18   | D'où les louets. D'un pays à l'autre, les histoires se ressemblent, douloureuses.
+[180.62s - 185.24s] | SPEAKER_16   | Pour moi, c'est comme si la mère avait pris mon enfant. Je suis très en colère.
+[186.68s - 188.44s] | SPEAKER_16   | Je ne peux même plus mettre un pied dans l'eau.
+[189.84s - 191.94s] | SPEAKER_16   | S'il ne fallait pas que je vienne ici, je ne serais pas là.
+[192.64s - 195.44s] | SPEAKER_16   | Je viens uniquement pour ma fille, seulement pour elle.
+[195.44s - 198.60s] | SPEAKER_16   | J'entends encore sa voix, elle m'appelle.
+[198.60s - 202.88s] | SPEAKER_16   | Je ne peux pas l'abandonner.
+[205.10s - 209.00s] | SPEAKER_18   | 5 000 victimes en Thaïlande, la moitié étaient des touristes.
+[209.70s - 211.82s] | SPEAKER_18   | Et plus de 35 000 morts au Sri Lanka.
+[213.03s - 219.73s] | SPEAKER_18   | A 90 km de la capitale Colombo, un millier de personnes embarquées à bord de l'Ocean Queen Express
+[219.73s - 224.05s] | SPEAKER_18   | avaient été emportées par la vague la plus destructrice de l'histoire.
+[224.05s - 229.84s] | SPEAKER_12   | et 20 ans après cette catastrophe le traumatisme reste très présent en indonésie pays le plus
+[229.84s - 237.48s] | SPEAKER_12   | meurtri donc voyez ces témoignages rassemblés pour nous par clara de anthony c'était il y a
+[237.48s - 245.23s] | SPEAKER_15   | 20 ans des vagues de 30 mètres de haut ravagé l'île de sumatra en indonésie dès le lendemain
+[245.23s - 252.91s] | SPEAKER_15   | les secours s'organisent giafar houdine habitant de lille ramasse les cadavres dans les rues j'ai
+[252.91s - 257.65s] | SPEAKER_03   | J'ai déjà ramassé entre 60 et 80 corps. Je vais les emmener au centre de santé local.
+[257.81s - 260.25s] | SPEAKER_04   | Combien d'autres personnes avez-vous vu dans les rues ?
+[260.25s - 262.47s] | SPEAKER_04   | Il y en a encore beaucoup le long de la rive, tout là-haut.
+[262.93s - 264.91s] | SPEAKER_04   | Combien en estimez-vous ? 200 corps ?
+[264.91s - 267.09s] | SPEAKER_04   | Oui, je pense, parce qu'il y a tellement de corps.
+[268.91s - 274.45s] | SPEAKER_15   | Aujourd'hui devenu chef de district local, il revient sur sa réaction face à la tragédie.
+[276.95s - 282.43s] | SPEAKER_03   | Même s'il s'agissait d'une décision spontanée, je sentais au fond de moi que je devais aider à ramasser les cadavres.
+[282.43s - 285.91s] | SPEAKER_03   | A l'époque, je ne savais pas s'il y avait d'autres endroits avec des corps.
+[286.25s - 288.67s] | SPEAKER_03   | Je me concentrais uniquement sur l'endroit le plus proche.
+[289.05s - 294.33s] | SPEAKER_03   | Alors avec l'aide de la communauté, je les ai chargés dans le véhicule de service que nous utilisions quotidiennement.
+[295.75s - 303.39s] | SPEAKER_15   | Ce 26 décembre 2004, un séisme de magnitude 9,1 provoque un tsunami sans précédent dans l'océan Indien.
+[304.15s - 307.53s] | SPEAKER_15   | C'est l'une des catastrophes naturelles les plus meurtrières de l'histoire.
+[307.53s - 313.49s] | SPEAKER_15   | Un traumatisme encore ancré chez les habitants de la province d'Ache sur l'île de Sumatra.
+[313.49s - 318.23s] | SPEAKER_15   | Ce bateau de pêche échoué sur le toit d'une maison est devenu un mémorial.
+[318.23s - 324.23s] | SPEAKER_13   | « À cette époque, je ne pouvais pas m'arrêter de pleurer. Je me sentais coupable parce que
+[324.23s - 329.33s] | SPEAKER_13   | j'avais l'impression de ne pas avoir pu protéger mon enfant. Ce sentiment de culpabilité a duré
+[329.33s - 335.37s] | SPEAKER_15   | des mois. » Aujourd'hui, les survivants redoutent l'arrivée d'une nouvelle catastrophe. Alors,
+[335.37s - 341.53s] | SPEAKER_15   | ils tentent de s'y préparer. En 2004, aucun système d'alerte n'était en place dans la région.
+[341.53s - 347.58s] | SPEAKER_15   | Depuis, 1400 stations dans le monde permettent d'alerter en quelques minutes de la formation
+[347.58s - 354.54s] | SPEAKER_13   | d'un tsunami. C'est important pour nous tous de connaître, de diffuser, de simuler les
+[354.54s - 359.64s] | SPEAKER_13   | catastrophes. Si nous avions su à l'époque que la montagne n'était pas loin, nous aurions pu
+[359.64s - 363.84s] | SPEAKER_13   | courir jusqu'à elle. Le manque de connaissance a fait de nombreuses victimes à l'époque.
+[365.05s - 367.79s] | SPEAKER_15   | La province d'Ache est désormais entièrement reconstruite.
+[368.57s - 371.07s] | SPEAKER_15   | Il aura fallu rebâtir plus de 100 000 maisons.
+[372.65s - 375.03s] | SPEAKER_12   | Et pour tenter d'éviter une catastrophe similaire,
+[375.11s - 379.29s] | SPEAKER_12   | des systèmes d'alerte contre les tsunamis ont été mis en place progressivement ces dernières années,
+[379.75s - 384.01s] | SPEAKER_12   | comme par exemple des bouées de détection dans le Pacifique, les précisions de Mathieu Sarfati.
+[385.77s - 389.19s] | SPEAKER_25   | Hormis quelques panneaux en ville, dans cette station balnéaire thaïlandaise,
+[389.49s - 393.35s] | SPEAKER_25   | rien, ou presque, ne permet d'imaginer le drame qui s'est déroulé il y a 20 ans.
+[394.01s - 397.67s] | SPEAKER_25   | Des vagues de plusieurs dizaines de mètres submergent les côtes des pays de la région.
+[398.29s - 403.43s] | SPEAKER_25   | Un nombre de victimes impressionnant, dû en partie à des moyens de prévention et d'alerte rudimentaires à l'époque.
+[404.13s - 409.93s] | SPEAKER_25   | 20 ans plus tard, les gouvernements des pays concernés ont mis en place un système d'information mondiale sur les tsunamis.
+[410.75s - 412.65s] | SPEAKER_25   | Cela commence par des bouées d'alerte en mer.
+[413.09s - 419.04s] | SPEAKER_25   | Comme ici dans la mer d'Andaman, où une équipe de scientifiques va remplacer l'une des bouées défectueuses.
+[419.44s - 423.16s] | SPEAKER_22   | Chaque bouée peut fonctionner deux ans.
+[423.16s - 433.02s] | SPEAKER_22   | « Nous procédons à des rotations de deux ans. Tous les deux ans, vous remplacez une bouée par une nouvelle bouée ou par une bouée remise à neuf. »
+[433.02s - 442.82s] | SPEAKER_25   | Au total, le système d'alerte compte aujourd'hui 74 bouées de prévention de ce type disséminées sur toutes les zones à risque de la planète, dont deux sont déployées au large des côtes thaïlandaises.
+[443.44s - 451.12s] | SPEAKER_25   | Une fois installées, ces bouées, équipées d'un capteur sismique, surveillent les variations du niveau de l'eau et émettent des signaux vers un satellite.
+[451.92s - 455.60s] | SPEAKER_25   | Les informations sont ensuite transmises à des stations d'alerte à terre.
+[458.14s - 463.64s] | SPEAKER_16   | Les bouées de détection des tsunamis sont déployées pour inspirer confiance aux habitants et aux touristes
+[463.64s - 467.24s] | SPEAKER_16   | dans les zones à risque des six provinces situées le long de la mer d'Andaman.
+[467.84s - 473.30s] | SPEAKER_25   | Grâce à ce système, le temps d'alerte aux populations est passé de 15 à 50 minutes il y a 20 ans
+[473.30s - 475.56s] | SPEAKER_25   | à 5 minutes environ aujourd'hui.
+[476.74s - 481.14s] | SPEAKER_25   | Mais les efforts technologiques s'accompagnent également d'exercices de prévention auprès des habitants.
+[481.48s - 484.78s] | SPEAKER_25   | Dans ce lycée de jeunes filles de la région de Banda Aceh, en Indonésie,
+[485.24s - 488.16s] | SPEAKER_25   | on s'entraîne plusieurs fois par an à des simulations d'évacuation.
+[489.87s - 493.11s] | SPEAKER_11   | Ces exercices de simulation sont vraiment utiles,
+[493.87s - 497.95s] | SPEAKER_11   | parce que si une catastrophe se produit, nous saurons comment réagir.
+[498.47s - 501.63s] | SPEAKER_11   | Et il n'y aura pas cette confusion, comme pour les victimes du passé.
+[503.57s - 505.83s] | SPEAKER_25   | Il y a 20 ans, dans cette partie de l'Indonésie,
+[506.25s - 509.15s] | SPEAKER_25   | le tsunami avait causé la mort de 160 000 personnes.
+[510.30s - 513.78s] | SPEAKER_12   | Voilà pour ces commémorations du tsunami en Asie du Sud-Est.
+[514.12s - 518.38s] | SPEAKER_12   | La Syrie, loin d'être apaisée près de trois semaines après la chute de Bachar al-Assad.
+[518.82s - 521.82s] | SPEAKER_12   | Des combats ont éclaté dans la région de Tartous, dans l'ouest du pays,
+[521.98s - 526.18s] | SPEAKER_12   | entre les forces de l'ordre des nouvelles autorités et des milices affiliées à l'ancien régime.
+[526.58s - 529.98s] | SPEAKER_12   | 14 membres des services de sécurité et trois hommes armés ont été tués
+[529.98s - 532.68s] | SPEAKER_12   | selon une organisation non gouvernementale.
+[532.68s - 537.90s] | SPEAKER_12   | Autre signe de l'extrême tension qui règne en Syrie, des manifestations de la minorité halawite,
+[537.90s - 543.08s] | SPEAKER_12   | Celles dont est issu Bachar al-Assad ont eu lieu dans plusieurs villes du pays.
+[543.40s - 548.84s] | SPEAKER_12   | C'est une vidéo montrant l'attaque d'un sanctuaire halawite à Alep qui a provoqué ces rassemblements de protestations.
+[549.28s - 550.52s] | SPEAKER_12   | Les précisions de Mylène Girardot.
+[551.77s - 554.21s] | SPEAKER_17   | Ils sont des milliers rassemblés à Djablé.
+[554.71s - 557.85s] | SPEAKER_17   | Ces Syriens halawites dénoncent des violations contre leur communauté.
+[558.61s - 564.53s] | SPEAKER_17   | Scène similaire à l'attaqué, Banias, Tartous et même à Homs où la manifestation a dégénéré.
+[565.53s - 570.79s] | SPEAKER_17   | Selon l'Observatoire syrien des droits de l'homme, les forces de l'ordre ont ouvert le feu pour disperser les protestataires.
+[571.25s - 573.11s] | SPEAKER_17   | Bilan, au moins un mort et cinq blessés.
+[573.91s - 577.73s] | SPEAKER_17   | Ces alawites s'insurgent après la diffusion sur les réseaux sociaux de cette vidéo.
+[578.23s - 581.73s] | SPEAKER_17   | Elles montrent l'attaque de combattants contre un sanctuaire religieux à Alep.
+[582.15s - 585.01s] | SPEAKER_17   | Cinq employés auraient été tués et le site incendié.
+[585.23s - 590.43s] | SPEAKER_17   | Les nouvelles autorités assurent que ces images datent de la prise de la ville par les groupes armés début décembre
+[590.43s - 593.75s] | SPEAKER_17   | et que leur publication ne vise qu'à semer la discorde en Syrie.
+[594.37s - 598.23s] | SPEAKER_17   | Ces premières manifestations d'un côté et les réactions dans les rues de Damas de l'autre
+[598.23s - 599.57s] | SPEAKER_17   | semblent leur donner raison.
+[600.29s - 602.95s] | SPEAKER_10   | Ils essaient de déstabiliser la sécurité du pays.
+[603.71s - 604.73s] | SPEAKER_10   | Ils doivent être brûlés.
+[606.65s - 610.41s] | SPEAKER_09   | Les autorités doivent frapper d'une main de fer ceux qui sont allés dans la rue
+[610.41s - 613.05s] | SPEAKER_09   | car nous étions sous le contrôle d'un mauvais régime.
+[613.45s - 616.67s] | SPEAKER_09   | Pourquoi manifester et créer ce chaos ?
+[616.67s - 619.63s] | SPEAKER_17   | Deux raisons majeures à cette hostilité envers les alawites.
+[619.63s - 624.39s] | SPEAKER_17   | La première vient d'une haine ancestrale vis-à-vis d'une religion issue de l'islam chiite
+[624.39s - 629.11s] | SPEAKER_17   | où les fidèles ne vont pas à la mosquée, les femmes ne sont pas voilées, l'alcool autorisé.
+[629.65s - 632.93s] | SPEAKER_17   | Mais surtout, c'est de cette minorité qu'était issue la famille Assad
+[632.93s - 636.37s] | SPEAKER_17   | et la communauté alaouite l'a soutenue pendant plus de 50 ans.
+[636.71s - 641.01s] | SPEAKER_05   | Cette répression qu'ils ont contribué à instaurer en Syrie,
+[641.01s - 649.11s] | SPEAKER_05   | puisqu'ils étaient à plus de 80% dans l'administration, dans les services de renseignement, dans l'armée,
+[649.63s - 654.33s] | SPEAKER_05   | c'était bien souvent des alaouites qui étaient libéraux.
+[654.81s - 661.61s] | SPEAKER_05   | Donc il risque d'y avoir évidemment un sentiment de vengeance collective à leur égard.
+[662.21s - 666.55s] | SPEAKER_17   | Le nouvel homme fort de Damas, Ahmad Al-Shahri, adopte un discours rassembleur et modéré.
+[667.05s - 670.05s] | SPEAKER_17   | L'islamiste semble vouloir éviter les déchaînements de vengeance.
+[670.45s - 672.83s] | SPEAKER_17   | Parviendra-t-il à les empêcher ? C'est toute la question.
+[674.31s - 677.61s] | SPEAKER_12   | On poursuit cette page consacrée à la Syrie pour vous parler du Captagon,
+[677.61s - 681.55s] | SPEAKER_12   | une drogue qui rapportait des milliards d'euros par an au régime de Bachar al-Assad
+[681.55s - 684.93s] | SPEAKER_12   | et qui inondait tout le Moyen-Orient, notamment l'Arabie saoudite.
+[685.29s - 689.33s] | SPEAKER_12   | Les nouvelles autorités annoncent avoir détruit un million de pilules de Cap-Tagon.
+[689.85s - 693.11s] | SPEAKER_12   | Des images soigneusement mises en scène, le récit de Mathieu Sarfati.
+[693.77s - 697.39s] | SPEAKER_09   | Le portrait déchiré de Bachar al-Assad, bien en évidence,
+[697.89s - 699.95s] | SPEAKER_09   | comme pour le faire participer à la scène.
+[700.67s - 702.59s] | SPEAKER_09   | Dans cet immeuble de la banlieue de Damas,
+[702.75s - 705.45s] | SPEAKER_09   | qui abritait des forces de sécurité de l'ancien régime,
+[705.45s - 713.67s] | SPEAKER_09   | Des hommes se relaient pour évacuer des centaines de sacs à l'intérieur de la drogue, principalement du cannabis et des pilules de Captagon.
+[716.63s - 722.63s] | SPEAKER_03   | Nous avons trouvé une grande quantité de Captagon, soit plus d'un million de pilules, dans l'un des locaux sécuritaires de Kafar Soussé.
+[723.81s - 725.11s] | SPEAKER_03   | Et nous l'avons immédiatement brûlé.
+[727.19s - 733.61s] | SPEAKER_09   | Le Captagon, c'est une amphétamine dérivée d'un médicament censé traiter la narcolepsie ou les troubles de l'attention.
+[734.23s - 738.47s] | SPEAKER_09   | Facilement reconnaissable à son logo avec deux lettres C miment des croissants de lune,
+[738.83s - 743.87s] | SPEAKER_09   | la pilule beige est devenue un puissant psychotrope, une drogue présente dans tout le Moyen-Orient.
+[744.33s - 745.99s] | SPEAKER_07   | Selon les nouvelles autorités syriennes,
+[745.99s - 751.79s] | SPEAKER_07   | la destruction des stocks, alcool, chanvre indien, pilule de captagon et paquet de hashish
+[751.79s - 758.37s] | SPEAKER_07   | se fait pour protéger la société syrienne et couper les routes de contrebande exploitées par les entreprises de la famille Assad.
+[759.43s - 763.67s] | SPEAKER_09   | Le pouvoir de Bachar al-Assad était connu pour produire cette drogue de synthèse.
+[764.47s - 771.25s] | SPEAKER_09   | Plusieurs responsables syriens ont été ainsi frappés par des sanctions américaines soupçonnées d'être impliquées dans ce narcotrafic.
+[772.03s - 776.95s] | SPEAKER_09   | Le récent effondrement du régime syrien a laissé échapper des millions de comprimés de Captagon.
+[777.61s - 782.27s] | SPEAKER_09   | Chaque jour, les nouveaux maîtres de Damas découvrent des hangars contenant ces pilules.
+[782.41s - 789.45s] | SPEAKER_09   | Comme ici, à la frontière libanaise, où c'est une usine de fabrication de cette drogue de synthèse qui a été mise au jour.
+[789.45s - 794.27s] | SPEAKER_10   | « En enquêtant sur la zone, nous avons trouvé cet endroit.
+[795.85s - 800.33s] | SPEAKER_10   | Les habitants de la région affirment qu'elle était sous le contrôle de la 4e division de l'armée syrienne.
+[801.23s - 805.21s] | SPEAKER_10   | L'usine comprend plusieurs sections, dont certaines contiennent des tonnes de matière première,
+[805.53s - 811.55s] | SPEAKER_10   | estimées à 20 ou 30 tonnes, ainsi que des équipements les plus récents pour la fabrication de Cap Tagon.
+[812.29s - 815.81s] | SPEAKER_10   | Cette usine est presque la plus grande à la frontière libanaise. »
+[815.81s - 825.09s] | SPEAKER_09   | Depuis la guerre civile en 2011, la Syrie était passée du statut de pays de transit à celui de pays producteur de Cap-Tagon avec la bénédiction de Bachar Al-Assad.
+[825.79s - 833.75s] | SPEAKER_09   | Des chercheurs de l'Observatoire des politiques économiques ont estimé que ce narcotrafic rapportait plus de 3 milliards de dollars chaque année au régime syrien.
+[834.37s - 837.69s] | SPEAKER_12   | On reste au Proche-Orient, toujours pas de cesser le feu.
+[837.69s - 846.73s] | SPEAKER_12   | En vue dans la bande de Gaza, le Hamas et Israël s'accusent mutuellement de faire capoter les négociations pour parvenir à une trêve donc, mais aussi à la libération des otages.
+[847.19s - 854.63s] | SPEAKER_12   | Les familles des otages israéliens veulent y croire alors que vient de débuter la fête religieuse juive de Hanoukka, le récit de Sophie Goldstein.
+[856.51s - 865.11s] | SPEAKER_18   | Tandis que les chrétiens du monde entier célèbrent Noël, au même moment, en Israël et pour les juifs du monde entier, c'est Hanoukka, la fête des Lumières.
+[865.71s - 868.55s] | SPEAKER_18   | Première bougie allumée mercredi 25 décembre.
+[869.07s - 872.03s] | SPEAKER_18   | Les otages captifs à Gaza dans tous les esprits.
+[872.61s - 879.85s] | SPEAKER_18   | Épuisés par les négociations avortées, les familles toujours mobilisées appellent les autorités à conclure un accord avec le Hamas.
+[880.88s - 883.88s] | SPEAKER_24   | J'espère un miracle et j'espère leur retour.
+[883.88s - 890.38s] | SPEAKER_24   | C'est une nécessité. Nous devons agir pour que cela se produise et il faut que cela arrive maintenant.
+[890.38s - 901.14s] | SPEAKER_20   | « Nous demandons à notre gouvernement de saisir l'opportunité de comprendre la gravité de la situation, de comprendre qu'il doit trouver un moyen de mettre fin à la guerre.
+[901.58s - 907.00s] | SPEAKER_20   | C'est le seul moyen de ramener les otages à la maison en ce moment. »
+[907.00s - 915.74s] | SPEAKER_18   | Une opportunité historique, insistent à nouveau ces familles d'otages, dont plusieurs dizaines n'auraient pas survécu après 446 jours de captivité.
+[915.74s - 919.52s] | SPEAKER_18   | Les négociations par médiateurs interposés sont toujours en cours.
+[919.94s - 925.18s] | SPEAKER_18   | Mais Israël et le mouvement islamiste palestinien Hamas s'accusent mutuellement de blocage.
+[926.68s - 932.92s] | SPEAKER_04   | La sécurité restera entre les mains de l'armée israélienne qui pourra intervenir face aux menaces,
+[933.28s - 937.78s] | SPEAKER_04   | empêcher le creusement de tunnels et la construction d'infrastructures terroristes
+[937.78s - 941.22s] | SPEAKER_04   | et les tentatives de nuire à l'État d'Israël ou aux soldats israéliens.
+[941.22s - 947.66s] | SPEAKER_18   | Pas de compromis possible sur la sécurité, insistent comme toujours les autorités israéliennes.
+[948.12s - 951.68s] | SPEAKER_18   | Elles pourraient vouloir se limiter à la phase initiale humanitaire d'un accord,
+[952.18s - 955.82s] | SPEAKER_18   | selon une interview du Premier ministre israélien dans la presse américaine.
+[956.36s - 959.38s] | SPEAKER_18   | Sans évacuer la bande de Gaza, une demande palestinienne,
+[959.88s - 963.38s] | SPEAKER_18   | en particulier le couloir de Philadelphie, de source proche du dossier.
+[963.94s - 968.88s] | SPEAKER_18   | La libération des prisonniers palestiniens, et parmi eux le plus célèbre Marwan Barghouti,
+[968.88s - 973.42s] | SPEAKER_18   | en échange des otages, est un autre dossier toujours non bouclé.
+[974.86s - 978.14s] | SPEAKER_12   | Le mystère reste entier au lendemain de l'accident d'avion survenu au Kazakhstan.
+[978.44s - 982.44s] | SPEAKER_12   | L'appareil qui reliait Bakou à Grosny s'est écrasé avec 67 personnes à bord.
+[982.88s - 984.30s] | SPEAKER_12   | Le bilan s'élève à 38 morts.
+[984.40s - 985.68s] | SPEAKER_12   | La boîte noire a été retrouvée.
+[985.76s - 991.52s] | SPEAKER_12   | Une enquête est diligentée, mais de multiples impacts visibles sur les débris du fuselage sèment le doute.
+[991.98s - 994.02s] | SPEAKER_12   | On fait le point sur la situation avec Juliette Ossola.
+[994.02s - 998.76s] | SPEAKER_23   | – Dans l'ouest du Kazakhstan, les secours s'employaient encore jeudi matin
+[998.76s - 1002.46s] | SPEAKER_23   | à transférer vers Moscou les blessés russes qui voyageaient à bord de l'appareil
+[1002.46s - 1003.52s] | SPEAKER_23   | qui s'est écrasé la veille.
+[1004.53s - 1007.61s] | SPEAKER_23   | Le ministère kazakh de l'Intérieur a ouvert une enquête pour violation
+[1007.61s - 1010.57s] | SPEAKER_23   | des règles de sécurité et d'exploitation du transport aérien.
+[1011.11s - 1014.23s] | SPEAKER_23   | Selon plusieurs sources, un système russe de défense antiaérienne
+[1014.23s - 1015.51s] | SPEAKER_23   | serait à l'origine du crash.
+[1016.11s - 1019.59s] | SPEAKER_23   | Ces trous, visibles sur le fuselage, ressemblent, selon les spécialistes,
+[1019.73s - 1022.43s] | SPEAKER_23   | à ceux qui pourraient être causés par des missiles antiaériens.
+[1022.43s - 1027.77s] | SPEAKER_00   | Quand un missile de défense aérienne est tiré, il ne rentre pas en collision avec l'avion, il va exploser à côté,
+[1027.97s - 1034.01s] | SPEAKER_00   | il va envoyer des dizaines de milliers de billes d'acier ou de métal qui vont être capables de transpercer tout ce qui est autour.
+[1034.37s - 1040.93s] | SPEAKER_00   | C'est comme ça que les avions sont abattus. Et là, ce qu'on voit sur l'arrière de cet avion, c'est vraiment particulier, c'est vraiment une empreinte digitale.
+[1041.35s - 1045.23s] | SPEAKER_23   | Les autorités kazakhs ont aussitôt dénoncé des spéculations autour de l'accident,
+[1045.49s - 1049.27s] | SPEAKER_23   | alors qu'aucune hypothèse officielle sur les origines du crash n'a été avancée jeudi matin.
+[1049.89s - 1053.47s] | SPEAKER_23   | La Russie a elle aussi mis en garde contre les hypothèses circulant à ce sujet.
+[1054.35s - 1058.73s] | SPEAKER_23   | Le porte-parole du Kremlin, Dmitry Peskov, a d'ailleurs recommandé d'attendre la fin de l'enquête
+[1058.73s - 1061.09s] | SPEAKER_23   | avant d'émettre des conclusions sur les causes du drame.
+[1061.93s - 1068.07s] | SPEAKER_23   | L'appareil de type Embraer de la compagnie Azerbaijan Airlines devait rallier Bakou en Azerbaïdjan à Grozny,
+[1068.23s - 1070.31s] | SPEAKER_23   | la capitale de la République russe de Tchétchénie.
+[1070.94s - 1077.22s] | SPEAKER_23   | L'avion a traversé la mer Caspienne, déviant de sa trajectoire pour aller s'écraser près d'Aktaou, dans l'ouest du Kazakhstan.
+[1077.22s - 1084.84s] | SPEAKER_23   | Réunis en Russie pour le sommet de la communauté des Etats indépendants, plusieurs chefs d'Etat ont adressé leurs condoléances aux proches des victimes.
+[1086.36s - 1092.96s] | SPEAKER_10   | Espérons qu'ils se rétablissent. Bien entendu, je suis certain qu'une enquête approfondie sera menée.
+[1093.82s - 1098.96s] | SPEAKER_10   | Nous coordonnerons avec vous nos services spéciaux aériens sur toutes les questions liées à cette tragédie.
+[1099.68s - 1104.62s] | SPEAKER_23   | Une journée de deuil national décrétée par le président Ilham Aliyev a lieu ce jeudi en Azerbaïdjan.
+[1105.26s - 1108.06s] | SPEAKER_23   | 37 des passagers de l'avion étaient originaires de ce pays.
+[1109.75s - 1113.03s] | SPEAKER_12   | L'information émane des services de renseignement de la Corée du Sud.
+[1113.21s - 1118.57s] | SPEAKER_12   | Plus de 1000 soldats nord-coréens auraient été tués ou blessés au combat dans la région de Kursk, en Russie,
+[1118.63s - 1120.25s] | SPEAKER_12   | où l'armée ukrainienne a fait une incursion.
+[1120.69s - 1124.05s] | SPEAKER_12   | Moscou n'a toutefois jamais confirmé la présence de ces hommes.
+[1124.19s - 1126.97s] | SPEAKER_12   | Et ces informations restent difficiles, voire impossibles à vérifier.
+[1126.97s - 1131.29s] | SPEAKER_12   | Alors que sait-on au juste des soldats nord-coréens ? Le récit d'Oumy Diallo.
+[1132.47s - 1142.89s] | SPEAKER_16   | Juin 2024, Vladimir Poutine et Kim Jong-un signent un accord de défense qui prévoit, entre autres, une assistance mutuelle en cas d'agression contre l'une des parties.
+[1144.51s - 1150.51s] | SPEAKER_01   | Nous apprécions beaucoup votre soutien systématique et permanent de la politique russe, y compris sur le dossier ukrainien.
+[1152.09s - 1160.51s] | SPEAKER_16   | Quatre mois plus tard, au siège de l'OTAN, Volodymyr Zelensky affirme que 10 000 soldats nord-coréens s'apprêtent à être déployés en Ukraine.
+[1160.51s - 1169.57s] | SPEAKER_16   | Le lendemain, les renseignements sud-coréens publient ces images satellites montrant des installations militaires russes rassemblant des soldats nord-coréens.
+[1170.11s - 1175.25s] | SPEAKER_16   | Ce lundi, Kiev affirmait que des milliers d'entre eux combattent actuellement sur la ligne de front.
+[1177.42s - 1181.98s] | SPEAKER_02   | Plus de 3000 soldats nord-coréens ont été blessés ou tués dans la région de Kursk.
+[1183.68s - 1189.06s] | SPEAKER_02   | Malheureusement, personne ne fait rien pour contrer la collaboration criminelle entre la Russie et la Corée du Nord.
+[1190.60s - 1203.22s] | SPEAKER_16   | Une collaboration qui, selon l'agence sud-coréenne Yonhap, devrait s'intensifier par l'envoi d'armes et de troupes supplémentaires appartenant au Storm Corps, unité d'élite des forces spéciales nord-coréennes.
+[1203.22s - 1214.50s] | SPEAKER_16   | Des soldats issus du 11e régiment d'infanterie, formés pour des combats au sol. Leur conscription en Ukraine est obligatoire pour un salaire de 200 euros par mois, contre 1 euro dans leur pays.
+[1214.92s - 1218.28s] | SPEAKER_16   | Kiev affirme même qu'ils détiennent des cartes d'identité russes
+[1218.28s - 1220.82s] | SPEAKER_16   | destinées à dissimuler leur réelle identité.
+[1221.34s - 1223.10s] | SPEAKER_16   | Rares sont les images de haut combat.
+[1223.50s - 1227.14s] | SPEAKER_16   | Mais dans cette vidéo, identifiée par le quotidien britannique Telegraph,
+[1227.44s - 1231.10s] | SPEAKER_16   | des soldats nord-coréens sont traqués par des drones kamikazes ukrainiens.
+[1231.42s - 1234.86s] | SPEAKER_16   | Pris de panique, l'un d'eux tue son camarade qui s'effondre au sol.
+[1236.47s - 1238.75s] | SPEAKER_16   | Pour Guillaume Ancel, rien d'étonnant à cela.
+[1239.35s - 1245.03s] | SPEAKER_06   | Depuis 1950, l'armée nord-coréenne n'a plus d'expérience de combat.
+[1245.21s - 1248.27s] | SPEAKER_06   | Et surtout, ils n'ont pas d'expérience de combat moderne.
+[1248.57s - 1253.61s] | SPEAKER_06   | On voit bien que ces soldats nord-coréens sont extrêmement mal à l'aise.
+[1254.07s - 1258.67s] | SPEAKER_06   | On imagine assez facilement qu'on ne les a pas beaucoup briefés sur la situation politique.
+[1259.17s - 1265.97s] | SPEAKER_06   | Et surtout que les Russes les utilisent clairement comme de la chair à canon, y compris pour attirer les drones tueurs.
+[1266.82s - 1272.44s] | SPEAKER_06   | Donc il y a quelque chose d'assez terrifiant de se dire qu'on envoie ces pauvres gamins à 10 000 kilomètres de chez eux,
+[1272.44s - 1275.10s] | SPEAKER_06   | qui se retrouvent sur un théâtre qu'ils ne connaissent même pas,
+[1275.22s - 1277.06s] | SPEAKER_06   | ils ne savent même pas pour qui ils combattent
+[1277.06s - 1281.04s] | SPEAKER_06   | et qu'en fait, ils comprennent trop tard qu'ils sont là pour être sacrifiés.
+[1281.48s - 1285.18s] | SPEAKER_16   | Un manque d'entraînement que les hommes de la quatrième plus grande armée du monde
+[1285.18s - 1289.42s] | SPEAKER_16   | compensent par une résistance hors norme à la torture physique et psychologique.
+[1290.04s - 1294.90s] | SPEAKER_16   | Avec eux, les Russes entendent surtout saper le moral des Ukrainiens par la stratégie du nombre.
+[1295.04s - 1298.62s] | SPEAKER_16   | Car trois ans après le début de la guerre, Kiev manque de bras
+[1298.62s - 1301.84s] | SPEAKER_16   | quand Moscou n'hésite pas à les recruter à l'étranger.
+[1302.44s - 1312.28s] | SPEAKER_12   | L'actualité en Afrique nous emmène au Mozambique. Ce soir, 1500 détenus se sont évadés d'une prison de haute sécurité près de Maputo dans des conditions qui restent encore à déterminer.
+[1312.74s - 1324.94s] | SPEAKER_12   | Une évasion qui intervient en tout cas alors que le pays connaît de nouvelles violences depuis trois jours depuis la confirmation par le Conseil constitutionnel de l'élection de Daniel Chappot à la tête du pays avec 65% des voix du cortège.
+[1324.94s - 1325.70s] | SPEAKER_12   | nous en dit plus.
+[1326.94s - 1330.02s] | SPEAKER_09   | Une foule à l'assaut d'une prison de Maputo.
+[1330.74s - 1334.90s] | SPEAKER_09   | Ces images vérifiées par Reuters donnent un aperçu de la colère populaire
+[1334.90s - 1337.26s] | SPEAKER_09   | qui monte dans le pays depuis les dernières élections.
+[1337.90s - 1342.76s] | SPEAKER_09   | Mercredi en début d'après-midi, un groupe venu de l'extérieur submerge les gardes.
+[1343.08s - 1348.62s] | SPEAKER_10   | Un groupe de manifestants subversifs s'est approché des environs de la prison,
+[1351.34s - 1353.04s] | SPEAKER_10   | faisant du bruit avec leurs protestations,
+[1353.04s - 1356.90s] | SPEAKER_10   | exigeant la libération des prisonniers qui y purgent leur peine.
+[1358.23s - 1362.09s] | SPEAKER_10   | Ils ont fait sortir des cellules et de la prison 1534 détenus.
+[1362.81s - 1367.41s] | SPEAKER_09   | La confrontation a fait 33 morts et 15 blessés selon les chiffres de la police
+[1367.41s - 1373.47s] | SPEAKER_09   | qui a annoncé avoir rattrapé 150 détenus en fuite et empêché des émeutes dans deux autres prisons.
+[1374.50s - 1378.44s] | SPEAKER_09   | Mardi, les rues de la capitale s'étaient déjà enflammées faisant 21 morts
+[1378.44s - 1381.96s] | SPEAKER_09   | en cause la confirmation par la plus haute juridiction du pays
+[1381.96s - 1386.72s] | SPEAKER_09   | de la victoire du parti au pouvoir Frélimo au terme d'un scrutin contesté.
+[1387.46s - 1389.74s] | SPEAKER_09   | Le principal opposant revendique la victoire.
+[1390.34s - 1393.42s] | SPEAKER_09   | Depuis l'étranger, il accuse la police d'encourager les troubles.
+[1394.00s - 1399.96s] | SPEAKER_08   | La même police qui a assassiné auparavant encourage presque les gens à attaquer, à voler.
+[1400.40s - 1403.44s] | SPEAKER_08   | Il est plus qu'évident que ce vandalisme est lié à un plan déjà élaboré,
+[1403.44s - 1408.32s] | SPEAKER_08   | qui n'a pas réussi auparavant et qui consistait à déclarer l'état d'urgence
+[1408.32s - 1409.62s] | SPEAKER_08   | ce qui n'a pas fonctionné.
+[1410.24s - 1411.90s] | SPEAKER_08   | Et maintenant, ils le font à nouveau.
+[1413.20s - 1415.90s] | SPEAKER_09   | 78 personnes ont été arrêtées à ce jour
+[1415.90s - 1419.34s] | SPEAKER_09   | et les mesures de sécurité ont été renforcées dans tout le pays,
+[1419.62s - 1421.32s] | SPEAKER_09   | a déclaré le ministère de l'Intérieur.
+[1422.36s - 1425.00s] | SPEAKER_12   | Vous regardez 64 minutes, place à la Une francophone.
+[1430.29s - 1432.57s] | SPEAKER_12   | Le Premier ministre français, François Bayrou,
+[1432.67s - 1435.27s] | SPEAKER_12   | se rendra à Mayotte dimanche et lundi prochain,
+[1435.47s - 1438.19s] | SPEAKER_12   | deux semaines après le passage dévastateur du cyclone Chido.
+[1438.65s - 1440.41s] | SPEAKER_12   | Une réunion a eu lieu ce matin à Matignon
+[1440.41s - 1442.61s] | SPEAKER_12   | pour accélérer la reconstruction de l'archipel.
+[1442.61s - 1447.09s] | SPEAKER_12   | En attendant une éventuelle loi spéciale, les sinistrés se mobilisent et s'entraident.
+[1447.13s - 1450.27s] | SPEAKER_12   | Vous allez le voir, pour nettoyer ou encore bricoler de nouveaux abris.
+[1450.65s - 1454.01s] | SPEAKER_12   | C'est un reportage de notre partenaire France 2. Il est signé Angélique Forget.
+[1455.83s - 1458.63s] | SPEAKER_09   | Une foule à l'assaut d'une prison de Maputo.
+[1459.33s - 1464.21s] | SPEAKER_09   | Ces images vérifiées par Reuters donnent un aperçu de la colère populaire qui monte dans le pays.
+[1464.21s - 1469.07s] | SPEAKER_12   | Voilà, ça ce sont les images que vous venez de voir sur l'évasion massive au Mozambique.
+[1469.11s - 1472.49s] | SPEAKER_12   | On le disait, 1500 personnes. On va essayer de prendre des nouvelles de Mayotte.
+[1472.49s - 1481.51s] | SPEAKER_12   | En tous les cas, je vous rappelle l'information, on l'a appris aujourd'hui, le chef du gouvernement français, François Bayrou, se rendra dimanche et lundi prochains, deux semaines après le passage du cyclone.
+[1482.07s - 1497.27s] | SPEAKER_12   | L'heure est évidemment à la mobilisation générale pour la reconstruction. En attendant cette éventuelle loi spéciale, il y a des sinistrés qui se mobilisent, on l'a dit, sur place pour construire des abris, hélas encore de fortune, des progrès concernant l'aide d'urgence.
+[1497.27s - 1504.07s] | SPEAKER_12   | En tous les cas, l'eau potable a été rétablie quelques heures, certes seulement par jour, mais c'est un peu le soulagement pour de nombreux Mahorais.
+[1504.81s - 1507.69s] | SPEAKER_12   | Reportage donc de notre partenaire France 2. Regardez.
+[1509.88s - 1516.36s] | SPEAKER_14   | C'est à la force des tractopelles que les débris charriés par le cyclone commencent à être déblayés.
+[1516.96s - 1522.00s] | SPEAKER_14   | La ville de Bandraboua, 21 000 habitants, en a déployé trois comme celui-ci.
+[1522.00s - 1529.28s] | SPEAKER_14   | C'est le chef des services techniques de la mairie qui coordonne cette opération de grand nettoyage.
+[1531.28s - 1535.38s] | SPEAKER_19   | Et là, vous avez les déchets organiques et là, vous avez tout le reste.
+[1535.72s - 1542.14s] | SPEAKER_19   | Vous avez des frigos, des machines, des tôles, de la charpente, des bois, tout un mélange de déchets.
+[1542.26s - 1544.80s] | SPEAKER_19   | On a tout, en fait, le vent a tout amené.
+[1545.99s - 1552.87s] | SPEAKER_14   | Quelques kilomètres plus loin, ce sont les déchets ménagers qui sont ramassés pour la première fois depuis le passage de Chido.
+[1553.73s - 1558.21s] | SPEAKER_14   | L'établissement public en charge de cette tâche n'a toujours pas repris du service.
+[1558.85s - 1561.67s] | SPEAKER_14   | Alors les agents municipaux ont été réquisitionnés.
+[1562.93s - 1567.69s] | SPEAKER_14   | La responsable des finances de la mairie participe à l'opération de bon cœur.
+[1567.69s - 1573.01s] | SPEAKER_21   | La meilleure manière de tourner la page, c'est de vivre ça, c'est de faire ça ensemble.
+[1573.01s - 1577.17s] | SPEAKER_21   | parce que c'est contribuer et participer à la reconstruction, au nettoyage.
+[1577.75s - 1582.05s] | SPEAKER_14   | Sur le bord de la route, cette vendeuse de rue observe soulager l'opération.
+[1582.65s - 1586.87s] | SPEAKER_14   | C'est une très bonne chose, je suis très contente parce que ces ordures allaient nous rendre malades.
+[1587.83s - 1590.93s] | SPEAKER_14   | Même les bidonvilles ont entamé leur renaissance.
+[1592.29s - 1597.43s] | SPEAKER_14   | Ici, le bruit incessant des marteaux témoigne de l'avancée des travaux.
+[1598.07s - 1603.11s] | SPEAKER_14   | Cette mère de six enfants espère finir dans les prochains jours la reconstruction de sa maison.
+[1603.11s - 1606.73s] | SPEAKER_18   | Si je ne fais pas ça, nous n'avons aucun endroit pour nous abriter avec les enfants.
+[1607.07s - 1608.77s] | SPEAKER_18   | C'est indispensable que je reconstruise.
+[1609.35s - 1614.47s] | SPEAKER_14   | D'après la mairie, il faudra au moins plusieurs mois pour parvenir à tout nettoyer.
+[1614.63s - 1617.87s] | SPEAKER_14   | Mayotte est encore loin d'avoir fini de penser ses plaies.
+[1618.71s - 1619.69s] | SPEAKER_12   | Une courte pause maintenant.

@@ -1,0 +1,329 @@
+INTERVALLE           | LOCUTEUR     | TEXTE
+----------------------------------------------------------------------------------------------------
+[000.00s - 005.60s] | SPEAKER_18   | C'est une boisson millénaire. Le vin est-il en pleine crise ? Va-t-il connaître une révolution ?
+[005.60s - 010.10s] | SPEAKER_18   | Avec le réchauffement climatique, certains pays pourraient ne plus pouvoir en produire de façon rentable,
+[010.16s - 015.86s] | SPEAKER_18   | alors que d'autres régions du monde pourraient se lancer dans une nouvelle activité viticole, décryptage dans le grand angle.
+[016.28s - 023.82s] | SPEAKER_18   | Au sommaire également, le documentaire choc « Russians at War », une immersion au plus près de soldats russes démoralisés et très critiques envers la guerre en Ukraine.
+[024.24s - 028.52s] | SPEAKER_18   | L'une de nos équipes a rencontré la réalisatrice Anastasia Trofimova à la Mostra de Venise.
+[028.52s - 031.62s] | SPEAKER_18   | Reportage dans la page culture. 64 minutes, c'est parti.
+[041.44s - 045.78s] | SPEAKER_18   | À la une de l'actualité, une école abritante est déplacée, bombardée par l'armée israélienne à Gaza.
+[046.02s - 047.90s] | SPEAKER_18   | Israël affirme avoir visé le Hamas.
+[048.08s - 051.28s] | SPEAKER_18   | 18 Palestiniens ont été tués, parmi eux, 6 travailleurs de l'ONU.
+[051.78s - 053.78s] | SPEAKER_18   | Totalement inacceptable selon l'Allemagne.
+[053.86s - 057.40s] | SPEAKER_18   | Le chef de la diplomatie européenne, Joseph Borrell, se dit scandalisé.
+[057.96s - 060.88s] | SPEAKER_18   | Aux États-Unis, des incendies s'aiment à nouveau la désolation.
+[060.98s - 065.30s] | SPEAKER_18   | En Californie, le gouverneur a décrété l'état d'urgence dans de nombreux comtés.
+[065.30s - 068.24s] | SPEAKER_18   | Les feux ont déjà détruit des dizaines de maisons.
+[068.90s - 075.98s] | SPEAKER_18   | Mission accomplie pour SpaceX qui entre dans l'histoire avec la toute première sortie spatiale privée réalisée par deux astronautes non professionnels.
+[076.44s - 081.20s] | SPEAKER_18   | Une aventure à haut risque retransmise en direct et visionnée par plus de 2 millions de personnes.
+[084.42s - 088.72s] | SPEAKER_18   | On commence donc avec ce nouveau bombardement meurtrier de l'armée israélienne dans la bande de Gaza.
+[088.92s - 092.96s] | SPEAKER_18   | Attention, certaines images peuvent choquer. Récit signé Antoine Delpierre.
+[092.96s - 100.23s] | SPEAKER_04   | Ce n'est pas la première fois qu'une école transformée en refuge pour déplacés est visée par des frappes israéliennes.
+[100.69s - 107.27s] | SPEAKER_04   | Mais cette dernière, ce mercredi, à Nusseirat, ajoute à l'engrenage mortifère de la guerre à Gaza l'inacceptable,
+[107.91s - 111.61s] | SPEAKER_04   | selon les mots même du secrétaire général des Nations Unies.
+[111.67s - 118.21s] | SPEAKER_04   | Plusieurs témoignages de Palestiniens sur place rapportent les ravages provoqués par les déflagrations sur les corps humains.
+[119.39s - 122.97s] | SPEAKER_10   | Il s'agit d'un sac rempli de restes humains après la frappe sur l'école.
+[123.45s - 126.21s] | SPEAKER_10   | Cela fait maintenant 340 jours que nous vivons l'enfer.
+[126.63s - 130.31s] | SPEAKER_10   | Ce qui se passe ici, maintenant à Gaza, on ne le voit même pas dans les films.
+[131.21s - 133.15s] | SPEAKER_16   | L'explosion a secoué le bâtiment.
+[133.47s - 136.99s] | SPEAKER_16   | Nous sommes sortis en courant et nous avons vu des morceaux de corps projetés partout.
+[138.19s - 140.19s] | SPEAKER_16   | Quatre de mes enfants sont toujours introuvables.
+[140.31s - 142.89s] | SPEAKER_16   | Je ne sais pas où ils sont. Je ne sais pas où sont mes filles.
+[143.83s - 147.47s] | SPEAKER_16   | Même ma femme qui dormait ici, dans ce coin, je ne sais pas où elle est.
+[147.47s - 153.89s] | SPEAKER_04   | Israël accuse régulièrement le Hamas de se cacher derrière la couverture des camps de déplacés
+[153.89s - 155.75s] | SPEAKER_04   | pour y abriter ses combattants
+[155.75s - 160.49s] | SPEAKER_04   | Et selon l'armée, son aviation a mené à Nusseirat une frappe de précision
+[160.49s - 164.39s] | SPEAKER_04   | sur des terroristes qui opéraient à l'intérieur d'un centre de commandement
+[164.39s - 168.47s] | SPEAKER_04   | Cette école transformée en refuge pouvant accueillir 12 000 personnes
+[168.47s - 171.07s] | SPEAKER_04   | était sous la responsabilité de l'UNRWA
+[171.07s - 174.11s] | SPEAKER_04   | l'agence des Nations Unies pour les réfugiés palestiniens
+[174.11s - 176.91s] | SPEAKER_04   | qui a perdu 6 de ses membres sur place
+[176.91s - 181.09s] | SPEAKER_04   | soit le plus grand nombre de morts parmi ses collaborateurs en une seule fois.
+[182.46s - 186.34s] | SPEAKER_04   | C'est à l'hôpital de Deir el-Bala tout proche qu'ont été évacués les blessés,
+[186.56s - 188.38s] | SPEAKER_04   | parmi eux des femmes et des enfants.
+[190.58s - 192.14s] | SPEAKER_12   | Il n'y a pas d'endroit sûr à Gaza.
+[192.58s - 195.08s] | SPEAKER_12   | Et qu'ont fait les enfants, les personnes âgées et les femmes
+[195.08s - 197.76s] | SPEAKER_12   | pour mériter d'être transformées en victimes et en martyrs.
+[198.14s - 200.84s] | SPEAKER_12   | Il n'y a aucun endroit sûr où les gens peuvent se réfugier.
+[202.84s - 205.40s] | SPEAKER_04   | Depuis cette frappe, les réactions se multiplient.
+[205.40s - 212.20s] | SPEAKER_04   | à l'image du chef de la diplomatie européenne, Joseph Borrell, qui s'est dit scandalisé par la mort des collaborateurs de l'ONU,
+[212.70s - 220.58s] | SPEAKER_04   | affirmant que le mépris des principes fondamentaux du droit international humanitaire ne devait pas être accepté par la communauté internationale.
+[221.70s - 229.18s] | SPEAKER_18   | Et en Ukraine, ce sont trois employés du comité international de la Croix-Rouge qui ont été tués dans un bombardement dans la région du Donbass, dans l'est du pays.
+[229.66s - 234.76s] | SPEAKER_18   | Les travailleurs humanitaires ont été atteints sur un site de distribution d'aides selon le CICR.
+[234.76s - 237.40s] | SPEAKER_18   | On ignore qui est à l'origine du bombardement.
+[237.64s - 241.06s] | SPEAKER_18   | Le président ukrainien Volodymyr Zelensky accuse la Russie.
+[241.88s - 246.10s] | SPEAKER_18   | Aux Etats-Unis, les incendies sèment à nouveau la désolation en Californie.
+[246.32s - 249.84s] | SPEAKER_18   | Les autorités locales ont déclaré l'état d'urgence dans plusieurs comtés.
+[250.46s - 255.88s] | SPEAKER_18   | Les feux ont déjà détruit des dizaines de maisons et 20 000 hectares sont partis en fumée sur les hauteurs de Los Angeles.
+[256.36s - 259.36s] | SPEAKER_18   | Les dernières images rassemblées et commentées pour nous par Mèvalo.
+[261.34s - 265.90s] | SPEAKER_12   | La forêt nationale d'Angeles, à une vingtaine de kilomètres de la cité des Anges,
+[266.26s - 267.70s] | SPEAKER_12   | se consument inexorablement.
+[269.39s - 272.47s] | SPEAKER_12   | Au sol, les pompiers tentent de contenir l'incendie
+[272.47s - 274.09s] | SPEAKER_12   | qui atteint les zones d'habitation.
+[274.89s - 277.67s] | SPEAKER_10   | Je le surveille et je m'assure qu'il ne vienne pas de ce côté.
+[278.59s - 280.69s] | SPEAKER_10   | Nous essayons de protéger ces cabanes.
+[281.97s - 284.67s] | SPEAKER_12   | Mais les flammes ont déjà fait beaucoup de dégâts ici.
+[285.35s - 289.55s] | SPEAKER_12   | Bridge Fire ne cesse de progresser et ravage tout sur son passage.
+[290.47s - 294.15s] | SPEAKER_12   | Mike, 55 ans, se charge lui-même d'étouffer la fumée
+[294.15s - 295.61s] | SPEAKER_12   | qui s'échappe encore de la terre.
+[296.31s - 301.35s] | SPEAKER_12   | Il a dû fuir en urgence sa maison, terrifié par la rapidité avec laquelle les flammes se rapprochaient.
+[302.18s - 305.52s] | SPEAKER_17   | Vers 11h hier, on a commencé à voir des flammes au-dessus de la montagne.
+[305.66s - 307.82s] | SPEAKER_17   | Alors j'ai couru chez moi et j'ai dit, le feu se rapproche.
+[308.58s - 312.20s] | SPEAKER_17   | Et vers 17h hier soir, tout le monde a été évacué et est revenu aujourd'hui.
+[313.32s - 315.06s] | SPEAKER_12   | Des dizaines de maisons ont été touchées.
+[315.64s - 317.56s] | SPEAKER_12   | La progression de Bridge Fire est fulgurante.
+[318.18s - 320.78s] | SPEAKER_12   | 19 000 hectares sont partis en fumée en 48 heures.
+[320.78s - 325.74s] | SPEAKER_20   | Dans l'histoire récente, c'est certainement l'incendie le plus dramatique en termes de progression.
+[326.04s - 332.50s] | SPEAKER_20   | Vous avez eu une faible humidité relative, des vents violents, des pentes abruptes et une période de température élevée et prolongée.
+[332.94s - 337.68s] | SPEAKER_20   | Lorsque toutes ces choses sont réunies, elles peuvent vraiment créer une croissance spectaculaire.
+[338.16s - 345.28s] | SPEAKER_12   | En tout, trois incendies dévastent les collines du sud de la Californie, provoquées par la canicule, attisées par la sécheresse et le vent.
+[345.72s - 349.13s] | SPEAKER_12   | Plus de 42 000 hectares avaient déjà brûlé mercredi après-midi.
+[349.87s - 351.75s] | SPEAKER_12   | Des milliers de personnes ont dû être évacuées.
+[352.47s - 356.43s] | SPEAKER_12   | L'état d'urgence a été décrété à Los Angeles et dans les comtés avoisinants.
+[358.55s - 361.79s] | SPEAKER_18   | Le typhon Yagi poursuit sa course dévastatrice en Asie du Sud-Est.
+[361.91s - 365.11s] | SPEAKER_18   | Regardez cette image de Chiang Rai, c'est dans le nord de la Thaïlande.
+[365.53s - 369.21s] | SPEAKER_18   | Des milliers d'habitants ont dû être évacués en urgence.
+[369.21s - 374.29s] | SPEAKER_18   | Des écoliers et des habitants notamment se sont retrouvés pris au piège par la brusque montée des eaux.
+[374.81s - 376.77s] | SPEAKER_18   | Au Vietnam, le bilan s'est encore alourdi.
+[376.77s - 382.37s] | SPEAKER_18   | Quatre jours après le passage du typhon, il s'élève désormais à 197 morts et 128 disparus.
+[382.85s - 385.45s] | SPEAKER_18   | En Birmanie, 17 personnes ont déjà perdu la vie.
+[386.37s - 390.93s] | SPEAKER_18   | Il avait dirigé le Pérou d'une main de fer pendant 10 ans, entre 1990 et 2000.
+[391.35s - 394.71s] | SPEAKER_18   | L'ancien président Alberto Fujimori est mort à l'âge de 86 ans.
+[394.79s - 396.07s] | SPEAKER_18   | Il a succombé à un cancer.
+[396.57s - 401.07s] | SPEAKER_18   | C'est en prison qu'il avait passé les dernières années de sa vie avant d'être gracié par les autorités.
+[401.55s - 403.29s] | SPEAKER_18   | Antoine Delpierre nous retrace son parcours.
+[403.29s - 412.81s] | SPEAKER_04   | Pour certains de ses partisans rassemblés ici devant la maison de sa fille à Lima, Alberto Fujimori fait l'objet d'un culte.
+[416.71s - 422.61s] | SPEAKER_04   | Héros de la paix pour cela, autocrate condamné pour crime contre l'humanité pour les autres.
+[423.19s - 427.33s] | SPEAKER_04   | L'ancien président péruvien est l'un des dirigeants les plus controversés du pays.
+[429.85s - 432.45s] | SPEAKER_03   | Aujourd'hui, nous avons perdu un grand président.
+[433.37s - 436.71s] | SPEAKER_03   | Nous avons perdu une personne que beaucoup d'entre nous considèrent comme un héros.
+[437.55s - 440.69s] | SPEAKER_03   | Une personne qui nous a sauvés du terrorisme dans les années 90.
+[441.45s - 450.05s] | SPEAKER_04   | C'est au début de cette décennie, le 10 juin 1990, qu'Alberto Fujimori crée la surprise en remportant la présidentielle.
+[450.65s - 455.81s] | SPEAKER_04   | Né en 1938 à Lima, ce fils d'immigré japonais n'a aucune expérience politique.
+[455.81s - 461.47s] | SPEAKER_04   | Le Pérou est alors en pleine crise économique et le conflit avec les guérillas d'extrême gauche s'enlise.
+[462.09s - 467.27s] | SPEAKER_04   | Soutenue par les partis de gauche, la figure de cet ingénieur agronome hors des partis séduit.
+[467.87s - 474.31s] | SPEAKER_04   | Mais à peine élu, le nouveau président met en place le Fujishok, une politique ultralibérale à base de privatisation.
+[474.31s - 479.13s] | SPEAKER_04   | Et en 1992, c'est le virage autoritaire, il dissout le Congrès.
+[480.89s - 489.31s] | SPEAKER_20   | Dissoudre, dissoudre temporairement le Congrès de la République jusqu'à l'approbation d'une nouvelle structure organisationnelle du pouvoir législatif
+[489.31s - 493.67s] | SPEAKER_20   | qui sera approuvée au moyen d'un plébiscite national.
+[494.39s - 500.57s] | SPEAKER_04   | À partir de là, Alberto Fujimori poursuit la politique de répression contre la guérilla maoïste,
+[500.77s - 503.35s] | SPEAKER_04   | notamment contre le groupe dit du Sentier Lumineux.
+[503.59s - 507.83s] | SPEAKER_04   | Ce conflit interne fera près de 70 000 morts et plus de 20 000 disparus.
+[508.23s - 511.03s] | SPEAKER_04   | Une répression soutenue par une partie des Péruviens,
+[511.41s - 516.23s] | SPEAKER_04   | notamment ceux des classes populaires reconnaissant pour ses mesures en faveur des quartiers pauvres.
+[516.23s - 519.07s] | SPEAKER_04   | Il sera réélu au mi-temps des années 90.
+[519.31s - 524.15s] | SPEAKER_04   | Deux mandats marqués par des exactions, la corruption et l'arbitraire.
+[524.43s - 533.09s] | SPEAKER_04   | Entre 1995 et 2000, plus de 300 000 femmes, souvent issues de peuples autochtones d'Amazonie et des Andes, seront stérilisées de force.
+[533.59s - 543.43s] | SPEAKER_04   | Alberto Fujimori sera par ailleurs reconnu coupable d'avoir commandité l'assassinat de 25 personnes lors de massacres par le groupe Colina, un escadron de la mort.
+[543.95s - 546.75s] | SPEAKER_04   | C'est une affaire de pot de vin qui va le faire tomber en 2000.
+[546.75s - 551.09s] | SPEAKER_04   | Il fuit au Japon, dont il a la nationalité, mais se fait arrêter au Chili.
+[553.13s - 557.97s] | SPEAKER_04   | Il est condamné en 2009 à 25 ans de prison pour crimes contre l'humanité et corruption.
+[558.71s - 562.37s] | SPEAKER_04   | Tandis que sa fille Keiko tente depuis de suivre ses pas en politique,
+[562.71s - 569.01s] | SPEAKER_04   | Alberto Fujimori, malade, avait bénéficié fin 2017 d'une grâce présidentielle contestée.
+[570.59s - 572.09s] | SPEAKER_18   | C'est une décision plutôt rare.
+[572.09s - 577.55s] | SPEAKER_18   | En Australie, le gouvernement a décidé de retirer les décorations d'officiers accusés de crimes de guerre.
+[577.99s - 580.75s] | SPEAKER_18   | Ils auraient commis des exactions sur des civils et des prisonniers.
+[580.89s - 584.31s] | SPEAKER_18   | Les faits remontent à la guerre d'Afghanistan entre 2005 et 2016.
+[584.77s - 585.93s] | SPEAKER_18   | Le récit de Sophie Goldstein.
+[587.17s - 592.41s] | SPEAKER_00   | La chute d'un héros de guerre, ancien membre du corps d'élite des forces spéciales en Afghanistan.
+[593.13s - 599.11s] | SPEAKER_00   | Trois titres de la presse australienne marquaient ainsi leur victoire judiciaire contre Ben Robert Smith,
+[599.45s - 601.21s] | SPEAKER_00   | qui les poursuivait pour diffamation.
+[601.87s - 605.67s] | SPEAKER_00   | Derrière le soldat, l'un des plus décorés du pays pour sa bravoure,
+[605.99s - 607.41s] | SPEAKER_00   | notamment de la croix de Victoria,
+[607.97s - 610.11s] | SPEAKER_00   | se cachait un criminel, l'écrivait-il.
+[610.51s - 615.53s] | SPEAKER_00   | Entre autres faits de guerre, un coup de pied à la poitrine d'un civil afghan désarmé du haut d'une falaise,
+[615.95s - 618.23s] | SPEAKER_00   | suivi de l'ordre de l'abattre à ses subordonnés.
+[618.81s - 623.19s] | SPEAKER_00   | Allégation avérée pour l'essentiel, retenait alors la justice australienne.
+[623.65s - 625.57s] | SPEAKER_00   | 40 témoins ont comparu.
+[625.57s - 628.49s] | SPEAKER_00   | Mais au pénal jusqu'ici, aucune condamnation.
+[628.49s - 633.39s] | SPEAKER_00   | Fait-il partie des vétérans d'Afghanistan dans le giron des autorités ?
+[633.39s - 636.37s] | SPEAKER_00   | Quatre ans après la publication du rapport d'enquête Brereton,
+[636.93s - 640.05s] | SPEAKER_00   | le ministre de la Défense n'en dit rien, mais annonce des mesures.
+[640.17s - 642.89s] | SPEAKER_05   | Les allégations qui font l'objet du rapport Brereton
+[642.89s - 646.97s] | SPEAKER_05   | sont sans doute les plus graves allégations de crimes de guerre australiens de notre histoire.
+[648.03s - 651.49s] | SPEAKER_05   | 23 incidents impliquant 25 forces spéciales australiennes
+[651.49s - 653.61s] | SPEAKER_05   | ont été identifiés parmi les plus troublants.
+[654.17s - 657.39s] | SPEAKER_05   | 39 personnes auraient été tuées par ou avec la participation
+[657.39s - 661.03s] | SPEAKER_05   | des forces de défense australiennes, et deux personnes auraient été maltraitées.
+[662.11s - 664.21s] | SPEAKER_05   | Cela restera un sujet de honte nationale.
+[665.31s - 670.35s] | SPEAKER_00   | Le ministre de la Défense précise ne rien pouvoir dire de plus sur les enquêtes en cours.
+[670.87s - 675.01s] | SPEAKER_00   | Aucun nom donné donc, il n'écarte pas cependant des suites judiciaires.
+[676.23s - 679.41s] | SPEAKER_05   | L'Australie est un pays qui s'oblige à rendre des comptes.
+[679.41s - 684.09s] | SPEAKER_05   | Toute poursuite des crimes de guerre australiens se fera en Australie, par des tribunaux australiens.
+[684.09s - 688.79s] | SPEAKER_00   | Le rapport Brereton recommande le renvoi d'une vingtaine de militaires devant la justice.
+[689.61s - 693.59s] | SPEAKER_00   | Dans la quête de vérité sur les crimes allégués des forces australiennes en Afghanistan,
+[694.19s - 697.25s] | SPEAKER_00   | 11 ans de présence au sein de l'ISAF, la force de l'OTAN,
+[697.81s - 700.75s] | SPEAKER_00   | rien n'aurait été possible sans le rôle décisif des médias,
+[701.15s - 705.47s] | SPEAKER_00   | notamment la chaîne publique ABC, et encore moins sans les lanceurs d'alerte.
+[706.21s - 711.93s] | SPEAKER_00   | Le devoir de parler pour David McBride, ancien major et ancien avocat de l'armée australienne.
+[711.93s - 719.73s] | SPEAKER_00   | Il a plaidé coupable. La justice l'a condamné à 5 ans de prison pour vol et divulgation de dossiers secrets défense.
+[720.89s - 725.39s] | SPEAKER_18   | Le pape François est à Singapour, première place financière du continent asiatique.
+[725.79s - 731.41s] | SPEAKER_18   | Le chef de l'église catholique a loué l'esprit d'entreprise qui anime la cité-État,
+[731.51s - 735.23s] | SPEAKER_18   | tout en demandant que la justice sociale ne soit pas laissée de côté.
+[735.55s - 741.05s] | SPEAKER_18   | Singapour, dernière étape de cette tournée marathon du pape en Asie, du Sud-Est et en Océanie.
+[743.02s - 747.42s] | SPEAKER_18   | Partons à présent en Égypte, où plusieurs marques accusées de soutenir Israël sont boycottées,
+[747.48s - 748.68s] | SPEAKER_18   | en particulier par les jeunes.
+[748.84s - 752.26s] | SPEAKER_18   | Parmi les grandes enseignes concernées, Coca-Cola ou encore Pepsi.
+[752.84s - 756.52s] | SPEAKER_18   | De nombreux Égyptiens préfèrent se tourner vers des sodas produits localement.
+[756.60s - 758.00s] | SPEAKER_18   | Les précisions d'Alexandre Malesso.
+[759.62s - 764.90s] | SPEAKER_09   | Depuis le 7 octobre et le début de la guerre à Gaza, c'est devenu une habitude pour Mohamed Ahmed.
+[765.48s - 769.70s] | SPEAKER_09   | Terminé le Coca-Cola, il opte désormais pour le Vécolla, un soda égyptien.
+[769.70s - 779.68s] | SPEAKER_11   | « Les produits égyptiens sont bons, mais le problème, c'est que les produits importés coûtent 10 livres égyptiennes, alors que les produits égyptiens en coûtent 15 ou 18.
+[781.08s - 788.74s] | SPEAKER_11   | Nous essayons de soutenir notre industrie locale. Si les produits sont bons, tout le monde utilisera les produits égyptiens. »
+[788.74s - 793.86s] | SPEAKER_09   | Comme lui, des millions de personnes en Égypte et dans le monde boycottent les sodas de Coca-Cola ou de PepsiCo.
+[794.42s - 798.80s] | SPEAKER_09   | Les pro-palestiniens les accusent, comme d'autres grandes marques, de soutenir l'État d'Israël.
+[799.50s - 803.16s] | SPEAKER_09   | Résultat, depuis quelques mois, les ventes de Coca-Cola en Égypte s'effondrent.
+[803.56s - 808.06s] | SPEAKER_09   | Celles de PepsiCo, très populaires dans le pays, subissent aussi les conséquences du boycott.
+[808.72s - 812.02s] | SPEAKER_09   | Leurs concurrents locaux, eux, comme V7, voient déjà les effets.
+[813.58s - 818.40s] | SPEAKER_08   | Si nous comparons les ratios entre les six premiers mois de l'année dernière et les six premiers mois de cette année,
+[818.84s - 822.40s] | SPEAKER_08   | nous avons connu une croissance sur le marché local d'environ 40%
+[822.40s - 827.06s] | SPEAKER_08   | et sur le marché d'exportation de 300 à 350% grâce à Dieu.
+[828.80s - 835.68s] | SPEAKER_09   | Un phénomène constaté dans de nombreux pays du monde entier, qui devrait avoir des effets à long terme selon ce chef d'entreprise.
+[836.18s - 841.54s] | SPEAKER_19   | Ce boycott est le fait de jeunes qui ont des convictions très très fortes.
+[843.00s - 846.30s] | SPEAKER_19   | A mon avis, ils n'abandonneront pas ces croyances très facilement.
+[847.94s - 855.68s] | SPEAKER_19   | Deuxième raison, c'est habituel. Une fois que les gens changent, il leur est parfois très difficile de revenir à leurs anciennes habitudes.
+[855.68s - 863.52s] | SPEAKER_09   | Contacté, PepsiCo affirme n'être affilié à aucun gouvernement ni à aucune armée en lien avec le conflit
+[863.52s - 870.00s] | SPEAKER_09   | Coca-Cola dément tout financement à une opération militaire, que ce soit en Israël ou dans un autre pays
+[870.00s - 874.70s] | SPEAKER_18   | C'est un pays très aride de la péninsule arabique
+[874.70s - 877.78s] | SPEAKER_18   | Mais aujourd'hui, le Yémen est frappé par des pluies diluviennes
+[877.78s - 880.80s] | SPEAKER_18   | Et il se retrouve démuni face à des inondations destructrices
+[880.80s - 885.24s] | SPEAKER_18   | De nombreuses familles ont tout perdu, image commentée par Jules Lalanne-Larieux
+[886.65s - 888.71s] | SPEAKER_10   | Cette nuit-là restera gravée.
+[889.39s - 891.91s] | SPEAKER_10   | Dans cette région montagneuse à l'ouest du Yémen,
+[892.33s - 895.01s] | SPEAKER_10   | une partie du village s'en est allée il y a quelques jours,
+[895.47s - 897.95s] | SPEAKER_10   | emportée dans la nuit par des crues exceptionnelles.
+[898.94s - 901.68s] | SPEAKER_10   | Au petit matin, près de 40 corps sont retrouvés,
+[902.04s - 903.88s] | SPEAKER_10   | dont celui d'Ibrahim et de ses enfants.
+[904.52s - 905.30s] | SPEAKER_10   | Son père témoigne.
+[906.08s - 909.80s] | SPEAKER_05   | Le toit de la maison s'est effondré et les inondations ont emporté une partie.
+[910.32s - 913.94s] | SPEAKER_05   | Ma femme et moi sommes restés à l'abri et avons entendu les glissements de terrain et les fortes pluies.
+[914.46s - 917.82s] | SPEAKER_05   | Peu de temps après, ma femme a remarqué que la maison d'Ibrahim avait disparu.
+[918.16s - 922.56s] | SPEAKER_05   | Elle a crié de stupeur, affirmant qu'Ibrahim et ses enfants avaient été emportés par les inondations.
+[923.18s - 925.26s] | SPEAKER_10   | Si les pluies saisonnières sont courantes au Yémen,
+[925.70s - 928.40s] | SPEAKER_10   | leurs fréquences et leur intensité cette année ne le sont pas.
+[929.12s - 931.18s] | SPEAKER_10   | Mohamed Sared Hamid est météorologue.
+[931.60s - 935.58s] | SPEAKER_10   | Il ne peut que constater l'intensification du phénomène et ses impacts.
+[935.82s - 940.64s] | SPEAKER_16   | De mai 2015 à 2024, le Yémen a connu environ 9 ouragans,
+[941.10s - 943.22s] | SPEAKER_16   | un phénomène jusqu'alors inconnu dans le pays.
+[943.22s - 947.88s] | SPEAKER_16   | Au Yémen, le changement climatique a entraîné une augmentation des fortes précipitations,
+[948.12s - 953.38s] | SPEAKER_16   | une modification des saisons agricoles et des changements dans le mode de vie des organismes vivants.
+[954.36s - 958.46s] | SPEAKER_10   | Cette combinaison d'épisodes plus extrêmes et d'un pays déstabilisé par la guerre
+[958.46s - 962.02s] | SPEAKER_10   | a rendu le Yémen particulièrement vulnérable face aux précipitations.
+[962.66s - 968.64s] | SPEAKER_10   | Pourtant, le pays le plus pauvre de la péninsule arabique se dit aujourd'hui prêt à affronter de nouvelles catastrophes.
+[968.64s - 975.06s] | SPEAKER_11   | « Le changement climatique est un défi de taille qui exige des capacités et une préparation considérable.
+[975.74s - 980.22s] | SPEAKER_11   | En créant une salle d'alerte rapide au sein de l'autorité de défense civile de la capitale,
+[980.90s - 986.20s] | SPEAKER_06   | nous avons accompli des progrès considérables dans la préparation au changement climatique. »
+[986.20s - 991.36s] | SPEAKER_10   | Depuis le début de l'année, plus de 560 milliers ménites ont été affectés par les intempéries.
+[993.19s - 995.69s] | SPEAKER_18   | Vous regardez 64 minutes, place à la Une francophone.
+[995.69s - 1006.14s] | SPEAKER_18   | – Quatre mois après les émeutes en Nouvelle-Calédonie contre le projet de réforme du code électoral,
+[1006.28s - 1011.96s] | SPEAKER_18   | le militant indépendantiste cana Christian Théin a reçu la visite du député LFI Bastien Lachaud
+[1011.96s - 1014.06s] | SPEAKER_18   | dans sa cellule d'isolement à la prison de Mulhouse.
+[1014.46s - 1019.96s] | SPEAKER_18   | C'est le tout premier parlementaire français à venir voir le responsable de la cellule de coordination des actions de terrain
+[1019.96s - 1024.26s] | SPEAKER_18   | depuis sa nomination à la tête du mouvement indépendantiste, le FLNKS.
+[1024.68s - 1029.64s] | SPEAKER_18   | Voyez ce reportage de notre partenaire, la première, il est signé Hugo Laridon et Célim Oumédour.
+[1030.64s - 1037.64s] | SPEAKER_02   | Sans prévenir et après avoir usé de son droit de visite, le député Bastien Lachaud peut pénétrer dans le centre pénitentiaire de Mulhouse.
+[1038.02s - 1041.52s] | SPEAKER_02   | L'élu insoumis vient contrôler les conditions de détention de Christian Théin.
+[1041.90s - 1046.34s] | SPEAKER_02   | Le leader indépendantiste canaque est incarcéré ici depuis le 23 juin dernier.
+[1047.23s - 1051.07s] | SPEAKER_15   | Tout au début, c'était difficile, la déportation depuis le maire.
+[1051.33s - 1054.27s] | SPEAKER_15   | Parce que, d'une seule fois, j'ai mis mon pied en métropole.
+[1054.27s - 1062.90s] | SPEAKER_15   | Puis c'est vrai qu'en arrivant ici à Milou, j'ai trouvé quand même un cadre avec du personnel qui est super sympa, même si je suis en isolement.
+[1063.50s - 1071.44s] | SPEAKER_02   | Christian Théin, leader de la CCAT, la cellule de coordination des actions de terrain, est soupçonné d'avoir commandité les émeutes en Nouvelle-Calédonie.
+[1071.88s - 1080.36s] | SPEAKER_02   | Il y a deux semaines, c'est dans cette cellule qu'il a suivi à distance son élection comme président du FLNKS, le rassemblement des partis indépendantistes kanaks.
+[1080.36s - 1093.36s] | SPEAKER_02   | Avec la nomination de Michel Barnier comme Premier ministre, Christian Théun et ses soutiens espèrent des avancées rapides.
+[1093.36s - 1099.62s] | SPEAKER_15   | Nous en attendons le nouveau gouvernement. Il va y avoir une évolution positive sur le dossier canadien.
+[1100.08s - 1108.24s] | SPEAKER_13   | Christian Théun doit être libéré, retourné en Kanaki-Nouvelle-Calédonie et revenir à la table des négociations avec l'ensemble des partis pour aboutir à un accord global de paix.
+[1108.96s - 1114.66s] | SPEAKER_02   | Comme Christian Théin, quatre hommes sont incarcérés et deux femmes placées sous contrôle judiciaire dans l'Hexagone.
+[1115.02s - 1116.80s] | SPEAKER_02   | Tous sont militants de la CCAT.
+[1117.36s - 1121.56s] | SPEAKER_02   | Ce jeudi, le parquet général de Nouméa a rejeté la demande de dépaysement de leur dossier.
+[1122.00s - 1123.98s] | SPEAKER_02   | L'instruction se fera donc en Nouvelle-Calédonie.
+[1126.29s - 1133.33s] | SPEAKER_18   | SpaceX est entré dans l'histoire aujourd'hui avec la toute première sortie spatiale privée réalisée par deux astronautes non professionnels.
+[1133.33s - 1138.07s] | SPEAKER_18   | Une aventure très risquée retransmise en direct et visionnée par plus de 2 millions de personnes.
+[1138.07s - 1139.89s] | SPEAKER_18   | Le récit de Florent Krebseg.
+[1141.34s - 1154.96s] | SPEAKER_16   | La toute première mission de ce vol est de s'aventurer à une distance jamais atteinte par un équipage depuis les missions lunaires Apollo, à 1400 km de la Terre.
+[1156.83s - 1162.59s] | SPEAKER_16   | À bord de Polaris Down, un pilote, un milliardaire et deux employés de la firme SpaceX.
+[1162.59s - 1175.17s] | SPEAKER_16   | Mais une fois en orbite, ce qui est attendu, c'est l'ouverture de l'écoutille de la capsule Dragon, sous les applaudissements de la salle de contrôle en Californie.
+[1177.51s - 1187.07s] | SPEAKER_16   | Jared Isaacman peut observer la vue imprenable sur le Soleil, une image prise en direct depuis la visière de son scaphandre.
+[1187.07s - 1194.89s] | SPEAKER_16   | Il gravit les marches du module qui le sépare du vide spatial à plus de 25 000 km heure.
+[1196.14s - 1200.62s] | SPEAKER_16   | Il devient une ombre face à la Terre située à 700 km.
+[1201.70s - 1205.28s] | SPEAKER_16   | Il effectue des gestes avec son bras pour tester la mobilité de la nouvelle combinaison,
+[1206.24s - 1209.76s] | SPEAKER_16   | mais également le taux d'humidité et la température ressentie.
+[1210.50s - 1214.40s] | SPEAKER_16   | Le passager milliardaire collabore depuis plusieurs années avec l'entreprise d'Elon Musk
+[1214.40s - 1219.80s] | SPEAKER_16   | et financent en partie ce voyage et cette sortie dont le coût n'a pas été révélé.
+[1220.48s - 1223.54s] | SPEAKER_14   | La société privée continue à développer ses capacités,
+[1223.90s - 1225.72s] | SPEAKER_14   | à faire toujours plus de choses dans l'espace,
+[1226.50s - 1231.16s] | SPEAKER_14   | peut-être à un jour mener des missions privées comme ça,
+[1231.36s - 1233.40s] | SPEAKER_14   | dans un futur sans doute un peu lointain encore,
+[1233.56s - 1237.64s] | SPEAKER_14   | mais sur la Lune, voire ailleurs dans l'espace.
+[1237.96s - 1241.68s] | SPEAKER_14   | D'un point de vue de la sécurité des astronautes, ça a bien marché.
+[1241.68s - 1248.29s] | SPEAKER_14   | On n'a pas eu de choses rocambolesques comme quand Léonov est sorti dans l'espace en 1965
+[1248.29s - 1253.49s] | SPEAKER_14   | où son scaphandre a gonflé justement au soleil et où il n'arrivait plus à rentrer,
+[1253.77s - 1254.91s] | SPEAKER_14   | où il fallait qu'il dépressurise.
+[1255.05s - 1257.11s] | SPEAKER_14   | Enfin, c'était quand même assez dangereux et assez épique.
+[1257.69s - 1259.99s] | SPEAKER_14   | Là, tout a l'air d'avoir bien marché.
+[1260.96s - 1265.26s] | SPEAKER_16   | La deuxième sortie dans l'espace a été effectuée par un autre civil, Sarah Gillis,
+[1266.28s - 1269.08s] | SPEAKER_16   | ingénieur en chef des opérations spatiales de SpaceX.
+[1269.08s - 1272.80s] | SPEAKER_16   | Le retour sur terre de l'équipage est prévu en principe pour samedi.
+[1273.42s - 1277.14s] | SPEAKER_16   | Il aura d'ici là une trentaine d'opérations scientifiques à réaliser.
+[1279.28s - 1288.02s] | SPEAKER_18   | Restauré, nettoyé et flambe en oeuvre, les huit cloches du Beffroi Nord de Notre-Dame de Paris ont été bénites avant d'être raccrochées plus de cinq ans après l'incendie dévastateur.
+[1288.54s - 1293.54s] | SPEAKER_18   | Elles sonneront à nouveau le 8 décembre prochain, jour de la réouverture de la cathédrale.
+[1293.70s - 1295.52s] | SPEAKER_18   | C'est dans un peu moins de trois mois.
+[1296.06s - 1297.16s] | SPEAKER_18   | Voilà pour cette première partie.
+[1297.28s - 1299.54s] | SPEAKER_18   | À suivre dans la deuxième partie de 64 minutes,
+[1299.64s - 1303.82s] | SPEAKER_18   | le grand angle consacré ce soir à une boisson liturgique et millénaire.
+[1303.94s - 1305.96s] | SPEAKER_18   | Le vin est-il en crise ?
+[1305.96s - 1309.06s] | SPEAKER_18   | Va-t-il connaître une révolution avec le réchauffement de la planète ?
+[1309.06s - 1311.78s] | SPEAKER_18   | Certains pays risquent de ne plus pouvoir en produire de façon rentable,
+[1311.84s - 1316.28s] | SPEAKER_18   | alors que d'autres régions du monde pourraient se lancer dans une nouvelle activité viticole,
+[1316.34s - 1319.46s] | SPEAKER_18   | décryptage, avec l'un des meilleurs connaisseurs du sujet.
+[1319.46s - 1322.82s] | SPEAKER_18   | Mais avant, l'actualité économique avec Démet Korkmaz.
+[1322.92s - 1324.82s] | SPEAKER_18   | On se retrouve donc dans quelques instants.
+[1325.52s - 1340.92s] | SPEAKER_01   | Le journal de l'éco, c'est sur TV5Monde. Bienvenue à tous.
+[1341.42s - 1344.80s] | SPEAKER_01   | Dans le domaine des énergies, il y a un nouveau gazoduc qui est en train de voir le jour.
+[1344.94s - 1350.88s] | SPEAKER_01   | En Afghanistan, les talibans lancent en grande pompe le début des travaux après l'achèvement de la partie turquemaine.
+[1351.40s - 1356.48s] | SPEAKER_01   | Ce nouveau champ gazier permettra d'acheminer 33 milliards de mètres cubes de gaz naturel par an.
+[1356.84s - 1361.62s] | SPEAKER_01   | Son potentiel est énorme. Le site renfermerait la première réserve au monde.
+[1361.62s - 1363.78s] | SPEAKER_01   | Le gazoduc s'appelle TAPI.
+[1363.96s - 1367.46s] | SPEAKER_01   | Cet acronyme reprend la première lettre de chaque pays engagé dans ce projet.
+[1367.88s - 1373.60s] | SPEAKER_01   | Il va parcourir 1800 kilomètres de son point zéro à Kalkinich, au Turkménistan, jusqu'en Inde.
+[1373.70s - 1377.62s] | SPEAKER_01   | Il aura au préalable traversé les villes afghanes de Herat et Kandahar
+[1377.62s - 1381.82s] | SPEAKER_01   | avant d'arriver à Quetta, au Pakistan, pour finir sa course à Fazilka, en Inde.
+[1382.32s - 1385.72s] | SPEAKER_01   | Le gros du gaz turkmène sera destiné à l'Inde et au Pakistan.
+[1385.86s - 1390.54s] | SPEAKER_01   | Ils recevront chacun 42% des livraisons, 16% pour l'Afghanistan.
+[1390.54s - 1395.66s] | SPEAKER_01   | Dans un pays miné par la pauvreté et le chômage, les talibans estiment créer 12 000 emplois.
+[1396.06s - 1399.90s] | SPEAKER_01   | Kaboul va aussi percevoir des droits de transit, quelques 500 millions de dollars par an.
+[1400.40s - 1404.72s] | SPEAKER_01   | Enfin, en termes diplomatiques, l'Afghanistan espère aussi jouer un rôle régional plus important.
+[1405.93s - 1412.89s] | SPEAKER_01   | Les 32 000 salariés de Boeing doivent se prononcer ce jeudi sur la proposition de la direction d'augmenter les salaires de 25 %.
+[1412.89s - 1416.25s] | SPEAKER_01   | Mais il n'est pas dit que le constructeur échappe à la grève pour autant.
+[1416.25s - 1420.47s] | SPEAKER_01   | D'après le président du principal syndicat, le non risque de l'emporter.
+[1420.47s - 1423.49s] | SPEAKER_01   | Le personnel réclame une augmentation de 40%.
+[1423.49s - 1428.85s] | SPEAKER_01   | Et si tel était le cas, alors l'usine située sur la côte ouest serait à l'arrêt dès vendredi.
+[1429.49s - 1432.33s] | SPEAKER_01   | Le système de santé britannique est au bord de l'effondrement.
+[1432.55s - 1436.43s] | SPEAKER_01   | C'est ce qu'il ressort d'un rapport commandé par le nouveau gouvernement travailliste.
+[1436.77s - 1444.47s] | SPEAKER_01   | D'après cette étude qui vient d'être rendue publique, les délais d'attente aux urgences seraient responsables de la mort de 14 000 personnes chaque année.
+[1444.47s - 1452.17s] | SPEAKER_01   | Le Premier ministre Keir Starmer impute cette faillite au précédent gouvernement conservateur et promet une réforme en profondeur.
+[1453.25s - 1459.09s] | SPEAKER_07   | Plus de 100 000 nourrissons ont attendu plus de 6 heures l'année dernière.
+[1459.45s - 1464.27s] | SPEAKER_07   | Et près d'un patient sur 10 attend désormais 12 heures, voire plus.
+[1465.19s - 1471.29s] | SPEAKER_07   | Ce n'est pas seulement une source de peur et d'anxiété. Cela conduit à des milliers de décès évitables.
+[1471.29s - 1478.81s] | SPEAKER_01   | après les jo voici les olympiades des métiers cette année les world skills se déroule à lyon
+[1478.81s - 1484.11s] | SPEAKER_01   | 1400 jeunes de moins de 23 ans s'affrontent dans des disciplines aussi diverses que la coiffure la
+[1484.11s - 1488.65s] | SPEAKER_01   | taille de pierre ou la pâtisserie c'est une compétition internationale 70 pays sont
+[1488.65s - 1493.91s] | SPEAKER_01   | représentés l'objectif est de valoriser les métiers de l'artisanat et de susciter des
+[1493.91s - 1500.10s] | SPEAKER_01   | vocations adrien nicolas médaillé d'argent 2023 fait un retour d'expérience ces compétitions
+[1500.10s - 1502.14s] | SPEAKER_06   | sert déjà à faire connaître les métiers
+[1502.14s - 1503.50s] | SPEAKER_06   | de l'artisanat
+[1503.50s - 1505.22s] | SPEAKER_06   | qui sont méconnus.
+[1505.38s - 1508.20s] | SPEAKER_06   | En taille de pierre, on a vraiment du mal à recruter,
+[1508.32s - 1509.92s] | SPEAKER_06   | à trouver des jeunes qui sont attractifs.
+[1510.56s - 1512.62s] | SPEAKER_06   | Et après, en tant que
+[1512.62s - 1513.80s] | SPEAKER_06   | compétiteur,
+[1514.44s - 1516.42s] | SPEAKER_06   | je vois que la compétition, ça m'a aidé
+[1516.42s - 1518.72s] | SPEAKER_06   | à mûrir, à gagner de l'expérience.
+[1519.10s - 1520.14s] | SPEAKER_06   | Deux ans de compétition,
+[1520.26s - 1522.28s] | SPEAKER_06   | ça m'a fait économiser cinq années d'entreprise
+[1522.28s - 1524.48s] | SPEAKER_06   | même en
+[1524.48s - 1526.12s] | SPEAKER_06   | gestion de temps, en gestion
+[1526.12s - 1527.70s] | SPEAKER_06   | de faire une pièce.
+[1528.45s - 1531.55s] | SPEAKER_01   | Une compétition qui s'achèvera ce dimanche 15 septembre.
+[1532.03s - 1534.65s] | SPEAKER_01   | 200 000 visiteurs sont attendus d'ici là.
+[1534.87s - 1536.19s] | SPEAKER_01   | Voilà, c'est la fin de ce journal de l'écho.
+[1536.33s - 1537.65s] | SPEAKER_01   | Merci de votre fidélité.

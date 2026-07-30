@@ -1,0 +1,310 @@
+INTERVALLE           | LOCUTEUR     | TEXTE
+----------------------------------------------------------------------------------------------------
+[006.61s - 010.37s] | SPEAKER_12   | Soyez les bienvenus dans 64 minutes. Merci d'avoir choisi TV5 Monde.
+[010.37s - 015.09s] | SPEAKER_12   | À la une de l'actualité, l'allocution d'Ali Khamenei après six jours de guerre entre Israël et l'Iran.
+[015.57s - 020.75s] | SPEAKER_12   | La nation iranienne ne se rendra jamais sous la pression, a déclaré le guide suprême de la République islamique.
+[021.15s - 026.11s] | SPEAKER_12   | Il met en garde contre des dommages irréparables, je cite, en cas d'intervention militaire américaine.
+[026.53s - 029.43s] | SPEAKER_12   | Un conflit qui détourne le regard de la situation à Gaza.
+[029.87s - 035.09s] | SPEAKER_12   | La conférence de l'ONU durant laquelle Emmanuel Macron devait reconnaître l'état palestinien a été reportée.
+[035.09s - 042.61s] | SPEAKER_12   | A ce jour, 148 des 193 pays membres de l'Organisation des Nations Unies reconnaissent officiellement l'État de Palestine.
+[042.95s - 045.89s] | SPEAKER_12   | On en parle dans quelques instants et dans le grand angle.
+[046.45s - 049.23s] | SPEAKER_12   | Au Brésil, l'assidération des autochtones et des écologistes.
+[049.39s - 055.09s] | SPEAKER_12   | L'État fédéral a octroyé la concession de champs pétroliers proches de l'embouchure du fleuve Amazon à quatre multinationales.
+[056.05s - 062.89s] | SPEAKER_12   | Une décision qui tombe alors que le pays sud-américain, présidé par Lula, s'apprête à accueillir la conférence de l'ONU sur le changement climatique.
+[063.60s - 068.64s] | SPEAKER_12   | À suivre dans la chronique culture de Pascal Bourgault, le musée d'art et d'histoire de Genève en Suisse
+[068.64s - 076.34s] | SPEAKER_12   | qui est devenu le musée refuge d'une collection archéologique de près de 530 œuvres palestiniennes sauvées des décombres de Gaza.
+[078.82s - 081.70s] | SPEAKER_12   | Il est le pilier, la clé de voûte du pouvoir iranien.
+[081.86s - 084.50s] | SPEAKER_12   | Le guide suprême Ali Khamenei est sorti de son silence.
+[084.68s - 089.28s] | SPEAKER_12   | Il a pris la parole alors que Téhéran est toujours visé ce soir par des raids israéliens.
+[089.64s - 093.16s] | SPEAKER_12   | Les dernières informations rassemblées pour nous par Florent Krebsaig et Antoine Delpierre.
+[093.16s - 097.83s] | SPEAKER_17   | En plein cœur de Téhéran, cet immeuble a été frappé.
+[098.49s - 105.35s] | SPEAKER_17   | Au moins cinq panaches de fumée noire étaient visibles dans les quartiers est et sud-est de la capitale iranienne cet après-midi.
+[106.17s - 112.47s] | SPEAKER_17   | Israël, qui affirme avoir détruit le QG de la sécurité intérieure, ne compte pas baisser la pression sur le régime des Mollahs.
+[113.05s - 120.79s] | SPEAKER_17   | Le chef suprême, lui, ne compte pas répondre favorablement à l'injonction américaine d'une capitulation sans condition.
+[121.77s - 125.71s] | SPEAKER_05   | Cette nation ne se rendra jamais à l'imposition de qui que ce soit.
+[125.99s - 129.49s] | SPEAKER_05   | La nation iranienne n'est pas une nation que l'on peut contraindre à se rendre.
+[131.03s - 136.25s] | SPEAKER_05   | Si les États-Unis interviennent sur ce terrain, en particulier par le biais d'une intervention militaire,
+[136.51s - 139.87s] | SPEAKER_05   | les dommages qu'ils subiront seront sans aucun doute irréparables.
+[140.92s - 145.22s] | SPEAKER_17   | D'éventuels dommages que les États-Unis, semble-t-il, tentent déjà de prévenir.
+[145.22s - 150.22s] | SPEAKER_17   | L'ambassade américaine à Jérusalem a fermé ses portes au public au moins jusqu'à vendredi.
+[150.98s - 157.84s] | SPEAKER_16   | Nous sommes probablement à quelques heures d'une escalade majeure, plutôt que d'une désescalade.
+[158.38s - 161.74s] | SPEAKER_16   | Donald Trump appelle à la reddition. Je pense qu'il se trompe.
+[162.16s - 165.56s] | SPEAKER_16   | Il suggère que les Iraniens pensent la reddition comme quelque chose d'envisageable.
+[166.94s - 173.34s] | SPEAKER_16   | Leur évaluation de leurs forces et de leurs faiblesses est probablement très différente de la perception qui prévaut en Israël et aux Etats-Unis.
+[173.80s - 179.79s] | SPEAKER_17   | Ces images satellites permettent d'observer les dégâts infligés ces dernières heures à l'Iran par Israël.
+[179.79s - 184.09s] | SPEAKER_17   | Comme ici, sur la base de missiles de Tabriz, au nord-ouest du pays.
+[184.61s - 191.39s] | SPEAKER_17   | L'armée israélienne ne dispose pas des moyens suffisants pour détruire les installations souterraines d'enrichissement d'uranium.
+[191.81s - 199.95s] | SPEAKER_17   | Seuls les États-Unis possèdent les avions et les bombes, bombes assez puissantes, pour toucher ces sites profondément enfouis sous le sol.
+[202.34s - 206.32s] | SPEAKER_12   | Et ce soir donc, des nouvelles explosions entendues dans le ciel de Téhéran.
+[206.32s - 212.58s] | SPEAKER_12   | Quelle est la situation, la correspondance dans la capitale iranienne de notre correspondance, Yavosh Ghazi ?
+[212.58s - 217.52s] | SPEAKER_01   | Depuis le début de l'après-midi, il y a eu de nombreuses frappes dans le centre et le nord de Téhéran.
+[218.12s - 220.00s] | SPEAKER_01   | De nombreuses détonations ont été entendues.
+[220.22s - 222.76s] | SPEAKER_01   | Certaines étaient particulièrement fortes.
+[222.90s - 231.32s] | SPEAKER_01   | Par exemple, dans le nord-est de Téhéran, plusieurs bases militaires ont été frappées durement.
+[231.32s - 236.52s] | SPEAKER_01   | Le quartier des services de renseignement de la police a également été touché.
+[236.98s - 244.56s] | SPEAKER_01   | On a vu des colonnes de fumée dans cette partie de la ville qui s'étend sur 45 km.
+[245.86s - 253.72s] | SPEAKER_01   | Les frappes ont été particulièrement dures, peut-être même les plus dures depuis le début de l'opération israélienne contre cette partie de la ville.
+[254.58s - 257.66s] | SPEAKER_01   | Ces frappes ont duré pendant à peu près une heure.
+[257.66s - 267.18s] | SPEAKER_01   | Par exemple, dans le nord-est de Téhéran, pendant quelques minutes, il y a eu une cinquantaine de frappes qui se sont suivies,
+[267.38s - 270.10s] | SPEAKER_01   | donc des frappes particulièrement lourdes.
+[270.30s - 276.00s] | SPEAKER_01   | Là, il y a des bases militaires qui ont été touchées dans le quartier de Nobonyad et Osgol.
+[276.48s - 281.04s] | SPEAKER_01   | Donc une frappe sans précédent depuis le début des frappes israéliennes.
+[282.62s - 287.94s] | SPEAKER_12   | Téhéran, une ville peuplée de 9 millions d'habitants où la vie tourne au ralenti depuis le début de cette guerre.
+[287.94s - 290.80s] | SPEAKER_12   | De nombreuses familles quittent la capitale précipitamment.
+[291.18s - 292.90s] | SPEAKER_12   | Les grands axes routiers sont saturés.
+[293.08s - 294.94s] | SPEAKER_12   | Images commentées par Philippine de Clermont-Tonnerre.
+[296.59s - 302.57s] | SPEAKER_09   | Sur ces vidéos, prises au moyen d'un téléphone, le bazar de Téhéran, totalement vide.
+[304.20s - 307.50s] | SPEAKER_09   | Les images de la guerre arrivent par bribes depuis l'Iran.
+[308.54s - 316.44s] | SPEAKER_09   | A la sortie de la capitale iranienne, des fils interminables de voitures témoignent de la panique qui s'est emparée des habitants.
+[316.44s - 323.92s] | SPEAKER_09   | Le pays est comme coupé du monde. Seuls les journalistes de médias officiels sont autorisés à travailler.
+[324.98s - 333.74s] | SPEAKER_09   | Depuis mardi, l'accès à Internet est quasi impossible. Cette Iranienne, résidente à Paris, tente tant bien que mal de contacter ses proches.
+[338.14s - 345.28s] | SPEAKER_00   | Parfois, on essaie d'envoyer un SMS et ça marche. Parfois, d'appeler, de parler au téléphone ou à travers les réseaux sociaux.
+[345.28s - 349.74s] | SPEAKER_00   | La télévision iranienne ne diffuse pas des informations claires et correctes.
+[349.98s - 351.24s] | SPEAKER_00   | Il reste donc les réseaux sociaux.
+[355.30s - 360.00s] | SPEAKER_00   | Une partie de ma famille vit en dehors de Téhéran, dans une ville très proche du site nucléaire de Natanz.
+[362.40s - 366.04s] | SPEAKER_00   | S'ils détruisent le site, il y a un risque de radiation nucléaire.
+[366.48s - 368.08s] | SPEAKER_00   | J'ai vraiment très peur pour mes proches.
+[368.66s - 373.26s] | SPEAKER_09   | Donald Trump a déclaré que les Etats-Unis pourraient frapper des sites nucléaires iraniens.
+[374.06s - 377.82s] | SPEAKER_09   | Ce mercredi, de nouvelles explosions ont eu lieu à Téhéran.
+[380.19s - 386.19s] | SPEAKER_00   | Quand je vois les nouvelles et ces vidéos que les gens parviennent à envoyer sur les réseaux sociaux, c'est tellement triste.
+[386.83s - 393.03s] | SPEAKER_09   | Je connais ces immeubles, ces quartiers, je me promenais là-bas et maintenant ils sont sous le feu.
+[395.55s - 400.09s] | SPEAKER_00   | Je sens que mon pays est en danger. Ces dernières décennies aussi, il était en danger.
+[400.55s - 403.25s] | SPEAKER_00   | Mais voir son pays sous les bombes, c'est compliqué.
+[403.29s - 409.27s] | SPEAKER_09   | J'ai très peur de perdre mon pays.
+[409.75s - 417.99s] | SPEAKER_09   | Dans l'esprit des Iraniens, une peur s'impose chaque jour un peu plus, celle de voir l'Iran connaître le même sort que son voisin irakien.
+[419.15s - 424.89s] | SPEAKER_12   | Et on poursuit cette page consacrée au conflit israélo-iranien avec notre éditorialiste Slimane Zeghidour.
+[424.97s - 425.63s] | SPEAKER_12   | Bonsoir Slimane.
+[425.65s - 426.03s] | SPEAKER_12   | Bonsoir.
+[426.25s - 429.49s] | SPEAKER_12   | Une guerre qui se déroule en dehors de tout cadre juridique international.
+[429.49s - 445.99s] | SPEAKER_13   | Oui, complètement. Vous avez remarqué qu'il y a un grand absent dans cette crise, c'est l'ONU. L'ONU qui pourtant est au centre des relations internationales. C'est elle qui justifie l'existence de l'architecture juridique du monde tel qu'il est aujourd'hui.
+[445.99s - 452.39s] | SPEAKER_13   | C'est un droit international qui a été ébauché au lendemain de la Première Guerre mondiale avec la Société des Nations
+[452.39s - 458.01s] | SPEAKER_13   | et échafaudé et complété après la Deuxième Guerre mondiale avec les cinq pays vainqueurs.
+[458.81s - 463.97s] | SPEAKER_13   | Tout cela a géré pendant la guerre froide toutes les relations internationales passées par l'ONU,
+[464.37s - 469.57s] | SPEAKER_13   | comme caisse de résonance de la communauté internationale, comme lieu d'arbitrage, de résolution des conflits
+[469.57s - 474.63s] | SPEAKER_13   | et parfois de décision d'attaquer tel ou tel pays qui sort vraiment de l'ordre international.
+[474.63s - 476.25s] | SPEAKER_13   | Il faut normalement une résolution ?
+[476.25s - 478.93s] | SPEAKER_13   | Il faut, bien sûr, et c'est une résolution de l'ONU,
+[479.01s - 481.83s] | SPEAKER_13   | ça veut dire un consensus international.
+[482.53s - 485.25s] | SPEAKER_13   | C'est ça ce qui lui donne sa validité intrinsèque.
+[485.65s - 489.61s] | SPEAKER_13   | Or, ce à quoi on assiste maintenant, c'est une politique
+[489.61s - 492.97s] | SPEAKER_13   | qui non seulement est en dehors du droit international,
+[493.63s - 496.67s] | SPEAKER_13   | on ne menace pas un chef de l'État de le tuer,
+[497.43s - 500.57s] | SPEAKER_13   | on n'attaque pas une capitale d'un pays souverain,
+[501.13s - 503.53s] | SPEAKER_13   | quel que soit le régime qui soit à la tête de ce pays,
+[503.53s - 506.65s] | SPEAKER_13   | ça ne se fait pas, c'est contre le droit international.
+[507.19s - 510.27s] | SPEAKER_13   | Non seulement donc ça se passe en dehors du droit international,
+[510.81s - 516.51s] | SPEAKER_13   | mais un des pays qui soutient cette ignorance du droit international,
+[516.75s - 519.51s] | SPEAKER_13   | c'est un des pays promoteurs, c'est-à-dire les États-Unis,
+[519.69s - 523.69s] | SPEAKER_13   | qui sont l'hôte des Nations Unies, avec le soutien d'une partie des Européens.
+[523.85s - 527.19s] | SPEAKER_12   | Alors vous avez dit Slimane, quel que soit le pays visé,
+[527.49s - 529.39s] | SPEAKER_12   | alors c'est vrai qu'il y a des voix qui s'élèvent pour dire
+[529.39s - 532.75s] | SPEAKER_12   | il n'y a pas de résolution de l'ONU pour attaquer l'Iran de la part d'Israël,
+[532.75s - 538.65s] | SPEAKER_12   | Mais l'Iran, ce n'est pas une démocratie. On parle de théocratie, on parle du régime des Mollahs.
+[538.87s - 546.45s] | SPEAKER_13   | Oui, c'est un régime impopulaire, dictatorial, qui pratique la peine de mort à bout de bras,
+[547.05s - 550.39s] | SPEAKER_13   | qui est impopulaire, qui est incompétent. Mais ce n'est pas une raison.
+[551.13s - 557.39s] | SPEAKER_13   | Le droit international ne permet pas d'attaquer un pays parce qu'un pays, ce n'est pas seulement un régime.
+[557.89s - 560.69s] | SPEAKER_13   | C'est un État, c'est un territoire, c'est une nation, c'est un pays.
+[560.69s - 566.85s] | SPEAKER_13   | Là, on revient à la politique du gros bâton qui a été inaugurée par les États-Unis au début du XXe siècle,
+[567.15s - 572.95s] | SPEAKER_13   | qui a été pratiquée par Roosevelt et qui consistait à dire, s'il y a des pays récalcitrants,
+[573.27s - 580.67s] | SPEAKER_13   | l'Amérique a vocation, mission et même devoir d'aller lui taper dessus pour le faire rentrer dans la civilisation.
+[580.95s - 583.55s] | SPEAKER_12   | Merci beaucoup Slimane et Donald Trump qui s'est exprimé.
+[583.63s - 588.05s] | SPEAKER_12   | Il dit que sa patience est à bout, qu'il prendra une décision la semaine prochaine.
+[588.57s - 596.41s] | SPEAKER_12   | Nous pouvons y aller ou ne pas y aller, a déclaré le président des États-Unis au sujet d'une intervention militaire en Iran aux côtés d'Israël.
+[596.41s - 598.13s] | SPEAKER_12   | Un dernier mot avant de refermer cette page.
+[598.23s - 602.97s] | SPEAKER_12   | Plusieurs pays européens ont rapatrié ou vont rapatrier leurs ressortissants qui fuient ce conflit,
+[603.05s - 606.81s] | SPEAKER_12   | notamment l'Allemagne, l'Italie, la Grèce ou encore la Pologne.
+[607.33s - 610.79s] | SPEAKER_12   | Un conflit qui détourne ces derniers jours le regard de la situation à Gaza.
+[611.23s - 617.91s] | SPEAKER_12   | La conférence des Nations Unies durant laquelle Emmanuel Macron, le président français, devait reconnaître l'État palestinien a été reporté.
+[618.05s - 624.39s] | SPEAKER_12   | A ce jour, 148 pays sur 193 membres de l'ONU reconnaissent cet État de Palestine.
+[624.53s - 625.53s] | SPEAKER_12   | Les précisions de Mevalo.
+[627.14s - 629.02s] | SPEAKER_08   | C'était il y a à peine plus d'un an.
+[629.64s - 637.56s] | SPEAKER_08   | Pedro Sánchez se présente face aux députés espagnols pour annoncer officiellement la prochaine reconnaissance par Madrid de l'État palestinien,
+[638.10s - 640.50s] | SPEAKER_08   | afin de relancer la solution à deux États.
+[641.20s - 648.38s] | SPEAKER_11   | Pour parvenir à cette solution à deux États, il faut que les deux parties s'assoient pour négocier sur un pied d'égalité
+[648.38s - 650.22s] | SPEAKER_11   | avec la même légitimité.
+[650.78s - 653.28s] | SPEAKER_11   | C'est pourquoi nous reconnaîtrons l'Etat de Palestine
+[653.28s - 657.56s] | SPEAKER_11   | pour que le moment venu, l'Etat de Palestine est aussi le même statut
+[657.56s - 661.52s] | SPEAKER_11   | que le gouvernement israélien et puisse ainsi renforcer le pouvoir
+[661.52s - 664.58s] | SPEAKER_11   | de la future autorité palestinienne face au Hamas,
+[664.98s - 668.70s] | SPEAKER_11   | groupe terroriste qui doit évidemment disparaître si nous voulons la paix.
+[670.30s - 673.32s] | SPEAKER_08   | Le Premier ministre assure alors vouloir permettre aux Espagnols
+[673.32s - 676.14s] | SPEAKER_08   | de pouvoir dire la tête haute et la conscience tranquille
+[676.14s - 677.92s] | SPEAKER_08   | qu'ils étaient du bon côté de l'histoire.
+[678.84s - 685.62s] | SPEAKER_08   | Quatre jours plus tard, il passe des paroles aux actes, à l'instar de la Norvège, pays hôte des accords d'Oslo et de l'Irlande.
+[686.26s - 692.86s] | SPEAKER_04   | La reconnaissance formelle de l'état de Palestine ici aujourd'hui est un acte d'une grande valeur politique et symbolique.
+[692.86s - 699.84s] | SPEAKER_04   | J'espère qu'elle envoie au peuple palestinien un message d'espoir. En ces heures les plus sombres, l'Irlande se tient à ses côtés.
+[700.64s - 703.54s] | SPEAKER_08   | Une semaine plus tard, le Parlement de Slovénie leur emboîte le pas.
+[703.54s - 707.26s] | SPEAKER_08   | avant l'Arménie, dernier pays en date à reconnaître l'Etat palestinien,
+[707.90s - 714.16s] | SPEAKER_08   | 36 ans après la proclamation de sa création par Yasser Arafat le 15 novembre 1988 à Alger.
+[714.86s - 719.70s] | SPEAKER_08   | Dans la foulée, des dizaines de pays africains et du bloc soviétique notamment le reconnaissent officiellement.
+[720.36s - 725.48s] | SPEAKER_08   | A ce jour, 12 des 27 pays de l'UE reconnaissent la Palestine comme un Etat souverain,
+[726.00s - 729.32s] | SPEAKER_08   | comme 148 des 193 pays membres de l'ONU,
+[729.32s - 733.42s] | SPEAKER_08   | dont quasiment tous les pays africains, sud-américains et asiatiques.
+[734.04s - 740.90s] | SPEAKER_08   | Les pays du G7 font de la résistance et pourtant, la France, semblait il y a quelques semaines, traite aussi à franchir le pas.
+[741.62s - 746.44s] | SPEAKER_06   | On doit aller vers une reconnaissance. Et je ne le ferai pas pour l'unité ou faire plaisir à tel ou tel.
+[746.54s - 748.74s] | SPEAKER_06   | Je le ferai parce que je pense qu'à un moment donné, ce sera juste.
+[749.78s - 753.08s] | SPEAKER_06   | Et parce que je veux aussi participer à une dynamique collective.
+[753.08s - 759.44s] | SPEAKER_06   | C'est-à-dire qu'il doit permettre aussi à tous ceux qui défendent la Palestine de reconnaître à leur tour Israël, ce que plusieurs d'entre eux ne font pas.
+[759.88s - 765.13s] | SPEAKER_08   | Le président français met alors la pression sur les alliés européens, encore réticents comme l'Allemagne.
+[765.73s - 769.77s] | SPEAKER_08   | Avec l'intensification des attaques israéliennes et le blocage de l'aide alimentaire à Gaza,
+[770.25s - 774.89s] | SPEAKER_08   | Londres et Ottawa s'associent au projet de la France sur la reconnaissance de l'état de Palestine
+[774.89s - 778.73s] | SPEAKER_08   | dans un communiqué commun et mettent en garde Benyamin Netanyahou.
+[780.47s - 786.39s] | SPEAKER_14   | L'intention de plusieurs pays européens de reconnaître un état palestinien est une récompense pour le terrorisme.
+[786.39s - 791.83s] | SPEAKER_14   | 80% des palestiniens de Judée et de Samarie soutiennent le terrible massacre du 7 octobre.
+[792.03s - 794.21s] | SPEAKER_14   | Nous ne pouvons pas donner un État à ce mal.
+[795.74s - 800.86s] | SPEAKER_08   | Paris et Riyad espéraient initier un mouvement de reconnaissance à l'occasion de la conférence des Nations Unies
+[800.86s - 803.98s] | SPEAKER_08   | qui devait débuter ce mercredi. Un rendez-vous manqué.
+[805.59s - 809.85s] | SPEAKER_12   | La situation à Gaza, il en est question aujourd'hui au Parlement européen.
+[810.03s - 814.25s] | SPEAKER_12   | Avec nous en direct de Strasbourg dans l'Est de la France, l'eurodéputé belge Marc Botenga,
+[814.25s - 816.17s] | SPEAKER_12   | membre du groupe de la gauche au Parlement.
+[816.71s - 819.11s] | SPEAKER_12   | Bonsoir, merci d'être avec nous sur TV5MONDE.
+[819.53s - 823.21s] | SPEAKER_12   | Peut-être d'abord une première question sur ce qui se passe entre Israël et l'Iran.
+[823.33s - 828.25s] | SPEAKER_12   | Est-ce que vous ressentez, est-ce que vous pensez que cette guerre qui a commencé il y a six jours
+[828.25s - 832.23s] | SPEAKER_12   | est en train de reléguer au second plan la situation des Palestiniens de Gaza ?
+[832.23s - 839.23s] | SPEAKER_15   | Je pense qu'effectivement à un risque, mais c'est une guerre et c'est ça ce que je regrette.
+[839.31s - 842.03s] | SPEAKER_15   | C'est que je vois ici au sein du Parlement européen,
+[842.15s - 844.97s] | SPEAKER_15   | même au sein des institutions et des gouvernements européens aujourd'hui,
+[845.59s - 849.77s] | SPEAKER_15   | Peu d'appétit pour dire les choses comme elles sont clairement par rapport au droit international.
+[850.17s - 856.13s] | SPEAKER_15   | La première chose, ce serait de dire qu'Israël attaque illégalement l'Iran, en dehors de toute règle du droit international.
+[856.59s - 861.23s] | SPEAKER_15   | Et donc l'Union européenne condamne, comme elle a condamné quand la Russie a agressé l'Ukraine.
+[861.59s - 862.95s] | SPEAKER_15   | Et bien voilà, ce serait la première chose.
+[863.03s - 866.31s] | SPEAKER_15   | La deuxième chose serait alors de mettre des sanctions à l'ordre du jour.
+[866.89s - 871.87s] | SPEAKER_15   | Plutôt que de faire ça, elle suggère soutenir Israël carrément dans cette opération illégale.
+[872.29s - 874.91s] | SPEAKER_15   | Et c'est là où on voit un peu un parallèle avec sa réaction vis-à-vis de Gaza.
+[874.97s - 881.85s] | SPEAKER_15   | vis-à-vis de Gaza où on voit toutes les violations des droits humains, du droit international depuis maintenant un an et demi,
+[882.13s - 887.55s] | SPEAKER_15   | bientôt deux ans je crains, il n'y a toujours pas une mesure forte de la part de l'Union Européenne,
+[887.63s - 890.61s] | SPEAKER_15   | voire une déclaration qui condamne clairement le génocide en cours.
+[891.13s - 895.31s] | SPEAKER_15   | Et donc il y a un parallèle et on ne peut pas utiliser l'un pour cacher l'autre évidemment.
+[896.15s - 901.33s] | SPEAKER_12   | Marc Botenga, alors le mot génocide est beaucoup utilisé en effet de la part de responsables politiques comme vous,
+[901.33s - 904.91s] | SPEAKER_12   | d'organisations comme Amnesty International, après la Cour internationale de justice,
+[904.97s - 908.97s] | SPEAKER_12   | doit encore statuer, même si elle avait demandé à Israël de tout faire pour l'éviter.
+[909.77s - 914.05s] | SPEAKER_12   | Est-ce que pour vous, il faut suspendre l'accord d'association qui lie l'Union européenne à Israël ?
+[914.05s - 919.21s] | SPEAKER_12   | Il y a eu des débats visiblement très vifs dans l'hémicycle aujourd'hui à Strasbourg sur cette question.
+[919.29s - 923.71s] | SPEAKER_12   | C'est un accord qui offre des avantages commerciaux notamment aux autorités israéliennes.
+[924.27s - 928.83s] | SPEAKER_15   | C'est un accord effectivement de partenariat privilégié, disons,
+[929.21s - 934.09s] | SPEAKER_15   | qui donne à Israël un accès privilégié au marché européen d'une part,
+[934.09s - 942.61s] | SPEAKER_15   | D'autre part, qui ouvre aussi la voie, par exemple, pour de l'argent public européen, dans le cadre des fonds de recherche, ou même maintenant dans le cadre du fonds de défense,
+[942.95s - 947.01s] | SPEAKER_15   | aller vers le gouvernement israélien ou vers des entreprises militaires israéliennes.
+[947.99s - 952.05s] | SPEAKER_15   | Alors, cet accord, elle a un article 2 qui dit qu'il est basé sur le respect des droits humains.
+[952.53s - 962.97s] | SPEAKER_15   | Or, s'il y a encore des politiciens qui, pour des raisons partisanes, nient le concept de génocide, malgré ce que dit la Cour internationale de justice, les organisations humanitaires, etc.,
+[962.97s - 973.87s] | SPEAKER_15   | Je pense qu'aujourd'hui, personne avec un minimum de décence puisse encore nier le fait qu'il y ait des violations des droits humains à Gaza et en Cisjordanie, donc dans l'ensemble de la Palestine.
+[974.41s - 981.19s] | SPEAKER_15   | Or, si l'accord le dit, la chose logique, le seul pas à franchir serait de suspendre cet accord comme l'accord même le demande.
+[981.69s - 987.71s] | SPEAKER_15   | Et en revanche, nous voyons aujourd'hui que tant la Commission que les gouvernements européens se cachent, ne prennent pas leurs responsabilités.
+[987.71s - 994.25s] | SPEAKER_15   | ont pris il y a quelques semaines la décision d'évaluer, de revoir peut-être cet accord en disant
+[994.25s - 998.71s] | SPEAKER_15   | voilà, est-ce que peut-être il y a une possibilité qu'il y ait des droits humains qui soient violés.
+[999.19s - 1002.57s] | SPEAKER_15   | Mais franchement, il suffit de regarder l'actualité même des derniers jours
+[1002.57s - 1008.69s] | SPEAKER_15   | où des gens qui font la queue pour de la farine, pour de l'aide alimentaire, se font tuer, se font tirer dessus
+[1008.69s - 1014.27s] | SPEAKER_15   | pour dire que c'est une farce d'aujourd'hui encore prétendre, d'ailleurs je pense qu'il n'y a personne qui le prétend,
+[1014.55s - 1016.37s] | SPEAKER_15   | qu'Israël respecte les droits humains en Palestine.
+[1016.37s - 1021.81s] | SPEAKER_12   | – Alors cet accord d'association, il fait l'objet de vifs débats, tout comme la reconnaissance d'un État de Palestine.
+[1022.53s - 1025.27s] | SPEAKER_12   | Plusieurs pays européens n'ont pas franchi le pas.
+[1025.65s - 1029.25s] | SPEAKER_12   | Pour vous, en quoi est-ce important de reconnaître cet État de Palestine,
+[1029.35s - 1037.83s] | SPEAKER_12   | en sachant que pour l'instant sur le terrain, Cisjordanie-Gaza, c'est un État qui est irréalisable concrètement ?
+[1037.83s - 1039.55s] | SPEAKER_15   | – Je pense qu'il y a deux aspects.
+[1039.81s - 1043.89s] | SPEAKER_15   | Un, il y a la reconnaissance de l'État palestinien, qui devrait être une évidence là aussi,
+[1043.89s - 1048.11s] | SPEAKER_15   | parce que le droit à l'autodétermination d'un peuple est reconnu par le droit international.
+[1048.61s - 1053.87s] | SPEAKER_15   | Et d'ailleurs, la grande majorité du monde, la grande majorité des pays du monde reconnaissent la Palestine.
+[1054.07s - 1060.75s] | SPEAKER_15   | Donc il y a vraiment l'Occident qui est isolé là-dedans dans son soutien unilatéral à Israël.
+[1061.31s - 1067.33s] | SPEAKER_15   | Et de deux, effectivement, vous avez raison de pointer que juste dire on va reconnaître l'État de Palestine,
+[1067.47s - 1069.59s] | SPEAKER_15   | ça ne sert pas à grand-chose si vous ne sanctionnez pas Israël.
+[1069.59s - 1076.49s] | SPEAKER_15   | parce qu'aujourd'hui, il y a un obstacle à un État palestinien, c'est la colonisation illégale de la Palestine par Israël.
+[1076.59s - 1079.31s] | SPEAKER_15   | La Cour internationale de justice a dit qu'il faut y mettre fin.
+[1079.77s - 1087.33s] | SPEAKER_15   | D'ailleurs, cette opinion, cet avis de la Cour internationale de justice a été renforcé par une résolution de l'Assemblée générale des Nations unies.
+[1087.69s - 1092.69s] | SPEAKER_15   | Donc, il est très clair d'un point de vue international, quel est le devoir aujourd'hui des pays européens.
+[1093.31s - 1099.65s] | SPEAKER_15   | Ne pas le faire, c'est en fait être complice d'une occupation déclarée illégale par la Cour internationale de justice, comme on l'est.
+[1100.11s - 1101.99s] | SPEAKER_12   | Marc Wottinger, une dernière petite question.
+[1102.37s - 1105.39s] | SPEAKER_12   | 24 otages présumés vivants sont toujours détenus par le Hamas.
+[1105.39s - 1114.18s] | SPEAKER_12   | Est-ce que vous appelez le mouvement palestinien ce soir à libérer ces otages, ces femmes et ces hommes retenus depuis le 7 octobre 2023 ?
+[1114.18s - 1120.44s] | SPEAKER_15   | Moi, je pense que tous les otages doivent être libérés, que ce soit les otages qui sont détenus maintenant à Gaza,
+[1120.44s - 1127.54s] | SPEAKER_15   | mais aussi les prisonniers politiques, les enfants dans les prisons israéliennes qui sont là sans procès, enfermés, etc.
+[1127.72s - 1133.40s] | SPEAKER_15   | Bien sûr, moi, je suis pour la libération de toute personne innocente prise en otage. Merci.
+[1133.46s - 1139.92s] | SPEAKER_12   | Merci beaucoup, M. le député Marc Bottinga, d'avoir été avec nous en direct du Parlement européen de Strasbourg.
+[1140.64s - 1143.94s] | SPEAKER_12   | Voilà pour cette page consacrée au Moyen-Orient.
+[1143.94s - 1149.42s] | SPEAKER_12   | On va partir maintenant au Brésil, où la colère gronde parmi les autochtones et les écologistes.
+[1149.74s - 1155.94s] | SPEAKER_12   | L'État fédéral a octroyé la concession de plusieurs champs pétroliers proches de l'embouchure du fleuve Amazon à quatre multinationales.
+[1156.92s - 1163.00s] | SPEAKER_12   | Une décision qui survient alors que le pays sud-américain, présidé par Lula, s'apprête à accueillir dans quelques mois la COP,
+[1163.46s - 1165.98s] | SPEAKER_12   | c'est-à-dire la conférence de l'ONU sur les changements climatiques.
+[1166.44s - 1167.92s] | SPEAKER_12   | Une histoire que nous raconte Florent Krebseg.
+[1167.92s - 1179.46s] | SPEAKER_17   | – Río de Janeiro, loin de leur forêt, des membres d'une tribu autochtone font entendre leur voix et leur rythme au pied de ce bâtiment.
+[1180.14s - 1184.02s] | SPEAKER_17   | Un hôtel dans lequel se déroule une vente aux enchères très particulière.
+[1184.40s - 1189.18s] | SPEAKER_17   | Il s'agit d'accorder au plus offrant des parcelles de champs gaziers et pétroliers.
+[1189.96s - 1195.82s] | SPEAKER_17   | En observant de très près les enchérisseurs, on peut remarquer cet homme barbu au chapeau blanc.
+[1195.82s - 1202.62s] | SPEAKER_17   | Il est le patron d'un groupe qui se lance dans le secteur des hydrocarbures et il vient d'emporter une parcelle.
+[1204.16s - 1207.68s] | SPEAKER_05   | Nous avons obtenu cet espace pour commencer à travailler et à explorer.
+[1208.28s - 1210.64s] | SPEAKER_05   | Il y a là un très bon potentiel pétrolier et gazier.
+[1211.10s - 1213.54s] | SPEAKER_05   | Nous avons conclu un partenariat avec un groupe chinois.
+[1216.87s - 1220.43s] | SPEAKER_17   | 34 parcelles ont été achetées durant cette vente.
+[1220.83s - 1224.53s] | SPEAKER_17   | Au total, 146 000 kilomètres carrés.
+[1224.53s - 1228.19s] | SPEAKER_17   | Cela représente trois fois la superficie de la Suisse.
+[1229.57s - 1231.61s] | SPEAKER_17   | Les acquéreurs sont deux consortiums.
+[1231.79s - 1236.57s] | SPEAKER_17   | Le premier est composé du brésilien Petrobras et du géant américain ExxonMobil.
+[1236.91s - 1242.61s] | SPEAKER_17   | Le deuxième est le fruit de l'association entre le chinois CNPC et un autre américain, Chevron.
+[1243.51s - 1247.91s] | SPEAKER_17   | Cette vente rapporte à l'État brésilien 180 millions de dollars.
+[1248.31s - 1252.61s] | SPEAKER_17   | Mais surtout, le Brésil augmentera sensiblement sa production de pétrole.
+[1253.75s - 1256.33s] | SPEAKER_07   | Le monde aura toujours besoin d'hydrocarbures.
+[1256.55s - 1258.97s] | SPEAKER_07   | Ce pétrole devra donc bien venir de quelque part.
+[1259.39s - 1262.51s] | SPEAKER_07   | Il vaut mieux qu'il vienne du Brésil, car non seulement nous avons du pétrole,
+[1262.89s - 1266.15s] | SPEAKER_07   | mais nous sommes capables de le produire avec de faibles émissions de CO2.
+[1267.07s - 1272.01s] | SPEAKER_17   | A l'extérieur, cet avis et cet enthousiasme sont loin d'être partagés.
+[1272.01s - 1277.43s] | SPEAKER_17   | 19 des 34 parcelles vendues sont situées à l'embouchure du fleuve Amazon,
+[1277.79s - 1281.79s] | SPEAKER_17   | sur des territoires appartenant à des peuples autochtones.
+[1281.79s - 1285.49s] | SPEAKER_17   | La colère y dirigeait vers un homme en particulier.
+[1287.29s - 1290.83s] | SPEAKER_03   | Le président Lula avait promis d'être là pour nous défendre.
+[1291.07s - 1294.27s] | SPEAKER_03   | Aujourd'hui, il vend le pétrole aux enchères à l'embouchure de l'Amazone.
+[1294.67s - 1297.93s] | SPEAKER_03   | Nous avons fait 2000 kilomètres pour venir ici manifester à Rio.
+[1299.23s - 1306.55s] | SPEAKER_17   | Lula, défenseur des peuples autochtones, pourfondeur sur leur territoire d'exploitation de toutes sortes,
+[1306.55s - 1314.07s] | SPEAKER_17   | estiment aujourd'hui, à propos du pétrole et du gaz, que si cette richesse existe, on ne peut pas s'en passer.
+[1314.67s - 1318.57s] | SPEAKER_17   | Le président Lula sera le maître de cérémonie de la prochaine édition de la COP,
+[1318.57s - 1325.07s] | SPEAKER_17   | une conférence de l'ONU sur le climat, qui se tiendra en novembre à Belém, dans la forêt amazonienne.
+[1326.62s - 1332.56s] | SPEAKER_12   | En Indonésie, les autorités décrètent l'alerte maximale après l'éruption impressionnante du volcan Lewotobi-Laki-Laki.
+[1332.56s - 1338.48s] | SPEAKER_12   | Les habitants et les touristes doivent éviter toute activité dans un rayon d'au moins 7 km autour du cratère.
+[1338.58s - 1342.58s] | SPEAKER_12   | Une trentaine de vols à destination et en partance de Bali ont été annulés.
+[1342.68s - 1346.40s] | SPEAKER_12   | Il faut dire qu'une colonne de cendres de 10 000 mètres de haut est projetée par le volcan.
+[1346.96s - 1349.38s] | SPEAKER_12   | Voilà pour l'image. L'économie à présent avec Vicky Bogart.
+[1362.55s - 1365.77s] | SPEAKER_02   | Bonjour à tous et merci d'être avec nous à la une de l'actualité économique.
+[1366.35s - 1369.55s] | SPEAKER_02   | C'est un nouveau drame qui relance l'affaire des airbags Takata.
+[1369.55s - 1374.49s] | SPEAKER_02   | Le 11 juin, une femme de 37 ans est décédée à Reims en France dans un accident
+[1374.49s - 1379.63s] | SPEAKER_02   | impliquant un airbag défectueux de marque Takata installé dans une Citroën C3.
+[1380.35s - 1384.37s] | SPEAKER_02   | Résultat, le gouvernement français a ordonné l'immobilisation immédiate
+[1384.37s - 1387.25s] | SPEAKER_02   | de toutes les Citroën C3 et DS3 concernées.
+[1387.83s - 1390.69s] | SPEAKER_02   | Dans la foulée, le constructeur a étendu la mesure à toute l'Europe.
+[1391.19s - 1396.01s] | SPEAKER_02   | Le gaz propulseur à l'intérieur de l'airbag se dégrade avec le temps, l'humidité et la chaleur.
+[1396.01s - 1400.25s] | SPEAKER_02   | et il y a un risque de projection de fragments métalliques lors du déclenchement.
+[1400.77s - 1405.09s] | SPEAKER_02   | Des centaines de milliers de véhicules à travers le monde sont potentiellement concernés par ces airbags,
+[1405.17s - 1410.37s] | SPEAKER_02   | déjà responsables de plusieurs décès, 14 exactement en France, principalement en Outre-mer.
+[1410.87s - 1415.83s] | SPEAKER_02   | Cet avocat, représentant des victimes, pointe du doigt des manquements du côté des constructeurs automobiles.
+[1416.59s - 1418.01s] | SPEAKER_10   | Tous ces décès auraient pu être évités.
+[1419.01s - 1424.73s] | SPEAKER_10   | Et tout ça, c'est dû parce que les industriels d'automobiles connaissent la dangerosité des airbags Takata
+[1424.73s - 1428.29s] | SPEAKER_10   | depuis 2008 aux Etats-Unis, dans le monde entier au moins depuis 2014.
+[1429.05s - 1433.25s] | SPEAKER_10   | Depuis 10-11 ans, Citroën tarde à agir.
+[1434.02s - 1435.64s] | SPEAKER_02   | Coup dur pour Boeing au Bourget.
+[1435.86s - 1438.86s] | SPEAKER_02   | C'est un salon qui vire au cauchemar pour le constructeur américain.
+[1439.32s - 1442.62s] | SPEAKER_02   | Après le crash dramatique d'un 787 d'Air India,
+[1442.84s - 1446.62s] | SPEAKER_02   | l'avionneur américain traverse la pire édition du salon du Bourget
+[1446.62s - 1447.82s] | SPEAKER_02   | de son histoire récente.
+[1448.12s - 1450.20s] | SPEAKER_02   | Aucune commande annoncée à ce stade.
+[1450.20s - 1453.10s] | SPEAKER_02   | Le PDG a annulé sa venue en raison de l'accident
+[1453.10s - 1456.96s] | SPEAKER_02   | et la priorité est donnée au soutien des clients, pas au contrat.
+[1457.44s - 1461.98s] | SPEAKER_02   | Airbus, lui, enchaîne les succès commerciaux avec 240 commandes fermes.
+[1463.23s - 1467.63s] | SPEAKER_02   | Dans le reste de l'actualité, la journée de travail n'a plus de début ni de fin.
+[1467.77s - 1471.13s] | SPEAKER_02   | C'est ce qui ressort du dernier rapport de Microsoft sur les tendances au travail.
+[1471.71s - 1477.03s] | SPEAKER_02   | L'étude a été menée auprès de 31 000 salariés qui utilisent les outils Microsoft dans 31 pays.
+[1477.65s - 1481.45s] | SPEAKER_02   | En moyenne, un salarié reçoit 117 e-mails par jour,
+[1481.45s - 1486.79s] | SPEAKER_02   | La plupart étant survolées en moins de 60 secondes et 153 messages Teams,
+[1487.19s - 1490.37s] | SPEAKER_02   | ce qui provoque donc une interruption de l'attention toutes les deux minutes.
+[1490.91s - 1494.75s] | SPEAKER_02   | Les réunions après 20h ont augmenté de 16% en un an.
+[1495.25s - 1498.85s] | SPEAKER_02   | À 22h, un tiers des salariés sont encore connectés à leur messagerie.
+[1499.29s - 1500.81s] | SPEAKER_02   | Et le week-end n'est pas épargné.
+[1500.91s - 1504.75s] | SPEAKER_02   | Ils sont nombreux à consulter leur mail le samedi matin ou le dimanche soir.
+[1505.13s - 1507.77s] | SPEAKER_02   | Et l'intelligence artificielle ne devrait pas tout arranger.
+[1507.77s - 1511.05s] | SPEAKER_02   | AliExpress dans le viseur de Bruxelles.
+[1511.17s - 1514.31s] | SPEAKER_02   | La Commission européenne menace le géant chinois d'une lourde amende
+[1514.31s - 1517.73s] | SPEAKER_02   | pouvant aller jusqu'à 6% de son chiffre d'affaires mondial.
+[1518.17s - 1522.23s] | SPEAKER_02   | En cause, une gestion jugée insuffisante des ventes de produits illégaux
+[1522.23s - 1527.37s] | SPEAKER_02   | comme des contrefaçons ou des articles non conformes aux normes de sécurité européennes.
+[1527.87s - 1531.79s] | SPEAKER_02   | Bruxelles dénonce des sanctions inefficaces contre les vendeurs récidivistes
+[1531.79s - 1534.17s] | SPEAKER_02   | et des outils trop facilement contournables.
+[1534.65s - 1537.97s] | SPEAKER_02   | Cette mise en cause constitue une première pour cette filiale d'Alibaba
+[1537.97s - 1541.93s] | SPEAKER_02   | depuis l'application des nouvelles règles européennes en matière de commerce en ligne.
+[1542.79s - 1544.21s] | SPEAKER_02   | Et c'est la fin de ce journal de l'économie.
+[1544.31s - 1546.23s] | SPEAKER_02   | Merci à vous pour votre fidélité et à demain.

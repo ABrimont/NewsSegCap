@@ -1,0 +1,322 @@
+INTERVALLE           | LOCUTEUR     | TEXTE
+----------------------------------------------------------------------------------------------------
+[002.70s - 006.60s] | SPEAKER_02   | Soyez les bienvenus dans 64 minutes. Merci d'avoir choisi TV5Monde.
+[007.08s - 013.06s] | SPEAKER_02   | Le champion olympique français de danse sur glace, Guillaume Cizeron, reprend la compétition avec une nouvelle partenaire,
+[013.14s - 019.98s] | SPEAKER_02   | la québécoise Laurence Fournier-Baudry, qui va demander sa naturalisation pour concourir sous les couleurs de la France.
+[020.12s - 022.60s] | SPEAKER_02   | Le nouveau duo sera avec nous dans le Grand Angle.
+[023.14s - 027.68s] | SPEAKER_02   | Vassarelli, l'héritage maudit de Julie Malor, c'est le coup de cœur littéraire de Nicolas Georges.
+[027.68s - 029.72s] | SPEAKER_02   | L'autrice signe une biographie très documentée.
+[030.20s - 038.64s] | SPEAKER_02   | Elle décrit des personnages tantôt funestes, tantôt burlesques qui ont un point commun, avoir voulu tirer profit de l'œuvre de l'artiste sous le couvert de la valoriser.
+[039.06s - 041.76s] | SPEAKER_02   | On en parle dans la chronique culture. 64 minutes, c'est parti.
+[051.26s - 056.02s] | SPEAKER_02   | À l'âne de l'actualité, coup dur pour l'Ukraine. Donald Trump met sa menace à exécution.
+[056.02s - 062.82s] | SPEAKER_02   | Le chef de la Maison-Blanche ordonne la suspension de l'aide militaire des États-Unis à l'Ukraine. On fait le point dans un instant.
+[063.42s - 068.84s] | SPEAKER_02   | La guerre commerciale est déclarée avec l'entrée en vigueur des tarifs douaniers de 20% sur les produits chinois,
+[069.00s - 072.88s] | SPEAKER_02   | 25% sur les produits mexicains et canadiens importés aux Etats-Unis.
+[073.34s - 077.14s] | SPEAKER_02   | Ottawa a décidé de riposter avec le principe dollar contre dollar.
+[077.62s - 081.00s] | SPEAKER_02   | Nous serons en direct de Montréal avec notre correspondante Catherine François.
+[081.46s - 086.70s] | SPEAKER_02   | Et puis en France, la disparition d'une figure emblématique de la droite, Jean-Louis Debré, est mort à l'âge de 80 ans.
+[087.00s - 092.32s] | SPEAKER_02   | Fidèle compagnon de route de Jacques Chirac, il avait notamment été député, président de l'Assemblée nationale
+[092.32s - 094.40s] | SPEAKER_02   | ou encore ministre de l'Intérieur.
+[097.26s - 102.50s] | SPEAKER_02   | C'est la première fois, Volodymyr Zelensky propose une trêve dans le ciel
+[102.50s - 107.48s] | SPEAKER_02   | et une trêve maritime immédiate si la Russie fait de même, dit-il.
+[107.48s - 111.66s] | SPEAKER_02   | Le président ukrainien qui affirme aussi vouloir arranger les choses avec Donald Trump
+[111.66s - 116.32s] | SPEAKER_02   | trois jours après leur confrontation musclée à la Maison-Blanche dans le bureau Oval.
+[116.88s - 122.92s] | SPEAKER_02   | Une décision du président ukrainien qui fait évidemment suite à cette suspension de l'aide américaine.
+[122.92s - 124.68s] | SPEAKER_02   | On fait le point avec Florent Krapseg.
+[125.86s - 130.06s] | SPEAKER_14   | C'est un responsable de la Maison-Blanche, sous couvert d'anonymat, qui l'a annoncé.
+[130.46s - 132.42s] | SPEAKER_14   | L'aide américaine à Kiev est suspendue.
+[133.12s - 138.86s] | SPEAKER_14   | Selon l'agence Bloomberg, tous les équipements militaires américains n'ayant pas encore été envoyés à l'Ukraine sont gelés,
+[139.38s - 142.12s] | SPEAKER_14   | dont les armes, actuellement en transit en Pologne.
+[142.60s - 145.80s] | SPEAKER_14   | Peu avant cette annonce, Donald Trump réitérait ses arguments.
+[146.32s - 151.34s] | SPEAKER_05   | Je pense qu'ils devraient être plus reconnaissants, car notre pays est resté à leur côté contre vents et marées.
+[151.34s - 156.26s] | SPEAKER_05   | Nous leur avons donné bien plus que l'Europe et l'Europe aurait dû donner plus que nous.
+[156.36s - 165.66s] | SPEAKER_18   | Ce que le président Trump a dit de façon claire et constante, c'est que bien sûr la porte est ouverte si Zelensky est prêt à discuter sérieusement de paix.
+[165.82s - 172.84s] | SPEAKER_14   | L'administration Trump réclame la signature par Kiev d'un accord de paix incluant l'exploitation des minerais sur les terres ukrainiennes.
+[173.22s - 175.90s] | SPEAKER_14   | L'Ukraine, elle, demande des garanties de sécurité.
+[176.72s - 180.46s] | SPEAKER_18   | C'est l'absence de ces garanties de sécurité pour l'Ukraine il y a 11 ans
+[180.46s - 185.16s] | SPEAKER_18   | qui a permis à la Russie de lancer l'occupation de la Crimée et la guerre dans le Donbass.
+[185.73s - 191.59s] | SPEAKER_14   | Sur le terrain, une attaque de drones russes la nuit dernière a endommagé l'infrastructure énergétique du port d'Odessa.
+[191.99s - 198.21s] | SPEAKER_14   | Une offensive qui a provoqué des coupures d'électricité dans la ville et a mis hors service les systèmes de chauffage.
+[199.78s - 203.96s] | SPEAKER_02   | Et c'est dans ce contexte que la présidente de la Commission européenne, Ursula von der Leyen,
+[203.96s - 208.50s] | SPEAKER_02   | a dévoilé un plan de 800 milliards d'euros destiné à renforcer la défense européenne.
+[208.94s - 212.62s] | SPEAKER_02   | Ursula von der Leyen qui réaffirme également le soutien des 27 à l'Ukraine.
+[213.38s - 222.24s] | SPEAKER_11   | Nous sommes dans une ère de réarmement et l'Europe est prête à augmenter massivement ses dépenses de défense,
+[222.52s - 227.04s] | SPEAKER_11   | à la fois pour répondre à l'urgence d'agir à court terme et de soutenir l'Ukraine,
+[227.04s - 233.98s] | SPEAKER_11   | mais aussi pour répondre à la nécessité à long terme d'assumer une plus grande responsabilité pour notre sécurité européenne.
+[237.36s - 244.17s] | SPEAKER_02   | Le poulet, le blé, le maïs ou encore le coton, la Chine durcit ses droits de douane pour répondre à Donald Trump
+[244.17s - 248.95s] | SPEAKER_02   | qui impose désormais des tarifs de 20% aux produits chinois contre 10% auparavant.
+[249.45s - 255.05s] | SPEAKER_02   | Et pour les voisins canadiens et mexicains, les taxes américaines sont encore plus élevées, comme nous le précise Hugo Barbieu.
+[255.05s - 261.11s] | SPEAKER_06   | Il avait sans cesse reporté les menaces de taxer lourdement ses partenaires commerciaux Canada,
+[261.11s - 267.45s] | SPEAKER_06   | Mexique et Chine. Donald Trump les a finalement mis à exécution. Quels taux sont désormais
+[267.45s - 272.51s] | SPEAKER_06   | appliqués ? 25% de droits de douane entre maintenant en vigueur sur toutes les importations
+[272.51s - 277.85s] | SPEAKER_06   | en provenance du Mexique. Même pénalité sur les produits canadiens, à l'exception des
+[277.85s - 284.09s] | SPEAKER_06   | hydrocarbures, taxés eux à hauteur de 10% seulement. La Chine va elle aussi voir l'ensemble
+[284.09s - 290.75s] | SPEAKER_06   | de ces exportations taxées de 10% supplémentaires qui s'ajoutent aux 10% de taxes déjà en vigueur.
+[291.81s - 294.21s] | SPEAKER_06   | Face à ces mesures, la riposte s'organise.
+[294.65s - 300.31s] | SPEAKER_06   | Au Canada, 155 milliards de dollars de marchandises américaines vont être taxées à 25%.
+[300.31s - 304.17s] | SPEAKER_06   | La présidente mexicaine a elle aussi assuré qu'elle réagirait.
+[305.79s - 309.95s] | SPEAKER_17   | Il y a une communication permanente dans les différents domaines avec les États-Unis,
+[310.17s - 312.19s] | SPEAKER_17   | tant au niveau de la sécurité que du commerce.
+[312.71s - 314.67s] | SPEAKER_17   | Nous allons attendre de voir ce qui va se passer.
+[314.91s - 318.29s] | SPEAKER_17   | Pour cela, il faut de la constance, de la sérénité et de la patience.
+[318.67s - 321.05s] | SPEAKER_17   | Nous avons un plan A, B, C et D.
+[322.65s - 328.01s] | SPEAKER_06   | Pékin impose de son côté des droits de douane supplémentaires de 15% sur une série de produits américains,
+[328.21s - 331.67s] | SPEAKER_06   | dont le poulet, le blé, le maïs, le coton ou encore le soja.
+[333.25s - 337.63s] | SPEAKER_04   | Si les États-Unis ont des arrières-pensées et persistent à mener une guerre de douane,
+[338.03s - 340.47s] | SPEAKER_04   | une guerre commerciale ou tout autre type de guerre,
+[340.47s - 342.29s] | SPEAKER_04   | La Chine va se battre jusqu'au bout.
+[344.05s - 347.15s] | SPEAKER_06   | Quel impact faut-il attendre de ces nouvelles taxes ?
+[347.15s - 354.31s] | SPEAKER_06   | En 2024, le Canada, la Chine et le Mexique ont représenté ensemble 42% des biens importés aux Etats-Unis
+[354.31s - 357.49s] | SPEAKER_06   | pour un total de 1 400 milliards de dollars.
+[358.17s - 364.31s] | SPEAKER_06   | Les nouveaux taux imposés à la Chine devraient rapporter à eux seuls 84 milliards de dollars au trésor américain,
+[364.93s - 368.43s] | SPEAKER_06   | soit davantage que la totalité des droits de douane perçus l'année passée.
+[369.44s - 372.42s] | SPEAKER_06   | Donald Trump espère aussi une vague de relocalisation.
+[373.02s - 376.60s] | SPEAKER_06   | Apple a confirmé la création de 20 000 emplois aux Etats-Unis.
+[377.40s - 382.06s] | SPEAKER_06   | Mais les consommateurs américains craignent eux aussi de subir les conséquences de ces nouvelles taxes,
+[382.50s - 384.02s] | SPEAKER_06   | notamment face au risque d'inflation.
+[384.70s - 388.22s] | SPEAKER_06   | Les marchés redoutent quant à eux un bouleversement de la production industrielle.
+[388.62s - 391.86s] | SPEAKER_06   | Les actions américaines ont toutes plongé dans le rouge en début de semaine.
+[393.30s - 395.50s] | SPEAKER_02   | Et le Canada ne va pas se laisser faire.
+[395.62s - 399.02s] | SPEAKER_02   | Ottawa a décidé de riposter avec le principe dollar contre dollar.
+[399.02s - 402.14s] | SPEAKER_02   | On retrouve en direct de Montréal notre correspondante Catherine François.
+[402.66s - 407.02s] | SPEAKER_02   | Bonjour Catherine, quelles sont les réactions au Canada à ces tarifs douaniers américains ?
+[410.72s - 420.60s] | SPEAKER_12   | Alors Justin Trudeau vient de donner une conférence de presse avec un discours très fort qu'on qualifie déjà d'historique ici.
+[421.04s - 425.66s] | SPEAKER_12   | Alors il dit nous n'allons pas reculer devant Donald Trump.
+[425.66s - 434.00s] | SPEAKER_12   | Il dit également que cette décision de Donald Trump de déclencher cette guerre commerciale avec le Canada, c'est une décision stupide.
+[434.38s - 444.10s] | SPEAKER_12   | Le Canada va donc riposter en imposant des droits de douane de 25 % également à 30 milliards de dollars de produits américains dans un premier temps.
+[444.26s - 449.14s] | SPEAKER_12   | Et puis après, ça sera 155 milliards de dollars de produits américains.
+[449.14s - 457.96s] | SPEAKER_12   | Et l'autre message de Justin Trudeau, c'est aux Canadiens. Il leur dit restez unis, soyons forts tous ensemble.
+[458.40s - 471.12s] | SPEAKER_12   | Et les Canadiens, des Canadiens qui sont blessés, qui sont déçus et qui sont en colère également parce qu'ils ont vraiment l'impression de s'être fait planter un couteau dans le dos par un pays allié, un pays ami.
+[471.12s - 479.94s] | SPEAKER_12   | Il y a d'ailleurs actuellement, depuis plusieurs semaines au Canada, une grosse campagne de boycottage des produits américains et qui est très efficace.
+[480.06s - 484.14s] | SPEAKER_12   | C'est également un boycottage des États-Unis comme destination touristique.
+[484.26s - 489.00s] | SPEAKER_12   | Il faut savoir qu'il y a 20 millions de touristes canadiens qui vont tous les ans aux États-Unis.
+[489.28s - 492.76s] | SPEAKER_12   | Et sur ce 20 millions, il y en a beaucoup qui ont décidé qu'ils n'iront pas.
+[493.10s - 497.54s] | SPEAKER_02   | Et quelles seront, Catherine, les répercussions de cette guerre commerciale entre les États-Unis et le Canada?
+[498.12s - 503.50s] | SPEAKER_12   | Ça va être majeur, Mohamed.
+[503.86s - 509.44s] | SPEAKER_12   | Déjà, bien sûr, au niveau des prix, la hausse des prix, que ce soit au Canada ou aux États-Unis,
+[509.80s - 515.36s] | SPEAKER_12   | cette guerre commerciale, tarif contre tarif, ça va faire en sorte que les prix vont augmenter
+[515.36s - 523.04s] | SPEAKER_12   | et donc les consommateurs vont devoir payer plus cher et ça va alimenter l'inflation aussi bien aux États-Unis qu'au Canada.
+[523.04s - 526.12s] | SPEAKER_12   | Et puis, il va y avoir aussi des pertes d'emplois.
+[526.56s - 529.02s] | SPEAKER_12   | C'est quasiment assuré du côté du Canada.
+[529.02s - 538.32s] | SPEAKER_12   | Par exemple, rien qu'au Québec, on estime que si cette guerre commerciale se poursuit pour les prochains mois, il va y avoir 160 000 emplois qui vont être supprimés.
+[538.76s - 545.18s] | SPEAKER_12   | L'industrie automobile canadienne pourrait perdre jusqu'à 500 000 emplois également. C'est donc majeur.
+[545.44s - 550.66s] | SPEAKER_12   | Il faut comprendre que 75 % des exportations canadiennes, elles vont aux États-Unis.
+[550.66s - 564.14s] | SPEAKER_12   | Et Justin Trudeau l'a dit également dans son discours, il a averti les Canadiens, cette guerre commerciale, elle va nous faire mal, elle va faire mal à l'économie canadienne, d'où l'idée de résister, d'être fort et de se tenir debout.
+[564.48s - 571.38s] | SPEAKER_02   | Catherine François, en direct de Montréal. Merci beaucoup Catherine pour toutes ces précisions sur cette guerre commerciale qui ne fait que débuter.
+[572.16s - 574.48s] | SPEAKER_02   | Quel avenir pour le cessez-le-feu à Gaza ?
+[574.48s - 576.56s] | SPEAKER_02   | Il reste toujours très fragile ce soir.
+[576.68s - 580.00s] | SPEAKER_02   | Le Hamas exige toujours le démarrage de la deuxième phase du cessez-le-feu
+[580.00s - 582.96s] | SPEAKER_02   | qui devait en principe commencer dimanche, il y a deux jours.
+[583.32s - 585.84s] | SPEAKER_02   | Une phase censée marquer la fin définitive de la guerre
+[585.84s - 589.08s] | SPEAKER_02   | et le retrait complet de l'armée israélienne de l'enclave palestinienne.
+[589.08s - 594.26s] | SPEAKER_02   | Ainsi que la libération des derniers otages détenus par le Hamas et de centaines de prisonniers.
+[594.76s - 601.12s] | SPEAKER_02   | Israël exige de son côté une trêve jusqu'à la mi-avril et une démilitarisation totale de Gaza.
+[601.38s - 607.94s] | SPEAKER_02   | Toujours à propos de ce conflit, l'Egypte accueille depuis cet après-midi un sommet arabe extraordinaire sur Gaza.
+[608.46s - 614.24s] | SPEAKER_02   | Au cœur des discussions, un projet de reconstruction de l'enclave pour tenter de contrecarrer le plan de Donald Trump.
+[614.66s - 620.02s] | SPEAKER_02   | Le président américain veut expulser les Palestiniens pour faire de Gaza la côte d'Azur du Moyen-Orient.
+[620.22s - 622.72s] | SPEAKER_02   | On écoute le président égyptien Abdel Fattah al-Sisi.
+[623.50s - 629.20s] | SPEAKER_06   | L'Egypte a travaillé en coopération avec l'État palestinien frère et avec des organisations internationales
+[629.20s - 634.98s] | SPEAKER_06   | pour formuler un plan global et complet de reconstruction de la bande de Gaza sans déplacer la population palestinienne.
+[635.46s - 639.28s] | SPEAKER_06   | L'Egypte appelle à l'adoption de ce plan lors de notre sommet d'aujourd'hui
+[639.28s - 643.12s] | SPEAKER_06   | et à la mobilisation d'un soutien régional et international en sa faveur,
+[643.54s - 650.06s] | SPEAKER_06   | car il s'agit d'un plan qui préserve le droit du peuple palestinien à reconstruire sa patrie et garantit qu'il reste sur sa terre.
+[650.70s - 656.29s] | SPEAKER_02   | Il n'y avait pas que le Cap Tagon pour remplir les caisses du régime syrien et de la famille Assad,
+[656.29s - 658.83s] | SPEAKER_02   | trois mois après la chute de Bachar al-Assad.
+[658.93s - 663.01s] | SPEAKER_02   | On en découvre davantage encore sur le pillage des richesses de la Syrie.
+[663.55s - 664.29s] | SPEAKER_02   | Le récit de Mevalo.
+[666.59s - 670.59s] | SPEAKER_17   | C'est un combattant de la nouvelle autorité syrienne qui se charge de la visite.
+[671.33s - 674.27s] | SPEAKER_17   | Nous sommes ici dans ce qui était l'antre de Maher al-Assad,
+[674.67s - 676.73s] | SPEAKER_17   | le frère cadet du président syrien déchu.
+[679.35s - 683.55s] | SPEAKER_04   | Il s'agit de son bureau principal, composé de deux étages au-dessous du sol
+[683.55s - 686.33s] | SPEAKER_04   | et équipé de tunnels d'environ 200 marches souterraines.
+[686.33s - 692.01s] | SPEAKER_04   | Ces tunnels contiennent des chambres fortes pour l'argent, les bijoux et les objets de valeur.
+[693.83s - 700.19s] | SPEAKER_17   | Des chambres fortes forcées et des coffres forts pillés quelques heures après la fuite du dictateur, assure le garde,
+[700.59s - 706.47s] | SPEAKER_17   | qui tient aussi à montrer une autre découverte, cette machine servant à emballer des billets de banque.
+[707.69s - 713.08s] | SPEAKER_04   | Il y a également des cuisines, des chambres, des saunas et un parking.
+[713.08s - 719.62s] | SPEAKER_17   | Une ville dans la ville, creusée dans la roche, érigée sur les hauteurs de Damas.
+[720.52s - 725.66s] | SPEAKER_17   | C'est d'ici que Maher al-Assad commandait la très redoutée 4e division de l'ancienne armée syrienne.
+[726.44s - 734.76s] | SPEAKER_17   | Entrepôt, prison, QG, le gigantesque complexe de cette unité d'élite chargée de la défense de l'ancien régime a été saccagé.
+[735.16s - 740.44s] | SPEAKER_17   | Ici, les photos des deux frères restés étrangement intacts témoignent de leur puissance passée.
+[740.44s - 751.28s] | SPEAKER_07   | « Nous avons découvert que le régime avait brûlé les documents et détruit les caméras de surveillance, comme tous les documents susceptibles de révéler leur crime. »
+[751.28s - 758.06s] | SPEAKER_17   | Les documents qui n'ont pas été détruits ont révélé l'étendue de la mainmise du frère de Bachar el-Assad sur une grande partie de l'économie du pays.
+[758.78s - 761.58s] | SPEAKER_17   | Cet homme est un ancien brigadier de la 4e division.
+[761.58s - 769.94s] | SPEAKER_06   | « Elle était comme un état indépendant. Elle disposait de tous les moyens. Elle possédait des entreprises, des usines, des décharges, des boulangeries et bien plus encore.
+[769.94s - 771.76s] | SPEAKER_06   | La 4e division avait tout.
+[773.02s - 774.92s] | SPEAKER_17   | De nombreux officiers se seraient enrichis.
+[775.40s - 780.62s] | SPEAKER_17   | Ils avaient de somptueuses villas, à l'image de celle de Maher al-Assad, surnommée le maître.
+[781.10s - 787.78s] | SPEAKER_17   | Une vie d'opulence quand plus de 90% de la population survivait avec à peine plus de 2 dollars par jour, selon l'ONU.
+[788.36s - 791.74s] | SPEAKER_17   | Le domaine le plus rentable pour la 4e division, le marché des métaux.
+[792.56s - 795.26s] | SPEAKER_06   | Elle contrôlait le fer, le cuivre et tout le reste.
+[795.48s - 799.28s] | SPEAKER_06   | La vente de ferraille était exclusivement réservée au prix qu'il décidait.
+[799.28s - 800.42s] | SPEAKER_06   | Pareil pour le cuivre.
+[801.48s - 806.36s] | SPEAKER_17   | Maher Al-Assad, aussi discret qu'impitoyable, aurait d'abord fui en Irak avant de rejoindre la Russie.
+[807.00s - 811.94s] | SPEAKER_17   | Surnommé le boucher par ses opposants, il est aussi accusé d'avoir transformé la Syrie en un narco-État
+[811.94s - 814.22s] | SPEAKER_17   | inondant le Moyen-Orient de Cap-Tagon.
+[814.86s - 819.78s] | SPEAKER_17   | Un trafic d'amphétamines qui a rapporté 10 milliards de dollars selon une enquête de l'AFP en 2022.
+[821.19s - 827.69s] | SPEAKER_02   | L'actualité en Afrique à présent avec d'abord la Tunisie où a commencé un vaste procès pour complot contre la sûreté de l'État.
+[827.69s - 831.97s] | SPEAKER_02   | Une quarantaine d'opposants, d'avocats ou encore de journalistes se retrouvent devant la justice.
+[832.13s - 833.69s] | SPEAKER_02   | Les précisions de Jules-Alain Larieux.
+[835.20s - 838.68s] | SPEAKER_04   | Ils sont 40, tous opposants de Qaïs Saïed.
+[839.26s - 842.08s] | SPEAKER_04   | Ils vont être jugés pour complot contre la sûreté de l'État.
+[842.80s - 847.82s] | SPEAKER_04   | Parmi eux, des hommes d'affaires, des journalistes ou des personnalités politiques, comme Issam Chebi.
+[848.46s - 851.10s] | SPEAKER_04   | Son frère dénonce des inculpations arbitraires.
+[851.66s - 857.04s] | SPEAKER_06   | Aujourd'hui, nous assistons à un procès unique visant plusieurs personnalités éminentes en Tunisie,
+[857.04s - 859.94s] | SPEAKER_06   | reconnus pour leur pacifisme et leur respect de la loi.
+[860.72s - 863.46s] | SPEAKER_06   | Nous ne serons pas complices de cette farce judiciaire.
+[864.16s - 865.82s] | SPEAKER_04   | Depuis son coup d'État en 2021,
+[866.24s - 868.46s] | SPEAKER_04   | Caïs Saïed est accusé de museler l'opposition.
+[869.06s - 870.50s] | SPEAKER_04   | Réduction de la liberté de la presse,
+[870.86s - 872.50s] | SPEAKER_04   | justice de moins en moins indépendante,
+[872.94s - 874.08s] | SPEAKER_04   | répression des manifestations,
+[874.74s - 876.32s] | SPEAKER_04   | l'ONU s'inquiète de la situation.
+[876.86s - 881.42s] | SPEAKER_05   | Les autorités tunisiennes doivent mettre fin aux arrestations,
+[881.70s - 882.86s] | SPEAKER_05   | aux détentions arbitraires
+[882.86s - 885.54s] | SPEAKER_05   | et à l'emprisonnement de dizaines de défenseurs des droits de l'homme.
+[887.88s - 891.32s] | SPEAKER_05   | Nombre d'entre eux sont maintenus en détention préventive
+[891.32s - 893.94s] | SPEAKER_05   | et font l'objet d'accusations larges et vagues,
+[894.54s - 897.62s] | SPEAKER_05   | apparemment en raison de l'exercice de leurs droits et de leurs libertés.
+[898.34s - 902.86s] | SPEAKER_04   | La Tunisie, de son côté, a fait part dans un communiqué de sa profonde stupéfaction
+[902.86s - 904.74s] | SPEAKER_04   | vis-à-vis des allégations internationales.
+[905.68s - 910.24s] | SPEAKER_04   | Le pays assure qu'aucune des accusations n'est en lien avec les activités partisanes,
+[910.62s - 912.56s] | SPEAKER_04   | politiques ou médiatiques des prévenus.
+[914.06s - 920.52s] | SPEAKER_02   | Après deux ans de transition, le Gabon s'apprête à tourner définitivement la page des bongos et à replonger dans l'arène électorale.
+[920.94s - 923.88s] | SPEAKER_02   | Les Gabonais choisiront leur président le 12 avril prochain.
+[924.38s - 929.86s] | SPEAKER_02   | Le général Brissolini-Nguema a officialisé hier sa candidature à la présidentielle devant ses partisans.
+[929.86s - 932.74s] | SPEAKER_02   | Il s'est présenté comme un bâtisseur.
+[932.88s - 941.78s] | SPEAKER_02   | Rassemblement à Libreville, l'opposant Jean-Rémi Hamas qui brigue également l'investiture suprême dénonce un jeu politique faussé, même s'il ne s'avoue pas vaincu.
+[943.16s - 946.62s] | SPEAKER_02   | Partons à présent au Maroc pour vous parler d'une première thérapeutique,
+[946.76s - 949.70s] | SPEAKER_02   | la fabrication d'un médicament générique à base de cannabis.
+[950.20s - 955.92s] | SPEAKER_02   | Il s'agit d'un antiépileptique qui pourrait permettre de soigner 15 millions de malades dans le monde, notamment en Afrique.
+[956.40s - 960.64s] | SPEAKER_02   | Reportage entre Casablanca et le village de Fifi dans le RIF, il est signé Modninov.
+[961.32s - 964.40s] | SPEAKER_16   | Faire entrer du cannabis dans une usine pharmaceutique.
+[964.40s - 970.28s] | SPEAKER_16   | C'est le pari d'Abdelmoumen Mahli, directeur innovation de ce laboratoire marocain nouvelle génération.
+[971.16s - 976.08s] | SPEAKER_16   | Après trois ans de recherche, l'équipe a mis au point un médicament généré contre l'épilepsie,
+[976.82s - 978.88s] | SPEAKER_16   | grâce au cannabis cultivé au Maroc.
+[979.58s - 980.88s] | SPEAKER_19   | C'est de la résine de cannabis.
+[981.42s - 983.92s] | SPEAKER_19   | Ça, c'est une résine purement CBD.
+[984.36s - 986.46s] | SPEAKER_19   | Donc il n'y a que du cannabidiol dedans.
+[986.46s - 992.46s] | SPEAKER_19   | Il y a très peu de THC, en tout cas inférieur aux limites qui sont fixées par la réglementation.
+[992.76s - 996.20s] | SPEAKER_16   | Autrement dit, ce cannabis n'a plus aucun effet psychotrope.
+[996.20s - 1000.38s] | SPEAKER_16   | Il y a trois ans, la réglementation marocaine a légalisé la plante
+[1000.38s - 1003.16s] | SPEAKER_16   | à des fins strictement cosmétiques ou médicales,
+[1003.28s - 1006.50s] | SPEAKER_16   | ce qui permettrait aujourd'hui de traiter plus de 15 millions de malades
+[1006.50s - 1008.70s] | SPEAKER_16   | qui ne réagissent pas aux médicaments habituels.
+[1009.24s - 1012.18s] | SPEAKER_19   | Et là, le cannabidiol, à partir du cannabis,
+[1013.18s - 1016.32s] | SPEAKER_19   | amène vraiment un intérêt pour ces patients,
+[1016.84s - 1020.82s] | SPEAKER_19   | notamment dans ce qu'on appelle le syndrome de Lennox-Gastaut
+[1020.82s - 1025.34s] | SPEAKER_19   | ou le syndrome de Dravet, qui sont des formes d'épilepsie qui touchent l'enfant.
+[1025.34s - 1034.70s] | SPEAKER_16   | Car le seul traitement existant, breveté par les Américains jusqu'en 2026 et indisponible en Afrique, coûte aujourd'hui près de 1500 euros le flacon.
+[1035.34s - 1045.00s] | SPEAKER_15   | C'est un traitement chronique, donc c'est un flacon par mois minimum, à vie en général. Nous serons au moins 50% moins chers que ce traitement-là.
+[1045.54s - 1053.28s] | SPEAKER_16   | Pour cela, c'est une première. Le laboratoire a installé un site dans le RIF, terroir ancestral du cannabis jusqu'ici illégal.
+[1054.04s - 1058.86s] | SPEAKER_16   | Sur 7 hectares clos, gardés par une société privée qui assure la sécurité des champs,
+[1059.08s - 1063.30s] | SPEAKER_16   | tout est ici contrôlé par Hicham Alaoui, directeur production du laboratoire.
+[1063.44s - 1067.54s] | SPEAKER_13   | On est dans la salle de germination. Ils sont en train de préparer pour mettre les graines.
+[1068.40s - 1074.48s] | SPEAKER_13   | La spécificité, c'est de pouvoir tracer toute la partie culture depuis la germination jusqu'à la récolte.
+[1074.48s - 1078.38s] | SPEAKER_13   | C'est des prérequis pour la qualité du médicament.
+[1078.38s - 1085.52s] | SPEAKER_16   | Une zone de culture sous contrôle, doublée de formation pour les cultivateurs qui maîtrisent leur terroir depuis des siècles.
+[1087.28s - 1090.16s] | SPEAKER_04   | On fait le suivi en commençant par mettre nos graines dans du terreau.
+[1091.62s - 1096.00s] | SPEAKER_16   | Mais travaillent désormais pour un laboratoire et ses normes. Ils sont une cinquantaine.
+[1096.54s - 1100.38s] | SPEAKER_11   | Pour bien faire, il faut espacer les plantes. Combien faut-il d'espace entre deux ?
+[1100.38s - 1101.12s] | SPEAKER_00   | Un mètre trente.
+[1101.42s - 1102.50s] | SPEAKER_11   | Bravo !
+[1102.50s - 1108.58s] | SPEAKER_16   | Il a fallu gagner leur confiance, monter des coopératives, alors même que la population s'inquiétait de la légalisation.
+[1108.96s - 1117.43s] | SPEAKER_00   | « J'ai monté la coopérative tout seul. Au village, ils se moquaient de moi. Ils ne voulaient pas de la légalisation. Et moi, je disais « si, je veux la liberté ». »
+[1117.43s - 1123.23s] | SPEAKER_16   | « Maintenant, on peut acheter ce qu'on veut et on a beaucoup d'avantages pour les enfants, pour la famille. »
+[1123.23s - 1126.39s] | SPEAKER_16   | Avec des salaires fixes, légaux et 10 fois supérieurs.
+[1127.01s - 1134.87s] | SPEAKER_16   | « Maintenant, on a des horaires de travail. Avant, c'était du lever du soleil au coucher. »
+[1134.87s - 1140.43s] | SPEAKER_16   | Cette chaîne de production 100% marocaine, de la graine aux médicaments, pourrait encore se développer.
+[1141.29s - 1143.17s] | SPEAKER_16   | De nouvelles études cliniques sont en cours.
+[1143.61s - 1149.41s] | SPEAKER_16   | Outre l'épilepsie, le cannabidiol issu du cannabis pourrait servir contre certaines pathologies neurologiques.
+[1150.44s - 1158.34s] | SPEAKER_02   | Le pape François se repose après deux crises respiratoires aiguës hier soir, annonce faite par le Vatican dans un communiqué.
+[1158.86s - 1163.82s] | SPEAKER_02   | Le chef de l'église catholique, âgé de 88 ans, est toujours hospitalisé à l'hôpital Gemelli de Rome.
+[1163.82s - 1170.90s] | SPEAKER_02   | ce depuis 18 jours maintenant son pronostic vital reste réservé vous regardez 64 minutes place à la
+[1170.90s - 1180.43s] | SPEAKER_02   | une francophone à la une la disparition d'une figure de la vie politique française et de la
+[1180.43s - 1185.31s] | SPEAKER_02   | droite en particulier jean-louis debray est mort à l'âge de 80 ans fidèle compagnon de route de
+[1185.31s - 1190.75s] | SPEAKER_02   | jacques chirac l'ancien président député ministre de l'intérieur il avait aussi présidé l'assemblée
+[1190.75s - 1196.57s] | SPEAKER_02   | nationale et le conseil constitutionnel alexandre perroux nous retrace sa carrière de toute sa
+[1196.57s - 1203.65s] | SPEAKER_03   | carrière sous les ors de la république c'est sans doute le fauteuil qu'il aura préféré occuper cela
+[1203.65s - 1210.07s] | SPEAKER_10   | restera l'honneur de ma vie d'avoir présidé l'assemblée nationale je vous remercie alors
+[1210.07s - 1216.97s] | SPEAKER_03   | qu'il quitte l'hémicycle jean louis debray est applaudi sur tous les bancs fils du co-rédacteur
+[1216.97s - 1221.75s] | SPEAKER_03   | de la constitution michel debray c'est dans l'heure qu'il commence sa carrière politique
+[1221.75s - 1227.31s] | SPEAKER_03   | politique et c'est là qu'il occupera presque toutes les fonctions. Candidat à 29 ans aux
+[1227.31s - 1234.17s] | SPEAKER_03   | législatives, puis député, président du conseil général et maire d'Evreux de 2001 à 2007, les
+[1234.17s - 1241.00s] | SPEAKER_03   | habitants se souviennent de lui ce matin. C'était quelqu'un de bien, on peut que le regretter. Il a
+[1241.00s - 1244.70s] | SPEAKER_01   | beaucoup compté pour Evreux, il a fait beaucoup de choses. On avait le carnaval, on avait plein
+[1244.70s - 1249.12s] | SPEAKER_03   | de choses ici à Evreux. Mais Jean-Louis Debré, c'est aussi l'histoire d'une fidélité sans faille,
+[1249.12s - 1254.34s] | SPEAKER_03   | Celle à Jacques Chirac. Il devient d'abord son conseiller technique à l'agriculture, puis à Matignon.
+[1255.02s - 1260.96s] | SPEAKER_03   | En 1995, il est l'un des seuls à lui rester loyal quand les autres rejoignent Edouard Balladur.
+[1262.93s - 1271.61s] | SPEAKER_10   | Il y a d'abord ceux qui ne conçoivent la politique que comme étant l'art de la trahison, du renoncement, des combinaisons partisanes.
+[1272.11s - 1276.39s] | SPEAKER_03   | Chirac président, sa droiture est récompensée. Il devient ministre de l'Intérieur.
+[1276.39s - 1282.03s] | SPEAKER_03   | Un mandat marqué par les attentats du GIA et des décisions très fermes sur l'immigration.
+[1282.71s - 1288.87s] | SPEAKER_03   | Mais plus qu'un homme de droite, c'est un serviteur de l'État que saluent ces Français rencontrés ce matin.
+[1289.65s - 1295.79s] | SPEAKER_13   | Un homme intègre qui savait effectivement prendre l'opinion chacun et la respecter.
+[1296.17s - 1300.86s] | SPEAKER_14   | Il aimait la France. Il la faisait passer avant tout.
+[1300.86s - 1310.66s] | SPEAKER_03   | – Plus d'hommages à droite, mais aussi chez ses anciens opposants de gauche, comme Jean-Luc Mélenchon, qui salue sa conception de l'idée républicaine.
+[1311.16s - 1322.70s] | SPEAKER_09   | – Il savait quel était le sens de l'intérêt général et il avait le respect toujours de ce que pouvait faire l'État et donc la loi.
+[1323.46s - 1325.72s] | SPEAKER_03   | En 2002, il conquiert le perchoir de l'Assemblée.
+[1325.88s - 1328.76s] | SPEAKER_03   | Avant, en 2007, d'entrer au Conseil constitutionnel,
+[1329.02s - 1333.74s] | SPEAKER_03   | où son plus grand fait d'armes sera d'avoir rejeté les comptes de campagne de Nicolas Sarkozy.
+[1334.22s - 1337.16s] | SPEAKER_08   | Vous n'êtes pas là pour rendre des services politiques.
+[1337.40s - 1338.62s] | SPEAKER_08   | Vous êtes là pour dire le droit.
+[1339.20s - 1344.74s] | SPEAKER_03   | À ce poste, il retrouvera trois anciens présidents de la République, dont son mentor.
+[1344.74s - 1348.00s] | SPEAKER_08   | J'ai eu Chirac, j'ai eu Giscard, j'ai eu Sarkozy.
+[1349.86s - 1351.88s] | SPEAKER_08   | Bon, ça s'est très bien passé.
+[1351.88s - 1354.98s] | SPEAKER_08   | Avec Chirac, je n'en doute pas.
+[1355.22s - 1357.34s] | SPEAKER_08   | Avec Chirac, très bien.
+[1357.90s - 1360.02s] | SPEAKER_03   | Des talents d'imitateurs et pour les bons mots
+[1360.02s - 1363.02s] | SPEAKER_03   | que Jean-Louis Debré mettra au service de sa dernière passion,
+[1363.42s - 1363.86s] | SPEAKER_03   | la scène.
+[1364.60s - 1367.64s] | SPEAKER_03   | Depuis 2021, il aura joué plusieurs pièces de théâtre,
+[1367.94s - 1369.46s] | SPEAKER_03   | notamment aux côtés de sa compagne.
+[1370.48s - 1373.10s] | SPEAKER_03   | Ce matin, c'est sur un monument de la politique française
+[1373.10s - 1374.16s] | SPEAKER_03   | que le rideau est tombé.
+[1374.96s - 1375.94s] | SPEAKER_03   | Il avait 80 ans.
+[1377.33s - 1379.09s] | SPEAKER_02   | L'économie avec des maîtres cork-masse maintenant.
+[1379.59s - 1395.37s] | SPEAKER_01   | Les Etats-Unis, nouvelle place forte des crypto-monnaies.
+[1395.37s - 1400.61s] | SPEAKER_01   | On vous explique comment Donald Trump veut constituer une réserve stratégique d'actifs numériques.
+[1401.05s - 1407.43s] | SPEAKER_01   | Sur son réseau social, le président américain a détaillé une liste de 5 monnaies virtuelles qui pourraient alimenter cette réserve.
+[1407.85s - 1413.61s] | SPEAKER_01   | Évidemment, le bitcoin et l'Ethereum, les plus populaires et les plus capitalisés, seront au cœur de ce dispositif.
+[1413.67s - 1419.65s] | SPEAKER_01   | Mais nous, nous allons nous intéresser au XRP, au SOL et à l'ADA, les trois autres cryptos concernés.
+[1419.65s - 1423.67s] | SPEAKER_01   | L'annonce de Donald Trump a suffi à faire bondir leur cours en quelques minutes.
+[1423.81s - 1425.39s] | SPEAKER_01   | L'ADA a pris 60%.
+[1425.39s - 1429.29s] | SPEAKER_01   | Charles Hoskinson, son fondateur, est un fervent soutien de Donald Trump.
+[1429.89s - 1435.29s] | SPEAKER_01   | Il affirme régulièrement être en lien étroit avec son administration pour peaufiner le cadre réglementaire des cryptos,
+[1435.59s - 1438.13s] | SPEAKER_01   | ce qui pose évidemment un souci de conflit d'intérêts.
+[1438.45s - 1439.97s] | SPEAKER_01   | Plus 33% pour XRP.
+[1440.19s - 1447.31s] | SPEAKER_01   | Son grand patron, Brad Garlinghouse, fait partie de ceux qui ont aidé Donald Trump à se faire élire en finançant sa campagne.
+[1447.31s - 1451.35s] | SPEAKER_01   | Un changement de législation lui permettrait d'éteindre une procédure avec la SEC.
+[1451.65s - 1457.67s] | SPEAKER_01   | Le gendarme boursier américain lui reproche d'avoir manipulé le marché et d'avoir émis des titres non enregistrés.
+[1458.01s - 1468.03s] | SPEAKER_01   | Enfin, Sol a pris 22%. Cette crypto appartient à la blockchain Solana, là où les époux Trump ont lancé leurs même coins, des jetons numériques à leur effigie.
+[1468.63s - 1471.97s] | SPEAKER_01   | Un mot également de David Sachs. On l'appelle le tsar des crypto-monnaies.
+[1471.97s - 1476.25s] | SPEAKER_01   | Le conseiller spécial de Donald Trump assure avoir vendu tous ses cryptos actifs.
+[1476.71s - 1478.97s] | SPEAKER_01   | Mais il ne dit rien de ce qu'il détient indirectement.
+[1479.65s - 1486.09s] | SPEAKER_01   | Car sa société de capital risque, Kraft Ventures, possède toujours des participations dans des sociétés de cryptos.
+[1486.31s - 1491.45s] | SPEAKER_01   | Celles précisément que l'on vient de citer et qui pourraient intégrer cette fameuse réserve stratégique.
+[1492.77s - 1498.55s] | SPEAKER_01   | Dopée par la perspective d'un vaste plan de réarmement annoncé à 800 milliards d'euros par Ursula von der Leyen,
+[1498.55s - 1508.51s] | SPEAKER_01   | En Europe, le secteur de la défense s'envole en bourse. Thales, Dassault, Rheinmetall ou l'italien Leonardo, tous progressent entre 13 et 16%.
+[1508.51s - 1512.69s] | SPEAKER_01   | Les acteurs allemands ont particulièrement connu une progression spectaculaire.
+[1513.13s - 1520.53s] | SPEAKER_01   | Depuis le début de l'année, Rheinmetall, principal fournisseur de matériel terrestre, a vu sa valorisation bondir de 63%.
+[1520.53s - 1525.17s] | SPEAKER_01   | Son action valait 9 euros il y a 10 ans. Elle en vaut plus de 1000 aujourd'hui.
+[1526.41s - 1530.63s] | SPEAKER_01   | Notre chiffre du jour, c'est 2,5 % de PIB en moins.
+[1531.19s - 1535.27s] | SPEAKER_01   | C'est ce que risque le Canada avec l'entrée en vigueur des 25 % de droits de douane.
+[1535.67s - 1537.87s] | SPEAKER_01   | Donald Trump a mis sa menace à exécution.
+[1538.29s - 1541.49s] | SPEAKER_01   | Mais ce n'est pas tout. L'économie canadienne risque aussi une récession.
+[1542.01s - 1545.67s] | SPEAKER_01   | Car la croissance prévue pour cette année avait été évaluée à 1,8 %.
+[1545.67s - 1549.49s] | SPEAKER_01   | Sur place, les observateurs estiment que c'est une bataille perdue d'avance.
+[1549.49s - 1555.27s] | SPEAKER_01   | Tant le Canada dépend des États-Unis qui absorbent 75 % de ses exportations.
+[1555.27s - 1556.51s] | SPEAKER_01   | tout bien confondus.
+[1557.39s - 1560.99s] | SPEAKER_01   | Cette guerre commerciale a pour objectif de forcer les entreprises étrangères
+[1560.99s - 1562.83s] | SPEAKER_01   | à investir massivement aux États-Unis.
+[1563.17s - 1563.75s] | SPEAKER_01   | Et ça marche.
+[1564.09s - 1565.61s] | SPEAKER_01   | Pour contourner les droits de douane,
+[1565.73s - 1569.53s] | SPEAKER_01   | TSMC annonce un investissement supplémentaire de 100 milliards de dollars
+[1569.53s - 1570.81s] | SPEAKER_01   | sur le sol américain.
+[1571.19s - 1574.47s] | SPEAKER_01   | Le géant taïwanais avait déjà le projet de construire trois usines
+[1574.47s - 1576.57s] | SPEAKER_01   | en Arizona pour 65 milliards.
+[1577.07s - 1580.65s] | SPEAKER_01   | Les puces fabriquées par TSMC sont les plus avancées au monde.
+[1580.79s - 1583.73s] | SPEAKER_01   | Elles sont essentielles aux entreprises d'intelligence artificielle
+[1583.73s - 1585.17s] | SPEAKER_01   | qui sont, vous le savez,
+[1585.27s - 1587.27s] | SPEAKER_01   | devenu le moteur de l'avenir.
+[1588.19s - 1589.79s] | SPEAKER_01   | Voilà, c'est la fin de ce journal de l'écho.
+[1589.91s - 1590.91s] | SPEAKER_01   | Très bonne suite de programme.
+[1591.05s - 1591.47s] | SPEAKER_01   | À vous tous.

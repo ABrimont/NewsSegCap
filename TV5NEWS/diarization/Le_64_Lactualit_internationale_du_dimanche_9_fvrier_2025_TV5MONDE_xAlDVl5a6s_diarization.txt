@@ -1,0 +1,312 @@
+INTERVALLE           | LOCUTEUR     | TEXTE
+----------------------------------------------------------------------------------------------------
+[002.39s - 006.67s] | SPEAKER_12   | Bienvenue dans votre grand rendez-vous d'info, le 64 minutes sur TV5MONDE.
+[007.11s - 013.55s] | SPEAKER_12   | Paris, capitale de l'intelligence artificielle, la France organise lundi et mardi un sommet mondial pour l'action sur l'IA.
+[014.13s - 018.45s] | SPEAKER_12   | Objectif affiché, sortir de la dépendance vis-à-vis de la Chine et des Etats-Unis.
+[018.97s - 021.53s] | SPEAKER_12   | Ce sommet revêt donc des enjeux économiques et politiques.
+[021.67s - 023.69s] | SPEAKER_12   | De nombreux dirigeants étrangers sont attendus.
+[024.15s - 029.55s] | SPEAKER_12   | Décryptage dans 30 minutes avec notre duo de journalistes francophones Perrine Tarnot et Richard Verli.
+[030.23s - 033.09s] | SPEAKER_12   | Et puis l'IA sera aussi au menu de notre page culture.
+[033.27s - 037.45s] | SPEAKER_12   | Nous verrons comment l'intelligence artificielle révolutionne l'industrie de la musique.
+[037.91s - 041.37s] | SPEAKER_12   | Pour en parler, nous serons avec le duo musical Scratch Massive.
+[041.69s - 042.89s] | SPEAKER_12   | Mais d'abord, place au journal.
+[043.73s - 054.68s] | SPEAKER_12   | L'Éve reste fragile au Proche-Orient.
+[054.82s - 060.70s] | SPEAKER_12   | Le Premier ministre israélien annonce l'envoi d'une délégation au Qatar pour la suite des négociations avec le Hamas.
+[061.18s - 064.98s] | SPEAKER_12   | Benyamin Netanyahou promet en même temps d'éradiquer le mouvement islamiste.
+[065.36s - 070.52s] | SPEAKER_12   | Déclaration faite hier soir après un nouvel échange d'otages israéliens et de prisonniers palestiniens.
+[070.92s - 074.00s] | SPEAKER_12   | Nous serons en direct avec Christian Cardon, porte-parole du CICR.
+[074.66s - 077.40s] | SPEAKER_12   | Nous irons aussi dans l'est de la République démocratique du Congo.
+[077.58s - 081.96s] | SPEAKER_12   | Reportage à Kalungu, village du sud Kivu, passé sous contrôle des combattants du M23.
+[082.54s - 085.78s] | SPEAKER_12   | Nous verrons à quoi ressemble désormais le quotidien de ces habitants.
+[086.26s - 090.30s] | SPEAKER_12   | Et puis on s'intéressera à la nouvelle approche de Donald Trump sur le dossier ukrainien.
+[090.30s - 095.74s] | SPEAKER_12   | Le président américain demande un accès aux terres rares ukrainiennes en échange de son soutien à Kiev.
+[096.22s - 101.72s] | SPEAKER_12   | Réponse de Volodymyr Zelensky, l'Ukraine ne donnera pas ses ressources minérales à n'importe qui.
+[102.48s - 108.57s] | SPEAKER_12   | Le Premier ministre israélien dit avoir envoyé des négociateurs au Qatar.
+[108.85s - 113.83s] | SPEAKER_12   | Une délégation censée discuter de la suite de la trêve conclue avec le Hamas dans la bande de Gaza.
+[114.43s - 115.71s] | SPEAKER_12   | Une trêve plus que fragile.
+[116.09s - 120.23s] | SPEAKER_12   | Hier soir, Benyamin Netanyahou a une nouvelle fois promis de détruire le Hamas.
+[120.23s - 123.55s] | SPEAKER_12   | Réaction après la libération de trois otages israéliens
+[123.55s - 124.47s] | SPEAKER_12   | Anne-Sophie Pierry
+[124.47s - 129.59s] | SPEAKER_01   | Les images de leurs visages marqués, amaigris, ont fait le tour du monde
+[129.59s - 132.63s] | SPEAKER_01   | Les trois otages israéliens de retour avec leur famille
+[132.63s - 135.57s] | SPEAKER_01   | Visiblement éprouvés physiquement et mentalement
+[135.57s - 137.39s] | SPEAKER_01   | Après 16 mois retenus à Gaza
+[137.39s - 141.15s] | SPEAKER_01   | En réaction, le Premier ministre israélien en déplacement aux Etats-Unis
+[141.15s - 144.59s] | SPEAKER_01   | A dénoncé des images choquantes qui ne resteront pas sans réponse
+[144.59s - 150.01s] | SPEAKER_06   | Nous avons une fois de plus vu à quel point le Hamas
+[150.01s - 152.27s] | SPEAKER_06   | est un monstre. Ce sont les mêmes
+[152.27s - 154.27s] | SPEAKER_06   | monstres qui ont massacré nos civils
+[154.27s - 155.75s] | SPEAKER_06   | et maltraité nos otages.
+[156.37s - 158.09s] | SPEAKER_06   | Et je leur dis une fois de plus,
+[158.43s - 159.71s] | SPEAKER_06   | ils paieront pour leurs actes.
+[160.27s - 161.85s] | SPEAKER_06   | Nous ferons tout pour ramener
+[161.85s - 164.11s] | SPEAKER_06   | tous nos otages. Nous assurerons
+[164.11s - 165.01s] | SPEAKER_06   | leur sécurité.
+[166.10s - 168.20s] | SPEAKER_01   | Benyamin Netanyahou convoque ce dimanche
+[168.20s - 169.92s] | SPEAKER_01   | une réunion du cabinet de sécurité
+[169.92s - 171.94s] | SPEAKER_01   | et a d'ores et déjà ordonné l'envoi
+[171.94s - 174.24s] | SPEAKER_01   | d'une délégation au Qatar pour discuter
+[174.24s - 175.48s] | SPEAKER_01   | de la suite de la trêve.
+[176.02s - 178.46s] | SPEAKER_01   | Le Hamas a de son côté mis en garde Israël.
+[179.44s - 183.58s] | SPEAKER_20   | Reprendre la guerre n'est absolument pas notre souhait, ni notre décision.
+[184.32s - 189.78s] | SPEAKER_20   | Mais si l'ennemi décide de le faire, notre peuple, qui a enduré 15 mois de guerre et la résistance,
+[190.04s - 193.06s] | SPEAKER_20   | seront certainement prêts à réagir de manière appropriée.
+[194.62s - 199.54s] | SPEAKER_01   | 183 prisonniers palestiniens ont été libérés hier et accueillis par une foule en liesse.
+[200.14s - 205.68s] | SPEAKER_01   | Sept ont été hospitalisés et nombre d'entre eux parlent d'actes de torture dans les prisons israéliennes.
+[206.32s - 210.88s] | SPEAKER_01   | Entamée le 19 janvier dernier, la première phase des négociations doit s'achever le 1er mars.
+[211.26s - 217.80s] | SPEAKER_01   | Cette étape prévoit la libération de 33 otages, 16 l'ont déjà été, en échange de 1900 détenus palestiniens.
+[218.62s - 223.52s] | SPEAKER_01   | La deuxième phase, censée aboutir à la libération de tous les otages et à la fin définitive de la guerre,
+[223.88s - 225.74s] | SPEAKER_01   | devait débuter le 27 janvier dernier.
+[226.36s - 229.52s] | SPEAKER_01   | À Gaza, les Palestiniens redoutent que ces discussions échouent.
+[230.52s - 234.58s] | SPEAKER_13   | Les négociations sur le cessez-le-feu atteignent la deuxième phase, mais nous avons des craintes,
+[234.58s - 240.50s] | SPEAKER_13   | D'autant plus qu'à chaque étape des discussions, l'ennemi sioniste essaie de tricher en ce qui concerne les clauses de l'accord,
+[241.00s - 243.80s] | SPEAKER_13   | et tente d'éluder les clauses les unes après les autres.
+[244.34s - 249.80s] | SPEAKER_01   | Ce dimanche, l'armée israélienne a totalement évacué le couloir de Netzarim, au centre de la bande de Gaza,
+[250.38s - 252.86s] | SPEAKER_01   | conformément à l'accord de trêve en vigueur avec le Hamas.
+[253.52s - 256.86s] | SPEAKER_01   | Des milliers de Gazaouis s'apprêtent à rentrer chez eux dans le nord du pays,
+[257.58s - 262.08s] | SPEAKER_01   | laissant derrière eux les décombres de la ville de Gaza, détruite à plus de 75%.
+[262.08s - 274.62s] | SPEAKER_12   | L'armée israélienne qui poursuit par ailleurs ses assauts en Cisjordanie occupée, d'après l'autorité palestinienne, deux palestiniennes dont une jeune femme de 23 ans, enceinte de 8 mois, ont été tuées.
+[274.90s - 278.06s] | SPEAKER_12   | L'armée israélienne affirme enquêter sur ces informations.
+[278.90s - 288.84s] | SPEAKER_12   | Nous sommes à présent en direct avec Christian Cardon, porte-parole du comité international de la Croix-Rouge, le CICR, qui facilite ces échanges d'otages israéliens et de prisonniers palestiniens.
+[289.24s - 291.50s] | SPEAKER_12   | Bonsoir et merci beaucoup d'être avec nous.
+[291.50s - 300.03s] | SPEAKER_12   | Alors le CICR se dit aujourd'hui préoccupé par les conditions de ces échanges. D'abord, qu'est-ce qui vous choque le plus ?
+[300.03s - 306.51s] | SPEAKER_11   | Écoutez, ces images, elles sont insoutenables. En plus, on les regarde en tant qu'humanitaire.
+[306.75s - 314.91s] | SPEAKER_11   | Évidemment, ça ne peut que susciter de la colère. Et c'est le cas, à commencer par évidemment nos collègues qui sont sur place sur le front,
+[314.91s - 317.81s] | SPEAKER_11   | mais avant tout pour les familles.
+[318.31s - 324.13s] | SPEAKER_11   | Et c'est aux familles aujourd'hui qu'on pense et à des familles avec qui on a été en contact au cours des 15 derniers mois,
+[324.45s - 328.17s] | SPEAKER_11   | que ce soit les familles des otages, mais aussi les familles du côté palestinien.
+[329.44s - 336.70s] | SPEAKER_12   | Alors justement, le CICR est en contact avec le Hamas pour faciliter justement ces libérations d'otages.
+[337.16s - 344.94s] | SPEAKER_12   | Est-ce que vous, au CICR, vous avez les moyens de refuser, par exemple, la présence de caméras lorsque ces libérations ont lieu ?
+[344.94s - 355.10s] | SPEAKER_11   | Non, très clairement, la réponse est non. C'est extrêmement compliqué. On est dans un environnement extrêmement sensible. C'est une zone de guerre, rappelons-le.
+[355.64s - 367.62s] | SPEAKER_11   | Soyons très clairs aussi que nous agissons à la demande des partis, les autorités israéliennes et les autorités du Hamas. Ce sont de part et d'autre des autorités qui nous connaissent depuis des années.
+[367.62s - 375.44s] | SPEAKER_11   | Le dialogue existait bien avant même le 7 octobre. Donc ce sont de part et d'autre des autorités qui savent exactement comment on agisse.
+[375.56s - 383.00s] | SPEAKER_11   | Au même titre d'ailleurs que les médiateurs. Et aujourd'hui, c'est très clair qu'aussi bien les Israéliens que les autorités du Hamas,
+[383.18s - 389.90s] | SPEAKER_11   | on l'a dit publiquement à plusieurs reprises et encore pas plus tard que hier soir, nous sommes très inquiets.
+[389.96s - 396.40s] | SPEAKER_11   | Nous sommes très inquiets de la manière dont se déroulent ces opérations. Nous faisons tant bien que mal notre rôle d'intermédiaire neutre.
+[396.40s - 401.36s] | SPEAKER_11   | Nous allons continuer de le faire. On est face évidemment à un dilemme énorme.
+[401.96s - 406.04s] | SPEAKER_11   | La grande question, c'est toujours, et si le CICR ne le fait pas, qui fait ?
+[406.04s - 411.64s] | SPEAKER_11   | Quel est l'acteur qui remplace le CICR entre le Hamas aujourd'hui et les autorités israéliennes ?
+[411.64s - 415.30s] | SPEAKER_11   | Donc il y a un impératif humanitaire qui est absolument énorme.
+[415.40s - 417.22s] | SPEAKER_11   | On a une responsabilité énorme.
+[417.56s - 420.78s] | SPEAKER_11   | Nos collègues sont sous une pression gigantesque aujourd'hui à Gaza.
+[420.98s - 422.34s] | SPEAKER_11   | On fait notre mieux.
+[422.34s - 436.58s] | SPEAKER_11   | On n'est pas épargné par des critiques incessantes. On en appelle encore une fois aux partis, mais aussi aux médiateurs à également porter leur poids, leur voix dans la balance et s'assurer aussi que les conditions s'améliorent.
+[436.68s - 441.62s] | SPEAKER_11   | Nous ferons notre part du travail. Nous le demandons encore une fois et aux Hamas et aux autorités israéliennes.
+[441.62s - 447.60s] | SPEAKER_12   | Alors justement, Christian Cardon, on sait que ces otages israéliens, ils sont apparus hier très amégrés.
+[447.72s - 451.38s] | SPEAKER_12   | Est-ce que le CICR a eu accès à ces otages pendant leur détention ?
+[451.38s - 455.40s] | SPEAKER_12   | Ou vous avez découvert leur état physique au moment de leur libération ?
+[455.40s - 460.06s] | SPEAKER_11   | Malheureusement pas. Et c'est une frustration énorme.
+[460.14s - 467.60s] | SPEAKER_11   | Quand bien même le CICR, depuis le début, dès les premières heures, a demandé des deux côtés d'avoir accès.
+[467.60s - 471.80s] | SPEAKER_11   | D'un côté aux otages israéliens et puis aux détenus palestiniens.
+[471.94s - 490.66s] | SPEAKER_11   | Comme c'était le cas par le passé, malheureusement cet accès a été refusé à plusieurs reprises et c'est important de le signaler, le CISR publiquement a été très clair sur le fait que la détention d'otages est totalement illégale et qu'il était urgent que le CISR puisse avoir accès.
+[490.66s - 497.36s] | SPEAKER_11   | Aujourd'hui, évidemment, quand on voit les conditions dans lesquelles les otages sortent, c'est une frustration, c'est une colère énorme.
+[497.44s - 503.26s] | SPEAKER_11   | Et ça nous rappelle qu'évidemment, le CICR, les délégués du CICR, dès le premier jour, dès le 8 octobre, auraient dû avoir accès.
+[503.46s - 506.82s] | SPEAKER_11   | Au même titre que le CICR aurait dû avoir accès aux détenus palestiniens.
+[506.86s - 513.76s] | SPEAKER_12   | Alors justement, à ce sujet, Christian Cardon, il nous reste malheureusement peu de temps et je voudrais vous entendre sur ce sujet parce que c'est important.
+[513.84s - 520.14s] | SPEAKER_12   | Le Hamas dit que 7 des 183 prisonniers palestiniens libérés hier par Israël ont dû être hospitalisés.
+[520.14s - 526.42s] | SPEAKER_12   | Les ONG font aussi régulièrement état de violence subie par ces prisonniers dans les prisons israéliennes.
+[526.86s - 531.34s] | SPEAKER_12   | Est-ce que le CICR aujourd'hui est en mesure de confirmer ces violences ?
+[531.34s - 540.82s] | SPEAKER_11   | Encore une fois, le CICR n'a pas eu accès au cours des 15 mois, qu'il s'agisse des prisonniers palestiniens ou qu'il s'agisse des otages, comme je l'expliquais auparavant.
+[541.18s - 546.24s] | SPEAKER_11   | Lorsque le CICR a accès, que ce soit dans ce contexte, comme c'était le cas par le passé, ou dans d'autres contextes,
+[546.24s - 553.44s] | SPEAKER_11   | On entretient un dialogue confidentiel afin effectivement de faire part de nos recommandations pour l'amélioration des conditions de détention.
+[553.58s - 559.66s] | SPEAKER_11   | Malheureusement, cet accès n'a pas été possible et de toute façon, nous ne commenterions pas de ce dialogue que nous avons avec les autorités.
+[559.80s - 566.84s] | SPEAKER_11   | Maintenant, effectivement, c'est une préoccupation de voir d'un côté les otages sortir dans ces conditions-là et de l'autre côté les détenus.
+[566.84s - 577.68s] | SPEAKER_11   | Et donc le plus rapidement possible et encore une fois, nous appelons à avoir un accès immédiat tant aux prisons en Israël qu'aux otages israéliens.
+[577.98s - 578.30s] | SPEAKER_11   | C'est urgent.
+[578.30s - 580.38s] | SPEAKER_12   | Voilà, un appel urgent et entendu.
+[580.50s - 584.30s] | SPEAKER_12   | Merci beaucoup Christian Cardon, porte-parole du Comité international de la Croix-Rouge.
+[584.38s - 587.18s] | SPEAKER_12   | Merci d'avoir répondu aux questions de TV5 Monde.
+[587.82s - 592.74s] | SPEAKER_12   | La suite à présent de notre série de reportages dans l'Est de la République démocratique du Congo.
+[592.74s - 597.90s] | SPEAKER_12   | Nos reporters poursuivent leur chemin dans les villages du Sud-Kivu tombés aux mains du M23.
+[598.52s - 604.14s] | SPEAKER_12   | Ils se sont rendus à Kalungu, un village situé sur la route nationale 2 reliant Minova à Bukavu.
+[604.58s - 607.36s] | SPEAKER_12   | Ici, vous allez le voir, les habitants vivent au milieu des combattants.
+[607.70s - 610.32s] | SPEAKER_12   | C'est un reportage signé Paul Conti et Paola González.
+[611.94s - 615.64s] | SPEAKER_10   | Pour descendre dans le Sud-Kivu depuis Minova, sur cette route défoncée,
+[616.18s - 618.64s] | SPEAKER_10   | seuls passent quelques motos ou des véhicules militaires.
+[620.17s - 623.35s] | SPEAKER_10   | Nous parvenons à Kalungu, petit village maîtrisé par le M23.
+[624.40s - 628.02s] | SPEAKER_10   | Pour dominer la cité, nous montons par un chemin qui surplombe la route principale.
+[629.56s - 631.00s] | SPEAKER_10   | Le M23 est présent en grand nombre.
+[631.84s - 633.00s] | SPEAKER_10   | Ce camion dépose des troupes.
+[634.22s - 640.14s] | SPEAKER_10   | Et durant notre tournage, 5 véhicules comme celui-ci ont descendu des soldats, environ 150 au bas mot.
+[641.91s - 644.81s] | SPEAKER_10   | A Kalungu, ils stationnent depuis 2-3 semaines, nous révèle un gradé.
+[645.77s - 648.79s] | SPEAKER_10   | Ce petit campement a été installé en contrebas d'une maison occupée.
+[652.12s - 655.82s] | SPEAKER_10   | Dans le village, il nous est interdit de filmer ou de questionner les hommes du M23.
+[658.60s - 661.70s] | SPEAKER_10   | Notre présence est tout juste tolérée.
+[663.56s - 664.74s] | SPEAKER_10   | Cette femme est la chef de centre.
+[665.72s - 668.62s] | SPEAKER_10   | Même prendre quelques images d'elle pose souci aux militaires.
+[671.18s - 672.06s] | SPEAKER_10   | Elle loge les soldats.
+[672.80s - 676.52s] | SPEAKER_10   | Et il faut entendre son interview dans ce contexte de surveillance militarisée.
+[680.74s - 682.66s] | SPEAKER_16   | Nous allons très bien avec les militaires.
+[682.82s - 683.44s] | SPEAKER_16   | Tout se passe bien.
+[685.02s - 688.28s] | SPEAKER_16   | Mais nous avons une seule difficulté, c'est que la route est impraticable
+[688.28s - 690.08s] | SPEAKER_16   | et nous ne pouvons pas faire nos activités.
+[693.00s - 694.62s] | SPEAKER_16   | Ils viennent de passer trois semaines ici.
+[696.66s - 698.36s] | SPEAKER_16   | Il n'y a aucun problème avec la population.
+[700.30s - 704.36s] | SPEAKER_10   | Un peu plus loin, un homme accepte de nous parler après le départ des groupes de soldats.
+[705.10s - 708.30s] | SPEAKER_00   | Nous parlons avec eux, nous conversons avec eux sans problème.
+[709.18s - 714.14s] | SPEAKER_00   | Ils passent bien, ils passent bien, seulement que les fardeaux qu'ils possèdent,
+[714.14s - 720.06s] | SPEAKER_00   | On prenne les jeunes gens pour les transporter sur leur tête.
+[720.42s - 722.86s] | SPEAKER_00   | On leur donne la nourriture, mais on les oblige.
+[723.52s - 726.74s] | SPEAKER_00   | Ils sont installés, dans deux jours ils passent, d'autres viennent.
+[728.66s - 731.92s] | SPEAKER_10   | Autour des échoppes, quelques hommes du M23 bien équipés déambulent.
+[732.58s - 735.74s] | SPEAKER_10   | Ils sont présents dans chaque coin autour de ce rond-point, le cœur de Kalungu.
+[737.28s - 739.24s] | SPEAKER_10   | Les autres déposés plus tôt sont partis vers le sud.
+[740.12s - 744.30s] | SPEAKER_10   | Par cette route en contrebas, où l'on aperçoit au loin un passage clé, le pont Makelele,
+[745.38s - 747.38s] | SPEAKER_10   | Un colonel du M23 nous a interdit l'accès.
+[748.36s - 750.30s] | SPEAKER_10   | C'est le début de la zone des opérations militaires.
+[753.25s - 756.51s] | SPEAKER_12   | Dans l'actualité également, l'Équateur qui organise sa présidentielle.
+[756.65s - 759.73s] | SPEAKER_12   | Près de 14 millions d'électeurs étaient appelés aux urnes ce dimanche.
+[759.93s - 761.25s] | SPEAKER_12   | 16 candidats sont en lice.
+[761.73s - 765.59s] | SPEAKER_12   | Les regards seront particulièrement braqués sur le président sortant, Daniel Noboa,
+[765.95s - 768.11s] | SPEAKER_12   | et sa rivale de gauche, Luisa González.
+[768.59s - 771.51s] | SPEAKER_12   | Une élection organisée sur fond de double crise économique,
+[771.51s - 773.33s] | SPEAKER_12   | mais aussi et surtout sécuritaire.
+[773.45s - 774.71s] | SPEAKER_12   | Explication d'Antoine Joubeau.
+[774.71s - 790.57s] | SPEAKER_09   | C'est un scrutin sous haute sécurité. Quelques heures avant, dans cet hangar de la capitale équatorienne, ces militaires assurent la distribution du matériel électoral, surveillé par des observateurs régionaux et européens.
+[791.51s - 795.73s] | SPEAKER_09   | Le risque de déstabilisation est élevé dans ce pays déchiré par la violence.
+[796.59s - 804.77s] | SPEAKER_14   | Nous sommes présents dans la garde du matériel, son transport, sa réception dans chacune des circonscriptions et dans la gestion du processus électoral lui-même.
+[805.51s - 812.61s] | SPEAKER_09   | Dans cette course à la présidentielle où s'affrontent 16 candidats, deux sortent largement du lot dans les sondages.
+[813.09s - 816.75s] | SPEAKER_09   | En tête, Daniel Noboa et ses 38% d'intention de vote.
+[817.41s - 822.23s] | SPEAKER_09   | L'actuel président de droite mène une ligne brutale face aux gangs armés liés au trafic de drogue.
+[822.69s - 829.23s] | SPEAKER_09   | Un mois après son arrivée au pouvoir fin 2023, il décrète l'état de guerre intérieur et militarise l'équateur.
+[829.23s - 840.27s] | SPEAKER_19   | « Nous avons besoin d'une assemblée qui ait du sens, car une partie de l'économie concerne également la lutte contre le blanchiment d'argent, contre le trafic de drogue, contre la corruption.
+[841.21s - 845.39s] | SPEAKER_19   | Et ici, vous pouvez voir que certains étaient favorables à l'élimination de la loi anticorruption.
+[846.07s - 859.21s] | SPEAKER_09   | Nous allons réduire la corruption, générer un million d'emplois à la fin de la prochaine période et apporter du progrès au pays. »
+[859.21s - 870.83s] | SPEAKER_09   | L'ex-avocate, battue au second tour du précédent scrutin de 2023, entend lancer des programmes sociaux et lutter contre l'une des pires crises économiques que traverse le pays.
+[871.53s - 881.07s] | SPEAKER_17   | Tant que le Fonds monétaire international veut apporter son soutien à l'Équateur, sans exiger que la vie de nos citoyens soit rendue plus précaire,
+[881.07s - 889.71s] | SPEAKER_17   | sans augmenter la TVA, sans supprimer les subventions et sans affecter l'économie familiale déjà malmenée, il est le bienvenu.
+[891.15s - 893.45s] | SPEAKER_09   | 14 millions d'électeurs sont appelés aux urnes.
+[893.95s - 899.59s] | SPEAKER_09   | Si aucun candidat n'obtient la majorité absolue ce dimanche, un second tour se tiendra le 13 avril.
+[902.02s - 907.82s] | SPEAKER_12   | Le président ukrainien Volodymyr Zelensky appelle ses alliés à investir dans les terres rares de son pays.
+[908.08s - 911.20s] | SPEAKER_12   | Un appel qui fait écho aux récentes déclarations de Donald Trump.
+[911.20s - 915.72s] | SPEAKER_12   | Le président américain a visiblement changé d'approche sur le dossier ukrainien.
+[916.16s - 921.26s] | SPEAKER_12   | Il réclame désormais un accès stratégique aux ressources de l'Ukraine en échange de son soutien à Kiev.
+[921.46s - 922.20s] | SPEAKER_12   | Antoine Delpierre.
+[923.31s - 931.55s] | SPEAKER_14   | En début de semaine, entre deux décrets autorisant la suspension de l'aide américaine à l'Ukraine, entre autres, Donald Trump déclarait ceci.
+[931.97s - 939.15s] | SPEAKER_02   | Nous cherchons à trouver un accord avec l'Ukraine selon lequel ils apporteraient en garantie leurs terres rares et d'autres choses en échange de ce que nous leur donnons.
+[939.15s - 944.61s] | SPEAKER_14   | Quelques jours plus tard, 8000 kilomètres plus à l'est, comprenant qu'ils n'obtiendraient pas
+[944.61s - 949.35s] | SPEAKER_14   | le soutien américain gratuitement, Volodymyr Zelensky mettait en scène, carte à l'appui,
+[949.35s - 954.03s] | SPEAKER_14   | les généreuses dispositions géologiques de son pays en matière de terres rares,
+[954.03s - 958.71s] | SPEAKER_14   | ces métaux stratégiques, appelés aussi minerais critiques, car ils sont l'enjeu
+[958.71s - 960.75s] | SPEAKER_14   | principal de la transition énergétique à venir.
+[960.75s - 962.95s] | SPEAKER_14   | VOLODYMYR ZELENSKY, Générateur, Méditerranée
+[962.95s - 966.21s] | SPEAKER_09   | « Ces gisements sont inestimables. Ce sont des sommes d'argent énormes,
+[966.21s - 969.43s] | SPEAKER_09   | Énorme, énorme. C'est pourquoi nous devons les protéger.
+[969.83s - 975.81s] | SPEAKER_09   | Donc si nous parlons d'un accord, c'est ce que veulent les Américains, alors faisons un accord. Nous sommes pour, faisons-le.
+[976.65s - 983.49s] | SPEAKER_14   | Ces gisements dont parle Volodymyr Zelensky regorgent de ces minerais, l'antane, sérium, europium, terbium,
+[983.81s - 988.53s] | SPEAKER_14   | un ensemble d'une vingtaine de métaux que l'on retrouve dans le célèbre tableau de Mendeleïev,
+[988.79s - 992.33s] | SPEAKER_14   | auquel on peut ajouter aussi le lithium, le titane ou encore le graphite.
+[992.33s - 1000.75s] | SPEAKER_14   | Des matériaux indispensables pour les téléphones portables, les batteries électriques, les missiles et pour toute l'industrie des nouvelles technologies et du numérique,
+[1001.07s - 1004.33s] | SPEAKER_14   | les GAFAM et autres Tesla qui participent de la puissance américaine.
+[1005.23s - 1012.45s] | SPEAKER_14   | Problème pour Washington, ces minerais demandent de lourds investissements car ils sont difficiles à extraire et à traiter, d'où leur nom de terre rare.
+[1012.79s - 1015.19s] | SPEAKER_14   | Et dans ce domaine pour l'heure, c'est la Chine qui domine.
+[1015.19s - 1022.17s] | SPEAKER_21   | Trump veut des terres rares parce que l'économie américaine dépend fortement des sources chinoises en la matière.
+[1022.33s - 1025.41s] | SPEAKER_21   | Et c'est un risque économique et de sécurité nationale.
+[1025.91s - 1027.09s] | SPEAKER_21   | C'est la raison numéro un.
+[1027.53s - 1030.49s] | SPEAKER_21   | La deuxième raison, c'est qu'il n'y a pas beaucoup d'entreprises américaines
+[1030.49s - 1033.77s] | SPEAKER_21   | capables d'extraire et de traiter des terres rares aux Etats-Unis.
+[1034.21s - 1036.59s] | SPEAKER_21   | Et la troisième raison, c'est qu'il y en a en Ukraine.
+[1037.01s - 1040.67s] | SPEAKER_21   | Trump veut éviter que les Chinois ne s'emparent des terres rares en Ukraine
+[1040.67s - 1043.17s] | SPEAKER_21   | et n'y construisent des mines et des raffineries.
+[1044.27s - 1048.67s] | SPEAKER_14   | Dans le sol ukrainien, ces terres rares sont disséminées sur tout le territoire.
+[1049.07s - 1051.75s] | SPEAKER_14   | Outre les données géologiques qui datent de l'époque soviétique
+[1051.75s - 1056.67s] | SPEAKER_14   | et le manque d'investissement qui rendent difficile l'évaluation économique du potentiel de ces gisements,
+[1057.11s - 1060.65s] | SPEAKER_14   | une partie d'entre eux se situe dans l'est du pays, dans le Donbass,
+[1060.89s - 1063.47s] | SPEAKER_14   | qui se trouve partiellement sous occupation russe.
+[1063.81s - 1067.95s] | SPEAKER_14   | Voilà de quoi nourrir les négociations entre Volodymyr Zelensky et Donald Trump.
+[1068.31s - 1071.73s] | SPEAKER_14   | D'après l'Américain, une rencontre pourrait avoir lieu dès cette semaine.
+[1073.39s - 1079.16s] | SPEAKER_12   | En France, J-1 avant le coup d'envoi du sommet pour l'action sur l'intelligence artificielle,
+[1079.16s - 1082.74s] | SPEAKER_12   | l'occasion d'un coup de projecteur sur l'IA et ses différents domaines d'application.
+[1083.22s - 1085.82s] | SPEAKER_12   | Au Liban, par exemple, l'IA se met au service, vous allez le voir,
+[1085.86s - 1088.94s] | SPEAKER_12   | d'une meilleure gouvernance et de la lutte contre la désinformation.
+[1089.46s - 1092.02s] | SPEAKER_12   | C'est un reportage de notre correspondant Wissam Charaf.
+[1093.15s - 1096.49s] | SPEAKER_05   | Dans le centre-ville de Beyrouth, au siège de Siren Analytics,
+[1097.29s - 1100.89s] | SPEAKER_05   | cette entreprise libanaise emploie dans ses locaux une centaine d'ingénieurs,
+[1101.01s - 1101.99s] | SPEAKER_05   | chercheurs et conseillers.
+[1102.71s - 1106.25s] | SPEAKER_05   | Ici, on développe la transformation numérique dans le public et le privé.
+[1107.01s - 1108.63s] | SPEAKER_05   | L'un des projets phares s'appelle Dalil.
+[1109.17s - 1114.61s] | SPEAKER_05   | Lancée en 2022, cette plateforme de veille et d'analyse des médias repose sur l'intelligence artificielle.
+[1115.15s - 1119.77s] | SPEAKER_05   | Un outil qui constitue un gain de temps précieux au service de la lutte contre la désinformation.
+[1120.27s - 1124.81s] | SPEAKER_04   | À l'avance, ce chatbot est nourri sur le corpus juridique du droit international humanitaire.
+[1124.81s - 1128.57s] | SPEAKER_04   | Si on prend cet exemple d'une déclaration d'un sénateur américain d'il y a quelques mois,
+[1129.27s - 1137.27s] | SPEAKER_04   | comme quoi la Cour pénale internationale n'était pas qualifiée pour émettre un mandat d'arrêt contre Netanyahou dans le cadre du conflit à Gaza.
+[1137.27s - 1154.83s] | SPEAKER_04   | Il suffit d'insérer la déclaration sur le chatbot et le chatbot va automatiquement me donner la conclusion comme quoi non, la Cour pénale internationale est bien qualifiée pour émettre ce mandat d'arrêt et me donner également automatiquement les références sur lesquelles le chatbot s'est basé pour faire cette conclusion.
+[1155.55s - 1167.01s] | SPEAKER_05   | Dans un Liban où les médias et réseaux sociaux sont souvent polarisés et les déclarations politiques à l'emporte-pièce, Dalil est un moyen au service d'une gouvernance plus saine selon Amr Mouawad, directeur de l'IA.
+[1167.27s - 1176.53s] | SPEAKER_03   | « Ça va obliger ceux qui sont au pouvoir et qui souvent disent tout et n'importe quoi dans les médias, que ce soit légal ou pas, à arrêter de le dire.
+[1180.51s - 1187.83s] | SPEAKER_03   | Ce que je veux dire par là, c'est que les gens pourront aller sur notre plateforme et vérifier sur le champ que ce que les politiques disent est conforme aux lois.
+[1187.83s - 1193.27s] | SPEAKER_03   | Je pense que cela a des bénéfices potentiellement énormes dans des pays comme le Liban,
+[1193.65s - 1199.31s] | SPEAKER_05   | où nous essayons de sortir de cette gouvernance qui manque de transparence et de légalité.
+[1199.83s - 1205.73s] | SPEAKER_05   | Une occasion en or pour une nouvelle génération qui accompagnerait la mutation des institutions vers le numérique.
+[1206.45s - 1213.83s] | SPEAKER_18   | On va arriver à des process où les jeunes, les chercheurs, les scientifiques, les ingénieurs,
+[1213.83s - 1221.49s] | SPEAKER_18   | des nouveaux diplômés innovants vont venir au-devant de la scène pour contribuer au montage de système.
+[1222.17s - 1235.81s] | SPEAKER_18   | Et ça c'est génial, ça va tout à l'opposé de la vieille garde qui a les décisions en main et qui a les rôles clés aujourd'hui.
+[1236.33s - 1240.71s] | SPEAKER_05   | Dans un monde arabe en plein bouleversement, le développement de l'intelligence artificielle
+[1240.71s - 1243.27s] | SPEAKER_05   | pourrait être le tremplin vers une meilleure gouvernance.
+[1243.27s - 1247.91s] | SPEAKER_05   | et Beyrouth pourrait bien devenir le centre névralgique de cette technologie du futur.
+[1251.23s - 1254.55s] | SPEAKER_12   | En bref, jour de vote au Kosovo, le pays organisé aujourd'hui,
+[1254.67s - 1257.55s] | SPEAKER_12   | ses législatives, 120 postes de députés sont en jeu.
+[1258.05s - 1261.63s] | SPEAKER_12   | Un scotin test pour la formation politique du Premier ministre sortant,
+[1261.69s - 1265.19s] | SPEAKER_12   | Albini Kerti, et sa politique de fermeté face à la Serbie.
+[1266.16s - 1268.40s] | SPEAKER_12   | Place à présent à notre Une francophone.
+[1274.46s - 1278.62s] | SPEAKER_12   | Faut-il adapter son économie aux limites de notre planète ?
+[1278.62s - 1281.46s] | SPEAKER_12   | Les Suisses étaient appelés à se prononcer aujourd'hui sur la question.
+[1281.74s - 1284.42s] | SPEAKER_12   | Une votation organisée à l'initiative des Jeunes Verts.
+[1284.88s - 1289.26s] | SPEAKER_12   | Michel Serruti, vous êtes notre correspondant à Genève et c'est le nom qui l'a emporté.
+[1291.93s - 1292.69s] | SPEAKER_15   | Bonsoir Clémentine.
+[1292.79s - 1296.71s] | SPEAKER_15   | Oui, de manière assez nette puisque 70% de la population suisse a refusé cette initiative
+[1296.71s - 1298.79s] | SPEAKER_15   | qui n'était pas forcément très simple à comprendre.
+[1299.47s - 1302.31s] | SPEAKER_15   | Alors on parle beaucoup de ce que la Terre est capable de produire en une année
+[1302.31s - 1304.45s] | SPEAKER_15   | et de ce que la population mondiale consomme.
+[1304.45s - 1309.53s] | SPEAKER_15   | En gros, on consomme aujourd'hui à l'échelle mondiale moyenne à peu près 1,8 fois
+[1309.53s - 1313.49s] | SPEAKER_15   | que la terre peut produire donc ça veut dire qu'on pille dans nos ressources et la terre n'arrivera
+[1313.49s - 1317.51s] | SPEAKER_15   | pas à suivre la suisse elle se trouve à trois fois ce que produit la terre pour sa population
+[1317.51s - 1321.17s] | SPEAKER_15   | alors au niveau des pays industrialisés les plus tôt dans le peloton de queue au niveau de la
+[1321.17s - 1325.03s] | SPEAKER_15   | hongrie ou la croatie ou du portugal mais quand même c'est beaucoup trop donc les jeunes verts
+[1325.03s - 1330.31s] | SPEAKER_15   | souhaitait et bien que d'ici dix ans la suisse ne consomme pas plus que la terre n'est capable
+[1330.31s - 1334.97s] | SPEAKER_15   | de produire pour cette suisse avant le problème c'était comment y parvenir évidemment c'est à
+[1334.97s - 1338.41s] | SPEAKER_15   | coup d'interdits c'est à coup de frais supplémentaires la droite d'ailleurs ne s'y est
+[1338.41s - 1342.07s] | SPEAKER_15   | pas trompé toute la droite tous les milieux patronaux tous les milieux agricoles et paysans
+[1342.07s - 1347.89s] | SPEAKER_15   | était vent debout contre cette initiative parce que justement on ne savait pas exactement comment
+[1347.89s - 1354.01s] | SPEAKER_15   | on allait pouvoir mettre en place ce que cette initiative demandait bref dans le cas concret ce
+[1354.01s - 1358.87s] | SPEAKER_15   | que l'on peut dire c'est évidemment c'est une initiative qui est moralement qui est théoriquement
+[1358.87s - 1363.19s] | SPEAKER_15   | juste parce qu'aujourd'hui on consomme trop on pollue trop donc il faudrait réduire tout cela
+[1363.19s - 1367.09s] | SPEAKER_15   | mais en même temps à chaque fois qu'on se retrouve dans la question de savoir comment le faire qu'est
+[1367.09s - 1370.79s] | SPEAKER_15   | Qu'est-ce que ça implique ? Qui va payer ? Est-ce qu'on va avoir moins de confort ?
+[1370.79s - 1373.39s] | SPEAKER_15   | Eh bien, personne n'a véritablement envie de ça.
+[1373.57s - 1376.01s] | SPEAKER_15   | Et comme on ne savait pas comment le faire, il n'y avait pas d'explication quant à ça,
+[1376.05s - 1381.47s] | SPEAKER_15   | la Suisse aujourd'hui a dit non devant cette initiative qu'elle jugeait floue, voire utopique.
+[1382.25s - 1385.29s] | SPEAKER_12   | Merci beaucoup Michel Serruti, en direct de Genève.
+[1386.01s - 1391.17s] | SPEAKER_12   | Enfin, direction les États-Unis, où le Super Bowl promet des étincelles ce dimanche soir à la Nouvelle-Orléans.
+[1391.33s - 1394.05s] | SPEAKER_12   | Il s'agit du plus grand événement sportif américain.
+[1394.05s - 1401.11s] | SPEAKER_12   | Il a lieu tous les ans. Donald Trump sera le tout premier président américain à participer à ce grand rendez-vous des stars et des milliards.
+[1401.37s - 1402.15s] | SPEAKER_12   | Franck Guenoso.
+[1404.70s - 1414.24s] | SPEAKER_08   | Avec sa dramaturgie, ses stars et sa constellation de sponsors, c'est l'événement à ne pas manquer pour des dizaines de millions d'Américains.
+[1416.16s - 1419.04s] | SPEAKER_08   | Le Super Bowl est chaque année bien plus qu'un match.
+[1420.24s - 1422.96s] | SPEAKER_08   | C'est le jour où le show et le business ne font plus qu'un.
+[1422.96s - 1429.14s] | SPEAKER_08   | Un sport spectacle auquel les plus grandes marques souhaitent associer leur image.
+[1432.29s - 1435.29s] | SPEAKER_08   | Les placements de produits font partie intégrante du Super Bowl.
+[1435.83s - 1439.61s] | SPEAKER_08   | Avec pour vitrine la plus célèbre, les publicités diffusées pendant le match.
+[1440.31s - 1445.19s] | SPEAKER_08   | On y croisera David Beckham se découvrant un frère caché en Amérique pour une marque de bière belle.
+[1446.85s - 1451.73s] | SPEAKER_08   | Ou encore, cette célèbre scène du film quand Harry rencontre Sally.
+[1451.73s - 1456.81s] | SPEAKER_08   | rejoué pour un fabricant de mayonnaise.
+[1458.17s - 1461.87s] | SPEAKER_08   | Chaque créneau de 30 secondes s'est vendu 8 millions de dollars.
+[1462.49s - 1462.87s] | SPEAKER_08   | Un record.
+[1464.45s - 1468.07s] | SPEAKER_08   | A la Nouvelle-Orléans, la plupart des marques se payent aussi un emplacement
+[1468.07s - 1470.19s] | SPEAKER_08   | dans ce grand hall d'exposition dédié aux fans.
+[1470.89s - 1473.51s] | SPEAKER_08   | La marque qui sponsorise l'événement est italienne
+[1473.51s - 1476.87s] | SPEAKER_08   | et vend de petites cartes à collectionner que les joueurs viennent signer.
+[1477.97s - 1481.79s] | SPEAKER_07   | On a des classeurs et des classeurs remplis de cartes et on adore ça.
+[1482.77s - 1487.21s] | SPEAKER_08   | Patrick Mahomes, la star de la Ligue, fait vendre plus de vignettes que Kylian Mbappé.
+[1487.91s - 1491.55s] | SPEAKER_08   | Le marché américain est devenu un enjeu majeur pour la marque née en Europe.
+[1493.19s - 1500.29s] | SPEAKER_07   | Il n'y a pas d'autre événement aux Etats-Unis où vous aurez 500 000 fans qui défilent en l'espace de trois jours.
+[1500.81s - 1503.03s] | SPEAKER_08   | On peut vous demander combien ça vous coûte ?
+[1503.03s - 1503.21s] | SPEAKER_08   | Non.
+[1504.03s - 1504.65s] | SPEAKER_08   | C'est top secret.
+[1505.81s - 1506.29s] | SPEAKER_08   | Exactement.
+[1506.29s - 1515.65s] | SPEAKER_08   | Une vitrine à la résonance mondiale pour un sport qui pour l'heure ne reste roi qu'à l'intérieur des frontières américaines
+[1515.65s - 1522.31s] | SPEAKER_12   | Et enfin un mot du Vendée Globe, cette course de voile autour du monde en solitaire
+[1522.31s - 1527.25s] | SPEAKER_12   | La Benjamine de la compétition Violette d'Orange, 23 ans, a passé aujourd'hui la ligne d'arrivée
+[1527.25s - 1530.57s] | SPEAKER_12   | Elle termine la course à la 25ème place du classement
+[1530.57s - 1535.37s] | SPEAKER_12   | Elle aura bouclé son tour du monde en 90 jours, 22 heures et 37 minutes
+[1536.03s - 1539.89s] | SPEAKER_12   | On marque une courte pause et on se retrouve dans un instant pour notre grand angle,
+[1540.01s - 1544.87s] | SPEAKER_12   | essentiellement consacré au sommet pour l'action sur l'intelligence artificielle à Paris.

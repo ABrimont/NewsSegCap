@@ -1,0 +1,255 @@
+INTERVALLE           | LOCUTEUR     | TEXTE
+----------------------------------------------------------------------------------------------------
+[006.99s - 012.95s] | SPEAKER_12   | Bonsoir, bonsoir à tous. Merci d'être avec nous sur TV5MONDE et bienvenue dans votre 64 minutes.
+[013.29s - 022.23s] | SPEAKER_12   | A la une de l'actualité, cette rencontre cruciale sur l'avenir de l'Ukraine et la guerre face à la Russie ce lundi entre Donald Trump et Volodymyr Zelensky.
+[022.73s - 028.21s] | SPEAKER_12   | Objectif, discuter d'un éventuel accord de paix. Plusieurs dirigeants européens ont également fait le déplacement.
+[028.21s - 033.03s] | SPEAKER_12   | Nous joindrons dans un instant notre correspondante aux Etats-Unis, Elisabeth Guedel,
+[033.57s - 041.59s] | SPEAKER_12   | et puis l'analyse à suivre avec notre invité à nos côtés, le général François Chauvency, consultant en géopolitique.
+[042.51s - 047.11s] | SPEAKER_12   | La guerre à Gaza et le Hamas qui acceptent une nouvelle proposition de cesser le feu,
+[047.29s - 050.67s] | SPEAKER_12   | proposition transmise par les médiateurs égyptiens et qatari.
+[051.15s - 054.81s] | SPEAKER_12   | Elle prévoit une libération d'otages israéliens et une trêve de 60 jours.
+[054.81s - 062.17s] | SPEAKER_12   | Nous reviendrons sur cette information avec le chercheur en sciences politiques Sébastien Boussois dans un instant.
+[063.40s - 071.24s] | SPEAKER_12   | C'est une petite révolution politique en Bolivie. La gauche au pouvoir depuis 20 ans ne sera pas au second tour de l'élection présidentielle.
+[071.72s - 079.58s] | SPEAKER_12   | Ce sont les deux candidats de droite qui se sont qualifiés. Un vent de changement en Bolivie qui suit l'exemple d'autres pays d'Amérique du Sud avant elle.
+[079.58s - 091.06s] | SPEAKER_12   | Dans notre grand angle ce soir, cette question pourquoi Donald Trump séduit-il autant de grands patrons d'entreprises que ce soit aux Etats-Unis ou même en France ?
+[091.06s - 096.40s] | SPEAKER_12   | Est-ce sa personnalité, sa vision de l'économie ? Et cette idylle est-elle faite pour durer ?
+[096.40s - 102.96s] | SPEAKER_12   | Nous en parlerons avec le journaliste Denis Laffey qui a consacré un livre à ce sujet et avec l'économiste Anne-Sophie Alsif.
+[102.96s - 109.17s] | SPEAKER_12   | connaissez vous la compositrice française antoinette pépin un nom qui ne
+[109.17s - 112.67s] | SPEAKER_12   | vous dit peut-être rien et pourtant c'est elle qui a signé la plupart des
+[112.67s - 117.29s] | SPEAKER_12   | succès de son mari la super star de la chanson argentine du 20e siècle atahou
+[117.29s - 123.37s] | SPEAKER_12   | alpa et une panne qui est ce sans jamais être crédité la chanteuse franco malgache
+[123.37s - 127.45s] | SPEAKER_12   | mandy le rouge lui rend hommage dans son nouvel album elle sera l'invité de notre
+[127.45s - 133.05s] | SPEAKER_12   | page culture trois jours après vladimir poutine donald
+[133.05s - 137.41s] | SPEAKER_12   | Donald Trump reçoit donc ce soir le président ukrainien Volodymyr Zelensky à la Maison-Blanche.
+[137.47s - 143.89s] | SPEAKER_12   | Volodymyr Zelensky qui a déclaré vouloir mettre fin à la guerre rapidement mais avec une paix durable.
+[144.53s - 148.31s] | SPEAKER_12   | Bonsoir Elisabeth Geddel, vous êtes notre correspondante aux Etats-Unis.
+[148.85s - 152.43s] | SPEAKER_12   | Cet entretien s'annonce donc décisif, il faut le souligner.
+[152.65s - 156.39s] | SPEAKER_12   | Plusieurs représentants européens sont également présents à Washington ce lundi.
+[156.77s - 161.05s] | SPEAKER_12   | Elisabeth, est-ce que l'on en sait davantage sur le déroulé de la soirée ?
+[161.05s - 168.22s] | SPEAKER_06   | Oui, cette journée diplomatique, cette soirée diplomatique commence à l'instant.
+[168.38s - 170.18s] | SPEAKER_06   | Tout est prêt devant la Maison-Blanche.
+[170.60s - 175.50s] | SPEAKER_06   | On peut le voir sur les images qui viennent de cette Maison-Blanche de Washington.
+[176.16s - 182.30s] | SPEAKER_06   | C'est l'arrivée petit à petit des dirigeants européens qui vont assister à cette réunion.
+[182.46s - 184.44s] | SPEAKER_06   | Vous savez, c'est un moment très particulier de mémoire.
+[184.66s - 190.22s] | SPEAKER_06   | On n'a jamais vu à la Maison-Blanche autant de chefs d'État et de gouvernement réunis en un temps si court.
+[190.22s - 195.26s] | SPEAKER_06   | Ce mini-sommet, en quelque sorte, a été décidé ce week-end.
+[195.72s - 198.10s] | SPEAKER_06   | Donald Trump, lui, ne devrait pas apparaître tout de suite.
+[198.76s - 204.32s] | SPEAKER_06   | Il apparaîtra dans une heure à peu près quand il va accueillir le président ukrainien Volodymyr Zelensky.
+[204.48s - 210.24s] | SPEAKER_06   | Alors, les deux présidents auront un entretien bilatéral d'une heure dans le bureau Oval,
+[210.30s - 213.62s] | SPEAKER_06   | d'après le programme prévu par la Maison-Blanche.
+[213.82s - 215.10s] | SPEAKER_06   | C'est un long face-à-face.
+[215.10s - 221.08s] | SPEAKER_06   | Ensuite, ils se rendront dans la salle à manger d'État où les dirigeants européens les attendront.
+[221.32s - 223.60s] | SPEAKER_06   | Et là, Donald Trump les accueillera officiellement.
+[224.10s - 229.00s] | SPEAKER_06   | Il y aura une photo de famille avec tout le monde et puis la grande réunion multilatérale.
+[229.40s - 237.76s] | SPEAKER_06   | A noter donc que Donald Trump sera avec ses plus proches conseillers et ministres, mais également avec Jay Devens, son vice-président.
+[237.76s - 244.44s] | SPEAKER_06   | On s'en souvient, c'est lui qui a été particulièrement rude avec Volodymyr Zelensky lors du dernier face-à-face.
+[244.44s - 248.24s] | SPEAKER_06   | entre le président ukrainien et Donald Trump.
+[248.40s - 249.40s] | SPEAKER_06   | C'était en février.
+[249.94s - 254.26s] | SPEAKER_06   | Et bien là, cette séquence humiliante, on s'en souvient, devant les caméras du monde entier,
+[254.36s - 256.84s] | SPEAKER_06   | ne devrait pas se reproduire à nouveau.
+[257.00s - 262.04s] | SPEAKER_06   | En tout cas, les Européens l'espèrent si les discussions se passent bien.
+[262.04s - 264.68s] | SPEAKER_06   | Donc, soirée cruciale pour l'avenir de l'Europe et de l'Ukraine.
+[264.98s - 266.64s] | SPEAKER_12   | La correspondance d'Elisabeth Guedel.
+[266.74s - 271.64s] | SPEAKER_12   | Merci beaucoup, Elisabeth, invitée de ce 64 minutes pour décrypter ses rencontres à Washington.
+[272.04s - 274.42s] | SPEAKER_12   | Le général François Chauvency, bonsoir.
+[274.44s - 281.16s] | SPEAKER_12   | Vous êtes consultant en géopolitique. Je viens vous voir dans un petit instant pour qu'effectivement on reparle de ces rencontres.
+[281.46s - 285.46s] | SPEAKER_12   | Puisqu'une chose est sûre, ces discussions ne s'annoncent pas faciles du tout.
+[285.90s - 291.66s] | SPEAKER_12   | Donald Trump et Volodymyr Zelensky qui ont des visions et des demandes bien différentes pour une possible issue à cette guerre.
+[292.02s - 293.46s] | SPEAKER_12   | On voit cela avec Sophie Goldstein.
+[295.88s - 297.94s] | SPEAKER_08   | C'était il y a près de 10 ans.
+[298.26s - 303.58s] | SPEAKER_08   | Vladimir Poutine célébrait sur scène ce qu'il appelait le retour de la Crimée à son port d'attache.
+[304.18s - 305.04s] | SPEAKER_08   | Russes, bien sûr.
+[305.58s - 308.90s] | SPEAKER_08   | Or, la péninsule de Crimée, axée stratégique à la mer Noire,
+[309.38s - 313.80s] | SPEAKER_08   | annexée par la Russie après l'invasion de mystérieux petits hommes verts quelques semaines plus tôt,
+[314.34s - 318.92s] | SPEAKER_08   | reste ukrainienne au regard de la loi internationale, et ce, depuis 1960.
+[319.86s - 323.60s] | SPEAKER_08   | Récupérer la Crimée, c'est non, affirme le président américain,
+[324.02s - 326.54s] | SPEAKER_08   | avant de rencontrer ce lundi le président Zelensky,
+[327.02s - 330.84s] | SPEAKER_08   | accompagné cette fois de dirigeants européens et du secrétaire de l'OTAN.
+[331.32s - 337.70s] | SPEAKER_08   | Kiev doit également renoncer à rejoindre l'OTAN pour une fin de guerre qui serait quasi immédiate, dit-il.
+[338.67s - 345.01s] | SPEAKER_08   | Donald Trump, qui préconise un accord de paix et non un cessez-le-feu, s'est aligné sur la position de Moscou.
+[345.49s - 349.43s] | SPEAKER_08   | Les Européens, eux, font valoir le respect de la souveraineté de l'Ukraine.
+[349.97s - 353.71s] | SPEAKER_08   | Pas question jusqu'ici pour Kiev de céder à la Russie, le Donbass notamment,
+[353.71s - 358.71s] | SPEAKER_08   | l'une des régions occupées et annexées par Moscou, en violation des frontières internationales.
+[358.71s - 369.51s] | SPEAKER_08   | La Russie ne doit pas être récompensée, répète Volodymyr Zelensky, alors que les bombardements russes ont frappé Donetsk, Zaporizhia, Kharkiv ces dernières heures.
+[370.15s - 374.69s] | SPEAKER_08   | Des garanties de sécurité fiables sont nécessaires, insiste aussi le président ukrainien.
+[375.15s - 382.73s] | SPEAKER_08   | Avec des troupes au sol, américaines ou européennes, un soutien opérationnel américain indispensable pour les experts.
+[382.73s - 395.83s] | SPEAKER_08   | Dans ce contexte, depuis dimanche, Washington évoque une garantie sécuritaire de type article 5 de l'OTAN, sans adhésion à l'organisation atlantique donc, ligne rouge pour le maître du Kremlin.
+[396.47s - 399.63s] | SPEAKER_08   | Mais attention aux promesses vides, met en garde le général Desportes.
+[399.89s - 405.69s] | SPEAKER_09   | Trump dit ce sera un peu comme l'OTAN mais pas l'OTAN, ne nous trompons pas, il ne dit rien.
+[406.31s - 411.47s] | SPEAKER_09   | Vous savez que l'article 5 de l'OTAN n'est pas une obligation automatique d'entrer dans le combat.
+[411.47s - 419.93s] | SPEAKER_09   | Si c'est cela qu'on offre à l'Ukraine, ce sera Trump qui décidera, quand il lui plaira, quels sont les moyens qu'il donnera à l'Ukraine pour se défendre.
+[420.03s - 424.43s] | SPEAKER_09   | Autant dire que ce sont des chimères et pour l'instant des paroles en l'air.
+[424.75s - 432.55s] | SPEAKER_08   | Des garanties de sécurité capitales pour la survie de l'Ukraine et pour les voisins de la Russie inquiets de son expansionnisme sans limite.
+[433.01s - 437.67s] | SPEAKER_08   | Elles seront en principe au centre des discussions à Washington sous les regards du monde entier.
+[439.18s - 447.56s] | SPEAKER_12   | François Chauvency, selon vous, Donald Trump et Volodymyr Zelensky parviendront-ils à faire des compromis et à trouver un terrain d'entente ou ça va être bien difficile ?
+[447.56s - 456.28s] | SPEAKER_10   | Je pense que ça va être bien difficile pour une raison très simple, c'est que les exigences de la Russie transmises indirectement ou plus ou moins par Donald Trump
+[456.28s - 464.66s] | SPEAKER_10   | sont difficilement acceptables par Zelensky aujourd'hui. C'est quand même une défaite qui est annoncée par l'intermédiaire de Trump.
+[464.66s - 471.38s] | SPEAKER_10   | C'est ça qui est inquiétant. C'est-à-dire qu'aujourd'hui, il va falloir que les Européens qui sont en appui du président Zelensky
+[471.38s - 475.94s] | SPEAKER_10   | arrivent quand même à atténuer, je dirais, les prises de position de Donald Trump.
+[476.48s - 482.16s] | SPEAKER_12   | On le rappelle, Volodymyr Zelensky, il affirme aujourd'hui que la Russie ne devait pas être récompensée pour son invasion.
+[482.84s - 485.90s] | SPEAKER_12   | Ça va dans le sens de ce que vous venez de dire. Il ne va pas aller dans le sens de Trump.
+[487.08s - 493.60s] | SPEAKER_10   | Il faudrait bien reconnaître, oui, l'agression ne doit pas être récompensée, mais peut-on la sanctionner ?
+[493.60s - 499.52s] | SPEAKER_10   | Et je crois que sur la situation militaire aujourd'hui sur le terrain, la sanction n'est pas applicable.
+[499.94s - 503.60s] | SPEAKER_10   | Ensuite, les Américains ont largement arrêté d'aider l'Ukraine.
+[503.94s - 509.12s] | SPEAKER_10   | Les seuls qui pourraient « sanctionner » la Russie, ce sont les Européens,
+[509.28s - 512.84s] | SPEAKER_10   | d'abord par les sanctions et le 19e train de sanctions qui est annoncé,
+[513.30s - 518.58s] | SPEAKER_10   | et bien entendu par des livraisons d'armes, et peut-être aussi par la construction d'un système de sécurité,
+[518.58s - 525.78s] | SPEAKER_10   | les garanties de sécurité dont nous parlons, pour assurer dans l'avenir, après qu'il y ait la paix, la survie de l'Ukraine.
+[526.12s - 532.50s] | SPEAKER_12   | Les Européens qui vont être invités à la table des négociations et du dialogue après la rencontre entre Trump et Zelensky,
+[533.12s - 538.14s] | SPEAKER_12   | il y a notamment Emmanuel Macron, Ursula von der Leyen ou encore le patron de l'OTAN, Mark Rutte.
+[538.36s - 540.94s] | SPEAKER_12   | Quel va être leur poids à ces Européens ?
+[540.94s - 545.72s] | SPEAKER_10   | Je pense que le président américain ne doit pas négliger quand même l'expression de la vieille Europe.
+[546.16s - 549.44s] | SPEAKER_10   | La vieille Europe ici est représentée certes par l'Union européenne qui le méprise,
+[549.84s - 555.40s] | SPEAKER_10   | mais aussi par le Royaume-Uni et puis aussi par deux organisations quand même importantes,
+[555.60s - 558.22s] | SPEAKER_10   | d'un côté l'OTAN et de l'autre côté l'Union européenne en tant que telle.
+[558.62s - 561.64s] | SPEAKER_10   | Ce n'est pas rien en termes économiques, ce n'est pas rien en termes de diplomatie,
+[562.02s - 565.34s] | SPEAKER_10   | ce n'est même pas rien dans le domaine militaire.
+[565.34s - 572.44s] | SPEAKER_10   | C'est un ensemble d'États qui se sont mis ensemble dans une convergence d'intérêts,
+[572.44s - 580.82s] | SPEAKER_10   | ayant identifié là où il devait faire pression pour obtenir que Donald Trump soit finalement plus favorable aux demandes de Zelensky.
+[581.16s - 587.66s] | SPEAKER_12   | Ils vont se placer totalement du côté ukrainien ou sur un terrain neutre, selon vous ? Quel va être leur positionnement exact ?
+[587.66s - 591.00s] | SPEAKER_10   | Ils ne peuvent pas être neutres. Ils ne peuvent pas être neutres parce que depuis le début, ils disent
+[591.00s - 597.86s] | SPEAKER_10   | les frontières de l'Ukraine doivent être établies dans ce qu'elles étaient avant, ce qui était complètement réaliste.
+[597.86s - 601.38s] | SPEAKER_10   | Néanmoins, ils tiennent cette position diplomatique, j'oserais dire,
+[601.74s - 605.22s] | SPEAKER_10   | simplement parce qu'ils ne veulent pas que le principe de l'agression paye.
+[605.32s - 607.96s] | SPEAKER_10   | On revient à votre question d'ailleurs sur la sanction d'une agression.
+[608.32s - 614.32s] | SPEAKER_10   | En l'occurrence, ce qu'espèrent les Européens, c'est que oui, il n'y ait pas une récompense à l'agression
+[614.32s - 619.32s] | SPEAKER_10   | et limiter, je dirais plus loin, limiter aussi la casse pour l'Ukraine
+[619.32s - 622.06s] | SPEAKER_10   | parce que l'Ukraine risque de perdre beaucoup en termes de cession de territoire.
+[622.44s - 625.36s] | SPEAKER_12   | Et alors qu'eux, ils ont envie de rester souverains, il faut vraiment le rappeler.
+[625.36s - 631.22s] | SPEAKER_12   | Et Zelensky, justement, cet après-midi, il demande à Donald Trump d'instaurer la paix par la force.
+[631.78s - 634.58s] | SPEAKER_12   | C'était une manière de mettre la pression au président américain,
+[634.64s - 637.42s] | SPEAKER_12   | cette déclaration cet après-midi de Volodymyr Zelensky.
+[637.50s - 641.50s] | SPEAKER_10   | Oui, alors il faut quand même voir qu'il y a eu une réunion préparatoire avec le général Kellogg,
+[642.00s - 647.84s] | SPEAKER_10   | qui est quand même celui qui a été la voix de Trump, mais dans la dimension la plus pro-ukrainienne.
+[648.28s - 651.00s] | SPEAKER_10   | C'est la réunion qui a eu lieu avant, en début d'après-midi.
+[651.00s - 660.58s] | SPEAKER_10   | Donc déjà, je pense que le général Kellogg a mis en garde sans doute le président Zelensky de ne pas chatouiller, oserais-je dire, le Donald Trump.
+[660.72s - 662.48s] | SPEAKER_10   | Autrement, on se retrouvera dans la situation de février.
+[662.98s - 667.24s] | SPEAKER_10   | Maintenant, même ce que vous venez de dire en termes d'expression, c'est une position de force.
+[668.14s - 678.52s] | SPEAKER_10   | Est-ce que Donald Trump est prêt à recevoir à nouveau une telle déclaration presque offensive en disant en gros vous allez m'aider maintenant parce qu'autrement c'est vous qui allez perdre ?
+[678.52s - 680.42s] | SPEAKER_10   | Eh bien non, Donald Trump, ce n'est pas comme ça qu'il fonctionne.
+[681.00s - 684.76s] | SPEAKER_12   | Et pendant cela, à quelques heures de cette rencontre, on va voir des images du terrain.
+[685.24s - 692.18s] | SPEAKER_12   | La Russie, elle, elle maintient la pression dans les combats avec cette nouvelle attaque de drones et de missiles balistiques.
+[692.18s - 698.56s] | SPEAKER_12   | C'était la nuit dernière des frappes qui ont fait au moins sept morts à Kharkiv, dans l'est de l'Ukraine.
+[699.00s - 705.30s] | SPEAKER_12   | François Chauvency, on le voit, des discussions, mais sur le terrain, les combats et les attaques russes, elles, elles continuent.
+[705.84s - 707.74s] | SPEAKER_10   | Il ne peut pas y avoir d'arrêt des combats.
+[708.16s - 711.16s] | SPEAKER_10   | Pour une raison simple, c'est qu'aujourd'hui, les Russes ont l'avantage sur le terrain.
+[711.62s - 715.52s] | SPEAKER_10   | Certes, ce n'est pas les grandes poussées de blindés qu'on a connues pendant la Deuxième Guerre mondiale,
+[715.96s - 716.86s] | SPEAKER_10   | mais les Russes avancent.
+[716.86s - 720.26s] | SPEAKER_10   | Ils sont capables aujourd'hui de mettre des troupes sur le terrain, de mettre des munitions.
+[720.70s - 721.88s] | SPEAKER_10   | Et les Ukrainiens sont à la peine.
+[722.02s - 725.94s] | SPEAKER_10   | Alors les Ukrainiens résistent très bien, mais ils sont obligés de céder un peu de terrain tous les jours.
+[726.36s - 731.44s] | SPEAKER_10   | Donc aujourd'hui, Vladimir Poutine pense qu'il peut gagner par la voie militaire
+[731.44s - 735.04s] | SPEAKER_10   | et atteindre tous les objectifs de terrain tactique qu'il a estimés,
+[735.04s - 739.78s] | SPEAKER_10   | qui sont notamment les quatre frontières administratives des oblastes qu'il a annexées dans sa constitution.
+[740.36s - 744.46s] | SPEAKER_12   | L'analyse de François Chouanci. Je rappelle que vous êtes consultant en géopolitique.
+[744.60s - 746.82s] | SPEAKER_12   | Merci beaucoup, François Chouanci. Merci à vous.
+[748.60s - 753.58s] | SPEAKER_12   | Et en Ukraine, justement, cette rencontre à Washington, elle suscite de nombreuses inquiétudes.
+[753.66s - 758.12s] | SPEAKER_12   | Les habitants, eux, ils craignent de devoir abandonner les territoires passés sous contrôle russe,
+[758.48s - 762.80s] | SPEAKER_12   | comme la ville de Mariupol, qui est devenue une vitrine de la conquête des territoires par Moscou.
+[763.22s - 765.24s] | SPEAKER_12   | C'est un reportage signé Valéry Lerouge.
+[766.32s - 769.08s] | SPEAKER_02   | Le bruit des vagues a remplacé celui des bombes.
+[769.82s - 774.74s] | SPEAKER_02   | Au bout de la plage de Mariupol, la scierie en ruine rappelle les violents combats
+[774.74s - 781.12s] | SPEAKER_02   | qui s'y sont déroulés au printemps 2022, quand les militaires ukrainiens s'y étaient retranchés.
+[782.16s - 787.58s] | SPEAKER_02   | Aujourd'hui, le calme est revenu et des touristes russes découvrent ce qu'ils considèrent comme leur nouveau territoire.
+[788.78s - 793.24s] | SPEAKER_07   | Avant, on allait sur la mer Noire. On a eu envie de venir ici, sur la mer d'Azov, il y a deux ans.
+[793.24s - 797.22s] | SPEAKER_07   | C'est idéal avec les enfants, la mer est tiède et c'est confortable.
+[797.96s - 800.32s] | SPEAKER_03   | C'est dommage que les gens aient tant souffert ici.
+[801.68s - 805.56s] | SPEAKER_03   | Le fait est que c'est bien reconstruit avec des parcs et des belles maisons.
+[807.34s - 809.96s] | SPEAKER_02   | Les Ukrainiens qui sont restés et qui s'expriment
+[809.96s - 814.44s] | SPEAKER_02   | semblent bien s'accommoder de leur nouvelle administration russe.
+[814.54s - 816.18s] | SPEAKER_02   | Certains y voient même quelques avantages.
+[816.68s - 819.00s] | SPEAKER_00   | Quand c'était l'Ukraine, on ne venait pas souvent ici,
+[819.24s - 820.66s] | SPEAKER_00   | car les plages n'étaient pas aménagées.
+[820.66s - 822.18s] | SPEAKER_00   | C'était sale et on n'aimait pas.
+[823.24s - 830.52s] | SPEAKER_02   | Vladimir Poutine veut faire de Marioupol la vitrine de ces nouveaux territoires et il l'imagine déjà en Nouvelle-Riviera.
+[831.96s - 838.66s] | SPEAKER_12   | À la une de ce lundi, il y a également le Hamas qui dit avoir accepté la nouvelle proposition pour un cessez-le-feu à Gaza.
+[839.16s - 842.98s] | SPEAKER_12   | Proposition transmise par les médiateurs égyptiens et qataris.
+[843.38s - 848.60s] | SPEAKER_12   | Un texte qui reprend les grandes lignes d'une précédente proposition américaine, c'est-à-dire une trêve de 60 jours,
+[849.10s - 852.72s] | SPEAKER_12   | et la libération en deux étapes d'otages israéliens.
+[852.72s - 861.40s] | SPEAKER_12   | Pour en parler avec nous, Sébastien Boussois, bonsoir. Vous êtes chercheur en sciences politiques à l'Université libre de Bruxelles.
+[862.30s - 870.60s] | SPEAKER_12   | Sébastien Boussois, est-ce que c'est crédible désormais ce que l'on est sur la voie d'un espoir de paix selon vous ?
+[870.60s - 876.60s] | SPEAKER_05   | Écoutez, je ne sais pas. Il faudrait que ça soit accepté des deux côtés. Je ne sais pas aujourd'hui ce qu'en pense concrètement Benjamin Netanyahou
+[876.60s - 883.04s] | SPEAKER_05   | et s'il est prêt à définitivement arrêter cette guerre en échange de la libération notamment des otages.
+[883.04s - 886.92s] | SPEAKER_05   | En tout cas, ce qui est clair, c'est ce qui est sur la table et sur la table depuis longtemps.
+[887.44s - 891.42s] | SPEAKER_05   | Les conditions et les revendications des uns et des autres sont strictement les mêmes.
+[891.86s - 895.88s] | SPEAKER_05   | Israël demande la libération des otages et demande évidemment la capitulation du Hamas.
+[896.34s - 906.10s] | SPEAKER_05   | Pour l'instant, dans l'accord négocié par les Qataris et les Égyptiens, on a clairement une demande et une volonté de cesser le feu de 60 jours qui seraient acceptés
+[906.10s - 907.84s] | SPEAKER_05   | et la libération des otages israéliens.
+[907.84s - 917.80s] | SPEAKER_05   | Mais sur le sort du Hamas, on est éternellement dans cette interrogation permanente de savoir la manière dont le Hamas s'offrira une porte de sortie et pour faire quoi.
+[918.52s - 922.82s] | SPEAKER_12   | Oui, parce que Sébastien Moussoir, on le rappelle, Israël n'a pas encore donné sa réponse.
+[922.92s - 930.62s] | SPEAKER_12   | Mais jusqu'à présent, Israël insiste bien, les Israéliens souhaitent une libération d'otages israéliens en une fois.
+[930.62s - 934.12s] | SPEAKER_12   | Alors que là, pour cette fois-ci, c'est de nouveau en deux étapes.
+[934.56s - 937.62s] | SPEAKER_12   | Ça risque de nouveau coincer sur ce sujet ?
+[938.87s - 942.95s] | SPEAKER_05   | Il y a toujours un risque, évidemment, qu'il y ait un cafouillage entre la première et la deuxième étape.
+[943.07s - 947.49s] | SPEAKER_05   | Rappelez-vous les premières libérations d'otages il y a, je crois, presque deux ans.
+[947.91s - 950.01s] | SPEAKER_05   | On avait l'espoir que les choses s'enclenchent.
+[950.13s - 955.31s] | SPEAKER_05   | Et puis, il y a eu un moment, un déraillage, et on s'est retrouvé dans une situation où il n'y a plus eu de libération d'otages.
+[955.41s - 957.57s] | SPEAKER_05   | Donc Israël est assez rodé par rapport à ça.
+[957.69s - 963.51s] | SPEAKER_05   | Toute la difficulté, évidemment, est d'être sûr que les 25 otages restant encore vivants
+[963.51s - 969.63s] | SPEAKER_05   | et les 25 à peu près qui sont malheureusement morts aujourd'hui puissent être évidemment libérés
+[969.63s - 972.91s] | SPEAKER_05   | parce qu'il y a évidemment un traumatisme énorme du côté israélien,
+[973.31s - 976.77s] | SPEAKER_05   | qu'il y en ait quelques-uns qui soient libérés, qu'il y ait l'espoir que tous le soient
+[976.77s - 982.03s] | SPEAKER_05   | et puis qu'à un moment il y ait encore une fois un blocage politique d'un côté ou de l'autre
+[982.03s - 985.87s] | SPEAKER_05   | et qu'on se retrouve dans la même situation qu'il y a deux ans.
+[986.21s - 990.89s] | SPEAKER_05   | Maintenant je pense que de toute façon Israël ne peut que se satisfaire à ce stade-là
+[990.89s - 995.09s] | SPEAKER_05   | que des premières nouvelles vagues de libération d'otages soient enclenchées.
+[995.23s - 999.17s] | SPEAKER_05   | Tellement depuis trop longtemps, rien n'a avancé dans ce sens-là.
+[999.89s - 1002.85s] | SPEAKER_12   | Merci beaucoup Sébastien Boussois pour votre première analyse.
+[1003.01s - 1005.49s] | SPEAKER_12   | Donc suite à cette information, merci à vous.
+[1005.99s - 1009.85s] | SPEAKER_12   | Dans le reste de l'actualité, ce lourd revers pour la gauche en Bolivie,
+[1010.35s - 1011.91s] | SPEAKER_12   | éliminée de la présidentielle.
+[1012.25s - 1014.13s] | SPEAKER_12   | La gauche au pouvoir depuis 20 ans dans le pays.
+[1014.59s - 1017.33s] | SPEAKER_12   | Ce dimanche, les deux candidats de droite sont arrivés en tête.
+[1017.59s - 1019.25s] | SPEAKER_12   | Duel inédit pour le second tour.
+[1019.25s - 1021.87s] | SPEAKER_12   | Ce sera en octobre. On voit cela avec Antoine Joupeau.
+[1023.30s - 1037.98s] | SPEAKER_03   | C'est sur un bain de foule et l'hymne national que le candidat du centre droit Rodrigo Paz célèbre ses 32,1% de voix en tête du premier tour de l'élection présidentielle.
+[1038.94s - 1043.38s] | SPEAKER_13   | Il est devenu de plus en plus difficile de bâtir un projet politique en Bolivie.
+[1043.92s - 1050.02s] | SPEAKER_13   | Nous devons nous battre pour rassembler de grandes majorités comme celles réunies ici, aujourd'hui, dans ce parc.
+[1050.02s - 1058.71s] | SPEAKER_03   | Même ferveur au siège du conservateur Tuto, arrivé second avec ses 26,8%.
+[1058.71s - 1065.55s] | SPEAKER_04   | Ce qui s'est passé ce soir en Bolivie est inédit.
+[1066.89s - 1069.71s] | SPEAKER_04   | Une fois dans une vie, dans des circonstances historiques,
+[1070.39s - 1074.27s] | SPEAKER_04   | un pays comme le nôtre accomplit quelque chose qui résonne dans le monde entier
+[1074.27s - 1078.23s] | SPEAKER_04   | et qui change l'avenir des Boliviens pour longtemps.
+[1078.23s - 1087.12s] | SPEAKER_03   | une victoire symbolique de la droite en bolivie et pour l'amérique latine rodrigo chavez au costa
+[1087.12s - 1095.37s] | SPEAKER_03   | rica dina boluarte au pérou ou encore plus récemment ravier milei en argentine la carte
+[1095.37s - 1102.27s] | SPEAKER_03   | politique se redessine après la vague progressiste de 2018 à 2022 la tendance penche désormais vers
+[1102.27s - 1107.73s] | SPEAKER_03   | la droite une dynamique qui inquiète les dirigeants de gauche fin juillet une partie
+[1107.73s - 1112.97s] | SPEAKER_03   | d'entre eux marquent leur union au Chili accompagné du premier ministre socialiste espagnol Pedro
+[1112.97s - 1119.77s] | SPEAKER_11   | Sánchez. Préserver et renforcer la démocratie n'est pas seulement une affaire d'institution ou de loi,
+[1119.77s - 1125.91s] | SPEAKER_11   | c'est une question politique, un devoir moral, une responsabilité envers les générations passées et
+[1125.91s - 1133.33s] | SPEAKER_03   | celles à venir. D'ici fin 2025, de nouvelles élections présidentielles auront lieu aussi au
+[1133.33s - 1139.59s] | SPEAKER_03   | au Chili et au Honduras, des scrutins qui pourraient faire basculer ces deux pays dans le camp conservateur,
+[1140.17s - 1146.07s] | SPEAKER_03   | la gauche peinant à convaincre face à des électeurs fatigués de la crise et des scandales politiques.
+[1147.32s - 1153.12s] | SPEAKER_12   | Sur le front des incendies en Europe, jamais l'Espagne n'avait connu de tel sinistre de son histoire.
+[1154.12s - 1157.92s] | SPEAKER_12   | 343 000 hectares ont été calcinés depuis le début de l'année.
+[1158.04s - 1163.46s] | SPEAKER_12   | C'est un record, cela représente quasiment la superficie de l'agglomération de Madrid ou de Rome.
+[1163.46s - 1167.42s] | SPEAKER_12   | Des feux en cours depuis une semaine désormais dans le nord-ouest du pays.
+[1167.82s - 1171.92s] | SPEAKER_12   | On a appris la mort d'un pompier, cela dit, ce qui porte à 4 le nombre de victimes.
+[1172.40s - 1178.56s] | SPEAKER_12   | Situation toujours pas maîtrisée non plus au Portugal où 2 personnes sont mortes suite à ces incendies.
+[1179.26s - 1182.66s] | SPEAKER_12   | Et puis au Pakistan, la mousson a provoqué d'importantes coulées de boue.
+[1182.76s - 1186.16s] | SPEAKER_12   | Au moins 20 personnes sont mortes ces dernières heures dans le nord du pays.
+[1186.64s - 1190.70s] | SPEAKER_12   | Les secours sont toujours à la recherche de dizaines de disparus ensevelis sous la boue.
+[1190.70s - 1196.76s] | SPEAKER_12   | Un épisode extrême de Mousson qui a tué plus de 350 personnes depuis jeudi dernier.
+[1198.52s - 1204.10s] | SPEAKER_12   | Au Sénégal, coup d'envoi ce matin de la première session extraordinaire de l'année 2025 à l'Assemblée nationale.
+[1204.52s - 1208.42s] | SPEAKER_12   | Et sur la table des députés, une série de réformes très attendues par la société civile,
+[1208.92s - 1213.66s] | SPEAKER_12   | notamment sur la lutte contre la corruption ou sur comment mieux protéger les lanceurs d'alerte.
+[1214.08s - 1217.36s] | SPEAKER_12   | Les précisions de notre correspondante à Dakar, Alison Fernandez.
+[1217.36s - 1225.70s] | SPEAKER_01   | L'un des textes très attendus par la société civile au Sénégal et qui sera débattu à l'Assemblée, le projet de loi sur la protection des lanceurs d'alerte.
+[1226.12s - 1239.78s] | SPEAKER_01   | Il prévoit un statut juridique à ceux qui dénoncent des menaces, des crimes ou délits financiers dans le cadre professionnel en garantissant des droits précis, un accompagnement juridique ou encore une protection en cas de représailles à eux et leurs proches.
+[1239.94s - 1243.88s] | SPEAKER_01   | Ce texte adopté serait une première en Afrique subsaharienne francophone.
+[1244.38s - 1247.14s] | SPEAKER_01   | Autre projet de loi, il concerne la lutte contre la corruption,
+[1247.62s - 1249.90s] | SPEAKER_01   | une des promesses phares du nouveau pouvoir en place,
+[1250.30s - 1253.26s] | SPEAKER_01   | avec la création d'un nouvel office national de lutte contre la corruption
+[1253.26s - 1255.80s] | SPEAKER_01   | qui viendra remplacer celui créé en 2012,
+[1256.16s - 1260.26s] | SPEAKER_01   | avec des mesures censées renforcer l'efficacité et la transparence de l'institution.
+[1260.84s - 1264.74s] | SPEAKER_01   | La loi sur l'accès à l'information consacre le droit des citoyens
+[1264.74s - 1267.10s] | SPEAKER_01   | à obtenir toutes données publiques auprès de l'État
+[1267.10s - 1269.86s] | SPEAKER_01   | et impose aux agences publiques de publier annuellement
+[1269.86s - 1272.40s] | SPEAKER_01   | un rapport de gestion accessible à tous.
+[1272.88s - 1276.96s] | SPEAKER_01   | Enfin, le projet de loi qui fait beaucoup réagir ici, c'est celui sur la déclaration de patrimoine.
+[1277.38s - 1282.34s] | SPEAKER_01   | Il prévoit d'élargir le nombre de personnes concernées et d'abaisser le seuil déclaratif.
+[1282.80s - 1288.08s] | SPEAKER_01   | Une réforme toutefois jugée incomplète par l'opposition, qui lui reproche d'en exclure le président de la République,
+[1288.72s - 1294.10s] | SPEAKER_01   | qui n'est aujourd'hui tenu de faire une déclaration de patrimoine qu'au début de son mandat et non à la fin.
+[1294.10s - 1299.14s] | SPEAKER_01   | Mais pour la majorité, une telle modification nécessiterait une révision de la Constitution.
+[1299.14s - 1303.85s] | SPEAKER_12   | – Et on se retrouve dans un instant pour la deuxième partie de 64 minutes.
+[1304.11s - 1306.29s] | SPEAKER_12   | Restez avec nous sur TV5 Monde, à tout de suite.

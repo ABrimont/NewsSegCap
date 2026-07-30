@@ -1,0 +1,362 @@
+INTERVALLE           | LOCUTEUR     | TEXTE
+----------------------------------------------------------------------------------------------------
+[008.33s - 010.05s] | SPEAKER_05   | Soyez les bienvenus dans 64 minutes.
+[010.17s - 012.63s] | SPEAKER_05   | Merci d'avoir choisi TV5 Monde à la une de l'actualité.
+[012.73s - 014.27s] | SPEAKER_05   | L'Iran a feu et a sang.
+[014.45s - 017.63s] | SPEAKER_05   | L'ONU se dit horrifiée ce soir par la répression des manifestants.
+[017.99s - 020.43s] | SPEAKER_05   | Les morts se comptent par centaines selon plusieurs ONG.
+[020.79s - 022.93s] | SPEAKER_05   | Au moins 734 morts.
+[023.43s - 026.35s] | SPEAKER_05   | Nouveau bilan communiqué il y a quelques instants par l'une d'entre elles.
+[026.75s - 028.71s] | SPEAKER_05   | Toujours pas d'accès à Internet pour les Iraniens.
+[028.83s - 031.29s] | SPEAKER_05   | Les liaisons téléphoniques internationales, en revanche,
+[031.69s - 034.41s] | SPEAKER_05   | ont repris après quatre jours de coupures par les autorités.
+[034.91s - 037.17s] | SPEAKER_05   | En France, le mouvement des agriculteurs ne faiblit pas
+[037.17s - 040.35s] | SPEAKER_05   | avec 350 tracteurs, tôt ce matin au cœur de Paris.
+[040.79s - 043.83s] | SPEAKER_05   | Ils protestent contre la signature à venir du Mercosur dans quelques jours.
+[043.95s - 047.83s] | SPEAKER_05   | C'est le fameux traité de libre-échange entre l'Union européenne et quatre pays sud-américains.
+[048.17s - 051.55s] | SPEAKER_05   | Ils réclament aussi une simplification administrative dans leur quotidien.
+[052.31s - 055.95s] | SPEAKER_05   | Sénégal, Égypte et Maroc-Nigéria, l'ambiance monte chez les supporters
+[055.95s - 058.79s] | SPEAKER_05   | à la veille des demi-finales de la Coupe d'Afrique des Nations de football.
+[059.33s - 063.19s] | SPEAKER_05   | Reportage à Rufisque au Sénégal auprès des supportrices des Lyon de la Teranga.
+[063.87s - 068.27s] | SPEAKER_05   | Giudlo dans la peau de Vladimir Poutine dans le match du Kremlin d'Olivia Sayas,
+[068.37s - 072.03s] | SPEAKER_05   | un film adapté du roman éponyme de Giuliano da Empoli.
+[072.17s - 074.55s] | SPEAKER_05   | Pascal Bourgo a rencontré le réalisateur.
+[075.13s - 080.65s] | SPEAKER_05   | 64 débats, faut-il que les étrangers paient plus pour entrer dans les musées ?
+[080.65s - 085.03s] | SPEAKER_05   | En France, c'est déjà une réalité, que ce soit au Louvre, à Versailles ou encore à Chambord,
+[085.09s - 086.89s] | SPEAKER_05   | mais qu'en est-il ailleurs dans le monde ?
+[086.89s - 088.05s] | SPEAKER_05   | 64 minutes, c'est parti.
+[093.33s - 097.65s] | SPEAKER_05   | Combien de morts en Iran après quasiment trois semaines de manifestations et de répression
+[097.65s - 102.35s] | SPEAKER_05   | un responsable iranien aurait indiqué sous couvert d'anonymat à l'agence de presse britannique Reuters
+[102.35s - 104.53s] | SPEAKER_05   | qu'environ 2000 personnes auraient été tuées.
+[104.97s - 107.91s] | SPEAKER_05   | Selon lui, des membres des forces de sécurité font partie des victimes
+[107.91s - 110.61s] | SPEAKER_05   | et il qualifie comme le fait le régime de terroristes.
+[110.69s - 113.65s] | SPEAKER_05   | Les contestataires ont fait le point sur la situation avec Mabalo.
+[115.42s - 120.58s] | SPEAKER_15   | Ces images publiées sur les réseaux sociaux montrent des manifestants rassemblés à Téhéran lundi soir,
+[121.28s - 122.54s] | SPEAKER_15   | défiant les forces de sécurité.
+[123.34s - 127.98s] | SPEAKER_15   | La contestation se poursuivrait donc, malgré la répression.
+[127.98s - 131.54s] | SPEAKER_15   | qui illustre cette vidéo relayée par une ONG.
+[132.46s - 134.52s] | SPEAKER_15   | On y voit ceux qui semblent être des militaires
+[134.52s - 137.02s] | SPEAKER_15   | tirés sur des civils en train de fuir.
+[138.28s - 140.32s] | SPEAKER_15   | Selon les organisations de défense des droits humains,
+[140.68s - 142.02s] | SPEAKER_15   | les morts se comptent par centaines.
+[142.64s - 145.02s] | SPEAKER_15   | Les images comme celle-ci de corps entassés
+[145.02s - 146.74s] | SPEAKER_15   | dans une morgue de la capitale iranienne
+[146.74s - 148.14s] | SPEAKER_15   | ne cessent de circuler.
+[148.82s - 150.62s] | SPEAKER_15   | L'ONU s'alarme et condamne.
+[150.62s - 154.74s] | SPEAKER_07   | Nous sommes horrifiés par la montée de la violence directe.
+[154.74s - 164.88s] | SPEAKER_07   | Le massacre de manifestants pacifiques doit cesser. Il est inacceptable de qualifier les manifestants de terroristes pour justifier la violence à leur encontre.
+[167.28s - 176.36s] | SPEAKER_15   | Des victimes dont on découvre les visages et les noms, comme ceux de Roubina Aminian, une jeune kurde de 24 ans, étudiante en design et mode à Téhéran,
+[176.70s - 180.52s] | SPEAKER_15   | tuée par une balle dans la nuque tirée à bout portant alors qu'elle manifestait.
+[181.16s - 186.50s] | SPEAKER_15   | Rebid Moradi avait 17 ans, kurde lui aussi, il était un espoir d'un club de foot de la capitale iranienne.
+[187.24s - 191.04s] | SPEAKER_15   | Mehdi Zadparvar, ancien champion du monde de culturisme classique,
+[191.10s - 194.04s] | SPEAKER_15   | et Mora Rasht, sa ville natale, dans le nord-ouest de l'Iran.
+[194.94s - 197.66s] | SPEAKER_15   | Le régime des mollahs est sommé de mettre fin à la répression
+[197.66s - 202.18s] | SPEAKER_15   | et de rétablir l'accès complet à Internet, comme aux services de télécommunication.
+[202.38s - 207.04s] | SPEAKER_15   | Une coupure justifiée lundi par le chef de la diplomatie iranienne sur Al Jazeera.
+[207.04s - 213.42s] | SPEAKER_03   | « Nous avons officiellement reconnu les manifestations et le gouvernement était en dialogue avec les manifestants.
+[213.86s - 220.24s] | SPEAKER_03   | Des représentants des manifestants ont été reçus par le gouvernement et le président iranien les a rencontrés personnellement.
+[220.72s - 225.04s] | SPEAKER_03   | Internet n'a été coupé seulement quand nous avons été confrontés à des opérations terroristes
+[225.04s - 230.32s] | SPEAKER_03   | et que nous avons réalisé que les ordres venaient de l'extérieur du pays. »
+[230.32s - 234.44s] | SPEAKER_15   | Cela fait plus d'une centaine d'heures que les Iraniens sont coupés du monde selon l'ONG Netblocks.
+[235.06s - 239.40s] | SPEAKER_15   | Téhéran accuse Israël et les États-Unis de détourner les manifestations contre la vie chère.
+[239.94s - 244.56s] | SPEAKER_15   | Sur son réseau social, Donald Trump encourage ce mardi les manifestants à poursuivre le mouvement
+[244.56s - 248.36s] | SPEAKER_15   | jusqu'à renverser les autorités et promet que l'aide est en route.
+[250.30s - 255.12s] | SPEAKER_05   | Et sachez que plusieurs pays d'Europe, notamment l'Espagne, les Pays-Bas, la Finlande, le Portugal, la Belgique
+[255.12s - 260.82s] | SPEAKER_05   | ou encore la France ont convoqué les ambassadeurs d'Iran pour dénoncer la répression des manifestations à Téhéran.
+[260.98s - 265.38s] | SPEAKER_05   | Des diplomates aussi sont convoqués par les autorités, notamment l'ambassadeur de France.
+[265.46s - 271.12s] | SPEAKER_05   | Et alors que Washington évalue toutes les options, y compris militaires, contre le régime iranien,
+[271.20s - 274.60s] | SPEAKER_05   | Donald Trump a d'ores et déjà annoncé la mise en place de nouveaux tarifs douaniers,
+[274.70s - 280.46s] | SPEAKER_05   | 25% supplémentaires pour tous les pays qui commercent avec Téhéran, qui est potentiellement concerné.
+[280.78s - 283.92s] | SPEAKER_05   | Réponse avec Démet Korkmaz dans 64 Échos. Bonsoir Démet.
+[284.04s - 288.28s] | SPEAKER_05   | Alors pour commencer, est-ce que l'on sait précisément comment le président américain compte s'y prendre
+[288.28s - 292.40s] | SPEAKER_05   | pour surtaxer ces pays qui entretiendraient des relations commerciales avec Téhéran ?
+[292.40s - 296.46s] | SPEAKER_12   | Eh bien, tout est dans le message de Donald Trump diffusé sur son réseau social.
+[296.76s - 303.58s] | SPEAKER_12   | Cette nouvelle taxe à effet e-bédias s'appliquera à tous ceux qui commercent avec l'Iran et avec les États-Unis.
+[303.68s - 309.46s] | SPEAKER_12   | En même temps, 25 % supplémentaires seront imposés à leurs exportations à destination des États-Unis.
+[309.46s - 318.88s] | SPEAKER_12   | Alors, Donald Trump agit une fois encore en vertu de l'IEEPA, pour l'International Emergency Economic Powers Act.
+[318.88s - 330.12s] | SPEAKER_12   | Cette disposition permet au président américain de prendre des mesures d'urgence et sans l'aval du Congrès en cas de menace extraordinaire qui relève de la sécurité nationale.
+[330.30s - 334.84s] | SPEAKER_12   | Et d'ailleurs, la Cour suprême qui a été saisie par des entreprises, mais aussi par une douzaine de pays,
+[335.00s - 343.94s] | SPEAKER_12   | pourrait se prononcer sur la légalité des taxes douanières prises par Donald Trump en début de son mandat lors d'une audience demain, c'est-à-dire ce mercredi 14 janvier.
+[344.32s - 346.78s] | SPEAKER_05   | Et quels seraient les pays concernés ?
+[346.78s - 353.36s] | SPEAKER_12   | Alors, selon le Fonds monétaire international, 154 pays ont des liens commerciaux avec l'Iran.
+[353.52s - 356.24s] | SPEAKER_12   | Parmi ces pays, il y a ceux qui échangent de gros volumes.
+[356.42s - 361.52s] | SPEAKER_12   | C'est le cas de la Chine, de l'Inde, on va le voir, mais également de la Turquie et de la Russie.
+[361.60s - 367.72s] | SPEAKER_12   | Mais il y a aussi la totalité des pays de l'Union européenne, le Canada, tout comme l'Australie.
+[367.80s - 369.60s] | SPEAKER_12   | Vous voyez, le champ est vaste.
+[369.60s - 375.14s] | SPEAKER_12   | Alors, pays membre de l'OPEP, l'Iran exporte principalement son pétrole via le détroit d'Hormuz.
+[375.14s - 379.14s] | SPEAKER_12   | Sa production est estimée à un peu plus de 3 millions de barils par jour.
+[379.40s - 385.00s] | SPEAKER_12   | Et son principal client, c'est de très loin la Chine, qui achète 80% de son brut,
+[385.10s - 389.56s] | SPEAKER_12   | mais avec une belle restaure de 8 à 9% par rapport au prix du Brent en Europe.
+[389.58s - 393.44s] | SPEAKER_05   | Et quel est, au juste, le volume des échanges avec Pékin ?
+[393.44s - 399.88s] | SPEAKER_12   | Alors, cette fois, selon la Banque mondiale, les exportations iraniennes vers la Chine s'élèvent à 22 milliards de dollars.
+[399.88s - 405.82s] | SPEAKER_12   | Dans le sens inverse, la Chine vend pour 15 milliards de biens à Téhéran.
+[406.08s - 409.80s] | SPEAKER_12   | Alors, la raison pour laquelle la Chine serait le premier pays impacté,
+[410.32s - 418.30s] | SPEAKER_12   | c'est qu'en réalité, le volume de ses échanges avec les États-Unis s'élève, regardez, à 530 milliards de dollars en 2024.
+[418.60s - 426.00s] | SPEAKER_12   | Eh bien, c'est ce chiffre qu'il faut regarder puisque c'est sur ces volumes que seront imposés ces pays d'une surtaxe de 25 %.
+[426.00s - 431.36s] | SPEAKER_12   | La Chine, il ne faut pas l'oublier, est déjà taxée à 47,5 % par l'administration de Donald Trump.
+[431.70s - 434.50s] | SPEAKER_12   | Et puis, deuxième pays le plus impacté, on l'a vu tout à l'heure, l'Inde.
+[434.66s - 441.40s] | SPEAKER_12   | Eh bien, ses liens commerciaux sont certes modestes avec l'Iran, à peine 1,5 milliard de biens échangés.
+[442.36s - 445.96s] | SPEAKER_12   | Ce qui concerne essentiellement l'alimentaire et les produits pharmaceutiques.
+[445.96s - 451.54s] | SPEAKER_12   | Mais encore une fois, quand on regarde les volumes échangés entre l'Inde, New Delhi et Washington,
+[451.76s - 454.70s] | SPEAKER_12   | eh bien là, on parle de 130 milliards de dollars.
+[454.70s - 456.58s] | SPEAKER_12   | on passe à une toute autre échelle.
+[457.02s - 459.72s] | SPEAKER_12   | Et puis il ne faut pas croire que l'Iran est un pays fermé,
+[459.82s - 461.72s] | SPEAKER_12   | il est même très ouvert au commerce extérieur,
+[462.06s - 464.60s] | SPEAKER_12   | à la fois pour écouler, on vient de le voir, son pétrole,
+[464.68s - 467.46s] | SPEAKER_12   | mais aussi parce que le pays est très dépendant de l'étranger
+[467.46s - 469.02s] | SPEAKER_12   | pour ses biens de consommation.
+[469.40s - 470.54s] | SPEAKER_05   | Merci beaucoup, Demet.
+[470.58s - 473.88s] | SPEAKER_05   | On poursuit cette page et d'ailleurs toujours à propos d'économie,
+[473.94s - 475.36s] | SPEAKER_05   | vous allez comprendre pourquoi.
+[475.82s - 477.80s] | SPEAKER_05   | On va s'intéresser aux gardiens de la révolution,
+[478.06s - 481.70s] | SPEAKER_05   | piliers politiques, sécuritaires, mais aussi économiques.
+[481.70s - 488.10s] | SPEAKER_05   | Donc la cohésion de ce groupe, de ce corps est essentielle à la survie du régime iranien.
+[488.44s - 491.14s] | SPEAKER_05   | Il est désormais scruté de près en Iran comme à l'international.
+[491.28s - 494.34s] | SPEAKER_05   | Alors qui sont vraiment les gardiens de la révolution ?
+[494.34s - 495.94s] | SPEAKER_05   | Florent Krebsak s'est penché sur la question.
+[497.34s - 502.56s] | SPEAKER_11   | Ces images sont désormais quotidiennes dans les grandes villes iraniennes.
+[503.12s - 507.34s] | SPEAKER_11   | Une foule compacte avance et l'on entend le bruit des armes automatiques.
+[508.04s - 510.90s] | SPEAKER_11   | Des tirs attribués à des gardiens de la révolution
+[510.90s - 514.68s] | SPEAKER_11   | qui ont atteint mortellement, ce jour-là, trois manifestants.
+[517.77s - 520.45s] | SPEAKER_11   | L'histoire des gardiens de la révolution commence très vite,
+[520.69s - 524.67s] | SPEAKER_11   | après le retour à Téhéran de l'Ayatollah Khomeini et de la révolution islamique.
+[525.07s - 530.05s] | SPEAKER_11   | Le nouveau maître des lieux n'accorde qu'une confiance limitée à l'armée iranienne,
+[530.37s - 532.97s] | SPEAKER_11   | celle qui a servi sous le Shah, allié des États-Unis.
+[532.97s - 536.73s] | SPEAKER_11   | Le nouveau dirigeant décide de créer une autre armée.
+[536.73s - 545.47s] | SPEAKER_11   | Ces gardiens de la révolution, appelés également Pazdaran, jurent fidélité au régime et au guide suprême.
+[547.24s - 554.06s] | SPEAKER_11   | Près d'un demi-siècle plus tard, ces Pazdaran sont toujours là, protégeant le même régime et ses préceptes politiques et religieux.
+[554.60s - 561.12s] | SPEAKER_11   | Cette armée est moins fournie que l'armée régulière, mais elle est considérée comme un groupement d'élite.
+[562.30s - 570.88s] | SPEAKER_11   | Régulièrement, la télévision iranienne diffuse les manœuvres de ces unités déployées en Irak dans les années 80 ou plus récemment en Syrie.
+[571.78s - 577.20s] | SPEAKER_11   | Des démonstrations de force comme cette impressionnante collection de drones entreposées dans un immense souterrain.
+[577.98s - 585.14s] | SPEAKER_11   | Mais récemment, des cadres des gardiens de la révolution ont payé de leur vie cet engagement à la république islamique comme Hossein Salami.
+[585.82s - 592.50s] | SPEAKER_11   | Le commandant en chef des corps des gardiens de la Révolution a été tué par une frappe israélienne au mois de juin dernier.
+[593.78s - 603.04s] | SPEAKER_11   | Au fil des années, pour s'assurer plus encore de leur fidélité, l'État a concédé à ses gardiens de la Révolution le contrôle de bon nombre de secteurs de l'économie du pays.
+[604.26s - 607.96s] | SPEAKER_11   | Construction agroalimentaire, télécom, les ports, les aéroports, l'énergie.
+[608.42s - 611.90s] | SPEAKER_11   | Ils posséderaient la moitié des ressources pétrolières du pays.
+[611.90s - 620.25s] | SPEAKER_11   | Un État dans l'État qui recrute à tour de bras. L'une de ses branches, l'Ebassidji, est notamment composée de jeunes paramilitaires.
+[620.57s - 628.26s] | SPEAKER_11   | Certains d'entre eux sont en civil. La prochaine génération aura-t-elle encore à subir ce régime et son bras armé ?
+[628.26s - 633.00s] | SPEAKER_11   | La posture assurée de certains face aux caméras peut faire douter les plus optimistes.
+[634.62s - 638.36s] | SPEAKER_05   | Et c'est tout le Moyen-Orient qui retient son souffle, à commencer par le Qatar.
+[638.36s - 643.10s] | SPEAKER_05   | Selon Doha, toute escalade entre les États-Unis et l'Iran serait catastrophique.
+[643.16s - 645.26s] | SPEAKER_05   | Slimane Zeghidour nous a rejoint. Bonsoir Slimane.
+[645.40s - 645.48s] | SPEAKER_05   | Bonsoir.
+[645.90s - 649.36s] | SPEAKER_05   | Editorialiste TV Saint-Monde, qu'en est-il de l'Arabie saoudite, grand rival de l'Iran ?
+[649.99s - 656.33s] | SPEAKER_09   | Écoutez, s'il y a un pays au monde qui ne souhaite pas la chute du régime iranien, c'est bien l'Arabie saoudite.
+[656.63s - 660.47s] | SPEAKER_09   | Et pourtant, vu la rivalité qui a fait le bonheur des caricaturistes
+[660.47s - 665.55s] | SPEAKER_09   | et qui n'a cessé qu'en 2023 lorsque les Chinois ont reconcilié les deux pays,
+[665.55s - 672.79s] | SPEAKER_09   | On pourrait penser que l'Arabie saoudite devait boire du petit lait, se frotter les mains et attendre la chute de son rival.
+[672.85s - 674.49s] | SPEAKER_09   | Pour l'instant, pas de réaction officielle, mais elle inquiète.
+[674.73s - 678.65s] | SPEAKER_09   | Il n'y a aucune réaction officielle. La presse est purement factuelle.
+[679.49s - 686.95s] | SPEAKER_09   | Pourquoi ? Parce que l'Arabie saoudite et l'Iran, qui sont des rivaux idéologiques, qui sont des rivaux géostratégiques,
+[687.21s - 692.27s] | SPEAKER_09   | ont beaucoup plus de points communs qu'on ne le pense en cas, et ces points communs ressortent en cas de péril.
+[693.15s - 696.07s] | SPEAKER_09   | Ce sont des pays... L'Iran a une très forte minorité arabe
+[696.07s - 699.55s] | SPEAKER_09   | qui a été longtemps soutenue par l'Arabie saoudite pour son indépendance.
+[699.97s - 702.89s] | SPEAKER_09   | Il y a des chiites en Arabie saoudite, un cinquième de la population,
+[703.11s - 704.99s] | SPEAKER_09   | que l'Iran a souvent manipulé.
+[705.39s - 708.29s] | SPEAKER_09   | Déjà, rien que par cet aspect, il y a un échange entre les deux.
+[708.69s - 711.97s] | SPEAKER_09   | Ensuite, ce sont deux puissances pétrolières dont la prospérité
+[711.97s - 715.15s] | SPEAKER_09   | dépend du cours mondial de l'or noir.
+[715.73s - 720.09s] | SPEAKER_09   | Donc tout cela fait que les deux pays, bien que, comme je le disais,
+[720.09s - 722.69s] | SPEAKER_09   | bien qu'ils étaient des rivaux religieux et géopolitiques,
+[723.23s - 729.59s] | SPEAKER_09   | ont trouvé chacun la justification de son maintien dans l'opposition à l'autre.
+[730.01s - 732.45s] | SPEAKER_09   | Les deux ennemis ont fini d'une certaine manière par se ressembler.
+[732.47s - 735.19s] | SPEAKER_05   | Donc, Riyad ne veut pas d'intervention militaire américaine en Iran ?
+[735.19s - 738.43s] | SPEAKER_09   | Surtout pas. Imaginez en cas de guerre, qu'est-ce qui se passerait ?
+[738.43s - 743.01s] | SPEAKER_09   | L'Iran a dit, et ça paraît de bonne guerre, qu'en cas d'attaque américaine ou israélienne,
+[743.45s - 747.75s] | SPEAKER_09   | l'Iran considérerait comme des cibles légitimes toutes les bases militaires dans la région.
+[747.75s - 750.63s] | SPEAKER_09   | On a dans les Émirats, en Arabie saoudite, à Bahreïn.
+[750.99s - 755.65s] | SPEAKER_09   | D'autre part, si le régime tombe, que deviendrait l'arsenal nucléaire ?
+[755.65s - 759.69s] | SPEAKER_09   | Il y a des centaines de kilos de plutonium, d'uranium enrichi,
+[760.03s - 764.03s] | SPEAKER_09   | des milliers de missiles balistiques, y compris des missiles hypersoniques,
+[764.43s - 766.89s] | SPEAKER_09   | des drones, que vont-ils devenir ?
+[766.89s - 769.47s] | SPEAKER_09   | Voilà pourquoi je dirais que, sans jeu de mots, Mohamed,
+[769.79s - 772.05s] | SPEAKER_09   | que les deux régimes se tiennent par la barbichette
+[772.05s - 774.79s] | SPEAKER_09   | et aucun ne souhaite la disparition de l'autre.
+[774.79s - 777.61s] | SPEAKER_05   | Merci beaucoup Slimane pour ce décryptage.
+[777.79s - 782.09s] | SPEAKER_05   | Et alors que le monde a les yeux rivés sur l'Iran, pas de répit en Ukraine.
+[782.23s - 784.93s] | SPEAKER_05   | L'armée russe a bombardé la région de Kharkiv dans le nord-est.
+[785.35s - 791.53s] | SPEAKER_05   | Quatre personnes ont été tuées selon les autorités locales et de nouvelles coupures de courant sont signalées dans cette région.
+[791.95s - 796.11s] | SPEAKER_05   | En proie à un hiver glacial, tout comme d'ailleurs à Kiev, la capitale ukrainienne,
+[796.15s - 801.75s] | SPEAKER_05   | où plus de 800 immeubles résidentiels sont toujours privés de chauffage après les bombardements de l'armée russe.
+[801.75s - 807.43s] | SPEAKER_05   | Une situation très difficile à vivre pour les familles alors que les températures descendent parfois jusqu'à moins 15 degrés.
+[807.89s - 811.37s] | SPEAKER_05   | Des astuces de survie ont été mises en place pour venir en aide aux habitants.
+[811.71s - 812.93s] | SPEAKER_05   | Le récit de Sophie Goldstein.
+[814.18s - 817.50s] | SPEAKER_14   | Dans le froid glacial de Kiev, on ne peut pas les rater.
+[818.06s - 820.82s] | SPEAKER_14   | Ces grandes tentes rouges chauffées grâce à des générateurs.
+[822.03s - 828.07s] | SPEAKER_14   | Les habitants viennent y boire un thé, échanger et recharger leur batterie au sens propre comme au figuré.
+[829.83s - 831.69s] | SPEAKER_15   | Il fait sombre dans l'appartement.
+[831.69s - 836.53s] | SPEAKER_15   | J'ai une cuisinière électrique, alors c'est impossible de manger chaud ou même de faire du thé.
+[838.21s - 840.93s] | SPEAKER_14   | Plus de chauffage ni d'eau depuis l'attaque de jeudi.
+[841.39s - 843.87s] | SPEAKER_14   | Cinq jours déjà, comme Irina et sa fille.
+[845.37s - 848.95s] | SPEAKER_14   | Tout a gelé chez nous. C'est très difficile de redémarrer le système.
+[849.45s - 851.65s] | SPEAKER_14   | Certains appartements ont du chauffage, d'autres non.
+[853.21s - 855.67s] | SPEAKER_14   | Natalia porte la fatigue sur son visage.
+[856.09s - 858.79s] | SPEAKER_14   | Les journées sont longues, elle est au chômage technique.
+[858.79s - 865.44s] | SPEAKER_14   | « Le générateur est tombé en panne et je n'ai plus de travail en ce moment. »
+[865.44s - 870.02s] | SPEAKER_14   | 400 personnes environ bénéficient de ces installations chaque jour dans la capitale ukrainienne.
+[870.96s - 874.66s] | SPEAKER_14   | Et plus de 400 000 étaient privées de chauffage en fin de semaine dernière,
+[875.22s - 878.44s] | SPEAKER_14   | selon l'opérateur privé d'électricité DTEK.
+[879.00s - 883.26s] | SPEAKER_14   | La moitié des immeubles de la capitale concernée, soit près de 6000 bâtiments,
+[883.62s - 888.44s] | SPEAKER_14   | selon le maire de Kiev, qui a appelé les habitants à évacuer la ville temporairement.
+[889.27s - 894.13s] | SPEAKER_14   | A l'ONU lundi, le représentant de l'Ukraine dénonce des attaques barbares.
+[894.21s - 900.79s] | SPEAKER_08   | Des millions d'Ukrainiens, dont ma famille à Kiev, se retrouvent sans électricité, sans eau,
+[901.15s - 904.11s] | SPEAKER_08   | au moment où les températures nocturnes approchent des moins 20 degrés.
+[904.79s - 908.21s] | SPEAKER_08   | Cela reflète la détermination de Poutine de poursuivre cette guerre barbare.
+[908.85s - 910.65s] | SPEAKER_08   | C'est une claque aux médiateurs américains.
+[912.03s - 916.25s] | SPEAKER_14   | Affirmation totalement infondée, répond le représentant russe.
+[916.25s - 919.41s] | SPEAKER_14   | Les forces armées russes ne frappent pas les civils.
+[920.51s - 924.81s] | SPEAKER_14   | Des millions d'Ukrainiens sans électricité enchaînent la représentante américaine
+[924.81s - 928.39s] | SPEAKER_14   | qui dénonce une escalade inexplicable de la Russie,
+[928.81s - 933.53s] | SPEAKER_14   | alors que jamais pourtant, dit-elle, un accord n'a paru si proche depuis le début de la guerre.
+[934.79s - 938.59s] | SPEAKER_05   | Dans l'actualité également, Marc Carnet qui s'envole ce soir pour la Chine
+[938.59s - 940.91s] | SPEAKER_05   | pour une visite officielle jusqu'à samedi prochain.
+[941.17s - 944.79s] | SPEAKER_05   | Première visite à Pékin d'un chef de gouvernement canadien depuis Justin Trudeau.
+[944.79s - 950.75s] | SPEAKER_05   | C'était il y a huit ans l'occasion pour Ottawa de renouer des relations avec la Chine après des années de froid diplomatique.
+[951.05s - 954.19s] | SPEAKER_05   | Mais c'est aussi un voyage très risqué pour plusieurs raisons.
+[954.61s - 958.01s] | SPEAKER_05   | Pour le Premier ministre canadien qui est accompagné par quatre de ses ministres.
+[958.13s - 960.89s] | SPEAKER_05   | On retrouve en direct de Montréal notre correspondante Catherine François.
+[961.39s - 967.79s] | SPEAKER_05   | Catherine, bonjour. Quel est au juste l'objectif de cette visite de Marc Carnet et quels sont les enjeux ?
+[971.71s - 975.53s] | SPEAKER_13   | Alors c'est un double objectif en fait pour le Premier ministre canadien.
+[975.53s - 978.53s] | SPEAKER_13   | d'abord, c'est de renouer avec la Chine un objectif politique,
+[978.59s - 981.53s] | SPEAKER_13   | rétablir des relations diplomatiques après des années
+[981.61s - 984.53s] | SPEAKER_13   | de vives tensions entre les deux pays, notamment quand
+[984.61s - 987.55s] | SPEAKER_13   | Justin Trudeau était premier ministre. Et c'est aussi un
+[987.61s - 990.55s] | SPEAKER_13   | objectif économique, c'est relancer les échanges
+[990.61s - 993.55s] | SPEAKER_13   | commerciaux entre les deux pays et il y a un enjeu sur ce plan,
+[993.61s - 996.55s] | SPEAKER_13   | ça s'appelle des tarifs douaniers, parce que le Canada
+[996.61s - 999.55s] | SPEAKER_13   | a imposé il y a un peu plus d'un an des tarifs douaniers
+[999.63s - 1002.55s] | SPEAKER_13   | de 100 % sur les véhicules électriques, qui sont
+[1002.55s - 1004.55s] | SPEAKER_13   | de 100 % sur les véhicules électriques qui sont importés
+[1004.61s - 1010.55s] | SPEAKER_13   | au Canada. Ça faisait suite, c'était pour suivre, en fait,
+[1010.63s - 1014.57s] | SPEAKER_13   | la politique des États-Unis dans ce domaine. Et la Chine avait
+[1014.63s - 1017.57s] | SPEAKER_13   | répliqué en imposant également des tarifs douaniers sur le
+[1017.63s - 1020.57s] | SPEAKER_13   | canolin et le porc canadien importé en Chine. Alors, on
+[1020.63s - 1023.57s] | SPEAKER_13   | verra s'il y aura une levée ou une baisse de ces quotas entre
+[1023.63s - 1026.57s] | SPEAKER_13   | les deux pays.
+[1026.57s - 1028.57s] | SPEAKER_05   | pour le premier ministre canadien, Marc Carnet?
+[1028.63s - 1030.57s] | SPEAKER_05   | MARC CARNET, ministre canadien, Canada
+[1030.65s - 1035.61s] | SPEAKER_05   | du Monde et de l'Histoire
+[1035.69s - 1037.69s] | SPEAKER_13   | Catherine, pourquoi est-ce que c'est une mission très délicate
+[1037.75s - 1039.69s] | SPEAKER_13   | pour le premier ministre canadien Marc Carnet?
+[1039.75s - 1043.45s] | SPEAKER_13   | CATHERINE BOUCHARD, ministre canadien
+[1043.51s - 1045.45s] | SPEAKER_13   | du Monde et de l'Histoire
+[1045.51s - 1047.45s] | SPEAKER_13   | Eh bien, Marc Carnet va encore une fois jouer au funambule,
+[1047.51s - 1049.45s] | SPEAKER_13   | et ce, pour deux raisons.
+[1049.53s - 1051.45s] | SPEAKER_13   | Tout d'abord, question du respect des droits de la personne.
+[1051.53s - 1053.45s] | SPEAKER_13   | On sait que c'est un sujet qui est très sensible en Chine.
+[1053.53s - 1055.49s] | SPEAKER_13   | Et la deuxième chose, eh bien, les ententes commerciales
+[1055.57s - 1057.49s] | SPEAKER_13   | qui vont être conclues au terme de cette visite, eh bien,
+[1057.57s - 1059.49s] | SPEAKER_13   | est-ce qu'elles vont avoir un impact?
+[1059.49s - 1064.67s] | SPEAKER_13   | et notamment titiller la susceptibilité à fleur de peau de Donald Trump.
+[1065.13s - 1070.57s] | SPEAKER_13   | Ça, c'est ce qu'on verra également alors que les négociations pour renouveler l'entente de libre-échange
+[1070.57s - 1075.11s] | SPEAKER_13   | entre le Canada, les États-Unis et le Mexique, ça va commencer très très bientôt.
+[1075.71s - 1079.45s] | SPEAKER_13   | Alors, une rencontre importante pour Mark Carney, une visite importante.
+[1079.87s - 1085.51s] | SPEAKER_13   | Il rencontre le premier ministre chinois jeudi et le président Xi Jinping vendredi.
+[1085.69s - 1087.37s] | SPEAKER_13   | Donc, trois jours de visite importante.
+[1087.37s - 1092.97s] | SPEAKER_05   | – Et une visite que l'on suivra évidemment avec vous Catherine, Catherine François en direct de Montréal pour TV5.
+[1093.05s - 1093.75s] | SPEAKER_05   | Merci beaucoup.
+[1094.57s - 1101.39s] | SPEAKER_05   | En France, la colère des agriculteurs ne faiblit pas avec 350 tracteurs tôt ce matin au cœur de Paris.
+[1101.83s - 1104.79s] | SPEAKER_05   | Ils protestent notamment contre la signature à venir du fameux Mercosur,
+[1104.85s - 1108.37s] | SPEAKER_05   | le traité de libre-échange entre l'Union européenne et quatre pays d'Amérique latine,
+[1108.45s - 1111.09s] | SPEAKER_05   | mais pas seulement, comme nous le précise Grégory Fontana.
+[1111.09s - 1114.29s] | SPEAKER_07   | – Arrivé dans la nuit en plein cœur de Paris,
+[1114.29s - 1117.95s] | SPEAKER_07   | ces agriculteurs ont eu le temps de ruminer une colère qui ne date pas d'hier.
+[1118.15s - 1122.03s] | SPEAKER_07   | Pour mieux l'exprimer devant l'Assemblée nationale et ses députés qui votent les lois,
+[1122.67s - 1125.59s] | SPEAKER_07   | trop de règles, trop de normes, de démarches administratives
+[1125.59s - 1128.67s] | SPEAKER_07   | qu'Emmanuel Macron promettait de simplifier il y a deux ans.
+[1129.45s - 1134.61s] | SPEAKER_07   | Sentiment de trahison exacerbé après l'annonce de la signature prochaine du Mercosur.
+[1134.69s - 1136.65s] | SPEAKER_10   | Depuis des mois et des mois, on nous balade.
+[1137.01s - 1139.11s] | SPEAKER_10   | Nos politiques, aujourd'hui, on n'en a plus confiance.
+[1139.49s - 1140.39s] | SPEAKER_10   | Aujourd'hui, c'est stop.
+[1140.39s - 1146.70s] | SPEAKER_10   | Il nous faut du revenu, une réglementation qui soit accessible.
+[1147.02s - 1152.72s] | SPEAKER_10   | On ne peut pas aller signer un traité du Mercosur et nous mettre les règles les plus dures au monde ici.
+[1153.12s - 1153.60s] | SPEAKER_10   | C'est non.
+[1154.16s - 1158.64s] | SPEAKER_07   | Le Mercosur, cet accord de libre-échange entre l'Union européenne et plusieurs pays d'Amérique du Sud
+[1158.64s - 1163.32s] | SPEAKER_07   | qui les oppose à des agriculteurs qui ne sont pas soumis aux mêmes réglementations.
+[1163.48s - 1168.70s] | SPEAKER_07   | Une concurrence déloyale à leurs yeux qui ne fait qu'aggraver la crise profonde qu'ils traversent.
+[1168.70s - 1173.52s] | SPEAKER_07   | depuis la fin des années 80, la moitié des exploitations agricoles ont disparu en France
+[1173.52s - 1176.58s] | SPEAKER_07   | et le phénomène pourrait encore s'accélérer d'ici 4 ans,
+[1177.08s - 1180.70s] | SPEAKER_07   | lorsqu'un quart de ces agriculteurs partiront à la retraite.
+[1180.82s - 1185.72s] | SPEAKER_07   | Le malaise de toute une profession qui voit chaque jour l'un d'entre eux mettre fin à ses jours.
+[1186.24s - 1190.86s] | SPEAKER_18   | On a besoin d'une vision claire et ensuite on pourra accompagner les jeunes.
+[1191.16s - 1193.36s] | SPEAKER_18   | Ces jeunes-là, on ne doit pas les envoyer dans le mur,
+[1193.36s - 1199.86s] | SPEAKER_18   | On doit pouvoir leur promettre de la rémunération, de la sécurité, des moyens de production.
+[1200.30s - 1202.66s] | SPEAKER_07   | Une délégation d'agriculteurs a été reçue à Matignon.
+[1202.94s - 1209.08s] | SPEAKER_07   | Le Premier ministre leur promet un projet de loi d'urgence qui sera examiné par le Parlement avant l'été.
+[1210.55s - 1214.41s] | SPEAKER_05   | Marine Le Pen jugée en appel dans l'affaire des assistants parlementaires européens.
+[1214.49s - 1216.75s] | SPEAKER_05   | La députée du RN joue son avenir politique.
+[1217.07s - 1223.41s] | SPEAKER_05   | Pour rappel, lors du premier jugement, elle avait écopé de deux ans de prison ferme et de cinq ans d'inéligibilité avec exécution provisoire.
+[1223.81s - 1227.25s] | SPEAKER_05   | Marine Le Pen dit n'avoir aucun sentiment d'avoir commis le moindre délit.
+[1227.67s - 1228.89s] | SPEAKER_05   | Le récit d'Alexandre Perrault.
+[1229.78s - 1234.62s] | SPEAKER_19   | À quelques heures de l'ouverture de son procès, Marine Le Pen joue la carte de la sérénité.
+[1234.62s - 1237.80s] | SPEAKER_09   | – J'espère pouvoir être entendue par la cour d'appel.
+[1238.80s - 1240.64s] | SPEAKER_19   | – En attendant, vous maintenez votre programme habituel ?
+[1240.64s - 1244.29s] | SPEAKER_11   | – Je suis dans un état d'esprit d'espérance, en quelque sorte.
+[1244.93s - 1248.77s] | SPEAKER_19   | Pourtant, c'est son avenir politique qui se joue à la cour d'appel de Paris.
+[1249.53s - 1254.09s] | SPEAKER_19   | Condamnée en mars dernier dans l'affaire des emplois fictifs de son parti au Parlement européen,
+[1254.63s - 1261.73s] | SPEAKER_19   | la chef de file du RN a écopé de deux ans de prison, mais aussi de cinq ans d'inéligibilité avec exécution immédiate.
+[1262.17s - 1268.65s] | SPEAKER_19   | Une peine qui l'empêche pour l'heure d'être candidate à la présidentielle en 2027 et qu'elle espère donc voir annulée en appel.
+[1269.45s - 1276.71s] | SPEAKER_19   | La patronne du RN dénonce une condamnation politique, un argument qu'il ne prend pas vraiment chez ses Français rencontrés ce matin,
+[1276.71s - 1279.93s] | SPEAKER_19   | y compris pour ce monsieur, plutôt proche de ses idées.
+[1280.69s - 1284.27s] | SPEAKER_04   | Je serais vraiment désolé pour elle et je pense pour la France si elle ne pouvait pas se présenter.
+[1284.71s - 1289.23s] | SPEAKER_04   | Maintenant, s'il y a une décision de justice, moi en tant que citoyen, moi-même soumis à la justice de notre pays,
+[1289.77s - 1291.19s] | SPEAKER_04   | je n'ai pas à me substituer à elle.
+[1291.59s - 1296.57s] | SPEAKER_01   | C'est les premiers à dire que toute personne qui est condamnée normalement est censée être inéligible derrière.
+[1296.77s - 1300.05s] | SPEAKER_01   | Donc quand ça leur arrive, je trouve ça normal que ça leur arrive vraiment.
+[1300.55s - 1304.79s] | SPEAKER_19   | Alors quelle stratégie Marine Le Pen adoptera-t-elle cette fois face à la justice ?
+[1304.79s - 1306.55s] | SPEAKER_19   | Toujours la même selon ses proches.
+[1306.71s - 1313.59s] | SPEAKER_02   | Il n'y a pas eu d'erreur, de volonté quelconque de faire quelque chose d'illégal, de délictuel.
+[1313.97s - 1318.67s] | SPEAKER_02   | Et donc, quand vous dites la vérité, vous n'allez pas changer votre vérité entre la première instance et l'appel.
+[1318.75s - 1320.23s] | SPEAKER_02   | Donc non, il n'y a pas de changement de stratégie.
+[1320.67s - 1327.33s] | SPEAKER_19   | Si la cour d'appel confirmait le jugement de première instance, Marine Le Pen devrait donc laisser la place à son dauphin Jordan Bardella.
+[1327.77s - 1331.65s] | SPEAKER_19   | Et pour la gauche, qu'importe l'adversaire, ce sont les mêmes idées à combattre.
+[1331.65s - 1337.27s] | SPEAKER_06   | C'est au fond quand même la même politique, c'est-à-dire la même politique xénophobe,
+[1337.43s - 1338.69s] | SPEAKER_06   | la politique d'extrême droite.
+[1339.39s - 1341.37s] | SPEAKER_06   | Donc je vais dire, on prendra qui sera devant nous.
+[1341.75s - 1344.89s] | SPEAKER_19   | La cour d'appel doit rendre sa décision avant l'été.
+[1346.53s - 1350.95s] | SPEAKER_05   | L'ambiance monte chez les supporters à la veille des demi-finales de la Coupe d'Afrique des Nations de football.
+[1351.11s - 1352.85s] | SPEAKER_05   | On ouvre notre page Maroc 2025.
+[1358.41s - 1364.21s] | SPEAKER_05   | Et un coup d'œil pour commencer à ce dernier carré de cette canne avec, évidemment, le Maroc devant son public
+[1364.21s - 1368.27s] | SPEAKER_05   | qui aura fort à faire face au Nigeria, sans doute l'une des équipes les plus séduisantes de cette canne.
+[1368.75s - 1372.67s] | SPEAKER_05   | Coup d'envoi à 21h, heure de rabat. Vous avez les heures qui s'affichent en temps universel.
+[1372.67s - 1377.59s] | SPEAKER_05   | Et un peu plus tôt, le Sénégal qui sera opposé à l'Egypte à 18h, heure de Tangier.
+[1377.97s - 1380.73s] | SPEAKER_05   | Ce soir à Rufisque, les supportrices du Sénégal veulent y croire.
+[1380.85s - 1383.39s] | SPEAKER_05   | Reportage de notre correspondante Alison Fernandez.
+[1386.12s - 1390.28s] | SPEAKER_17   | Radigay enfile son grand boubou, confectionné à partir de tissus tioupes et basins.
+[1390.86s - 1394.28s] | SPEAKER_17   | Une tenue traditionnelle, habituellement portée lors des grandes cérémonies.
+[1394.84s - 1398.42s] | SPEAKER_17   | Mais aujourd'hui, c'est en tant que supportrice que cette mère de trois enfants le porte.
+[1398.96s - 1403.52s] | SPEAKER_17   | Depuis plus de 25 ans, elle accompagne l'ASC, Association sportive et culturelle, les Boogie.
+[1404.24s - 1407.92s] | SPEAKER_17   | Radhi est de tous les événements, que ce soit dans l'animation ou bien encore la restauration.
+[1409.52s - 1412.18s] | SPEAKER_17   | De jour comme de nuit, si on a besoin de moi, je suis disponible.
+[1412.30s - 1414.68s] | SPEAKER_17   | Mon mari m'encourage, je le fais pour le pays et pour les Boogie.
+[1416.06s - 1422.84s] | SPEAKER_17   | Dans son quartier de Dangounor à Rufisque, on compte de nombreux supporters de l'ASC les Boogie, créée ici même à la fin des années 70.
+[1422.84s - 1430.64s] | SPEAKER_13   | à l'origine c'est surtout dans le cadre des navettes anne le championnat national
+[1430.64s - 1437.30s] | SPEAKER_17   | populaire que la sc s'illustrait mais depuis le mondial de football au qatar en 2022 ses
+[1437.30s - 1443.12s] | SPEAKER_17   | supporters ont intégré la délégation officielle du sénégal pour cette cannes au maroc 45 membres ont
+[1443.12s - 1448.82s] | SPEAKER_17   | été invités par le ministère des sports parmi eux une maman lina c'est ainsi qu'on les surnomme la
+[1448.82s - 1450.24s] | SPEAKER_17   | La seule a disposé d'un passeport.
+[1450.82s - 1453.70s] | SPEAKER_17   | C'est donc depuis le Sénégal que les autres Maman Lina soutiennent les lieux.
+[1455.44s - 1458.40s] | SPEAKER_16   | On danse le Dorabin, c'est notre culture.
+[1459.02s - 1462.06s] | SPEAKER_16   | Normalement, c'est pour rendre hommage à nos parents, nos grands-parents.
+[1462.58s - 1464.70s] | SPEAKER_16   | Mais comme l'équipe du Sénégal s'est qualifiée,
+[1465.06s - 1468.48s] | SPEAKER_16   | on se prépare pour la demi-finale et on chante pour tous les Sénégalais.
+[1469.14s - 1472.40s] | SPEAKER_17   | Pour les membres de la Sélébougui, la présence de ces mamans est précieuse.
+[1472.40s - 1476.91s] | SPEAKER_17   | Elles incarnent la dimension familiale du groupe et les valeurs traditionnelles.
+[1476.91s - 1479.87s] | SPEAKER_00   | Les Mamarilans sont de très bonnes supportrices.
+[1480.59s - 1481.49s] | SPEAKER_00   | C'est un de nos forces.
+[1482.55s - 1483.43s] | SPEAKER_00   | Elles ne lâchent rien.
+[1483.97s - 1486.57s] | SPEAKER_00   | Elles sont toujours derrière nous pour nous accompagner,
+[1487.13s - 1491.53s] | SPEAKER_00   | pour nous donner des encouragements sur tous nos projets.
+[1492.96s - 1496.78s] | SPEAKER_17   | Mercredi, le quartier tout entier vibrera pour le match Sénégal-Égypte.
+[1497.16s - 1500.04s] | SPEAKER_17   | À Dangou, chaque rencontre se veut un véritable événement
+[1500.04s - 1502.76s] | SPEAKER_17   | où supporters comme riverains sont mobilisés.
+[1508.16s - 1510.40s] | SPEAKER_05   | Ce sera aussi un beau face-à-face, un duel à distance
+[1510.40s - 1514.16s] | SPEAKER_05   | entre Moussala, l'Égyptien, et Sadio Mane, le Sénégalais.
+[1514.18s - 1517.38s] | SPEAKER_05   | Les deux joueurs ont été coéquipiers à Liverpool par le passé.
+[1517.98s - 1518.98s] | SPEAKER_05   | Voilà pour cette première partie.
+[1519.06s - 1521.54s] | SPEAKER_05   | On se retrouve après une courte pause pour 64 débats.
+[1521.84s - 1523.92s] | SPEAKER_05   | Musée, les étrangers doivent-ils payer plus ?
+[1523.92s - 1525.84s] | SPEAKER_05   | En France, c'est déjà une réalité.
+[1526.06s - 1529.06s] | SPEAKER_05   | Au Louvre, par exemple, qu'en est-il ailleurs dans le monde ?
+[1529.06s - 1530.40s] | SPEAKER_05   | Nos invités s'apprêtent à nous rejoindre.
+[1530.52s - 1532.12s] | SPEAKER_05   | Restez avec nous sur TV5MONDE.

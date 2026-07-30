@@ -1,0 +1,364 @@
+INTERVALLE           | LOCUTEUR     | TEXTE
+----------------------------------------------------------------------------------------------------
+[003.57s - 008.85s] | SPEAKER_17   | Soyez les bienvenus dans 64 minutes, ravie de vous retrouver pour notre grand rendez-vous d'information.
+[009.65s - 013.33s] | SPEAKER_17   | Rage Against the Machisme, ce livre pourrait avoir un sous-titre.
+[013.43s - 018.35s] | SPEAKER_17   | Les femmes ont une histoire, faite de lutte pour l'égalité, pour le droit de vote, pour s'instruire, etc.
+[018.95s - 022.27s] | SPEAKER_17   | L'historienne Mathilde Larère est l'invité de notre grand angle.
+[023.05s - 027.97s] | SPEAKER_17   | Voix légendaire dans le monde du rock et du blues, Janis Joplin s'éteignait il y a tout juste un demi-siècle.
+[027.97s - 031.15s] | SPEAKER_17   | Morte à 27 ans d'une overdose, elle a durablement marqué son époque.
+[031.15s - 033.85s] | SPEAKER_17   | Nous verrons pourquoi dans la chronique Culture.
+[034.75s - 036.89s] | SPEAKER_17   | Tout sur Bouddère dans un Bouddère.
+[037.01s - 040.45s] | SPEAKER_17   | L'acteur et humoriste marocain sort son autobiographie.
+[040.79s - 042.73s] | SPEAKER_17   | Bouddère est l'invité de Patrick Simonin.
+[043.11s - 045.83s] | SPEAKER_17   | Mais tout d'abord, place à l'actualité de ce dimanche 4 octobre.
+[056.02s - 057.08s] | SPEAKER_17   | C'est non à l'indépendance.
+[057.18s - 060.48s] | SPEAKER_17   | La Nouvelle-Calédonie décide pour la seconde fois de rester française.
+[060.72s - 061.96s] | SPEAKER_17   | Mais l'écart se resserre.
+[062.40s - 066.02s] | SPEAKER_17   | Analyse depuis Nouméa avec l'historien Frédéric Angleviel.
+[066.58s - 071.94s] | SPEAKER_17   | En Tunisie, les hôpitaux peinent à faire face à l'afflux de malades de la Covid-19.
+[071.96s - 075.34s] | SPEAKER_17   | Conséquence, tout rassemblement est désormais interdit.
+[075.78s - 078.56s] | SPEAKER_17   | Les autorités appellent au respect des gestes barrières.
+[080.73s - 085.89s] | SPEAKER_17   | Une semaine de combats intenses et meurtriers, l'Azerbaïdjan et l'Arménie se disputent le contrôle du Haut-Karabakh.
+[086.31s - 092.27s] | SPEAKER_17   | Alors, énième épisode violent, l'ambassadeur d'Azerbaïdjan en France nous dira si son pays est bel et bien entré en guerre.
+[095.50s - 101.90s] | SPEAKER_17   | C'est la suite du processus de réconciliation engagé depuis trois décennies dans ce territoire stratégique de l'océan Pacifique.
+[101.90s - 107.28s] | SPEAKER_17   | La Nouvelle-Calédonie a décidé de rester dans le giron de la France. Les résultats avec Mévalo.
+[109.09s - 115.49s] | SPEAKER_18   | Il y a deux ans, Emmanuel Macron affirmait que la France serait moins belle sans la Nouvelle-Calédonie. Le voilà donc rassuré.
+[115.99s - 124.15s] | SPEAKER_12   | Les électeurs se sont exprimés. Ils ont majoritairement confirmé leur souhait de maintenir la Nouvelle-Calédonie dans la France.
+[125.44s - 130.44s] | SPEAKER_12   | En tant que chef de l'État, j'accueille cette marque de confiance dans la République
+[130.44s - 133.44s] | SPEAKER_12   | avec un profond sentiment de reconnaissance.
+[134.18s - 138.24s] | SPEAKER_18   | Toute la soirée, les Calédoniens ont attendu des résultats qui s'annonçaient serrés.
+[138.70s - 142.56s] | SPEAKER_18   | Le non à l'indépendance l'emporte avec 53,26% des voix.
+[143.12s - 146.74s] | SPEAKER_18   | Une victoire loin d'être écrasante, c'est même trois points de moins qu'en 2018.
+[148.34s - 151.26s] | SPEAKER_18   | Consultés pour la deuxième fois, les électeurs étaient au rendez-vous,
+[151.26s - 157.08s] | SPEAKER_18   | faisant la queue souvent pendant des heures avant de glisser leur bulletin dans l'urne, parfois à la dernière minute.
+[157.72s - 164.72s] | SPEAKER_18   | Le taux de participation dépasse les 85%, une mobilisation inédite qui a surtout profité aux indépendantistes.
+[165.14s - 172.36s] | SPEAKER_03   | On respecte les résultats démocratiques et j'aurais tendance à dire, là je m'adresse à tous les indépendantistes,
+[173.20s - 178.24s] | SPEAKER_03   | qu'aujourd'hui c'est un jour de fête parce que 46,6 ça indique quoi ?
+[178.24s - 182.00s] | SPEAKER_03   | Pour moi, personnellement, ça indique toutes les possibilités qui sont devant nous.
+[183.08s - 185.84s] | SPEAKER_18   | Les indépendantistes espèrent que la troisième fois sera la bonne.
+[186.58s - 189.06s] | SPEAKER_18   | Encore faut-il qu'un nouveau référendum soit organisé.
+[190.31s - 191.25s] | SPEAKER_17   | Kim Lévy, bonsoir.
+[191.49s - 191.87s] | SPEAKER_17   | Bonsoir.
+[191.95s - 195.79s] | SPEAKER_17   | Vous êtes journaliste, vous avez couvert le premier référendum pour nous, pour TV5MONDE.
+[196.19s - 199.32s] | SPEAKER_17   | Qu'est-ce qui explique aujourd'hui, en deux ans, cet écart ?
+[199.32s - 204.78s] | SPEAKER_15   | Quand j'avais suivi en 2018 la campagne référendaire à Nomea pour TV5MONDE,
+[204.78s - 210.56s] | SPEAKER_15   | J'avais remarqué que la campagne était beaucoup plus molle par rapport à celle de cette année 2020,
+[211.14s - 213.16s] | SPEAKER_15   | qui était beaucoup plus acerbe, beaucoup plus rude.
+[213.86s - 219.82s] | SPEAKER_15   | En fait, les loyalistes et les indépendantistes se sont principalement battus autour de l'abstention.
+[219.92s - 221.82s] | SPEAKER_15   | Ils sont allés chercher la voie des abstentionnistes.
+[222.66s - 226.16s] | SPEAKER_15   | Ça s'est traduit dans les résultats, on le voit dans les résultats qu'on a ce soir,
+[226.70s - 232.58s] | SPEAKER_15   | par exemple à Nouméa, où finalement il y a une beaucoup plus forte participation,
+[232.58s - 237.82s] | SPEAKER_15   | mais cette participation supplémentaire a surtout profité au camp du oui.
+[238.52s - 240.70s] | SPEAKER_15   | Donc ce qu'on voit, c'est que l'écart s'est resserré
+[240.70s - 243.00s] | SPEAKER_15   | et donc dans la perspective d'un troisième référendum,
+[243.14s - 245.70s] | SPEAKER_15   | potentiellement l'écart va encore se resserrer.
+[247.44s - 250.12s] | SPEAKER_17   | – On retrouve à Nouméa Frédéric Angleviel,
+[250.20s - 252.84s] | SPEAKER_17   | vous êtes historien spécialiste de la Nouvelle-Calédonie.
+[252.96s - 253.02s] | SPEAKER_15   | – Bonjour.
+[253.02s - 256.42s] | SPEAKER_17   | – Bonsoir, vous êtes l'auteur de « La France aux antipodes,
+[256.48s - 259.14s] | SPEAKER_17   | histoire de la Nouvelle-Calédonie » aux éditions Vendémiaire.
+[259.14s - 265.44s] | SPEAKER_17   | Le président français, on l'entendait, accueille le résultat avec un profond sentiment de reconnaissance
+[265.44s - 271.19s] | SPEAKER_17   | Qui gagne le plus à ce statu quo, la France ou la Nouvelle-Calédonie ?
+[271.19s - 275.73s] | SPEAKER_02   | Les deux points de vue sont gagnants, sachant en plus qu'il y a trois partenaires
+[275.73s - 279.25s] | SPEAKER_02   | qui sont les non-indépendantistes, qu'on pourrait appeler aujourd'hui les autonomistes
+[279.25s - 281.31s] | SPEAKER_02   | les indépendantistes et l'État français
+[281.31s - 284.15s] | SPEAKER_02   | Je crois qu'il y a une chose très importante à rappeler
+[284.15s - 287.51s] | SPEAKER_02   | Actuellement, on votait en Nouvelle-Calédonie 80 000 électeurs
+[287.51s - 299.29s] | SPEAKER_02   | Mais il ne faut jamais oublier que 41 000 électeurs n'ont pas pu voter, étaient exclus du vote, c'est-à-dire tous les métropolitains ou tous les walisiens et foutoniens et tous les nouveaux arrivants depuis 22 ans.
+[299.63s - 307.47s] | SPEAKER_02   | Puisqu'il fallait être présent en Nouvelle-Calédonie en 1998 pour pouvoir voter au premier référendum en 2018 et au deuxième référendum en 2020.
+[307.63s - 311.51s] | SPEAKER_17   | Qu'est-ce que ça aurait changé s'ils avaient pu voter ?
+[311.51s - 315.74s] | SPEAKER_02   | – S'ils avaient pu voter, on sait que la majorité d'entre eux
+[315.74s - 319.52s] | SPEAKER_02   | auraient voté contre l'indépendance, en particulier parce que très souvent
+[319.52s - 322.76s] | SPEAKER_02   | ce sont des gens qui ont créé des entreprises, qui ont créé des emplois
+[322.76s - 328.04s] | SPEAKER_02   | et qui actuellement, de plus en plus, considèrent que ce système temporaire
+[328.04s - 332.56s] | SPEAKER_02   | qui avait été mis en place, de fait ne pas pouvoir voter, est quand même péjorant.
+[332.98s - 337.72s] | SPEAKER_02   | Donc s'ils avaient pu voter, ça aurait changé complètement les pourcentages.
+[337.72s - 342.08s] | SPEAKER_17   | – Cet archipel de l'océan Pacifique est situé à 17 000 km de la France,
+[342.08s - 346.52s] | SPEAKER_17   | un conflit terrestre entouré d'un très grand territoire maritime, proximité avec la Chine aussi.
+[346.92s - 351.01s] | SPEAKER_17   | C'est un territoire nécessaire à la France ?
+[351.01s - 354.79s] | SPEAKER_02   | Disons que le président de la République a rappelé son intérêt stratégique
+[354.79s - 362.61s] | SPEAKER_02   | et la volonté de la métropole de faire un axe entre l'Asie, Pacifique, Inde.
+[363.09s - 367.01s] | SPEAKER_02   | Et donc dans ce cadre-là, effectivement, la Nouvelle-Calédonie pourrait jouer un rôle important.
+[367.79s - 370.49s] | SPEAKER_02   | N'oublions pas qu'il y a par exemple l'Australie qui est toute proche
+[370.49s - 376.09s] | SPEAKER_02   | et bien entendu toutes les côtes asiatiques, que ce soit le Pacifique ou du côté américain.
+[376.61s - 381.45s] | SPEAKER_17   | D'un mot rapidement, la Nouvelle-Calédonie est inscrite sur la liste des pays à décoloniser de l'ONU.
+[381.83s - 385.85s] | SPEAKER_17   | C'est un processus de décolonisation qui s'achève ?
+[385.85s - 390.81s] | SPEAKER_02   | Alors ça c'est quelque chose de très important et en particulier il existe le préambule de l'accord de Nouméa en 1998
+[390.81s - 394.33s] | SPEAKER_02   | qui est un texte très beau et très formatif.
+[394.33s - 401.93s] | SPEAKER_02   | Et on voit qu'actuellement, le débat est faut-il une décolonisation et une émancipation dans la République
+[401.93s - 406.75s] | SPEAKER_02   | ou est-ce que décolonisation implique obligatoirement l'indépendance ?
+[406.75s - 412.99s] | SPEAKER_02   | On peut penser qu'effectivement, par rapport aux indépendances des années 1960, les choses ont changé.
+[413.15s - 417.63s] | SPEAKER_02   | Et on peut imaginer effectivement une émancipation dans le cadre de la République française.
+[417.85s - 421.47s] | SPEAKER_17   | Merci beaucoup Frédéric Angleviel d'avoir été avec nous depuis Nouméa.
+[421.47s - 423.59s] | SPEAKER_17   | Merci beaucoup. Merci à vous aussi, Kim.
+[424.25s - 428.17s] | SPEAKER_17   | Sachez, pour être complet, que le Premier ministre français, Jean Castex,
+[428.21s - 431.25s] | SPEAKER_17   | va réunir prochainement tous les acteurs pour discuter de la suite
+[431.25s - 433.79s] | SPEAKER_17   | et donc d'un possible troisième référendum.
+[434.36s - 438.02s] | SPEAKER_17   | Autre sujet à la une de l'actualité, la pandémie de Covid-19.
+[438.18s - 440.14s] | SPEAKER_17   | Le Liban se reconfine en partie.
+[440.40s - 444.58s] | SPEAKER_17   | 111 villes et villages situés dans différentes régions sont désormais totalement bouclés.
+[445.02s - 446.76s] | SPEAKER_17   | Interdiction d'y entrer ou d'en sortir.
+[447.28s - 449.48s] | SPEAKER_17   | Les habitants sont appelés à rester chez eux.
+[449.60s - 453.18s] | SPEAKER_17   | L'approvisionnement en produits alimentaires se fait par livraison à domicile.
+[453.62s - 456.56s] | SPEAKER_17   | Seules les boulangeries, pharmacies et hôpitaux restent ouverts.
+[457.10s - 460.82s] | SPEAKER_17   | La Tunisie déplore, elle aussi, une reprise de la propagation du virus.
+[461.04s - 463.96s] | SPEAKER_17   | Le gouvernement a donc décrété de nouvelles restrictions.
+[464.54s - 466.34s] | SPEAKER_17   | Plus aucun rassemblement n'est autorisé.
+[466.80s - 471.48s] | SPEAKER_17   | La crainte, désormais, est de voir un système de santé déjà fragile complètement débordé.
+[471.74s - 473.18s] | SPEAKER_17   | Les précisions de Sophie Goldstein.
+[474.40s - 476.62s] | SPEAKER_14   | Un afflux de malades du coronavirus.
+[477.32s - 479.02s] | SPEAKER_14   | L'inquiétude monte en Tunisie.
+[479.56s - 484.18s] | SPEAKER_14   | 345 personnes hospitalisées, 120 ont besoin d'une assistance respiratoire.
+[484.26s - 492.76s] | SPEAKER_14   | Les indicateurs suivis de très près par le directeur de l'Institut Pasteur à Tunis, d'autant que les services de réanimation manquent de personnel.
+[493.30s - 500.96s] | SPEAKER_00   | Les capacités du système de santé tunisien ne sont pas encore arrivées à saturation.
+[501.70s - 507.52s] | SPEAKER_00   | On commence à avoir des petits soucis dans le Grand Tunis et dans le Sahel du côté de Sousse.
+[507.52s - 518.14s] | SPEAKER_00   | Si jamais on va continuer à ce rythme avec une évolution exponentielle de l'infection, même en faisant tous ces efforts, on peut être débordé.
+[518.68s - 526.24s] | SPEAKER_14   | Fin juin, la pandémie avait été circonscrite dans le pays. Mais avec 20 000 cas confirmés, toutes les hypothèses sont à nouveau sur la table.
+[526.74s - 532.14s] | SPEAKER_14   | En confinement général comme au printemps, le Premier ministre Hichem Meshichi l'a exclu jusqu'ici.
+[532.14s - 539.34s] | SPEAKER_14   | Les manifestations publiques comme privées ont été interdites pendant les deux prochaines semaines et des confinements locaux sont à l'étude.
+[539.84s - 546.28s] | SPEAKER_14   | Dans les régions de Sousse, Monastir et certaines zones de l'intérieur autour de Sidi Bouzid notamment, un couvre-feu a été imposé.
+[546.82s - 553.58s] | SPEAKER_14   | Des hôpitaux de campagne vont être mis en place. L'objectif est de doubler le nombre de lits de réanimation d'ici fin novembre.
+[553.98s - 556.72s] | SPEAKER_14   | Les Tunisiens sont appelés à porter leur masque.
+[556.72s - 562.61s] | SPEAKER_17   | les fidèles musulmans sont de retour à la mecque la omra le petit pèlerinage qui peut se faire
+[562.61s - 567.53s] | SPEAKER_17   | tout au long de l'année est à nouveau autorisé par petits groupes encadrés par des soignants
+[567.53s - 571.43s] | SPEAKER_17   | veillant au respect du port du masque et des règles de distanciation physique les fidèles
+[571.43s - 577.25s] | SPEAKER_17   | font cette fois le tour de la caba un point maintenant sur l'état de santé de donald trump
+[577.25s - 582.83s] | SPEAKER_17   | il pourrait sortir lundi annoncé tout à l'heure son médecin le président américain assure lui
+[582.83s - 587.71s] | SPEAKER_17   | qu'il va beaucoup mieux vidéo envoyée depuis l'hôpital où il ou le président américain est
+[587.71s - 592.37s] | SPEAKER_17   | suivi pour sa coville 19 ses détracteurs et ses soutiens couverge vers l'établissement les
+[592.37s - 601.95s] | SPEAKER_08   | précisions d'alexandre malais sont de nuit comme de jour ses partisans de donald trump l'assure
+[601.95s - 607.59s] | SPEAKER_08   | ils resteront devant l'hôpital tant que leur président ne sera pas guéri avec l'espoir comme
+[607.59s - 615.81s] | SPEAKER_06   | carburant c'est un mec fort un dur à cuire il va faire sortir le virus rapidement je ne m'inquiète
+[615.81s - 621.81s] | SPEAKER_04   | pas il est fort c'est un combattant donc je suis plein d'espoir mais évidemment ils doivent prendre
+[621.81s - 628.33s] | SPEAKER_08   | toutes les précautions nécessaires cet homme a passé la nuit devant l'hôpital lui est nettement
+[628.33s - 636.37s] | SPEAKER_08   | plus anxieux 76 ans vous savez une très vilaine grippe bien sûr bien sûr que je suis inquiet hier
+[636.37s - 642.45s] | SPEAKER_08   | dans une vidéo donald trump a remercié tous ses soutiens c'est une belle chose à voir et je
+[642.45s - 645.11s] | SPEAKER_05   | Je l'apprécie énormément. Je ne l'oublierai pas.
+[646.81s - 653.03s] | SPEAKER_08   | Il affirme qu'il va beaucoup mieux et qu'il sera bientôt de retour pour poursuivre sa campagne présidentielle.
+[653.81s - 657.69s] | SPEAKER_08   | De quoi rassurer ses supporters, mais aussi galvaniser ses détracteurs.
+[658.11s - 660.15s] | SPEAKER_08   | Eux aussi manifestent devant l'hôpital.
+[661.29s - 665.07s] | SPEAKER_06   | Dans cet endroit se trouve un homme qui a nié l'existence du coronavirus.
+[665.57s - 668.45s] | SPEAKER_06   | Il a menti, il a menti, il a menti.
+[669.03s - 671.25s] | SPEAKER_06   | Maintenant, ses fesses sont là avec le coronavirus.
+[671.25s - 673.73s] | SPEAKER_06   | c'est ce que le monde a besoin de comprendre.
+[676.43s - 680.65s] | SPEAKER_08   | Au total, les Etats-Unis comptent plus de 7 millions de cas de Covid-19.
+[681.17s - 684.17s] | SPEAKER_08   | Parmi eux, près de 210 000 décès sont à déplorer.
+[685.23s - 689.59s] | SPEAKER_17   | La Covid-19 a emporté Kenzo Takada, le créateur de mode japonais,
+[689.75s - 690.87s] | SPEAKER_17   | est décédé aujourd'hui à Paris.
+[691.41s - 694.41s] | SPEAKER_17   | Premier styliste japonais à s'être imposé dans la capitale française
+[694.41s - 697.15s] | SPEAKER_17   | où il a fait toute sa carrière et rendu célèbre son prénom.
+[697.59s - 700.13s] | SPEAKER_17   | Kenzo était âgé de 81 ans.
+[700.13s - 705.14s] | SPEAKER_17   | Nous vous le disions hier, Fariba Adelkha a obtenu une libération temporaire.
+[705.24s - 708.80s] | SPEAKER_17   | L'anthropologue franco-iranienne est condamnée à 5 ans de prison en Iran.
+[709.34s - 711.94s] | SPEAKER_17   | Elle a pu regagner son domicile où elle est assignée à résidence.
+[712.40s - 714.62s] | SPEAKER_17   | Marielle Debeau est membre du comité de soutien.
+[714.80s - 717.22s] | SPEAKER_17   | Elle a pu avoir des nouvelles de ces nouvelles ce matin.
+[717.94s - 720.28s] | SPEAKER_13   | Des proches ont pu s'entretenir avec elle ce matin.
+[720.80s - 724.90s] | SPEAKER_13   | Elle va bien, elle est en train de découvrir l'ampleur de la mobilisation en France et à l'international,
+[725.04s - 728.08s] | SPEAKER_13   | ce qui évidemment lui redonne le moral.
+[728.68s - 732.56s] | SPEAKER_13   | Elle a obtenu cette permission et cette assignation à résidence pour raison médicale.
+[733.14s - 736.30s] | SPEAKER_13   | Elle a fait une grève de la faim de plus de 40 jours l'hiver dernier.
+[736.50s - 738.44s] | SPEAKER_13   | Cette grève de la faim, évidemment, laisse des séquelles.
+[738.96s - 743.84s] | SPEAKER_13   | Et elle doit désormais avoir des examens médicaux et peut-être des traitements.
+[744.22s - 745.78s] | SPEAKER_13   | Et sa sortie de prison est aussi une bonne nouvelle,
+[745.88s - 749.40s] | SPEAKER_13   | parce que ça lui permettra d'avoir accès à ses examens et à ses médicaments.
+[749.90s - 751.72s] | SPEAKER_13   | Aujourd'hui, elle est assignée à la résidence.
+[751.72s - 753.20s] | SPEAKER_13   | Donc elle est en résidence surveillée.
+[753.60s - 756.00s] | SPEAKER_13   | Elle est chez elle, mais elle doit porter un bracelet électronique.
+[756.00s - 762.46s] | SPEAKER_13   | Elle n'est pas libre de ses mouvements, elle ne peut pas non plus s'exprimer publiquement,
+[762.90s - 765.22s] | SPEAKER_13   | donc elle est encore dans une situation de détention,
+[765.38s - 769.70s] | SPEAKER_13   | moins dure que la situation auparavant quand elle était enfermée à Évine,
+[770.08s - 771.80s] | SPEAKER_13   | mais c'est une situation de détention.
+[772.42s - 777.12s] | SPEAKER_13   | Cette situation peut durer longtemps, elle peut être libérée prochainement ou non,
+[777.64s - 779.42s] | SPEAKER_13   | et c'est pour ça d'ailleurs qu'on continue à se mobiliser.
+[779.84s - 784.32s] | SPEAKER_13   | On se réjouit évidemment de cette permission qui a été accordée à Fariba,
+[784.32s - 787.30s] | SPEAKER_13   | Mais on ne considère vraiment pas que l'affaire est close.
+[787.84s - 790.28s] | SPEAKER_13   | Elle a été condamnée à cinq ans de prison dans un procès inique.
+[790.36s - 792.38s] | SPEAKER_13   | Son dossier judiciaire est complètement vide.
+[792.88s - 796.68s] | SPEAKER_13   | Il a été monté de toutes pièces pour Fariba, comme pour d'autres binationaux
+[796.68s - 799.16s] | SPEAKER_13   | qui sont utilisés comme des monnaies d'échange par l'Iran.
+[799.60s - 803.22s] | SPEAKER_13   | On demande sa libération inconditionnelle, sa possibilité de revenir en France.
+[803.50s - 808.16s] | SPEAKER_13   | Et on demande aussi, et c'est ce qu'elle demande elle-même, que son innocence soit reconnue.
+[809.46s - 812.90s] | SPEAKER_17   | Depuis une semaine, les combats ont repris entre l'Azerbaïdjan et l'Arménie
+[812.90s - 814.40s] | SPEAKER_17   | pour le contrôle du Haut-Karabakh.
+[814.40s - 816.96s] | SPEAKER_17   | des combats meurtriers qui aura fait plus de 200 morts.
+[817.44s - 820.66s] | SPEAKER_17   | Sur la scène internationale, les appels à une trêve se multiplient.
+[820.74s - 822.06s] | SPEAKER_17   | Slimane Zeghidor, bonsoir.
+[822.34s - 822.62s] | SPEAKER_17   | – Bonsoir.
+[822.90s - 825.76s] | SPEAKER_17   | – On accueille ensemble Rahman Moustafaïa,
+[825.78s - 828.96s] | SPEAKER_17   | vous êtes l'ambassadeur de l'Azerbaïdjan en France.
+[829.06s - 831.28s] | SPEAKER_17   | Soyez le bienvenu, merci d'avoir accepté notre invitation.
+[832.02s - 834.16s] | SPEAKER_17   | Avant de vous entendre, on va faire un rappel des enjeux
+[834.16s - 837.00s] | SPEAKER_17   | parce que tout ça est assez compliqué, ça mérite d'être rappelé.
+[837.08s - 839.58s] | SPEAKER_17   | Le Haut-Karabakh est un territoire reconnu internationalement
+[839.58s - 841.22s] | SPEAKER_17   | comme azerbaïdjanais, votre pays,
+[841.22s - 846.20s] | SPEAKER_17   | mais peuplée à 90% d'Arméniens qui ont fait sécession, le point avec Clément Le Goff.
+[847.62s - 853.02s] | SPEAKER_04   | Le Haut-Karabakh, c'est ce petit territoire montagneux que se disputent l'Azerbaïdjan et l'Arménie,
+[853.66s - 856.12s] | SPEAKER_04   | deux anciennes républiques de l'Union soviétique.
+[857.92s - 862.76s] | SPEAKER_04   | 4 400 km² de superficie, c'est deux fois plus petit que la Corse.
+[863.50s - 869.26s] | SPEAKER_04   | Une région historiquement située en Azerbaïdjan, mais peuplée à 95% d'Arméniens
+[869.26s - 873.58s] | SPEAKER_04   | et qui s'est autoproclamée indépendante en 1991.
+[875.12s - 879.98s] | SPEAKER_04   | Depuis, les deux pays s'accusent mutuellement d'avoir ouvert les hostilités et montrent leurs muscles.
+[881.27s - 885.49s] | SPEAKER_04   | Aussi bien à Erevan qu'à Bakou, la loi martiale a été décrétée
+[885.49s - 888.97s] | SPEAKER_04   | et des centaines de volontaires sont recrutés pour aller au front.
+[891.90s - 895.56s] | SPEAKER_10   | Nous sommes réunis pour aider, pour aller soutenir nos soldats.
+[897.42s - 900.74s] | SPEAKER_10   | Que Dieu protège notre armée, la victoire est à nous.
+[900.82s - 906.66s] | SPEAKER_04   | Un regain de nationalisme et des puissances régionales qui s'en mêlent,
+[906.78s - 908.20s] | SPEAKER_04   | quitte à souffler sur les braises.
+[908.96s - 912.06s] | SPEAKER_04   | La Turquie, dont le président veut faire briller l'image dans la région,
+[912.58s - 917.82s] | SPEAKER_04   | affirme être prête à intervenir militairement pour aider l'Azerbaïdjan, majoritairement musulman.
+[919.24s - 923.40s] | SPEAKER_07   | Je condamne encore une fois l'Arménie qui a attaqué le territoire azéri.
+[923.80s - 925.82s] | SPEAKER_07   | Il est temps de mettre un terme à cette crise.
+[925.82s - 932.74s] | SPEAKER_04   | Face à la Turquie, la Russie, elle, vend des armes aux deux pays et se présente en arbitre.
+[933.40s - 939.46s] | SPEAKER_04   | Enfin, l'Iran, comme la communauté internationale, invite Arménie et Azerbaïdjan à signer un cessez-le-feu.
+[940.20s - 941.84s] | SPEAKER_04   | Pour l'instant, restez lettres mortes.
+[943.62s - 949.36s] | SPEAKER_17   | Monsieur l'ambassadeur, c'est un énième incident important. Où est-ce que votre pays est en guerre ?
+[949.36s - 954.12s] | SPEAKER_11   | D'abord, je voudrais corriger quelques chiffres qui étaient présentés ici dans cette émission,
+[954.30s - 958.62s] | SPEAKER_11   | parce qu'il ne s'agit pas de 95% de la population arménienne.
+[959.04s - 967.34s] | SPEAKER_11   | Au début du conflit de 1988, elle était à 160 000 habitants dans cette région, Haute-Karabakh,
+[967.84s - 971.32s] | SPEAKER_11   | parmi lesquels 40 000 Azerbaïdjanais, c'est-à-dire 25%,
+[971.32s - 975.68s] | SPEAKER_11   | et aussi centaines de familles jives, russes et kurdes.
+[975.68s - 978.38s] | SPEAKER_17   | Je vous repose la question, puisque ce qui nous intéresse, c'est ce qui se passe cette semaine.
+[978.38s - 980.62s] | SPEAKER_17   | Est-ce que votre pays est entré en guerre ?
+[980.62s - 982.94s] | SPEAKER_11   | Donc c'est la guerre, c'est la vraie guerre aujourd'hui.
+[983.22s - 984.02s] | SPEAKER_11   | Ce n'est pas que le conflit.
+[984.78s - 985.70s] | SPEAKER_01   | Vous êtes entré en guerre ?
+[985.70s - 988.50s] | SPEAKER_11   | Oui, c'est la guerre patriotique pour l'Azerbaïdjan, oui, bien sûr.
+[988.76s - 991.28s] | SPEAKER_01   | Alors, monsieur l'ambassadeur, si c'est la guerre, la question est,
+[992.16s - 997.74s] | SPEAKER_01   | quel est l'objectif final de cette guerre et quand elle devrait s'arrêter selon vous ?
+[997.74s - 1004.12s] | SPEAKER_11   | L'objectif principal de cette guerre, de cette opération militaire contre-offensive de l'Azerbaïdjan,
+[1004.12s - 1008.66s] | SPEAKER_11   | l'libération de toutes les zones, de tous les territoires de l'Azerbaïdjan
+[1008.66s - 1011.56s] | SPEAKER_11   | qui étaient occupés depuis 1992.
+[1012.51s - 1021.27s] | SPEAKER_11   | Comme vous le savez, depuis 1992, 20% du territoire de l'Azerbaïdjan est occupé.
+[1021.99s - 1026.59s] | SPEAKER_11   | Donc, depuis 1993, nous avons quatre résolutions de Conseil de sécurité.
+[1026.59s - 1034.75s] | SPEAKER_11   | tous ces quatre régions donc demande a donc un retrait immédiat total sans condition de trop
+[1034.75s - 1040.27s] | SPEAKER_11   | du haut karabakh vous demandez à réunir le carabas et aussi de désormais donc de cette région qui
+[1040.27s - 1045.97s] | SPEAKER_01   | était autour d'eux et qu'est ce que vous proposez aux habitants arméniens légitime 2 du haut karabakh
+[1045.97s - 1050.83s] | SPEAKER_11   | les habitants historiques d'abord il s'agit de l'application de disposition de conseils de
+[1050.83s - 1055.45s] | SPEAKER_11   | sécurité donc tout ce que nous faisons aujourd'hui c'est strictement dans le cadre de droits
+[1055.45s - 1060.17s] | SPEAKER_01   | international et vous leur proposez quoi ces arméniens si vous récupérez après l'air le
+[1060.17s - 1065.05s] | SPEAKER_11   | territoire joseph joseph bien compris après la libération de territoires occupés de l'azabadi
+[1065.05s - 1072.05s] | SPEAKER_11   | donc un autre plat notre vision de notre philostère donc à avoir écrit et construire le
+[1072.05s - 1078.77s] | SPEAKER_11   | carabar donc prospérer avec tous les habitants les arméniens sont nos citoyens les les ases
+[1078.77s - 1083.97s] | SPEAKER_11   | à madian et les russes les turcs de l'egypte ils seront ensemble ils vont construire le futur de
+[1083.97s - 1090.53s] | SPEAKER_17   | Carabar. On l'a vu, il y a l'ONU nommé une troïka en 96. Pourquoi le groupe de Minsk qui rassemble
+[1090.53s - 1096.72s] | SPEAKER_17   | Etats-Unis, Russie et France n'a pas réussi à imposer une paix ? Donc c'est une bonne question
+[1096.72s - 1105.96s] | SPEAKER_11   | parce que depuis 1987, quand la France a eu le rôle de co-président de cet institut,
+[1105.96s - 1111.68s] | SPEAKER_11   | donc la France, les Etats-Unis et la Russie malheureusement n'ont pas réussi donc de
+[1111.68s - 1113.48s] | SPEAKER_11   | de trouver la solution pour ce conflit.
+[1114.29s - 1117.15s] | SPEAKER_11   | En fait, ce qui se passe aujourd'hui, c'est le résultat logique
+[1117.15s - 1120.77s] | SPEAKER_11   | de ce que les co-présidentes n'ont pas réussi à trouver la solution.
+[1121.47s - 1124.73s] | SPEAKER_11   | Donc pourquoi ? Je pense que c'est une question pour les co-présidentes.
+[1125.13s - 1129.05s] | SPEAKER_11   | Mais les co-présidentes, ils ont leur mandat qui est très clair.
+[1129.63s - 1131.95s] | SPEAKER_11   | C'est écrit noir sur blanc.
+[1131.95s - 1137.49s] | SPEAKER_11   | C'est-à-dire, oui, j'ai application des résolutions du Conseil de sécurité.
+[1138.41s - 1140.37s] | SPEAKER_11   | Donc dans la première disposition...
+[1140.37s - 1144.67s] | SPEAKER_17   | – Vous en appelez à la communauté internationale, c'est ça que vous nous dites ?
+[1144.67s - 1148.71s] | SPEAKER_01   | – Oui, justement, j'ai trois questions qui concernent les grandes puissances
+[1148.71s - 1151.01s] | SPEAKER_01   | qui sont intéressées par l'affaire.
+[1151.11s - 1154.45s] | SPEAKER_01   | D'abord, la Russie qui est membre du groupe de Minsk,
+[1154.81s - 1157.95s] | SPEAKER_01   | qui est chargée de veiller à une solution politique du conflit.
+[1158.47s - 1162.47s] | SPEAKER_01   | La Russie qui, comme vous le savez, vos deux pays sont d'ancienne république soviétique,
+[1162.99s - 1166.29s] | SPEAKER_01   | c'est l'Union soviétique qui a dessiné les frontières conflictuelles entre vous.
+[1167.07s - 1169.59s] | SPEAKER_01   | La Russie a de très bonnes relations avec votre pays,
+[1169.59s - 1173.67s] | SPEAKER_01   | Elle a aussi de bonnes relations avec l'Arménie et deux bases militaires en Arménie.
+[1174.37s - 1180.89s] | SPEAKER_01   | Est-ce que vous espérez, vous attendez que la Russie joue un rôle précis dans ce conflit ?
+[1180.89s - 1183.83s] | SPEAKER_11   | La Russie d'abord est notre partenaire stratégique.
+[1184.21s - 1186.91s] | SPEAKER_11   | Donc nous avons une relation très forte économiquement et politiquement.
+[1188.03s - 1192.41s] | SPEAKER_11   | Donc je suis sûr que la Russie, d'abord la Russie aujourd'hui joue un rôle important.
+[1193.07s - 1194.45s] | SPEAKER_11   | C'est notre partenaire et voisin.
+[1194.45s - 1197.33s] | SPEAKER_11   | la Russie va jouer le rôle
+[1197.33s - 1198.95s] | SPEAKER_11   | peut-être plus important de ce conflit
+[1198.95s - 1200.55s] | SPEAKER_11   | dans la solution de ce conflit parce que
+[1200.55s - 1202.51s] | SPEAKER_11   | c'est un pays qui est vraiment
+[1202.51s - 1204.87s] | SPEAKER_11   | intéressé de la stabilité dans cette région
+[1204.87s - 1206.25s] | SPEAKER_01   | Très bien, maintenant la Turquie
+[1206.25s - 1208.33s] | SPEAKER_01   | qui est aussi votre alliée
+[1208.33s - 1211.75s] | SPEAKER_01   | quand la Turquie déclare officiellement
+[1211.75s - 1213.39s] | SPEAKER_01   | qu'elle est prête à aider
+[1213.39s - 1215.93s] | SPEAKER_01   | l'Azerbaïdjan par tous les moyens
+[1215.93s - 1217.65s] | SPEAKER_01   | donc y compris
+[1217.65s - 1218.97s] | SPEAKER_01   | militaires s'il le faut
+[1218.97s - 1221.60s] | SPEAKER_01   | est-ce que a priori
+[1221.60s - 1223.32s] | SPEAKER_01   | l'Azerbaïdjan serait prêt
+[1223.32s - 1226.89s] | SPEAKER_01   | à ouvrir ses frontières à des troupes turques ?
+[1226.89s - 1231.83s] | SPEAKER_11   | – Oh, écoutez, donc ce que la Turquie aujourd'hui fait dans ce conflit,
+[1232.73s - 1236.97s] | SPEAKER_11   | donc la Turquie, les actions, les démarches et les déclarations de la Turquie
+[1236.97s - 1240.95s] | SPEAKER_11   | ne dépassent pas le cadre de droit international.
+[1241.49s - 1245.59s] | SPEAKER_11   | La Turquie nous soutient moralement, psychologiquement, politiquement,
+[1245.59s - 1248.85s] | SPEAKER_11   | mais il ne s'agit pas aujourd'hui de soutien militaire.
+[1249.31s - 1253.25s] | SPEAKER_11   | Bien que nous avons avec la Turquie le traité de partenariat stratégique,
+[1253.25s - 1254.41s] | SPEAKER_11   | de 2010.
+[1255.05s - 1258.67s] | SPEAKER_17   | – Pour conclure,
+[1258.79s - 1259.99s] | SPEAKER_17   | monsieur l'ambassadeur,
+[1260.19s - 1261.05s] | SPEAKER_17   | est-ce que vous êtes prêt
+[1261.05s - 1262.59s] | SPEAKER_17   | à reprendre les négociations
+[1262.59s - 1265.07s] | SPEAKER_17   | avec les Arméniens et pour négocier quoi ?
+[1265.07s - 1266.53s] | SPEAKER_11   | – Et à quelles conditions ?
+[1266.53s - 1268.73s] | SPEAKER_11   | – Très bien. Donc l'Azerbaïdjan
+[1268.73s - 1273.09s] | SPEAKER_11   | ne change pas le format
+[1273.09s - 1273.95s] | SPEAKER_11   | des ports-parlers.
+[1274.71s - 1276.09s] | SPEAKER_11   | À la différence de l'Arménie
+[1276.09s - 1277.83s] | SPEAKER_11   | qui a essayé plusieurs fois
+[1277.83s - 1278.45s] | SPEAKER_11   | de le changer.
+[1278.99s - 1281.75s] | SPEAKER_11   | Donc nous sommes maintenant
+[1281.75s - 1285.75s] | SPEAKER_11   | dans le processus de la libération des zones occupées de l'Azerbaïdjan.
+[1286.11s - 1291.59s] | SPEAKER_11   | Après la libération, nous sommes disponibles pour s'asseoir avec le co-président.
+[1291.69s - 1294.01s] | SPEAKER_17   | – Pour cela, il faut un cessez-le-feu ? Est-ce que vous êtes prêt à un cessez-le-feu ?
+[1294.01s - 1295.83s] | SPEAKER_11   | – Et à quelles conditions ? Vous accepteriez un cessez-le-feu ?
+[1295.83s - 1297.47s] | SPEAKER_11   | – C'est la même condition.
+[1297.71s - 1299.63s] | SPEAKER_11   | Donc la libération des zones occupées de l'Azerbaïdjan,
+[1300.01s - 1301.41s] | SPEAKER_11   | non seulement les territoires de Karabakh,
+[1301.79s - 1304.39s] | SPEAKER_11   | mais n'oubliez pas qu'il y a aussi les sept régions autour de Karabakh.
+[1304.39s - 1308.25s] | SPEAKER_11   | C'est-à-dire 20% du territoire de mon pays.
+[1308.33s - 1310.85s] | SPEAKER_17   | – Donc si on comprend bien, pas de cessez-le-feu dans l'immédiat ?
+[1310.85s - 1312.97s] | SPEAKER_11   | Après la libération, immédiatement, le cessez-le.
+[1312.99s - 1314.57s] | SPEAKER_17   | Quand vous aurez gagné, en fait ?
+[1314.57s - 1315.75s] | SPEAKER_11   | C'est ça que vous me dites ?
+[1315.75s - 1315.79s] | SPEAKER_11   | Bien sûr.
+[1316.23s - 1316.83s] | SPEAKER_11   | Aucune doute.
+[1317.29s - 1317.93s] | SPEAKER_17   | Donc, pas de cessez-le.
+[1317.99s - 1320.89s] | SPEAKER_17   | Merci, monsieur l'ambassadeur, d'avoir accepté notre invitation.
+[1321.03s - 1321.75s] | SPEAKER_17   | Merci, Slimane.
+[1322.01s - 1322.17s] | SPEAKER_12   | Merci.
+[1323.23s - 1328.09s] | SPEAKER_17   | C'est l'un des plus illustres peuples du continent africain, les Maasai.
+[1328.25s - 1332.77s] | SPEAKER_17   | Parmi leurs coutumes ancestrales, le passage à l'âge adulte est un événement,
+[1332.77s - 1335.63s] | SPEAKER_17   | un rite initiatique que nous explique Simon Rodier.
+[1336.07s - 1340.58s] | SPEAKER_10   | Tenue traditionnelle pour une réunion historique.
+[1340.58s - 1343.98s] | SPEAKER_10   | Une fois tous les dix ans, ces guerriers Maasai deviennent des aînés.
+[1344.44s - 1347.96s] | SPEAKER_10   | Ils se regroupent à plusieurs milliers sur ce site exceptionnel entouré d'acacia,
+[1348.60s - 1351.56s] | SPEAKER_10   | un lieu qui incite au voyage, Maparacha Hills.
+[1353.42s - 1358.76s] | SPEAKER_09   | Je suis très heureux car je suis arrivé à un âge où je peux avoir des responsabilités comme aîné des Maasai.
+[1359.44s - 1361.70s] | SPEAKER_09   | J'apprécie cela beaucoup, je suis très heureux.
+[1363.98s - 1366.96s] | SPEAKER_10   | Le rite de la décennie nécessite une préparation sans faille.
+[1366.96s - 1370.96s] | SPEAKER_10   | Les couleurs de la terre, les danses et les milliers de bœufs et de moutons grillés.
+[1371.82s - 1374.54s] | SPEAKER_09   | Nous sommes ici aujourd'hui pour unir les deux groupes d'âge.
+[1375.02s - 1380.78s] | SPEAKER_09   | L'île Pahamu, plus âgée, et l'île Aïtété, plus jeune, à la droite et à la gauche.
+[1381.20s - 1387.46s] | SPEAKER_09   | Je suis donc heureux en leur nom et cette vache que nous avons abattue aujourd'hui pour cette cérémonie vise à unifier le groupe.
+[1387.96s - 1392.82s] | SPEAKER_10   | Une immense rencontre pour la communauté Maasai, plus de 1 million de personnes sur le territoire kényan.
+[1392.82s - 1399.06s] | SPEAKER_10   | pour passer de la jeunesse à la maturité, pour passer du guerrier morane à l'aîné oisier.
+[1401.72s - 1408.24s] | SPEAKER_17   | C'est une formidable découverte archéologique ensevelie depuis plus de 2500 ans et en parfait état.
+[1408.66s - 1411.14s] | SPEAKER_17   | Ça se passe en Égypte, dans la nécropole de Saqqara.
+[1411.62s - 1413.30s] | SPEAKER_17   | Ouvrez grand vos yeux avec Océane Gouanec.
+[1414.50s - 1417.22s] | SPEAKER_16   | Le moment est unique pour le grand public.
+[1417.82s - 1421.80s] | SPEAKER_16   | Ces archéologues ouvrent délicatement ce sarcophage devant les caméras.
+[1421.80s - 1431.88s] | SPEAKER_16   | A l'intérieur, une momie intacte, enveloppée de son tissu funéraire depuis plus de 2500 ans.
+[1432.84s - 1438.88s] | SPEAKER_16   | Les chercheurs découvrent des inscriptions en hiéroglyphe aux couleurs vives, comme si le temps s'était arrêté.
+[1440.32s - 1443.62s] | SPEAKER_05   | La plupart d'entre eux sont bien protégés et gardent leur couleur d'origine.
+[1444.26s - 1449.96s] | SPEAKER_05   | Ces cercueils appartiennent à certains prêtres et employeurs de haut rang de l'époque, soit près de 600 ans avant Jésus-Christ.
+[1450.88s - 1455.42s] | SPEAKER_16   | Ces sarcophages étaient compilés dans des puits funéraires de la nécropole de Saqqara,
+[1455.88s - 1460.32s] | SPEAKER_16   | un des sites les plus importants au monde, classés au patrimoine mondial de l'UNESCO.
+[1461.50s - 1466.66s] | SPEAKER_05   | Il y a 59 cercueils qui ont été sortis des puits, plus un nombre inconnu de cercueils encore enfouis.
+[1467.14s - 1469.40s] | SPEAKER_05   | Donc aujourd'hui, ce n'est pas la fin de la découverte.
+[1469.66s - 1471.94s] | SPEAKER_05   | Je considère que c'est le début d'une grande découverte.
+[1473.48s - 1477.46s] | SPEAKER_16   | Lors des fouilles, les archéologues ont également récupéré des dizaines de statues.
+[1478.04s - 1480.96s] | SPEAKER_16   | Une en particulier a attiré l'œil des experts.
+[1481.50s - 1486.26s] | SPEAKER_16   | Cette figurine en bronze représentant le dieu de la fleur de lotus, Nefertoum.
+[1487.14s - 1492.42s] | SPEAKER_08   | La statue du dieu Nefertoum sur laquelle est gravé le nom d'une personne appelée Amoun est unique
+[1492.42s - 1495.58s] | SPEAKER_08   | car nous n'avons jamais eu de statue de ce type auparavant.
+[1496.18s - 1499.96s] | SPEAKER_08   | Il n'existe pas beaucoup de statues en bronze pour ce dieu, ce qui le rend très rare.
+[1500.96s - 1504.82s] | SPEAKER_16   | C'est la première découverte archéologique depuis le début de la pandémie.
+[1504.82s - 1509.38s] | SPEAKER_16   | les autorités égyptiennes espèrent que cet événement redynamisera le tourisme.
+[1509.96s - 1515.68s] | SPEAKER_16   | Tous ces joyaux seront transportés au Grand musée égyptien, dont l'inauguration est prévue l'année prochaine.
+[1517.56s - 1520.62s] | SPEAKER_17   | On se retrouve dans un instant pour la deuxième partie de 64 minutes.
+[1520.90s - 1522.14s] | SPEAKER_17   | Restez avec nous sur TV5 Monde.

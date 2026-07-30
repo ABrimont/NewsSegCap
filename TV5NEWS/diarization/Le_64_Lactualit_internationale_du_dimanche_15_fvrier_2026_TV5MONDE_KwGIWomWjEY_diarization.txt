@@ -1,0 +1,329 @@
+INTERVALLE           | LOCUTEUR     | TEXTE
+----------------------------------------------------------------------------------------------------
+[011.47s - 015.19s] | SPEAKER_15   | Bonsoir à tous, bienvenue dans 64 minutes, voici les titres de l'actualité.
+[015.91s - 020.13s] | SPEAKER_15   | Ces deux hommes, Vladimir Medinsky pour la Russie et Rustem Umérov pour l'Ukraine,
+[020.25s - 024.07s] | SPEAKER_15   | vont se rencontrer la semaine prochaine à Genève pour de nouvelles négociations.
+[024.45s - 027.41s] | SPEAKER_15   | Qui sont-ils ? Que faut-il attendre de ces pourparlers ?
+[027.41s - 030.33s] | SPEAKER_15   | En attendant, les Russes intensifient leur frappe en Ukraine.
+[031.23s - 035.23s] | SPEAKER_15   | En France, la mort de Quentin, militant identitaire agressé à Lyon jeudi soir
+[035.23s - 039.41s] | SPEAKER_15   | en marge d'une conférence donnée à Sciences Po, prend une tournure politique.
+[039.41s - 042.49s] | SPEAKER_15   | Une enquête a été ouverte pour coups mortels aggravés.
+[043.05s - 046.77s] | SPEAKER_15   | Dans ce journal également, vous verrez les images de Sophia Deneau dans l'espace.
+[047.13s - 053.41s] | SPEAKER_15   | Après 34 heures de vol, l'astronaute française a été la première de son équipage à entrer dans la Station Spatiale Internationale.
+[054.41s - 058.87s] | SPEAKER_15   | Un rêve qui se réalise pour cette ingénieure de formation et ancienne pilote d'essai.
+[060.13s - 069.27s] | SPEAKER_15   | Un an seulement après avoir formé leur duo, Laurence Fournier-Baudry et Guillaume Cizeron ont réalisé l'exploit d'être sacrés champions olympiques de danse sur glace à Milan Cortina.
+[069.27s - 071.51s] | SPEAKER_15   | Entretien à la fin de ce journal
+[071.51s - 075.94s] | SPEAKER_15   | En début de semaine, une réunion à Madrid sous l'égide de Washington
+[075.94s - 081.10s] | SPEAKER_15   | a réuni des représentants du Maroc, des indépendantistes du front polisario de l'Algérie
+[081.10s - 084.90s] | SPEAKER_15   | et de la Mauritanie pour discuter du dossier épineux du Sahara
+[084.90s - 088.22s] | SPEAKER_15   | 50 ans après, le Maroc va-t-il obtenir gain de cause ?
+[088.22s - 092.54s] | SPEAKER_15   | Est-ce la fin de ce conflit qui plombe les relations entre Rabat et Alger ?
+[092.54s - 094.54s] | SPEAKER_15   | On en parle juste après le journal dans le débat
+[094.54s - 104.06s] | SPEAKER_15   | Alors que les négociations pour mettre fin à la guerre en Ukraine patinent
+[104.06s - 106.46s] | SPEAKER_15   | de nouvelles discussions entre Russes et Ukrainiens
+[106.46s - 108.06s] | SPEAKER_15   | débutent mardi prochain à Genève.
+[108.44s - 112.24s] | SPEAKER_15   | Côté Russes, Vladimir Medinsky, un historien et idéologue,
+[112.46s - 113.54s] | SPEAKER_15   | sera à la manœuvre.
+[113.62s - 113.92s] | SPEAKER_15   | Loubureau.
+[116.13s - 121.09s] | SPEAKER_05   | Entre Kiev et Moscou, la paix est-elle seulement possible ?
+[121.09s - 124.09s] | SPEAKER_05   | Un nouveau cycle de négociations directes et triparties
+[124.09s - 125.45s] | SPEAKER_05   | s'ouvre ce mercredi.
+[126.01s - 128.31s] | SPEAKER_05   | Ukrainiens et Russes, sous égide américaine,
+[128.63s - 130.01s] | SPEAKER_05   | vont se retrouver à Genève,
+[130.37s - 133.01s] | SPEAKER_05   | quelques semaines après l'échec des pourparlers d'Abu Dhabi.
+[133.01s - 136.48s] | SPEAKER_05   | Ce sont ces deux hommes qui seront à la manœuvre.
+[136.88s - 141.70s] | SPEAKER_05   | Côté ukrainien, Rustem Umerov, chef du Conseil de défense et de sécurité nationale.
+[142.18s - 146.34s] | SPEAKER_05   | Côté russe, Vladimir Medinsky, un idéologue fidèle du Kremlin,
+[146.80s - 149.98s] | SPEAKER_05   | déjà envoyé lors de précédentes négociations par Vladimir Poutine.
+[150.56s - 155.14s] | SPEAKER_05   | Mais comment parvenir à un accord quand les positions de chaque camp restent figées ?
+[155.14s - 158.22s] | SPEAKER_05   | Le Kremlin réclame de Kiev des concessions territoriales.
+[158.62s - 161.36s] | SPEAKER_05   | Volodymyr Zelensky refuse et doit se justifier.
+[161.36s - 174.19s] | SPEAKER_04   | Nous ne pouvons pas simplement nous retirer de notre territoire ou échanger une partie de notre territoire contre un autre.
+[175.70s - 177.88s] | SPEAKER_04   | C'est un peu fou. Je suis désolé.
+[179.40s - 188.64s] | SPEAKER_05   | Ces derniers jours, à la conférence de sécurité de Munich, le président ukrainien a reconnu ressentir une pression américaine de plus en plus forte.
+[188.64s - 195.02s] | SPEAKER_05   | Il estime que seul Kiev est invité à faire des concessions durant les négociations, comme il y a encore quelques jours.
+[196.25s - 201.17s] | SPEAKER_04   | Zelensky devra se bouger. La Russie veut conclure un accord et Zelensky devra se bouger.
+[201.47s - 203.97s] | SPEAKER_05   | Sinon, il va rater une très bonne occasion. Il doit se bouger.
+[205.04s - 207.96s] | SPEAKER_05   | Pendant ce temps, le Kremlin est laissé les mains libres.
+[208.48s - 213.00s] | SPEAKER_05   | Moscou intensifie sa campagne de frappe sur l'Ukraine et poursuit ses avancées militaires.
+[213.00s - 220.20s] | SPEAKER_05   | Le ministère russe de la Défense publie des images de son chef d'état-major, Valéry Gerasimov, en visite sur le front.
+[221.36s - 231.72s] | SPEAKER_04   | En deux semaines, en février, malgré des conditions hivernales sévères, les forces combinées et les unités militaires du groupement interarmé ont libéré 12 localités.
+[232.52s - 237.26s] | SPEAKER_05   | Washington veut croire à une paix avant l'été, mais reconnaît à demi-mot que l'impasse perdure.
+[237.78s - 245.46s] | SPEAKER_05   | Marco Rubio déclarait même hier ouvertement ne pas savoir si le camp russe était sérieux dans sa volonté de mettre fin à la guerre.
+[246.75s - 252.63s] | SPEAKER_15   | La guerre en Ukraine et le retour de Donald Trump à la Maison-Blanche ont rebattu les cartes de la sécurité sur le vieux continent.
+[252.63s - 256.09s] | SPEAKER_15   | Les Européens s'interrogent sur l'avenir de leur parapluie nucléaire.
+[256.49s - 258.77s] | SPEAKER_15   | Mais Valo, vous nous avez rejoint pour en parler. Bonsoir.
+[258.87s - 263.81s] | SPEAKER_15   | Mais le sujet a même été évoqué en marge de la conférence de Munich sur la sécurité qui vient de s'achever.
+[263.81s - 267.59s] | SPEAKER_14   | – Et oui, exactement, car les attaques de Donald Trump contre l'OTAN
+[267.59s - 269.19s] | SPEAKER_14   | et les menaces russes inquiètent.
+[269.45s - 272.05s] | SPEAKER_14   | Et pour comprendre cette inquiétude, il suffit de regarder une carte.
+[272.51s - 275.73s] | SPEAKER_14   | Hors Russie, la France et le Royaume-Uni sont les deux seuls pays européens
+[275.73s - 277.41s] | SPEAKER_14   | à posséder leur bombe atomique.
+[277.63s - 280.99s] | SPEAKER_14   | Et depuis le Brexit, la France est le seul pays membre de l'Union européenne
+[280.99s - 283.37s] | SPEAKER_14   | doté de son propre arsenal nucléaire.
+[283.61s - 286.27s] | SPEAKER_14   | Mais dans le cadre de la politique de dissuasion nucléaire de l'OTAN,
+[286.61s - 288.87s] | SPEAKER_14   | l'Italie, les Pays-Bas, l'Allemagne et la Belgique
+[288.87s - 292.47s] | SPEAKER_14   | hébergent au sein de leur territoire des armes atomiques américaines.
+[292.47s - 298.29s] | SPEAKER_14   | La Turquie, qui ne fait pas partie de l'UE, a également reçu des armes tactiques américaines au nom du partage nucléaire.
+[298.55s - 300.89s] | SPEAKER_14   | Des armes placées sous le contrôle exclusif de Washington.
+[301.09s - 303.01s] | SPEAKER_14   | Quelle est la solution alors pour les Européens ?
+[303.01s - 306.89s] | SPEAKER_14   | Ce serait de se défaire de cette dépendance, mais c'est loin d'être simple.
+[307.17s - 311.53s] | SPEAKER_14   | Vous l'avez dit, la question a été abordée ce week-end à l'occasion de la conférence de Munich sur la sécurité.
+[311.99s - 316.81s] | SPEAKER_14   | Friedrich Merz et Emmanuel Macron ont relancé le débat sur la dissuasion nucléaire européenne.
+[317.11s - 319.53s] | SPEAKER_14   | Paris et Berlin ont annoncé des discussions sur le sujet.
+[319.53s - 323.51s] | SPEAKER_14   | Je vous propose d'écouter les déclarations du chancelier allemand, puis du président français.
+[324.17s - 331.59s] | SPEAKER_17   | L'article 42 du traité sur l'Union européenne nous engage à nous entraider en cas d'attaque armée en Europe.
+[332.07s - 335.33s] | SPEAKER_17   | Nous devons préciser comment nous voulons organiser cela au niveau européen.
+[335.93s - 340.47s] | SPEAKER_17   | Non pas en remplacement de l'OTAN, mais comme un pilier solide et autonome au sein de l'Alliance.
+[341.05s - 343.97s] | SPEAKER_05   | Nous devons réarticuler la dissuasion nucléaire.
+[343.97s - 363.43s] | SPEAKER_05   | Nous avons engagé un dialogue stratégique, évidemment avec le chancelier Mers, mais aussi avec plusieurs dirigeants européens, afin d'examiner comment articuler notre doctrine nationale, garantie et encadrée par la Constitution, avec une coopération spécifique, des exercices communs et des intérêts de sécurité communs avec certains pays clés.
+[366.25s - 369.63s] | SPEAKER_14   | Mais Valo, justement, est-ce qu'on connaît les détails de ce dialogue stratégique ?
+[369.63s - 372.45s] | SPEAKER_14   | Et non, ces discussions sont ultra confidentielles.
+[372.73s - 375.19s] | SPEAKER_14   | Et la France s'est aussi rapprochée du Royaume-Uni cet été
+[375.19s - 379.53s] | SPEAKER_14   | avec un accord inédit de coopération et de coordination nucléaire.
+[379.81s - 382.29s] | SPEAKER_14   | Mais la souveraineté européenne est loin d'être acquise à mal.
+[382.39s - 386.23s] | SPEAKER_14   | L'Allemagne, par les traités qu'elle a signés, ne peut se doter de la bombe atomique.
+[386.33s - 389.73s] | SPEAKER_14   | Et le programme nucléaire britannique est en partie dépendant de Washington
+[389.73s - 393.01s] | SPEAKER_14   | avec des missiles, par exemple, de facture américaine.
+[393.29s - 395.83s] | SPEAKER_14   | Merci beaucoup, Mevalo, pour ce décryptage.
+[395.83s - 406.33s] | SPEAKER_14   | L'arsenal franco-britannique ne pèse pas lourd, puisque vous le voyez, la France et le Royaume-Uni comptent seulement 515 ogives nucléaires,
+[406.43s - 410.99s] | SPEAKER_14   | contre 3 700 pour les États-Unis et 4 309 pour la Russie.
+[411.13s - 414.09s] | SPEAKER_15   | Voilà qui est complet. Merci beaucoup, Mévalo, pour ce décryptage.
+[414.15s - 418.33s] | SPEAKER_15   | Le secrétaire d'État américain Marco Rubio poursuit sa tournée en Europe.
+[418.45s - 424.17s] | SPEAKER_15   | Il a rencontré le président slovaque Peter Pellegrini lors d'une visite éclair de quelques heures à Bratislava.
+[424.17s - 427.65s] | SPEAKER_15   | Il a assuré que les Etats-Unis ne voulaient pas d'une Europe vassale.
+[428.07s - 431.31s] | SPEAKER_15   | Et demain, il a rendez-vous avec le ministre hongrois, Viktor Orban.
+[432.50s - 437.60s] | SPEAKER_15   | Le président américain Donald Trump a appelé à une démilitarisation complète et immédiate du Hamas
+[437.60s - 441.54s] | SPEAKER_15   | dans le cadre de la deuxième phase de son plan visant à mettre fin à la guerre à Gaza.
+[442.02s - 444.64s] | SPEAKER_15   | Malgré le cessez-le-feu en vigueur entre Israël et le Hamas,
+[444.74s - 448.54s] | SPEAKER_15   | depuis le 10 octobre, les frappes israéliennes continuent dans l'enclave palestinienne.
+[449.00s - 454.20s] | SPEAKER_15   | 12 personnes ont été tuées après des bombardements israéliens, selon la défense civile Loubureau.
+[455.50s - 461.52s] | SPEAKER_05   | Devant l'hôpital Al Nasser de Khan Younes, les familles découvrent les corps sans vie de leurs proches.
+[464.02s - 467.86s] | SPEAKER_05   | Quelques heures plus tôt, ils ont été visés par une frappe de l'armée israélienne.
+[468.72s - 473.24s] | SPEAKER_05   | L'état-major affirme qu'il s'agissait de terroristes armés sans en apporter les preuves.
+[473.92s - 479.80s] | SPEAKER_05   | Pour les Gazaouis, c'est surtout un rappel de plus que le cessez-le-feu en vigueur reste plus fragile que jamais.
+[481.70s - 485.00s] | SPEAKER_22   | Israël ne respecte ni le cessez-le-feu ni les trêves.
+[485.90s - 490.10s] | SPEAKER_22   | On a vécu plusieurs mois sous une trêve et pourtant, ils nous ont attaqués.
+[492.58s - 495.38s] | SPEAKER_22   | Leur méthode, c'est de dire une chose et d'en faire une autre.
+[495.76s - 498.14s] | SPEAKER_22   | Ils ne connaissent ni la trêve ni la paix.
+[498.74s - 500.34s] | SPEAKER_22   | Et ils ont visé des civils dans la rue.
+[503.08s - 507.16s] | SPEAKER_05   | Dans la même matinée, une autre frappe a fait cinq morts dans le nord de la bande de Gaza.
+[507.84s - 512.72s] | SPEAKER_05   | Selon la défense civile palestinienne, elle aurait touché une tente abritant des déplacés, à Jabalia.
+[512.72s - 520.08s] | SPEAKER_05   | L'armée israélienne, qui contrôle toujours plus de la moitié de la bande de Gaza, accuse également le Hamas d'avoir violé le cessez-le-feu.
+[520.62s - 528.60s] | SPEAKER_05   | Le ministère de la Santé de Gaza a déclaré que plus de 600 Palestiniens avaient été tués par des tirs israéliens depuis le début de l'accord sur Gaza.
+[529.96s - 539.48s] | SPEAKER_15   | En France, depuis l'annonce de la mort de Quentin, ce militant nationaliste de 23 ans, victime d'une violente agression jeudi soir à Lyon en marge d'une conférence de l'eurodéputé Rima Hassan,
+[539.48s - 545.22s] | SPEAKER_15   | Les réactions se multiplient au sein de la classe politique entre déclarations d'effroi et accusations.
+[545.50s - 548.42s] | SPEAKER_15   | Astrid Mézamorian, Manon Martel et Mathilde Collet.
+[549.58s - 555.88s] | SPEAKER_08   | Sans même attendre les conclusions de l'enquête sur la mort du militant nationaliste, proche d'un collectif identitaire,
+[556.38s - 563.48s] | SPEAKER_08   | sans même attendre que les auteurs soient identifiés, la classe politique s'invective et déjà l'extrême droite tire ses propres conclusions.
+[563.48s - 569.04s] | SPEAKER_18   | La jeune garde est un mouvement qui revendique, ils disent l'autodéfense, mais c'est la violence,
+[569.54s - 571.80s] | SPEAKER_18   | comme un moyen de faire de la politique.
+[572.00s - 574.06s] | SPEAKER_06   | Un mouvement qui a été dissous l'an dernier, n'est-ce pas ?
+[574.06s - 576.00s] | SPEAKER_18   | Malheureusement, il n'est pas totalement dissous.
+[576.48s - 580.14s] | SPEAKER_18   | Il y a eu des mouvements de manifestation, M. Mélenchon et d'autres ont fait des meetings de soutien.
+[580.84s - 584.96s] | SPEAKER_08   | Parce que la violente agression du jeune Quentin a eu lieu en marge d'une réunion publique
+[584.96s - 589.54s] | SPEAKER_08   | de l'eurodéputé insoumise Rima Hassan, l'extrême droite accuse les militants antifascistes
+[589.54s - 591.08s] | SPEAKER_08   | d'avoir agi au nom de LFI.
+[591.34s - 593.50s] | SPEAKER_08   | Le parti dément fermement la moindre implication.
+[597.16s - 599.10s] | SPEAKER_01   | Nous savons très bien ce que fait notre service de protection
+[599.10s - 602.76s] | SPEAKER_01   | et qu'en aucun cas, évidemment, il se livre à ce genre de choses.
+[602.86s - 605.58s] | SPEAKER_01   | Donc non, nous ne sommes pas impliqués, j'allais dire,
+[605.64s - 607.70s] | SPEAKER_01   | ni de près ni de loin avec ce qui s'est passé.
+[608.22s - 611.12s] | SPEAKER_08   | Entre ce feu nourri et l'instrumentalisation qui en découle,
+[611.30s - 613.62s] | SPEAKER_08   | le ministre de la Justice en personne prend parti.
+[614.50s - 616.24s] | SPEAKER_20   | La France Insoumise évoquait que la police tuait.
+[616.24s - 619.20s] | SPEAKER_20   | On voit bien que là, c'est l'ultra-gauche qui manifestement a tué.
+[619.86s - 622.14s] | SPEAKER_08   | Malgré le choc, certains appellent à la retenue.
+[622.30s - 623.08s] | SPEAKER_08   | et à la modération.
+[623.58s - 630.14s] | SPEAKER_12   | C'est une tragédie pour la ville de Lyon, bien évidemment.
+[631.40s - 637.62s] | SPEAKER_12   | On ne doit pas, dans notre pays, mourir parce qu'on a des oppositions politiques,
+[637.82s - 639.28s] | SPEAKER_12   | des divergences politiques.
+[639.88s - 642.40s] | SPEAKER_12   | Rien ne peut justifier cette violence.
+[643.48s - 646.86s] | SPEAKER_08   | À un mois des municipales, ce drame embrase la période préélectorale
+[646.86s - 648.30s] | SPEAKER_08   | à Lyon et ailleurs en France.
+[648.68s - 652.14s] | SPEAKER_08   | Nouvelle illustration de l'extrême violence qui gagne du terrain en politique.
+[653.60s - 657.18s] | SPEAKER_15   | Cette semaine, dans à vrai dire notre rendez-vous qui démêle le vrai du faux,
+[657.32s - 661.20s] | SPEAKER_15   | on s'est penché sur la performance de Bad Bunny à la mi-temps du Super Bowl
+[661.20s - 663.98s] | SPEAKER_15   | qui a suscité de nombreux commentaires sur les réseaux sociaux.
+[664.52s - 667.14s] | SPEAKER_15   | Certains ont qualifié le chanteur portoricain d'étranger,
+[667.62s - 669.88s] | SPEAKER_15   | d'autres proposent même d'annuler son visa.
+[670.04s - 672.68s] | SPEAKER_15   | Mais est-ce possible ? Nina Soyer nous explique tout.
+[677.22s - 681.88s] | SPEAKER_19   | Comme 135 millions de personnes, on a assisté le 8 février au show du chanteur Bad Bunny
+[681.88s - 683.36s] | SPEAKER_19   | à la mi-temps du Super Bowl.
+[683.36s - 690.04s] | SPEAKER_19   | Une performance qui a valu son lot de commentaires sur les réseaux sociaux.
+[690.80s - 695.58s] | SPEAKER_19   | Certains n'ont pas apprécié la proposition artistique, jugée trop lointaine de la culture américaine.
+[696.63s - 700.03s] | SPEAKER_19   | D'autres l'ont qualifiée d'étranger et ont même proposé d'annuler son visa.
+[701.08s - 703.74s] | SPEAKER_19   | Mais à vrai dire, est-ce que c'est même possible ?
+[703.74s - 708.48s] | SPEAKER_19   | Pour commencer, d'où vient Bad Bunny, de son vrai nom Benito Antonio Martinez Ocasio ?
+[708.48s - 713.18s] | SPEAKER_19   | Le chanteur le plus écouté en 2025 sur Spotify est originaire de Porto Rico,
+[713.68s - 716.96s] | SPEAKER_19   | île de 3,2 millions d'habitants située dans la mer des Caraïbes.
+[717.54s - 719.96s] | SPEAKER_19   | Et elle possède un statut un peu particulier.
+[720.68s - 723.78s] | SPEAKER_19   | Porto Rico a été une colonie espagnole jusqu'en 1898.
+[724.56s - 728.04s] | SPEAKER_19   | A l'issue de la guerre hispano-américaine, elle est passée sous contrôle américain.
+[728.78s - 733.06s] | SPEAKER_19   | Ni État américain, ni nation indépendante, Porto Rico revêt un statut hybride,
+[733.60s - 737.30s] | SPEAKER_19   | celui d'État libre associé, et ce depuis les années 1950.
+[737.92s - 741.16s] | SPEAKER_19   | Le statut de l'île a été soumis de nombreuses fois à des référendums
+[741.16s - 745.58s] | SPEAKER_19   | avec une majorité de victoire pour le choix de l'intégration de Porto Rico aux Etats-Unis.
+[746.20s - 751.34s] | SPEAKER_19   | Mais en vain. Les trois projets de loi en ce sens, présentés au Congrès, sont restés lettres mortes.
+[752.08s - 755.90s] | SPEAKER_19   | Aujourd'hui, les Porto-Ricains ont un ensemble de droits et de devoirs vis-à-vis des Etats-Unis.
+[756.52s - 761.20s] | SPEAKER_19   | Ils doivent payer une partie des impôts fédéraux, comme la sécurité sociale ou les taxes sur l'import-export.
+[761.82s - 764.52s] | SPEAKER_19   | Ils élisent un gouvernement qui décide des affaires intérieures,
+[764.86s - 768.58s] | SPEAKER_19   | mais les Etats-Unis peuvent intervenir sur les questions de défense ou de gestion des finances.
+[769.10s - 772.12s] | SPEAKER_19   | Et enfin, les Portoriquains ont tous la citoyenneté américaine.
+[772.56s - 777.60s] | SPEAKER_19   | Ils n'ont pas le droit de vote aux élections nationales, mais ils peuvent circuler librement au sein des 50 États.
+[778.42s - 781.10s] | SPEAKER_19   | Donc non, Bad Bunny n'est pas un étranger ni un migrant.
+[781.60s - 785.52s] | SPEAKER_19   | Il est un citoyen américain, il peut donc vivre aux États-Unis sans visa.
+[791.04s - 796.92s] | SPEAKER_15   | Sophia Deneau est arrivée avec son équipage à la Station spatiale internationale pour une mission de 8 mois.
+[796.92s - 802.98s] | SPEAKER_15   | 25 ans après Claudie Aigneret, elle est la deuxième femme astronaute française à se rendre dans l'espace.
+[803.28s - 803.94s] | SPEAKER_15   | Pascal Achard.
+[807.20s - 813.44s] | SPEAKER_07   | Après 34 heures de voyage à 400 km de la Terre, le vaisseau spatial Dragon touche enfin au but.
+[814.82s - 820.04s] | SPEAKER_07   | Amarrage vendredi à la Station Spatiale Internationale, puis entrée de l'équipage.
+[820.52s - 825.76s] | SPEAKER_07   | En tête de file, Sophie Adenaud, tout sourire et comme un poisson dans l'eau, pour son baptême spatial.
+[826.52s - 833.64s] | SPEAKER_07   | Une arrivée qui marque en effet le retour d'une femme française dans l'espace, 25 ans après la pionnière, Claudie Aignuré.
+[834.72s - 837.82s] | SPEAKER_06   | Je dirais que ce fut un sacré voyage, mais très amusant.
+[838.14s - 842.60s] | SPEAKER_06   | La première fois que nous avons regardé la Terre, c'était époustouflant.
+[842.60s - 852.38s] | SPEAKER_06   | La Terre est tellement belle vue d'en haut et on ne voit littéralement aucune ligne, aucune frontière et nous sommes heureux de pouvoir partager cela avec vous.
+[852.38s - 861.74s] | SPEAKER_07   | À ses côtés, le cosmonaute russe Andrei Fedyaev et les astronautes de l'agence spatiale américaine Jack Hathaway et Jessica Mayer.
+[861.86s - 868.34s] | SPEAKER_10   | Nous sommes vraiment très heureux pour Jack Hathaway et Sophie Adnault qui effectuent leur premier voyage à bord de la Station Spatiale Internationale.
+[868.66s - 870.90s] | SPEAKER_10   | Nous représentons tant de pays, tant de disciplines.
+[871.42s - 880.96s] | SPEAKER_07   | Une équipe installée pour huit mois dans ce laboratoire hors du commun, l'un des derniers espaces de coopération internationale entre Occidentaux et Russes.
+[880.96s - 887.48s] | SPEAKER_07   | Plus de 200 expériences scientifiques au programme, dont l'équipe sera fière de partager toutes les étapes,
+[887.66s - 891.46s] | SPEAKER_07   | manière de faire briller des étoiles dans les yeux des terriens.
+[893.94s - 896.66s] | SPEAKER_15   | C'est la journée internationale des cancers pédiatriques.
+[896.76s - 903.24s] | SPEAKER_15   | L'association Envoyer le cancer des enfants sur la Lune lance une course solidaire à travers la France
+[903.24s - 906.02s] | SPEAKER_15   | pour sensibiliser à la lutte contre les cancers des enfants.
+[906.76s - 914.52s] | SPEAKER_15   | Objectif, atteindre le cap des 384 400 km, soit la distance exacte entre la Terre et la Lune.
+[914.98s - 920.20s] | SPEAKER_15   | Stéphane Calfon, bonsoir. Vous êtes coureur, kinésithérapeute et ostéopathe.
+[920.58s - 922.76s] | SPEAKER_15   | C'est vous qui êtes la tête d'affiche de cette initiative.
+[922.98s - 925.64s] | SPEAKER_15   | Vous êtes parti depuis Cannes le 5 février dernier.
+[926.14s - 927.66s] | SPEAKER_15   | Expliquez-nous le parcours de cette course.
+[929.32s - 932.38s] | SPEAKER_20   | Écoutez, on a fait le tour de plusieurs villes de France.
+[932.38s - 938.98s] | SPEAKER_20   | On est passé par Cannes, Bordeaux, Montpellier, Marseille, Paris, Lille, Strasbourg, Dijon et Lyon.
+[939.46s - 945.44s] | SPEAKER_20   | Et en fait, à la base, on a essayé de réunir, de sensibiliser autour du cancer pédiatrique
+[945.44s - 947.58s] | SPEAKER_20   | et de faire des runs solidaires au départ de chaque ville.
+[948.10s - 951.90s] | SPEAKER_20   | Et on est super content de l'engouement que ça a pris et puis de la solidarité des gens.
+[952.56s - 957.78s] | SPEAKER_20   | Et voilà, donc c'était une belle aventure humaine et vraiment, on est très, très content du résultat.
+[958.06s - 961.44s] | SPEAKER_15   | Donc la course se termine ce soir à Lyon ?
+[961.44s - 964.68s] | SPEAKER_20   | Exactement, ce soir à Lyon, à 22h, tout était terminé.
+[964.84s - 969.04s] | SPEAKER_20   | Donc pendant 10 jours, on avait besoin de cumuler ces 384 000 km
+[969.04s - 971.60s] | SPEAKER_20   | pour symboliquement envoyer le cancer sur la Lune.
+[972.20s - 974.74s] | SPEAKER_20   | Et ces choses réussissent parce que ça se termine à 22h,
+[974.80s - 978.96s] | SPEAKER_20   | mais on a eu la bonne nouvelle de voir qu'on avait atteint notre objectif.
+[979.10s - 980.40s] | SPEAKER_20   | Donc tout le monde est super content.
+[980.84s - 985.08s] | SPEAKER_15   | Vous êtes porté par le collectif 2500 voix qui réunit 600 chercheurs
+[985.08s - 988.54s] | SPEAKER_15   | et une centaine d'associations de familles touchées par le cancer pédiatrique.
+[988.54s - 994.18s] | SPEAKER_15   | Qu'est-ce qui vous a poussé à vous engager personnellement dans cette cause ?
+[994.18s - 999.92s] | SPEAKER_20   | Alors, j'ai malheureusement été touché dans ma famille par le cancer,
+[1000.00s - 1003.80s] | SPEAKER_20   | le cancer de l'adulte, mais je vois exactement ce que c'est,
+[1003.98s - 1007.70s] | SPEAKER_20   | j'ai connu ça et j'ai surtout vu la mobilisation des chercheurs
+[1007.70s - 1010.38s] | SPEAKER_20   | qui m'ont contacté et l'association 2500 voix,
+[1010.80s - 1013.06s] | SPEAKER_20   | qui vraiment mettent toute leur énergie toute l'année
+[1013.06s - 1017.56s] | SPEAKER_20   | pour faire avancer les recherches et aider le maximum d'enfants.
+[1017.56s - 1025.50s] | SPEAKER_20   | Et en fait, c'est leur énergie et leurs bonnes ondes qui m'ont poussé à le faire avec eux et leur donner de la visibilité.
+[1025.64s - 1027.84s] | SPEAKER_20   | Je suis créateur sur les réseaux sociaux, créateur de contenu.
+[1028.32s - 1034.72s] | SPEAKER_20   | Donc voilà, j'ai fait ce que je pouvais avec les moyens que j'avais pour sensibiliser un maximum de personnes.
+[1035.32s - 1037.98s] | SPEAKER_15   | Vos courses permettent aussi de lever des fonds pour la recherche.
+[1038.40s - 1043.60s] | SPEAKER_15   | Comment est-ce que chacun peut aider, même sans courir un marathon ?
+[1043.60s - 1047.44s] | SPEAKER_20   | Écoutez, les dons, c'est vraiment ce qu'il y a de plus important,
+[1047.56s - 1049.74s] | SPEAKER_20   | parce que c'est vrai que la recherche coûte cher,
+[1050.86s - 1051.96s] | SPEAKER_20   | et ils ont besoin de fonds,
+[1052.02s - 1054.62s] | SPEAKER_20   | donc on peut faire un don à l'association 2500 voix.
+[1055.98s - 1059.88s] | SPEAKER_20   | Voilà, et puis j'aimerais bien juste mentionner aussi la Clinique du Coureur
+[1059.88s - 1063.34s] | SPEAKER_20   | qui a soutenu ce projet, qui est une référence dans le domaine de la course à pied,
+[1063.74s - 1068.18s] | SPEAKER_20   | et qui a soutenu ce projet solidaire et run solidaire à travers la France.
+[1068.72s - 1072.72s] | SPEAKER_20   | Donc voilà, et je remercie tous ceux qui ont fait des dons,
+[1072.72s - 1076.78s] | SPEAKER_20   | et tous ceux qui ont été là, sous la pluie, dans le froid, dans chaque ville de France.
+[1077.24s - 1077.90s] | SPEAKER_20   | Merci à tous.
+[1078.24s - 1081.54s] | SPEAKER_15   | Merci beaucoup Stéphane Calfon pour cette très belle initiative.
+[1082.58s - 1087.74s] | SPEAKER_15   | À Monaco, 172 lycéens ont pu rencontrer David Fokinos,
+[1087.88s - 1090.38s] | SPEAKER_15   | lauréat du prix Renaudot pour son roman Charlotte.
+[1090.76s - 1093.64s] | SPEAKER_15   | L'occasion d'échanger avec l'auteur sur son livre.
+[1094.12s - 1097.34s] | SPEAKER_15   | Certains envisagent de le présenter à l'oral du baccalauréat français.
+[1097.82s - 1100.00s] | SPEAKER_15   | Reportage de notre partenaire TV Monaco.
+[1100.00s - 1103.16s] | SPEAKER_15   | Il est signé Marine Moulis et Rémi Chauveau-Syabrini.
+[1104.27s - 1106.93s] | SPEAKER_02   | On vous parlait beaucoup de folie et de la santé mentale.
+[1107.51s - 1112.95s] | SPEAKER_02   | Est-ce que ce livre, pour vous, vous avez pu explorer la personnalité de vos personnages ?
+[1112.95s - 1114.91s] | SPEAKER_11   | Ils sont en première et en terminale.
+[1115.49s - 1118.77s] | SPEAKER_11   | Dans leurs mains, une histoire qui bouleverse, celle de Charlotte,
+[1119.55s - 1121.67s] | SPEAKER_11   | une peintre allemande au destin tragique.
+[1122.35s - 1127.31s] | SPEAKER_11   | Les lycéens ont eu la chance de partager un moment d'échange avec l'auteur David Fuenkinos.
+[1127.31s - 1133.83s] | SPEAKER_03   | « Quand vous passez beaucoup de temps avec la vie de Charlotte Salomon, qui est une vie de souffrance, qui est une vie terrible, qui est une vie de suffocation,
+[1134.65s - 1139.51s] | SPEAKER_03   | à certains moments c'est impossible d'avancer. Moi j'avais du mal à respirer quand je m'approchais d'elle. »
+[1139.51s - 1141.85s] | SPEAKER_11   | Un roman qui les a particulièrement émus.
+[1142.27s - 1150.33s] | SPEAKER_03   | « Je suis quelqu'un de très émotionnel et j'ai lâché une petite boute pour la fin et ça m'a beaucoup plu et ça m'a touché. »
+[1150.33s - 1158.71s] | SPEAKER_11   | J'ai été vraiment touchée par l'émotion qu'elle transmettait parce que j'avais l'impression de vivre son histoire avec elle.
+[1159.13s - 1162.13s] | SPEAKER_11   | Les élèves se sont livrés sur les passages les plus marquants.
+[1162.49s - 1168.73s] | SPEAKER_09   | Ce qui m'a le plus marquée, c'est principalement la façon dont Laure l'a sauvée et comment toute sa vie,
+[1168.73s - 1174.77s] | SPEAKER_09   | comment elle a échappé à un destin ultra tragique puisque sa mère est morte.
+[1174.93s - 1178.85s] | SPEAKER_09   | Et puis même la première phrase du livre qui est Charlotte a appris à lire son nom sur une tombe.
+[1178.85s - 1185.65s] | SPEAKER_09   | Bon, c'est morbide, mais c'est extrêmement touchant la manière dont il a mis des mots sur l'indicible.
+[1186.07s - 1191.73s] | SPEAKER_11   | À travers le destin tragique de Charlotte Salomon, David Juanquinos ne raconte pas seulement une vie brisée.
+[1192.41s - 1194.71s] | SPEAKER_11   | Il souhaite aussi transmettre un message fort.
+[1195.17s - 1198.05s] | SPEAKER_03   | On a tous au fond de nous de la beauté.
+[1198.31s - 1203.93s] | SPEAKER_03   | Et peut-être encore plus quand on traverse les années d'adolescence avec l'incertitude de soi-même, de ce qu'on va devenir.
+[1203.93s - 1210.45s] | SPEAKER_03   | C'est un message de confiance en soi, l'idée qu'on peut traverser les plus grandes difficultés.
+[1211.29s - 1214.55s] | SPEAKER_03   | On a une forme de résilience, on a une forme de force en nous, une forme de beauté,
+[1214.91s - 1219.77s] | SPEAKER_03   | que ce soit par la création ou par autre chose, mais on peut la chercher pour surmonter la douleur.
+[1220.37s - 1222.31s] | SPEAKER_03   | Donc je dirais que c'est le message principal.
+[1222.93s - 1228.63s] | SPEAKER_11   | Voir son roman étudié au baccalauréat et susciter l'enthousiasme des jeunes est une vraie récompense.
+[1228.63s - 1241.99s] | SPEAKER_03   | J'ai vu effectivement lors de mes dédicaces un public se rajeunir considérablement et je vois à quel point mes livres, que ce soit La délicatesse, Charlotte, Vers la beauté, Numéro 2, sont vraiment beaucoup lus par les jeunes.
+[1242.15s - 1246.63s] | SPEAKER_03   | C'est totalement inattendu. Il y a quelques années, jamais j'aurais pu imaginer ça.
+[1247.09s - 1255.75s] | SPEAKER_03   | Et ça me touche, ça me bouleverse et puis je trouve que c'est extrêmement... Oui, il y a de quoi avoir une vision optimiste par rapport à la littérature.
+[1255.75s - 1261.95s] | SPEAKER_11   | L'échange avec l'auteur s'est achevé sous les applaudissements, suivi par une séance de dédicaces.
+[1262.69s - 1266.95s] | SPEAKER_11   | Un moment partagé avec 172 élèves de la Principauté.
+[1269.40s - 1273.64s] | SPEAKER_15   | Cette question à présent, savez-vous encore lire l'heure sur les horloges à aiguilles ?
+[1273.64s - 1277.22s] | SPEAKER_15   | En France, les professeurs sont formels, les jeunes ont bien du mal.
+[1277.36s - 1279.66s] | SPEAKER_15   | Valérie Thibet du service éducation est avec nous.
+[1280.08s - 1284.20s] | SPEAKER_15   | Bonsoir Valérie, les enfants ne savent plus lire l'heure et pas que les plus petits.
+[1284.88s - 1289.12s] | SPEAKER_13   | Oui, alors ça dépend. En fait, avec leur téléphone portable, absolument aucun souci.
+[1289.56s - 1295.00s] | SPEAKER_13   | Mais quand il s'agit de lire l'heure sur une horloge analogique avec des aiguilles,
+[1295.16s - 1296.64s] | SPEAKER_13   | eh bien c'est une autre histoire à mal.
+[1297.02s - 1301.42s] | SPEAKER_13   | Pourtant, l'heure sur une horloge avec des aiguilles est enseignée dès qu'ils sont petits,
+[1301.56s - 1306.92s] | SPEAKER_13   | à l'âge de 6 ans, au début de l'école élémentaire, et cela quel que soit le pays.
+[1306.92s - 1311.76s] | SPEAKER_13   | C'est une étape cruciale où l'enfant commence en fait à gagner en autonomie
+[1311.76s - 1313.68s] | SPEAKER_13   | et comprend le rythme d'une journée.
+[1314.12s - 1317.52s] | SPEAKER_13   | Mais récemment, une enquête menée en France dans un salon de l'apprentissage
+[1317.52s - 1324.22s] | SPEAKER_13   | a montré que 70% des jeunes interrogés n'ont pas pu déterminer correctement l'heure sur une montre adnalogique.
+[1324.42s - 1326.06s] | SPEAKER_13   | Comment est-ce qu'on explique cela ?
+[1326.06s - 1333.66s] | SPEAKER_13   | Pour les experts de l'éducation, ce problème s'explique notamment par une mutation générale vers le tout digital
+[1333.66s - 1338.88s] | SPEAKER_13   | et l'heure donc toujours visible sur les téléphones portables, sans qu'il y ait quoi que ce soit à déchiffrer.
+[1339.30s - 1342.68s] | SPEAKER_13   | Ce serait donc à la société de s'adapter et non pas aux enfants.
+[1343.58s - 1346.98s] | SPEAKER_21   | Si on n'apprend plus à lire l'heure sur des horloges avec des aiguilles,
+[1347.04s - 1348.28s] | SPEAKER_21   | c'est parce qu'il n'y en a plus dans l'environnement.
+[1348.66s - 1350.00s] | SPEAKER_21   | C'est ça dont il faut avoir conscience.
+[1350.16s - 1351.04s] | SPEAKER_21   | Il y en a beaucoup moins qu'avant.
+[1351.40s - 1354.16s] | SPEAKER_21   | Avant, elles étaient utilisées de façon systématique.
+[1354.54s - 1359.74s] | SPEAKER_21   | Maintenant, de plus en plus, vous avez des écrans avec de l'heure sous forme digitale.
+[1360.14s - 1362.76s] | SPEAKER_21   | Donc, ce n'est pas du tout dans ce sens-là qu'il faut comprendre les choses.
+[1362.76s - 1365.56s] | SPEAKER_21   | C'est la société qui est en train de changer, l'environnement est en train de changer.
+[1365.94s - 1368.08s] | SPEAKER_21   | Et donc, la question, c'est quelles compétences il faut développer chez l'enfant.
+[1368.94s - 1372.86s] | SPEAKER_13   | Donc lire l'heure sur une horloge à aiguille, ce n'est plus vraiment indispensable ?
+[1372.86s - 1377.80s] | SPEAKER_13   | Eh bien si Amal, parce que lire l'heure est une forme inconsciente de calcul mental.
+[1378.04s - 1381.16s] | SPEAKER_13   | On fractionne le temps, on l'additionne, on le multiplie.
+[1381.56s - 1383.76s] | SPEAKER_13   | Cela renforce donc la pensée mathématique.
+[1384.14s - 1390.64s] | SPEAKER_13   | En géométrie aussi, la perception spatiale et visuelle serait stimulée par la lecture d'un écran,
+[1390.94s - 1394.82s] | SPEAKER_13   | d'un cadran, comme nous l'explique cet enseignant de mathématiques.
+[1394.82s - 1402.93s] | SPEAKER_00   | Au niveau des maths, quand on demande à un élève de lire dans un repère ou bien tout simplement sur un axe gradier,
+[1403.71s - 1409.19s] | SPEAKER_00   | un point qu'on place entre 2, par exemple entre 0 et 1, ou bien entre 1 et 2,
+[1410.19s - 1417.35s] | SPEAKER_00   | ça veut dire que si cet enfant arrive à lire sur l'horloge, par exemple, midi 2, midi 3, midi 4, midi 5 d'ailleurs,
+[1417.99s - 1420.39s] | SPEAKER_00   | cet élève n'aura pas de problème fait pour pouvoir lire.
+[1420.39s - 1431.64s] | SPEAKER_00   | Donc cette connexion, ça peut être vraiment un point de pouvoir mieux, qui va aider beaucoup les enseignants à expliquer cette partie-là au niveau des mathématiques qui concerne le repère et le repérage.
+[1432.52s - 1437.88s] | SPEAKER_15   | Si l'on suit ce raisonnement, il faut donc garder les horloges à aiguilles et les montres à aiguilles aussi ?
+[1437.88s - 1442.80s] | SPEAKER_13   | Oui, il faut garder les horloges car elles permettent aux plus jeunes d'apprendre l'heure tout en réfléchissant.
+[1442.80s - 1449.12s] | SPEAKER_13   | Donc les montres, elles, avec aiguille, elles continuent à être vendues à mal en grand nombre
+[1449.12s - 1455.04s] | SPEAKER_13   | Mais davantage comme un accessoire de mode aujourd'hui qu'un moyen de mesurer le temps comme par le passé
+[1455.04s - 1457.02s] | SPEAKER_13   | Merci beaucoup Valérie Thibet
+[1457.02s - 1463.68s] | SPEAKER_15   | La mort d'un monument du jazz, le grand clarinettiste et saxophoniste français Michel Portal vient de nous quitter
+[1463.68s - 1466.76s] | SPEAKER_15   | Il avait soufflé ses 90 bougies en novembre dernier
+[1466.76s - 1472.22s] | SPEAKER_15   | Compositeur à l'Aura Internationale, il naviguait avec brio entre classique et contemporain
+[1472.22s - 1477.86s] | SPEAKER_15   | Son dernier disque, MP85, conviait un voyage autour du monde de l'Afrique à l'Arménie
+[1477.86s - 1481.32s] | SPEAKER_15   | et lui avait valu une victoire de l'album de jazz de l'année.
+[1481.68s - 1485.30s] | SPEAKER_15   | Michel Portal, qui s'est aussi illustré comme compositeur pour le cinéma,
+[1485.66s - 1487.58s] | SPEAKER_15   | notre équipe l'avait rencontré en 2014.
+[1488.78s - 1494.18s] | SPEAKER_16   | Je n'ai pas la prétention de changer la musique à chaque fois que j'appréhende un film,
+[1494.66s - 1499.74s] | SPEAKER_16   | mais je n'ai pas, on peut dire de moi, que je ne suis pas un styliste de musique qui a un style.
+[1499.74s - 1506.88s] | SPEAKER_16   | je jongle avec toutes les musiques du monde j'ai essayé quoi j'ai essayé c'est la fin de
+[1506.88s - 1511.02s] | SPEAKER_15   | cette édition rester avec nous on se retrouve dans quelques instants pour la deuxième partie
+[1511.02s - 1516.42s] | SPEAKER_15   | du 64 minutes on parlera de la réunion organisée à madrid sous l'égide de washington avec des
+[1516.42s - 1522.66s] | SPEAKER_15   | indépendantistes du polisario des représentants du maroc de l'algérie et la mauritanie sur la
+[1522.66s - 1524.48s] | SPEAKER_15   | La question du Sahara, restez avec nous, à tout de suite.

@@ -1,0 +1,310 @@
+INTERVALLE           | LOCUTEUR     | TEXTE
+----------------------------------------------------------------------------------------------------
+[000.00s - 003.34s] | SPEAKER_04   | Ravie de vous retrouver, 64 minutes, c'est votre grand journal.
+[003.78s - 009.40s] | SPEAKER_04   | L'ouverture de la plus grande ferme de France, le salon de l'agriculture, un rendez-vous incontournable.
+[009.78s - 013.36s] | SPEAKER_04   | Seulement voilà, les agriculteurs ou les paysans sont de moins en moins nombreux.
+[013.78s - 016.68s] | SPEAKER_04   | Est-ce la fin d'un monde ? On en parle dans notre grand angle.
+[017.32s - 021.06s] | SPEAKER_04   | Le festival magique de Monaco, il fait son grand retour ce week-end.
+[021.20s - 026.34s] | SPEAKER_04   | Plus de 150 invités attendus, de célèbres mangakas, mais aussi Thomas Pesquet.
+[026.34s - 031.08s] | SPEAKER_04   | Vous saurez tout grâce à nos envoyés spéciales, Océane Gohanec et Marion Lompageux.
+[031.42s - 035.20s] | SPEAKER_04   | Enfin, l'invité de Patrick Simonin est un amoureux de la chanson francophone.
+[035.62s - 038.48s] | SPEAKER_04   | Georges Chelon sort son 33e album, À la vie.
+[039.00s - 050.93s] | SPEAKER_04   | Couillera l'aide militaire occidentale en Ukraine.
+[051.11s - 055.53s] | SPEAKER_04   | Les premiers chars blindés sont arrivés le jour de la date anniversaire de l'invasion russe.
+[055.91s - 059.29s] | SPEAKER_04   | Mais pour les F-16, c'est non-déclaration de Joe Biden.
+[059.67s - 063.51s] | SPEAKER_04   | Nous irons aussi dans un hôpital ukrainien qui prend en charge les soldats blessés.
+[064.66s - 071.40s] | SPEAKER_04   | Les Nigérians votent des élections générales et une présidentielle qui s'annonce très serrée avec trois candidats favoris.
+[071.80s - 075.96s] | SPEAKER_04   | Le vainqueur devra relever un défi de taille, en finir avec les enlèvements crapuleux.
+[076.48s - 078.64s] | SPEAKER_04   | Reportage de notre correspondante à suivre.
+[079.66s - 082.94s] | SPEAKER_04   | Les Bleus dans la tourmente à cinq mois du Mondial de football féminin.
+[082.94s - 085.92s] | SPEAKER_04   | Trois joueuses emblématiques se mettent en retrait.
+[086.28s - 089.62s] | SPEAKER_04   | Voilà qui met sous pression la sélectionneuse Corinne Viacre.
+[092.68s - 095.80s] | SPEAKER_04   | Un pilote néo-zélandais pris en otage par des papous.
+[095.94s - 097.88s] | SPEAKER_04   | L'homme a été capturé la semaine dernière.
+[098.30s - 102.08s] | SPEAKER_04   | Depuis, ces ravisseurs sont en pourparlers avec le gouvernement indonésien.
+[102.56s - 105.96s] | SPEAKER_04   | Ces rebelles réclament l'indépendance de leur province, la Papouasie.
+[106.32s - 107.94s] | SPEAKER_04   | La suite nous est racontée par Oumy Diallo.
+[108.34s - 111.73s] | SPEAKER_03   | L'image a fait le tour des réseaux sociaux.
+[112.29s - 118.41s] | SPEAKER_03   | Le point levé, Philippe Mertens pose devant le drapeau de l'étoile du matin, symbole d'une Papouasie libre.
+[119.07s - 123.37s] | SPEAKER_03   | Depuis sa capture début février, c'est la première fois que ces ravisseurs s'expriment.
+[123.37s - 129.53s] | SPEAKER_11   | « Nous détenons le pilote et on ne le libérera pas tant que la Papouasie ne sera pas libre.
+[131.49s - 137.09s] | SPEAKER_16   | L'Indonésie doit ouvrir les yeux et reconnaître la liberté de la Papouasie. »
+[137.09s - 142.07s] | SPEAKER_03   | Un enlèvement revendiqué par l'armée de libération nationale de la Papouasie occidentale,
+[142.57s - 145.97s] | SPEAKER_03   | branche militaire du principal groupe séparatiste de Papouasie.
+[146.51s - 150.55s] | SPEAKER_03   | Les rebelles ont attaqué un petit avion civil de la compagnie Suzy R,
+[151.07s - 155.95s] | SPEAKER_03   | employeur du pilote néo-zélandais, qui se trouverait hors de danger selon l'organisation.
+[156.77s - 161.37s] | SPEAKER_13   | Philippe Mertens est en sécurité, il ne subit aucune intimidation.
+[163.59s - 168.07s] | SPEAKER_13   | Nous nous battrons, nous détruirons des villes dans toute la Papouasie occidentale.
+[168.79s - 172.93s] | SPEAKER_03   | Cette semaine, le pilote n'est pas le seul prisonnier des indépendantistes.
+[173.09s - 176.87s] | SPEAKER_03   | Selon le premier ministre papouan néo-guinéen James Marrapp,
+[176.87s - 182.85s] | SPEAKER_03   | Un archéologue australien et un groupe d'universitaires sont aussi retenus en otage contre Ransom.
+[183.27s - 185.85s] | SPEAKER_03   | La police et l'armée intensifient leurs recherches,
+[186.25s - 190.43s] | SPEAKER_03   | mais dans ces vastes étendues montagneuses, le gouvernement central a peu d'emprise.
+[190.95s - 195.33s] | SPEAKER_03   | Ces dernières années, les conflits tribaux et la circulation d'armes explosent.
+[196.17s - 199.89s] | SPEAKER_03   | Le groupe rebelle exige une rencontre avec le président indonésien,
+[200.27s - 202.27s] | SPEAKER_03   | sous l'égide de la communauté internationale.
+[204.25s - 206.67s] | SPEAKER_04   | Les chars blindés, c'est oui. Les avions de chasse, c'est non.
+[206.67s - 211.63s] | SPEAKER_04   | Nouvelle mise au point de Joe Biden, le président américain exclut tout envoi de F-16.
+[211.85s - 215.69s] | SPEAKER_04   | Enfin pour le moment, Kiev doit se contenter de ses premiers léopards.
+[216.03s - 217.83s] | SPEAKER_04   | On fait le point avec Alexandre Malessant.
+[219.26s - 221.94s] | SPEAKER_09   | Volodymyr Zelensky les attendait impatiemment.
+[222.36s - 224.66s] | SPEAKER_09   | Les voici enfin sur le sol ukrainien.
+[225.28s - 229.20s] | SPEAKER_09   | Des chars léopards de fabrication allemande en provenance de Pologne
+[229.20s - 233.84s] | SPEAKER_09   | et aussitôt testés par l'ancien champion de boxe et frère du maire de Kiev.
+[233.84s - 241.70s] | SPEAKER_10   | « Merci l'Allemagne et merci le monde libre pour votre soutien à la cause ukrainienne. »
+[241.70s - 245.30s] | SPEAKER_09   | Ils seront bientôt rejoints par des chars PT-91 envoyés par la Pologne.
+[245.78s - 248.22s] | SPEAKER_09   | 60 sont attendus en Ukraine dans les prochains jours.
+[248.72s - 251.46s] | SPEAKER_09   | En visite ce vendredi à Kiev, le Premier ministre polonais
+[251.46s - 255.84s] | SPEAKER_09   | m'a même allé plus loin en ouvrant le dossier des F-16, des avions de combat.
+[256.34s - 261.34s] | SPEAKER_11   | « Oui, nous sommes prêts à mener une formation sur les F-16 en Pologne.
+[261.34s - 270.70s] | SPEAKER_11   | Je souligne que cela devrait toujours être convenu au sein de la coalition élargie, mais la Pologne est prête à organiser une telle formation.
+[274.22s - 281.20s] | SPEAKER_09   | Et c'est là que tout se complique. Les États-Unis refusent catégoriquement l'envoi de ces avions. C'est ce qu'a confirmé Joe Biden.
+[281.20s - 287.38s] | SPEAKER_13   | « Zelensky a besoin de tentes, il a besoin d'artillerie, il a besoin de défense aérienne, ce qui inclut d'autres I-Mars.
+[287.72s - 295.24s] | SPEAKER_13   | Il y a des choses dont il a besoin maintenant et que nous lui envoyons pour qu'il soit en position de gagner du terrain au printemps et à l'été jusqu'à l'automne. »
+[295.24s - 296.94s] | SPEAKER_13   | « Vous ne pensez pas qu'il a besoin de F-16 ? »
+[296.94s - 299.18s] | SPEAKER_13   | « Non, il n'a pas besoin de F-16 maintenant. »
+[299.18s - 302.54s] | SPEAKER_09   | Pourtant, les avions F-16, Zelensky les réclame depuis plusieurs semaines maintenant.
+[303.38s - 308.02s] | SPEAKER_09   | Déjà en janvier, en visio avec ses alliés, réunis dans la ville allemande de Rammstein.
+[308.02s - 314.24s] | SPEAKER_09   | nous comptons sur le fait que votre prochain rassemblement entrera dans l'histoire comme
+[314.24s - 321.74s] | SPEAKER_09   | celui d'un envoi de f-16 et de missiles à longue portée interrogé lui aussi en janvier sur les
+[321.74s - 327.50s] | SPEAKER_09   | avions de combat emmanuel macron se montrer moins frileux que son homologue américain par définition
+[327.50s - 334.42s] | SPEAKER_09   | rien n'est exclu pour l'heure aucune livraison de f-16 n'est prévu on s'arrête à présent sur
+[334.42s - 338.76s] | SPEAKER_04   | ces soldats ukrainiens blessés au front des hommes pris en charge dans des hôpitaux civils
+[338.76s - 341.16s] | SPEAKER_04   | comme celui de Truskavets, près de Lviv.
+[341.60s - 345.04s] | SPEAKER_04   | Certains sont amputés, ils doivent réapprendre à vivre au Médialo.
+[346.52s - 349.02s] | SPEAKER_03   | Combattre la douleur, la lassitude.
+[351.05s - 354.21s] | SPEAKER_03   | Répéter le même exercice, encore et encore.
+[354.79s - 358.83s] | SPEAKER_03   | Pour espérer accomplir de nouveau des gestes simples, comme ouvrir une serrure.
+[359.59s - 364.81s] | SPEAKER_13   | C'est le problème, je n'ai plus de main, donc je dois tourner tout mon corps.
+[365.71s - 370.23s] | SPEAKER_03   | A 35 ans, Yvan a perdu sa main au combat sur le front de l'Est, à Lugansk.
+[370.69s - 373.59s] | SPEAKER_13   | Quand je dors, je rêve que j'ai encore mes deux mains.
+[374.37s - 376.57s] | SPEAKER_13   | Quand je me réveille, je suis perturbé.
+[377.09s - 378.69s] | SPEAKER_13   | Il me faut du temps pour réaliser.
+[380.87s - 385.35s] | SPEAKER_03   | Dans cet hôpital situé à 80 km de Lviv, dans l'ouest du pays,
+[385.79s - 388.01s] | SPEAKER_03   | on répare les corps autant que les esprits.
+[389.30s - 393.02s] | SPEAKER_03   | Avant la guerre, le docteur Kozak ne prenait en charge que des civils.
+[393.52s - 396.20s] | SPEAKER_03   | Face à l'urgence, toute son équipe a dû se former.
+[398.63s - 400.99s] | SPEAKER_16   | Il a fallu leur apprendre comment parler aux gars.
+[400.99s - 406.81s] | SPEAKER_16   | Il ne faut pas les plaindre, parce que s'ils sentent que vous ressentez de la pitié pour eux, ils ne le supportent pas.
+[408.29s - 411.85s] | SPEAKER_03   | Plus que la pitié, c'est l'inactivité que Sergi ne supporte plus.
+[412.51s - 417.03s] | SPEAKER_03   | Grièvement blessé par une mine, après un an de rééducation, le front lui manque.
+[418.30s - 423.04s] | SPEAKER_10   | Je veux retourner auprès des gars le plus vite possible. J'en ai marre. Je veux retourner me battre.
+[423.64s - 426.02s] | SPEAKER_10   | Combien de temps je vais rester comme ça dans cette chambre ?
+[426.54s - 430.42s] | SPEAKER_03   | Pour ces blessés, le chemin vers la guérison est long et difficile.
+[431.02s - 435.58s] | SPEAKER_03   | Avec au bout l'espoir de reprendre le cours d'une vie, elle aussi mutilée par la guerre.
+[436.94s - 443.94s] | SPEAKER_04   | On reparle d'Evgeny Prigogine, non pas sur le front ukrainien mais en Afrique, selon le Wall Street Journal.
+[444.32s - 450.18s] | SPEAKER_04   | Un haut responsable américain affirme que le patron de Wagner cherche à déstabiliser le pouvoir tchadien.
+[450.62s - 454.10s] | SPEAKER_04   | Il serait en lien avec des rebelles, les précisions de Séraphine Charpentier.
+[454.97s - 459.59s] | SPEAKER_06   | Le groupe Wagner, encore en embuscade, cette fois-ci au Tchad.
+[459.59s - 464.79s] | SPEAKER_06   | L'information est parue dans les colonnes du quotidien américain Wall Street Journal ce jeudi.
+[465.45s - 471.55s] | SPEAKER_00   | L'oligarque russe Evgeny Prigozhin prépare activement la déstabilisation du gouvernement de transition tchadien.
+[472.30s - 475.86s] | SPEAKER_06   | Selon cette source anonyme, qui serait un haut responsable américain,
+[476.42s - 479.62s] | SPEAKER_06   | le patron de la société militaire privée Wagner, Evgeny Prigozhin,
+[480.80s - 484.62s] | SPEAKER_06   | aurait offert à un groupe rebelle local du soutien matériel et opérationnel.
+[485.30s - 488.72s] | SPEAKER_06   | L'objectif, l'aider à faire tomber le gouvernement tchadien.
+[489.50s - 494.42s] | SPEAKER_06   | Ce plan pourrait aussi inclure l'assassinat du président de la Transition, Mahamat Idris Déby.
+[495.36s - 500.90s] | SPEAKER_06   | Derrière ce groupe rebelle pourrait se cacher le FACT, le Front pour l'alternance et la Concorde au Tchad.
+[501.82s - 508.20s] | SPEAKER_06   | Le mouvement, qui a démenti, avait combattu en Libye aux côtés de Wagner pour soutenir le maréchal Khalifa Haftar.
+[508.82s - 515.32s] | SPEAKER_06   | Selon l'enquête du Wall Street Journal, Washington aurait informé Jamena des intentions de la société privée russe.
+[515.32s - 520.76s] | SPEAKER_06   | En octobre dernier, les autorités tchadiennes ont accusé l'opposition d'avoir fomenté une insurrection,
+[521.48s - 524.82s] | SPEAKER_06   | une manifestation contre la prolongation du gouvernement provisoire.
+[525.52s - 528.12s] | SPEAKER_06   | Elle a alors été violemment réprimée par les forces de l'ordre.
+[528.82s - 532.52s] | SPEAKER_06   | 128 personnes ont été tuées, selon un dernier bilan révélé cette semaine.
+[533.21s - 541.39s] | SPEAKER_01   | Aujourd'hui encore, des acteurs tchadiens ont sollicité le soutien des puissances étrangères
+[541.39s - 549.15s] | SPEAKER_01   | pour que la pression et le chantage soient exercés sûrement afin d'accéder au pouvoir.
+[549.73s - 554.07s] | SPEAKER_06   | En Afrique de l'Ouest, le groupe Wagner a multiplié des campagnes de propagande
+[554.07s - 556.17s] | SPEAKER_06   | glorifiant la présence russe sur le continent.
+[556.87s - 560.77s] | SPEAKER_06   | Burkina Faso, Mali, Centrafrique, la rhétorique est la même,
+[561.57s - 565.07s] | SPEAKER_06   | pouvant prendre la forme de dessins animés hostiles, notamment à la France,
+[565.75s - 570.21s] | SPEAKER_06   | représentant en Paris sous les traits d'un rat ou d'un serpent venant piller le pays.
+[571.34s - 579.18s] | SPEAKER_06   | Ces vidéos sont publiées sur les réseaux sociaux et utilisées généralement pour détourner l'attention d'une population sur la mauvaise gouvernance des élites.
+[580.04s - 582.14s] | SPEAKER_06   | Une propagande grossière mais qui porte ses fruits.
+[582.84s - 586.80s] | SPEAKER_06   | Paris a dû dernièrement se désengager militairement du Mali, puis du Burkina Faso.
+[588.05s - 593.83s] | SPEAKER_04   | Jour de vote au Nigeria, des élections générales sous haute sécurité et une présidentielle qui s'annonce serrée.
+[593.95s - 600.27s] | SPEAKER_04   | Il y a trois favoris. Le candidat du parti au pouvoir, l'APC, Bola Tinubu, vous le voyez ici, voté à Lagos.
+[600.27s - 608.09s] | SPEAKER_04   | A 70 ans, le parrain, c'est son surnom, se retrouve face à Peter Obie pour le parti travailliste, un peu l'outsider du scrutin.
+[608.45s - 612.87s] | SPEAKER_04   | Et enfin, n'oublions pas l'ancien vice-président Atikou Aboubakar qui incarne l'opposition.
+[613.39s - 616.87s] | SPEAKER_04   | Le dépouillement des voix a déjà commencé dans certaines grandes villes.
+[616.99s - 621.65s] | SPEAKER_04   | Alors le futur président devra relever de nombreux défis dont l'insécurité.
+[622.19s - 626.05s] | SPEAKER_04   | Les enlèvements crapuleux ont explosé, plus de 3000 rien que l'année dernière.
+[626.05s - 631.41s] | SPEAKER_04   | C'est devenu un véritable commerce. Reportage de notre correspondante Lisa Fabian.
+[632.18s - 635.78s] | SPEAKER_05   | L'accès à la gare Didou est strictement contrôlé.
+[636.94s - 649.52s] | SPEAKER_05   | Le 28 mars 2022, le train qui relie la capitale nigériane à Boudja et la ville de Kaduna est devenu un symbole de la montée en puissance des bandits dans le nord-ouest du Nigeria.
+[650.96s - 655.36s] | SPEAKER_05   | Ce jour-là, une explosion immobilise la locomotive en pleine voie.
+[656.62s - 661.98s] | SPEAKER_14   | Il y a eu un échange de coups de feu, puis les bandits sont finalement montés à bord du train.
+[662.24s - 668.14s] | SPEAKER_14   | Ils ont commencé à tirer, puis à crier « Allahou Akbar ! Allahou Akbar ! » et à nous hurler de sortie du train.
+[670.18s - 674.10s] | SPEAKER_05   | Huit passagers sont tués, 62 autres pris en otage.
+[675.54s - 680.50s] | SPEAKER_05   | Hassan, lui, a passé cinq mois aux mains des hommes qui sèment la terreur dans la région.
+[680.50s - 688.54s] | SPEAKER_14   | « J'ai appris qu'un premier groupe a été libéré après avoir versé une énorme somme d'argent, presque 200 000 euros.
+[688.84s - 690.26s] | SPEAKER_14   | Huit d'entre eux ont payé ça.
+[690.52s - 698.98s] | SPEAKER_14   | Quant à moi, je ne peux pas dire combien ma famille a dû payer pour ma libération parce que mes proches refusent de le divulguer. »
+[698.98s - 706.26s] | SPEAKER_05   | On estime que les kidnappings ont fait au moins 3500 victimes entre juin 2021 et juillet 2022 au Nigeria.
+[708.91s - 712.65s] | SPEAKER_05   | Des enlèvements de masse dans des écoles ont gonflé ces statistiques.
+[715.04s - 721.70s] | SPEAKER_05   | Rejoice a été kidnappée en mars 2021 avec 38 autres élèves du collège forestier de Kaduna.
+[723.02s - 725.20s] | SPEAKER_05   | Elle a été détenue pendant deux mois.
+[727.92s - 732.90s] | SPEAKER_21   | Nous avons essayé de nous cacher, mais ils sont venus nous chercher et nous ont dit de les suivre à l'extérieur.
+[733.58s - 736.96s] | SPEAKER_21   | Dehors, ils ont rassemblé les étudiants qu'ils avaient réussi à attraper.
+[736.96s - 742.30s] | SPEAKER_21   | Nous avons marché pendant des heures pour rejoindre un autre groupe d'hommes qui nous ont emmenés sur leur moto.
+[745.00s - 750.51s] | SPEAKER_05   | Le kidnapping est devenu une véritable industrie au Nigeria.
+[753.04s - 757.04s] | SPEAKER_05   | Et les familles sont souvent livrées à elles-mêmes lorsqu'un proche disparaît.
+[759.40s - 766.58s] | SPEAKER_05   | Benyamin a négocié pendant plus de deux mois la libération de son cousin Ruben, un fermier kidnappé sur la route.
+[769.10s - 784.10s] | SPEAKER_14   | C'était la cinquième personne de ma famille à être kidnappée. Du coup, j'étais mieux équipé pour négocier parce que j'ai pu poser des questions à des gens qui avaient déjà fait ça et m'ont expliqué les problèmes qu'ils avaient pu rencontrer durant leur propre négociation, que je ne répète pas les mêmes erreurs.
+[784.10s - 790.94s] | SPEAKER_05   | Ces dernières semaines, la sécurité s'est un peu améliorée dans l'état de Kaduna.
+[792.34s - 795.68s] | SPEAKER_05   | La pénurie de liquidités qui touche actuellement le Nigeria
+[795.68s - 800.34s] | SPEAKER_05   | aurait rendu les enlèvements moins lucratifs, selon les habitants de la région.
+[801.17s - 805.45s] | SPEAKER_04   | Une série de reportages à voir ou à revoir sur notre site internet TV5MONDE.
+[805.45s - 810.23s] | SPEAKER_04   | Vous pouvez aussi consulter le dossier de notre rédaction web sur ces élections locales au Nigeria.
+[810.23s - 816.09s] | SPEAKER_04   | Et je vous invite à revoir notre mémo, un reportage sur la présidentielle nigériane en 2015.
+[816.51s - 820.57s] | SPEAKER_04   | Et nous restons en Afrique, direction Ouagadougou, où s'ouvre aujourd'hui le FESPACO,
+[820.63s - 824.97s] | SPEAKER_04   | l'un des plus importants festivals de cinéma panafricain, l'un des plus anciens aussi.
+[825.35s - 829.17s] | SPEAKER_04   | Mais vous le savez, la situation sécuritaire s'est dégradée au Burkina Faso.
+[829.71s - 832.93s] | SPEAKER_04   | Bonsoir Fanny Noirot, vous suivez pour nous cette cérémonie d'ouverture.
+[832.99s - 836.41s] | SPEAKER_04   | Vous êtes juste devant le tapis rouge.
+[836.69s - 839.23s] | SPEAKER_04   | Alors, est-ce que ça se ressent, ce contexte tendu ?
+[841.42s - 844.40s] | SPEAKER_19   | Oui, cette situation sécuritaire, elle est dans toutes les têtes,
+[844.54s - 847.42s] | SPEAKER_19   | puisque c'est même d'ailleurs le thème de cette 28e édition,
+[847.56s - 851.54s] | SPEAKER_19   | qui est intitulée « Cinéma d'Afrique et culture de la paix ».
+[851.54s - 857.54s] | SPEAKER_19   | Et d'ailleurs, plusieurs films en compétition ont pour sujet le terrorisme.
+[857.54s - 862.54s] | SPEAKER_19   | Alors, ça se ressent, il y a un climat peut-être un peu plus morose que les années précédentes,
+[862.64s - 866.16s] | SPEAKER_19   | un peu moins d'affluence dans les lieux traditionnels du FESPACO,
+[866.54s - 870.32s] | SPEAKER_19   | un peu moins de monde aussi dans ce palais des sports pour cette cérémonie d'ouverture.
+[870.54s - 878.22s] | SPEAKER_19   | et à la fois, face à cela, une certaine résilience qui se ressent, l'envie de tenir le FESPACO malgré tout.
+[878.42s - 884.32s] | SPEAKER_19   | Et cette résilience, elle s'est notamment vue dans cette cérémonie d'ouverture qui est actuellement en cours juste derrière moi,
+[884.80s - 892.78s] | SPEAKER_19   | avec notamment un spectacle d'ouverture qui prônait cette souveraineté, ce patriotisme, ce combat très engagé
+[892.78s - 897.84s] | SPEAKER_19   | pour malgré tout tenir ce festival qui est un rendez-vous incontournable au Burkina Faso.
+[897.84s - 902.10s] | SPEAKER_19   | – Effectivement, alors l'invité d'honneur c'est le Mali, ça s'est décidé un peu au dernier moment,
+[902.52s - 905.24s] | SPEAKER_04   | la politique s'invite à cette 28e édition.
+[907.91s - 911.89s] | SPEAKER_19   | – Oui, le Mali a été choisi il y a un petit peu plus de trois semaines,
+[912.49s - 917.53s] | SPEAKER_19   | et on a aujourd'hui en ce moment la présence justement d'une délégation malienne,
+[917.91s - 920.77s] | SPEAKER_19   | avec à sa tête le président malien Shogel Maïga,
+[920.87s - 924.95s] | SPEAKER_19   | qui a été longuement applaudi, des applaudissements nourris,
+[924.95s - 930.19s] | SPEAKER_19   | notamment au cours de son discours il y a quelques minutes
+[930.19s - 934.43s] | SPEAKER_19   | où il parlait de cette nécessité de travailler main dans la main
+[934.43s - 937.19s] | SPEAKER_19   | avec le pays frère qui est le Burkina Faso.
+[937.79s - 941.65s] | SPEAKER_19   | Donc ce Mali invité d'honneur qui fait partie de la sélection
+[941.65s - 946.01s] | SPEAKER_19   | mais aussi d'autres films qui sont donc en compétition de cette édition
+[946.01s - 950.17s] | SPEAKER_19   | 170 films en tout dans cette compétition officielle
+[950.17s - 955.63s] | SPEAKER_19   | qui succédera, qui aura le prochain étalon de Yéninga ?
+[955.63s - 957.65s] | SPEAKER_19   | Eh bien, ça sera la réponse, ça, dans une semaine.
+[958.11s - 960.63s] | SPEAKER_04   | Merci Fanny Noirot, en direct de Ouagadougou.
+[960.73s - 964.53s] | SPEAKER_04   | Et évidemment, vous vouliez parler du Premier ministre malien
+[964.53s - 968.09s] | SPEAKER_04   | qui a assisté à cette cérémonie d'ouverture du FESPACO.
+[968.62s - 971.04s] | SPEAKER_04   | Du cinéma encore avec la cérémonie des Césars.
+[971.22s - 972.78s] | SPEAKER_04   | C'était hier soir à l'Olympia à Paris,
+[972.86s - 976.42s] | SPEAKER_04   | une soirée marquée par le sacre de la nuit du 12 de Dominique Molle
+[976.42s - 980.22s] | SPEAKER_04   | avec six statuettes décernées, dont celle du meilleur film.
+[980.62s - 984.16s] | SPEAKER_04   | Le César du meilleur acteur revient à Benoît Magimel,
+[984.50s - 986.86s] | SPEAKER_04   | surpris d'être ainsi récompensé deux années de suite.
+[987.24s - 990.42s] | SPEAKER_04   | Il y a eu aussi La Joie de Virginie Effira, meilleure actrice.
+[990.86s - 995.08s] | SPEAKER_04   | La Belgique en majesté avec Le Roi à Bouly-la-Nerse, meilleur second rôle.
+[996.14s - 998.10s] | SPEAKER_16   | Bonsoir, je suis tellement content.
+[999.30s - 1004.08s] | SPEAKER_16   | C'était juste quel bonheur et quelle chance de pouvoir tourner dans ce film.
+[1004.08s - 1008.16s] | SPEAKER_16   | et c'est grâce à vous que ce moment qui est totalement improbable pour moi je viens liège
+[1008.16s - 1022.82s] | SPEAKER_04   | quand même le cinéma français en fait le football féminin en berne c'est notre une francophone coup
+[1022.82s - 1027.68s] | SPEAKER_04   | de tonnerre dans le football féminin français la sélectionneuse des bleus corinne diacre est lâché
+[1027.68s - 1032.98s] | SPEAKER_04   | par trois de ses joueuses les plus emblématiques un désaveu à cinq mois du mondial de football ça
+[1032.98s - 1039.31s] | SPEAKER_04   | fait des ordres les explications d'anthony joly et georges pires pour france 2 trois joueuses qui
+[1039.31s - 1041.55s] | SPEAKER_08   | qui claque la porte des Bleus en quelques heures.
+[1042.01s - 1044.87s] | SPEAKER_08   | Jamais l'équipe de France féminine n'avait connu pareille crise.
+[1045.47s - 1050.23s] | SPEAKER_08   | Wendy Renard, la capitaine aux 142 sélections, allume la mèche.
+[1050.47s - 1052.81s] | SPEAKER_18   | « Je ne peux plus cautionner le système actuel,
+[1053.13s - 1055.89s] | SPEAKER_18   | bien loin des exigences requises par le plus haut niveau.
+[1056.29s - 1060.69s] | SPEAKER_18   | C'est un jour triste, mais nécessaire pour préserver ma santé mentale. »
+[1060.69s - 1065.13s] | SPEAKER_08   | Dans la foulée, les attaquantes Kadid Yatoudiani et Marie-Antoinette Catoto
+[1065.13s - 1069.13s] | SPEAKER_08   | lui emboîtent le pas, estimant ne plus être en adéquation
+[1069.13s - 1072.93s] | SPEAKER_08   | avec le management et appelant à des changements nécessaires.
+[1073.67s - 1077.85s] | SPEAKER_08   | À mot couvert, sans jamais la citer, c'est la sélectionneuse Corinne Diacre qui est visée.
+[1078.49s - 1082.51s] | SPEAKER_08   | Lui sont reprochés des résultats en dents de scie, la mise à l'écart de certaines cadres
+[1082.51s - 1087.27s] | SPEAKER_08   | et plus récemment, les nombreux changements tactiques qui perturberaient certaines joueuses.
+[1088.11s - 1091.05s] | SPEAKER_08   | Interrogée à ce sujet lundi, la sélectionneuse répondait.
+[1091.90s - 1096.46s] | SPEAKER_17   | Toutes les joueuses doivent être capables de s'adapter à tous les systèmes.
+[1096.46s - 1099.70s] | SPEAKER_17   | Elles ont cette capacité à s'adapter. De toute façon, le haut niveau demande ça.
+[1100.26s - 1106.34s] | SPEAKER_08   | À cinq mois de la Coupe du Monde, ces trois mises en retrait doivent alerter la Fédération, selon l'ancienne capitaine Marinette Pichon.
+[1106.86s - 1113.70s] | SPEAKER_18   | Je pense que les choses vont changer et à cinq mois de la Coupe du Monde, il va falloir que la Fédération réunisse ce petit monde
+[1113.70s - 1119.24s] | SPEAKER_18   | pour s'assurer qu'on va pouvoir mettre les joueuses dans les meilleures conditions avant la Coupe du Monde pour performer.
+[1119.80s - 1124.06s] | SPEAKER_08   | La Fédération a réagi dans un communiqué lapidaire. Elle met en garde les joueuses.
+[1124.06s - 1129.96s] | SPEAKER_07   | La Fédération française de football tient à rappeler qu'aucune individualité n'est au-dessus de l'institution équipe de France.
+[1131.05s - 1134.91s] | SPEAKER_08   | Un nouveau dossier brûlant pour le comité exécutif qui doit se réunir mardi.
+[1135.57s - 1140.69s] | SPEAKER_08   | Initialement, il devait uniquement être question du sort de Noël Legrette, visé par une enquête pour harcèlement.
+[1141.39s - 1144.01s] | SPEAKER_08   | L'avenir de Corinne Diacre s'ajoute donc au menu des discussions.
+[1144.71s - 1146.85s] | SPEAKER_08   | Une journée décisive pour le football français.
+[1148.10s - 1149.76s] | SPEAKER_04   | Et de 4 pour Périne Laffont.
+[1149.84s - 1153.24s] | SPEAKER_04   | La française est devenue championne du monde de ski de Bosse en simple.
+[1153.24s - 1159.00s] | SPEAKER_04   | mondiaux qui se déroule en géorgie c'est donc son quatrième titre mondial après 2017 et 2019
+[1159.00s - 1165.80s] | SPEAKER_04   | en bosse parallèle et 2021 en bosse simple elle est l'une des figures de proue de la voile samantha
+[1165.80s - 1171.14s] | SPEAKER_04   | davis participe à l'ocean race une course autour du monde en équipage avec escale elle est avec
+[1171.14s - 1175.30s] | SPEAKER_04   | nous en direct du cap donc en afrique du sud bonsoir samantha davis alors vous embarquez
+[1175.30s - 1180.30s] | SPEAKER_04   | demain dimanche pour cette troisième étape c'est c'est la seule enfin vous c'est la seule étape que
+[1180.30s - 1185.28s] | SPEAKER_04   | vous allez faire c'est la plus longue vous partez du cap je le disais direction le brésil alors vous
+[1185.28s - 1192.89s] | SPEAKER_20   | faites juste cette étape quel va être votre rôle oui je vais embarquer sur le bateau biotherme de
+[1192.89s - 1201.17s] | SPEAKER_20   | paul meillat c'est un très bon skipper que j'ai déjà navigué en double avec sur mon bateau du
+[1201.17s - 1206.47s] | SPEAKER_20   | certificat donc c'est un honneur de venir avec lui et son équipage sur biotherme pour cette
+[1206.47s - 1210.47s] | SPEAKER_20   | sur une course qui m'a toujours fait rêver quand j'étais enfant.
+[1210.55s - 1214.47s] | SPEAKER_20   | Et ma rôle, c'est d'être la meilleure équipière possible.
+[1214.55s - 1218.49s] | SPEAKER_20   | J'emmène pas mal d'expérience parce que j'ai déjà fait
+[1218.55s - 1222.49s] | SPEAKER_20   | le tour des mers du Sud quatre fois et j'ai skippé un bateau
+[1222.55s - 1226.49s] | SPEAKER_20   | sur The Ocean Race il y a deux éditions.
+[1226.55s - 1230.49s] | SPEAKER_20   | Donc j'espère apporter cette expérience et aussi,
+[1230.57s - 1234.49s] | SPEAKER_20   | je veux profiter de naviguer avec ces supermarins sur
+[1234.49s - 1236.05s] | SPEAKER_20   | super marins sur Biota.
+[1236.59s - 1238.73s] | SPEAKER_04   | Donc vous êtes là pour leur donner des conseils.
+[1238.89s - 1240.45s] | SPEAKER_04   | C'est une étape avec trois capes mythiques,
+[1240.59s - 1242.51s] | SPEAKER_04   | trois océans aussi, vous traversez trois océans.
+[1242.91s - 1244.01s] | SPEAKER_04   | C'est la plus longue.
+[1244.29s - 1248.68s] | SPEAKER_04   | On peut perdre cette course sur cette étape ?
+[1248.68s - 1250.12s] | SPEAKER_20   | On peut...
+[1251.57s - 1254.03s] | SPEAKER_20   | Je pense pas, parce que c'est
+[1254.03s - 1256.35s] | SPEAKER_20   | une grande course autour
+[1256.35s - 1258.07s] | SPEAKER_20   | du monde à plusieurs étapes.
+[1258.71s - 1260.35s] | SPEAKER_20   | Par contre, sur cette étape,
+[1261.09s - 1262.23s] | SPEAKER_20   | compte pour
+[1262.23s - 1263.71s] | SPEAKER_20   | double point. Donc on peut
+[1263.71s - 1264.67s] | SPEAKER_20   | gagner
+[1264.67s - 1274.27s] | SPEAKER_20   | une à moitié des points quand on passe une latitude au niveau de l'australie et puis
+[1274.27s - 1278.95s] | SPEAKER_20   | encore des points quand on passe à une arrivée donc ça compte pour double donc c'est très
+[1278.95s - 1284.71s] | SPEAKER_20   | important de de faire un superbe résultat sur cette étape mais quand même c'est une course
+[1284.71s - 1291.11s] | SPEAKER_20   | autour du monde tu les étapes sont super importants et donc il compte sur vous un mot
+[1291.11s - 1296.61s] | SPEAKER_04   | aussi de l'affaire clarisse kramer vous elle fait tanguer un milieu de la voile c'est une course que
+[1296.61s - 1301.39s] | SPEAKER_04   | vous connaissez bien une course mythique le vendée globe la navigatrice dit avoir été évincé par son
+[1301.39s - 1306.21s] | SPEAKER_04   | sponsor banque populaire suite à sa maternité banque populaire qui a décidé de se retirer de
+[1306.21s - 1316.23s] | SPEAKER_20   | la course est ce qu'on aurait pu éviter cet incident c'est je ne sais pas c'est c'est
+[1316.23s - 1321.69s] | SPEAKER_20   | quelque chose qui je trouve que c'est très dommage que ça finit comme ça mais il faut
+[1321.69s - 1328.47s] | SPEAKER_20   | réagir d'une façon positive. Moi, je suis skipper et maman, j'ai fait le Vendée Globe
+[1328.47s - 1337.57s] | SPEAKER_20   | juste après ma maternité aussi en 2012 avec l'enseignement qui m'a soutenue. Mais ça a
+[1337.57s - 1344.66s] | SPEAKER_20   | un peu souligné des soucis qu'on a dans nos règles de course et les règles de la classe
+[1344.66s - 1351.74s] | SPEAKER_20   | s'y moquer donc moi je veux travailler en tant que ce qui peut vraiment femme de travail à fond
+[1351.74s - 1361.34s] | SPEAKER_20   | sur la diversité et la mixité et j'espère qu'il va trouver un moyen de faire le rendez-vous et
+[1361.34s - 1371.30s] | SPEAKER_20   | nous on va avancer positivement avec les utilisateurs pour la mixité merci à samantha
+[1371.30s - 1374.30s] | SPEAKER_04   | Ça dévise d'avoir été en direct avec nous depuis l'Afrique du Sud.
+[1374.42s - 1377.12s] | SPEAKER_04   | Et donc, bonne étape dès demain, évidemment.
+[1377.52s - 1379.86s] | SPEAKER_04   | Et tout de suite, Terrienne, présentée par Pascal Wessé.
+[1397.74s - 1401.86s] | SPEAKER_15   | L'actualité sur la condition des femmes dans le monde, c'est le rendez-vous de Terrienne.
+[1402.52s - 1408.22s] | SPEAKER_15   | Un an après le début de l'offensive russe en Ukraine, coup de projecteur cette semaine sur le mouvement des maires russes.
+[1408.22s - 1412.28s] | SPEAKER_15   | Ces comités qui s'étaient formés lors des guerres de Tchétchénie ou en Afghanistan.
+[1412.54s - 1416.90s] | SPEAKER_15   | A l'époque, elle n'avait pas hésité à dénoncer ces guerres et à critiquer le pouvoir central.
+[1416.90s - 1424.18s] | SPEAKER_15   | Dans quelle mesure ces mères, sœurs, femmes de jeunes soldats russes envoyées en Ukraine peuvent-elles se mobiliser aujourd'hui ?
+[1424.18s - 1428.60s] | SPEAKER_15   | Le contexte est bien différent, comme nous l'explique la chercheuse Anna Colin-Lebedev.
+[1429.44s - 1438.68s] | SPEAKER_02   | La différence entre les mères de soldats qui opèrent aujourd'hui dans le contexte de la guerre d'Ukraine et les mères de soldats des années 90 et 2000,
+[1439.14s - 1443.34s] | SPEAKER_02   | c'est qu'aujourd'hui elles n'ont plus aucune possibilité d'exprimer une opposition dans l'espace public.
+[1443.34s - 1452.52s] | SPEAKER_02   | c'est-à-dire ce discours de l'armée est meurtrière, l'État russe agit mal vis-à-vis des soldats qu'il envoie sur le front,
+[1453.06s - 1460.62s] | SPEAKER_02   | eh bien il n'est plus possible dans la mesure où il est pénalement puni, alors qu'il était effectivement accepté tout au long de ces dernières décennies.
+[1460.74s - 1465.30s] | SPEAKER_02   | Donc aujourd'hui, les organisations traditionnelles de maires de soldats sont réduites au silence.
+[1465.82s - 1470.12s] | SPEAKER_02   | Elles sont réduites au silence dans l'espace public, elles ne peuvent plus exprimer leurs critiques,
+[1470.12s - 1474.12s] | SPEAKER_02   | parce que sinon, chacune d'entre elles, je dirais, se retrouve en prison très rapidement.
+[1474.74s - 1478.58s] | SPEAKER_02   | Mais elles continuent leur activité d'aide et de consultation et les demandes affluent.
+[1479.34s - 1485.58s] | SPEAKER_02   | Donc cette aide ponctuelle et juridique, oui, mais une action qui les rendrait visibles dans l'espace public, non.
+[1486.28s - 1491.76s] | SPEAKER_15   | Malgré tout, des comités existent au niveau local, mais avec une liberté de parole plus que limitée.
+[1492.98s - 1498.58s] | SPEAKER_02   | Les femmes, les mères et les proches de manière générale de soldats ne se regroupent pas en organisation.
+[1498.58s - 1528.34s] | SPEAKER_02   | Ce n'est pas envisageable dans la société russe actuelle. Elles agissent par petits groupes, petits groupes dans leur ville d'origine, petits groupes où on se regroupe quand on sait que nos proches sont envoyés dans les mêmes unités militaires, mais ces groupes sont de taille extrêmement restreinte et ça passe essentiellement par un enregistrement de vidéos qui vont être mises sur les réseaux sociaux, vous voyez, où un groupe de 5 à 10 femmes vont prendre la parole et ça ne va pas au-delà.
+[1528.58s - 1533.52s] | SPEAKER_02   | ces mères-là ne prennent pas la parole pour critiquer la décision de l'envoi en guerre.
+[1533.88s - 1535.34s] | SPEAKER_02   | Ce ne sont pas des discours pacifistes.
+[1535.86s - 1540.14s] | SPEAKER_02   | Aujourd'hui, les proches démobilisées, les femmes proches démobilisées,
+[1540.64s - 1544.36s] | SPEAKER_02   | savent que si elles expriment une opposition à la guerre
+[1544.36s - 1549.36s] | SPEAKER_02   | et un mécontentement en raison de la mobilisation,
+[1549.82s - 1551.24s] | SPEAKER_02   | elles se mettent en danger directement.
+[1551.40s - 1553.70s] | SPEAKER_02   | Et le danger, ne l'oublions pas, est pénal.
+[1554.56s - 1562.06s] | SPEAKER_02   | Toute déclaration critique sur ce que la Russie fait sur le front ukrainien est aujourd'hui pénalement punie.
+[1562.06s - 1564.92s] | SPEAKER_02   | Mais elle met aussi en danger celui qu'elle pense protéger.
+[1565.46s - 1571.26s] | SPEAKER_02   | Le soldat en question risque de payer le prix fort pour cette déclaration.
+[1572.02s - 1574.40s] | SPEAKER_15   | Un dossier à retrouver sur le site de Terrienne.
+[1574.54s - 1577.56s] | SPEAKER_15   | Et pour d'autres informations, rendez-vous la semaine prochaine.

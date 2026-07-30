@@ -1,0 +1,320 @@
+INTERVALLE           | LOCUTEUR     | TEXTE
+----------------------------------------------------------------------------------------------------
+[000.00s - 001.54s] | SPEAKER_02   | d'avoir choisi TV5MONDE.
+[001.96s - 007.38s] | SPEAKER_02   | La romancière française Brigitte Giraud remporte le prestigieux prix Goncourt pour vivre vite.
+[007.80s - 011.12s] | SPEAKER_02   | Nicolas Georges nous dira pourquoi son livre a séduit le jury.
+[011.76s - 015.78s] | SPEAKER_02   | Cyber-attaques, sabotage, désinformation, le conflit entre la Russie et l'Ukraine
+[015.78s - 017.92s] | SPEAKER_02   | ne se déroule pas seulement sur le champ de bataille.
+[018.34s - 021.26s] | SPEAKER_02   | Grand angle ce soir sur ce qu'on appelle la guerre hybride.
+[021.80s - 024.26s] | SPEAKER_02   | À 17 jours du match d'ouverture Qatar-Équateur,
+[024.38s - 028.90s] | SPEAKER_02   | Patrick Simonin reçoit Vincent Duluc, auteur du dictionnaire amoureux de la Coupe du Monde.
+[029.10s - 030.32s] | SPEAKER_02   | 64 minutes, c'est parti.
+[039.59s - 042.87s] | SPEAKER_02   | À la une de l'actualité, l'ex-premier ministre pakistanais Imran Khan,
+[043.07s - 045.87s] | SPEAKER_02   | blessé par balle à la jambe lors d'un rassemblement politique.
+[046.31s - 048.51s] | SPEAKER_02   | L'homme soupçonné d'avoir tiré a été abattu.
+[048.63s - 050.45s] | SPEAKER_02   | Un autre homme est détenu par la police.
+[051.23s - 053.09s] | SPEAKER_02   | C'est son tout premier déplacement à l'étranger.
+[053.23s - 055.33s] | SPEAKER_02   | Giorgia Meloni est en visite à Bruxelles.
+[055.69s - 059.37s] | SPEAKER_02   | La nouvelle chef du gouvernement italien a été reçue par les dirigeants européens.
+[059.55s - 064.59s] | SPEAKER_02   | Exercice d'équilibriste pour Giorgia Meloni, nous dira Paul Germain en direct de la capitale belge.
+[065.19s - 067.29s] | SPEAKER_02   | Le Liban, plaque tournante du Cap Tagon.
+[067.41s - 073.97s] | SPEAKER_02   | Les forces de sécurité viennent de saisir plus de 5 millions de pilules, une drogue de la famille des amphétamines.
+[076.35s - 081.29s] | SPEAKER_02   | Il avait pris la tête d'une longue marche en direction d'Islamabad pour réclamer des élections anticipées.
+[081.75s - 085.03s] | SPEAKER_02   | Imran Khan a donc été stoppé à 200 kilomètres de la capitale.
+[085.17s - 087.71s] | SPEAKER_02   | L'ancien Premier ministre a été blessé par balle à une jambe.
+[088.11s - 089.39s] | SPEAKER_02   | Le récit de Grégory Fontana.
+[093.41s - 095.89s] | SPEAKER_06   | Un homme vient d'ouvrir le feu à l'arme automatique.
+[096.53s - 097.65s] | SPEAKER_06   | Plusieurs personnes sont blessées.
+[097.65s - 102.07s] | SPEAKER_06   | L'ancien Premier ministre, touché au pied, est évacué en voiture.
+[103.13s - 106.33s] | SPEAKER_06   | Direction l'hôpital où il serait, dans un état stable.
+[107.03s - 108.83s] | SPEAKER_06   | Quant au tireur, il a été abattu par la police.
+[109.49s - 111.11s] | SPEAKER_06   | Un autre homme a été interpellé.
+[111.83s - 114.93s] | SPEAKER_06   | La scène s'est produite à 200 km d'Islamabad,
+[115.35s - 119.59s] | SPEAKER_06   | destination finale d'une longue marche entamée la semaine dernière par Imran Khan
+[119.59s - 123.47s] | SPEAKER_06   | et ses partisans pour réclamer la tenue d'élections anticipées.
+[123.47s - 133.81s] | SPEAKER_10   | Cette révolution s'inscrit dans le cadre de la constitution, de l'état de droit et elle est contrôlée par un parti politique.
+[134.45s - 139.13s] | SPEAKER_10   | Alors qu'est-ce qui a été fait de bien en six mois ? Qu'est-ce qui a été concret ?
+[139.13s - 142.31s] | SPEAKER_10   | Là, le peuple se lève pour dire qu'il n'accepte pas ce gouvernement.
+[144.83s - 149.01s] | SPEAKER_06   | Après trois ans et demi de mandat durant lesquels l'économie pakistanaise s'est effondrée,
+[149.01s - 153.89s] | SPEAKER_06   | l'ancien premier ministre a été renversé en avril dernier par une motion de censure.
+[153.89s - 161.47s] | SPEAKER_06   | Il fait depuis l'objet de nombreuses poursuites judiciaires, pratiques communes au Pakistan quand il s'agit d'écarter un homme politique trop encombrant.
+[162.17s - 174.41s] | SPEAKER_06   | Cette marche était donc sa revanche, sa riposte face à la coalition au pouvoir qui entend bien maintenir la date du scrutin comme prévu en octobre 2023 pour lui laisser le temps, selon elle, de remettre l'économie à flot.
+[176.17s - 181.77s] | SPEAKER_02   | Aux Etats-Unis, à cinq jours des élections de mi-mandat, Joe Biden met en garde contre un risque de chaos dans le pays.
+[181.77s - 186.93s] | SPEAKER_02   | Le chef de la Maison-Blanche dénonce les violences et les intimidations qui émaillent la campagne électorale.
+[187.29s - 188.45s] | SPEAKER_02   | Le récit de Sophie Goldstein.
+[190.14s - 194.46s] | SPEAKER_17   | La mise en garde se veut solennelle à six jours des élections de mi-mandat.
+[196.54s - 201.22s] | SPEAKER_03   | Il y a des candidats qui se présentent à tous les échelons de l'administration américaine
+[201.22s - 204.24s] | SPEAKER_03   | et qui ne s'engagent pas à accepter les résultats.
+[204.24s - 212.42s] | SPEAKER_03   | Cela ouvre la voie au chaos en Amérique. C'est inédit, illégal et anti-américain.
+[213.96s - 219.90s] | SPEAKER_17   | C'est des candidats républicains qu'il parle. Joe Biden les chiffre à environ 350 dans ce cas.
+[220.36s - 227.24s] | SPEAKER_17   | La sauvegarde de la démocratie, un enjeu majeur des élections de mi-mandat, dit-il, quand les républicains l'attaquent sur son bilan économique.
+[227.24s - 233.48s] | SPEAKER_03   | En Amérique, nous ne réglons pas nos différends avec une émeute, une foule,
+[233.48s - 238.06s] | SPEAKER_03   | une balle ou un marteau. Nous les réglons pacifiquement dans les urnes.
+[238.06s - 245.56s] | SPEAKER_17   | Allusion à l'assaut du Capitole par les partisans inconditionnels de Trump le 6 janvier 2021,
+[245.56s - 250.48s] | SPEAKER_17   | mais aussi à l'agression de Paul Pelosi, le mari de la chef des démocrates à la
+[250.48s - 255.10s] | SPEAKER_17   | chambre des représentants. Le climat de violence s'est banalisé de l'avis des observateurs.
+[255.10s - 261.94s] | SPEAKER_11   | Cette idée que la violence est une réponse au sujet avec lesquels on est en désaccord,
+[261.94s - 267.58s] | SPEAKER_11   | c'est relativement nouveau pour les élections je dirais. Je l'ai expérimenté un peu en 2018
+[267.58s - 274.30s] | SPEAKER_11   | et puis en 2020 ça s'est amplifié de façon incroyable. Désinformation, intimidation des
+[274.30s - 279.66s] | SPEAKER_17   | électeurs, conspirationnisme. Dans l'Arizona, ces deux hommes armés filmés par des caméras
+[279.66s - 285.04s] | SPEAKER_17   | de surveillance montaient la garde pour empêcher un supposé bourrage des urnes en amont du vote
+[285.04s - 291.28s] | SPEAKER_17   | Le vote du 8 novembre, alors même qu'il n'y a pas eu de fraude électorale en 2020, explique le shérif du comté local.
+[291.74s - 300.10s] | SPEAKER_17   | L'Arizona, où Trump s'est déplacé plusieurs fois pour soutenir Carrie Lake, elle fait partie de ceux qui considèrent que l'élection de 2020 a été volée.
+[300.76s - 309.06s] | SPEAKER_17   | « Pourquoi on ne devrait pas l'aimer ? Pensez-y. Il y a quelques années seulement, l'inflation était à son plus bas. »
+[309.06s - 314.26s] | SPEAKER_17   | Carrie Lake est persuadée d'être élue. C'est d'ailleurs le seul résultat qu'elle acceptera, dit-elle.
+[315.04s - 320.90s] | SPEAKER_02   | – Benjamin Netanyahou de plus en plus proche d'un retour au pouvoir en Israël.
+[321.06s - 327.34s] | SPEAKER_02   | Le Premier ministre sortant, Yair El-Hapid, vient tout juste de féliciter le chef du Likoud pour sa victoire aux législatives.
+[327.84s - 331.36s] | SPEAKER_02   | Les résultats provisoires donnent Benjamin Netanyahou en tête du scrutin.
+[331.52s - 335.38s] | SPEAKER_02   | On attend toujours les résultats définitifs de ces élections.
+[335.86s - 341.48s] | SPEAKER_02   | Et c'est dans ce contexte électoral que trois Palestiniens ont été tués par l'armée israélienne en Cisjordanie occupée à Jenin,
+[341.48s - 344.06s] | SPEAKER_02   | et dans le village de Beit Doku.
+[344.68s - 350.12s] | SPEAKER_02   | Et puis dans la vieille ville à Jérusalem-Est, un palestinien a blessé au couteau un policier israélien
+[350.12s - 354.14s] | SPEAKER_02   | avant d'être abattu par les forces de l'ordre israélienne.
+[355.37s - 360.41s] | SPEAKER_02   | Nouveau tir de missile de la Corée du Nord au lendemain d'une salve inédite de tir vers la Corée du Sud.
+[360.57s - 364.29s] | SPEAKER_02   | Cette fois, Pyongyang a lancé trois projectiles en direction de la mer du Japon,
+[364.55s - 367.75s] | SPEAKER_02   | ce qui a d'ailleurs provoqué une fausse alerte sur le territoire japonais.
+[368.23s - 370.49s] | SPEAKER_02   | Écoutez le Premier ministre Fushio Kishida.
+[370.49s - 390.59s] | SPEAKER_13   | « Je pense que c'est un outrage. Cela ne peut être toléré. J'ai déjà ordonné au gouvernement de voir si des dommages ont été causés, d'informer le public de manière appropriée et d'analyser les informations. »
+[390.59s - 396.83s] | SPEAKER_02   | C'est ce qu'on appelle sans doute la réale politique. Giorgia Meloni à Bruxelles pour son tout premier déplacement à l'étranger.
+[397.27s - 402.45s] | SPEAKER_02   | La nouvelle chef du gouvernement italien a rencontré Roberta Mezzola, la présidente du Parlement européen,
+[402.51s - 405.09s] | SPEAKER_02   | mais aussi la numéro 1 de la commission Ursula von der Leyen.
+[405.19s - 407.91s] | SPEAKER_02   | Paul Germain, notre correspondant Europe, est en direct de Bruxelles.
+[407.99s - 413.13s] | SPEAKER_02   | Paul, il y a quelque chose de curieux dans cette visite, c'est qu'il n'y aura pas de conférence de presse,
+[413.19s - 416.37s] | SPEAKER_02   | comme le veut la traduction, et ce à la demande de Giorgia Meloni elle-même.
+[419.30s - 424.20s] | SPEAKER_16   | Effectivement, Mohamed, vous savez, une souverainiste qui vient à Bruxelles, la capitale de l'Europe,
+[424.20s - 426.98s] | SPEAKER_16   | c'est déjà une épreuve, c'est déjà une concession.
+[426.98s - 430.28s] | SPEAKER_16   | Alors Mélanie a dû se dire qu'elle n'allait pas en faire trop.
+[430.42s - 437.50s] | SPEAKER_16   | En tout cas, elle a rangé au placard toutes les déclarations les plus fracassantes qu'elle a pu formuler à l'encontre de l'Union européenne.
+[437.76s - 443.80s] | SPEAKER_16   | Aujourd'hui, elle sait qu'elle a besoin de l'Europe et surtout des 200 milliards du plan de relance européen,
+[443.94s - 446.94s] | SPEAKER_16   | un plan dont l'Italie est la première bénéficiaire.
+[447.02s - 453.70s] | SPEAKER_16   | Et Mélanie en a d'autant plus besoin que son programme électoral, son programme de gouvernement coûte cher, coûte très cher.
+[453.70s - 458.40s] | SPEAKER_16   | Et d'ailleurs, si elle vient à Bruxelles, c'est pour en demander davantage encore.
+[458.70s - 462.98s] | SPEAKER_16   | Elle va demander qu'on aille un petit peu plus vite dans le blocage des prix de l'énergie.
+[463.18s - 470.92s] | SPEAKER_16   | Et puis surtout, elle voudrait obtenir de l'Union européenne qu'elle adopte un nouvel emprunt commun
+[470.92s - 474.70s] | SPEAKER_16   | et un nouveau plan de relance dont l'Italie pourrait profiter.
+[475.40s - 477.90s] | SPEAKER_16   | Bien sûr, elle a des arguments à avancer.
+[477.90s - 483.42s] | SPEAKER_16   | Elle va expliquer que l'Italie soutient très fortement l'Ukraine, que ça coûte cher.
+[483.70s - 489.80s] | SPEAKER_16   | à la fois aux citoyens et aux entreprises, et que donc l'Union européenne pourrait faire un petit geste.
+[489.94s - 496.12s] | SPEAKER_16   | Alors, vous allez me dire, et les sujets qui fâchent, comme le droit à l'avortement ou la question migratoire,
+[496.22s - 500.42s] | SPEAKER_16   | eh bien, aujourd'hui, Rome et Bruxelles devraient faire semblant de rien.
+[500.88s - 503.76s] | SPEAKER_02   | Paul Germain, Bruxelles. Merci, Paul, pour ces précisions.
+[504.00s - 507.32s] | SPEAKER_02   | La guerre en Ukraine, à présent, et ce nouvel échange de prisonniers,
+[507.42s - 512.78s] | SPEAKER_02   | les autorités séparatistes pro-russes du Donbass annoncent la libération de 107 soldats ukrainiens
+[512.78s - 514.02s] | SPEAKER_02   | dans un échange avec Kiev.
+[514.48s - 517.30s] | SPEAKER_02   | Sur le front militaire, la situation est de plus en plus compliquée
+[517.30s - 518.70s] | SPEAKER_02   | pour l'armée ukrainienne à Bakhmout.
+[519.14s - 522.34s] | SPEAKER_02   | L'armée russe lui inflige des pertes quotidiennes avec son artillerie,
+[522.44s - 524.88s] | SPEAKER_02   | comme nous le montrent ces images commentées par Mathieu Sarfati.
+[530.19s - 531.43s] | SPEAKER_01   | C'est quoi ce bruit ?
+[533.15s - 534.55s] | SPEAKER_01   | Des drones kamikazes.
+[535.75s - 538.39s] | SPEAKER_15   | Dans les faubourgs de Bakhmout, les combats sont intenses.
+[539.07s - 542.33s] | SPEAKER_15   | Dmitro est chargé de pilonner les positions russes avec ses obus de mortier,
+[542.79s - 544.47s] | SPEAKER_15   | mais la tâche n'est pas toujours évidente.
+[544.47s - 550.38s] | SPEAKER_07   | Cette zone est pleine de russes et ils se déplacent constamment.
+[553.64s - 556.90s] | SPEAKER_07   | Leur objectif principal, c'est de prendre le contrôle de la région de Donetsk
+[556.90s - 560.36s] | SPEAKER_07   | pour avoir au moins une grosse victoire et montrer qu'ils peuvent au moins faire quelque chose.
+[566.17s - 567.61s] | SPEAKER_15   | Mais ils n'ont pas encore réussi.
+[568.56s - 572.60s] | SPEAKER_15   | Dans cette zone près de Donetsk, les troupes russes sont présentes depuis le début de la guerre
+[572.60s - 575.36s] | SPEAKER_15   | et n'ont que très peu reculé, contrairement à d'autres régions.
+[575.36s - 582.08s] | SPEAKER_15   | L'armée de Vladimir Poutine est à 15 kilomètres d'ici et pour Alexandre, un autre artilleur, le danger est permanent.
+[583.75s - 586.05s] | SPEAKER_11   | Nous sommes confrontés à différentes situations.
+[588.03s - 593.11s] | SPEAKER_11   | Parfois les Russes sont sur le point de franchir nos lignes, mais parfois nous combattons pour anticiper leur mouvement,
+[593.57s - 596.01s] | SPEAKER_11   | quand on pense qu'ils sont en train de préparer quelque chose.
+[597.63s - 599.93s] | SPEAKER_11   | Mais c'est très difficile de prévoir quoi que ce soit ici.
+[600.57s - 601.69s] | SPEAKER_11   | Ça dépend des circonstances.
+[601.69s - 607.37s] | SPEAKER_11   | Dmitro et son unité combattent ici depuis plusieurs mois.
+[607.95s - 612.05s] | SPEAKER_15   | La guerre s'éternise et les soldats ne savent pas quand ils vont pouvoir retrouver leurs proches.
+[614.43s - 616.77s] | SPEAKER_13   | Je veux rentrer à la maison et voir mes proches.
+[620.78s - 621.96s] | SPEAKER_07   | La maison me manque tellement.
+[625.28s - 626.78s] | SPEAKER_07   | La communication me manque tellement.
+[626.98s - 628.22s] | SPEAKER_07   | J'ai presque oublié leur visage.
+[629.74s - 633.38s] | SPEAKER_15   | Combien de temps Dmitro et ses collègues vont-ils pouvoir tenir leur position ?
+[633.38s - 634.32s] | SPEAKER_15   | Impossible à prédire.
+[634.32s - 639.22s] | SPEAKER_15   | Mais sur ces obus pris aux Russes dans d'autres batailles, ils ont pris soin d'écrire un message.
+[639.94s - 642.32s] | SPEAKER_15   | Celui-ci est pour vous, vous n'aurez pas l'Ukraine.
+[644.14s - 648.10s] | SPEAKER_02   | Et on reviendra dans le grand angle tout à l'heure sur ce qu'on appelle la guerre hybride
+[648.10s - 652.12s] | SPEAKER_02   | que l'on découvre au grand jour avec cette guerre russo-ukrainienne.
+[652.60s - 658.44s] | SPEAKER_02   | Le Liban, plaque tournante du Cap Tagon, les forces de sécurité libanaises ont saisi plus de 5 millions de pilules,
+[658.56s - 662.04s] | SPEAKER_02   | une drogue de la famille des amphétamines destinée à l'exportation,
+[662.46s - 666.04s] | SPEAKER_02   | notamment vers le Soudan via la Côte d'Ivoire, les précisions de Grégory Fontana.
+[666.98s - 671.42s] | SPEAKER_06   | Le Captagon, surnommé la drogue des djihadistes, la potion magique de l'État islamique.
+[672.12s - 678.00s] | SPEAKER_06   | Ce puissant stimulant a été créé dans les années 60 pour soigner les troubles de l'attention avant qu'il ne soit interdit.
+[678.12s - 686.36s] | SPEAKER_06   | Aujourd'hui, cette drogue fait des ravages au Moyen-Orient et la Syrie en est le premier producteur où l'État serait au cœur de ce trafic.
+[686.90s - 691.64s] | SPEAKER_06   | Cette voiture en provenance d'Alep vient d'être interceptée par des rebelles qui contrôlent le nord du pays.
+[692.32s - 696.94s] | SPEAKER_06   | De l'autre côté de ce point de contrôle, les trafiquants agissent en toute impunité.
+[698.66s - 703.90s] | SPEAKER_05   | Lorsque nous transportons nos produits à cause des informateurs, nous les déplaçons de camion en camion, juste pour être sûr.
+[704.46s - 707.32s] | SPEAKER_05   | Même si nous sommes protégés, on ne sait jamais ce qui peut arriver.
+[707.94s - 710.34s] | SPEAKER_05   | La région grouille de groupes rebelles. C'est la jungle là-bas.
+[710.86s - 712.72s] | SPEAKER_05   | Tout le monde a faim et tout le monde veut manger.
+[713.50s - 719.52s] | SPEAKER_06   | La Syrie alimente à elle seule 80% d'un marché mondial de 10 milliards de dollars par an.
+[720.08s - 723.04s] | SPEAKER_06   | Véritable manne financière pour le régime isolé de Bachar al-Assad.
+[723.58s - 727.46s] | SPEAKER_06   | Et c'est d'ailleurs son frère, Maher, qui en serait l'un des principaux protagonistes.
+[727.62s - 732.82s] | SPEAKER_06   | Le temps redouté, chef de la 4e division, l'unité d'élite de l'armée syrienne.
+[733.00s - 734.48s] | SPEAKER_05   | Nous ne cachons pas le Cap Tagon.
+[735.14s - 737.16s] | SPEAKER_05   | Quand nous le recevons du régime syrien, il est emballé.
+[737.66s - 741.12s] | SPEAKER_05   | La 4e division l'emballe dans des boîtes et nous le prenons et le distribuons.
+[741.52s - 742.30s] | SPEAKER_05   | Nous ne changeons rien.
+[743.30s - 745.90s] | SPEAKER_06   | Si le Liban voisin est l'autre producteur de la région,
+[745.90s - 749.44s] | SPEAKER_06   | le pays est surtout devenu la plaque tournante de ce trafic
+[749.44s - 753.24s] | SPEAKER_06   | où les gros bonnets de la drogue dissimulent bien souvent le captagon
+[753.24s - 755.44s] | SPEAKER_06   | dans les fruits et légumes exportés.
+[756.00s - 759.96s] | SPEAKER_06   | Dans un pays plongé dans une crise sans précédent, chacun y prend sa part.
+[760.10s - 763.34s] | SPEAKER_09   | Les pilules sont expédiées en quantité, 100 boîtes par exemple.
+[763.56s - 766.26s] | SPEAKER_09   | 100 boîtes vont rapporter 180 millions de dollars.
+[766.56s - 770.04s] | SPEAKER_09   | Mais personne ne se lance seul, même pas les grands noms dont vous entendez parler.
+[770.36s - 773.92s] | SPEAKER_09   | 4 ou 5 autres personnes investissent avec eux dans une expédition.
+[774.91s - 778.49s] | SPEAKER_06   | Les premiers clients sont en Arabie Saoudite où dans ce pays conservateur,
+[778.61s - 782.35s] | SPEAKER_06   | le Cap Tagon n'a pas la mauvaise image de l'alcool ou bien de la cocaïne.
+[782.99s - 786.39s] | SPEAKER_06   | Les autorités se livrent à une véritable guerre contre les trafiquants,
+[786.95s - 789.25s] | SPEAKER_06   | multipliant les saisies et les arrestations.
+[790.51s - 794.21s] | SPEAKER_02   | Le pape François est à Bahreïn, premier chef de l'église catholique,
+[794.25s - 796.21s] | SPEAKER_02   | à se rendre dans ce royaume du Golfe.
+[796.69s - 800.25s] | SPEAKER_02   | Une visite de quatre jours à l'invitation du roi Hamad ben Issa el Khalifa.
+[800.67s - 803.01s] | SPEAKER_02   | Le pape s'est aussitôt exprimé à son arrivée.
+[803.01s - 809.03s] | SPEAKER_02   | Il appelle à ne pas violer les droits humains et à garantir des conditions de travail dignes de l'homme.
+[810.24s - 813.36s] | SPEAKER_02   | Ce verdict pour l'histoire à présent concernant le Liberia.
+[813.52s - 818.26s] | SPEAKER_02   | L'ex-chef rebelle Kuntil Kamara a été condamné à la prison à vie par la cour d'assises de Paris.
+[818.78s - 822.58s] | SPEAKER_02   | Il est reconnu coupable d'actes de barbarie et de complicité de crime contre l'humanité.
+[823.08s - 824.20s] | SPEAKER_02   | Les précisions d'Antoine Delpierre.
+[825.26s - 828.48s] | SPEAKER_04   | Jusqu'au bout, il aura contesté les faits reprochés.
+[828.48s - 836.60s] | SPEAKER_04   | « Je suis innocent, j'étais un simple soldat », disait encore Kunti Kamara pour ses derniers mots à la cour quelques heures avant le verdict.
+[837.86s - 846.76s] | SPEAKER_04   | Le commandant de la milice rebelle Oulimo, autrement connu comme le Mouvement uni de libération pour la démocratie, était sous le coup de deux accusations majeures.
+[847.10s - 853.50s] | SPEAKER_04   | Une complicité de crime contre l'humanité pour avoir facilité les viols répétés de deux adolescentes par ses troupes,
+[853.50s - 860.92s] | SPEAKER_04   | Mais aussi des actes de torture et de barbarie, notamment sa participation à la mise à mort d'un civil en 1993.
+[861.82s - 864.04s] | SPEAKER_17   | En 1993, tu étais à Foya ?
+[864.04s - 866.72s] | SPEAKER_04   | Oui, la région de Foya, là.
+[867.80s - 870.84s] | SPEAKER_04   | Foya, dans le comté de Lofa, dans le nord du Libéria.
+[871.34s - 875.48s] | SPEAKER_04   | Une ville qui fut le théâtre de nombreuses atrocités pendant la première guerre civile.
+[876.22s - 879.10s] | SPEAKER_04   | Jasper y était à l'époque, alors âgé d'une vingtaine d'années.
+[879.68s - 883.74s] | SPEAKER_04   | Venu spécialement à Paris pour témoigner, nous l'avions rencontré à la mi-octobre.
+[884.64s - 890.24s] | SPEAKER_13   | Il y a eu des actes de cannibalisme, des désacralisations d'humains,
+[890.42s - 894.34s] | SPEAKER_13   | des extractions de parties de corps humains pour les consommer, des tortures.
+[894.70s - 896.92s] | SPEAKER_13   | Des crimes odieux ont été perpétrés par l'Ulimo.
+[898.34s - 902.00s] | SPEAKER_13   | Un homme cruel de cette nature ne dira pas exactement ce qu'il a fait.
+[902.90s - 905.30s] | SPEAKER_13   | Mais Kunti Kamara sait ce qu'il a fait.
+[905.30s - 911.82s] | SPEAKER_04   | En ce début des années 90, le Libéria est plongé dans le chaos provoqué par les groupes armés.
+[912.46s - 916.82s] | SPEAKER_04   | Exécution, torture, travail forcé et violences sexuelles sont monnaies courantes.
+[917.40s - 921.48s] | SPEAKER_04   | Plus de 30 années ont passé, mais jamais le Libéria n'a jugé les crimes de cette époque.
+[921.96s - 925.98s] | SPEAKER_04   | Ce procès en France était donc capital pour les victimes et leurs témoignages.
+[925.98s - 929.92s] | SPEAKER_04   | Seule preuve réelle, faute de relevé ADN ou d'excavation des corps.
+[930.60s - 932.98s] | SPEAKER_18   | C'est un test pour la justice au Libéria.
+[932.98s - 941.34s] | SPEAKER_18   | Il y a beaucoup de gens qui vous raconteraient leurs histoires, beaucoup de gens qui vous raconteraient leurs expériences de la guerre, des histoires très douloureuses.
+[942.62s - 947.98s] | SPEAKER_18   | Probablement que certaines de ces histoires sont plus douloureuses que ce que nous avons entendu dans ce procès.
+[949.44s - 959.18s] | SPEAKER_04   | La tenue de ce procès et ce verdict sont aussi une victoire pour l'ONG suisse à l'origine de la plainte, Civitas Maxima, qui lutte contre l'impunité des auteurs de crimes internationaux.
+[959.18s - 963.94s] | SPEAKER_02   | À vrai dire, à présent, comme chaque jeudi, Patrice Férus nous a rejoint.
+[964.04s - 964.86s] | SPEAKER_02   | Bonsoir Patrice.
+[964.96s - 965.38s] | SPEAKER_02   | Bonsoir moi-même.
+[965.42s - 968.78s] | SPEAKER_02   | Sujet éminemment sensible aujourd'hui, l'euthanasie et les questions du Canada.
+[969.06s - 972.02s] | SPEAKER_10   | Oui, et c'est en réalité Tucker Carlson qui en parle.
+[972.22s - 974.56s] | SPEAKER_10   | Vous connaissez peut-être ce journaliste de Fox News.
+[974.68s - 978.30s] | SPEAKER_10   | Écoutez ce qu'il disait il y a quelques jours à propos justement de l'euthanasie.
+[978.30s - 978.54s] | SPEAKER_00   | Écoutez.
+[989.34s - 998.58s] | SPEAKER_00   | Donc, s'ils diraient Patrice, non seulement des mineurs
+[998.58s - 1000.50s] | SPEAKER_02   | pourraient être euthanasiés au Canada, mais en plus,
+[1000.60s - 1002.28s] | SPEAKER_02   | cela se ferait dans le dos de leur famille.
+[1002.54s - 1004.74s] | SPEAKER_02   | Et aussi absurde que cela puisse paraître,
+[1004.90s - 1007.66s] | SPEAKER_10   | cette accusation a été largement relayée sur les réseaux sociaux.
+[1007.86s - 1011.46s] | SPEAKER_10   | Un exemple, regardez, c'est un compte certifié sur Twitter
+[1011.46s - 1013.80s] | SPEAKER_10   | qui reprend les propos de Tucker Carlson.
+[1014.32s - 1017.56s] | SPEAKER_10   | Tout cumulé, c'est plus de 3500 partages pour ce seul tweet.
+[1017.56s - 1023.74s] | SPEAKER_02   | Mais comment en arrive-t-on là, Patrice, à une telle conclusion? C'est quand même hallucinant de penser qu'un État fédéral organise l'euthanasie d'enfants.
+[1023.96s - 1030.32s] | SPEAKER_10   | Alors, pour le comprendre, il faut savoir qu'il y a plusieurs points à clarifier que l'on développera dans ce numéro d'Avraît-dire,
+[1030.74s - 1035.56s] | SPEAKER_10   | notamment sur la complexité de la loi, sur des questions de liberté fondamentale.
+[1035.64s - 1044.52s] | SPEAKER_10   | Mais levons toute ambiguïté, l'euthanasie, le protocole AMM, l'aide médicale à mourir, ne concerne jamais les mineurs, quel que soit leur état mental. Écoutez.
+[1044.52s - 1050.94s] | SPEAKER_14   | Il faut savoir qu'actuellement, une personne qui a moins de 18 ans n'a pas droit à l'aide médicale à mourir, ni au Québec, ni au Canada.
+[1051.34s - 1055.02s] | SPEAKER_19   | Tous les patients avec une déficience intellectuelle sont automatiquement exclus.
+[1055.22s - 1059.62s] | SPEAKER_19   | Il n'a jamais été question de rentrer dans ça, parce que là, on tombe dans l'eugénisme.
+[1060.32s - 1062.72s] | SPEAKER_19   | Donc, ce n'est pas le meilleur des mondes.
+[1062.94s - 1064.94s] | SPEAKER_10   | Une nouvelle loi est en préparation sur le sujet.
+[1065.08s - 1067.84s] | SPEAKER_10   | Elle devrait être enterrée en mars 2023.
+[1068.32s - 1070.34s] | SPEAKER_10   | Et la tendance n'est donc pas à l'eugénisme.
+[1070.34s - 1075.08s] | SPEAKER_10   | mais elle est plutôt un encadrement renforcé de l'AMM pour ces patients-là.
+[1075.30s - 1076.90s] | SPEAKER_02   | – À vrai dire, merci Patrice.
+[1077.12s - 1080.52s] | SPEAKER_02   | La séquence intégrale tout à l'heure sur les réseaux sociaux de TV5MONDE.
+[1080.58s - 1081.08s] | SPEAKER_02   | Merci Patrice.
+[1081.12s - 1081.94s] | SPEAKER_02   | À la semaine prochaine.
+[1082.76s - 1086.82s] | SPEAKER_02   | C'est le plus prestigieux des prix littéraires français et francophones.
+[1086.90s - 1091.32s] | SPEAKER_02   | L'écrivaine française Brigitte Giraud remporte le prix Goncourt pour son livre
+[1091.32s - 1093.62s] | SPEAKER_02   | intitulé « Vivre vite » publié aux éditions Flammarion.
+[1094.16s - 1098.66s] | SPEAKER_02   | Récompense remise comme chaque année au célèbre restaurant Drouan à Paris.
+[1098.66s - 1101.50s] | SPEAKER_02   | Nicolas Georges y était. Bonsoir Nicolas.
+[1101.82s - 1102.46s] | SPEAKER_02   | Bonsoir Mohamed.
+[1102.48s - 1104.72s] | SPEAKER_02   | Vous avez donc assisté à cette cérémonie pour TV5MONDE.
+[1105.10s - 1106.56s] | SPEAKER_02   | Disons-le, c'est une victoire surprise.
+[1107.02s - 1112.12s] | SPEAKER_08   | Oui, car Brigitte Giroud n'était absolument pas favorite pour cette édition 2022, Mohamed.
+[1112.58s - 1116.62s] | SPEAKER_08   | Et imaginez-le, il a fallu 14 tours, 14 tours de vote pour désigner la lauréate.
+[1116.76s - 1119.28s] | SPEAKER_08   | Fait tout simplement rarissime dans l'histoire du Goncourt.
+[1119.36s - 1124.08s] | SPEAKER_08   | Le jury n'arrivait pas à la départager avec l'écrivain italo-suisse Giuliano D'Ampoli.
+[1124.08s - 1131.20s] | SPEAKER_08   | 6 voix chacun durant 13 tours. Et au 14e tour, comme le veut le règlement, la voix du président a compté double.
+[1131.48s - 1136.08s] | SPEAKER_08   | Et c'est elle qui a donc été désignée vainqueur, Brigitte Giraud. Heureuse, bien entendu. Écoutez.
+[1137.20s - 1147.58s] | SPEAKER_12   | C'est magnifique. C'est inattendu. C'est émouvant. Je pense à mes éditeurs, à mes éditrices. Je pense à mon fils.
+[1147.58s - 1155.71s] | SPEAKER_12   | Je pense à Claude, bien sûr, mais je pense à la littérature et à ce que les mots permettent de...
+[1156.51s - 1158.93s] | SPEAKER_12   | Peut-être que les mots aident à conjurer le sort, je ne sais pas.
+[1159.55s - 1165.99s] | SPEAKER_02   | Des mots qui peut-être aident à conjurer le sort, Nicolas, et pour cause, Vivre vite, c'est un livre intime.
+[1166.41s - 1169.77s] | SPEAKER_08   | Un livre intime, effectivement. Alors, pas très, très joyeux, il faut quand même le dire,
+[1169.85s - 1175.39s] | SPEAKER_08   | puisque c'est un roman dans lequel elle revient sur l'enchaînement d'événements improbables
+[1175.39s - 1180.51s] | SPEAKER_08   | ayant mené à la mort de son mari dans un accident de moto, c'était en 1999, Vivre vite.
+[1181.07s - 1186.81s] | SPEAKER_08   | C'est son 14e roman à Brigitte Giraud, qui a 62 ans, qui est née en Algérie
+[1186.81s - 1190.61s] | SPEAKER_08   | et qui avait reçu le prix Goncourt de la Nouvelle en 2007.
+[1190.77s - 1193.79s] | SPEAKER_08   | Alors, ce qui est sûr, Mohamed, c'est qu'avec ce prix Goncourt du roman,
+[1194.31s - 1198.87s] | SPEAKER_08   | Brigitte Giraud s'assure un superbe succès à venir en librairie.
+[1199.25s - 1203.59s] | SPEAKER_08   | Chaque année, il faut savoir que le roman vainqueur se vend à des centaines de milliers d'exemplaires.
+[1203.59s - 1207.09s] | SPEAKER_08   | Et puis, tradition oblige, est-ce que vous savez ce que reçoit le gagnant chaque année ?
+[1207.09s - 1207.37s] | SPEAKER_08   | Eh non.
+[1207.71s - 1209.57s] | SPEAKER_08   | Eh bien un chèque de 10 euros.
+[1210.01s - 1211.09s] | SPEAKER_08   | C'est plus symbolique qu'autre chose.
+[1211.19s - 1215.47s] | SPEAKER_08   | Généralement, les gagnants préfèrent l'encadrer à la maison plutôt que le déposer à la banque.
+[1215.53s - 1216.51s] | SPEAKER_08   | Et on comprend pourquoi.
+[1216.71s - 1217.71s] | SPEAKER_02   | En effet, Nicolas.
+[1217.91s - 1222.91s] | SPEAKER_02   | Je ne sais pas si elle est superstitieuse, Brigitte Giraud, mais 14e tour, 14e ouvrage, vous avez dit, Nicolas.
+[1223.05s - 1223.55s] | SPEAKER_02   | Remarquons-le.
+[1223.63s - 1225.63s] | SPEAKER_02   | Et elle est née à Sidi Belabès, en Algérie, vous l'avez dit.
+[1226.03s - 1230.03s] | SPEAKER_02   | Et ce jeudi, c'est aussi le prix Renaudot qui a été remis tout aussi prestigieux.
+[1230.03s - 1237.75s] | SPEAKER_08   | Et tout aussi prestigieux, il a été attribué au journaliste français Simon Liberati pour son livre Performance qui est sorti aux éditions Grasset.
+[1237.83s - 1243.49s] | SPEAKER_08   | Puis sachez que le prix Renaudot de l'essai cette fois, quant à lui, a été remis à quelqu'un qu'on connaît bien sur TV5Monde, à Guillaume Durand.
+[1243.93s - 1248.29s] | SPEAKER_02   | Merci Nicolas, une fois n'est pas coutume. Vous avez peut-être un peu teasé, comme on dit, pour la chronique culture.
+[1248.43s - 1251.07s] | SPEAKER_02   | Donc on va revenir un petit peu, bien sûr, sur ces prix. Et puis, tout à l'heure...
+[1251.07s - 1254.79s] | SPEAKER_08   | On aura également une expo à Deauville avec un invité de marque.
+[1254.79s - 1260.09s] | SPEAKER_08   | Et puis, il faudra être là pour un morceau dédié à l'Iran, tout simplement, touchant, vous le verrez.
+[1260.27s - 1261.15s] | SPEAKER_02   | Francophone, j'imagine.
+[1261.23s - 1261.85s] | SPEAKER_02   | Francophone, absolument.
+[1262.03s - 1262.69s] | SPEAKER_02   | Merci Nicolas.
+[1263.23s - 1268.11s] | SPEAKER_02   | Et à tout à l'heure, donc, avant de passer à l'actualité économique, l'information vient de nous parvenir.
+[1268.23s - 1271.71s] | SPEAKER_02   | C'est officiel en Israël, il va bel et bien revenir au pouvoir.
+[1272.01s - 1277.49s] | SPEAKER_02   | Benyamin Netanyahou a remporté les législatives et il est en mesure de former une coalition.
+[1278.05s - 1280.65s] | SPEAKER_02   | La Knesset, le Parlement israélien, compte 120 sièges.
+[1280.65s - 1289.65s] | SPEAKER_02   | Benjamin Netanyahou en a donc plus de 60 et il va s'allier, semble-t-il, avec le sulfureux député d'extrême droite, Itamar Benkvirs,
+[1289.73s - 1296.73s] | SPEAKER_02   | qui fait beaucoup réagir. Londres appelle d'ailleurs ce soir au respect des minorités en Israël. Voilà pour le Proche-Orient.
+[1297.31s - 1299.73s] | SPEAKER_02   | Et tout de suite, Vicky Bogart pour le journal de l'économie.
+[1300.17s - 1319.72s] | SPEAKER_01   | Le journal de l'économie sur TV5 Monde. Bonjour à tous et merci d'être avec nous.
+[1319.72s - 1330.04s] | SPEAKER_01   | La plus grande usine d'iPhone au ralenti en Chine, après plusieurs cas de Covid, les autorités ont confiné une large zone économique autour de l'aéroport de Zhengzhou, dans l'est du pays,
+[1330.04s - 1338.98s] | SPEAKER_01   | où se trouve le site de production de la marque à la pomme. Il peut continuer à fonctionner, mais en boucle fermée, avec des ouvriers vivant sur leur lieu de travail.
+[1339.46s - 1343.90s] | SPEAKER_01   | Des vidéos de salariés cherchant à fuir l'usine ont circulé ces derniers jours sur les réseaux sociaux.
+[1343.90s - 1350.90s] | SPEAKER_01   | Et pour tenter de les motiver à rester, le sous-traitant Foxconn qui gère ce site a annoncé des primes assez conséquentes.
+[1351.86s - 1355.34s] | SPEAKER_01   | Mais cette politique zéro Covid va à terme profiter à l'Inde.
+[1355.44s - 1358.50s] | SPEAKER_01   | A l'heure actuelle, seuls 5% des iPhone 14 y sont produits.
+[1358.94s - 1363.20s] | SPEAKER_01   | Mais Apple envisage de faire monter cette part à 25% d'ici à 2025.
+[1364.14s - 1367.84s] | SPEAKER_01   | Autre marché dont la production est sous tension, celui des consoles de jeux.
+[1368.00s - 1372.46s] | SPEAKER_01   | Après deux éditions annulées à cause de la pandémie, la Paris Game Week a lieu cette semaine.
+[1372.46s - 1380.42s] | SPEAKER_01   | La crise a entraîné une hausse vertigineuse des achats de jeux vidéo en 2020, mais elle a aussi perturbé le travail des studios de développement.
+[1380.92s - 1388.26s] | SPEAKER_01   | De nombreux jeux prévus pour 2022 ont dû être décalés à l'année prochaine et à cela s'ajoutent des pénuries de consoles nouvelle génération.
+[1388.76s - 1390.62s] | SPEAKER_01   | On écoute l'organisateur de l'événement.
+[1391.16s - 1400.58s] | SPEAKER_20   | La crise des composants impacte la fabrication des consoles et aujourd'hui on est dans une attente spectaculaire de la part des joueuses et joueurs qui veulent ces consoles,
+[1400.58s - 1405.40s] | SPEAKER_20   | qui les cherchent. Et à chaque fois qu'il y a du réassort, à chaque fois que c'est possible et qu'on remet des consoles sur le marché,
+[1405.52s - 1407.80s] | SPEAKER_20   | elles trouvent immédiatement preneuses et preneurs.
+[1409.03s - 1412.63s] | SPEAKER_01   | Je ne pense pas qu'il y ait de quoi être fier d'avoir laissé Uber se développer.
+[1412.81s - 1416.87s] | SPEAKER_01   | Ce sont les mots d'un ancien lobbyiste de l'entreprise et désormais lanceur d'alerte.
+[1417.37s - 1422.61s] | SPEAKER_01   | Lors du Web Summit qui se tient en ce moment à Lisbonne, Mark McGahn a réagi au propos d'Emmanuel Macron
+[1422.61s - 1426.43s] | SPEAKER_01   | qui s'était félicité des emplois de chauffeurs ainsi créés en France. Écoutez.
+[1426.43s - 1432.73s] | SPEAKER_13   | « Je pense que si vous regardez les faits sur le terrain à Paris et dans d'autres villes de France aujourd'hui,
+[1432.77s - 1437.63s] | SPEAKER_13   | c'est une sorte de concurrence difficile entre les taxis et d'autres formes de transport comme Uber.
+[1438.65s - 1440.87s] | SPEAKER_13   | Il y a tellement de gens qui gagnent à peine de quoi vivre.
+[1441.41s - 1445.81s] | SPEAKER_13   | Donc je ne pense pas qu'il y ait beaucoup de raisons d'être immensément fiers. »
+[1445.81s - 1451.09s] | SPEAKER_01   | Ce lanceur d'alerte dénonce également les dizaines de millions de dollars dépensés par Uber pour faire du lobbying
+[1451.09s - 1456.65s] | SPEAKER_01   | et affaiblir la directive européenne sur le travail des plateformes actuellement en négociation à Bruxelles.
+[1457.27s - 1463.83s] | SPEAKER_01   | La FED a annoncé mercredi une hausse de ses taux d'intérêt de 75 points de base pour la quatrième fois consécutive.
+[1464.31s - 1468.51s] | SPEAKER_01   | Et le ton combatif de Jerome Powell a ravivé les tensions sur les marchés mondiaux.
+[1468.91s - 1475.27s] | SPEAKER_01   | Le patron de la réserve fédérale américaine a affirmé qu'il restait du chemin à parcourir pour maîtriser durablement l'inflation.
+[1475.71s - 1479.27s] | SPEAKER_01   | Les bourses n'ont pas du tout apprécié et poursuivent à leur baisse ce jeudi.
+[1480.70s - 1481.92s] | SPEAKER_01   | Et c'est la fin de ce journal de l'économie.
+[1482.04s - 1485.12s] | SPEAKER_01   | Merci à vous pour votre fidélité et à demain pour le Focus Entreprises.

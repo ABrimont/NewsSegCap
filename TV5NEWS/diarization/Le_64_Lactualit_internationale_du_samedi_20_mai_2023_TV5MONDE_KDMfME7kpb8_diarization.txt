@@ -1,0 +1,344 @@
+INTERVALLE           | LOCUTEUR     | TEXTE
+----------------------------------------------------------------------------------------------------
+[000.00s - 002.86s] | SPEAKER_09   | Bienvenue sur TV5MONDE, ravie de vous retrouver.
+[003.00s - 004.90s] | SPEAKER_09   | 64 minutes, c'est votre grand journal.
+[005.46s - 007.28s] | SPEAKER_09   | La France-Afrique, vue de l'intérieur.
+[007.44s - 011.08s] | SPEAKER_09   | Richard Volange a passé une vingtaine d'années au service afrique de la DGSE.
+[011.50s - 015.46s] | SPEAKER_09   | Cet ancien espion français revient sur son parcours dans un livre et dans notre grand angle.
+[016.10s - 021.26s] | SPEAKER_09   | Un tapis rouge hollywoodien aujourd'hui à Cannes avec Martin Scorsese, Leonardo DiCaprio et Robert de Niro.
+[021.64s - 024.44s] | SPEAKER_09   | Mais le cinéma français peut compter sur Rima Abdulmalak.
+[024.44s - 032.34s] | SPEAKER_09   | La ministre française de la Culture annonce un fonds de 350 millions d'euros pour relancer la production de films, de jeux vidéo.
+[032.76s - 034.88s] | SPEAKER_09   | Elle est l'invité de TV5Monde.
+[035.40s - 039.74s] | SPEAKER_09   | Les meilleurs slammers du monde sont à Paris. Ils concourent pour décrocher la Coupe du monde de poésie.
+[040.20s - 046.06s] | SPEAKER_09   | Bérenice Raka défend des couleurs de son pays. La Côte d'Ivoire rencontre dans notre page culturelle.
+[047.14s - 061.23s] | SPEAKER_09   | L'offensive diplomatique de Volodymyr Zelensky. Le président ukrainien participe au sommet du G7.
+[061.23s - 067.97s] | SPEAKER_09   | Il a rencontré le premier ministre indien Narendra Modi, l'un d'un pays qui n'a pas encore choisi son camp d'écriptage à suivre.
+[068.85s - 074.99s] | SPEAKER_09   | Riyad Salameh, dans la tourmente, le puissant gouverneur de la Banque centrale libanaise, est sous le coup d'un mandat d'arrêt international.
+[075.49s - 080.93s] | SPEAKER_09   | Il refuse de coopérer à l'enquête et de démissionner de son poste qu'il occupe depuis 1993.
+[082.13s - 086.49s] | SPEAKER_09   | Le Titanic, comme vous ne l'avez jamais vu, une version 3D de ce navire a été dévoilée.
+[086.49s - 089.19s] | SPEAKER_09   | Plus de 700 000 images ont été utilisées.
+[089.57s - 091.39s] | SPEAKER_09   | Une modélisation saisissante.
+[094.50s - 098.00s] | SPEAKER_09   | Des migrants refoulés en pleine mer parmi eux, des femmes et des enfants.
+[098.16s - 099.12s] | SPEAKER_09   | Ça se passe en Grèce.
+[099.54s - 101.00s] | SPEAKER_09   | Les faits remontent au mois d'avril.
+[101.36s - 104.16s] | SPEAKER_09   | Un activiste humanitaire a tourné une vidéo.
+[104.36s - 107.34s] | SPEAKER_09   | Il l'a partagée avec le New York Times qui a mené son enquête.
+[107.66s - 109.90s] | SPEAKER_09   | La suite nous est racontée par Alexandre Malès.
+[111.56s - 115.38s] | SPEAKER_03   | Dans cette camionnette blanche, un groupe d'une dizaine de migrants.
+[116.28s - 120.04s] | SPEAKER_03   | Ils viennent d'être capturés et vont être refoulés par les autorités grecques.
+[121.58s - 124.10s] | SPEAKER_03   | Ces femmes, ces enfants, les voici quelques jours plus tard.
+[124.62s - 129.12s] | SPEAKER_03   | Naïm a 27 ans et Hawel, son bébé de 6 mois, sous les cas et ses 6 enfants.
+[130.00s - 132.74s] | SPEAKER_03   | Ils fuyaient la guerre dans la corne de l'Afrique et au Yémen.
+[133.44s - 136.30s] | SPEAKER_03   | Aujourd'hui, ils sont sains et saufs dans un centre de détention turc.
+[136.68s - 140.84s] | SPEAKER_03   | Mais au large de l'île de Lesbos, ils ont bien cru ne jamais survivre.
+[142.24s - 147.04s] | SPEAKER_03   | Après leur trajet en camionnette, les migrants ont été forcés à grimper dans un bateau des gardes-côtes grecs.
+[147.82s - 151.38s] | SPEAKER_03   | Quelques minutes de navigation, puis ils sont abandonnés dans les eaux turques.
+[152.24s - 160.04s] | SPEAKER_03   | Ici, un simple point noir à l'œil nu, mais en réalité des êtres humains livrés à eux-mêmes en pleine mer, sur un radeau de fortune.
+[161.24s - 165.58s] | SPEAKER_03   | Leur affût est ensuite récupéré par les gardes-côtes turques, qui les ont placés en détention.
+[166.18s - 169.12s] | SPEAKER_03   | Leur histoire, c'est le New York Times qui la retranscrit.
+[169.12s - 176.64s] | SPEAKER_08   | « Nous pensions que notre heure était venue. Quand ils nous ont mis dans le radeau pneumatique, ils l'ont fait sans aucune pitié. »
+[176.64s - 185.86s] | SPEAKER_03   | Souleika Abdoulaï précise les conditions de leur capture. Elle raconte « Des hommes se seraient fait passer pour des membres de Médecins sans frontières pour les piéger. »
+[185.86s - 192.12s] | SPEAKER_11   | « Ils ont pris tout ce que nous avions, notre argent, nos téléphones, tout. Je suis une mère seule, j'élève mes enfants sans leur père qui est décédé.
+[192.72s - 199.30s] | SPEAKER_11   | J'ai des problèmes de cœur et un taux élevé de cholestérol. Je ne peux pas continuer à vivre dans ces conditions. »
+[199.30s - 202.62s] | SPEAKER_03   | Ce n'est pas la première fois que la Grèce est accusée de recourir à de telles pratiques.
+[203.08s - 205.00s] | SPEAKER_03   | Mais le gouvernement a toujours nié.
+[205.62s - 207.90s] | SPEAKER_03   | Des mensonges, selon le militant auteur de la vidéo.
+[208.14s - 212.96s] | SPEAKER_02   | Bien sûr, les criminels nient leurs crimes. C'est normal.
+[212.96s - 218.76s] | SPEAKER_02   | J'ai vu des dizaines de kidnappings et de personnes masquées sur l'île,
+[219.86s - 223.90s] | SPEAKER_13   | qui cherchent des migrants et qui travaillent avec la police et les gardes-côtes.
+[225.60s - 227.58s] | SPEAKER_13   | C'est loin d'être la première fois que cela arrive.
+[227.58s - 230.46s] | SPEAKER_13   | Je l'ai observé de très nombreuses fois
+[230.46s - 234.80s] | SPEAKER_03   | Les autorités grecques n'ont pour l'heure pas souhaité répondre
+[234.80s - 237.84s] | SPEAKER_03   | Ni au New York Times, ni à aucun autre média
+[237.84s - 244.55s] | SPEAKER_09   | C'est l'image du jour, Volodymyr Zelensky, invité de dernière minute du G7
+[244.55s - 247.11s] | SPEAKER_09   | Le président ukrainien est à Hiroshima au Japon
+[247.11s - 251.21s] | SPEAKER_09   | L'occasion de rencontrer et de convaincre ceux qui préfèrent rester neutres
+[251.21s - 254.49s] | SPEAKER_09   | A l'image du Premier ministre indien qui n'est pas membre du G7
+[254.49s - 256.97s] | SPEAKER_09   | Mais qui assure la présidence du G20
+[256.97s - 263.75s] | SPEAKER_09   | C'est sa première rencontre avec Narendra Modi. Ce dernier assure que l'Inde fera ce qu'elle peut pour régler la crise ukrainienne.
+[264.09s - 267.31s] | SPEAKER_09   | Une offensive diplomatique que nous allons décrypter avec Sébastien Boussois.
+[267.77s - 270.47s] | SPEAKER_09   | Bonjour, bonsoir, vous êtes docteur en sciences politiques.
+[270.95s - 276.46s] | SPEAKER_09   | Alors cette rencontre avec Narendra Modi, est-ce qu'elle est importante ? Est-ce qu'elle est décisive ?
+[276.46s - 282.48s] | SPEAKER_02   | Vous l'avez dit, l'Inde fera ce qu'elle peut. Langage évidemment diplomatique, plus d'heures de gazelle.
+[282.48s - 294.54s] | SPEAKER_02   | On comprend bien que la position de Narendra Modi, qui se retrouvera confrontée aux élections dans un an en Inde et d'essayer de jouer peut-être un rôle de médiateur à un moment,
+[294.64s - 302.82s] | SPEAKER_02   | comme la Chine, on l'avait envisagé à un moment. Mais la réalité, c'est qu'il y a d'un côté le G7 qui est acquis à la cause de l'Ukraine et de Volodymyr Zelensky.
+[302.96s - 311.78s] | SPEAKER_02   | Ça s'est acté et c'est clair. Il y a de l'autre côté ce sud global dont on parle de plus en plus et qui est en partie incarné par cette forme de contre-sommet.
+[311.78s - 319.76s] | SPEAKER_02   | Au mois d'avril, il y a eu le sommet des fameux BRICS, Brésil, Russie, Inde, Chine et Afrique du Sud, dont fait partie, je viens de le dire, l'Inde,
+[320.26s - 329.56s] | SPEAKER_02   | et pour lequel on voit qu'il y a une forme de détricotage pour essayer d'affaiblir le front pro-russe de ce côté-là, avec évidemment la Chine en tête de proue.
+[329.62s - 339.22s] | SPEAKER_02   | Je ne suis pas persuadé qu'à l'issue de ce sommet, Modi ait beaucoup changé ses positions, ne serait-ce que parce que, depuis le début de la guerre, il n'applique pas les sanctions contre la Russie.
+[339.22s - 346.62s] | SPEAKER_02   | Il est bien content, comme la Chine d'ailleurs, de pouvoir profiter du gaz russe à prix beaucoup plus intéressant.
+[346.82s - 352.98s] | SPEAKER_02   | Donc on voit pour moi petit à petit aussi une forme quelque part au grand jour d'isolement des pays occidentaux
+[352.98s - 361.28s] | SPEAKER_02   | avec un Zelensky qui du coup est obligé, comme les occidentaux, d'essayer d'attirer de son côté des pays qui n'ont rien à voir avec le G7
+[361.28s - 363.36s] | SPEAKER_02   | et qui représentent de moins en moins de poids.
+[363.76s - 370.90s] | SPEAKER_09   | Effectivement Sébastien, d'ailleurs il va tenter de rencontrer le président brésilien Lula demain matin, qui fait aussi partie du BRICS.
+[371.22s - 376.32s] | SPEAKER_09   | Emmanuel Macron a beaucoup contribué à la présence de Volodymyr Zelensky à ce G7.
+[376.70s - 378.78s] | SPEAKER_09   | Le président français s'est montré volontaire.
+[379.10s - 382.16s] | SPEAKER_09   | Écoutez cet échange avec son homologue ukrainien saisi à la volée.
+[385.07s - 389.81s] | SPEAKER_05   | C'est aussi une occasion unique d'échanger avec beaucoup d'autres pays du Sud.
+[389.81s - 397.33s] | SPEAKER_05   | et d'exprimer votre situation, de transmettre votre message et de partager votre point de vue.
+[400.11s - 403.37s] | SPEAKER_05   | Et nous en discuterons, mais je pense que ça peut changer la donne.
+[405.13s - 409.57s] | SPEAKER_09   | Et voilà, nous sommes avec Sébastien Boussois, donc vous êtes toujours docteur en sciences politiques.
+[409.87s - 413.97s] | SPEAKER_09   | Alors changer la donne, on l'a bien compris, ce n'est pas du tout ce que vous pensez aujourd'hui.
+[414.96s - 417.50s] | SPEAKER_02   | Non, je pense qu'aujourd'hui le G7 est de plus en plus isolé.
+[417.50s - 423.18s] | SPEAKER_02   | Rendez-vous compte qu'il y a, ne serait-ce qu'économiquement, il y a 10-15 ans, il représentait 60% du PIB mondial.
+[423.26s - 425.18s] | SPEAKER_02   | Aujourd'hui, c'est plus que 30%.
+[425.18s - 430.04s] | SPEAKER_02   | Donc il est vrai que dans une guerre comme dans la paix, les intérêts économiques sont fondamentaux.
+[430.14s - 435.34s] | SPEAKER_02   | En tout cas, ce que les pays à l'extérieur qui pourraient peut-être changer la donne, j'y crois assez moyennement,
+[435.44s - 441.38s] | SPEAKER_02   | puisqu'on voit bien que globalement, Lula a rencontré et s'est rapproché de la Chine depuis son retour sur scène.
+[441.84s - 447.32s] | SPEAKER_02   | L'Inde, comme je l'ai dit, est très proche de Moscou, comme l'est la Chine et d'autres pays encore, et pas uniquement l'Iran.
+[447.50s - 454.70s] | SPEAKER_02   | On voit bien qu'à l'intérieur même du G7, il y a cette forme de solidarité, parfois je trouve un peu angélique quelque part.
+[454.84s - 459.92s] | SPEAKER_02   | C'est vraiment le camp du bien que serait le G7 contre le camp du mal que seraient tous les autres pays.
+[460.12s - 462.92s] | SPEAKER_02   | Et à l'intérieur même, on a des tiraillements.
+[463.36s - 465.52s] | SPEAKER_02   | Prenez l'exemple du Japon qui fait cavalier seul.
+[465.62s - 471.30s] | SPEAKER_02   | Globalement, il est là effectivement parce qu'il accueille avec ce grand symbole d'Hiroshima, mais il fait beaucoup cavalier seul.
+[471.76s - 475.24s] | SPEAKER_02   | Il est aujourd'hui dans une montée des tensions avec ses pays et ses voisins.
+[475.24s - 485.42s] | SPEAKER_02   | Donc moi, je veux bien qu'on parle de paix, qu'on parle de désarmement. Mais le Japon se réarme. Le Japon est dans une situation très tendue, notamment avec son principal concurrent dans la région, c'est-à-dire la Chine.
+[485.70s - 491.64s] | SPEAKER_02   | Et il est en très grosse tension parce qu'il est en train de vider ses eaux totalement contaminées de Fukushima dans la mer de Chine.
+[491.76s - 499.36s] | SPEAKER_02   | Donc je crois qu'il y a un tiraillement à l'intérieur même aussi du G7 qu'il faut souligner avec des pays qui ne sont pas non plus des modèles.
+[499.36s - 505.78s] | SPEAKER_02   | Alors le G7 essaie de donner le ton, il faut faire la paix, il faut lutter contre le réchauffement climatique, il faut se désarmer.
+[506.20s - 509.04s] | SPEAKER_02   | Mais à l'intérieur même, vous voyez bien qu'on n'est pas dans des super exemples.
+[509.12s - 513.18s] | SPEAKER_02   | Les Américains nous vendent du gaz duchiste qui est polluant, les Allemands se sont remis au charbon.
+[513.46s - 517.74s] | SPEAKER_02   | C'est vraiment beaucoup plus compliqué que cette simple façade que présente le G7.
+[518.08s - 521.56s] | SPEAKER_09   | Merci Sébastien Boussois, justement vous parliez de réarmement.
+[521.94s - 525.78s] | SPEAKER_09   | Le président américain accepte finalement l'envoi d'avions F-16,
+[525.78s - 529.28s] | SPEAKER_09   | non pas par les Etats-Unis mais par des pays européens comme le Danemark, le Norvège.
+[529.36s - 532.34s] | SPEAKER_09   | La Norvège, qu'est-ce que ça va changer ? Comment ça va se passer ?
+[532.34s - 533.52s] | SPEAKER_09   | Les explications de Lou Biro.
+[534.55s - 538.29s] | SPEAKER_05   | 30 janvier 2023, le président américain est catégorique.
+[538.55s - 542.93s] | SPEAKER_07   | Monsieur le Président, les États-Unis fourniront-ils des avions F-16 à l'Ukraine ?
+[542.93s - 543.11s] | SPEAKER_05   | Non.
+[543.91s - 547.31s] | SPEAKER_05   | Les États-Unis ne livreront pas d'avions F-16 à l'Ukraine.
+[548.70s - 554.24s] | SPEAKER_05   | Trois mois plus tard, à son arrivée au G7 au Japon, Joe Biden donne finalement son feu vert.
+[554.64s - 556.64s] | SPEAKER_05   | Et la Maison-Blanche précise dans un communiqué.
+[556.94s - 559.50s] | SPEAKER_03   | L'entraînement des pilotes se déroulera ces prochains mois.
+[559.84s - 565.74s] | SPEAKER_03   | Notre coalition de pays participant à cet effort décidera quand fournir des avions, combien et qui les fournira.
+[566.38s - 572.10s] | SPEAKER_05   | Un revirement de situation et une décision qualifiée par Volodymyr Zelensky d'historique.
+[572.88s - 577.80s] | SPEAKER_05   | Cela faisait plusieurs mois que le président ukrainien demandait à ses partenaires de lui livrer cet avion de chasse.
+[578.46s - 583.24s] | SPEAKER_05   | Le F-16, de fabrication américaine, est le modèle le plus exporté dans le monde.
+[583.68s - 585.20s] | SPEAKER_05   | 25 pays en possèdent.
+[585.70s - 589.38s] | SPEAKER_05   | Il est réputé pour sa polyvalence et ses très bonnes aptitudes au combat.
+[589.84s - 594.46s] | SPEAKER_05   | D'après le Pentagone, la formation pour les pilotes, qui habituellement durent plusieurs années,
+[594.96s - 596.82s] | SPEAKER_05   | pourrait être considérablement réduite.
+[597.44s - 599.16s] | SPEAKER_00   | Les Américains ont, semble-t-il, fait des tests.
+[599.28s - 603.14s] | SPEAKER_00   | Ils ont estimé qu'un pilote ukrainien avec de l'expérience
+[603.14s - 604.94s] | SPEAKER_00   | mettrait environ 4 mois pour être formé.
+[605.52s - 608.62s] | SPEAKER_00   | Mais ça ne suffit pas. Il faut aussi évidemment former tout l'environnement.
+[608.62s - 611.18s] | SPEAKER_00   | C'est un des mécaniciens. Il va falloir assurer des chaînes logistiques.
+[611.88s - 617.26s] | SPEAKER_05   | L'objectif pour Kiev, c'est d'être en mesure d'utiliser ces F-16 le plus rapidement possible.
+[617.88s - 624.00s] | SPEAKER_05   | Les Pays-Bas, le Danemark, la Norvège ou encore la Pologne se sont déjà proposés pour livrer les premiers modèles.
+[624.62s - 627.66s] | SPEAKER_05   | Mais qu'en est-il de l'impact sur le champ de bataille ?
+[627.66s - 634.89s] | SPEAKER_00   | L'idée pour l'armée de l'air ukrainienne, c'est peut-être justement de commencer à entamer un petit peu tout le dispositif russe.
+[635.47s - 639.69s] | SPEAKER_00   | Alors, il ne faut pas rêver, c'est-à-dire qu'il n'y aura pas un nombre suffisant de F-16 dans un premier temps,
+[639.69s - 643.85s] | SPEAKER_00   | vraiment pour mener une campagne guerrière de ce nom et puis pour vraiment entamer les défenses russes.
+[643.85s - 649.51s] | SPEAKER_00   | Mais néanmoins, c'est pour commencer peut-être par des concentrations de F-16 à certains endroits ou à certains moments,
+[649.65s - 654.73s] | SPEAKER_00   | ou pour reposer les Russes dans certains créneaux, en tout cas leur donner plus de difficultés.
+[655.49s - 659.89s] | SPEAKER_05   | La Russie a réagi par l'intermédiaire de son vice-ministre des Affaires étrangères.
+[660.33s - 665.71s] | SPEAKER_05   | Elle condamne une nouvelle escalade dans le conflit, alimentée une fois de plus par les pays occidentaux.
+[668.08s - 674.50s] | SPEAKER_09   | Et coïncidence ou pas, en plein G7, Evgeny Prigogine annonce la capture complète de Bakhmout par les Russes.
+[674.94s - 680.56s] | SPEAKER_09   | Wagner va même transférer le contrôle de Bakhmout à l'armée russe le 25 mai, si on en croit son patron.
+[680.90s - 685.02s] | SPEAKER_09   | Information démentie par Kiev, qui reconnaît toutefois une situation critique.
+[685.34s - 690.48s] | SPEAKER_09   | Des journalistes étrangers confirment que les Ukrainiens sont encore présents dans certaines rues.
+[691.98s - 697.94s] | SPEAKER_09   | C'est l'un des hommes les plus puissants du Liban, Riyad Salami, le gouverneur de la Banque centrale depuis 1993.
+[698.54s - 700.96s] | SPEAKER_09   | Le voilà sous le coup d'un mandat d'arrêt international.
+[700.96s - 704.38s] | SPEAKER_09   | Il est accusé de corruption et de détournement de fonds.
+[704.40s - 707.44s] | SPEAKER_09   | Mais il refuse de coopérer à l'enquête et de démissionner.
+[707.66s - 709.18s] | SPEAKER_09   | Philippine de Clermont-Tonnerre.
+[709.53s - 711.19s] | SPEAKER_07   | L'étau se resserre.
+[711.73s - 717.73s] | SPEAKER_07   | La justice française vient de délivrer un mandat d'arrêt international à l'encontre de Riyad Salameh,
+[718.07s - 720.59s] | SPEAKER_07   | le gouverneur de la Banque centrale libanaise.
+[721.13s - 727.37s] | SPEAKER_07   | Une décision majeure prise suite à son refus de se présenter mardi au tribunal judiciaire de Paris,
+[727.63s - 728.73s] | SPEAKER_07   | où il était convoqué.
+[728.73s - 735.97s] | SPEAKER_07   | Le responsable de 72 ans est soupçonné d'être constitué un riche patrimoine immobilier et bancaire en Europe
+[735.97s - 741.93s] | SPEAKER_07   | via un montage financier complexe et le détournement de centaines de millions de dollars de la Banque centrale.
+[742.47s - 745.69s] | SPEAKER_07   | Une institution dont il est à la tête depuis 30 ans.
+[746.41s - 752.51s] | SPEAKER_07   | Dans ce même dossier, Riyad Salameh fait également l'objet d'une enquête au Liban ainsi que dans plusieurs autres pays européens.
+[753.09s - 756.61s] | SPEAKER_07   | L'intéressé se défend. Il invoque des erreurs dans la procédure.
+[757.11s - 761.01s] | SPEAKER_07   | Selon son avocat, la convocation ne lui a pas été adressée dans les délais.
+[761.85s - 766.07s] | SPEAKER_13   | Les textes n'ont pas été respectés. La convocation est donc caduque.
+[766.77s - 774.05s] | SPEAKER_07   | La semaine dernière, des policiers libanais se seraient rendus à plusieurs reprises au siège de la Banque du Liban pour y délivrer la convocation.
+[774.57s - 775.27s] | SPEAKER_07   | Sans succès.
+[775.77s - 780.67s] | SPEAKER_07   | Vendredi, Beyrouth a reçu une notice rouge d'Interpol à l'encontre du gouverneur de la Banque centrale.
+[781.19s - 783.61s] | SPEAKER_07   | Dans une interview jeudi, Riyad Salameh a réagi.
+[783.91s - 789.33s] | SPEAKER_07   | Il promet de démissionner en cas de jugement et s'engage à quitter son poste à la fin de son mandat fin juillet.
+[790.83s - 796.45s] | SPEAKER_05   | J'avais déjà annoncé fin 2022 que ce mandat sera le dernier pour moi et que c'est une page que je vais tourner.
+[796.81s - 797.99s] | SPEAKER_05   | Ma décision n'a pas changé.
+[801.81s - 806.93s] | SPEAKER_07   | Riyad Salameh est considéré comme le principal responsable de la débaque financière qui frappe les Libanais.
+[807.49s - 813.93s] | SPEAKER_07   | Il est l'architecte de l'endettement du pays, ayant provoqué dès 2019 une dégringolade sans fin de la livre libanaise.
+[815.19s - 819.33s] | SPEAKER_13   | Les banques ont volé notre argent au grand jour et ont enfin toutes les lois.
+[819.99s - 825.59s] | SPEAKER_13   | Elles doivent nous rendre notre argent, elles doivent nous rendre ce qui nous revient de droit, nos dépôts plus les intérêts.
+[827.24s - 833.26s] | SPEAKER_07   | Depuis trois ans, les banques ont fait main basse sur les économies des épargnants, limitant drastiquement les retraits au guichet.
+[834.46s - 838.94s] | SPEAKER_09   | L'inquiétude persiste en Espagne où un feu de forêt a pris de l'ampleur ces dernières heures.
+[839.06s - 844.52s] | SPEAKER_09   | Près de 700 personnes ont été évacuées dans cette région située à l'ouest, à la frontière avec le Portugal.
+[845.20s - 851.88s] | SPEAKER_09   | Au moins 3000 hectares de terrain ont déjà été ravagés par des flammes jugées hors de contrôle par le gouvernement régional d'Estrémadur.
+[852.76s - 858.64s] | SPEAKER_09   | Et pour préserver une biodiversité de plus en plus menacée, des banques d'un nouveau genre s'implantent.
+[858.64s - 863.68s] | SPEAKER_09   | Après la Norvège, le Royaume-Uni accueille sur son sol des bâtiments où l'on stocke des graines.
+[863.68s - 866.76s] | SPEAKER_09   | Mais attention, pas n'importe lesquelles. Mathieu Sarfati nous y emmène.
+[868.92s - 873.82s] | SPEAKER_10   | La Millennium Seed Bank. Mais ici, il n'y a ni banquier ni argent.
+[875.28s - 881.14s] | SPEAKER_10   | Les bâtiments de la MSB, situés à 70 km au sud de Londres, renferment pourtant des trésors,
+[881.56s - 884.48s] | SPEAKER_10   | conservés précieusement à moins 20 degrés sous terre.
+[886.27s - 890.89s] | SPEAKER_10   | Dans ces immenses serres, près de 2,5 milliards de graines, mais pas n'importe lesquelles,
+[891.51s - 895.05s] | SPEAKER_10   | celles des 40 000 espèces de plantes les plus menacées de la planète.
+[896.81s - 904.61s] | SPEAKER_05   | « On prélève un échantillon dans notre banque de graines, on le multiplie dans une pépinière, puis on peut replanter les graines,
+[905.47s - 910.87s] | SPEAKER_05   | remettre les jeunes plantes dans le sol, dans un habitat qui s'est dégradé et dont les espèces ont disparu.
+[911.73s - 915.51s] | SPEAKER_10   | Mais elles peuvent y survivre à nouveau si on les a aidées. »
+[915.51s - 918.21s] | SPEAKER_10   | Objectif des botanistes à l'origine du projet ?
+[918.21s - 922.77s] | SPEAKER_10   | Stocker des semences rares et les replanter pour préserver la biodiversité mondiale.
+[922.77s - 927.49s] | SPEAKER_10   | Les chercheurs de la Millennium Seed Bank ont sélectionné des graines dans 54 pays.
+[928.11s - 933.33s] | SPEAKER_10   | Ils ont même réussi la prouesse de sauver les semences de 23 espèces aujourd'hui disparues.
+[934.93s - 940.67s] | SPEAKER_00   | On nous appelle parfois la chambre forte de l'apocalypse, mais ce n'est pas vraiment la façon dont nous voyons les choses.
+[941.35s - 948.07s] | SPEAKER_00   | Nous sommes une installation de recherche active et nous sommes donc toujours en train d'étudier la croissance des semences et leurs différentes caractéristiques,
+[948.07s - 950.71s] | SPEAKER_00   | de les envoyer sur la Lune ou dans l'espace,
+[951.11s - 954.23s] | SPEAKER_10   | afin d'en savoir plus sur les différentes pressions qu'elles subissent.
+[955.08s - 958.56s] | SPEAKER_10   | Un autre projet similaire a été mis en place en Norvège, près du pôle Nord,
+[959.02s - 961.90s] | SPEAKER_10   | la Svalbard Global Seed, fondée en 2008,
+[962.50s - 966.54s] | SPEAKER_10   | avec pour objectif de mettre à l'abri les semences de toutes les cultures vivrières du monde.
+[967.02s - 971.84s] | SPEAKER_10   | Les botanistes estiment qu'il existe entre 60 000 et 100 000 plantes menacées d'extinction,
+[972.46s - 975.68s] | SPEAKER_10   | soit 25 % de toute la biodiversité sur Terre.
+[978.79s - 983.13s] | SPEAKER_09   | Le Titanic, comme vous ne l'avez jamais vu et comme vous ne le verrez jamais en vrai,
+[983.23s - 985.71s] | SPEAKER_09   | il est impossible d'apercevoir son épave en entier.
+[985.89s - 991.21s] | SPEAKER_09   | Elle gît par 3 800 mètres de fond, mais une version 3D du navire vient d'être dévoilée,
+[991.59s - 993.77s] | SPEAKER_09   | mise au point avec plus de 700 000 images.
+[994.23s - 996.37s] | SPEAKER_09   | C'est saisissant, comme nous le montre Ambroise Boulez.
+[997.90s - 1003.66s] | SPEAKER_04   | Par 3 800 mètres de fond, dans une eau sombre et trouble, à la visibilité réduite,
+[1004.52s - 1007.20s] | SPEAKER_04   | il est impossible d'apercevoir le Titanic en entier.
+[1007.20s - 1016.91s] | SPEAKER_04   | Mais pour la première fois, un double numérique de l'épave donne une vue globale du géant des mers, 111 ans après son naufrage.
+[1019.24s - 1025.30s] | SPEAKER_04   | Le stade olympique de Londres ne pourrait accueillir qu'une partie seulement de l'épave, qui s'est cassée en deux en sombrant.
+[1026.40s - 1035.90s] | SPEAKER_04   | Pour obtenir cette reconstitution bluffante, deux robots sous-marins ont minutieusement scanné chaque centimètre carré du vaste champ de débris de 5 km.
+[1036.77s - 1040.42s] | SPEAKER_04   | Des chaussures, des bouteilles de champagne encore fermées.
+[1041.52s - 1045.48s] | SPEAKER_04   | Toutes les données collectées donnent à voir de nombreux détails jusqu'alors inaccessibles,
+[1046.51s - 1048.69s] | SPEAKER_04   | comme ce numéro de série sur une hélice.
+[1049.98s - 1053.76s] | SPEAKER_04   | Autant d'informations qui permettront peut-être de lever une partie du mystère
+[1053.76s - 1057.42s] | SPEAKER_04   | sur cette catastrophe qui a fait quelques 1500 morts à l'époque.
+[1059.37s - 1063.17s] | SPEAKER_12   | On ne comprend pas vraiment comment la collision avec l'iceberg s'est produite.
+[1063.99s - 1067.43s] | SPEAKER_12   | On ne sait même pas s'il l'a percuté à tribord, comme les films le racontent.
+[1068.11s - 1070.65s] | SPEAKER_12   | Le navire aurait tout aussi bien pu s'échouer sur l'iceberg,
+[1070.75s - 1073.71s] | SPEAKER_12   | et ces nouvelles données sont un premier pas significatif
+[1073.71s - 1078.07s] | SPEAKER_12   | pour retracer l'histoire du Titanic avec des preuves et non des spéculations.
+[1080.64s - 1084.96s] | SPEAKER_04   | Cette instantanée gigantesque permet aux scientifiques d'interrompre l'œuvre du temps,
+[1085.70s - 1090.34s] | SPEAKER_04   | alors que l'épave se dégrade d'année en année, rongée par la rouille et les bactéries.
+[1092.14s - 1095.48s] | SPEAKER_09   | Un festival de l'humour 3.0, c'est notre une francophone.
+[1100.76s - 1104.74s] | SPEAKER_09   | Exclam, première édition, ce festival de l'humour s'achève ce samedi à Montréal
+[1104.74s - 1107.62s] | SPEAKER_09   | et nous sommes en direct avec son fondateur, cofondateur.
+[1108.04s - 1109.54s] | SPEAKER_09   | Bonjour Grégoire Führer.
+[1109.92s - 1111.46s] | SPEAKER_09   | Alors vous êtes incontournable dans ce métier.
+[1111.58s - 1114.08s] | SPEAKER_09   | Vous avez créé il y a plus de 30 ans le Montreux Comedy Club
+[1114.08s - 1116.24s] | SPEAKER_09   | qui a révélé beaucoup de talents, francophones notamment.
+[1116.62s - 1119.24s] | SPEAKER_09   | Alors aujourd'hui vous vous lancez dans l'humour 3.0,
+[1119.40s - 1122.66s] | SPEAKER_09   | notamment avec un spectacle qui a été présenté,
+[1122.74s - 1124.56s] | SPEAKER_09   | donc Pixel de l'humour augmenté.
+[1124.56s - 1125.56s] | SPEAKER_09   | Quel est le concept ?
+[1126.82s - 1133.70s] | SPEAKER_01   | D'abord, généralement, le concept d'Exclam, c'est d'essayer de voir comment l'humour peut évoluer.
+[1133.84s - 1135.64s] | SPEAKER_01   | On a baptisé ce festival l'humour en mutation.
+[1136.26s - 1140.84s] | SPEAKER_01   | Donc d'aller voir les genres autour du stand-up, qu'est-ce qu'on peut faire avec la technologie.
+[1141.06s - 1142.02s] | SPEAKER_01   | Donc ça, c'est le spectacle pixel.
+[1142.28s - 1146.68s] | SPEAKER_01   | Qu'est-ce qu'on peut faire en racontant des histoires et des anecdotes et de la musique.
+[1146.82s - 1147.98s] | SPEAKER_01   | Ça, c'est le concept de Boom Bap.
+[1147.98s - 1154.94s] | SPEAKER_01   | Et ce soir, un grand gala francophone, concept Babel, avec plusieurs artistes sur scène qui viennent vraiment des quatre coins de la francophonie.
+[1154.94s - 1160.98s] | SPEAKER_01   | et on essaye aussi de faire un test, un extrait d'un spectacle en arabe traduit en simultané
+[1160.98s - 1164.14s] | SPEAKER_01   | pour essayer justement d'explorer des nouvelles manières de faire de l'humour.
+[1164.82s - 1166.26s] | SPEAKER_01   | C'est un peu le principe de ce festival.
+[1166.56s - 1173.42s] | SPEAKER_09   | Justement, pourquoi ? Vous aviez fait le tour, le seul en scène, c'était plus assez inspirant ?
+[1173.42s - 1177.40s] | SPEAKER_01   | Non, écoutez, moi j'ai créé le Montreux Comédie Festival il y a 33 ans,
+[1177.58s - 1180.72s] | SPEAKER_01   | donc je pense que j'ai fait vraiment beaucoup, beaucoup de choses
+[1180.72s - 1183.56s] | SPEAKER_01   | et on a toujours envie de créer après 33 ans,
+[1183.56s - 1187.06s] | SPEAKER_01   | Donc on a créé aussi un festival à Lille qui était très avant-gardiste.
+[1187.16s - 1188.62s] | SPEAKER_01   | Et puis c'est l'aventure qui continue.
+[1189.36s - 1192.42s] | SPEAKER_01   | Montréal est simplement une place extraordinaire dans la francophonie.
+[1193.06s - 1195.64s] | SPEAKER_01   | Il y a un écosystème ici fabuleux.
+[1195.76s - 1198.04s] | SPEAKER_01   | Il y a des artistes incroyables, il y a des scénographes,
+[1198.14s - 1200.86s] | SPEAKER_01   | il y a des studios de réalité virtuelle.
+[1201.36s - 1204.06s] | SPEAKER_01   | Il y a un public qui est d'une curiosité absolue,
+[1204.12s - 1206.00s] | SPEAKER_01   | puis qui est prêt aussi parce qu'on est en Amérique du Nord.
+[1206.30s - 1208.38s] | SPEAKER_01   | Vous savez, il y a quand même une différence culturelle
+[1208.38s - 1210.02s] | SPEAKER_01   | entre l'Amérique du Nord et l'Europe.
+[1210.52s - 1212.90s] | SPEAKER_01   | En Amérique du Nord, on est prêt à prendre des risques,
+[1212.90s - 1215.50s] | SPEAKER_01   | On est curieux, on a envie d'essayer des nouvelles choses.
+[1216.12s - 1219.08s] | SPEAKER_01   | Et parfois, c'est un peu plus compliqué d'innover en Europe.
+[1219.22s - 1221.08s] | SPEAKER_01   | Donc voilà, on essaie de mélanger les deux mondes.
+[1221.18s - 1223.98s] | SPEAKER_01   | Le meilleur de l'Europe, le meilleur de l'Amérique du Nord.
+[1224.40s - 1226.64s] | SPEAKER_01   | Et puis c'est ça, la richesse de la francophonie.
+[1226.86s - 1229.36s] | SPEAKER_09   | Voilà pourquoi vous avez choisi donc Montréal, le Québec,
+[1229.64s - 1232.44s] | SPEAKER_09   | où il y a une grande traduction aussi d'humour avec Juste pour rire,
+[1232.48s - 1233.60s] | SPEAKER_09   | un festival qui est très important.
+[1233.96s - 1237.98s] | SPEAKER_09   | Alors, on est prêt à faire de l'humour, mais peut-être pas prêt à ouvrir ses portes.
+[1238.22s - 1241.26s] | SPEAKER_09   | Vous évoquiez tout à l'heure Babel, c'est vraiment la clôture de votre festival.
+[1241.26s - 1247.50s] | SPEAKER_09   | Vous aviez invité deux artistes africains, le Congolais Juste Parfait et le Sud-Africain Jason Goliath.
+[1247.78s - 1252.26s] | SPEAKER_09   | Ils n'ont pas eu leur visa. Est-ce que vous êtes surpris ? Qu'est-ce qui s'est passé ?
+[1253.24s - 1259.52s] | SPEAKER_01   | Surpris, oui, parce que j'imaginais que le Québec était plus facile d'accès, pour être honnête.
+[1260.08s - 1264.84s] | SPEAKER_01   | Après, on ne s'est pas pris trop tard. On a commencé à faire des demandes de visa plus de trois mois à l'avance,
+[1265.02s - 1269.10s] | SPEAKER_01   | ce qui est logique pour un festival. On ne connaît pas sa programmation une année à l'avance.
+[1269.52s - 1272.40s] | SPEAKER_01   | On la connaît généralement entre 3 et 4 mois à l'avance.
+[1272.66s - 1276.14s] | SPEAKER_01   | Donc voilà, on a été malheureusement...
+[1276.14s - 1278.58s] | SPEAKER_01   | On n'a pas eu ces visas, donc c'est une tristesse pour nous.
+[1279.12s - 1280.82s] | SPEAKER_01   | Mais je sais qu'on n'est pas les seuls.
+[1280.90s - 1284.88s] | SPEAKER_01   | Il y a plein de festivals à Montréal, dans la musique, dans les arts électroniques, etc.,
+[1284.88s - 1286.90s] | SPEAKER_01   | qui ont les mêmes problématiques.
+[1287.80s - 1292.82s] | SPEAKER_01   | Donc voilà, j'imagine que le gouvernement en est conscient, puis que les choses vont évoluer.
+[1292.82s - 1297.94s] | SPEAKER_01   | En tout cas, on a remplacé les malheureux et conduits par des gens formidables.
+[1297.94s - 1305.62s] | SPEAKER_01   | On a trouvé un Congolais qui vit à Montréal et qui va faire un sketch sur, finalement, la différence.
+[1305.76s - 1310.78s] | SPEAKER_01   | On n'est pas tous égaux devant les voyages, devant les visas dans la francophonie.
+[1310.94s - 1314.58s] | SPEAKER_01   | Donc ça va être un sketch qui va être créé pour l'occasion et qui va être, à mon avis, formidable.
+[1315.16s - 1320.76s] | SPEAKER_01   | Et puis, on a remplacé au pied levé Jason Goliath par quelqu'un qui devait donc faire un sketch,
+[1320.84s - 1324.44s] | SPEAKER_01   | un Zulu et un Xhosa pour amener une langue vernaculaire à Montréal.
+[1324.44s - 1327.86s] | SPEAKER_01   | et bien finalement, le numéro sera fait en arabe-iraquien.
+[1328.68s - 1331.78s] | SPEAKER_01   | Voilà, c'est la vie, c'est comme ça, c'est le spectacle.
+[1332.28s - 1333.82s] | SPEAKER_01   | Des fois, il y a des choses qu'on fait, il y a des choses qu'on ne fait pas.
+[1334.14s - 1337.66s] | SPEAKER_01   | On est toujours confronté à un mix entre nos envies et nos contraintes.
+[1338.10s - 1342.70s] | SPEAKER_01   | Et finalement, à la fin, on fait le meilleur spectacle qu'on peut faire avec les éléments qu'on a.
+[1343.24s - 1344.08s] | SPEAKER_09   | Eh bien, merci.
+[1344.50s - 1345.08s] | SPEAKER_01   | C'est ça, c'est ça notre vie.
+[1345.30s - 1349.06s] | SPEAKER_09   | Et est-ce que le public est au rendez-vous brièvement, voilà, on arrive à la fin ?
+[1349.06s - 1351.04s] | SPEAKER_01   | Oui, écoutez, on est très ravis.
+[1351.04s - 1353.64s] | SPEAKER_01   | On va atteindre nos objectifs de billetterie.
+[1353.64s - 1357.44s] | SPEAKER_01   | Ce soir, on a une salle de 2000 places qui sera pleine à 80-90%.
+[1357.44s - 1358.90s] | SPEAKER_01   | Donc, c'est un super succès.
+[1359.30s - 1362.60s] | SPEAKER_01   | Et vraiment, le public québécois est un public curieux, bienveillant,
+[1362.76s - 1364.34s] | SPEAKER_01   | qui est prêt à vivre des nouvelles expériences.
+[1364.44s - 1365.14s] | SPEAKER_01   | Et ça, ça fait du bien.
+[1365.46s - 1367.94s] | SPEAKER_01   | Donc, on est ravis et on est super bien accueillis à Montréal.
+[1368.42s - 1371.56s] | SPEAKER_09   | Merci, Grégoire Führer, d'avoir été avec nous en direct de Montréal
+[1371.56s - 1373.50s] | SPEAKER_09   | pour la première édition d'Exclam.
+[1373.54s - 1376.64s] | SPEAKER_09   | On vous souhaite donc une deuxième édition aussi réussie.
+[1376.78s - 1379.04s] | SPEAKER_09   | Merci encore à vous d'avoir été en direct.
+[1379.42s - 1381.20s] | SPEAKER_09   | Et on poursuit cette émission avec Terrienne.
+[1381.52s - 1387.40s] | SPEAKER_09   | Isabelle Mourger nous présente Femmes Solidaires, un réseau de 190 associations locales en France
+[1387.40s - 1391.56s] | SPEAKER_09   | pour sensibiliser les femmes et les jeunes filles sur le respect et l'évolution de leurs droits.
+[1391.72s - 1392.38s] | SPEAKER_09   | On se retrouve juste après.
+[1411.04s - 1413.96s] | SPEAKER_06   | Bienvenue, Danterienne, l'actualité des femmes dans le monde.
+[1414.12s - 1416.76s] | SPEAKER_06   | La solidarité se conjugue au féminin.
+[1416.76s - 1423.90s] | SPEAKER_06   | Depuis plusieurs décennies maintenant, Femmes Solidaires met en réseau 190 associations locales en France
+[1423.90s - 1429.22s] | SPEAKER_06   | pour sensibiliser les femmes et les jeunes filles au respect et à l'évolution de leurs droits.
+[1429.78s - 1433.96s] | SPEAKER_06   | L'association tenait son congrès national le week-end dernier à Paris,
+[1434.04s - 1440.20s] | SPEAKER_06   | l'occasion d'échanger, de faire remonter des informations et aussi des témoignages recueillis sur le terrain
+[1440.20s - 1444.32s] | SPEAKER_06   | et donc de constater une féminisation de la pauvreté.
+[1444.72s - 1448.80s] | SPEAKER_06   | Il faut savoir que dans le monde, 80% des personnes pauvres sont des femmes,
+[1448.80s - 1453.80s] | SPEAKER_06   | un phénomène de plus en plus inquiétant comme nous l'explique la présidente de Femmes Solidaires,
+[1453.90s - 1455.12s] | SPEAKER_06   | leader Sabine Salmon.
+[1455.72s - 1460.66s] | SPEAKER_08   | On a de plus en plus de sollicitations et des témoignages de femmes
+[1460.66s - 1464.98s] | SPEAKER_08   | qui ont du mal à boucler les fins de mois, à finir le fin de mois,
+[1465.22s - 1468.70s] | SPEAKER_08   | et donc font des choix, du coup, font des choix pour finir ces fins de mois.
+[1468.86s - 1471.36s] | SPEAKER_08   | Et ces choix, elles se font toujours à leur détriment.
+[1471.84s - 1476.50s] | SPEAKER_08   | Des choix sur leur santé, d'accès à la santé, ça touche différentes catégories sociales.
+[1476.50s - 1481.76s] | SPEAKER_08   | Ça touche les femmes sans emploi, ça touche les femmes retraitées,
+[1481.76s - 1484.82s] | SPEAKER_08   | On a des femmes de retraités, ça touche les jeunes, les jeunes femmes.
+[1485.34s - 1489.22s] | SPEAKER_08   | Ça touche aussi les revenus moyens, c'est-à-dire celles qui travaillent
+[1489.22s - 1494.64s] | SPEAKER_08   | et qui aujourd'hui avec l'inflation, etc., n'arrivent plus à finir les fins de mois.
+[1495.24s - 1501.90s] | SPEAKER_06   | Et depuis toujours, l'association Femmes Solidaires affiche un engagement basé sur la laïcité et l'universalité.
+[1502.16s - 1506.10s] | SPEAKER_06   | Sabine Salmon nous explique pourquoi ce choix est fondamental pour elle.
+[1506.68s - 1509.70s] | SPEAKER_06   | Se revendiquer laïque n'est pas un choix de la division, bien au contraire.
+[1509.70s - 1515.20s] | SPEAKER_08   | C'est le choix de l'unité, au contraire, et de se lier les unes avec les autres.
+[1515.64s - 1517.50s] | SPEAKER_08   | Parce que nous, on est des féministes laïques,
+[1518.34s - 1523.02s] | SPEAKER_08   | et ça veut donc dire qu'on place le droit et le droit des femmes au-dessus de tout.
+[1523.60s - 1528.74s] | SPEAKER_08   | Au-dessus des dogmes religieux, au-dessus des dictates patriarcaux,
+[1529.18s - 1534.38s] | SPEAKER_08   | au-dessus de ces dictates-là qui ne nous permettent pas de développer ce droit.
+[1534.38s - 1542.34s] | SPEAKER_08   | Donc pour nous, au contraire, être laïque, c'est vraiment placer le droit des femmes au-dessus des droits religieux,
+[1542.46s - 1543.52s] | SPEAKER_08   | quelles que soient nos religions.
+[1543.96s - 1548.42s] | SPEAKER_08   | Dans cette volonté qu'on a, nous, d'afficher ce féminisme laïque universaliste,
+[1548.84s - 1552.48s] | SPEAKER_06   | il est vraiment dans l'idée d'une solidarité internationale.
+[1553.14s - 1555.58s] | SPEAKER_06   | Mais justement, la solidarité n'a pas de frontières.
+[1555.76s - 1558.80s] | SPEAKER_06   | Femmes solidaires accompagnent des associations du monde entier,
+[1558.80s - 1565.14s] | SPEAKER_06   | notamment sur le continent africain, pour lutter contre les mutilations sexuelles et génitales féminines,
+[1565.50s - 1568.36s] | SPEAKER_06   | contre les mariages forcés et pour l'éducation des filles,
+[1568.78s - 1573.04s] | SPEAKER_06   | comme on peut le voir d'ailleurs dans le documentaire Kim Bidale d'Emmanuel Labo,
+[1573.14s - 1577.56s] | SPEAKER_06   | qui a suivi l'action de l'association en Éthiopie contre l'excision.
+[1585.58s - 1590.20s] | SPEAKER_06   | Voilà, un dossier à retrouver sur le site de Tarienne. Rendez-vous la semaine prochaine.

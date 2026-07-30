@@ -1,0 +1,149 @@
+INTERVALLE           | LOCUTEUR     | TEXTE
+----------------------------------------------------------------------------------------------------
+[000.91s - 012.65s] | SPEAKER_14   | Bonjour, bienvenue dans le 12 minutes de TV5MONDE.
+[013.13s - 016.69s] | SPEAKER_14   | La France lèvera progressivement son confinement le 11 mai.
+[017.15s - 021.19s] | SPEAKER_14   | L'annonce a été confirmée par le Premier ministre Edouard Philippe ce jeudi.
+[021.51s - 028.01s] | SPEAKER_12   | La bonne nouvelle, c'est que nous sommes en mesure de valider le déconfinement sur l'ensemble du territoire métropolitain.
+[029.96s - 036.58s] | SPEAKER_12   | La moins bonne nouvelle, c'est que certains départements ont des résultats moins bons qu'espérés.
+[036.58s - 042.16s] | SPEAKER_14   | Le virus continue de circuler activement dans 4 régions dont l'Ile-de-France plus Mayotte.
+[042.78s - 045.40s] | SPEAKER_14   | Le département d'Outre-mer ne sera pas déconfiné.
+[045.90s - 048.72s] | SPEAKER_14   | Les collèges dans les zones rouges ne rouvriront pas leurs portes.
+[049.24s - 053.08s] | SPEAKER_14   | Les déplacements de plus de 100 km devront être accompagnés d'une attestation.
+[053.74s - 056.20s] | SPEAKER_14   | Les frontières restent fermées jusqu'à nouvel ordre.
+[056.58s - 060.52s] | SPEAKER_14   | Le ministre de la Santé a précisé que le pays est prêt à tester massivement la population.
+[061.93s - 066.33s] | SPEAKER_14   | En Allemagne, Angela Merkel déconfine rapidement et à contre-coeur.
+[066.33s - 079.25s] | SPEAKER_14   | La chancelière allemande souhaitait un déconfinement graduel, mais sous la pression des landers, elle a dû lâcher du laisse et signer un accord pour la réouverture de tous les commerces et de toutes les écoles en mai.
+[079.75s - 087.41s] | SPEAKER_14   | Le championnat de football allemand retrouvera également les terrains. Le pays recense un peu plus de 7000 décès depuis le début de la pandémie.
+[091.81s - 099.55s] | SPEAKER_08   | Plusieurs heures après l'explosion d'une usine de polystyrène à Vissarapatnam dans le sud de l'Inde, une fumée blanche était encore visible.
+[100.51s - 102.07s] | SPEAKER_08   | Les hôpitaux sont débordés.
+[102.63s - 107.61s] | SPEAKER_08   | Le bilan de la fuite de gaz, 11 morts, n'est certainement pas définitif.
+[108.19s - 113.99s] | SPEAKER_08   | L'image terrible de ces corps sur une route laisse présager un décompte macabre plus dramatique encore.
+[114.63s - 117.49s] | SPEAKER_03   | Comme c'est l'été, nous avons dormi avec les fenêtres ouvertes.
+[117.59s - 119.59s] | SPEAKER_03   | Et nous nous sommes réveillés dans ce brouillard.
+[120.53s - 123.45s] | SPEAKER_03   | Toute la zone était couverte avec cette sorte de brume chimique.
+[123.65s - 126.51s] | SPEAKER_03   | Cela nous brûlait. Les gens s'évanouissaient quand ils marchaient.
+[126.91s - 129.43s] | SPEAKER_03   | Même les enfants et les personnes âgées perdent des connaissances.
+[129.91s - 131.39s] | SPEAKER_03   | Mes parents se sont évanouis.
+[133.55s - 137.93s] | SPEAKER_08   | Cette fuite de gaz citraine a provoqué un véritable chaos dans la ville.
+[138.59s - 143.59s] | SPEAKER_08   | Des centaines de personnes suffoquant, s'évanouissant, une confusion totale.
+[144.27s - 147.19s] | SPEAKER_08   | Les maisons dans un large périmètre ont été évacuées.
+[147.75s - 151.79s] | SPEAKER_08   | L'origine de cette fuite pourrait être en lien avec la pandémie du coronavirus.
+[152.51s - 154.93s] | SPEAKER_08   | Après des jours de fermeture en raison du confinement,
+[154.93s - 159.81s] | SPEAKER_08   | c'est au moment de la reprise d'activité de cette usine appartenant au groupe coréen LG
+[159.81s - 162.49s] | SPEAKER_08   | qu'une réaction chimique s'est produite.
+[163.72s - 165.74s] | SPEAKER_08   | Immanquablement, même si les causes ne sont pas les mêmes,
+[165.86s - 170.90s] | SPEAKER_08   | pour l'Inde, le spectre de la catastrophe de l'usine Union Carbide à Bhopal réapparaît.
+[171.88s - 174.24s] | SPEAKER_08   | Dans la nuit du 2 au 3 décembre 1984,
+[174.84s - 178.32s] | SPEAKER_08   | l'explosion d'une cuve chimique provoquait la fuite d'un gaz mortel
+[178.32s - 181.64s] | SPEAKER_08   | et la mort de 3500 personnes en quelques jours.
+[182.26s - 185.72s] | SPEAKER_08   | Image aujourd'hui, quelques heures après cette catastrophe de Visarapatnam,
+[185.72s - 191.30s] | SPEAKER_08   | du Premier ministre indien Mahendra Modi, entouré de ses ministres de la Défense et de l'Intérieur.
+[191.90s - 194.04s] | SPEAKER_08   | Un tweet en guise de déclaration.
+[194.44s - 197.82s] | SPEAKER_08   | La situation est sous contrôle. Des prières pour les victimes.
+[201.08s - 205.36s] | SPEAKER_14   | En bref, Israël se prépare à la formation d'un gouvernement d'union nationale.
+[205.88s - 210.46s] | SPEAKER_14   | Le Parlement a donné son feu vert au duo Benyamin Netanyahou et Benny Gantz.
+[210.94s - 214.54s] | SPEAKER_14   | Les deux ex-rivaux doivent présider au destiné du pays.
+[215.18s - 221.66s] | SPEAKER_14   | Prestation de serment prévue le 13 mai pour mettre fin à la plus longue crise politique de l'histoire moderne du pays.
+[223.36s - 225.20s] | SPEAKER_14   | Air France-KLM dans un trou d'air.
+[225.72s - 232.82s] | SPEAKER_14   | La compagnie aérienne annonce une perte nette de près de 2 milliards d'euros au premier trimestre à cause de la pandémie de coronavirus.
+[233.62s - 237.52s] | SPEAKER_14   | Selon la direction, la situation ne devrait pas s'améliorer dans les prochains mois.
+[238.06s - 240.38s] | SPEAKER_14   | Une réduction des effectifs est évoquée.
+[240.38s - 246.18s] | SPEAKER_14   | La crise sanitaire touche tous les secteurs de l'économie mondiale, notamment les groupes pétroliers.
+[250.16s - 254.20s] | SPEAKER_06   | Malgré la pandémie de Covid-19, le pétrole coule encore à flot.
+[254.64s - 257.92s] | SPEAKER_06   | Mais avec l'économie mondiale à l'arrêt et des transports au ralenti,
+[258.06s - 261.92s] | SPEAKER_06   | des milliards de litres de brut s'accumulent dans ces cuves en acier.
+[262.64s - 267.30s] | SPEAKER_06   | Impossible de savoir précisément combien cette information est gardée secrète,
+[267.82s - 270.74s] | SPEAKER_06   | elle est capable de faire basculer les marchés financiers.
+[270.74s - 277.06s] | SPEAKER_06   | Comme le 20 avril dernier, lorsque le baril de brut américain est passé pour la première fois en négatif.
+[278.32s - 282.94s] | SPEAKER_06   | Mais c'est pourtant précisément ce que cherche à savoir Dale Parrish avec son drone.
+[283.44s - 287.26s] | SPEAKER_06   | Grâce à l'imagerie thermique, il peut voir à travers l'épaule.
+[287.80s - 294.10s] | SPEAKER_15   | Nous photographions tous ces réservoirs quatre fois par semaine pour que nos clients analysent les données.
+[295.16s - 299.30s] | SPEAKER_15   | Au cours de la dernière année, ils sont restés particulièrement vides.
+[299.30s - 304.06s] | SPEAKER_15   | Et maintenant, nous commençons à les voir remplis à 80, 85% au moins.
+[304.98s - 308.74s] | SPEAKER_06   | La ville de Cushing, c'est le carrefour mondial des oléoducs.
+[309.10s - 313.18s] | SPEAKER_06   | La quasi-totalité du pétrole du continent américain transite ici,
+[313.34s - 318.84s] | SPEAKER_06   | dans près de 400 réservoirs, pour une capacité de 12 milliards de litres de brut.
+[319.24s - 323.28s] | SPEAKER_06   | Mais dans le secteur du pétrole, des cuves pleines, c'est une catastrophe,
+[323.72s - 326.26s] | SPEAKER_06   | car cela veut dire que le carburant ne circule plus.
+[326.26s - 330.64s] | SPEAKER_06   | Et dans ce cas-là, les prix s'effondrent et tout le secteur pétrolier avec.
+[331.14s - 333.90s] | SPEAKER_05   | Les prix faibles provoquent un effet domino au sein de la communauté.
+[334.32s - 337.24s] | SPEAKER_05   | Il y a beaucoup de gens qui travaillent dans l'industrie de la production pétrolière.
+[337.76s - 339.26s] | SPEAKER_05   | Et l'impact financier pour les gens est énorme.
+[340.36s - 343.26s] | SPEAKER_05   | Partout dans le monde, les capacités de stockage sont à quasi-saturation
+[343.84s - 346.52s] | SPEAKER_06   | et pourraient provoquer un nouveau plongeon du cours du pétrole.
+[347.04s - 349.26s] | SPEAKER_06   | À Kexing, on construit de nouveaux réservoirs
+[349.82s - 353.96s] | SPEAKER_06   | qui devraient pouvoir stocker encore quelques mois de production d'or noir.
+[353.96s - 370.50s] | SPEAKER_14   | Deux jours après l'appel de Donald Trump à un retour au travail, la commission santé de la chambre des représentants a auditionné les experts à propos d'un déconfinement. L'un d'eux a appelé à la plus grande prudence.
+[370.50s - 384.42s] | SPEAKER_07   | Je pense qu'il y a un équilibre. On a besoin de rouvrir pour pouvoir reprendre des soins médicaux importants. On a besoin de rouvrir pour notre économie. Mais on doit le faire de façon prudente, sans risquer une explosion de cas qui nous renverra chez nous.
+[385.82s - 389.68s] | SPEAKER_14   | Les Etats-Unis qui comptent plus de 73 000 morts du coronavirus.
+[390.38s - 396.08s] | SPEAKER_14   | Les autorités américaines viennent de valider l'utilisation d'un test sérologique suisse sur leur territoire.
+[397.37s - 398.59s] | SPEAKER_09   | C'est une première mondiale.
+[398.89s - 403.17s] | SPEAKER_09   | Le régulateur des médicaments aux Etats-Unis autorise le test sérologique de l'entreprise Roche.
+[403.63s - 407.37s] | SPEAKER_09   | Il permet de déterminer si une personne a été exposée au virus du Covid-19
+[407.37s - 412.81s] | SPEAKER_09   | et a développé des anticorps avec un taux de fiabilité semble-t-il inégalé de 99,8%.
+[412.81s - 419.09s] | SPEAKER_07   | « Lorsque nous avons présenté nos résultats au premier laboratoire la semaine dernière, ceux-ci ont été enthousiastes.
+[419.29s - 425.91s] | SPEAKER_07   | On peut désormais déterminer de manière fiable si une personne a été infectée ou non par le Covid-19. »
+[425.91s - 430.61s] | SPEAKER_09   | Pour l'épidémiologiste Marcel Tanner, qui conseille les autorités suisses dans la lutte contre le Covid-19,
+[431.07s - 435.91s] | SPEAKER_09   | ce test représente une percée importante qui permettra d'observer la diffusion du virus dans la population
+[435.91s - 438.95s] | SPEAKER_09   | et de décider des mesures sanitaires appropriées à prendre.
+[438.95s - 451.49s] | SPEAKER_13   | « Il faut avant tout tester les groupes de population décisifs, les résidents de maisons de retraite, les écoliers et les travailleurs, afin d'observer le degré d'infection et voir comment il évolue avec le déconfinement. »
+[451.49s - 463.23s] | SPEAKER_09   | L'autorisation du régulateur américain permet une utilisation mondiale de ce test et Roche se dit prêt à en fournir plusieurs centaines de millions d'ici à la fin de l'année, mais il ne sera certainement pas le seul sur le marché d'ici là.
+[464.01s - 467.61s] | SPEAKER_07   | Les tests, comme le virus, ne peuvent pas être brevetés.
+[468.05s - 472.27s] | SPEAKER_07   | Entre concurrents, on regarde ce que chacun fait et on apprend les uns des autres.
+[472.43s - 476.73s] | SPEAKER_07   | Ainsi, les tests s'améliorent constamment, par apprentissage mutuel.
+[477.29s - 482.75s] | SPEAKER_09   | Un premier test fiable est donc disponible pour savoir qui a été touché ou non par le virus responsable du Covid-19.
+[483.29s - 486.77s] | SPEAKER_09   | La prochaine étape sera de déterminer, dans le cas où des anticorps sont apparus,
+[487.19s - 489.27s] | SPEAKER_09   | jusqu'à quel point ils permettent d'être immunisés.
+[489.27s - 507.28s] | SPEAKER_04   | Quand les festivals sont annulés et que les salles de spectacle sont fermées, coronavirus oblige, quoi de mieux qu'aller chercher les spectateurs là où ils sont ?
+[507.28s - 514.57s] | SPEAKER_02   | Confinez, confinez, éteignez vos télés et montrez-moi vos têtes !
+[514.57s - 516.71s] | SPEAKER_04   | A Bordeaux, des comédiens se lancent.
+[516.71s - 521.50s] | SPEAKER_02   | Mon Jules, mon soleil, mon sac à mer, veille.
+[521.98s - 528.46s] | SPEAKER_02   | Cinq semaines enfermé, tu m'as fait de la place dans ton appartement et dans ton cœur.
+[528.98s - 529.82s] | SPEAKER_02   | Je t'aime !
+[529.82s - 531.80s] | SPEAKER_10   | J'ai trouvé ça limpide, génial.
+[532.22s - 533.74s] | SPEAKER_10   | Je me suis dit que c'est exactement ce qu'il faut faire en ce moment.
+[534.56s - 540.06s] | SPEAKER_10   | Parce qu'à cause du confinement, à cause des gestes barrières, on ne peut pas vraiment faire de spectacle.
+[540.32s - 545.14s] | SPEAKER_10   | Et c'est la façon la plus maligne et la plus agile d'arriver à habiter l'espace public en ce moment.
+[545.14s - 551.90s] | SPEAKER_04   | Quatre compagnies à Bordeaux, les crieurs marchent par deux et lisent des messages envoyés par les Bordelais.
+[552.20s - 560.38s] | SPEAKER_00   | Petite annonce anonyme, homme avec papier hygiénique cherche femme avec gel hydroalcoolique pour quarantaine sérieuse.
+[560.60s - 563.78s] | SPEAKER_01   | C'est un projet global de la ville de Bordeaux qui s'appelle Gardons le lien avec la culture.
+[564.22s - 567.86s] | SPEAKER_01   | Parce que le numérique c'est bien mais on reste enfermé chez soi, on n'arrive pas beaucoup à échanger.
+[567.98s - 572.36s] | SPEAKER_01   | Donc on a essayé de mettre en place des dispositifs qui permettent de rééchanger, de réengager l'humain.
+[572.36s - 576.18s] | SPEAKER_08   | J'adore cuire en verre comme ça, et bien j'adore, c'est la même couleur que mes yeux.
+[576.32s - 580.08s] | SPEAKER_01   | L'idée de ce dispositif aussi c'était de continuer à garder le lien avec les artistes,
+[580.26s - 582.86s] | SPEAKER_01   | et c'est aussi un moyen d'expérimenter des projets nouveaux,
+[583.28s - 585.96s] | SPEAKER_01   | de regarder comment est-ce qu'on va pouvoir toucher les publics différemment.
+[586.22s - 589.32s] | SPEAKER_04   | Car à Bordeaux, comme partout ailleurs en France et dans le monde,
+[589.60s - 594.90s] | SPEAKER_04   | des centaines de milliers d'artistes et de techniciens du spectacle sont rattrapés par la réalité économique.
+[595.58s - 605.24s] | SPEAKER_04   | Comment survivre d'ici à la réouverture des salles, qui n'est pas prévue avant plusieurs mois ?
+[605.24s - 607.46s] | SPEAKER_14   | Le monde de la musique électronique est en deuil.
+[607.60s - 610.58s] | SPEAKER_14   | Florian Schneider est décédé à l'âge de 73 ans.
+[611.10s - 614.26s] | SPEAKER_14   | Il était le cofondateur du groupe allemand Kraftwerk,
+[614.76s - 618.38s] | SPEAKER_14   | groupe pionnier de ce genre musical dans les années 70-80.
+[618.98s - 623.30s] | SPEAKER_14   | Il laisse des succès mondiaux comme Autobahn ou Radio Activitate.
+[626.81s - 628.19s] | SPEAKER_11   | Bonjour, c'est Octave Noir.
+[628.31s - 630.99s] | SPEAKER_11   | J'espère que vous allez bien, que tout se passe bien pour vous
+[630.99s - 635.29s] | SPEAKER_11   | dans votre confinement, dans vos confinements respectifs,
+[635.29s - 636.65s] | SPEAKER_11   | que vous soyez en appartement.
+[636.65s - 641.07s] | SPEAKER_11   | Moi, je suis en appartement à Paris ou en maison, je ne sais où.
+[642.77s - 646.59s] | SPEAKER_11   | Voilà, je voulais partager avec vous quelques idées d'occupation culturelle.
+[646.75s - 651.09s] | SPEAKER_11   | Ce livre qu'on m'avait offert à Noël, c'est sur la vie de Thomas Pesquet.
+[651.89s - 653.63s] | SPEAKER_11   | Et j'ai découvert que c'était vraiment drôle.
+[653.63s - 656.07s] | SPEAKER_11   | C'est très savoureux.
+[656.73s - 657.65s] | SPEAKER_11   | Il y a beaucoup d'anecdotes.
+[658.21s - 663.87s] | SPEAKER_11   | C'est sur son envie de devenir astronaute depuis qu'il est enfant, comment il y est parvenu.
+[663.87s - 668.33s] | SPEAKER_11   | Au niveau musical, j'ai aussi ressorti des Antiquités.
+[668.83s - 671.87s] | SPEAKER_11   | C'est Étienne Chico qui est avant tout connu comme acteur,
+[672.53s - 676.41s] | SPEAKER_11   | mais il a aussi fait cet album qui raconte son amour pour l'Afrique,
+[676.49s - 679.29s] | SPEAKER_11   | puisqu'il a grandi en Afrique, et notamment la Côte d'Ivoire.
+[679.49s - 682.07s] | SPEAKER_11   | J'ai ce point commun avec lui, c'est que je suis né en Côte d'Ivoire
+[682.07s - 683.91s] | SPEAKER_11   | et j'ai gardé une espèce de nostalgie.
+[684.39s - 686.45s] | SPEAKER_11   | Voilà, Étienne Chico avec Mami Wata.
+[687.59s - 692.07s] | SPEAKER_11   | Laurie Anderson, grande musicienne aussi, que j'aime beaucoup.
+[692.07s - 694.35s] | SPEAKER_11   | Big Science, qui est fondateur pour moi.
+[695.62s - 697.98s] | SPEAKER_11   | Dépêche Mode, évidemment, superbe album.
+[699.78s - 703.76s] | SPEAKER_11   | Islin 82, qui est un autre album fondateur que j'aime beaucoup.
+[704.16s - 707.66s] | SPEAKER_11   | Vraiment, je ne saurais expliquer pourquoi, il est très frais.
+[709.00s - 714.84s] | SPEAKER_11   | Et Kraftwerk, voilà, musique électronique, froideur,
+[715.50s - 718.12s] | SPEAKER_11   | ce qui change avec la plage qui est derrière moi,
+[718.48s - 720.16s] | SPEAKER_11   | où le confinement n'est pas très respecté.

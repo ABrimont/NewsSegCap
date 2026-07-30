@@ -1,0 +1,277 @@
+INTERVALLE           | LOCUTEUR     | TEXTE
+----------------------------------------------------------------------------------------------------
+[000.00s - 002.14s] | SPEAKER_15   | Et bienvenue dans votre 64 minutes.
+[003.10s - 007.32s] | SPEAKER_15   | Dans notre grand angle, nous vous emmenons dans les coulisses du Louvre à Boudiabi,
+[007.52s - 013.34s] | SPEAKER_15   | un joyau culturel et artistique, mais aussi le symbole de la stratégie d'influence
+[013.34s - 017.48s] | SPEAKER_15   | choisie par les Émirats arabes unis sur la scène internationale,
+[017.78s - 020.06s] | SPEAKER_15   | où quand la culture devient une arme géopolitique,
+[021.10s - 024.10s] | SPEAKER_15   | analyse et décryptage avec nos invités à suivre.
+[024.62s - 028.88s] | SPEAKER_15   | Et puis l'hommage à un grand nom des arts et des médias en France,
+[028.88s - 035.94s] | SPEAKER_15   | Philippe Labreau nous a quitté à l'âge de 88 ans. Nous rediffuserons le dernier entretien qu'il avait accordé à Patrick Simonin.
+[036.02s - 039.34s] | SPEAKER_15   | Mais avant cela, place à l'actualité. 64 minutes, c'est parti.
+[040.52s - 053.89s] | SPEAKER_15   | C'est une organisation privée décriée par les Nations unies et de nombreuses ONG.
+[054.05s - 059.59s] | SPEAKER_15   | La Fondation humanitaire de Gaza a fermé ses centres de distribution d'aide ce mercredi.
+[059.59s - 067.99s] | SPEAKER_15   | Une fermeture pour 24 heures, décidée après les scènes chaotiques en marge de ces distributions qui ont fait des dizaines de morts ces derniers jours.
+[068.43s - 070.93s] | SPEAKER_15   | Explication dès le début de cette édition.
+[072.79s - 077.01s] | SPEAKER_15   | Emmanuel Macron, Giorgia Meloni rencontrent très attendu ce mardi à Rome.
+[077.19s - 082.55s] | SPEAKER_15   | Objectif, apaiser les tensions accumulées entre la France et l'Italie, notamment sur les sujets internationaux.
+[083.59s - 087.03s] | SPEAKER_15   | Alors, cette rencontre a-t-elle été bénéfique ?
+[087.03s - 091.43s] | SPEAKER_15   | Réponse dans un instant avec le journaliste italien Alberto Ferraresi.
+[092.91s - 097.77s] | SPEAKER_15   | L'état d'urgence déclaré dans plusieurs provinces du Canada en raison d'importants feux de forêt,
+[097.95s - 103.07s] | SPEAKER_15   | des feux qui continuent de se propager et dont la fumée affecte des millions de Canadiens,
+[103.15s - 107.05s] | SPEAKER_15   | mais aussi d'Américains puisqu'elle s'étend désormais jusqu'aux États-Unis.
+[107.39s - 108.55s] | SPEAKER_15   | Nous ferons le point dans ce journal.
+[111.77s - 115.93s] | SPEAKER_15   | Après plusieurs jours de chaos qui ont provoqué la mort de dizaines de personnes,
+[115.93s - 120.93s] | SPEAKER_15   | La Fondation humanitaire de Gaza a donc décidé de fermer ses centres d'aide ce mercredi.
+[121.71s - 123.09s] | SPEAKER_15   | Et ce, pour 24 heures.
+[123.65s - 128.35s] | SPEAKER_15   | Une organisation privée, controversée, soutenue par les États-Unis et Israël.
+[128.73s - 134.43s] | SPEAKER_15   | Elle a été créée il y a quelques mois seulement dans le but d'éclarer, de distribuer de l'aide dans le territoire palestinien.
+[134.49s - 136.23s] | SPEAKER_15   | On voit cela avec Antoine Delpierre.
+[137.84s - 143.82s] | SPEAKER_02   | Faut-il y voir un moyen de défense ou la prise en compte des critiques de la communauté internationale ?
+[143.82s - 148.42s] | SPEAKER_02   | La Gaza Humanitarian Foundation, la GHF, a annoncé fermer ce mercredi
+[148.42s - 153.68s] | SPEAKER_02   | ses centres de distribution dans l'enclave, officiellement pour des travaux de rénovation,
+[154.02s - 157.62s] | SPEAKER_02   | de réorganisation et d'amélioration de l'efficacité.
+[158.14s - 161.68s] | SPEAKER_02   | Cette organisation privée, soutenue par les États-Unis et Israël,
+[161.96s - 165.34s] | SPEAKER_02   | est en effet mise en cause depuis que ce mardi, une trentaine de personnes
+[165.34s - 168.54s] | SPEAKER_02   | qui attendaient de l'aide à Rafah ont été tuées par des tirs,
+[168.82s - 171.98s] | SPEAKER_02   | au moment où, selon la défense civile, des soldats israéliens
+[171.98s - 174.82s] | SPEAKER_02   | ouvrait le feu sur les Palestiniens présents sur place.
+[176.56s - 178.76s] | SPEAKER_06   | C'est inacceptable.
+[179.38s - 182.72s] | SPEAKER_05   | Des civils risquent leur vie et dans plusieurs cas la perdent,
+[182.88s - 185.80s] | SPEAKER_05   | simplement en essayant de se procurer de la nourriture.
+[185.94s - 189.58s] | SPEAKER_05   | Les Palestiniens ont le droit fondamental à une alimentation adéquate
+[189.58s - 191.12s] | SPEAKER_05   | et à ne pas souffrir de la faim.
+[191.42s - 195.92s] | SPEAKER_05   | Le secrétaire général continue de demander une enquête immédiate et indépendante
+[195.92s - 199.66s] | SPEAKER_05   | sur ces événements et que les auteurs soient tenus pour responsables.
+[199.66s - 205.42s] | SPEAKER_02   | La GHF a d'ores et déjà précisé que ses opérations reprendraient à partir de jeudi.
+[205.68s - 216.92s] | SPEAKER_02   | Mais l'organisation est décriée par les Nations Unies et de nombreuses ONG qui refusent de travailler avec elle en raison des préoccupations sur sa neutralité, des préoccupations balayées par Israël.
+[218.92s - 228.32s] | SPEAKER_10   | L'ONU fait tout son possible pour lutter contre le GHF et les efforts visant à acheminer l'aide à la population de Gaza.
+[228.32s - 234.46s] | SPEAKER_10   | L'ONU et le Hamas persistent tous deux dans le vieux modèle de distribution de l'aide.
+[234.96s - 240.12s] | SPEAKER_10   | On peut se demander si l'ONU se soucie réellement de fournir de l'aide à la population de Gaza
+[240.12s - 246.16s] | SPEAKER_10   | ou si elle se concentre davantage sur l'approvisionnement du Hamas et de sa machine de guerre.
+[248.75s - 254.39s] | SPEAKER_02   | Alors que l'aide censée venir soulager la crise humanitaire qui sévit dans l'enclave est elle-même soumise au chaos,
+[254.39s - 257.17s] | SPEAKER_02   | la coalition de la flottille pour la liberté,
+[257.17s - 263.03s] | SPEAKER_02   | Ce mouvement international de solidarité avec les Palestiniens a affrété dimanche ce voilier.
+[263.45s - 270.85s] | SPEAKER_02   | Malgré le blocus maritime imposé par Israël, il se dirige vers la bande de Gaza avec des vivres et une douzaine de personnes à son bord,
+[271.15s - 277.31s] | SPEAKER_02   | parmi lesquelles la militante écologiste suédoise Greta Thunberg et l'eurodéputée française Rima Hassan.
+[277.55s - 282.21s] | SPEAKER_02   | En réponse, l'armée israélienne s'est dite prête à protéger l'espace maritime.
+[283.78s - 289.60s] | SPEAKER_15   | Un témoignage rare et saisissant à présent, celui de l'historien français Jean-Pierre Fillu.
+[289.78s - 293.86s] | SPEAKER_15   | Il s'est rendu à Gaza et il raconte la situation alarmante sur place.
+[294.30s - 298.04s] | SPEAKER_15   | Il s'est confié à TV5. On devoyait ce sujet signé Grégory Fontana.
+[298.93s - 303.75s] | SPEAKER_06   | La bande de Gaza, c'est un territoire interdit par Israël depuis 20 mois aux médias étrangers.
+[303.75s - 309.93s] | SPEAKER_06   | L'historien Jean-Pierre Fillu a pu s'y rendre en décembre dernier aux côtés d'une équipe de médecins sans frontières.
+[310.03s - 312.05s] | SPEAKER_06   | Un témoignage particulièrement rare.
+[312.05s - 322.49s] | SPEAKER_16   | J'ai mis, moi, plusieurs jours à reprendre mes repères tellement j'étais bouleversé par le choc à la fois de la dévastation généralisée
+[322.49s - 332.35s] | SPEAKER_16   | et de ces témoignages qui se bousculaient et qui étaient tous une escalade dans l'horreur, la perte, la douleur et le deuil.
+[333.04s - 336.88s] | SPEAKER_06   | Avant le 7 octobre, 80% des Gazaouis dépendaient de l'aide extérieure.
+[336.88s - 345.06s] | SPEAKER_06   | Depuis, les convois humanitaires autorisés par Israël se font au compte-gouttes, comme le dénoncent régulièrement les Nations Unies et les ONG encore présentes.
+[345.38s - 353.12s] | SPEAKER_16   | On parle beaucoup, et c'est normal, de la nourriture qui est fournie de manière très chiche quand elle n'est pas simplement refusée.
+[353.70s - 360.44s] | SPEAKER_16   | Mais l'eau à Gaza est un défi permanent parce qu'elle est polluée, elle est sale, elle est salée.
+[360.44s - 372.18s] | SPEAKER_16   | Et donc, au lieu de soulager cette population vraiment désespérée, déshéritée, elle contribue à la diffusion des maladies, des épidémies.
+[372.50s - 383.50s] | SPEAKER_06   | Gaza, c'est 20 mois d'une opération militaire israélienne sans le moindre répit, excepté une pause relative des hostilités en novembre 2023 et un cessez-le-feu de deux mois en début d'année.
+[383.50s - 402.76s] | SPEAKER_16   | En fait j'ai vu à Gaza non pas une dystopie mais une réalité de ce que pourrait devenir un monde sans règles, sans lois et un monde où les Israéliens utilisent le mot humanitaire pour parler de ce qui est profondément inhumain, avilissant, indigne.
+[402.76s - 413.50s] | SPEAKER_06   | – Près de 54 000 morts en 20 mois, dont plus de 15 000 enfants, sans oublier les milliers de disparus et les plus de 121 000 blessés, toujours selon les Nations Unies.
+[413.94s - 420.62s] | SPEAKER_15   | – On en vient aux négociations de cesser le feu entre l'Ukraine et la Russie, des négociations toujours dans l'impasse.
+[421.14s - 425.74s] | SPEAKER_15   | Moscou affirme que Kiev a refusé d'accepter une trêve partielle de 2-3 jours.
+[426.18s - 431.82s] | SPEAKER_15   | Le président ukrainien Volodymyr Zelensky, de son côté, qualifie d'ultimatum inacceptable pour son pays.
+[431.82s - 436.60s] | SPEAKER_15   | les conditions posées par la Russie pour mettre fin à l'invasion de l'Ukraine.
+[436.70s - 437.08s] | SPEAKER_15   | On l'écoute.
+[438.10s - 442.38s] | SPEAKER_03   | Ils sont prêts pour un échange de prisonniers parce qu'ils en ont besoin.
+[442.82s - 446.18s] | SPEAKER_03   | Nous sommes prêts également, mais poursuivre les réunions diplomatiques à Istanbul
+[446.18s - 450.00s] | SPEAKER_03   | avec des personnes qui ne prennent aucune décision n'a pas de sens, il me semble.
+[450.54s - 455.18s] | SPEAKER_03   | Les conditions de paix présentées par Moscou sont des ultimatums qui nous sont adressés.
+[457.69s - 460.19s] | SPEAKER_15   | Voilà, et sachez que Vladimir Poutine a également accusé l'Ukraine
+[460.19s - 463.57s] | SPEAKER_15   | de demander un cessez-le-feu pour se réarmer, je cite,
+[463.77s - 469.51s] | SPEAKER_15   | déclaration faite ce mercredi lors d'une réunion gouvernementale diffusée sur la télévision russe.
+[470.25s - 475.13s] | SPEAKER_15   | C'était une rencontre officielle pour tenter d'apaiser les tensions accumulées ces derniers mois.
+[475.33s - 478.87s] | SPEAKER_15   | Giorgia Meloni a reçu Emmanuel Macron ce mercredi à Rome.
+[479.45s - 484.29s] | SPEAKER_15   | La rencontre qui a duré plus de trois heures et pris la forme d'un long tête-à-tête puis d'un dîner.
+[484.43s - 486.07s] | SPEAKER_15   | C'était ce mardi, non ce mercredi, pardon.
+[486.07s - 493.31s] | SPEAKER_15   | Et à l'issue de cet entretien, les deux dirigeants disent s'être entendus sur certains grands sujets et enjeux internationaux.
+[493.43s - 501.41s] | SPEAKER_15   | Bonsoir Alberto Ferraresi. Vous êtes journaliste, vous suivez la présidente du conseil italien, Giorgia Meloni, pour l'agence italienne Ascanews.
+[501.51s - 510.55s] | SPEAKER_15   | Alors, cette rencontre hier soir entre Emmanuel Macron et Giorgia Meloni, rencontre demandée, je le précise, par le président français, avait donc pour but d'apaiser les tensions.
+[511.11s - 515.07s] | SPEAKER_15   | Selon vous, peut-on dire que la mission a été accomplie pour le président français ?
+[515.07s - 537.08s] | SPEAKER_13   | — Bonjour à tous. Il est difficile de dire. Hier, nous avons vu des grands sourires, des poignées de main. La veille Meloni avait déclaré que les tensions avec Macron n'étaient que de la crème fouettée, de la mousse en désarrondi, qui signifiaient 120 histoires qui ne sont pas vraies.
+[537.08s - 555.40s] | SPEAKER_13   | En réalité, les désaccords sont réels et sont profonds. Il s'agissait de trouver une base minimale d'accords sur les principaux sujets, les droits des douanes, la guerre en Ukraine, la compétitivité européenne et surtout de respecter des règles de bien-séance.
+[555.40s - 559.96s] | SPEAKER_13   | Donc l'Italie ne sera pas excluée des réunions sur l'Ukraine.
+[560.66s - 566.84s] | SPEAKER_13   | Mélanie ne cherchera pas d'être la seule interlocuteur de Donald Trump sur les droits de Dugas.
+[567.44s - 571.36s] | SPEAKER_13   | On pourrait dire qu'il s'agissait d'un mariage de convenance.
+[571.98s - 574.44s] | SPEAKER_13   | Reste à voir si ce pacte perdurera.
+[575.48s - 579.32s] | SPEAKER_15   | Alberto Ferrares, l'Italie, on le sait, va mieux sur le plan économique.
+[579.44s - 582.06s] | SPEAKER_15   | Son PIB pourrait égaler cette année celui de la France.
+[582.06s - 591.98s] | SPEAKER_15   | Sur le plan politique et diplomatique, on sent une volonté de Giorgia Meloni de profiter justement de cette embellie pour parler d'égal à égal avec la France, mais aussi avec l'Allemagne.
+[592.54s - 597.67s] | SPEAKER_15   | Comment ces efforts sont perçus par les Italiens ?
+[597.67s - 609.39s] | SPEAKER_13   | Pour répondre à cette question, il faut partir de la majorité qui soutient Meloni, qui comprend des centristes et des européistes, même des UPP, et des souverainistes.
+[609.39s - 612.75s] | SPEAKER_13   | Matteo Salvini, mais aussi un parti de son propre parti.
+[613.65s - 616.57s] | SPEAKER_13   | Mélanie elle-même n'a pas une ligne claire.
+[617.49s - 624.23s] | SPEAKER_13   | Hier, par exemple, j'ai été frappé par le fait que nous avons vu à Rome des différents Europes.
+[624.55s - 628.71s] | SPEAKER_13   | Avant Macron, Mélanie a reçu le Premier ministre slovaque, Fidzo,
+[628.91s - 631.59s] | SPEAKER_13   | qui est un bon ami de la Première ministre,
+[631.99s - 638.79s] | SPEAKER_13   | qui a déclaré, par exemple, que certains pays européens ne veulent pas mettre fin à la guerre avec la Russie.
+[638.79s - 649.85s] | SPEAKER_13   | Ils ont des positions très différentes, mais l'ONU s'efforce tant en Italie qu'en Europe de concilier ces positions politiques très différentes.
+[650.63s - 656.63s] | SPEAKER_13   | Ce n'est pas facile et cela, pour moi, désoriente les partenaires en Europe.
+[657.65s - 666.01s] | SPEAKER_13   | Et en Italie, il crée une sensation d'immobilité, même entre ses électeurs.
+[666.01s - 671.27s] | SPEAKER_13   | Donc, elle doit choisir quelle est son idée d'Europe et d'Italie.
+[672.06s - 674.66s] | SPEAKER_15   | Merci beaucoup pour votre analyse, Alberto Ferrares.
+[674.88s - 678.12s] | SPEAKER_15   | Je rappelle que vous êtes journaliste pour l'agence italienne Aska News.
+[678.22s - 678.76s] | SPEAKER_15   | Merci beaucoup.
+[679.78s - 681.88s] | SPEAKER_15   | Quelques heures seulement après son élection,
+[682.18s - 685.58s] | SPEAKER_15   | Lee Jae-myung a été investi président de la Corée du Sud ce matin.
+[685.72s - 688.58s] | SPEAKER_15   | La Corée du Sud qui espère prendre un nouveau virage
+[688.58s - 691.86s] | SPEAKER_15   | après six mois de crise politique et économique sans précédent.
+[692.50s - 695.14s] | SPEAKER_15   | Agenda chargé en tout cas pour Lee Jae-myung.
+[695.14s - 700.60s] | SPEAKER_15   | Sa priorité, redresser l'économie sud-coréenne fragilisée par les guerres commerciales mondiales,
+[700.62s - 704.30s] | SPEAKER_15   | mais aussi tenter un rapprochement avec la Corée du Nord.
+[705.55s - 710.33s] | SPEAKER_15   | Ce 4 juin marque le 36e anniversaire du massacre de Tiananmen à Pékin.
+[710.51s - 713.21s] | SPEAKER_15   | L'armée avait ouvert le feu sur des manifestants pacifiques.
+[713.79s - 720.13s] | SPEAKER_15   | Une tâche indélibile dans l'histoire du pays que tentent de passer sous silence les autorités chinoises.
+[720.65s - 725.81s] | SPEAKER_15   | Conséquence, il est toujours difficile, voire impossible d'en parler en Chine ou encore à Hong Kong.
+[725.93s - 727.19s] | SPEAKER_15   | On voit cela avec Antoine Delpierre.
+[728.71s - 734.61s] | SPEAKER_02   | C'est tout le paradoxe de la propagande chinoise qui voudrait en faire un non-événement, un tabou.
+[735.05s - 740.69s] | SPEAKER_02   | A ceux qui ne sauraient pas, la lourde présence policière en ce 4 juin devant les cimetières des victimes de la répression
+[740.69s - 745.75s] | SPEAKER_02   | et bien entendu sur la place Tiananmen elle-même, rappelle qu'il y a 36 ans,
+[745.75s - 751.15s] | SPEAKER_02   | l'armée réprimait dans le sang les manifestations lancées pendant plusieurs semaines par la population.
+[751.25s - 754.21s] | SPEAKER_02   | pour demander des réformes sociales et économiques.
+[755.83s - 760.51s] | SPEAKER_02   | L'image de cet homme qui, le 5 juin 1989, tenait tête au char
+[760.51s - 763.13s] | SPEAKER_02   | est entrée dans l'histoire et la mémoire collective.
+[764.14s - 767.54s] | SPEAKER_02   | Mais à Pékin, ce souvenir est désormais restreint à la sphère privée.
+[767.96s - 771.46s] | SPEAKER_02   | Les autorités ont interdit depuis 2020 toute commémoration.
+[772.16s - 774.36s] | SPEAKER_00   | C'est possible d'entendre parler de l'incident,
+[774.36s - 777.28s] | SPEAKER_00   | mais nous n'en avons pas d'idée précise car nous ne l'avons pas étudié.
+[778.10s - 780.80s] | SPEAKER_02   | À quelques 2000 kilomètres de là, Hong Kong.
+[780.80s - 787.72s] | SPEAKER_02   | Jusqu'en 2020, tous les 4 juin depuis 1989, le parc Victoria se remplissait de ceux qui voulaient se souvenir.
+[788.40s - 794.84s] | SPEAKER_02   | Mais depuis 5 ans, ils ne sont plus que quelques activistes parmi les plus déterminés à braver l'interdiction de se rassembler
+[794.84s - 799.52s] | SPEAKER_02   | au risque d'être étroitement surveillés voire interpellés par des policiers en civil.
+[800.16s - 805.16s] | SPEAKER_02   | Sans compter ceux qui sont déjà en prison, comme Cho Ong Tung, cette militante pro-démocratie
+[805.16s - 808.70s] | SPEAKER_02   | qui a décidé d'entamer une grève de la faim en guise de commémoration.
+[808.70s - 813.14s] | SPEAKER_02   | une poignée d'irréductibles qui trouvent un écho chez les Hong Kongais, où certains,
+[813.14s - 816.54s] | SPEAKER_02   | chacun à sa mesure, tentent de desserrer le baillon de Pékin.
+[816.54s - 818.63s] | SPEAKER_07   | ZHANG LIANG, journaliste, journaliste de Hong Kong
+[818.63s - 822.61s] | SPEAKER_07   | « Nous faisons de notre mieux pour ne pas nous autocensurer. Mais nous ne pouvons
+[822.61s - 827.17s] | SPEAKER_07   | évidemment pas dire que cela n'existe pas du tout. Nous pensons que les livres sont par
+[827.17s - 832.01s] | SPEAKER_07   | nature en faveur de l'ouverture d'esprit et de la liberté. Et tant que le gouvernement ne nous
+[832.01s - 836.97s] | SPEAKER_07   | interdit pas de les vendre, nous ne devrions pas, pour quelque raison que ce soit, les criminaliser
+[836.97s - 844.29s] | SPEAKER_02   | de notre propre chef des initiatives relayées par la diaspora à l'étranger ou à taiwan qui
+[844.29s - 849.51s] | SPEAKER_02   | fait vivre à son tour le souvenir des manifestations de la place tiennanmen tandis que sur place les
+[849.51s - 854.31s] | SPEAKER_02   | autorités persiste dans le silence l'appel au dialogue des maires de tiennanmen un groupe de
+[854.31s - 862.08s] | SPEAKER_02   | familles de victimes de la répression de 1989 n'a jamais reçu de réponse je vous le disais en titre
+[862.08s - 867.62s] | SPEAKER_15   | l'état d'urgence a été déclaré dans plusieurs provinces du canada et ce en raison de méga feux
+[867.62s - 869.44s] | SPEAKER_15   | Feux de forêt qui continuent de se propager.
+[869.90s - 873.26s] | SPEAKER_15   | La fumée de ces incendies atteint même désormais le nord des États-Unis.
+[873.66s - 878.04s] | SPEAKER_15   | Des alertes à la qualité de l'air ont été émises dans plusieurs États américains.
+[878.42s - 881.04s] | SPEAKER_15   | On fait le point sur la situation avec Florent Krebseg.
+[882.63s - 887.89s] | SPEAKER_18   | Une nouvelle nuit blanche et orange pour ces centaines de milliers d'habitants du centre du Canada.
+[888.92s - 894.48s] | SPEAKER_18   | Il y a quelques heures, les autorités des provinces du Manitoba, de la Saskatchewan et de l'Alberta
+[894.48s - 899.18s] | SPEAKER_18   | ont dénombré plus de 200 feux, dont la moitié sont hors de contrôle.
+[899.62s - 902.58s] | SPEAKER_18   | À ce jour, 2 millions d'hectares sont partis en fumée.
+[902.96s - 905.94s] | SPEAKER_18   | 2 millions d'hectares, c'est la superficie de la Slovénie.
+[906.62s - 907.94s] | SPEAKER_18   | Et l'été ne fait que commencer.
+[910.41s - 913.75s] | SPEAKER_18   | L'armée canadienne, et en particulier les membres de l'aviation royale,
+[913.83s - 917.59s] | SPEAKER_18   | ont été appelés à la rescousse pour organiser les évacuations.
+[919.55s - 922.29s] | SPEAKER_18   | À 1400 kilomètres de là, aux États-Unis,
+[922.51s - 924.41s] | SPEAKER_18   | le ciel de Doulouse, dans l'état de Minnesota,
+[924.41s - 926.89s] | SPEAKER_18   | est recouvert d'un épais voile grisâtre,
+[927.27s - 929.67s] | SPEAKER_18   | Il s'agit de la fumée de ces incendies canadiens.
+[930.43s - 935.41s] | SPEAKER_18   | Selon les standards américains, la qualité de l'air devient préoccupante si elle dépasse l'indice de 50.
+[936.31s - 940.39s] | SPEAKER_18   | Ici à Duluth, cet indice est monté jusqu'à 309.
+[940.99s - 944.51s] | SPEAKER_18   | Le risque pour la santé de dizaines de millions d'habitants est réel.
+[946.09s - 948.99s] | SPEAKER_06   | Mes enfants n'ont pas pu se rendre à leur entraînement sportif.
+[949.15s - 951.41s] | SPEAKER_06   | Beaucoup de sorties et d'événements ont été annulés.
+[952.45s - 957.45s] | SPEAKER_18   | On s'attend à ce que ces mauvais indices atteignent New York et d'autres villes de la côte Est.
+[957.59s - 966.85s] | SPEAKER_18   | Et plus loin encore, puisque ces aérosols provenant des incendies canadiens en rouge sur cette carte ont déjà atteint le nord-ouest du continent européen.
+[967.59s - 971.61s] | SPEAKER_18   | Pour l'heure, ces nuages-là ne représentent pas un danger pour la santé.
+[973.75s - 979.57s] | SPEAKER_15   | C'est un artisanat et un savoir-faire qui a fait la réputation de la Suisse à travers le monde, l'horlogerie.
+[979.99s - 983.91s] | SPEAKER_15   | Mais ce secteur est aujourd'hui en crise. On en parle dans notre Une francophone.
+[983.91s - 995.77s] | SPEAKER_15   | L'horlogerie, une spécialité helvétique qui subit de plein fouet la concurrence des montres connectées notamment.
+[996.39s - 1000.09s] | SPEAKER_15   | Et nous retrouvons au salon de la haute précision de Genève notre envoyée spéciale, Démeth Korkmaz.
+[1000.47s - 1006.11s] | SPEAKER_15   | Elle nous explique comment justement la Suisse s'emploie à rester maîtresse des horloges. Regardez.
+[1006.87s - 1016.53s] | SPEAKER_00   | Le salon de la haute précision, vous savez, réunit déjà depuis 20 ans ici à Genève toutes ces PME qui travaillent dans l'ombre des grandes marques horlogères.
+[1016.53s - 1023.07s] | SPEAKER_00   | Ce sont véritablement ces sous-traitants qui font l'économie de cette filière qui emploie ici en Suisse 100 000 personnes.
+[1023.39s - 1029.59s] | SPEAKER_00   | Mais vous savez, depuis quelques années, l'industrie horlogère subit de plein fouet la concurrence des montres connectées.
+[1029.97s - 1033.53s] | SPEAKER_00   | En cinq ans, la production suisse s'est effondrée de 40 %.
+[1033.53s - 1037.63s] | SPEAKER_00   | Alors ici, les professionnels misent évidemment sur l'excellence suisse,
+[1037.71s - 1041.53s] | SPEAKER_00   | mais aussi sur les innovations technologiques pour tenter de se maintenir.
+[1042.50s - 1048.60s] | SPEAKER_11   | Au-delà de la survie du secteur horloger, l'innovation est importante pour pouvoir créer des gardes-temps qui sont sans cesse renouvelés.
+[1049.14s - 1052.30s] | SPEAKER_11   | Donc on est toujours à la recherche de nouvelles technologies, de nouvelles façons de faire,
+[1052.42s - 1055.80s] | SPEAKER_11   | des façons de pouvoir découper des pièces de manière encore plus précise, plus petite,
+[1056.24s - 1058.28s] | SPEAKER_11   | pour faire rêver les gens avec des montres mécaniques.
+[1058.94s - 1064.64s] | SPEAKER_00   | Aujourd'hui, l'industrie horlogère fait face à une autre menace, celle des surtaxes douanières de Donald Trump.
+[1064.64s - 1072.96s] | SPEAKER_00   | Avec l'Allemagne, la Suisse est l'un des pays européens les plus exposés avec une surtaxe de réciprocité de 31%.
+[1072.96s - 1081.84s] | SPEAKER_00   | En l'absence de négociations entre Berne et Washington d'ici le mois de juillet, l'industrie pourrait être très fortement ébranlée par sa mise en application.
+[1082.32s - 1089.90s] | SPEAKER_00   | Ici, les PME misent sur la diversification. Certaines ont choisi de réorienter leur production vers d'autres secteurs d'activité.
+[1089.90s - 1093.20s] | SPEAKER_00   | C'est en tout cas la stratégie adoptée par Boila Technologies.
+[1093.46s - 1100.18s] | SPEAKER_00   | C'est une PME suisse qui fabrique des petites pièces pour les mécanismes de montre depuis trois générations déjà.
+[1100.84s - 1109.40s] | SPEAKER_12   | Nous, de notre côté, on doit trouver des solutions pour être plus rentable, optimiser notre production, avoir des gains économiques.
+[1109.76s - 1113.92s] | SPEAKER_12   | On fait de l'horlogerie, on a ensuite développé l'automobile.
+[1114.72s - 1117.82s] | SPEAKER_12   | On s'est certifié 3485 pour le médical.
+[1117.82s - 1125.46s] | SPEAKER_12   | On fait aussi beaucoup d'appareillage. On est aussi gentiment maintenant en train d'aller dans des composants implantables.
+[1125.94s - 1133.08s] | SPEAKER_12   | Il faut être proactif, il faut aller dans des secteurs qui ne sont pas faciles, où ça demande beaucoup d'énergie et beaucoup de savoir pour pouvoir justement sortir du lot.
+[1133.56s - 1139.64s] | SPEAKER_00   | Alors pour soutenir et pérenniser la filière, un centre des métiers du temps va bientôt voir le jour.
+[1139.64s - 1148.86s] | SPEAKER_00   | Il s'agit à la fois de favoriser les compétences, mais aussi de soutenir tout un écosystème et ses acteurs pour relever les défis à venir.
+[1149.40s - 1152.98s] | SPEAKER_14   | Nous, notre but, c'est de faire collaborer tout le monde ensemble.
+[1153.70s - 1163.02s] | SPEAKER_14   | Les marques horlogères sont évidemment partie prenante dans ce projet parce qu'elles soutiennent également, elles sont membres de ce projet.
+[1163.14s - 1168.96s] | SPEAKER_14   | Elles ont tout intérêt aussi à ce que ce tissu économique et tous ces savoir-faire se maintiennent.
+[1169.72s - 1178.18s] | SPEAKER_00   | Et même si l'horlogerie ne représente que 2% de son PIB, la Suisse domine ce marché mondial avec plus de 50% de parts de marché.
+[1179.08s - 1181.98s] | SPEAKER_15   | Démetre Korkmaz à Genève avec Luc Hortel à la caméra.
+[1182.66s - 1185.40s] | SPEAKER_15   | C'était un grand nom des arts et des médias en France.
+[1185.40s - 1191.40s] | SPEAKER_15   | Philippe Labreau nous a quitté à l'âge de 88 ans, ancien directeur de la radio RTL, écrivain, cinéaste.
+[1191.80s - 1195.78s] | SPEAKER_15   | Il était aussi un fin observateur de notre société et un passionné des Etats-Unis.
+[1195.78s - 1202.26s] | SPEAKER_15   | Nous rediffuserons le dernier entretien qu'il avait accordé à Patrick Simonin juste après notre grand angle en deuxième partie d'émission.
+[1202.94s - 1208.52s] | SPEAKER_15   | Et puis la disparition également d'une des plus belles voix de la chanson française, Nicole Croisy, est morte à l'âge de 88 ans.
+[1208.92s - 1214.62s] | SPEAKER_15   | Elle avait connu le succès dès les années 60 avec notamment la chanson du film de Claude Lelouch, Un homme et une femme.
+[1215.08s - 1216.84s] | SPEAKER_15   | Elle était aussi danseuse et comédienne.
+[1217.32s - 1221.84s] | SPEAKER_15   | Retour sur une carrière faite de tubes et de paillettes avec nos confrères de France Télévisions.
+[1221.84s - 1230.25s] | SPEAKER_04   | Sous le ciel gris de Toulouse souffle ce matin un petit air romantique
+[1230.25s - 1232.11s] | SPEAKER_04   | Celui d'un homme et d'une femme
+[1232.11s - 1235.67s] | SPEAKER_04   | Le film de Claude Lelouch, la voix de Nicole Croisi
+[1235.67s - 1245.70s] | SPEAKER_10   | De Toulouse à Paris, des notes ensoleillées
+[1245.70s - 1266.84s] | SPEAKER_07   | Amoureuse de jazz, elle fit ses premiers pas à l'âge de 8 ans à l'Opéra de Paris.
+[1267.46s - 1269.46s] | SPEAKER_04   | Danse au temps des Yéyés aux côtés de Côte-François.
+[1269.46s - 1272.90s] | SPEAKER_14   | T'aurais voulu être un arrêté.
+[1273.08s - 1274.84s] | SPEAKER_04   | Une artiste aux multiples facettes.
+[1284.15s - 1289.05s] | SPEAKER_04   | Sur la piste, à Rotterdam ou à Rio.
+[1289.05s - 1300.58s] | SPEAKER_04   | ses plus grands tubes elle les signe dans les années 70 que tu m'aimes que tu m'aimes
+[1300.58s - 1311.36s] | SPEAKER_14   | nicole croisi la voix puissante
+[1311.36s - 1332.60s] | SPEAKER_10   | celle d'une femme qui interpréta des chansons devenues classique et un mot de tennis pour
+[1332.60s - 1340.20s] | SPEAKER_15   | Pour terminer, au tournoi de Roland-Garros, nouvel exploit pour la française Louise Boisson, 361ème joueuse mondiale.
+[1340.64s - 1342.64s] | SPEAKER_15   | Elle se qualifie pour les demi-finales.
+[1342.72s - 1347.90s] | SPEAKER_15   | Elle a battu ce mercredi l'une des favorites du tournoi, la numéro 6 mondiale, la russe Mira Andreeva.
+[1348.04s - 1349.74s] | SPEAKER_15   | 7-6, 6-3 en demi.
+[1349.90s - 1355.28s] | SPEAKER_15   | Gros challenge puisqu'elle affrontera l'américaine Coco Gauffe, deuxième joueuse au classement WTA.
+[1355.72s - 1358.96s] | SPEAKER_15   | On se retrouve dans un instant pour la deuxième partie de 64 minutes.
+[1359.22s - 1361.76s] | SPEAKER_15   | Mais pour l'heure, c'est le journal de l'écho avec Patrice Férus.
+[1361.76s - 1379.99s] | SPEAKER_17   | – Technologie sur taxes, sécurité sociale, voici quelques points de repère de ce journal de l'économie.
+[1381.01s - 1384.73s] | SPEAKER_17   | Bonjour à tous. D'abord, le chiffre du jour. 50 pour 50%.
+[1384.73s - 1389.79s] | SPEAKER_17   | Depuis aujourd'hui, les droits de douane concernant l'acier et l'aluminium entrant aux États-Unis
+[1389.79s - 1392.77s] | SPEAKER_17   | ont doublé une confirmation, puisque c'était déjà prévu.
+[1393.19s - 1396.27s] | SPEAKER_17   | D'ailleurs, la Maison-Blanche s'est contentée d'un communiqué pour le rappeler.
+[1396.71s - 1401.23s] | SPEAKER_17   | Elle a aussi envoyé une lettre aux différents pays concernés au premier chef par ses surtaxes. Écoutez.
+[1401.85s - 1405.05s] | SPEAKER_09   | Bien sûr, je peux confirmer le bien fondé et le contenu de la lettre.
+[1405.15s - 1408.77s] | SPEAKER_09   | L'USTR, notre bureau dédié au commerce, l'a envoyé à tous nos partenaires
+[1408.77s - 1412.05s] | SPEAKER_09   | simplement pour leur rappeler amicalement que la date limite approche
+[1412.05s - 1413.57s] | SPEAKER_09   | et qu'ils sont temps pour parler.
+[1413.65s - 1415.67s] | SPEAKER_09   | Et le président s'attend à de bons accords.
+[1415.77s - 1417.77s] | SPEAKER_09   | Nous sommes sur la bonne voie, je le souligne.
+[1418.69s - 1421.43s] | SPEAKER_17   | Et parmi ces partenaires particulièrement concernés,
+[1421.43s - 1425.09s] | SPEAKER_17   | il y a le Canada qui est, vous le savez, le plus grand fournisseur d'acier
+[1425.09s - 1426.97s] | SPEAKER_17   | et de produits sidérurgiques vers les États-Unis.
+[1427.21s - 1430.43s] | SPEAKER_17   | Mais attention, il y a potentiellement aussi un effet boomerang
+[1430.43s - 1439.41s] | SPEAKER_17   | boomerang sur l'économie états-unienne. Par exemple, le coût de production d'un véhicule fabriqué aux Etats-Unis pourrait augmenter de 1 000 à 1 500 dollars.
+[1439.99s - 1449.19s] | SPEAKER_17   | Les coûts de construction d'une maison neuve pourraient aussi augmenter de 4,6 %. Concrètement, ça veut dire un potentiel surcoût allant jusqu'à 22 000 dollars sur la facture finale.
+[1449.19s - 1457.63s] | SPEAKER_17   | Et puis les prix des biens de consommation, des canettes de boisson, des appareils électroménagers, des systèmes de filtration d'eau devraient mécaniquement eux aussi augmenter.
+[1457.63s - 1464.71s] | SPEAKER_17   | Par ailleurs, ces surtaxes se sont croisées, le Canada en a aussi enclenché, dans un rapport officiel.
+[1464.83s - 1473.43s] | SPEAKER_17   | Ottawa dit avoir empoché pour le mois de mars environ 617 millions de dollars de droits de douane de plus que pour le même mois l'an dernier.
+[1474.84s - 1480.60s] | SPEAKER_17   | Ce sujet des droits de douane est aussi au cœur de la deuxième réunion à Paris des pays membres de l'OCDE.
+[1480.76s - 1486.78s] | SPEAKER_17   | Mais l'Organisation de coopération de développement économique a quand même évoqué d'autres sujets liés au commerce et à l'économie mondiale.
+[1486.78s - 1501.54s] | SPEAKER_08   | C'est hyper important d'utiliser des occasions multilatérales comme la ministérielle d'aujourd'hui, de se parler, d'échanger sur des questions importantes de la technologie comme la transition digitale.
+[1501.54s - 1516.54s] | SPEAKER_08   | C'est un endroit où on peut avoir un échange libre des opinions. Je vois une grande valeur ajoutée dans la situation actuelle d'avoir tous ces pays autour de la table pour avoir cette discussion ouverte.
+[1516.78s - 1521.08s] | SPEAKER_17   | – Et en France, le gouvernement vise un retour progressif à l'équilibre
+[1521.08s - 1523.74s] | SPEAKER_17   | concernant les comptes de la Sécurité sociale.
+[1524.12s - 1527.88s] | SPEAKER_17   | Une réunion de la Commission des comptes de la Sécurité sociale s'est déroulée hier à Paris.
+[1528.02s - 1528.18s] | SPEAKER_17   | Écoutez.
+[1528.86s - 1532.00s] | SPEAKER_01   | – Nous ne sommes ni en crise économique majeure, ni en crise sanitaire majeure.
+[1532.06s - 1537.06s] | SPEAKER_01   | Et pourtant, l'année 2025, nous devrions avoir un déficit de 22 milliards.
+[1537.76s - 1540.54s] | SPEAKER_01   | Et donc ce que nous avons, à la demande aussi du Premier ministre,
+[1540.98s - 1545.24s] | SPEAKER_01   | posé comme point de départ de ces travaux, c'est un retour progressif,
+[1545.24s - 1549.06s] | SPEAKER_01   | avant 2029, à un équilibre des comptes de la sécurité sociale.
+[1549.90s - 1552.02s] | SPEAKER_17   | – Fin de ce journal de l'économie. Merci, à demain.

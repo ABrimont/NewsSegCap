@@ -1,0 +1,292 @@
+INTERVALLE           | LOCUTEUR     | TEXTE
+----------------------------------------------------------------------------------------------------
+[003.43s - 007.47s] | SPEAKER_14   | Bienvenue sur TV5MONDE, vous regardez 64 minutes, merci d'être avec nous.
+[007.91s - 010.63s] | SPEAKER_14   | A la une, Benyamin Netanyahou persiste et signe.
+[010.81s - 015.83s] | SPEAKER_14   | Le Premier ministre israélien assure que son plan est le meilleur moyen de terminer la guerre à Gaza.
+[016.33s - 019.49s] | SPEAKER_14   | Il s'est expliqué carte à la pluie devant la presse étrangère.
+[019.81s - 023.01s] | SPEAKER_14   | Nous serons en direct de Jérusalem avec notre correspondant Stéphane Amar.
+[024.08s - 030.04s] | SPEAKER_14   | Les Européens affichent leur soutien à Volodymyr Zelensky et proposent un plan alternatif pour l'Ukraine.
+[030.46s - 032.70s] | SPEAKER_14   | Réunion extraordinaire ce lundi à Bruxelles.
+[032.70s - 039.56s] | SPEAKER_14   | Les Européens qui, comme le président ukrainien, sont exclus du sommet Trump-Poutine, rencontre prévue le 15 août en Alaska.
+[040.88s - 044.14s] | SPEAKER_14   | 20 ans de prison ferme, 1 milliard de francs CFA d'amende.
+[044.30s - 051.02s] | SPEAKER_14   | L'ancien Premier ministre tchadien, succès Masra, a été reconnu coupable d'avoir diffusé des messages de nature raciste et xénophobe.
+[051.94s - 055.78s] | SPEAKER_14   | Lui ne reconnaît aucun des faits. Ses avocats crient à l'injustice.
+[055.78s - 060.49s] | SPEAKER_14   | une pianiste virtuose dans votre grand angle
+[060.49s - 062.89s] | SPEAKER_14   | Shani Diluka aime créer des passerelles
+[062.89s - 064.43s] | SPEAKER_14   | entre la musique et la littérature
+[064.43s - 066.39s] | SPEAKER_14   | entre l'Orient et l'Occident
+[066.39s - 068.01s] | SPEAKER_14   | d'origine Sri-Lankaise
+[068.01s - 070.25s] | SPEAKER_14   | née à Monaco, elle a choisi la France
+[070.25s - 072.33s] | SPEAKER_14   | elle vient nous présenter son dernier album
+[072.33s - 074.07s] | SPEAKER_14   | Renaissance, un voyage
+[074.07s - 076.05s] | SPEAKER_14   | entre l'Angleterre et l'Italie
+[076.05s - 077.33s] | SPEAKER_14   | un voyage baroque
+[077.33s - 080.91s] | SPEAKER_14   | et pour bien sûr
+[080.91s - 082.75s] | SPEAKER_14   | elle a fait ses gammes, elle les fait sur les vagues
+[082.75s - 085.03s] | SPEAKER_14   | Kélia Galina a 12 ans, c'est la nouvelle
+[085.03s - 086.59s] | SPEAKER_14   | prodige française du surf
+[086.59s - 095.41s] | SPEAKER_14   | Lise-Laure Etia revient sur son parcours dans la chronique sport et aussi sur l'hommage du stade René à Laurent Pocou, ancienne star ivoirienne du club breton.
+[095.53s - 099.59s] | SPEAKER_14   | C'était dans les années 70. Voilà pour le programme de 64 minutes.
+[102.89s - 107.11s] | SPEAKER_14   | Conférence de presse devant les médias internationaux cet après-midi.
+[107.39s - 109.75s] | SPEAKER_14   | Une autre devant les médias israéliens.
+[109.75s - 118.77s] | SPEAKER_14   | Cette fois, dans moins d'une heure, Benyamin Netanyahou défend son plan de prise de contrôle de Gaza Ville et prévient Israël gagnera la guerre avec ou sans soutien.
+[118.99s - 126.40s] | SPEAKER_08   | C'est la première fois que le Premier ministre israélien s'adresse à la presse internationale
+[126.40s - 128.98s] | SPEAKER_08   | depuis l'annonce du plan d'annexion de la ville de Gaza.
+[129.76s - 132.32s] | SPEAKER_08   | De plus en plus isolé sur la scène internationale,
+[132.62s - 135.58s] | SPEAKER_08   | Benyamin Netanyahou défend son plan jusqu'au bout,
+[135.92s - 140.12s] | SPEAKER_08   | une stratégie de libération des otages qui nécessite la destruction du Hamas.
+[142.94s - 147.20s] | SPEAKER_07   | Jeudi dernier, le cabinet de sécurité israélien a ordonné à l'armée israélienne
+[147.20s - 150.24s] | SPEAKER_07   | de démanteler les deux derniers bastions du Hamas.
+[151.67s - 153.23s] | SPEAKER_07   | Contrairement à ce que prétendaient certains,
+[153.79s - 157.13s] | SPEAKER_00   | c'est le meilleur moyen de mettre fin à la guerre, et ce rapidement.
+[158.15s - 162.39s] | SPEAKER_07   | Tout au long de la guerre, notre politique a consisté à prévenir une crise humanitaire,
+[162.91s - 165.23s] | SPEAKER_07   | tandis que celle du Hamas a été de la provoquer.
+[166.89s - 169.29s] | SPEAKER_08   | Mais au sein même de sa coalition gouvernementale,
+[169.51s - 171.29s] | SPEAKER_08   | des voix s'élèvent contre ce plan,
+[171.67s - 174.89s] | SPEAKER_08   | jugé pas assez ambitieux par l'aile dure de la droite israélienne.
+[177.33s - 180.55s] | SPEAKER_09   | Le Premier ministre et le cabinet se sont rendus aux faibles.
+[181.55s - 184.91s] | SPEAKER_09   | C'est une opération militaire qui ne vise pas à une résolution décisive,
+[185.63s - 190.27s] | SPEAKER_09   | mais simplement à faire pression sur le Hamas pour parvenir à un accord partiel sur les otages.
+[192.05s - 195.67s] | SPEAKER_08   | Dans la rue aussi, le Premier ministre israélien est sous le feu des critiques.
+[196.27s - 202.19s] | SPEAKER_08   | Le forum des familles des otages faisait état de 100 000 participants à la manifestation de samedi à Tel Aviv.
+[202.85s - 206.67s] | SPEAKER_08   | Les familles des otages ont appelé à une grève générale contre le plan d'annexion.
+[207.33s - 210.91s] | SPEAKER_08   | Elle redoute que l'offensive signe la fin des chances de les revoir vivants.
+[212.20s - 216.10s] | SPEAKER_09   | Ceci est un message direct au Premier ministre Benjamin Netanyahou.
+[217.48s - 222.30s] | SPEAKER_09   | Si vous envahissez certaines parties de Gaza et que les otages sont assassinés,
+[222.50s - 229.44s] | SPEAKER_09   | nous vous poursuivrons en place publique, pendant les campagnes électorales, à tout moment et en tout lieu.
+[230.34s - 233.96s] | SPEAKER_12   | Nous faisons cela parce que nous n'avons pas le choix.
+[233.96s - 248.44s] | SPEAKER_12   | Mon mari et les autres otages sont en danger extrême. La décision d'envoyer l'armée plus profondément dans Gaza met mon mari, Omri, en danger.
+[250.74s - 256.62s] | SPEAKER_08   | Malgré une contestation populaire inédite depuis le début de la guerre, Benyamin Netanyahou s'accroche au pouvoir.
+[257.22s - 263.62s] | SPEAKER_08   | Mais à mesure que le conflit s'enlise et que la pression intérieure monte, son gouvernement paraît chaque jour un peu plus fragilisé.
+[265.39s - 269.11s] | SPEAKER_14   | Nous retrouvons en direct d'Israël notre correspondant Stéphane Amard.
+[269.37s - 272.49s] | SPEAKER_14   | Pourquoi ces prises de parole de Benyamin Netanyahou maintenant ?
+[272.49s - 274.51s] | SPEAKER_14   | Parce qu'il est sous pression de toutes parts ?
+[276.60s - 281.16s] | SPEAKER_04   | Oui, absolument sous pression interne et sous pression externe.
+[281.28s - 286.52s] | SPEAKER_04   | On l'a vu dans le reportage, il y a une contestation en interne à la fois de sa droite,
+[286.86s - 291.02s] | SPEAKER_04   | c'est-à-dire de Bessès-Mautriche, qui trouve que ce plan n'est pas assez radical,
+[291.02s - 296.80s] | SPEAKER_04   | qui ne permettra pas d'atteindre l'objectif de faire chuter le Hamas dans la bande de Gaza
+[296.80s - 300.96s] | SPEAKER_04   | et d'obtenir la libération par la force des otages, mais également par sa gauche,
+[301.12s - 304.24s] | SPEAKER_04   | puisqu'il y a ses manifestants, mais il y a aussi son chef d'état-major,
+[304.34s - 308.34s] | SPEAKER_04   | des ministres influents du gouvernement qui trouvent que ce plan est trop dangereux
+[308.34s - 311.82s] | SPEAKER_04   | pour la vie des otages et également pour la vie des soldats.
+[312.20s - 315.46s] | SPEAKER_04   | Il s'assistait donc pour Benjamin Netanyahou aujourd'hui de répondre à toutes ces critiques,
+[315.70s - 318.32s] | SPEAKER_04   | à la fois les critiques internes et les critiques externes.
+[318.32s - 321.72s] | SPEAKER_14   | Donc il veut convaincre, d'où la mise en scène avec ses cartes.
+[322.06s - 325.72s] | SPEAKER_14   | Il a expliqué son plan militaire, mais est-ce qu'il n'est pas fragilisé ?
+[325.72s - 329.94s] | SPEAKER_14   | Est-ce qu'il a convaincu pour l'instant ?
+[329.94s - 333.92s] | SPEAKER_04   | En tout cas, il dispose tout de même d'une majorité qui lui est toujours fidèle,
+[334.06s - 337.12s] | SPEAKER_04   | malgré, on le voit, des tensions intérieures par cette majorité.
+[337.68s - 342.50s] | SPEAKER_04   | Il y a des militaires aussi qui le suivent, toute une partie de l'opinion est derrière lui.
+[342.70s - 346.32s] | SPEAKER_04   | Et donc effectivement, Benjamin Netanyahou a expliqué aujourd'hui exactement ce qu'il voulait faire.
+[346.32s - 356.12s] | SPEAKER_04   | Il a concrétisé d'une certaine manière un plan qu'il a en tête depuis plusieurs mois, c'est de progresser encore plus dans la bande de Gaza vers les derniers bastions du Hamas,
+[356.22s - 371.88s] | SPEAKER_04   | d'obtenir la reddition du Hamas, d'obtenir la libération par la force des otages et ensuite d'installer un gouvernement civil qui coopérera avec Israël et également avec des pays arabes de la région, probablement les Émirats Arabes Unis.
+[372.54s - 376.18s] | SPEAKER_14   | Stéphane Amard en direct, merci d'avoir été avec nous.
+[376.38s - 382.24s] | SPEAKER_14   | Le dossier ukrainien à présent. Les Européens tentent de reprendre la main avant le sommet Trump-Poutine.
+[382.60s - 386.04s] | SPEAKER_14   | Demain lundi, une réunion extraordinaire se tiendra à Bruxelles.
+[386.44s - 393.42s] | SPEAKER_14   | Hier, une autre réunion avait lieu à Londres avec des responsables ukrainiens et américains, dont le vice-président Gidevens.
+[393.76s - 397.36s] | SPEAKER_14   | Les dirigeants européens lui ont présenté un plan alternatif au projet russe.
+[397.36s - 405.58s] | SPEAKER_14   | Selon le Wall Street Journal, ce texte rejette tout transfert unilatéral de territoire et exige un cessez-le-feu préalable à toute discussion.
+[405.58s - 406.94s] | SPEAKER_14   | On voit tout cela avec Luc Hurtel.
+[410.37s - 413.03s] | SPEAKER_08   | Kiev enterre ses soldats morts au combat.
+[413.81s - 416.93s] | SPEAKER_08   | Une scène devenue banale après plus de trois ans de guerre.
+[417.57s - 423.47s] | SPEAKER_08   | Alors que les cercueils défilent en Ukraine, Donald Trump s'apprête à rencontrer Vladimir Poutine pour parler de paix.
+[424.11s - 425.95s] | SPEAKER_08   | Le président ukrainien avertit.
+[427.37s - 430.53s] | SPEAKER_08   | La voie vers la paix en Ukraine doit être définie ensemble.
+[430.79s - 433.41s] | SPEAKER_08   | Et seulement ensemble, avec l'Ukraine.
+[433.83s - 437.83s] | SPEAKER_08   | Mais l'Ukraine ne sera pas invitée à la table des négociations prévues en Alaska.
+[437.83s - 446.29s] | SPEAKER_08   | Donald Trump a annoncé qu'il évoquerait avec son homologue russe des échanges de territoire, une ligne rouge pour Kiev qui craint une paix imposée.
+[446.91s - 453.51s] | SPEAKER_09   | « Vous savez, beaucoup de Russes sont morts, beaucoup d'Ukrainiens sont morts. Nous examinons donc la situation.
+[455.23s - 467.81s] | SPEAKER_08   | Il y aura des échanges de territoire au bénéfice de chacun. »
+[467.81s - 471.85s] | SPEAKER_08   | la Russie pour négocier la paix et réitérer leur soutien à l'Ukraine.
+[472.45s - 476.53s] | SPEAKER_08   | Dans les rues de la capitale ukrainienne, entre résignation et colère, l'idée de
+[476.53s - 478.75s] | SPEAKER_08   | céder des terres pour arrêter les combats divise.
+[479.35s - 483.19s] | SPEAKER_12   | J'aime mon pays, je ne veux pas de compromis.
+[483.53s - 485.69s] | SPEAKER_12   | Mais mon père se bat, ma mère vit sous les bombes.
+[486.03s - 489.77s] | SPEAKER_12   | Je veux que ça s'arrête, même si je comprends que beaucoup vont perdre leur maison.
+[491.57s - 494.37s] | SPEAKER_08   | À l'international, l'annonce du sommet interroge.
+[494.37s - 502.41s] | SPEAKER_08   | Pour certains experts, il marque un tournant stratégique et une rupture avec la ligne dure affichée jusque-là par le président américain.
+[504.51s - 511.85s] | SPEAKER_09   | C'est un revirement spectaculaire, le recul le plus catégorique par rapport à l'échéance fixée par Trump.
+[513.52s - 517.92s] | SPEAKER_09   | Plutôt que d'imposer des sanctions ou de mettre ses menaces à exécution,
+[517.92s - 527.78s] | SPEAKER_09   | Il semble avoir récompensé Poutine de manière extraordinaire en acceptant de participer à un sommet.
+[528.02s - 532.24s] | SPEAKER_08   | Un rendez-vous en terrain symbolique dans l'état américain le plus proche de la Russie,
+[532.74s - 538.76s] | SPEAKER_08   | ancien territoire russe cédé aux Etats-Unis, sans Volodymyr Zelensky mais avec Vladimir Poutine
+[538.76s - 543.54s] | SPEAKER_08   | et une idée bien précise de ce que pourrait être la paix version Donald Trump.
+[544.98s - 549.26s] | SPEAKER_14   | 20 ans de prison ferme pour succès Massra, l'ancien Premier ministre tchadien,
+[549.46s - 553.78s] | SPEAKER_14   | écope d'une très lourde peine, mais aussi d'une amende d'un milliard de francs CFA.
+[554.22s - 558.54s] | SPEAKER_14   | Il a été reconnu coupable d'avoir diffusé des messages de nature raciste et xénophobe
+[558.54s - 563.64s] | SPEAKER_14   | et aussi d'association de malfaiteurs, une décision de justice qui a sidéré ses avocats.
+[563.72s - 565.60s] | SPEAKER_14   | Le rappel des faits avec Anne-Sophie Pierry.
+[567.89s - 573.79s] | SPEAKER_13   | Ces soutiens se sont donnés rendez-vous au QG du parti pour faire éclater leur colère à l'annonce du jugement.
+[573.79s - 580.82s] | SPEAKER_16   | « Oui, Massra l'a dit, nous sommes tous des prisonniers à ciel ouvert. »
+[580.82s - 587.50s] | SPEAKER_13   | L'opposant et ancien Premier ministre tchadien, succès Massra, est condamné à 20 ans de prison ferme par le tribunal de grande instance de N'Djamena.
+[588.02s - 592.64s] | SPEAKER_13   | Il doit également verser une amende de 1 milliard de francs CFA, soit 1,5 million d'euros.
+[593.10s - 595.32s] | SPEAKER_13   | Sa défense parle d'instrumentalisation de la justice.
+[595.32s - 606.77s] | SPEAKER_16   | « Nous venons de constater avec consternation que la justice n'a pas eu le courage de s'affirmer.
+[607.82s - 614.86s] | SPEAKER_16   | Elle n'a pas eu le courage de démontrer son indépendance en tant que pouvoir. »
+[614.86s - 618.92s] | SPEAKER_13   | Succès Massra n'a pas encore 40 ans lorsqu'il entame sa carrière politique en 2018.
+[619.62s - 623.02s] | SPEAKER_13   | Économiste de formation, il lance son parti, les Transformateurs,
+[623.42s - 626.18s] | SPEAKER_13   | et s'oppose à Idriss Déby, au pouvoir depuis plus de 30 ans,
+[626.18s - 629.10s] | SPEAKER_13   | puis à son fils, quand celui-ci lui succède en 2021.
+[629.82s - 633.78s] | SPEAKER_13   | Rapidement, sa jeunesse, son franc-parler ringardisent la vieille garde politique.
+[634.80s - 640.10s] | SPEAKER_01   | C'est comme un match amical joué à domicile par une même équipe qui s'est divisée en deux.
+[640.54s - 645.18s] | SPEAKER_01   | Monsieur Déby ayant pris la peine d'éliminer tous ceux qui peuvent le battre aux élections.
+[646.18s - 651.80s] | SPEAKER_13   | Le 20 octobre 2022, une manifestation contre la prolongation de la transition militaire tourne au bain de sang.
+[653.29s - 656.57s] | SPEAKER_13   | Forcé à l'exil, comme d'autres dirigeants de l'opposition pendant plus d'un an,
+[657.03s - 662.61s] | SPEAKER_13   | il rentre au Tchad en 2023 après avoir signé un accord de réconciliation avec les militaires au pouvoir.
+[663.11s - 667.35s] | SPEAKER_13   | Il change alors drastiquement de discours et prône à chaque rassemblement l'apaisement.
+[668.55s - 676.45s] | SPEAKER_15   | Nous n'avons jamais été un ennemi pour le président de transition, le général Mahamat, et nous ne le serons jamais.
+[676.77s - 681.69s] | SPEAKER_13   | Nommé quelques mois plus tard Premier ministre, il se porte candidat à la présidentielle de mai 2024.
+[681.69s - 691.20s] | SPEAKER_13   | Il perd face au président de transition, Mahamat Itrizdebi Itno.
+[691.72s - 695.38s] | SPEAKER_13   | Une défaite qu'il contestera avant de démissionner de son poste de Premier ministre
+[695.38s - 696.92s] | SPEAKER_13   | et de retourner dans l'opposition.
+[697.40s - 702.14s] | SPEAKER_13   | En mai dernier, 42 personnes sont tuées dans un conflit intercommunautaire à Mandakao.
+[702.72s - 704.78s] | SPEAKER_13   | Soupçonné d'avoir joué un rôle dans la montée des tensions,
+[705.36s - 706.92s] | SPEAKER_13   | Suksem Asra est arrêté chez lui.
+[707.64s - 710.84s] | SPEAKER_13   | Placé en détention provisoire malgré la mobilisation de ses soutiens,
+[710.84s - 715.14s] | SPEAKER_13   | il vient d'être reconnu coupable de diffusion de messages à caractère haineux.
+[715.34s - 717.86s] | SPEAKER_13   | et xénophobes et de complicité de meurtre.
+[718.66s - 722.78s] | SPEAKER_13   | Les avocats ont annoncé interjecter l'appel et leur intention de saisir la Cour suprême.
+[724.50s - 726.32s] | SPEAKER_14   | Un spectacle de désolation.
+[726.54s - 731.08s] | SPEAKER_14   | Le massif des Corbières dans l'Aude a été ravagé par un incendie d'une ampleur exceptionnelle.
+[731.20s - 733.46s] | SPEAKER_14   | Près de 16 000 hectares partis en fumée.
+[733.56s - 735.24s] | SPEAKER_14   | Une personne est morte, prise au piège chez elle.
+[735.58s - 737.64s] | SPEAKER_14   | Pour beaucoup d'habitants, c'est le choc.
+[737.76s - 738.64s] | SPEAKER_14   | Ils ont tout perdu.
+[738.80s - 741.58s] | SPEAKER_14   | Plus de 1000 pompiers étaient toujours mobilisés ce dimanche.
+[741.58s - 746.42s] | SPEAKER_14   | Des incendies en France, mais aussi en Grèce, en Italie, en Espagne et aussi au Canada.
+[746.86s - 751.92s] | SPEAKER_14   | Nous sommes en direct avec le capitaine Marc-Antoine Rougeau de la Fédération nationale des sapeurs-pompiers de France.
+[752.02s - 753.30s] | SPEAKER_14   | Bonsoir, merci d'être avec nous.
+[753.80s - 757.44s] | SPEAKER_14   | Et Yann Boulanger, vous êtes chercheur en écologie forestière au Canada.
+[757.88s - 761.42s] | SPEAKER_14   | Alors, capitaine Marc-Antoine Rougeau, vent et canicule ce dimanche.
+[761.50s - 764.90s] | SPEAKER_14   | Les pompiers redoutaient une journée très compliquée face au feu dans l'Aude.
+[764.96s - 769.12s] | SPEAKER_14   | Et la préfecture annonce à l'instant que le feu est maîtrisé.
+[769.52s - 770.58s] | SPEAKER_14   | Le pire est passé ?
+[770.58s - 776.70s] | SPEAKER_17   | Alors effectivement, la journée était particulièrement à risque avec cette canicule qui s'installe.
+[777.16s - 781.06s] | SPEAKER_17   | Le département de l'Aude est en canicule orange aujourd'hui, il passera en rouge demain.
+[782.10s - 789.18s] | SPEAKER_17   | Et ensuite, de près, la situation du vent, puisque c'est le principal facteur de développement et surtout de réactivation potentielle du feu.
+[789.86s - 794.32s] | SPEAKER_17   | La situation était toujours analogue ce matin avec 16 000 hectares parcourus par l'incendie.
+[794.90s - 800.00s] | SPEAKER_17   | Il était fixé depuis jeudi, c'est-à-dire qu'il ne progressait plus dans l'enveloppe dans laquelle nous l'avions tenu
+[800.00s - 804.12s] | SPEAKER_17   | et que les opérations de traitement des 90 kilomètres de l'ISIA,
+[804.22s - 808.60s] | SPEAKER_17   | ce qui est quand même remarquable pour le territoire métropolitain, étaient en cours.
+[809.12s - 812.40s] | SPEAKER_17   | L'objectif de la journée pour le commandant des opérations de secours était de maîtriser le feu,
+[812.52s - 818.72s] | SPEAKER_17   | c'est-à-dire de s'assurer de faire baisser durablement l'intensité du foyer pour limiter les réactivations.
+[819.20s - 822.72s] | SPEAKER_17   | Objectif atteint pour la journée, c'est donc satisfaisant, mais loin d'être fini,
+[822.72s - 826.84s] | SPEAKER_17   | puisqu'il va maintenant falloir éteindre le feu, c'est cette troisième et dernière phase
+[826.84s - 833.48s] | SPEAKER_17   | qui prendra encore probablement plusieurs jours pour s'assurer qu'aucune partie des 90 km de visière ne puisse être réactivée.
+[833.64s - 839.24s] | SPEAKER_17   | C'est un travail de fond avec des matériels de forestage pour creuser, éteindre en profondeur les dernières places.
+[839.52s - 845.16s] | SPEAKER_14   | Oui, un incendie d'une emploi exceptionnel. On le rappelle, il a été très violent, très rapide, très destructeur, on l'a dit.
+[845.64s - 855.08s] | SPEAKER_14   | Yann Boulanger, on peut parler de méga-feux comme ceux qui ont déjà touché le Canada. Est-ce qu'on est dans le même ordre ?
+[855.08s - 861.60s] | SPEAKER_11   | Oui, effectivement, cette année, on est dans une situation où les feux sont particulièrement grands, notamment dans le centre et dans l'ouest du pays.
+[861.60s - 875.30s] | SPEAKER_11   | C'est un peu réminiscent, je vous dirais, de ce qui se passe depuis quelques années au Canada, notamment suite à 2023 et 2024, qui ont, elles aussi, été des années très, très destructrices au niveau des feux de forêt, où on observait justement des feux de très grande ampleur.
+[875.38s - 883.30s] | SPEAKER_11   | Et lorsque je parle de très grande ampleur, on parle ici de feux, plusieurs feux, en fait, qui font plus de 100 000 hectares et certains s'approchent du 800 000 hectares.
+[883.64s - 886.74s] | SPEAKER_11   | Donc, on parle vraiment de feux excessivement grands.
+[887.12s - 889.88s] | SPEAKER_11   | Ce n'est pas que le nombre de feux est vraiment important pour l'instant,
+[889.98s - 893.56s] | SPEAKER_11   | mais on parle vraiment de superficies très, très, très importantes qui ont brûlé
+[893.56s - 897.68s] | SPEAKER_11   | depuis le début de la saison de feu, c'est-à-dire depuis le mois de mai au Canada.
+[897.90s - 900.64s] | SPEAKER_14   | Oui, ça arrive de plus en plus tôt au Canada, Sophie Rordemapa.
+[902.63s - 906.89s] | SPEAKER_11   | Oui, effectivement. On voit qu'avec les changements climatiques, la saison des feux s'allonge.
+[906.89s - 910.17s] | SPEAKER_11   | Donc, elle démarre plutôt au printemps, se termine plus tard à l'automne.
+[910.61s - 914.25s] | SPEAKER_11   | Cette année, encore une fois, la saison a débuté sur les chapeaux de rouge.
+[914.25s - 919.71s] | SPEAKER_11   | je vous dirais, puisque dès le mois de mai, on a eu de très grandes superficies qui ont brûlé.
+[920.01s - 924.11s] | SPEAKER_11   | Et plusieurs des feux qui ont été allumés, d'ailleurs, au mois de mai, sont toujours en activité,
+[924.77s - 929.81s] | SPEAKER_11   | progressent de façon très importante lorsque les conditions deviennent très favorables aux feux durant l'été.
+[930.21s - 934.91s] | SPEAKER_11   | On pourrait d'ailleurs s'attendre à ce que ces feux demeurent en activité jusqu'à ce que la neige arrive,
+[934.99s - 937.47s] | SPEAKER_11   | donc probablement jusqu'au mois d'octobre.
+[937.47s - 941.09s] | SPEAKER_14   | Alors, on n'en est pas encore là en Europe, capitaine Marc-Antoine Rougeau,
+[941.09s - 945.39s] | SPEAKER_14   | mais quand même là, il y a tout le sud de l'Europe qui est concerné, la Grèce, l'Italie,
+[945.73s - 949.09s] | SPEAKER_14   | là c'est les pentes du Vésuve qui sont vraiment atteintes,
+[949.71s - 953.33s] | SPEAKER_14   | enfin il y a un feu qui ravage les pentes du Vésuve.
+[953.71s - 956.25s] | SPEAKER_14   | Est-ce que les Européens ont les moyens de lutter contre ces feux ?
+[956.25s - 961.07s] | SPEAKER_14   | Il y en a de plus en plus, il y a eu beaucoup de polémiques autour des Canadair, des hélicoptères,
+[961.13s - 962.09s] | SPEAKER_14   | est-ce qu'on en a assez ?
+[964.11s - 967.41s] | SPEAKER_17   | Alors on est sur une année effectivement particulièrement intense en matière de lutte
+[967.41s - 968.89s] | SPEAKER_17   | contre les feux de forêt et l'espace naturel.
+[969.77s - 973.97s] | SPEAKER_17   | Il y en a eu par le passé, mais c'est vrai que l'occurrence est de plus en plus élevée,
+[975.73s - 979.89s] | SPEAKER_17   | naturellement attribuée au réchauffement climatique sur un pas de temps assez long quand même.
+[980.79s - 983.31s] | SPEAKER_17   | Mais on est sur des sinistres très importants.
+[983.31s - 986.13s] | SPEAKER_17   | Les moyens aujourd'hui sont présents.
+[986.37s - 988.97s] | SPEAKER_17   | La France dispose d'une vingtaine d'avions bombardiers d'eau.
+[989.83s - 992.57s] | SPEAKER_17   | Le problème éthique, c'est que pour faire évoluer cette flotte, il faut également du temps.
+[993.05s - 996.37s] | SPEAKER_17   | Il faut des moyens qui soient mutualisés pour relancer toute une chaîne de production,
+[996.57s - 998.57s] | SPEAKER_17   | puisque aujourd'hui, ce sont des avions qui n'étaient plus fabriqués.
+[998.89s - 1004.09s] | SPEAKER_17   | Il y a donc des accords qui doivent être trouvés à l'échelle européenne pour réinvestir ensemble et passer…
+[1004.09s - 1008.89s] | SPEAKER_14   | Oui, je me permets de vous interrompre parce qu'effectivement, il y a une commande groupée européenne de 22 Canadair Nouvelle Génération
+[1008.89s - 1014.87s] | SPEAKER_14   | et seuls deux appareils iront à la France et ne seront livrés qu'en 2028, alors qu'on voit que les feux n'attendent pas, ils sont là.
+[1016.69s - 1021.87s] | SPEAKER_17   | C'est tard, on est sous tension, on est vraiment sous tension aujourd'hui avec des sinistres tels qu'on l'a vécu dans l'Aude.
+[1022.39s - 1028.25s] | SPEAKER_17   | Il y a quand même des solutions alternatives qui sont trouvées entre-temps, avec notamment la location d'hélicoptères bombardiers d'eau lourde
+[1028.25s - 1031.87s] | SPEAKER_17   | et l'investissement massif soutenu par l'État dans les départements,
+[1032.49s - 1034.25s] | SPEAKER_17   | ce qu'on appelle chez nous le pacte capacitaire,
+[1034.41s - 1037.53s] | SPEAKER_17   | pour acheter des engins de lutte terrestre contre les feux de forêt.
+[1037.85s - 1040.05s] | SPEAKER_17   | Mais effectivement, il va falloir ces avions.
+[1040.97s - 1042.67s] | SPEAKER_17   | Quoi qu'il en soit, on n'aura jamais non plus,
+[1042.79s - 1044.67s] | SPEAKER_17   | même avec ces nouveaux avions qui sont prévus
+[1044.67s - 1046.95s] | SPEAKER_17   | et qui seront sûrement commandés en plus dans les années à venir,
+[1047.45s - 1051.25s] | SPEAKER_17   | les moyens de lutter totalement et de se protéger complètement
+[1051.25s - 1052.27s] | SPEAKER_17   | contre ce type de sinistre.
+[1052.69s - 1054.59s] | SPEAKER_17   | On est face aux éléments, on est face à la nature.
+[1054.85s - 1056.27s] | SPEAKER_17   | Vous parliez tout à l'heure de méga-feux,
+[1056.27s - 1060.13s] | SPEAKER_17   | et la réponse est très juste, un méga-feu sur le territoire métropolitain
+[1060.13s - 1063.47s] | SPEAKER_17   | n'est pas du tout la même définition qu'un méga-feu comme ça peut l'être au Canada
+[1063.47s - 1069.49s] | SPEAKER_17   | puisque dans cette notion, il y a aussi au-delà de la surface, le type d'impact.
+[1069.77s - 1072.89s] | SPEAKER_17   | Il peut y avoir des impacts économiques, beaucoup d'habitations en lisière de forêt
+[1072.89s - 1076.27s] | SPEAKER_17   | sur le territoire métropolitain, ce qui est moins le cas sur les surfaces touchées au Canada.
+[1076.27s - 1080.27s] | SPEAKER_17   | C'est un impact multifactoriel, réseau ou transmission.
+[1081.09s - 1083.65s] | SPEAKER_14   | Ce qu'on a pu voir. Yann Boulanger, vous dites qu'il faut apprendre à vivre dans un monde
+[1083.65s - 1092.75s] | SPEAKER_14   | est-ce que c'est lié au réchauffement climatique et est-ce qu'il faut justement se coordonner à l'international pour lutter contre ces feux?
+[1094.71s - 1102.03s] | SPEAKER_11   | Je vous dirais effectivement, au Canada, l'impact des changements climatiques est très évident sur l'augmentation des surfaces brûlées,
+[1102.13s - 1106.45s] | SPEAKER_11   | très certainement, surtout depuis la fin des années 50 et les années 60.
+[1106.45s - 1116.59s] | SPEAKER_11   | On observe justement cette année, par exemple, qu'environ 7,3 millions d'hectares ont déjà brûlé au Canada, ce qui est près du triple de la moyenne des 30 dernières années.
+[1116.71s - 1126.99s] | SPEAKER_11   | Donc, on voit qu'on a une augmentation très importante en raison de l'augmentation des températures, en raison de l'augmentation de la fréquence et de la sévérité des conditions météo qui sont très propices au développement des incendies.
+[1126.99s - 1151.67s] | SPEAKER_11   | Il y a effectivement de l'aide déjà internationale qui se met en branle. Les pays, comme ça, peuvent se partager du personnel ou encore du matériel pour pouvoir combattre les feux. Il y a présentement, entre autres, 445 membres du personnel international qui est présentement au Canada pour aider à la lutte contre les incendies. Donc, évidemment, c'est très important de maintenir ces liens-là.
+[1151.67s - 1166.15s] | SPEAKER_11   | Il faut aussi comprendre, et je suis d'accord avec M. Rougeau là-dessus, que certains feux sont très, très difficiles à combattre et on aura beau mettre toutes les ressources sur ces feux-là, c'est en raison des conditions météo, les feux deviennent très, très difficiles à combattre.
+[1166.25s - 1174.53s] | SPEAKER_11   | Souvent, ces feux-là sont d'une intensité telle que même les avions bombardiers ne peuvent parvenir à éteindre le feu, notamment à leur tête.
+[1174.53s - 1177.25s] | SPEAKER_11   | Donc, c'est très difficile dans ces conditions.
+[1177.43s - 1179.53s] | SPEAKER_11   | Et évidemment, plus les conditions deviennent...
+[1180.21s - 1182.47s] | SPEAKER_11   | météo deviennent favorables, plus cette intensité-là aussi
+[1182.47s - 1185.87s] | SPEAKER_11   | devient aussi intense, donc aussi importante.
+[1186.01s - 1188.95s] | SPEAKER_11   | Donc, la lutte n'est pas le seul moyen.
+[1189.35s - 1192.41s] | SPEAKER_11   | Il y a évidemment des manières, des stratégies proactives aussi
+[1192.41s - 1193.25s] | SPEAKER_11   | qui peuvent être employées.
+[1193.67s - 1196.57s] | SPEAKER_14   | Merci, Yann Boulanger, d'avoir été en direct depuis le Canada.
+[1196.71s - 1198.81s] | SPEAKER_14   | Et merci à vous, capitaine Marc-Antoine Rougeau.
+[1199.07s - 1203.49s] | SPEAKER_14   | Et je rappelle donc que le feu dans l'Aude est maîtrisé,
+[1203.49s - 1205.41s] | SPEAKER_14   | ce qui est une étape importante.
+[1205.93s - 1209.19s] | SPEAKER_14   | Et c'est la canicule, d'où l'inquiétude des pompiers, on l'évoquait à l'instant,
+[1209.51s - 1212.05s] | SPEAKER_14   | canicule qui s'est installée dans le sud de l'Europe.
+[1212.93s - 1218.25s] | SPEAKER_14   | Mais cette canicule, effectivement, elle n'inquiète pas que les Européens, les Français,
+[1218.39s - 1220.29s] | SPEAKER_14   | ou trouver du frais, un peu d'ombre ou de verdure.
+[1220.57s - 1222.83s] | SPEAKER_14   | Une question qui se pose aussi pour les Dakarois.
+[1223.13s - 1226.39s] | SPEAKER_14   | Ils ont bien du mal à trouver des espaces verts dans une capitale très bétonnée.
+[1226.39s - 1231.07s] | SPEAKER_14   | Un collectif propose donc de transformer l'ancienne base militaire française de Ouakam,
+[1231.07s - 1234.41s] | SPEAKER_14   | un site restitué le 18 juillet dernier.
+[1234.55s - 1236.95s] | SPEAKER_14   | Reportage de notre correspondant Clément Bonon.
+[1237.93s - 1242.37s] | SPEAKER_02   | Comme chaque week-end, Lancelot et son fils se préparent pour une sortie en famille.
+[1245.28s - 1247.40s] | SPEAKER_02   | Au programme ce jour-là, tour de vélo.
+[1247.82s - 1250.96s] | SPEAKER_02   | Mais pour trouver un peu d'air, pas question de rester dans le quartier.
+[1251.46s - 1254.24s] | SPEAKER_03   | On est obligé de prendre la voiture, de se déplacer.
+[1254.72s - 1258.40s] | SPEAKER_03   | Parce qu'il n'y a pas vraiment dans le quartier d'espace prévu pour ça.
+[1258.40s - 1263.54s] | SPEAKER_03   | Et vraiment, c'est un peu dommage parce que c'est pas marché, il n'y a pas de trottoir adapté.
+[1264.08s - 1267.02s] | SPEAKER_02   | 15 minutes plus tard, les voici arrivés place du souvenir.
+[1268.04s - 1273.66s] | SPEAKER_02   | Une vaste dalle en bord de mer, assez grande pour se défouler, mais presque sans arbre et sans ombre.
+[1273.80s - 1275.16s] | SPEAKER_03   | Vous voyez, déjà, il fait très très chaud.
+[1275.62s - 1278.02s] | SPEAKER_03   | Du coup, quand on vient ici, déjà, on ne dure pas longtemps.
+[1278.50s - 1279.04s] | SPEAKER_03   | Il fait très chaud.
+[1279.64s - 1284.38s] | SPEAKER_03   | En plus, c'est vraiment que du béton, il n'y a pas de banc pour s'asseoir.
+[1284.74s - 1287.10s] | SPEAKER_03   | Mais voilà, c'est un peu par défaut qu'on est là.
+[1287.10s - 1294.16s] | SPEAKER_02   | A Dakar, l'ombre est un luxe. A peine 2 mètres carrés d'espace vert par habitant, loin des neufs préconisés par l'OMS.
+[1294.68s - 1303.08s] | SPEAKER_02   | Mais la donne pourrait changer. En juillet, la France a restitué au Sénégal sa base militaire de Ouakam, 35 hectares en plein cœur de la capitale sénégalaise.
+[1303.70s - 1312.34s] | SPEAKER_02   | A la tête d'un collectif de citoyens et d'urbanistes, Mariam Diagana a lancé une pétition pour la transformer en un grand parc public accessible à tous.
+[1312.34s - 1318.94s] | SPEAKER_10   | Notre but, c'est vraiment de mettre le sujet sur la table avant qu'il y ait en tout cas d'autres propositions de ce que sera fait en tout cas cet espace-là.
+[1319.32s - 1327.64s] | SPEAKER_10   | C'est vraiment réfléchir à comment on peut avoir des espaces sains, verts, qui sont bons pour notre santé et pour notre santé mentale également.
+[1328.28s - 1334.14s] | SPEAKER_02   | La pétition rassemble déjà plusieurs milliers de signatures et le collectif espère une rencontre prochaine avec les autorités.
+[1334.84s - 1338.06s] | SPEAKER_02   | Pour les experts, verdir Dakar est en tout cas une urgence.
+[1338.06s - 1344.96s] | SPEAKER_02   | En mai dernier, ce chercheur a mesuré à l'aide de données satellites l'évolution des températures dans la capitale au cours des 40 dernières années.
+[1345.50s - 1351.02s] | SPEAKER_05   | Plus on va monter dans les dates et plus il y aura de bâtis. Tout ce qu'on voit en blanc là, c'est les zones de bâtis.
+[1351.66s - 1358.46s] | SPEAKER_02   | Résultat, à mesure que Dakar se couvre de béton, la température de surface dans certains quartiers a bondi de 7 degrés.
+[1358.96s - 1362.74s] | SPEAKER_02   | Des îlots de chaleur qui rendent les périodes de canicule difficilement supportables.
+[1362.74s - 1367.98s] | SPEAKER_06   | Dans les zones bâties, on observe que les températures peuvent monter jusqu'à 50 degrés.
+[1368.62s - 1373.88s] | SPEAKER_06   | Mais en ayant de la végétation aux alentours, les températures peuvent baisser d'environ 10 degrés.
+[1374.14s - 1378.20s] | SPEAKER_06   | Les plantes permettent à l'eau de s'évaporer par les feuilles.
+[1378.68s - 1382.32s] | SPEAKER_06   | Et cette eau-là se retrouve dans l'air, ce qui permet de rafraîchir l'air.
+[1382.96s - 1386.74s] | SPEAKER_02   | Pour l'heure, l'État sénégalais n'a pas décidé du sort des anciennes basses françaises.
+[1387.26s - 1391.50s] | SPEAKER_02   | Le Premier ministre Ousmane Sonko a évoqué une cession partielle pour renflouer les caisses publiques.

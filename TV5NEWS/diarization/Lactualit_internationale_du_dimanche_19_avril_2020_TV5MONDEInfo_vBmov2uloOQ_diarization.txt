@@ -1,0 +1,167 @@
+INTERVALLE           | LOCUTEUR     | TEXTE
+----------------------------------------------------------------------------------------------------
+[009.79s - 013.95s] | SPEAKER_12   | Bienvenue, nous sommes le 19 avril, voici le 12 minutes de TV5Monde.
+[014.51s - 017.91s] | SPEAKER_12   | Un déconfinement complexe à l'horizon du 11 mai en France.
+[018.07s - 021.43s] | SPEAKER_12   | Le Premier ministre Edouard Philippe expose les options possibles,
+[021.93s - 025.17s] | SPEAKER_12   | des mesures pour un déconfinement responsable et en douceur,
+[025.51s - 028.69s] | SPEAKER_12   | et des consignes à la veille du mois de mai de ces nombreux ponts
+[028.69s - 031.65s] | SPEAKER_12   | pour prévenir un relâchement face aux mesures de restriction.
+[032.33s - 036.49s] | SPEAKER_12   | Les Parisiens devront eux porter le masque dans les transports publics tout du moins.
+[036.49s - 038.43s] | SPEAKER_12   | C'est ce que demande Anne Hidalgo.
+[038.69s - 043.19s] | SPEAKER_12   | 500 000 masques seront distribués dès la fin avril, promet la maire de la capitale.
+[043.95s - 046.79s] | SPEAKER_12   | En Espagne, le confinement est prolongé de 15 jours.
+[046.95s - 049.79s] | SPEAKER_12   | Le pays vient de dépasser la barre des 20 000 morts.
+[050.23s - 055.01s] | SPEAKER_12   | Le Premier ministre Pedro Sanchez demande donc encore un petit effort à ses compatriotes.
+[055.77s - 060.07s] | SPEAKER_13   | Nous devons accomplir des progrès majeurs avant d'entrer dans la deuxième phase,
+[060.07s - 066.73s] | SPEAKER_13   | avant de lever le confinement général et de commencer ce que les experts appellent la désescalade.
+[067.31s - 070.61s] | SPEAKER_12   | Le socialiste annonce juste un assouplissement pour les enfants,
+[070.79s - 076.75s] | SPEAKER_12   | jusque-là privés de sortie, ils pourront dès le 27 avril mettre le nez dehors un peu chaque jour.
+[077.63s - 081.23s] | SPEAKER_12   | Du confinement, ils n'en veulent pas, un peu partout aux Etats-Unis
+[081.23s - 085.49s] | SPEAKER_12   | se multiplient les manifestations contre ces mesures jugées liberticides.
+[085.99s - 088.65s] | SPEAKER_12   | Des mouvements encouragés par Donald Trump lui-même,
+[088.65s - 098.59s] | SPEAKER_12   | Le président a hâte de rouvrir l'économie. Il appelle à la libération de ces États où les gouverneurs démocrates sont selon lui allés trop loin.
+[099.11s - 104.23s] | SPEAKER_12   | Avec 38 000 morts, les États-Unis restent le pays le plus touché dans le monde par le coronavirus.
+[109.34s - 112.98s] | SPEAKER_11   | Aujourd'hui comme hier, c'est une nouvelle nuit éprouvante qui s'annonce pour Mathilde.
+[113.22s - 121.00s] | SPEAKER_11   | Cette infirmière urgentiste fait partie de ces nombreux soignants venus en renfort dans l'unité Covid-19 de l'hôpital d'Ixelles.
+[121.00s - 126.36s] | SPEAKER_09   | Peut-être la même position, mais il est nickel, il a parlé avec ses enfants.
+[126.72s - 129.70s] | SPEAKER_11   | Une prise de service en terrain inconnu avec, comme se larment,
+[129.84s - 134.90s] | SPEAKER_11   | ces protections fastidieuses à mettre, difficiles à supporter pendant les heures à venir.
+[135.73s - 138.13s] | SPEAKER_02   | Oui, c'est stressant parce qu'il faut être hyper attentif à tout
+[138.13s - 139.69s] | SPEAKER_02   | et se souvenir de tout ce qu'on a fait.
+[140.45s - 141.99s] | SPEAKER_02   | Surtout qu'on a été chez nous dans le grand bain, comme ça,
+[142.31s - 145.35s] | SPEAKER_02   | vous allez aider vos soins intensifs, vous ne serez pas doublés,
+[145.45s - 148.29s] | SPEAKER_02   | vous n'aurez pas quelqu'un qui va vous expliquer comment ça se passe, débrouillez-vous.
+[149.44s - 152.88s] | SPEAKER_11   | Se débrouiller, c'est encore et toujours s'adapter face à l'inconnu.
+[153.64s - 158.22s] | SPEAKER_02   | Le problème, c'est que les patients arrivent et on ne sait pas s'ils sont contaminés ou pas.
+[158.98s - 160.60s] | SPEAKER_02   | Parfois, les gens reviennent parce qu'ils ont une entorse.
+[161.18s - 164.24s] | SPEAKER_02   | Et en fait, finalement, pour X ou X raisons, on leur fait un scanner des poumons
+[164.24s - 167.14s] | SPEAKER_02   | et on voit qu'ils sont infectés au Covid, mais plus, plus, plus.
+[168.77s - 173.73s] | SPEAKER_11   | Rassurer les malades, leur permettre de communiquer avec l'extérieur grâce aux outils numériques
+[173.73s - 179.09s] | SPEAKER_11   | et pour les plus gravement atteints, travailler en équipe en appliquant des gestes très précis.
+[180.67s - 183.53s] | SPEAKER_11   | A chaque fois, c'est la peur au ventre que Mathilde passe ses nuits,
+[184.01s - 186.67s] | SPEAKER_11   | comme ce fut le cas avec une patiente de 80 ans.
+[187.07s - 190.49s] | SPEAKER_02   | Je suis penchée vers elle et elle m'attrape et elle me fait un énorme câlin en me prenant par la nuque,
+[190.59s - 192.91s] | SPEAKER_02   | qui est le seul endroit où on n'est pas spécialement protégé.
+[193.39s - 195.05s] | SPEAKER_02   | Mon premier réflexe, c'était de la repousser en arrière.
+[195.05s - 197.57s] | SPEAKER_02   | J'ai trouvé ça hyper violent, autant pour moi que pour elle.
+[198.45s - 200.99s] | SPEAKER_02   | Ça c'est dur, je trouve, de ne plus avoir ce contact-là avec les patients.
+[200.99s - 206.03s] | SPEAKER_02   | De ne plus les voir, ils ne voient que nos yeux et encore avec nos lunettes, nos trucs.
+[206.87s - 208.29s] | SPEAKER_02   | Je pense que ça doit être très perturbant pour eux.
+[209.44s - 213.84s] | SPEAKER_11   | La nuit s'achève, le jour se lève, fin de service sous les applaudissements.
+[213.98s - 214.74s] | SPEAKER_11   | Merci à vous.
+[215.08s - 216.70s] | SPEAKER_11   | Il est grand temps de rentrer à la maison.
+[220.39s - 226.97s] | SPEAKER_04   | Comme partout en Colombie, les grilles du café cliché à Medellín restent fermées depuis le confinement imposé le 20 mars.
+[227.25s - 230.57s] | SPEAKER_04   | Mais dans les cuisines, Adrien et Sylvain s'activent au fourneau.
+[231.19s - 235.23s] | SPEAKER_04   | Pour éviter la faillite, les deux chefs français ont proposé à leurs clients fidèles
+[235.23s - 238.37s] | SPEAKER_04   | d'acheter des bons d'achat qu'ils utiliseront à la réouverture.
+[238.59s - 243.31s] | SPEAKER_04   | 20% de cet argent est utilisé pour cuisiner des repas pour des familles dans le besoin.
+[243.89s - 247.57s] | SPEAKER_13   | On a presque terminé, on va certainement arriver à 13h, ça vous va ?
+[248.82s - 254.06s] | SPEAKER_00   | Là on est en train de préparer du coup une centaine de repas pour une commune,
+[254.16s - 255.38s] | SPEAKER_00   | la commune à 13 à Medellin.
+[255.76s - 259.10s] | SPEAKER_00   | On est en train de faire un riz, un arroz con todo, comme ils disent ici.
+[259.10s - 262.16s] | SPEAKER_00   | Ça nous occupe aussi, ça évite de rester en quarantaine à la maison.
+[262.42s - 267.80s] | SPEAKER_04   | Direction la commune à 13, l'un des quartiers les plus pauvres de Médéine, pour la distribution des repas.
+[268.10s - 273.74s] | SPEAKER_04   | Ici, la plupart des familles vivent d'emplois journaliers et se retrouvent sans ressources à cause du confinement.
+[274.08s - 276.92s] | SPEAKER_04   | On remercie et on applaudit Café Cliché.
+[278.76s - 285.22s] | SPEAKER_01   | On a une entreprise qui est quand même en grande difficulté, mais dans un pays comme la Colombie, on est loin d'être les plus à plaindre.
+[285.22s - 293.37s] | SPEAKER_01   | Donc on a décidé de faire le maximum pour aider les personnes en difficulté qui ont vraiment besoin de manger.
+[293.53s - 298.69s] | SPEAKER_04   | A Taganga, sur la côte caraïbe, les touristes ont déserté les plages de cette station balnéaire
+[298.69s - 301.55s] | SPEAKER_04   | et plongé des milliers de travailleurs dans la misère.
+[301.69s - 305.53s] | SPEAKER_04   | Alors Lilo Sanchez, une autre française, a décidé de leur venir en aide.
+[305.79s - 308.39s] | SPEAKER_04   | Sur ces images, elle nous raconte son organisation.
+[309.01s - 309.87s] | SPEAKER_04   | Le paquet de lentilles.
+[310.93s - 313.25s] | SPEAKER_04   | Avec ses voisins colombiens et un bénévole français,
+[313.25s - 315.99s] | SPEAKER_04   | elle achète et distribue de l'aide alimentaire.
+[316.79s - 320.61s] | SPEAKER_06   | Une équipe internationale, français, des colombiens, voilà.
+[321.98s - 325.72s] | SPEAKER_06   | Aujourd'hui, les conditions à Taganga ne sont pas terribles en termes de sécurité,
+[325.92s - 327.32s] | SPEAKER_06   | donc on ne va pas pouvoir faire sous les quartiers.
+[327.84s - 329.46s] | SPEAKER_06   | Ça, c'est les aléas aussi de la distribution.
+[330.00s - 333.60s] | SPEAKER_04   | Grâce à l'argent récolté via un financement participatif sur Internet,
+[333.88s - 337.54s] | SPEAKER_04   | 270 familles ont déjà bénéficié de cette solidarité.
+[338.38s - 339.44s] | SPEAKER_16   | En français, merci.
+[339.44s - 344.08s] | SPEAKER_04   | En Colombie, la moitié de la population travaille de manière informelle.
+[344.36s - 349.30s] | SPEAKER_04   | Les associations locales ne suffiront pas à éviter la catastrophe économique qui s'annonce.
+[349.56s - 353.20s] | SPEAKER_04   | Le gouvernement a ainsi lancé une campagne nationale d'appel aux dons
+[353.20s - 356.20s] | SPEAKER_04   | pour aider les 30 millions de Colombiens les plus pauvres.
+[360.02s - 362.04s] | SPEAKER_05   | Garder la forme quoi qu'il arrive.
+[362.72s - 369.52s] | SPEAKER_05   | Dans le jardin, dans la chambre, dans cette grande maison de l'île vit une famille pas comme les autres.
+[369.52s - 378.20s] | SPEAKER_05   | Je m'appelle Djamilé, je suis étudiante en sciences polil, je suis mexicaine.
+[378.99s - 384.85s] | SPEAKER_05   | Avec Djamilé, 6 autres étudiants, 5 nationalités en tout, une véritable auberge espagnole
+[384.85s - 388.67s] | SPEAKER_05   | où l'on improvise volontiers un tennis de table avec les moyens du bord.
+[390.05s - 395.47s] | SPEAKER_05   | Mais il y a aussi les cours qui continuent et à distance, ce n'est pas simple de gérer les travaux en groupe.
+[395.47s - 400.61s] | SPEAKER_03   | Le plus dur est de trouver des moyens pour travailler avec des camarades
+[400.61s - 403.37s] | SPEAKER_03   | qui ont été rapatriés parfois sur un autre continent,
+[403.75s - 405.91s] | SPEAKER_03   | avec le décalage horaire, la barrière de la langue.
+[406.67s - 409.15s] | SPEAKER_03   | Ce qui était dur avant l'est encore plus avec la distance.
+[412.39s - 415.93s] | SPEAKER_05   | À quelques kilomètres de là, petite virée sur le toit pour Dario.
+[418.39s - 421.71s] | SPEAKER_05   | Ce Colombien de 21 ans étudie à Sciences Po comme Jamilé.
+[421.71s - 426.59s] | SPEAKER_05   | Lui aussi vit en coloc avec un Lituanien et une Française dans une grande maison.
+[427.31s - 430.29s] | SPEAKER_05   | Mais même s'il se sent très bien ici, sa famille lui manque.
+[430.69s - 432.51s] | SPEAKER_05   | Dario appelle sa mère tous les jours.
+[438.71s - 442.71s] | SPEAKER_05   | Leur inquiétude, que son visa expire avant la fin du confinement.
+[451.97s - 455.33s] | SPEAKER_14   | et les immigrants de notre pays.
+[455.33s - 460.33s] | SPEAKER_14   | Ça c'est une préoccupation, mais pour l'instant, tout va bien.
+[461.53s - 464.81s] | SPEAKER_03   | Je pense que beaucoup d'entre nous réalisent à quel point nous sommes chanceux.
+[464.81s - 466.33s] | SPEAKER_03   | Même si nous sommes des étrangers,
+[466.33s - 469.73s] | SPEAKER_03   | nous avons la chance de vivre un confinement agréable.
+[470.49s - 474.17s] | SPEAKER_05   | Les cours de Sciences Po sont complétés par l'école de l'Auberge espagnole,
+[474.17s - 476.41s] | SPEAKER_05   | pour le meilleur comme pour le pire,
+[476.41s - 478.01s] | SPEAKER_05   | danse, cours d'onologie,
+[478.01s - 480.61s] | SPEAKER_05   | en passant par la musique francophone d'Edith Piaf
+[480.61s - 484.13s] | SPEAKER_05   | et la danse des canards, ici l'apprentissage ne s'arrête jamais.
+[484.67s - 490.69s] | SPEAKER_15   | Tout la culture française, de la classe O à la classe A, et voilà, c'est bon.
+[495.30s - 499.88s] | SPEAKER_12   | Lady Gaga, Céline Dion, Stevie Wonder ou encore Billie Eilish,
+[500.02s - 503.12s] | SPEAKER_12   | des dizaines de stars mondiales ont offert il y a quelques heures
+[503.12s - 506.66s] | SPEAKER_12   | un concert virtuel de 6 heures, un concert intitulé
+[506.66s - 510.50s] | SPEAKER_12   | Un monde ensemble à la maison, pour soutenir les soignants
+[510.50s - 513.20s] | SPEAKER_12   | et offrir aux spectateurs du monde entier une respiration
+[513.20s - 518.04s] | SPEAKER_12   | dans leur confinement, alors que de nombreux événements culturels sont annulés dans le monde.
+[518.56s - 525.38s] | SPEAKER_09   | Vous vous en êtes rendu compte ? Parmi les secteurs les plus impactés par cette pandémie mondiale,
+[525.52s - 529.82s] | SPEAKER_09   | ceux des arts et de la culture. Des centaines d'événements sont annulés à travers le monde
+[529.82s - 533.80s] | SPEAKER_09   | et parmi eux, les grands festivals de musique du printemps et de l'été,
+[534.26s - 537.52s] | SPEAKER_09   | comme le festival de Glastonbury en Angleterre, le Paléo en Suisse,
+[537.88s - 540.46s] | SPEAKER_09   | ou encore les Vieilles Charrues et Solidays en France.
+[540.62s - 542.98s] | SPEAKER_09   | Rendez-vous donc désormais l'année prochaine.
+[542.98s - 547.32s] | SPEAKER_09   | Pour le Festival de cinéma de Cannes en mai, c'est toujours le point d'interrogation.
+[547.74s - 551.12s] | SPEAKER_09   | Les organisateurs souhaitent le maintenir, mais dans un format différent,
+[551.40s - 556.04s] | SPEAKER_09   | adapté au contexte de crise sanitaire, sans plus de précision pour l'instant.
+[556.24s - 559.22s] | SPEAKER_09   | Alors, l'adaptation, c'est vraiment le maître mot cette année.
+[559.58s - 563.12s] | SPEAKER_09   | L'édition 2020 du Festival du film d'animation d'Annecy,
+[563.36s - 568.78s] | SPEAKER_09   | elle aura bien lieu fin juin, mais virtuellement, sur Internet en version numérique.
+[568.92s - 572.82s] | SPEAKER_10   | Il était important pour Annecy de continuer, en dépit des circonstances,
+[572.98s - 578.40s] | SPEAKER_10   | à jouer pleinement son rôle, c'est-à-dire à la fois d'être un révélateur de talent,
+[578.78s - 583.96s] | SPEAKER_10   | de aussi lancer la carrière d'un film, de pouvoir en primer certains.
+[584.62s - 590.92s] | SPEAKER_10   | Et donc c'est pour cela que nous avons opté pour ce projet de festival et de marché en ligne.
+[591.64s - 595.32s] | SPEAKER_09   | Confinement oblige, on le voit, le secteur de la culture se réinvente,
+[595.32s - 601.56s] | SPEAKER_09   | innove, Internet est devenu le nouvel espace d'expression et de diffusion des artistes du monde entier,
+[601.56s - 606.68s] | SPEAKER_09   | Qu'ils soient musiciens, DJ, danseurs, acteurs et même graffeurs.
+[606.88s - 613.64s] | SPEAKER_09   | Regardez le célèbre artiste de Rubensi, Siemi, lui aussi, en réalisant une œuvre dans sa salle de bain.
+[613.80s - 618.46s] | SPEAKER_09   | Posté ensuite sur son compte Instagram, les musées, eux aussi, sont fermés.
+[618.60s - 621.82s] | SPEAKER_09   | Mais on peut en visiter certains de manière virtuelle sur Internet.
+[622.32s - 625.58s] | SPEAKER_09   | Exemple en France avec le Louvre ou le Centre Pompidou.
+[626.04s - 629.10s] | SPEAKER_09   | Côté cinéma, plusieurs films ont repoussé leur date de sortie.
+[629.10s - 632.40s] | SPEAKER_09   | C'est le cas du prochain James Bond ou encore de Top Gun 2.
+[632.92s - 637.82s] | SPEAKER_09   | Mais certains longs-métrages seront diffusés, là aussi, sur Internet en avant-première.
+[638.24s - 641.28s] | SPEAKER_09   | Alors, même si le milieu de la culture tente de s'adapter,
+[641.78s - 645.02s] | SPEAKER_09   | les conséquences économiques risquent d'être désastreuses.
+[645.26s - 649.24s] | SPEAKER_09   | Les gouvernements de plusieurs pays ont annoncé des aides financières
+[649.24s - 654.82s] | SPEAKER_09   | pour tenter de soulager un secteur déjà durement touché par cette crise sanitaire mondiale.
+[657.51s - 658.89s] | SPEAKER_07   | Salut TV5MONDE !
+[658.89s - 661.35s] | SPEAKER_07   | On espère que vous allez bien en cette période de confinement.
+[661.51s - 662.97s] | SPEAKER_07   | On en profite pour faire un peu de musique.
+[663.29s - 668.35s] | SPEAKER_07   | On écrit, on compose, on fait des petites vidéos pour essayer de garder la pêche ensemble.
+[668.63s - 670.07s] | SPEAKER_07   | On a hâte de vous montrer tout ça.
+[670.25s - 676.36s] | SPEAKER_07   | En pensant évidemment à tous ceux qui se battent à fond pour défoncer ce virus.
+[676.72s - 680.54s] | SPEAKER_07   | Si vous nous écoutez, on en profite pour vous dire merci et on vous envoie plein de force et plein de courage.
+[680.96s - 685.16s] | SPEAKER_07   | Ce confinement, c'est un temps qu'on n'a pas forcément le reste de l'année.
+[685.16s - 690.26s] | SPEAKER_07   | Moi j'écris pas mal, j'aime bien écrire donc voilà, moi je vous conseille d'écrire
+[690.26s - 693.52s] | SPEAKER_07   | Moi c'est vrai que j'en profite pour faire ce que j'ai pas le temps de faire d'habitude
+[693.52s - 695.38s] | SPEAKER_07   | Donc je peins parce que j'adore ça
+[695.38s - 699.01s] | SPEAKER_07   | J'aime bien lire aussi, voilà, et qu'est-ce que je lis ?
+[699.01s - 703.35s] | SPEAKER_07   | Alors un bouquin qui est pas mal, voilà, Le jour où les lions mangeront de la salade verte
+[703.35s - 707.99s] | SPEAKER_07   | Et c'est moi qui lui ai prêté et c'est vrai que c'est un super bouquin, franchement, lisez-le
+[707.99s - 710.37s] | SPEAKER_07   | On n'oublie pas de chanter, d'être gay
+[710.37s - 714.63s] | SPEAKER_07   | Et on vous embrasse fort et on vous dit à bientôt et on espère que vous aimerez cette version de Ensemble
+[714.63s - 716.81s] | SPEAKER_07   | Changer le monde, avancer
+[716.81s - 744.40s] | SPEAKER_08   | Allez, allez, allez, allez, allez
+[744.40s - 746.80s] | SPEAKER_08   | Allez, allez, allez

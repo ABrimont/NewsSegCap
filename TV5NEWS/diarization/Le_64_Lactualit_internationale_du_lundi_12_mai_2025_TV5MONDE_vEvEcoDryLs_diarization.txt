@@ -1,0 +1,285 @@
+INTERVALLE           | LOCUTEUR     | TEXTE
+----------------------------------------------------------------------------------------------------
+[000.00s - 005.14s] | SPEAKER_03   | Pour votre 64 minutes, ravi de vous retrouver pour votre grand rendez-vous d'informations quotidiennes.
+[005.78s - 010.06s] | SPEAKER_03   | C'est l'une des facettes méconnues de l'ancien président français François Mitterrand,
+[010.20s - 014.62s] | SPEAKER_03   | sa vision de la colonisation et de la place de la France en Afrique.
+[015.28s - 021.84s] | SPEAKER_03   | Dans son dernier ouvrage, l'historien Pascal Blanchard raconte les secrets de celui qu'il nomme le dernier empereur
+[021.84s - 024.58s] | SPEAKER_03   | et il sera l'invité de notre Grand Angle.
+[025.20s - 030.74s] | SPEAKER_03   | Juste après, dans notre page culture, une plongée dans l'univers d'un photographe de génie, Robert Doisneau.
+[031.08s - 035.12s] | SPEAKER_03   | Grande rétrospective actuellement à Paris, une première depuis 18 ans.
+[035.50s - 040.16s] | SPEAKER_03   | On y retrouve bien entendu ses photos mythiques, mais aussi de nombreux clichés inédits.
+[040.60s - 042.06s] | SPEAKER_03   | Et on les découvrira ensemble.
+[042.22s - 044.08s] | SPEAKER_03   | Mais avant ça, place à l'actualité.
+[044.58s - 045.66s] | SPEAKER_03   | 64 minutes, c'est parti.
+[046.08s - 062.38s] | SPEAKER_03   | Et à la une de ce lundi 12 mai, le Hamas annonce la libération d'un otage israélio-américain.
+[062.38s - 065.84s] | SPEAKER_03   | et ce, après des négociations en direct avec les Etats-Unis.
+[066.34s - 068.66s] | SPEAKER_03   | Il a été remis à la Croix-Rouge.
+[068.74s - 071.06s] | SPEAKER_03   | Donald Trump salue une nouvelle monumentale.
+[071.46s - 074.78s] | SPEAKER_03   | Lui qui démarre demain une tournée au Moyen-Orient.
+[076.40s - 079.14s] | SPEAKER_03   | Après plus de 40 ans de lutte armée contre l'Etat turc,
+[079.22s - 081.00s] | SPEAKER_03   | le PKK dépose les armes.
+[081.16s - 084.60s] | SPEAKER_03   | Le parti des travailleurs du Kurdistan annonce sa dissolution.
+[084.90s - 087.06s] | SPEAKER_03   | Une nouvelle page s'ouvre donc en Turquie.
+[087.50s - 090.10s] | SPEAKER_03   | Invité de ce journal pour analyser cette décision,
+[090.26s - 091.96s] | SPEAKER_03   | l'historienne Nora Seni.
+[092.90s - 098.06s] | SPEAKER_03   | Et puis les Etats-Unis et la Chine enterrent la hache de guerre commerciale, au moins provisoirement.
+[098.70s - 101.90s] | SPEAKER_03   | Lors de négociations en Suisse, un accord a été trouvé.
+[102.04s - 106.90s] | SPEAKER_03   | Les deux pays vont suspendre pour 90 jours une partie de leurs droits de douane.
+[110.68s - 114.98s] | SPEAKER_03   | Il était retenu en otage depuis les attaques du 7 octobre 2023.
+[114.98s - 122.04s] | SPEAKER_03   | Et Dan Alexander, un Israélo-Américain âgé de 21 ans, a donc été remis à la Croix-Rouge par le Hamas.
+[122.04s - 129.06s] | SPEAKER_03   | S'il n'est pas encore arrivé sur le sol israélien, le Hamas aurait directement négocié avec les Etats-Unis.
+[129.54s - 133.36s] | SPEAKER_03   | Israël annonce qu'il n'y aura aucune contrepartie suite à cette libération.
+[133.52s - 135.72s] | SPEAKER_03   | On fait le point avec Philippine de Clermont-Tonnerre.
+[136.62s - 141.74s] | SPEAKER_13   | Il fait partie des 24 otages encore vivants, toujours retenus dans la bande de Gaza.
+[142.66s - 146.56s] | SPEAKER_13   | Edan Alexander, 21 ans, va être libéré ce lundi.
+[146.76s - 149.68s] | SPEAKER_13   | L'annonce a été faite par le Hamas dimanche.
+[150.42s - 154.34s] | SPEAKER_13   | Enlevé le 7 octobre 2023 alors qu'il servait dans une unité d'élite,
+[154.72s - 158.14s] | SPEAKER_13   | il est le seul à avoir également la nationalité américaine.
+[159.00s - 162.76s] | SPEAKER_13   | Pour les familles, dont les proches sont toujours aux mains du mouvement palestinien,
+[163.16s - 164.98s] | SPEAKER_13   | l'attente insupportable continue.
+[167.70s - 171.78s] | SPEAKER_07   | Aujourd'hui, nous célébrons le deuxième anniversaire de mon fils en captivité.
+[171.78s - 176.30s] | SPEAKER_07   | Nous espérons qu'un accord sera bientôt trouvé pour libérer tous les otages.
+[176.82s - 178.86s] | SPEAKER_07   | Ils sont tous dans un état critique.
+[178.86s - 182.78s] | SPEAKER_07   | Le président Trump n'attend pas qu'Israël conclue un accord.
+[182.94s - 185.22s] | SPEAKER_07   | Il le conclut pour ses citoyens individuellement.
+[185.82s - 189.04s] | SPEAKER_07   | J'espère donc que cela conduira à la libération de nouveaux otages.
+[190.48s - 196.48s] | SPEAKER_13   | Selon le Hamas, des négociations directes à Doha avec les États-Unis ont permis cette libération.
+[197.36s - 203.60s] | SPEAKER_13   | Le mouvement palestinien évoque un effort de sa part en vue de l'accord qu'il espère voir se dessiner.
+[203.82s - 208.54s] | SPEAKER_13   | Un cessez-le-feu complet en échange de la libération de tous les captifs.
+[209.46s - 213.32s] | SPEAKER_13   | Attendu cette semaine au Moyen-Orient, Donald Trump a salué la nouvelle.
+[214.22s - 218.94s] | SPEAKER_04   | Je suis reconnaissant à tous ceux qui ont contribué à l'annonce de cette nouvelle monumentale.
+[219.20s - 224.66s] | SPEAKER_04   | Il s'agit d'une mesure prise de bonne foi à l'égard des États-Unis et des efforts des médiateurs.
+[225.55s - 231.79s] | SPEAKER_13   | De son côté, Israël indique avoir mis en place un corridor pour permettre le transfert d'Edan Alexander.
+[232.47s - 235.93s] | SPEAKER_13   | Mais prévient qu'il n'y aura cette fois-ci pas de contrepartie.
+[235.93s - 240.05s] | SPEAKER_13   | Ni cessez le feu, ni libération de prisonniers palestiniens.
+[240.67s - 249.35s] | SPEAKER_13   | Le Premier ministre israélien répète au contraire son intention d'intensifier les combats à Gaza et de poursuivre sous le feu les négociations.
+[250.86s - 254.22s] | SPEAKER_03   | Et bonsoir Stéphane Amard, correspondant de TV5 Monde à Jérusalem.
+[254.42s - 264.00s] | SPEAKER_03   | Stéphane, comment cette annonce de libération d'otages, mais aussi ces circonstances, ont-elles été accueillies justement en Israël ?
+[264.00s - 269.68s] | SPEAKER_02   | On l'a vu dans le reportage, il y a à la fois beaucoup d'espoir, de la joie bien sûr de revoir cet otage,
+[269.76s - 272.26s] | SPEAKER_02   | mais également de l'angoisse pour ceux qui restent.
+[272.40s - 275.70s] | SPEAKER_02   | Je vous rappelle, encore 58 otages israéliens dans la bande de Gaza,
+[275.90s - 279.78s] | SPEAKER_02   | dont entre 21 et 24, ce n'est pas très clair, seraient encore en vie.
+[280.04s - 285.96s] | SPEAKER_02   | Les Israéliens voudraient donc que cela augure de la libération de tous les otages qui restent dans la bande de Gaza,
+[286.12s - 287.82s] | SPEAKER_02   | les morts et les vivants.
+[287.82s - 299.62s] | SPEAKER_02   | Alors ce qui est très important aussi pour les Israéliens, c'est que cette fois-ci, le Hamas n'a pas organisé ces fameuses cérémonies jugées extrêmement blessantes et humiliantes ici en Israël.
+[299.82s - 304.46s] | SPEAKER_02   | L'otage a été remis directement à la Croix-Rouge, il est d'ailleurs actuellement entre les mains de la Croix-Rouge.
+[304.56s - 307.82s] | SPEAKER_02   | Il va être ensuite remis aux autorités israéliennes.
+[308.50s - 317.30s] | SPEAKER_02   | Il va être conduit immédiatement par hélicoptère à l'hôpital Sheba, dans la banlieue de Tel Aviv, un hôpital qui est habitué à recevoir des otages libérés.
+[317.30s - 324.74s] | SPEAKER_02   | Il va bien sûr recevoir tout de suite des soins médicaux, également un soutien psychologique et il va retrouver sa famille, ses parents.
+[325.36s - 337.16s] | SPEAKER_02   | Ce soldat avait donc été capturé à la frontière le 7 octobre dans des combats extrêmement durs qui avaient opposé à ce jour-là l'armée israélienne aux terroristes du Hamas.
+[337.64s - 340.06s] | SPEAKER_03   | Merci beaucoup Stéphane Amard depuis Jérusalem.
+[340.72s - 346.50s] | SPEAKER_03   | Et cette annonce, elle intervient à la veille du début de la tournée au Moyen-Orient du président américain Donald Trump.
+[346.50s - 353.64s] | SPEAKER_03   | Il doit se rendre en Arabie Saoudite, aux Émirats Arabes et également aux Émirats Arabes Unis et également au Qatar.
+[353.78s - 358.68s] | SPEAKER_03   | Donald Trump qui n'a pas prévu d'escale en Israël, ni à l'aller, ni au retour.
+[358.98s - 363.60s] | SPEAKER_03   | Slimane Zeghidour, bonsoir. Pas d'escale, je le disais, en Israël pour Donald Trump.
+[363.98s - 365.52s] | SPEAKER_03   | C'est une surprise, on peut le dire.
+[366.26s - 372.19s] | SPEAKER_03   | Est-ce que les États-Unis sont en train de s'éloigner de leur allié historique qui est Israël ?
+[372.19s - 378.71s] | SPEAKER_14   | S'éloigner, peut-être pas, mais affirmer leur singularité par rapport à Israël, c'est indéniable.
+[378.71s - 388.75s] | SPEAKER_14   | La presse israélienne le dit, le claironne, entre Benjamin Netanyahou et Donald Trump, ils ne sont plus au même diapason.
+[389.47s - 395.89s] | SPEAKER_14   | Donald Trump, par exemple, dans cette libération de l'otage, cet otage non seulement binational américain,
+[395.89s - 407.78s] | SPEAKER_14   | Mais c'est surtout une libération qui intervient après une négociation directe par-dessus la tête des Israéliens et des Qatariens, directe entre les Américains et le Hamas.
+[408.42s - 417.12s] | SPEAKER_14   | Ce qui veut dire que Donald Trump a décidé de mettre fin au conflit palestinien, israélo-palestinien à Gaza.
+[417.72s - 419.22s] | SPEAKER_14   | À quel prix ? Ça, on ne le sait pas.
+[419.22s - 426.28s] | SPEAKER_14   | Mais il a décidé de le faire et donc il est en opposition frontale avec la fuite en avant de Benyamin Netanyahou
+[426.28s - 433.18s] | SPEAKER_14   | qui veut, lui, coûte que coûte, y compris en renonçant à la libération des otages, continuer cette guerre à Gaza.
+[433.98s - 443.20s] | SPEAKER_14   | Il n'y a pas donc de risque de rupture, mais il y a indéniablement, entre Trump et Netanyahou, une brèche qui est en train de se creuser.
+[443.62s - 446.28s] | SPEAKER_03   | Le décryptage de Slimane Zeguido. Merci beaucoup, Slimane.
+[447.10s - 451.36s] | SPEAKER_03   | Et puis sachez qu'au moins 15 personnes auraient été tuées ce lundi matin par des frappes israéliennes
+[451.36s - 454.34s] | SPEAKER_03   | touchant plusieurs localisations de la bande de Gaza.
+[454.52s - 459.48s] | SPEAKER_03   | L'une d'entre elles, vous le voyez, a visé une école abritant des déplacés à Djiabalia,
+[459.62s - 461.46s] | SPEAKER_03   | dans le nord de l'enclave palestinienne.
+[461.74s - 464.46s] | SPEAKER_03   | Attaque qui aurait fait au moins 10 morts.
+[465.38s - 467.86s] | SPEAKER_03   | Autre titre de ce lundi, la Turquie.
+[468.24s - 470.84s] | SPEAKER_03   | Avec cette annonce, on peut le dire, historique du PKK,
+[471.38s - 476.58s] | SPEAKER_03   | Le parti des travailleurs du Kurdistan a décidé de se dissoudre et de mettre fin à sa lutte armée.
+[477.12s - 480.18s] | SPEAKER_03   | Il était en conflit avec l'État turc depuis plus de 40 ans.
+[480.56s - 482.22s] | SPEAKER_03   | Les précisions de Grégory Fontana.
+[483.58s - 486.34s] | SPEAKER_07   | C'était la semaine dernière dans le nord de l'Irak.
+[486.52s - 492.86s] | SPEAKER_07   | Le PKK réuni en congrès acte sa dissolution en tant qu'organisation et met fin à la lutte armée.
+[492.86s - 501.02s] | SPEAKER_07   | Dans le communiqué du jour qui officialise cette décision, le groupe dit avoir accompli sa mission et opte pour la voie politique dans son combat.
+[501.10s - 507.62s] | SPEAKER_07   | pour la cause kurde. C'est le fruit d'un an de négociations sous la médiation du parti pro-kurde, DEB.
+[509.64s - 514.50s] | SPEAKER_04   | Il n'y a plus d'excuses pour ne pas résoudre la question kurde et construire une Turquie démocratique.
+[514.70s - 520.22s] | SPEAKER_04   | J'espère que nous couronnerons ce processus par la paix. Salutations, respect et amour à tous.
+[521.70s - 526.14s] | SPEAKER_07   | Le PKK, c'est 40 ans de lutte armée contre l'État turc et plus de 40 000 morts,
+[526.14s - 533.98s] | SPEAKER_07   | Avec au départ la volonté de son fondateur et leader charismatique, Abdullah Ocalan, de créer un État kurde indépendant.
+[534.42s - 537.56s] | SPEAKER_07   | Son groupe est très vite classé parmi les organisations terroristes.
+[538.06s - 546.08s] | SPEAKER_07   | C'est du fin fond de sa cellule turque où il est emprisonné depuis 26 ans que l'icône des Kurdes a dicté ce virage à 180 degrés.
+[546.34s - 551.12s] | SPEAKER_07   | Passer de la guerre à la paix tout en appelant le Parlement turc à prendre ses responsabilités
+[551.12s - 557.78s] | SPEAKER_07   | pour que les Kurdes, qui représentent 20% de la population, soient reconnus comme des citoyens à part entière.
+[558.12s - 560.62s] | SPEAKER_07   | Ankara salue une décision historique.
+[562.14s - 567.66s] | SPEAKER_06   | Je la considère comme cruciale, notamment pour garantir une paix et une stabilité durable dans notre région.
+[568.10s - 573.00s] | SPEAKER_06   | Bien sûr, des mesures concrètes devront être prises après cette décision et nous les suivrons de près.
+[573.94s - 581.08s] | SPEAKER_07   | Selon un responsable turc du parti au pouvoir, les conditions de détention d'Abdullah Ocalan pourraient être assouplies.
+[581.12s - 587.98s] | SPEAKER_07   | Le président de la région autonome du Kurdistan irakien salue de son côté la maturité politique du PKK
+[587.98s - 591.86s] | SPEAKER_07   | qui ouvre la voie à un dialogue régional pour une paix durable.
+[594.48s - 597.36s] | SPEAKER_03   | Et avec nous pour décrypter cette annonce, Nora Tchéni.
+[597.46s - 602.00s] | SPEAKER_03   | Bonsoir Nora Tchéni, vous êtes historienne, professeure émérite à l'Institut français de géopolitique
+[602.00s - 606.48s] | SPEAKER_03   | et fondatrice également du site internet Observatoire de la Turquie contemporaine.
+[607.12s - 610.92s] | SPEAKER_03   | Nora Tchéni, comment analyser cette annonce du PKK ?
+[610.92s - 614.32s] | SPEAKER_03   | Est-ce qu'on peut parler de reddition, de capitulation selon vous ?
+[614.32s - 616.82s] | SPEAKER_09   | Non, on ne peut pas parler de reddition et de capitulation.
+[617.04s - 623.68s] | SPEAKER_09   | Par contre, c'est un mécanisme qui est extrêmement mystérieux parce qu'il y a énormément d'inconnus là-dessus.
+[623.68s - 633.90s] | SPEAKER_09   | On ne sait pas si le PKK se dissout sans rien avoir négocié, rien a filtré de ce point de vue-là dans la presse.
+[634.28s - 635.66s] | SPEAKER_09   | Tout le monde se demande de quoi il s'agit.
+[635.66s - 649.62s] | SPEAKER_09   | Est-ce que, surtout, la grande inconnue, c'est les Kurdes de Syrie, les Kurdes qui sont au nord de la Syrie et qui sont PKK, qui ont des liens avec le PKK.
+[649.86s - 659.34s] | SPEAKER_09   | Est-ce que la dissolution du PKK, le centre à Istanbul, concerne aussi les Kurdes de Syrie ?
+[659.34s - 670.98s] | SPEAKER_09   | On ne le sait pas. Parce que d'un côté, on parle de paix et de dissolution du PKK. On lâche les armes du côté turc. Et de l'autre côté, les Turcs bombardent.
+[671.26s - 681.96s] | SPEAKER_09   | On continue à bombarder les Kurdes proches du PKK en Syrie. Donc que souhaite Erdogan ? C'est la question qu'on se pose.
+[681.96s - 688.32s] | SPEAKER_09   | D'abord, c'est un succès extraordinaire pour la politique, un succès politique énorme pour Erdogan.
+[688.60s - 703.00s] | SPEAKER_09   | Alors, est-ce qu'il va utiliser cela pour peser ou changer la Constitution et avoir le droit de se représenter une troisième fois ce que la Constitution actuelle lui interdit ?
+[703.00s - 711.04s] | SPEAKER_09   | Est-ce que c'est pour ça que cela a été fait ? Quel est l'objectif ? Et de toute façon, comment cela va se passer ?
+[711.04s - 717.36s] | SPEAKER_09   | Quelles sont les conditions ? Il y a des milliers de Kurdes dans les prisons.
+[717.72s - 722.74s] | SPEAKER_09   | Vont-ils être libérés ? À quel prix ? Qui va l'être ? Qui ne va pas l'être ?
+[722.74s - 727.98s] | SPEAKER_09   | Tout cela, je pense que ce n'est pas encore discuté, ce n'est pas su.
+[727.98s - 735.48s] | SPEAKER_09   | La grande histoire, c'était de faire ce coup, le PKK se dissout et éventuellement,
+[735.48s - 741.78s] | SPEAKER_09   | monsieur et jalan va pouvoir être libérée de sa prison où il moisit 26 ans c'est ce que j'allais
+[741.78s - 744.98s] | SPEAKER_03   | vous demander nora chénier vous dites que pour l'instant on ne sait pas s'il ya des contreparties
+[744.98s - 750.24s] | SPEAKER_03   | à cette dissolution à coulis de justement d'abdou laotialan le fondateur du parti emprisonné vous le
+[750.24s - 759.12s] | SPEAKER_09   | disiez depuis 26 ans il est très probable qu' il soit libéré parce que la première le primus
+[759.12s - 767.58s] | SPEAKER_09   | moteur de cette paix c'était de libérer ardoin monsieur barcelli qui est le président du parti
+[767.58s - 774.90s] | SPEAKER_09   | du parti d'extrême droite nationaliste est venu un jour en disant ça suffit maintenant il faut
+[774.90s - 785.08s] | SPEAKER_09   | qu'elle donne il faut que jalan soit libéré il a resté en prison depuis trop longtemps et donc ça
+[785.08s - 799.60s] | SPEAKER_09   | Ça a commencé comme ça. Ça devrait aussi intégrer la libération de M. Ocalan et qu'il puisse quitter son île déserte en pleine mer de Marmara.
+[799.60s - 804.50s] | SPEAKER_03   | – En large d'Istanbul, effectivement. La fin de ce conflit, c'était l'un des objectifs du président turc Erdogan.
+[805.04s - 813.56s] | SPEAKER_03   | Est-ce qu'on peut dire qu'on va vers vraiment une paix durable ou ça peut ressurgir, le conflit, dans les mois, dans les années à venir, avec des poches peut-être de résistance ?
+[813.56s - 815.88s] | SPEAKER_09   | Pour l'instant, ça a l'air très, très fragile.
+[816.42s - 818.94s] | SPEAKER_09   | Ça a l'air d'être inconsistant.
+[819.48s - 820.74s] | SPEAKER_09   | Ça n'a pas de consistance.
+[820.90s - 821.68s] | SPEAKER_09   | Ça n'a pas de...
+[821.68s - 823.34s] | SPEAKER_03   | Ce sont juste des mots ?
+[823.34s - 824.58s] | SPEAKER_09   | Ça peut être juste des mots, oui.
+[824.64s - 825.58s] | SPEAKER_09   | Ça peut être juste des mots.
+[825.66s - 827.30s] | SPEAKER_09   | Ça peut être juste un effet d'annonce,
+[827.92s - 832.06s] | SPEAKER_09   | un effet dont Erdogan serait le bénéficiaire.
+[833.24s - 835.72s] | SPEAKER_09   | Ça peut disparaître comme c'est apparu.
+[837.10s - 841.98s] | SPEAKER_03   | Erdogan, il va essayer justement de jouer une partition politique
+[841.98s - 844.40s] | SPEAKER_03   | à partir de ce fait, selon vous ?
+[844.40s - 848.92s] | SPEAKER_09   | Justement, il a besoin, s'il veut, et je pense qu'il le veut,
+[849.22s - 852.02s] | SPEAKER_09   | se présenter une troisième fois, de changer la Constitution.
+[852.70s - 858.94s] | SPEAKER_09   | Et donc pour cela, il a besoin de plus des voix de son parti.
+[860.00s - 864.42s] | SPEAKER_09   | Et s'il arrivait à avoir les voix des Kurdes,
+[864.70s - 866.70s] | SPEAKER_09   | ça serait un bénéfice énorme pour lui,
+[866.70s - 875.12s] | SPEAKER_09   | et une voie ouverte pour sa représentation à la candidature d'une présidence troisième.
+[875.66s - 882.18s] | SPEAKER_03   | On suivra tout ça parce qu'effectivement, ça pourra peut-être s'ouvrir sur d'autres faits dans ces prochains jours ou ces prochaines semaines.
+[882.36s - 885.94s] | SPEAKER_03   | Merci beaucoup, Nora Tchenni, d'avoir été notre invitée.
+[886.08s - 891.74s] | SPEAKER_03   | Et si vous voulez justement en savoir davantage sur cette actualité, cette page de l'histoire qui semble se tourner en Turquie,
+[891.74s - 898.22s] | SPEAKER_03   | je vous invite à flasher ce QR code sur votre écran, analyse, décryptage et témoignage à retrouver sur ce lien.
+[899.22s - 908.36s] | SPEAKER_03   | La Turquie où pourrait avoir lieu ce jeudi une rencontre historique et peut-être décisive entre Volodymyr Zelensky et Vladimir Poutine.
+[908.64s - 913.78s] | SPEAKER_03   | Le président ukrainien a accepté de rencontrer personnellement son homologue russe à Istanbul.
+[914.00s - 919.00s] | SPEAKER_03   | Vladimir Poutine avait appelé à ouvrir des négociations directes en vue d'une paix entre les deux pays.
+[919.00s - 926.12s] | SPEAKER_03   | Et puis sachez que Donald Trump n'écarte pas l'idée de se joindre à ces discussions entre l'Ukraine et la Russie.
+[926.26s - 928.84s] | SPEAKER_03   | C'est ce que l'on a appris cet après-midi.
+[930.24s - 935.20s] | SPEAKER_03   | Les négociations avaient lieu à Genève, en Suisse, Chine et Etats-Unis.
+[935.30s - 939.70s] | SPEAKER_03   | On conclut une trêve commerciale, accord qui concerne les droits de douane entre les deux pays.
+[940.20s - 945.32s] | SPEAKER_03   | Une première prise de contact pour tenter de désamorcer la guerre commerciale déclarée par Donald Trump.
+[945.74s - 947.10s] | SPEAKER_03   | Les détails avec Mévalo.
+[948.71s - 953.35s] | SPEAKER_10   | Deux jours de négociations scrutées par le monde entier et un accord à la clé.
+[954.07s - 957.91s] | SPEAKER_10   | Les deux plus grandes puissances économiques enterrent la hache de guerre pour un temps.
+[958.41s - 966.76s] | SPEAKER_08   | Nous sommes parvenus à un accord sur une suspension de 90 jours.
+[968.10s - 971.72s] | SPEAKER_08   | Et nous avons considérablement réduit les niveaux tarifaires.
+[971.72s - 981.54s] | SPEAKER_08   | Les deux parties réduiront leurs droits de douane réciproques de 115%.
+[981.54s - 986.06s] | SPEAKER_10   | Une trêve de trois mois dans une guerre commerciale qui a fait trembler l'économie mondiale
+[986.06s - 989.24s] | SPEAKER_10   | et la fin temporaire d'une partie des droits de douane punitifs.
+[989.82s - 994.32s] | SPEAKER_10   | Donald Trump avait imposé des surtaxes de 145% sur les marchandises venant de Chine,
+[994.32s - 996.24s] | SPEAKER_10   | en plus des droits de douane préexistants.
+[996.64s - 1000.52s] | SPEAKER_10   | Pékin avait riposté avec 125% de droits de douane sur les produits américains.
+[1001.18s - 1002.96s] | SPEAKER_10   | Après la tempête, la calme.
+[1004.69s - 1009.97s] | SPEAKER_04   | Les deux parties ont eu des échanges approfondis sur les questions commerciales et économiques qui les préoccupent.
+[1010.31s - 1012.75s] | SPEAKER_04   | L'atmosphère de la réunion était franche et constructive.
+[1013.25s - 1016.45s] | SPEAKER_04   | Elle a permis des progrès substantiels et un consensus important.
+[1017.87s - 1022.91s] | SPEAKER_10   | Concrètement, les droits de douane américains sur les produits chinois concernés repassent à 30%
+[1022.91s - 1027.87s] | SPEAKER_10   | et les droits de douane chinois sur les Etats-Unis à 10% pendant la poursuite des tractations.
+[1027.87s - 1032.79s] | SPEAKER_10   | Des mesures qui doivent entrer en vigueur mercredi, précise le communiqué commun.
+[1035.65s - 1041.83s] | SPEAKER_08   | Ces droits de douane très élevés équivalaient à un embargo et aucune des deux parties ne le souhaite.
+[1045.19s - 1052.33s] | SPEAKER_08   | Nous voulons des échanges commerciaux plus équilibrés et je pense que les deux parties sont déterminées à y parvenir.
+[1052.33s - 1064.65s] | SPEAKER_10   | L'issue de deux jours de pourparlers à Genève, les premiers en face-à-face entre aux responsables des deux pays depuis le lancement des hostilités par l'administration Trump.
+[1065.37s - 1071.67s] | SPEAKER_10   | L'annonce de ce dégel a immédiatement soulagé les marchés financiers et redonné des ailes au dollar face aux yens et à l'euro.
+[1073.85s - 1079.73s] | SPEAKER_03   | Et l'on prend justement la direction de Genève. En Suisse, nous attend notre correspondant Michel Tchérouti.
+[1080.03s - 1092.47s] | SPEAKER_03   | Bonsoir Michel. Pourquoi la Suisse s'est-elle proposée pour accueillir ces négociations entre la Chine et les Etats-Unis ?
+[1092.47s - 1098.21s] | SPEAKER_05   | Bonsoir Nicolas. Écoutez, la Suisse a bénéficié d'une longue tradition de bons offices, d'intermédiaires, de facilitateurs.
+[1098.95s - 1106.57s] | SPEAKER_05   | On va dire raison pour laquelle cela s'est situé à Genève. Pourquoi ? Parce que la Suisse, de par sa situation géographique, de par sa neutralité,
+[1106.57s - 1114.71s] | SPEAKER_05   | qui a fait que la diplomatie suisse a, depuis des décennies, appris justement à discuter avec toutes les parties
+[1114.71s - 1117.65s] | SPEAKER_05   | sans véritablement devoir s'engager pour l'une ou l'autre.
+[1118.07s - 1122.11s] | SPEAKER_05   | On fait que depuis des décennies, la Suisse officie de cette manière-là.
+[1122.19s - 1126.67s] | SPEAKER_05   | On peut se souvenir qu'il y a quelques années, la rencontre entre le président russe Vladimir Poutine et Joe Biden,
+[1126.71s - 1128.71s] | SPEAKER_05   | le président américain, avait déjà eu lieu à Genève.
+[1129.19s - 1131.95s] | SPEAKER_05   | Il y a eu plusieurs conférences sur l'Ukraine qui ont eu lieu en Suisse récemment.
+[1131.95s - 1149.33s] | SPEAKER_05   | Et puis on peut même se souvenir, pour ceux qui sont suffisamment âgés pour cela, de la rencontre historique en 1985, il y a 40 ans maintenant, entre Mikhaïl Gorbatchev, le président de l'Union soviétique de l'époque, et Ronald Reagan, qui a été le préambule à la fin de la guerre froide et le démantèlement même, ou la fin de l'URSS.
+[1150.29s - 1163.47s] | SPEAKER_03   | Michel, autre question. Est-ce que la Suisse en a profité pour plaider sa cause également dans ce dossier des droits de douane américains ?
+[1163.47s - 1168.53s] | SPEAKER_05   | Oui, absolument. Ça fait partie du jeu. Les deux délégations chinoises américaines étaient sur place à Genève.
+[1168.69s - 1171.51s] | SPEAKER_05   | Elles se sont rencontrées durant le week-end, samedi et dimanche.
+[1171.61s - 1177.31s] | SPEAKER_05   | Mais auparavant, le vendredi soir, une délégation helvétique a rencontré et les États-Unis et la Chine.
+[1177.43s - 1181.69s] | SPEAKER_05   | Alors les États-Unis, pour parler de ces taxes douanières, puisque la Suisse est particulièrement impactée.
+[1182.89s - 1184.67s] | SPEAKER_05   | Alors évidemment, ces taxes sont suspendues pour l'instant.
+[1184.85s - 1190.73s] | SPEAKER_05   | Mais initialement, Donald Trump avait signifié 31% de doigts de douane supplémentaires pour la Suisse.
+[1190.73s - 1193.67s] | SPEAKER_05   | C'est beaucoup plus que l'Union européenne. Évidemment, la Suisse n'est pas très heureuse avec ça.
+[1194.29s - 1197.55s] | SPEAKER_05   | Donc Karine Keller-Souter, la présidente, en a discuté par téléphone avec Donald Trump.
+[1197.77s - 1200.45s] | SPEAKER_05   | Les deux délégations se sont rencontrées et elles seraient d'accord.
+[1200.55s - 1204.69s] | SPEAKER_05   | Elles sont d'accord, même pas sur le conditionnel. Elles sont d'accord, en tout cas, pour accélérer la discussion,
+[1205.05s - 1210.75s] | SPEAKER_05   | pour éventuellement arriver à une lettre d'intention entre les deux parties qui permettrait ensuite de négociations réelles.
+[1211.21s - 1215.73s] | SPEAKER_05   | Et puis de l'autre côté, la Suisse a également rencontré la délégation chinoise afin d'essayer de moderniser,
+[1215.73s - 1219.35s] | SPEAKER_05   | d'adapter l'accord de libre-échange qui existe déjà entre les deux pays,
+[1219.35s - 1224.79s] | SPEAKER_05   | mais qui nécessiterait d'être revus à l'aune de 2025 et les réalités économiques actuelles.
+[1224.91s - 1227.41s] | SPEAKER_05   | Et tout cela rentre dans ce que la Confédération souhaite,
+[1227.55s - 1230.01s] | SPEAKER_05   | c'est-à-dire ne pas tout à fait mettre tous ces zones dans le même panier.
+[1230.11s - 1232.45s] | SPEAKER_05   | Même si l'Union européenne et les États-Unis sont importants,
+[1232.49s - 1234.11s] | SPEAKER_05   | il faut discuter avec tous les partenaires
+[1234.11s - 1238.07s] | SPEAKER_05   | et essayer de diversifier les accords commerciaux avec les uns et les autres.
+[1238.51s - 1241.73s] | SPEAKER_03   | La correspondance de Michel Tchérouti depuis la Suisse.
+[1241.81s - 1242.67s] | SPEAKER_03   | Merci beaucoup Michel.
+[1243.27s - 1245.51s] | SPEAKER_03   | Allez du sport et du football pour terminer.
+[1245.51s - 1251.75s] | SPEAKER_03   | Coup de projecteur sur l'un des meilleurs joueurs actuels au monde, l'international marocain du PSG, Achraf Hakimi.
+[1252.03s - 1254.05s] | SPEAKER_03   | Hakimi, on en parle dans notre Une francophone.
+[1259.83s - 1265.39s] | SPEAKER_03   | Achraf Hakimi qui a été élu dans le 11 type des joueurs de Ligue 1 au trophée UNFP ce dimanche.
+[1265.65s - 1271.55s] | SPEAKER_03   | Et le même jour, il a remporté le prix Marc-Vivien Foy 2025, un prix qui sacre chaque année.
+[1271.97s - 1278.47s] | SPEAKER_03   | Le meilleur joueur africain évoluant en Ligue 1, le latéral marocain et le premier joueur parisien a remporté ce titre.
+[1278.47s - 1283.39s] | SPEAKER_03   | achraf akimi qui est une véritable star au maroc une idole pour toute la jeune génération de
+[1283.39s - 1287.77s] | SPEAKER_03   | footballeurs et bien au delà également c'est ce qu'a pu vérifier à rabat notre correspondante
+[1287.77s - 1293.89s] | SPEAKER_01   | monnino il est né à madrid il joue en europe au paris saint germain depuis 2021 mais ici
+[1293.89s - 1299.17s] | SPEAKER_01   | évidemment au maroc il est avant tout le capitaine des lions de l'atlas alors achraf akimi vient
+[1299.17s - 1307.95s] | SPEAKER_01   | d'être nommé meilleur joueur africain de ligue 1 mais ici déjà c'était une légende quand je le
+[1307.95s - 1315.69s] | SPEAKER_16   | vois jouer, je m'identifie à lui. Tout le monde me dit que je lui ressemble beaucoup.
+[1315.69s - 1328.00s] | SPEAKER_16   | C'est un joueur merveilleux en sélection marocaine. Il est parmi les meilleurs défenseurs
+[1328.00s - 1333.14s] | SPEAKER_16   | au monde, surtout dans sa position de jeu. La plupart du temps, aucun joueur ne peut
+[1333.14s - 1341.84s] | SPEAKER_12   | passer du côté de sa défense. Je vais insister aussi sur un événement historique pour le
+[1341.84s - 1349.34s] | SPEAKER_12   | football marocain c'était le tournoi les jeux olympiques de paris 2024 avec Achraf Hakimi qui
+[1349.34s - 1354.92s] | SPEAKER_12   | entraînait son nouveau statut de capitaine de cette sélection du Maroc. Il a été juste
+[1354.92s - 1359.46s] | SPEAKER_01   | stratosphérique. Alors c'est un engouement grandissant chaque année évidemment et la
+[1359.46s - 1367.48s] | SPEAKER_01   | La fierté nationale n'est pas près de diminuer avec ce que les pros et les amateurs considèrent comme la saison historique cette année pour Hakimi.
+[1368.30s - 1371.26s] | SPEAKER_03   | Et on se retrouve dans un instant pour notre grand angle pour l'instant.
+[1371.88s - 1374.52s] | SPEAKER_03   | C'est le JT de l'écho avec Demet Korkmaz.
+[1388.27s - 1392.57s] | SPEAKER_00   | Le JT de l'écho se déroule toute cette semaine à l'Africa CEO Forum.
+[1392.57s - 1394.89s] | SPEAKER_00   | C'est ici à Abidjan en Côte d'Ivoire.
+[1395.07s - 1398.57s] | SPEAKER_00   | C'est le plus grand rendez-vous du secteur privé.
+[1398.57s - 1403.89s] | SPEAKER_00   | Alors aujourd'hui, on va aborder un enjeu qui est majeur, qui est celui de l'énergie.
+[1404.23s - 1409.35s] | SPEAKER_00   | Vous savez qu'ici sur le continent, 60% de la population n'a pas accès à l'électricité.
+[1409.69s - 1415.39s] | SPEAKER_00   | Et d'ailleurs, c'est aussi un problème pour les entreprises qui subissent d'énormes pertes en raison de l'instabilité du réseau.
+[1415.83s - 1423.89s] | SPEAKER_00   | Alors comment y remédier ? Peut-être que la solution serait de limiter les pertes et les pannes grâce au monitoring et grâce à l'intelligence artificielle.
+[1424.23s - 1426.87s] | SPEAKER_00   | C'est ce que fait Schneider Electric ici sur le continent.
+[1427.39s - 1431.39s] | SPEAKER_11   | Nous avons accompagné le Sénégal, en particulier la Régie d'électricité, qui s'appelle la Sénélec,
+[1431.73s - 1435.75s] | SPEAKER_11   | dans la mise en place d'une solution de digitalisation de leurs réseaux de transport et de distribution.
+[1436.47s - 1440.17s] | SPEAKER_11   | Grâce à cette digitalisation, enrichie aujourd'hui à l'intelligence artificielle,
+[1440.47s - 1443.61s] | SPEAKER_11   | la Sénélec est en mesure de faire des économies de l'ordre de 2 millions d'euros,
+[1444.03s - 1447.83s] | SPEAKER_11   | simplement parce qu'ils ont la capacité, de manière prédictive, de voir les pannes arriver,
+[1447.91s - 1450.05s] | SPEAKER_11   | et lorsqu'elles arrivent, de pouvoir intervenir très rapidement.
+[1450.55s - 1454.55s] | SPEAKER_11   | Donc ça, c'est le genre de choses qui peut être fait du point de vue de l'offre de la Régie d'électricité.
+[1455.01s - 1456.29s] | SPEAKER_11   | Côté demande, c'est la même chose.
+[1456.29s - 1466.47s] | SPEAKER_11   | Aujourd'hui, les outils digitaux, que ce soit dans les bâtiments, dans les centres de données, dans les hôpitaux, permettent de monitorer la consommation d'énergie de manière extrêmement efficace et donc de la réduire.
+[1467.05s - 1477.83s] | SPEAKER_11   | Et donc du coup de contribuer, j'allais dire indirectement, au financement de l'électrification, simplement en évitant de consommer de l'énergie qu'on peut se passer de consommer.
+[1477.83s - 1486.81s] | SPEAKER_00   | Alors les solutions sont aussi à chercher du côté des énergies renouvelables et contrairement à ce que l'on dit trop souvent, c'est un secteur qui crée de l'emploi et même beaucoup d'emplois.
+[1486.99s - 1494.47s] | SPEAKER_00   | C'est ce que nous a dit Tony Thiyou qui est un entrepreneur de la diaspora. Il accompagne les entreprises ici sur le continent.
+[1495.05s - 1498.77s] | SPEAKER_15   | Il faut dire dans les énergies renouvelables, celui qui domine vraiment c'est le solaire.
+[1498.77s - 1501.67s] | SPEAKER_15   | Il y a le solaire et l'éolien, mais beaucoup plus de solaire,
+[1501.79s - 1504.67s] | SPEAKER_15   | notamment avec le programme sud-africain, le RIP,
+[1505.59s - 1511.69s] | SPEAKER_15   | qui sur 10 ans a produit près de 7 gigawatts de renouvelables.
+[1511.85s - 1513.47s] | SPEAKER_15   | Et ce n'est pas négligeable.
+[1513.81s - 1516.35s] | SPEAKER_15   | Et avec 55 000 emplois que ça a produit.
+[1516.89s - 1520.17s] | SPEAKER_15   | Donc le secteur est plutôt assez en pointe.
+[1520.39s - 1524.11s] | SPEAKER_15   | Mais il faut dire quand même que l'Afrique a 60% de ressources solaires,
+[1524.65s - 1527.53s] | SPEAKER_15   | mais on ne représente qu'environ 1 ou 2% de la capacité globale.
+[1527.53s - 1528.99s] | SPEAKER_15   | Donc en fait, il y a beaucoup de choses encore à faire.
+[1529.31s - 1534.03s] | SPEAKER_15   | C'est vraiment un des secteurs que je dirais, on devrait en Afrique vraiment se pencher là-dessus
+[1534.03s - 1538.29s] | SPEAKER_15   | parce que c'est aussi une solution pour rapporter de l'énergie maintenant, pas demain.
+[1538.95s - 1544.19s] | SPEAKER_00   | Et l'enjeu énergétique va s'accentuer dans les décennies à venir car l'Afrique est le continent
+[1544.19s - 1547.91s] | SPEAKER_00   | qui connaît l'urbanisation la plus rapide au monde.
+[1548.31s - 1554.35s] | SPEAKER_00   | En 2050, 60% de la population africaine sera citadine contre 45% actuellement.

@@ -1,0 +1,340 @@
+INTERVALLE           | LOCUTEUR     | TEXTE
+----------------------------------------------------------------------------------------------------
+[001.97s - 006.09s] | SPEAKER_18   | Bienvenue dans votre grand rendez-vous d'info le 64 minutes sur TV5MONDE.
+[006.81s - 012.29s] | SPEAKER_18   | Au sommaire, la victoire de Donald Trump à la présidentielle américaine vue par la classe politique française.
+[012.39s - 019.81s] | SPEAKER_18   | Le président Emmanuel Macron s'est empressé de féliciter le républicain tout en appelant l'Europe à ne pas reléguer sa sécurité aux Etats-Unis.
+[020.31s - 023.53s] | SPEAKER_18   | Alors à quoi ressembleront les relations entre les deux dirigeants ?
+[023.53s - 026.47s] | SPEAKER_18   | Décryptage dans 30 minutes, ça sera notre grand angle politique.
+[026.47s - 030.87s] | SPEAKER_18   | On reviendra également sur la réaction sobre et prudente du Rassemblement National
+[030.87s - 035.25s] | SPEAKER_18   | qui partage pourtant de nombreux thèmes de prédilection avec Donald Trump.
+[035.93s - 039.55s] | SPEAKER_18   | Et puis nous irons à la rencontre de l'artiste Kim de Rose dans notre page culture
+[039.55s - 041.87s] | SPEAKER_18   | après deux albums couronnés de succès.
+[042.01s - 045.91s] | SPEAKER_18   | La chanteuse est de retour avec un troisième album intitulé Rose.
+[046.01s - 050.47s] | SPEAKER_18   | Elle nous parlera de ses sources d'inspiration, mais d'abord les principaux titres de l'actualité.
+[051.13s - 062.66s] | SPEAKER_18   | Des explosions et des corps déchiquetés en morceaux.
+[062.66s - 065.44s] | SPEAKER_18   | Une maison de Jabalia dans le nord de la bande de Gaza.
+[065.56s - 068.16s] | SPEAKER_18   | a été frappé ce matin par l'armée israélienne.
+[068.34s - 072.02s] | SPEAKER_18   | D'après la défense civile palestinienne, 25 personnes ont été tuées.
+[072.40s - 075.76s] | SPEAKER_18   | Israël affirme avoir ciblé un site où des terroristes opéraient.
+[076.16s - 079.42s] | SPEAKER_18   | Le pays réfute par ailleurs l'avertissement d'une famine imminente
+[079.42s - 080.96s] | SPEAKER_18   | lancée par les Nations Unies.
+[081.82s - 083.92s] | SPEAKER_18   | Un nouveau rendez-vous international pour le climat.
+[084.06s - 087.16s] | SPEAKER_18   | L'Azerbaïdjan accueille à partir de demain la COP 29
+[087.16s - 089.64s] | SPEAKER_18   | sur fond de scandales révélés par la BBC.
+[090.26s - 092.70s] | SPEAKER_18   | Le directeur général de l'événement a été surpris
+[092.70s - 095.60s] | SPEAKER_18   | en train de promouvoir des accords sur les énergies fossiles.
+[096.06s - 098.24s] | SPEAKER_18   | Un geste contraire aux engagements de la COP.
+[098.34s - 103.70s] | SPEAKER_18   | Nous serons en direct de Bakou avec Nicolas Heringer de l'organisation 350.org.
+[104.52s - 106.46s] | SPEAKER_18   | Et puis ça y est, ils ont fait leur dernier adieu.
+[106.66s - 111.10s] | SPEAKER_18   | Les 40 skippers de la 10e édition du Vendée Globe ont pris la mer ce dimanche.
+[111.22s - 113.78s] | SPEAKER_18   | Des milliers de personnes étaient présentes au sable d'Olonne
+[113.78s - 119.56s] | SPEAKER_18   | pour acclamer ces héros de la célèbre course de voile autour du monde en solitaire et sans assistance.
+[122.46s - 125.44s] | SPEAKER_18   | Israël réfute l'idée d'une famine dans la bande de Gaza.
+[125.66s - 131.10s] | SPEAKER_18   | Le pays dénonce des affirmations biaisées, réaction à l'avertissement lancé hier par les Nations Unies.
+[131.54s - 136.42s] | SPEAKER_18   | L'organisation estime dans un rapport que les seuils de famine ont peut-être déjà été franchis
+[136.42s - 138.38s] | SPEAKER_18   | ou le seront dans un avenir proche.
+[138.44s - 139.78s] | SPEAKER_18   | Explication d'Antoine Joubeau.
+[142.23s - 148.13s] | SPEAKER_07   | Cette foule immense cherche désespérément à récupérer du pain dans cette boulangerie de Ragnounes.
+[148.87s - 154.23s] | SPEAKER_07   | Avec l'intensification des opérations de l'armée israélienne et la réduction de l'aide humanitaire,
+[154.77s - 156.95s] | SPEAKER_07   | se nourrir devient de plus en plus difficile.
+[159.09s - 162.95s] | SPEAKER_07   | Ils nous ont d'abord coupé la farine, puis maintenant les conserves et la viande.
+[163.51s - 165.29s] | SPEAKER_07   | Ça fait plus d'un mois que je ne reçois rien.
+[167.63s - 171.39s] | SPEAKER_06   | Les points de passage sont fermés et tout ce qui est disponible ici est cher.
+[173.29s - 178.07s] | SPEAKER_06   | Le sucre, l'huile et d'autres produits de base ne sont pas non plus disponibles à cause du siège.
+[178.13s - 187.89s] | SPEAKER_07   | Selon un rapport commun d'ONG et de l'ONU, 345 000 Gazaouis pourraient connaître la famine dans les prochaines semaines,
+[188.41s - 193.31s] | SPEAKER_07   | à quoi s'ajoute une situation critique en matière d'eau, d'assainissement et d'hygiène.
+[195.77s - 198.37s] | SPEAKER_23   | Nous avons besoin de plus de sécurité.
+[198.71s - 204.31s] | SPEAKER_23   | Nous devons nous assurer que les marchandises qui entrent à Gaza puissent être acheminées partout sur le territoire.
+[204.31s - 208.39s] | SPEAKER_23   | Elles doivent atteindre toutes ces personnes qui ont désespérément besoin d'aide.
+[209.01s - 217.09s] | SPEAKER_23   | Nous allons donc continuer à plaider pour que l'aide soit de plus en plus importante, qu'elle parvienne partout et en quantité suffisante.
+[218.15s - 220.49s] | SPEAKER_07   | Et la situation ne devrait pas s'améliorer.
+[220.99s - 226.51s] | SPEAKER_07   | Selon le chef d'état-major israélien Erzi Alevi, en déplacement à Djabalie ce samedi,
+[226.97s - 233.25s] | SPEAKER_07   | l'offensive militaire ne s'arrêtera pas tant que les otages ne seront pas tous libérés et la sécurité assurée.
+[234.50s - 239.94s] | SPEAKER_18   | Jabalia, ville de l'extrême nord de la bande de Gaza, où l'armée israélienne poursuit ses opérations militaires.
+[240.46s - 247.16s] | SPEAKER_18   | Elle a frappé ce matin une maison. Au moins 25 personnes, dont 13 enfants, ont été tuées selon la défense civile palestinienne.
+[247.66s - 253.12s] | SPEAKER_18   | Les secours font également état d'une deuxième frappe, cette fois à Gaza, ville où 5 personnes ont perdu la vie.
+[253.87s - 258.91s] | SPEAKER_18   | Sur le front diplomatique à présent, la perspective d'un cessez-le-feu s'éloigne encore un peu plus.
+[258.91s - 262.17s] | SPEAKER_18   | et avec elle la perspective de nouvelles libérations d'otages.
+[262.29s - 265.19s] | SPEAKER_18   | Le Qatar suspend sa médiation entre Israël et le Hamas.
+[265.65s - 269.93s] | SPEAKER_18   | Le pays accuse les belligérants de manquer de volonté et de sérieux dans les négociations.
+[270.01s - 271.73s] | SPEAKER_18   | Philippine de Clermont-Tonnerre.
+[272.69s - 276.53s] | SPEAKER_19   | Après des mois de tractations, le Qatar jette l'éponge.
+[276.53s - 284.31s] | SPEAKER_19   | En première ligne des négociations sur Gaza, Doha confirme suspendre sa médiation entre le Hamas et Israël.
+[284.31s - 290.77s] | SPEAKER_16   | « Le Qatar reprendra les négociations lorsque les partis feront preuve de volonté et de sérieux. »
+[290.77s - 294.63s] | SPEAKER_19   | En un an de guerre, seule une trêve de six jours a pu être arrachée.
+[295.23s - 301.35s] | SPEAKER_19   | En novembre 2023, des otages israéliens sont libérés en échange de prisonniers palestiniens.
+[302.23s - 303.61s] | SPEAKER_19   | Mais depuis, plus rien.
+[303.89s - 305.87s] | SPEAKER_19   | Toutes les autres tentatives ont échoué.
+[306.31s - 308.07s] | SPEAKER_19   | Chacun campe sur ses positions.
+[308.71s - 312.39s] | SPEAKER_19   | Le Hamas exige notamment un cessez-le-feu définitif à Gaza.
+[313.21s - 317.81s] | SPEAKER_19   | Inenvisageable pour Israël, déterminé à poursuivre sa guerre jusqu'au bout.
+[318.63s - 323.87s] | SPEAKER_19   | Ce retrait du Qatar éloigne un peu plus l'espoir d'un retour des 97 otages
+[323.87s - 328.77s] | SPEAKER_19   | toujours détenus dans l'enclave palestinienne, dont au moins 34 seraient morts.
+[329.56s - 332.24s] | SPEAKER_16   | Ils font leur travail de médiateur d'une manière désastreuse.
+[332.62s - 333.76s] | SPEAKER_16   | On attend depuis 400 jours.
+[334.40s - 336.58s] | SPEAKER_16   | Le Qatar a échoué dans la question de la médiation.
+[337.10s - 338.08s] | SPEAKER_16   | Les autres aussi ont échoué.
+[338.64s - 340.20s] | SPEAKER_16   | Ceux qui échouent devraient rentrer chez eux.
+[340.88s - 342.58s] | SPEAKER_16   | Cette opinion s'applique aussi à Netanyahou.
+[344.11s - 348.53s] | SPEAKER_19   | Un échec qui aurait poussé le Qatar à prendre ses distances avec le Hamas,
+[348.81s - 351.39s] | SPEAKER_19   | qu'il finance et héberge depuis des années.
+[352.11s - 357.63s] | SPEAKER_19   | Sous la pression des États-Unis, Doha aurait demandé aux dirigeants du groupe palestinien de quitter son sol.
+[358.21s - 360.09s] | SPEAKER_19   | C'est ce qu'assure le Wall Street Journal.
+[360.65s - 364.73s] | SPEAKER_19   | Le quotidien américain cite un haut responsable de l'administration Biden.
+[364.73s - 372.12s] | SPEAKER_10   | « Les dirigeants du Hamas ne devraient plus être les bienvenus dans les capitales d'aucun partenaire américain ».
+[372.12s - 379.20s] | SPEAKER_19   | Si Doha dément ces informations, la diplomatie du grand écart mené par l'émirat semble avoir atteint ses limites.
+[379.66s - 389.64s] | SPEAKER_15   | « Déjà en octobre, à la fin de l'année dernière, Antony Blinken disait que de toute façon, il ne pourrait pas y avoir un statu quo avec le Hamas.
+[389.80s - 394.20s] | SPEAKER_15   | Sous-entendu, à terme, se poserait la question du maintien du bureau politique à Doha.
+[394.20s - 402.09s] | SPEAKER_15   | Et là, on arrive effectivement au moment décisif où manifestement Doha envisage de très sérieusement de le faire,
+[402.23s - 409.07s] | SPEAKER_15   | même si officiellement, en termes publicitaires, il ne peut pas acter un lâchage du Hamas.
+[409.45s - 417.93s] | SPEAKER_19   | Dès le mois d'avril, les dirigeants du Hamas auraient contacté d'autres pays de la région à la recherche d'une nouvelle base où s'établir.
+[420.04s - 425.86s] | SPEAKER_18   | Et enfin au Liban, l'aviation israélienne a bombardé ce matin une maison d'Almat, village situé au nord de Beyrouth.
+[426.04s - 430.70s] | SPEAKER_18   | D'après le ministère libanais de la Santé, au moins 20 personnes, dont 7 enfants, ont été tuées.
+[431.60s - 434.24s] | SPEAKER_18   | En Russie, une attaque de drones d'une ampleur inédite.
+[434.38s - 441.26s] | SPEAKER_18   | Les autorités russes disent avoir abattu 70 appareils envoyés par Kiev ce matin, dont 34 dans la région de Moscou.
+[441.26s - 447.18s] | SPEAKER_18   | Une opération qui intervient 4 jours après une attaque massive de drones russes sur la capitale ukrainienne.
+[448.06s - 451.50s] | SPEAKER_18   | Dernier préparatif à Bakou, la capitale de l'Azerbaïdjan.
+[451.76s - 453.70s] | SPEAKER_18   | Accueil à partir de demain, la COP 29.
+[453.92s - 456.86s] | SPEAKER_18   | Ce nouveau sommet sur le climat durera jusqu'au 22 novembre.
+[457.38s - 462.24s] | SPEAKER_18   | Mais plusieurs dirigeants internationaux ont d'ores et déjà décidé de bouder l'événement.
+[462.34s - 466.24s] | SPEAKER_18   | Et pour en parler, nous sommes justement en direct de Bakou avec Nicolas Heringer.
+[466.24s - 468.14s] | SPEAKER_18   | Bonsoir et merci d'être avec nous.
+[468.30s - 472.92s] | SPEAKER_18   | Vous êtes chargé de campagne pour l'organisation de défense de l'environnement 350.org.
+[473.38s - 476.38s] | SPEAKER_18   | Alors je le disais, beaucoup d'absents annoncés à cette COP 29.
+[476.38s - 481.22s] | SPEAKER_18   | le président américain, le président français, le premier ministre canadien.
+[481.30s - 483.44s] | SPEAKER_18   | En réalité, la liste des absents est assez longue.
+[483.84s - 486.48s] | SPEAKER_18   | Qu'est-ce qu'on peut vraiment attendre de cet événement ?
+[486.48s - 493.46s] | SPEAKER_09   | C'est une COP qui est relativement technique dans la mesure où elle doit traiter de mécanisme de financement.
+[493.78s - 496.16s] | SPEAKER_09   | Donc ce n'est pas la COP la plus politique dans le cycle des COP.
+[496.22s - 497.52s] | SPEAKER_09   | Il y a des COP qui sont plus ou moins politiques.
+[497.70s - 498.80s] | SPEAKER_09   | Celle-ci est relativement technique.
+[499.46s - 505.48s] | SPEAKER_09   | Donc ce n'est pas forcément étonnant ou aberrant qu'un certain nombre de chefs d'État et de gouvernement fassent l'impasse.
+[505.48s - 507.74s] | SPEAKER_09   | L'absence de certains quand même est problématique.
+[507.86s - 509.20s] | SPEAKER_09   | Moi, je pense notamment à Emmanuel Macron.
+[510.44s - 513.90s] | SPEAKER_09   | Depuis le début de son mandat, sur six COP auxquels il aurait pu assister,
+[513.96s - 515.22s] | SPEAKER_09   | il en aura séché trois au total.
+[515.88s - 521.42s] | SPEAKER_09   | Ça montre de sa part un manque de volonté de s'engager et de faire vivre l'ambition de l'accord de Paris.
+[521.50s - 523.92s] | SPEAKER_09   | Ambition de l'accord de Paris qui est mise à mal à au moins deux niveaux.
+[524.34s - 528.84s] | SPEAKER_09   | Le premier niveau, c'est qu'on atteint un réchauffement au niveau mondial de 1,4 degré.
+[528.90s - 532.36s] | SPEAKER_09   | Donc on s'approche des 1,5 degré qui étaient au cœur de l'accord de Paris.
+[532.84s - 538.60s] | SPEAKER_09   | Et le deuxième niveau de mise à mal de l'accord de Paris, c'est évidemment l'élection de Donald Trump,
+[539.04s - 542.14s] | SPEAKER_09   | qui entend cette fois-ci non pas seulement se retirer de l'accord de Paris,
+[542.26s - 545.36s] | SPEAKER_09   | mais peut-être se retirer de l'ensemble du mécanisme de l'usine de négociation,
+[545.82s - 548.68s] | SPEAKER_09   | et qui pourrait, en tout cas c'est son ambition, entraîner avec lui d'autres États.
+[549.14s - 551.56s] | SPEAKER_09   | Et donc on a une mise à mal du cadre même de négociation.
+[552.02s - 555.70s] | SPEAKER_09   | Et au moment où ce cadre devrait être défendu par du volontarisme politique,
+[556.28s - 559.34s] | SPEAKER_09   | Emmanuel Macron qui est un peu le garant quelque part de l'accord de Paris,
+[559.46s - 561.86s] | SPEAKER_09   | en tant que chef d'État du pays dans lequel il a été réconclut,
+[561.86s - 564.32s] | SPEAKER_09   | une fois de plus absente des négociations de climat.
+[564.68s - 568.72s] | SPEAKER_09   | Il utilise les tensions entre la France et l'Azerbaïdjan comme un prétexte,
+[568.80s - 570.18s] | SPEAKER_09   | mais en réalité, il y a quelque chose de plus profond.
+[570.58s - 573.58s] | SPEAKER_18   | Un manque de volonté politique que vous pointez, vous, Nicolas Liragé,
+[573.66s - 575.50s] | SPEAKER_18   | en tant que représentant de la société civile,
+[575.64s - 578.22s] | SPEAKER_18   | quel rôle entendez-vous jouer lors de cette COP 29 ?
+[578.22s - 581.04s] | SPEAKER_18   | Quel combat entendez-vous porter ?
+[581.04s - 585.14s] | SPEAKER_09   | Il y a deux combats principaux qu'on va mener.
+[585.14s - 587.62s] | SPEAKER_09   | Le premier combat, c'est celui sur les financements,
+[587.98s - 590.52s] | SPEAKER_09   | sur le cœur de la COP, avec trois axes de travail.
+[590.52s - 598.66s] | SPEAKER_09   | Le premier, c'est le montant des sommes que les principaux pollueurs doivent accorder aux victimes du réchauffement climatique.
+[598.80s - 601.12s] | SPEAKER_09   | On parle d'une somme de 1 000 milliards de dollars par an.
+[601.86s - 604.10s] | SPEAKER_09   | C'est le montant qui est nécessaire, donc on va se battre là-dessus.
+[604.50s - 606.94s] | SPEAKER_09   | On va se battre ensuite sur la question des contributeurs.
+[607.04s - 612.50s] | SPEAKER_09   | Qui doit contribuer ? Quels sont les pays qui sont considérés comme suffisamment pollueurs pour payer ?
+[612.50s - 618.84s] | SPEAKER_09   | Et là-dessus, on va veiller notamment à ce que les pollueurs historiques, que sont l'Union européenne, les États-Unis, le Canada, l'Australie,
+[618.84s - 628.16s] | SPEAKER_09   | ne cherchent pas à se cacher derrière la pollution réelle, évidemment, engendrée par la Chine, par l'Inde ou par d'autres, pour ne pas payer leur part.
+[628.56s - 633.04s] | SPEAKER_09   | Et le troisième combat, c'est s'assurer que ces financements soient accordés sous forme de dons et non pas de prêts.
+[633.40s - 640.02s] | SPEAKER_09   | Parce que s'ils sont accordés sous forme de prêts, en fait, on accroît la dette dont les pays du Sud seront redevables vis-à-vis des pays du Nord.
+[640.06s - 640.98s] | SPEAKER_09   | Donc on ne règle pas le problème.
+[641.40s - 647.40s] | SPEAKER_09   | Et puis le deuxième axe de travail, c'est les contributions des États sur le front de la réduction des émissions de gaz à effet de serre,
+[647.40s - 654.16s] | SPEAKER_09   | puisque depuis un mois en gros et jusqu'à la COP de l'année prochaine qui aura lieu au Brésil,
+[654.56s - 659.14s] | SPEAKER_09   | les États doivent remettre leur plan de réduction des émissions de gaz à effet de serre
+[659.14s - 661.16s] | SPEAKER_09   | et on va s'assurer qu'ils sont à la hauteur de l'enjeu.
+[661.48s - 667.66s] | SPEAKER_18   | Alors vous restez avec nous Nicolas Heringer, une source d'inquiétude pour le climat à l'échelle planétaire.
+[667.66s - 673.10s] | SPEAKER_18   | Vous avez évidemment commencé à l'évoquer, c'est bien sûr le retour de Donald Trump à la Maison Blanche à partir du 20 janvier prochain.
+[673.10s - 678.34s] | SPEAKER_18   | On va commenter cette actualité dans un instant, mais d'abord regardons ce sujet signé Antoine Delpierre.
+[678.88s - 683.44s] | SPEAKER_08   | Le réchauffement de la planète, en a-t-il seulement quelque chose à faire ?
+[683.44s - 690.92s] | SPEAKER_08   | De climato-sceptique affiché, Donald Trump s'est mué pendant sa campagne en représentant méprisant les questions environnementales.
+[691.18s - 696.76s] | SPEAKER_08   | Pour le président élu désormais, seuls comptent les gains financiers dégagés par les énergies fossiles.
+[696.76s - 708.86s] | SPEAKER_10   | « Nous allons rapidement devenir indépendants en matière d'énergie et nous allons fracturer, fracturer, fracturer, forer bébé, forer ! »
+[708.86s - 719.94s] | SPEAKER_08   | Entre autres mesures de dérégulation favorables à l'industrie pétrogazière américaine, selon le New York Times, les équipes de Donald Trump préparent d'ores et déjà un nouveau retrait des États-Unis,
+[719.94s - 723.62s] | SPEAKER_08   | deuxième plus grand pollueur mondial, de l'accord de Paris sur le climat
+[723.62s - 726.86s] | SPEAKER_08   | qui vise à limiter le réchauffement en dessous d'un degré et demi.
+[728.84s - 731.86s] | SPEAKER_11   | Je pense que la première administration a été désastreuse.
+[732.36s - 735.58s] | SPEAKER_11   | Nous nous sommes retirés de l'accord de Paris. Nous sommes le seul pays à l'avoir fait.
+[736.12s - 740.32s] | SPEAKER_00   | L'administration a annulé des dizaines de règles qui rendaient notre air et notre eau plus propres.
+[740.56s - 745.02s] | SPEAKER_11   | Elle a supprimé des mesures de protection limitant les émissions de mercure des centrales électriques.
+[745.38s - 748.54s] | SPEAKER_11   | Je suis donc très inquiet pour la qualité de notre air et de notre eau à court terme.
+[749.94s - 759.55s] | SPEAKER_08   | La communauté scientifique comme les défenseurs de l'environnement s'inquiètent des conséquences de l'élection de Donald Trump sur la diplomatie climatique mondiale.
+[759.95s - 764.13s] | SPEAKER_08   | D'autres nations dirigées par des populistes pourraient en effet suivre son exemple.
+[764.13s - 779.63s] | SPEAKER_08   | L'organisation britannique Carbon Brief a calculé que la seule inaction climatique de l'administration Trump pourrait ainsi coûter à la planète 4 milliards de tonnes équivalent CO2 d'ici 2030, soit 900 milliards de dollars de dommages à l'échelle planétaire.
+[780.58s - 785.90s] | SPEAKER_19   | Le président dispose d'un large pouvoir pour abroger les réglementations existantes.
+[786.36s - 791.28s] | SPEAKER_19   | Mais dans le même temps, les États peuvent décider d'adopter leurs propres réglementations sur les émissions,
+[791.68s - 793.38s] | SPEAKER_19   | comme nous le voyons faire en Californie.
+[793.80s - 796.58s] | SPEAKER_19   | Si le gouvernement fédéral est un outil incroyablement puissant,
+[796.86s - 800.54s] | SPEAKER_19   | cela ne signifie pas que nous sommes à la fin de l'action climatique aux États-Unis.
+[801.48s - 805.44s] | SPEAKER_08   | À l'image d'une industrie pétrogazière qui jusqu'alors n'a jamais autant forêt
+[805.44s - 808.04s] | SPEAKER_08   | que sous l'administration du démocrate Joe Biden,
+[808.04s - 813.78s] | SPEAKER_08   | ou bien encore des déclarations de Kamala Harris soutenant la fracturation hydraulique très polluante.
+[814.22s - 819.02s] | SPEAKER_08   | Selon plusieurs experts des négociations climatiques, le retour de Donald Trump à la Maison-Blanche
+[819.02s - 823.46s] | SPEAKER_08   | ne modifie pas grandement le rapport de force mondiale autour des enjeux énergétiques.
+[823.78s - 829.48s] | SPEAKER_08   | Les Etats-Unis rechignent traditionnellement dès qu'il s'agit de freiner la rente provenant des énergies fossiles.
+[832.31s - 835.55s] | SPEAKER_18   | Et Nicolas Héringé, vous êtes toujours en direct de Bakou avec nous.
+[835.55s - 839.79s] | SPEAKER_18   | L'autre point noir de cette COP 29, c'est ce scandale révélé par nos confrères de la BBC.
+[839.79s - 844.83s] | SPEAKER_18   | Ici, le directeur général de cette COP 29, qui est aussi le ministre azerbaïdjanais de l'énergie,
+[845.09s - 850.27s] | SPEAKER_18   | Elnour Soltanov, a été surpris en train de promouvoir des accords sur les énergies fossiles.
+[850.39s - 857.47s] | SPEAKER_18   | Il a été enregistré par l'ONG Global Witness lors d'une conversation qu'il pensait avoir avec un investisseur à Hong Kong.
+[857.73s - 861.78s] | SPEAKER_18   | Que vous inspirent concrètement ces révélations ?
+[861.78s - 867.24s] | SPEAKER_09   | C'est terrible, évidemment, puisque les personnes qui sont censées être garantes du cadre le foulent au pied.
+[867.24s - 877.18s] | SPEAKER_09   | C'est malheureusement pas nouveau non plus. On se souvient que l'an passé, Sultan Al-Jaber, qui présidait la COP pour les Émirats arabes unis, avait aussi reconnu utiliser la COP comme une opportunité de signer des contrats.
+[877.78s - 886.84s] | SPEAKER_09   | On sait aussi que chaque année, et je pense que ce sera le cas cette année aussi, Patrick Pouyanné, le PDG de Total, se rend à la COP et il n'y va pas pour parler climat, en fait, il y va pour signer des accords.
+[887.26s - 891.66s] | SPEAKER_09   | Donc il est évident que les COPs sont détournés de leur rôle par les pollueurs.
+[891.66s - 896.66s] | SPEAKER_18   | Et très concrètement, comment selon vous est-ce qu'on peut lutter contre ce phénomène, contre ces doubles discours ?
+[897.24s - 901.41s] | SPEAKER_09   | Alors nous, on demande à l'ONU d'abord de la transparence et on a obtenu cela.
+[901.63s - 908.55s] | SPEAKER_09   | Depuis deux ans maintenant, les délégués sont tenus de dire qui les envoie, qui les salarie et quels intérêts ils défendent.
+[908.99s - 912.45s] | SPEAKER_09   | Et puis, ce qu'on fait, c'est qu'on expose la présence des lobbyistes de l'industrie fossile.
+[912.75s - 914.45s] | SPEAKER_09   | On expose la présence de Patrick Pouyanné.
+[914.57s - 917.81s] | SPEAKER_09   | On expose ses doubles jeux et ses doubles discours.
+[918.23s - 920.13s] | SPEAKER_09   | Et on organise des petits comités d'accueil.
+[920.27s - 924.91s] | SPEAKER_09   | Quand Patrick Pouyanné vient, par exemple, à la COP, on est présent pour montrer en quoi sa présence n'est pas acceptable.
+[924.91s - 929.09s] | SPEAKER_09   | et on espère obtenir de l'ONU l'interdiction de la présence de ces personnes-là dans les parcs.
+[929.55s - 933.21s] | SPEAKER_18   | Merci beaucoup Nicolas Héringet de l'organisation 350.org.
+[933.29s - 935.31s] | SPEAKER_18   | Merci d'avoir répondu à nos questions.
+[935.45s - 941.01s] | SPEAKER_18   | On en vient à cette illustration très concrète des effets du changement climatique aux États-Unis en 80 ans.
+[941.09s - 943.91s] | SPEAKER_18   | Vous allez le voir, la Louisiane a perdu environ 5000 km².
+[944.85s - 948.91s] | SPEAKER_18   | Certains habitants ont dû quitter leur village, notamment des Amérindiens francophones.
+[949.01s - 951.69s] | SPEAKER_18   | Ils sont les premiers réfugiés climatiques des États-Unis.
+[952.13s - 954.09s] | SPEAKER_18   | Retour en 2016 à l'île de Jean-Charles.
+[954.21s - 956.11s] | SPEAKER_18   | C'est un reportage signé Anaïs Rennevier.
+[958.26s - 960.30s] | SPEAKER_20   | Cela ressemble au bout du monde.
+[960.78s - 963.76s] | SPEAKER_20   | A la fin de cette route étroite, entourée par les eaux,
+[964.16s - 968.66s] | SPEAKER_20   | le village de l'île de Jean-Charles, une bande de terre de 400 mètres de large.
+[972.59s - 977.75s] | SPEAKER_20   | Les maisons sont montées sur eau pilotie pour résister aux multiples tempêtes et inondations.
+[978.29s - 980.73s] | SPEAKER_20   | Depuis un demi-siècle, la côte louisianaise s'érode.
+[981.21s - 984.63s] | SPEAKER_20   | Ici, 98% des terres ont déjà été englouties.
+[984.63s - 989.13s] | SPEAKER_20   | en cause le réchauffement climatique et l'exploitation pétrolière.
+[989.73s - 992.97s] | SPEAKER_20   | L'île de Jean-Charles est vouée à disparaître d'ici 30 ans.
+[993.65s - 999.41s] | SPEAKER_08   | Mon grand-père est né et a vécu ici, ma mère aussi et moi aussi.
+[999.41s - 1005.67s] | SPEAKER_08   | Ce n'est pas quelque chose auquel je peux renoncer juste à cause d'un peu d'eau ou de quelques tempêtes.
+[1006.99s - 1009.97s] | SPEAKER_17   | On ne quittera pas ces terres. Tant qu'elles seront là, on restera.
+[1009.97s - 1018.09s] | SPEAKER_20   | Les habitants des environs sont considérés comme les premiers réfugiés climatiques des Etats-Unis.
+[1018.71s - 1023.95s] | SPEAKER_20   | Mais certains refusent de partir. En plus de leur terre, c'est leur identité qu'ils pourraient perdre.
+[1024.71s - 1030.63s] | SPEAKER_20   | Ces villageois appartiennent à des tribus amérindiennes, majoritairement francophones et très marginalisées.
+[1031.27s - 1035.81s] | SPEAKER_20   | Leur principale source de revenus, la pêche, la mer est au cœur de leur vie.
+[1041.51s - 1046.29s] | SPEAKER_12   | Ça ne va pas nous faire peur. On est habitués d'être sur l'eau, on est habitués avec l'eau.
+[1047.05s - 1050.39s] | SPEAKER_12   | On connaît se préparer pour les ouragans, on connaît qu'on les va venir.
+[1051.55s - 1055.13s] | SPEAKER_12   | Et ça ne fait pas peur, ça ne va pas nous faire grouiller d'ici.
+[1056.18s - 1062.98s] | SPEAKER_20   | Le gouvernement louisianais a débloqué 48 millions de dollars pour un grand plan de relocalisation unique en son genre.
+[1062.98s - 1068.44s] | SPEAKER_20   | Les habitants seraient déplacés tous ensemble dans un nouveau village créé de toutes pièces.
+[1068.44s - 1071.64s] | SPEAKER_20   | Un projet pilote qui divise les habitants.
+[1072.10s - 1074.60s] | SPEAKER_20   | Chris Brunette, lui, a décidé de partir.
+[1075.26s - 1076.82s] | SPEAKER_01   | Moi, ça a 51 ans.
+[1077.64s - 1079.20s] | SPEAKER_01   | Je pourrais finir ma vie ici.
+[1079.88s - 1085.18s] | SPEAKER_01   | Mais allons dire, c'est pour les plus jeunes.
+[1085.64s - 1092.09s] | SPEAKER_01   | Ma décision, à moi, pour grouiller, c'est pas de trop juste pour aujourd'hui,
+[1092.35s - 1095.34s] | SPEAKER_01   | mais c'est pour quelques années.
+[1095.34s - 1100.32s] | SPEAKER_01   | On peut dire que c'est une décision aujourd'hui pour demain.
+[1101.24s - 1105.68s] | SPEAKER_20   | Selon le gouvernement louisianais, personne n'est forcé de quitter l'île de Jean-Charles.
+[1106.12s - 1114.56s] | SPEAKER_20   | Mais les responsables indiquent d'ores et déjà qu'aucun budget supplémentaire ne sera alloué pour le maintien et l'amélioration des services publics du village.
+[1116.33s - 1121.47s] | SPEAKER_18   | La colère gronde toujours en Espagne. Près de 130 000 personnes ont manifesté hier à Valence.
+[1121.47s - 1123.61s] | SPEAKER_18   | manifestation contre la classe politique
+[1123.61s - 1125.31s] | SPEAKER_18   | après les inondations qui ont fait au moins
+[1125.31s - 1126.99s] | SPEAKER_18   | 220 morts la semaine dernière
+[1126.99s - 1128.69s] | SPEAKER_18   | dans le sud-est du pays.
+[1129.21s - 1131.75s] | SPEAKER_18   | Plusieurs dizaines de personnes sont toujours portées disparues.
+[1131.87s - 1133.61s] | SPEAKER_18   | Les protestataires ont notamment réclamé
+[1133.61s - 1135.37s] | SPEAKER_18   | la démission du président
+[1135.37s - 1137.73s] | SPEAKER_18   | du gouvernement régional, Carlos Mazon.
+[1137.99s - 1139.83s] | SPEAKER_18   | Écoutons la colère de ces manifestants.
+[1140.84s - 1143.52s] | SPEAKER_23   | Eh bien, nous demandons la démission de Mazon,
+[1143.70s - 1145.62s] | SPEAKER_23   | le président de la région qui a laissé les gens
+[1145.62s - 1147.58s] | SPEAKER_23   | à l'abandon alors qu'ils se noyaient,
+[1148.02s - 1149.18s] | SPEAKER_17   | sans lancer d'avertissement,
+[1149.58s - 1150.98s] | SPEAKER_17   | sans rien faire pour personne.
+[1150.98s - 1151.98s] | SPEAKER_17   | C'est incroyable.
+[1154.40s - 1157.10s] | SPEAKER_16   | Ce sont des irresponsables, des honteux.
+[1157.36s - 1159.80s] | SPEAKER_16   | C'est honteux de souiller une fois de plus le nom de notre pays.
+[1160.20s - 1161.12s] | SPEAKER_16   | Cela me donne la nausée.
+[1162.88s - 1165.28s] | SPEAKER_18   | Et place à présent à notre Une francophone.
+[1171.05s - 1174.13s] | SPEAKER_18   | En France, J-1 avant les commémorations du 11 novembre.
+[1174.37s - 1176.87s] | SPEAKER_18   | Date marquant l'armistice de 1918.
+[1177.11s - 1179.93s] | SPEAKER_18   | Un jour dédié à la mémoire des soldats morts pour le pays
+[1179.93s - 1182.37s] | SPEAKER_18   | durant la première guerre mondiale.
+[1183.11s - 1186.59s] | SPEAKER_18   | Vincennes, près de Paris, des stèles rendent hommage aux soldats des colonies.
+[1186.77s - 1188.01s] | SPEAKER_18   | Ils furent environ 70 000.
+[1188.43s - 1191.43s] | SPEAKER_18   | Le lieu est unique, mais il est aujourd'hui quasiment à l'abandon.
+[1191.65s - 1192.81s] | SPEAKER_18   | Reportage de France Vaillant.
+[1193.47s - 1195.73s] | SPEAKER_06   | Nous sommes dans un endroit peu connu des Parisiens.
+[1196.35s - 1199.47s] | SPEAKER_06   | Le jardin d'agronomie tropical René Dumont dans le bois de Vincennes.
+[1200.15s - 1204.65s] | SPEAKER_06   | D'ici sont partis les premiers plants de café, cacaoïer, vanille, vers diverses colonies françaises.
+[1205.03s - 1206.41s] | SPEAKER_06   | C'était au début du siècle dernier.
+[1207.19s - 1211.85s] | SPEAKER_06   | Mais aujourd'hui, cette fanfare africaine n'est pas venue pour rendre hommage aux réussites botaniques,
+[1211.85s - 1217.49s] | SPEAKER_06   | mais pour célébrer des morts, pour rendre hommage aux hommes venus des colonies et tombés pour la France.
+[1218.05s - 1220.85s] | SPEAKER_06   | Ici, cinq stèles sont érigées en leur mémoire.
+[1221.39s - 1226.41s] | SPEAKER_06   | À la mémoire de ces soldats venus du bout du monde, ils furent plus de 600 000 lors de la Grande Guerre.
+[1226.83s - 1229.27s] | SPEAKER_06   | Environ 70 000 ne sont jamais revenus.
+[1229.93s - 1232.61s] | SPEAKER_06   | On les appelait les Indochinois, les tirailleurs, les tonkinois.
+[1233.51s - 1238.11s] | SPEAKER_06   | Pour comprendre l'importance de ce lieu historique, il nous faut remonter à l'année 1907.
+[1238.57s - 1240.85s] | SPEAKER_06   | C'est ici qu'a eu lieu la première exposition coloniale.
+[1240.85s - 1245.11s] | SPEAKER_13   | coloniale. Elle attire 2 millions de personnes. Le but, c'était de
+[1245.11s - 1247.57s] | SPEAKER_13   | lever des fonds parce que c'était les fonds privés qui mettaient
+[1247.57s - 1249.79s] | SPEAKER_13   | en valeur ces territoires. Ce n'était pas le gouvernement.
+[1249.97s - 1251.61s] | SPEAKER_13   | Donc, il y avait cette idée qu'il fallait que le Français
+[1251.61s - 1254.79s] | SPEAKER_13   | l'épargne et qu'il ait la bonne idée pour les gens qui étaient
+[1254.79s - 1257.23s] | SPEAKER_13   | ici. C'était leur but d'investir dans ces comptoirs.
+[1257.37s - 1259.49s] | SPEAKER_06   | Pendant la Première Guerre mondiale, le site accueille un
+[1259.49s - 1262.11s] | SPEAKER_06   | hôpital pour les troupes coloniales et on y construit
+[1262.11s - 1265.71s] | SPEAKER_06   | même la première mosquée de France. Aujourd'hui, des
+[1265.71s - 1268.65s] | SPEAKER_06   | délégations du souvenir venus du monde entier se succèdent
+[1268.65s - 1269.39s] | SPEAKER_06   | devant les stèles.
+[1272.19s - 1275.09s] | SPEAKER_06   | Pavillons et monuments aux morts ont été classés en 1994
+[1275.09s - 1278.03s] | SPEAKER_06   | et en 2003, le jardin d'agronomie tropical
+[1278.03s - 1280.49s] | SPEAKER_06   | est devenu la propriété de la ville de Paris.
+[1281.31s - 1283.43s] | SPEAKER_06   | Si l'on accepte la réfection de quelques bâtiments,
+[1283.99s - 1287.13s] | SPEAKER_06   | peu de travaux ont été faits pour l'entretien de ce jardin mémoriel.
+[1287.73s - 1290.13s] | SPEAKER_06   | Alors forcément, quand une délégation du souvenir croise
+[1290.13s - 1292.51s] | SPEAKER_06   | notre guide municipal, le ton monte rapidement.
+[1293.19s - 1296.51s] | SPEAKER_13   | C'est normal que les stèles tombent tous en ruines ?
+[1296.51s - 1298.25s] | SPEAKER_13   | Alors, ça, ça dépend pas de la ville, les stèles.
+[1298.25s - 1299.25s] | SPEAKER_13   | Vous énervez pas, monsieur.
+[1299.55s - 1303.11s] | SPEAKER_13   | Non, à la ville de Paris, mais pas à l'Estelle.
+[1303.91s - 1306.87s] | SPEAKER_02   | Et quand on demande à la ville de Paris pour nettoyer l'Estelle,
+[1307.19s - 1308.57s] | SPEAKER_02   | c'est rien du tout nettoyer l'Estelle.
+[1308.89s - 1310.47s] | SPEAKER_02   | Elle le refuse. Pourquoi ?
+[1310.47s - 1312.25s] | SPEAKER_13   | Je ne peux pas vous dire pourquoi. Moi, je ne suis pas élu.
+[1312.45s - 1313.25s] | SPEAKER_13   | Moi, je suis neutre.
+[1314.27s - 1317.35s] | SPEAKER_06   | Renseignement pris, l'entretien des cinq stèles commémoratives
+[1317.35s - 1318.95s] | SPEAKER_06   | incombe bien à la mairie de Paris.
+[1319.59s - 1321.85s] | SPEAKER_06   | Leur quasi-abandon aujourd'hui est très mal vécu
+[1321.85s - 1324.43s] | SPEAKER_06   | par les descendants de ces soldats morts pour la France.
+[1324.91s - 1326.09s] | SPEAKER_17   | Cet endroit est triste.
+[1326.09s - 1328.53s] | SPEAKER_17   | Ça ne vit pas. C'est lugubre.
+[1328.53s - 1332.51s] | SPEAKER_17   | On a l'impression que l'histoire est bafouée.
+[1332.95s - 1334.33s] | SPEAKER_14   | Ce sont des gens qui ont fait la France.
+[1334.73s - 1338.83s] | SPEAKER_14   | Ils méritent leur place dans le côté patrimoine en France.
+[1339.69s - 1341.75s] | SPEAKER_14   | Je veux dire, nous ne sommes pas venus ici comme ça.
+[1342.83s - 1345.29s] | SPEAKER_14   | Je veux dire, la France était quand même venue nous chercher.
+[1345.85s - 1347.71s] | SPEAKER_14   | Il n'y a pas une mémoire qui est plus importante que l'autre.
+[1347.81s - 1349.77s] | SPEAKER_14   | Je pense que toutes les mémoires se valent.
+[1349.95s - 1352.89s] | SPEAKER_06   | Nous avons contacté plusieurs élus en charge de ce jardin mémoriel.
+[1353.39s - 1355.19s] | SPEAKER_06   | Aucun n'a souhaité répondre à nos questions.
+[1355.19s - 1362.73s] | SPEAKER_06   | à croire que ce lieu unique en france reste idéologiquement bien embarrassant et on en
+[1362.73s - 1367.83s] | SPEAKER_18   | vient cette aventure humaine exceptionnelle une course à la voile en solitaire sans escale ni
+[1367.83s - 1373.17s] | SPEAKER_18   | assistance le vendée globe est officiellement lancé les 40 skippers de la 10e édition ont
+[1373.17s - 1376.77s] | SPEAKER_18   | pris la mer aujourd'hui ils sont partis des sables d'olonne dans l'ouest de la france où
+[1376.77s - 1381.57s] | SPEAKER_18   | des milliers de personnes sont venues les acclamer retour sur ce départ émouvant avec
+[1381.57s - 1392.95s] | SPEAKER_18   | notre consoeur de france télévisions juliette poirier quelques heures du grand départ chacun
+[1392.95s - 1399.45s] | SPEAKER_22   | son habituel donc c'est des émotions de folle hyper mélangé c'est pour ça que ces aventures
+[1399.45s - 1404.73s] | SPEAKER_03   | là on y va l'objectif c'est de profiter de la journée aujourd'hui puisque c'est une journée
+[1404.73s - 1412.17s] | SPEAKER_15   | unique niveau émotionnel c'est très fort c'est ça qui fait aussi la course c'est le public est là
+[1412.17s - 1420.79s] | SPEAKER_03   | ils ont beau être prêt emporté par la ferveur au moment des au revoir il ya de quoi ne pas
+[1420.79s - 1432.39s] | SPEAKER_21   | emmener large je sais pas quoi dire faut que les émotions s'exprime c'est une bonne façon
+[1432.39s - 1440.08s] | SPEAKER_21   | de montrer qu'on est des humains au final mais avant de faire le tour du monde les marins
+[1440.08s - 1446.32s] | SPEAKER_05   | s'offrent une descente du chenal sous les acclamations du public là où tout est encore
+[1446.32s - 1455.38s] | SPEAKER_19   | possible. Franchement c'est un moment de joie et une belle victoire d'être là. J'ai envie
+[1455.38s - 1472.73s] | SPEAKER_19   | d'en profiter, de garder toute cette énergie pour ce beau départ. Prêt d'être tout seul sur mon bateau,
+[1472.73s - 1477.77s] | SPEAKER_10   | d'être dans ma course parce que j'attends que ça depuis un long moment. C'est le public qui fait cet
+[1477.77s - 1485.55s] | SPEAKER_11   | événement, il faut pas l'oublier et si le public n'était pas là, on serait pas là. Tous en place,
+[1485.55s - 1492.82s] | SPEAKER_04   | à bord, retour au calme, l'aventure peut enfin commencer.
+[1497.22s - 1499.24s] | SPEAKER_18   | On marque une courte pause sur TV5Monday.
+[1499.32s - 1503.12s] | SPEAKER_18   | On se retrouve dans un instant pour le grand décryptage de l'actualité politique en France.
+[1503.22s - 1504.72s] | SPEAKER_18   | On sera avec Benjamin Morel.

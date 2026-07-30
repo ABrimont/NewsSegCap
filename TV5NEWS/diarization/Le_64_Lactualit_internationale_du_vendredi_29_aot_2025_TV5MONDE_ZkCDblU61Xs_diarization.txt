@@ -1,0 +1,277 @@
+INTERVALLE           | LOCUTEUR     | TEXTE
+----------------------------------------------------------------------------------------------------
+[007.07s - 009.69s] | SPEAKER_07   | Bienvenue sur TV5MONDE, ravie de vous retrouver.
+[009.97s - 012.31s] | SPEAKER_07   | Nous sommes ensemble pour 64 minutes.
+[012.93s - 016.47s] | SPEAKER_07   | A la une, l'Iran menacé par de nouvelles sanctions internationales.
+[016.53s - 019.77s] | SPEAKER_07   | Les Européens ont décidé de réactiver le stop-back.
+[020.05s - 022.81s] | SPEAKER_07   | Quel est ce mécanisme ? Comment est-il actionné ?
+[022.81s - 027.51s] | SPEAKER_07   | Les Iraniens qui sont à bout, ils vivent au rythme des pénuries d'eau courante, d'électricité.
+[027.99s - 030.47s] | SPEAKER_07   | Ils osent même manifester, vous verrez.
+[031.44s - 033.18s] | SPEAKER_07   | Il s'appelait Ilan Weiss.
+[033.18s - 040.62s] | SPEAKER_07   | Le corps de cet otage israélien a été retrouvé par l'armée israélienne et avec lui, celui d'une autre personne toujours pas authentifiée.
+[041.10s - 046.90s] | SPEAKER_07   | Quant aux opérations militaires, elle s'intensifie dans la bande de Gaza, entraînant de nouveaux déplacements de population.
+[048.46s - 054.92s] | SPEAKER_07   | Ces clichés ont fait le tour du monde. Ils ont immortalisé la tragédie causée par l'ouragan Katrina dans le sud-est des Etats-Unis.
+[055.32s - 062.22s] | SPEAKER_07   | C'était il y a 20 ans. Ted Jackson se souvient de ces visages, de ces drames. Ce photojournaliste était en première ligne.
+[063.83s - 069.43s] | SPEAKER_07   | Dans la deuxième partie de 64 minutes, nous recevons Sabea Sansal, la fille de Boilem Sansal.
+[069.83s - 071.85s] | SPEAKER_07   | Elle appelle à la libération de son père.
+[071.85s - 075.91s] | SPEAKER_07   | L'écrivain franco-algérien est emprisonné depuis plus de neuf mois en Algérie.
+[076.33s - 079.39s] | SPEAKER_07   | Elle sera en plateau avec l'auteur algérien Kamel Bencher.
+[079.89s - 082.31s] | SPEAKER_07   | Quelles sont les dernières nouvelles de Boilem Sansal ?
+[082.31s - 083.93s] | SPEAKER_07   | Comment infléchir Alger ?
+[083.93s - 087.93s] | SPEAKER_07   | Pourquoi l'Elysée ne répond pas à la famille de Boilem Sansal ?
+[087.93s - 089.05s] | SPEAKER_07   | C'est notre grand angle.
+[089.05s - 094.07s] | SPEAKER_07   | Et dans notre page culture, on vous emmène danser dans les guinguettes françaises.
+[094.13s - 096.33s] | SPEAKER_07   | Elles étaient incontournables au 19e siècle.
+[096.75s - 100.47s] | SPEAKER_07   | On y croisait le peintre Auguste Renoir, l'écrivain Guy de Maupassant.
+[100.79s - 101.93s] | SPEAKER_07   | On y danse, on y mange.
+[102.27s - 105.23s] | SPEAKER_07   | Un lieu festif qui se réinvente pour un nouveau public.
+[105.61s - 106.61s] | SPEAKER_07   | Reportage à suivre.
+[107.19s - 113.95s] | SPEAKER_07   | Pour convaincre Téhéran de revenir en arrière sur son programme nucléaire,
+[114.13s - 118.19s] | SPEAKER_07   | Washington n'exclut pas des discussions indirectes directes avec Téhéran.
+[118.19s - 126.91s] | SPEAKER_07   | Les Européens ont décidé de réactiver le snapback. Ce mécanisme permet de réimposer les sanctions de l'ONU.
+[127.23s - 133.51s] | SPEAKER_07   | Le Conseil de sécurité des Nations Unies se réunit aujourd'hui. Les explications de Philippine de Clermont-Donnerre.
+[134.63s - 144.31s] | SPEAKER_05   | Les Européens ont perdu patience. Pour la France, l'Allemagne et le Royaume-Uni, l'Iran ne respecte toujours pas ses engagements concernant son programme nucléaire.
+[144.93s - 149.73s] | SPEAKER_05   | Dans une lettre au Conseil de sécurité de l'ONU, les trois pays invoquent le snapback.
+[150.25s - 155.63s] | SPEAKER_05   | Prévu dans l'accord de 2015, ce mécanisme donne un mois à Téhéran pour rectifier le tir.
+[157.05s - 164.71s] | SPEAKER_10   | L'Iran a refusé de nombreuses tentatives, y compris les efforts très intensifs que nous avons déployés ces dernières semaines.
+[165.94s - 169.82s] | SPEAKER_10   | Et la diplomatie doit bien sûr aussi démontrer sa capacité d'action.
+[169.82s - 176.92s] | SPEAKER_14   | Il va s'ouvrir une période de 30 jours à l'issue de laquelle ces sanctions seront effectivement réappliquées.
+[177.72s - 181.84s] | SPEAKER_14   | D'ici là, la porte de la diplomatie et de la négociation n'est pas fermée.
+[182.46s - 188.64s] | SPEAKER_05   | Pour éviter un retour des sanctions, Berlin, Londres et Paris exigent de l'Iran qu'il reprenne les négociations,
+[189.26s - 193.24s] | SPEAKER_05   | respecte ses obligations à l'égard de l'Agence internationale de l'énergie atomique
+[193.24s - 197.74s] | SPEAKER_05   | et apporte des réponses sur son stock d'uranium hautement enrichi.
+[197.74s - 207.74s] | SPEAKER_05   | Or, depuis les frappes israéliennes américaines de cet été, le sort de 400 kilos d'uranium enrichi à 60%, permettant de fabriquer 9 bombes, demeure inconnu.
+[208.28s - 217.56s] | SPEAKER_05   | Si l'Iran a finalement autorisé ces derniers jours le retour sur son sol des inspecteurs de la IEA, il n'a pas accepté qu'il se rende sur les sites nucléaires bombardés.
+[218.20s - 221.46s] | SPEAKER_05   | Mais les Européens, eux, ne pouvaient plus se permettre d'attendre.
+[221.46s - 228.66s] | SPEAKER_05   | car le mécanisme permettant de réimposer des sanctions en cas de manquement de l'Iran expire bientôt, le 18 octobre prochain.
+[229.38s - 232.12s] | SPEAKER_05   | Au-delà de cette date, ce moyen de pression s'envolait.
+[232.98s - 235.26s] | SPEAKER_05   | Mise au pied du mur, Téhéran menace.
+[236.08s - 242.64s] | SPEAKER_13   | S'ils optent pour un retour en arrière, il serait insensé pour l'Iran de poursuivre sa collaboration avec l'AIEA.
+[243.42s - 245.88s] | SPEAKER_05   | Condamnation également de la Chine et de la Russie.
+[246.40s - 250.86s] | SPEAKER_05   | Pour Moscou, de nouvelles sanctions contre l'Iran auront des conséquences irréparables.
+[251.46s - 255.82s] | SPEAKER_07   | – De nouvelles sanctions dans un pays qui manque d'eau courante, d'électricité.
+[256.38s - 261.64s] | SPEAKER_07   | Des Iraniens descendent dans la rue pour protester alors que la répression sur les femmes semble se relâcher.
+[262.00s - 266.04s] | SPEAKER_07   | Un document signé Dorothée Olyric et Mortaza Beboudi pour France Télévisions.
+[266.97s - 271.45s] | SPEAKER_19   | – Il en faut du courage pour manifester en Iran, du courage et de la colère.
+[271.93s - 274.67s] | SPEAKER_19   | Eux sont en ce moment même dans les rues de Téhéran.
+[275.09s - 277.83s] | SPEAKER_19   | Ils bravent l'interdiction excédée par les pénuries.
+[278.47s - 283.39s] | SPEAKER_19   | Dans le sud du pays aussi, un rassemblement pour faire entendre le ras-le-bol.
+[284.41s - 287.65s] | SPEAKER_02   | Oh, électricité, vie, c'est notre droit inaliénable.
+[288.75s - 292.57s] | SPEAKER_19   | Dans le nord du pays, à Romam, ils sont plusieurs centaines également.
+[293.37s - 296.91s] | SPEAKER_19   | Peu d'images encore, mais la protestation semble gagner d'autres villes.
+[298.38s - 301.32s] | SPEAKER_19   | Des semaines que le pays tout entier sombre.
+[301.88s - 306.46s] | SPEAKER_19   | Les coupures d'eau et d'électricité sont quotidiennes, parfois 12 heures par jour.
+[306.46s - 308.80s] | SPEAKER_19   | L'Iran vacille à la lueur des bougies.
+[309.42s - 312.44s] | SPEAKER_19   | Dehors, les températures flirtent avec les 50 degrés.
+[313.08s - 318.44s] | SPEAKER_19   | En cause, une sécheresse record et un régime jugé incapable de gérer la crise.
+[319.24s - 324.18s] | SPEAKER_19   | À Téhéran, une jeune fille a accepté de se filmer pour nous dans son appartement.
+[324.42s - 326.24s] | SPEAKER_18   | On n'a plus d'eau.
+[327.90s - 331.34s] | SPEAKER_18   | Ou plutôt, voilà ce qu'il nous reste comme eau pour la journée.
+[331.34s - 337.46s] | SPEAKER_19   | comme tous les iraniens elle fait à l'ancienne des réserves dans des bouteilles pour pouvoir
+[337.46s - 345.66s] | SPEAKER_18   | se doucher la guerre est finie avec israël et maintenant c'est notre guerre contre la
+[345.66s - 352.00s] | SPEAKER_18   | république islamique à cause de ces pénuries d'eau et d'électricité alors qu'on crève de
+[352.00s - 360.42s] | SPEAKER_04   | chaud et que tout est cher c'est effrayant cette situation la nuit à téhéran à l'abri derrière des
+[360.42s - 363.12s] | SPEAKER_19   | des portes closes, les slogans deviennent plus politiques.
+[363.94s - 366.28s] | SPEAKER_19   | Morts à l'Ayatollah, morts à Khamenei.
+[367.66s - 371.50s] | SPEAKER_19   | Les traces de la guerre contre Israël, qui avait duré 12 jours en juin dernier,
+[371.90s - 373.94s] | SPEAKER_19   | sont encore sur les murs et dans les esprits.
+[374.44s - 376.64s] | SPEAKER_19   | Comme la vague de répression qui avait suivi,
+[377.02s - 380.70s] | SPEAKER_19   | plus de 700 personnes arrêtées, beaucoup accusées d'espionnage.
+[381.42s - 385.44s] | SPEAKER_19   | Et pourtant, quand notre caméra pénètre dans le grand bazar de Téhéran,
+[385.88s - 387.08s] | SPEAKER_19   | aucun signe de tension.
+[387.34s - 389.58s] | SPEAKER_19   | Les jeunes filles déambulent sans voile.
+[390.06s - 391.56s] | SPEAKER_19   | Pas de policiers, pas de contrôle.
+[392.20s - 399.10s] | SPEAKER_19   | Dans cet autre quartier, certaines portent des tenues inimaginables il y a encore quelques semaines, décolletées et ventre à l'air.
+[400.22s - 402.54s] | SPEAKER_02   | Aujourd'hui, ils nous laissent tranquilles avec le voile.
+[403.04s - 405.42s] | SPEAKER_02   | Ils ne contrôlent pas non plus la longueur des pantalons des garçons.
+[406.00s - 408.22s] | SPEAKER_02   | Quand il y a un rassemblement, il n'y a pas de répression.
+[408.84s - 410.44s] | SPEAKER_02   | La raison, c'est parce que le régime a peur.
+[410.84s - 411.42s] | SPEAKER_02   | Il est affaibli.
+[412.04s - 415.56s] | SPEAKER_02   | Il voit que les gens souffrent des pénuries et ils craignent plus de manifestations.
+[415.56s - 421.24s] | SPEAKER_19   | Peut-être un simple répit accordé à la population ?
+[421.24s - 426.78s] | SPEAKER_19   | Car dans le même temps, le régime poursuit et exécute des opposants accusés d'être liés à Israël.
+[428.10s - 432.04s] | SPEAKER_07   | Un conseil des ministres franco-allemands s'est tenu cet après-midi à Toulon en France.
+[432.14s - 433.56s] | SPEAKER_07   | C'est le 25e du genre.
+[434.00s - 437.58s] | SPEAKER_07   | Emmanuel Macron et Friedrich Merz, le chancelier allemand, ont fait une série d'annonces,
+[437.70s - 438.70s] | SPEAKER_07   | notamment sur la guerre en Ukraine.
+[439.14s - 441.36s] | SPEAKER_07   | Ils vont parler chacun à Donald Trump ce week-end.
+[441.36s - 446.36s] | SPEAKER_07   | Et le président français s'interroge sur la sincérité de Vladimir Poutine.
+[446.64s - 455.43s] | SPEAKER_12   | « À l'issue de la longue réunion que nous avons eue ensemble il y a quelques semaines à Washington, l'appel a donné lieu à cette proposition du président Poutine au président Trump.
+[455.81s - 465.98s] | SPEAKER_12   | Je vais voir le président Zelensky. Si ça n'est pas tenu lundi, l'échéance qui avait été fixée par le président Trump, je crois qu'une fois encore, ça voudra dire que le président Poutine se sera joué du président Trump.
+[467.70s - 475.45s] | SPEAKER_12   | Je pense que ce n'est pas une bonne chose. Ce n'est pas une bonne chose pour nous tous et donc ça ne peut pas rester sans réponse. »
+[475.45s - 479.23s] | SPEAKER_07   | Le président français réfute aussi toute insulte envers Vladimir Poutine,
+[479.67s - 482.59s] | SPEAKER_07   | comme le lui a reproché aujourd'hui le Kremlin la semaine dernière.
+[482.95s - 487.85s] | SPEAKER_07   | Emmanuel Macron avait qualifié le président russe d'ogre et de prédateur.
+[488.91s - 491.81s] | SPEAKER_07   | La finule restera encore un an au sud Liban.
+[492.01s - 495.39s] | SPEAKER_07   | Son mandat a été renouvelé par le Conseil de sécurité de l'ONU,
+[495.75s - 496.93s] | SPEAKER_07   | mais ce sera la dernière fois.
+[496.93s - 499.05s] | SPEAKER_07   | Ils quitteront le Liban en 2027.
+[499.43s - 504.61s] | SPEAKER_07   | A l'issue de cette période, l'armée libanaise devra être la seule à assurer la sécurité.
+[505.13s - 509.13s] | SPEAKER_07   | Israël et les Etats-Unis ont immédiatement salué une décision historique.
+[510.64s - 513.46s] | SPEAKER_07   | Deux corps d'otages israéliens ont été récupérés.
+[513.58s - 515.10s] | SPEAKER_07   | L'un d'entre eux a été identifié.
+[515.18s - 517.94s] | SPEAKER_07   | Il s'agit d'Ilan Weiss, assassiné le 7 octobre.
+[518.28s - 521.00s] | SPEAKER_07   | Quant aux opérations militaires, elles se poursuivent dans la bande de Gaza.
+[521.50s - 524.14s] | SPEAKER_07   | Les Gazaouis doivent encore une fois tout abandonner.
+[524.30s - 527.26s] | SPEAKER_07   | Ils ne cachent pas leur désarroi et demandent un cessez-le-feu.
+[527.32s - 528.56s] | SPEAKER_07   | On fait le point avec Sophie Goldstein.
+[530.29s - 532.61s] | SPEAKER_04   | Ils ont chargé tout ce qu'ils pouvaient.
+[532.61s - 536.87s] | SPEAKER_04   | qui sur des charrettes, qui sur des véhicules, dans leur exode vers le sud.
+[537.71s - 540.55s] | SPEAKER_04   | Ces Palestiniens quittent à leur tour la ville de Gaza
+[540.55s - 545.27s] | SPEAKER_04   | dans la crainte de l'intensification de l'opération militaire israélienne.
+[546.33s - 549.47s] | SPEAKER_04   | C'est la dixième fois qu'on est déplacés. On va vers le sud.
+[550.07s - 554.63s] | SPEAKER_07   | Ce matin, un drone a ouvert le feu, nous disant de partir parce qu'on était dans un endroit dangereux.
+[555.27s - 556.95s] | SPEAKER_07   | On a dû partir, mais on ne le veut pas.
+[556.95s - 569.91s] | SPEAKER_04   | La quasi-totalité des plus de 2 millions de Gazaouis a déjà dû quitter son logement au moins une fois en près de deux ans de guerre, selon l'ONU.
+[570.60s - 573.70s] | SPEAKER_03   | C'est difficile de dire ce que je ressens. Il y a de la tristesse et de la douleur.
+[575.82s - 579.70s] | SPEAKER_05   | Nous voulons un cessez-le-feu. Nous voulons la paix. Nous voulons vivre en paix.
+[581.16s - 585.94s] | SPEAKER_04   | Mais de cesser le feu et encore plus de paix, il n'est toujours pas question.
+[585.94s - 594.72s] | SPEAKER_04   | La nuit a été courte. Le secrétaire général de l'ONU réitère ses mises en garde à défaut de parvenir à faire cesser les hostilités.
+[595.76s - 603.40s] | SPEAKER_00   | Gaza est jonché de décombres, jonché de corps et jonché d'exemples de ce qui pourrait constituer de graves violations du droit international.
+[604.36s - 610.84s] | SPEAKER_00   | Les otages pris par le Hamas et d'autres groupes doivent être libérés et les traitements atroces qu'ils ont été contraints de subir doivent cesser.
+[611.64s - 612.92s] | SPEAKER_00   | Les civils doivent être protégés.
+[612.92s - 643.51s] | SPEAKER_04   | Les soldats doivent être protégés.
+[643.53s - 648.81s] | SPEAKER_07   | – Mahmoud Abbas, pourra-t-il se rendre à l'Assemblée générale de l'ONU prévue en septembre ?
+[648.81s - 654.79s] | SPEAKER_07   | Washington annonce interdire à des responsables palestiniens de participer à ce grand rendez-vous diplomatique.
+[655.09s - 660.73s] | SPEAKER_07   | Nous sommes en direct de New York. Bonjour, bonsoir, Elisabeth Guedel. Est-ce que vous avez plus d'informations ?
+[660.73s - 672.28s] | SPEAKER_06   | – Écoutez, la Maison-Blanche et le département d'État n'ont pas officiellement confirmé toutes ces informations,
+[672.28s - 681.24s] | SPEAKER_06   | Mais selon la presse israélienne et selon la chaîne d'information américaine Fox News, qui est très bien informée en ce qui concerne l'administration américaine actuelle,
+[681.36s - 692.54s] | SPEAKER_06   | le secrétaire d'État Marco Rubio a refusé, donc ça s'est confirmé aux dirigeants palestiniens, les visas nécessaires à venir à l'Assemblée générale annuelle à New York le mois prochain.
+[692.54s - 698.90s] | SPEAKER_06   | Marco Rubio évoque une loi américaine ancienne qui interdit la reconnaissance de l'État palestinien
+[698.90s - 705.80s] | SPEAKER_06   | et qui sanctionne l'autorité palestinienne pour ses paiements qu'on appelle ici paie forcelée, payée pour tuer aux terroristes.
+[705.90s - 712.60s] | SPEAKER_06   | En gros, l'administration Trump ne récompense pas le terrorisme, c'est ce que dit le porte-parole du département d'État.
+[713.16s - 721.58s] | SPEAKER_06   | Et parmi les responsables visés, toujours selon la chaîne Fox News, il y aurait le président de l'autorité palestinienne, effectivement, Marboud Abbas.
+[721.58s - 729.76s] | SPEAKER_06   | Alors les États-Unis ont le droit, vous savez, d'octroyer ou de refuser un visa aux délégations au moment de l'Assemblée générale.
+[729.92s - 734.40s] | SPEAKER_06   | C'est le pays hôte. Ils l'ont déjà fait à des délégations iraniennes, par exemple.
+[734.54s - 739.46s] | SPEAKER_06   | Mais ce serait la première fois, et selon des documents internes vus par Fox News,
+[739.84s - 745.58s] | SPEAKER_06   | ce serait la première fois que ce refus serait fait adressé à toute une délégation,
+[746.44s - 750.88s] | SPEAKER_06   | dont le président, donc Mahmoud Abbas, selon ce document.
+[750.88s - 763.32s] | SPEAKER_06   | Et si t'es pas Fox News, je cite, le gouvernement américain pense que les dirigeants palestiniens prévoient d'utiliser la tribune à l'ONU fin septembre pour promouvoir une déclaration constitutionnelle d'indépendance.
+[763.76s - 773.00s] | SPEAKER_06   | Évidemment, une initiative que rejettent les États-Unis et Washington estime que ça serait contre-productif dans les négociations actuelles de paix au Proche-Orient.
+[773.28s - 779.04s] | SPEAKER_07   | Elisabeth Guedel en direct de New York et donc on suivra effectivement cette information. Merci à vous.
+[779.38s - 787.14s] | SPEAKER_07   | Le discours martial de Nicolas Maduro, le président du Venezuela, assure qu'il n'y a aucune chance que les Etats-Unis envahissent le pays.
+[787.56s - 792.52s] | SPEAKER_07   | La tension monte entre les deux nations depuis que Washington a envoyé cinq navires de guerre dans les Caraïbes.
+[792.62s - 794.80s] | SPEAKER_07   | On voit tout cela avec Philippine de Clermont-Tonnerre.
+[796.46s - 800.30s] | SPEAKER_05   | À marée sur le canal de Panama, le croiseur lance missile Lake Erie.
+[800.94s - 805.34s] | SPEAKER_05   | Arrivé cette semaine dans les Caraïbes, accompagné d'un sous-marin nucléaire.
+[805.34s - 810.22s] | SPEAKER_05   | Il rejoigne les trois navires de guerre américains déjà déployés dans la région.
+[811.10s - 814.32s] | SPEAKER_05   | Leur mission, lutter contre le narcotrafic international.
+[814.92s - 819.08s] | SPEAKER_05   | Mais Nicolas Maduro laisse planer la menace d'un débarquement américain.
+[820.42s - 827.32s] | SPEAKER_13   | Aujourd'hui, je peux dire qu'après 20 jours continu d'annonces, de menaces, de guerres psychologiques,
+[828.10s - 832.00s] | SPEAKER_13   | après 20 jours de sièges contre la nation vénézuélienne,
+[832.56s - 834.48s] | SPEAKER_13   | aujourd'hui nous sommes plus forts qu'hier.
+[835.62s - 837.84s] | SPEAKER_13   | Il n'y a aucune chance qu'ils entrent au Venezuela.
+[839.28s - 841.66s] | SPEAKER_05   | Le Venezuela en ordre de bataille.
+[842.30s - 848.38s] | SPEAKER_05   | En début de semaine, Caracas a annoncé l'envoi de navires et de drones pour patrouiller dans ses eaux territoriales.
+[848.38s - 852.64s] | SPEAKER_05   | Ainsi que le déploiement de 14 000 soldats le long de la frontière avec la Colombie.
+[853.06s - 857.10s] | SPEAKER_05   | Le chef de l'Etat assure également que 5 millions de miliciens sont mobilisés.
+[857.78s - 862.46s] | SPEAKER_05   | Le week-end dernier, la population était appelée à s'enrôler dans des centres à travers le pays.
+[863.60s - 868.20s] | SPEAKER_05   | Caracas demande aux Nations Unies que Washington cesse une fois pour toutes ces menaces.
+[868.48s - 871.02s] | SPEAKER_09   | C'est vraiment, vraiment une escalade.
+[871.52s - 875.40s] | SPEAKER_09   | Maintenant, ils disent qu'ils envoient un sous-marin nucléaire.
+[876.26s - 882.44s] | SPEAKER_09   | Que ce sous-marin est nouveau, je veux dire, c'est ridicule de penser qu'ils luttent contre le trafic de drogue avec des sous-marins nucléaires.
+[884.13s - 888.43s] | SPEAKER_05   | Donald Trump accuse Nicolas Maduro de diriger le cartel du soleil.
+[888.87s - 893.05s] | SPEAKER_05   | Mais les experts doutent de l'existence réelle de ce réseau de narcotrafiquants.
+[893.61s - 898.13s] | SPEAKER_05   | Washington, qui promet 50 millions de dollars pour l'arrestation de Nicolas Maduro,
+[898.55s - 902.69s] | SPEAKER_05   | n'a toutefois jamais officiellement déclaré son intention d'envahir le Venezuela.
+[903.85s - 906.59s] | SPEAKER_07   | Dans la famille Millet, je demande la sœur Karina.
+[906.79s - 910.39s] | SPEAKER_07   | Le président argentin se retrouve empêtré dans une affaire de corruption,
+[910.39s - 912.07s] | SPEAKER_07   | une affaire liée à sa sœur.
+[912.57s - 916.05s] | SPEAKER_07   | Karina Millet aurait détourné des fonds de l'agence pour le handicap.
+[916.47s - 919.57s] | SPEAKER_07   | Ravier et Karina Millet sont très proches, comme nous l'explique Mévalo.
+[920.78s - 922.90s] | SPEAKER_03   | Karina Millet !
+[922.90s - 931.47s] | SPEAKER_03   | Elle est son pilier, son plus fervent soutien et quand il s'agit de lui rendre hommage, le président argentin ne lésine pas.
+[934.72s - 943.84s] | SPEAKER_11   | Je tiens également à remercier la chef, Katharina Milei, pour avoir entrepris la tâche titanesque d'organiser la fête à l'échelle nationale. Merci chef.
+[945.58s - 951.10s] | SPEAKER_03   | La refait. A défaut de se faire un prénom, la soeur de l'homme à la tronçonneuse s'est fait un surnom qui en dit long.
+[951.10s - 956.81s] | SPEAKER_05   | Je vous présente le président élu, Ravière Milei.
+[959.85s - 963.15s] | SPEAKER_03   | Directrice de campagne de son grand frère pour la présidentielle de 2023,
+[963.65s - 967.99s] | SPEAKER_03   | cette novice en politique est propulsée secrétaire générale de la présidence après la victoire,
+[968.49s - 971.85s] | SPEAKER_03   | avant d'être nommée à la tête du parti présidentiel en septembre dernier.
+[973.07s - 977.07s] | SPEAKER_03   | Première dame de facto, c'est elle qui tirerait les ficelles d'une main de fer.
+[977.69s - 981.59s] | SPEAKER_03   | Karina Milei serait aussi l'architecte d'un système de détournement de fonds
+[981.59s - 987.05s] | SPEAKER_03   | sur des contrats passés entre l'Agence nationale du handicap et l'entreprise pharmaceutique Suisse Argentino.
+[988.02s - 990.58s] | SPEAKER_03   | Selon des enregistrements audios divulgués dans la presse,
+[990.82s - 996.16s] | SPEAKER_03   | elle et d'autres intermédiaires auraient fait main basse sur une partie de l'argent destinée aux personnes handicapées.
+[997.19s - 1001.99s] | SPEAKER_03   | Une affaire de corruption à quelques semaines d'élections municipales et législatives cruciales.
+[1001.99s - 1007.91s] | SPEAKER_03   | En campagne, le président argentin et sa sœur ont été pris pour cible par des opposants mercredi et exfiltrés.
+[1009.13s - 1014.05s] | SPEAKER_03   | Face aux accusations qui vissent sa sœur, le président argentin dénonce une manipulation de l'opposition.
+[1015.53s - 1020.01s] | SPEAKER_11   | Lorsque nous nous sommes engagés en politique, nous savions que cela allait être difficile,
+[1020.75s - 1027.05s] | SPEAKER_11   | car la caste est enracinée dans l'État depuis des décennies et fera tout ce qu'elle peut pour défendre ses privilèges.
+[1027.05s - 1033.63s] | SPEAKER_03   | Le directeur de l'agence pour le handicap a pourtant été limogé et une enquête est en cours.
+[1034.23s - 1038.65s] | SPEAKER_03   | Ce scandale intervient dans un contexte de tension autour des allocations versées aux personnes handicapées
+[1038.65s - 1046.05s] | SPEAKER_03   | et l'annulation par la Chambre des députés d'un veto présidentiel à une loi visant à déclarer l'état d'urgence en matière de handicap.
+[1047.42s - 1051.62s] | SPEAKER_07   | L'ouragan Katrina restera comme l'un des plus dévastateurs aux Etats-Unis.
+[1051.62s - 1055.34s] | SPEAKER_07   | C'était il y a 20 ans. Le sud-est du pays a été ravagé.
+[1056.20s - 1059.72s] | SPEAKER_07   | 1836 morts, des dégâts estimés à 108 milliards de dollars.
+[1060.24s - 1064.20s] | SPEAKER_07   | Une tragédie immortalisée par un photographe, Ted Jackson.
+[1064.58s - 1066.26s] | SPEAKER_07   | Voyez ce reportage de Radio-Canada.
+[1069.49s - 1071.37s] | SPEAKER_16   | Les visages de Katrina.
+[1073.89s - 1076.01s] | SPEAKER_16   | Ces images ont fait le tour du monde.
+[1077.36s - 1082.84s] | SPEAKER_16   | Elles témoignent de la détresse d'une population laissée à elle-même face à la catastrophe.
+[1082.84s - 1087.51s] | SPEAKER_16   | Ted Jackson est l'auteur de certaines des plus emblématiques
+[1087.57s - 1090.51s] | SPEAKER_16   | de ses photos. Elles lui ont d'ailleurs valu le prix
+[1090.59s - 1093.51s] | SPEAKER_16   | Pulitzer. Photographe au journal local, le Times-Picayune,
+[1093.59s - 1096.69s] | SPEAKER_16   | il est l'un des premiers sur place. Immédiatement confronté
+[1096.75s - 1103.73s] | SPEAKER_16   | à l'horreur.
+[1103.79s - 1111.14s] | SPEAKER_15   | Chacun de ces clichés raconte un drame. Il lui suffit de les
+[1111.14s - 1116.22s] | SPEAKER_16   | Il lui suffit de les regarder pour se replonger dedans.
+[1116.24s - 1139.00s] | SPEAKER_15   | Il est encore hanté par ce moment.
+[1139.00s - 1149.04s] | SPEAKER_15   | Il a heureusement appris, bien plus tard, que la famille
+[1149.10s - 1151.84s] | SPEAKER_16   | a survécu. Ted est aujourd'hui à la retraite, mais il revient
+[1151.90s - 1154.04s] | SPEAKER_16   | régulièrement sur les lieux du drame, aujourd'hui
+[1154.10s - 1155.04s] | SPEAKER_16   | méconnaissables.
+[1169.52s - 1172.65s] | SPEAKER_16   | Lui-même sinistré, le photographe a tissé des liens
+[1172.71s - 1175.65s] | SPEAKER_16   | avec beaucoup de ces sujets, comme Robert Greene,
+[1175.71s - 1178.69s] | SPEAKER_16   | qui a tout perdu lors de l'ouragan, sa petite-fille
+[1178.75s - 1181.73s] | SPEAKER_16   | de 3 ans, sa mère et la maison familiale.
+[1181.79s - 1186.62s] | SPEAKER_16   | Cette photo, maintes fois primée, a eu l'effet
+[1186.68s - 1192.04s] | SPEAKER_16   | d'une thérapie.
+[1192.04s - 1202.38s] | SPEAKER_17   | Et ses marches portent toute
+[1202.44s - 1203.66s] | SPEAKER_17   | son histoire.
+[1203.72s - 1213.60s] | SPEAKER_17   | En plein désastre, coupé du
+[1213.66s - 1216.36s] | SPEAKER_16   | monde, le photoreporteur s'est rapidement senti investi
+[1216.44s - 1219.06s] | SPEAKER_16   | d'une mission. Chacun de ces clichés était un peu
+[1219.06s - 1221.60s] | SPEAKER_16   | de ces clichés était un peu comme une bouteille à la mer,
+[1221.66s - 1226.64s] | SPEAKER_16   | un appel à l'aide.
+[1226.66s - 1242.87s] | SPEAKER_15   | L'ouragan Katrina a révélé toute l'incapacité des autorités
+[1242.93s - 1245.97s] | SPEAKER_16   | tant à prévenir la catastrophe qu'à venir en aide à la
+[1246.03s - 1247.27s] | SPEAKER_16   | population après coup.
+[1247.27s - 1248.51s] | SPEAKER_16   | à la population après coup.
+[1248.57s - 1251.57s] | SPEAKER_16   | Mais la tempête a aussi mis en lumière une myriade
+[1251.65s - 1254.65s] | SPEAKER_16   | d'héros du quotidien qui ont souvent risqué leur vie
+[1254.71s - 1255.85s] | SPEAKER_16   | pour sauver leurs voisins.
+[1255.91s - 1259.27s] | SPEAKER_16   | Quand une banale annonce immobilière permet de retrouver
+[1259.33s - 1262.27s] | SPEAKER_07   | la trace d'une peinture spoliée par les nazis, l'affaire
+[1262.33s - 1263.33s] | SPEAKER_07   | se déroule en Argentine.
+[1263.41s - 1266.37s] | SPEAKER_07   | L'oeuvre dont l'authenticité n'a pas encore été vérifiée
+[1266.45s - 1269.37s] | SPEAKER_07   | et le portrait à la dame, la suite nous est racontée
+[1269.45s - 1270.41s] | SPEAKER_07   | par Mévalo.
+[1270.47s - 1275.17s] | SPEAKER_07   | C'était mardi. Des officiers de la police argentine montent
+[1275.25s - 1278.17s] | SPEAKER_03   | la garde devant la police argentine.
+[1278.17s - 1281.95s] | SPEAKER_03   | Valentin monte la garde devant une maison de la station balnéaire Mar del Plata.
+[1282.89s - 1284.33s] | SPEAKER_03   | Une perquisition est en cours.
+[1284.85s - 1288.05s] | SPEAKER_03   | Les enquêteurs recherchent un tableau déclaré volé par le régime nazi.
+[1288.57s - 1290.31s] | SPEAKER_03   | Ils ne mettent la main que sur ces documents.
+[1292.79s - 1294.99s] | SPEAKER_11   | Le tableau ne se trouvait pas dans la maison,
+[1295.23s - 1298.95s] | SPEAKER_11   | mais des documents relatifs à des gravures et des dessins d'époque ont été saisis,
+[1299.39s - 1301.33s] | SPEAKER_11   | ce qui pourrait fournir un contexte.
+[1301.37s - 1305.03s] | SPEAKER_11   | Des armes ont également été saisies, une carabine et un revolver calibre 22,
+[1305.03s - 1307.87s] | SPEAKER_11   | qui à première vue ne semblent pas liés à cette affaire,
+[1307.87s - 1309.69s] | SPEAKER_11   | mais aucun document n'inteste leur possession.
+[1311.09s - 1314.47s] | SPEAKER_03   | L'oeuvre a été repérée par le correspondant du journal néerlandais AD,
+[1315.21s - 1317.43s] | SPEAKER_03   | grâce à l'annonce de la mise en vente de la propriété.
+[1318.15s - 1323.67s] | SPEAKER_03   | Sur la photo du salon, une peinture, attribuée au peintre italien Giuseppe Gislandi.
+[1324.74s - 1327.34s] | SPEAKER_08   | Je venais de les voir sur de vieilles photos en noir et blanc,
+[1327.62s - 1329.90s] | SPEAKER_08   | et puis je l'ai vue accrochée au mur et je me suis dit...
+[1330.48s - 1336.30s] | SPEAKER_03   | Intitulée « Portrait d'une dame », la peinture a appartenu au collectionnaire néerlandais Jacques Guttstiker,
+[1336.30s - 1338.62s] | SPEAKER_03   | dont les biens ont été spoliés par les nazis.
+[1339.22s - 1342.76s] | SPEAKER_03   | Elle figure sur une liste internationale des œuvres d'art disparues.
+[1343.12s - 1346.64s] | SPEAKER_01   | Si l'on examine les informations qui mentionnent le nom de Katgin,
+[1347.10s - 1349.20s] | SPEAKER_01   | il semble que le tableau soit toujours resté dans la famille.
+[1349.62s - 1351.90s] | SPEAKER_01   | Nous avons bien sûr vérifié si les dimensions correspondent
+[1351.90s - 1355.54s] | SPEAKER_01   | à celles indiquées sur le formulaire de déclaration et cela semble être le cas.
+[1357.14s - 1360.64s] | SPEAKER_03   | Friedrich Katgin était un ancien officier SS installé en Argentine
+[1360.64s - 1361.88s] | SPEAKER_03   | après la Seconde Guerre mondiale.
+[1362.50s - 1365.98s] | SPEAKER_03   | Les propriétaires actuels de la maison des héritiers font l'objet d'une enquête.
+[1366.30s - 1367.72s] | SPEAKER_03   | Mais le mystère reste entier.
+[1369.17s - 1370.41s] | SPEAKER_07   | On se retrouve dans quelques minutes.

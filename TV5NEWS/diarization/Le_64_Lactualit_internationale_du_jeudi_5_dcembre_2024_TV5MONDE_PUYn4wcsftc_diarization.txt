@@ -1,0 +1,315 @@
+INTERVALLE           | LOCUTEUR     | TEXTE
+----------------------------------------------------------------------------------------------------
+[000.00s - 002.58s] | SPEAKER_02   | 64 minutes, merci d'avoir choisi TV5MONDE.
+[002.94s - 008.08s] | SPEAKER_02   | Emmanuel Macron s'adressera aux Français ce soir à 20h au lendemain de la motion de censure
+[008.08s - 010.46s] | SPEAKER_02   | qui a renversé le gouvernement de Michel Barnier.
+[010.84s - 014.58s] | SPEAKER_02   | On fait le point sur la situation et cette crise politique dès le début de ce journal
+[014.58s - 016.52s] | SPEAKER_02   | et avec nos invités dans le Grand Angle.
+[017.10s - 021.08s] | SPEAKER_02   | C'était en 2013, Olivier Pissigne est l'une de ses plus belles mises en scène lyriques
+[021.08s - 025.12s] | SPEAKER_02   | avec Dialogue des Carmelites, opéra de Francis Poulenc d'après Georges Bernanos.
+[025.24s - 028.62s] | SPEAKER_02   | 11 ans après, cette oeuvre est reprise avec une distribution renouvelée.
+[028.62s - 034.40s] | SPEAKER_02   | Le dramaturge et metteur en scène Olivier Pissera avec nous dans la page culture. 64 minutes, c'est parti.
+[043.50s - 051.36s] | SPEAKER_02   | Et à la une de l'actualité, donc la crise politique en France. Emmanuel Macron prend acte et accepte la démission de Michel Barnier qui va assurer les affaires courantes.
+[051.78s - 059.96s] | SPEAKER_02   | Le président français qui doit désigner un nouveau premier ministre va prendre la parole ce soir après avoir reçu la présidente de l'Assemblée nationale et le président du Sénat.
+[060.42s - 064.24s] | SPEAKER_02   | Nous serons en direct de l'Elysée dans un instant avec Antoine Delpierre.
+[064.24s - 067.48s] | SPEAKER_02   | En Syrie, Hama est tombé aux mains des groupes djihadistes aujourd'hui.
+[067.68s - 073.76s] | SPEAKER_02   | L'armée syrienne reconnaît avoir perdu le contrôle de cette ville située à environ 200 km au nord de Damas, la capitale.
+[074.16s - 076.32s] | SPEAKER_02   | Un revers important pour Bachar al-Assad.
+[076.32s - 078.82s] | SPEAKER_02   | Et puis, toujours plus de béton à Hong Kong.
+[079.30s - 086.34s] | SPEAKER_02   | Un projet d'urbanisation du gouvernement prévoit de développer une technopole sur une zone de marais protégée, sur un village aussi.
+[086.52s - 088.24s] | SPEAKER_02   | Et ce, nous le verrons aux grands dames des habitants.
+[091.06s - 093.72s] | SPEAKER_02   | Les Français suspendus à l'allocution d'Emmanuel Macron.
+[093.72s - 099.94s] | SPEAKER_02   | C'est dans un peu moins de deux heures maintenant. Le président français va-t-il nommer un nouveau Premier ministre dès ce soir ou temporisé ?
+[099.94s - 106.24s] | SPEAKER_02   | Reconnaîtra-t-il un échec personnel ou jugera-t-il les partis d'opposition responsables de ce chaos politique ?
+[106.24s - 112.44s] | SPEAKER_02   | Beaucoup d'incertitudes à l'heure qu'il est. Tous les regards se tournent vers l'Elysée où l'on retrouve Antoine Delpierre.
+[112.52s - 117.70s] | SPEAKER_02   | Bonsoir Antoine. Avant de s'exprimer ce soir, Emmanuel Macron a multiplié les rencontres tout au long de la journée.
+[120.40s - 124.98s] | SPEAKER_18   | Oui, une journée de consultation chargée, Mohamed, pour le président français.
+[124.98s - 139.56s] | SPEAKER_18   | Après avoir reçu ce matin à 10h Michel Barnier qui lui a présenté sa démission et que le président a accepté sur que les deux hommes ont évoqué bien sûr ce jour d'après la motion de censure,
+[139.98s - 146.20s] | SPEAKER_18   | il a ensuite reçu la présidente de l'Assemblée nationale, le président du Sénat aussi.
+[146.20s - 152.80s] | SPEAKER_18   | Et puis à midi, il avait déjeuné avec François Bayrou, cet allié historique du centre de l'échiquier politique français,
+[153.30s - 156.74s] | SPEAKER_18   | dont le nom circule d'ailleurs comme premier ministrable.
+[157.10s - 163.18s] | SPEAKER_18   | Mais pour être tout à fait honnête, tous les regards sont en effet tournés vers cette intervention à 20h, heure locale à la télévision.
+[164.46s - 168.46s] | SPEAKER_18   | Les Français vont-ils revivre ce scénario qu'ils ont vécu avant l'été,
+[168.94s - 175.88s] | SPEAKER_18   | lorsque le gouvernement de Gabriel Attal assurait les affaires courantes dans l'attente d'une nomination relativement longue de Michel Barnier,
+[175.88s - 185.16s] | SPEAKER_18   | Ou bien le président ira-t-il cette fois-ci plus rapidement ? Ce que l'on nous assure ici dans l'entourage présidentiel, ici à l'Elysée, c'est que cette fois-ci le président veut aller vite.
+[185.52s - 193.88s] | SPEAKER_02   | Et on voit que ça commence à s'agiter autour de vous Antoine. Vous avez cité François Bayrou. Est-ce que d'autres noms circulent pour succéder à Michel Barnier au poste de Premier ministre ?
+[196.79s - 203.89s] | SPEAKER_18   | Oui, des noms circulent. Et au-delà peut-être un profil qui se dégage, ça chemine-t-on vers un profil plus technique qui gérait donc les affaires courantes.
+[203.89s - 207.83s] | SPEAKER_18   | et pas des moindres, néanmoins, puisqu'il s'agit ni plus ni moins que de sortir le budget 2025,
+[208.05s - 212.45s] | SPEAKER_18   | à la fois pour éviter une forme de paralysie de l'État français, mais aussi de donner des gages à Bruxelles,
+[212.51s - 217.05s] | SPEAKER_18   | qui demande des efforts en matière d'économie à Paris, ou un profil plus politique.
+[217.19s - 222.19s] | SPEAKER_18   | À ce titre circulent les noms, par exemple, de Bernard Cazeneuve, ancien Premier ministre sous François Hollande,
+[222.39s - 226.67s] | SPEAKER_18   | Sébastien Lecornu, l'actuel ministre des Armées de ce gouvernement démissionnaire,
+[226.81s - 232.35s] | SPEAKER_18   | et puis aussi le nom de Thierry Breton, par exemple, l'ancien commissaire européen au marché intérieur,
+[232.35s - 235.93s] | SPEAKER_18   | qui a l'avantage d'être disponible depuis qu'il a démissionné en septembre dernier.
+[236.75s - 238.51s] | SPEAKER_02   | Antoine Delpierre en direct de l'Elysée.
+[238.65s - 243.39s] | SPEAKER_02   | Merci Antoine, on vous retrouvera un peu plus tard dans la deuxième partie pour faire le point sur la situation.
+[244.01s - 246.59s] | SPEAKER_02   | En attendant, on va parler de l'état d'esprit des Français.
+[247.23s - 250.77s] | SPEAKER_02   | Ils sont pour le moins inquiets, en tout cas selon un sondage qui est paru aujourd'hui,
+[250.91s - 253.41s] | SPEAKER_02   | 8 sur 10 seraient inquiets pour l'avenir.
+[253.93s - 257.05s] | SPEAKER_02   | Cela va-t-il les inciter à la prudence, à freiner leurs dépenses ?
+[257.05s - 259.95s] | SPEAKER_02   | Voyez ce reportage signé Raphaël Asensio et Théo Thomas.
+[260.89s - 264.23s] | SPEAKER_16   | Faire ses courses ou des achats plus importants ?
+[264.23s - 269.73s] | SPEAKER_16   | Les Français vont-ils repousser certaines dépenses en raison de l'instabilité gouvernementale ?
+[269.73s - 273.21s] | SPEAKER_00   | L'argent, il ne tombe pas du ciel, donc ça va être compliqué, je pense.
+[273.37s - 275.61s] | SPEAKER_00   | Déjà qu'on a un pouvoir d'achat qui n'est pas forcément très très haut.
+[276.07s - 280.99s] | SPEAKER_00   | Si en plus, de l'autre côté, on nous demande de serrer encore plus la ceinture, ça va être compliqué.
+[281.51s - 285.51s] | SPEAKER_16   | À Poitiers, ce couple estime qu'il devra faire des efforts dans les prochains mois.
+[285.97s - 289.05s] | SPEAKER_16   | Mais cela fait déjà longtemps qu'ils font attention à leurs dépenses.
+[289.05s - 293.31s] | SPEAKER_04   | On discutait l'autre jour, on chauffe déjà à 18 et pas à 19.
+[293.73s - 297.15s] | SPEAKER_04   | Donc on a dit attention, il faut faire attention à vos consommations.
+[297.37s - 298.71s] | SPEAKER_04   | On fait déjà attention.
+[299.29s - 304.03s] | SPEAKER_16   | Des Français inquiets pour leur pouvoir d'achat et des chefs d'entreprise qui voient leur charge augmenter,
+[304.45s - 306.35s] | SPEAKER_16   | comme l'électricité ou le transport.
+[306.59s - 308.67s] | SPEAKER_05   | 6,16 euros, c'est loupé.
+[309.37s - 314.35s] | SPEAKER_16   | Alors ce primeur est obligé d'augmenter le prix de ses produits et craint de voir sa clientèle partir.
+[314.61s - 316.25s] | SPEAKER_05   | Les gens regardent beaucoup les prix et c'est normal.
+[316.25s - 327.83s] | SPEAKER_05   | On a peur qu'ils aillent en supermarché et au final que les grands s'enrichissent et puis toujours la même chose.
+[329.19s - 337.41s] | SPEAKER_16   | Difficile d'anticiper, alors les Français qui ne savent pas comment leur pouvoir d'achat évoluera dans les prochains mois pourraient choisir d'épargner, selon cet expert.
+[338.11s - 341.07s] | SPEAKER_19   | Déjà, les ménages français épargnent beaucoup. On voit qu'il y avait déjà de l'incertitude.
+[341.49s - 345.09s] | SPEAKER_19   | On pourrait passer encore un palier avec une épargne qui serait encore plus importante.
+[345.09s - 349.51s] | SPEAKER_19   | Et plus d'épargne, c'est moins de consommation et moins de consommation, c'est moins d'activité et moins de croissance.
+[349.99s - 354.23s] | SPEAKER_16   | Près d'un tiers des Français assurent déjà depuis plusieurs mois retarder leurs dépenses
+[354.23s - 357.97s] | SPEAKER_16   | afin de mieux comprendre l'impact de futures mesures sur leur pouvoir d'achat.
+[359.53s - 362.23s] | SPEAKER_02   | Autre crise politique mais d'une toute autre ampleur.
+[362.33s - 366.23s] | SPEAKER_02   | Il s'agit de la Corée du Sud où le président Yoon Suk-yeol s'accroche au pouvoir
+[366.23s - 369.27s] | SPEAKER_02   | deux jours après sa tentative de coup de force constitutionnelle.
+[369.77s - 370.99s] | SPEAKER_02   | Son propre camp se retrouve embarrassé.
+[370.99s - 377.35s] | SPEAKER_02   | Embarrassé, son parti annonce certes qu'il fera échec à une motion de destitution déposée au Parlement par l'opposition,
+[377.91s - 380.89s] | SPEAKER_02   | après la tentative ratée d'imposer la loi martiale du chef de l'État.
+[380.95s - 386.41s] | SPEAKER_02   | Mais dans le même temps, le chef du parti conservateur lui demande de quitter la formation politique.
+[388.06s - 390.88s] | SPEAKER_02   | Dans l'actualité également, la guerre civile qui fait rage en Syrie.
+[391.04s - 394.60s] | SPEAKER_02   | Les groupes djihadistes avancent, ils affirment avoir pris la ville de Hama.
+[394.60s - 401.28s] | SPEAKER_02   | L'armée syrienne reconnaît avoir perdu le contrôle de cette cité stratégique située à 200 km environ au nord de Damas.
+[401.72s - 403.82s] | SPEAKER_02   | Un nouveau revers important pour Bachar Al-Assad.
+[403.92s - 407.12s] | SPEAKER_02   | Hamas se trouve entre Alep, déjà tombé aux mains des djihadistes,
+[407.20s - 409.06s] | SPEAKER_02   | et la capitale, fief du pouvoir syrien.
+[409.54s - 411.10s] | SPEAKER_02   | Les précisions de Philippine de Claire Montenay.
+[413.79s - 416.71s] | SPEAKER_11   | Store et volets fermés sur des kilomètres.
+[417.39s - 422.77s] | SPEAKER_11   | Ce journaliste d'une télévision de l'opposition syrienne pénètre dans une cité fantôme.
+[423.53s - 428.45s] | SPEAKER_11   | Hamas, tombé à son tour ce jeudi aux mains du groupe islamiste Hayat Tahrir el-Sham.
+[429.25s - 434.13s] | SPEAKER_11   | Postés sur ce rond-point, quelques habitants acclament dans la liesse l'arrivée des combattants.
+[437.58s - 441.08s] | SPEAKER_02   | Où sommes-nous maintenant ? Nous sommes au centre de Hama.
+[442.50s - 446.88s] | SPEAKER_11   | Un média militaire affilié aux rebelles diffuse également ces images.
+[447.52s - 453.32s] | SPEAKER_11   | Tournées à la prison centrale, où assure le groupe, des prisonniers viennent d'être libérés par centaines.
+[453.32s - 463.10s] | SPEAKER_11   | Après plusieurs jours d'intenses combats, ces hommes sont finalement parvenus à encercler la ville de trois côtés,
+[463.72s - 466.68s] | SPEAKER_11   | forçant l'armée syrienne à se replier au sud.
+[467.93s - 474.03s] | SPEAKER_11   | Malgré les nombreux renforts mobilisés, celle-ci a reconnu avoir perdu le contrôle de l'agglomération.
+[474.61s - 482.91s] | SPEAKER_11   | Un retour de boomerang pour le régime accusé ces dernières décennies d'innombrables exactions dans cette ville à majorité sunnite.
+[483.98s - 490.48s] | SPEAKER_11   | Dès le début de la guerre en Syrie, en 2011, des centaines de milliers de personnes défilent dans les rues de Hama.
+[491.28s - 495.46s] | SPEAKER_11   | Des manifestations, comme partout dans le pays, réprimées dans le sang.
+[497.91s - 504.11s] | SPEAKER_11   | Hama porte aussi en mémoire un autre massacre commis il y a 40 ans par l'armée contre les frères musulmans.
+[504.85s - 509.43s] | SPEAKER_11   | Un épisode noir que n'a pas manqué de mentionner le chef des rebelles ce jeudi.
+[510.01s - 512.51s] | SPEAKER_11   | Mais il promet qu'il n'y aura pas de vengeance.
+[512.51s - 522.23s] | SPEAKER_09   | « Je demande à Dieu Tout-Puissant que ce soit une conquête sans vengeance, mais une conquête pleine de miséricorde et de fraternité. Dieu en soit loué. »
+[522.23s - 533.53s] | SPEAKER_11   | Mohamed Al-Jolani, il y a quelques jours, il s'est directement adressé à la minorité halawite dont est issu Bachar el-Assad, exhortant cette communauté à rompre avec le régime.
+[534.51s - 541.53s] | SPEAKER_11   | Sous pression, le président syrien a annoncé mercredi augmenter de 50% la solde de ses militaires.
+[541.53s - 552.01s] | SPEAKER_02   | Une réaction ce soir des Nations Unies. Le carnage en Syrie est le résultat d'un échec collectif chronique, a dit Antonio Guterres, le secrétaire général de l'ONU.
+[552.49s - 560.85s] | SPEAKER_02   | Au Proche-Orient toujours, 20 Palestiniens tués dans un bombardement de l'armée israélienne qui a touché des tentes de déplacés dans le camp d'Al-Mawassi, dans le sud de la bande de Gaza.
+[561.45s - 568.39s] | SPEAKER_02   | Cinq enfants figurent parmi les victimes. Selon la défense civile locale, Israël affirme avoir visé des responsables du Hamas.
+[568.39s - 576.25s] | SPEAKER_02   | Et c'est dans ce contexte qu'Amnesty International accuse Israël de commettre, je cite, un génocide contre les Palestiniens de Gaza et demande sa fin immédiate.
+[576.59s - 580.55s] | SPEAKER_02   | L'autorité palestinienne salue ce rapport de l'Organisation de défense des droits humains.
+[580.97s - 586.55s] | SPEAKER_02   | De son côté, le gouvernement israélien le rejette en parlant d'un rapport fabriqué de toutes pièces.
+[586.69s - 587.93s] | SPEAKER_02   | Le récit de Luc Hortel.
+[588.39s - 591.38s] | SPEAKER_07   | On a l'impression d'être des sous-humains.
+[592.04s - 599.46s] | SPEAKER_07   | Cette citation, extraite du témoignage d'un déplacé gazaoui, est devenue le titre du rapport cinglant que vient de publier Amnesty International.
+[599.98s - 608.40s] | SPEAKER_07   | L'ONG pointe du doigt sans détour un génocide commis par Israël à Gaza après les attaques terroristes perpétrées par le Hamas le 7 octobre 2023.
+[609.26s - 614.70s] | SPEAKER_12   | Pour Amnesty, Israël a commis trois actes qui sont interdits dans le cadre de la congouçon contre le génocide.
+[614.70s - 622.58s] | SPEAKER_12   | Et ces trois axes, ces trois axes sur cinq, c'est le meurtre, l'atteinte à l'intégrité physique et morale visant à la destruction du groupe
+[622.58s - 626.92s] | SPEAKER_12   | et le fait d'imposer de manière délibérée des conditions de vie impropres à la vie humaine.
+[630.98s - 639.16s] | SPEAKER_07   | Accablantes, les conclusions du rapport de 300 pages d'Amnesty sont étayées par l'analyse depuis octobre 2023 jusqu'à juillet 2024
+[639.16s - 646.16s] | SPEAKER_07   | de preuves visuelles et numériques de crimes de guerre, d'entretiens avec des victimes palestiniennes et de discours des autorités israéliennes.
+[647.16s - 657.58s] | SPEAKER_07   | Blocage de la presse internationale et de l'aide humanitaire, destruction systématique d'infrastructures civiles sans lien avec des objectifs militaires font partie des éléments à charge pointés par l'ONG.
+[658.68s - 665.20s] | SPEAKER_12   | Ça passe par affamer une population, affamer des enfants qui en plus n'ont pas accès aux soins, qui sont bombardés de manière constante,
+[665.20s - 667.86s] | SPEAKER_12   | qui se retrouvent dans une situation où il n'y a plus d'infrastructure vitale
+[667.86s - 673.92s] | SPEAKER_12   | et un discours par ailleurs des autorités qui poussent à continuer à commettre des crimes.
+[674.06s - 676.66s] | SPEAKER_12   | Quand on considère qu'une population civile est sacrifiable,
+[677.14s - 680.06s] | SPEAKER_12   | on a décidé qu'en fait cette population ce sont des sous-humains
+[680.06s - 682.80s] | SPEAKER_12   | et qu'on pouvait les effacer de la carte du monde.
+[683.28s - 687.88s] | SPEAKER_07   | Le ministère des Affaires étrangères israélien a dénoncé un rapport fabriqué de toutes pièces
+[687.88s - 690.86s] | SPEAKER_07   | et qualifié Amnesty International d'organisation fanatique.
+[690.86s - 695.54s] | SPEAKER_07   | De son côté, l'ONG appelle la communauté internationale à se saisir de son travail.
+[696.18s - 701.14s] | SPEAKER_12   | En fait, l'objectif de notre rapport, évidemment, c'est d'envoyer un message aux autorités israéliennes, c'est sûr, mais ça ne suffira pas.
+[701.42s - 706.26s] | SPEAKER_12   | Il faut un embargo sur les armes, il faut empêcher qu'il y ait une présence militaire de manière permanente.
+[706.48s - 710.28s] | SPEAKER_12   | Et il faut aussi que tous les États appliquent les mandats d'arrêt et même aillent plus loin
+[710.28s - 715.94s] | SPEAKER_12   | et puissent poursuivre à niveau individuel des personnes qui auraient participé à des crimes de droit international.
+[716.58s - 720.64s] | SPEAKER_07   | Amnesty International a par ailleurs renouvelé ses appels à un cessez-le-feu immédiat
+[720.64s - 725.60s] | SPEAKER_07   | et à la libération des otages israéliens, toujours retenus par le Hamas dans la bande de Gaza.
+[727.12s - 730.16s] | SPEAKER_02   | Sergei Lavrov en visite dans un pays membre de l'Union européenne.
+[730.26s - 732.52s] | SPEAKER_02   | C'est une première depuis le début de la guerre en Ukraine.
+[732.96s - 737.38s] | SPEAKER_02   | Le chef de la diplomatie russe a fait le déplacement à Malte pour participer au sommet de l'OSCE,
+[737.62s - 740.82s] | SPEAKER_02   | l'Organisation pour la Sécurité et la Coopération en Europe.
+[741.50s - 746.22s] | SPEAKER_02   | Il a été traité de criminel de guerre par le ministre ukrainien des Affaires étrangères, Andriy Sibiga.
+[746.22s - 752.56s] | SPEAKER_02   | Sergei Lavrov a lui accusé les Occidentaux d'instrumentaliser, de marginaliser l'OSCE.
+[753.06s - 756.90s] | SPEAKER_02   | Plusieurs ministres ont quitté la salle quand il a pris la parole.
+[759.06s - 760.88s] | SPEAKER_02   | Une affaire qui fait grand bruit aux Etats-Unis.
+[761.14s - 766.58s] | SPEAKER_02   | Le dirigeant du premier assureur santé du pays a été tué par balle en plein centre de Manhattan à New York.
+[767.00s - 770.10s] | SPEAKER_02   | L'auteur des coups de feu court toujours les précisions de Mevalo.
+[771.54s - 776.20s] | SPEAKER_15   | L'attaque a eu lieu ici, au cœur de Manhattan, dans le quartier de Midtown.
+[776.80s - 781.82s] | SPEAKER_15   | devant le célèbre hôtel Hilton, où se trouvent les sièges de banques, d'assureurs et autres groupes financiers.
+[782.44s - 786.88s] | SPEAKER_15   | La police a immédiatement bouclé la zone pour récolter indices et preuves,
+[787.30s - 789.42s] | SPEAKER_15   | avant de donner de premières informations.
+[790.72s - 792.96s] | SPEAKER_08   | Le mobile de ce meurtre n'est pas encore connu,
+[792.96s - 795.52s] | SPEAKER_08   | mais d'après les éléments dont nous disposons jusqu'à présent,
+[795.78s - 800.28s] | SPEAKER_08   | il semble que la victime ait été spécifiquement visée, sans que nous sachions pour l'instant pourquoi.
+[800.60s - 803.32s] | SPEAKER_08   | Il ne semble pas s'agir d'un acte de violence commis au hasard.
+[803.86s - 808.48s] | SPEAKER_15   | La victime, c'est lui, Brian Thompson, 50 ans, patron de United Hills Care,
+[808.78s - 810.80s] | SPEAKER_15   | le premier assureur santé des États-Unis.
+[811.28s - 814.46s] | SPEAKER_15   | Il se rendait à une réunion d'investisseurs lorsqu'il a été abattu.
+[814.96s - 820.62s] | SPEAKER_15   | Il est près de 7h du matin, mercredi, lorsque le PDG en costume bleu avance sur le trottoir.
+[821.24s - 826.06s] | SPEAKER_15   | Un homme apparaît juste derrière lui et lui tire dans le dos à plusieurs reprises,
+[826.78s - 827.96s] | SPEAKER_15   | avant de prendre la fuite.
+[829.00s - 831.78s] | SPEAKER_15   | Grièvement touché, Brian Thompson succombe à l'hôpital.
+[832.64s - 835.12s] | SPEAKER_15   | Cet homme dit avoir été témoin de la scène.
+[836.32s - 839.42s] | SPEAKER_09   | J'étais garé là-bas. J'ai entendu trois coups de feu.
+[840.56s - 842.66s] | SPEAKER_09   | Et puis quand j'ai regardé, il y avait un homme à terre.
+[844.56s - 847.60s] | SPEAKER_09   | Et puis le gars traverse la rue et puis il court.
+[848.52s - 850.86s] | SPEAKER_09   | C'est un homme blanc tout en noir avec un sac à dos.
+[851.48s - 852.34s] | SPEAKER_09   | Il a traversé la rue.
+[852.66s - 855.96s] | SPEAKER_03   | Mais ce type, il était ici toute la nuit.
+[857.42s - 861.18s] | SPEAKER_15   | Afin d'identifier le tireur, la NYPD publie d'autres images dans la journée
+[861.18s - 863.64s] | SPEAKER_15   | et promet une récompense de 10 000 dollars.
+[864.42s - 867.70s] | SPEAKER_15   | De nombreuses personnes sont passées devant le suspect.
+[868.08s - 869.80s] | SPEAKER_11   | Il semblait attendre sa cible.
+[870.74s - 874.10s] | SPEAKER_11   | Le suspect s'est enfui d'abord à pied, puis sur un vélo électrique
+[874.10s - 878.80s] | SPEAKER_15   | et a été vu pour la dernière fois dans Central Park, sur Center Drive.
+[879.28s - 880.50s] | SPEAKER_15   | La chasse à l'homme se poursuit.
+[881.12s - 884.00s] | SPEAKER_15   | United Hillscare compte plus de 51 millions d'assurés.
+[884.72s - 888.12s] | SPEAKER_15   | Selon son épouse, Brian Thompson avait fait l'objet de menaces.
+[889.81s - 892.49s] | SPEAKER_02   | Les Ghanéens voteront après-demain, samedi.
+[892.67s - 896.65s] | SPEAKER_02   | Plus de 18 millions d'électeurs sont appelés aux urnes pour choisir le prochain président.
+[896.77s - 902.05s] | SPEAKER_02   | Et les 275 membres du Parlement d'Akra, parmi les électeurs, plus de la moitié sont des jeunes.
+[902.21s - 905.45s] | SPEAKER_02   | Une partie de la population qui souffre notamment d'un taux de chômage élevé.
+[905.97s - 908.21s] | SPEAKER_02   | Deux fois plus d'ailleurs que la moyenne nationale.
+[908.61s - 911.81s] | SPEAKER_02   | Ce reportage dans la capitale de notre correspondant Victor Cariou.
+[912.47s - 915.45s] | SPEAKER_03   | Leur tout premier vote ira à John Dramani Mahama.
+[915.99s - 921.87s] | SPEAKER_03   | Un choix que ces jeunes militants du Congrès démocratique national justifient par la mesure phare de l'ancien président,
+[922.21s - 928.01s] | SPEAKER_03   | aujourd'hui candidat d'opposition, l'économie de 24 heures, c'est-à-dire celle qui ne s'arrête jamais.
+[928.59s - 936.23s] | SPEAKER_03   | La promesse pour eux d'une réduction du chômage qui touchait près d'un tiers des 15-24 ans fin 2023, un bond de 10% en moins d'un an.
+[938.66s - 943.00s] | SPEAKER_01   | En ce moment, je suis à la maison, je ne travaille pas avec l'économie de 24 heures.
+[943.00s - 946.64s] | SPEAKER_01   | Un emploi de 8 heures sera multiplié par 3. Je pourrais donc en bénéficier.
+[947.66s - 950.28s] | SPEAKER_03   | Des solutions audacieuses pour l'emploi des jeunes.
+[950.80s - 953.44s] | SPEAKER_03   | C'est également ce que promet Mahamoudou Baoumia.
+[953.92s - 959.60s] | SPEAKER_03   | Les jeunes partisans du nouveau parti patriotique estiment qu'il incarne le renouveau de la politique ghanéenne,
+[960.14s - 963.00s] | SPEAKER_03   | malgré ses 8 années passées au pouvoir en tant que vice-président.
+[964.18s - 966.10s] | SPEAKER_13   | Baoumia a vraiment une vision incroyable.
+[966.44s - 969.12s] | SPEAKER_13   | C'est pour cela que nous, la jeunesse du Ghana, nous le soutenons.
+[969.46s - 971.98s] | SPEAKER_10   | Surtout pour notre futur et notre éducation.
+[973.22s - 981.08s] | SPEAKER_03   | Mais selon Afrobarometer, 87% des jeunes âgés entre 18 et 35 ans estiment que le Ghana va dans une mauvaise direction.
+[981.74s - 987.04s] | SPEAKER_03   | Une pensée que partagent Adam Mochitu et Grace Okaïja, tous les deux la vingtaine.
+[987.60s - 991.54s] | SPEAKER_03   | Les deux principaux partis politiques seraient selon eux inefficaces et corrompus.
+[991.96s - 994.82s] | SPEAKER_03   | Pour leur première élection, ils ont donc décidé de ne pas voter.
+[996.40s - 1002.04s] | SPEAKER_03   | Je n'ai pas d'intérêt pour la politique. On a beau élire des présidents différents, ils n'arrivent pas à réellement changer les choses.
+[1003.68s - 1008.22s] | SPEAKER_03   | Ce rejet du bipartisme serait de plus en plus important parmi les jeunes électeurs.
+[1008.66s - 1013.02s] | SPEAKER_03   | C'est ce qu'a observé Global Info Analytics, un institut de sondage ghanéen.
+[1013.58s - 1017.44s] | SPEAKER_03   | A l'approche du scrutin du 7 décembre, ceux qui s'apprêtent à voter pour la première fois
+[1017.44s - 1022.40s] | SPEAKER_03   | seraient même 34% à se déclarer indépendants, c'est deux fois plus que leurs aînés.
+[1022.76s - 1026.56s] | SPEAKER_06   | Ils ne sont pas motivés par une pensée idéologique, ils ne veulent pas prendre la carte d'un parti
+[1026.56s - 1030.44s] | SPEAKER_06   | parce que lorsqu'on dit que l'on vote pour le NDC ou le NPP, on vous colle une étiquette.
+[1030.44s - 1033.72s] | SPEAKER_06   | Ils font leur choix en fonction de ce qui est bien pour eux, pas en fonction d'un parti.
+[1034.10s - 1035.90s] | SPEAKER_06   | Et je pense que c'est une bonne chose pour notre pays.
+[1036.54s - 1039.94s] | SPEAKER_03   | Pour d'autres, la solution d'une vie meilleure se trouverait en dehors du Ghana.
+[1040.56s - 1047.04s] | SPEAKER_03   | Selon une étude de l'OCDE, ce serait plus de la moitié des Ghanéens âgés entre 15 et 24 ans qui souhaiteraient quitter leur pays.
+[1048.15s - 1050.65s] | SPEAKER_02   | Vous regardez 64 minutes, place à la ligne francophone.
+[1055.88s - 1058.24s] | SPEAKER_02   | Et une fois n'est pas coutume, l'humeur de Linda s'invite.
+[1058.36s - 1060.32s] | SPEAKER_02   | Dans la ligne francophone, Linda Géliguerre nous a rejoint.
+[1060.32s - 1066.66s] | SPEAKER_02   | Bonsoir. Grosse polémique en France, Linda, après la publication de la 9e édition du dictionnaire de l'Académie française.
+[1066.78s - 1069.76s] | SPEAKER_13   | Et oui, je vous en avais parlé il y a trois semaines. C'était un événement.
+[1069.92s - 1074.76s] | SPEAKER_13   | Même Emmanuel Macron s'était déplacé lui-même pour recevoir le prestigieux dictionnaire.
+[1074.88s - 1081.54s] | SPEAKER_13   | Et bien depuis cette publication en France, la Ligue des droits de l'homme, la LDH, ne décolère pas.
+[1082.10s - 1089.34s] | SPEAKER_13   | Elle se dit stupéfaite et consternée par la vision archaïque et sidérante de certaines entrées du dictionnaire
+[1089.34s - 1091.58s] | SPEAKER_13   | qui, je le rappelle, est à la fois en ligne et sur papier.
+[1092.00s - 1095.98s] | SPEAKER_13   | L'association appelle l'Académie à rectifier d'urgence plusieurs définitions.
+[1096.16s - 1096.94s] | SPEAKER_13   | Par exemple ?
+[1096.94s - 1099.02s] | SPEAKER_13   | Par exemple, le mot « femme » fait bondir.
+[1099.46s - 1103.80s] | SPEAKER_13   | L'Académie l'a décrit comme un être humain défini par ses caractères sexuels
+[1103.80s - 1107.22s] | SPEAKER_13   | qui lui permettent de concevoir et de mettre au monde des enfants.
+[1107.62s - 1112.82s] | SPEAKER_13   | Alors, faut-il en conclure qu'une femme stérile ou ménopausée n'est pas une femme, demande la LDH.
+[1113.22s - 1116.68s] | SPEAKER_13   | Elle épingle également la définition de l'hétérosexualité
+[1116.68s - 1119.84s] | SPEAKER_13   | qui est décrite comme une relation naturelle entre les sexes,
+[1120.12s - 1123.68s] | SPEAKER_13   | ce qui sous-entend que l'homosexualité ou la bisexualité ne l'est pas naturelle.
+[1124.36s - 1126.98s] | SPEAKER_02   | Autre mot controversé, le mot « race ».
+[1126.98s - 1129.72s] | SPEAKER_13   | Oui, dans le nouveau dictionnaire, les immortels décrivent la race
+[1129.72s - 1135.00s] | SPEAKER_13   | comme étant chacun des grands groupes entre lesquels on répartit superficiellement l'espèce humaine
+[1135.00s - 1138.36s] | SPEAKER_13   | d'après les caractères physiques distinctifs.
+[1138.92s - 1142.06s] | SPEAKER_13   | Or, on se souvient, nous rappelle la vitrine linguistique du Québec,
+[1142.06s - 1147.14s] | SPEAKER_13   | que le concept des races humaines distinctes est non fondé scientifiquement.
+[1147.68s - 1149.84s] | SPEAKER_13   | Il n'y a qu'une espèce, c'est l'espèce humaine.
+[1149.94s - 1154.66s] | SPEAKER_13   | Alors, ces aberrations s'expliquent en partie parce que les entrées du dictionnaire
+[1154.66s - 1157.84s] | SPEAKER_13   | ont été écrites par ordre alphabétique depuis 40 ans,
+[1158.18s - 1161.68s] | SPEAKER_13   | ce qui rend donc un peu obsolète le dictionnaire avant même sa sortie.
+[1162.16s - 1166.10s] | SPEAKER_13   | On n'y trouve pas, je vous l'avais dit, les mots comme COVID, coronavirus ou smartphone.
+[1166.60s - 1167.84s] | SPEAKER_02   | Comment réagit l'Académie?
+[1167.84s - 1181.30s] | SPEAKER_13   | – Avant même la polémique, l'Académie française avait déjà en partie répondu aux critiques puisqu'elle avait déclaré qu'elle envisageait la possibilité de modifier déjà dans la version en ligne certaines définitions.
+[1181.84s - 1188.80s] | SPEAKER_13   | En attendant, pour la Ligue des droits de l'homme, un dictionnaire n'est pas un musée, ce doit être un observatoire de la société.
+[1189.36s - 1194.98s] | SPEAKER_13   | Alors il y a quand même un truc, moi, qui me chagrine dans cette histoire. Oui, c'est qu'attend la Ligue des droits de l'homme pour changer de nom.
+[1195.62s - 1199.92s] | SPEAKER_13   | Mais oui, en Belgique, on a la Ligue des droits humains, au Québec, la Ligue des droits et libertés.
+[1200.42s - 1206.82s] | SPEAKER_13   | Alors c'est peut-être pour la Ligue des droits de l'homme l'occasion d'aller au bout de ses convictions, voire de donner l'exemple.
+[1207.26s - 1211.04s] | SPEAKER_13   | Et merci Linda, mais peut-être un mot sur le concours du mot de l'année ?
+[1211.04s - 1218.58s] | SPEAKER_13   | Ah bah oui, dépêchez-vous, vous avez jusqu'à demain soir pour vous connecter sur les comptes de TV5Monde et de soumettre vos propositions.
+[1219.08s - 1223.04s] | SPEAKER_13   | Le mot vainqueur sera dévoilé dans l'humeur de Linda jeudi prochain sur ce plateau.
+[1223.04s - 1225.62s] | SPEAKER_02   | Le suspense reste entier. Merci beaucoup, Linda.
+[1225.82s - 1226.46s] | SPEAKER_13   | Avec plaisir.
+[1226.58s - 1230.42s] | SPEAKER_02   | On prend maintenant la direction de Hong Kong avec la frénésie du béton.
+[1230.70s - 1237.60s] | SPEAKER_02   | Un giga projet d'urbanisation du gouvernement prévoit de développer une technopole sur une zone de marais protégée, sur un village également.
+[1238.08s - 1242.44s] | SPEAKER_02   | Le chantier avance à grands pas malgré l'opposition des défenseurs de l'environnement et des habitants.
+[1242.94s - 1244.64s] | SPEAKER_02   | La suite nous est racontée par Juliette Ossola.
+[1245.97s - 1250.57s] | SPEAKER_10   | Chan Kwok-sen est éleveur de poissons dans le village de Hauan-Tien, dans le nord de Hong Kong.
+[1251.07s - 1253.61s] | SPEAKER_10   | Un village qu'il a vu rétrécir depuis quelques années
+[1253.61s - 1256.33s] | SPEAKER_10   | et où les routes et les ponts remplacent peu à peu les marais.
+[1256.75s - 1261.29s] | SPEAKER_10   | En cause, un projet d'urbanisation mis en place par le gouvernement, la métropole du Nord.
+[1262.37s - 1265.63s] | SPEAKER_08   | Puisque le gouvernement prend le terrain, je n'ai pas d'autre choix que de le céder.
+[1266.55s - 1271.83s] | SPEAKER_10   | Le gouvernement pro-chinois a pour ambition de renforcer l'intégration économique du territoire avec la Chine.
+[1272.35s - 1277.33s] | SPEAKER_10   | 240 hectares de terre devraient ainsi y être urbanisés pour créer la technobole de Sainte-Tine.
+[1278.30s - 1280.78s] | SPEAKER_10   | Le gouvernement a donné son feu vert au mois de septembre.
+[1281.90s - 1288.40s] | SPEAKER_10   | Pourtant, comme Chan Kwok-sun, la majorité des 1600 habitants de Hau-an-Tsun ont du mal à se résoudre à abandonner leur village.
+[1289.12s - 1296.04s] | SPEAKER_10   | Cet été, lors de la dernière audition publique du Conseil d'urbanisme, 90% d'entre eux se sont opposés au projet de Technopole.
+[1296.52s - 1303.76s] | SPEAKER_08   | Je ne peux tout simplement pas supporter d'y renoncer. Si je ne voulais pas être ici, j'y aurais renoncé depuis longtemps. Je n'aurais pas attendu jusqu'à maintenant.
+[1304.70s - 1307.84s] | SPEAKER_10   | La zone dans laquelle la Technopole doit voir le jour est une zone de marée,
+[1308.14s - 1310.98s] | SPEAKER_10   | protégée et reconnue par l'UNESCO depuis 1995.
+[1311.82s - 1314.58s] | SPEAKER_10   | Sa disparition inquiète également les militants écologistes.
+[1315.10s - 1320.68s] | SPEAKER_15   | Ce projet est sans précédent en ce qui concerne la taille de la zone humide de la baie qui sera utilisée.
+[1321.32s - 1324.12s] | SPEAKER_15   | Au cours des 30 dernières années, Hong Kong n'a jamais eu de plan de développement
+[1324.12s - 1327.08s] | SPEAKER_15   | susceptible d'endommager les zones humides à une telle échelle.
+[1328.08s - 1332.70s] | SPEAKER_10   | Pour le gouvernement, les marées qui entourent le village de A Wan Tuen ont déjà été affectées.
+[1332.70s - 1338.12s] | SPEAKER_10   | Un parc de protection des marais ainsi qu'une série d'autres mesures y seront toutefois mises en place.
+[1338.60s - 1344.94s] | SPEAKER_10   | Une compensation écologique qui, selon le Bureau du développement, devrait permettre de maintenir le nombre d'oiseaux au niveau actuel.
+[1345.75s - 1347.91s] | SPEAKER_02   | L'actualité économique avec Florent Krebseg.
+[1348.33s - 1365.62s] | SPEAKER_17   | Le Mal de l'économie sur TV5Monde, bienvenue à tous.
+[1366.40s - 1370.28s] | SPEAKER_17   | Comme le titre un quotidien, aujourd'hui, la France entre dans un grand flou.
+[1370.64s - 1374.86s] | SPEAKER_17   | Jamais depuis 1962, un gouvernement n'avait fait l'objet d'une motion de censure.
+[1374.86s - 1381.12s] | SPEAKER_17   | Le Premier ministre Michel Barnier s'est donc rendu à l'Elysée pour remettre sa démission au chef de l'État Emmanuel Macron.
+[1381.38s - 1387.68s] | SPEAKER_17   | Cette chute du gouvernement entraîne le pays dans une incertitude budgétaire, financière et économique.
+[1388.10s - 1395.14s] | SPEAKER_17   | Pour l'agence de notation Moody's, cette crise politique est un événement négatif pour le crédit de la France.
+[1395.32s - 1403.86s] | SPEAKER_17   | Explication. Pour financer son quotidien, la France emprunte actuellement sur les marchés avec des taux d'intérêt de 2,91%.
+[1404.48s - 1410.76s] | SPEAKER_17   | Les fonds étrangers, qu'ils soient chinois ou américains, pourraient encore augmenter ce taux afin de se rassurer.
+[1411.20s - 1414.84s] | SPEAKER_17   | Les primes de risque augmentent selon la fiabilité de l'emprunteur.
+[1414.94s - 1415.50s] | SPEAKER_17   | C'est bien connu.
+[1416.00s - 1421.80s] | SPEAKER_17   | Une augmentation des taux français est en vue alors que le taux allemand est stable, autour de 2%.
+[1421.80s - 1427.40s] | SPEAKER_17   | Il faut savoir en plus que la France emprunte déjà à des taux plus hauts que ceux de l'Espagne ou du Portugal.
+[1427.60s - 1432.82s] | SPEAKER_17   | Le taux de la France est quasiment le même que celui de la Grèce qui était en quasi-faillite.
+[1432.82s - 1440.10s] | SPEAKER_17   | se rappelle il y a 15 ans actuellement la dette de la france et de 3200 milliards d'euros les
+[1440.10s - 1446.56s] | SPEAKER_17   | intérêts de la dette pour l'année prochaine se situerait donc entre 50 et 60 milliards d'euros
+[1446.56s - 1451.79s] | SPEAKER_17   | un élément rassurant bon nombre d'experts s'accordent à dire que la tempête économique
+[1451.79s - 1456.69s] | SPEAKER_17   | promise par certains membres du gouvernement barnier n'aura pas lieu il n'y aura pas non
+[1456.69s - 1462.65s] | SPEAKER_17   | plus de paralysie totale grâce à une loi spéciale le nouveau gouvernement n'aura aucun mal à
+[1462.65s - 1469.91s] | SPEAKER_17   | à faire voter soit un budget 2024 reconduit, soit un budget 2025 édulcoré.
+[1470.35s - 1473.05s] | SPEAKER_17   | Les fonctionnaires seront payés, les impôts aussi.
+[1473.51s - 1478.35s] | SPEAKER_17   | Un budget 2024 reconduit amenderait un gel des dépenses de l'État.
+[1478.61s - 1483.79s] | SPEAKER_17   | Cela représenterait une économie, mais cette baisse des dépenses pasera bien sûr sur la croissance.
+[1484.39s - 1487.57s] | SPEAKER_17   | Et puis les dépenses sociales vont poser des problèmes.
+[1487.57s - 1493.27s] | SPEAKER_17   | Tout ce qui couvre les retraites, la santé, l'emploi, ces dépenses seront gelées.
+[1493.45s - 1498.49s] | SPEAKER_17   | Mais comme l'inflation, elle, ne s'arrête pas, le déficit devrait se creuser un peu plus.
+[1498.65s - 1504.65s] | SPEAKER_17   | Surtout que l'État devra renoncer dans l'immédiat aux hausses d'impôts que le gouvernement Barnier envisageait.
+[1505.17s - 1509.61s] | SPEAKER_17   | Charge ensuite au prochain gouvernement de faire voter son budget s'il y arrive.
+[1510.37s - 1515.91s] | SPEAKER_17   | Faute de gouvernement, les agriculteurs français ont exprimé ces dernières heures leur crainte de ne plus être entendus.
+[1515.91s - 1518.67s] | SPEAKER_17   | L'autoroute entre Paris et Bruxelles a été coupée.
+[1518.87s - 1524.33s] | SPEAKER_17   | Une centaine d'agriculteurs français étaient réunis pour protester contre le projet d'accord du Mercosur.
+[1524.43s - 1528.85s] | SPEAKER_17   | Ils craignent toujours qu'une concurrence déloyale des produits sud-américains,
+[1529.23s - 1532.05s] | SPEAKER_17   | notamment brésiliens, des agriculteurs français,
+[1532.15s - 1534.95s] | SPEAKER_17   | rejoint il y a quelques heures par des collègues belges.
+[1535.09s - 1535.87s] | SPEAKER_17   | On écoute l'un d'eux.
+[1536.43s - 1539.11s] | SPEAKER_14   | C'est un peu délicat parce que la Pologne s'est positionnée contre.
+[1539.71s - 1542.93s] | SPEAKER_14   | Donc il y avait la Pologne, la France et on espérait que la Belgique suivait du coup.
+[1542.93s - 1547.51s] | SPEAKER_14   | Et maintenant que c'est un peu instable en France, ça rajoute un peu de crainte de notre côté.
+[1548.64s - 1555.88s] | SPEAKER_17   | Des protestations alors que s'ouvrira dans quelques heures à Montevideo le sommet du Mercosur qui pourrait enteriner cet accord avec l'UE.
+[1556.46s - 1559.26s] | SPEAKER_17   | C'est la fin de ce journal de l'économie. Merci de l'avoir suivi.

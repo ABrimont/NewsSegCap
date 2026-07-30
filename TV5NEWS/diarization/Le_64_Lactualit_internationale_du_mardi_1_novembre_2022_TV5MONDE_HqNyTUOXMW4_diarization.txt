@@ -1,0 +1,303 @@
+INTERVALLE           | LOCUTEUR     | TEXTE
+----------------------------------------------------------------------------------------------------
+[000.00s - 002.24s] | SPEAKER_06   | Bienvenue, merci d'avoir choisi TV5MONDE.
+[002.50s - 005.90s] | SPEAKER_06   | Il a beaucoup de choses à dire et ces choses sont parfois sensibles.
+[006.02s - 010.46s] | SPEAKER_06   | Pierre Martina a été otage d'un groupe islamiste en Libye lors de la révolution de 2011.
+[010.88s - 013.64s] | SPEAKER_06   | Cette ex-agence secret français témoigne sur notre plateau.
+[014.24s - 019.20s] | SPEAKER_06   | L'Ukraine et la question climatique, deux thèmes majeurs du mois du film documentaire
+[019.20s - 022.50s] | SPEAKER_06   | coup de projecteur dans la chronique culture de Nicolas Georges.
+[022.82s - 028.12s] | SPEAKER_06   | Tintin, c'est l'aventure, plantu, rend un bel hommage à Hergé à travers un dialogue imaginaire.
+[028.12s - 031.82s] | SPEAKER_06   | Le dessinateur est l'invité de Patrick Simonin. 64 minutes, c'est parti.
+[041.17s - 046.65s] | SPEAKER_06   | À la une de l'actualité, les législatives en Israël avec un homme sulfureux qui pourrait être la clé du scrutin.
+[046.89s - 053.61s] | SPEAKER_06   | Portrait du député d'extrême droite Itamar Ben Gvir qui se rêve ministre de l'Intérieur en cas de victoire de Benyamin Netanyahou.
+[054.19s - 061.37s] | SPEAKER_06   | En Ukraine, l'eau et l'électricité rétablies à Kiev au lendemain des frappes russes qui ont provoqué des coupures massives sur le front est.
+[061.55s - 065.41s] | SPEAKER_06   | Nous le verrons, la guerre fait rage à Bakhmout dans la région de Donetsk.
+[065.41s - 069.53s] | SPEAKER_06   | Quand le rêve vire au cauchemar, situation invraisemblable en Chine.
+[069.67s - 075.57s] | SPEAKER_06   | 67 000 visiteurs sont enfermés dans un parc Disney pour un cas positif au Covid.
+[078.18s - 081.28s] | SPEAKER_06   | Yair Lapid a voté dans son fief de Tel Aviv ce matin.
+[081.46s - 085.88s] | SPEAKER_06   | Le Premier ministre israélien espère rester au pouvoir à l'issue de ses législatives anticipées.
+[086.56s - 091.52s] | SPEAKER_06   | Mais le chef du Likoud, Benyamin Netanyahou, a bien l'intention de revenir à la tête du gouvernement.
+[091.52s - 096.26s] | SPEAKER_06   | Et dans le rôle d'arbitre sans doute, les électeurs de la minorité arabe d'Israël
+[096.26s - 099.82s] | SPEAKER_06   | qui représente 20% de la population.
+[100.42s - 104.28s] | SPEAKER_06   | Un homme détient lui aussi peut-être l'une des clés des élections.
+[104.72s - 107.86s] | SPEAKER_06   | Il s'agit d'Itamar Ben Gvir, député sulfureux d'extrême droite
+[107.86s - 110.68s] | SPEAKER_06   | qui pourrait même devenir ministre de l'Intérieur.
+[110.84s - 112.44s] | SPEAKER_06   | Grégory Fontana nous dresse son portrait.
+[113.58s - 116.04s] | SPEAKER_02   | Les coups de force, c'est sa façon de faire.
+[118.62s - 120.74s] | SPEAKER_02   | C'était en décembre dernier dans un parking de Tel Aviv.
+[122.32s - 125.66s] | SPEAKER_02   | Un employé palestinien vient de lui demander de déplacer sa voiture.
+[127.33s - 127.63s] | SPEAKER_02   | Malga.
+[129.85s - 136.31s] | SPEAKER_02   | Sa méthode ? Être là à chaque fois que la situation est explosive, encore et toujours, faire le coup d'éclat.
+[136.47s - 141.13s] | SPEAKER_02   | On ne compte plus les provocations du représentant de l'extrême droite religieuse, identitaire et raciste,
+[141.63s - 144.39s] | SPEAKER_02   | ni ses propos anti-palestiniens et homophobes.
+[145.81s - 150.21s] | SPEAKER_12   | Ces Palestiniens, enfin ceux qui se disent palestiniens parce que ça n'existe pas,
+[150.21s - 152.43s] | SPEAKER_12   | il n'y a pas vraiment de peuple palestinien.
+[153.01s - 155.49s] | SPEAKER_12   | Historiquement, nous avons toujours vécu ici.
+[155.83s - 159.97s] | SPEAKER_12   | Le peuple palestinien est un terme récent, vieux de quelques décennies.
+[160.31s - 165.33s] | SPEAKER_12   | Il y a des Arabes qui peuvent vivre en paix et en sécurité ici et je n'ai aucun problème avec eux.
+[166.07s - 172.67s] | SPEAKER_02   | Son parti, Pouvoir juif, est issu d'une formation politique interdite dans les années 90 pour incitation au terrorisme.
+[172.67s - 180.15s] | SPEAKER_02   | Son programme est simple, expulser tous les citoyens arabes d'Israël, instaurer une théocratie et annexer toute la Cisjordanie.
+[180.15s - 185.91s] | SPEAKER_02   | Pour Itamar Benvir, l'idée même de la création d'un État palestinien est en soi une hérésie.
+[186.25s - 189.73s] | SPEAKER_02   | Et il n'hésite pas à défier directement le Hamas, comme en mai dernier,
+[190.11s - 194.57s] | SPEAKER_02   | en se rendant sur l'esplanade des mosquées, quitte à provoquer un nouvel embrasement.
+[195.23s - 201.33s] | SPEAKER_12   | J'ai visité ce matin le mont du Temple, après que le porte-parole du Hamas m'ait menacé de ne pas venir ici.
+[201.89s - 204.75s] | SPEAKER_12   | Mais qui est-il pour me menacer ?
+[204.75s - 209.09s] | SPEAKER_02   | À Hébron, il fait figure de héros auprès des colons israéliens tout au long de la campagne.
+[209.09s - 213.51s] | SPEAKER_02   | L'avocat de formation a fait de la sécurité le fil rouge de son programme.
+[214.86s - 219.70s] | SPEAKER_12   | Je veux que Bibi soit le premier ministre et je veux faire partie de ce gouvernement.
+[220.24s - 223.22s] | SPEAKER_12   | Je veux tirer le gouvernement vers la droite, une vraie droite.
+[224.08s - 230.52s] | SPEAKER_12   | Une droite qui aime les gens, une droite qui aime les enfants, une droite qui aime les femmes, une droite qui défend celui qui est attaqué.
+[231.28s - 237.38s] | SPEAKER_02   | Bibi Benyamin Netanyahou, qui pourrait faire du député de 46 ans son ministre de la Sécurité intérieure.
+[237.38s - 239.74s] | SPEAKER_02   | et sa feuille de route est déjà prête.
+[240.04s - 242.16s] | SPEAKER_02   | Armés les soldats israéliens de fusils d'assaut,
+[242.44s - 244.48s] | SPEAKER_02   | assouplir les conditions de tir à balles réelles
+[244.48s - 247.06s] | SPEAKER_02   | et leur garantir une immunité pénale.
+[248.72s - 250.36s] | SPEAKER_06   | Il est un peu plus de 19h à Jérusalem.
+[250.56s - 254.28s] | SPEAKER_06   | Premier résultat à partir de 22h, heure locale, 21h à Paris.
+[254.40s - 256.14s] | SPEAKER_06   | Bonsoir Stéphane Amard, notre correspondant.
+[256.18s - 258.08s] | SPEAKER_06   | Vous êtes en direct de Jérusalem.
+[258.48s - 261.22s] | SPEAKER_06   | Une question qu'on se pose tout de même ce soir Stéphane,
+[261.22s - 264.60s] | SPEAKER_06   | on parle éventuellement d'une alliance Netanyahou-Ben Gvir,
+[264.70s - 266.34s] | SPEAKER_06   | mais on n'a jamais vu les deux hommes ensemble.
+[266.44s - 267.22s] | SPEAKER_06   | Pourquoi au juste ?
+[268.35s - 273.45s] | SPEAKER_07   | Non, parce que Benyamin Netanyahou ne veut pas voir son image associée à celle d'Itamar Benkvir.
+[273.87s - 279.03s] | SPEAKER_07   | Il y a deux semaines, il a refusé même de monter sur une scène où se trouvait Itamar Benkvir,
+[279.21s - 282.09s] | SPEAKER_07   | exiger que Benkvir descende avant de monter à son tour.
+[282.35s - 286.73s] | SPEAKER_07   | Ça a provoqué, vous en doutez, un mécontentement chez Itamar Benkvir et chez ses partisans,
+[287.05s - 291.95s] | SPEAKER_07   | qui sont, ils le savent très bien, une composante essentielle de la stratégie de Netanyahou.
+[291.95s - 294.61s] | SPEAKER_07   | Il ne pourra pas faire de gouvernement sans Benkvir,
+[294.61s - 301.15s] | SPEAKER_07   | Surtout que les sondages donnent Bengvir à plus de 12 voire 14 mandats, ce qui est considérable, sur 120.
+[301.65s - 306.97s] | SPEAKER_07   | Ce sera donc un élément de la coalition si Netanyahou réussit à réunir une majorité.
+[307.15s - 310.95s] | SPEAKER_07   | Alors je mets un petit bémol à ce qui était dit dans le reportage.
+[311.19s - 316.29s] | SPEAKER_07   | Bengvir, certes, prévoit de renforcer considérablement les pouvoirs de l'armée.
+[316.53s - 320.49s] | SPEAKER_07   | Il veut combattre la Cour suprême, mais il ne prévoit pas d'excuser les habitants arabes.
+[320.49s - 325.09s] | SPEAKER_07   | Ce serait d'ailleurs parfaitement impossible puisque 20% des citoyens d'Israël sont des Arabes.
+[325.35s - 330.19s] | SPEAKER_06   | Voilà pour cette précision. Stéphane, quel est le grand enjeu de ces nouvelles législatives anticipées ?
+[330.19s - 333.53s] | SPEAKER_06   | On sait que les Israéliens ont beaucoup été à plosion ces dernières années.
+[334.68s - 336.66s] | SPEAKER_07   | L'enjeu, tout simplement, c'est un changement d'air.
+[336.96s - 342.52s] | SPEAKER_07   | Est-ce que les Israéliens vont choisir de continuer l'air Netanyahou, qui est au pouvoir depuis 2009 ?
+[342.52s - 349.76s] | SPEAKER_07   | Il y a eu une interruption en 2021 où il a été sorti de son poste de Premier ministre par une coalition assez hétéroclite
+[349.76s - 357.08s] | SPEAKER_07   | qui allait du Mérette, ce qu'on voit actuellement sur l'image, jusqu'au parti yéminin, à la droite de la droite ?
+[357.08s - 364.92s] | SPEAKER_07   | Ou alors est-ce que les Israéliens vont vouloir changer d'air et puis renvoyer Netanyahou chez lui définitivement ?
+[364.92s - 370.06s] | SPEAKER_07   | Puisque si Benyamin Netanyahou ne parvient pas ce soir à remporter les élections, à former une coalition,
+[370.48s - 373.88s] | SPEAKER_07   | il n'a vraisemblablement plus d'avenir politique au sein même de son parti.
+[373.88s - 380.62s] | SPEAKER_07   | On se prépare à cette hypothèse et une guerre de succession commencera dès après sa défaite.
+[380.74s - 387.84s] | SPEAKER_07   | Mais Benyamin Netanyahou croit en sa victoire et il est ce soir encouragé par le très fort taux de participation qui, dit-il, va jouer en sa faveur.
+[388.08s - 392.04s] | SPEAKER_06   | Stéphane Amard en direct de Jérusalem. Merci Stéphane pour ces précisions.
+[392.86s - 399.86s] | SPEAKER_06   | Direction l'Ukraine à présent où l'eau et l'électricité ont été rétablies à Kiev, la capitale, au lendemain des frappes russes qui ont provoqué des coupures massives.
+[399.86s - 408.70s] | SPEAKER_06   | Sur le plan militaire, on prend la direction ce soir de Bakhmout, dans la région de Donetsk, une région éminemment sensible, image commentée par Luna Gepador.
+[411.64s - 417.04s] | SPEAKER_08   | A Bakhmout, dans l'est de l'Ukraine, la bataille dure depuis 4 mois maintenant.
+[417.88s - 421.32s] | SPEAKER_08   | C'est l'une des plus longues depuis le début de l'invasion de l'Ukraine.
+[421.92s - 426.22s] | SPEAKER_08   | Mais depuis le mois d'octobre, le front reste statique, d'un camp comme de l'autre.
+[427.12s - 432.08s] | SPEAKER_08   | Sous les ordres du commandant Oleksandr, ce petit groupe d'artilleurs des forces ukrainiennes
+[432.08s - 435.96s] | SPEAKER_08   | essaie de maintenir ses lignes en perdant le moins d'hommes et de matériel possible.
+[436.88s - 439.76s] | SPEAKER_04   | L'emplacement est très bon pour les tirs d'artillerie.
+[440.34s - 441.88s] | SPEAKER_04   | On a aussi une très bonne visibilité.
+[442.48s - 444.54s] | SPEAKER_04   | La plupart des dommages sont causés par l'artillerie.
+[444.82s - 448.86s] | SPEAKER_04   | Il y a un proverbe qui dit que la sueur de l'artillerie épargne le sang de l'infanterie.
+[450.32s - 453.24s] | SPEAKER_08   | Après avoir tiré, il faut décamper, vite.
+[453.66s - 455.38s] | SPEAKER_08   | La réplique russe ne tarde jamais.
+[456.35s - 462.81s] | SPEAKER_08   | A 5 km des positions russes, dans ce sous-sol, le commandement de la 58e brigade a trouvé refuge.
+[463.31s - 470.05s] | SPEAKER_08   | Ici, on se réchauffe autour d'un bol de potage. La rotation du lundi, comme on l'appelle, reprend des forces.
+[470.91s - 477.79s] | SPEAKER_08   | La 58e brigade a combattu sur le front du Donbass durant la première partie de la guerre, avant d'être déployée ici, à Bakhmout.
+[478.37s - 481.39s] | SPEAKER_08   | Les combats face aux Russes s'intensifient de jour en jour.
+[481.39s - 490.07s] | SPEAKER_02   | « Leur stratégie n'a pas changé depuis, mais grâce à leur artillerie, ils causent des dégâts considérables à nos positions. »
+[490.07s - 494.75s] | SPEAKER_08   | À un peu plus d'un kilomètre et demi de la ligne de contact, dans un entrepôt industriel,
+[495.17s - 498.91s] | SPEAKER_08   | ces soldats sont chargés de ravitailler la ligne de front en munitions,
+[499.11s - 501.05s] | SPEAKER_08   | mais aussi d'évacuer les morts et les blessés.
+[501.53s - 502.77s] | SPEAKER_08   | Une mission à haut risque.
+[502.77s - 508.19s] | SPEAKER_04   | « Nous avons trois lignes ici et nous avons des interventions deux ou trois fois chaque jour.
+[508.19s - 519.89s] | SPEAKER_02   | voici la voiture utilisée pour tirer à 200 mètres de distance le sergent petroca fait état d'une
+[519.89s - 526.49s] | SPEAKER_08   | guerre totale selon lui l'humanité n'a pas connu de telle intensité de combat depuis la seconde
+[526.49s - 532.65s] | SPEAKER_06   | guerre mondiale trois nouveaux bateaux chargés de céréales ont pu quitter les ports d'ukraine
+[532.65s - 537.89s] | SPEAKER_06   | ce matin pour rejoindre istanbul via le corridor humanitaire en mer noire et ce malgré le retrait
+[537.89s - 542.71s] | SPEAKER_06   | de moscou de l'accord sur l'exportation des céréales moscou qui a dénoncé une frappe de
+[542.71s - 547.67s] | SPEAKER_06   | drone en crimée le week-end dernier et qui exige que kiev garantissent la sécurité dans ce couloir
+[547.67s - 553.25s] | SPEAKER_06   | maritime le président turc se pose en médiateur recep tayyip erdogan vient de parler avec vladimir
+[553.25s - 558.27s] | SPEAKER_06   | poutine de ce conflit et il va faire de même avec volodymyr zelensky on apprend d'ailleurs
+[558.27s - 565.97s] | SPEAKER_06   | que demain aucun bateau ne circulera sur ce couloir maritime humanitaire la question céréalière qui
+[565.97s - 570.17s] | SPEAKER_06   | qui revient donc à nouveau sur le devant de la scène de ce conflit russo-ukrainien.
+[571.16s - 577.36s] | SPEAKER_06   | Des militants écologistes du groupe Just Stop Oil ont tenté d'escalader la grille du 10 Downing Street,
+[577.46s - 581.10s] | SPEAKER_06   | la rue en tout cas qui abrite la résidence officielle du Premier ministre britannique.
+[581.58s - 585.12s] | SPEAKER_06   | Ils se sont assis sur la route avant d'être arrêtés par la police britannique.
+[585.60s - 589.30s] | SPEAKER_06   | Le groupe mène depuis un mois une campagne d'action, pour certaines très médiatisées,
+[589.30s - 594.30s] | SPEAKER_06   | visant à stopper toute nouvelle exportation pétrolière et gazière en Grande-Bretagne.
+[595.85s - 601.47s] | SPEAKER_06   | Au Brésil, Jair Bolsonaro n'est toujours pas sorti de son mutisme après la victoire de Lula à la présidentielle.
+[601.95s - 606.29s] | SPEAKER_06   | En attendant que le président sortant ne s'exprime, ses partisans, eux, se mobilisent.
+[606.35s - 611.09s] | SPEAKER_06   | Ils ont bloqué 250 routes à travers le pays. Le récit de Grégory Fontana.
+[611.55s - 619.43s] | SPEAKER_02   | Si Jair Bolsonaro a choisi de garder le silence en s'isolant dans son palais présidentiel, ce n'est pas le cas de ses partisans.
+[619.53s - 625.51s] | SPEAKER_02   | A commencer par les camionneurs bien décidés à paralyser le pays. Non, le résultat de ces élections.
+[625.87s - 626.63s] | SPEAKER_02   | Il n'y croit pas.
+[626.95s - 631.11s] | SPEAKER_08   | Nous n'accepterons pas de perdre ce que nous avons conquis jusqu'à présent.
+[631.39s - 634.63s] | SPEAKER_12   | Ce que nous voulons, c'est ce que dit notre drapeau, ordre et progrès.
+[634.79s - 637.45s] | SPEAKER_12   | Nous n'accepterons pas la façon dont les choses se sont passées.
+[638.55s - 643.25s] | SPEAKER_02   | Impossible de dire en l'état si cette mobilisation est spontanée ou bien coordonnée.
+[643.33s - 646.41s] | SPEAKER_02   | Mais dans tous les cas, la détermination s'affiche sans détour.
+[646.53s - 651.11s] | SPEAKER_02   | Non au retour de Lula, oui au maintien de Bolsonaro au pouvoir et peu importe la méthode.
+[651.11s - 658.47s] | SPEAKER_04   | Il a été enlevé de force de son trône et nous allons le remettre au pouvoir avec la force que nous avons, nous les camionneurs.
+[659.99s - 666.19s] | SPEAKER_02   | Plus de 250 barrages routiers recensés à travers le pays et plusieurs axes importants complètement bloqués,
+[666.19s - 674.39s] | SPEAKER_02   | notamment l'autoroute qui relie Sao Paulo à Rio de Janeiro, avec pour conséquence directe l'interruption des liaisons par bus entre les deux villes,
+[674.49s - 679.63s] | SPEAKER_02   | ce qui prend au piège fort logiquement les voyageurs qui attendent de rentrer chez eux, comme ici à Sao Paulo.
+[679.63s - 686.31s] | SPEAKER_08   | « Je trouve cela absurde. Il y a une ordonnance de la Cour suprême pour libérer les routes et les camionneurs.
+[687.01s - 693.05s] | SPEAKER_08   | La police fédérale des routes, la police ne parvient pas à faire en sorte que les camionneurs libèrent les routes. »
+[693.05s - 698.29s] | SPEAKER_02   | La police fédérale des routes sommet par la justice d'employer tous les moyens nécessaires pour débloquer la situation,
+[698.99s - 706.93s] | SPEAKER_02   | au risque de voir son directeur général condamné au mieux à une forte amende, au pire à de la prison pour désobéissance.
+[708.53s - 712.65s] | SPEAKER_06   | L'actualité en Asie à présent est d'abord le mea culpa des autorités en Corée du Sud
+[712.65s - 715.75s] | SPEAKER_06   | après le mouvement de foule meurtrier le soir d'Halloween.
+[716.29s - 718.93s] | SPEAKER_06   | Un drame qui a fait 154 morts à Séoul.
+[719.15s - 720.53s] | SPEAKER_06   | Le président évoque des lacunes.
+[721.03s - 725.37s] | SPEAKER_06   | Le ministre de l'Intérieur présente ses excuses et la police parle d'erreur.
+[726.44s - 729.46s] | SPEAKER_06   | La Chine ne badine pas avec sa stratégie zéro Covid.
+[729.98s - 732.38s] | SPEAKER_06   | Au moindre cas positif, les autorités confinent.
+[732.38s - 737.12s] | SPEAKER_06   | Peu importe l'endroit, peu importe le nombre de personnes qui participent à l'événement.
+[737.12s - 739.14s] | SPEAKER_06   | Une histoire que nous raconte Luna Guepado.
+[741.30s - 746.48s] | SPEAKER_08   | Déguisés spécialement pour l'occasion, ils sont venus célébrer Halloween dans leur parc à thème préféré.
+[747.02s - 750.26s] | SPEAKER_08   | C'est finalement un bien drôle de spectacle qui leur a été offert.
+[750.38s - 754.86s] | SPEAKER_08   | Sur place en effet, pas de mascottes, mais bien des blouses blanches et des tests Covid.
+[757.38s - 759.56s] | SPEAKER_00   | Nous avons pris l'avion de Shenzhen pour Halloween.
+[760.08s - 765.84s] | SPEAKER_00   | Il devait y avoir des spectacles spéciaux, mais finalement il n'y a pas de char, pas de feu d'artifice et pas de défilé.
+[766.00s - 766.98s] | SPEAKER_00   | Je n'ai rien vu de tout ça.
+[766.98s - 773.36s] | SPEAKER_08   | Après la découverte de plusieurs cas de Covid, les autorités locales ont décidé d'un confinement d'urgence.
+[773.78s - 779.22s] | SPEAKER_08   | Le parc à thème a immédiatement fermé ses portes avec à l'intérieur des milliers de visiteurs.
+[779.44s - 783.24s] | SPEAKER_08   | Seul ticket de sortie, un test négatif réalisé sur place.
+[783.84s - 786.78s] | SPEAKER_08   | Pour ceux en revanche qui ont visité le parc depuis jeudi dernier,
+[787.26s - 792.62s] | SPEAKER_08   | il faudra être testé négatif au Covid-19 à trois reprises au cours de trois jours successifs.
+[793.26s - 799.50s] | SPEAKER_08   | La situation semble démesurée, elle incarne pourtant la politique zéro Covid voulue par le gouvernement chinois.
+[799.96s - 803.36s] | SPEAKER_08   | Et Disneyland est loin d'être le seul à en avoir fait les frais.
+[804.95s - 813.11s] | SPEAKER_08   | A Zhengzhou, les mesures d'isolement extrêmes après la découverte de cas de Covid dans la principale usine de production d'iPhone poussent ces ouvriers à fuir en masse.
+[813.11s - 818.25s] | SPEAKER_08   | Pour les convaincre de rester à leur poste, l'usine leur promet désormais une récompense financière.
+[818.73s - 824.71s] | SPEAKER_08   | Cet exode pourrait en effet entraîner une chute de 30% de la production du dernier modèle de la marque à la pomme.
+[826.05s - 831.89s] | SPEAKER_06   | Dans l'actualité également, l'Algérie qui accueille le sommet de la Ligue arabe pendant deux jours.
+[832.03s - 835.17s] | SPEAKER_06   | Un événement qui n'a pas eu lieu depuis trois ans à cause de la pandémie.
+[835.17s - 838.59s] | SPEAKER_06   | On voit le numéro 1 d'ONU, Antonio Guterres, Abdel Fattah el-Sissi qui descend de l'avion.
+[839.11s - 844.55s] | SPEAKER_06   | Le président égyptien l'accolade avec son homologue algérien Abdelmajid Tebboune.
+[844.59s - 845.33s] | SPEAKER_06   | Bonsoir Slimane.
+[845.57s - 845.97s] | SPEAKER_06   | Bonsoir.
+[846.09s - 848.19s] | SPEAKER_06   | Une grande question au cœur de ce sommet.
+[848.19s - 850.19s] | SPEAKER_06   | D'abord, la sécurité alimentaire.
+[851.21s - 856.35s] | SPEAKER_05   | Quand les russos-ukrainiens obligent, cela fait que des pays comme l'Égypte et l'Algérie,
+[856.45s - 861.31s] | SPEAKER_05   | qui sont parmi les plus gros importateurs de blé du monde, en dépendent.
+[861.65s - 866.77s] | SPEAKER_05   | Et donc, vu la difficulté d'acheminer le blé ukrainien et russe vers le monde arabe,
+[867.27s - 872.31s] | SPEAKER_05   | les stocks, les silos se vident à vue d'œil et il y a une véritable urgence.
+[872.63s - 876.89s] | SPEAKER_05   | Cela dit, la question de la sécurité alimentaire est un serpent de mer de la Ligue arabe.
+[876.89s - 885.07s] | SPEAKER_05   | En ce sens que dans ce monde arabe qui totalise tout de même 14,5 millions de kilomètres carrés, soit une fois et demie la superficie des États-Unis,
+[885.43s - 889.45s] | SPEAKER_05   | il y a, et c'est à peine une boutade, plus de pétrole dans le sous-sol que d'eau.
+[889.95s - 901.27s] | SPEAKER_05   | Donc il y a un problème de sécurité alimentaire à savoir que ces 22 États importent 80% de leur nourriture, 100% de leur céréale pour certains pays du Golfe.
+[901.77s - 905.03s] | SPEAKER_05   | Seule la Syrie pouvait se vanter d'être autosuffisante en blé.
+[905.03s - 919.17s] | SPEAKER_05   | Et donc c'est un problème gravissime qui s'aggrave avec le problème de l'eau, avec le barrage qu'ont construit l'Éthiopie, construit en amont d'une île et qui va priver l'Égypte et le Soudan de 5 milliards de mètres cubes d'eau par an.
+[919.53s - 931.43s] | SPEAKER_05   | Et surtout, on en parle très très peu, en Mésopotamie, où les Turcs construisent en amont de l'Euphrate et du Tigre une vingtaine de barrages et déjà le sol mésopotamien est envahi par la remontée des selles.
+[931.43s - 937.11s] | SPEAKER_05   | C'est vraiment une situation de détresse hydrique qui aggrave la menace.
+[937.19s - 943.41s] | SPEAKER_06   | Est-ce qu'il n'agira non plus Slimane ? Ce sont les conflits, mais ils sont aussi au cœur de ce sommet de la Ligue arabe, conflits notamment en Afrique.
+[944.33s - 951.71s] | SPEAKER_05   | En Afrique parce que la moitié des 22 États arabes sont en Afrique et les deux tiers des Arabes sont des Africains.
+[952.31s - 959.05s] | SPEAKER_05   | Un des problèmes qu'affronte ce sommet, c'est qu'un quart des pays arabes ne sont même pas représentés par leur chef de l'État.
+[959.05s - 962.69s] | SPEAKER_05   | Je ne parle pas des chefs de l'État qui existent et qui ne sont pas allés.
+[963.01s - 965.11s] | SPEAKER_05   | Non, ne dispose pas de chef d'État.
+[965.39s - 968.45s] | SPEAKER_05   | Par exemple, le Liban, il n'y a plus de président depuis hier,
+[968.71s - 972.81s] | SPEAKER_05   | donc c'est le président du Conseil, mais aussi le Soudan, c'est le Conseil de transition,
+[973.31s - 976.87s] | SPEAKER_05   | mais aussi le Yémen, mais aussi la Somalie.
+[976.99s - 979.23s] | SPEAKER_06   | Et parmi les conflits, la Somalie avec cet attentat terrible,
+[979.33s - 981.85s] | SPEAKER_06   | Simon, le Yémen, le Liban, bien entendu, vous l'avez dit,
+[981.91s - 985.43s] | SPEAKER_06   | et la Libye aussi, un conflit qui a déstructuré une partie de l'Afrique.
+[985.63s - 985.99s] | SPEAKER_05   | Complètement.
+[985.99s - 996.31s] | SPEAKER_05   | Le Yémen, tout de même, rappelant pour ce sommet arabe qu'une coalition d'une dizaine de pays arabes s'était alliée pour faire la guerre au Yémen.
+[996.73s - 999.99s] | SPEAKER_06   | Et cette guerre n'est toujours pas finie. On a une trêve, mais elle n'est pas finie.
+[1000.01s - 1003.79s] | SPEAKER_06   | Elle n'est pas terminée. Slimane, deux absents de marque. D'abord, l'un, le roi du Maroc.
+[1003.89s - 1008.99s] | SPEAKER_06   | On sait que l'Algérie est brouillée avec son voisin marocain. Il n'a pas fait de déplacement, le roi du Maroc ?
+[1009.71s - 1013.11s] | SPEAKER_05   | Jusqu'au dernier moment, un certain suspense avait été maintenu.
+[1013.11s - 1023.51s] | SPEAKER_05   | Au dernier moment, donc, il ne vient pas. Et néanmoins, les campagnes médiatiques entre l'Algérie et le Maroc ont continué jusqu'à hier, jusqu'à même ce matin, plus acerbes que jamais.
+[1024.01s - 1029.61s] | SPEAKER_05   | Les Algériens accusent les Marocains de parasiter par des rumeurs malveillantes l'organisation du sommet.
+[1029.95s - 1034.93s] | SPEAKER_05   | Les Marocains accusent les Algériens d'avoir malmené la délégation marocaine à son arrivée à Alger.
+[1034.93s - 1045.85s] | SPEAKER_05   | Bref, mais le fait qu'il y ait eu un représentant du Maroc en Algérie, en l'occurrence le ministre des Affaires étrangères, est en soi un signe positif.
+[1045.87s - 1055.00s] | SPEAKER_06   | Et un symbole, Slimane, et un symbole. Le prince héritier saoudien Mohamed Ben Salman fait partie aussi des grands absents. Pourquoi ne s'est-il pas déplacé ?
+[1055.00s - 1062.80s] | SPEAKER_05   | Alors, il y a plusieurs hypothèses, dont celle qui voudrait qu'en reconciliant le Hamas,
+[1062.92s - 1066.92s] | SPEAKER_05   | qui est la bête noire de l'Arabie saoudite et des Émirats arabes unis,
+[1066.92s - 1070.40s] | SPEAKER_05   | qui ont banni les frères musulmans dont le Hamas est membre.
+[1070.84s - 1076.78s] | SPEAKER_05   | Donc, le fait que l'Algérie, il y a trois semaines, a ramené les responsables du Hamas à Alger,
+[1077.14s - 1083.62s] | SPEAKER_05   | avec les responsables du Fatah, pour établir enfin une réconciliation entre les deux portions de la Palestine,
+[1083.62s - 1087.80s] | SPEAKER_05   | c'est-à-dire la bande de Gaza au Rhin et le Hamas et la Cisjordanie au Rhin et le Fatah,
+[1088.28s - 1094.82s] | SPEAKER_05   | le fait d'avoir remis en selle d'une certaine manière, d'avoir donné une certaine caution arabe au Hamas,
+[1095.34s - 1099.04s] | SPEAKER_05   | a peut-être porté en brage ce sommet.
+[1099.10s - 1102.04s] | SPEAKER_06   | Merci beaucoup Slimane et vous me confirmez, je parle sous votre contrôle,
+[1102.26s - 1104.20s] | SPEAKER_06   | invité d'honneur, le président du Sénégal, Macky Sall.
+[1104.50s - 1105.16s] | SPEAKER_06   | Qui vient d'arriver.
+[1105.24s - 1106.22s] | SPEAKER_06   | Qui vient tout de suite d'arriver.
+[1106.38s - 1111.76s] | SPEAKER_06   | Eh bien justement, on va parler du Sénégal qui vit un véritable fléau, ce n'est pas nouveau.
+[1111.76s - 1117.82s] | SPEAKER_06   | Rien ne semble pouvoir freiner l'érosion. 65% des côtes sénégalaises seraient touchées par l'avancée de la mer.
+[1118.24s - 1123.78s] | SPEAKER_06   | C'est le cas de la ville de Barney, en périphérie de Dakar. Ce reportage signalise San Fernandez et Mba Indir.
+[1125.99s - 1133.15s] | SPEAKER_09   | Barney Gage, village lébou à une trentaine de kilomètres de Dakar, dont la principale activité est la pêche.
+[1134.27s - 1140.22s] | SPEAKER_09   | Fatou Samba vit de la transformation de poisson. Cette maison appartenait à ses arrières-grands-parents.
+[1140.22s - 1144.98s] | SPEAKER_09   | Mais depuis plusieurs années, Fatou vit avec une épée de Damoclès sur la tête.
+[1145.94s - 1148.90s] | SPEAKER_09   | La maire rogne sa concession un peu plus chaque année.
+[1149.70s - 1152.86s] | SPEAKER_11   | Dans cette chambre-là, l'année dernière, il y a des personnes qui y vivaient.
+[1153.62s - 1157.34s] | SPEAKER_11   | Mais au mois de septembre, la maire a fait...
+[1157.34s - 1163.86s] | SPEAKER_11   | Il y avait des grandes, grosses vagues qui ont démoli toute cette maison-là.
+[1164.26s - 1167.92s] | SPEAKER_11   | Ici, il y avait un bâtiment de cinq chambres.
+[1167.92s - 1170.00s] | SPEAKER_11   | Mais aussi, ça a été emporté par la maire.
+[1170.22s - 1175.45s] | SPEAKER_09   | En raison de l'érosion côtière, c'est tout le littoral de Barney Gage qui est menacé.
+[1176.13s - 1179.33s] | SPEAKER_09   | Il perd chaque année entre 1 et 4 mètres de côte.
+[1180.23s - 1184.03s] | SPEAKER_09   | Fatou a grandi sur cette plage. Quelle peine à reconnaître aujourd'hui.
+[1184.73s - 1188.07s] | SPEAKER_11   | Ici, il y avait les terrains de jeu pour les enfants.
+[1188.31s - 1192.93s] | SPEAKER_11   | Il y avait le site de transformation pour les produits aléatiques.
+[1192.93s - 1196.93s] | SPEAKER_11   | Il y avait aussi presque toutes les activités qui se faisaient sur la plage.
+[1196.93s - 1206.83s] | SPEAKER_11   | Donc, de là où nous sommes, au Pirog qui est dans la mer, il y avait au moins 200 mètres de plage qui a été emportée il y a moins de 40 ans.
+[1207.21s - 1210.67s] | SPEAKER_09   | Face à cette menace, les habitants tentent de s'organiser.
+[1213.77s - 1218.31s] | SPEAKER_09   | Ndeye Yassine Diang a monté une association dans le but de protéger le littoral.
+[1218.83s - 1222.81s] | SPEAKER_09   | Mais elle déplore le manque de moyens dont les habitants disposent.
+[1222.81s - 1232.01s] | SPEAKER_10   | Mais nous qui n'avons pas de millions, nous prenons nos propres mains, les pneus, les débris des maisons tombées et les sables.
+[1232.27s - 1234.45s] | SPEAKER_10   | C'est ça que nous avons pour s'adapter.
+[1234.91s - 1241.47s] | SPEAKER_10   | Ce n'est pas résistable parce que des vagues de 2 mètres qui traversent ce bâtiment et se jettent de l'autre côté,
+[1241.83s - 1248.45s] | SPEAKER_10   | ce n'est pas des pneus ou bien des sacs de sable ou bien des débris qui vont attenuer ça.
+[1249.18s - 1252.62s] | SPEAKER_09   | Dans d'autres endroits du Sénégal, touchés par la montée des eaux,
+[1253.12s - 1257.92s] | SPEAKER_09   | des digues de protection ont été construites, comme ici à Rufisque, à quelques kilomètres de Barney.
+[1258.99s - 1262.57s] | SPEAKER_09   | Mais pour Fatou Ndeye, cette solution ne peut s'adapter à leur vie.
+[1263.13s - 1268.73s] | SPEAKER_10   | Nous ne sommes pas des ingénieurs, mais nous savons ce qui se passe dans le monde entier.
+[1269.19s - 1270.77s] | SPEAKER_10   | Nous avons des centaines de pirogues.
+[1270.77s - 1277.15s] | SPEAKER_10   | Si on veut travailler ces pirogues, on les amène sur la plage pour faire des brises-lames ou des épis.
+[1277.15s - 1286.35s] | SPEAKER_10   | Ce sera plus adéquat pour nous. On aura gagné des plages et on aura gagné aussi l'art pour amarrer nos pirogues.
+[1287.01s - 1288.95s] | SPEAKER_09   | Ultime solution, le relogement.
+[1289.87s - 1297.33s] | SPEAKER_09   | Il y a trois ans, la mairie a lancé la construction de 114 habitats sociaux, d'abord promis aux impactés de la centrale à charbon,
+[1297.77s - 1300.09s] | SPEAKER_09   | un autre des problèmes environnementaux de Barney.
+[1301.01s - 1303.03s] | SPEAKER_09   | Aujourd'hui, le chantier est au point mort.
+[1304.78s - 1307.70s] | SPEAKER_06   | Elle est présentée comme la fusée la plus puissante du monde.
+[1307.90s - 1312.28s] | SPEAKER_06   | SpaceX a lancé sa fusée baptisée Falcon Heavy pour la première fois depuis trois ans.
+[1312.76s - 1318.00s] | SPEAKER_06   | L'engin créé par la compagnie du milliardaire Elon Musk va donc revoir l'espace en cette fin d'année 2022.
+[1318.50s - 1323.72s] | SPEAKER_06   | C'est ce fameux modèle, vous vous en souvenez peut-être, qui avait propulsé une Tesla en orbite en 2019.
+[1325.58s - 1326.56s] | SPEAKER_06   | Voilà pour cette image.
+[1326.56s - 1329.68s] | SPEAKER_06   | L'actualité économique à présent avec le journal de Vicky Bogart.
+[1329.68s - 1336.26s] | SPEAKER_06   | On se retrouve quant à nous juste après pour la deuxième partie de 64 minutes avec les confidences d'un ancien agent secret français.
+[1336.80s - 1338.36s] | SPEAKER_06   | Restez avec nous sur TV5Monde.
+[1338.82s - 1355.86s] | SPEAKER_01   | Le journal de l'économie sur TV5Monde, bonjour à tous et merci d'être avec nous.
+[1356.56s - 1360.36s] | SPEAKER_01   | C'est l'un des premiers changements sur Twitter depuis son rachat par Elon Musk.
+[1360.68s - 1365.90s] | SPEAKER_01   | Le milliardaire veut faire payer les comptes certifiés, ceux qui ont un petit logo bleu à droite de leur nom.
+[1366.30s - 1371.26s] | SPEAKER_01   | L'idée est de leur imposer un abonnement mensuel de 19,99 dollars par mois.
+[1371.82s - 1377.14s] | SPEAKER_01   | Il faut savoir que cet abonnement existe déjà dans certains pays à près de 5 dollars par mois, mais pas en France.
+[1377.56s - 1382.26s] | SPEAKER_01   | Pour Elon Musk, c'est évidemment un moyen de gagner plus d'argent, mais de nombreuses personnalités,
+[1382.42s - 1385.86s] | SPEAKER_01   | comme l'écrivain Stephen King, sont déjà vent debout contre ce changement.
+[1386.34s - 1391.04s] | SPEAKER_01   | Il faut dire que l'homme le plus riche au monde n'a pas perdu de temps pour prendre le contrôle de la plateforme.
+[1391.62s - 1397.20s] | SPEAKER_01   | Dès la finalisation du rachat jeudi dernier, le nouveau patron s'est séparé d'une grande partie de l'équipe dirigeante.
+[1397.20s - 1402.50s] | SPEAKER_01   | Il a fait venir des ingénieurs de Tesla pour examiner le travail des collaborateurs du réseau social.
+[1403.10s - 1408.80s] | SPEAKER_01   | Au total, il aurait prévu de licencier dès à présent 25% des 7500 salariés.
+[1409.34s - 1415.72s] | SPEAKER_01   | La plateforme dont l'action est suspendue à la bourse de New York va officiellement être radiée de la cote d'ici quelques jours.
+[1416.14s - 1420.16s] | SPEAKER_01   | Elon Musk a racheté toutes les actions au prix de 54,20 dollars.
+[1420.64s - 1422.74s] | SPEAKER_01   | Une belle porte de sortie pour les actionnaires.
+[1423.48s - 1427.16s] | SPEAKER_01   | Et à l'inverse, d'autres réseaux sociaux se sont effondrés en bourse ces derniers mois.
+[1427.40s - 1433.28s] | SPEAKER_01   | Depuis le début de l'année, Meta, la maison mère de Facebook et Instagram, a chuté de plus de 70%.
+[1433.28s - 1438.28s] | SPEAKER_01   | Mark Zuckerberg n'a pas réussi à convaincre des investisseurs de l'intérêt du Metavers.
+[1438.64s - 1443.24s] | SPEAKER_01   | Or, il compte continuer à investir des dizaines de milliards de dollars dans ce monde virtuel,
+[1443.70s - 1447.84s] | SPEAKER_01   | permettant à ses utilisateurs de vivre une vie parallèle dans une sorte de jeu vidéo.
+[1448.42s - 1453.20s] | SPEAKER_01   | On estime qu'une personne sur quatre devrait y passer une heure par jour en 2026.
+[1453.70s - 1459.60s] | SPEAKER_01   | Mais malgré ces perspectives, le patron de Facebook a perdu 11 milliards de dollars en une seule journée la semaine dernière
+[1459.60s - 1461.82s] | SPEAKER_01   | à cause de la chute en bourse de l'action.
+[1462.42s - 1465.24s] | SPEAKER_01   | L'homme d'affaires n'est plus que la 28e fortune mondiale.
+[1465.84s - 1471.04s] | SPEAKER_01   | Dans le reste de l'actualité, le pétrolier saoudien Aramco affiche des bénéfices records.
+[1471.30s - 1474.26s] | SPEAKER_01   | 42 milliards de dollars de profit au troisième trimestre.
+[1474.26s - 1479.76s] | SPEAKER_01   | C'est 39% de plus que l'an dernier pour ce géant qui a profité de la flambée des cours de l'or noir.
+[1480.30s - 1485.90s] | SPEAKER_01   | Lundi, le président américain a appelé des grands groupes pétroliers à cesser de tirer avantage de la guerre.
+[1486.34s - 1493.52s] | SPEAKER_01   | Les géants américains des hydrocarbures ExxonMobil et Chevron ont dégagé à eux deux plus de 30 milliards de dollars de bénéfices au troisième trimestre.
+[1494.02s - 1498.52s] | SPEAKER_01   | Joe Biden menace donc de les taxer durement si les prêts à la pompe ne baissent pas. On l'écoute.
+[1498.52s - 1506.24s] | SPEAKER_03   | « Si les compagnies pétrolières réalisent des bénéfices records, ce n'est pas parce qu'elles font quelque chose de nouveau ou d'innovant.
+[1506.78s - 1515.35s] | SPEAKER_03   | Leurs profits sont une rentrée de la guerre, une rentrée du conflit brutal qui ravage l'Ukraine et fait souffrir des dizaines de millions de personnes dans le monde. »
+[1515.35s - 1523.77s] | SPEAKER_01   | Au Brésil, la bourse de Sao Paulo a clôturé sur une hausse d'1,3% lundi, au lendemain de la victoire du candidat de gauche Lula à l'élection présidentielle.
+[1524.29s - 1530.31s] | SPEAKER_01   | Cela peut paraître surprenant car les investisseurs sont d'habitude plus favorables aux politiques libérales du gouvernement Bolsonaro.
+[1530.91s - 1536.89s] | SPEAKER_01   | Mais selon les analystes, le marché avait déjà anticipé la victoire de Lula en tête dans les sondages durant toute la campagne.
+[1538.18s - 1541.38s] | SPEAKER_01   | Et c'est la fin de ce journal de l'économie. Merci à vous pour votre fidélité et à demain.

@@ -1,0 +1,253 @@
+INTERVALLE           | LOCUTEUR     | TEXTE
+----------------------------------------------------------------------------------------------------
+[006.23s - 010.75s] | SPEAKER_19   | Soyez les bienvenus dans 64 minutes. Merci d'avoir choisi TV5Monde à la une de l'actualité.
+[010.87s - 015.95s] | SPEAKER_19   | Le discours en forme de réquisitoire de Donald Trump à la tribune de l'ONU, c'était il y a quelques instants.
+[016.37s - 020.93s] | SPEAKER_19   | Le président des États-Unis a fustigé l'ONU qu'il accuse d'aider l'immigration clandestine.
+[021.43s - 028.03s] | SPEAKER_19   | Donald Trump déclare aussi que le changement climatique est, je cite, la plus grande arnaque jamais menée contre le monde.
+[028.17s - 033.97s] | SPEAKER_19   | Et il a, sans surprise, dénoncé la reconnaissance de l'État de Palestine par une dizaine de pays occidentaux.
+[033.97s - 039.07s] | SPEAKER_19   | Nous serons sur place devant le siège de l'ONU dans un instant avec notre correspondante Elisabeth Guedel.
+[039.79s - 041.93s] | SPEAKER_19   | Dans l'actualité également, les mots d'Emmanuel Macron.
+[042.03s - 044.39s] | SPEAKER_19   | Le peuple palestinien n'est pas un peuple de trop.
+[044.93s - 049.37s] | SPEAKER_19   | Voilà ce qu'a déclaré le président français hier en reconnaissant officiellement l'état de Palestine.
+[049.47s - 053.29s] | SPEAKER_19   | Peut-on parler d'une victoire diplomatique pour la France et son président ?
+[053.29s - 056.19s] | SPEAKER_19   | Décryptage avec notre éditorialiste Slimane Zegidour.
+[057.05s - 060.97s] | SPEAKER_19   | Et puis le Mali, le Burkina Faso et le Niger annoncent ensemble
+[060.97s - 064.33s] | SPEAKER_19   | Il semble qu'il se retire de la Cour pénale internationale.
+[064.43s - 071.07s] | SPEAKER_19   | Les trois pays membres de l'Alliance des États du Sahel accusent la CPI d'appliquer une justice sélective.
+[072.59s - 079.05s] | SPEAKER_19   | À suivre dans la deuxième partie, Le Grand Angle avec comme invité ce soir le militant pacifiste franco-israélien Ofer Bronstein.
+[079.17s - 086.61s] | SPEAKER_19   | Il sera avec nous en direct de New York alors que se tient cette Assemblée générale lors de laquelle plusieurs États ont donc reconnu l'État de Palestine.
+[087.45s - 092.31s] | SPEAKER_19   | Et puis la chronique culture de Pascal Bourgault qui a vu pour nous le documentaire de Cépi des Farcis
+[092.31s - 095.31s] | SPEAKER_19   | qui avait ému le public au dernier festival de Cannes.
+[095.43s - 099.57s] | SPEAKER_19   | C'est l'histoire de la photojournaliste palestinienne Fatima Issoba
+[099.57s - 104.73s] | SPEAKER_19   | qui a été tuée avec dix membres de sa famille lors d'un bombardement de l'armée israélienne.
+[107.09s - 108.79s] | SPEAKER_19   | C'était donc il y a quelques instants.
+[108.93s - 113.75s] | SPEAKER_19   | Donald Trump a tenu un discours très offensif et peu académique lors de l'Assemblée générale de l'ONU.
+[113.75s - 119.03s] | SPEAKER_19   | Le président des États-Unis a notamment multiplié les attaques contre les Nations Unies. On l'écoute.
+[120.61s - 125.83s] | SPEAKER_10   | J'ai mis fin à cette guerre. J'ai négocié avec les dirigeants de chacun de ces pays.
+[126.29s - 132.17s] | SPEAKER_10   | Et je n'ai même jamais reçu un appel téléphonique des Nations Unies me proposant de m'aider à finaliser l'accord.
+[133.31s - 137.19s] | SPEAKER_19   | Et direction New York où l'on retrouve Elisabeth Guedel. Bonjour Elisabeth.
+[137.27s - 140.01s] | SPEAKER_19   | Vous avez suivi pour nous le discours de Donald Trump.
+[140.01s - 145.47s] | SPEAKER_19   | On le disait, discours très offensif avec des mots parfois très durs, notamment contre l'ONU.
+[148.79s - 150.73s] | SPEAKER_00   | Oui, la Maison-Blanche avait prévenu.
+[150.95s - 156.11s] | SPEAKER_00   | C'est un Donald Trump très combatif qui se présenterait à la tribune de l'ONU pour son premier discours.
+[156.59s - 158.99s] | SPEAKER_00   | Depuis son retour au pouvoir, il n'a pas déçu.
+[159.13s - 165.27s] | SPEAKER_00   | Dans son long discours, 56 minutes au lieu du quart d'heure demandé aux dirigeants,
+[165.51s - 169.91s] | SPEAKER_00   | Donald Trump s'est en effet pris particulièrement aux Nations Unies.
+[169.91s - 172.45s] | SPEAKER_00   | Il a redit tout le mal qu'il pensait de l'organisation.
+[172.67s - 178.57s] | SPEAKER_00   | Une organisation qui a un potentiel énorme, a-t-il dit, mais qui n'est pas à la hauteur des attentes,
+[178.67s - 182.99s] | SPEAKER_00   | qui ne résout pas les problèmes, qui en crée même, vous l'avez dit, les mots sont très durs
+[182.99s - 188.47s] | SPEAKER_00   | pour remettre en question les missions des Nations Unies qui fêtent leurs 80 ans aujourd'hui.
+[188.91s - 193.77s] | SPEAKER_00   | Il l'a accusé, l'ONU notamment, de favoriser l'immigration clandestine vers les Etats-Unis
+[193.77s - 198.35s] | SPEAKER_00   | en finançant l'aide aux migrants, de propager ce qu'il a appelé, vous l'avez dit,
+[198.35s - 203.57s] | SPEAKER_00   | La plus grande arnaque jamais menée contre le monde en parlant du réchauffement climatique.
+[203.77s - 210.59s] | SPEAKER_00   | On sait que c'est une priorité pour les Nations Unies d'en parler et de lutter contre le changement climatique.
+[211.03s - 215.41s] | SPEAKER_00   | Il a accusé, bref, de ne rien faire, de ne pas assurer la paix et la sécurité dans le monde,
+[215.55s - 219.39s] | SPEAKER_00   | citant Gaza, Israël, l'Ukraine, l'armement de l'Iran.
+[220.03s - 224.21s] | SPEAKER_00   | Bref, une ONU en panne et ironie de la situation.
+[224.21s - 227.81s] | SPEAKER_00   | comme ces escalators, a dit le président américain.
+[227.87s - 229.71s] | SPEAKER_00   | Il faut dire que les escaliers mécaniques se sont arrêtés
+[229.71s - 232.09s] | SPEAKER_00   | quand il est arrivé dans le bâtiment,
+[232.33s - 234.69s] | SPEAKER_00   | comme le téléprompter également qui s'est arrêté
+[234.69s - 236.43s] | SPEAKER_00   | au moment où il devait prendre la parole,
+[236.55s - 238.07s] | SPEAKER_00   | il devait lire son discours.
+[238.23s - 239.89s] | SPEAKER_00   | Bref, en gros, seuls les États-Unis,
+[240.29s - 243.13s] | SPEAKER_00   | enfin l'Amérique de Donald Trump, fait quelque chose.
+[243.45s - 246.57s] | SPEAKER_00   | Et pour la paix et la sécurité, sans reconnaissance,
+[246.57s - 250.05s] | SPEAKER_00   | on l'a entendu dans le son que vous avez diffusé,
+[250.35s - 251.99s] | SPEAKER_00   | sans reconnaissance des Nations unies.
+[251.99s - 263.93s] | SPEAKER_19   | – Elisabeth Guedel, merci Elisabeth. En direct de New York, devant le siège de l'ONU et sans surprise, le président américain a fustigé la reconnaissance par une dizaine de pays occidentaux de l'État de Palestine.
+[264.27s - 270.57s] | SPEAKER_19   | On va revenir sur les principales déclarations des dirigeants qui ont reconnu cet État de Palestine avec Philippine de Clermont-Tonnerre.
+[270.93s - 279.56s] | SPEAKER_13   | – Face aux chaises vides des délégations israéliennes et américaines, solennel, le président français a pris la parole.
+[279.56s - 305.69s] | SPEAKER_08   | « Le temps est venu de libérer les 48 otages détenus par le Hamas. Le temps est venu d'arrêter la guerre, les bombardements à Gaza, les massacres et les populations en fuite. Le temps est venu car l'urgence est partout. Le temps de la paix est venu car nous sommes à quelques instants de ne plus pouvoir la saisir.
+[305.69s - 310.98s] | SPEAKER_08   | pour la paix entre le peuple israélien et le peuple palestinien.
+[313.04s - 318.08s] | SPEAKER_08   | Je déclare que la France reconnaît aujourd'hui l'état de Palestine.
+[318.58s - 323.98s] | SPEAKER_13   | Après plusieurs autres pays la veille, dont le Royaume-Uni et le Canada,
+[324.58s - 330.20s] | SPEAKER_13   | la France, la Belgique, le Luxembourg, Malte, Monaco et Andorre franchissent également le pas.
+[330.88s - 335.90s] | SPEAKER_13   | Paris et Bruxelles posant toutefois des conditions à l'ouverture de futures ambassades.
+[335.90s - 348.82s] | SPEAKER_04   | Nous procéderons à la reconnaissance légale de l'état de Palestine une fois que tous les otages auront été libérés et que toutes les organisations terroristes telles que le Hamas auront été retirées de la gouvernance de la Palestine.
+[350.26s - 352.90s] | SPEAKER_13   | Une étape historique saluée par le président palestinien.
+[353.98s - 358.00s] | SPEAKER_13   | Privé de visa par les Etats-Unis, Mahmoud Abbas s'est exprimé par vidéo.
+[359.68s - 361.88s] | SPEAKER_20   | Nous voulons un état unifié et sans armes.
+[362.02s - 365.28s] | SPEAKER_20   | Un état avec une seule loi et des forces de sécurité légitimes.
+[365.28s - 368.98s] | SPEAKER_20   | Nous réaffirmons notre condamnation des crimes de l'occupation.
+[369.36s - 376.18s] | SPEAKER_20   | Nous condamnons également les meurtres et les détentions de civils, y compris les actions du Hamas le 7 octobre 2023.
+[376.60s - 379.80s] | SPEAKER_13   | Une reconnaissance qui ne doit pas rester symbolique.
+[380.44s - 384.70s] | SPEAKER_13   | L'Espagne appelle la communauté internationale à des actes concrets.
+[386.62s - 390.36s] | SPEAKER_03   | L'Etat de Palestine doit devenir membre à part entière des Nations Unies.
+[390.36s - 399.24s] | SPEAKER_03   | La procédure d'adhésion de l'État de Palestine à cette organisation, sur un pied d'égalité avec les autres États, doit être menée à son terme le plus rapidement possible.
+[399.64s - 406.34s] | SPEAKER_13   | Au moins 151 pays sur les 193 États membres de l'ONU reconnaissent désormais l'État de Palestine.
+[407.65s - 412.55s] | SPEAKER_19   | Et loin de cette Assemblée générale des Nations Unies, 18 Palestiniens ont été tués depuis l'aube.
+[412.65s - 420.21s] | SPEAKER_19   | Ce matin, bilan communiqué par l'agence de presse Wafa, on retrouve en direct de Gaza Ville le journaliste palestinien francophone Rabia Moujamous.
+[420.81s - 425.79s] | SPEAKER_19   | Bonsoir, Abiyam Boujamous, vous êtes journaliste dans l'enclave palestinienne,
+[425.95s - 430.21s] | SPEAKER_19   | vous documentez quotidiennement la situation vécue par les civils palestiniens.
+[430.29s - 434.09s] | SPEAKER_19   | Peut-être d'abord une réaction, la vôtre, Rami, et celle autour de vous
+[434.09s - 437.33s] | SPEAKER_19   | à cette reconnaissance de l'État palestinien par plusieurs pays occidentaux
+[437.33s - 440.37s] | SPEAKER_19   | à l'initiative de la France et de l'Arabie saoudite.
+[440.87s - 447.22s] | SPEAKER_18   | On peut dire que c'est un moment historique et que vous l'attendez ça depuis presque un siècle.
+[447.82s - 450.90s] | SPEAKER_18   | Mais malheureusement, ce moment historique est trempé dans la souffrance.
+[450.90s - 456.22s] | SPEAKER_18   | La souffrance d'un peuple qui est sous un génocide, sous un massacre, qui ne s'arrête pas.
+[456.78s - 462.76s] | SPEAKER_18   | La population palestinienne préfère qu'on arrête la guerre, en même temps de déclarer l'état de Palestine.
+[463.04s - 471.46s] | SPEAKER_18   | Donc on parle de déclaration ou bien de reconnaissance de l'état de Palestine, mais on ne reconnaît pas l'état des Palestiniens.
+[472.08s - 474.86s] | SPEAKER_18   | On vit sous un génocide depuis presque deux ans.
+[474.86s - 479.00s] | SPEAKER_18   | La Cisjordanie a l'annexion des territoires, des colonies partout.
+[479.60s - 484.25s] | SPEAKER_18   | La Cisjordanie est devenue comme des cantons séparés géographiquement.
+[485.28s - 488.60s] | SPEAKER_18   | Et donc on aurait préféré surtout la population de Gaza.
+[489.14s - 492.40s] | SPEAKER_18   | C'est qu'il y aura une reconnaissance de l'état de Palestine,
+[493.04s - 495.72s] | SPEAKER_18   | avec la Palestine qui est toujours vivante.
+[496.18s - 498.98s] | SPEAKER_18   | Là malheureusement on est en train de reconnaître la Palestine
+[498.98s - 502.18s] | SPEAKER_18   | qui est en train de s'éteindre malheureusement,
+[502.18s - 510.68s] | SPEAKER_18   | parce qu'on est toujours sous un massacre et surtout on est devant le projet de déportation de 2,3 millions de palestiniens.
+[511.89s - 516.25s] | SPEAKER_18   | L'armée et le gouvernement d'extrême droite a décidé de faire déporter vers l'étranger.
+[516.77s - 524.43s] | SPEAKER_18   | C'est un moment historique, on aurait préféré que ce soit avec l'arrêt de la guerre et l'arrêt de l'occupation sur toute la Palestine.
+[524.69s - 528.37s] | SPEAKER_19   | Merci beaucoup Rami Aboujamous d'avoir été en ligne avec nous.
+[528.37s - 530.79s] | SPEAKER_19   | difficile de se connecter pour vous avoir
+[530.79s - 532.51s] | SPEAKER_19   | en direct, mais nous avons
+[532.51s - 534.61s] | SPEAKER_19   | entendu votre témoignage
+[534.61s - 536.53s] | SPEAKER_19   | en direct de Gaza Ville, 8 jours
+[536.53s - 538.61s] | SPEAKER_19   | après le début de l'offensive terrestre israélienne.
+[538.75s - 540.45s] | SPEAKER_19   | L'armée israélienne annonce d'ailleurs aujourd'hui
+[540.45s - 542.85s] | SPEAKER_19   | que 640 000 palestiniens
+[542.85s - 544.67s] | SPEAKER_19   | ont déjà fui
+[544.67s - 546.55s] | SPEAKER_19   | vers le sud de l'enclave
+[546.55s - 548.63s] | SPEAKER_19   | palestinienne. Notre éditorialiste
+[548.63s - 550.49s] | SPEAKER_19   | Slimane Zeghidour nous a rejoint. Bonsoir
+[550.49s - 552.45s] | SPEAKER_19   | Slimane. Bonsoir. On vient d'entendre cette
+[552.45s - 554.75s] | SPEAKER_19   | réaction du journaliste Rami Aboujamouz.
+[554.79s - 556.41s] | SPEAKER_19   | Est-ce qu'on peut parler d'une victoire
+[556.41s - 559.63s] | SPEAKER_19   | diplomatique pour la France et pour son président Emmanuel Macron.
+[561.44s - 564.82s] | SPEAKER_16   | Indéniablement, et je dirais même la preuve par neuf.
+[565.30s - 568.90s] | SPEAKER_16   | Parce qu'en entrant dans le club des pays que reconnaissent l'État de Palestine,
+[569.50s - 574.42s] | SPEAKER_16   | Emmanuel Macron a amené, si on peut dire, dans son trousseau, neuf autres pays.
+[575.08s - 581.44s] | SPEAKER_16   | Regardez sur une carte, on voit que ça change la physionomie du globe terrestre
+[581.44s - 582.76s] | SPEAKER_16   | et de la communauté internationale.
+[582.78s - 583.72s] | SPEAKER_19   | C'est l'hémisphère nord, là.
+[583.84s - 585.76s] | SPEAKER_16   | En ce sens, et en plus dans l'hémisphère nord.
+[585.76s - 589.08s] | SPEAKER_16   | Et plus que cela, qu'est-ce qu'il fait Emmanuel Macron ?
+[589.08s - 594.88s] | SPEAKER_16   | Il ramène une puissance nucléaire, c'est-à-dire le Royaume-Uni, qui est membre du Conseil de sécurité.
+[595.38s - 599.22s] | SPEAKER_16   | Ce qui fait que si on fait le décompte sur les cinq membres permanents du Conseil de sécurité,
+[599.88s - 605.60s] | SPEAKER_16   | il y a quatre qui reconnaissent déjà l'État de Palestine, la France et le Royaume-Uni depuis 48 heures.
+[606.08s - 608.28s] | SPEAKER_16   | Il n'y a qu'un seul qui ne le reconnaît pas, c'est les États-Unis.
+[608.90s - 613.06s] | SPEAKER_16   | Sur le plan mondial, il y a presque 160 États qui reconnaissent la Palestine.
+[613.06s - 621.38s] | SPEAKER_16   | Et si on regarde sur une carte les pays qui ne reconnaissent pas encore l'État de Palestine, on voit qu'Israël, de son côté aussi, est très isolé.
+[621.90s - 632.42s] | SPEAKER_16   | Donc, n'était la superpuissance américaine, l'État d'Israël se sentirait vraiment un peu perdu dans l'unanimisme international et des États et des opinions,
+[632.90s - 640.38s] | SPEAKER_16   | et je dirais même, et de l'opinion juive internationale, en faveur de l'État palestinien, non pas pour les beaux yeux de l'État palestinien,
+[640.38s - 654.86s] | SPEAKER_16   | Mais parce que reconnaître l'État palestinien, c'est conforter, bétonner le principe de deux États, ce qui serait la meilleure garantie pour les deux peuples pour pouvoir coexister sur ce petit territoire.
+[655.26s - 668.78s] | SPEAKER_16   | C'est cela. Et d'une certaine manière aussi, Emmanuel Macron a remporté une victoire réellement diplomatique parce que depuis qu'il a annoncé son intention de reconnaître l'État de Palestine,
+[668.78s - 678.02s] | SPEAKER_16   | tout l'appareil diplomatique américain s'était mis en branle pour persuader tous les États sur lesquels Washington avait un ascendant
+[678.02s - 680.84s] | SPEAKER_16   | pour les déçuader de suivre le choix de la France.
+[681.34s - 689.50s] | SPEAKER_16   | Parallèlement et en sous-main, la diplomatie française a déployé des efforts constants pour persuader les pays qui viennent d'adhérer,
+[689.50s - 697.26s] | SPEAKER_16   | et les 9 pays du bien fondé de leur intention, y compris pour le bien des deux peuples
+[697.26s - 699.86s] | SPEAKER_16   | et non pas en faveur d'un peuple contre un autre.
+[699.96s - 702.74s] | SPEAKER_19   | – Merci beaucoup Slimane pour ce décryptage.
+[703.22s - 707.06s] | SPEAKER_19   | Et voilà comment on referme cette page consacrée au Proche-Orient.
+[707.22s - 711.02s] | SPEAKER_19   | Avant de s'exprimer à la tribune de l'ONU, Donald Trump a provoqué une vive polémique
+[711.02s - 712.84s] | SPEAKER_19   | aux États-Unis sur un tout autre sujet.
+[713.24s - 717.10s] | SPEAKER_19   | Le chef de la Maison-Blanche s'est transformé en médecin ou en pharmacien.
+[717.48s - 719.26s] | SPEAKER_19   | La suite nous est racontée par Florent Krebseg.
+[719.50s - 727.08s] | SPEAKER_16   | « Ne prenez pas de Tylenol, battez-vous comme des fous pour ne pas en prendre. »
+[727.08s - 731.38s] | SPEAKER_06   | Le Tylenol, le voici. C'est l'équivalent américain du Doliprane ou du Dafalgan.
+[731.60s - 733.82s] | SPEAKER_06   | Cet antalgique contient du paracétamol.
+[734.18s - 739.02s] | SPEAKER_06   | Ce composé très connu et reconnu permet de faire baisser la fièvre et de soulager la douleur.
+[739.30s - 742.40s] | SPEAKER_06   | Mais selon Donald Trump, voici pourquoi il ne faut plus le prendre.
+[743.64s - 747.56s] | SPEAKER_10   | « Le paracétamol, il est connu sous le nom de Tylenol.
+[747.56s - 752.72s] | SPEAKER_10   | Pendant la grossesse, il peut être associé à un risque très accru d'autisme
+[752.72s - 763.82s] | SPEAKER_06   | Le paracétamol, à l'origine du médicament le plus vendu au monde, provoquerait des cas d'autisme chez les futurs nouveau-nés
+[763.82s - 770.16s] | SPEAKER_06   | Problème, cette annonce de la Maison-Blanche a laissé bouche bée les scientifiques qui ensuite se sont exprimés
+[770.16s - 780.36s] | SPEAKER_09   | « Si ce lien entre le paracétamol et l'autisme était fort, il aurait probablement été observé de manière constante dans les études. »
+[780.36s - 788.62s] | SPEAKER_05   | « Nous ne trouvons aucune preuve que la consommation de paracétamol pendant la grossesse causerait l'autisme. Je pense que c'est un message alarmiste et mal formulé. »
+[788.62s - 797.58s] | SPEAKER_06   | L'autisme est une maladie dont la progression est notable aux États-Unis, où en 20 ans, on est passé d'un enfant touché sur 150 à 1 cas sur 31.
+[798.10s - 800.28s] | SPEAKER_06   | Autre annonce choc durant cette conférence.
+[801.36s - 805.36s] | SPEAKER_05   | Nous approuvons la prescription du leucovorine pour le traitement des enfants autistes.
+[807.30s - 811.86s] | SPEAKER_06   | C'est le médicament dont certains médias et les réseaux sociaux parlent en ce moment.
+[812.10s - 816.08s] | SPEAKER_06   | Le leucovorine est effectivement présenté comme une solution à l'autisme.
+[816.32s - 820.56s] | SPEAKER_06   | Sauf que, là encore, bon nombre de scientifiques expriment leur réserve.
+[822.08s - 824.78s] | SPEAKER_01   | Il n'y a pas de preuves solides de son efficacité.
+[824.78s - 828.44s] | SPEAKER_01   | Il existe quelques études, mais elles sont limitées et ne sont pas les meilleures.
+[828.86s - 831.28s] | SPEAKER_01   | Ce n'est donc certainement pas quelque chose que je recommande.
+[833.80s - 838.88s] | SPEAKER_06   | Ce n'est pas la première fois que l'administration Trump tente des annonces dans le domaine de la santé
+[838.88s - 841.84s] | SPEAKER_06   | sans prendre en compte les avis de la communauté scientifique.
+[842.26s - 846.98s] | SPEAKER_06   | Robert Kennedy Jr., secrétaire à la Santé, ne cesse de dénoncer les vaccins.
+[847.50s - 850.78s] | SPEAKER_06   | Quant à son patron, tout le monde se souvient de cette scène virale.
+[850.78s - 859.86s] | SPEAKER_06   | En pleine crise du Covid, il proposait de projeter une source lumineuse de l'eau de Javel ou un désinfectant directement dans le corps.
+[860.36s - 868.72s] | SPEAKER_06   | Un exposé totalement improvisé accompagné du regard affolé de la docteure Deborah Bix, membre de la cellule de crise de la Maison-Blanche.
+[870.40s - 877.84s] | SPEAKER_19   | C'est plutôt rare, le Danemark au cœur de l'Europe sur le qui-vive alors que l'aéroport de Copenhague a été survolé par des drones suspects.
+[878.46s - 881.86s] | SPEAKER_19   | La première ministre dénonce la plus grave attaque contre une infrastructure critique.
+[881.98s - 887.56s] | SPEAKER_19   | Les services de renseignement danois affirment que le pays fait face à une menace de sabotage importante.
+[888.24s - 892.76s] | SPEAKER_19   | La Russie, montrée du doigt, dit ne pas être impliquée dans cet incident.
+[893.66s - 901.06s] | SPEAKER_19   | Après avoir balayé les Philippines et Taïwan, le super typhon baptisé Ragasa se dirige désormais vers Hong Kong et le sud de la Chine
+[901.06s - 906.10s] | SPEAKER_19   | avec des rafales de vent qui dépassent parfois les 215 km par heure.
+[906.20s - 907.66s] | SPEAKER_19   | Image commentée par Marie Poupinel.
+[910.16s - 913.96s] | SPEAKER_12   | Vagues déferlantes, rafales à 220 km heure.
+[914.74s - 918.42s] | SPEAKER_12   | Les habitants de cette île taïwanaise ont cru voir leurs dernières heures arriver.
+[920.94s - 922.26s] | SPEAKER_15   | C'était comme la fin du monde.
+[922.54s - 926.52s] | SPEAKER_15   | Je pensais que les vagues allaient nous frapper à tout moment et qu'on ne pourrait pas s'enfuir.
+[926.74s - 929.12s] | SPEAKER_12   | Elles étaient tellement grosses que j'en ai encore des frissons.
+[930.74s - 933.90s] | SPEAKER_12   | Avant de toucher Taïwan, Ragasa a ravagé les Philippines.
+[934.28s - 938.30s] | SPEAKER_12   | Deux personnes sont mortes dans un glissement de terrain et cinq autres sont portées disparues.
+[938.30s - 942.58s] | SPEAKER_12   | Des milliers de rescapés ont trouvé refuge dans des centres d'évacuation et des écoles.
+[943.38s - 947.22s] | SPEAKER_12   | Déjà considérée comme une des tempêtes les plus destructrices que la région ait connue,
+[947.72s - 951.68s] | SPEAKER_12   | le super typhon menace de s'intensifier avant de frapper le sud de la Chine.
+[952.70s - 954.82s] | SPEAKER_12   | A Hong Kong, alerte maximale.
+[955.36s - 957.96s] | SPEAKER_12   | La ville se barricade, les écoles et les commerces ferment,
+[958.42s - 961.86s] | SPEAKER_12   | les transports roulent au ralenti et plus de 700 vols sont annulés.
+[962.68s - 964.78s] | SPEAKER_12   | Sur le littoral, en première ligne,
+[964.78s - 967.80s] | SPEAKER_12   | les familles de pêcheurs se préparent au scénario du pire.
+[968.74s - 975.96s] | SPEAKER_11   | J'ai peur que l'eau monte beaucoup et que les inondations soient pires que le super typhon de 2018.
+[978.51s - 980.73s] | SPEAKER_11   | C'est sérieux quand ça arrive, l'eau s'engouffre.
+[981.27s - 985.71s] | SPEAKER_11   | Elle entre par l'avant et l'arrière, on pourrait faire flotter des petits bateaux ici.
+[986.23s - 988.41s] | SPEAKER_11   | J'ai vraiment peur, je n'ai pas pu dormir de la nuit.
+[991.31s - 994.47s] | SPEAKER_12   | Face à Ragassa, surnommé le roi des tempêtes,
+[994.47s - 1000.47s] | SPEAKER_12   | Les services d'urgence chinois prévoient d'évacuer 400 000 personnes résidant en bord de mer et en zone basse.
+[1001.91s - 1004.11s] | SPEAKER_19   | À Kinshasa, Vital Kamere a démissionné.
+[1004.91s - 1010.83s] | SPEAKER_19   | Cet officiel, le président de l'Assemblée nationale congolaise, était visé par une pétition signée par 262 élus.
+[1011.39s - 1014.77s] | SPEAKER_19   | Les députés étaient d'ailleurs convoqués en plénière pour voter sur ce texte.
+[1014.91s - 1021.47s] | SPEAKER_19   | Mais le dirigeant concerné, président démissionnaire, a pris les devants et annoncé son départ.
+[1021.47s - 1026.85s] | SPEAKER_19   | Le Burkina Faso, le Mali et le Niger continuent de parler d'une seule et même voix.
+[1026.93s - 1029.47s] | SPEAKER_19   | Ils ont décidé de claquer la porte de la Cour pénale internationale.
+[1030.63s - 1036.37s] | SPEAKER_19   | Les trois pays membres de l'Alliance des États du Sahel accusent la CPI d'appliquer, je cite, une justice sélective.
+[1036.43s - 1038.45s] | SPEAKER_19   | Les précisions de Fanny Noharo.
+[1039.23s - 1045.17s] | SPEAKER_11   | L'annonce a été faite quasi simultanément sur les télévisions nationales des trois pays ce lundi soir.
+[1045.17s - 1053.39s] | SPEAKER_02   | Le gouvernement du Burkina Faso, de la République du Mali et de la République du Niger, formant la Confédération des États du Sahel-Aïs,
+[1053.81s - 1061.25s] | SPEAKER_02   | porte à la connaissance de l'opinion publique confédérale et de la communauté internationale leur décision souveraine
+[1061.25s - 1069.19s] | SPEAKER_02   | de se retirer du statut de Rome de la Cour pénale internationale avec effet immédiat.
+[1069.19s - 1081.83s] | SPEAKER_11   | La décision était attendue. Fondée en 2002, la Cour pénale internationale est régulièrement l'objet de critiques en Afrique où elle est accusée de poursuivre majoritairement des personnalités du continent.
+[1082.75s - 1094.63s] | SPEAKER_02   | Cette juridiction s'est transformée en instrument de répression néocoloniale au maire de l'impérialisme, devenant ainsi l'exemple mondial d'une justice sélective.
+[1094.63s - 1108.71s] | SPEAKER_02   | En effet, la CPI s'est montrée incapable de prendre en charge et de juger des crimes de guerre, des crimes contre l'humanité, des crimes de génocide et des crimes d'agression avérés.
+[1109.03s - 1114.47s] | SPEAKER_11   | A la place, les trois pays de l'AES envisagent de créer une cour pénale sahélienne.
+[1114.97s - 1122.25s] | SPEAKER_11   | Toutefois, le retrait d'un État ne prend effet qu'un an après le dépôt officiel du dossier auprès du secrétariat général de l'ONU.
+[1122.25s - 1133.67s] | SPEAKER_11   | C'est en tout cas un nouveau coup dur pour l'institution. Il y a quelques mois, la Hongrie claquait la porte en réaction au mandat d'arrêt pris à l'encontre de Benyamin Netanyahou, le Premier ministre israélien.
+[1134.23s - 1144.73s] | SPEAKER_11   | Avec le retrait des pays de l'AES, la CPI devrait passer à 122 membres. Les Etats-Unis et la Russie n'en font pas partie, tout comme Israël et la Chine.
+[1144.73s - 1154.73s] | SPEAKER_19   | L'ACPI qui a ouvert il y a deux semaines maintenant le procès de Joseph Kony, chef de guerre ougandais accusé de crimes contre l'humanité dans plusieurs pays d'Afrique centrale.
+[1155.21s - 1161.55s] | SPEAKER_19   | Mais le problème c'est que le mandat d'arrêt qui le vise ne couvre pas les exactions commises par la LRA en Centrafrique.
+[1161.95s - 1168.43s] | SPEAKER_19   | Un oubli dénoncé par les victimes centrafricaines. Reportage de notre correspondante Mariam Kony qui est allée à leur rencontre.
+[1168.43s - 1178.24s] | SPEAKER_14   | Il y a 16 ans, John a tout perdu lorsqu'il a été capturé par des membres du groupe armé ougandais, l'armée de résistance du Seigneur.
+[1178.48s - 1185.78s] | SPEAKER_14   | Après la destruction d'une partie de son village par le groupe, il a été obligé de s'exiler à Bangui, situé à plus de 1200 kilomètres de chez lui.
+[1186.78s - 1190.82s] | SPEAKER_07   | C'est ici depuis 2008 que je dors dans la portaila chez mon petit frère.
+[1191.38s - 1197.46s] | SPEAKER_14   | Mais malgré la distance, celui qui souhaite garder l'anonymat se souvient de l'horreur de ces trois mois de captivité.
+[1197.46s - 1214.36s] | SPEAKER_07   | Depuis l'ouverture du procès de Joseph Kony par la CPI, l'horreur des souvenirs a laissé place à la colère chez John.
+[1227.72s - 1237.36s] | SPEAKER_07   | Chez d'autres victimes, la colère est devenue désolation.
+[1238.10s - 1245.36s] | SPEAKER_14   | Comme Sidoni, kidnappée à l'âge de 12 ans, utilisée comme esclave sexuelle pendant trois ans et forcée à l'exil à Bangui.
+[1245.86s - 1250.88s] | SPEAKER_14   | Aujourd'hui, après avoir témoigné à plusieurs reprises, elle a perdu tout espoir de reconnaissance.
+[1252.50s - 1255.80s] | SPEAKER_15   | Il y avait des ONG qui venaient nous voir et nous poser des questions.
+[1255.80s - 1259.78s] | SPEAKER_15   | On pensait que c'était pour nous aider, mais ensuite ils partaient.
+[1260.88s - 1261.28s] | SPEAKER_15   | Définitivement.
+[1262.06s - 1262.96s] | SPEAKER_15   | Ça m'a attristée.
+[1263.46s - 1265.84s] | SPEAKER_15   | Aujourd'hui, je n'ai plus envie de parler de mon passé.
+[1266.36s - 1267.48s] | SPEAKER_15   | Je veux essayer de l'oublier.
+[1268.26s - 1270.14s] | SPEAKER_15   | Si je peux oublier, je vais le faire.
+[1270.66s - 1274.82s] | SPEAKER_15   | Mais si ce n'est pas possible, je garderai ces traumatismes dans mon cœur jusqu'à ma mort.
+[1276.97s - 1282.27s] | SPEAKER_14   | A l'image de John et Sidoni, les victimes de la LRA en Centrafrique se comptent par centaines.
+[1282.27s - 1285.77s] | SPEAKER_14   | Une association s'est d'ailleurs donnée pour objectif de les recenser.
+[1285.87s - 1296.90s] | SPEAKER_17   | Je peux dire que depuis 2009 jusqu'à nos jours, l'association de la victime de la LRA a recensé plus de 1470 victimes.
+[1297.18s - 1303.56s] | SPEAKER_17   | Nous demandons à ce que la reconnaissance de ces victimes de la Centrafrique soit vraiment écoutée, attendue.
+[1304.04s - 1312.94s] | SPEAKER_14   | Pour que les victimes de la LRA en RCA soient reconnues, il faudrait que l'État centrafricain saisisse la CPI, ce qui n'a pas été fait jusqu'à présent.
+[1313.48s - 1318.16s] | SPEAKER_14   | La dernière attaque de la LRA en Centrafrique remonte à novembre 2023.
+[1320.09s - 1322.67s] | SPEAKER_19   | Un mot de football avant de refermer cette première partie.
+[1322.83s - 1326.99s] | SPEAKER_19   | Ousmane Dembélé, ballon d'or, l'attaquant du Paris Saint-Germain et de l'équipe de France,
+[1327.09s - 1330.67s] | SPEAKER_19   | a été désigné meilleur joueur de l'année hier soir au Théâtre du Châtelet à Paris.
+[1331.19s - 1334.53s] | SPEAKER_19   | La consécration d'un talent hors norme qui revient de loin.
+[1336.14s - 1339.50s] | SPEAKER_19   | L'actualité économique à présent avec Demet Korkmaz
+[1339.50s - 1342.54s] | SPEAKER_19   | qui s'est rendu au rassemblement des entrepreneurs Big 2005.
+[1342.70s - 1344.52s] | SPEAKER_19   | C'est au Palais Omnisport de Paris-Bercy aujourd'hui.
+[1344.80s - 1347.88s] | SPEAKER_19   | On se retrouve juste après pour la deuxième partie de 64 minutes.
+[1348.02s - 1349.42s] | SPEAKER_19   | Restez avec nous sur TV5MONDE.

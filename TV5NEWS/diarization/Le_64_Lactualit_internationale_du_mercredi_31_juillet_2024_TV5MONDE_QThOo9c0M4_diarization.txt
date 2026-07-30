@@ -1,0 +1,311 @@
+INTERVALLE           | LOCUTEUR     | TEXTE
+----------------------------------------------------------------------------------------------------
+[000.00s - 003.20s] | SPEAKER_00   | On parlera de l'équipe olympique des réfugiés.
+[003.40s - 006.78s] | SPEAKER_00   | 37 athlètes ont surmonté des obstacles extraordinaires
+[006.78s - 009.28s] | SPEAKER_00   | pour se hisser sur la plus grande scène sportive du monde
+[009.28s - 010.68s] | SPEAKER_00   | à l'occasion de Paris 2024.
+[011.24s - 015.30s] | SPEAKER_00   | Qui sont ceux qui portent les espoirs de 120 millions de déplacés dans le monde ?
+[015.30s - 016.26s] | SPEAKER_00   | Ce sera dans le Grand Angle.
+[016.82s - 019.98s] | SPEAKER_00   | Un collectif d'artistes israéliens a imaginé une exposition
+[019.98s - 024.04s] | SPEAKER_00   | sur la guerre et l'enfance, qu'ils soient israéliens ou palestiniens.
+[024.38s - 027.06s] | SPEAKER_00   | Mais dans un pays profondément fracturé,
+[027.06s - 031.92s] | SPEAKER_00   | L'initiative passe mal au point qu'aucune galerie n'accepte d'exposer leurs travaux.
+[032.68s - 036.36s] | SPEAKER_00   | 40 ans après avoir reçu la Palme d'Or pour Paris-Texas,
+[036.58s - 040.64s] | SPEAKER_00   | Wim Wenders revient sur son film mythique à l'occasion de sa restauration.
+[041.08s - 042.90s] | SPEAKER_00   | Il était au micro de Patrick Simonin.
+[043.38s - 045.84s] | SPEAKER_00   | Mais d'abord, on fait un point sur l'actualité internationale.
+[047.16s - 058.01s] | SPEAKER_00   | Et on reviendra dans cette édition sur la mort d'Ismaël Agnier.
+[058.19s - 062.29s] | SPEAKER_00   | Le chef du Hamas a été éliminé à Téhéran en pleine nuit par un tir de missile
+[062.29s - 066.93s] | SPEAKER_00   | quelques heures seulement après qu'un avion de combat israélien a tué Fouad Chouk,
+[067.01s - 069.79s] | SPEAKER_00   | un haut responsable militaire du Hezbollah près de Beyrouth.
+[070.17s - 074.09s] | SPEAKER_00   | On ira en Iran et en Israël pour connaître les derniers développements.
+[074.89s - 078.77s] | SPEAKER_00   | L'Algérie annonce le retrait avec effet immédiat de son ambassadeur en France.
+[078.89s - 082.41s] | SPEAKER_00   | Le soutien sans équivoque d'Emmanuel Macron au Maroc.
+[082.57s - 085.89s] | SPEAKER_00   | Dans le conflit sur le Sahara occidental provoque la colère d'Alger.
+[086.33s - 089.41s] | SPEAKER_00   | Le Maroc propose un plan d'autonomie sous sa souveraineté
+[089.41s - 094.15s] | SPEAKER_00   | alors que le mouvement indépendantiste du Front Polisario est soutenu par l'Algérie.
+[095.44s - 101.76s] | SPEAKER_00   | Aux yeux de Paris, la française Cassandra Beaugrand décroche le premier titre olympique du triathlon français.
+[101.98s - 106.80s] | SPEAKER_00   | C'est un moment historique. Léo Berger, lui, décroche le bronze pour le triathlon masculin.
+[107.16s - 111.18s] | SPEAKER_00   | Et enfin, Audrey Gognard offre une deuxième médaille à la Suisse.
+[111.56s - 114.76s] | SPEAKER_00   | C'est du bronze et c'est au tir à la carabine à 10 mètres.
+[115.48s - 123.66s] | SPEAKER_00   | Mais d'abord, on revient sur la mort d'Ismaël Agnié qui provoque la stupeur partout dans le monde.
+[123.84s - 128.32s] | SPEAKER_00   | Des manifestations se sont déroulées dans plusieurs pays musulmans en signe de protestation.
+[128.72s - 131.38s] | SPEAKER_00   | Le chef du Hamas est âgé d'une soixantaine d'années.
+[131.52s - 136.90s] | SPEAKER_00   | Il vivait en exil au Qatar. Il était dans le viseur d'Israël depuis l'attaque du 7 octobre.
+[136.90s - 139.04s] | SPEAKER_00   | Son portrait est signé Loubureau.
+[141.35s - 144.93s] | SPEAKER_10   | Ce sont les dernières images officielles d'Ismaël Agnié.
+[144.93s - 152.03s] | SPEAKER_10   | En compagnie de hauts dignitaires iraniens, il assiste à Téhéran à la cérémonie d'investiture du nouveau président Massoud Pézeskian.
+[152.53s - 155.27s] | SPEAKER_10   | La suite des événements est pour le moment mystérieuse.
+[155.75s - 162.71s] | SPEAKER_10   | Selon les médias iraniens, Ismail Agni serait rentré dans sa résidence du nord de la capitale avant d'être frappé par un missile.
+[163.21s - 166.29s] | SPEAKER_10   | Sa mort est confirmée rapidement par les gardiens de la révolution.
+[166.29s - 174.11s] | SPEAKER_17   | Ismaël Agné a été pris pour cible et le chef du bureau politique du Hamas
+[174.11s - 179.07s] | SPEAKER_17   | et l'un de ses gardes ont été assassinés après que leur résidence à Téhéran a été touchée
+[179.07s - 182.79s] | SPEAKER_17   | La cause et les dimensions de cet incident font l'objet d'une enquête
+[182.79s - 185.27s] | SPEAKER_12   | et les résultats seront annoncés ultérieurement
+[185.27s - 193.61s] | SPEAKER_10   | Ismaël Agné était un des visages du Hamas représentant sa branche politique la plus visible
+[194.62s - 198.40s] | SPEAKER_10   | Né dans le camp de réfugiés de Chati à Gaza en janvier 1963,
+[198.96s - 203.24s] | SPEAKER_10   | il avait rejoint le groupe comme militant dès sa création en 1987.
+[204.54s - 207.88s] | SPEAKER_10   | De là, il avait gravi les échelons et occupé diverses fonctions.
+[209.45s - 214.91s] | SPEAKER_10   | En 2006, il est tête de liste du Hamas et remporte les élections face au Fatah de Mahmoud Abbas.
+[215.99s - 218.51s] | SPEAKER_10   | Il devient premier ministre de l'État de Palestine,
+[218.51s - 222.15s] | SPEAKER_10   | mais les tensions politiques entre les deux groupes palestiniens s'accentuent.
+[222.15s - 227.15s] | SPEAKER_10   | Une guerre éclate, le Hamas d'Ismaël Agné prend le contrôle de la bande de Gaza.
+[228.27s - 231.87s] | SPEAKER_10   | En 2017, il devient chef de la branche politique du Hamas.
+[232.51s - 241.05s] | SPEAKER_10   | Pour exercer son nouveau rôle, celui de négociateur, il s'installe alors au Qatar, en exil, car les Etats-Unis le déclarent officiellement terroriste.
+[242.06s - 249.28s] | SPEAKER_10   | Ismaël Agné ne peut plus revenir à Gaza, c'est donc de Doha qu'il assiste aux attentats du 7 octobre 2023 commis par son groupe.
+[252.50s - 266.52s] | SPEAKER_07   | Trop, c'est trop. Le cycle des soulèvements et des révolutions dans la lutte pour la libération de notre terre et de nos prisonniers qui croupissent dans les prisons de l'occupation israélienne, tout cela doit s'achever.
+[267.70s - 281.46s] | SPEAKER_10   | Quelques mois plus tard, en pleine guerre, il avait appris la mort de trois de ses fils à Gaza. Lui-même se savait en danger. Il faisait partie d'une longue liste de responsables dont Israël avait ouvertement annoncé le projet d'élimination.
+[282.66s - 286.22s] | SPEAKER_00   | On retrouve à présent notre correspondant Siavosh Ghazi.
+[286.34s - 287.40s] | SPEAKER_00   | Vous êtes à Téhéran.
+[287.50s - 293.88s] | SPEAKER_00   | Siavosh, est-ce que vous avez plus d'informations sur cette frappe qui a tué Ismail Hanyé la nuit dernière ?
+[293.88s - 300.12s] | SPEAKER_01   | Alors un des hauts responsables du Hamas, Khalil Al-Hayya, vient de tenir une conférence de presse à Téhéran.
+[300.12s - 307.36s] | SPEAKER_01   | Il a affirmé que selon des témoins, c'est un missile qui serait entré dans la chambre d'Ismail Hanyé,
+[307.36s - 313.14s] | SPEAKER_01   | dans cette résidence qui est située dans le nord de Téhéran et qui a provoqué sa mort.
+[313.58s - 317.30s] | SPEAKER_01   | Il n'a pas précisé de quel type de missile il s'agissait,
+[318.04s - 322.34s] | SPEAKER_01   | mais il a confirmé les informations qui avaient été données dans la matinée
+[322.34s - 326.12s] | SPEAKER_01   | par l'agence de presse Fars, proche du pouvoir,
+[326.12s - 330.68s] | SPEAKER_01   | qui avait affirmé qu'un engin volant avait frappé cette résidence.
+[331.38s - 340.72s] | SPEAKER_01   | Ce sont les dernières informations dont on dispose sur les circonstances de la mort d'Israël Ranié, d'un de ses gardes du corps.
+[341.08s - 347.40s] | SPEAKER_01   | Il a affirmé que des murs et des fenêtres avaient été détruites et une partie du bâtiment avait été détruite.
+[347.40s - 352.08s] | SPEAKER_01   | C'est tout ce qu'on sait pour l'instant sur les circonstances de la mort d'Israël Ranié.
+[352.38s - 360.48s] | SPEAKER_00   | C'est une opération chirurgicale. Israël, pour le moment, n'a pas revendiqué, mais pour les autorités iraniennes, cela ne fait aucun doute.
+[360.68s - 372.36s] | SPEAKER_01   | Absolument. Pour l'histoire iranienne, cela ne fait aucun doute. Différents responsables, notamment le président iranien, le guide suprême ou les gardiens de la révolution, ont crié vengeance.
+[372.36s - 383.86s] | SPEAKER_01   | Le président iranien, dans un dernier communiqué, a affirmé qu'Israël devait s'attendre à voir les résultats de son acte lâche et terroriste très prochainement.
+[384.58s - 389.86s] | SPEAKER_01   | Donc on s'attend à une réaction très dure de l'Iran et de ses alliés dans la région,
+[389.94s - 392.32s] | SPEAKER_01   | notamment le Hezbollah libanais ou encore les Russies au Yémen,
+[392.44s - 395.24s] | SPEAKER_01   | comme cela a été dit dans le communiqué des gardiens de l'involution.
+[395.62s - 398.26s] | SPEAKER_00   | Merci beaucoup, Siavash Ghazi, pour votre intervention.
+[399.38s - 403.66s] | SPEAKER_00   | Ismail Agnier sera enterré vendredi à Doha après des funérailles à Téhéran.
+[403.80s - 407.80s] | SPEAKER_00   | L'annonce de la mort du chef du Hamas a provoqué une onde de choc et une pluie de réactions
+[407.80s - 410.40s] | SPEAKER_00   | toutes plus alarmistes les unes que les autres.
+[410.40s - 415.68s] | SPEAKER_00   | L'élimination par Israël du chef du Hamas risque de provoquer un conflit généralisé dans la région.
+[415.80s - 418.00s] | SPEAKER_00   | On voit cela avec Jules-Alain Larieux.
+[419.58s - 425.68s] | SPEAKER_09   | Dès l'annonce de la mort d'Ismaël Haniyeh, les hommages au chef du Hamas sont afflués du monde entier.
+[426.26s - 428.88s] | SPEAKER_09   | Première réaction, celle du président turc.
+[429.42s - 432.38s] | SPEAKER_16   | Je condamne fermement l'assassinat d'Ismaël Haniyeh.
+[432.78s - 437.14s] | SPEAKER_16   | Cet assassinat est un acte méprisable qui vise à perturber la cause palestinienne,
+[437.14s - 441.88s] | SPEAKER_16   | la glorieuse résistance de Gaza et la juste lutte de nos frères palestiniens,
+[442.26s - 444.86s] | SPEAKER_16   | et à démoraliser et intimider les Palestiniens.
+[445.50s - 450.84s] | SPEAKER_09   | Condamnation également à Pékin et Moscou, qui craignent un embrasement du conflit à l'échelle régionale.
+[451.80s - 456.36s] | SPEAKER_08   | Nous sommes profondément préoccupés par le fait que cet incident puisse conduire
+[456.36s - 459.74s] | SPEAKER_08   | à une plus grande déstabilisation de la situation régionale.
+[460.22s - 466.00s] | SPEAKER_08   | La Chine a toujours prôné la résolution des différents régionaux par la négociation et le dialogue.
+[466.00s - 475.03s] | SPEAKER_05   | Il est clair que les organisateurs de cet assassinat politique étaient conscients des conséquences dangereuses de cet acte pour l'ensemble de la région.
+[475.53s - 479.85s] | SPEAKER_09   | Israël, pompiers, pyromanes, Washington préfère réagir avec prudence.
+[482.81s - 488.39s] | SPEAKER_06   | J'ai appris au cours des années à ne jamais vraiment spéculer là-dessus car nous ne savons simplement pas.
+[490.25s - 494.13s] | SPEAKER_06   | Ce que je sais, c'est l'impératif continu d'obtenir un cessez-le-feu.
+[494.13s - 499.03s] | SPEAKER_09   | Et ce que je sais, c'est que nous continuerons à travailler là-dessus chaque jour.
+[500.21s - 504.23s] | SPEAKER_09   | Les Américains assurent de leur côté qu'ils n'étaient pas au courant de cette offensive.
+[504.77s - 509.45s] | SPEAKER_09   | À Jérusalem, en signe de protestation, de nombreux magasins ont fermé aujourd'hui.
+[510.05s - 516.29s] | SPEAKER_09   | Selon les habitants, cette situation ne profite ni à Israël, ni aux Palestiniens, ni au monde entier.
+[518.00s - 522.20s] | SPEAKER_00   | Et on prend maintenant la direction d'Israël. Comment réagit la population israélienne ?
+[522.20s - 524.14s] | SPEAKER_00   | Stéphane Amar est avec nous.
+[524.24s - 528.32s] | SPEAKER_00   | Stéphane, est-ce que la population israélienne montre des signes de fébrilité ?
+[528.32s - 532.22s] | SPEAKER_00   | Est-ce qu'elle craint des représailles de la part de l'Iran ?
+[532.22s - 535.44s] | SPEAKER_04   | Alors, ce qui domine véritablement aujourd'hui en Israël,
+[535.56s - 537.98s] | SPEAKER_04   | c'est plutôt la satisfaction, voire une forme de soulagement,
+[538.44s - 541.92s] | SPEAKER_04   | parce qu'Ismaïl Khanié, même s'il n'a probablement pas organisé directement
+[541.92s - 545.72s] | SPEAKER_04   | les massacres du 7 octobre, est le chef du Hamas.
+[545.84s - 548.40s] | SPEAKER_04   | Il s'est réjoui, on l'a vu dans le reportage, de ces massacres.
+[548.40s - 550.80s] | SPEAKER_04   | Il était donc l'homme à abattre pour les Israéliens,
+[550.80s - 554.54s] | SPEAKER_04   | qui sont véritablement traumatisés par cet événement.
+[555.00s - 557.62s] | SPEAKER_04   | Et d'une certaine manière, l'élimination d'Ismaël Khanié
+[557.62s - 560.32s] | SPEAKER_04   | lave une partie en tout cas de l'humiliation
+[560.32s - 566.08s] | SPEAKER_04   | et lave aussi cette colère, ce deuil que les Israéliens entretiennent
+[566.08s - 567.26s] | SPEAKER_04   | depuis le 7 octobre.
+[567.38s - 569.04s] | SPEAKER_04   | Donc il y a une forme de soulagement ici.
+[569.46s - 571.28s] | SPEAKER_04   | Est-ce qu'il y a une crainte de représailles ?
+[571.28s - 572.06s] | SPEAKER_04   | Pas véritablement.
+[572.22s - 574.24s] | SPEAKER_04   | En tout cas, le gouvernement n'a pas pris de mesures particulières.
+[575.26s - 577.74s] | SPEAKER_04   | Les Israéliens sont en vacances, comme c'est le cas des Européens.
+[577.74s - 580.76s] | SPEAKER_04   | Ils profitent de leurs vacances dans des conditions, je dirais,
+[580.80s - 583.40s] | SPEAKER_04   | relativement normales, sauf bien sûr les habitants du nord du pays
+[583.40s - 586.16s] | SPEAKER_04   | qui sont sous le feu régulier des missiles du Hezbollah
+[586.16s - 587.92s] | SPEAKER_04   | et qui, pour la plupart, ont quitté leur domicile.
+[588.48s - 591.26s] | SPEAKER_00   | Stéphane, est-ce que vous voulez dire que Benyamin Netanyahou
+[591.26s - 595.19s] | SPEAKER_00   | a réussi à redorer son blason auprès de la population ?
+[595.19s - 597.61s] | SPEAKER_04   | Oui, d'une certaine manière, il joue gros, Benyamin Netanyahou,
+[597.67s - 601.77s] | SPEAKER_04   | parce que beaucoup d'Israéliens lui reprochent de n'avoir pas su anticiper
+[601.77s - 605.45s] | SPEAKER_04   | ces massacres du 7 octobre, de n'avoir rien vu venir.
+[605.93s - 608.59s] | SPEAKER_04   | Et puis, il y a aussi cette guerre à Gaza qui est très dure,
+[608.59s - 613.15s] | SPEAKER_04   | qu'il fait des centaines de morts côté israélien, ce qui n'est pas du tout habituel dans le pays.
+[613.31s - 615.51s] | SPEAKER_04   | C'est une forme de bourbier, si l'on veut.
+[615.85s - 619.37s] | SPEAKER_04   | Or là, c'est une opération relativement éclatante, prestigieuse.
+[619.69s - 621.83s] | SPEAKER_04   | C'est double opération, je dirais, l'élimination de Chanié,
+[621.89s - 627.43s] | SPEAKER_04   | mais également l'élimination du numéro 2 du Hezbollah au Liban,
+[627.67s - 631.47s] | SPEAKER_04   | il y a quelques heures seulement avant cette élimination d'Israël Chanié.
+[631.49s - 632.53s] | SPEAKER_00   | Merci Stéphane Amar.
+[632.97s - 636.41s] | SPEAKER_00   | Un quelques petits soucis avec votre écran qui s'est renversé.
+[636.41s - 647.31s] | SPEAKER_00   | Alors vous parliez justement de cette autre opération, c'était quelques heures avant de cibler Ismail Hanyé, l'armée israélienne menait une opération cette fois dans la banlieue de Beyrouth.
+[647.41s - 657.23s] | SPEAKER_00   | Un haut responsable militaire du Hezbollah a lui aussi été liquidé, Fouad Chokr était tenu responsable du tir meurtrier sur le Golan. Les précisions avec Lou Bureau.
+[657.23s - 661.48s] | SPEAKER_10   | – Banlieue sud de Beyrouth, fin d'après-midi.
+[661.94s - 664.48s] | SPEAKER_10   | Un missile vient de s'abattre sur un immeuble.
+[665.02s - 667.08s] | SPEAKER_10   | C'est un quartier sous contrôle du Hezbollah.
+[667.66s - 668.96s] | SPEAKER_10   | Sur place, c'est le chaos.
+[669.68s - 672.34s] | SPEAKER_10   | La foule se rassemble devant le bâtiment éventré.
+[672.90s - 674.24s] | SPEAKER_10   | Très vite, la rumeur monte.
+[674.78s - 677.88s] | SPEAKER_10   | Un très haut gradé du mouvement islamiste aurait été touché.
+[679.50s - 686.98s] | SPEAKER_17   | – Ce soir, les forces de défense israéliennes ont effectué une frappe ciblée à Beyrouth
+[686.98s - 691.08s] | SPEAKER_17   | sur Fouad Chokr, également connu sous le nom de Saïd Mohsen,
+[691.34s - 695.94s] | SPEAKER_17   | le plus haut commandant militaire du Hezbollah et le chef de son unité stratégique.
+[698.14s - 701.98s] | SPEAKER_10   | D'après l'armée israélienne, Fouad Chokr serait donc mort.
+[702.36s - 704.92s] | SPEAKER_10   | L'homme, dont il n'existe quasiment aucune image,
+[705.28s - 708.06s] | SPEAKER_10   | était tenu comme responsable du bombardement il y a deux jours
+[708.06s - 712.64s] | SPEAKER_10   | sur le plateau syrien du Golan annexé, qui avait fait 12 morts, tous des enfants.
+[712.64s - 720.34s] | SPEAKER_10   | Il était aussi recherché par Washington pour son rôle dans l'attentat à Beyrouth contre des marines américains en 1983.
+[721.12s - 724.24s] | SPEAKER_10   | Le mouvement islamiste, pour le moment, dément son décès.
+[724.76s - 730.10s] | SPEAKER_10   | Il annonce en revanche que trois civils, une femme et deux enfants, ont été tués dans la frappe israélienne.
+[732.49s - 734.77s] | SPEAKER_07   | Deux des enfants sont morts en martyr.
+[736.30s - 739.28s] | SPEAKER_07   | Hassan, 10 ans, et Amira, 6 ans.
+[740.18s - 742.48s] | SPEAKER_07   | Ali, l'aîné, est à l'hôpital.
+[743.40s - 747.14s] | SPEAKER_07   | Mon beau-père est également blessé. Il vient de sortir de l'hôpital.
+[749.18s - 753.62s] | SPEAKER_10   | Juste après la frappe, le ministre de la Défense israélienne a partagé cette image.
+[754.08s - 757.80s] | SPEAKER_10   | Accompagné de ce texte, le Hezbollah a franchi la ligne rouge.
+[758.38s - 760.74s] | SPEAKER_10   | Cet événement fait craindre une nouvelle escalade.
+[760.74s - 766.08s] | SPEAKER_10   | Depuis plusieurs mois, les affrontements avec la milice chiite sont quotidiens à la frontière libanaise.
+[766.62s - 770.10s] | SPEAKER_10   | Israël a menacé les autorités libanaises d'une guerre totale.
+[770.64s - 774.84s] | SPEAKER_10   | Washington tente d'éviter ce scénario qui pourrait embraser toute la région.
+[777.00s - 780.66s] | SPEAKER_00   | Quelles pourraient être les conséquences régionales de ces deux assassinats ?
+[780.66s - 782.16s] | SPEAKER_00   | On se tourne vers vous, Ziyad Majed.
+[782.26s - 785.62s] | SPEAKER_00   | Je rappelle que vous êtes directeur du programme des études du Moyen-Orient
+[785.62s - 787.62s] | SPEAKER_00   | à l'Université américaine de Paris.
+[787.62s - 791.24s] | SPEAKER_00   | Alors ces deux assassinats coup sur coup, de personnalités de premier plan,
+[791.94s - 794.31s] | SPEAKER_00   | qu'est-ce qu'il faut craindre ?
+[794.31s - 799.39s] | SPEAKER_11   | Certainement, comme vous dites, on est passé à une nouvelle phase dans ce conflit.
+[799.39s - 806.71s] | SPEAKER_11   | « Israël ne se contente plus du théâtre des opérations qu'est Gaza et le sud Liban,
+[807.09s - 811.49s] | SPEAKER_11   | mais là on a frappé à Téhéran et dans la banlieue sud de Beyrouth ».
+[811.49s - 816.67s] | SPEAKER_11   | Il faut s'attendre à une réponse du côté iranien et du côté Hezbollah,
+[817.29s - 819.77s] | SPEAKER_11   | parce que là il s'agit de la question de la dissuasion,
+[820.27s - 826.99s] | SPEAKER_11   | de la question d'un certain prestige qui a été touché directement du côté des Iraniens et du Hezbollah.
+[826.99s - 842.15s] | SPEAKER_11   | Et on craint donc une escalade qui, sans pression américaine pour la contrôler, pour essayer de limiter ces dégâts, peut mener, je ne dirais pas à une guerre totale,
+[842.15s - 852.79s] | SPEAKER_11   | mais plutôt à des opérations qui peuvent faire beaucoup de dégâts et qui peuvent modifier la configuration actuelle de ce qui se passe
+[852.79s - 857.59s] | SPEAKER_11   | pour ouvrir des possibilités et des scénarios très dangereux.
+[858.05s - 865.85s] | SPEAKER_11   | Parce que l'Iran va certainement solliciter ses alliés, donc les Houthis du Yémen, mais peut-être aussi des milices chiites irakiennes.
+[865.85s - 875.79s] | SPEAKER_11   | Le Hezbollah a une puissance de frappe. On reste dans une guerre asymétrique, puisqu'Israël maîtrise quand même et contrôle le ciel.
+[876.31s - 883.83s] | SPEAKER_11   | Mais on peut être dans une situation très inquiétante qui dépasse même les frontières du Moyen-Orient.
+[883.95s - 895.28s] | SPEAKER_00   | Ziad, lorsque Antony Blinken affirme que les États-Unis n'étaient ni au courant ni impliqués, qu'est-ce que cela veut dire ? Est-ce que Washington pourrait lâcher son allié ?
+[895.28s - 908.92s] | SPEAKER_11   | Non, je ne pense pas. Il se peut que les Américains, après les accusations iraniennes, l'Iran a dit que l'avion qui a frappé Ismail Haniyeh n'était pas au-dessus du territoire iranien, mais plutôt dans un autre pays.
+[909.50s - 915.78s] | SPEAKER_11   | Est-ce que les Iraniens faisaient allusion à l'Irak, donc à des bases militaires américaines là-bas accusées de complicité ?
+[915.78s - 919.78s] | SPEAKER_11   | Et cela veut dire que la réponse peut être là-bas également.
+[919.78s - 937.10s] | SPEAKER_11   | Donc peut-être Blinken cherchait à dire que les États-Unis ne soutiennent pas aujourd'hui cette escalade. En même temps, le ministre de la Défense américaine a confirmé que les États-Unis soutiendraient Israël si jamais il y a des ripostes iraniennes ou de Hezbollah importantes.
+[937.10s - 961.14s] | SPEAKER_11   | Donc, le moment américain est un moment de fluctuation entre Biden affaibli, Kamala Harris qui ne veut pas de guerre, qu'elle ne maîtrise pas les paramètres durant sa campagne électorale, Trump qui peut-être préfère un chaos généralisé pour dire que les démocrates ont perdu tout leur rôle international, mais qui ne veut pas non plus hériter d'un conflit si jamais il est élu.
+[961.14s - 972.64s] | SPEAKER_11   | Les Israéliens, à mon avis, trouvent que c'est un moment propice pour élargir l'affrontement aujourd'hui, pour que Netanyahou puisse dire et puisse déclarer une certaine victoire,
+[973.10s - 981.46s] | SPEAKER_11   | étant donné qu'il n'a pas réussi encore à libérer les otages et à en finir avec le Hamas comme il le voulait depuis le 7 octobre.
+[981.46s - 990.96s] | SPEAKER_11   | Et entre-temps, on oublie aujourd'hui qu'il y a une guerre qui se poursuit à Gaza, qu'il y a chaque jour des crimes contre l'humanité commis par l'armée israélienne.
+[991.14s - 998.26s] | SPEAKER_11   | Et qu'en parallèle, en Cisjordanie, les attaques des colons épaulés par l'armée contre les Palestiniens se poursuivent.
+[998.64s - 1007.44s] | SPEAKER_11   | Donc le scénario catastrophique et tragique touche des populations en Palestine occupée surtout, mais dans toute la région également.
+[1007.82s - 1013.26s] | SPEAKER_00   | Merci beaucoup Oziad Majed d'être intervenu dans le 64 minutes. Merci pour votre éclairage.
+[1013.74s - 1020.62s] | SPEAKER_00   | L'autre grand titre de la journée, c'est la décision de l'Algérie de retirer son ambassadeur en poste à Paris.
+[1021.10s - 1025.00s] | SPEAKER_00   | Le Sahara occidental est au cœur d'une nouvelle tension entre la France et l'Algérie.
+[1025.54s - 1030.28s] | SPEAKER_00   | L'alignement assumé d'Emmanuel Macron sur la position marocaine n'est pas du tout du goût d'Alger.
+[1030.28s - 1035.76s] | SPEAKER_00   | Ce rapprochement inédit de la France dans le sens de Rabat est aussi dénoncé par le front polisario.
+[1036.00s - 1038.02s] | SPEAKER_00   | On voit cela avec Fanny Noirau-Cabri.
+[1038.62s - 1042.68s] | SPEAKER_15   | C'est un tournant dans la diplomatie française au Maghreb.
+[1043.16s - 1046.16s] | SPEAKER_15   | Ce mardi, dans une lettre adressée au roi Mohamed VI,
+[1046.16s - 1051.86s] | SPEAKER_15   | Emmanuel Macron s'aligne sur la position du Maroc concernant le plan d'autonomie du Sahara occidental.
+[1052.58s - 1059.52s] | SPEAKER_15   | Le plan marocain de 2007 est la seule base pour aboutir à une solution politique juste, durable et négociée,
+[1059.92s - 1063.44s] | SPEAKER_15   | conformément aux résolutions du Conseil de sécurité des Nations unies.
+[1063.92s - 1069.86s] | SPEAKER_15   | Le présent et l'avenir du Sahara occidental s'inscrivent dans le cadre de la souveraineté marocaine, peut-on lire.
+[1070.42s - 1075.38s] | SPEAKER_15   | Le geste était attendu par le Maroc pour qui cette question est une cause nationale.
+[1075.90s - 1081.10s] | SPEAKER_15   | Ancienne colonie espagnole, le Sahara occidental fait l'objet d'un conflit vieux de près de 50 ans.
+[1081.66s - 1086.22s] | SPEAKER_15   | Contrôlé en majeure partie par le Maroc, qui propose un plan d'autonomie sous sa souveraineté,
+[1086.90s - 1091.22s] | SPEAKER_15   | le territoire est revendiqué par les indépendantistes sahraouis du front polisario,
+[1091.70s - 1096.38s] | SPEAKER_15   | soutenus par l'Algérie, qui réclament un référendum d'autodétermination
+[1096.38s - 1101.04s] | SPEAKER_15   | prévu lors d'un cessez-le-feu en 1991, mais jamais organisé.
+[1101.04s - 1108.96s] | SPEAKER_03   | La France, qu'elle se déclare totalement en faveur de la thèse marocaine,
+[1109.24s - 1113.04s] | SPEAKER_03   | oubliant d'abord le droit à l'autotermination du peuple du Sahara occidental,
+[1113.36s - 1118.88s] | SPEAKER_03   | oubliant le fait que l'expansionnisme marocain constitue jusqu'à aujourd'hui la grande menace,
+[1118.88s - 1128.34s] | SPEAKER_03   | cette décision peut contribuer à pousser cette guerre de basse intensité vers un dérapage
+[1128.34s - 1132.10s] | SPEAKER_03   | beaucoup plus sérieux, beaucoup plus importants.
+[1132.20s - 1135.24s] | SPEAKER_03   | Et bien sûr, le Sahara occidental, c'est l'Afrique du Nord,
+[1135.58s - 1141.30s] | SPEAKER_03   | c'est quelques kilomètres de l'Europe, c'est vraiment la sécurité de l'Europe qui est en jeu.
+[1141.58s - 1146.96s] | SPEAKER_03   | Et pour cela qu'on dit que c'est une décision grave, dangereuse, mais en même temps irresponsable.
+[1148.10s - 1150.38s] | SPEAKER_15   | La réaction d'Alger ne s'est pas faite attendre.
+[1150.38s - 1156.28s] | SPEAKER_15   | Le gouvernement algérien a annoncé le retrait avec effet immédiat de son ambassadeur en France.
+[1157.06s - 1163.92s] | SPEAKER_15   | Pour l'ONU, le Sahara occidental a le statut de territoire non autonome dont la décolonisation n'est pas terminée.
+[1165.28s - 1170.22s] | SPEAKER_00   | Après 22 mois d'audience, la justice guinéenne a rendu un verdict considéré comme historique.
+[1170.44s - 1179.10s] | SPEAKER_00   | L'ex-dictateur Dadis Kamara est déclaré coupable de crimes contre l'humanité, condamné à 20 ans de prison pour le massacre du 28 septembre à Conakry.
+[1179.10s - 1184.46s] | SPEAKER_00   | Plus de 150 personnes avaient été tuées dans un stade où se déroulait un meeting de l'opposition.
+[1184.46s - 1189.82s] | SPEAKER_00   | Plus d'une centaine de femmes avaient également été violées par les forces de défense et de sécurité de l'époque.
+[1190.38s - 1193.62s] | SPEAKER_00   | Peine de 10 à 25 ans de prison pour les autres accusés.
+[1193.76s - 1196.96s] | SPEAKER_00   | Vous aurez plus d'informations ce soir dans le journal Afrique.
+[1197.87s - 1200.55s] | SPEAKER_00   | On fait maintenant un point sur la situation au Venezuela.
+[1200.85s - 1203.61s] | SPEAKER_00   | Les manifestations ont fait déjà plus de 12 morts.
+[1203.75s - 1207.25s] | SPEAKER_00   | La victoire de Nicolas Maduro pour un troisième mandat est rejetée par la rue.
+[1207.73s - 1209.71s] | SPEAKER_00   | Depuis lundi, les émeutes secouent plusieurs villes.
+[1209.71s - 1216.41s] | SPEAKER_00   | L'opposition dénonce une fraude massive et attend toujours la publication des résultats détaillés du vote de dimanche.
+[1216.87s - 1218.69s] | SPEAKER_00   | On fait le point avec le Lac-Colomba.
+[1220.99s - 1225.01s] | SPEAKER_02   | Pour mater les contestataires, ces policiers ne retiennent pas leur coup.
+[1225.77s - 1229.87s] | SPEAKER_02   | Selon plusieurs ONG, depuis le début des manifestations qui agitent le Venezuela,
+[1230.53s - 1233.51s] | SPEAKER_02   | au moins 11 civils, dont deux mineurs, ont été tués.
+[1234.33s - 1238.19s] | SPEAKER_02   | Le procureur général fait également état d'un soldat mort par balle.
+[1238.19s - 1247.91s] | SPEAKER_18   | Le laboratoire de la paix a pu géolocaliser 210 manifestations dans tout le pays pour la seule journée d'hier.
+[1248.53s - 1253.29s] | SPEAKER_18   | Malheureusement, cela a conduit à une action répressive de la part de l'État vénézuélien.
+[1256.52s - 1262.98s] | SPEAKER_02   | À Caracas, au moins 749 personnes auraient été arrêtées, dont certaines pour terrorisme, selon le parquet.
+[1262.98s - 1269.08s] | SPEAKER_02   | Face à ses partisans réunis devant le palais présidentiel, Nicolas Maduro fustige l'opposition.
+[1271.85s - 1278.95s] | SPEAKER_09   | Les événements d'hier ont été planifiés pour provoquer l'indignation de la population et pour perturber la paix du processus électoral.
+[1282.59s - 1289.07s] | SPEAKER_02   | Mais à l'international, la pression s'accroît sur le dirigeant sortant, trois jours après sa réélection contestée.
+[1289.07s - 1295.45s] | SPEAKER_02   | Dans un communiqué conjoint, les chefs de la diplomatie des pays du G7 appellent à la transparence.
+[1296.03s - 1300.89s] | SPEAKER_02   | Et de la Colombie à l'Espagne, plusieurs chefs d'État expriment leurs doutes quant au résultat du scrutin.
+[1304.63s - 1309.07s] | SPEAKER_08   | La transparence et l'intégrité du processus électoral doivent être assurés.
+[1309.47s - 1314.31s] | SPEAKER_08   | Et cela demande une vérification indépendante des procès verbaux de tous les bureaux de vote.
+[1314.79s - 1317.57s] | SPEAKER_08   | Nous avons demandé à y avoir accès immédiatement.
+[1317.57s - 1324.65s] | SPEAKER_08   | Et tant que ces procès-verbaux ne sont pas publiés et vérifiés, les résultats électoraux annoncés ne peuvent pas être reconnus.
+[1325.49s - 1333.27s] | SPEAKER_02   | Le gouvernement de Nicolas Maduro a annoncé fermer ses représentations diplomatiques dans sept pays ayant appelé à la révision des résultats électoraux.
+[1333.99s - 1342.99s] | SPEAKER_02   | Parmi eux, le Pérou, dont le gouvernement a reconnu le leader de l'opposition, Edmundo González Orocia, comme président élu légitime du Venezuela.
+[1342.99s - 1351.66s] | SPEAKER_00   | On prend maintenant la direction de Kinshasa. Les habitants sont désemparés par le niveau alarmant des déchets. C'est la une francophone.
+[1357.32s - 1363.62s] | SPEAKER_00   | Cela fait déjà des années que Kinshasa a perdu son surnom de Kine la Belle. La ville est désormais baptisée Kine la Poubelle.
+[1363.98s - 1370.42s] | SPEAKER_00   | Les décharges sauvages inondent la ville d'ordure des 17 millions d'habitants. Golnouch Barzégar nous en dit plus.
+[1372.22s - 1378.56s] | SPEAKER_14   | Une décharge à ciel ouvert en pleine rue à Kinshasa. Cet emplacement du quartier s'est transformé en poubelle géante.
+[1378.56s - 1383.56s] | SPEAKER_14   | En l'absence de baines à ordures, les uns ont commencé à y jeter leurs détritus, suivis par d'autres.
+[1384.60s - 1386.04s] | SPEAKER_12   | Primo, c'est dégueulasse.
+[1386.68s - 1388.32s] | SPEAKER_12   | Et Segundo, vraiment pas bon.
+[1390.23s - 1391.31s] | SPEAKER_12   | Il n'y a pas les suivis.
+[1392.15s - 1394.83s] | SPEAKER_12   | Il n'y a personne pour contrôler, quoi.
+[1395.33s - 1395.81s] | SPEAKER_12   | Il n'y a personne.
+[1396.13s - 1399.01s] | SPEAKER_14   | Pas de contrôle non plus au niveau de cette rivière de la capitale,
+[1399.21s - 1402.19s] | SPEAKER_14   | qui charrie des milliers de déchets, en majorité plastique,
+[1402.47s - 1404.33s] | SPEAKER_14   | à tel point qu'elle est quasi obstruée.
+[1405.32s - 1408.38s] | SPEAKER_09   | Il faut que les autorités viennent décrasser cette rivière pour nous.
+[1408.38s - 1411.72s] | SPEAKER_09   | Cette rivière, c'est la rivière de Gonde. Elle sépare les deux communes.
+[1412.04s - 1414.84s] | SPEAKER_09   | Je la connais depuis mon enfance et elle n'était pas dans cet état.
+[1415.97s - 1421.55s] | SPEAKER_14   | Des décharges sauvages comme celle-ci se comptent par dizaines éparpillées à travers les 24 communes de Kinshasa,
+[1422.05s - 1424.51s] | SPEAKER_14   | capitale tentaculaire de 17 millions d'habitants.
+[1425.23s - 1430.51s] | SPEAKER_14   | Selon une étude du journal scientifique Elion, la ville produit près de 8000 tonnes de déchets solides par jour.
+[1430.99s - 1434.73s] | SPEAKER_14   | Le tout sans système centralisé de collecte ni de traitement des déchets.
+[1434.73s - 1438.83s] | SPEAKER_10   | Il n'y a pas de poubelle publique. L'entreprise qui collectait les déchets
+[1438.83s - 1442.73s] | SPEAKER_14   | était celle de l'Union Européenne et elle a fermé. Donc maintenant on jette les
+[1442.73s - 1445.23s] | SPEAKER_10   | déchets ici. C'est devenu notre poubelle publique.
+[1445.23s - 1449.55s] | SPEAKER_14   | Quelques mois après son arrivée au pouvoir en 2019, le président Félix
+[1449.55s - 1453.33s] | SPEAKER_14   | Tshisekedi avait lancé l'opération Kin Bopeto, Kinshasa propre.
+[1453.33s - 1456.93s] | SPEAKER_14   | Cinq ans plus tard, force est de constater que la ville déborde toujours
+[1456.93s - 1462.93s] | SPEAKER_14   | de détritus. Seules quelques entreprises privées tentent de juguler le flot.
+[1462.93s - 1470.23s] | SPEAKER_17   | nombreux à travailler comme éboueurs privés. S'il n'y avait pas d'éboueurs privés, ce serait
+[1470.23s - 1477.64s] | SPEAKER_17   | une catastrophe. Les déchets envahissent tout. Le nouveau gouverneur de Kinshasa admet qu'il n'y a
+[1477.64s - 1482.28s] | SPEAKER_14   | ni décharge finale ni centre d'enfouissement pour la ville. Une nouvelle opération coup de
+[1482.28s - 1487.32s] | SPEAKER_14   | poing pour la salubrité vient d'être annoncée. Les Kinois espèrent juste que cette fois il y
+[1487.32s - 1492.24s] | SPEAKER_00   | aura des solutions dans la durée. Voilà on fait à présent le point sur le classement des médailles
+[1492.24s - 1497.76s] | SPEAKER_00   | aux jo de paris la chine est en tête avec huit médailles d'or l'australie et le japon en total
+[1497.76s - 1502.86s] | SPEAKER_00   | i7 et la france on a obtenu une nouvelle ce mercredi une sixième médaille d'or obtenu grâce
+[1502.86s - 1508.56s] | SPEAKER_00   | à cassandra beaugrand en triathlon dans les rues de paris la france compte désormais 22 médailles
+[1508.56s - 1515.04s] | SPEAKER_00   | mais reste classé en quatrième position voilà je vous propose à présent cette image d'audrey
+[1515.04s - 1521.64s] | SPEAKER_00   | gonia tout sourire qui a offert lundi à la suisse sa deuxième médaille olympique dans ses jeux lors
+[1521.64s - 1525.08s] | SPEAKER_00   | lors de l'épreuve du tir à la carabine à 10 mètres pour ses premiers JO,
+[1525.18s - 1527.94s] | SPEAKER_00   | la jurassienne de 21 ans a remporté le bronze.
+[1528.26s - 1531.56s] | SPEAKER_00   | Et c'est avec beaucoup d'émotion encore qu'elle évoque ce moment
+[1531.56s - 1533.58s] | SPEAKER_00   | qu'elle n'oubliera probablement jamais.
+[1533.88s - 1534.32s] | SPEAKER_00   | On écoute.
+[1535.08s - 1538.16s] | SPEAKER_13   | Beaucoup de joie, beaucoup de fierté, beaucoup trop d'émotion.
+[1538.28s - 1539.50s] | SPEAKER_13   | Je n'arriverai pas à tout décrire.
+[1540.00s - 1541.56s] | SPEAKER_13   | Et oui, c'est juste trop cool.
+[1541.84s - 1544.18s] | SPEAKER_13   | J'y ai cru quand même du début jusqu'à la fin
+[1544.18s - 1547.78s] | SPEAKER_13   | parce que si je n'y croyais pas, ça ne servait pas à grand-chose que je sois là.
+[1548.16s - 1551.08s] | SPEAKER_13   | Mais oui, il fallait y croire du premier jusqu'au dernier coup.
+[1551.64s - 1557.02s] | SPEAKER_13   | Et puis, quand la quatrième a été éliminée et que j'ai su que j'avais eu une médaille,
+[1557.42s - 1558.94s] | SPEAKER_13   | là, ça a été l'explosion dans ma tête.
+[1559.34s - 1563.64s] | SPEAKER_13   | Et après, il a vraiment fallu une demi-seconde que je me reconcentre et que je me dise non.
+[1564.00s - 1565.26s] | SPEAKER_13   | Il y a encore des coups qui suivent.
+[1565.44s - 1568.20s] | SPEAKER_13   | Donc, on se reconcentre et on refait le travail.
+[1569.02s - 1570.04s] | SPEAKER_13   | Allez, le travail est fait.
+[1570.12s - 1573.40s] | SPEAKER_13   | On fait une courte pause et on se retrouve dans un instant sur TV5.
+[1573.52s - 1574.00s] | SPEAKER_00   | Bon, restez avec nous.

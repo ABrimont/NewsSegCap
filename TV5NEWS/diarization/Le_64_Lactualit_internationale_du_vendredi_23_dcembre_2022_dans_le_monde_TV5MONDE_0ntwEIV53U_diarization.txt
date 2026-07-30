@@ -1,0 +1,269 @@
+INTERVALLE           | LOCUTEUR     | TEXTE
+----------------------------------------------------------------------------------------------------
+[000.00s - 003.36s] | SPEAKER_05   | Très heureux de vous retrouver pour votre grand rendez-vous d'informations.
+[004.20s - 011.42s] | SPEAKER_05   | Femmelette, nabot, gogol ou encore poufias, voici quelques-uns des mots que vous ne pourrez plus utiliser au Scrabble.
+[012.02s - 015.44s] | SPEAKER_05   | Des termes jugés offensants, bannis des nouvelles règles du jeu.
+[015.86s - 019.68s] | SPEAKER_05   | Une décision qui fait débat, on en parlera dans notre grand angle.
+[020.76s - 025.70s] | SPEAKER_05   | Elle, elle s'est fixée un objectif, explorer tous les pays d'Afrique en solo.
+[026.08s - 029.92s] | SPEAKER_05   | Sandy Abena raconte son périple sur internet et sa cartonne.
+[030.32s - 034.68s] | SPEAKER_05   | Elle sera avec nous pour nous parler de cette incroyable aventure humaine.
+[035.52s - 040.22s] | SPEAKER_05   | Et puis face à Patrick Simonin, le journaliste et présentateur d'Arius Rochebain,
+[040.44s - 045.60s] | SPEAKER_05   | ensemble, ils reviennent sur les temps forts de l'actualité qui ont marqué cette année 2022.
+[045.74s - 047.16s] | SPEAKER_05   | 64 minutes, c'est parti.
+[057.27s - 060.77s] | SPEAKER_05   | Et dans l'actualité de ce vendredi 23 décembre, cette question,
+[060.77s - 065.41s] | SPEAKER_05   | la Corée du Nord a-t-elle livré des armes au groupe paramilitaire russe Wagner ?
+[065.41s - 067.01s] | SPEAKER_05   | Armes qui auraient servi en Ukraine.
+[067.55s - 069.21s] | SPEAKER_05   | Les Etats-Unis en sont persuadés.
+[069.21s - 072.55s] | SPEAKER_05   | La Corée du Nord, elle, dément fermement ses accusations.
+[073.19s - 075.15s] | SPEAKER_05   | Analyse et décryptage à suivre.
+[076.82s - 080.52s] | SPEAKER_05   | Ils sont emprisonnés depuis cinq mois dans la capitale malienne Bamako.
+[080.66s - 084.78s] | SPEAKER_05   | Les 46 militaires ivoiriens seront-ils bientôt libérés ?
+[084.78s - 089.70s] | SPEAKER_05   | Les discussions iraient, en tout cas dans le bon sens, entre le Mali et la Côte d'Ivoire.
+[089.94s - 091.80s] | SPEAKER_05   | Les précisions à suivre dans un instant.
+[093.78s - 097.78s] | SPEAKER_05   | En pleine période de fête de fin d'année, l'immense pagaille dans une partie des Etats-Unis,
+[097.78s - 105.30s] | SPEAKER_05   | Pagaille due à une puissante tempête hivernale, blizzard, neige abondante, température frôlant parfois les moins 50 degrés.
+[105.76s - 110.10s] | SPEAKER_05   | On vous dit tout sur cette bombe cyclonique comme l'appellent les services météo.
+[112.58s - 118.94s] | SPEAKER_05   | Mais pour commencer ce journal, situation extrêmement tendue actuellement dans le centre de Paris.
+[119.08s - 123.64s] | SPEAKER_05   | Regardez, échauffourée entre la police et des manifestants kurdes,
+[123.64s - 131.02s] | SPEAKER_05   | juste à côté du lieu d'une fusillade qui a eu lieu ce matin dans ce dixième arrondissement.
+[131.14s - 134.32s] | SPEAKER_05   | Un homme qui a ouvert le feu près d'un centre culturel kurde.
+[134.44s - 136.98s] | SPEAKER_05   | Trois personnes ont été tuées.
+[137.16s - 139.08s] | SPEAKER_05   | Encore beaucoup de questions après cette fusillade.
+[139.20s - 144.60s] | SPEAKER_05   | Selon le ministre de l'Intérieur, Gérald Darmanin, on ne connaît pas encore les motivations exactes du terreur.
+[144.66s - 147.38s] | SPEAKER_05   | Mais selon lui, il a voulu s'en prendre à des étrangers.
+[147.52s - 149.26s] | SPEAKER_05   | On fait le point avec Théa Basdarevitch.
+[150.96s - 152.52s] | SPEAKER_11   | Il n'est pas encore midi.
+[152.52s - 156.68s] | SPEAKER_11   | lorsqu'un premier coup de feu retentit rue d'Anguin, en plein cœur de Paris.
+[157.26s - 161.38s] | SPEAKER_02   | On s'est retournés, on a vu des gens qui couraient à droite à gauche.
+[161.68s - 165.08s] | SPEAKER_02   | On est rentrés dans le salon, on a vu, et il y a trois blessés dans le salon.
+[165.82s - 167.44s] | SPEAKER_11   | Après, on m'a demandé d'appeler le pompier.
+[167.80s - 172.44s] | SPEAKER_11   | Les tirs, entre 7 et 8 au total, font plusieurs morts et plusieurs blessés
+[172.44s - 176.56s] | SPEAKER_11   | et visent un centre culturel kurde, mais aussi un salon de coiffure
+[176.56s - 178.80s] | SPEAKER_10   | et un restaurant de la même communauté.
+[178.80s - 187.98s] | SPEAKER_10   | C'est un terrible drame pour nous tous que de voir ainsi cette communauté kurde apparemment visée par ce meurtrier.
+[188.56s - 191.46s] | SPEAKER_11   | S'agit-il d'un acte raciste ?
+[191.46s - 197.02s] | SPEAKER_11   | Le tireur, âgé de 69 ans et de nationalité française, a été interpellé et placé en garde à vue.
+[197.54s - 204.50s] | SPEAKER_11   | Il était déjà visé par deux enquêtes judiciaires, dont une pour une attaque au sabre dans un camp de migrants à Paris il y a un an.
+[204.50s - 212.00s] | SPEAKER_09   | Ça concernerait des gens qui étaient installés dans des tentes et l'intéressé se serait attaqué à ces tentes.
+[212.20s - 219.80s] | SPEAKER_09   | Il y a eu une ouverture d'information en fin d'année 2021 et l'intéressé venait récemment d'être remis en liberté.
+[220.55s - 227.67s] | SPEAKER_11   | Pour le ministre de l'Intérieur, Gérald Darmanin, dépêché sur place dans l'après-midi, le tireur ciblait manifestement des étrangers.
+[229.02s - 235.76s] | SPEAKER_11   | La fusillade a en tout cas provoqué des heurts dans le quartier et ravivé de douloureux souvenirs au sein de la communauté kurde.
+[236.32s - 243.18s] | SPEAKER_11   | Il y a près de 10 ans, trois militantes kurdes avaient été assassinées dans ce même arrondissement de la capitale française.
+[245.87s - 250.19s] | SPEAKER_05   | C'est une accusation qui a été rapidement démentie par les autorités nord-coréennes.
+[250.45s - 254.23s] | SPEAKER_05   | Selon la Maison-Blanche, la Corée du Nord aurait livré des armes au groupe Wagner.
+[254.95s - 259.69s] | SPEAKER_05   | Objectif, aider l'organisation paramilitaire russe dans ses actions en Ukraine.
+[259.69s - 261.69s] | SPEAKER_05   | Les explications de Dimitri Porte.
+[263.51s - 270.93s] | SPEAKER_21   | Un simple communiqué. Pyongyang n'a pas traîné pour démentir les allégations de livraison de munitions d'armes à la Russie.
+[271.84s - 279.40s] | SPEAKER_03   | Le faux rapport des médias japonais selon lequel notre pays aurait offert des munitions à la Russie est le plus absurde et des faux fuyants,
+[279.76s - 282.80s] | SPEAKER_03   | qui ne méritent aucun commentaire ni aucune interprétation.
+[283.74s - 288.72s] | SPEAKER_21   | C'est le journal japonais Tokyo Shimbun qui a publié cette information le mois dernier.
+[288.72s - 297.18s] | SPEAKER_21   | Il affirmait que la Corée du Nord avait expédié des munitions, notamment des obus d'artillerie, à la Russie, par train, à travers leurs frontières,
+[297.66s - 300.60s] | SPEAKER_21   | et que de nouvelles expéditions étaient attendues dans les semaines à venir.
+[301.50s - 307.78s] | SPEAKER_21   | Washington a confirmé cette information il y a quelques heures par la voix de John Kirby, le porte-parole à la sécurité.
+[308.38s - 313.36s] | SPEAKER_05   | La Corée du Nord a livré le mois dernier en Russie des obus et des missiles destinés à Wagner.
+[313.36s - 325.64s] | SPEAKER_21   | Des munitions livrées au groupe paramilitaire russe Wagner, mené par Yevgeny Prigozhin, que l'on voit ici, il y a quelques jours, à Barkhmout, interpellant Volodymyr Zelensky.
+[326.66s - 335.38s] | SPEAKER_21   | Selon la Maison-Blanche, Wagner compterait 50 000 hommes déployés en Ukraine, 10 000 mercenaires et 40 000 recrutés dans les prisons russes.
+[335.38s - 345.26s] | SPEAKER_21   | Sur le terrain, selon Washington, le groupe Wagner aurait même pris le pas sur le commandement de l'armée russe, dans certains cas comme dans le Donbass.
+[345.96s - 354.72s] | SPEAKER_21   | Selon le chef de la diplomatie britannique, ces livraisons d'armes de la Corée du Nord à la Russie seraient la preuve de la faiblesse et de l'isolement de Moscou.
+[356.06s - 363.80s] | SPEAKER_05   | Et en ligne avec nous, le général Jérôme Pellistrandi, rédacteur en chef de la revue Défense Générale Nationale.
+[363.80s - 371.80s] | SPEAKER_05   | Selon vous, est-ce que la transaction d'armes entre la Corée du Nord et le groupe Wagner est plausible et réaliste ?
+[373.06s - 378.70s] | SPEAKER_19   | Oui, c'est plausible, d'autant plus que cela fait déjà de nombreuses semaines qu'il y a des rumeurs
+[378.70s - 387.80s] | SPEAKER_19   | disant que la Corée du Nord fournit à la Russie, que ce soit les forces armées ou le groupe Wagner, notamment des munitions.
+[387.80s - 394.36s] | SPEAKER_19   | On sait qu'il y a une très forte consommation de munitions, en particulier les obus de 152 et 122 mm.
+[394.84s - 399.96s] | SPEAKER_19   | Or, les Coréens du Nord ont les mêmes canons et donc ils ont des stocks très abondants.
+[400.12s - 405.82s] | SPEAKER_19   | Et c'est la raison pour laquelle, pour Moscou et pour Prigogine, ça peut être quelque chose d'extrêmement intéressant,
+[406.18s - 409.66s] | SPEAKER_19   | alors que la consommation est énorme sur le champ de bataille.
+[410.28s - 414.82s] | SPEAKER_05   | Justement, la Russie qui envisage de se tourner vers la Corée du Nord pour ses besoins de défense,
+[415.30s - 419.69s] | SPEAKER_05   | Une alliance des deux, ça, c'est inquiétant, selon vous ?
+[419.69s - 424.19s] | SPEAKER_19   | Oui et non, parce que de toute façon, la Corée du Nord joue sur tous les tableaux,
+[424.29s - 428.91s] | SPEAKER_19   | ou en tout cas, elle, son objectif, c'est de conforter sa puissance nucléaire
+[428.91s - 431.93s] | SPEAKER_19   | et aussi de se rappeler régulièrement, on va dire,
+[432.01s - 434.35s] | SPEAKER_19   | aux bons souvenirs des Américains et de la Corée du Sud.
+[434.87s - 439.17s] | SPEAKER_19   | C'est aussi pour la Corée du Nord le moyen de gagner de l'argent,
+[439.17s - 444.89s] | SPEAKER_19   | parce qu'il est clair que s'il y a transfert d'armement vers la Russie,
+[444.89s - 455.17s] | SPEAKER_19   | Cela se fait contre espèces sonnantes et trébuchantes. Or, la Corée du Nord a besoin d'argent. Donc c'est pour ça que le démenti nord-coréen est peut-être vrai.
+[455.27s - 464.43s] | SPEAKER_19   | Mais en tout état de cause, il y a un véritable intérêt pour les Nord-Coréens à pouvoir expédier des munitions en échange de monnaie parce qu'il y a un vrai besoin.
+[464.85s - 473.37s] | SPEAKER_05   | – Général Jérôme Pellistrandi, la Maison-Blanche, elle, elle met en garde contre la montée en puissance de Wagner, de ce groupe paramilitaire sur le terrain de la guerre.
+[473.37s - 481.06s] | SPEAKER_05   | Est-ce que ce groupe Wagner, ça peut être un problème à l'avenir dans les mois qui arrivent selon vous ?
+[481.06s - 485.84s] | SPEAKER_19   | Alors oui, en même temps, Poutine a besoin de ses forces.
+[486.20s - 488.60s] | SPEAKER_19   | Et les chiffres que vous avez donnés, c'est en cas de camp.
+[488.94s - 495.48s] | SPEAKER_19   | Il y aurait donc 10 000 mercenaires, on va dire, réguliers et 40 000 anciens prisonniers.
+[495.94s - 500.20s] | SPEAKER_19   | Alors ça a aussi un très gros intérêt pour Moscou, c'est que d'une part, ça permet de vider les prisons.
+[500.20s - 505.30s] | SPEAKER_19   | Et donc, notamment pour accueillir les opposants et les manifestants.
+[505.70s - 507.18s] | SPEAKER_19   | Et puis de toute façon, c'est de la chair à canon.
+[507.66s - 512.38s] | SPEAKER_19   | Donc, ces 50 000 combattants sont nécessaires à Moscou.
+[512.72s - 520.60s] | SPEAKER_19   | Par contre, ce qui pourrait poser un problème à terme, c'est si Prigogine avait des ambitions politiques s'appuyant sur cette milice.
+[520.94s - 528.60s] | SPEAKER_19   | Bon, néanmoins, il faut quand même souligner que l'essentiel de l'effort militaire, il est quand même assuré par les forces armées régulières.
+[528.60s - 531.42s] | SPEAKER_19   | Wagner n'est qu'un supplétif dans cette guerre.
+[532.59s - 539.93s] | SPEAKER_05   | Merci beaucoup Général Jérôme Pellistrandi d'avoir analysé cette situation sur 64 minutes.
+[540.05s - 541.63s] | SPEAKER_05   | Merci beaucoup à vous.
+[542.61s - 547.09s] | SPEAKER_05   | Sur la ligne de front, le moral des troupes russes n'est vraiment pas au mieux.
+[547.21s - 552.29s] | SPEAKER_05   | Le quotidien britannique The Guardian a publié plusieurs conversations téléphoniques de soldats avec leurs proches.
+[552.79s - 555.31s] | SPEAKER_05   | Des conversations interceptées par les services ukrainiens
+[555.31s - 559.51s] | SPEAKER_05   | et qui révèle les difficultés rencontrées par les Russes sur le terrain.
+[559.69s - 561.23s] | SPEAKER_05   | Les détails avec Luna Gepardo.
+[561.77s - 566.13s] | SPEAKER_08   | C'est la deuxième visite de ce type en moins d'une semaine.
+[566.79s - 569.97s] | SPEAKER_08   | Le ministre de la Défense russe Sergei Shoigu sur la ligne de front
+[569.97s - 574.65s] | SPEAKER_08   | pour vérifier les positions de son armée et le moral de ses troupes.
+[575.47s - 579.41s] | SPEAKER_08   | Sur cette vidéo de propagande, il inspecte dans le moindre détail,
+[579.93s - 582.39s] | SPEAKER_08   | comme pour montrer que tout est sous contrôle.
+[583.94s - 589.06s] | SPEAKER_08   | Mais après dix mois de guerre, plusieurs défaites essuyées et l'hiver qui ne facilite rien,
+[589.50s - 591.64s] | SPEAKER_08   | le moral des troupes russes n'est pas au mieux.
+[592.14s - 596.54s] | SPEAKER_08   | C'est en tout cas ce que révèlent des conversations téléphoniques entre des soldats russes et leurs proches,
+[596.92s - 601.74s] | SPEAKER_08   | intercétées par les services ukrainiens et publiées par le quotidien britannique The Guardian.
+[602.60s - 607.28s] | SPEAKER_08   | Le 8 novembre dernier, par exemple, un soldat nommé Andrei, déployé près de Liman,
+[607.70s - 612.56s] | SPEAKER_08   | brave les interdit et appelle sa mère en Russie avec un téléphone portable non sécurisé.
+[613.20s - 614.30s] | SPEAKER_08   | Voici ce qu'il lui dit.
+[617.73s - 621.33s] | SPEAKER_12   | Personne ne nous donne à manger, notre ration, c'est de la merde.
+[621.55s - 624.85s] | SPEAKER_12   | Et pour boire, on récupère l'eau dans des flaques et on la filtre.
+[625.07s - 629.65s] | SPEAKER_12   | De toute façon, je te confirme une chose, ce qu'ils racontent à la télé chez nous, ce sont des conneries.
+[629.91s - 630.93s] | SPEAKER_12   | Notre armée n'est pas prête.
+[631.98s - 637.66s] | SPEAKER_08   | Sur un autre enregistrement du 26 octobre, un autre soldat raconte cette fois à son épouse être en fuite.
+[638.32s - 644.14s] | SPEAKER_08   | De ce que l'on comprend de l'enregistrement, il est en cavale, dans des conditions particulièrement difficiles.
+[645.97s - 649.45s] | SPEAKER_07   | On a couru tant qu'on a pu. Chacun a abandonné son arme et on a fui.
+[649.95s - 652.89s] | SPEAKER_07   | Maintenant, ils ont l'autorisation de nous massacrer s'ils nous retrouvent.
+[653.49s - 656.49s] | SPEAKER_07   | Là, nous sommes cachés en pleine forêt. Il pleut, nous sommes trempés.
+[656.87s - 660.23s] | SPEAKER_07   | Je suis dans un sac de couchage trempé, je tousse. Je ne suis pas bien.
+[664.28s - 667.24s] | SPEAKER_08   | Après ce publié par le New York Times en septembre dernier,
+[667.24s - 671.12s] | SPEAKER_08   | Ces enregistrements montrent la désorganisation des troupes russes sur le terrain.
+[671.42s - 677.02s] | SPEAKER_08   | Et c'est bien ce que cherchent à prouver les services ukrainiens qui ont sciemment fait fuiter ces conversations.
+[678.53s - 681.59s] | SPEAKER_05   | Et justement, pour remonter le moral des troupes russes sur le terrain,
+[681.71s - 687.99s] | SPEAKER_05   | le ministère russe de la Défense a décidé d'envoyer sur le front une brigade un peu spéciale,
+[688.05s - 690.63s] | SPEAKER_05   | comme vous allez le voir dans ce sujet de Luna Gepador.
+[692.09s - 695.22s] | SPEAKER_08   | C'est une unité pour le moins particulière.
+[695.22s - 708.26s] | SPEAKER_08   | Artistes professionnels et citoyens, mobilisés ou volontaires, ils ont enfilé leur treillis et composent désormais la brigade créative de première ligne envoyée sur le front ukrainien.
+[710.04s - 715.42s] | SPEAKER_08   | Armés de micros et d'instruments de musique, ils ont pour mission de remonter le moral des troupes russes.
+[715.42s - 720.90s] | SPEAKER_08   | C'est en tout cas ce qu'a annoncé le ministère de la Défense, partageant cette vidéo de propagande.
+[721.44s - 724.10s] | SPEAKER_08   | Une deuxième brigade serait en cours de formation.
+[724.10s - 730.82s] | SPEAKER_08   | Au répertoire, chants patriotiques et populaires, comme un air de déjà-vu.
+[731.32s - 735.04s] | SPEAKER_08   | Ce n'est en effet pas la première fois que l'art est mis au service de la guerre.
+[735.58s - 741.36s] | SPEAKER_08   | Lors de la Seconde Guerre mondiale, de telles brigades avaient déjà été déployées pour remonter le moral des troupes sur le front.
+[744.08s - 748.48s] | SPEAKER_00   | Je sais ce que c'est que de chanter une guitare à la main dans une situation de combat.
+[748.92s - 752.92s] | SPEAKER_03   | Le moral des gars remonte immédiatement. Nous aussi, nous écrivons l'histoire aujourd'hui.
+[755.22s - 760.50s] | SPEAKER_08   | Coup de maître ou vraie fausse note, l'utilité de cette brigade laisse perplexe.
+[760.84s - 767.36s] | SPEAKER_08   | Selon le ministère de la Défense britannique, en effet, les inquiétudes des soldats se focalisent davantage sur le nombre élevé de victimes,
+[767.78s - 773.52s] | SPEAKER_08   | le manque de leadership, les problèmes de rémunération ou encore le manque de clarté quant aux objectifs.
+[774.06s - 777.88s] | SPEAKER_08   | Et à cela, quelques notes de musique ne changeront probablement rien.
+[777.88s - 792.91s] | SPEAKER_05   | Et puis cette image, regardez, l'image du théâtre de Mariupol en Ukraine, définitivement rasé par les autorités russes, ce qui va rendre les enquêtes de terrain désormais impossibles.
+[792.91s - 802.65s] | SPEAKER_05   | Durant le siège de la ville, ce théâtre servait d'abri pour les civils, pour se protéger des bombardements. L'édifice, je vous le rappelle, avait été détruit en mars dernier par les troupes de Vladimir Poutine.
+[802.65s - 805.93s] | SPEAKER_05   | 600 personnes auraient alors été tuées.
+[807.21s - 813.91s] | SPEAKER_05   | Dans le reste de l'actualité, le dialogue avance dans le bon sens entre les autorités ivoiriennes et maliennes.
+[814.09s - 819.53s] | SPEAKER_05   | Objectif, la libération de 46 militaires ivoiriens détenus depuis 5 mois à Bamako.
+[820.01s - 823.73s] | SPEAKER_05   | Le rappel des faits et les avancées de l'affaire avec Daréke Linglopi.
+[825.70s - 830.44s] | SPEAKER_17   | Discuter, apaiser les points de désaccord, c'est en cercle dans le calme
+[830.44s - 836.68s] | SPEAKER_17   | que la délégation ivoire au Togolais est venue chercher à Bamako la libération des soldats ivoiriens emprisonnés.
+[837.60s - 843.60s] | SPEAKER_17   | Le dossier est épineux et tout semble entre les mains du président de la transition malienne, Assimi Goïta,
+[844.08s - 846.62s] | SPEAKER_17   | dont tous attendent un geste.
+[846.72s - 853.34s] | SPEAKER_17   | Le 10 juillet dernier, 49 soldats ivoiriens sous mandat de l'ONU avaient été arrêtés par les autorités maliennes,
+[853.80s - 857.38s] | SPEAKER_17   | puis inculpés mi-août de tentatives d'atteinte à la sûreté de l'État.
+[857.96s - 861.80s] | SPEAKER_17   | Depuis, Bamako et Yamoussoukro tentent de trouver une porte de sortie.
+[862.26s - 867.04s] | SPEAKER_01   | Nous avons pu noter, en tout cas la volonté de part et d'autre,
+[867.62s - 875.34s] | SPEAKER_01   | d'oeuvrer à pouvoir surmonter cet événement en préservant les liens qui existent entre nos deux pays.
+[876.14s - 880.60s] | SPEAKER_17   | En septembre dernier, trois femmes soldats ivoiriennes avaient été libérées.
+[881.04s - 885.86s] | SPEAKER_17   | Un gage d'avancement avant que les négociations ne semblent à nouveau retomber au point mort.
+[886.70s - 889.56s] | SPEAKER_17   | 46 militaires restent toujours aux mains des autorités maliennes.
+[890.24s - 893.82s] | SPEAKER_17   | Et chaque parti cherche des points de convergence pour sortir de cette situation.
+[894.26s - 900.54s] | SPEAKER_00   | Nous avons pensé qu'il fallait privilégier, il fallait renforcer les liens de bon voisinage,
+[900.86s - 903.86s] | SPEAKER_00   | de fraternité et d'amitié entre le Mali et la Côte d'Ivoire.
+[904.38s - 906.78s] | SPEAKER_00   | C'est cela surtout qu'il faut retenir dans un premier temps.
+[906.78s - 912.43s] | SPEAKER_00   | Dans un deuxième temps, bien entendu, nous avons parlé de l'affaire des 46 soldats.
+[912.43s - 917.65s] | SPEAKER_00   | Et comme l'a dit le ministre Diop, c'est une question qui est en voie de résolution.
+[918.43s - 927.01s] | SPEAKER_17   | Dans un geste d'apaisement, les autorités maliennes ont autorisé les responsables ivoiriens à rencontrer les soldats détenus depuis cinq mois.
+[929.00s - 936.28s] | SPEAKER_05   | Bonsoir Serge, Daniel, vous êtes journaliste et vous suivez ce dossier des 46 soldats ivoiriens prisonniers au Mali.
+[936.56s - 940.02s] | SPEAKER_05   | Serge, on parle d'un protocole d'accord signé.
+[940.02s - 943.18s] | SPEAKER_05   | Qu'y a-t-il selon vos informations dans ce texte ?
+[943.18s - 1016.03s] | SPEAKER_15   | Et surtout, est-ce que cela garantit la libération des soldats ivoiriens ?
+[1016.03s - 1018.05s] | SPEAKER_05   | C'est ce que vous dites, ça pourrait intervenir avant la fin de l'année.
+[1018.49s - 1018.91s] | SPEAKER_05   | C'est bien cela.
+[1019.15s - 1020.80s] | SPEAKER_15   | C'est possible.
+[1036.12s - 1043.84s] | SPEAKER_05   | Merci beaucoup Serge Daniel pour ce dernier éclairage sur ces 46 soldats ivoiriens prisonniers au Mali.
+[1043.94s - 1044.50s] | SPEAKER_05   | Merci à vous.
+[1045.91s - 1051.27s] | SPEAKER_05   | Aux Etats-Unis, certains l'appellent déjà la tempête du siècle en raison de sa violence extrême.
+[1051.95s - 1060.69s] | SPEAKER_05   | Des paysages qui disparaissent sous le blizzard, d'importantes chutes de neige et des températures qui pourraient atteindre par endroits les moins 55 degrés.
+[1060.85s - 1065.65s] | SPEAKER_05   | Imaginez donc, ce sont les régions du Midwest et des grands lacs qui sont particulièrement touchés.
+[1066.09s - 1070.07s] | SPEAKER_05   | Plusieurs États ont d'ailleurs déclaré l'état d'urgence, comme nous l'explique Théa Basdarevitch.
+[1070.43s - 1079.28s] | SPEAKER_11   | Des routes recouvertes d'une couche blanche, désormais impraticables et extrêmement dangereuses.
+[1080.08s - 1085.28s] | SPEAKER_11   | En quelques heures, une tempête hors norme s'est abattue sur une large partie des Etats-Unis,
+[1085.92s - 1091.80s] | SPEAKER_11   | avec blizzards, chutes de neige et des températures ressenties jusqu'à moins 55 degrés.
+[1093.14s - 1097.78s] | SPEAKER_21   | Je porte des vêtements thermiques, des manches longues, une chemise, une veste.
+[1098.20s - 1101.82s] | SPEAKER_21   | J'ai trois couches, pareil en bas, avec deux paires de chaussettes.
+[1103.54s - 1107.36s] | SPEAKER_21   | Tant que je peux travailler, je mets les chaînes sur la voiture et je continue.
+[1108.28s - 1114.30s] | SPEAKER_11   | Preuve du froid glaçant, le Boiling Challenge, posté par plusieurs internautes sur les réseaux sociaux.
+[1114.98s - 1119.26s] | SPEAKER_11   | Au contact de l'air, l'eau bouillante se transforme instantanément en glace.
+[1120.22s - 1126.74s] | SPEAKER_11   | Une tempête à prendre au sérieux pour Joe Biden, qui exhorte ses concitoyens à limiter leurs déplacements au maximum.
+[1128.18s - 1132.76s] | SPEAKER_03   | Ce n'est pas juste un jour de neige comme quand vous étiez enfant. C'est sérieux.
+[1133.18s - 1136.74s] | SPEAKER_03   | J'encourage tout le monde à écouter les mises en garde des autorités locales.
+[1137.42s - 1145.60s] | SPEAKER_11   | L'état d'urgence a été décrété dans plusieurs états alors que des millions d'Américains s'apprêtent à rejoindre leur famille pour les fêtes de fin d'année.
+[1146.30s - 1152.12s] | SPEAKER_11   | Dans les aéroports, plus de 5500 vols ont déjà été annulés et 24 000 retardés.
+[1153.56s - 1159.94s] | SPEAKER_18   | Ça fait déjà trois heures qu'on fait la queue juste pour changer nos billets. Nous ne savons pas ce qui va se passer, s'il y a d'autres vols ou pas.
+[1160.84s - 1163.34s] | SPEAKER_18   | Ils disent qu'il n'y aura peut-être pas de vol demain. C'est nul.
+[1163.34s - 1170.76s] | SPEAKER_11   | Une vague de froid extrême prévue pour durer tout le week-end de Noël avant d'atteindre le Canada.
+[1172.45s - 1174.41s] | SPEAKER_05   | Et toute autre chose à présent en Belgique.
+[1174.57s - 1179.19s] | SPEAKER_05   | Des chercheurs de l'université de Louvain-la-Neuve vont lancer une expérience inédite.
+[1179.49s - 1181.83s] | SPEAKER_05   | Vivre au quotidien sans chauffage central.
+[1182.41s - 1185.07s] | SPEAKER_05   | Les températures ne dépassent pas les 15 degrés Celsius.
+[1185.53s - 1187.79s] | SPEAKER_05   | Pourquoi et quels bénéfices en tirer ?
+[1187.79s - 1189.29s] | SPEAKER_05   | Luna Guépadon nous explique tout.
+[1189.29s - 1195.64s] | SPEAKER_06   | Là, je vais bien remettre mon... Là, ça, c'est le bonnet, il est bien nécessaire.
+[1196.62s - 1207.30s] | SPEAKER_08   | C'est le nouvel accessoire indispensable. Complétez l'uniforme d'une paire de mitaines et d'un bon pull de Noël, le tour est joué, vous êtes prêts à télétravailler dans une pièce chauffée à seulement 13 degrés.
+[1207.82s - 1215.00s] | SPEAKER_08   | Grégoire Wallenborn n'est pas tombé sur la tête, non. Il participe simplement au projet Slow Heat, chauffage lent en français.
+[1215.00s - 1219.42s] | SPEAKER_08   | L'idée est un peu plus simple, on chauffe son corps plutôt que les murs.
+[1219.80s - 1226.14s] | SPEAKER_06   | Donc il y a des questions d'habitude qui sont à la fois physiologiques et mentales je pense.
+[1226.98s - 1230.52s] | SPEAKER_06   | Et qui font qu'on supporte des choses qu'on n'imaginait pas supporter avant.
+[1230.64s - 1233.42s] | SPEAKER_06   | Mais il faut y aller progressivement, chacun à son rythme.
+[1233.94s - 1235.96s] | SPEAKER_06   | Il n'y a pas de recette universelle.
+[1236.92s - 1240.14s] | SPEAKER_08   | Cette famille nombreuse s'est elle aussi essayée à l'exercice.
+[1240.52s - 1243.32s] | SPEAKER_08   | Ici on a adapté sa garde-robe, même à l'intérieur.
+[1243.76s - 1249.36s] | SPEAKER_08   | Tour de cou, polaire, pantoufles fourrées et quand ce n'est pas assez, un petit coup de pédale et le tour est joué.
+[1249.72s - 1252.68s] | SPEAKER_08   | Jusqu'ici, miracle, personne n'y trouve rien à redire.
+[1253.12s - 1260.22s] | SPEAKER_12   | Ici, le 14 degrés qu'on a en général dans la maison ne pose plus de problème de façon générale, sauf de temps en temps.
+[1260.50s - 1262.50s] | SPEAKER_12   | Et à ce moment-là, on a une capacité d'action.
+[1263.64s - 1267.92s] | SPEAKER_08   | Denis Degrave est l'un des initiateurs du projet coordonné par l'université de Louvain.
+[1268.32s - 1273.22s] | SPEAKER_08   | Lancé en septembre 2020, il avait pour objectif d'anticiper une crise de l'énergie.
+[1273.22s - 1276.16s] | SPEAKER_20   | L'idée, c'est que les bureaux, vous le voyez, sont parfois relativement vides.
+[1276.28s - 1278.42s] | SPEAKER_20   | Ici, le seul bureau occupé est celui-ci.
+[1278.94s - 1283.34s] | SPEAKER_20   | Donc, venir chauffer toute cette grande pièce, juste pour moi, ça n'a parfois pas beaucoup de sens et ça consomme beaucoup d'énergie.
+[1283.78s - 1290.10s] | SPEAKER_20   | Donc, en fait, on peut venir chauffer uniquement la personne, mon corps en l'occurrence, ou une petite bulle de chaleur au niveau du bureau.
+[1290.48s - 1293.60s] | SPEAKER_08   | Si les chercheurs s'accordent à dire qu'il ne s'agit pas d'une solution miracle,
+[1293.96s - 1298.58s] | SPEAKER_08   | le projet Sloïd permet de repenser nos habitudes et notre relation à la consommation.
+[1299.06s - 1302.36s] | SPEAKER_08   | Alors, avant de rechigner, le tout est peut-être d'essayer.
+[1303.22s - 1308.28s] | SPEAKER_05   | L'Europe touchée par une épidémie de grippe aviaire sans précédent.
+[1308.40s - 1310.42s] | SPEAKER_05   | On en parle tout de suite dans notre Une francophone.
+[1316.42s - 1321.90s] | SPEAKER_05   | L'Europe fait face à l'épidémie de grippe aviaire la plus dévastatrice jamais observée sur son sol depuis un an.
+[1322.08s - 1325.84s] | SPEAKER_05   | 50 millions de volailles ont dû être abattues dans les élevages infectés.
+[1325.96s - 1327.38s] | SPEAKER_05   | C'est un chiffre tout simplement record.
+[1327.50s - 1332.46s] | SPEAKER_05   | Et pour faire face, regardez, la France souhaite vacciner ses volailles dès l'automne 2023.
+[1332.46s - 1337.52s] | SPEAKER_05   | Le ministre de l'Agriculture, Marc Fesneau, est en Vendée, dans l'ouest du pays aujourd'hui,
+[1337.52s - 1340.52s] | SPEAKER_05   | pour définir justement la stratégie vaccinale.
+[1340.60s - 1345.94s] | SPEAKER_05   | Il a notamment été à la rencontre des représentants du secteur agricole français.
+[1346.22s - 1351.04s] | SPEAKER_05   | La Suisse, elle non plus, n'est pas épargnée par cette épidémie de grippe aviaire.
+[1351.50s - 1355.20s] | SPEAKER_05   | Dans le pays, le premier cas avait été détecté à Zurich le mois dernier.
+[1355.34s - 1357.20s] | SPEAKER_05   | On voit cela avec Camille Rivollet.
+[1358.03s - 1362.77s] | SPEAKER_14   | Les 250 poules de cet éleveur genevois sont confinées depuis le 28 novembre.
+[1363.25s - 1368.21s] | SPEAKER_14   | Le but est de leur éviter tout contact avec des oiseaux sauvages contaminés par la grippe aviaire.
+[1368.57s - 1370.69s] | SPEAKER_16   | La principale conséquence, c'est que c'est un petit peu un choc,
+[1370.79s - 1373.17s] | SPEAKER_16   | parce que depuis qu'elles sont arrivées dans leur poulailler,
+[1373.79s - 1377.87s] | SPEAKER_16   | elles avaient l'habitude de sortir, on les a un petit peu confinées, on les restreint.
+[1378.29s - 1381.79s] | SPEAKER_16   | Donc on a eu un petit peu de piquage, elles se piquaient les plumes, un petit peu de cannibalisme.
+[1381.79s - 1387.19s] | SPEAKER_16   | Donc ce qu'on a fait, on a mis en place de la paille, du fond à leur disposition,
+[1387.33s - 1388.57s] | SPEAKER_16   | de façon à les occuper le maximum.
+[1388.57s - 1395.53s] | SPEAKER_14   | Comme 400 propriétaires Genevois, Guillaume Bréasson a reçu des règles strictes à suivre pour prévenir la propagation de la grippe aviaire.
+[1396.03s - 1399.31s] | SPEAKER_14   | Ces mesures sont appliquées à l'échelle fédérale pour protéger les élevages.
+[1399.73s - 1406.81s] | SPEAKER_04   | Le virus circule avec les oiseaux migrateurs. On considère environ un demi-million d'oiseaux qui sont sur nos lacs actuellement.
+[1407.09s - 1412.71s] | SPEAKER_04   | Cette année, le virus est particulièrement tenace et très virulent.
+[1412.71s - 1415.79s] | SPEAKER_14   | Avec quelques cas recensés, la Suisse est peu touchée.
+[1416.21s - 1419.71s] | SPEAKER_14   | Au milieu d'une Europe infectée, la situation est sans précédent.
+[1420.49s - 1423.35s] | SPEAKER_14   | En un an, 50 millions d'oiseaux ont été abattus.
+[1423.43s - 1426.23s] | SPEAKER_13   | Il y a d'autres exploitations de volailles qui devaient être touchées.
+[1426.83s - 1432.55s] | SPEAKER_13   | Donc là, on devra instaurer autour de ces exploitations touchées des zones de protection et des zones de surveillance.
+[1433.19s - 1436.81s] | SPEAKER_13   | Et l'exploitation qui est touchée par un virus de la grippe aviaire hautement pathogène,
+[1437.13s - 1439.41s] | SPEAKER_13   | normalement, toutes les volailles doivent être mises à mort.
+[1439.41s - 1444.29s] | SPEAKER_14   | Pour que la situation reste contrôlable, tous les propriétaires de volailles doivent être recensés.
+[1444.37s - 1450.49s] | SPEAKER_04   | Même si c'est deux ou trois poules à la maison, ils doivent s'annoncer auprès des services vétérinaires afin de se faire enregistrer.
+[1450.77s - 1460.47s] | SPEAKER_04   | Et la deuxième chose pour les gens qui se promènent et qui trouvent des oiseaux morts, c'est de ne pas les toucher et d'annoncer les cadavres auprès d'un poste de police ou des gardes de l'environnement.
+[1460.91s - 1466.47s] | SPEAKER_14   | Plusieurs projets de recherche et développement d'un vaccin contre la grippe aviaire sont en cours au niveau suisse et européen.
+[1466.69s - 1469.29s] | SPEAKER_14   | Aucun résultat n'est attendu avant la fin 2023.
+[1470.23s - 1474.46s] | SPEAKER_05   | On se retrouve dans un instant pour la deuxième partie de 64 minutes.
+[1474.62s - 1478.84s] | SPEAKER_05   | On va parler des nouveaux mots interdits au Scrabble, des mots qui font débat.
+[1479.18s - 1483.76s] | SPEAKER_05   | Puis on partira en voyage explorer l'Afrique avec une guide de choc.
+[1484.04s - 1485.70s] | SPEAKER_05   | Restez avec nous sur TV5Monde.

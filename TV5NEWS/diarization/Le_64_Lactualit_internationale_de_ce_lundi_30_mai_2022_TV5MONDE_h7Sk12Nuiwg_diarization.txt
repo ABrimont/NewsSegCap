@@ -1,0 +1,346 @@
+INTERVALLE           | LOCUTEUR     | TEXTE
+----------------------------------------------------------------------------------------------------
+[000.40s - 003.88s] | SPEAKER_14   | Bienvenue dans 64 minutes. Merci d'avoir choisi TV5 Monde.
+[004.42s - 012.08s] | SPEAKER_14   | Il faut sauver l'Amazonie. C'est le nouveau combat de la princesse Esmeralda de Belgique qui sera avec nous dans la deuxième partie de ce journal.
+[012.60s - 020.10s] | SPEAKER_14   | Vous découvrirez l'entretien exclusif qu'elle a réalisé avec l'ancien chef d'État brésilien Lula, candidat à la présidentielle d'octobre prochain.
+[020.34s - 026.74s] | SPEAKER_14   | Faire de l'opéra un lieu en résonance avec notre époque, telle est la volonté du directeur général du Grand Théâtre de Genève en Suisse.
+[027.08s - 030.16s] | SPEAKER_14   | Aviel Khan nous dévoile les temps forts de la nouvelle programmation.
+[030.58s - 033.62s] | SPEAKER_14   | Il répondra aux questions d'Océane, Goanek et puis Annie Cogent.
+[034.04s - 038.06s] | SPEAKER_14   | Ce sera elle face à Patrick Simonin pour parler de sa série de portraits féministes.
+[038.36s - 039.52s] | SPEAKER_14   | 64 minutes, c'est parti.
+[049.20s - 052.26s] | SPEAKER_14   | À la une de l'actualité, la mort d'un journaliste français en Ukraine.
+[052.44s - 057.06s] | SPEAKER_14   | Frédéric Leclerc-Himoff a été tué dans un bombardement près de Severodonetsk dans le Donbass.
+[057.06s - 061.60s] | SPEAKER_14   | Il travaillait pour BFM TV. Frédéric Leclerc-Himoff avait 32 ans.
+[062.14s - 066.02s] | SPEAKER_14   | Gérald Darmanin dénonce une fraude massive et organisée de faux billets
+[066.02s - 069.84s] | SPEAKER_14   | deux jours après le fiasco de la finale de la Ligue des champions entre Liverpool et le Real Madrid.
+[070.30s - 073.76s] | SPEAKER_14   | Selon le ministre français de l'Intérieur, 30 000 à 40 000 supporters anglais
+[073.76s - 077.34s] | SPEAKER_14   | se sont retrouvés au Stade de France sans billets ou avec des billets falsifiés.
+[077.80s - 080.54s] | SPEAKER_14   | Une version vivement contestée en Grande-Bretagne.
+[083.18s - 086.16s] | SPEAKER_14   | On commence donc avec la mort d'un journaliste français en Ukraine,
+[086.28s - 089.16s] | SPEAKER_14   | le huitième journaliste tué depuis le début de l'invasion russe.
+[089.32s - 091.52s] | SPEAKER_14   | Annonce faite par Emmanuel Macron dans un tweet.
+[091.68s - 096.24s] | SPEAKER_14   | Frédéric Leclerc-Himoff était en Ukraine pour montrer la réalité de la guerre, dit le président français,
+[096.74s - 101.00s] | SPEAKER_14   | à bord d'un bus humanitaire aux côtés de civils contraints de fuir pour échapper aux bombes russes.
+[101.36s - 104.58s] | SPEAKER_14   | Il a été mortellement touché, voilà ce que dit Emmanuel Macron.
+[104.66s - 108.32s] | SPEAKER_14   | Frédéric Leclerc, 32 ans, travaillait donc pour BFM TV depuis 6 ans.
+[108.32s - 112.40s] | SPEAKER_14   | C'était sa deuxième mission en Ukraine, les précisions de Séraphine Charpentier.
+[114.24s - 116.66s] | SPEAKER_08   | C'était la deuxième mission du journaliste en Ukraine.
+[117.26s - 121.76s] | SPEAKER_08   | À 32 ans, Frédéric Leclerc-Himoff a perdu la vie lors d'un reportage ce lundi.
+[122.48s - 129.40s] | SPEAKER_08   | Il filmait une opération d'évacuation d'une dizaine de civils menés par les forces ukrainiennes près de Severodonetsk,
+[129.84s - 132.74s] | SPEAKER_08   | sur la route entre les villes de Lysitschansk et Bakhmout.
+[133.50s - 138.80s] | SPEAKER_08   | À bord du bus blindé, le reporter d'images français de BFM TV, Frédéric Leclerc-Himoff.
+[139.70s - 141.84s] | SPEAKER_08   | Les Russes auraient alors ouvert le feu sur le véhicule.
+[142.70s - 147.38s] | SPEAKER_08   | Le journaliste est mortellement touché au cou par un éclat d'obus, selon les autorités ukrainiennes.
+[147.56s - 149.24s] | SPEAKER_08   | Il succombe à ses blessures.
+[149.24s - 154.38s] | SPEAKER_08   | A ses côtés, un confrère de BFM TV a lui été blessé. Il a pu être évacué.
+[155.42s - 159.28s] | SPEAKER_08   | Frédéric Leclerc-Himoff travaillait pour la chaîne d'information en continu depuis 6 ans.
+[160.00s - 162.74s] | SPEAKER_08   | Il y a quelques jours encore, il intervenait sur la chaîne.
+[163.40s - 165.78s] | SPEAKER_10   | Ce qui se passe, c'est que là tout de suite, on se dit qu'il faut absolument partir.
+[166.38s - 168.72s] | SPEAKER_10   | On entend un bruit et vraiment, on se dit qu'il n'est vraiment pas loin
+[168.72s - 170.52s] | SPEAKER_10   | parce qu'on a entendu quand même des bombardements toute la journée.
+[170.68s - 174.66s] | SPEAKER_10   | Le son est quand même assez loin. On entend des booms qui sont éloignés.
+[174.78s - 177.56s] | SPEAKER_10   | Là, c'était vraiment, on comprend tout de suite que c'est à côté de la voiture.
+[177.56s - 179.28s] | SPEAKER_10   | Et là, on se dit qu'il faut absolument partir.
+[179.40s - 184.98s] | SPEAKER_08   | Dans un message posté sur Twitter, Emmanuel Macron a présenté ses condoléances à la famille du reporter.
+[185.85s - 193.47s] | SPEAKER_02   | Je partage la peine de la famille, des proches et des confrères de Frédéric Leclerc-Rimauf, à qui j'adresse mes condoléances.
+[194.50s - 202.46s] | SPEAKER_02   | À celles et ceux qui assurent sur les théâtres d'opération la difficile mission d'informer, je veux redire le soutien inconditionnel de la France.
+[203.54s - 208.32s] | SPEAKER_08   | Marc-Olivier Fogiel, le directeur général de BFM TV, a réagi lui aussi.
+[208.84s - 210.92s] | SPEAKER_05   | Le risque est toujours là, on le mesure tous ensemble.
+[211.08s - 214.84s] | SPEAKER_05   | Eux d'abord, on se dit tous, la doctrine ici à BFMTV, comme dans les autres rédactions,
+[215.30s - 216.88s] | SPEAKER_05   | c'est d'écouter le terrain, évidemment.
+[217.34s - 222.08s] | SPEAKER_05   | C'est eux qui sont au front, c'est eux qui savent quel risque ils peuvent prendre ou pas.
+[222.80s - 226.58s] | SPEAKER_08   | Il s'agit du deuxième journaliste français mort en couvrant le conflit en Ukraine.
+[227.32s - 230.88s] | SPEAKER_08   | La ministre des Affaires étrangères française, Catherine Colonna,
+[230.88s - 235.10s] | SPEAKER_08   | en déplacement à Butcha en Ukraine, a déclaré que la France exigeait
+[235.10s - 238.00s] | SPEAKER_08   | qu'une enquête transparente soit engagée dans les meilleurs délais.
+[238.32s - 245.16s] | SPEAKER_14   | Et on retrouve en direct de Kiev, la capitale ukrainienne, notre envoyé spécial Léo Marron.
+[245.28s - 253.44s] | SPEAKER_14   | Bonsoir Léo, quelles sont les dernières informations dont vous disposez après la mort de notre confrère Frédéric Leclerc-Himoff ?
+[253.44s - 257.56s] | SPEAKER_13   | Eh bien, comme on vient de l'entendre dans ce reportage, c'était donc un journaliste reporter d'image.
+[257.56s - 262.90s] | SPEAKER_13   | C'est-à-dire que dans l'équipe, c'est lui qui filme et c'est important parce qu'il était donc assis à l'avant du camion
+[262.90s - 266.58s] | SPEAKER_13   | qui transportait des civils depuis la région de Severodonetsk en Ukraine.
+[266.58s - 270.86s] | SPEAKER_13   | C'est là où la ligne de front est la plus incertaine, là où les combats sont les plus violents.
+[271.26s - 275.42s] | SPEAKER_13   | Et ce convoi qui évacuait donc des civils a été pris pour cible par un tir d'artillerie.
+[275.52s - 280.96s] | SPEAKER_13   | Ce sont en fait des éclats qui ont traversé la cabine du conducteur où se trouvait Frédéric Leclerc-Himoff.
+[281.08s - 284.96s] | SPEAKER_13   | Il a été touché au cou mortellement dans sa deuxième mission en Ukraine.
+[285.14s - 289.32s] | SPEAKER_13   | C'était donc un journaliste expérimenté. Il travaillait depuis plus de six ans pour BFM TV.
+[289.44s - 293.32s] | SPEAKER_13   | Il avait reçu des formations spéciales pour ses terrains de guerre.
+[293.32s - 300.24s] | SPEAKER_13   | Il était bien sûr accompagné d'une fixeuse, une interprète qui connaît parfaitement la région et ses risques.
+[300.32s - 305.94s] | SPEAKER_13   | Ce soir, elle est telle aussi blessée, tout comme le troisième membre de l'équipe de BFM TV, lui aussi journaliste.
+[306.26s - 309.14s] | SPEAKER_13   | Leurs jours ne sont pas en danger quant à Frédéric Leclerc-Himoff.
+[309.44s - 314.34s] | SPEAKER_13   | On vient de l'entendre, c'est donc le deuxième journaliste français tué dans ce contexte de la guerre en Ukraine.
+[314.68s - 317.34s] | SPEAKER_14   | Léo Marron, en direct de Kiev pour TV5MONDE.
+[317.38s - 319.10s] | SPEAKER_14   | Merci beaucoup Léo pour ces précisions.
+[319.64s - 323.14s] | SPEAKER_14   | Grégoire Degnaud nous a rejoint, directeur de la rédaction de TV5MONDE.
+[323.14s - 328.08s] | SPEAKER_14   | Bonsoir Grégoire, vous avez couvert de nombreux conflits à travers le monde comme reporter de guerre.
+[328.18s - 330.06s] | SPEAKER_14   | Vous avez reçu le prix Albert Londres.
+[330.14s - 334.98s] | SPEAKER_14   | Tout simplement pour commencer, votre réaction ce soir après la disparition de notre confrère.
+[335.24s - 335.92s] | SPEAKER_12   | Oui, bonsoir Mohamed.
+[336.24s - 345.04s] | SPEAKER_12   | D'abord, on pense à Frédéric, à toute sa famille, à tous ses amis, à son camarade de reportage
+[345.04s - 349.46s] | SPEAKER_12   | et à sa fixeuse qui sont à côté, qui sont blessés et qui perdent quelqu'un qui était très proche.
+[350.02s - 352.28s] | SPEAKER_12   | Donc c'est toujours dur, un journaliste qui meurt.
+[352.28s - 358.12s] | SPEAKER_12   | Mais c'est la guerre. Et la guerre, il n'y a pas... Parce que vous avez marqué presse sur un gilet que vous allez vous en sortir.
+[358.86s - 364.62s] | SPEAKER_12   | Donc, eh bien, voilà, les conditions de travail sur un terrain guerrier, c'est difficile.
+[365.12s - 368.02s] | SPEAKER_12   | C'est pas quelqu'un qui ne connaissait pas l'Ukraine. Il y avait déjà été.
+[368.92s - 373.68s] | SPEAKER_12   | Mais dans ce conflit, il y a quelque chose de spécial. C'est-à-dire que ce sont des bombardements.
+[374.12s - 377.71s] | SPEAKER_12   | On ne sait pas d'où ils vont venir, où ils vont atterrir.
+[377.71s - 383.35s] | SPEAKER_12   | c'est pas des frappes chirurgicales tout le temps on sème la terreur avec des bombardements là nous
+[383.35s - 388.93s] | SPEAKER_12   | avons des journalistes qui suivent un convoi humanitaire qui sont dans un camion la bombe
+[388.93s - 393.01s] | SPEAKER_12   | leur tombe dessus je ne pense pas qu'ils soient spécialement visé mais le convoi humanitaire est
+[393.01s - 396.55s] | SPEAKER_12   | il visé c'est à dire que c'est pas une protection d'être avec un convoi humanitaire ce que voulait
+[396.55s - 400.69s] | SPEAKER_14   | dire revoir c'est que c'est pas un conflit de front comme on dit classique il ya vraiment des
+[400.69s - 404.45s] | SPEAKER_14   | bombardements massifs certains disent que ça rappelle la guerre du golfe tout à fait c'est
+[404.45s - 409.71s] | SPEAKER_12   | C'est-à-dire que ça peut vous rappeler aussi, moi qui ai couvert Sarajevo, la Bosnie, c'est exactement ça.
+[410.01s - 415.27s] | SPEAKER_12   | Vous êtes dans Sarajevo, un moment c'est calme, vous dites je vais aller filmer, c'est un peu plus calme,
+[415.33s - 420.85s] | SPEAKER_12   | je vais faire des évacuations de blessés et à ce moment-là, vous avez un déluge de bombes qui tombe pendant 5-10 minutes.
+[421.35s - 424.19s] | SPEAKER_12   | Vous, vous êtes dans le quartier d'à côté, vous n'entendez pratiquement rien
+[424.19s - 429.07s] | SPEAKER_12   | et vous êtes dans le quartier où les bombes tombent parce qu'à ce moment-là, c'était calme 5 minutes plus tôt
+[429.07s - 430.77s] | SPEAKER_12   | et là, vous prenez énormément de risques.
+[430.77s - 434.99s] | SPEAKER_14   | – Eric Grégoire, vous avez dû l'entendre, ce côté tête brûlée, dit-on des reporters.
+[435.03s - 438.71s] | SPEAKER_14   | Pourtant on a entendu Frédéric, il disait quand on voit que c'est chaud, que ça devient dangereux,
+[439.21s - 441.69s] | SPEAKER_14   | on sait que là il faut partir, il l'a dit, on l'a entendu.
+[442.95s - 447.09s] | SPEAKER_14   | Les journalistes nous informent bien entendu sur le terrain en prenant des risques,
+[447.19s - 449.09s] | SPEAKER_14   | mais ils sont conscients du danger, ils font attention.
+[449.27s - 450.17s] | SPEAKER_12   | – Bien sûr ils font attention.
+[450.45s - 453.59s] | SPEAKER_12   | Quand on est journaliste, d'abord quand on est journaliste, reporter de guerre,
+[453.69s - 456.73s] | SPEAKER_12   | qu'on vous envoie sur un conflit, personne ne peut vous obliger à y aller.
+[457.05s - 458.87s] | SPEAKER_12   | C'est vous qui faites le choix de partir.
+[458.87s - 463.13s] | SPEAKER_12   | une rédaction peut pas vous obliger à aller sur un terrain guerrier après quand vous êtes sur le
+[463.13s - 467.33s] | SPEAKER_12   | terrain bien sûr que vous prenez des risques mais vous prenez des risques vous les calculer il ya
+[467.33s - 470.45s] | SPEAKER_14   | des moments là d'ailleurs il devait se sentir peut-être le protéger dans ce qu'on voit humanité
+[470.45s - 474.13s] | SPEAKER_14   | en rappelant que si il était visé ce qu'on voit c'est un crime de guerre c'est tout à fait c'est
+[474.13s - 478.79s] | SPEAKER_12   | un crime de guerre les têtes brûlées ça c'est plus c'est plus au cinéma il y en a il y en a
+[478.79s - 483.11s] | SPEAKER_12   | on en croise généralement il reste pas longtemps ils font un ou deux une ou deux missions s'ils
+[483.11s - 487.93s] | SPEAKER_12   | ont la chance de s'en sortir tant mieux pour eux mais sinon ils arrêtent parce que c'est
+[487.93s - 491.11s] | SPEAKER_12   | C'est pas ça le métier. Nous, on ne fait pas ce métier pour mourir.
+[491.45s - 493.99s] | SPEAKER_12   | Quand on est journaliste de guerre, on ne pense pas à mourir.
+[494.19s - 498.81s] | SPEAKER_12   | On va sur le terrain au plus près pour raconter les histoires des gens qui y sont.
+[499.17s - 500.45s] | SPEAKER_12   | On ne pense pas à aller mourir.
+[500.53s - 502.97s] | SPEAKER_12   | Et vous êtes en contact permanent avec Léo, qu'on vient d'avoir notamment,
+[503.05s - 506.17s] | SPEAKER_14   | avec Luc Hortel notamment, avec Anthony Fouchard qui était sur place.
+[506.31s - 507.25s] | SPEAKER_12   | Nous, on envoie des équipes.
+[507.33s - 508.13s] | SPEAKER_12   | Nos bureaux également.
+[508.39s - 510.73s] | SPEAKER_12   | On envoie des équipes, on fait attention, on est en contact avec eux.
+[511.45s - 512.37s] | SPEAKER_12   | C'est eux qui sont sur le terrain.
+[512.37s - 516.21s] | SPEAKER_12   | C'est eux qui sentent s'ils peuvent avancer ou s'ils doivent reculer.
+[516.21s - 518.95s] | SPEAKER_12   | Mais on peut aussi, depuis Paris, leur donner des indications.
+[519.31s - 522.35s] | SPEAKER_12   | Il ne faut pas qu'ils aient l'impression qu'ils sont obligés d'aller toujours plus loin
+[522.35s - 526.67s] | SPEAKER_12   | pour apporter ce qu'on appelle le scoop et essayer de grandir plus vite dans leur métier.
+[526.95s - 530.09s] | SPEAKER_12   | Il faut prendre son temps et petit à petit, on y arrive.
+[530.49s - 531.63s] | SPEAKER_14   | Merci beaucoup Grégoire.
+[531.69s - 536.25s] | SPEAKER_14   | Grégoire Degnaud, directeur de la rédaction de TV5 Monde, ex-reporteur de guerre.
+[536.35s - 540.23s] | SPEAKER_14   | C'est donc dans cette région, Grégoire, sous le feu de l'artillerie russe
+[540.23s - 543.57s] | SPEAKER_14   | que notre confrère Frédéric Leclerc-Imoff est mort, non loin de Sévéro-Donetsk.
+[543.57s - 546.93s] | SPEAKER_14   | Et d'ailleurs, c'est le gouverneur de Luans qui a annoncé la disparition de notre confrère.
+[547.23s - 553.57s] | SPEAKER_14   | Le même gouverneur annonce ce soir que les forces russes sont désormais entrées dans cette ville de Severodonetsk.
+[554.18s - 564.25s] | SPEAKER_04   | Les soldats séparatistes pro-russes chargent les obus et tirent au mortier.
+[565.98s - 569.20s] | SPEAKER_04   | Deux salves, deux quatre tirs.
+[570.94s - 573.80s] | SPEAKER_04   | Nous sommes dans un lieu tenu secret pour éviter les ripostes.
+[574.38s - 578.54s] | SPEAKER_04   | Leur cible, à quelques kilomètres, des positions ukrainiennes.
+[580.31s - 585.21s] | SPEAKER_04   | Toute dernière, au nord-est des villes jumelles de Lysitsiansk et de Severodonetsk.
+[585.89s - 589.53s] | SPEAKER_00   | À partir du moment où les postes de combat de l'ennemi seront neutralisés,
+[589.63s - 593.13s] | SPEAKER_04   | ça permettra l'offensive de nos combattants au sol pour la prise de nouvelles positions.
+[594.22s - 598.32s] | SPEAKER_04   | Ici, les Russes et leurs alliés attaquent frontalement, mais en face, les Ukrainiens résistent.
+[599.46s - 605.02s] | SPEAKER_04   | Alors, 40 kilomètres plus au sud, ils ont lancé une opération d'envergure avec des dizaines de chars.
+[605.36s - 609.04s] | SPEAKER_04   | des batteries de missiles grades et même des hélicoptères de combat.
+[610.32s - 615.94s] | SPEAKER_04   | Leur objectif, couper totalement les lignes d'approvisionnement ukrainiennes et asphyxier Severodonetsk.
+[617.04s - 619.46s] | SPEAKER_04   | Le but, c'est bien sûr d'encercler dans les combats urbains.
+[620.12s - 624.42s] | SPEAKER_04   | Les pertes des forces qui attaquent sont bien plus importantes que celles des défenseurs.
+[626.24s - 629.20s] | SPEAKER_04   | Donc notre objectif, c'est que nos hommes ne tombent pas au combat.
+[629.20s - 639.32s] | SPEAKER_04   | Au centre de ce dispositif, Popasna, une ville complètement détruite, où tous les corps n'ont pas encore été enlevés.
+[640.86s - 644.56s] | SPEAKER_04   | C'est dans les villages tout autour que l'artillerie est dissimulée.
+[644.70s - 646.74s] | SPEAKER_04   | Ce sont les séparatistes qui nous y conduisent.
+[648.63s - 652.17s] | SPEAKER_04   | Des canons sont installés juste à côté de ces quelques maisons.
+[653.56s - 655.20s] | SPEAKER_04   | Nous avons interdiction de les filmer.
+[655.20s - 657.26s] | SPEAKER_04   | Ils tirent sans cesse.
+[658.10s - 664.18s] | SPEAKER_04   | Et au milieu des combats, des habitants qui survivent dans la peur des tirs de riposte.
+[667.14s - 669.48s] | SPEAKER_00   | Ça vient de tomber par ici il y a 10 minutes.
+[670.42s - 674.34s] | SPEAKER_04   | Cet homme vient tout juste de sortir de la cave où il s'était abrité.
+[675.18s - 678.72s] | SPEAKER_04   | Il y a une dizaine de jours, son village était encore du côté ukrainien.
+[680.10s - 680.84s] | SPEAKER_04   | On n'a pas le choix.
+[681.46s - 682.44s] | SPEAKER_04   | Ceux qui sont là sont là.
+[682.44s - 685.34s] | SPEAKER_04   | Pourvu que tout ça se termine.
+[687.59s - 691.11s] | SPEAKER_14   | Une guerre en Ukraine au cœur d'un sommet extraordinaire de l'Union européenne.
+[691.25s - 692.81s] | SPEAKER_14   | Sommet qui vient de s'ouvrir à Bruxelles.
+[692.91s - 693.89s] | SPEAKER_14   | Il doit durer deux jours.
+[694.05s - 697.95s] | SPEAKER_14   | Une nouvelle fois, le président Zelensky s'est exprimé en visioconférence.
+[698.17s - 700.71s] | SPEAKER_14   | Mais pour l'instant, pas d'image du président ukrainien.
+[700.89s - 702.15s] | SPEAKER_14   | Paul Germain est à Bruxelles.
+[702.27s - 702.85s] | SPEAKER_14   | Bonsoir Paul.
+[703.23s - 709.20s] | SPEAKER_14   | Qu'est-ce qu'il y a sur la table au juste pour ce nouveau sommet consacré à l'Ukraine ?
+[709.20s - 712.94s] | SPEAKER_01   | On doit discuter principalement de l'aide financière à l'Ukraine.
+[712.94s - 720.20s] | SPEAKER_01   | Jusqu'à présent, l'Union européenne a déboursé 4 milliards d'euros, mais l'Ukraine va avoir besoin de beaucoup plus.
+[720.34s - 725.30s] | SPEAKER_01   | Et puis, il y a la question de la reconstruction qui va nécessiter des centaines de milliards.
+[725.80s - 732.66s] | SPEAKER_01   | Et là, certains pays comme la Slovaquie ou les pays baltes se demandent si on ne pourrait pas utiliser les avoirs russes
+[732.66s - 739.68s] | SPEAKER_01   | qui ont été gelés dans le cadre des sanctions pour financer au moins partiellement la reconstruction de l'Ukraine.
+[739.68s - 746.02s] | SPEAKER_01   | Et puis, ce qu'il y a également en jeu dans ce sommet, c'est l'unité des 27 qui est en train de se fissurer,
+[746.12s - 749.56s] | SPEAKER_01   | notamment sur la question du dialogue avec Moscou.
+[749.68s - 756.00s] | SPEAKER_01   | Vous savez que Olaf Scholz et Emmanuel Macron ont proposé ce week-end à Vladimir Poutine de discuter,
+[756.14s - 758.68s] | SPEAKER_01   | de négocier directement avec le président Zelensky.
+[759.30s - 765.90s] | SPEAKER_01   | Mais certains pays, comme la Pologne, estiment que la priorité n'est pas au dialogue, mais à l'aide militaire.
+[765.90s - 770.20s] | SPEAKER_01   | Et enfin, il y a la question de l'embargo sur le pétrole russe.
+[770.50s - 773.32s] | SPEAKER_01   | Ça, c'est un petit peu l'épine dans le pied des 27.
+[773.60s - 777.80s] | SPEAKER_01   | Vous savez que la Hongrie bloque toujours ce projet d'embargo.
+[777.94s - 785.12s] | SPEAKER_01   | Et la Hongrie fait même monter les enchères en réclamant entre 1 et 15 milliards d'euros à l'Union européenne
+[785.12s - 790.08s] | SPEAKER_01   | pour se passer de l'embargo, pour se passer du pétrole russe.
+[790.08s - 792.78s] | SPEAKER_01   | Je vais vous révéler un scoop, Mohamed.
+[793.06s - 795.62s] | SPEAKER_01   | Ça doit discuter très ferme au sein des 27.
+[795.90s - 799.30s] | SPEAKER_14   | Merci beaucoup Paul Germain, en direct de Bruxelles.
+[799.88s - 805.52s] | SPEAKER_14   | Voilà ce que l'on pouvait dire ce soir sur cette guerre en Ukraine, 96 jours de guerre en Ukraine.
+[806.16s - 809.98s] | SPEAKER_14   | La France est-elle capable d'organiser de grands événements sportifs ?
+[809.98s - 815.16s] | SPEAKER_14   | La question se pose avec insistance après le fiasco de la finale de la Ligue des champions entre Liverpool et le Real Madrid.
+[815.58s - 821.76s] | SPEAKER_14   | La France met en cause une fraude massive de billets chez les supporters anglais, une version largement contestée à Londres.
+[821.76s - 823.74s] | SPEAKER_14   | Les précisions d'Anaïs Furtad.
+[823.74s - 827.52s] | SPEAKER_09   | – Réunion de crise à Paris.
+[828.26s - 831.62s] | SPEAKER_09   | Les organisateurs de la finale de la Ligue des champions sont tous là.
+[832.95s - 835.39s] | SPEAKER_09   | 48 heures après les incidents au Stade de France,
+[835.83s - 838.23s] | SPEAKER_09   | il s'agit de comprendre les origines du chaos.
+[839.09s - 841.57s] | SPEAKER_09   | Le ministre français de l'Intérieur se justifie
+[841.57s - 844.27s] | SPEAKER_09   | et dénonce une fraude massive de faux billets.
+[844.99s - 847.65s] | SPEAKER_00   | – Les pré-filtrages évoqués par les stadiers,
+[848.33s - 850.27s] | SPEAKER_00   | par le Stade de France et la Fédération française de football
+[850.27s - 855.63s] | SPEAKER_00   | prévoit plus de 70% de faux billets à l'entrée du Stade de France.
+[856.11s - 860.57s] | SPEAKER_00   | La présence massive de ces faux billets est effectivement le mal à racine
+[860.57s - 865.17s] | SPEAKER_00   | qui a causé l'aéroport par trois fois du commencement du match.
+[865.87s - 870.70s] | SPEAKER_09   | Ce samedi, ils sont des milliers de supporters venus assister à la finale
+[870.70s - 874.12s] | SPEAKER_09   | qui oppose Liverpool au Real Madrid au Stade de France.
+[874.76s - 876.56s] | SPEAKER_09   | Mais selon le ministère de l'Intérieur,
+[876.56s - 880.68s] | SPEAKER_09   | 30 000 à 40 000 Anglais sont sans billets ou munis de faux billets.
+[883.00s - 887.02s] | SPEAKER_09   | À quelques minutes du coup d'envoi, des points de filtrage sont forcés.
+[888.94s - 892.22s] | SPEAKER_09   | La police tente de dissuader à coups de gaz lacrymogènes.
+[894.90s - 897.62s] | SPEAKER_09   | Selon le gouvernement, le pire a été évité.
+[898.40s - 902.84s] | SPEAKER_09   | La ministre française des Sports reconnaît néanmoins des problèmes d'organisation.
+[904.28s - 908.10s] | SPEAKER_09   | Il y a eu des difficultés dans la façon dont nous avons géré les flux.
+[908.10s - 912.86s] | SPEAKER_09   | Il n'y avait pas de trajet clair entre la fan zone et le stade, pas de bus affrétés.
+[914.92s - 919.94s] | SPEAKER_09   | De son côté, le Royaume-Uni s'est dit déçu du traitement réservé aux supporters de Liverpool.
+[920.66s - 928.60s] | SPEAKER_09   | Le Premier ministre britannique Boris Johnson a demandé une enquête officielle de l'UEFA, l'Union des associations européennes de football.
+[931.14s - 935.26s] | SPEAKER_14   | Et on va tenter d'y voir plus clair avec différents protagonistes de ce fiasco.
+[935.26s - 939.08s] | SPEAKER_14   | Deux jours après Londres, d'abord avec Marie Billon, notre correspondante.
+[939.08s - 943.88s] | SPEAKER_14   | Marie, le gouvernement britannique se dit extrêmement déçu, je cite, par le traitement des supporters anglais.
+[944.34s - 948.12s] | SPEAKER_14   | La France, Marie, réitère ses accusations sur cette fraude massive de billets.
+[948.52s - 951.40s] | SPEAKER_14   | Comment réagit-on à Londres ?
+[951.40s - 956.80s] | SPEAKER_15   | Alors écoutez, Danixkite a jugé les scènes qui se sont déroulées autour du Stade de France profondément perturbantes et inquiétantes
+[956.80s - 959.36s] | SPEAKER_15   | et appelle donc effectivement à une enquête complète.
+[959.80s - 965.80s] | SPEAKER_15   | C'est la maire de Liverpool surtout qui a critiqué la gestion concernante et le traitement brutal infligé aux fans.
+[965.80s - 972.84s] | SPEAKER_15   | Elle a écrit à la ministre des Affaires étrangères britannique pour lui demander d'exiger des réponses de l'UEFA, mais aussi du président Macron.
+[973.16s - 978.88s] | SPEAKER_15   | La plupart des fans de Liverpool sont choqués de la manière dont la France gère la crise et l'après-crise.
+[979.34s - 987.12s] | SPEAKER_15   | Un député de Liverpool, Ian Byrne, qui était là au Stade de France samedi, a dit avoir supplié les gardes d'ouvrir plus de tourniquets
+[987.12s - 991.64s] | SPEAKER_15   | pour laisser passer les fans qui étaient contre des grilles, dans une sorte de goulot d'étranglement.
+[991.64s - 995.70s] | SPEAKER_15   | Alors ce député, comme beaucoup d'autres fans qui étaient là samedi, était présent,
+[995.98s - 998.04s] | SPEAKER_15   | ou en tout cas se souviennent de la tragédie d'Ilsbourg.
+[998.24s - 1004.70s] | SPEAKER_15   | C'était en 1989 et 90 fans de Liverpool sont décédés dans un énorme mouvement de foule
+[1004.70s - 1007.02s] | SPEAKER_15   | qui avait été aussi mal géré par la police.
+[1007.18s - 1010.02s] | SPEAKER_15   | Et bien certains avaient l'impression de revivre des scènes identiques samedi.
+[1010.34s - 1013.70s] | SPEAKER_15   | Et puis aussi la manière dont les autorités gèrent ça en accusant les fans,
+[1013.82s - 1016.10s] | SPEAKER_15   | ça leur rappelle aussi de mauvais souvenirs.
+[1016.42s - 1020.44s] | SPEAKER_15   | Le club de supporters officiels a aussi appelé à une enquête
+[1020.44s - 1025.10s] | SPEAKER_15   | parce que la police de Merseyside, qui est donc la police de Liverpool qui avait des agents sur place,
+[1025.50s - 1029.88s] | SPEAKER_15   | elle estime que les fans de Liverpool se sont comportés, je cite, de manière exemplaire.
+[1030.38s - 1034.24s] | SPEAKER_15   | Et puis quant à la question des dizaines ou des milliers ou des dizaines de milliers de faux billets,
+[1034.38s - 1038.20s] | SPEAKER_15   | comme l'a dit le gouvernement français, et bien notamment l'ancien chef du parti conservateur,
+[1038.30s - 1042.74s] | SPEAKER_15   | Lard Howard, qui était lui aussi au Stade de France samedi soir en tant que fan de Liverpool,
+[1042.88s - 1044.92s] | SPEAKER_15   | il a dit carrément que c'était n'importe quoi.
+[1045.04s - 1046.08s] | SPEAKER_15   | Il l'a dit sur la BBC.
+[1046.56s - 1053.66s] | SPEAKER_15   | Dans les médias anglais, on entend beaucoup de fans de Liverpool qui étaient présents samedi dire qu'ils avaient pris leur billet auprès de l'UEFA
+[1053.66s - 1058.12s] | SPEAKER_15   | et que quand ils les présentaient, le QR code ne fonctionnait pas ou fonctionnait mal.
+[1058.56s - 1065.44s] | SPEAKER_15   | Et le député de Liverpool dont j'ai parlé un peu plus tôt, lui parle aussi beaucoup de jeunes locaux, de Français qui essayaient d'entrer son billet
+[1065.44s - 1070.66s] | SPEAKER_15   | et non pas de fans de Liverpool. C'est en tout cas la version de beaucoup de fans qui sont de retour aujourd'hui en Angleterre.
+[1070.66s - 1075.28s] | SPEAKER_14   | Marie à Londres, merci Marie. Une supportrice de Liverpool à présent avec nous, Camélia Abdendi.
+[1075.94s - 1080.58s] | SPEAKER_14   | Bonsoir, merci d'être avec nous. Vous êtes à Londres, vous avez pu vous entrer au Stade de France.
+[1080.66s - 1084.91s] | SPEAKER_14   | Est-ce que vous avez été choquée par ce que vous avez vu avant la rencontre ?
+[1084.91s - 1087.73s] | SPEAKER_16   | Oui, ce n'est pas le premier match que j'ai pu voir au Stade de France.
+[1088.27s - 1092.79s] | SPEAKER_16   | J'ai vécu pas très loin du Stade de France, j'ai eu l'opportunité d'aller au stade.
+[1093.87s - 1096.37s] | SPEAKER_16   | Et c'était le manque de stadier en fait.
+[1096.37s - 1107.03s] | SPEAKER_16   | Donc une fois qu'on a passé le premier barrage et qu'on arrive pour faire la queue pour le stade et qu'on s'est mis dans la queue, comme la porte A, c'est là où on arrivait.
+[1107.51s - 1113.49s] | SPEAKER_16   | Et le manque de stadier, en fait, pour nous protéger, nous, on était du coup dans la queue avec les barrières autour de nous.
+[1113.57s - 1118.25s] | SPEAKER_14   | Mais est-ce que vous avez vu des supporters anglais, comme le dit la France, sans billet ?
+[1118.25s - 1124.81s] | SPEAKER_16   | Non. Moi, je n'en ai pas vu. Une fois passé, il y avait le premier contrôle des billets.
+[1124.95s - 1129.01s] | SPEAKER_16   | Ils m'ont vérifié mon billet avec un petit feutre qui a marqué que c'était un vrai billet.
+[1129.39s - 1132.09s] | SPEAKER_16   | Et j'ai pu passer sans aucun problème.
+[1133.07s - 1136.85s] | SPEAKER_16   | Donc, je n'ai pas vu de supporters sans billet une fois passé le contrôle de sécurité.
+[1136.85s - 1141.73s] | SPEAKER_16   | Les supporters sans billet sont restés pour la grande majorité à la fan zone à Cours de Vincennes.
+[1142.15s - 1144.79s] | SPEAKER_14   | Notre correspondante a évoqué le drame d'Ilsboro.
+[1144.79s - 1149.07s] | SPEAKER_14   | Est-ce que vous avez eu peur à un moment donné pour les supporters de Liverpool comme pour les joueurs ?
+[1149.07s - 1152.46s] | SPEAKER_14   | C'est bien entendu dans toutes les têtes. Vous avez craint le pire ?
+[1152.46s - 1156.78s] | SPEAKER_16   | Oui. Alors, c'est 97 personnes qui sont décédées lors du drame.
+[1156.90s - 1160.94s] | SPEAKER_16   | Et effectivement, j'ai moi-même fait une crise de panique que je n'avais jamais faite de ma vie
+[1160.94s - 1165.74s] | SPEAKER_16   | en pensant à Elisboro en étant bloquée dans ses barrières et en me disant un mouvement de foule.
+[1166.36s - 1169.38s] | SPEAKER_16   | Et tout peut arriver. Et c'était vraiment effrayant.
+[1169.56s - 1172.82s] | SPEAKER_14   | Merci. Merci beaucoup, Camélia Abdendi, d'avoir répondu à nos questions.
+[1172.82s - 1175.56s] | SPEAKER_14   | Je rappelle que vous êtes supportrice de Liverpool.
+[1176.04s - 1182.42s] | SPEAKER_14   | Avec nous maintenant Cyril Combet, secrétaire adjoint pour l'Île-de-France du syndicat Alternative Police CFDT.
+[1182.50s - 1184.62s] | SPEAKER_14   | Bonsoir, merci beaucoup d'être avec nous Cyril Combet.
+[1185.00s - 1190.88s] | SPEAKER_14   | La ministre des Sports Amélie Oudéa Castéa a regretté en conférence de presse l'usage de gaz lacrymogène,
+[1191.02s - 1194.04s] | SPEAKER_14   | notamment lorsqu'il y avait des familles et des jeunes supporters.
+[1194.22s - 1200.25s] | SPEAKER_14   | Que répondez-vous ce soir sur cette question précise de cet usage ?
+[1200.25s - 1211.81s] | SPEAKER_11   | Écoutez, je pense qu'en matière de maintien de l'ordre, le but était que le public en masse, venu en masse sur le parvis du Stade de France, ne s'amonçait pas au travers des grilles.
+[1212.31s - 1221.21s] | SPEAKER_11   | Et donc forcément, lorsque vous êtes sur du maintien de l'ordre, le but étant de préserver l'intégrité de tout le monde et de disperser tout le monde sur les points dangereux.
+[1221.55s - 1229.39s] | SPEAKER_11   | Donc il me paraît difficile sur des actions comme celle-ci de distinguer entre guillemets les méchants et les gentils.
+[1229.39s - 1235.46s] | SPEAKER_14   | Mais qui est responsable selon vous de ce fiasco ? Qui est responsable selon vous de ces tristes images ?
+[1235.46s - 1241.40s] | SPEAKER_11   | Écoutez, avant tout, j'aimerais quand même dire que la sécurité de l'événement en incombe aux responsables organisationnels.
+[1241.60s - 1245.70s] | SPEAKER_11   | Donc il me semble quand même que la Fédération française de football et l'UFA devraient rendre des comptes là-dessus.
+[1246.26s - 1253.20s] | SPEAKER_11   | Et ensuite, nous avons trois facteurs concordants qui amènent des explications peut-être à ce chaos.
+[1253.64s - 1259.04s] | SPEAKER_11   | La première chose, je pense quand même que les transports en commun n'ont pas été à la hauteur de l'événement.
+[1259.04s - 1260.94s] | SPEAKER_14   | Il y avait une grève notamment sur le RER B.
+[1262.67s - 1267.39s] | SPEAKER_11   | Exactement. On peut se poser des questions. Pourquoi ? Pourquoi ce jour-là ? Pourquoi à cet instant-là ?
+[1267.39s - 1273.55s] | SPEAKER_11   | Donc nous avons eu un afflux de personnes qui sont arrivées au dernier moment pour pénétrer dans le stade, chose qui n'est pas quand même normale.
+[1274.09s - 1280.75s] | SPEAKER_11   | La deuxième chose que nous avons eue, c'est effectivement cette masse conséquente de gens apparemment avec des faux billets.
+[1281.39s - 1288.13s] | SPEAKER_11   | Attention, je dis bien des faux billets. Donc il faudra là aussi vérifier et demander des explications à l'UEFA dans la délivrance des billets, comment ils ont fait.
+[1288.13s - 1296.51s] | SPEAKER_11   | Et la troisième question qu'on se pose, c'est pourquoi des gens mûs sans billets sont arrivés sur le parvis du Stade de France ?
+[1296.51s - 1298.63s] | SPEAKER_11   | Il me semble que là aussi, il y a des réponses à aller chercher.
+[1299.19s - 1306.11s] | SPEAKER_14   | Merci beaucoup Cyril Combet d'avoir été avec nous en direct pour parler de cette crise liée au football.
+[1306.45s - 1311.85s] | SPEAKER_14   | Et d'ailleurs, ce week-end a tourné au cauchemar pour le monde du football français, puisqu'hier soir, regardez l'image,
+[1312.23s - 1314.87s] | SPEAKER_14   | le match de Barrage-Saint-Étienne-aux-Serres a connu de graves incidents.
+[1315.39s - 1318.17s] | SPEAKER_14   | Dès le coup de sifflet final et la relégation des Verts en Ligue 2,
+[1318.53s - 1320.93s] | SPEAKER_14   | les supporters stéphanois en colère ont envahi la pousse
+[1320.93s - 1324.23s] | SPEAKER_14   | en lançant des fumigènes sur les joueurs et dans les tribunes
+[1324.23s - 1326.41s] | SPEAKER_14   | pour tenter d'atteindre les responsables du club.
+[1326.51s - 1328.95s] | SPEAKER_14   | Deux joueurs de la Géosserre ont été blessés.
+[1329.03s - 1330.27s] | SPEAKER_14   | Voilà de tristes images.
+[1330.37s - 1334.11s] | SPEAKER_14   | On rappelle que la France doit organiser la Coupe du monde de rugby prochainement
+[1334.11s - 1337.05s] | SPEAKER_14   | et bien sûr les Jeux olympiques 2024 à Paris.
+[1337.25s - 1338.33s] | SPEAKER_14   | Voilà pour cette première partie.
+[1338.81s - 1340.65s] | SPEAKER_14   | Le journal de l'économie avec Vicky Bogart.
+[1340.65s - 1343.41s] | SPEAKER_14   | On se retrouve juste après pour la deuxième partie de 64 minutes.
+[1343.41s - 1345.23s] | SPEAKER_14   | Restez avec nous sur TV5MONDE.
+[1358.23s - 1361.89s] | SPEAKER_17   | Bonjour à tous et merci d'être avec nous à la une de l'actualité économique.
+[1362.51s - 1368.25s] | SPEAKER_17   | Blé, sucre, poulet, les embargos en Asie se multiplient et ils menacent la sécurité alimentaire mondiale.
+[1368.71s - 1374.57s] | SPEAKER_17   | C'est évidemment la guerre en Ukraine qui a renforcé les inquiétudes en bouleversant les exportations de céréales.
+[1375.09s - 1380.07s] | SPEAKER_17   | De nombreux États comme l'Égypte se sont donc tournés vers l'Inde, le deuxième producteur mondial.
+[1380.55s - 1384.15s] | SPEAKER_17   | Mais la vague de chaleur extrême qui touche le pays a mis en péril les cultures.
+[1384.63s - 1389.13s] | SPEAKER_17   | Conséquence, New Delhi a décidé mi-mai d'interdire les exportations de blé
+[1389.13s - 1393.83s] | SPEAKER_17   | afin de garder ses réserves pour les Indiens, ce qui a encore accentué la flambée des cours.
+[1394.33s - 1395.99s] | SPEAKER_17   | Et l'Inde ne s'est pas arrêtée là.
+[1396.15s - 1398.93s] | SPEAKER_17   | Elle a également choisi de limiter ses exportations de sucre.
+[1399.33s - 1403.25s] | SPEAKER_17   | Quant à la Malaisie, elle a décidé d'interrompre ses exportations de poulet,
+[1403.51s - 1408.21s] | SPEAKER_17   | et ce dès le 1er juin, car elle doit faire face à une pénurie et à une envolée des prix.
+[1408.83s - 1413.57s] | SPEAKER_17   | De son côté, l'Indonésie avait suspendu pendant quelques semaines ses exportations d'huile de palme
+[1413.57s - 1415.27s] | SPEAKER_17   | avant de revenir sur sa décision.
+[1415.87s - 1419.85s] | SPEAKER_17   | Et toutes ces restrictions inquiètent évidemment l'Organisation mondiale du commerce
+[1419.85s - 1422.73s] | SPEAKER_17   | car elles alimentent la crise et la flambée des prix.
+[1423.21s - 1425.61s] | SPEAKER_17   | Les craintes sont les mêmes du côté des Nations Unies.
+[1426.87s - 1430.85s] | SPEAKER_03   | Des centaines de millions de personnes n'ont plus les moyens d'acheter leur nourriture de base
+[1430.85s - 1432.45s] | SPEAKER_03   | pour leur subsistance quotidienne.
+[1433.15s - 1437.01s] | SPEAKER_03   | A cause de la flambée des prix, elles ne peuvent plus se permettre le repas du lendemain.
+[1438.86s - 1443.56s] | SPEAKER_17   | Dans le reste de l'actualité, la semaine de 4 jours testée à grande échelle au Royaume-Uni
+[1443.56s - 1448.82s] | SPEAKER_17   | Une soixantaine d'entreprises, 3000 employés vont participer à cette expérience les six prochains mois.
+[1449.44s - 1454.50s] | SPEAKER_17   | Objectif, travailler un jour de moins en produisant autant et en conservant le même salaire.
+[1454.92s - 1459.82s] | SPEAKER_17   | Un programme pilote destiné à identifier les avantages et les inconvénients de ce mode de fonctionnement.
+[1460.38s - 1464.06s] | SPEAKER_17   | Pour cette entreprise partenaire, c'est la crise sanitaire qui l'a poussé à participer.
+[1464.78s - 1470.74s] | SPEAKER_07   | Avec la pandémie, les organisations se sont rendues compte qu'il était possible de travailler très différemment.
+[1470.74s - 1475.42s] | SPEAKER_07   | Et cela nous a encouragés à réfléchir à la manière dont nous pouvons être plus flexibles.
+[1477.92s - 1480.82s] | SPEAKER_17   | Des essais similaires ont eu lieu aux Etats-Unis et au Canada.
+[1481.28s - 1484.38s] | SPEAKER_17   | Et ils doivent démarrer en août en Australie et en Nouvelle-Zélande.
+[1484.82s - 1488.06s] | SPEAKER_17   | L'économie britannique repose en grande partie sur le service.
+[1488.24s - 1490.92s] | SPEAKER_17   | C'est donc plus facile de mettre en place un tel dispositif.
+[1491.30s - 1493.66s] | SPEAKER_17   | Mais cet économiste émet quand même quelques réserves.
+[1494.42s - 1499.20s] | SPEAKER_06   | La vraie question est, est-ce que la productivité augmentera avec un jour en moins ?
+[1499.20s - 1502.22s] | SPEAKER_06   | Est-ce que le rendement va compenser ce jour perdu ?
+[1502.22s - 1504.06s] | SPEAKER_06   | Je pense que c'est la partie clé de cet essai.
+[1504.74s - 1506.14s] | SPEAKER_06   | Si c'est le cas, c'est génial.
+[1506.56s - 1513.89s] | SPEAKER_06   | Si ce n'est pas le cas, alors nous aurons beaucoup de mal à maintenir la semaine de 4 jours sans sacrifier de la croissance dans l'économie.
+[1514.19s - 1517.39s] | SPEAKER_17   | 8 milliards 100 millions d'euros, c'est notre chiffre du jour.
+[1517.71s - 1520.85s] | SPEAKER_17   | Et c'est le montant du contrat décroché par Siemens en Égypte.
+[1520.85s - 1527.21s] | SPEAKER_17   | Le groupe allemand est notamment chargé de construire 2000 km de voies ferrées à grande vitesse et de fournir des rames.
+[1527.47s - 1529.41s] | SPEAKER_17   | C'est le plus gros contrat de son histoire.
+[1530.86s - 1532.10s] | SPEAKER_17   | Et c'est la fin de ce journal de l'économie.
+[1532.22s - 1534.08s] | SPEAKER_17   | Merci à vous pour votre fidélité et à demain.

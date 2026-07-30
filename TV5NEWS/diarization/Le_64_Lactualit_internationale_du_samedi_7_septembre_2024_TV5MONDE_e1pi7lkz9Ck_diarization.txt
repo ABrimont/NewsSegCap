@@ -1,0 +1,272 @@
+INTERVALLE           | LOCUTEUR     | TEXTE
+----------------------------------------------------------------------------------------------------
+[000.00s - 003.54s] | SPEAKER_15   | Votre grand rendez-vous d'info le 64 minutes sur TV5MONDE.
+[004.16s - 010.26s] | SPEAKER_15   | Fanfare et tapis rouge pour Vladimir Poutine, le président russe a été reçu en grande pompe cette semaine en Mongolie.
+[010.74s - 017.06s] | SPEAKER_15   | Le pays, membre de la Cour pénale internationale, aurait pourtant dû l'arrêter puisque le dirigeant est visé par un mandat d'arrêt.
+[017.54s - 022.72s] | SPEAKER_15   | Alors la justice internationale sert-elle encore à quelque chose ? Décryptage dans notre grand angle.
+[023.30s - 026.76s] | SPEAKER_15   | Nous irons ensuite à la Mostra de Venise. Le palmarès sera dévoilé ce soir.
+[026.76s - 034.90s] | SPEAKER_15   | En attendant, nous irons à la rencontre d'un membre du jury, le réalisateur mauritanien Abderrahman Sissako et puis du cinéma encore avec Patrick Simonin.
+[035.40s - 039.98s] | SPEAKER_15   | Il reçoit aujourd'hui l'équipe du film Le procès du chien, une interview à découvrir dans 50 minutes.
+[040.16s - 042.20s] | SPEAKER_15   | Mais d'abord, les principaux titres de l'actualité.
+[042.92s - 056.16s] | SPEAKER_15   | 24 millions d'électeurs appelés aux urnes, l'Algérie organise aujourd'hui sa présidentielle.
+[056.28s - 059.40s] | SPEAKER_15   | Trois candidats sont en lice, parmi lesquels le chef de l'État sortant.
+[059.86s - 062.62s] | SPEAKER_15   | Principal enjeu de ce scrutin, le taux de participation.
+[062.62s - 065.36s] | SPEAKER_15   | Nous serons en direct d'Alger avec Kamel Zahid.
+[066.42s - 069.02s] | SPEAKER_15   | Les Etats-Unis promettent d'agir en conséquence.
+[069.12s - 072.50s] | SPEAKER_15   | La Turquie, elle, condamne une intervention barbare d'Israël.
+[072.66s - 077.68s] | SPEAKER_15   | D'après l'ONU, les forces de sécurité israéliennes ont tué une militante américano-turque.
+[077.82s - 083.12s] | SPEAKER_15   | Ça s'est passé hier dans le nord de la Cisjordanie, lors d'une manifestation contre la colonisation.
+[083.98s - 086.76s] | SPEAKER_15   | Et puis ce nouveau séisme dans le milieu associatif.
+[086.76s - 092.06s] | SPEAKER_15   | 17 nouveaux témoignages accusent l'abbé Pierre de violences sexuelles entre les années 50 et 2000.
+[092.62s - 094.84s] | SPEAKER_15   | Révélation faite par un cabinet spécialisé.
+[094.84s - 097.38s] | SPEAKER_15   | Sa fondation annonce qu'elle va changer de nom.
+[100.24s - 107.14s] | SPEAKER_15   | C'est donc le jour J. En Algérie, 24 millions d'électeurs sur 45 millions d'habitants étaient appelés aux urnes aujourd'hui.
+[107.38s - 114.24s] | SPEAKER_15   | Élection présidentielle avec trois candidats en lice et un taux de participation qui sera particulièrement scruté.
+[114.32s - 114.88s] | SPEAKER_15   | Luc Hortel.
+[115.71s - 121.93s] | SPEAKER_07   | Dans ce bureau de vote de la capitale, ouvert depuis 8h du matin, les électeurs arrivent au compte-gouttes.
+[121.93s - 129.81s] | SPEAKER_07   | Ce samedi, plus de 24 millions d'Algériens sont appelés aux urnes pour choisir celui qui dirigera le pays pour les cinq prochaines années.
+[130.09s - 134.31s] | SPEAKER_10   | Je vote pour améliorer ce pays et pour les hommes qui sont morts pour lui.
+[142.78s - 149.30s] | SPEAKER_07   | Selon certains observateurs, cette journée de vote met fin à une campagne électorale ayant suscité peu d'enthousiasme.
+[150.00s - 155.14s] | SPEAKER_07   | Trois candidats sont en lice, le président sortant Abdelmajid Tebboune au pouvoir depuis 2019.
+[156.02s - 161.88s] | SPEAKER_07   | Face à lui, deux opposants, Abdel Ali Hassani, candidat du MSP, principal parti islamiste,
+[162.22s - 166.10s] | SPEAKER_07   | et Youssef Aouchich, candidat du Front des forces socialistes.
+[166.80s - 169.80s] | SPEAKER_07   | Le taux de participation est l'enjeu majeur de ce scrutin.
+[169.80s - 175.46s] | SPEAKER_07   | A l'échelle nationale, seulement 40% des électeurs avaient exprimé leur suffrage lors de la précédente élection.
+[175.94s - 178.16s] | SPEAKER_07   | En Kabylie, ce taux était proche de zéro.
+[178.72s - 183.26s] | SPEAKER_07   | La région a longtemps boycotté les élections, mais cette année, l'ambiance est différente.
+[184.80s - 188.70s] | SPEAKER_17   | Il est vrai qu'avant, nous avons boycotté les élections, oui, c'est vrai.
+[188.92s - 192.96s] | SPEAKER_17   | Mais maintenant, nous allons voter du fond du cœur, du fond du cœur.
+[193.50s - 196.80s] | SPEAKER_17   | Ils ne vont pas diviser l'Algérie, c'est un seul pays unifié.
+[197.18s - 199.48s] | SPEAKER_17   | Et si Dieu le veut, notre soleil se lèvera.
+[199.48s - 206.28s] | SPEAKER_07   | Les bureaux de vote ferment à 19h avant de procéder au dépouillement
+[206.28s - 210.02s] | SPEAKER_07   | L'annonce officielle du vainqueur est prévue au plus tard dimanche
+[210.02s - 215.33s] | SPEAKER_15   | Et nous sommes à présent en direct d'Adjei où l'on retrouve Kamel Zahid
+[215.33s - 220.79s] | SPEAKER_15   | Kamel, les bureaux de vote ferment dans 2h, peut-être 3h si certains préfets décident de prolonger le vote
+[220.79s - 225.40s] | SPEAKER_15   | Alors ce scrutin a-t-il mobilisé les électeurs ?
+[225.40s - 232.48s] | SPEAKER_02   | Pour l'instant, les derniers chiffres annoncés par Mohamed Chorfi, qui est le président de la Haute Autorité de surveillance des élections,
+[232.96s - 237.56s] | SPEAKER_02   | le dernier chiffre a été annoncé à 13h, heure d'Alger, 14h, heure de Paris.
+[237.56s - 247.24s] | SPEAKER_02   | Il est de 13,11% pour le territoire national et de 16,18% pour la communauté algérienne établie à l'étranger.
+[247.24s - 257.16s] | SPEAKER_02   | Le chiffre de la participation, le taux de participation a progressé par rapport aux premières heures de ce scrutin.
+[257.86s - 266.18s] | SPEAKER_02   | Aux alentours de 10 heures, il était de 4%. Là, il est à 13% à 13 heures. Il reste à peu près deux heures pour la fermeture des bureaux de vote.
+[266.18s - 275.22s] | SPEAKER_02   | Comme tu l'as bien dit, comme vous l'avez bien dit, les préfets peuvent éventuellement prolonger le vote d'une heure supplémentaire.
+[275.72s - 284.36s] | SPEAKER_02   | Vu le climat qu'il fait, le climat aujourd'hui en Algérie, à Alger, dans les grandes villes, un climat marqué par une chaleur très élevée,
+[284.76s - 288.44s] | SPEAKER_02   | il est très possible de prolonger ce vote d'une heure.
+[288.44s - 297.32s] | SPEAKER_02   | Comme ça, ça va peut-être permettre aux gens qui ont été empêchés par les conditions climatiques d'aller voter, de se diriger vers les centres de vote.
+[297.76s - 303.20s] | SPEAKER_15   | Et alors Kamel, pour parler du reste du pays, on sait que la Kabylie a longtemps boycotté les élections.
+[303.30s - 309.14s] | SPEAKER_15   | Est-ce que c'est toujours le cas ou vous avez le sentiment que la situation est en train de changer aujourd'hui ?
+[309.14s - 316.52s] | SPEAKER_02   | Écoutez, il est évident que la situation en Kabylie pour ces élections est nettement différente des précédentes élections en Algérie.
+[316.52s - 322.70s] | SPEAKER_02   | et en Kabylie plutôt, on n'a pas vraiment vu l'élection depuis plus de 20 ans, 23 ans.
+[323.12s - 328.04s] | SPEAKER_02   | Et pour la première fois, la campagne s'est déroulée dans un climat plutôt calme.
+[328.28s - 332.36s] | SPEAKER_02   | Et le jour de vote, les gens se sont dirigés quand même vers les bureaux de vote.
+[332.46s - 334.90s] | SPEAKER_02   | Il y avait un certain engouement pour ces élections.
+[335.10s - 342.94s] | SPEAKER_02   | Il n'y avait ni des appels de boycott, ni des menaces pour les gens qui vont au bureau de vote,
+[343.28s - 346.06s] | SPEAKER_02   | contrairement aux précédentes élections.
+[346.06s - 365.60s] | SPEAKER_02   | Ce qui annonce un nouveau souffle pour la Kabylie, pour la région, qui a vu peut-être en la candidature de Youssef Aouchich, le président, ou le candidat du FFS, comme un regard, comme un nouveau souffle, un nouveau espoir pour la région et pour le pays.
+[365.84s - 368.84s] | SPEAKER_15   | Merci beaucoup Kamel Zahid, correspondant en Algérie.
+[369.88s - 373.88s] | SPEAKER_15   | Au Kenya, l'attente insoutenable des familles après l'incendie d'une école.
+[374.02s - 376.26s] | SPEAKER_15   | 70 élèves sont toujours portés disparus.
+[376.82s - 379.56s] | SPEAKER_15   | Seuls 17 corps d'enfants ont pour l'instant été retrouvés.
+[379.62s - 382.66s] | SPEAKER_15   | Les enquêteurs s'activent toujours sur les lieux du drame.
+[382.82s - 385.58s] | SPEAKER_15   | Pour rappel, le feu s'est déclaré dans la nuit de jeudi à vendredi
+[385.58s - 388.80s] | SPEAKER_15   | dans un dortoir où dormaient plus de 150 garçons.
+[389.94s - 393.00s] | SPEAKER_15   | Elle avait 26 ans, une militante américano-turque
+[393.00s - 395.76s] | SPEAKER_15   | a été tuée à Beïta, en Cisjordanie occupée.
+[395.92s - 399.52s] | SPEAKER_15   | D'après l'ONU, elle a été visée par des tirs des forces israéliennes.
+[399.62s - 402.88s] | SPEAKER_15   | Ça s'est passé hier lors d'une manifestation anticolonisation.
+[403.38s - 405.30s] | SPEAKER_15   | Les Etats-Unis déplorent une mort tragique.
+[405.40s - 408.64s] | SPEAKER_15   | La Turquie condamne une intervention barbare d'Israël.
+[408.70s - 409.96s] | SPEAKER_15   | Le récit de Lou Biorou.
+[410.89s - 414.21s] | SPEAKER_06   | La jeune fille de 26 ans vient d'être visée par un tir.
+[414.91s - 417.29s] | SPEAKER_06   | Aïssé Nouraïgui a été touchée en pleine tête.
+[417.97s - 424.93s] | SPEAKER_06   | La militante américano-turque participait à une manifestation contre la colonisation près de Beïta, en Cisjordanie occupée.
+[425.45s - 428.77s] | SPEAKER_06   | Les ambulanciers palestiniens l'emmènent à l'hôpital le plus proche,
+[429.29s - 432.33s] | SPEAKER_06   | mais sur place, les médecins ne peuvent que constater son décès.
+[433.29s - 435.55s] | SPEAKER_07   | Nous avons essayé de la sauver pendant un certain temps,
+[435.79s - 440.11s] | SPEAKER_07   | mais nous n'avons malheureusement pas pu ranimer son cœur en raison de la gravité de la blessure
+[440.11s - 441.87s] | SPEAKER_07   | et son décès a été prononcé.
+[442.63s - 447.55s] | SPEAKER_06   | L'armée israélienne a reconnu avoir ouvert le feu après des jets de pierre de manifestants.
+[448.09s - 451.19s] | SPEAKER_06   | Elle déclare que les détails de l'incident font l'objet d'un examen.
+[451.19s - 455.87s] | SPEAKER_06   | La Turquie a aussitôt réagi et fermement condamné la mort d'Aïssé Nouraïgui,
+[456.27s - 460.33s] | SPEAKER_06   | affirmant qu'il s'agissait d'un meurtre, tout comme le gouverneur palestinien de Naplouse.
+[460.85s - 467.61s] | SPEAKER_10   | Il s'agit d'un nouveau crime qui s'ajoute à la série de crimes commis par l'occupation et le gouvernement d'occupation.
+[468.17s - 474.89s] | SPEAKER_10   | Une guerre d'extermination à Gaza et une guerre en Cisjordanique fait des ravages et n'épargne aucun enfant ni aucune nationalité.
+[476.63s - 480.79s] | SPEAKER_06   | Les Etats-Unis ont eux aussi réagi à la mort de leurs ressortissantes.
+[481.19s - 487.25s] | SPEAKER_06   | Anthony Blinken a présenté ses condoléances à la famille et promis de faire la lumière sur cet événement tragique.
+[488.19s - 495.41s] | SPEAKER_09   | Commençons par le commencement. Découvrons exactement ce qui s'est passé et nous en tirerons les conclusions et les conséquences nécessaires.
+[496.11s - 501.97s] | SPEAKER_06   | Dans un communiqué, le Bureau des droits de l'homme de l'ONU a également imputé la mort de la jeune fille à l'armée israélienne.
+[502.69s - 509.19s] | SPEAKER_06   | Depuis l'attaque du 7 octobre et le début de la guerre dans la bande de Gaza, les violences se sont intensifiées en Cisjordanie occupée.
+[509.19s - 517.55s] | SPEAKER_06   | Au moins 661 Palestiniens ayant été tués dans ce territoire contre 23 Israéliens, selon les données officielles israéliennes.
+[519.57s - 525.27s] | SPEAKER_15   | Lui poursuit sa quête de soutiens occidentaux. Le président ukrainien Volodymyr Zelensky est en Italie.
+[525.45s - 529.23s] | SPEAKER_15   | Il a rencontré la première ministre Giorgia Meloni à Sernobbio.
+[530.23s - 535.93s] | SPEAKER_15   | La chef du gouvernement italien a notamment réaffirmé son soutien sans faille à l'Ukraine.
+[535.93s - 541.69s] | SPEAKER_15   | L'Italie reste toutefois opposée à l'utilisation des armes fournies à Kiev sur le territoire russe.
+[542.21s - 546.55s] | SPEAKER_15   | En France, le nouveau Premier ministre essuie déjà les tirs croisés de la gauche,
+[546.69s - 551.17s] | SPEAKER_15   | alors que Michel Barnier effectuait aujourd'hui son premier déplacement dans un hôpital parisien.
+[551.67s - 554.37s] | SPEAKER_15   | Plusieurs rassemblements contre sa nomination se sont tenus.
+[554.83s - 557.99s] | SPEAKER_15   | Des manifestations organisées à l'appel de la France insoumise,
+[558.15s - 561.09s] | SPEAKER_15   | de Jean-Luc Mélenchon, précision, de Philippines de Clermont-Tonnerre.
+[562.38s - 566.90s] | SPEAKER_16   | Près d'un millier de personnes à Nantes, plusieurs centaines d'autres à Marseille.
+[567.60s - 570.86s] | SPEAKER_16   | Dans plusieurs villes de France, ils sont nombreux à s'être mobilisés.
+[571.56s - 577.00s] | SPEAKER_16   | Trois jours après la nomination d'un homme de droite, Michel Barnier, au poste de Premier ministre.
+[578.81s - 581.41s] | SPEAKER_16   | Tous dénoncent un coup de force d'Emmanuel Macron.
+[582.11s - 584.55s] | SPEAKER_18   | Barnier, il recopie tout ce que dit Le Pen.
+[586.03s - 589.63s] | SPEAKER_18   | Donc ça va être bon, le regroupement familial, ça va passer.
+[589.63s - 594.21s] | SPEAKER_18   | L'aide médicale aux immigrés, ça va sauter.
+[594.79s - 598.43s] | SPEAKER_18   | Les impôts vont baisser pour les riches, ils vont augmenter pour les pauvres.
+[598.57s - 601.07s] | SPEAKER_18   | Non mais c'est le modèle démocratique qui est en jeu là.
+[601.27s - 604.99s] | SPEAKER_18   | On est bafoué quoi, je me demande à quoi ça sert d'aller voter à l'heure actuelle.
+[605.79s - 612.83s] | SPEAKER_16   | En première ligne du cortège parisien, des élus de gauche, déterminés à barrer la route à l'exécutif.
+[613.45s - 617.53s] | SPEAKER_16   | Une motion de censure a été déposée à l'Assemblée par la France Insoumise
+[617.53s - 620.79s] | SPEAKER_16   | qui souhaitent également la destitution du président.
+[621.51s - 624.41s] | SPEAKER_08   | On a affaire à un hold-up démocratique absolument incroyable.
+[624.55s - 627.05s] | SPEAKER_08   | C'est la gauche qui gagne les élections et c'est la droite qui gouverne.
+[627.19s - 631.35s] | SPEAKER_08   | Et donc au fond, il est évident qu'on doit se mobiliser nombreux,
+[631.55s - 635.17s] | SPEAKER_08   | faire en sorte qu'à défaut d'avoir entendu le message des urnes,
+[635.65s - 638.45s] | SPEAKER_08   | le président de la République entende le message de la rue.
+[639.86s - 642.92s] | SPEAKER_16   | Une gauche remontée mais en ordre dispersé.
+[643.66s - 648.26s] | SPEAKER_16   | Absent du cortège, les socialistes n'ont pas relayé l'appel à manifester.
+[649.34s - 655.96s] | SPEAKER_16   | Au même moment, dans la capitale, Michel Barnier, lui, effectuait son premier déplacement en tant que locataire de Matignon.
+[656.78s - 661.08s] | SPEAKER_16   | Il s'est rendu à l'hôpital public Necker, au chevet du Mont-Soignant.
+[661.50s - 667.30s] | SPEAKER_16   | Une manière de montrer, avant même la formation de son gouvernement, qu'il est déjà dans l'action.
+[667.30s - 674.38s] | SPEAKER_15   | – La politique américaine à présent est la campagne pour la présidentielle du 5 novembre
+[674.38s - 679.64s] | SPEAKER_15   | qui bat son plein prochaine échéance, le débat de mardi soir entre Kamala Harris et Donald Trump.
+[680.20s - 684.60s] | SPEAKER_15   | Et alors que tous deux se préparent, on apprend que la vice-présidente et candidate démocrate
+[684.60s - 688.98s] | SPEAKER_15   | a levé trois fois plus de fonds que son rival républicain pour le seul mois d'août.
+[689.12s - 689.54s] | SPEAKER_15   | Loungue bureau.
+[689.92s - 695.66s] | SPEAKER_06   | – Depuis qu'elle est arrivée jeudi en Pennsylvanie, Kamala Harris n'a quasiment plus été vue.
+[696.16s - 699.56s] | SPEAKER_06   | La candidate du parti démocrate sait que le moment est crucial.
+[699.80s - 704.86s] | SPEAKER_06   | Mardi, elle affrontera Donald Trump pour la première fois lors du grand débat télévisé.
+[705.32s - 708.92s] | SPEAKER_06   | Son équipe de campagne prépare depuis longtemps ce duel très attendu.
+[709.46s - 715.68s] | SPEAKER_06   | Le candidat républicain tente déjà de la déstabiliser, lui qui est désormais légèrement derrière dans les sondages.
+[716.86s - 719.76s] | SPEAKER_12   | Vous savez qu'elle est en Pennsylvanie et qu'elle s'entraîne pour le débat.
+[720.86s - 724.88s] | SPEAKER_12   | Elle s'est enfermée dans une pièce, elle a beaucoup à prendre et ils ont un problème.
+[724.88s - 733.66s] | SPEAKER_12   | Et vous savez quel problème ? Ils ont des gens du mouvement MAGA dehors qui crient « Nous aimons Trump ! Nous aimons Trump ! »
+[733.66s - 737.92s] | SPEAKER_06   | Donald Trump le sait, rien n'est encore joué dans cette présidentielle américaine.
+[738.16s - 743.58s] | SPEAKER_06   | À deux mois du vote, le débat pourrait être l'unique de la campagne opposant directement les deux candidats.
+[744.02s - 750.86s] | SPEAKER_06   | Kamala Harris va devoir prouver qu'elle peut faire face à la bête de scène Donald Trump, réputée incisif et à l'aise dans les débats.
+[751.34s - 754.96s] | SPEAKER_06   | La confrontation sera retransmise en direct par la chaîne ABC.
+[755.72s - 758.98s] | SPEAKER_09   | Les enjeux du débat de mardi soir ne pourraient pas être plus importants.
+[759.18s - 764.12s] | SPEAKER_09   | Nous avons vu le débat avec Biden en juin, l'impact que ces débats présidentiels peuvent avoir sur une campagne.
+[764.80s - 768.16s] | SPEAKER_09   | C'est en quelque sorte la première fois qu'on va voir les deux candidats ensemble sur scène.
+[768.66s - 771.34s] | SPEAKER_06   | Je pense même que c'est la première fois qu'ils se retrouvent dans la même pièce.
+[772.24s - 775.10s] | SPEAKER_06   | Pour convaincre, Kamala Harris a un avantage.
+[775.58s - 780.00s] | SPEAKER_06   | La candidate du Parti démocrate va pouvoir compter sur un copieux trésor de guerre.
+[780.00s - 786.14s] | SPEAKER_06   | Son équipe de campagne a annoncé avoir levé 361 millions de dollars pour le seul mois d'août.
+[786.66s - 789.10s] | SPEAKER_06   | C'est trois fois plus que le camp républicain selon eux.
+[789.62s - 795.02s] | SPEAKER_06   | De quoi payer les dépenses pharaoniques en publicité électorale prévues pour ces deux derniers mois.
+[797.74s - 803.80s] | SPEAKER_15   | Et sur le front judiciaire, la peine de Donald Trump dans l'affaire Stormy Daniel sera prononcée le 26 novembre,
+[803.98s - 807.06s] | SPEAKER_15   | soit 21 jours après le résultat de la présidentielle américaine.
+[807.64s - 810.14s] | SPEAKER_15   | Elisabeth Guedel, vous êtes en direct de New York.
+[810.14s - 815.71s] | SPEAKER_15   | C'est une victoire, Elisabeth, pour Donald Trump ?
+[815.71s - 818.25s] | SPEAKER_14   | Oui, c'est une victoire. C'est ce que voulait Donald Trump.
+[818.35s - 823.61s] | SPEAKER_14   | Ses avocats ont tout fait pour obtenir le report de cette annonce de peine
+[823.61s - 828.73s] | SPEAKER_14   | qui pourrait écorner l'image du candidat républicain juste avant l'élection présidentielle.
+[828.83s - 831.47s] | SPEAKER_14   | Donald Trump a déjà été reconnu coupable dans cette affaire,
+[831.57s - 837.19s] | SPEAKER_14   | coupable d'avoir falsifié les comptes de son entreprise juste avant la présidentielle de 2016
+[837.19s - 843.51s] | SPEAKER_14   | pour cacher déversement à une ancienne actrice de films pornographiques, Stormy Daniels,
+[843.51s - 846.41s] | SPEAKER_14   | qui voulait révéler avoir eu une relation sexuelle avec lui.
+[846.69s - 851.79s] | SPEAKER_14   | Donald Trump risque dans cette affaire une peine de prison, ferme ou avec sursis,
+[851.89s - 854.71s] | SPEAKER_14   | ou encore une assignation à domicile.
+[855.15s - 861.85s] | SPEAKER_14   | De son côté, la justice de New York se montre très prudente, pas question pour le juge chargé d'annoncer cette peine,
+[861.85s - 868.47s] | SPEAKER_14   | d'être accusé de vouloir influencer le scrutin du 5 novembre, de vouloir influencer les électeurs.
+[868.55s - 871.73s] | SPEAKER_14   | Il a déjà reporté deux fois l'annonce de sa décision.
+[871.89s - 878.39s] | SPEAKER_14   | Cette fois, c'est donc, vous l'avez dit, fixé au 26 novembre, trois semaines après le scrutin présidentiel.
+[878.47s - 882.67s] | SPEAKER_14   | Donc c'est une victoire pour Donald Trump, même si ça le prive d'un argument de campagne
+[882.67s - 889.07s] | SPEAKER_14   | qu'il aime bien répéter pendant ses meetings, celui d'être injustement harcelé par une justice partisane.
+[889.07s - 897.05s] | SPEAKER_14   | Mais ça ne devrait pas empêcher sa rivale démocrate Kamala Harris de rappeler mardi prochain lors du débat télévisé avec Donald Trump
+[897.05s - 903.63s] | SPEAKER_14   | que l'ancien président républicain reste poursuivi au pénal dans trois autres affaires judiciaires.
+[903.79s - 909.45s] | SPEAKER_15   | Merci beaucoup Elisabeth Guedel en direct des Etats-Unis. Place à présent à notre Une francophone.
+[910.05s - 918.43s] | SPEAKER_15   | La fondation Abbé Pierre annonce qu'elle va changer de nom.
+[918.43s - 923.43s] | SPEAKER_15   | Décision prise après la révélation de 17 nouveaux témoignages accusant le religieux de violences sexuelles.
+[924.53s - 928.53s] | SPEAKER_15   | Des faits présumés commis entre les années 50 et les années 2000.
+[929.05s - 934.43s] | SPEAKER_15   | Ils ont été révélés dans le rapport d'un cabinet spécialisé cette semaine après une première salve de témoignages.
+[935.49s - 937.77s] | SPEAKER_15   | Reportage de Thomas Cuny pour France Télévisions.
+[938.43s - 943.19s] | SPEAKER_05   | Ils sont 17. 17 nouvelles femmes a brisé le silence et accusé l'abbé Pierre.
+[943.71s - 948.09s] | SPEAKER_05   | Portant à 24 le nombre de victimes identifiées depuis le début de l'été.
+[948.43s - 955.77s] | SPEAKER_05   | Au fil des pages, les faits sont décrits de harcèlement sexuel, d'agression et de viol, uniquement sur des femmes.
+[956.59s - 961.47s] | SPEAKER_01   | J a dû assister à des masturbations de l'abbé Pierre et a été forcé à réaliser des fellations.
+[961.83s - 965.39s] | SPEAKER_01   | L'abbé Pierre leur est également fouetté ou se fouettait devant elle avec une ceinture.
+[966.07s - 970.11s] | SPEAKER_05   | Des agissements sur des bénévoles, des salariés et même des enfants.
+[971.86s - 976.48s] | SPEAKER_00   | X a subi des contacts sur son torse, des baisers forcés alors qu'elle avait 8 à 9 ans.
+[977.06s - 978.68s] | SPEAKER_00   | Les faits ont eu lieu à plusieurs reprises.
+[979.42s - 982.46s] | SPEAKER_05   | Des accusations dont avait eu connaissance l'abbé Pierre de son vivant.
+[983.02s - 988.04s] | SPEAKER_05   | Dans une lettre envoyée en 2005, alors âgé de 93 ans, il avait répondu à une victime.
+[989.50s - 994.06s] | SPEAKER_12   | Si un jour il m'est arrivé quoi que ce soit qui ait pu vous faire un mal, je vous demande de le pardonner.
+[994.78s - 998.70s] | SPEAKER_05   | Ces révélations provoquent une nouvelle honte de choc dans la communauté Emmaüs.
+[998.84s - 1004.36s] | SPEAKER_05   | A la sortie de ce centre de Toulouse, certains craignent que l'image de l'association soit ternie.
+[1004.90s - 1008.50s] | SPEAKER_03   | On continuera quand même à venir, mais oui, c'est vrai que c'est quelque chose qui est quand même grave.
+[1008.90s - 1011.70s] | SPEAKER_03   | Il faut savoir faire la part des choses et réagir par soi-même.
+[1012.34s - 1014.50s] | SPEAKER_03   | Avoir ses propres pensées et voilà.
+[1014.76s - 1018.68s] | SPEAKER_17   | Ça discrédite un peu, mais en vrai, on ne peut pas enlever quand même que Emmaüs, c'est une très, très bonne chose.
+[1019.14s - 1022.10s] | SPEAKER_05   | La fondation Abbé Pierre, elle, annonce vouloir changer de nom
+[1022.10s - 1025.94s] | SPEAKER_05   | et fermer définitivement le lieu de mémoire à Estville, en Normandie,
+[1025.94s - 1028.20s] | SPEAKER_05   | où l'abbé Pierre est enterré depuis 2007.
+[1028.78s - 1031.88s] | SPEAKER_05   | Une décision saluée et partagée par le maire de la commune.
+[1031.88s - 1037.23s] | SPEAKER_04   | On aura le même courage que le mouvement Emmaüs pour prendre les décisions qui s'imposent.
+[1037.43s - 1042.05s] | SPEAKER_04   | Je ne crois pas que l'école puisse encore s'appeler le groupe scolaire Abbé Pierre.
+[1042.21s - 1046.19s] | SPEAKER_05   | D'autres témoignages, parfois anonymes ou incomplets, ont été reçus lors de cette enquête.
+[1046.65s - 1051.17s] | SPEAKER_05   | Mais aucun ne permettra d'aboutir à un procès pour ces faits, l'Abbé Pierre étant décédé.
+[1052.82s - 1056.64s] | SPEAKER_15   | En bref, le super typhon Yagi a touché terre dans le nord du Vietnam.
+[1056.80s - 1060.60s] | SPEAKER_15   | Au moins trois personnes ont été tuées, une douzaine d'autres sont portées disparues.
+[1061.16s - 1066.56s] | SPEAKER_15   | Le super typhon Yagi a déjà fait plus d'une vingtaine de victimes aux Philippines et dans le sud de la Chine.
+[1067.48s - 1070.56s] | SPEAKER_15   | On prend nous la direction à présent du sud de la France, à Perpignan,
+[1070.72s - 1074.54s] | SPEAKER_15   | où se tient en ce moment la 36e édition du festival Visa pour l'image,
+[1075.06s - 1076.82s] | SPEAKER_15   | événement dédié au photojournalisme.
+[1076.88s - 1079.24s] | SPEAKER_15   | Et nous sommes en direct avec son directeur et fondateur.
+[1079.88s - 1082.76s] | SPEAKER_15   | Bonsoir Jean-François Leroy et merci beaucoup d'être avec nous.
+[1083.24s - 1083.72s] | SPEAKER_15   | Bonsoir.
+[1083.72s - 1090.08s] | SPEAKER_15   | Ce qu'on peut noter cette année d'abord, c'est que la programmation est quand même particulièrement marquée
+[1090.08s - 1095.60s] | SPEAKER_15   | par les conflits armés et notamment par la guerre entre Israël et le Hamas ?
+[1095.60s - 1098.30s] | SPEAKER_13   | C'était difficile d'éviter un sujet pareil.
+[1098.82s - 1101.48s] | SPEAKER_13   | Il y a deux gros sujets cette année, c'est la guerre en Ukraine
+[1101.48s - 1103.68s] | SPEAKER_13   | et la guerre entre Israël et le Hamas.
+[1104.18s - 1106.58s] | SPEAKER_13   | Donc nous sommes un festival de photojournalisme,
+[1106.88s - 1108.90s] | SPEAKER_13   | on ne pouvait pas faire l'impasse dessus.
+[1109.30s - 1110.98s] | SPEAKER_13   | Mais il y a beaucoup d'autres choses également.
+[1111.40s - 1114.50s] | SPEAKER_15   | Il y a beaucoup d'autres choses et on va évidemment en parler.
+[1114.76s - 1117.48s] | SPEAKER_15   | Juste pour revenir sur le sujet de la guerre Israël-Hamas,
+[1117.48s - 1121.54s] | SPEAKER_15   | on sait en France que c'est un sujet qui peut être assez explosif.
+[1121.62s - 1129.62s] | SPEAKER_15   | dans la société. Vous avez eu des craintes particulières sur les réactions que pouvait provoquer telle ou telle photographie, telle ou telle exposition ?
+[1131.65s - 1138.21s] | SPEAKER_13   | Écoutez, nous, on avait décidé de traiter ce conflit majoritairement dans une grande rétrospective qu'on a passée jeudi soir.
+[1138.99s - 1146.95s] | SPEAKER_13   | Et je dois dire qu'on a travaillé beaucoup sur cette rétrospective, mais on a eu que des compliments de tous les côtés,
+[1147.05s - 1152.23s] | SPEAKER_13   | nous disant qu'on avait été super objectifs, super factuels. Et donc, pour moi, c'est une grande réussite.
+[1152.23s - 1162.63s] | SPEAKER_15   | Une grande réussite. Toujours au sujet de ce conflit, un cliché d'un immeuble de Gaza partant en fumée après une frappe israélienne au soir du 7 octobre 2023
+[1162.63s - 1169.71s] | SPEAKER_15   | était récompensé du vis-à-d'or de la ville de Perpignan. C'est un cliché du photographe palestinien Loaï Ayoub du Washington Post.
+[1170.19s - 1178.23s] | SPEAKER_15   | Et le maire Rassemblement national de Perpignan, Louis Alliot, a refusé de remettre ce prix. Comment est-ce que vous, vous avez accueilli cette décision ?
+[1178.23s - 1183.82s] | SPEAKER_13   | – Écoutez, je n'ai pas de commentaire à faire, on s'est expliqué avec le maire,
+[1184.72s - 1191.20s] | SPEAKER_13   | l'OI recevra son prix ce soir, et voilà, c'est un effet d'annonce
+[1191.20s - 1194.76s] | SPEAKER_13   | sur lequel ça a 10 jours et je n'ai pas envie d'y revenir, c'est fini.
+[1195.16s - 1198.70s] | SPEAKER_15   | – Pas envie d'y revenir, c'est fini, en tout cas je précise que le maire Louis Alliot
+[1198.70s - 1202.04s] | SPEAKER_15   | jugeait ce photographe trop proche du Hamas.
+[1202.16s - 1206.80s] | SPEAKER_15   | Alors ce festival, c'est aussi des expositions, des conférences et rencontres,
+[1206.80s - 1214.84s] | SPEAKER_15   | Quelles sont les autres choses au programme, justement, de ce festival de photojournalisme ?
+[1214.84s - 1218.28s] | SPEAKER_13   | Eh bien là, on termine la semaine professionnelle ce soir.
+[1218.90s - 1222.38s] | SPEAKER_13   | Donc les expositions durent encore une dizaine de jours pour le grand public.
+[1222.54s - 1227.68s] | SPEAKER_13   | Il y a 26 expositions réparties dans des lieux plus sublimes les uns que les autres.
+[1228.36s - 1233.78s] | SPEAKER_13   | Et malheureusement, la semaine professionnelle se terminant, on n'a plus de conférences.
+[1233.78s - 1239.54s] | SPEAKER_13   | On a eu un programme très chargé cette semaine de rencontres avec les photographes qui étaient tous présents à Perpignan.
+[1239.98s - 1244.66s] | SPEAKER_13   | Ils ont fait des visites d'expositions, mais là, on pourra voir les expositions sans les photographes.
+[1245.04s - 1248.12s] | SPEAKER_15   | Voilà, les expositions sans les photographes, et c'est déjà pas mal.
+[1248.22s - 1251.46s] | SPEAKER_15   | Alors, vous ne parlez pas évidemment que de la guerre dans ce festival.
+[1251.60s - 1258.20s] | SPEAKER_15   | Vous parlez aussi du climat à travers toutes les photographies et également des Jeux olympiques et paralympiques de Paris 2024.
+[1260.35s - 1263.95s] | SPEAKER_13   | Alors, on a fait une grande exposition sur les Jeux olympiques de Paris.
+[1264.51s - 1274.11s] | SPEAKER_13   | Et les Jeux paralympiques, puisque ça se déroule jusqu'à demain, on les traite tous les soirs en images du jour, en prenant les meilleures photos des Jeux paralympiques, c'est exact.
+[1274.67s - 1285.89s] | SPEAKER_15   | Jean-François Leroy, un dernier mot peut-être pour donner envie au public d'aller, de se rendre à Perpignan et de participer à votre festival qui, je le rappelle, dure jusqu'au 15 septembre.
+[1288.36s - 1294.28s] | SPEAKER_13   | Écoutez, si on s'intéresse à l'actualité du monde, de tout le monde, c'est un rendez-vous incontournable.
+[1294.40s - 1300.44s] | SPEAKER_13   | Et en plus, je précise que tout notre festival est gratuit et c'est important à répéter.
+[1300.94s - 1302.88s] | SPEAKER_15   | Voilà, un festival gratuit et ouvert à tous.
+[1303.02s - 1307.54s] | SPEAKER_15   | Merci beaucoup à vous, Jean-François Leroy, directeur du festival Visa pour l'image,
+[1307.54s - 1312.24s] | SPEAKER_15   | à découvrir jusqu'au 15 septembre à Perpignan, dans le sud de la France.
+[1313.08s - 1317.30s] | SPEAKER_15   | En bref, la capsule spatiale Starliner de Boeing est de retour sur Terre
+[1317.30s - 1322.22s] | SPEAKER_15   | Elle s'est posée en douceur sur la base spatiale de White Sands ce matin au Nouveau-Mexique.
+[1322.74s - 1325.68s] | SPEAKER_15   | Elle avait quitté la station spatiale internationale 6 heures plus tôt.
+[1325.90s - 1328.68s] | SPEAKER_15   | Sont les deux astronautes toujours bloqués dans l'ISS ?
+[1328.68s - 1330.64s] | SPEAKER_15   | Leur retour sur Terre devra attendre février.
+[1331.14s - 1335.08s] | SPEAKER_15   | Il se fera avec une capsule de SpaceX, la société d'Elon Musk.
+[1335.98s - 1337.64s] | SPEAKER_15   | Enfin, le tableau des médailles du jour.
+[1337.86s - 1341.76s] | SPEAKER_15   | Aux Jeux paralympiques, la Chine est toujours en tête avec 90 médailles d'or,
+[1341.86s - 1344.36s] | SPEAKER_15   | suivie de la Grande-Bretagne, 45 médailles d'or,
+[1344.36s - 1347.74s] | SPEAKER_15   | et des Etats-Unis en troisième position avec 34 médailles.
+[1348.18s - 1352.18s] | SPEAKER_15   | La France est quant à elle reliée en 8e place avec 18 médailles.
+[1353.06s - 1358.46s] | SPEAKER_15   | A suivre dans un instant sur TV5MONDE, notre grand angle consacré à la justice internationale et ses limites.
+[1358.58s - 1360.98s] | SPEAKER_15   | Mais avant cela, place à Terrienne avec Isabelle Morgère.

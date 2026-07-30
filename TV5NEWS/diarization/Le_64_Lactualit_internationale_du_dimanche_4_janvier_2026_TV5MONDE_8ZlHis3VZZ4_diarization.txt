@@ -1,0 +1,309 @@
+INTERVALLE           | LOCUTEUR     | TEXTE
+----------------------------------------------------------------------------------------------------
+[008.43s - 012.63s] | SPEAKER_06   | Vous êtes sur TV5MONDE, bienvenue, ravie de vous retrouver à la une de l'actualité.
+[013.01s - 016.13s] | SPEAKER_06   | Quelle transition après l'arrestation de Nicolas Maduro ?
+[016.13s - 019.77s] | SPEAKER_06   | Le président déchu du Venezuela est incarcéré aux Etats-Unis.
+[020.13s - 023.77s] | SPEAKER_06   | L'une de ses proches, Delcy Rodriguez, assure l'intérim.
+[023.89s - 029.61s] | SPEAKER_06   | Nous serons en direct de New York et nous allons bien sûr revenir sur les coulisses de cette opération militaire américaine.
+[030.19s - 032.57s] | SPEAKER_06   | L'émotion et le recueillement à Grand Montana en Suisse.
+[032.57s - 040.23s] | SPEAKER_06   | Une marée humaine s'est retrouvée en silence pour rendre hommage aux victimes de l'incendie qui a ravagé un bar de la station le soir du Nouvel An.
+[040.51s - 044.55s] | SPEAKER_06   | 24 corps ont été identifiés sur les 40 retrouvés.
+[045.75s - 049.71s] | SPEAKER_06   | Sénégal, Mali, c'est l'affiche du premier quart de finale de la Coupe d'Afrique des Nations.
+[049.91s - 052.59s] | SPEAKER_06   | Le Maroc joue sa qualification en ce moment même.
+[052.95s - 055.61s] | SPEAKER_06   | Toute l'actualité de la Cannes, c'est avec Amal Laoui.
+[055.91s - 058.73s] | SPEAKER_06   | Ne manquez pas notre page Maroc 2025.
+[058.73s - 065.17s] | SPEAKER_06   | Tout un symbole à Bethlehem, cette maison d'hôte ornée d'oeuvres de Banksy rouvre ses portes au public.
+[065.61s - 069.27s] | SPEAKER_06   | L'établissement a été fermé depuis deux ans, depuis la guerre à Gaza.
+[070.72s - 075.16s] | SPEAKER_06   | L'opération américaine au Venezuela acte-t-elle la fin du droit international ?
+[075.16s - 081.22s] | SPEAKER_06   | Un droit déjà malmené en Ukraine, à Gaza, est-ce désormais la loi plus forte qui prévaut ?
+[081.22s - 082.90s] | SPEAKER_06   | C'est le débat de 64 minutes.
+[086.11s - 091.15s] | SPEAKER_06   | Nicolas Maduro a donc passé sa première nuit aux Etats-Unis, au centre de détention de Brooklyn.
+[091.19s - 094.79s] | SPEAKER_06   | L'opération Absolute Resolve a été menée à son terme.
+[095.13s - 098.79s] | SPEAKER_06   | Des mois de préparation, une taupe au sein des proches du président déchu.
+[099.13s - 102.17s] | SPEAKER_06   | De nombreux détails ont été dévoilés par les autorités américaines.
+[102.47s - 103.99s] | SPEAKER_06   | Les précisions d'Hugo Barbieu.
+[106.51s - 110.95s] | SPEAKER_17   | Les mains liées, en sandales, escortés solidement par des agents de la police antidrogue.
+[112.58s - 115.26s] | SPEAKER_17   | Nicolas Maduro est incarcéré dans une prison de New York.
+[118.08s - 121.78s] | SPEAKER_17   | Quelques instants plus tôt, il était débarqué en pleine nuit sur cet aéroport.
+[121.78s - 125.50s] | SPEAKER_17   | Épilogue d'une opération spectaculaire de l'armée américaine
+[125.50s - 127.46s] | SPEAKER_17   | Commencée moins de 18 heures plus tôt
+[127.46s - 131.09s] | SPEAKER_17   | Il est 23h46, heure de Caracas
+[131.09s - 135.53s] | SPEAKER_17   | Quand Donald Trump lance le feu vert de l'opération Détermination absolue
+[135.53s - 139.19s] | SPEAKER_17   | Il n'en rate aucune minute depuis sa résidence de Mar-a-Lago
+[139.19s - 141.71s] | SPEAKER_17   | Où une Situation Room a été installée
+[141.71s - 144.81s] | SPEAKER_17   | A ses côtés, le directeur de la CIA John Radcliffe
+[144.81s - 147.03s] | SPEAKER_17   | Et le secrétaire d'état américain Marco Rubio
+[147.03s - 152.63s] | SPEAKER_17   | Aussitôt, 150 avions, drones, hélicoptères décollent depuis 20 bases
+[152.63s - 154.09s] | SPEAKER_17   | terrestres et maritimes.
+[154.71s - 157.13s] | SPEAKER_17   | Ils convergent tous vers le cœur de Caracas.
+[157.79s - 160.65s] | SPEAKER_14   | Après des mois de préparation de nos collègues du renseignement
+[160.65s - 163.47s] | SPEAKER_14   | pour localiser Maduro et comprendre ses déplacements,
+[163.73s - 166.33s] | SPEAKER_14   | son lieu de résidence, ses voyages, son alimentation,
+[166.49s - 168.31s] | SPEAKER_14   | ses vêtements et ses animaux de compagnie,
+[168.79s - 170.87s] | SPEAKER_14   | début décembre, nos forces étaient prêtes.
+[171.53s - 174.77s] | SPEAKER_17   | Les chasseurs et les bombardiers volent seulement à 50 m d'altitude
+[174.77s - 176.17s] | SPEAKER_17   | et mènent les premières frappes.
+[177.05s - 179.51s] | SPEAKER_17   | Les systèmes de défense aérienne sont visés pour assurer
+[179.51s - 181.67s] | SPEAKER_17   | le passage en toute sécurité des hélicoptères.
+[181.67s - 188.67s] | SPEAKER_17   | A leur bord, les équipes chargées d'exfiltrer Maduro, de toute évidence retranchées dans le complexe militaire de Fuerte Tiuna.
+[190.44s - 194.40s] | SPEAKER_17   | Il est deux heures passées de une minute quand ils arrivent au-dessus de la cage de Maduro.
+[194.82s - 196.88s] | SPEAKER_17   | Ils essuient des tirs nourris, répliques.
+[197.34s - 200.92s] | SPEAKER_17   | Les troupes au sol parviennent alors à capturer Maduro qui tentait de se réfugier.
+[201.34s - 203.04s] | SPEAKER_17   | Il n'oppose aucune résistance.
+[203.46s - 210.12s] | SPEAKER_01   | Il essayait de se mettre à l'abri, mais il n'aurait pas pu car nous aurions pu faire sauter la porte en 47 secondes environ,
+[210.30s - 211.92s] | SPEAKER_01   | quelle que soit l'épaisseur de l'acier.
+[211.92s - 218.24s] | SPEAKER_01   | C'était une porte très lourde. Il n'a pas pu atteindre la porte. Il est arrivé jusqu'à elle, mais il n'a pas pu la fermer.
+[219.64s - 227.92s] | SPEAKER_17   | Il est 4h29 du matin. Maduro n'est plus au Venezuela. Il est embarqué sur le navire USS Iwo Jima. L'opération est terminée.
+[228.80s - 235.08s] | SPEAKER_17   | Ces images satellites témoignent de la puissance de l'assaut. Ce bunker de la base de Fuente Tihuna est entièrement détruit.
+[235.08s - 242.14s] | SPEAKER_17   | Des casernes sont rasées. À l'aube, il ne reste des systèmes de défense du Venezuela que des carcasses fumantes.
+[243.60s - 250.40s] | SPEAKER_06   | Direction la présidente New York, bonjour Elisabeth Guedel, vous vous trouvez devant la prison où est incarcéré Nicolas Maduro.
+[250.78s - 257.58s] | SPEAKER_06   | C'est le centre de détention de Brooklyn. Pourquoi est-il dans ce centre et quelle est la suite pour le président des CHU ?
+[260.24s - 266.08s] | SPEAKER_05   | Alors c'est un centre de sécurité au sud de Manhattan qui est très connu, connu pour sa vétusté déjà,
+[266.82s - 273.86s] | SPEAKER_05   | connu pour ses courants d'air glacial dans ses couloirs, mais aussi surtout pour les personnalités qui ont été incarcérées.
+[273.86s - 277.78s] | SPEAKER_05   | incarcéré El Chapo, le baron de la drogue mexicain, ou encore le rappeur Didi.
+[279.16s - 284.58s] | SPEAKER_05   | Nicolas Maduro a dû entendre certainement les manifestants qui sont en train de se dissiper doucement,
+[285.28s - 288.56s] | SPEAKER_05   | qui demandaient sa libération juste à côté de la prison.
+[289.54s - 293.86s] | SPEAKER_05   | Nicolas Maduro qui se prépare à comparaître la semaine prochaine,
+[294.08s - 299.14s] | SPEAKER_05   | certainement même peut-être dès demain, devant un tribunal fédéral au sud de Manhattan.
+[299.14s - 304.90s] | SPEAKER_05   | C'est le tribunal qui est certainement le plus expérimenté pour traiter ce genre d'affaires,
+[304.98s - 308.32s] | SPEAKER_05   | expérimenté dans tout le pays, puisqu'il s'agit de terrorisme.
+[308.52s - 311.14s] | SPEAKER_05   | Nicolas Maduro va être inculpé de quatre chefs d'accusation,
+[311.90s - 315.56s] | SPEAKER_05   | notamment pour narcoterrorisme et pour trafic de cocaïne.
+[315.98s - 319.02s] | SPEAKER_05   | C'est une mise en accusation qui se base sur celle de 2020,
+[319.16s - 321.28s] | SPEAKER_05   | déjà sous la présidence Trump, premier mandat.
+[321.84s - 326.46s] | SPEAKER_05   | Mais cette fois, la femme de Maduro, Cilia Flores, est inculpée,
+[326.46s - 330.58s] | SPEAKER_05   | ainsi que leurs fils et plusieurs membres du régime vénézuélien.
+[331.12s - 333.62s] | SPEAKER_05   | A priori, donc, tous devraient plaider non coupables.
+[334.10s - 340.46s] | SPEAKER_06   | Est-ce que cette opération militaire et cette capture de Nicolas Maduro fait polémique aux États-Unis ?
+[344.34s - 350.94s] | SPEAKER_05   | Écoutez, l'opposition démocrate dénonce la méthode, estime que les parlementaires au Congrès auraient dû être prévenus à l'avance.
+[351.04s - 353.56s] | SPEAKER_05   | Ils ont été mis au courant après l'opération.
+[354.14s - 359.68s] | SPEAKER_05   | Ce qui est le plus frappant, en fait, c'est le manque de réaction de l'aile droite du parti républicain.
+[359.68s - 363.80s] | SPEAKER_05   | Donc c'est tous ceux qui refusent l'intervention des États-Unis sur la scène internationale.
+[363.90s - 367.54s] | SPEAKER_05   | Les États-Unis ont quand même frappé déjà six autres pays l'an dernier.
+[367.76s - 373.74s] | SPEAKER_05   | Eh bien, c'est plutôt calme, plutôt aligné sur la position de l'administration Trump.
+[374.10s - 380.00s] | SPEAKER_05   | Ça s'explique parce que l'administration présente cette opération comme une histoire de maintien de l'ordre, de justice.
+[380.00s - 383.20s] | SPEAKER_05   | Et ça, ça plaît à la base MAGA aux proches de Donald Trump.
+[383.20s - 390.62s] | SPEAKER_05   | Et donc c'est la façon, on ne parle pas de changement de régime, mais avant tout d'application de la mise en ordre d'un pays qui est tout proche des Etats-Unis.
+[391.06s - 399.60s] | SPEAKER_06   | – Elisabeth Guedel, merci. Vous êtes donc en direct du centre de détention de Brooklyn où se trouve incarcéré Nicolas Maduro.
+[400.10s - 402.06s] | SPEAKER_06   | Bonsoir René Frégozy. – Bonsoir.
+[402.18s - 406.48s] | SPEAKER_06   | – Merci d'être avec nous. Vous êtes philosophe, politologue, spécialiste des relations internationales.
+[406.48s - 413.18s] | SPEAKER_06   | Vous avez mené plusieurs missions au Venezuela. Est-ce que vous vous attendiez à une telle opération militaire ?
+[413.18s - 417.60s] | SPEAKER_02   | – Écoutez, de cette opération-là, pas vraiment,
+[417.86s - 420.44s] | SPEAKER_02   | mais on sentait bien quand même qu'il y avait quelque chose
+[420.44s - 423.98s] | SPEAKER_02   | qui se préparait depuis plusieurs jours, plusieurs semaines,
+[424.14s - 429.06s] | SPEAKER_02   | même avec ces bateaux qui étaient censés transporter de la drogue,
+[429.14s - 430.68s] | SPEAKER_02   | qui ont été bombardés, etc.
+[431.62s - 437.96s] | SPEAKER_02   | Et puis Trump qui a menacé à plusieurs reprises Maduro.
+[437.96s - 441.02s] | SPEAKER_06   | – Donc ce n'était pas une surprise, mais quand vous voyez Nicolas Maduro
+[441.02s - 444.74s] | SPEAKER_06   | effectivement entravé, avec les yeux bandés,
+[444.98s - 449.94s] | SPEAKER_06   | on l'a vu arriver, donc voilà, encadré par les forces antidrogues.
+[450.42s - 453.28s] | SPEAKER_06   | Quel message veut lancer Donald Trump selon vous ?
+[453.28s - 455.60s] | SPEAKER_02   | – Écoutez, comme le disait votre correspondante,
+[455.92s - 460.24s] | SPEAKER_02   | il a été capturé en tant que criminel,
+[460.78s - 464.40s] | SPEAKER_02   | et donc il est présenté comme un criminel,
+[464.64s - 467.32s] | SPEAKER_02   | qu'il est probablement d'ailleurs,
+[467.32s - 470.84s] | SPEAKER_02   | puisque le régime est impliqué dans le trafic de drogue,
+[471.00s - 473.94s] | SPEAKER_02   | même avant Maduro, déjà sous Chavez.
+[474.34s - 476.40s] | SPEAKER_02   | Et puis terrorisme, oui, parce que…
+[476.40s - 478.94s] | SPEAKER_06   | – Donc pour vous, les accusations de narcotérorisme,
+[479.02s - 482.62s] | SPEAKER_06   | ce qui est un nouveau chef d'accusation lancé par Donald Trump,
+[482.76s - 484.02s] | SPEAKER_06   | pour vous, ça vous semble crédible ?
+[484.02s - 486.16s] | SPEAKER_02   | – C'est-à-dire, c'est crédible, oui,
+[487.24s - 492.90s] | SPEAKER_02   | qu'il y ait relation avec le narcotrafic, relation avec des terroristes, oui.
+[493.46s - 497.16s] | SPEAKER_02   | Le problème, c'est que Maduro sait beaucoup plus que ça.
+[497.32s - 500.54s] | SPEAKER_02   | c'était le dictateur chaviste en place.
+[500.96s - 504.86s] | SPEAKER_02   | Et c'est à ce titre, moi, que la question m'intéresse.
+[505.18s - 506.80s] | SPEAKER_06   | – Eh bien, on va y revenir dans quelques instants.
+[507.14s - 509.58s] | SPEAKER_06   | On va à Caracas, justement, voir quelle est la situation.
+[509.70s - 511.58s] | SPEAKER_06   | En fait, les chavistes se mobilisent.
+[511.96s - 513.88s] | SPEAKER_06   | Alice Campagnol est notre correspondante.
+[513.88s - 518.48s] | SPEAKER_09   | – Tandis que le reste de la ville est toujours très calme,
+[518.62s - 522.50s] | SPEAKER_09   | bien que la vie repose peu à peu, ici à Caracas,
+[522.62s - 525.08s] | SPEAKER_09   | dans le centre-ville, juste derrière moi,
+[525.68s - 530.14s] | SPEAKER_09   | Les chavistes et partisans de Nicolas Maduro sont en train de se réunir.
+[530.26s - 537.08s] | SPEAKER_09   | Ils cherchent à montrer leur force, à montrer qu'ils sont unis et veulent rappeler qu'ils veulent récupérer leur président Nicolas Maduro.
+[537.50s - 543.56s] | SPEAKER_09   | Il y a beaucoup de groupes paramilitaires également qui rôdent par ici en moto, armes automatiques à la main.
+[543.56s - 548.56s] | SPEAKER_09   | Et ils cherchent évidemment à impressionner la population pour éviter les voix dissidentes.
+[549.30s - 553.76s] | SPEAKER_09   | Tous ces gens sont descendus dans la rue, notamment à l'appel de Delcy Rodriguez,
+[553.76s - 560.06s] | SPEAKER_09   | La vice-présidente qui maintenant va prendre le pouvoir à la place de Nicolas Maduro.
+[560.66s - 563.26s] | SPEAKER_09   | Delcy Rodriguez qui a dit qu'elle ne se rendrait pas,
+[563.60s - 570.10s] | SPEAKER_09   | mais qui pourrait effectivement négocier avec Washington pour une transition au Venezuela.
+[571.35s - 573.89s] | SPEAKER_06   | Oui, effectivement. Et on va voir qui est Delcy Rodriguez.
+[574.13s - 575.43s] | SPEAKER_06   | C'est une proche de Nicolas Maduro.
+[575.79s - 578.57s] | SPEAKER_06   | Elle a donc pris l'intérim de la présidence.
+[578.57s - 583.43s] | SPEAKER_06   | Elle a été adoubée par l'armée vénézuélienne sous portrait avec Clara de Antony.
+[584.65s - 587.78s] | SPEAKER_08   | Elle est l'une des plus fidèles alliées de Nicolas Maduro.
+[588.34s - 592.86s] | SPEAKER_08   | Delcy Rodriguez, vice-présidente du Venezuela et ministre du pétrole.
+[593.58s - 596.74s] | SPEAKER_08   | Et depuis l'arrestation du chef de l'État par les États-Unis,
+[597.12s - 598.98s] | SPEAKER_00   | elle est au cœur d'une lutte pour le pouvoir.
+[599.60s - 603.18s] | SPEAKER_08   | Voilà plusieurs semaines que les États-Unis avaient désigné la vice-présidente
+[603.18s - 605.90s] | SPEAKER_08   | comme candidate pour remplacer Nicolas Maduro.
+[606.56s - 610.12s] | SPEAKER_08   | Plusieurs membres de l'administration Trump s'étaient dit impressionnés
+[610.12s - 612.96s] | SPEAKER_08   | par sa gestion du secteur pétrolier vénézuélien.
+[612.96s - 619.08s] | SPEAKER_08   | Dans sa conférence de presse, qui s'est tenue après la capture du président vénézuélien, Donald Trump l'assure.
+[619.52s - 626.06s] | SPEAKER_08   | Delcy Rodriguez va travailler main dans la main avec le gouvernement américain pour diriger le pays.
+[626.86s - 638.08s] | SPEAKER_17   | Marco Rubio travaille activement sur ce dossier. Il vient d'avoir une conversation avec elle et elle est tout à fait disposée à faire ce que nous estimons nécessaire pour redonner sa grandeur au Venezuela.
+[638.08s - 644.57s] | SPEAKER_08   | Mais moins de deux heures plus tard, Delsi Rodriguez contredit fermement les propos de Donald Trump.
+[645.25s - 650.15s] | SPEAKER_07   | Lors d'un discours télévisé, elle déclare que son pays ne sera la colonie de personnes.
+[651.41s - 658.85s] | SPEAKER_07   | Nous exigeons la libération immédiate du président Nicolas Maduro et de son épouse Silvia Flores.
+[660.13s - 663.79s] | SPEAKER_07   | L'unique président du Venezuela, c'est le président Nicolas Maduro.
+[665.17s - 668.03s] | SPEAKER_07   | Nous sommes prêts à défendre le Venezuela.
+[668.53s - 680.67s] | SPEAKER_08   | Ce dimanche, le chef de la diplomatie américaine Marco Rubio a affirmé que les Etats-Unis travailleraient avec les responsables vénézuéliens en place s'ils prennent, je cite, de bonnes décisions.
+[680.85s - 685.67s] | SPEAKER_08   | Il a ajouté que parler d'élections au Venezuela était selon lui prématuré.
+[686.19s - 695.55s] | SPEAKER_08   | Pour l'heure, la Cour suprême vénézuélienne n'a pas déclaré Nicolas Maduro définitivement empêché, ce qui entraînerait la convocation d'une élection anticipée.
+[695.55s - 701.36s] | SPEAKER_06   | – Delsi Rodriguez, Nicolas Maduro, c'est la même chose, la même ligne ?
+[701.36s - 706.34s] | SPEAKER_02   | – Oui, bien sûr, parce qu'en fait, ce que souvent on ne comprend pas bien
+[706.34s - 713.96s] | SPEAKER_02   | dans une dictature actuelle, c'est-à-dire ce qu'on appelle une démocrature,
+[714.22s - 717.44s] | SPEAKER_02   | c'est une dictature déguisée en démocratie.
+[717.90s - 721.50s] | SPEAKER_02   | Donc bien sûr, il y a une Cour suprême, il y a une Constitution,
+[722.14s - 724.98s] | SPEAKER_02   | il y a des institutions, il y a une vice-présidente, etc.
+[724.98s - 735.32s] | SPEAKER_02   | Il y a un président. Mais en fait, tout ça est cosmétique. Donc oui, la vice-présidente, c'est un personnage du chavisme important.
+[735.88s - 739.82s] | SPEAKER_06   | Mais là, ce qu'on ne comprend pas, c'est s'il y a un double jeu, puisque Donald Trump dit qu'il y a...
+[739.82s - 747.56s] | SPEAKER_02   | Mais ça, on ne sait pas du tout. D'ailleurs, avec Trump, c'est souvent le cas. On ne sait pas trop, parce qu'il dit souvent tout et son contraire aussi.
+[747.56s - 762.44s] | SPEAKER_02   | Donc un accord a-t-il été passé avec elle, avec la vice-présidente ? On avait entendu d'ailleurs que la vice-présidente était en Russie. Et puis elle semblerait là.
+[762.44s - 776.63s] | SPEAKER_02   | Alors est-ce qu'il y a eu aussi un accord avec Poutine, avec qui Trump entretient aussi des relations fort ambiguës ? Donc tout ça n'est pas clair. Mais ce qui est plus clair pour moi, c'est la nécessité.
+[776.63s - 784.63s] | SPEAKER_02   | Et effectivement, maintenant qu'il y a eu ce démarrage avec la capture de Maduro,
+[784.97s - 788.17s] | SPEAKER_02   | le démarrage d'une vraie transition à la démocratie,
+[788.59s - 792.47s] | SPEAKER_02   | c'est-à-dire un changement de régime pacifique et négocié.
+[792.57s - 794.25s] | SPEAKER_06   | – Est-ce que vous pensez que c'est possible ?
+[794.25s - 797.39s] | SPEAKER_06   | Je rappelle que Maria Corina Machado, qui est aussi une figure de l'opposition,
+[797.51s - 801.73s] | SPEAKER_06   | qui a reçu le prix Noël de la paix, n'est pas du tout retenue par Donald Trump.
+[801.73s - 804.01s] | SPEAKER_06   | Il a dit qu'elle est très gentille, mais elle n'inspire pas confiance.
+[804.47s - 805.71s] | SPEAKER_06   | Vous comprenez ces propos ?
+[805.71s - 812.59s] | SPEAKER_02   | – Non, je ne les comprends pas du tout, parce que Marina Corina Machado
+[812.59s - 817.59s] | SPEAKER_02   | est au contraire plus que représentative de l'opposition unie,
+[817.83s - 820.31s] | SPEAKER_06   | cette opposition qui s'est unie depuis 2010.
+[820.31s - 824.71s] | SPEAKER_06   | – Elle était de l'extrême droite et qu'elle était liée avec toute la mouvance extrême droite.
+[824.71s - 829.31s] | SPEAKER_02   | – Non mais d'abord, au Venezuela de l'extrême droite,
+[829.75s - 833.27s] | SPEAKER_02   | il n'y en a pas beaucoup à moins qu'on considère effectivement le chavisme
+[833.27s - 836.77s] | SPEAKER_02   | comme étant un fascisme, ce qui n'est pas loin d'être le cas
+[836.77s - 839.71s] | SPEAKER_02   | avec les paramilitaires qui sont comme des SA, etc.
+[840.25s - 843.55s] | SPEAKER_02   | Mais en tous les cas, elle vient de la droite, c'est vrai,
+[843.91s - 848.17s] | SPEAKER_02   | mais elle a été reconnue comme le leader de l'opposition unie.
+[848.45s - 853.41s] | SPEAKER_02   | Or, l'opposition unie au Venezuela est essentiellement de gauche et de centre-gauche.
+[853.47s - 855.91s] | SPEAKER_06   | – Donc vous ne comprenez pas cette décision de Donald Trump ?
+[855.91s - 858.89s] | SPEAKER_06   | – À moins qu'il ait négocié avec quelqu'un d'autre.
+[859.15s - 860.53s] | SPEAKER_06   | – Est-ce qu'on le saura vraiment ?
+[860.53s - 863.27s] | SPEAKER_06   | Alors beaucoup de Vénézuélien en exil ont manifesté leur joie,
+[863.35s - 867.21s] | SPEAKER_06   | mais il y a aussi beaucoup de colère dans les pays voisins, au Mexique, au Brésil.
+[867.49s - 873.77s] | SPEAKER_06   | Ils dénoncent l'impérialisme américain et craignent une sorte de protectorat,
+[873.81s - 876.39s] | SPEAKER_06   | allez on va le dire, américain, c'est le risque ?
+[876.39s - 878.43s] | SPEAKER_02   | – Alors, je ne sais pas ce qu'ils craignent.
+[878.97s - 882.61s] | SPEAKER_02   | En tous les cas, on est là effectivement dans un discours idéologique.
+[882.61s - 886.79s] | SPEAKER_02   | Les gouvernements que vous venez de citer sont des gouvernements
+[886.79s - 889.63s] | SPEAKER_02   | qui ont toujours soutenu le pouvoir chaviste
+[889.63s - 900.05s] | SPEAKER_02   | et qui jouent justement sur ce passé impérialiste des États-Unis en Amérique du Sud et notamment dans les Caraïbes.
+[900.31s - 906.67s] | SPEAKER_02   | C'est vrai par le passé. Et Donald Trump lui-même doit être dans cet imaginaire.
+[906.85s - 912.25s] | SPEAKER_02   | Donc on a deux imaginaires similaires et qui se répondent.
+[912.25s - 920.23s] | SPEAKER_02   | mais je crois qu'on n'en est plus vraiment là je ne pense pas vraiment à un débarquement à terre
+[920.23s - 927.07s] | SPEAKER_02   | des dji aïs au venezuela ce serait une folie même s'il l'a il l'a évoqué effectivement donald
+[927.07s - 931.81s] | SPEAKER_06   | trump merci pour votre décryptage et décryptage et n'oublions pas le pétrole du venezuela donald
+[931.81s - 935.95s] | SPEAKER_06   | trump assure que les compagnies américaines pour exploiter les ressources pétrolières de
+[935.95s - 941.87s] | SPEAKER_06   | ce pays le président américain accuse même caracas de vol nous ne pouvions pas les laisser
+[941.87s - 947.03s] | SPEAKER_12   | s'en tirer comme ça vous savez ils ont volé notre pétrole nous avons construit toute cette
+[947.03s - 953.09s] | SPEAKER_12   | industrie là bas ils s'en sont emparés comme si nous n'étions rien ils ont volé notre pétrole
+[953.09s - 957.75s] | SPEAKER_10   | bonsoir lola colomba bonsoir qu'est ce qu'il veut dire par là donald trump et bien dans les
+[957.75s - 961.97s] | SPEAKER_10   | faits plusieurs compagnies américaines ont effectivement joué un rôle important aux
+[961.97s - 967.47s] | SPEAKER_10   | prémices de l'exploitation pétrolière du pays au début du 20e siècle c'est le cas par exemple de
+[967.47s - 974.65s] | SPEAKER_10   | la société gulf oil installé au venezuela dès 1923 et qui à l'époque exploite les premiers
+[974.65s - 981.33s] | SPEAKER_10   | gisements autour du lac de maracaibo le lac que vous voyez sur ces images mais en 1976 sous la
+[981.33s - 986.61s] | SPEAKER_10   | présidence de carlos andrés pérez le venezuela créé la pdvsa c'est la compagnie pétrolière
+[986.61s - 993.07s] | SPEAKER_10   | nationale et officialise du même coup le contrôle de l'état sur cette ressource ensuite dans les
+[993.07s - 998.23s] | SPEAKER_10   | années 2000 hugo chavez renégocié des contrats des grands exploitants étrangers ce qui provoque
+[998.23s - 1003.69s] | SPEAKER_10   | le départ de plusieurs entreprises américaines comme exxon mobil seule la société pétrolière
+[1003.69s - 1010.17s] | SPEAKER_10   | chevron est resté au venezuela et ce au prix d'une prise de contrôle majoritaire de la pdvsa dans ses
+[1010.17s - 1015.23s] | SPEAKER_10   | activités les états unis ont depuis imposé un embargo sur le pétrole brut exporté depuis
+[1015.23s - 1019.65s] | SPEAKER_10   | caracas et où en est l'industrie pétrolière vénézuélienne aujourd'hui et bien regarder on
+[1019.65s - 1023.75s] | SPEAKER_10   | On a préparé une infographie de 3 millions par jour au début des années 2000.
+[1023.89s - 1027.75s] | SPEAKER_10   | La production vénézuélienne est tombée à 1 million de barils quotidiens.
+[1028.11s - 1031.27s] | SPEAKER_10   | Ça représente moins de 1% des exportations mondiales.
+[1031.67s - 1035.11s] | SPEAKER_10   | Le pays possède pourtant les plus grandes réserves de pétrole de la planète.
+[1035.63s - 1039.83s] | SPEAKER_10   | Selon l'Agence internationale de l'énergie, on parle de plus de 300 milliards de barils.
+[1040.03s - 1042.63s] | SPEAKER_10   | C'est plus que ce que possède l'Arabie saoudite.
+[1042.63s - 1046.39s] | SPEAKER_10   | Notons que dans le sud des États-Unis, sur le pourtour du golfe du Mexique,
+[1046.53s - 1049.33s] | SPEAKER_10   | plusieurs raffineries avaient été spécialement conçues pour le traité.
+[1049.33s - 1054.99s] | SPEAKER_10   | Il y a ça plusieurs décennies et c'est des sites qui aujourd'hui n'attendent que la levée de l'embargo sur le pétrole brut.
+[1055.41s - 1057.05s] | SPEAKER_06   | Merci Lola pour ces précisions.
+[1057.63s - 1060.77s] | SPEAKER_06   | Merci Madame Frégozy d'avoir accepté notre invitation.
+[1061.31s - 1063.79s] | SPEAKER_06   | Voilà ce que l'on pouvait dire à 7h sur la situation au Venezuela.
+[1064.29s - 1068.49s] | SPEAKER_06   | Plus d'informations évidemment sur notre site tv50.com et sur nos réseaux sociaux.
+[1069.31s - 1074.41s] | SPEAKER_06   | Le groupe Etat islamique ciblé en Syrie, le Royaume-Uni et la France ont mené conjointement une frappe
+[1074.41s - 1078.09s] | SPEAKER_06   | contre un site souterrain soupçonné d'être utilisé par les djihadistes
+[1078.09s - 1080.11s] | SPEAKER_06   | pour stocker des armes, des explosifs.
+[1080.51s - 1084.69s] | SPEAKER_06   | Cette attaque a eu lieu dans les montagnes au nord de l'ancienne cité de Palmyre.
+[1086.70s - 1091.06s] | SPEAKER_06   | Une foule silencieuse, compacte, s'est réunie ce matin à Crans-Montana en Suisse
+[1091.06s - 1095.06s] | SPEAKER_06   | pour rendre hommage aux victimes de l'incendie qui a ravagé le bar Le Constellation.
+[1095.48s - 1098.98s] | SPEAKER_06   | C'était la nuit du Nouvel An, un hommage recueilli, emprunt d'émotion.
+[1099.40s - 1102.30s] | SPEAKER_06   | Sur les 40 morts, 24 ont été identifiés.
+[1102.30s - 1105.80s] | SPEAKER_06   | Une majorité est suisse. 119 personnes ont été blessées.
+[1106.20s - 1111.60s] | SPEAKER_06   | Quant au couple de Français propriétaires de ce bar, il est désormais visé par une instruction pénale suisse.
+[1111.80s - 1114.24s] | SPEAKER_06   | On fait le point sur l'enquête avec Raphaël Poncioni.
+[1115.38s - 1122.44s] | SPEAKER_15   | Après le drame, la police et le ministère public ont lancé les investigations et enquêtes pour déterminer les causes du sinistre et les responsabilités.
+[1122.66s - 1127.32s] | SPEAKER_15   | Le couple propriétaire du bar est prévenu domicile, lésion corporelle et incendie par négligence.
+[1127.32s - 1132.74s] | SPEAKER_15   | Sur la question du bar, il se défend, affirme être en conformité et n'avoir été contrôlé que trois fois en dix ans.
+[1133.30s - 1136.64s] | SPEAKER_15   | Un rôle de contrôle annuel que doit assumer la commune et ses autorités.
+[1137.32s - 1143.92s] | SPEAKER_15   | Hier, les autorités de Crans-Montana ont décidé à l'unanimité de remettre l'intégralité des documents à disposition dans cette affaire
+[1143.92s - 1147.88s] | SPEAKER_15   | pour, selon leur communiqué, contribuer à l'établissement des faits.
+[1147.92s - 1149.70s] | SPEAKER_15   | La procureure a accusé réception.
+[1150.44s - 1155.68s] | SPEAKER_03   | Le dossier a été demandé à la commune, il a été obtenu, la commune nous l'a remis.
+[1155.68s - 1158.14s] | SPEAKER_03   | Pour l'instant, il est en cours d'analyse.
+[1158.64s - 1162.60s] | SPEAKER_15   | Le conseil communal de Croix-Montagne a également pris la décision de se porter partie civile
+[1162.60s - 1165.42s] | SPEAKER_15   | dans la procédure pénale ouverte contre les propriétaires du bar,
+[1165.88s - 1168.42s] | SPEAKER_15   | ce qui lui permet d'avoir accès à toutes les pièces du dossier.
+[1170.38s - 1173.06s] | SPEAKER_06   | 64 minutes vous fait vivre la Coupe d'Afrique des Nations.
+[1173.28s - 1176.14s] | SPEAKER_06   | Place à notre page Maroc 2025 avec Amal Laoui.
+[1181.82s - 1185.66s] | SPEAKER_06   | Suite des huitièmes de finale aujourd'hui, tout le royaume retient son souffle.
+[1185.76s - 1191.38s] | SPEAKER_06   | Amal, les Lyons de l'Atlas jouent en ce moment même leur quart, leur avenir dans la compétition.
+[1191.38s - 1195.22s] | SPEAKER_04   | Oui, le match se joue dans le stade Prince Moulay Abdallah de Rabat,
+[1195.28s - 1197.88s] | SPEAKER_04   | les Lyons de l'Atlas ultra favoris face à la Tanzanie,
+[1198.32s - 1202.04s] | SPEAKER_04   | qui joue pour la première fois de son histoire la phase à élimination directe de la Cannes.
+[1202.40s - 1206.56s] | SPEAKER_04   | Mais pour l'instant, la Tanzanie résiste même si le Maroc domine.
+[1206.68s - 1209.60s] | SPEAKER_04   | Achraf Hakimi, le meilleur joueur africain, est capitaine de l'équipe
+[1209.60s - 1212.96s] | SPEAKER_04   | et pour la première fois titulaire depuis le début de la compétition.
+[1213.08s - 1215.00s] | SPEAKER_04   | Pour l'instant, le score est de 0 à 0.
+[1215.48s - 1218.14s] | SPEAKER_06   | Suspense donc et autre rencontre attendue ce soir.
+[1218.14s - 1221.44s] | SPEAKER_06   | Le Cameroun affronte l'Afrique du Sud à partir de 20h.
+[1221.68s - 1223.14s] | SPEAKER_04   | Et là aussi, c'est un match important.
+[1223.32s - 1224.90s] | SPEAKER_04   | Oui, le Cameroun est en rédemption.
+[1225.04s - 1228.90s] | SPEAKER_04   | Et son nouveau sélectionneur, David Pagou, semble être un guide pour ces Lyons.
+[1229.00s - 1229.68s] | SPEAKER_04   | Dimitri Porte.
+[1231.94s - 1234.10s] | SPEAKER_18   | Le football au Cameroun est volcanique.
+[1234.46s - 1238.58s] | SPEAKER_18   | David Pagou est lui un pacificateur au pays des Lyons indomptables.
+[1239.04s - 1243.42s] | SPEAKER_18   | Le premier d'entre eux, Samuel Eto'o, le président de la Fédération Camerounaise de Football,
+[1243.94s - 1245.94s] | SPEAKER_18   | l'a imposé à trois semaines de la Cannes.
+[1245.94s - 1252.34s] | SPEAKER_18   | à la tête de la sélection, en démettant de ses fonctions le belge Marc Brice, l'homme du ministère des sports.
+[1252.96s - 1259.56s] | SPEAKER_18   | En arrivant au Maroc, tout le monde se demandait comment cette sélection camerounaise se comporterait sous les heures de David Pagou,
+[1260.00s - 1262.70s] | SPEAKER_18   | cet homme posé et calme en conférence de presse.
+[1263.14s - 1269.90s] | SPEAKER_16   | Aujourd'hui, il y a un autre état d'esprit. Il y a une nouvelle équipe qui est mise sur pied et les gars vivent bien ensemble.
+[1270.60s - 1271.72s] | SPEAKER_16   | Donc on va jouer sur nos qualités.
+[1271.72s - 1280.00s] | SPEAKER_16   | Nous sommes pratiquement parmi les équipes les plus jeunes, 24 ans à la moyenne d'âge, 56% qui n'ont jamais fait une canne.
+[1280.40s - 1286.68s] | SPEAKER_16   | C'est la première participation. Donc imaginez l'enthousiasme, l'envie et voilà.
+[1287.20s - 1293.76s] | SPEAKER_18   | David Pagou, c'est l'antistar, un entraîneur sans CV à l'international, mais avec une bonne réputation au pays.
+[1294.34s - 1299.84s] | SPEAKER_18   | Champion du Cameroun en 2020, vainqueur de la coupe en 2021 avec le PWD Bamenda.
+[1299.84s - 1304.30s] | SPEAKER_18   | Il a également été élu meilleur entraîneur de la saison 2023-2024.
+[1304.86s - 1308.96s] | SPEAKER_18   | Jusqu'ici, il officiait en tant qu'entraîneur du Cotton Sport de Garoua,
+[1309.32s - 1313.02s] | SPEAKER_18   | en parallèle de ses fonctions d'adjoint au sein des Lyons indomptables,
+[1313.38s - 1318.28s] | SPEAKER_18   | aux côtés de Marc Brice, pour finalement se retrouver seul à la tête de la sélection.
+[1318.76s - 1323.12s] | SPEAKER_18   | Après trois matchs lors de cette canne, David Pagu a imposé sa patte sur les Lyons,
+[1323.68s - 1326.92s] | SPEAKER_18   | une discipline et des principes de jeu qui séduisent.
+[1326.92s - 1333.28s] | SPEAKER_00   | Les gars, avant de parler de ce match, j'aimerais d'abord féliciter notre coach, M. David Pagou, pour les travaux abattus jusqu'à présent.
+[1333.42s - 1340.12s] | SPEAKER_11   | L'influence de David Pagou joue pour quelque chose parce que je me dis qu'il y a une certaine rigueur et discipline qui rassure les joueurs.
+[1340.18s - 1343.40s] | SPEAKER_11   | Les joueurs se retrouvent plus dans sa méthode que dans la méthode de Ma Brice.
+[1343.88s - 1350.80s] | SPEAKER_18   | Deux succès contre le Gabon et le Mozambique et un match nul probant, encourageant contre la Côte d'Ivoire, championne en titre.
+[1351.40s - 1357.12s] | SPEAKER_18   | Contre l'Afrique du Sud, le Cameroun de David Pagou joue une place en quart et une crédibilité.
+[1359.27s - 1364.23s] | SPEAKER_06   | Et en attendant la fin des matchs d'aujourd'hui, on connaît la première affiche de ces quarts de finale.
+[1364.39s - 1368.57s] | SPEAKER_04   | Oui, Mali-Sénégal, ce sera vendredi prochain, 16h, temps universel.
+[1368.93s - 1372.61s] | SPEAKER_04   | Et au Mali, regardez, c'est tout un peuple qui a célébré la victoire hier soir.
+[1383.13s - 1389.09s] | SPEAKER_04   | Prochain adversaire des Maliens, le Sénégal, le sélectionneur des Lyon, de la Teranga, déjà mobilisé avec son équipe.
+[1389.17s - 1389.53s] | SPEAKER_04   | Écoutez-le.
+[1391.38s - 1393.06s] | SPEAKER_13   | On est là, ils sont tous compétitifs.
+[1393.40s - 1399.56s] | SPEAKER_13   | Après, on verra en face qui on aura et aussi les joueurs qui seront le plus adéquats pour ce match.
+[1399.74s - 1402.50s] | SPEAKER_13   | Après, je suis avec un staff, on travaille là-dessus.
+[1402.76s - 1408.64s] | SPEAKER_13   | Et les joueurs les plus importants, ils sont tous compétitifs et tous prêts à donner le meilleur d'eux-mêmes.
+[1409.00s - 1411.12s] | SPEAKER_13   | Donc c'est ça qui est bien pour ce groupe.
+[1412.05s - 1416.31s] | SPEAKER_06   | Voilà, merci. Amal, est-ce qu'on a des buts alors pour le Maroc et le Tanzanie ?
+[1416.31s - 1419.35s] | SPEAKER_06   | Toujours pas, toujours 0 à 0. La Tanzanie qui résiste.
+[1419.35s - 1425.17s] | SPEAKER_06   | – Qui résiste, eh bien en tout cas, on vous retrouvera dans la chronique ce soir du Journal Afrique avec Namouri Dosso.
+[1425.53s - 1428.47s] | SPEAKER_06   | Et nous, on se retrouve dans quelques minutes pour la deuxième partie de 64 minutes.
+[1428.89s - 1434.31s] | SPEAKER_06   | Cette opération militaire américaine au Venezuela enterre-t-elle encore un peu plus le droit international ?
+[1434.31s - 1437.91s] | SPEAKER_06   | Déjà, Maurie, bon, on en débat avec mes invités. À tout de suite.

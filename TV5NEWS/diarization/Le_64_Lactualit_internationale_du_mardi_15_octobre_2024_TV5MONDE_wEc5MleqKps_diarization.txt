@@ -1,0 +1,338 @@
+INTERVALLE           | LOCUTEUR     | TEXTE
+----------------------------------------------------------------------------------------------------
+[000.00s - 005.72s] | SPEAKER_17   | Choisi TV 5 Monde, au sommaire de votre grande édition, une immersion dans une classe d'élèves en France,
+[005.84s - 008.00s] | SPEAKER_17   | des élèves venus du monde entier qui ne parlent pas français.
+[008.58s - 011.92s] | SPEAKER_17   | Nous recevons dans le grand angle Aurélie Castex, autrice de la bande dessinée,
+[011.96s - 016.70s] | SPEAKER_17   | les nouveaux venus avec à ses côtés une femme qu'elle a suivie chaque semaine pendant un an,
+[016.84s - 022.18s] | SPEAKER_17   | Sophie Delègue, enseignante de ce qu'on appelle une unité pédagogique pour élèves allophones nouvellement arrivés.
+[022.68s - 025.32s] | SPEAKER_17   | Quelles sont les priorités, les grands chantiers de Rachida Dati,
+[025.76s - 028.78s] | SPEAKER_17   | Place des femmes dans le monde culturel, promotion de la langue française,
+[028.86s - 033.66s] | SPEAKER_17   | mais aussi restitution des biens africains spoliés pendant la colonisation française.
+[033.74s - 039.38s] | SPEAKER_17   | Nicolas Georges a rencontré la ministre française de la Culture à l'occasion de l'événement 100 femmes de culture.
+[039.48s - 043.24s] | SPEAKER_17   | Un entretien à découvrir dans la deuxième partie. 64 minutes, c'est parti.
+[052.63s - 056.21s] | SPEAKER_17   | Les Nations Unies réclament une enquête indépendante après le bombardement israélien.
+[056.21s - 061.91s] | SPEAKER_17   | Hier, sur le village d'Aïtou, dans le nord du Liban, parmi les 22 personnes tuées, il y avait 12 femmes et 2 enfants.
+[062.43s - 070.63s] | SPEAKER_17   | Beyrouth vient par ailleurs d'annoncer un bilan global de 41 morts et 124 blessés pour ce lundi dans les raids israéliens menés à travers le pays.
+[070.63s - 077.21s] | SPEAKER_17   | L'Italie a transféré un premier groupe de migrants vers ses centres d'accueil en Albanie, du jamais vu pour un pays membre de l'Union européenne.
+[077.31s - 084.01s] | SPEAKER_17   | Giorgia Meloni se félicite de cet accord inédit de sous-traitance qui suscite l'inquiétude des associations de défense des droits humains.
+[084.57s - 088.63s] | SPEAKER_17   | Et puis la COP16 sur la biodiversité débutera lundi prochain à Cali en Colombie.
+[088.63s - 095.09s] | SPEAKER_17   | À six jours de l'événement, direction le Pacifique, colombiens ou des défenseurs de l'environnement luttent contre la pêche illégale de requins.
+[095.23s - 099.53s] | SPEAKER_17   | Et ce, grâce à un catamaran qui patrouille dans les eaux de l'île de Malpelo.
+[102.32s - 103.90s] | SPEAKER_17   | Toujours pas de trêve en vue au Liban.
+[104.02s - 108.22s] | SPEAKER_17   | Le Hezbollah affirme avoir tiré des roquettes sur Haïfa et sur la banlieue de Tel Aviv.
+[108.62s - 113.14s] | SPEAKER_17   | Israël réitère de son côté son intention de frapper le mouvement libanais partout à travers le pays.
+[113.68s - 118.38s] | SPEAKER_17   | Hier, l'armée israélienne a bombardé pour la première fois la région du nord du Liban.
+[118.56s - 119.52s] | SPEAKER_17   | Le récit de Mevalo.
+[119.52s - 127.48s] | SPEAKER_06   | De l'immeuble visé, il ne reste rien, sauf des cadavres déchiquetés sous les gravats.
+[128.30s - 131.68s] | SPEAKER_06   | Encore extraits minutieusement ce mardi matin par les secouristes.
+[132.38s - 139.76s] | SPEAKER_06   | Au moins 22 personnes ont péri dans la frappe israélienne qui a touché pour la première fois lundi ce village à majorité chrétienne du nord du Liban.
+[140.42s - 142.52s] | SPEAKER_06   | L'ONU demande une enquête indépendante.
+[144.06s - 149.26s] | SPEAKER_04   | D'après ce que nous savons, parmi les 22 personnes tuées, il y avait 12 femmes et 2 enfants.
+[149.26s - 153.76s] | SPEAKER_04   | Nous comprenons qu'il s'agissait d'un immeuble résidentiel de quatre étages qui a été touché.
+[154.16s - 159.26s] | SPEAKER_04   | Compte tenu de ces facteurs, nous avons de réelles préoccupations concernant le droit international humanitaire.
+[160.10s - 165.68s] | SPEAKER_06   | L'armée israélienne poursuit son offensive ce mardi contre le Hezbollah dans le sud et l'est du Liban.
+[166.20s - 169.74s] | SPEAKER_06   | Avec la ville de Balbek comme cible principale, dans la plaine de la Beka,
+[170.24s - 174.18s] | SPEAKER_06   | l'un des principaux fiefs du mouvement chiite libanais déjà visé toute la nuit.
+[174.98s - 179.38s] | SPEAKER_06   | En visite lundi sur une base militaire touchée la veille par le Hezbollah tuant quatre soldats,
+[179.92s - 185.74s] | SPEAKER_06   | Benyamin Netanyahou a prévenu que l'armée israélienne continuerait de traquer ses combattants partout.
+[186.66s - 193.68s] | SPEAKER_02   | Je tiens à être clair, nous continuerons à frapper sans pitié le Hezbollah dans toutes les parties du Liban, y compris à Beyrouth.
+[194.32s - 196.68s] | SPEAKER_02   | Tout cela en fonction de considérations opérationnelles.
+[197.52s - 200.84s] | SPEAKER_02   | Nous l'avons prouvé récemment et nous continuerons à le prouver dans les jours à venir.
+[200.84s - 207.06s] | SPEAKER_06   | Un Hezbollah affaibli, mais toujours actif, et à l'offensive dans le nord d'Israël,
+[207.54s - 210.68s] | SPEAKER_06   | affirmant avoir tiré une salve de roquettes sur Haïfa ce mardi,
+[211.18s - 215.12s] | SPEAKER_06   | avant que son numéro 2 ne s'exprime dans une allocution enregistrée.
+[216.98s - 220.92s] | SPEAKER_05   | Puisque l'ennemi israélien a pris pour cible l'ensemble du Liban,
+[221.46s - 223.76s] | SPEAKER_05   | nous avons le droit, du point de vue de la défense,
+[224.22s - 228.66s] | SPEAKER_05   | de prendre pour cible n'importe quel endroit du territoire de l'ennemi israélien.
+[228.66s - 233.84s] | SPEAKER_05   | Je dis à l'ennemi israélien, la solution est un cessez-le-feu.
+[234.36s - 236.10s] | SPEAKER_05   | Dire cela, ce n'est pas être faible.
+[236.50s - 238.86s] | SPEAKER_05   | Si les Israéliens ne le veulent pas, nous continuerons.
+[240.60s - 244.46s] | SPEAKER_06   | Pris entre deux feux, le gouvernement libanais tente de faire entendre sa voix.
+[245.02s - 248.90s] | SPEAKER_06   | Le Premier ministre se dit prêt à augmenter les effectifs de l'armée dans le sud du pays
+[248.90s - 252.32s] | SPEAKER_06   | afin qu'elle contrôle cette région frontalière en cas de cessez-le-feu.
+[252.88s - 254.92s] | SPEAKER_06   | En attendant que les armes se testent un jour,
+[254.92s - 261.52s] | SPEAKER_06   | Une nouvelle cargaison d'aide humanitaire fournie par l'Union européenne et les Émirats est arrivée ce mardi à Beyrouth.
+[262.06s - 270.78s] | SPEAKER_17   | Il y a tout juste deux semaines, le 1er octobre, l'Iran lançait une salve de missiles sur Israël après l'assassinat du numéro 1 du Hezbollah, Hassan Nasrallah.
+[271.50s - 274.82s] | SPEAKER_17   | Israël prépare depuis sa riposte et il y a du nouveau aujourd'hui.
+[275.22s - 280.70s] | SPEAKER_17   | Le Premier ministre israélien Benjamin Netanyahou déclare que son pays déciderait seul des éventuelles cibles à frapper.
+[280.70s - 285.44s] | SPEAKER_17   | Une manière de répondre à Joe Biden qui appelle à ne pas toucher aux sites pétroliers et nucléaires.
+[285.58s - 287.50s] | SPEAKER_17   | Slimane Zeghidour nous a rejoint. Bonsoir Slimane.
+[287.64s - 287.92s] | SPEAKER_17   | Bonsoir.
+[287.94s - 292.20s] | SPEAKER_17   | Quelle marge de manœuvre juste pour Benyamin Netanyahou dans cette affaire ?
+[292.20s - 297.44s] | SPEAKER_00   | Alors, jusqu'ici, il avait une marge de manœuvre qu'il s'était tracée lui-même en ignorant les lignes rouges.
+[297.56s - 301.66s] | SPEAKER_00   | Donc elle était assez vaste puisqu'il attaquait sept pays à peu près en même temps.
+[302.08s - 304.00s] | SPEAKER_00   | Or, cette marge se rétrécit.
+[304.00s - 311.94s] | SPEAKER_00   | Et le ministre de la Défense lui-même a déclaré qu'Israël attaquerait l'Iran dans les limites de son intérêt national.
+[312.44s - 320.60s] | SPEAKER_00   | L'intérêt national consisterait dans ce cas-là logiquement à ne pas exposer les pays du Golfe qui sont entrés dans les accords d'Abraham,
+[320.72s - 327.04s] | SPEAKER_00   | c'est-à-dire le royaume de Bahreïn, les Émirats arabes unis et l'Arabie saoudite qui était hésitante mais qui devait y entrer.
+[327.04s - 337.08s] | SPEAKER_00   | C'est-à-dire en ce sens que l'Iran a fait savoir au monarchie du Golfe que si des avions bombardiers ou des missiles traversaient leur espace avec leur acquiescement,
+[337.46s - 340.24s] | SPEAKER_00   | ils seraient considérés comme des co-belligérants.
+[340.70s - 346.98s] | SPEAKER_00   | Donc l'intérêt national consiste à ne pas s'aliéner les rares amis arabes qui restent, même s'ils sont un peu gênés.
+[347.56s - 352.88s] | SPEAKER_00   | Deuxième élément, l'intérêt national consiste à ne pas rompre avec l'Occident et avec les États-Unis.
+[352.88s - 361.04s] | SPEAKER_00   | Or, Emmanuel Macron, aujourd'hui même, a lancé un appel à Israël et à Benjamin Netanyahou pour respecter le droit international.
+[361.64s - 370.88s] | SPEAKER_00   | Et les États-Unis, et ça c'est totalement inédit, les États-Unis ont déclaré aujourd'hui qu'ils envisageraient de mettre fin aux exportations d'armes à Israël
+[370.88s - 375.94s] | SPEAKER_00   | si Israël persistait à entraver l'entrée de l'aide alimentaire à Gaza.
+[376.06s - 378.22s] | SPEAKER_17   | Merci Stimane pour ce décryptage.
+[378.22s - 388.20s] | SPEAKER_17   | J'ai une dernière information, là, il y a quelques minutes, Georgia, Mélanie, la chef du gouvernement italien, annonce qu'elle se rendra au Liban vendredi dans trois jours.
+[388.98s - 396.12s] | SPEAKER_17   | La réunification de la Corée aura-t-elle lieu un jour ? On en est loin, 71 ans après la fin de la guerre qui a divisé la péninsule en deux.
+[396.56s - 399.14s] | SPEAKER_17   | Les tensions sont encore montées d'un cran ces dernières heures.
+[399.14s - 406.24s] | SPEAKER_17   | L'armée nord-coréenne a détruit à l'explosif des tronçons de route autrefois utilisés pour les échanges transfrontaliers avec la Corée du Sud.
+[406.24s - 408.08s] | SPEAKER_17   | des précisions de Jules-Alain Delarieux.
+[409.02s - 412.22s] | SPEAKER_15   | Nouveau signe d'un regain de tension entre les deux Corées.
+[412.86s - 415.20s] | SPEAKER_15   | Alors qu'elles continuent ces envois de ballons quotidiens,
+[415.52s - 418.84s] | SPEAKER_15   | l'armée nord-coréenne a détruit ce mardi des tronçons de route
+[418.84s - 422.28s] | SPEAKER_15   | autrefois utilisés pour des échanges transfrontaliers avec son voisin.
+[422.92s - 426.16s] | SPEAKER_15   | Hautement symbolique, cette frontière est en réalité totalement fermée
+[426.16s - 428.30s] | SPEAKER_15   | depuis la fin de la guerre en 1953.
+[429.16s - 431.60s] | SPEAKER_15   | Depuis, elle fait partie des plus surveillées au monde.
+[432.18s - 435.18s] | SPEAKER_15   | Plus tard dans la matinée, Séoul a dénoncé cette initiative
+[435.18s - 436.48s] | SPEAKER_15   | des hommes de Kim Jong-un.
+[438.06s - 443.96s] | SPEAKER_05   | Ce que la Corée du Nord a fait aujourd'hui en faisant exploser les routes intercoréennes du côté nord
+[443.96s - 448.12s] | SPEAKER_05   | constitue une violation flagrante de l'accord intercoréen
+[448.12s - 451.50s] | SPEAKER_05   | et nous considérons cela comme un acte tout à fait anormal.
+[452.04s - 454.64s] | SPEAKER_05   | Et le gouvernement sud-coréen le condamne fermement.
+[456.93s - 460.49s] | SPEAKER_15   | Depuis trois ans et l'arrivée au pouvoir de Yoon Suk-yeol à Séoul,
+[460.89s - 464.01s] | SPEAKER_15   | Kim Jong-un n'a cessé de durcir sa politique frontalière.
+[464.81s - 469.03s] | SPEAKER_15   | Conservateur et enclin à renforcer l'alliance militaire avec le Japon et les Etats-Unis,
+[469.53s - 472.45s] | SPEAKER_15   | Yoon Suk-yeol est devenu l'ennemi numéro un de Pyongyang,
+[472.91s - 477.15s] | SPEAKER_15   | alors que les relations entre les deux pays s'étaient réchauffées au cours de la dernière décennie.
+[477.77s - 482.91s] | SPEAKER_15   | Mais aujourd'hui, largage de tract, survol de drone, les deux Corées se répondent coup pour coup.
+[483.39s - 488.03s] | SPEAKER_15   | Une situation dénoncée par de nombreux Sud-Coréens, lassés de vivre au rythme des tensions.
+[490.31s - 493.39s] | SPEAKER_03   | En tant que Coréen, je pense naturellement que c'est dommage.
+[493.39s - 498.65s] | SPEAKER_03   | J'espère que nous pourrons interagir plus activement afin de rétablir les relations entre le sud et le nord.
+[500.89s - 505.85s] | SPEAKER_15   | Lundi, Kim Jong-un a convoqué une réunion avec les plus hauts responsables militaires du pays.
+[506.41s - 511.53s] | SPEAKER_15   | Selon les médias d'État nord-coréens, il aurait défini les lignes d'une action militaire immédiate,
+[511.95s - 517.23s] | SPEAKER_15   | soulignant qu'une visite de plus de drones sud-coréens serait une véritable déclaration de guerre.
+[519.04s - 521.50s] | SPEAKER_17   | Autre tension concernant Taïwan cette fois-ci.
+[521.64s - 526.02s] | SPEAKER_17   | Taipei a communiqué au sujet des vastes manœuvres militaires de l'encerclement de la Chine.
+[526.14s - 530.64s] | SPEAKER_17   | Hier, les autorités de Taipei ont recensé 153 avions chinois en une journée.
+[530.76s - 535.30s] | SPEAKER_17   | C'est un record. Pékin dit vouloir faire pression sur ce qu'elle appelle les séparatistes taïwanais.
+[535.40s - 539.44s] | SPEAKER_17   | Écoutez le porte-parole du ministère taïwanais des Affaires étrangères.
+[541.68s - 547.64s] | SPEAKER_02   | En organisant des exercices militaires autour de Taïwan, la Chine a une fois de plus défié l'ordre international
+[547.64s - 551.46s] | SPEAKER_02   | et a gravement compromis la paix et la stabilité régionales.
+[552.56s - 556.92s] | SPEAKER_02   | Le ministère des Affaires étrangères appelle la Chine à ne pas provoquer de troubles sans raison
+[556.92s - 560.76s] | SPEAKER_02   | et à ne pas devenir un fauteur de troubles qui nuit à la paix et à la stabilité.
+[562.22s - 565.73s] | SPEAKER_17   | C'est une nouveauté pour un pays membre de l'Union européenne.
+[565.91s - 571.25s] | SPEAKER_17   | L'Italie a officiellement transféré un premier groupe de migrants vers ses centres d'accueil construits en Albanie.
+[571.69s - 575.27s] | SPEAKER_17   | Giorgia Meloni se félicite de cet accord inédit de sous-traitance.
+[575.27s - 579.43s] | SPEAKER_17   | Mais vous allez le voir, l'inquiétude grandit chez les associations de défense des droits humains.
+[579.61s - 580.69s] | SPEAKER_17   | Les précisions d'Oumidialo.
+[581.58s - 584.96s] | SPEAKER_12   | C'est une voie nouvelle, courageuse et inédite.
+[585.18s - 590.06s] | SPEAKER_12   | L'Italie a montré le bon exemple en signant le protocole Italie-Albanie pour traiter les demandes d'asile.
+[590.70s - 597.48s] | SPEAKER_08   | C'est ici, dans le nord de l'Albanie, que 16 migrants originaires du Bangladesh et d'Egypte sont attendus ce mercredi
+[597.48s - 604.24s] | SPEAKER_08   | dans le cadre de l'accord signé fin 2023 à Rome entre Giorgia Meloni et son homologue albanais, Edi Rama.
+[604.72s - 610.48s] | SPEAKER_08   | Concrètement, cet accord en vigueur pour cinq ans, d'un coût de 160 millions d'euros par an pour l'Italie,
+[610.86s - 618.54s] | SPEAKER_08   | prévoit la création de deux centres d'accueil en Albanie, le port de Shenzhen et l'ancienne base militaire de Jader dans le nord du pays.
+[619.04s - 623.78s] | SPEAKER_08   | Objectif, demande d'asile ou rapatriement dans leur pays d'origine sous 28 jours.
+[623.78s - 631.44s] | SPEAKER_08   | L'accord concerne uniquement des hommes adultes détenus dans des préfabriqués de 12 mètres carrés sous haute surveillance policière.
+[631.44s - 638.44s] | SPEAKER_08   | L'Italie délocalise donc l'accueil des migrants en Albanie contre un soutien accru de sa candidature d'adhésion à l'Union européenne.
+[639.42s - 643.20s] | SPEAKER_08   | Pour les habitants de Schengen, cet échange de bons procédés est une bonne chose.
+[643.28s - 646.96s] | SPEAKER_03   | Les Italiens nous aident et nous devons les aider.
+[647.24s - 649.44s] | SPEAKER_03   | Ces migrants arrivent ici pour fuir leurs problèmes.
+[649.74s - 652.34s] | SPEAKER_03   | Ça ne nous dérange pas, on est très heureux de pouvoir les aider aussi.
+[654.82s - 656.38s] | SPEAKER_08   | Ils sont plus que bienvenus.
+[656.38s - 662.48s] | SPEAKER_08   | Mais du côté de l'opposition albanaise, certains craignent un développement des réseaux de passeurs,
+[662.82s - 666.44s] | SPEAKER_08   | une augmentation de l'insécurité et une atteinte aux droits humains,
+[666.76s - 670.02s] | SPEAKER_08   | allant jusqu'à comparer l'installation à un camp de concentration.
+[670.56s - 675.48s] | SPEAKER_08   | Des craintes partagées par les ONG de défense des migrants qui déplorent une absence d'humanité.
+[677.80s - 681.20s] | SPEAKER_06   | Malheureusement, c'est une approche qui intéresse d'autres États membres de l'UE
+[681.20s - 689.26s] | SPEAKER_06   | Et c'est symptomatique de la tendance générale qui n'est pas orientée vers la protection des personnes, mais vers la protection et la sécurisation des frontières.
+[693.12s - 701.80s] | SPEAKER_08   | Si selon certains médias italiens, le projet pourrait se heurter à des obstacles juridiques, le modèle semble bien intéresser d'autres pays européens.
+[701.80s - 706.94s] | SPEAKER_08   | En marge du sommet, dès 17 et 18 octobre, l'Italie organise une réunion informelle.
+[707.30s - 712.96s] | SPEAKER_08   | Au programme, l'extension du principe à l'échelle européenne avec la création de hubs de retour,
+[713.28s - 717.54s] | SPEAKER_08   | des centres où seraient renvoyés des migrants illégaux dans des pays en dehors de l'UE.
+[717.92s - 721.60s] | SPEAKER_08   | Une proposition déjà officiellement soutenue par 15 pays membres.
+[722.95s - 727.75s] | SPEAKER_17   | Et une Europe où chacun semble faire cavalier seul et agir en fonction de ses propres intérêts du moment.
+[727.75s - 735.45s] | SPEAKER_17   | Le premier ministre polonais Donald Tusk a annoncé qu'il voulait suspendre partiellement le droit d'asile pour les migrants qui entrent illégalement en Pologne.
+[736.37s - 744.85s] | SPEAKER_02   | Je dis clairement aujourd'hui que l'un des éléments de la stratégie de migration sera la suspension territoriale temporaire du droit d'asile.
+[745.43s - 748.85s] | SPEAKER_02   | Je l'exige et j'exigerai que cette décision soit reconnue en Europe.
+[750.19s - 755.47s] | SPEAKER_02   | En effet, nous savons très bien comment ce droit d'asile est utilisé par le président biélorusse Aleksandr Loukachenko,
+[755.47s - 760.63s] | SPEAKER_02   | le président russe Vladimir Poutine, par les passeurs, les trafiquants d'êtres humains,
+[761.15s - 764.53s] | SPEAKER_02   | comment ce droit d'asile est utilisé exactement contre l'essence du droit d'asile.
+[765.91s - 768.47s] | SPEAKER_17   | Aux Etats-Unis, plus que trois semaines avant la présidentielle,
+[769.23s - 773.27s] | SPEAKER_17   | le vote du mardi 5 novembre se jouera dans sept états pivots
+[773.27s - 779.13s] | SPEAKER_17   | où les écarts se sont resserrés ces derniers jours entre le républicain Donald Trump et la démocrate Kamala Harris.
+[779.23s - 781.25s] | SPEAKER_17   | Et parmi ces états-clés, il y a la Pennsylvanie.
+[781.63s - 784.87s] | SPEAKER_17   | Les deux candidats l'ont bien compris, comme nous le raconte Marie Poupinel.
+[785.50s - 789.08s] | SPEAKER_13   | La Pennsylvanie accueille les deux grands rivaux de cette course au pouvoir.
+[789.56s - 795.00s] | SPEAKER_13   | Toujours aussi serré, l'État est le plus grand des sept swing states qui peuvent décider de l'issue du scrutin.
+[795.62s - 801.24s] | SPEAKER_13   | Avant deux jours des élections, la démocrate alerte les 7000 personnes rassemblées sur la menace d'un second mandat Trump.
+[802.24s - 809.30s] | SPEAKER_12   | Je suis persuadée qu'un second mandat de Trump serait un risque énorme pour l'Amérique et dangereux.
+[809.30s - 828.64s] | SPEAKER_12   | « Donald Trump est de plus en plus instable et déséquilibré et il est en quête d'un pouvoir incontrôlé. »
+[828.64s - 835.92s] | SPEAKER_13   | Un autre avertissement s'ensuit. Avec un clip à l'appui, Kamala Harris réagit sur les déclarations d'ennemis intérieurs de Donald Trump.
+[835.92s - 846.72s] | SPEAKER_12   | « Il parle de l'ennemi à l'intérieur de notre pays. Il dit qu'il considère toute personne qui ne le soutient pas ou qui ne se plie pas à sa volonté comme un ennemi de notre pays.
+[848.02s - 854.38s] | SPEAKER_12   | C'est un problème grave. Il dit qu'il utiliserait l'armée pour s'en prendre à eux. Pensez-y. »
+[854.38s - 859.30s] | SPEAKER_13   | De son côté, Donald Trump riposte en traitant Kamala Harris de femme pas très intelligente.
+[859.54s - 863.34s] | SPEAKER_13   | Il enchaîne sur les points clés de son programme, comme le sujet de l'inflation.
+[863.34s - 868.60s] | SPEAKER_13   | Le républicain promet de baisser les coûts de l'énergie en développant le forage pétrolier et gazier.
+[868.64s - 877.34s] | SPEAKER_15   | Nous allons forer, baby, forer. Nous allons avoir tellement d'énergie et nous allons faire baisser les prix parce que vous savez qu'ils sont en hausse.
+[878.18s - 880.98s] | SPEAKER_13   | N'oubliez pas, le mal est fait.
+[881.42s - 884.30s] | SPEAKER_13   | Un discours soudainement interrompu par deux malaises dans le public.
+[885.66s - 887.28s] | SPEAKER_15   | Docteur, un docteur s'il vous plaît.
+[887.28s - 897.17s] | SPEAKER_13   | Donald Trump s'empresse de saluer les deux personnes évanouies, de vrais compatriotes, déclare-t-il, avant de conclure son meeting en musique.
+[897.57s - 905.73s] | SPEAKER_15   | Et grâce à eux, nous avons fini par avoir de la bonne musique, n'est-ce pas ? Alors jouez au YMCA, allez-y, haut et fort !
+[905.73s - 910.39s] | SPEAKER_13   | La lutte serrée pour la Maison Blanche se poursuit, avec de nouvelles étapes dans d'autres états-clés.
+[911.07s - 915.65s] | SPEAKER_13   | Ce mardi, Kamala Harris se rend à Détroit, et Donald Trump, lui, est attendu à Atlanta.
+[916.37s - 924.00s] | SPEAKER_17   | Et c'est dans ce contexte politique que sort le livre de Bob Woodward, figure américaine du journalisme.
+[924.14s - 928.10s] | SPEAKER_17   | Il a pour titre « War », « Guerre » et il contient plusieurs révélations.
+[928.30s - 931.16s] | SPEAKER_17   | On retrouve en direct de New York notre correspondante Elisabeth Guedel.
+[931.28s - 936.16s] | SPEAKER_17   | Bonjour Elisabeth. Il est notamment question des relations entre Donald Trump et Vladimir Poutine.
+[939.45s - 943.79s] | SPEAKER_09   | Oui, c'est effectivement un livre qui fait beaucoup de bruit à trois semaines du scrutin présidentiel.
+[944.37s - 948.31s] | SPEAKER_09   | Bob Woodward, qui est donc un vétéran du journalisme, vous l'avez dit, toujours très bien informé,
+[948.31s - 957.01s] | SPEAKER_09   | révèle qu'en 2020, en pleine pandémie de Covid, alors qu'on manquait cruellement de tests de dépistage aux États-Unis comme dans le monde entier,
+[957.25s - 965.13s] | SPEAKER_09   | Donald Trump, qui était alors encore à la Maison-Blanche, en a fait livrer à Vladimir Poutine en toute discrétion.
+[965.13s - 967.47s] | SPEAKER_09   | On ne l'apprend que par ce livre.
+[967.87s - 973.93s] | SPEAKER_09   | Et puis on apprend aussi que Donald Trump et Vladimir Poutine ont entretenu une relation assez étroite manifestement
+[973.93s - 980.55s] | SPEAKER_09   | depuis que Donald Trump a quitté la Maison-Blanche début 2021, puisqu'ils ont échangé sept coups de téléphone.
+[980.75s - 982.67s] | SPEAKER_09   | C'est plus que la normale.
+[982.93s - 995.75s] | SPEAKER_09   | Alors des révélations qui interrogent, alors que les agences du renseignement américain soupçonnent depuis plusieurs années déjà la Russie d'ingérence dans le processus électoral
+[995.75s - 1002.51s] | SPEAKER_09   | et puis qui inquiète une partie des américains sur l'avenir du conflit en ukraine puisque donald
+[1002.51s - 1007.59s] | SPEAKER_09   | trump n'entretient pas évidemment ce genre de relations avec le président ukrainien volodomir
+[1007.59s - 1011.99s] | SPEAKER_17   | zelensky voilà pour le camp républicain elisabeth signalons que le kremlin la russie dément les
+[1011.99s - 1016.37s] | SPEAKER_17   | informations contenues dans ce livre concernant le camp démocrate elisabeth est ce qu'il ya des
+[1016.37s - 1025.81s] | SPEAKER_09   | révélations alors quelques révélations sur les relations qu'on sait déjà très tendu entre joe
+[1025.81s - 1027.89s] | SPEAKER_09   | Joe Biden et Benjamin Netanyahou.
+[1028.03s - 1032.11s] | SPEAKER_09   | Mais là, évidemment, en plein conflit au Proche-Orient, ça tombe mal.
+[1032.73s - 1036.63s] | SPEAKER_09   | Joe Biden se serait plaint devant des conseillers à la Maison-Blanche
+[1036.63s - 1039.71s] | SPEAKER_09   | du comportement du Premier ministre israélien,
+[1039.91s - 1043.37s] | SPEAKER_09   | qui traite de menteur, qui ne pense qu'à sa survie politique.
+[1043.85s - 1047.95s] | SPEAKER_09   | La Maison-Blanche n'a pas démenti, mais parle d'une vieille relation,
+[1048.27s - 1049.63s] | SPEAKER_09   | que les deux hommes se connaissent bien,
+[1049.63s - 1051.85s] | SPEAKER_09   | ont une relation franche et directe.
+[1051.85s - 1056.99s] | SPEAKER_09   | En tout cas, là aussi, ce n'est pas tout à fait opportun en plein conflit au Proche-Orient.
+[1057.27s - 1060.65s] | SPEAKER_17   | Elisabeth Guédel en direct de New York. Merci Elisabeth pour ces précisions.
+[1061.23s - 1064.31s] | SPEAKER_17   | Vous regardez 64 minutes, place maintenant à la Une francophone.
+[1070.67s - 1072.93s] | SPEAKER_17   | Rien ne va plus entre le Canada et l'Inde.
+[1073.05s - 1078.21s] | SPEAKER_17   | La gendarmerie royale canadienne affirme détenir des preuves que des agents liés au gouvernement de Narendra Modi
+[1078.21s - 1080.97s] | SPEAKER_17   | ont orchestré des crimes et des violences sur le sol canadien.
+[1081.05s - 1082.75s] | SPEAKER_17   | Il est question d'homicides et d'extorsions.
+[1082.75s - 1088.21s] | SPEAKER_17   | La crise diplomatique s'envenime entre Ottawa et New Delhi avec l'expulsion de leurs ambassadeurs respectifs.
+[1088.31s - 1092.29s] | SPEAKER_17   | Reportage de notre partenaire Radio-Canada, il est signé Valérie Gamache.
+[1093.31s - 1097.43s] | SPEAKER_07   | L'instant est grave et sans précédent dans l'histoire de la diplomatie canadienne.
+[1097.73s - 1104.33s] | SPEAKER_16   | La situation dans laquelle on se retrouve est extrêmement indésirable.
+[1105.29s - 1109.95s] | SPEAKER_07   | Ottawa expulse six diplomates indiens, dont le haut-commissaire Sanjay Kumar Verma.
+[1109.95s - 1118.09s] | SPEAKER_07   | Ils auraient participé à la cueillette d'information dans le but de menacer et même de tuer des militants séparatistes sikhs en sol canadien.
+[1118.41s - 1135.82s] | SPEAKER_16   | L'Inde a fait une erreur monumentale en choisissant d'utiliser leurs diplomates et le crime organisé pour attaquer les Canadiens.
+[1135.82s - 1141.99s] | SPEAKER_07   | Le tout a commencé en septembre 2023. Justin Trudeau se levait
+[1142.05s - 1144.33s] | SPEAKER_07   | en chambre pour parler d'allégations sérieuses
+[1144.39s - 1146.73s] | SPEAKER_07   | impliquant le gouvernement indien dans l'assassinat
+[1146.79s - 1149.37s] | SPEAKER_07   | d'Ardip Singh Nidjar, en Colombie-Britannique.
+[1149.43s - 1153.17s] | SPEAKER_16   | Pour tenir les auteurs de ce meurtre responsables.
+[1153.23s - 1156.37s] | SPEAKER_07   | Depuis, l'enquête de la GRC a levé le voile sur plusieurs
+[1156.43s - 1159.41s] | SPEAKER_07   | autres cas de menaces de mort, d'extorsion, de harcèlement.
+[1159.47s - 1162.25s] | SPEAKER_10   | Plus d'une douzaine de menaces crédibles et imminentes pesaient
+[1162.31s - 1163.45s] | SPEAKER_10   | contre leur vie.
+[1163.45s - 1165.89s] | SPEAKER_07   | Selon l'enquête, des agents du gouvernement indien
+[1165.95s - 1168.29s] | SPEAKER_07   | travailleraient entre autres de concert avec des groupes
+[1168.35s - 1170.79s] | SPEAKER_07   | criminels pour orchestrer ces activités. Le gang Bishnoi
+[1170.85s - 1173.33s] | SPEAKER_07   | serait parmi les groupes qui auraient collaboré avec
+[1173.39s - 1174.59s] | SPEAKER_07   | les autorités indiennes.
+[1174.67s - 1177.29s] | SPEAKER_07   | Quatre sympathisants du gang ont été accusés de meurtres
+[1177.37s - 1179.83s] | SPEAKER_07   | et de complots dans l'affaire Nidjar.
+[1179.89s - 1181.73s] | SPEAKER_07   | NIDJAR, responsable, G.R.C.
+[1181.81s - 1182.73s] | SPEAKER_10   | G.R.C.
+[1182.81s - 1183.81s] | SPEAKER_10   | G.R.C.
+[1183.87s - 1184.87s] | SPEAKER_10   | G.R.C.
+[1184.93s - 1187.37s] | SPEAKER_07   | Il y a eu rencontre samedi entre la G.R.C. et des représentants
+[1187.45s - 1188.67s] | SPEAKER_07   | du gouvernement indien.
+[1188.75s - 1190.37s] | SPEAKER_07   | LEONARD BISHNOI, responsable, G.R.C.
+[1190.45s - 1191.41s] | SPEAKER_10   | G.R.C.
+[1191.41s - 1194.45s] | SPEAKER_07   | Leur manque de collaboration a poussé la GRC à rendre
+[1194.51s - 1195.79s] | SPEAKER_07   | l'information publique.
+[1195.85s - 1198.99s] | SPEAKER_07   | New Delhi n'a pas tardé à réagir. Le gouvernement indien
+[1199.05s - 1202.05s] | SPEAKER_07   | a, à son tour, expulsé des diplomates canadiens.
+[1202.13s - 1205.13s] | SPEAKER_07   | Le chargé d'affaires de l'ambassade a été convoqué
+[1205.19s - 1208.13s] | SPEAKER_07   | par le ministère des Affaires extérieures indiennes.
+[1208.19s - 1211.13s] | SPEAKER_10   | Le gouvernement du Canada a fourni au gouvernement indien
+[1211.19s - 1214.13s] | SPEAKER_10   | ce qu'il lui demandait depuis longtemps, soit des preuves,
+[1214.19s - 1217.13s] | SPEAKER_07   | dit-il. À lui maintenant d'y donner ce qu'il a fait
+[1217.13s - 1218.57s] | SPEAKER_07   | des preuves, dit-il.
+[1218.63s - 1221.17s] | SPEAKER_07   | À lui maintenant d'y donner suite et de se pencher
+[1221.23s - 1222.51s] | SPEAKER_07   | sur ses allégations.
+[1222.57s - 1225.51s] | SPEAKER_10   | En attendant, dans la communauté Sikh de Brenton, en banlieue
+[1225.57s - 1228.57s] | SPEAKER_10   | de Toronto, l'inquiétude est vive. Certains craignent
+[1228.65s - 1231.57s] | SPEAKER_07   | pour leur sécurité.
+[1247.13s - 1253.63s] | SPEAKER_00   | Les relations entre Ottawa et New Delhi sont alors plus bas.
+[1253.71s - 1256.01s] | SPEAKER_07   | Et en rendant l'affaire publique et de façon aussi détaillée,
+[1256.07s - 1258.45s] | SPEAKER_07   | le Canada espère sans doute mobiliser des alliés comme
+[1258.51s - 1265.59s] | SPEAKER_07   | les États-Unis pour faire face à ce géant de l'Asie.
+[1265.65s - 1267.65s] | SPEAKER_17   | Les directions le Pacifique colombien, où des défenseurs
+[1267.71s - 1269.65s] | SPEAKER_17   | de l'environnement luttent concrètement contre la pêche
+[1269.71s - 1270.69s] | SPEAKER_17   | illégale de requins.
+[1270.75s - 1277.08s] | SPEAKER_17   | La suite nous est racontée par Marie Poupinel.
+[1277.08s - 1283.30s] | SPEAKER_13   | de Malpelo. Autour d'elle, requins, mérous géants et voiliers peuplent ses eaux. Des espèces marines
+[1283.30s - 1289.12s] | SPEAKER_13   | menacées protégées par les sentinelles de ce vaste parc et convoitées par les braconniers. Des navires
+[1289.12s - 1294.94s] | SPEAKER_13   | venus d'Asie du Sud-Est et des pays voisins de la Colombie. Dans cette vidéo obtenue par une ONG,
+[1294.94s - 1301.18s] | SPEAKER_13   | les coulisses d'une pêche clandestine avec un requin sans vie. Une chasse que les ONG tentent
+[1301.18s - 1307.04s] | SPEAKER_15   | tant bien que mal d'entraver. Nous ne sommes pas autorisés à monter à bord des navires et nous
+[1307.04s - 1308.90s] | SPEAKER_15   | nous donnons la priorité à notre sécurité.
+[1309.46s - 1313.26s] | SPEAKER_15   | Cependant, nous faisons de notre mieux pour retirer l'équipement et le matériel
+[1313.26s - 1317.56s] | SPEAKER_15   | pour libérer les espèces piégées, car c'est notre mission principale.
+[1318.32s - 1321.70s] | SPEAKER_13   | Les filets illégaux sont repérés, saisis puis découpés.
+[1322.36s - 1324.34s] | SPEAKER_13   | Ils relèvent des animaux empêtrés dans les fils.
+[1325.12s - 1326.34s] | SPEAKER_13   | Impossible de tous les sauver.
+[1327.58s - 1329.50s] | SPEAKER_13   | Il y a aussi ceux qui y retrouvent leur liberté.
+[1330.30s - 1332.90s] | SPEAKER_13   | En 6 ans, 508 animaux ont été relâchés.
+[1333.32s - 1335.12s] | SPEAKER_13   | Une victoire pour les gardiens de l'île.
+[1336.40s - 1339.54s] | SPEAKER_06   | Selon les études menées au cours des sept derniers mois sur l'île de Malpelo,
+[1340.02s - 1343.56s] | SPEAKER_06   | nous avons atteint un taux d'efficacité de 99,9%.
+[1343.56s - 1348.36s] | SPEAKER_06   | Aucun navire de pêche illégal n'ayant été observé dans les îlots ou sur l'île principale.
+[1349.40s - 1354.16s] | SPEAKER_13   | Au large de la zone protégée, les gardes-côtes de la marine colombienne sont aussi sur le qui-vive.
+[1354.94s - 1359.12s] | SPEAKER_13   | Dans ce périmètre, en haute mer, un navire clandestin équatorien est signalé.
+[1359.76s - 1362.24s] | SPEAKER_13   | À bord, un butin aux odeurs de mort.
+[1362.98s - 1366.22s] | SPEAKER_13   | Un parmi des milliers déjà interceptés dans les eaux colombiennes.
+[1367.66s - 1373.10s] | SPEAKER_02   | Cette année, la force navale du Pacifique a saisi environ 5900 kilos de poissons
+[1373.10s - 1376.86s] | SPEAKER_13   | illégalement pêchés dans le Pacifique colombien.
+[1377.50s - 1382.05s] | SPEAKER_13   | Alors que la Colombie accueille la COP16 sur la biodiversité fin octobre,
+[1382.45s - 1384.67s] | SPEAKER_13   | une loi vient troubler les efforts de conservation.
+[1385.69s - 1388.79s] | SPEAKER_13   | Celle-ci permet aux pêcheurs artisanaux de consommer de la viande de requin,
+[1389.21s - 1390.39s] | SPEAKER_13   | capturée involontairement.
+[1390.97s - 1392.97s] | SPEAKER_13   | Une nouvelle menace pour les eaux de l'île.
+[1393.29s - 1397.09s] | SPEAKER_17   | Et place à l'économie avec Démet Korkmaz.
+[1411.44s - 1414.18s] | SPEAKER_01   | Le journal de l'éco, c'est sur TV5Monde. Bienvenue à tous.
+[1414.72s - 1421.70s] | SPEAKER_01   | Aujourd'hui, on vous explique pourquoi un antalgique à base de paracétamol est devenu en France un enjeu de souveraineté industrielle.
+[1422.14s - 1425.36s] | SPEAKER_01   | Le Deliprane devrait prochainement passer sous le contrôle d'un fonds américain.
+[1425.44s - 1428.44s] | SPEAKER_01   | On écoute tout de suite Maude Bréjon, la porte-parole du gouvernement.
+[1429.00s - 1434.92s] | SPEAKER_11   | Nous exigeons évidemment le maintien de l'approvisionnement sur le sol français parce que c'est un enjeu de souveraineté majeure.
+[1434.92s - 1441.96s] | SPEAKER_11   | et la localisation du siège et des organes de décision toujours sur le sol français.
+[1442.50s - 1448.56s] | SPEAKER_11   | Nous n'excluons pas de faire entrer au capital d'Opela un acteur public si nécessaire.
+[1448.76s - 1453.52s] | SPEAKER_11   | De même que nous n'excluons pas d'utiliser tous les leviers de contrôle des investissements étrangers en France.
+[1453.94s - 1456.28s] | SPEAKER_11   | Et cela peut aller jusqu'au blocage de la transaction.
+[1457.41s - 1464.07s] | SPEAKER_01   | Opela, la filiale santé grand public du laboratoire Sanofi, produit chaque jour 5 millions de comprimés.
+[1464.07s - 1470.61s] | SPEAKER_01   | Elle réalise pour ce seul médicament 360 millions d'euros de vente pour un chiffre d'affaires de 5 milliards d'euros.
+[1471.17s - 1474.21s] | SPEAKER_01   | Le Doliprane, c'est le médicament le plus consommé en France.
+[1474.33s - 1476.97s] | SPEAKER_01   | Mais depuis la crise du Covid et les tensions d'approvisionnement,
+[1477.33s - 1482.25s] | SPEAKER_01   | les autorités ont découvert que le paracétamol, qui est son principe actif, est produit hors de France,
+[1482.35s - 1485.79s] | SPEAKER_01   | notamment en Chine, en Inde, en Turquie ou encore aux Etats-Unis.
+[1486.23s - 1488.87s] | SPEAKER_01   | L'onde de choc est telle que les salariés se sont mis en grève.
+[1489.31s - 1493.37s] | SPEAKER_01   | Dans l'opposition, des députés réclament une nationalisation pure et simple d'Opela.
+[1493.37s - 1499.05s] | SPEAKER_01   | A force de délocalisation, la France qui était autrefois le premier producteur de médicaments en Europe
+[1499.05s - 1504.91s] | SPEAKER_01   | occupe désormais la 6e place derrière la Suisse, la Belgique, l'Allemagne, l'Italie et le Royaume-Uni.
+[1505.99s - 1508.95s] | SPEAKER_01   | Fini de jouer, les salariés d'Ubisoft sont en grève.
+[1509.15s - 1512.23s] | SPEAKER_01   | Trois jours de grève contre trois jours de présentiel imposé.
+[1512.63s - 1518.29s] | SPEAKER_01   | La direction avait pourtant signé une charte qui accordait 60% de télétravail et même davantage sur certains sites.
+[1518.47s - 1523.11s] | SPEAKER_01   | Cette mobilisation survient alors que l'éditeur de jeux vidéo traverse une phase difficile.
+[1523.37s - 1527.39s] | SPEAKER_01   | Entre des ventes en berne et des rumeurs de rachat par le chinois Tencent.
+[1528.11s - 1531.65s] | SPEAKER_14   | Le principal problème pour lequel on est là aujourd'hui, c'est que cette direction n'écoute pas ses salariés.
+[1532.07s - 1533.25s] | SPEAKER_14   | C'est ça notre principal problème.
+[1533.65s - 1539.17s] | SPEAKER_14   | Et que ça fait des années, des décennies que cette direction sans tête a décidé seule, n'écoute personne,
+[1539.49s - 1544.61s] | SPEAKER_14   | prend de mauvaises décisions, nous emmène dans le mur et derrière, les salariés n'ont jamais droit au chapitre.
+[1544.85s - 1546.01s] | SPEAKER_14   | C'est ça notre principal problème.
+[1546.37s - 1547.99s] | SPEAKER_14   | Et le télétravail, c'est une illustration de ça.
+[1548.89s - 1554.07s] | SPEAKER_01   | La police espagnole a saisi 13 000 kilos de produits chimiques dans le port de Barcelone.
+[1554.25s - 1556.05s] | SPEAKER_01   | Une cargaison destinée à la Russie.
+[1556.45s - 1557.73s] | SPEAKER_01   | Quatre personnes ont été arrêtées.
+[1557.85s - 1564.33s] | SPEAKER_01   | Elles sont soupçonnées d'être à la tête d'une organisation destinée à contourner les sanctions imposées par l'Union européenne.
+[1565.23s - 1567.69s] | SPEAKER_01   | L'eau mondiale de l'auto a ouvert ses portes à Paris.
+[1567.91s - 1570.97s] | SPEAKER_01   | Emmanuel Macron, qui dit être fan de bagnole, s'est rendu sur place.
+[1571.35s - 1574.97s] | SPEAKER_01   | Une visite de deux heures, mais pas de quoi dissiper le malaise dans la filière.
+[1574.97s - 1578.47s] | SPEAKER_01   | En France, le malus sur les voitures à essence pourrait être alourdi.
+[1578.63s - 1580.81s] | SPEAKER_01   | par un gouvernement qui cherche à remplir ses caisses.
+[1581.29s - 1584.15s] | SPEAKER_01   | Et puis le passage à l'électrique est loin de remplir ses promesses.
+[1584.53s - 1589.91s] | SPEAKER_01   | À l'exception de la Norvège ou des Pays-Bas, les ventes affichent un encéphalogramme plein un peu partout en Europe.
+[1590.35s - 1593.77s] | SPEAKER_01   | L'électrique se situe désormais à 13% de part de marché.
+[1593.99s - 1597.67s] | SPEAKER_01   | C'est très loin des objectifs affichés qui prévoyaient le double.
+[1598.17s - 1600.03s] | SPEAKER_01   | Voilà, c'est la fin de ce journal de l'éco.
+[1600.15s - 1601.05s] | SPEAKER_01   | Merci de l'avoir suivi.
+[1601.15s - 1602.03s] | SPEAKER_01   | Très bonne suite de programme.
+[1602.19s - 1602.61s] | SPEAKER_01   | À vous tous.

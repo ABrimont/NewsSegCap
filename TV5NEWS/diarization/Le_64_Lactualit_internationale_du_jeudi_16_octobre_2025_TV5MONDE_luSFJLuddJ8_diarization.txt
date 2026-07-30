@@ -1,0 +1,321 @@
+INTERVALLE           | LOCUTEUR     | TEXTE
+----------------------------------------------------------------------------------------------------
+[011.28s - 016.16s] | SPEAKER_15   | Soyez les bienvenus dans 64 minutes. Merci d'avoir choisi TV5Monde à la une de l'actualité.
+[016.30s - 022.66s] | SPEAKER_15   | Donald Trump qui menace ouvertement le Venezuela d'une attaque militaire après avoir ciblé des navires en mer des Caraïbes.
+[022.76s - 028.54s] | SPEAKER_15   | Le président américain déclare qu'il envisage de mener des bombardements terrestres contre les cartels de la drogue.
+[029.02s - 033.02s] | SPEAKER_15   | Nous serons sur place dans quelques instants à Caracas avec notre correspondante Alice Campagnol.
+[033.64s - 037.84s] | SPEAKER_15   | Comment lutter contre les incursions de drones dans l'espace européen ?
+[037.84s - 039.80s] | SPEAKER_15   | L'Union européenne a dévoilé son plan.
+[040.26s - 043.98s] | SPEAKER_15   | Elle ambitionne de bâtir un mur anti-drone face à la Russie.
+[044.08s - 046.74s] | SPEAKER_15   | Nous serons en direct de Bruxelles avec notre correspondant Paul Germain.
+[047.28s - 052.00s] | SPEAKER_15   | En France, le gouvernement de Sébastien Lecornu échappe à la censure à seulement 18 voix près.
+[052.38s - 055.78s] | SPEAKER_15   | Les deux motions de LFI et du RN ont été rejetées.
+[056.52s - 059.62s] | SPEAKER_15   | C'est le nouveau groupe phare de la scène musicale canadienne.
+[059.86s - 062.36s] | SPEAKER_15   | Rose est à l'affiche du Mama Festival à Paris.
+[062.36s - 066.36s] | SPEAKER_15   | Le duo sera aux côtés de Nicolas Georges dans la deuxième partie.
+[066.94s - 073.34s] | SPEAKER_15   | 64 débats, l'intelligence artificielle va-t-elle tuer les métiers du cinéma et le 7e art tout court ?
+[073.34s - 078.46s] | SPEAKER_15   | On en parle avec Jérôme Henrico, président de l'ARP, la société civile des auteurs, réalisateurs et producteurs,
+[078.84s - 083.52s] | SPEAKER_15   | et Félix Balmonet qui dirige la start-up Chat 3D. Une actrice sera également avec nous.
+[085.94s - 091.84s] | SPEAKER_15   | Mais avant, direction le Kenya où l'hommage au chef historique de l'opposition Raila Odinga tourne au chaos.
+[092.24s - 097.50s] | SPEAKER_15   | Sa dépouille rapatriée d'Inde est exposée dans un stade où se sont rassemblées des dizaines de milliers de personnes.
+[097.80s - 101.60s] | SPEAKER_15   | On retrouve en direct de Nairobi, la capitale kényane, notre correspondante Elodie Cousin.
+[101.68s - 107.70s] | SPEAKER_15   | Bonsoir Elodie, que s'est-il passé et quelle est la situation ce soir ?
+[107.70s - 111.92s] | SPEAKER_05   | C'est véritablement une journée chaotique qui a eu lieu aujourd'hui à Nairobi.
+[112.14s - 116.64s] | SPEAKER_05   | Une journée qui résume à elle seule la passion que provoque Raila Odinga chez les Kényans.
+[117.08s - 123.78s] | SPEAKER_05   | Tout a commencé ce matin, ce jeudi matin à l'aéroport où l'avion qui transportait le corps de Raila Odinga,
+[123.78s - 129.80s] | SPEAKER_05   | le cercueil de Raila Odinga, à peine atterri, s'est vu entouré par une foule de milliers de personnes
+[129.80s - 133.74s] | SPEAKER_05   | vraiment sur la piste d'atterrissage de l'aéroport.
+[133.94s - 138.84s] | SPEAKER_05   | Ensuite, il a fallu plus de deux heures pour le cortège pour sortir de l'enceinte de l'aéroport,
+[139.26s - 140.98s] | SPEAKER_05   | deux heures en quelques kilomètres.
+[141.34s - 145.48s] | SPEAKER_05   | Et donc, le reste des cérémonies du jour ont été immédiatement annulées,
+[145.94s - 149.84s] | SPEAKER_05   | surtout que d'autres Kenyans, eux, ont commencé à envahir l'entrée du Parlement
+[149.84s - 154.22s] | SPEAKER_05   | où le corps de Raila Odinga devait être exposé, comme il est coutume au Kenya.
+[154.22s - 161.42s] | SPEAKER_05   | Et puis ensuite, il a donc été décidé d'envoyer cette foule immense vers le stade de Kassarani,
+[161.76s - 164.32s] | SPEAKER_05   | un stade qui se trouve juste à l'extérieur de Nairobi,
+[164.48s - 170.74s] | SPEAKER_05   | pour empêcher cette foule immense de se balader dans Nairobi, qui provoquait un réel chaos.
+[171.42s - 176.40s] | SPEAKER_05   | Et puis au bout de plusieurs heures, la police a décidé de commencer à tirer à balles réelles sur la foule.
+[176.88s - 181.74s] | SPEAKER_05   | Ce soir, les médias kényans annoncent qu'il y a au moins deux heures de mort et plusieurs blessés.
+[182.56s - 185.98s] | SPEAKER_05   | Après huit heures de l'arrivée du corps de Raëla Odinga,
+[186.10s - 189.70s] | SPEAKER_05   | il a enfin pu être exposé dans une salle du stade de Katarani.
+[189.70s - 193.46s] | SPEAKER_05   | Le président William Routo ainsi que les membres de sa famille politique
+[193.46s - 199.26s] | SPEAKER_05   | ont commencé à pouvoir observer, rendre hommage à Raëla Odinga.
+[199.84s - 204.06s] | SPEAKER_05   | Et une file de personnes s'est ensuite formée,
+[204.52s - 208.62s] | SPEAKER_05   | attendant cette fois-ci plus patiemment pour pouvoir rendre un hommage à Raëla Odinga,
+[208.62s - 211.70s] | SPEAKER_05   | Un dernier hommage à Baba, papa anti-Swaïdine,
+[211.82s - 214.96s] | SPEAKER_05   | ce grand homme politique qui était donc très admiré ici au Kenya.
+[215.20s - 218.22s] | SPEAKER_15   | Merci beaucoup Élodie Cousin, en direct de Nairobi pour TV5MONDE.
+[218.56s - 221.66s] | SPEAKER_15   | Plus d'informations ce soir dans le journal Afrique de TV5MONDE,
+[221.78s - 223.24s] | SPEAKER_15   | présenté par Nidia Paliakara.
+[223.76s - 226.04s] | SPEAKER_15   | La transition est lancée à Madagascar.
+[226.12s - 229.60s] | SPEAKER_15   | Elle pourrait durer entre 18 et 24 mois, deux ans donc.
+[230.04s - 233.68s] | SPEAKER_15   | C'est en tout cas ce que déclare le colonel Michael Randria Nyrine,
+[234.12s - 236.14s] | SPEAKER_15   | qui devrait être investi demain, vendredi,
+[236.14s - 239.70s] | SPEAKER_15   | le président de la refondation de la République de Madagascar.
+[239.80s - 242.60s] | SPEAKER_15   | C'est comme ça qu'a été baptisée officiellement cette transition.
+[243.42s - 247.22s] | SPEAKER_15   | Donald Trump va-t-il vraiment lancer des bombardements contre le Venezuela ?
+[247.22s - 253.44s] | SPEAKER_15   | Pour le président des États-Unis, viser des bateaux de narquants trafiquants en mer des Caraïbes ne suffisait évidemment pas.
+[253.86s - 259.10s] | SPEAKER_15   | Le New York Times croit même savoir que le chef de la Maison-Blanche a également autorisé la CIA
+[259.10s - 262.74s] | SPEAKER_15   | à mener des opérations clandestines sur le sol même au Venezuela.
+[263.24s - 265.20s] | SPEAKER_15   | Caracas proteste et appelle à la paix.
+[265.20s - 266.50s] | SPEAKER_15   | le récit de Grégory Fontana.
+[268.16s - 270.88s] | SPEAKER_10   | Le Venezuela se prépare à tout et même au pire.
+[271.02s - 272.74s] | SPEAKER_10   | Et ça se voit dans les rues de Caracas,
+[273.20s - 276.32s] | SPEAKER_10   | où le ministre de l'Intérieur en personne déploie en pleine nuit,
+[276.60s - 279.56s] | SPEAKER_10   | sous les yeux des caméras, une unité spéciale
+[279.56s - 282.12s] | SPEAKER_10   | chargée de coordonner les opérations de défense.
+[285.22s - 287.36s] | SPEAKER_14   | Face à cette attaque contre notre pays,
+[287.76s - 290.24s] | SPEAKER_14   | le président a parlé de la défense intégrale de la nation
+[290.24s - 293.36s] | SPEAKER_14   | et du passage de la lutte non armée à la lutte armée.
+[293.36s - 303.82s] | SPEAKER_10   | Réaction immédiate aux déclarations de Donald Trump, qui quelques heures plus tôt reconnaissait avoir autorisé la CIA à mener des opérations secrètes au Venezuela,
+[303.82s - 312.86s] | SPEAKER_10   | au nom, dit-il, de la lutte contre les narcotrafiquants et la libération de prisonniers par le régime Maduro pour les envoyer illégalement aux États-Unis.
+[313.48s - 319.82s] | SPEAKER_10   | Après la destruction en mer de cinq bateaux suspectés de transporter de la drogue et le déploiement de navires américains dans les Caraïbes,
+[320.34s - 323.20s] | SPEAKER_10   | le président américain n'exclut pas d'aller plus loin.
+[323.36s - 334.81s] | SPEAKER_02   | « Je ne veux pas vous en dire plus, mais nous regardons du côté du sol à présent car nous contrôlons très bien la mer. Nous avons eu quelques jours où il n'y avait pas de bateau en vue. »
+[334.81s - 343.99s] | SPEAKER_10   | Et à la question, la CIA est-elle autorisée à aller jusqu'à neutraliser le président Nicolas Maduro, accusé d'être à la tête de ces narcotrafiques, Donald Trump élu ?
+[343.99s - 348.49s] | SPEAKER_02   | « Je ne veux pas répondre à ce genre de questions. C'est une question ridicule à me poser. »
+[348.49s - 353.35s] | SPEAKER_10   | La réponse du président vénézuélien, elle, se veut en revanche beaucoup plus claire.
+[353.59s - 361.31s] | SPEAKER_14   | « Jusqu'à quand la CIA continuera-t-elle à fomenter des coups d'État ? L'Amérique latine n'en veut pas, n'en a pas besoin et les rejette.
+[362.53s - 368.85s] | SPEAKER_14   | Non à la guerre dans les Caraïbes, non à la guerre en Amérique du Sud, oui à la paix. »
+[368.85s - 371.65s] | SPEAKER_10   | Et l'inquiétude dépasse les seules frontières du Venezuela.
+[371.93s - 376.33s] | SPEAKER_10   | La Colombie voisine, par la voix de son président, prend ses distances avec Caracas
+[376.33s - 381.81s] | SPEAKER_10   | et met en garde sur les répercussions dans la région en cas d'opération menée par la CIA.
+[381.81s - 391.35s] | SPEAKER_15   | alice campagnol est en direct de caracas bonsoir alice comment réagissent les vénézuéliens
+[391.35s - 400.05s] | SPEAKER_07   | aujourd'hui je dirais que le venezuela est divisé en deux ans aujourd'hui d'un côté il
+[400.05s - 405.07s] | SPEAKER_07   | ya environ 30% de la population alors une minorité mais ce n'est pas rien non plus
+[405.07s - 410.37s] | SPEAKER_07   | qui sont en fait les partisans de nicolas maduro les militaires qui se préparent à
+[410.37s - 415.25s] | SPEAKER_07   | à une invasion qui s'entraîne pour combattre l'Empire nord-américain,
+[415.37s - 417.09s] | SPEAKER_07   | comme ils appellent les États-Unis.
+[417.35s - 420.67s] | SPEAKER_07   | Eux, évidemment, ils craignent une intervention et appellent,
+[420.67s - 423.27s] | SPEAKER_07   | vous l'avez dit dans votre récit, depuis plusieurs semaines,
+[423.45s - 427.11s] | SPEAKER_07   | à la paix et au respect de la souveraineté nationale.
+[427.31s - 431.81s] | SPEAKER_07   | Et de l'autre côté, il y a ceux qui espèrent une alternance politique.
+[432.01s - 435.27s] | SPEAKER_07   | Je le rappelle, au Venezuela, c'est la même tendance au pouvoir
+[435.27s - 436.77s] | SPEAKER_07   | depuis 25 ans maintenant.
+[436.77s - 443.45s] | SPEAKER_07   | et parmi eux, beaucoup espèrent et attendent en réalité cette intervention des États-Unis
+[443.45s - 448.25s] | SPEAKER_07   | qu'ils considèrent comme l'unique solution, l'unique option pour changer de gouvernant.
+[448.33s - 451.45s] | SPEAKER_07   | Je discutais avec une retraitée ce matin qui me disait
+[451.45s - 456.41s] | SPEAKER_07   | « On a eu beaucoup d'élections, on a beaucoup voté, mais rien n'a changé, c'est la seule solution. »
+[456.41s - 458.35s] | SPEAKER_07   | Et ce discours, ce n'est pas un cas isolé.
+[458.61s - 464.61s] | SPEAKER_07   | Et même si les universitaires, les politologues expliquent que la solution militaire n'est pas une solution viable,
+[464.61s - 483.09s] | SPEAKER_07   | C'est un discours qui est très difficile à tenir aujourd'hui au Venezuela, d'autant plus que la très populaire dirigeante de l'opposition, Maria Corina Machado, désormais prix Nobel de la paix, a longtemps appelé de ses voeux à une intervention étrangère sur le sol vénézuélien.
+[483.09s - 489.59s] | SPEAKER_07   | Et d'ailleurs, son prix Nobel, elle l'a dédié à Donald Trump, qu'elle considère, je cite, comme son meilleur allié.
+[489.75s - 497.05s] | SPEAKER_07   | Et ils sont très nombreux à espérer, comme elle, que le président américain les libérera de leur gouvernant.
+[497.29s - 501.13s] | SPEAKER_15   | Merci beaucoup, Alice. Alice Campagnol, en direct de Caracas, au Venezuela, pour TV5.
+[501.21s - 505.09s] | SPEAKER_15   | Le décryptage à présent de notre éditorialiste Slimane Zeguidour. Bonsoir, Slimane.
+[505.29s - 505.59s] | SPEAKER_15   | Bonsoir.
+[505.61s - 508.57s] | SPEAKER_15   | Donald Trump veut-il mettre au pas l'Amérique latine ?
+[508.57s - 511.77s] | SPEAKER_11   | Indéniablement, il ne se gêne pas pour le dire ouvertement.
+[511.77s - 522.33s] | SPEAKER_11   | Et donc, ce qui est symptomatique, c'est qu'on a vu cet homme, il y a quelques jours, il y a 48 heures, en Égypte, se faire le chantre de la paix universelle, voire même éternelle pour le citer,
+[522.59s - 534.21s] | SPEAKER_11   | qui là, tout de suite, joue les vattes en guerre et menace d'attaquer un pays souverain, au point qu'il a suscité des protestations au sein du Congrès et même dans son propre camp,
+[534.21s - 538.25s] | SPEAKER_11   | qui protestent contre le fait que voilà un président qui menace,
+[538.41s - 542.17s] | SPEAKER_11   | qui se dit en guerre contre un pays souverain, sans l'aval du Congrès.
+[542.53s - 548.09s] | SPEAKER_11   | Et alors il a répondu à cette objection qui est sérieuse par un subterfuge juridique
+[548.09s - 552.23s] | SPEAKER_11   | en décrétant que les narcotrafiques et la DAC ne sont pas des narcotrafiquants,
+[552.37s - 554.13s] | SPEAKER_11   | mais sont des groupes terroristes.
+[554.53s - 559.91s] | SPEAKER_15   | Quelques mots, Slimane, sur peut-être le retour de ce qu'on a appelé la diplomatie du big stick, le gros bâton.
+[560.45s - 562.65s] | SPEAKER_11   | Ça, c'est la bonne vieille tradition américaine.
+[562.65s - 568.05s] | SPEAKER_11   | Vous savez, on entendait tout à l'heure dans le sujet un changement de régime avec les baïonnettes et les chars.
+[568.39s - 573.01s] | SPEAKER_11   | Qu'est-ce qu'il y a de plus latino-américain et de plus américain que ce spectre ?
+[573.01s - 584.21s] | SPEAKER_11   | Eh bien, bien sûr, le big stick, le gros bâton, Donald Trump, on est absolument partisan parce qu'il est partisan de ce qu'on a appelé au début du 19e siècle la doctrine Monroe,
+[584.21s - 594.03s] | SPEAKER_11   | qui était un président qui avait stipulé que le cône sud du continent devrait être un fief sous-hégémonie américaine incontestable.
+[594.47s - 597.73s] | SPEAKER_11   | Et il voulait écarter l'Europe. Hier, c'était l'Europe.
+[598.27s - 602.63s] | SPEAKER_11   | Aujourd'hui, c'est l'Europe plus la Chine et la Russie qui investissent dans la région.
+[602.85s - 604.77s] | SPEAKER_15   | Merci beaucoup, Slimane, pour cet éclairage.
+[605.39s - 610.43s] | SPEAKER_15   | Au Mexique, des bâtiments judiciaires de Tijuana, ville frontalière des États-Unis, ont été attaqués
+[610.43s - 615.35s] | SPEAKER_15   | avec des drones qui ont largué des explosifs fabriqués avec des clous, des billes ou encore du métal.
+[615.75s - 619.63s] | SPEAKER_15   | Les autorités locales évoquent des dégâts matériels, mais pas de blessés.
+[620.05s - 623.57s] | SPEAKER_15   | Les drones qui sont de plus en plus utilisés par les cartels de la drogue.
+[625.34s - 629.08s] | SPEAKER_15   | La guerre en Ukraine, à présent, c'est demain que Donald Trump recevra la Maison Blanche.
+[629.28s - 631.44s] | SPEAKER_15   | Volodymyr Zelensky est à la veille de ce rendez-vous.
+[631.56s - 634.66s] | SPEAKER_15   | Kiev affirme avoir bombardé la raffinerie de Saratov en Russie.
+[635.10s - 639.56s] | SPEAKER_15   | Autre information de la journée, des coupures de courant ont été instaurées dans quasiment toute l'Ukraine
+[639.56s - 644.58s] | SPEAKER_15   | en raison des dégâts causés aux infrastructures électriques par des nouveaux bombardements de l'armée russe.
+[644.86s - 646.00s] | SPEAKER_15   | Le récit de Sophie Goldstein.
+[647.58s - 650.98s] | SPEAKER_08   | Les jours se suivent et les frappes russes s'enchaînent en Ukraine.
+[651.68s - 657.40s] | SPEAKER_08   | 320 drones et 37 missiles la nuit dernière dans le nord-est et le centre-est du pays.
+[658.00s - 662.06s] | SPEAKER_08   | Ciblés depuis une dizaine de jours, les infrastructures énergétiques.
+[662.54s - 667.06s] | SPEAKER_08   | Pour les Ukrainiens, c'est le risque de manquer de lumière et de chauffage cet hiver.
+[667.70s - 671.26s] | SPEAKER_08   | Mercredi soir, production de gaz à l'arrêt sur plusieurs sites,
+[671.82s - 675.14s] | SPEAKER_08   | des coupures de courant signalées sur l'ensemble du territoire,
+[675.66s - 679.54s] | SPEAKER_08   | à l'exception de la région de Donetsk où se concentrent les combats.
+[680.00s - 684.54s] | SPEAKER_08   | Kiev dit avoir répliqué sur des infrastructures pétrolières en Russie.
+[685.30s - 690.34s] | SPEAKER_08   | C'est dans ce contexte, qui n'est pas nouveau, que le président Zelensky est attendu à Washington.
+[690.34s - 695.50s] | SPEAKER_08   | Il veut convaincre Trump de livrer les systèmes de défense antiaérienne patriote
+[695.50s - 699.62s] | SPEAKER_08   | Et surtout, les missiles de longue portée jusqu'ici refusés.
+[701.22s - 703.02s] | SPEAKER_14   | Ça pourrait vraiment mettre fin à la guerre.
+[703.86s - 706.72s] | SPEAKER_08   | Trump a confirmé la rencontre ce vendredi.
+[706.78s - 711.10s] | SPEAKER_08   | Je sais ce qu'il a à dire. Il veut des armes. Il aimerait des Tomahawks.
+[711.20s - 713.80s] | SPEAKER_03   | Tout le monde veut des Tomahawks. On a beaucoup de Tomahawks.
+[714.58s - 721.82s] | SPEAKER_08   | Le Tomahawk, un missile guidé de haute précision, porté 1200 à près de 2500 kilomètres.
+[721.82s - 727.76s] | SPEAKER_08   | Ils permettraient des attaques en profondeur sur le territoire russe, mais cet expert reste prudent.
+[729.76s - 732.40s] | SPEAKER_12   | Je suis un peu sceptique sur l'envoi de ces missiles.
+[732.84s - 735.44s] | SPEAKER_12   | S'ils le sont, ils ne permettront pas de gagner la guerre.
+[735.94s - 739.26s] | SPEAKER_12   | Mais les Ukrainiens pourront s'en servir pour causer de sérieux dégâts.
+[743.64s - 746.76s] | SPEAKER_12   | Et je crois que ce serait un changement intéressant dans la position américaine,
+[746.76s - 749.86s] | SPEAKER_12   | parce que cela entraînerait un partage de renseignements et de données
+[749.86s - 754.22s] | SPEAKER_12   | qui ferait des États-Unis des soutiens actifs dans l'utilisation de ces missiles.
+[754.76s - 755.74s] | SPEAKER_12   | Ce serait une grosse affaire.
+[757.47s - 759.71s] | SPEAKER_08   | Trump passera-t-il à l'acte ?
+[759.71s - 764.05s] | SPEAKER_08   | Aucune des tentatives d'amener Moscou à cesser la guerre n'a fonctionné jusqu'à présent.
+[764.61s - 769.65s] | SPEAKER_08   | L'envoi de Tomahawk à l'Ukraine serait un motif de nouvelle escalade pour la Russie.
+[771.98s - 776.00s] | SPEAKER_15   | Hier, les ministres de la Défense de l'OTAN ont été réunis à Bruxelles
+[776.00s - 779.70s] | SPEAKER_15   | pour tenter de trouver la parade aux incursions de drones dans le ciel européen.
+[780.12s - 783.20s] | SPEAKER_15   | Aujourd'hui, c'est l'Union européenne qui a dévoilé son plan face à la Russie.
+[783.28s - 786.26s] | SPEAKER_15   | On écoute Kaya Kalas, la chef de la diplomatie européenne.
+[788.68s - 790.92s] | SPEAKER_05   | Les drones redéfinissent déjà la guerre.
+[791.66s - 794.76s] | SPEAKER_16   | Avoir des défenses contre les drones n'est plus une option pour quiconque.
+[795.18s - 797.78s] | SPEAKER_16   | Aujourd'hui, nous proposons un nouveau système anti-drone
+[797.78s - 801.20s] | SPEAKER_16   | qui sera pleinement opérationnel d'ici la fin 2027.
+[801.20s - 805.60s] | SPEAKER_05   | Et cela se fera, bien sûr, en étroite coopération avec l'OTAN.
+[806.00s - 815.10s] | SPEAKER_05   | Tous les pays sont exposés à ce risque. Chaque État membre devrait investir dans des systèmes anti-drone et dans des capacités permettant de frapper des cibles au sol.
+[816.64s - 824.68s] | SPEAKER_15   | Voilà un dossier que suit pour nous à Bruxelles. Paul Germain, bonsoir Paul. L'Europe se prépare donc à mettre en place un mur anti-drone ?
+[824.86s - 830.98s] | SPEAKER_09   | Effectivement Mohamed. Cette idée d'un mur anti-drone avait été lancée il y a quelques semaines par Ursula von der Leyen.
+[830.98s - 842.04s] | SPEAKER_09   | Et comme l'a reconnu Kaya Kalas, il s'agit de combler des lacunes dans la défense européenne parce qu'on a bien vu que l'Europe n'était pas préparée à ce type d'agression.
+[842.18s - 851.14s] | SPEAKER_09   | Rappelez-vous, quand des drones ont survolé la Pologne, l'OTAN n'a rien trouvé de mieux que de sortir des avions F-35 et elle a tiré des missiles.
+[851.14s - 859.58s] | SPEAKER_09   | Et comme le disait un député européen, quand on tire des missiles à 1 million d'euros sur des drones qui en coûtent à peine quelques milliers,
+[859.92s - 861.84s] | SPEAKER_09   | on voit bien qu'il y a quelque chose qui ne va pas.
+[862.02s - 871.10s] | SPEAKER_09   | Alors concrètement, ce mur anti-drone va s'inspirer de l'expérience des Ukrainiens avec un système de détection et un système d'interception.
+[871.30s - 874.66s] | SPEAKER_09   | Et puis l'Europe fabriquera aussi ses propres drones.
+[874.86s - 877.64s] | SPEAKER_09   | Ça fera donc marcher l'industrie militaire.
+[877.64s - 884.88s] | SPEAKER_09   | Mais attention, il faudra convaincre des pays comme la France, qui ne croient pas trop à l'efficacité de ce mur anti-drone.
+[885.16s - 888.58s] | SPEAKER_09   | Et puis, il reste à voir combien ça va coûter et qui va payer.
+[888.88s - 893.18s] | SPEAKER_09   | Ce n'est pas très clair, mais on parle de centaines de milliards d'euros.
+[893.60s - 898.68s] | SPEAKER_09   | Et on voit déjà que des pays comme l'Allemagne ne sont pas très chauds pour passer à la caisse.
+[898.80s - 904.98s] | SPEAKER_09   | Bref, ce mur anti-drone sera aussi un test qui permettra de mesurer l'ambition,
+[904.98s - 908.66s] | SPEAKER_09   | La volonté des 27 a constitué une défense collective.
+[909.28s - 916.18s] | SPEAKER_15   | Merci Paul. Et justement, les drones, leur fabrication et leur coût, il en est question dans 64 Échos avec Démetre Cortemaz.
+[920.95s - 926.69s] | SPEAKER_15   | Bonsoir Démetre. On le voit tous les jours dans l'actualité, les drones prennent une place de plus en plus grande dans les conflits.
+[926.99s - 932.95s] | SPEAKER_06   | Absolument. Les drones à usage militaire sont en passe de devenir les pièces maîtresses de l'arsenal des pays.
+[933.11s - 936.51s] | SPEAKER_06   | Ces engins sont très variés dans leurs caractéristiques et leurs usages.
+[936.51s - 942.37s] | SPEAKER_06   | Il y a les drones tactiques qui ont une endurance de quelques heures pour du renseignement ou de la reconnaissance.
+[942.57s - 947.29s] | SPEAKER_06   | Il y a des kamikazes, des furtifs indétectables ou les mâles longue durée,
+[947.45s - 951.55s] | SPEAKER_06   | capables d'être opérationnels durant 36 heures à des milliers de kilomètres.
+[951.73s - 957.83s] | SPEAKER_06   | Sachez que le nombre de drones militaires a augmenté de 58% en 10 ans.
+[957.99s - 961.57s] | SPEAKER_06   | Pour vous donner une idée, en 2010, il n'était que 3 pays en possédé,
+[961.93s - 964.97s] | SPEAKER_06   | États-Unis, Israël, Chine. Aujourd'hui, ils sont une quarantaine.
+[965.53s - 967.63s] | SPEAKER_06   | Jusqu'à présent, leur coût élevé était un frein,
+[967.91s - 970.51s] | SPEAKER_06   | mais l'apparition des appareils bon marché a changé la donne.
+[970.99s - 975.05s] | SPEAKER_06   | Les plus gros producteurs sont la Chine, qui en fabrique, tenez-vous bien,
+[975.21s - 979.05s] | SPEAKER_06   | 6 millions de pièces par an pour surclasser son rival.
+[979.05s - 982.19s] | SPEAKER_06   | Les États-Unis visent, eux, une production de 10 millions de drones
+[982.19s - 985.71s] | SPEAKER_06   | en partenariat avec les Ukrainiens, qui ont acquis dans ce domaine
+[985.71s - 987.41s] | SPEAKER_06   | une très grande expertise.
+[987.79s - 991.43s] | SPEAKER_06   | C'est le drone deal négocié en ce moment entre Washington et Kiev.
+[991.73s - 994.77s] | SPEAKER_15   | Quelques modèles, des mètres peut-être les plus emblématiques ?
+[994.77s - 999.89s] | SPEAKER_06   | Absolument. Il y a le Reaper américain. Il est construit par General Atomics.
+[1000.29s - 1003.15s] | SPEAKER_06   | Il peut transporter jusqu'à 4 bombes à guidage laser.
+[1003.65s - 1006.89s] | SPEAKER_06   | C'est vraiment le premier drone offensif conçu en tant que tel.
+[1007.19s - 1011.23s] | SPEAKER_06   | La France en est d'ailleurs servie en Afrique contre les djihadistes dans la région sahélienne.
+[1011.61s - 1015.59s] | SPEAKER_06   | Il peut rester en vol pendant 12 heures à 12 000 km d'altitude.
+[1015.99s - 1018.07s] | SPEAKER_06   | Il coûte 16 millions d'euros.
+[1018.35s - 1022.39s] | SPEAKER_06   | Parmi les nouveaux entrants maintenant, il y a le fameux Bayraktar turc.
+[1022.39s - 1025.09s] | SPEAKER_06   | Il effectue son premier vol en 2004.
+[1025.35s - 1028.15s] | SPEAKER_06   | Il a été popularisé sur le champ de bataille ukrainien.
+[1028.61s - 1031.31s] | SPEAKER_06   | Lui peut aussi transporter jusqu'à 4 missiles.
+[1031.65s - 1033.99s] | SPEAKER_06   | Plus petit, plus léger, il peut voler à plusieurs.
+[1034.61s - 1037.33s] | SPEAKER_06   | Il est particulièrement efficace contre les blindés.
+[1037.65s - 1039.15s] | SPEAKER_06   | Et là, son prix est de 5 millions.
+[1039.27s - 1041.39s] | SPEAKER_06   | Vous voyez, on n'est déjà plus du tout sur les mêmes montants.
+[1041.71s - 1044.03s] | SPEAKER_15   | Et ce sont les civils qui en sont souvent aussi les victimes.
+[1044.13s - 1045.75s] | SPEAKER_15   | Un des maîtres, on le sait, outre les militaires.
+[1046.07s - 1048.85s] | SPEAKER_15   | Et d'ailleurs, il y a aussi le Shahed qu'on a découvert avec la guerre en Ukraine.
+[1049.49s - 1049.89s] | SPEAKER_06   | Absolument.
+[1049.89s - 1054.75s] | SPEAKER_06   | Le Shahed iranien est tristement réputé pour avoir provoqué d'énormes dégâts en Ukraine.
+[1055.23s - 1058.31s] | SPEAKER_06   | C'est le modèle le plus utilisé par Moscou.
+[1058.61s - 1059.75s] | SPEAKER_06   | Les Russes l'ont d'ailleurs copié.
+[1059.99s - 1062.79s] | SPEAKER_06   | Sa force réside dans sa simplicité technologique,
+[1062.91s - 1068.49s] | SPEAKER_06   | ce qui permet aux Iraniens et aux Russes de passer outre les sanctions internationales pour le construire.
+[1068.81s - 1073.05s] | SPEAKER_06   | Et puis comme il est très simple, il passe aussi au travers des technologies de brouillage.
+[1073.31s - 1078.71s] | SPEAKER_06   | Et là, son coût est de 20 000 euros versus 16 millions pour le reaper américain.
+[1078.71s - 1080.21s] | SPEAKER_06   | Ça fait de très, très grosses différences.
+[1080.31s - 1081.11s] | SPEAKER_15   | Très grosses différences, en effet.
+[1081.17s - 1082.51s] | SPEAKER_15   | Demet, un chiffre peut-être pour finir ?
+[1082.51s - 1083.03s] | SPEAKER_06   | Absolument.
+[1083.21s - 1088.15s] | SPEAKER_06   | Ce marché des drones militaires devrait atteindre 47 milliards de dollars en 2030
+[1088.15s - 1090.05s] | SPEAKER_06   | contre 16 milliards actuellement.
+[1090.51s - 1093.59s] | SPEAKER_15   | Merci beaucoup, Demet, pour ce point complet sur les drones.
+[1093.73s - 1094.71s] | SPEAKER_15   | C'était 64 Échos.
+[1102.35s - 1105.27s] | SPEAKER_15   | Il fait partie des 1900 prisonniers palestiniens libérés
+[1105.27s - 1107.43s] | SPEAKER_15   | dans le cadre de l'accord de cesser le feu avec Israël.
+[1107.49s - 1109.13s] | SPEAKER_15   | Il s'appelle Shadi Abou Sido.
+[1109.25s - 1111.79s] | SPEAKER_15   | Il est journaliste, arrêté le 7 octobre.
+[1112.17s - 1114.65s] | SPEAKER_15   | Il vient de passer plus de deux ans dans les prisons israéliennes
+[1114.65s - 1117.29s] | SPEAKER_15   | et il a pu retrouver sa famille qu'il croyait morte jusque-là.
+[1117.41s - 1120.41s] | SPEAKER_15   | Voici son témoignage récit signé Grégory Fontana.
+[1122.62s - 1126.80s] | SPEAKER_10   | Il y a seulement quelques heures, il les croyait tous morts, son épouse, ses enfants.
+[1129.82s - 1134.18s] | SPEAKER_03   | Quand le gardien de prison me disait « nous avons tué vos enfants », j'étais hystérique.
+[1138.38s - 1142.86s] | SPEAKER_03   | Chaque jour, il me torturait psychologiquement et physiquement, de manière répétée.
+[1142.86s - 1156.24s] | SPEAKER_10   | La torture systématique, la privation d'eau et de nourriture, c'est le premier témoignage qu'il a livré dès sa sortie du bus auprès de l'un de ses confrères, amégris, exténué par 20 mois de détention.
+[1158.27s - 1169.93s] | SPEAKER_02   | On est malades, ils nous ont suspendus nus pour nous torturer, nos corps étaient suspendus jour et nuit, jusqu'à aujourd'hui, jusqu'à aujourd'hui, ils nous ont abusés, humiliés et insultés, toutes sortes de tortures.
+[1169.93s - 1178.33s] | SPEAKER_10   | Le photographe a été arrêté en mars 2024 alors qu'il se trouvait pour un média palestinien à l'hôpital Al-Shifa de Gaza
+[1178.33s - 1182.73s] | SPEAKER_10   | au moment où l'armée israélienne y menait une opération à la recherche de membres du Hamas.
+[1183.23s - 1187.53s] | SPEAKER_10   | Du jour au lendemain, plus aucune nouvelle et le début d'une très longue attente pour sa famille.
+[1191.16s - 1196.94s] | SPEAKER_00   | Pour moi, la guerre était une chose et l'attente de la libération des prisonniers en était une autre.
+[1196.94s - 1200.84s] | SPEAKER_00   | A chaque fois, ils annonçaient que bientôt une liste serait publiée.
+[1201.64s - 1203.88s] | SPEAKER_00   | Une fois, ils en ont même publié une.
+[1204.32s - 1207.56s] | SPEAKER_00   | Et le service de presse des prisonniers a déclaré que c'était faux.
+[1208.34s - 1213.94s] | SPEAKER_00   | Chaque jour, ils disaient « ce sera le soir, le matin ».
+[1213.94s - 1219.86s] | SPEAKER_03   | Le temps que j'ai passé en prison, je ne peux pas le décrire.
+[1220.34s - 1221.74s] | SPEAKER_02   | C'était en dehors du monde des vivants.
+[1222.12s - 1224.28s] | SPEAKER_02   | C'était comme s'ils m'avaient arraché l'âme du corps.
+[1224.28s - 1229.12s] | SPEAKER_02   | Et à mon retour dans la bande de Gaza, l'âme a rapidement réintégré mon corps.
+[1229.60s - 1235.28s] | SPEAKER_02   | Mais quand j'ai vu l'ampleur de toutes les destructions, je me suis dit, comment est-ce que je vais pouvoir repartir à nouveau ?
+[1235.94s - 1242.32s] | SPEAKER_10   | L'ONU et plusieurs ONG dénoncent régulièrement les conditions arbitraires de détention de ces détenus palestiniens en Israël,
+[1242.84s - 1248.54s] | SPEAKER_10   | dont une loi israélienne permet de les incarcérer sans limite dans le temps, ni inculpation, ni procès.
+[1248.54s - 1254.22s] | SPEAKER_15   | – Et on poursuit avec le Proche-Orient, mais très loin, très très loin de Gaza et d'Israël,
+[1254.66s - 1255.94s] | SPEAKER_15   | avec Valérie Thibet qui nous a rejoints.
+[1255.98s - 1256.62s] | SPEAKER_15   | Bonsoir Valérie.
+[1257.02s - 1257.50s] | SPEAKER_15   | – Bonsoir Mohamed.
+[1257.50s - 1260.30s] | SPEAKER_15   | – Le conflit israélo-palestinien qui s'invite à l'école aussi.
+[1260.90s - 1264.94s] | SPEAKER_04   | – Oui Mohamed, l'histoire du Proche-Orient fait partie du programme de Terminal,
+[1265.08s - 1271.86s] | SPEAKER_04   | notamment en AGGSP qui est un cours d'histoire géo, histoire politique, science politique.
+[1272.02s - 1274.92s] | SPEAKER_04   | On s'intéresse au conflit en cours et dans cette matière,
+[1274.92s - 1280.04s] | SPEAKER_04   | l'enseignant amène l'élève à développer ses capacités d'analyse et de réflexion.
+[1280.40s - 1286.32s] | SPEAKER_04   | Et la guerre à Gaza est en fait un très bon exemple pour s'exercer à une confrontation des points de vue.
+[1286.48s - 1288.02s] | SPEAKER_15   | Une confrontation des points de vue, Valérie.
+[1288.12s - 1293.08s] | SPEAKER_15   | Alors justement, pourquoi la classe, l'école sont-elles des endroits particulièrement favorables ?
+[1293.08s - 1296.22s] | SPEAKER_04   | Alors, pourquoi la classe ? Parce que dans une classe de 30 élèves,
+[1296.38s - 1302.94s] | SPEAKER_04   | il y a nécessairement des sensibilités religieuses, politiques, familiales qui sont très hétérogènes.
+[1302.94s - 1306.66s] | SPEAKER_04   | Et vous le savez, Mohamed, la situation à Gaza est extrêmement clivante.
+[1307.16s - 1311.54s] | SPEAKER_04   | Donc en étudiant ce conflit qui génère souvent la polémique entre les interlocuteurs,
+[1311.92s - 1319.10s] | SPEAKER_04   | l'enseignant va amener l'élève à affiner ses idées et à sortir de la polarisation qui est souvent un écueil majeur.
+[1319.92s - 1322.60s] | SPEAKER_13   | On aborde la question à partir des acteurs du conflit.
+[1323.42s - 1325.46s] | SPEAKER_13   | Et de ce fait, on présente tous les acteurs.
+[1326.26s - 1331.22s] | SPEAKER_13   | Donc on peut déjà éliminer un risque, c'est de ne parler que d'un camp.
+[1331.22s - 1336.16s] | SPEAKER_13   | L'intérêt d'une approche par des savoirs et par la dimension spatiale que propose la géopolitique,
+[1336.66s - 1343.81s] | SPEAKER_13   | oui, permet de mieux connaître les intérêts, les difficultés de l'ensemble des camps
+[1343.81s - 1349.13s] | SPEAKER_13   | et de ne justement plus lire ce conflit comme l'opposition entre deux camps
+[1349.13s - 1353.97s] | SPEAKER_13   | où l'individu, le citoyen français, devra choisir un des camps.
+[1355.25s - 1358.51s] | SPEAKER_15   | Voilà donc, et on l'a vu aussi à travers ce conflit, Valérie,
+[1358.51s - 1362.75s] | SPEAKER_15   | Forte mobilisation dans les universités, mobilisation étudiante donc dans le monde.
+[1363.13s - 1368.89s] | SPEAKER_04   | Oui Mohamed, le conflit israélo-palestinien a suscité un mouvement de sympathie dans tous les campus.
+[1369.07s - 1372.69s] | SPEAKER_04   | Aux États-Unis, on s'en rappelle, en Europe aussi, dans le monde étudiant en général,
+[1373.15s - 1376.57s] | SPEAKER_04   | avec la dénonciation notamment de la prise pour cible des civils.
+[1376.67s - 1379.81s] | SPEAKER_04   | On compte au moins 66 000 morts, essentiellement des femmes et des enfants.
+[1380.45s - 1386.97s] | SPEAKER_04   | Alors au-delà de l'impact émotionnel de cette guerre, les cours au lycée permettent de mieux comprendre la situation sur place.
+[1387.49s - 1390.05s] | SPEAKER_04   | C'est en tout cas ce que nous ont dit les élèves que nous avons rencontrés.
+[1390.73s - 1395.45s] | SPEAKER_16   | Il nous permet de baser notre opinion sur des faits historiques.
+[1395.45s - 1399.85s] | SPEAKER_16   | Ça nous permet de construire un avis plus clair et aussi plus avéré,
+[1399.99s - 1405.95s] | SPEAKER_16   | qui diffère aussi de l'information qu'on peut avoir sur les chaînes d'informations différentes ou même sur notre portable.
+[1406.17s - 1413.29s] | SPEAKER_01   | On peut en parler, ce n'est pas un tabou, mais on sait déjà avant même de commencer à en parler que ça va créer des tensions pendant le débat.
+[1413.29s - 1421.65s] | SPEAKER_01   | Plus on a des outils, plus les débats s'écourtent dans le sens où les avis politiques sont contrés par le fait qu'on a appris.
+[1421.95s - 1425.55s] | SPEAKER_00   | Au tout début de l'année, je n'étais pas extrêmement calée sur le sujet, sur la guerre.
+[1425.75s - 1428.75s] | SPEAKER_00   | On est revenu plusieurs fois sur le conflit israélo-palestinien.
+[1429.37s - 1436.63s] | SPEAKER_00   | Et ça m'a permis d'avoir bien plus d'informations et de mieux comprendre justement la situation qui s'y passe là-bas.
+[1437.30s - 1441.76s] | SPEAKER_04   | Alors la situation qui évolue, Mohamed, avec le plan de paix signé en Égypte cette semaine.
+[1441.76s - 1445.90s] | SPEAKER_04   | Alors, l'art de faire la paix, un autre pan de l'enseignement en classe
+[1445.90s - 1449.94s] | SPEAKER_04   | et peut-être la naissance de vocations pour de futurs diplomates.
+[1450.22s - 1452.76s] | SPEAKER_15   | Merci beaucoup Valérie pour cette première chronique.
+[1453.54s - 1456.92s] | SPEAKER_15   | On voit bien entendu l'importance des enseignantes et des enseignants
+[1456.92s - 1459.82s] | SPEAKER_15   | et leur rôle citoyen dans nos sociétés.
+[1460.30s - 1463.76s] | SPEAKER_15   | Un mot de politique en France pour vous dire que le gouvernement de Sébastien Lecornu
+[1464.32s - 1469.04s] | SPEAKER_15   | échappe à la censure, mais de justesse à seulement 18 voix près.
+[1469.04s - 1475.34s] | SPEAKER_15   | Les deux motions de LFI, la France insoumise et du RN, le Rassemblement national, ont été rejetées.
+[1475.44s - 1480.06s] | SPEAKER_15   | Rappelons que le gouvernement a suspendu la réforme des retraites à titre provisoire,
+[1480.18s - 1487.76s] | SPEAKER_15   | notamment pour satisfaire aux demandes du Parti socialiste.
+[1490.11s - 1492.35s] | SPEAKER_15   | Voilà pour cette image. Vous regardez 64 minutes.
+[1492.49s - 1494.87s] | SPEAKER_15   | On se retrouve après une courte pause pour 64 débats.
+[1495.29s - 1498.23s] | SPEAKER_15   | L'intelligence artificielle va-t-elle tuer les métiers du cinéma
+[1498.23s - 1500.35s] | SPEAKER_15   | et sonner le glas du 7e art.
+[1500.43s - 1502.63s] | SPEAKER_15   | On en parle avec nos invités qui s'apprêtent à nous rejoindre.
+[1503.07s - 1504.49s] | SPEAKER_15   | Restez avec nous sur TV5MONDE.

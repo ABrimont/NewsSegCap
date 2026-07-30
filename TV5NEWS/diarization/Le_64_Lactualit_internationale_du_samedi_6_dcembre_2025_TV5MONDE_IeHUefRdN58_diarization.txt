@@ -1,0 +1,336 @@
+INTERVALLE           | LOCUTEUR     | TEXTE
+----------------------------------------------------------------------------------------------------
+[005.94s - 011.52s] | SPEAKER_24   | Bonjour à tous, bienvenue sur TV5Monde. Vous regardez 64 minutes. Voici les titres de l'actualité.
+[012.22s - 020.72s] | SPEAKER_24   | L'Europe est-elle en train de se préparer à la guerre après la France ? L'Allemagne veut-elle aussi renforcer ses armées en instaurant un service militaire volontaire ?
+[020.72s - 024.62s] | SPEAKER_24   | Des milliers de jeunes ont manifesté contre ce retour à la conscription.
+[026.14s - 029.76s] | SPEAKER_24   | Moscou a lancé plus de 700 drones et missiles sur l'Ukraine la nuit dernière.
+[029.98s - 033.94s] | SPEAKER_24   | Une nouvelle attaque massive alors que les discussions pour mettre fin à la guerre
+[033.94s - 038.98s] | SPEAKER_24   | se poursuivent en ce moment entre délégations américaines et ukrainiennes en Floride.
+[039.60s - 045.18s] | SPEAKER_24   | Ça y est, les équipes déjà qualifiées pour la Coupe du monde de football 2026 connaissent leur adversaire.
+[045.68s - 050.54s] | SPEAKER_24   | Et déjà en amont, des rencontres symboliques comme France-Sénégal ou encore Maroc-Brésil.
+[050.54s - 054.44s] | SPEAKER_24   | Vous en saurez plus avec notre spécialiste foot Lise Laurétia.
+[055.22s - 058.82s] | SPEAKER_24   | Et puis le compte à rebours a commencé, J-19 avant Noël.
+[058.90s - 062.58s] | SPEAKER_24   | Le secrétariat du Père Noël a déjà ouvert ses portes à Libourne en France.
+[063.02s - 066.26s] | SPEAKER_24   | C'est ici qu'on répond aux lettres de centaines de milliers d'enfants.
+[066.72s - 070.70s] | SPEAKER_24   | Linda Giguère vous révèle les secrets de ce bureau, pas comme les autres.
+[072.35s - 076.87s] | SPEAKER_24   | C'est sans doute le plus grand scandale social en Suisse, celui des enfants placés de force.
+[077.27s - 082.93s] | SPEAKER_24   | Jusqu'au début des années 80, au moins 100 000 enfants pauvres pour la plupart ont été arrachés à leur famille.
+[082.93s - 086.11s] | SPEAKER_24   | Aujourd'hui adultes, ils racontent leur calvaire, leur histoire.
+[086.35s - 090.59s] | SPEAKER_24   | Est-elle désormais reconnue en Suisse ? Est-ce la fin du scandale de l'enfance volée ?
+[090.59s - 093.25s] | SPEAKER_24   | On en parle avec nos invités juste après le journal.
+[100.26s - 103.98s] | SPEAKER_24   | Mais avant cela, le destin fabuleux d'un homme qui aimait tordre les lignes.
+[104.38s - 108.00s] | SPEAKER_24   | Franck Guéry a rangé ses crayons ce vendredi. Il avait 96 ans.
+[108.40s - 111.86s] | SPEAKER_24   | Cet architecte américano-canadien reconnu dans le monde entier
+[111.86s - 114.84s] | SPEAKER_24   | est à l'origine de très nombreux bâtiments emblématiques
+[114.84s - 119.78s] | SPEAKER_24   | comme le musée Guggenheim de Bilbao en Espagne ou encore la fondation Louis Vuitton à Paris.
+[120.16s - 121.78s] | SPEAKER_24   | Portrait signé Grégory Fontana.
+[123.04s - 126.12s] | SPEAKER_07   | Parfois, nul besoin de faire un dessin pour se faire comprendre.
+[126.30s - 130.34s] | SPEAKER_07   | Du musée Guggenheim à Bilbao à la fondation Louis Vuitton à Paris,
+[130.52s - 137.18s] | SPEAKER_07   | en passant par la tour Luma à Arles, tout est ordu, tout est en mouvement, tout est signé Franck Guéry.
+[137.86s - 141.20s] | SPEAKER_10   | Au XXIe siècle, tout bouge.
+[141.20s - 145.02s] | SPEAKER_10   | Les avions, les voitures, les bateaux, tout, le trafic.
+[145.44s - 149.00s] | SPEAKER_07   | J'ai donc voulu essayer le principe du mouvement dans nos matériaux.
+[150.84s - 155.46s] | SPEAKER_07   | Derrière le terme élitiste de déconstructivisme, ou l'art de déconstruire,
+[155.58s - 159.22s] | SPEAKER_07   | se cache une vision simple de l'architecture des temps modernes,
+[159.26s - 165.58s] | SPEAKER_07   | ou comment rompre avec l'ordre établi, se libérer des angles droits, des cercles, de la lumière directe,
+[165.58s - 172.58s] | SPEAKER_07   | Jusqu'à remettre en question l'utilité même d'un bâtiment qui au final sera d'une complexité technique inouïe.
+[173.40s - 179.06s] | SPEAKER_07   | La fondation Louis Vuitton à Paris, l'une de ses dernières réalisations majeures, en est le parfait exemple.
+[180.26s - 186.50s] | SPEAKER_10   | Il nous fallait créer un bâtiment de verre éphémère qui s'est transformé pour moi en voilier, en une régate.
+[187.08s - 189.96s] | SPEAKER_10   | Il était important de donner l'impression d'un mouvement lent.
+[189.96s - 202.44s] | SPEAKER_07   | Le mouvement est parfois même la renaissance d'un phénix où il offre une nouvelle silhouette dans le ciel de New York, dix ans après les attentats du 11 septembre.
+[202.70s - 211.14s] | SPEAKER_10   | Ce que j'ai voulu faire, c'est de ressusciter les fenêtres. Vous faites deux pas en avant et vous êtes dans un autre espace.
+[211.14s - 217.76s] | SPEAKER_07   | Toute sa vie, il conservera une timidité quasi maladive, le complexe de ses origines modestes,
+[217.88s - 222.58s] | SPEAKER_07   | où il a fallu au départ dessiner des centres commerciaux ou des logements sociaux pour vivre,
+[223.10s - 226.76s] | SPEAKER_07   | avant d'être hissé au rang d'architecte le plus célèbre du monde.
+[227.54s - 230.46s] | SPEAKER_07   | Je suis architecte, donc je ne prétends pas faire de la sculpture.
+[231.22s - 235.88s] | SPEAKER_10   | De nos jours, la frontière entre architecture et sculpture est devenue très nette.
+[235.88s - 238.06s] | SPEAKER_10   | Je ne souhaite donc pas polémiquer sur ce point.
+[238.70s - 240.44s] | SPEAKER_10   | La beauté est subjective après tout.
+[241.08s - 242.20s] | SPEAKER_10   | Appelez ça comme vous voulez.
+[244.46s - 250.66s] | SPEAKER_07   | Sa toute première réalisation a été sa propre maison, celle où il vient de s'éteindre à l'âge de 96 ans.
+[251.30s - 254.96s] | SPEAKER_07   | Un simple bungalow entouré de matériaux non traditionnels.
+[255.58s - 257.86s] | SPEAKER_07   | Ce sera la base de ce qui deviendra son style.
+[259.14s - 262.40s] | SPEAKER_24   | C'est un projet qui est loin de faire l'unanimité en Allemagne.
+[262.40s - 269.26s] | SPEAKER_24   | Après des débats houleux, le Bundestag a donné son feu vert au retour du service militaire suspendu depuis 14 ans.
+[269.26s - 273.16s] | SPEAKER_24   | un service militaire basé sur le volontariat d'Henri Kellinglopi.
+[275.04s - 278.10s] | SPEAKER_23   | Pancarte à la main, ils sont des milliers à s'être mobilisés.
+[278.84s - 281.46s] | SPEAKER_23   | Ces jeunes Allemands s'opposent à la loi sur le service militaire
+[281.46s - 283.78s] | SPEAKER_23   | qui vient d'être adoptée par le Bundestag.
+[284.38s - 286.04s] | SPEAKER_23   | Alors que la guerre est aux portes de l'Europe,
+[286.50s - 288.50s] | SPEAKER_23   | ils craignent d'être obligés de partir au front.
+[290.04s - 292.44s] | SPEAKER_13   | Je ne veux surtout pas que les gens de ma génération
+[292.44s - 294.28s] | SPEAKER_13   | soient obligés de partir à la guerre.
+[294.82s - 296.58s] | SPEAKER_13   | Pour un pays qui fait peu pour nous,
+[296.58s - 298.22s] | SPEAKER_13   | il n'investit pas dans nos retraites,
+[298.22s - 300.46s] | SPEAKER_13   | ni dans notre avenir, ni dans le climat.
+[301.76s - 305.92s] | SPEAKER_23   | Malgré les oppositions, le Parlement allemand a donné son feu vert ce vendredi.
+[306.58s - 311.30s] | SPEAKER_23   | Tous les hommes âgés de 18 ans devront remplir un questionnaire et passer un examen médical.
+[311.78s - 314.80s] | SPEAKER_23   | Après, ils pourront, s'ils le souhaitent, s'engager dans l'armée.
+[315.38s - 317.52s] | SPEAKER_23   | Six mois minimum, en tant que volontaires.
+[318.36s - 323.48s] | SPEAKER_23   | Sous Angela Merkel, le 1er juillet 2011, l'Allemagne avait suspendu son service militaire.
+[323.48s - 329.22s] | SPEAKER_23   | Mais porté par la coalition au pouvoir, mené par les conservateurs, Berlin change son fusil d'épaule.
+[329.50s - 334.56s] | SPEAKER_08   | Nous allons rendre le service volontaire plus attractif.
+[334.98s - 338.26s] | SPEAKER_00   | Nous voulons inspirer autant de jeunes que possible à servir leur pays.
+[339.58s - 344.24s] | SPEAKER_08   | Si la participation volontaire s'avère finalement insuffisante, il faudra également une obligation.
+[344.92s - 348.58s] | SPEAKER_08   | Et nous avons convenu que cela nécessiterait une nouvelle réglementation légale.
+[349.94s - 352.86s] | SPEAKER_23   | Les nouvelles dispositions s'appliqueront à partir de 2027.
+[352.86s - 360.94s] | SPEAKER_23   | Et l'armée allemande compte bien monter en puissance avec 83 milliards d'euros alloués jusqu'en décembre 2026 pour de nouveaux contrats d'armement.
+[361.46s - 366.22s] | SPEAKER_23   | Le chancelier Friedrich Merz entend détenir l'armée conventionnelle la plus puissante d'Europe.
+[367.42s - 372.74s] | SPEAKER_24   | C'est dans ce contexte de menaces en Europe que la Lituanie compte décréter l'état d'urgence.
+[373.24s - 380.86s] | SPEAKER_24   | Après de nouvelles incursions dans son espace aérien, le Premier ministre lituanien a annoncé que des ballons de contrebande avaient été lancés depuis la Biélorussie.
+[380.86s - 392.70s] | SPEAKER_24   | La Russie, selon les autorités, ses ballons servant à transporter des cigarettes de contrebande sont délibérément lancés sur les trajectoires de vol de l'aéroport et constituent une attaque contre l'aviation civile.
+[393.57s - 398.87s] | SPEAKER_24   | La Russie a lancé plus de 700 drones et missiles sur l'Ukraine dans la nuit de vendredi à samedi.
+[399.33s - 408.01s] | SPEAKER_24   | Une nouvelle attaque massive alors que les discussions pour mettre fin à la guerre se poursuivent en ce moment entre délégations américaines et ukrainiennes en Floride.
+[408.01s - 416.74s] | SPEAKER_06   | A chaque fois que l'alarme retentit, c'est le réflexe de milliers d'habitants de Kiev.
+[417.71s - 421.63s] | SPEAKER_06   | Descendre dans le métro, devenu un abri face aux attaques de drones russes.
+[423.10s - 428.64s] | SPEAKER_06   | Pour Tetiana, dont l'immeuble a été détruit au printemps, se réfugier ici, c'est devenu une habitude.
+[430.08s - 433.48s] | SPEAKER_23   | La Russie ne s'arrêtera tout simplement pas avant de nous détruire.
+[433.48s - 438.44s] | SPEAKER_23   | Et je pense que cela va continuer comme ça. Leur plan est de nous abattre en tant que nation.
+[438.44s - 446.34s] | SPEAKER_06   | La capitale ukrainienne a nouveau visé vendredi soir des missiles et surtout des drones kamikazes russes.
+[446.50s - 451.06s] | SPEAKER_06   | Au total, plus de 700 engins, la plupart interceptés par la défense antiaérienne.
+[451.70s - 456.06s] | SPEAKER_06   | Conséquence directe des frappes, de nombreuses coupures d'électricité signalées dans la nuit.
+[456.80s - 460.50s] | SPEAKER_06   | Kiev, de son côté, a répondu à la Russie par des frappes en profondeur.
+[460.94s - 464.06s] | SPEAKER_06   | L'armée dit avoir atteint un port dans la région russe de Krasnodar.
+[464.06s - 472.92s] | SPEAKER_06   | Sur le front, l'état-major ukrainien est en difficulté, en particulier autour de Pokrovsk, dont le Kremlin revendique le contrôle par ses troupes.
+[473.46s - 477.42s] | SPEAKER_06   | Dans ce contexte, le commandant-chef ukrainien réaffirme sa ligne rouge.
+[477.68s - 481.98s] | SPEAKER_06   | En cas de cesser le feu, il n'y aura pas de cession de territoire supplémentaire à la Russie.
+[484.14s - 491.96s] | SPEAKER_04   | Dans ma compréhension, une paix juste est une paix sans précondition, sans abandon de territoire.
+[491.96s - 503.26s] | SPEAKER_04   | Cela signifie s'arrêter sur la ligne actuelle de contact. Cela signifie stop, cesser le feu, puis dénégociation sans aucune condition.
+[503.86s - 512.08s] | SPEAKER_04   | Ce n'est qu'alors qu'une telle paix sera équitable. Toute autre formule serait une paix injuste. Et pour nous, c'est inacceptable.
+[512.99s - 520.17s] | SPEAKER_06   | À des milliers de kilomètres du front, les discussions entre émissaires américains et ukrainiens ont une nouvelle fois été jugées constructives.
+[520.79s - 524.59s] | SPEAKER_06   | Le Kremlin assure rester ouvert aux négociations, mais prévient,
+[525.13s - 529.39s] | SPEAKER_06   | les opérations militaires se poursuivront tant que ces objectifs ne seront pas atteints.
+[532.08s - 535.36s] | SPEAKER_24   | Emmanuel Macron lui vient d'annoncer qu'il rencontrerait lundi à Londres
+[535.36s - 539.16s] | SPEAKER_24   | le président Volodymyr Zelensky, le Premier ministre britannique Kirsten Armer
+[539.16s - 543.42s] | SPEAKER_24   | et le chancelier allemand Friedrich Merz pour faire le point sur les négociations en cours
+[543.42s - 546.28s] | SPEAKER_24   | dans le cadre de la médiation américaine.
+[546.84s - 551.30s] | SPEAKER_24   | Les États-Unis, justement, qui redéfinissent leur stratégie de sécurité à l'échelle mondiale,
+[551.30s - 556.34s] | SPEAKER_24   | la Maison-Blanche a publié un document très nationaliste qui anticipe, je cite,
+[556.46s - 561.62s] | SPEAKER_24   | « l'effacement civilisationnel de l'Europe et prône la lutte contre les migrations de masse ».
+[561.62s - 563.40s] | SPEAKER_24   | Maryse Burgot et Valérie Lerouche.
+[564.85s - 569.47s] | SPEAKER_15   | C'est un document publié par la Maison-Blanche, un texte habituel,
+[569.89s - 575.55s] | SPEAKER_15   | expliquant la stratégie de sécurité nationale du pouvoir et donc de Donald Trump.
+[576.09s - 578.09s] | SPEAKER_15   | Mais cette fois, rien de classique.
+[578.09s - 588.15s] | SPEAKER_15   | Car ces 33 pages marquent une rupture historique, une sorte de divorce entre les Etats-Unis et l'allié traditionnel européen.
+[589.13s - 593.83s] | SPEAKER_15   | Selon le document, l'Europe sera méconnaissable dans 20 ans ou moins.
+[595.26s - 601.58s] | SPEAKER_15   | L'Europe serait menacée d'effacement civilisationnel en cause selon le texte nos politiques migratoires.
+[601.58s - 618.34s] | SPEAKER_22   | « On a ouvert, dit-il, nos frontières aux migrants et donc l'Europe va se perdre et notamment la civilisation judéo-chrétienne, les valeurs transatlantiques. »
+[618.34s - 625.88s] | SPEAKER_15   | La charge est brutale contre l'Europe. Pourtant, la chef de la diplomatie européenne choisit une réponse très profil bas.
+[626.12s - 630.94s] | SPEAKER_15   | Elle dit que les États-Unis restent nos alliés. Les Allemands, eux, sont mécontents.
+[630.94s - 638.62s] | SPEAKER_01   | « Nous ne pensons pas que quiconque doive nous donner de leçons. »
+[638.62s - 645.12s] | SPEAKER_15   | Des Allemands, ulcérés par l'accusation selon laquelle il n'y aurait pas de liberté d'expression en Europe.
+[645.56s - 649.72s] | SPEAKER_15   | C'est d'ailleurs exactement ce que disait G. Davis il y a quelques mois.
+[650.30s - 653.16s] | SPEAKER_15   | Le vice-président américain sermonnait le vieux continent.
+[653.80s - 660.03s] | SPEAKER_05   | « En Grande-Bretagne et à travers l'Europe, la liberté d'expression, je le crains, est en retrait. »
+[660.03s - 662.53s] | SPEAKER_15   | Peu de réaction pour l'instant de dirigeants européens.
+[662.95s - 667.73s] | SPEAKER_15   | Ils ménagent Donald Trump, ce que certains eurodéputés regrettent.
+[667.75s - 672.41s] | SPEAKER_19   | J'aimerais qu'on défende nos choix parce qu'ils viennent de nos concitoyens
+[672.41s - 676.21s] | SPEAKER_19   | qui nous demandent de porter nos valeurs, nos préférences
+[676.21s - 679.81s] | SPEAKER_19   | et pas de se mettre à plat ventre devant un président américain.
+[680.45s - 685.23s] | SPEAKER_15   | Sur ce document de 33 pages, seulement deux et demi sont consacrés à l'Europe.
+[685.23s - 689.43s] | SPEAKER_15   | C'est dire à quel point notre continent n'est plus une priorité.
+[690.96s - 696.34s] | SPEAKER_24   | Donald Trump qui a reçu un prix très spécial de la part du président de la FIFA hier soir à Washington
+[696.34s - 699.98s] | SPEAKER_24   | lors du tirage au sort de la Coupe du Monde de football 2026.
+[700.42s - 705.10s] | SPEAKER_24   | Une soirée sur tapis rouge pour le président américain, comme nous l'explique Luc Hurtel.
+[707.94s - 714.10s] | SPEAKER_06   | Sur le tapis rouge, aux côtés du président de la FIFA, le locataire de la Maison Blanche s'affiche souriant.
+[714.86s - 718.88s] | SPEAKER_06   | Il s'attend à une surprise lors du tirage au sort de la Coupe du Monde 2026.
+[718.88s - 726.20s] | SPEAKER_12   | J'ai entendu parler d'un prix de la paix et je suis ici pour représenter notre pays différemment.
+[726.90s - 732.46s] | SPEAKER_09   | Mais je peux vous dire que j'ai mis fin à huit guerres et bientôt une neuvième, ce que personne n'a jamais fait auparavant.
+[733.34s - 741.76s] | SPEAKER_06   | L'essentiel se joue quelques minutes plus tard sur scène quand Gianni Infantino lui remet officiellement la toute première médaille de la paix de la FIFA.
+[741.76s - 755.63s] | SPEAKER_04   | — Monsieur le Président, voici votre prix, votre prix pour la paix. Il y a également une magnifique médaille que vous pourrez porter partout où vous le souhaitez.
+[757.75s - 759.21s] | SPEAKER_12   | — Je vais la porter tout de suite.
+[759.21s - 763.54s] | SPEAKER_12   | « Ah, fantastique ! Excellent ! »
+[763.54s - 767.84s] | SPEAKER_09   | « Eh bien, merci beaucoup, c'est vraiment l'un des plus grands honneurs de ma vie.
+[768.16s - 774.44s] | SPEAKER_09   | Et au-delà des récompenses, Gianni et moi en avons discuté, nous avons sauvé des millions et des millions de vies. »
+[774.44s - 780.44s] | SPEAKER_06   | Le patron du football mondial n'aura pas lésiné sur les flatteries pour s'attirer les faveurs de Donald Trump.
+[781.04s - 786.34s] | SPEAKER_06   | Une distinction controversée, alors que le président américain assure avoir réglé huit conflits
+[786.34s - 789.70s] | SPEAKER_06   | et revendique une Amérique redevenue la plus dynamique au monde.
+[790.38s - 793.46s] | SPEAKER_06   | Il doit désormais rencontrer ses homologues canadiens et mexicains.
+[793.60s - 798.02s] | SPEAKER_06   | En marge de l'événement, le mondial de football, lui, débutera le 11 juin prochain.
+[799.41s - 803.31s] | SPEAKER_24   | Et ce tirage au sort, Lise Loretia, vous l'avez suivi, bonsoir.
+[803.39s - 803.73s] | SPEAKER_24   | Bonsoir.
+[803.75s - 808.79s] | SPEAKER_24   | Avec tout d'abord le plus long nombre d'équipes, c'est-il, et dit 48 sélections.
+[809.11s - 813.35s] | SPEAKER_24   | Pour l'instant, 9 équipes africaines sont qualifiées et le hasard ne les a pas épargnées.
+[813.35s - 816.35s] | SPEAKER_24   | vous avez choisi de mettre trois rencontres en avant
+[816.35s - 819.01s] | SPEAKER_24   | parce que symbolique dans l'histoire de la Coupe du Monde de football.
+[819.21s - 822.29s] | SPEAKER_16   | Oui, un tirage compliqué pour les équipes africaines.
+[822.63s - 823.99s] | SPEAKER_16   | On va prendre deux exemples.
+[824.33s - 827.19s] | SPEAKER_16   | Par exemple, l'Algérie qui, pour son premier match,
+[827.25s - 830.89s] | SPEAKER_16   | va tout simplement affronter l'Argentine, championne du monde en titre.
+[831.21s - 834.59s] | SPEAKER_16   | Et puis le Cap Vert, petit poussé de cette compétition,
+[834.89s - 837.01s] | SPEAKER_16   | qui se retrouve dans un groupe hyper compliqué
+[837.01s - 841.47s] | SPEAKER_16   | avec l'Uruguay, l'Espagne et l'Arabie saoudite d'Hervé Renard.
+[841.47s - 853.69s] | SPEAKER_16   | Alors on commence donc par ces rencontres symboliques et par le groupe I où on retrouve une affiche francophone alléchante entre la France et le Sénégal qui ravive bien des souvenirs.
+[854.05s - 865.27s] | SPEAKER_16   | Alors on va remonter à 2002, Coupe du Monde, match d'ouverture, la France, championne du monde en titre affronte qui ? Le Sénégal dont c'était la première participation.
+[865.97s - 869.93s] | SPEAKER_16   | 30e minute, super chez les supporters français.
+[870.39s - 876.63s] | SPEAKER_16   | Les Lyons de la Teranga marquent le seul et unique but du match par Papa Bouba Diop.
+[876.91s - 881.21s] | SPEAKER_16   | Alors depuis hier à Dakar, tout le monde parle de rééditer cet exploit.
+[881.21s - 886.53s] | SPEAKER_16   | Mais attention, attention, les bleus de Didier Deschamps qui comptent un effectif.
+[886.65s - 893.21s] | SPEAKER_16   | On le voit, Kylian Mbappé et puis le ballon d'or Ousmane Dembélé ne se laisseront sans doute pas surprendre.
+[893.21s - 901.17s] | SPEAKER_16   | la france prend d'après sa revanche réponse le 16 juin prochain et notre affiche de rêve maroc
+[901.17s - 905.99s] | SPEAKER_24   | brésil ça vous rappelle des souvenirs et oui et vous aussi je pense que ça fait vous ramener des
+[905.99s - 911.27s] | SPEAKER_16   | souvenirs alors pourquoi parler du maroc parce que c'est tout simplement la première équipe
+[911.27s - 917.75s] | SPEAKER_16   | africaine à atteindre les demi finales d'une coupe du monde on va remonter le temps 1998 coupe du
+[917.75s - 924.81s] | SPEAKER_16   | monde en france alors le maroc avait été sèchement battu par le brésil 3 à 0 mais attention les lions
+[924.81s - 931.49s] | SPEAKER_16   | de l'atlas avait ensuite battu l'écosse obtenu un match nul face à la norvège et pensait être
+[931.49s - 938.07s] | SPEAKER_16   | qualifié pour les huitièmes de finale sauf que la norvège contre toute attente va battre le brésil
+[938.07s - 942.87s] | SPEAKER_16   | et le maroc sera éliminée donc je pense que ce scénario hier dans la tête des marocains est sans
+[942.87s - 948.33s] | SPEAKER_16   | doute revenu mais attention aujourd'hui je le disais le statut du maroc a changé ce sont des
+[948.33s - 954.81s] | SPEAKER_16   | demi finalistes de la coupe du monde et en 2023 attention ils avaient battu en match amical le
+[954.81s - 961.19s] | SPEAKER_24   | brésil de bussard afrique du sud mexique l'isle or là encore c'est un match pour la revanche oui
+[961.19s - 966.45s] | SPEAKER_16   | déjà ce sera le match d'ouverture de la coupe du monde qui va se jouer le 11 juin à mecque
+[966.45s - 971.97s] | SPEAKER_16   | siko alors pourquoi je parle d'une rencontre symbolique parce que le mexique et l'afrique
+[971.97s - 977.61s] | SPEAKER_16   | du sud se retrouvent 16 ans après leur première confrontation historique la première c'était le
+[977.61s - 983.67s] | SPEAKER_16   | 11 juin 2010 il s'était séparé par un match nul et c'était la première coupe du monde qui se
+[983.67s - 989.43s] | SPEAKER_16   | déroulait en terre africaine voilà on voit les vous vous et là et tout le monde se souvient
+[989.43s - 997.77s] | SPEAKER_16   | également de ce but légendaire de shabalabala ce numéro 8 et qui avait inscrit le premier but d'un
+[997.77s - 1005.09s] | SPEAKER_16   | africain en terre africaine et puis c'était au pays de qui de nelson mandela un nelson mandela
+[1005.09s - 1012.21s] | SPEAKER_16   | déjà affaibli 92 ans qui n'était pas venu à la cérémonie à l'ouverture mais qui avait fait une
+[1012.21s - 1017.95s] | SPEAKER_16   | brève apparition en finale et qui avait offert au monde une image voilà celle-ci images vraiment
+[1017.95s - 1023.77s] | SPEAKER_24   | inoubliable merci beaucoup lise leur merci à un complet on a hâte que la compétition commence et
+[1023.77s - 1030.65s] | SPEAKER_24   | Et comme chaque samedi, 64 minutes vous propose un focus sur l'une des productions web de notre rédaction, c'est l'Info en Plus.
+[1035.94s - 1039.92s] | SPEAKER_24   | C'est l'Info en Plus et cette semaine, nous vous proposons un contenu de C'est Carré.
+[1040.06s - 1049.72s] | SPEAKER_24   | C'est Carré, le média d'information de TV5MONDE qui réveille la curiosité des 15-18 ans et direction le Togo où des professionnels de la coiffure
+[1049.72s - 1055.14s] | SPEAKER_24   | se forment pour aider psychologiquement leurs clientes grâce à la fondation Blue Mind.
+[1055.14s - 1059.90s] | SPEAKER_24   | Les salons de coiffure, vous le savez, sont un endroit où la parole des femmes se libère plus facilement.
+[1060.56s - 1062.06s] | SPEAKER_24   | Reportage d'Amira Mafoudi.
+[1062.95s - 1066.49s] | SPEAKER_18   | Elle, c'est Adama. Elle est coiffeuse à l'OME et aussi un peu psychologue.
+[1066.59s - 1068.07s] | SPEAKER_18   | Et devine quoi, elle n'est pas la seule.
+[1068.37s - 1072.37s] | SPEAKER_18   | Aujourd'hui au Togo, des coiffeuses sont formées par des professionnels pour écouter,
+[1072.55s - 1076.87s] | SPEAKER_18   | pour parler de santé mentale et pour soutenir leurs clientes dans les galères du quotidien.
+[1077.01s - 1080.37s] | SPEAKER_18   | Notre correspondante Flore est allée sur place pour voir comment ça se passe.
+[1080.65s - 1084.53s] | SPEAKER_00   | On a compris que quand on parle de santé mentale, c'est pas une maladie.
+[1084.53s - 1091.13s] | SPEAKER_00   | C'est vrai qu'il y a des femmes qui ont peur parce qu'elles disent souvent qu'elles ne sont pas malades.
+[1091.63s - 1100.39s] | SPEAKER_00   | Parce que dans notre société, on croyait que c'est quand tu es malade que tu dois aller voir un psychologue.
+[1100.75s - 1107.45s] | SPEAKER_18   | Le salon de coiffure, c'est souvent le seul endroit où des femmes peuvent se confier et parler librement sans être jugées.
+[1107.67s - 1111.23s] | SPEAKER_18   | Et comme elles y passent des heures et des heures, les confidences défilent.
+[1111.23s - 1116.63s] | SPEAKER_18   | On parle d'amour, de couple, de violences psychologiques et tout ce qui pèse dans le quotidien.
+[1116.81s - 1121.65s] | SPEAKER_14   | La plupart, c'est le problème de foyer, le problème de couple, des violences économiques surtout.
+[1123.01s - 1129.99s] | SPEAKER_14   | Il y a une cliente qui est à bout de sa vie, je dirais, parce que tout est basculé à un moment donné comme ça.
+[1130.15s - 1134.23s] | SPEAKER_14   | Et en voyant son état, elle a perdu du poids, même si elle vient ici, elle pleure.
+[1134.37s - 1137.01s] | SPEAKER_14   | Elle peut ne faire que pleurer parce qu'elle ne sait plus quoi faire.
+[1137.01s - 1140.51s] | SPEAKER_18   | Derrière ces coiffeuses psy, il y a une femme, Marie-Alix Deputer,
+[1140.99s - 1143.01s] | SPEAKER_18   | et fondatrice de l'organisation Blue Mind,
+[1143.35s - 1146.19s] | SPEAKER_18   | qui les forme et les sensibilise au soutien psychologique.
+[1146.97s - 1152.01s] | SPEAKER_18   | En Afrique, plus de 100 millions de personnes sont touchées par des problèmes de santé mentale.
+[1152.63s - 1156.13s] | SPEAKER_18   | Et 60% sont des jeunes femmes de moins de 25 ans.
+[1156.17s - 1159.99s] | SPEAKER_18   | Et la majorité d'entre elles disent se confier facilement à leur coiffeuse.
+[1160.13s - 1163.97s] | SPEAKER_17   | Pouvoir aller voir des autorités des différents pays dans lesquels on se déploie
+[1163.97s - 1166.85s] | SPEAKER_17   | avec des résultats probants basés sur la recherche
+[1166.85s - 1169.59s] | SPEAKER_17   | et qui permettent ensuite de faire que, par exemple,
+[1169.81s - 1172.41s] | SPEAKER_17   | toutes les coiffeuses d'un pays puissent être formées
+[1172.41s - 1175.75s] | SPEAKER_17   | et pas seulement quelques-unes qui ont eu la chance d'être sélectionnées.
+[1175.77s - 1180.35s] | SPEAKER_18   | À vrai dire, pour les femmes noires, le salon de coiffure a toujours été plus qu'un lieu de beauté.
+[1180.49s - 1184.11s] | SPEAKER_18   | C'était un lieu de transmission, de solidarité et même d'identité.
+[1184.45s - 1187.19s] | SPEAKER_18   | Aux États-Unis, par exemple, dans les années 40-60,
+[1187.45s - 1192.11s] | SPEAKER_18   | les salons afro servaient de lieu d'organisation pendant le mouvement des droits civiques.
+[1192.11s - 1202.55s] | SPEAKER_18   | Ils étaient des refuges pour des familles grandes isolées pour parler d'administration, de quart de séjour, de racisme et même de travail et de maternité.
+[1203.76s - 1207.22s] | SPEAKER_24   | Aujourd'hui, c'est la Saint-Nicolas, patron et protecteur des enfants.
+[1207.50s - 1211.06s] | SPEAKER_24   | Sa légende raconte qu'il aurait sauvé trois enfants d'un destin tragique.
+[1211.40s - 1218.10s] | SPEAKER_24   | Une fête particulièrement célébrée dans le nord et l'est de la France, en Belgique ou encore au Luxembourg, mais aussi en Allemagne.
+[1218.10s - 1222.04s] | SPEAKER_24   | Regardez ces images de Saint-Nicolas en padelle.
+[1222.46s - 1227.38s] | SPEAKER_24   | les fêtes de fin d'année justement approche à grands pas il en est question dans le monde
+[1227.38s - 1237.61s] | SPEAKER_24   | de linda linda giguerre qui va nous rejoindre et ce soir linda vous nous emmener au pays du
+[1237.61s - 1242.59s] | SPEAKER_21   | père noël oui et comme vous le voyez je porte la tenue de circonstance alors je vous emmène
+[1242.59s - 1247.31s] | SPEAKER_20   | ce soir précisément au secrétariat du père noël c'est un lieu qui est en pleine effervescence en
+[1247.31s - 1252.81s] | SPEAKER_20   | ce moment puisque c'est là à mal qu'atterrissent chaque année des centaines de milliers de lettres
+[1252.81s - 1258.35s] | SPEAKER_20   | que les enfants du monde entier adresse au père noël c'est très sérieux dans la poste a mis en
+[1258.35s - 1264.19s] | SPEAKER_20   | place ce service il ya plus d'une soixantaine d'années alors nous sommes ici à libourne pas
+[1264.19s - 1268.59s] | SPEAKER_20   | loin de bordeaux dans l'ouest de la france pourquoi libourne et bien parce que cette
+[1268.59s - 1275.25s] | SPEAKER_20   | ville est jumelée avec la ville de rovaniemi en laponie rovaniemi qui est officiellement la
+[1275.25s - 1280.29s] | SPEAKER_20   | ville natale du père noël alors voyez que les jumelages des fois ça peut servir et comment
+[1280.29s - 1282.49s] | SPEAKER_24   | Comment on en est arrivé à créer ce secrétariat?
+[1282.83s - 1285.79s] | SPEAKER_20   | Alors vous savez que la lettre au Père Noël est une vieille tradition.
+[1286.37s - 1294.65s] | SPEAKER_20   | Et jusque dans les années 50, il n'existait rien, aucun service pour traiter ce genre de courrier qui était tout simplement jeté au rebut.
+[1295.17s - 1299.65s] | SPEAKER_20   | À l'époque, Odette ménageait et receveuse à la poste.
+[1300.13s - 1305.03s] | SPEAKER_20   | Et ça lui fait mal à Odette de voir toutes ces lettres jetées à la poubelle.
+[1305.03s - 1306.75s] | SPEAKER_20   | Alors elle décide d'enfreindre la loi.
+[1307.19s - 1309.53s] | SPEAKER_20   | Elle ouvre le courrier destiné au Père Noël.
+[1309.53s - 1310.63s] | SPEAKER_20   | et y répond.
+[1311.70s - 1314.32s] | SPEAKER_24   | Et pendant plusieurs années, elle va même passer ses soirées
+[1314.32s - 1316.62s] | SPEAKER_21   | et ce week-end à se faire passer pour le Père Noël.
+[1316.70s - 1320.26s] | SPEAKER_21   | Oui, elle envoie des cartes de Noël aux enfants qui écrivent
+[1320.26s - 1324.40s] | SPEAKER_20   | et puis elle leur écrit des petits mots, bien sûr, signés Père Noël.
+[1324.84s - 1327.40s] | SPEAKER_20   | À la poste, entre-temps, son geste fait des émules,
+[1327.78s - 1330.96s] | SPEAKER_20   | si bien que l'administration décide de reprendre l'affaire en main.
+[1331.46s - 1337.60s] | SPEAKER_20   | En 1962, le ministre des PTT, poste, télégraphe et téléphone,
+[1337.60s - 1341.56s] | SPEAKER_20   | Sainte-Nouraie-Jeanniport crée officiellement le secrétariat du Père Noël.
+[1341.96s - 1343.48s] | SPEAKER_20   | Son succès est immédiat.
+[1343.90s - 1347.68s] | SPEAKER_20   | Aujourd'hui, plus d'un million de lettres transitent chaque année
+[1347.68s - 1352.42s] | SPEAKER_20   | par ce bureau du Père Noël qui a dû recruter une soixantaine de lutins postiers.
+[1352.84s - 1356.40s] | SPEAKER_21   | Ah oui, plus d'un million de lettres quand même, alors du tout numérique, c'est plutôt étonnant.
+[1356.86s - 1358.00s] | SPEAKER_21   | Mais oui, c'est ça qui est incroyable.
+[1358.12s - 1364.80s] | SPEAKER_20   | Dans un monde où on écrit de moins en moins, la lettre au Père Noël a une valeur pédagogique à mal.
+[1364.80s - 1372.18s] | SPEAKER_20   | C'est souvent la première, peut-être parfois la seule, lettre épistolaire qu'un enfant va écrire durant sa vie.
+[1372.74s - 1376.24s] | SPEAKER_20   | Il apprend à rédiger cette lettre et puis il va la poster.
+[1376.82s - 1381.50s] | SPEAKER_20   | Il aura enfin le plaisir de recevoir une réponse du Père Noël en personne.
+[1381.98s - 1386.06s] | SPEAKER_20   | Et à ce propos, le Père Noël a un message à vous communiquer. Écoutez.
+[1386.72s - 1388.64s] | SPEAKER_12   | J'ai un conseil à donner à nos petits amis.
+[1388.64s - 1395.82s] | SPEAKER_12   | Et lorsque vous m'écrivez, pensez bien à écrire votre adresse au temps de la lettre,
+[1396.06s - 1397.26s] | SPEAKER_12   | que mes lutins puissent vous répondre.
+[1397.90s - 1400.14s] | SPEAKER_20   | Voilà, le message est transmis.
+[1400.54s - 1405.32s] | SPEAKER_20   | Pour terminer, notez bien l'adresse du Père Noël, si vous avez envie de lui écrire, bien sûr.
+[1405.38s - 1412.70s] | SPEAKER_20   | L'adresse officielle, c'est Père Noël, 33 500 Libourne, France.
+[1413.14s - 1415.18s] | SPEAKER_20   | Pas besoin de timbrer, c'est gratuit.
+[1415.18s - 1422.84s] | SPEAKER_20   | Et même si vous vous trompez d'adresse, la seule mention « Père Noël » va rediriger votre lettre à bon port.
+[1423.00s - 1425.32s] | SPEAKER_24   | On a bien noté l'adresse. Merci beaucoup Linda.
+[1425.46s - 1425.98s] | SPEAKER_24   | Avec plaisir.
+[1426.12s - 1431.66s] | SPEAKER_24   | Et le pape Léon XIV, lui, a assisté au Vatican à la sixième édition du Concert pour les pauvres.
+[1432.02s - 1434.82s] | SPEAKER_24   | Un concert caritatif au profit des plus démunis.
+[1435.22s - 1442.56s] | SPEAKER_24   | L'invité d'honneur de cette édition n'est autre que le chanteur canadien Michael Beublé, accompagné par un chœur du diocèse de Rome.
+[1443.20s - 1446.54s] | SPEAKER_24   | La pauvreté en Suisse, il en sera question dans notre débat.
+[1446.66s - 1452.88s] | SPEAKER_24   | On parlera de ces enfants de familles précaires placées de force dans des institutions ou des familles d'accueil.
+[1453.24s - 1457.46s] | SPEAKER_24   | Aujourd'hui, adultes, ils témoignent et vont nous raconter le calvaire qu'ils ont vécu.
+[1457.86s - 1460.34s] | SPEAKER_24   | On se retrouve à tout de suite dans quelques instants pour le débat.
+[1478.00s - 1482.84s] | SPEAKER_11   | Bienvenue dans Tarienne, votre rendez-vous d'info sur la condition des femmes dans le monde.
+[1482.84s - 1485.28s] | SPEAKER_11   | Mozart, Beethoven, Marie Curie.
+[1485.50s - 1489.38s] | SPEAKER_11   | Et si au lieu d'illustrer nos billets de banque avec des personnalités historiques,
+[1489.56s - 1492.52s] | SPEAKER_11   | on choisissait les visages de jeunes filles anonymes,
+[1492.90s - 1497.20s] | SPEAKER_11   | c'est le parti pris de la campagne Billets d'Avenir de l'association Capital Fille.
+[1497.56s - 1501.42s] | SPEAKER_11   | Un clin d'œil à la Banque Centrale Européenne qui a lancé un concours citoyen
+[1501.42s - 1504.28s] | SPEAKER_11   | pour dessiner le design de nos futurs billets d'euros.
+[1505.88s - 1508.10s] | SPEAKER_25   | Il est temps de revoir l'apparence de nos billets de banque
+[1508.10s - 1512.72s] | SPEAKER_25   | afin qu'ils soient plus évocateurs pour les Européens de tous âges et de tous horizons.
+[1514.63s - 1523.39s] | SPEAKER_03   | Le message très fort de cette campagne, c'est un message très républicain finalement, c'est qu'on a besoin de cohésion sociale.
+[1524.55s - 1532.57s] | SPEAKER_03   | Ces jeunes filles des quartiers populaires sont trop souvent sous les écrans radars, mais elles sont déterminées.
+[1534.71s - 1542.15s] | SPEAKER_02   | Oui, ces billets vont changer le regard que les gens portent sur les jeunes femmes de banlieue puisqu'on va les mettre à la place de personnages importants.
+[1542.15s - 1547.19s] | SPEAKER_02   | Mais en plus de ça, les jeunes femmes de Banlieue vont aussi changer le regard qu'elles portent sur elles-mêmes
+[1547.19s - 1551.83s] | SPEAKER_02   | puisqu'elles vont se dire que oui, c'est possible d'accéder à une telle posture dans la société.
+[1552.31s - 1554.19s] | SPEAKER_02   | Moi aussi, je peux être représentée sur des billets.
+[1556.51s - 1561.39s] | SPEAKER_11   | Cette campagne a pour but de mettre en lumière les jeunes femmes des quartiers prioritaires de la ville
+[1561.39s - 1566.05s] | SPEAKER_11   | et des territoires ruraux en les représentant aux côtés de leurs marraines sur des billets symboliques.
+[1566.41s - 1570.45s] | SPEAKER_11   | Le message est clair, ces jeunes femmes sont la valeur d'aujourd'hui et de demain.
+[1570.45s - 1573.93s] | SPEAKER_03   | Les marraines sont là pour révéler le plein potentiel de nos filles.
+[1573.93s - 1579.99s] | SPEAKER_03   | Parce que nos filles, elles doivent se battre deux fois plus, trois fois plus pour réussir.
+[1579.99s - 1585.15s] | SPEAKER_03   | Donc elles incarnent une résilience dont notre monde a grand besoin.
+[1585.15s - 1592.77s] | SPEAKER_03   | Parce que quand on regarde l'urgence climatique, les fractures, les inégalités qui se creusent,
+[1592.77s - 1598.83s] | SPEAKER_03   | qui peut encore un seul instant penser qu'il faut des gens sortis du même moule
+[1598.83s - 1605.70s] | SPEAKER_03   | pour résoudre ces grands défis non on a besoin de tous les talents et nos filles elles incarnent
+[1605.70s - 1612.00s] | SPEAKER_03   | cette capacité d'adaptation elles incarnent cette résilience elles incarnent cette diversité elles
+[1612.00s - 1618.36s] | SPEAKER_03   | incarnent cette niaque dont notre monde a grand besoin pour répondre aux grands défis en france
+[1618.36s - 1623.34s] | SPEAKER_11   | seul 6,6 % des femmes issues des quartiers prioritaires de la ville occupe des postes
+[1623.34s - 1625.40s] | SPEAKER_11   | de cadres contre 23%
+[1625.40s - 1627.16s] | SPEAKER_11   | pour celles vivant en dehors de ces quartiers,
+[1627.34s - 1628.94s] | SPEAKER_11   | selon l'INSEE. L'association
+[1628.94s - 1631.16s] | SPEAKER_11   | Capital Fils est une association de
+[1631.16s - 1633.30s] | SPEAKER_11   | mentorats qui met en place des binômes,
+[1633.42s - 1635.22s] | SPEAKER_11   | prise de parole en public, réseauter
+[1635.22s - 1637.16s] | SPEAKER_11   | la mission des marraines et d'aider
+[1637.16s - 1639.26s] | SPEAKER_11   | leurs filles à renforcer leur confiance
+[1639.26s - 1641.18s] | SPEAKER_03   | en elles. On emmène nos filles à
+[1641.18s - 1643.26s] | SPEAKER_03   | l'opéra, elles n'ont jamais mis les pieds
+[1643.26s - 1645.10s] | SPEAKER_03   | à l'opéra, elles écoutent plutôt
+[1645.10s - 1647.16s] | SPEAKER_03   | Ayanna Camora que de la
+[1647.16s - 1649.32s] | SPEAKER_03   | musique baroque, mais en même temps, quand elles y sont
+[1649.32s - 1650.10s] | SPEAKER_03   | allées, elles ont trouvé
+[1650.10s - 1653.06s] | SPEAKER_03   | que c'était génial, et surtout,
+[1653.06s - 1655.32s] | SPEAKER_03   | Le message, c'est le monde vous appartient.
+[1656.32s - 1659.84s] | SPEAKER_03   | Vous n'êtes pas dans un ghetto, vous avez une place à prendre partout.
+[1660.52s - 1665.54s] | SPEAKER_03   | On leur ouvre les portes des entreprises, on les a amenées à VivaTech,
+[1665.68s - 1669.72s] | SPEAKER_03   | qui est le grand route mondial de la tech aujourd'hui.
+[1670.32s - 1673.32s] | SPEAKER_03   | On leur fait rencontrer des CEOs de boîtes du CAC 40.
+[1673.70s - 1678.38s] | SPEAKER_03   | C'est vraiment ça le message, c'est sortir du triple ghetto,
+[1678.80s - 1681.36s] | SPEAKER_03   | genre, géographie, origine sociale.
+[1681.36s - 1682.46s] | SPEAKER_03   | Et ça marche.
+[1683.32s - 1688.24s] | SPEAKER_11   | Un dossier retrouvé sur le site de TV5MONDE à la rubrique terrienne.
+[1688.42s - 1690.04s] | SPEAKER_11   | A très bientôt sur TV5MONDE.

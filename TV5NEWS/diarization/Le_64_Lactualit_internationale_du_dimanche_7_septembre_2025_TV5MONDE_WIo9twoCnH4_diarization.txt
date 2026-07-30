@@ -1,0 +1,318 @@
+INTERVALLE           | LOCUTEUR     | TEXTE
+----------------------------------------------------------------------------------------------------
+[000.00s - 011.82s] | SPEAKER_04   | bonsoir bonsoir à tous merci d'être avec nous sur tv sac monde et bienvenue dans votre 64 minutes à
+[011.82s - 017.14s] | SPEAKER_04   | la une de l'actualité de ce dimanche 7 septembre jamais la russie n'avait mené une attaque aérienne
+[017.14s - 024.06s] | SPEAKER_04   | de cette ampleur en ukraine depuis le début de la guerre plus de 800 drones et missiles utilisés le
+[024.06s - 028.50s] | SPEAKER_04   | siège du gouvernement ukrainien à kiev a été touché des bombardements qui ont fait au moins
+[028.50s - 031.10s] | SPEAKER_04   | Au moins cinq morts, on fera le point dans un instant.
+[032.47s - 036.67s] | SPEAKER_04   | Israël poursuit son offensive dans Gaza ville et elle va l'intensifier.
+[036.93s - 039.17s] | SPEAKER_04   | Annonce de Benyamin Netanyahou ce dimanche.
+[039.37s - 041.35s] | SPEAKER_04   | Nouveau bombardement ces dernières heures.
+[041.77s - 044.19s] | SPEAKER_04   | Les habitants fuient par dizaines de milliers.
+[044.57s - 049.99s] | SPEAKER_04   | Mais pour aller où, nous serons en ligne dans un instant avec Rami Aboujamous, journaliste à Gaza.
+[051.06s - 055.62s] | SPEAKER_04   | La situation à Gaza racontée dans un film primé à la Mostra de Venise.
+[055.62s - 063.50s] | SPEAKER_04   | Ce samedi, la voix de Inra Diab a reçu Le Lion d'Argent, un film coup de poing qui a été ovationné à l'issue de sa projection.
+[064.14s - 069.92s] | SPEAKER_04   | Une édition de Bill 25 de la Mostra très politique. Nous verrons cela avec Pascal Bourgault.
+[071.28s - 080.06s] | SPEAKER_04   | Et puis cet événement musical, le grand retour sur scène de la chanteuse malienne Mariam, 5 mois après le décès d'Amadou, son mari et compagnon de route.
+[080.06s - 087.16s] | SPEAKER_04   | C'était hier à la cité de la langue française, Mariam, qui s'est confiée en exclusivité au micro de TV5MONDE.
+[087.20s - 087.72s] | SPEAKER_04   | Vous l'entendrez.
+[089.37s - 096.21s] | SPEAKER_04   | En deuxième partie d'émission, la rentrée périlleuse du gouvernement français avec une semaine mouvementée à venir.
+[096.45s - 103.27s] | SPEAKER_04   | Vote de confiance ce lundi à l'Assemblée et dès mercredi, des appels à la contestation et aux manifestations dans tout le pays.
+[103.71s - 109.73s] | SPEAKER_04   | On en débat avec nos invités du Grand Angle, Perrine Tarnot de Public Sénat et Nicolas Vidal de Pouche Média.
+[111.04s - 115.20s] | SPEAKER_04   | Elle a fait de sa passion pour la haute montagne une raison de vivre.
+[115.38s - 118.78s] | SPEAKER_04   | Oriane Emar est l'une des seules femmes au monde à avoir grimpé l'Everest.
+[119.16s - 123.08s] | SPEAKER_04   | Un rêve donc devenu réalité et elle compte bien ne pas s'arrêter là.
+[123.44s - 127.14s] | SPEAKER_04   | Elle nous racontera cette formidable aventure humaine et sportive.
+[130.17s - 136.73s] | SPEAKER_04   | Plusieurs villes ukrainiennes, donc Kiev, la capitale, ont donc été visées par une attaque aérienne russe d'ampleur inédite.
+[136.73s - 140.83s] | SPEAKER_04   | La nuit dernière, au moins cinq morts, des dégâts très importants.
+[140.83s - 144.29s] | SPEAKER_04   | Le siège du gouvernement ukrainien a été touché, c'est une première.
+[144.81s - 147.49s] | SPEAKER_04   | Vladimir Poutine ne prend pas la paix au sérieux.
+[147.55s - 150.41s] | SPEAKER_04   | Ce sont les mots du Premier ministre britannique, Kier Starmer.
+[150.85s - 155.21s] | SPEAKER_04   | Emmanuel Macron, de son côté, fustige une logique de la terreur de Moscou.
+[155.57s - 157.17s] | SPEAKER_04   | On fait le point avec Florent Krebsaig.
+[159.11s - 163.47s] | SPEAKER_05   | Le cœur même du pouvoir ukrainien atteint par l'armée russe.
+[163.47s - 168.31s] | SPEAKER_05   | C'est la première fois depuis le début du conflit que le siège du gouvernement à Kiev est touché.
+[168.95s - 171.57s] | SPEAKER_05   | Le toit et les étages supérieurs ont été endommagés.
+[171.57s - 174.87s] | SPEAKER_05   | Et c'est ce qu'assure la première ministre ukrainienne sur le réseau Telegram.
+[175.75s - 179.45s] | SPEAKER_05   | Toujours dans la capitale ukrainienne, à quelques minutes de voiture de là,
+[180.05s - 183.27s] | SPEAKER_05   | un épais nuage de fumée s'échappe d'un immense entrepôt.
+[184.88s - 189.40s] | SPEAKER_05   | Nous sommes toujours dans la capitale, devant un immeuble d'habitation éventré cette fois.
+[191.74s - 194.02s] | SPEAKER_08   | Les Russes ont envoyé des drones puis des missiles.
+[194.90s - 197.16s] | SPEAKER_08   | C'est malheureusement devenu une routine pour nous.
+[198.84s - 201.34s] | SPEAKER_08   | Je dormais quand les explosions commençaient à 3h du matin.
+[201.34s - 207.84s] | SPEAKER_08   | Au début, il n'y avait pas beaucoup de monde dans l'abri, mais quand les explosions ont commencé, nos voisins se sont précipités dedans.
+[208.72s - 212.28s] | SPEAKER_05   | Sur place, au milieu des débris, le maire de la ville constate les dégâts.
+[212.70s - 218.54s] | SPEAKER_05   | L'ancien champion du monde de boxe poids lourd, le héros de la révolution de Maïdan, semble ici désœuvré.
+[219.60s - 228.68s] | SPEAKER_01   | Oui, encore une attaque. Les deux quartiers de Darnitsky et Sviatoschinsky ont été les plus touchés.
+[228.68s - 233.04s] | SPEAKER_05   | Dans cet immeuble, une fillette d'un an fait partie des victimes.
+[233.50s - 237.96s] | SPEAKER_05   | C'est la plus grande attaque aérienne depuis le début du conflit sur le sol ukrainien.
+[238.52s - 245.34s] | SPEAKER_05   | L'armée de l'air ukrainienne affirme avoir neutralisé ces dernières 24 heures 747 drones et 4 missiles.
+[246.71s - 249.77s] | SPEAKER_05   | Des frappes russes ont été signalées dans plusieurs autres régions,
+[249.77s - 257.13s] | SPEAKER_05   | comme ici à Odessa ou encore à Dniepropetrovsk, Zaporizhia et dans la zone frontalière de Soumy.
+[257.13s - 261.73s] | SPEAKER_05   | La paix n'a jamais été aussi éloignée des préoccupations de Moscou.
+[262.65s - 270.93s] | SPEAKER_04   | Le Premier ministre israélien Benjamin Netanyahou annonce ce dimanche une extension des opérations militaires dans et autour de Gaza ville.
+[271.41s - 273.79s] | SPEAKER_04   | Objectif déclaré, prendre son contrôle.
+[274.01s - 284.07s] | SPEAKER_04   | Israël qui affirme avoir détruit de nouvelles infrastructures, notamment des tours d'habitation qui serviraient de refuge aux militants du Hamas, selon les autorités israéliennes.
+[284.07s - 288.35s] | SPEAKER_04   | Hier, les bombardements ont fait près de 55 morts à Gaza.
+[288.91s - 291.35s] | SPEAKER_04   | Et en ligne avec nous, Rami Abou-Jamous.
+[291.41s - 294.69s] | SPEAKER_04   | Bonsoir, vous êtes journaliste palestinien à Gaza.
+[295.39s - 297.61s] | SPEAKER_04   | Merci d'être avec nous dans ce 64 minutes.
+[297.81s - 301.95s] | SPEAKER_04   | Ces opérations militaires israéliennes visent donc des tours d'habitation.
+[302.49s - 306.37s] | SPEAKER_04   | Vous habitez à côté de l'une de celles qui a été visée.
+[307.01s - 308.79s] | SPEAKER_04   | Comment allez-vous tout d'abord aujourd'hui ?
+[308.79s - 313.67s] | SPEAKER_04   | Comment vous avez vécu ces attaques ?
+[313.67s - 315.43s] | SPEAKER_03   | Déjà, on est toujours vivant, donc c'est déjà bien.
+[315.99s - 320.69s] | SPEAKER_03   | Pendant cette guerre-là, ces massacres qu'on est en train de vivre.
+[321.23s - 325.61s] | SPEAKER_03   | Oui, il y a même une demi-heure encore, un grand bâtiment qui s'appelle le bâtiment Roya,
+[325.67s - 327.73s] | SPEAKER_03   | qui a été aussi terrassé, bombardé.
+[328.41s - 333.09s] | SPEAKER_03   | C'est la stratégie qu'ils ont commencé à prendre depuis hier ou avant-hier.
+[333.67s - 336.15s] | SPEAKER_03   | C'est que les tours, toutes les tours vont être visées.
+[336.15s - 342.19s] | SPEAKER_03   | Et surtout que dans la ville de Gaza, l'ouest de la ville de Gaza, c'est connu avec les grands tours.
+[342.19s - 346.05s] | SPEAKER_03   | Moi, j'y habite dans une grande tour et malheureusement, c'est la peur et c'est la panique
+[346.05s - 349.77s] | SPEAKER_03   | parce qu'on ne sait pas, c'est quand ça va être notre tour qui va être bombardé.
+[350.45s - 353.81s] | SPEAKER_03   | Pour moi, personnellement, moi et ma femme, mes enfants, on a préparé les valises
+[353.81s - 358.01s] | SPEAKER_03   | et on a mis les valises en bas parce qu'on sait très bien que quand il y a une alerte,
+[358.13s - 360.71s] | SPEAKER_03   | ça prend juste quelques minutes pour partir.
+[361.21s - 364.81s] | SPEAKER_03   | On a juste préparé une valise où il y a les papiers, tout ce qui est nécessaire pour partir avec.
+[365.13s - 366.75s] | SPEAKER_03   | Et comme ça, on prend les enfants et on part.
+[367.43s - 373.89s] | SPEAKER_03   | Apparemment, cette politique, c'est pour obliger les gens de partir vers le sud,
+[373.97s - 376.03s] | SPEAKER_03   | parce qu'il y en a beaucoup qui ne veulent pas partir vers le sud.
+[376.57s - 380.73s] | SPEAKER_03   | Et quand on bombarde une tour, c'est à peu près 50 familles qui sont dans la rue,
+[381.05s - 383.63s] | SPEAKER_03   | et justement pour les faire pousser à aller au sud.
+[384.29s - 390.19s] | SPEAKER_04   | Justement, Rami Abou Jamou, selon Israël, près de 100 000 habitants seraient déjà partis,
+[390.33s - 391.47s] | SPEAKER_04   | auraient déjà évacué la zone.
+[391.93s - 393.63s] | SPEAKER_04   | Vous confirmez ces affirmations ?
+[393.63s - 399.47s] | SPEAKER_04   | Vous avez vu beaucoup de vos voisins, des habitants de la ville, quitter justement cette zone.
+[401.76s - 405.16s] | SPEAKER_03   | Oui, il y en a pas mal qui ont quitté et qui sont partis vers le sud.
+[405.16s - 408.28s] | SPEAKER_03   | Ceux qui ont trouvé une alternative ou une place.
+[408.70s - 410.70s] | SPEAKER_03   | Parce que malheureusement, le sud, c'est plein.
+[411.20s - 415.66s] | SPEAKER_03   | Il n'y a pas un endroit vide, il n'y a pas un terrain vide, il n'y a même pas un mètre carré vide.
+[416.12s - 419.54s] | SPEAKER_03   | Surtout dans la zone dont on appelle la zone d'Al-Mawassi.
+[420.00s - 422.74s] | SPEAKER_03   | Cette zone-là est surpuplée maintenant.
+[422.74s - 426.42s] | SPEAKER_03   | et c'est pour ça que la majorité de la population est restée à Gaza.
+[426.94s - 427.82s] | SPEAKER_03   | Ils ne veulent pas partir.
+[428.16s - 431.46s] | SPEAKER_03   | Moi, j'habite à l'ouest de la ville de Gaza et la majorité de la population
+[431.46s - 432.80s] | SPEAKER_03   | vient ici à l'ouest.
+[432.92s - 435.94s] | SPEAKER_03   | Ils se sont installés même au bord de la mer, sur la plage
+[435.94s - 439.22s] | SPEAKER_03   | et même se sont installés dans des zones considérées comme des zones rouges,
+[439.60s - 442.14s] | SPEAKER_03   | la zone de Soudanier qui est au nord de la ville de Gaza.
+[442.58s - 445.36s] | SPEAKER_03   | Ils se sont installés sur la plage et c'est une zone rouge
+[445.36s - 447.46s] | SPEAKER_03   | mais c'est justement parce qu'ils ne veulent pas partir au sud.
+[447.76s - 452.62s] | SPEAKER_03   | Hier, l'armée israélienne, ils ont dit qu'ils ont installé une zone humanitaire
+[452.62s - 456.28s] | SPEAKER_03   | une nouvelle zone humanitaire. Tout ça, malheureusement, c'est que des mensonges.
+[456.50s - 458.44s] | SPEAKER_03   | Il y a toujours des endroits où c'est interdit d'y aller.
+[458.88s - 461.52s] | SPEAKER_03   | Et surtout que l'hôpital, ils ont dit qu'ils ont ouvert un nouveau hôpital,
+[461.64s - 465.32s] | SPEAKER_03   | l'hôpital européen. Il est toujours malheureusement hors service
+[465.32s - 469.82s] | SPEAKER_03   | parce qu'il a été bombardé et contrôlé par l'armée il y a deux mois.
+[470.46s - 472.48s] | SPEAKER_03   | Pareil, pour les dix, il y a plus d'aides humanitaires.
+[472.56s - 474.80s] | SPEAKER_03   | Il n'y a pas d'aides humanitaires qui entrent dans cette zone.
+[475.18s - 477.50s] | SPEAKER_03   | Ils disent qu'ils vont alimenter la zone avec de l'eau.
+[477.72s - 481.44s] | SPEAKER_03   | Le seul canal, c'est le canal qui a été fondé il y a un mois à peu près
+[481.44s - 483.46s] | SPEAKER_03   | ou quelques semaines par les Émirats-Unis.
+[484.04s - 489.64s] | SPEAKER_03   | Donc malheureusement, tous ces mensonges qui appellent la population d'aller au sud,
+[489.92s - 491.32s] | SPEAKER_03   | ça n'existe pas, il n'y a pas de place.
+[491.64s - 494.10s] | SPEAKER_03   | Moi, personnellement, je n'ai pas de plan B, je ne sais pas où y aller,
+[494.58s - 497.14s] | SPEAKER_03   | mais j'attends juste à la dernière minute, je ne vais pas partir.
+[497.56s - 500.54s] | SPEAKER_03   | Et surtout que je ne vais pas partir au sud, je vais trouver une autre alternative
+[500.54s - 501.42s] | SPEAKER_03   | pour rester dans Gaza.
+[502.42s - 508.70s] | SPEAKER_04   | En 10 secondes, Rami Aboujamous, où en est-on de la situation au niveau de l'alimentation,
+[508.70s - 511.20s] | SPEAKER_04   | de la nourriture à Gaza en quelques mots ?
+[511.44s - 520.00s] | SPEAKER_03   | Oui, malheureusement, il y a toujours la famine, la malnutrition, surtout que l'aide humanitaire qui entre, c'est entre 70 et 100 camions par jour,
+[520.12s - 525.50s] | SPEAKER_03   | ce qui ne satisfait pas les besoins de cinq mois de fermeture.
+[525.90s - 528.92s] | SPEAKER_03   | Et surtout, parmi les 100 camions qui entrent, il y a le secteur privé.
+[529.56s - 535.32s] | SPEAKER_03   | Et malheureusement, la majorité de la population de Gaza, ils n'ont pas le pouvoir d'achat, d'acheter des aliments ou bien de la nourriture.
+[535.58s - 538.04s] | SPEAKER_03   | Et c'est pour ça qu'on est toujours malheureusement dans la malnutrition.
+[538.04s - 543.86s] | SPEAKER_03   | Dans les dernières 24 heures, il y a eu cinq personnes qui ont été tuées à cause de cette arme-là, l'arme de la famine.
+[544.24s - 545.68s] | SPEAKER_03   | Parmi eux, deux enfants malheureusement.
+[546.16s - 552.76s] | SPEAKER_03   | Et donc la situation humanitaire, c'est de pire en pire, pas que dans la nourriture, mais aussi au niveau de l'installation.
+[552.90s - 559.82s] | SPEAKER_03   | Les gens sont toujours sous détente, sous débage, dans des conditions de vie très difficiles, avec un grand manque d'eau et de nourriture.
+[560.18s - 563.22s] | SPEAKER_04   | Merci beaucoup, en tout cas pour votre témoignage, Rami Aboujamouz.
+[563.26s - 566.14s] | SPEAKER_04   | Je rappelle que vous êtes journaliste palestinien à Gaza. Merci beaucoup.
+[566.82s - 573.02s] | SPEAKER_04   | Aux Etats-Unis, ces nouvelles arrestations menées par la police de l'immigration, c'était ce jeudi dans l'état de Géorgie.
+[573.18s - 578.34s] | SPEAKER_04   | Cette fois, ce sont plus de 300 Sud-Coréens qui ont été interpellés dans l'usine où ils travaillaient.
+[578.78s - 581.02s] | SPEAKER_04   | Ils vont être rapatriés dans leur pays.
+[581.48s - 584.62s] | SPEAKER_04   | Séoul se dit profondément préoccupée par la situation.
+[585.00s - 586.50s] | SPEAKER_04   | Le récit de Philippine de Clermont-Toncar.
+[586.52s - 590.98s] | SPEAKER_02   | Il est un peu plus de 10h30 lorsque des officiers pénètrent dans cette usine,
+[590.98s - 594.74s] | SPEAKER_02   | détenus par deux fleurons de l'industrie sud-coréenne,
+[595.18s - 596.26s] | SPEAKER_02   | Hondaï et LG.
+[597.14s - 600.46s] | SPEAKER_02   | Les employés sont sommés de se ranger selon leur nationalité.
+[601.28s - 603.54s] | SPEAKER_02   | Sur les 475 personnes interpellées,
+[604.00s - 606.88s] | SPEAKER_02   | plus de 300 sont des ressortissants sud-coréens.
+[607.86s - 610.76s] | SPEAKER_02   | Les autorités les soupçonnent d'avoir franchi illégalement
+[610.76s - 613.78s] | SPEAKER_02   | la frontière américaine ou d'être entrés légalement
+[613.78s - 615.70s] | SPEAKER_02   | mais avec des visas non valables.
+[616.60s - 619.66s] | SPEAKER_02   | Les employés sont menottés et embarqués dans des bus.
+[620.70s - 623.02s] | SPEAKER_02   | Quelques temps plus tard, Séoul réagit.
+[624.35s - 627.15s] | SPEAKER_00   | Dans le cadre de l'application de la loi américaine,
+[627.39s - 630.49s] | SPEAKER_00   | les activités économiques de nos entreprises investisseuses
+[630.49s - 635.43s] | SPEAKER_00   | et les droits et intérêts de nos ressortissants ne doivent pas être injustement bafoués.
+[635.97s - 640.60s] | SPEAKER_02   | La Corée du Sud est sidérée du traitement réservé à ses travailleurs.
+[641.20s - 646.46s] | SPEAKER_02   | D'autant plus que depuis des années, Washington appelle Séoul à investir massivement aux Etats-Unis
+[646.46s - 648.18s] | SPEAKER_02   | pour relancer ses emplois.
+[648.94s - 656.80s] | SPEAKER_02   | La plupart des personnes arrêtées avaient été envoyées pour aider à terminer la construction de ce site de fabrication de batteries automobiles.
+[657.40s - 660.92s] | SPEAKER_02   | Ils étaient pour la plupart employés pour un sous-traitant de LG.
+[661.64s - 666.18s] | SPEAKER_02   | Après deux jours de négociations, Séoul l'assure, ces derniers seront bientôt relâchés.
+[666.92s - 671.18s] | SPEAKER_05   | Grâce aux efforts rapides et conjugués des ministères, des groupes d'affaires et des entreprises,
+[671.48s - 675.94s] | SPEAKER_05   | les négociations avec les Etats-Unis pour la libération des travailleurs détenus ont été conclues.
+[675.94s - 679.34s] | SPEAKER_05   | Il ne reste plus qu'à accomplir les démarches administratives.
+[679.80s - 684.64s] | SPEAKER_05   | Une fois celles-ci terminées, un avion affrété décollera pour rapatrier nos compatriotes.
+[685.72s - 689.62s] | SPEAKER_02   | Cette opération est la plus importante jamais menée sur un seul site
+[689.62s - 698.04s] | SPEAKER_02   | dans le cadre de la campagne d'expulsion initiée ces derniers mois par le président américain.
+[698.08s - 701.40s] | SPEAKER_04   | Au Japon, le Premier ministre Shigeru Ishiba démissionne.
+[701.76s - 706.36s] | SPEAKER_04   | Il l'a annoncé ce dimanche, démission moins d'un an après son arrivée à ce poste.
+[706.36s - 711.40s] | SPEAKER_04   | Une décision prise sous la pression de son parti, lourdement battu aux dernières élections
+[711.40s - 716.78s] | SPEAKER_04   | et qui désignait Shigeru Ishiba comme le principal responsable de cette défaite.
+[717.50s - 723.54s] | SPEAKER_04   | Au Sénégal, cette fois, le président Bastiru Diomae faille à former un nouveau gouvernement ce samedi
+[723.54s - 729.30s] | SPEAKER_04   | avec des nouvelles têtes au ministère de la Justice, de l'Intérieur et des Affaires étrangères.
+[729.44s - 734.14s] | SPEAKER_04   | Un gouvernement d'engagement et de combat selon le Premier ministre Ousmane Sonko.
+[735.08s - 741.34s] | SPEAKER_04   | Remaniement également au Royaume-Uni après la démission d'Angela Reiner, la vice-première ministre.
+[741.64s - 744.02s] | SPEAKER_04   | Elle a été emportée par un scandale fiscal.
+[744.02s - 749.44s] | SPEAKER_04   | En pleine crise politique, le premier ministre Keir Starmer a décidé de rabattre les cartes.
+[749.72s - 752.60s] | SPEAKER_04   | Trois départs, douze changements de postes au total.
+[752.96s - 757.16s] | SPEAKER_04   | Et parmi les nominations à retenir, celle de trois femmes à des postes clés.
+[757.64s - 759.66s] | SPEAKER_04   | Leur portrait avec Philippine de Clermont-Tonnerre.
+[761.32s - 763.90s] | SPEAKER_02   | Une femme pour chaque ministère clé.
+[764.38s - 771.98s] | SPEAKER_02   | Affaires étrangères, intérieurs, finances, pour la première fois, les trois postes les plus élevés du gouvernement leur reviennent.
+[773.86s - 779.70s] | SPEAKER_02   | Après 13 mois à la tête du Home Secretary, Yvette Cooper est la nouvelle chef de la diplomatie britannique.
+[780.44s - 788.02s] | SPEAKER_02   | Farouche opposante au Brexit, elle fut chargée lors de son précédent mandat d'incarner une ligne plus ferme des travaillistes sur l'immigration.
+[788.02s - 796.67s] | SPEAKER_02   | Un chantier hautement sensible, dont hérite sa remplaçante au portefeuille de l'intérieur.
+[797.29s - 802.55s] | SPEAKER_02   | Shabana Mahmoud, la ministre sortante de la justice, étoile montante du Labour.
+[803.41s - 809.73s] | SPEAKER_02   | Il y a un an, sa décision de libérer des milliers de détenus pour désengorger les prisons avait fait bondir l'opposition.
+[810.23s - 814.05s] | SPEAKER_02   | Il ne faut pas se leurrer. Le nombre de places dans les prisons va augmenter dans ce pays.
+[814.05s - 817.99s] | SPEAKER_02   | Nous allons créer les 14 000 places que le gouvernement précédent n'avait pas prévues.
+[819.01s - 824.65s] | SPEAKER_02   | Appréciée pour son pragmatisme, c'est en partie sur elle que son camp mise pour contrer l'extrême droite.
+[826.24s - 830.52s] | SPEAKER_02   | Enfin, Raquel Reeves, la grande rescapée de ce remaniement.
+[831.44s - 837.28s] | SPEAKER_02   | Il y a plus d'un an, en juillet 2024, elle était la première femme du pays nommée aux finances.
+[837.28s - 842.64s] | SPEAKER_06   | C'est le premier budget de l'histoire de notre pays à être présenté par une femme.
+[842.64s - 851.36s] | SPEAKER_02   | Un poste qu'elle conserve malgré un mandat marqué par une succession de mesures impopulaires sous fond d'endettement record.
+[852.20s - 856.94s] | SPEAKER_02   | Cet été, les rumeurs sur son départ avaient même provoqué un effondrement de la livre.
+[857.62s - 861.26s] | SPEAKER_02   | La chancelière de l'échiquier était alors apparue en larmes au Parlement.
+[862.18s - 864.44s] | SPEAKER_02   | Le Premier ministre avait pris sa défense.
+[865.32s - 872.40s] | SPEAKER_02   | La suite ne s'annonce pas moins compliquée pour la ministre qui dévoilera à l'automne un nouveau tour de vice budgétaire.
+[872.96s - 878.18s] | SPEAKER_04   | Et ce qui inquiète au Royaume-Uni, ce sont les finances du pays.
+[878.38s - 882.80s] | SPEAKER_04   | Brexit et pandémie ont fait grimper l'inflation et la dette à Londres.
+[883.14s - 885.84s] | SPEAKER_04   | On retrouve notre correspondante Sarah Menailly.
+[885.92s - 886.76s] | SPEAKER_04   | Bonsoir Sarah.
+[887.20s - 889.04s] | SPEAKER_04   | Remaniement en profondeur, on l'a dit.
+[889.04s - 894.10s] | SPEAKER_04   | Et puis on vient de le voir dans ce sujet, une figure du Labour Party a sauvé sa place.
+[894.48s - 898.52s] | SPEAKER_04   | C'est la très critiquée ministre du budget, Rachel Reeves.
+[900.43s - 906.59s] | SPEAKER_10   | Effectivement, Rachel Reeves sauve sa tête jusqu'à au moins l'annonce de son budget d'automne.
+[906.67s - 910.19s] | SPEAKER_10   | Ce sera le 26 novembre prochain, un an après son arrivée.
+[910.25s - 915.89s] | SPEAKER_10   | La première femme à avoir été élue à ce poste de ministre du budget et des finances
+[915.89s - 918.49s] | SPEAKER_10   | et sous pression notamment à cause de l'état de la dette.
+[918.55s - 921.87s] | SPEAKER_10   | Une dette qui ces dernières semaines a atteint des niveaux records,
+[921.97s - 923.95s] | SPEAKER_10   | son plus haut niveau depuis 60 ans.
+[923.95s - 928.39s] | SPEAKER_10   | Alors le Royaume-Uni va-t-il avoir besoin d'un plan de sauvetage du FMI
+[928.39s - 933.85s] | SPEAKER_10   | Comme ça a été le cas dans les années 70, certains économistes ici au Royaume-Uni se posent la question.
+[934.37s - 938.75s] | SPEAKER_10   | La dette britannique représenterait aujourd'hui plus de 96% du PIB.
+[939.13s - 942.15s] | SPEAKER_10   | Des réformes fiscales sont attendues dans ces prochaines semaines.
+[942.67s - 946.23s] | SPEAKER_10   | Rachel Reeves est exhortée à reprendre le contrôle des finances du pays.
+[946.35s - 951.49s] | SPEAKER_10   | En tout cas, en attendant, elle reste bien aux 11 Downing Street au moins jusqu'au 26 novembre prochain.
+[951.91s - 958.03s] | SPEAKER_04   | Et Sarah, ce week-end, c'était aussi le congrès annuel de ce qui est devenu la troisième force politique du pays.
+[958.03s - 962.25s] | SPEAKER_04   | le parti anti-Europe et anti-immigration, Reform UK.
+[964.45s - 969.35s] | SPEAKER_10   | Oui, effectivement, Congrès qui s'est clôturé hier soir à Birmingham, dans le nord de l'Angleterre.
+[969.83s - 976.21s] | SPEAKER_10   | Et évidemment, le leader du parti, Nigel Farage, ne s'est pas privé d'enfoncer le gouvernement travailliste de Keir Starmer
+[976.21s - 979.75s] | SPEAKER_10   | embourbé dans ce scandale Rainer et dans ce remaniement.
+[980.11s - 985.01s] | SPEAKER_10   | Il a dénoncé un gouvernement qui, malgré toutes ses promesses de mener une politique nouvelle et différente,
+[985.11s - 987.99s] | SPEAKER_10   | est aussi mauvais, voire pire que celui qui l'a précédé.
+[988.35s - 992.31s] | SPEAKER_10   | Farage a même appelé ses électeurs à se tenir prêts à des élections aux anticipées.
+[992.43s - 997.59s] | SPEAKER_10   | Il veut organiser des élections générales anticipées en 2027, soit deux ans avant la date prévue.
+[998.05s - 1002.69s] | SPEAKER_10   | Enfin, la personnalité notable de ce congrès qui était donc présente à Birmingham, c'est Nadine Doris,
+[1002.69s - 1006.75s] | SPEAKER_10   | cette ancienne ministre des Sports, des Médias et de la Culture de Boris Johnson
+[1006.75s - 1012.15s] | SPEAKER_10   | qui, il y a quelques jours, a fait défection au Parti conservateur pour rejoindre le Parti Reform UK.
+[1012.57s - 1016.75s] | SPEAKER_04   | La correspondance de Sarah Menahi depuis Londres. Merci beaucoup, Sarah.
+[1016.75s - 1023.23s] | SPEAKER_04   | allez on ouvre une page culture dans ce 64 minutes avec du cinéma et le palmarès de la
+[1023.23s - 1028.81s] | SPEAKER_04   | 82e édition de la mostrade venise le lion d'or revient au dernier film de l'américain
+[1028.81s - 1034.39s] | SPEAKER_04   | jim jarmusch long d'argent cette fois ci pour le docu fiction sur gaza qui a fait sensation
+[1034.39s - 1039.75s] | SPEAKER_04   | lors de cette quinzaine un docu fiction qui s'appelle la voix de hind rajab un film qui
+[1039.75s - 1047.24s] | SPEAKER_04   | a ému le jury et le public retour sur cette soirée avec florent capsey the voice of the
+[1047.24s - 1058.87s] | SPEAKER_05   | Il ne faisait aucun doute que la réalisatrice franco-tunisienne Kauter Benania allait à un moment ou à un autre se lever pour aller chercher un prix.
+[1058.87s - 1066.77s] | SPEAKER_05   | Pour cette histoire vraie datant de 2024, un film qui repose sur cette voix de Hind Rajab.
+[1066.99s - 1070.57s] | SPEAKER_08   | La voix de Hind est celle de Gaza elle-même.
+[1071.33s - 1072.85s] | SPEAKER_08   | Un appel à l'aide.
+[1073.65s - 1077.51s] | SPEAKER_08   | Le monde entier l'a entendu, mais personne n'a répondu.
+[1078.65s - 1080.63s] | SPEAKER_08   | Sa voix continuera à résonner.
+[1083.75s - 1087.41s] | SPEAKER_05   | Une voix reproduite dans ce film, celle d'un enfant de Gaza
+[1087.41s - 1091.19s] | SPEAKER_05   | qui pendant trois heures appelle les secours pour venir la sauver.
+[1091.41s - 1095.03s] | SPEAKER_05   | Un dialogue avec des collaborateurs du Croissant Rouge, impuissants.
+[1095.55s - 1096.89s] | SPEAKER_05   | Un dialogue devenu viral.
+[1104.24s - 1109.61s] | SPEAKER_05   | On retrouvera le corps de la fillette de 6 ans dans cette voiture,
+[1109.61s - 1116.69s] | SPEAKER_05   | 12 jours plus tard, aux côtés de ses proches et de deux secouristes du croissant rouge palestinien envoyés à sa recherche.
+[1117.55s - 1121.61s] | SPEAKER_05   | Le lion d'or, quant à lui, a été remis à une valeur sûre du cinéma américain indépendant.
+[1122.29s - 1125.47s] | SPEAKER_05   | Jim Jarmusch, toujours aussi inspiré dans ses discours.
+[1128.48s - 1136.37s] | SPEAKER_05   | Son film Father, Mother, Sister, Brother est une exploration drôle des relations familiales
+[1136.37s - 1140.53s] | SPEAKER_05   | entre le New Jersey, Dublin et Paris avec un casting 5 étoiles.
+[1141.05s - 1146.85s] | SPEAKER_05   | L'actrice et réalisatrice française Valérie Donzelli décroche le prix du meilleur scénario pour le film à pied d'oeuvre.
+[1148.10s - 1152.70s] | SPEAKER_05   | La sublime Chizilei obtient le prix de la meilleure interprétation féminine.
+[1153.30s - 1160.38s] | SPEAKER_05   | Le prix masculin étant remis à l'Italien Tony Servillo pour son rôle de président veuf en fin de mandat dans La Glacia.
+[1162.13s - 1163.33s] | SPEAKER_04   | Et bonsoir Pascal Bourgault.
+[1163.37s - 1164.15s] | SPEAKER_04   | Bonsoir Nicolas.
+[1164.15s - 1166.15s] | SPEAKER_04   | Il était pressenti pour Le lion d'or.
+[1166.45s - 1169.23s] | SPEAKER_04   | Finalement la voix de Inra Djaba a reçu Le lion d'argent.
+[1169.23s - 1173.73s] | SPEAKER_04   | C'est un film qui a suscité le plus d'émotions, il faut le dire, lors de cette Mostra.
+[1173.89s - 1175.77s] | SPEAKER_06   | Absolument Nicolas, regardez ces images.
+[1176.21s - 1182.33s] | SPEAKER_06   | Standing Ovation en bon français, 23 minutes, du jamais vu, la Mostra est dans beaucoup de festivals.
+[1182.49s - 1185.57s] | SPEAKER_06   | Alors vous voyez sur ces images l'équipe extrêmement émue.
+[1185.71s - 1189.51s] | SPEAKER_06   | Kauter Benania, la réalisatrice tunisienne, qu'on suit depuis très longtemps ici à TV5,
+[1189.59s - 1192.59s] | SPEAKER_06   | depuis plus de 10 ans avec son premier film, Le Chalat de Tunis.
+[1192.67s - 1198.69s] | SPEAKER_06   | Et puis il y a l'acteur aussi, Motaz Mahlez, l'acteur palestinien qui brandit la photo de la petite Inra Djaab.
+[1198.69s - 1201.01s] | SPEAKER_06   | et puis le drapeau palestinien.
+[1201.09s - 1204.05s] | SPEAKER_06   | Vous savez que la mère de la petite fille vit toujours à Gaza.
+[1204.43s - 1206.07s] | SPEAKER_06   | Elle soutient bien sûr le film,
+[1206.15s - 1208.95s] | SPEAKER_06   | parce qu'elle a bien compris qu'au-delà de la tragédie familiale,
+[1209.09s - 1211.83s] | SPEAKER_06   | c'est la voix des Gazaïens qui est portée par ce film.
+[1212.11s - 1215.35s] | SPEAKER_06   | On écoute la réalisatrice juste après qu'elle ait reçu son lion d'argent.
+[1216.86s - 1218.32s] | SPEAKER_09   | C'est bien les prix, bien sûr,
+[1218.52s - 1220.94s] | SPEAKER_09   | mais pour moi, la chose la plus importante,
+[1221.06s - 1222.16s] | SPEAKER_09   | comme je l'ai dit et je le redis,
+[1222.50s - 1225.50s] | SPEAKER_09   | c'est que ce film soit vu et revu et revu.
+[1225.50s - 1248.89s] | SPEAKER_09   | Ici, ce prix peut aider à ce que le film soit distribué, à ce qu'il soit vu, pour que les gens arrivent à mettre un visage sur les victimes de Gaza et à travers le visage de Hendrajab et surtout savoir, comprendre que c'est une goutte dans une rivière de génocide, de mort.
+[1248.89s - 1257.15s] | SPEAKER_06   | – Alors vous allez le reconnaître Nicolas sur ces images, l'un des coproducteurs de ce film, c'est la méga star Joachim Fénix
+[1257.15s - 1260.23s] | SPEAKER_06   | qui a fait le déplacement à la Mostra pour soutenir le film.
+[1260.63s - 1264.15s] | SPEAKER_06   | Brad Pitt est également un coproducteur, il n'était pas à Venise.
+[1264.45s - 1268.93s] | SPEAKER_06   | Le film c'était une coproduction Tunisie, France et aussi le Canada.
+[1269.43s - 1275.09s] | SPEAKER_06   | Alors en même temps, le même jour que la présentation du film, dans les rues du Lido de Venise,
+[1275.09s - 1282.07s] | SPEAKER_06   | il y avait cette manifestation qui a rassemblé des centaines de personnes en soutien à la population de Gaza.
+[1282.45s - 1288.43s] | SPEAKER_04   | En tout cas, ce qui est sûr, c'est que la tragédie de Gaza, elle est présente au sein des grands festivals dernièrement.
+[1288.69s - 1291.55s] | SPEAKER_06   | Absolument. Alors regardez cette petite phrase.
+[1291.67s - 1295.85s] | SPEAKER_06   | « L'art reste, elle est le témoin puissant de nos vies et de nos rêves ».
+[1295.85s - 1301.51s] | SPEAKER_06   | Cette phrase n'est pas de moi, mais de Juliette Binoche, qui était la présidente du jury à Cannes en mai dernier, vous vous en souvenez.
+[1301.51s - 1306.27s] | SPEAKER_06   | Et elle a, dans son discours d'inauguration, rendu hommage à Fatima Asouna,
+[1306.37s - 1311.95s] | SPEAKER_06   | cette jeune photographe palestinienne de 25 ans qui photographie à Gaza.
+[1312.07s - 1317.21s] | SPEAKER_06   | Et puis le 16 avril dernier, elle a été tuée dans un bombardement sur sa maison avec sa famille.
+[1317.65s - 1321.99s] | SPEAKER_06   | Et elle venait d'apprendre que le film qui lui est dédié venait d'être sélectionné à Cannes.
+[1322.29s - 1327.41s] | SPEAKER_06   | Le film est signé Cépidé Farsé, Put Your Soul in Your Hand and Walk.
+[1327.41s - 1333.47s] | SPEAKER_06   | Il n'était pas en compétition officielle, il était à l'ACID, mais c'était vraiment le film événement à Cannes.
+[1333.95s - 1338.73s] | SPEAKER_06   | Voilà, donc pour répondre à votre question, Nicolas, les artistes sautent au rendez-vous et sont solidaires de Gaza.
+[1339.13s - 1341.41s] | SPEAKER_04   | Merci beaucoup, Pascal Bourgault, pour cette page cinéma.
+[1341.95s - 1347.61s] | SPEAKER_04   | Autre événement, mais côté musique, cette fois, le grand retour sur scène de la chanteuse et musicienne malienne Mariam.
+[1347.97s - 1350.25s] | SPEAKER_04   | On en parle tout de suite dans notre Une francophone.
+[1359.49s - 1362.55s] | SPEAKER_04   | Voilà, vous avez vu des premières images, Mariam qui chante à nouveau.
+[1362.55s - 1365.51s] | SPEAKER_04   | C'était hier à la Cité de la langue française à Villers-Cotterêts.
+[1365.67s - 1371.49s] | SPEAKER_04   | Premier concert depuis le décès de son mari et partenaire de scène, Amadou, début avril.
+[1371.87s - 1372.45s] | SPEAKER_04   | Un événement.
+[1372.69s - 1376.43s] | SPEAKER_04   | Sachez d'ailleurs qu'un nouvel album du duo sortira fin octobre.
+[1376.65s - 1379.21s] | SPEAKER_04   | Mariam, heureuse et très émue de remonter sur scène.
+[1379.35s - 1379.75s] | SPEAKER_04   | On l'écoute.
+[1387.48s - 1390.32s] | SPEAKER_04   | Alors, on a un petit problème technique pour entendre Mariam.
+[1392.26s - 1393.20s] | SPEAKER_04   | Allez, on l'écoute.
+[1397.55s - 1400.19s] | SPEAKER_07   | Amadou et moi, on a composé plein de chansons.
+[1400.19s - 1402.35s] | SPEAKER_07   | avant son décès.
+[1402.83s - 1404.79s] | SPEAKER_07   | Donc, beaucoup de mots
+[1404.79s - 1406.67s] | SPEAKER_07   | se sont enregistrés déjà.
+[1407.25s - 1409.71s] | SPEAKER_07   | Il y a beaucoup de gens qui m'appellent
+[1409.71s - 1411.73s] | SPEAKER_07   | qu'il ne faut pas arrêter,
+[1411.87s - 1413.03s] | SPEAKER_07   | continue, continue, continue.
+[1413.17s - 1414.45s] | SPEAKER_07   | Donc, il y a plein de gens qui m'appellent
+[1414.45s - 1415.47s] | SPEAKER_07   | tout le temps, tout le temps.
+[1416.13s - 1417.51s] | SPEAKER_07   | Donc, moi aussi, j'aime la musique.
+[1418.03s - 1420.05s] | SPEAKER_07   | C'est vrai qu'Amadou n'est pas à côté de moi.
+[1420.05s - 1422.07s] | SPEAKER_07   | Ça me fait très, très, très mal.
+[1422.29s - 1423.77s] | SPEAKER_07   | Mais ce n'est pas notre décision.
+[1424.25s - 1426.99s] | SPEAKER_07   | C'est Dieu qui a fait sa décision.
+[1427.11s - 1428.21s] | SPEAKER_07   | On n'est pas rien contre la mort.
+[1428.61s - 1430.29s] | SPEAKER_04   | Allez, pour plus recueil par Jean-Luc Guézier,
+[1430.45s - 1431.85s] | SPEAKER_04   | Et Guillaume Goué pour TV5MONDE.
+[1431.91s - 1435.49s] | SPEAKER_04   | Avant de faire une pause dans ce 64 minutes et de se retrouver pour notre grand angle,
+[1435.59s - 1439.73s] | SPEAKER_04   | on se quitte en musique justement avec un extrait du concert d'hier soir de Mariam.

@@ -1,0 +1,262 @@
+INTERVALLE           | LOCUTEUR     | TEXTE
+----------------------------------------------------------------------------------------------------
+[009.48s - 014.86s] | SPEAKER_20   | Bienvenue sur TV5MONDE, vous regardez 64 minutes, ravie de vous retrouver à la une.
+[015.38s - 019.28s] | SPEAKER_20   | La France va reconnaître l'état de Palestine en septembre prochain.
+[019.74s - 023.10s] | SPEAKER_20   | Une décision d'Emmanuel Macron saluée par les Palestiniens,
+[023.22s - 027.82s] | SPEAKER_20   | que ce soit le Hamas ou l'autorité palestinienne, est rejetée par Israël et les Etats-Unis.
+[028.46s - 031.34s] | SPEAKER_20   | Donald Trump ironise, pour lui cela ne changera rien.
+[032.28s - 035.34s] | SPEAKER_20   | Georges Ibrahim Abdallah de retour chez lui au Liban.
+[035.34s - 039.90s] | SPEAKER_20   | Ce militant pro-palestinien a été libéré après plus de 40 ans de prison en France.
+[040.32s - 045.16s] | SPEAKER_20   | Il avait été condamné pour complicité d'assassinat de diplomates américains et israéliens.
+[045.60s - 048.52s] | SPEAKER_20   | Des dizaines de personnes sont venues l'accueillir à Beyrouth.
+[049.56s - 056.24s] | SPEAKER_20   | Le deuxième volet de notre enquête sur ces accusations de corruption à l'encontre de la famille de Félix Tshisekedi.
+[056.64s - 059.82s] | SPEAKER_20   | Des proches du président congolais sont visés par une plainte en Belgique.
+[059.82s - 064.68s] | SPEAKER_20   | Leur détracteur dénonce un système de prédation dans l'état du Katanga.
+[065.22s - 067.38s] | SPEAKER_20   | province riche en ressources minières.
+[069.96s - 074.04s] | SPEAKER_20   | Des gendarmes français enquêtent depuis plus de 10 ans sur des crimes contre l'humanité,
+[074.20s - 078.74s] | SPEAKER_20   | des missions complexes qui les mènent en Syrie sur les traces des victimes de Bachar Al-Assad,
+[079.06s - 081.56s] | SPEAKER_20   | à Boucha, en Ukraine et dans une trentaine de pays.
+[082.00s - 088.22s] | SPEAKER_20   | Le général Rélan, commandant de l'OCLCH, l'Office central de lutte contre les crimes contre l'humanité,
+[088.30s - 091.08s] | SPEAKER_20   | les crimes de haine, est l'invité du Grand Angle.
+[091.08s - 094.96s] | SPEAKER_20   | Des concerts perchés dans les Alpes françaises
+[094.96s - 099.04s] | SPEAKER_20   | Cosmo Jazz propose d'écouter des artistes dans des décors majestueux
+[099.04s - 102.66s] | SPEAKER_20   | 64 minutes vous fait vivre ce festival en altitude
+[102.66s - 108.40s] | SPEAKER_20   | Nous serons en direct de Chamonix avec Étienne Sevey du groupe The Bongo Hop
+[108.40s - 116.86s] | SPEAKER_20   | Après plusieurs mois d'hésitation, de tractation, Emmanuel Macron a donc franchi le pas
+[116.86s - 122.80s] | SPEAKER_20   | La France va reconnaître un état de Palestine, premier pays du G7 à se lancer
+[122.80s - 126.56s] | SPEAKER_20   | Ce sera en septembre, en marge de l'Assemblée générale des Nations unies.
+[127.06s - 129.80s] | SPEAKER_20   | Une décision très commentée côté palestinien et israélien.
+[130.46s - 131.80s] | SPEAKER_20   | On voit tout cela avec Antoine Delpierre.
+[133.36s - 137.74s] | SPEAKER_11   | Avec sa vue imprenable sur la bande de Gaza et ses bombardements quotidiens,
+[138.20s - 142.08s] | SPEAKER_11   | le promontoire de Sderot n'est pas vraiment le rendez-vous des Israéliens
+[142.08s - 144.74s] | SPEAKER_11   | favorables à la reconnaissance d'un État palestinien.
+[145.06s - 148.46s] | SPEAKER_11   | Ici, on croise de nombreux soutiens de Benyamin Netanyahou
+[148.46s - 152.04s] | SPEAKER_11   | et pour qui l'annonce du président français est au mieux stupide.
+[153.50s - 158.94s] | SPEAKER_13   | Macron ne comprend pas le danger de l'islam. Et s'il ne le comprend pas, c'est qu'il est stupide.
+[159.64s - 163.00s] | SPEAKER_13   | Il ne comprend pas ou bien il veut obtenir le vote des musulmans.
+[163.52s - 166.54s] | SPEAKER_13   | Mais cela signera la mort de l'Europe telle que nous la connaissons.
+[168.58s - 171.38s] | SPEAKER_04   | Je ne crois pas que le monde s'intéresse à un État palestinien.
+[172.68s - 176.70s] | SPEAKER_04   | Je trouve que c'est plus antisémite envers les juifs que favorable aux Palestiniens.
+[176.70s - 187.46s] | SPEAKER_11   | Des appréciations qui s'inscrivent dans la lignée de la contre-attaque menée au plus haut sommet de l'État israélien depuis l'annonce de Paris de reconnaître la Palestine.
+[187.96s - 190.18s] | SPEAKER_06   | Une telle décision récompense le terrorisme.
+[190.88s - 196.46s] | SPEAKER_06   | Un État palestinien servirait de tremplin pour anéantir Israël et non pour vivre en paix à ses côtés.
+[197.04s - 202.48s] | SPEAKER_11   | Une vision de l'avenir que ne partagent pas non plus tous les Israéliens, notamment à Tel Aviv.
+[202.88s - 206.28s] | SPEAKER_11   | Théâtre ce jeudi encore de manifestations contre la guerre à Gaza
+[206.28s - 210.82s] | SPEAKER_11   | et où les avis sur un éventuel État palestinien sont plus nuancés.
+[211.62s - 213.58s] | SPEAKER_08   | Ce sera un État du Hamas.
+[214.20s - 216.52s] | SPEAKER_08   | Et vous savez ce qui se passe avec les terroristes.
+[217.08s - 218.10s] | SPEAKER_08   | Ce n'est pas une bonne idée.
+[218.76s - 221.52s] | SPEAKER_08   | S'ils veulent une paix véritable, ils peuvent l'obtenir.
+[221.52s - 225.20s] | SPEAKER_08   | Mais ils doivent mettre fin au terrorisme et reconnaître Israël.
+[226.09s - 230.91s] | SPEAKER_13   | Je pense que chaque pas qui nous rapproche d'une solution à deux États est bienvenu et nous fait avancer.
+[231.59s - 237.26s] | SPEAKER_11   | La solution à deux États dans les territoires occupés, y croit-on seulement encore ?
+[237.26s - 243.94s] | SPEAKER_11   | Si le président de l'autorité, Mahmoud Abbas, a salué la décision française en la qualifiant de victoire pour la cause palestinienne,
+[244.42s - 250.06s] | SPEAKER_11   | de Ramallah à Hébron, on ne semble pas se faire d'illusions sur les effets réels et concrets d'une telle annonce.
+[250.72s - 257.60s] | SPEAKER_13   | C'est une décision audacieuse. Mais les autres pays qui contrôlent le monde accepteront-ils cette décision courageuse ?
+[257.60s - 262.24s] | SPEAKER_09   | Ce dont nous avons besoin, c'est qu'ils livrent de la nourriture à la population de Gaza.
+[262.92s - 264.46s] | SPEAKER_09   | La reconnaissance viendra plus tard.
+[265.28s - 270.94s] | SPEAKER_11   | La France aurait-elle dû exiger la fin de la guerre et le retrait d'Israël avant de faire cette annonce ?
+[270.94s - 275.50s] | SPEAKER_11   | Ou bien la reconnaissance de la Palestine est-elle un moyen de provoquer la paix ?
+[275.50s - 279.02s] | SPEAKER_11   | Sur cette question de calendrier, les voisins du Golfe soutiennent Paris,
+[279.36s - 282.62s] | SPEAKER_11   | à l'image du Qatar, médiateur entre Israël et le Hamas,
+[282.62s - 288.60s] | SPEAKER_11   | pour qui cette décision contribuera, selon Doha, à renforcer les chances d'une paix juste et globale dans la région.
+[290.02s - 294.18s] | SPEAKER_20   | Et les Etats-Unis rejettent cette annonce d'Emmanuel Macron à l'image de Donald Trump.
+[294.56s - 298.44s] | SPEAKER_20   | Le président américain assure que cette annonce n'a aucune importance.
+[300.36s - 305.96s] | SPEAKER_08   | Écoutez, c'est un type un peu différent. Il est sympa. C'est quelqu'un qui a l'esprit d'équipe.
+[308.36s - 312.80s] | SPEAKER_08   | La bonne nouvelle, ce qu'il dit importe peu. Ça ne changera rien.
+[313.58s - 320.90s] | SPEAKER_08   | Il a fait une déclaration, la France, Macron, sa déclaration n'a aucun poids.
+[321.38s - 325.14s] | SPEAKER_08   | C'est quelqu'un de très bien, je l'apprécie, mais cette déclaration n'a pas de poids.
+[326.46s - 331.12s] | SPEAKER_20   | Et si on fait les comptes, 148 pays ont déjà reconnu la Palestine,
+[331.64s - 337.18s] | SPEAKER_20   | soit environ 75% des 193 États membres de l'Organisation des Nations Unies.
+[337.66s - 340.68s] | SPEAKER_20   | Une reconnaissance portée, vous le voyez, par les pays du Sud.
+[340.68s - 346.48s] | SPEAKER_20   | Un mouvement qui remonte à 1988 lorsque Yasser Arafat a proclamé l'indépendance.
+[346.92s - 351.16s] | SPEAKER_20   | Et quant à l'Union européenne et au G7, ils sont plus divisés sur cette question.
+[351.68s - 356.28s] | SPEAKER_20   | Seuls 12 États membres sur les 27 reconnaissent l'État de Palestine.
+[357.00s - 359.86s] | SPEAKER_20   | Reconnaissance ou pas, qu'est-ce que cela peut changer ?
+[359.86s - 363.94s] | SPEAKER_20   | Eh bien, pas grand-chose selon François Dubuisson, spécialiste en droit international.
+[364.44s - 368.66s] | SPEAKER_16   | On peut penser qu'un certain nombre d'États vont un peu s'engouffrer dans la brèche
+[368.66s - 377.56s] | SPEAKER_16   | pour ne pas être tout seul non plus à reconnaître et faire en sorte qu'il y ait un groupe d'États, disons un peu plus volontariste au sein de l'Union européenne, qui font des démarches.
+[378.18s - 385.04s] | SPEAKER_16   | Le risque, c'est que ça serve un petit peu de paravent à l'absence de mesures plus effectives.
+[385.14s - 393.14s] | SPEAKER_16   | Et il ne faudrait pas que ça serve un petit peu de paravent ou de mesures prétextes pour dire qu'on fait quelque chose,
+[393.14s - 398.88s] | SPEAKER_16   | alors qu'en réalité, on ne fait pas grand-chose sur un plan beaucoup plus concret pour faire des pressions sérieuses sur Israël,
+[398.98s - 404.79s] | SPEAKER_16   | pour que, à la fois, la guerre à Gaza se termine, mais aussi pour que l'occupation de la Palestine se termine.
+[404.89s - 407.79s] | SPEAKER_16   | Ça, c'est l'élément le plus prépondérant.
+[408.69s - 414.95s] | SPEAKER_20   | Lui est un fidèle partisan de la cause palestinienne, Georges Ibrahim Abdallah, et de retour chez lui au Liban,
+[415.13s - 420.81s] | SPEAKER_20   | ce militant a été libéré ce matin après avoir passé plus de 40 ans de détention en France.
+[420.81s - 425.77s] | SPEAKER_20   | Il avait été condamné pour complicité d'assassinat de diplomates américains et israéliens.
+[426.23s - 431.99s] | SPEAKER_20   | Il s'est montré combatif lors de son retour, comme nous le raconte notre correspondant à Beyrouth, Oussam Charaf.
+[433.09s - 438.39s] | SPEAKER_00   | Oui, alors Georges Ibrahim Abdallah est arrivé en début d'après-midi à l'aéroport international de Beyrouth.
+[438.77s - 445.47s] | SPEAKER_00   | Il a été accueilli par plusieurs centaines de militants du parti communiste ainsi que de la gauche pro-palestinienne.
+[446.01s - 449.55s] | SPEAKER_00   | Devant la presse, Georges Ibrahim Abdallah s'est montré combatif,
+[449.93s - 452.19s] | SPEAKER_00   | vantant les louanges de la résistance contre Israël
+[452.19s - 456.03s] | SPEAKER_00   | et lançant des critiques acerbes à l'encontre des pays arabes accusés
+[456.03s - 459.49s] | SPEAKER_00   | de ne rien faire pour aider leurs frères palestiniens à Gaza.
+[460.19s - 464.27s] | SPEAKER_00   | Ensuite, l'ex-prisonnier se rendra à Kobeyat, son village natal dans le nord,
+[464.35s - 466.53s] | SPEAKER_00   | où on lui prépare un accueil populaire.
+[467.29s - 470.35s] | SPEAKER_00   | Et ce qu'il faut surtout savoir, c'est que depuis son emprisonnement,
+[470.47s - 472.29s] | SPEAKER_00   | de l'eau a coulé sous les ponts.
+[472.29s - 481.05s] | SPEAKER_00   | Autrefois à l'apanage des partis laïcs et marxistes, la résistance est aujourd'hui aux mains des partis religieux comme le Hezbollah et le Hamas.
+[481.47s - 487.27s] | SPEAKER_00   | Donc aujourd'hui, Georges Ibrahim Abdallah est surtout vu comme un symbole de la résistance contre Israël,
+[487.53s - 496.37s] | SPEAKER_00   | Israël dont il ferait bien de se méfier car l'armée de l'ère israélienne régulièrement élimine les militants du Hezbollah partout sur le territoire libanais.
+[496.37s - 501.31s] | SPEAKER_20   | Une guerre peut-elle éclater entre le Cambodge et la Thaïlande ?
+[501.31s - 504.37s] | SPEAKER_20   | Bangkok prévient que la situation pourrait dégénérer.
+[504.85s - 511.45s] | SPEAKER_20   | Les autorités thaïlandaises viennent de décréter la loi martiale dans 8 districts à la frontière cambodgienne.
+[511.89s - 516.99s] | SPEAKER_20   | Les affrontements entre les deux pays ont fait 14 morts et plus de 138 000 déplacés.
+[517.11s - 519.25s] | SPEAKER_20   | Les précisions de Christina Molehova.
+[520.73s - 523.33s] | SPEAKER_18   | La tension monte entre Bangkok et Phnom Penh.
+[523.33s - 536.19s] | SPEAKER_18   | A quelques heures d'une réunion d'urgence du conseil de sécurité de l'ONU demandée par le premier ministre cambodgien, la Thaïlande indique que 130 000 civils ont été évacués le long de la frontière entre les deux pays pour les protéger des attaques.
+[537.49s - 547.75s] | SPEAKER_10   | Selon les rapports de situation du 25 juillet à 8h30, les forces cambodgiennes continuent d'utiliser des armes à longue portée et des tirs de soutien pour attaquer les lignes de front et les zones arrières,
+[547.75s - 553.52s] | SPEAKER_10   | affectant les civils et les sites humanitaires tels que les hôpitaux.
+[554.62s - 558.30s] | SPEAKER_18   | Les attaques ont continué toute la journée de jeudi des deux côtés de la frontière.
+[558.74s - 561.78s] | SPEAKER_18   | Bangkok a mené des frappes contre des cibles militaires chez son voisin,
+[562.04s - 565.18s] | SPEAKER_18   | tandis que Phnom Penh a procédé à des tirs d'artillerie et de roquettes.
+[565.68s - 570.20s] | SPEAKER_18   | Le ministère thaïlandais de la Santé a fait état de dizaines de morts ainsi que de 35 blessés.
+[570.58s - 575.30s] | SPEAKER_18   | Côté thaïlandais comme cambodgien, les habitants des zones touchées craignent un conflit plus important.
+[575.30s - 587.32s] | SPEAKER_19   | « J'ai eu tellement peur, je n'ai rien emporté avec moi. Je demande aux deux pays de négocier un cessez-le-feu dès que possible car je veux retourner chez moi. »
+[587.32s - 592.86s] | SPEAKER_18   | Les deux royaumes s'opposent de longue date sur le tracé de leurs frontières communes définies du temps de l'Inde-Chine française
+[592.86s - 600.12s] | SPEAKER_18   | et se disputent le triangle d'Emeraude, une zone à cheval sur la Thaïlande, le Laos et le Cambodge où les premiers affrontements ont éclaté.
+[600.82s - 604.58s] | SPEAKER_18   | Cette escalade militaire dans la région est la plus grave depuis le début des années 2010.
+[605.06s - 606.86s] | SPEAKER_18   | La Chine appelle à un arrêt des combats.
+[608.30s - 611.28s] | SPEAKER_06   | Le Cambodge et la Thaïlande sont des membres importants de l'ASEAN,
+[611.40s - 614.04s] | SPEAKER_06   | qui a une longue tradition de règlement pacifique de leurs différents.
+[614.58s - 616.84s] | SPEAKER_06   | Nous espérons que la paix pourra à nouveau prévaloir.
+[618.04s - 623.96s] | SPEAKER_18   | Ce vendredi, le Cambodge a annoncé la mise en place à partir de 2026 d'un service militaire obligatoire,
+[623.96s - 627.06s] | SPEAKER_18   | une mesure motivée par les tensions ravivées dans la région.
+[627.06s - 635.72s] | SPEAKER_18   | De son côté, la Thaïlande s'est dite prête à des négociations avec son voisin sous la médiation de la Malaisie qui assure la présidence tournante de l'ASEAN.
+[637.70s - 646.26s] | SPEAKER_20   | La reprise des négociations sur le nucléaire iranien entre Téhéran et des émissaires européens, britanniques et allemands, c'était ce matin à Istanbul en Turquie.
+[646.74s - 653.14s] | SPEAKER_20   | Le vice-ministre iranien des affaires étrangères évoque des discussions franches qui vont se poursuivre.
+[653.14s - 658.89s] | SPEAKER_20   | Les Etats-Unis vont détruire des contraceptifs féminins stockés en Europe.
+[659.07s - 662.63s] | SPEAKER_20   | Ils étaient destinés à des pays bénéficiaires de l'USAID.
+[663.01s - 665.83s] | SPEAKER_20   | Un acte irresponsable dénonce les ONG.
+[666.03s - 669.97s] | SPEAKER_20   | Un gaspillage sur enchérie une sénatrice démocrate.
+[670.39s - 673.47s] | SPEAKER_20   | La valeur de ces produits est estimée à près de 10 millions d'euros.
+[673.75s - 674.55s] | SPEAKER_20   | Juliette Ossola.
+[675.79s - 681.43s] | SPEAKER_03   | Derrière les portes de cet entrepôt, 9,7 millions de dollars d'implants contraceptifs et de stérilets
+[681.43s - 684.39s] | SPEAKER_03   | prêts à être transportés en France pour y être détruits.
+[685.09s - 687.95s] | SPEAKER_03   | Ils devaient être envoyés aux pays bénéficiaires de l'USAID.
+[688.27s - 691.89s] | SPEAKER_03   | Mais en février dernier, Donald Trump décide de supprimer l'agence.
+[692.51s - 696.61s] | SPEAKER_07   | L'USAID est dirigé par des fous radicaux et nous les éliminons.
+[696.97s - 698.33s] | SPEAKER_07   | Puis nous prendrons une décision.
+[699.95s - 703.89s] | SPEAKER_03   | Sécurité alimentaire, éducation, santé, droits LGBT,
+[704.53s - 707.15s] | SPEAKER_03   | l'USAID était jusqu'ici le plus grand bailleur de fonds au monde.
+[707.61s - 711.19s] | SPEAKER_03   | Les pays qui bénéficiaient le plus de son aide se trouvaient pour la plupart
+[711.19s - 712.51s] | SPEAKER_03   | en Afrique subsaharienne.
+[713.90s - 719.20s] | SPEAKER_03   | Au Libéria, par exemple, le financement américain représentait 48% du budget du système de santé.
+[721.00s - 726.00s] | SPEAKER_03   | A 32 ans, Roselyne avait déjà deux filles lorsqu'elle s'est rendue à la clinique la plus proche de chez elle
+[726.00s - 727.40s] | SPEAKER_03   | pour avoir des contraceptifs.
+[727.88s - 731.66s] | SPEAKER_03   | Elle est maintenant enceinte de 5 mois, mais n'a aucun moyen d'en être certaine
+[731.66s - 733.10s] | SPEAKER_03   | car elle n'a pas pu passer d'échographie.
+[735.24s - 740.48s] | SPEAKER_04   | Je suis agricultrice. J'ai ce petit enfant sur le dos et un autre dans mon ventre qui souffre.
+[740.48s - 743.34s] | SPEAKER_04   | Mes parents n'ont pas d'argent, ils travaillent dans les champs.
+[743.72s - 746.04s] | SPEAKER_04   | Si nous ne travaillons pas dur, nous ne survivrons pas.
+[746.48s - 748.28s] | SPEAKER_04   | Nous mendions pour obtenir des médicaments.
+[748.56s - 749.98s] | SPEAKER_04   | Il n'y a pas de médicaments.
+[752.60s - 758.24s] | SPEAKER_03   | Cette année, avec la suppression de l'USAID, plus de la moitié de l'aide attendue au Liberia ne sera pas versée.
+[758.74s - 764.62s] | SPEAKER_03   | L'incinération des contraceptifs de l'USAID, qui était très probablement destinée aux femmes africaines, est prévue pour fin juillet.
+[764.62s - 775.02s] | SPEAKER_20   | La suite de notre enquête sur ces accusations de corruption contre des proches du président de la République démocratique du Congo, Félix Tshisekedi.
+[775.52s - 778.82s] | SPEAKER_20   | Des membres de sa famille sont visés par une plainte en Belgique.
+[779.00s - 786.78s] | SPEAKER_20   | Ils sont soupçonnés de s'enrichir illégalement via les exploitations minières du Katanga, l'une des plus riches régions du pays.
+[786.94s - 792.48s] | SPEAKER_20   | Reportage TV5MONDE signé Simon Rodier, Lola Colomba et Dadi Songo-Otso.
+[793.41s - 798.87s] | SPEAKER_14   | La plainte a été déposée en Belgique, pays enrichi au moment de la colonisation grâce aux mines du Congo.
+[799.43s - 805.49s] | SPEAKER_14   | En particulier celle du Katanga, dans le sud de la RDC, parmi les régions les plus riches du monde en matières premières,
+[805.93s - 807.65s] | SPEAKER_14   | notamment le cuivre et le cobalt.
+[808.33s - 813.27s] | SPEAKER_14   | Les mines en exploitation aujourd'hui sont situées principalement dans le Lualaba et le Okatanga.
+[814.03s - 817.09s] | SPEAKER_14   | Sur place, les camions chargés de minerais se comptent par milliers,
+[817.81s - 821.41s] | SPEAKER_14   | comme les mineurs dans les zones artisanales ou les grandes concessions industrielles.
+[823.14s - 828.62s] | SPEAKER_14   | Depuis quelques mois, les communautés locales se plaignent de ne pas recevoir une partie des richesses issues de leur sol.
+[829.16s - 832.12s] | SPEAKER_14   | Les activistes manifestent régulièrement pour réclamer leur dû.
+[835.02s - 836.54s] | SPEAKER_14   | La presse locale décrit la répression.
+[837.58s - 841.90s] | SPEAKER_14   | Ici, en juillet, une manifestation contre le pillage d'une concession, violemment réprimée.
+[842.52s - 846.28s] | SPEAKER_14   | Là, à qui s'en fout, le coordonnateur de la société civile laissé pour mort.
+[846.90s - 848.94s] | SPEAKER_14   | Il a survécu et nous l'avons contacté.
+[848.94s - 858.00s] | SPEAKER_05   | Je suis réfugié parce que nous avons reçu des menaces. Ce qui fait que rentrer chez moi, c'est un danger permanent.
+[858.76s - 862.36s] | SPEAKER_14   | Ses accusations sur le détournement et l'exploitation illégale sont très précises.
+[862.72s - 868.96s] | SPEAKER_05   | Certaines personnes s'y installent et se réclament appartenir à la famille présidentielle du président de la République.
+[869.48s - 875.92s] | SPEAKER_05   | Ils sont sécurisés par le militaire et par le décès de la 22e région militaire.
+[875.92s - 883.48s] | SPEAKER_05   | nous ayant étant les représentants des communautés nous avons dit que ces exploitations ne profitent
+[883.48s - 890.34s] | SPEAKER_05   | absolument à la communauté, il était de notre droit de vouloir donc revendiquer pour dire que
+[890.34s - 896.22s] | SPEAKER_05   | ces illégaux puissent quitter et laisser la place à la société comme idée afin d'attamer ses actions
+[896.22s - 904.52s] | SPEAKER_05   | donc sans cahier de charges. Dans le Haut Katanga vous allez trouver encore ce genre d'activités
+[904.52s - 910.14s] | SPEAKER_05   | qui se font inégalement, où les gens exploitent le minéraux sans pour autant respecter les lois du pays.
+[910.48s - 917.76s] | SPEAKER_05   | Et ces exploitations profitent à un groupe de gens, à une famille, quelque part.
+[917.92s - 920.28s] | SPEAKER_05   | Voilà ce qui se passe au Congo, c'est vraiment déplorable.
+[920.52s - 925.04s] | SPEAKER_14   | Les rapports d'ONG ou les articles de presse se font l'écho du chaos qui régnerait dans la zone.
+[925.64s - 930.16s] | SPEAKER_14   | La société d'État, la Gécamine elle-même, publia un communiqué en mars dernier.
+[930.94s - 936.16s] | SPEAKER_14   | Des activités minières illicites, notamment des travaux de recherche, d'extraction ou d'exploitation,
+[936.46s - 940.34s] | SPEAKER_14   | ainsi que la soustraction frauduleuse, la vente et l'achat de substances minérales.
+[940.78s - 942.56s] | SPEAKER_14   | Le constat est établi, mais rien ne change.
+[943.36s - 947.42s] | SPEAKER_14   | Cet homme, avec sa plateforme d'ONG, est à l'origine de la plainte déposée en Belgique
+[947.42s - 950.00s] | SPEAKER_14   | contre neuf membres de la famille présidentielle actuelle.
+[950.54s - 954.30s] | SPEAKER_14   | En RDC, il dit avoir tout essayé pour faire évoluer cette situation sans résultat.
+[954.80s - 957.14s] | SPEAKER_14   | Il décrit une prédation selon lui jamais vue auparavant.
+[957.14s - 961.78s] | SPEAKER_21   | Ce n'est pas une partie. Ils prennent tout ce qui bouge, tout ce qui est minier.
+[962.16s - 965.56s] | SPEAKER_21   | En fait, ils sont en train d'aller tout droit pour cet enrichissement-là.
+[965.76s - 968.92s] | SPEAKER_21   | La justice chez nous n'existe pas, ou si elle existe, elle est dans leur poche.
+[969.26s - 975.44s] | SPEAKER_21   | Et donc, nous sommes venus pour interpérer ici, pour que la justice soit dite au profit des populations du Congo en général
+[975.44s - 979.50s] | SPEAKER_21   | et des communautés locales qui vivent autour de ces exploitations.
+[979.98s - 984.86s] | SPEAKER_14   | Pour lui, l'accaparement est multiple. L'une de ses illustrations prendrait forme dans les remblais des mines.
+[984.86s - 988.20s] | SPEAKER_14   | Ces immenses tas de résidus issus du sous-sol, comme celui-ci.
+[988.78s - 991.40s] | SPEAKER_14   | Des tonnes de minerais y sont concentrés, autrefois délaissés,
+[991.88s - 994.64s] | SPEAKER_14   | aujourd'hui disponibles avec les technologies actuelles.
+[995.26s - 997.52s] | SPEAKER_14   | Le cuivre concentré serait, selon les plaignants,
+[997.94s - 999.82s] | SPEAKER_14   | directement détourné à des fins personnelles.
+[1000.69s - 1005.95s] | SPEAKER_21   | Ils vont à la Gécamine, ils demandent à la Gécamine de leur céder des remblées,
+[1006.51s - 1008.57s] | SPEAKER_21   | avec des contrats, parce que les contrats existent.
+[1008.93s - 1012.37s] | SPEAKER_21   | La Gécamine leur cède des remblées et eux, rien de ces remblées,
+[1012.37s - 1016.27s] | SPEAKER_21   | ils donnent aux Chinois et aux Libanais qui exploitent pour leur compte.
+[1016.69s - 1019.41s] | SPEAKER_21   | Ils reprennent avec des camions au haut, ils mettent dans des usines,
+[1019.49s - 1025.71s] | SPEAKER_21   | lesquelles les usines transforment pour eux pour produire les cathodes de cuivre et les concentrés de cobalt.
+[1025.77s - 1026.93s] | SPEAKER_21   | Ça leur apporte directement.
+[1027.27s - 1029.61s] | SPEAKER_21   | Ici, si je prends l'exemple de l'huile ou ressources,
+[1029.97s - 1033.47s] | SPEAKER_21   | l'huile ou ressources c'est une entreprise qui se trouve à l'huile ou du côté de Coloisie.
+[1034.11s - 1038.05s] | SPEAKER_21   | Du 15 au 20, cette entreprise travaille uniquement pour la famille présidentielle.
+[1038.05s - 1044.43s] | SPEAKER_21   | C'est-à-dire du 15 au 20 de chaque mois, ça produit rien que pour la famille présidentielle.
+[1045.15s - 1050.43s] | SPEAKER_14   | Il s'appuie sur son expérience au sein même de la Gécamine, sur des témoignages, sur des rapports d'ONG comme celui-ci,
+[1050.91s - 1053.53s] | SPEAKER_14   | communiqués en RDC et adressés aux autorités en avril.
+[1054.13s - 1059.95s] | SPEAKER_14   | Il y a décrit, document à l'appui, le chaos entretenu dans le secteur de l'exploitation du cuivre et du cobalt.
+[1061.20s - 1065.58s] | SPEAKER_14   | A Kinshasa, le parti politique du président a réagi rapidement, après l'annonce du dépôt de plainte,
+[1065.58s - 1067.78s] | SPEAKER_14   | par la voix de son responsable juridique.
+[1068.78s - 1079.88s] | SPEAKER_02   | La plainte ressort le Katanga du Congo, auquel il appartient, pour montrer qu'il y aurait une catégorie de personnes qui doivent avoir accès aux richesses katangaises.
+[1080.20s - 1086.88s] | SPEAKER_02   | Mais voyons, il y a même des Chinois, des Russes et des Américains qui exploitent les minerais au Katanga.
+[1087.56s - 1094.04s] | SPEAKER_14   | Il aurait pu ajouter les Libanais, les Australiens, les Canadiens ou les Sud-Africains. Les richesses de la RDC intéressent le monde entier.
+[1094.04s - 1097.38s] | SPEAKER_14   | Et plus particulièrement les Américains ces derniers mois.
+[1097.88s - 1102.12s] | SPEAKER_14   | Sous Joe Biden déjà, les discussions avaient débuté ici en Angola, à Lobito,
+[1102.68s - 1108.54s] | SPEAKER_14   | pour trouver un moyen d'exporter les minerais du Katanga vers ce port situé sur la façade atlantique.
+[1109.30s - 1114.14s] | SPEAKER_14   | Sous Biden ou sous Trump, la corruption et la prédation en RDC ne sont pas encore,
+[1114.34s - 1118.60s] | SPEAKER_14   | officiellement en tout cas, au menu des discussions sur l'avenir du géant africain.
+[1121.35s - 1124.91s] | SPEAKER_20   | Quand Netflix fait rouvrir une enquête, c'est notre une francophone.
+[1124.91s - 1135.31s] | SPEAKER_20   | ce n'est pas la première fois une série documentaire netflix incite la justice à
+[1135.31s - 1140.77s] | SPEAKER_20   | rouvrir une enquête cette fois c'est en france quinze ans après les faits la victime présumée
+[1140.77s - 1146.59s] | SPEAKER_20   | et christina radis était la compagne de bertrand canta chanteur du groupe noir désire elle s'était
+[1146.59s - 1153.49s] | SPEAKER_20   | suicidée reportage france télévisions signé et guimauve christina radis était-elle victime de
+[1153.49s - 1160.23s] | SPEAKER_17   | violence de la part de son époux bertrand canta si oui ont-elles précipité son suicide il ya 15
+[1160.23s - 1166.75s] | SPEAKER_17   | ans le procureur de la république de bordeaux a décidé de rouvrir l' enquête l'ex chanteur de
+[1166.75s - 1171.89s] | SPEAKER_17   | noir désir déjà condamné pour le meurtre de la comédienne marie trintignant de nouveau dans le
+[1171.89s - 1178.78s] | SPEAKER_17   | viseur de la justice c'est un documentaire qui relance la machine judiciaire il révèle notamment
+[1178.78s - 1184.86s] | SPEAKER_17   | pour la première fois l'existence d'un dossier médical au nom de christine aradi ouvert après
+[1184.86s - 1190.80s] | SPEAKER_17   | une admission aux urgences pour de graves blessures christine aradi était semble-t-il
+[1190.80s - 1197.04s] | SPEAKER_12   | venu faire constater des traces de violences subies par son compagnon et ces violences c'est
+[1197.04s - 1202.98s] | SPEAKER_12   | un décollement du cuir chevelu des hématomes voilà des choses pour décoller le cuir chevelu
+[1202.98s - 1208.90s] | SPEAKER_12   | je pense qu'il faut vraiment tirer très très fort donc ça c'est un élément nouveau la justice en
+[1208.90s - 1213.66s] | SPEAKER_17   | avait effectivement pas connaissance un élément qui vient s'ajouter à d'autres témoignages
+[1213.66s - 1219.12s] | SPEAKER_17   | accablant comme celui de claudia la jeune fille au père engagé par le couple pour garder leurs
+[1219.12s - 1224.82s] | SPEAKER_01   | deux enfants je pouvais sentir la tension croître de semaine en semaine entre christina et lui
+[1224.82s - 1230.40s] | SPEAKER_01   | l'atmosphère est devenue toxique et inquiétante il se disputait de plus en plus et toujours plus
+[1230.40s - 1235.97s] | SPEAKER_17   | violemment par quatre fois pourtant le dossier entourant le suicide de christina rady a été
+[1235.97s - 1241.73s] | SPEAKER_17   | classé sans suite pour les associations de défense des femmes maltraitées cette nouvelle enquête est
+[1241.73s - 1248.75s] | SPEAKER_15   | signe d'espoir il ya 80% des dossiers qui sont classés sans suite en france pour des faits de
+[1248.75s - 1255.77s] | SPEAKER_15   | violence conjugale donc ce sursaut de la justice et ben nous trouvons évidemment cela exceptionnel
+[1255.77s - 1261.25s] | SPEAKER_15   | mais j'espère que aussi pour les dizaines voire les centaines de milliers de femmes qui sont
+[1261.25s - 1267.59s] | SPEAKER_15   | concernés par les violences conjugales qui est le même sursaut de justice bertrand canta n'a
+[1267.59s - 1273.72s] | SPEAKER_17   | pas encore réagi à l'ouverture de cette enquête pour violences volontaires le tour de france et
+[1273.72s - 1275.86s] | SPEAKER_20   | Et de 2 pour Timen Arendsman.
+[1275.96s - 1280.10s] | SPEAKER_20   | Le néerlandais remporte sa deuxième étape en s'imposant à la plagne.
+[1280.46s - 1284.02s] | SPEAKER_20   | Jonas Vingegaard et Tadej Pogacar complètent le podium.
+[1284.26s - 1286.12s] | SPEAKER_20   | Le sloven conserve le maillot jaune.
+[1287.17s - 1290.87s] | SPEAKER_20   | La mort d'une légende du catch professionnel Hulk Hogan.
+[1291.09s - 1293.57s] | SPEAKER_20   | Des muscles et une moustache devenues iconiques.
+[1293.57s - 1299.17s] | SPEAKER_20   | Cet athlète avait marqué les années 80 avec ses excès avant de rallier Donald Trump,
+[1299.29s - 1302.39s] | SPEAKER_20   | le président américain qui dit avoir perdu un grand ami.
+[1302.39s - 1308.69s] | SPEAKER_20   | le site hommage aussi de sylvester stallone la star l'avait affronté en 1982 dans une
+[1308.69s - 1315.94s] | SPEAKER_20   | scène mémorable de rocky 3 il a publié cette photo sur instagram et on se
+[1315.94s - 1318.50s] | SPEAKER_20   | retrouve dans quelques minutes pour la deuxième partie de son

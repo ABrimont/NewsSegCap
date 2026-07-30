@@ -1,0 +1,295 @@
+INTERVALLE           | LOCUTEUR     | TEXTE
+----------------------------------------------------------------------------------------------------
+[009.78s - 014.80s] | SPEAKER_12   | Bienvenue sur TV5MONDE, nous sommes le vendredi 19 septembre, ravie de vous retrouver.
+[015.36s - 021.62s] | SPEAKER_12   | A la ligne de 64 minutes, la mise en garde d'Israël qui promet une action sans précédent dans la ville de Gaza
+[021.62s - 023.76s] | SPEAKER_12   | et appelle la population à évacuer.
+[024.14s - 028.78s] | SPEAKER_12   | Selon l'armée israélienne, plus de 480 000 personnes auraient déjà fui la zone.
+[029.32s - 031.94s] | SPEAKER_12   | Comment organiser l'aide dans de telles conditions ?
+[031.94s - 036.64s] | SPEAKER_12   | Nous serons en direct avec Antoine Renard, le directeur du programme alimentaire mondial en Palestine.
+[036.64s - 044.16s] | SPEAKER_12   | Une nouvelle ministre qui fait sensation en Albanie. Delia a été générée par l'intelligence artificielle.
+[044.28s - 049.88s] | SPEAKER_12   | Elle est officiellement en charge des marchés publics. Pour le chef du gouvernement, elle va permettre de lutter contre la corruption.
+[050.40s - 052.34s] | SPEAKER_12   | L'opposition est vendue.
+[053.06s - 059.76s] | SPEAKER_12   | Les tours de Notre-Dame rouvrent au grand public demain samedi. Elles sont de nouveau accessibles après des années de travaux.
+[060.14s - 065.50s] | SPEAKER_12   | Une vue à 360 degrés qui se mérite. Il va vous falloir grimper 424 marches.
+[065.50s - 068.16s] | SPEAKER_12   | Nicolas Georges et Guillaume Gouesson
+[068.16s - 070.48s] | SPEAKER_12   | nous envoyaient spéciaux sur place
+[070.48s - 074.38s] | SPEAKER_12   | A suivre dans la deuxième partie de 64 minutes
+[074.38s - 076.24s] | SPEAKER_12   | Donald Trump en guerre contre les musées
+[076.24s - 078.84s] | SPEAKER_12   | le président américain les accuse d'être woke
+[078.84s - 082.22s] | SPEAKER_12   | et de donner une image négative de l'histoire américaine
+[082.22s - 084.88s] | SPEAKER_12   | veut-il lui redonner toute sa grandeur
+[084.88s - 087.00s] | SPEAKER_12   | en omettant les sujets qui fâchent ?
+[087.00s - 088.06s] | SPEAKER_12   | C'est notre grand angle
+[088.06s - 090.64s] | SPEAKER_12   | Les grands classiques de la littérature
+[090.64s - 092.44s] | SPEAKER_12   | comme vous ne les avez jamais lus
+[092.66s - 097.86s] | SPEAKER_12   | Alexandre Lansky veut désembourgeoiser des romans comme Le Père Goriot, La Princesse de Clèves.
+[098.40s - 103.70s] | SPEAKER_12   | C'est réussi sur la forme, mais sur le fond, est-ce que cela suffira à vous convaincre ?
+[103.70s - 105.28s] | SPEAKER_12   | Réponse dans votre page culture.
+[108.16s - 113.32s] | SPEAKER_12   | L'offensive sur la ville de Gaza va-t-elle s'intensifier dans les heures, dans les jours qui viennent ?
+[113.32s - 116.04s] | SPEAKER_12   | Nouvelle mise en garde, nouvel appel à évacuer.
+[116.38s - 119.78s] | SPEAKER_12   | L'armée israélienne promet une action d'une ampleur inédite,
+[119.78s - 125.50s] | SPEAKER_12   | alors que les Etats-Unis ont encore une fois bloqué un éventuel cessez-le-feu au Conseil de sécurité de l'ONU.
+[125.60s - 126.90s] | SPEAKER_12   | Les précisions de Florent Capsec.
+[129.28s - 132.64s] | SPEAKER_16   | Des déplacés à perte de vue le long du littoral.
+[133.58s - 138.78s] | SPEAKER_16   | Direction le sud de la bande de Gaza avec le minimum vital et les effets personnels transportables.
+[140.09s - 144.03s] | SPEAKER_16   | Des centaines de milliers de Gazaouis fuient l'offensive terrestre de l'armée israélienne.
+[144.99s - 151.23s] | SPEAKER_16   | Son annonce de l'emploi prochain d'une force sans précédent nourrit un peu plus le sentiment d'insécurité,
+[151.87s - 152.53s] | SPEAKER_16   | voire de panique.
+[154.14s - 155.42s] | SPEAKER_02   | Nous ne nous battons pas.
+[155.48s - 158.62s] | SPEAKER_02   | Nous ne nous battons pas contre les Etats-Unis ou Israël.
+[158.90s - 161.60s] | SPEAKER_02   | Nous sommes des défenseurs de la paix et nous voulons vivre.
+[162.22s - 163.84s] | SPEAKER_02   | Alors laissez-nous vivre.
+[165.52s - 169.32s] | SPEAKER_16   | A 10 000 kilomètres de là, les Etats-Unis ont une nouvelle fois bloqué,
+[169.62s - 172.40s] | SPEAKER_16   | ce jeudi, l'adoption par le Conseil de sécurité de l'ONU,
+[172.40s - 177.42s] | SPEAKER_16   | un texte qui réclamait un cessez-le-feu et l'accès humanitaire à Gaza.
+[177.42s - 189.24s] | SPEAKER_11   | « Les États-Unis rejettent cette résolution inacceptable. Cette guerre pourrait se terminer aujourd'hui si le Hamas libérait les otages et déposait les armes. »
+[189.24s - 193.70s] | SPEAKER_02   | « Je voudrais commencer ma déclaration en présentant mes excuses au peuple de Palestine et de Gaza.
+[195.04s - 203.72s] | SPEAKER_02   | Mes excuses à ceux qui ont les yeux rivés sur le Conseil de sécurité aujourd'hui. Pardonnez-nous parce que le Conseil n'a pas pu sauver vos enfants. »
+[203.72s - 207.88s] | SPEAKER_16   | Sur la route de l'énième exil, l'impuissance des Nations Unies est visible.
+[208.78s - 218.00s] | SPEAKER_16   | Fuyant l'avancée des chars israéliens, les déplacés sont si nombreux que les axes de circulation vers la zone humanitaire désignée par Israël se bloquent régulièrement,
+[218.76s - 222.32s] | SPEAKER_16   | obligeant bon nombre d'entre eux à dormir, à même le sol.
+[223.40s - 230.54s] | SPEAKER_16   | L'armée israélienne continue de larguer des tracts, exhortant les habitants à fuir vers cette zone humanitaire dans le sud du territoire.
+[230.54s - 241.14s] | SPEAKER_16   | Mais les agences humanitaires affirment que les conditions de vie y sont désastreuses, avec des quantités insuffisantes de nourriture, de médicaments, d'abri et d'hygiène.
+[242.69s - 247.39s] | SPEAKER_12   | Nous sommes en direct avec Antoine Renard, directeur du programme alimentaire mondial en Palestine.
+[247.91s - 249.37s] | SPEAKER_12   | Bonsoir, merci d'être avec nous.
+[249.71s - 258.28s] | SPEAKER_12   | L'armée israélienne dit qu'elle va utiliser une force sans précédent. Je cite, que vous disent vos équipes sur place ?
+[258.28s - 268.34s] | SPEAKER_13   | Ça fait plus de 23 mois qu'on est dans cette guerre. Et effectivement, ce qui est en train de se passer pour l'instant dans la ville de Gaza, c'est clairement que le nombre de bombardements est incessant.
+[268.34s - 280.72s] | SPEAKER_13   | Nous avions jusqu'il y a moins d'une semaine encore nos collègues qui étaient sur le terrain. Nous continuons d'ailleurs très proche de la ville de Gaza à trouver des moyens alternatifs pour pouvoir atteindre la zone.
+[280.72s - 287.86s] | SPEAKER_13   | Mais je vous confirme que malheureusement, alors que déjà les conditions de famine étaient dans le gouverneurat de Gaza,
+[288.08s - 290.12s] | SPEAKER_13   | vous avez maintenant des conditions désastreuses.
+[290.54s - 295.96s] | SPEAKER_13   | Les images que vous venez de montrer, rien que pour faire 20 km pour certaines des personnes qui fuient la ville de Gaza,
+[296.44s - 298.92s] | SPEAKER_13   | prend parfois plus de 12 à 18 heures.
+[299.16s - 300.90s] | SPEAKER_13   | Donc les conditions sont vraiment déplorables.
+[301.22s - 307.26s] | SPEAKER_12   | Et selon l'armée israélienne, plus de 480 000 personnes ont donc fui Gaza, la ville de Gaza.
+[307.26s - 314.48s] | SPEAKER_12   | Il y a cette zone humanitaire qui est mise en place avec Israël qui veut que tous les Gazaouis aillent dans cette zone.
+[314.82s - 321.67s] | SPEAKER_12   | Vous, est-ce que vous y avez accès ? Est-ce que vous avez des informations sur ce qui s'y passe ?
+[321.67s - 326.99s] | SPEAKER_13   | Les zones dans lesquelles nous sommes actifs, c'est vraiment ce qu'on appelle les zones safe par Israël.
+[327.11s - 332.31s] | SPEAKER_13   | Elles se retrouvent principalement dans le centre et le centre-sud, mais pas dans la zone de Rafah.
+[332.45s - 337.79s] | SPEAKER_13   | C'est principalement autour de Ranyounis, de Darel Baila, de Nusarat qui sont vraiment plus dans le centre-sud.
+[337.79s - 344.69s] | SPEAKER_13   | Vous n'avez plus que 12% du territoire dans la bande de Gaza qui sont considérés comme sûrs.
+[344.73s - 350.29s] | SPEAKER_13   | Et encore, quand je dis sûrs, nos propres bureaux au niveau du programme alimentaire mondial que nous avons dans Dar el-Bayla,
+[350.73s - 354.55s] | SPEAKER_13   | il y a moins de deux semaines et demie, nous avions des bombardements à 400 mètres de notre bureau.
+[354.97s - 360.71s] | SPEAKER_13   | Donc vous voyez les conditions dans lesquelles nous devons travailler pour simplement aider cette population à survivre.
+[361.11s - 364.83s] | SPEAKER_13   | Je crois qu'il faut le rappeler, le cessez-le-feu est une nécessité.
+[364.83s - 371.25s] | SPEAKER_12   | – Alors vous restez avec nous Antoine Renard. La France, vous le savez, s'apprête à reconnaître l'État palestinien.
+[371.37s - 377.99s] | SPEAKER_12   | Ce sera le 22 septembre aux Nations Unies. Emmanuel Macron s'en est expliqué en donnant une interview à la télévision israélienne
+[377.99s - 382.03s] | SPEAKER_12   | pour leur pas de réaction officielle d'Israël. Le récit de Loubiron.
+[382.79s - 390.79s] | SPEAKER_17   | – C'est à la société israélienne qu'il s'adresse. À trois jours d'une décision historique, Emmanuel Macron prend la parole
+[390.79s - 395.21s] | SPEAKER_17   | pour justifier sa position dans un entretien exclusif d'une vingtaine de minutes
+[395.21s - 397.51s] | SPEAKER_17   | accordé à la chaîne israélienne Channel 12.
+[400.29s - 403.67s] | SPEAKER_07   | Reconnaître un État palestinien, c'est simplement décider de reconnaître
+[403.67s - 406.47s] | SPEAKER_07   | que la perspective légitime du peuple palestinien
+[406.47s - 409.93s] | SPEAKER_17   | et ce qu'il endure aujourd'hui n'a rien à voir avec le Hamas.
+[412.27s - 415.81s] | SPEAKER_17   | Car la position historique de la France dans le conflit israélo-palestinien
+[415.81s - 419.15s] | SPEAKER_17   | reste inchangée, celle d'une solution à deux États.
+[419.15s - 425.89s] | SPEAKER_17   | Une ligne qu'Emmanuel Macron n'a cessé de défendre et qu'il entend concrétiser ce lundi à la tribune de l'ONU.
+[426.45s - 432.97s] | SPEAKER_17   | Cette reconnaissance par la France procède également dans un effort diplomatique plus large, conjointement mené avec l'Arabie saoudite.
+[433.47s - 438.31s] | SPEAKER_17   | Les deux pays présenteront lundi une nouvelle feuille de route pour un retour de la paix au Moyen-Orient,
+[438.87s - 445.85s] | SPEAKER_17   | en opposition à la politique israélienne marquée par la guerre meurtrière à Gaza, la colonisation et les raids en Cisjordanie.
+[445.85s - 460.81s] | SPEAKER_07   | « Israël a obtenu des résultats uniques en matière de sécurité et a restauré sa crédibilité face au Hezbollah, face au Hamas, face aux principaux terroristes de la région.
+[462.58s - 474.29s] | SPEAKER_07   | Mais mener ce type d'opération à Gaza est totalement contre-productif. Et cela constitue, je dois le dire, un échec. »
+[474.29s - 480.71s] | SPEAKER_17   | Les autorités israéliennes ont déjà menacé Paris de conséquences en cas de reconnaissance d'un État palestinien.
+[481.23s - 486.09s] | SPEAKER_17   | En France, des représentants de la communauté juive ont aussi fait part de leurs inquiétudes.
+[486.57s - 491.55s] | SPEAKER_17   | Si le principe de la reconnaissance est accepté par la plupart, beaucoup contestent le moment choisi.
+[492.17s - 494.41s] | SPEAKER_17   | Emmanuel Macron peut lui s'appuyer sur les chiffres.
+[494.41s - 500.71s] | SPEAKER_17   | A ce jour, 148 membres de l'ONU sur 193 reconnaissent déjà l'État palestinien.
+[500.71s - 506.50s] | SPEAKER_12   | Nous sommes toujours en direct avec Antoine Renard du programme alimentaire mondial en Palestine.
+[506.98s - 515.24s] | SPEAKER_12   | Est-ce que vous redoutez que cette reconnaissance de l'État palestinien par la France complique encore un peu plus la situation des ONG ?
+[515.24s - 524.02s] | SPEAKER_13   | Ce que nous redoutons le plus, au fait, c'est le fait qu'on n'arrive pas à trouver, je dirais, une voie de sortie par rapport à ce conflit.
+[524.64s - 529.88s] | SPEAKER_13   | Lorsque le cessez-le-feu a eu lieu le 19 janvier 2025, pour 42 jours,
+[529.88s - 538.66s] | SPEAKER_13   | Nous avons réussi en tant qu'humanitaires à faire que 75% de la population avait un accès adéquat à la nourriture.
+[538.76s - 541.96s] | SPEAKER_13   | Ils étaient 4% en décembre 2024.
+[542.16s - 546.88s] | SPEAKER_13   | Je vous dirais que mon point principal sur la tension actuelle, c'est qu'on demande beaucoup aux humanitaires.
+[547.54s - 551.82s] | SPEAKER_13   | Ce que nous demandons en tant qu'humanitaires, c'est de trouver une voie de sortie à cette guerre.
+[551.94s - 556.50s] | SPEAKER_13   | Le 7 octobre 2025, ça leur a fait deux ans que ce conflit a commencé.
+[556.50s - 565.92s] | SPEAKER_13   | Vous avez des populations civiles qui sont exsangues. Il est essentiel que nous sortons des tensions et trouvons une solution à moyen long terme.
+[566.54s - 571.42s] | SPEAKER_12   | Merci Antoine Renard d'avoir été avec nous en direct dans 64 minutes.
+[572.22s - 579.70s] | SPEAKER_12   | Et donc la France va reconnaître l'état de Palestine le 22 septembre et des politiques comme le premier secrétaire du Parti socialiste français, Olivier Faure,
+[579.70s - 583.22s] | SPEAKER_12   | ont appelé à afficher le drapeau palestinien sur les mairies,
+[583.68s - 587.52s] | SPEAKER_12   | fin de non recevoir du ministre de l'Intérieur démissionnaire.
+[588.02s - 588.74s] | SPEAKER_12   | Bonsoir Slimane.
+[588.94s - 589.34s] | SPEAKER_12   | Bonsoir.
+[589.70s - 592.45s] | SPEAKER_12   | La polémique monte en France, pourquoi ?
+[592.45s - 595.57s] | SPEAKER_15   | D'abord parce que le conflit israélo-palestinien,
+[595.77s - 597.19s] | SPEAKER_15   | de même que les rapports avec l'Algérie,
+[597.71s - 600.93s] | SPEAKER_15   | sont devenus un problème, et devenus un problème intérieur.
+[601.17s - 601.23s] | SPEAKER_15   | Un.
+[601.49s - 604.83s] | SPEAKER_15   | Deux, cette polémique enfle depuis que le président Macron
+[604.83s - 608.43s] | SPEAKER_15   | a décidé et annoncé qu'il allait reconnaître l'État de Palestine.
+[609.05s - 615.49s] | SPEAKER_15   | Sinon, ce qui fait polémique, ce n'est pas le fait que des drapeaux étrangers soient arborés sur les frontons des mairies.
+[615.87s - 619.57s] | SPEAKER_15   | C'est le fait qu'il est question qu'un drapeau palestinien le soit.
+[619.57s - 624.51s] | SPEAKER_15   | Par exemple, regardez, depuis février 2022, lorsque la Russie a envahi l'Ukraine,
+[625.01s - 630.21s] | SPEAKER_15   | des dizaines de mairies en France ont arboré sur le fronton de leur mairie le drapeau ukrainien.
+[630.99s - 633.17s] | SPEAKER_15   | Et il n'y a jamais la moindre polémique.
+[633.17s - 644.73s] | SPEAKER_15   | Lorsqu'après le 7 octobre, après le massacre de civils palestiniens, de civils israéliens qui ont été suppliciés atrocement par le Hamas,
+[645.17s - 648.51s] | SPEAKER_15   | il y a eu beaucoup de mairies qui ont arboré le drapeau israélien.
+[648.95s - 650.83s] | SPEAKER_15   | Et personne n'a rien trouvé à redire.
+[651.29s - 658.63s] | SPEAKER_15   | Donc il a suffi qu'on parle, ou que certaines mairies arborent le drapeau palestinien pour que la polémique éclate.
+[658.63s - 667.91s] | SPEAKER_15   | Pourquoi ? Parce que dans le cas du drapeau ukrainien, c'était un problème qui faisait consensus. Dans le cas israélien du 7 octobre, il y avait un consensus national.
+[668.65s - 679.43s] | SPEAKER_15   | Sur le cas de la Palestine, on retrouve les vieilles querelles franco-françaises. Et pourtant, dans la loi, qu'est-ce qu'elle dit ?
+[679.43s - 686.79s] | SPEAKER_15   | Elle dit que la neutralité des mairies, c'est lorsqu'on introduit par exemple un symbole religieux sur le fronton d'une mairie.
+[687.37s - 690.75s] | SPEAKER_15   | Là, ça enfreint la loi sur la neutralité.
+[691.31s - 700.87s] | SPEAKER_15   | Mais lorsque dans une communauté, dans une municipalité, la population décide d'exprimer une solidarité de type universel,
+[700.87s - 708.59s] | SPEAKER_15   | c'est-à-dire la liberté, la fin de l'occupation, en principe, cela n'enfreint pas véritablement la loi.
+[708.59s - 716.93s] | SPEAKER_15   | Mais de toute façon, la discussion est rétrouverte. Et encore une fois, ce qui pose problème, et ça a été exprimé par le maire de Corbeil-Essonne,
+[716.97s - 721.59s] | SPEAKER_15   | qui avait arboré d'abord le drapeau ukrainien et ensuite, tout à fait récemment, le drapeau palestinien.
+[722.39s - 728.29s] | SPEAKER_15   | Il a reçu une lettre du préfet qui lui demande d'enlever le drapeau palestinien, mais pas le drapeau ukrainien.
+[728.79s - 734.33s] | SPEAKER_12   | C'est la consigne effectivement donnée par le ministère de l'Intérieur d'enlever les drapeaux palestiniens.
+[734.33s - 737.25s] | SPEAKER_12   | Merci Slimane. Polémique en France, on le disait sur les drapeaux.
+[737.33s - 741.71s] | SPEAKER_12   | Et action spectaculaire en Grèce avec une banderole déployée sur l'Acropole.
+[741.79s - 745.15s] | SPEAKER_12   | Une action menée par des militants du parti communiste grec.
+[746.19s - 751.19s] | SPEAKER_12   | L'Estonie signale une violation sans précédent de son espace aérien.
+[751.35s - 754.77s] | SPEAKER_12   | Trois avions de combat russes ont fait irruption sans autorisation.
+[755.19s - 759.03s] | SPEAKER_12   | Et ils sont restés pendant 12 minutes au total pour l'OTAN.
+[759.11s - 761.71s] | SPEAKER_12   | C'est un nouvel exemple d'un comportement russe dangereux.
+[761.71s - 767.73s] | SPEAKER_12   | La chef de la diplomatie européenne, Kajakalas, dénonce une provocation extrêmement dangereuse.
+[769.03s - 771.51s] | SPEAKER_12   | Nouvelle crise diplomatique entre Paris et Bamako.
+[771.73s - 774.87s] | SPEAKER_12   | La France déclare deux diplomates maliens en poste à Paris.
+[775.09s - 779.29s] | SPEAKER_12   | Persona non grata émet fin à sa coopération antiterroriste.
+[779.65s - 783.19s] | SPEAKER_12   | Une mesure prise après l'arrestation d'un diplomate français, cette fois au Mali.
+[783.55s - 785.07s] | SPEAKER_12   | La correspondance de Serge Daniel.
+[785.07s - 791.21s] | SPEAKER_03   | La France demande à deux diplomates maliens en poste à Paris de plier bagages et de rentrer
+[791.21s - 796.51s] | SPEAKER_03   | chez eux en 48 heures. C'est une réponse à l'arrestation le mois dernier dans la capitale
+[796.51s - 803.57s] | SPEAKER_03   | malienne d'un diplomate français accusé par l'agent d'être un espion et d'être impliqué
+[803.57s - 809.93s] | SPEAKER_03   | dans une tentative de déstabilisation. D'après nos informations, les deux diplomates maliens priés de
+[809.93s - 816.35s] | SPEAKER_03   | de quitter le territoire français, sont de haut gradé de la police nationale et de l'armée.
+[816.79s - 824.59s] | SPEAKER_03   | Deuxième décision prise par la France, l'arrêt total de la coopération antiterroriste avec le Mali.
+[824.59s - 827.57s] | SPEAKER_03   | Il faut savoir que malgré la brouille entre les deux pays,
+[828.19s - 832.01s] | SPEAKER_03   | cette coopération dans le domaine de la lutte contre le terrorisme fonctionnait,
+[832.31s - 835.37s] | SPEAKER_03   | notamment au niveau des échanges d'informations.
+[835.37s - 855.11s] | SPEAKER_03   | Du côté de Bamako, il n'y a encore aucune réaction officielle à cette série de décisions de Paris, mais une source proche de la jeune indique que Bamako a pris la décision de son côté de demander à cinq diplomates en poste à Bamako de quitter le Mali pour regagner leur pays, la France.
+[855.11s - 861.29s] | SPEAKER_03   | Du côté Paris, on affirme du moins que ces diplomates n'étaient plus du tout à Bamako.
+[861.49s - 867.37s] | SPEAKER_03   | Donc la décision de la jeune de leur demander de partir n'a pas de sens.
+[867.79s - 869.43s] | SPEAKER_03   | C'est une expression utilisée.
+[870.07s - 874.49s] | SPEAKER_03   | Maintenant, les relations se dégradent donc à nouveau entre la France et le Mali.
+[874.95s - 881.09s] | SPEAKER_03   | Et on observe du côté de la capitale malienne qu'elle sera la première réaction officielle des autorités.
+[882.18s - 885.96s] | SPEAKER_12   | Joseph Kabila devra encore attendre avant d'être fixé sur son sort.
+[886.06s - 890.50s] | SPEAKER_12   | Le verdict du procès contre l'ancien président congolais est une nouvelle fois repoussé.
+[890.84s - 892.28s] | SPEAKER_12   | Procès qui se tient en son absence.
+[892.52s - 895.74s] | SPEAKER_12   | Il est accusé de trahison, de complot, d'apologie, de terrorisme.
+[896.12s - 901.00s] | SPEAKER_12   | Il est soupçonné d'avoir collaboré avec la rébellion du AFC M23 soutenue par le Rwanda.
+[901.40s - 902.54s] | SPEAKER_12   | Il risque la peine de mort.
+[904.08s - 908.44s] | SPEAKER_12   | Et maintenant une nomination assez surprenante, digne d'un film de science-fiction.
+[908.44s - 912.46s] | SPEAKER_12   | Diella est la nouvelle ministre en charge des marchés publics en Albanie.
+[912.82s - 915.82s] | SPEAKER_12   | Elle a été générée par l'intelligence artificielle.
+[915.98s - 916.88s] | SPEAKER_12   | Ce n'était pas une plaisanterie.
+[917.28s - 920.36s] | SPEAKER_12   | Sa prise de parole devant le Parlement a été assez mouvementée,
+[920.68s - 923.85s] | SPEAKER_12   | comme nous l'explique Antoine Delpierre.
+[924.07s - 928.83s] | SPEAKER_06   | Depuis janvier, Diella, soleil en Albanie, était encore un simple chatbot.
+[928.97s - 932.71s] | SPEAKER_06   | Autrement dit, un agent conversationnel, tout ce qu'il y a de plus commun aujourd'hui,
+[933.13s - 935.85s] | SPEAKER_06   | disponible sur le site des services publics.
+[935.85s - 943.85s] | SPEAKER_06   | Mais depuis une semaine, elle n'est ni plus ni moins que la ministre en charge des marchés publics.
+[943.85s - 949.07s] | SPEAKER_06   | Dans ce pays secoué encore tout récemment par des affaires de corruption et de blanchiment d'argent.
+[949.61s - 954.27s] | SPEAKER_06   | Généré par l'IA, disponible 24 heures sur 24, sans salaire et sans affect,
+[954.65s - 958.33s] | SPEAKER_06   | voilà qui rendrait ce nouveau membre du gouvernement incorruptible,
+[958.71s - 961.83s] | SPEAKER_06   | selon le Premier ministre albanais qui l'a promu à ce poste.
+[961.83s - 969.57s] | SPEAKER_04   | L'Albanie est le seul pays de la région à utiliser l'intelligence artificielle avec succès
+[969.57s - 972.35s] | SPEAKER_04   | pour accélérer l'adoption de la législation avec l'UE.
+[975.80s - 978.96s] | SPEAKER_04   | Mettre l'intelligence artificielle au service de la bonne gouvernance,
+[979.12s - 983.46s] | SPEAKER_04   | de la lutte contre la corruption et de l'accélération du progrès socio-économique
+[983.46s - 986.82s] | SPEAKER_04   | sera une priorité absolue pour tous les ministères et agences du pays.
+[986.82s - 1016.80s] | SPEAKER_06   | de toutes les ministres et agences de l'Union européenne.
+[1016.82s - 1019.62s] | SPEAKER_06   | dans une prise de parole inédite et surprenante.
+[1019.86s - 1045.62s] | SPEAKER_10   | ...
+[1045.62s - 1054.74s] | SPEAKER_06   | Un avis pour le moins tranché sur la condition humaine dont on ignore pour l'heure s'il résulte de l'algorithme de Diela ou s'il lui a été suggéré par un humain.
+[1056.52s - 1061.42s] | SPEAKER_12   | Prêt à grimper pour de vrai les marches des tours de Notre-Dame, c'est notre une francophone.
+[1067.96s - 1077.72s] | SPEAKER_12   | 424 marches, une vue à 360 degrés sur Paris, les tours de Notre-Dame rouvrent au public, les travaux sont terminés, elles ont été restaurées et le parcours repensé.
+[1077.72s - 1084.44s] | SPEAKER_12   | inauguration ce matin par Emmanuel Macron, le président de la République, soit 9 mois après la réouverture de la cathédrale.
+[1084.84s - 1089.32s] | SPEAKER_12   | Et nous retrouvons en direct nos envoyés spéciaux, Nicolas Georges et Guillaume Gouet.
+[1089.42s - 1095.54s] | SPEAKER_12   | Vous êtes devant Notre-Dame de Paris. Réouverture au grand public demain samedi pour les Journées européennes du patrimoine.
+[1095.86s - 1100.31s] | SPEAKER_12   | Donc moi, je suis prête. Nicolas, je peux y aller à partir de quelle heure ?
+[1100.31s - 1108.49s] | SPEAKER_14   | Alors, Estelle, vraiment désolé de vous décevoir, mais c'est désormais trop tard puisque tous les billets pour ce samedi et ce dimanche ont déjà été vendus.
+[1108.49s - 1115.15s] | SPEAKER_14   | Ils se sont arrachés en 24 minutes à peine, preuve de l'engouement pour la réouverture de ces tours de Notre-Dame.
+[1115.49s - 1121.51s] | SPEAKER_14   | Alors vous pourrez bien entendu retenter votre chance pour les jours à venir, mais il faut quand même s'y prendre à l'avance,
+[1121.81s - 1126.07s] | SPEAKER_14   | puisque la jauge ici a désormais été réduite à 30 000 personnes par jour.
+[1126.45s - 1132.89s] | SPEAKER_14   | Un conseil, pas besoin de se rendre à Notre-Dame pour acheter ces billets, puisque tout se passe désormais en ligne sur Internet.
+[1132.89s - 1140.01s] | SPEAKER_12   | De la patience donc Nicolas et du cardio puisque c'est un spectacle qui se mérite avec une montée des marches sportive.
+[1142.14s - 1148.42s] | SPEAKER_14   | Sportive c'est exactement le mot. Imaginez 424 marches au total pour accéder au sommet de Notre-Dame.
+[1148.88s - 1152.46s] | SPEAKER_14   | L'équivalent de 26 étages. Il faut donc une bonne condition physique.
+[1152.90s - 1158.40s] | SPEAKER_14   | Mais une fois arrivé sur les terrasses qui culminent à 69 mètres d'eau, alors là c'est vraiment le Graal.
+[1158.40s - 1163.40s] | SPEAKER_14   | Une vue à 360 degrés sur tout Paris. Une vue, vous l'imaginez, à couper le souffle.
+[1163.40s - 1167.68s] | SPEAKER_14   | Alors la visite, elle a été totalement réorganisée et repensée.
+[1167.84s - 1169.46s] | SPEAKER_14   | Elle dure environ 45 minutes.
+[1169.88s - 1173.48s] | SPEAKER_14   | On débute par la tour sud avec une montée dans le Beffrois.
+[1173.82s - 1176.70s] | SPEAKER_14   | Auparavant, ce Beffrois, il n'était pas accessible au public.
+[1177.10s - 1181.32s] | SPEAKER_14   | Un grand escalier en chaîne massif a été justement construit pour l'occasion.
+[1181.74s - 1188.82s] | SPEAKER_14   | On découvre ensuite les deux principales cloches de la cathédrale, dont l'une pèse tout de même 13 tonnes.
+[1189.14s - 1192.54s] | SPEAKER_14   | Alors ensuite, on passe par ce que l'on appelle la cour des citernes.
+[1192.54s - 1195.36s] | SPEAKER_14   | La cour des citernes, en fait, elle sépare les deux tours.
+[1195.70s - 1200.76s] | SPEAKER_14   | On découvre la charpente reconstruite, elle qui avait été complètement dévastée par les flammes.
+[1201.16s - 1207.92s] | SPEAKER_14   | Et puis, enfin, à la fin de la visite, la descente se fait par la tour nord, en musique, s'il vous plaît,
+[1208.06s - 1211.78s] | SPEAKER_14   | avec une ambiance sonore spécialement créée pour l'occasion.
+[1212.12s - 1214.68s] | SPEAKER_12   | Merci Nicolas-Georges, avec Guillaume Gouet.
+[1215.24s - 1219.14s] | SPEAKER_12   | Et après l'ascension des tours de Notre-Dame, le mur de Kigali au Rwanda,
+[1219.14s - 1221.58s] | SPEAKER_12   | un des temps forts des mondiaux de cyclisme sur route,
+[1221.58s - 1225.56s] | SPEAKER_12   | Cette 92e édition se tient du 21 au 28 septembre.
+[1225.90s - 1229.60s] | SPEAKER_12   | C'est la première fois que cette compétition se court sur le continent africain.
+[1229.88s - 1233.50s] | SPEAKER_12   | Reportage de nos correspondants Théodore Dequeros et Sarah Gros.
+[1234.89s - 1241.17s] | SPEAKER_05   | Altitude et dénivelé seront les maîtres mots de ces premiers championnats du monde de cyclisme sur route en Afrique.
+[1241.73s - 1245.45s] | SPEAKER_05   | À Kigali, certains joueront à domicile comme Eric Manizabayo.
+[1245.45s - 1252.29s] | SPEAKER_05   | Ce coureur rwandais de 27 ans participera à la fameuse course Elite Homme de 267 km.
+[1253.21s - 1256.55s] | SPEAKER_06   | J'aime beaucoup ce circuit, c'est le même que le Tour du Rwanda.
+[1257.11s - 1260.15s] | SPEAKER_06   | On a de bonnes routes, de bons supporters et c'est toujours beaucoup de plaisir.
+[1264.42s - 1271.32s] | SPEAKER_05   | Au menu de cette course hors normes, le mur de Kigali, un tronçon de 400 mètres pavé doté d'une forte inclinaison.
+[1271.86s - 1274.88s] | SPEAKER_05   | Les hommes devront l'emprunter juste après l'ascension du Monkey Gali.
+[1275.44s - 1278.76s] | SPEAKER_05   | Cette montée pourrait créer des écarts déterminants entre les coureurs.
+[1279.56s - 1282.14s] | SPEAKER_05   | Quelques jours avant le coup d'envoi, sous un soleil de plomb,
+[1282.58s - 1287.22s] | SPEAKER_05   | Eric Manizabayo s'élance en repérage à l'assaut de ce tronçon qu'il connaît bien.
+[1287.74s - 1291.02s] | SPEAKER_05   | Le coureur a eu l'occasion de l'emprunter plusieurs fois lors du Tour du Rwanda.
+[1296.95s - 1299.21s] | SPEAKER_08   | Ici, c'est de la montée et moi j'aime la montée.
+[1299.21s - 1302.09s] | SPEAKER_06   | Mais le pavé, ce n'est pas facile dans une compétition de cyclisme.
+[1302.31s - 1305.75s] | SPEAKER_06   | Il y aura des attaques ici, juste après l'ascension de ce pavé dans la descente.
+[1306.23s - 1307.05s] | SPEAKER_06   | Il faudra faire attention.
+[1309.97s - 1313.83s] | SPEAKER_05   | Le cycliste rwandais s'entraîne sous l'œil avisé de son entraîneur, David Louvet,
+[1314.33s - 1319.55s] | SPEAKER_05   | dépêché depuis la France il y a deux ans pour préparer l'équipe nationale du Rwanda à divers rendez-vous,
+[1319.99s - 1321.69s] | SPEAKER_05   | notamment ces championnats du monde.
+[1321.69s - 1332.81s] | SPEAKER_08   | Il n'y a jamais un Rwandais qui a terminé une course élite sur un championnat du monde.
+[1332.81s - 1337.19s] | SPEAKER_09   | Là, cette année, c'est l'objectif, c'est évident.
+[1337.19s - 1338.73s] | SPEAKER_09   | Ils ont l'habitude de ces conditions-là.
+[1338.73s - 1343.19s] | SPEAKER_09   | Donc le haut avantage, c'est ça aussi, c'est de connaître toutes les conditions climatiques
+[1343.19s - 1346.09s] | SPEAKER_09   | aussi, de pouvoir courir tous les jours, enfin de se rentrer tous les jours à plus de 1 500
+[1346.09s - 1347.09s] | SPEAKER_09   | mètres d'altitude.
+[1347.09s - 1351.53s] | SPEAKER_09   | Eux, c'est leur terre natale, donc ça, c'est un super avantage pour eux.
+[1351.97s - 1355.67s] | SPEAKER_05   | Dimanche 28 septembre, face au plus grand nombre du cyclisme mondial,
+[1355.79s - 1361.57s] | SPEAKER_05   | comme Tadej Pogacar, Eric Manizabayo sera, une nouvelle fois, projeté au pied du mur.
+[1363.00s - 1367.34s] | SPEAKER_12   | À suivre le Focus Entreprises, Démet Korkmaz reçoit Maïmouna Kanti.
+[1381.65s - 1384.75s] | SPEAKER_00   | Cette semaine dans Focus, nous allons parler du thé africain.
+[1385.03s - 1387.55s] | SPEAKER_00   | 30% de la production mondiale provient du continent.
+[1387.55s - 1393.33s] | SPEAKER_00   | Ces thés sont cultivés dans les hauts plateaux du Malawi, du Kenya, d'Afrique du Sud, mais aussi de la Guinée.
+[1393.73s - 1397.55s] | SPEAKER_00   | En lançant sa marque il y a cinq ans, Maïmona Kanté a voulu mettre à l'honneur des terroirs méconnus,
+[1398.43s - 1403.05s] | SPEAKER_00   | des grands crus exclusivement, capables de rivaliser avec les thés en provenance d'Asie.
+[1406.86s - 1411.42s] | SPEAKER_01   | Étant petite à la maison en Guinée, on préparait du thé tous les jours chez ma grand-mère.
+[1412.18s - 1416.98s] | SPEAKER_01   | Et c'est moi qui étais souvent sollicitée pour aller acheter du thé, les cacahuètes et le charbon.
+[1416.98s - 1419.88s] | SPEAKER_01   | et en récompense on m'offrait la troisième infusion
+[1419.88s - 1422.36s] | SPEAKER_01   | parce que le Ataya se fait en trois temps
+[1422.36s - 1426.02s] | SPEAKER_01   | et donc du coup j'avais la troisième infusion qui est très sucrée
+[1426.02s - 1427.96s] | SPEAKER_01   | et puis quelques pièces.
+[1428.24s - 1430.68s] | SPEAKER_01   | Et donc quand je suis arrivée en France pour faire mes études,
+[1431.28s - 1436.30s] | SPEAKER_01   | je découvre qu'il y a du thé blanc, du thé noir, du thé violet
+[1436.30s - 1440.70s] | SPEAKER_01   | qui d'ailleurs est proposé en Afrique
+[1440.70s - 1443.20s] | SPEAKER_01   | et le thé jaune qui est très peu connu.
+[1443.20s - 1446.96s] | SPEAKER_01   | La philosophie Kanté, vraiment, c'est d'en faire un peu le grenier de l'Afrique.
+[1447.14s - 1451.00s] | SPEAKER_01   | J'aimerais qu'en venant chez Kanté, on retrouve les terroirs africains.
+[1451.22s - 1455.82s] | SPEAKER_01   | Pour moi aussi, le challenge, c'était vraiment d'amener de l'excellence.
+[1456.48s - 1461.42s] | SPEAKER_01   | Parce que l'Afrique est le troisième producteur mondial de thé, mais on en parle très peu.
+[1462.50s - 1465.62s] | SPEAKER_01   | On a eu beaucoup de thé africain pendant très longtemps,
+[1466.36s - 1471.06s] | SPEAKER_01   | de consommer sur le marché européen, sans forcément savoir que ça venait de l'Afrique.
+[1471.06s - 1475.72s] | SPEAKER_01   | Le plus grand consommateur de thé africain au monde, c'est le Pakistan,
+[1476.44s - 1480.08s] | SPEAKER_01   | qui consomme une quantité énorme de thé africain.
+[1480.56s - 1482.92s] | SPEAKER_01   | Mais une fois que les thés partent du continent africain,
+[1483.08s - 1486.60s] | SPEAKER_01   | ils reviennent sous d'autres drapeaux, donc on perd l'identité.
+[1487.04s - 1491.94s] | SPEAKER_01   | Et moi, ce que je voulais à travers Kanté, c'est vraiment de raconter les filières,
+[1492.06s - 1494.08s] | SPEAKER_01   | de raconter l'origine des thés.
+[1494.60s - 1498.32s] | SPEAKER_01   | Donc je lance fin septembre la collection Queen of Africa.
+[1498.32s - 1506.90s] | SPEAKER_01   | Alors, j'ai en Afrique du Nord, notamment au Maroc, la queen Saïda, qui est aussi appelée la reine des pirates.
+[1507.62s - 1515.72s] | SPEAKER_01   | Et j'ai la queen Makeda Yéninga, qui est, on va dire, la mère des peuples baoulés,
+[1516.16s - 1523.88s] | SPEAKER_01   | qui a apporté les peuples baoulés à travers l'Empire du Ghana pour venir du côté de l'actuel Burkina Faso.
+[1523.88s - 1537.34s] | SPEAKER_01   | On a aussi la reine Zinka qui représente l'Afrique centrale et la reine Mojadji d'Afrique du Sud qui est aussi appelée la reine des pluies, de la renaissance et de la résilience.
+[1537.92s - 1540.20s] | SPEAKER_01   | Moi, j'ai beaucoup appris aussi avec l'entrepreneuriat.
+[1541.30s - 1547.92s] | SPEAKER_01   | Ça m'a amenée déjà à m'entreprendre moi-même, à savoir qui je suis, quelle est ma vision, qu'est-ce que je veux partager.
+[1549.54s - 1552.86s] | SPEAKER_01   | Donc, à grandir aussi avec mon entreprise.
+[1552.86s - 1554.78s] | SPEAKER_01   | et c'est ce qui est passionnant.
+[1557.02s - 1562.02s] | SPEAKER_00   | Maïmona travaille sans intermédiaire et directement avec les producteurs issus d'une dizaine de pays.
+[1562.18s - 1565.16s] | SPEAKER_00   | Sa collection Queen of Africa est un hommage aux figures féminines.
+[1565.30s - 1569.32s] | SPEAKER_00   | A chacune est associée saveur et arôme qui reflètent sa personnalité.
+[1569.48s - 1571.06s] | SPEAKER_00   | Voilà, c'est la fin de ce Focus Entreprise.

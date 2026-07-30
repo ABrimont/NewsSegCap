@@ -1,0 +1,299 @@
+INTERVALLE           | LOCUTEUR     | TEXTE
+----------------------------------------------------------------------------------------------------
+[000.00s - 007.76s] | SPEAKER_16   | TV5 Monde. Les réactions continuent d'affluer sur le continent africain, 48 heures après l'élection du nouveau pape Léon XIV.
+[008.12s - 014.14s] | SPEAKER_16   | Un catholique sur cinq se trouve aujourd'hui en Afrique. Alors l'avenir de l'église va-t-il se jouer sur le continent ?
+[014.14s - 021.10s] | SPEAKER_16   | Quelle place le souverain pontife accordera-t-il à l'Afrique ? Et quel lien entretiendra-t-il avec les églises catholiques locales,
+[021.16s - 024.94s] | SPEAKER_16   | majoritairement conservatrices, sur les questions sociétales et familiales ?
+[024.94s - 029.54s] | SPEAKER_16   | On en parle dans 30 minutes avec les invités de notre Grand Angle. Mais d'abord, notre journal.
+[030.00s - 047.25s] | SPEAKER_16   | Un message d'unité et de soutien à l'Ukraine. Les dirigeants de la France, de l'Allemagne, du Royaume-Uni et de la Pologne se sont retrouvés aujourd'hui à Kiev.
+[047.47s - 054.71s] | SPEAKER_16   | Ils ont été accueillis par le président Volodymyr Zelensky. Une visite pour appeler la Russie à accepter un cessez-le-feu de 30 jours.
+[055.37s - 062.97s] | SPEAKER_16   | L'Inde et le Pakistan ont eux accepté un cessez-le-feu total et immédiat. L'annonce a d'abord été faite par le président des États-Unis, Donald Trump,
+[062.97s - 073.07s] | SPEAKER_16   | Avant d'être confirmé par Islamabad et New Delhi, une source gouvernementale indienne affirme toutefois ce soir que le Pakistan a déjà violé ce cessez-le-feu.
+[073.49s - 077.79s] | SPEAKER_16   | Les journalistes confirment avoir entendu des détonations au Cachemire indien.
+[078.77s - 083.97s] | SPEAKER_16   | Et puis reportage à Paris dans les entrailles du métro où trois œuvres sont menacées de destruction.
+[084.55s - 086.97s] | SPEAKER_16   | Des œuvres qui rendent hommage à l'artiste Georges Brassens.
+[087.69s - 092.19s] | SPEAKER_16   | Plusieurs milliers de personnes se sont mobilisées, vous l'entendrez, pour tenter de sauver ces œuvres.
+[095.13s - 098.49s] | SPEAKER_16   | Ils appellent la Russie à accepter un cessez-le-feu d'un mois.
+[098.67s - 102.97s] | SPEAKER_16   | Les dirigeants de quatre pays alliés de l'Ukraine se sont retrouvés aujourd'hui à Kiev.
+[103.49s - 105.97s] | SPEAKER_16   | La France, le Royaume-Uni, l'Allemagne et la Pologne.
+[106.19s - 112.39s] | SPEAKER_16   | Une visite très symbolique puisqu'elle intervient au lendemain d'une démonstration de force militaire à Moscou-Mévalo.
+[113.79s - 117.11s] | SPEAKER_13   | Accueilli en gare de Kiev par le ministre ukrainien des Affaires étrangères,
+[117.11s - 122.07s] | SPEAKER_13   | c'est la première fois que les dirigeants français, britanniques et allemands font le déplacement ensemble.
+[122.07s - 129.47s] | SPEAKER_13   | Une visite conjointe inédite, destinée à réaffirmer le soutien des Européens à l'Ukraine et à accentuer la pression sur la Russie.
+[131.85s - 134.73s] | SPEAKER_06   | En étant ici aujourd'hui, nous envoyons un signal très clair et très fort.
+[136.29s - 141.93s] | SPEAKER_06   | Le signal que nous sommes déterminés à tout mettre en œuvre pour mettre fin à cette guerre le plus rapidement possible.
+[141.93s - 146.87s] | SPEAKER_13   | – Rejoint plus tard par le Premier ministre polonais Donald Tusk,
+[147.19s - 149.93s] | SPEAKER_13   | Friedrich Merz, Keir Starmer et Emmanuel Macron
+[149.93s - 152.51s] | SPEAKER_13   | sont venus lancer un ultimatum à Vladimir Poutine
+[152.51s - 155.71s] | SPEAKER_13   | en réclamant un cessez-le-feu complet et inconditionnel
+[155.71s - 159.75s] | SPEAKER_13   | d'une durée de 30 jours, soutenu par Washington et accepté par Kiev.
+[160.11s - 162.73s] | SPEAKER_20   | – Nous avons à l'instant, tous ensemble, ici présents,
+[163.07s - 167.82s] | SPEAKER_20   | avec une vingtaine de pays membres de la coalition des volontaires,
+[168.72s - 172.10s] | SPEAKER_20   | décidé de soutenir un cessez-le-feu qui commencera lundi prochain
+[172.10s - 180.49s] | SPEAKER_13   | sans aucune précondition une démonstration rare d'unité occidentale et de fermeté envers le maître
+[180.49s - 188.27s] | SPEAKER_11   | du kremlin s'il renonce à la paix nous réagirons en collaboration avec le président trump et tous
+[188.27s - 192.61s] | SPEAKER_11   | nos partenaires nous renforceront les sanctions et augmenteront notre aide militaire à la défense
+[192.61s - 199.81s] | SPEAKER_11   | de l'ukraine afin de contraindre la russie à revenir à la table des négociations avant que
+[199.81s - 203.95s] | SPEAKER_13   | Que ne commencent les discussions, le président Zelensky avait une fois de plus mis en garde ses alliés
+[203.95s - 206.63s] | SPEAKER_13   | quant à la position russe concernant un cessez-le-feu.
+[207.79s - 210.37s] | SPEAKER_03   | Pour l'instant, la Russie rejette même un cessez-le-feu.
+[210.73s - 215.87s] | SPEAKER_03   | Et si elle refuse une chose aussi fondamentale, cela signifie qu'elle ne veut pas du tout mettre fin à la guerre.
+[216.81s - 219.75s] | SPEAKER_03   | La seule priorité ici est que la paix devienne leur seule option.
+[220.79s - 223.51s] | SPEAKER_13   | La Russie a jusqu'à présent rejeté les appels au cessez-le-feu,
+[223.51s - 226.99s] | SPEAKER_13   | se contentant de décréter unilatéralement une trêve de trois jours
+[226.99s - 230.69s] | SPEAKER_13   | à l'occasion des commémorations de la victoire contre l'Allemagne nazie à Moscou.
+[231.75s - 236.75s] | SPEAKER_13   | La trêve, maintes fois violée selon les autorités ukrainiennes, doit s'achever ce samedi à minuit.
+[237.41s - 244.43s] | SPEAKER_13   | En réponse à l'ultimatum lancé depuis Kiev, le Kremlin dénonce l'attitude de confrontation des Européens envers la Russie.
+[247.08s - 252.02s] | SPEAKER_16   | Et nous sommes à présent en direct du Royaume-Uni où l'on retrouve notre correspondante Marie Billon.
+[252.02s - 257.60s] | SPEAKER_16   | On a le sentiment, Marie, qu'à travers ce dossier ukrainien, le Premier ministre britannique, Keir Starmer,
+[257.60s - 261.88s] | SPEAKER_16   | est en train de se rapprocher de l'Union européenne, cinq ans après le Brexit.
+[266.26s - 270.82s] | SPEAKER_02   | Oui, c'était important pour Kirsten Maher d'apparaître aujourd'hui auprès des Européens.
+[270.96s - 277.94s] | SPEAKER_02   | Il veut être compté parmi les Européens parce qu'il veut relancer les relations entre l'Union européenne et son pays, le Royaume-Uni.
+[281.74s - 289.52s] | SPEAKER_16   | Alors nous avons vraisemblablement un petit souci technique de liaison avec le Royaume-Uni.
+[289.52s - 294.46s] | SPEAKER_16   | On va essayer de récupérer la connexion avec Marie Billon.
+[294.66s - 296.72s] | SPEAKER_16   | Elle est avec nous, elle est revenue, me dit-on dans l'oreillette.
+[297.16s - 299.22s] | SPEAKER_16   | Marie Billon, on vous écoute, on vous entend, c'est à vous.
+[303.03s - 306.41s] | SPEAKER_02   | Oui, je disais que Kersamor voulait être compté parmi les Européens,
+[306.69s - 309.69s] | SPEAKER_02   | notamment parce qu'il veut relancer cette relation avec l'Union européenne.
+[309.75s - 312.81s] | SPEAKER_02   | Il a dit qu'il voulait des relations plus étroites sur les domaines de la défense,
+[313.25s - 315.17s] | SPEAKER_02   | de la sécurité du commerce et de l'économie.
+[315.35s - 317.95s] | SPEAKER_02   | Et le sommet qui doit se tenir à Londres le 19 mai prochain
+[317.95s - 322.19s] | SPEAKER_02   | est justement censé relancer cette nouvelle ère européenne.
+[322.19s - 325.25s] | SPEAKER_02   | Le problème, c'est que Keir Starmer n'a pas les mains complètement libres.
+[326.41s - 333.69s] | SPEAKER_02   | Sa défaite électorale, et surtout la victoire du parti eurosceptique et d'extrême droite réformulée lors des élections locales du 1er mai dernier,
+[334.03s - 337.17s] | SPEAKER_02   | fait qu'il ne peut pas avoir l'air trop enthousiasme sur ce renouveau européen.
+[337.31s - 340.75s] | SPEAKER_02   | En même temps, les entreprises veulent des échanges facilités avec le continent.
+[341.09s - 344.19s] | SPEAKER_02   | Les jeunes veulent une mobilité accrue pour aller sur l'Union européenne.
+[345.21s - 350.47s] | SPEAKER_02   | Donc, finalement, Keir Starmer et le Royaume-Uni, sur le dossier international et sur l'Ukraine en particulier,
+[350.47s - 355.33s] | SPEAKER_02   | veut se placer fermement en Europe, mais pour les questions intérieures, c'est plus compliqué politiquement.
+[355.89s - 358.99s] | SPEAKER_16   | Merci beaucoup Marie Billon, correspondante au Royaume-Uni.
+[359.79s - 364.77s] | SPEAKER_16   | En Inde, une source gouvernementale accuse ce soir le Pakistan d'avoir violé le cessez-le-feu,
+[364.89s - 366.57s] | SPEAKER_16   | conclu un peu plus tôt dans la journée.
+[367.15s - 369.81s] | SPEAKER_16   | L'annonce de cette trêve est d'abord venue des Etats-Unis.
+[369.97s - 373.53s] | SPEAKER_16   | Elle a ensuite été confirmée par les autorités pakistanaises et indiennes.
+[374.13s - 379.17s] | SPEAKER_16   | Cette trêve était censée mettre fin à plusieurs jours de confrontations militaires entre les deux pays.
+[379.17s - 381.51s] | SPEAKER_16   | Explication de Fanny Noiro Cabré
+[381.51s - 387.80s] | SPEAKER_18   | Une première annonce a d'abord été faite par le président américain Donald Trump sur les réseaux sociaux
+[387.80s - 390.96s] | SPEAKER_03   | Après une longue nuit de discussions sous la médiation américaine
+[390.96s - 395.96s] | SPEAKER_03   | Je suis heureux d'annoncer que l'Inde et le Pakistan ont accepté un cessez-le-feu total et immédiat
+[395.96s - 400.19s] | SPEAKER_18   | Un cessez-le-feu ensuite confirmé par les deux belligérants
+[400.19s - 409.95s] | SPEAKER_11   | Il a été convenu que les deux parties cesserait tout tir et toute action militaire sur terre, dans les airs et en mer à partir de 17h
+[410.49s - 411.47s] | SPEAKER_11   | heure indienne aujourd'hui.
+[414.97s - 420.33s] | SPEAKER_11   | Des instructions ont été données aux deux parties pour qu'elles mettent en œuvre cet accord.
+[420.79s - 427.11s] | SPEAKER_11   | Les directeurs généraux des opérations militaires s'entretiendront à nouveau le 12 mai à 12 heures.
+[428.09s - 431.55s] | SPEAKER_18   | Mais moins de trois heures plus tard, une source gouvernementale indienne
+[431.55s - 434.67s] | SPEAKER_18   | accuse le Pakistan d'avoir violé l'accord de cesser le feu.
+[435.13s - 437.81s] | SPEAKER_18   | Depuis mercredi, les deux pays se livrent d'intenses combats.
+[437.81s - 440.73s] | SPEAKER_18   | leur pire confrontation militaire depuis des décennies.
+[441.25s - 443.47s] | SPEAKER_18   | New Delhi et Islamabad se rendaient coup pour coup,
+[443.87s - 448.35s] | SPEAKER_18   | attaques de drones, de missiles et échanges de tirs sur leurs frontières contestées au Cachemire.
+[448.77s - 451.11s] | SPEAKER_18   | Dans ce village, on veut croire à la bonne nouvelle.
+[451.43s - 453.47s] | SPEAKER_06   | Nous sommes très heureux qu'il y ait un cessez-le-feu.
+[453.73s - 456.51s] | SPEAKER_06   | Nous avons eu tellement de problèmes ces 4 ou 5 derniers jours
+[456.51s - 458.49s] | SPEAKER_06   | à cause des tirs d'artillerie transfrontaliers.
+[459.37s - 462.55s] | SPEAKER_06   | Des enfants ou personnes âgées, tout le monde restait à l'intérieur pendant la journée
+[462.55s - 465.49s] | SPEAKER_06   | et se déplaçait dans différents villages pendant la nuit à cause des tirs.
+[467.81s - 474.49s] | SPEAKER_18   | Le Pakistan a annoncé avoir rouvert son espace aérien alors que côté indien, plusieurs aéroports restaient fermés.
+[474.93s - 479.65s] | SPEAKER_18   | Selon le bilan officiel des deux camps, les violences ont tué une soixantaine de civils depuis mercredi.
+[482.04s - 487.78s] | SPEAKER_16   | Au Vatican, journée d'échange pour le nouveau pape. Léon XIV a rencontré aujourd'hui le collège des cardinaux.
+[488.30s - 495.16s] | SPEAKER_16   | Il en a profité pour souligner l'importance de la question sociale, notamment face aux défis posés par l'intelligence artificielle.
+[495.16s - 499.20s] | SPEAKER_16   | On reparlera d'ailleurs du pape Léon avec les invités de notre grand angle.
+[499.34s - 503.88s] | SPEAKER_16   | Et cette question, ce soir, quelle place fera-t-il à l'Afrique dans son pontificat ?
+[503.88s - 505.54s] | SPEAKER_16   | Rendez-vous dans une quinzaine de minutes.
+[505.66s - 511.32s] | SPEAKER_16   | Mais avant, partons aux Etats-Unis, au sud de Chicago, où le nouveau pape Léon XIV a passé son enfance.
+[511.42s - 516.20s] | SPEAKER_16   | La maison où il vivait attire, vous allez le voir, de nombreux visiteurs depuis son élection.
+[516.36s - 517.72s] | SPEAKER_16   | C'est un récit signé Mévalo.
+[518.89s - 522.39s] | SPEAKER_13   | Une modeste maisonnette soudainement devenue lieu de pèlerinage.
+[522.39s - 527.53s] | SPEAKER_13   | C'est ici que le nouveau pape a grandi et la plupart des premiers visiteurs sont d'anciens voisins.
+[527.97s - 535.33s] | SPEAKER_21   | C'était un quartier très humble. Nous vivions tous de cette façon, de très petites maisons, de plein pied.
+[535.83s - 537.01s] | SPEAKER_21   | Nous étions heureux d'y vivre.
+[539.63s - 541.79s] | SPEAKER_05   | Une seule salle de bain pour tous les habitants de la maison.
+[543.13s - 544.39s] | SPEAKER_05   | Tous les enfants jouaient dans la rue.
+[546.25s - 550.75s] | SPEAKER_13   | Depuis jeudi et l'élection de Robert Francis Prévost, à la tête de l'église catholique,
+[550.75s - 555.61s] | SPEAKER_13   | la petite ville de Dalton située au sud de Chicago et le quartier d'enfance de Léon XIV,
+[555.97s - 561.35s] | SPEAKER_13   | un quartier ouvrier aujourd'hui en grande partie déserté, connaît une notoriété inédite et bienvenue.
+[561.69s - 564.41s] | SPEAKER_05   | Le quartier s'est vraiment dégradé.
+[564.83s - 567.85s] | SPEAKER_05   | Toutes les familles et tous les enfants qui vivaient ici ont déménagé
+[567.85s - 570.59s] | SPEAKER_05   | parce qu'il n'y a pas vraiment de commerce dans les alentours.
+[571.09s - 572.41s] | SPEAKER_05   | Beaucoup de gens ne travaillent pas.
+[572.83s - 574.81s] | SPEAKER_05   | Il y a des gangs dans tous les quartiers environnants.
+[575.61s - 579.63s] | SPEAKER_05   | Mais j'espère maintenant que le pape Léon, le pape qui est d'ici,
+[579.63s - 585.25s] | SPEAKER_05   | Il vient de ce quartier. Peut-être que notre prière pour la paix sera exaucée.
+[585.65s - 594.11s] | SPEAKER_13   | Si la maison du souverain pontife est encore en bon état, l'église dans laquelle il a officié comme enfant de coeur est délabrée, mais elle aussi attire désormais des visiteurs.
+[595.13s - 602.77s] | SPEAKER_17   | Je pense qu'il a pris un bon départ ici. Et c'est incroyable de penser que tout a commencé dans notre petite ville de Dalton, dans l'Illinois.
+[602.77s - 607.65s] | SPEAKER_17   | C'est époustouflant de penser que je marche ici, là où il a marché.
+[608.25s - 615.23s] | SPEAKER_17   | Oui, ce n'est qu'un homme, il n'est pas Dieu, mais je pense qu'il va faire de bonnes choses pour la religion catholique.
+[615.85s - 618.77s] | SPEAKER_13   | Cela fait bien longtemps que la petite église n'accueille ni fidèles ni messes,
+[619.41s - 623.61s] | SPEAKER_13   | mais l'enfant du quartier devenu le premier pape américain fait naître ici beaucoup d'espoir.
+[623.91s - 630.09s] | SPEAKER_17   | C'était un lieu central où les familles se retrouvaient et nous connaissions tous les prêtres.
+[630.09s - 633.07s] | SPEAKER_17   | Je prie pour qu'avec le pape Léon, tout cela revienne à la vie.
+[634.36s - 636.88s] | SPEAKER_13   | Léon XIV est forcément attendu dans sa ville natale.
+[637.36s - 639.46s] | SPEAKER_13   | Les habitants de Dalton pourraient bien être déçus.
+[639.86s - 645.90s] | SPEAKER_13   | Le pape François n'a jamais effectué de visite pastorale en Argentine, son pays, au cours des douze années de son pontificat.
+[647.43s - 649.59s] | SPEAKER_16   | Et place maintenant à notre Une francophone.
+[655.27s - 661.73s] | SPEAKER_16   | L'actualité de ce 10 mai, c'est aussi en France la journée nationale des mémoires de la traite, de l'esclavage et de leur abolition.
+[661.73s - 666.63s] | SPEAKER_16   | L'occasion de s'intéresser ce soir à un personnage, le corsaire français Robert Surcouf.
+[667.03s - 670.09s] | SPEAKER_16   | On a souvent raconté en France ses aventures légendaires,
+[670.53s - 674.65s] | SPEAKER_16   | mais un peu moins sa participation à la traite négrière à la fin du XVIIIe siècle.
+[675.05s - 677.39s] | SPEAKER_16   | C'est un reportage de nos confrères de France 3 Bretagne.
+[678.79s - 681.41s] | SPEAKER_07   | Sa statue surplombe les remparts de Saint-Malo.
+[681.95s - 686.17s] | SPEAKER_07   | Rien d'étonnant car Robert Surcouf est sans doute le plus grand marin de l'histoire de France.
+[686.83s - 690.87s] | SPEAKER_07   | Un héritage aujourd'hui encore bien présent dans la vie de Pierre-Yves Surcouf,
+[690.87s - 697.67s] | SPEAKER_07   | descendant du frère cadet du tigre des mers ça c'est un sabre d'apparat donc qui a appartenu
+[697.67s - 703.13s] | SPEAKER_09   | au corsaire et qui lui a été offert par celui dont on voit les initiales encore l'occurrence
+[703.13s - 708.89s] | SPEAKER_07   | l'empereur napoléon bonaparte mais derrière l'illustre corsaire malouin se cache un lourd
+[708.89s - 714.53s] | SPEAKER_07   | passé de marchand d'esclaves à 20 ans il est déjà capitaine au long cours et commandera son premier
+[714.53s - 722.03s] | SPEAKER_09   | bateau destiné à la traite des noirs. Robert Surcouffe, il avait grandi dans cet état
+[722.03s - 729.17s] | SPEAKER_09   | d'esprit où la traite négrière était une activité commerciale légale comme une autre, même si ça
+[729.17s - 735.57s] | SPEAKER_07   | peut paraître choquant. En 1814, Robert Surcouffe met un terme définitif à sa carrière de marin
+[735.57s - 741.95s] | SPEAKER_07   | pour se consacrer à une activité d'armateur. Il armera 116 navires dont six pour la traite
+[741.95s - 747.33s] | SPEAKER_09   | négrière. Effectivement il a gagné de l'argent avec la traite négrière mais il avait déjà fait
+[747.33s - 752.33s] | SPEAKER_09   | fortune en naviguant à la course avec ses prises il a capturé une cinquantaine de bateaux dont les
+[752.33s - 758.33s] | SPEAKER_09   | plus connus sont le Triton et le Kent mais toute sa fortune n'a pas été constituée par la traite.
+[758.33s - 764.33s] | SPEAKER_07   | Aujourd'hui Pierre-Yves Surcouf brise le silence pour une réconciliation dit-il, un dialogue avec
+[764.33s - 771.59s] | SPEAKER_09   | les descendants d'esclaves mais pas une repentance. Le terme repentance inclut une forme de culpabilité
+[771.59s - 780.15s] | SPEAKER_09   | culpabilisation, je ne me sens coupable de rien, je ne suis pas dans une notion de demander pardon ou d'excuser la chose.
+[780.27s - 782.85s] | SPEAKER_09   | D'abord, on ne peut pas excuser quelque chose qui n'est pas excusable.
+[783.35s - 787.29s] | SPEAKER_09   | Il ne faut surtout pas oublier, il faut garder cela en mémoire, mais il faut en tirer les leçons.
+[787.69s - 789.71s] | SPEAKER_09   | Et donc, on en tire les leçons en en parlant.
+[790.31s - 796.45s] | SPEAKER_07   | 250 expéditions menées par des dizaines de familles malouines ont transporté plus de 80 000 esclaves.
+[796.45s - 800.75s] | SPEAKER_07   | Un passé jusqu'ici enfoui dans les méandres de l'histoire.
+[803.03s - 814.43s] | SPEAKER_16   | Et intéressons-nous maintenant à tout autre sujet, un remède ancestral des peuples de la forêt équatoriale, l'iboga, une plante sacrée et psychotrope utilisée comme remède depuis des millénaires.
+[815.03s - 823.13s] | SPEAKER_16   | C'est le cas par exemple au Gabon et certains acteurs tentent, vous allez le voir, de valoriser cette ressource végétale de plus en plus convoitée à l'international.
+[823.23s - 824.09s] | SPEAKER_16   | Fanny Noir au cabret.
+[825.52s - 830.48s] | SPEAKER_18   | La récolte se fait au sang du mongongo, cet arc en bouche de la tradition buiti.
+[831.10s - 834.38s] | SPEAKER_18   | Un rituel obligatoire pour arracher les racines d'Iboga.
+[835.22s - 839.30s] | SPEAKER_18   | Teddy fait partie des initiés, les seuls autorisés à récolter cette plante sacrée.
+[841.56s - 845.48s] | SPEAKER_08   | Avant de prendre ses racines, ses écorces, il faut faire des rituels.
+[846.22s - 850.82s] | SPEAKER_08   | Parce que sans ça, la plante ne va pas trop avoir la puissance qu'il faut.
+[851.30s - 852.72s] | SPEAKER_08   | Parce que pour la prendre, il faut la prier.
+[852.72s - 858.01s] | SPEAKER_08   | Tu lui demandes, quand je te prends, tu vas m'amener dans une bonne route.
+[858.01s - 868.01s] | SPEAKER_18   | Les racines sont ensuite pilées et consommées lors de cérémonies spirituelles, car l'iboga a des effets psychotropes, mais pas que, selon des études universitaires.
+[869.09s - 876.01s] | SPEAKER_18   | L'un des principes actifs de la plante, l'ibogaïne, est un psychédélique pouvant soigner les personnes souffrant de traumatismes ou d'addictions.
+[876.65s - 880.07s] | SPEAKER_18   | Ses usages suscitent évidemment l'intérêt de l'industrie pharmaceutique.
+[880.59s - 886.07s] | SPEAKER_18   | Dans son petit laboratoire près de Libreville, Yohann Boussou fait partie de ceux qui veulent développer ce marché.
+[886.07s - 892.31s] | SPEAKER_12   | « Dibogaïne, qui est utilisée notamment dans les cures pour traiter les addictions aux opiacés,
+[892.37s - 895.95s] | SPEAKER_12   | donc opiacés c'est tout ce qui va être cocaïne, héroïne,
+[896.41s - 899.73s] | SPEAKER_12   | pour traiter les syndromes post-traumatiques chez les gens qui ont fait la guerre,
+[899.81s - 903.87s] | SPEAKER_12   | parce qu'il y a des pays où le problème de la guerre est quelque chose. »
+[903.87s - 906.93s] | SPEAKER_18   | Les gélules qu'il fabrique ne sont commercialisées que dans le pays.
+[907.43s - 910.53s] | SPEAKER_18   | Au Gabon, les exportations d'iboga sont rares et encadrées.
+[910.83s - 914.37s] | SPEAKER_18   | Alors certains font parfois des milliers de kilomètres pour venir jusqu'ici.
+[915.01s - 916.81s] | SPEAKER_18   | Stéphane arrive du Royaume-Uni.
+[917.31s - 926.01s] | SPEAKER_03   | Je suis venu ici parce que je voulais savoir s'il était possible d'aider ma fille qui a des problèmes mentaux.
+[926.01s - 929.27s] | SPEAKER_03   | Je cherche depuis longtemps comment l'aider.
+[932.41s - 934.07s] | SPEAKER_03   | J'ai essayé beaucoup de choses.
+[934.91s - 937.41s] | SPEAKER_03   | C'est ma dernière tentative pour trouver quelque chose pour l'aider.
+[937.41s - 944.78s] | SPEAKER_18   | Aux Etats-Unis ou en France, l'iboga est considéré comme un stupéfiant et son usage interdit.
+[945.32s - 948.92s] | SPEAKER_18   | Dans d'autres pays, comme au Mexique, au Portugal ou encore en Afrique du Sud,
+[949.36s - 953.16s] | SPEAKER_18   | des centres de traitement à l'ibogaïne se développent depuis plusieurs années.
+[955.10s - 958.80s] | SPEAKER_16   | On en vient à ces trois œuvres menacées de destruction dans le métro de Paris.
+[958.80s - 962.66s] | SPEAKER_16   | Trois mosaïques qui rendent hommage à l'artiste Georges Brassens.
+[962.76s - 966.52s] | SPEAKER_16   | Elles pourraient être détruites en raison de travaux de rénovation,
+[966.52s - 968.86s] | SPEAKER_16   | un projet auquel s'opposent des milliers de personnes.
+[968.98s - 969.52s] | SPEAKER_16   | France Vaillant.
+[970.80s - 973.60s] | SPEAKER_22   | Nous sommes sur la ligne 11 du métro parisien.
+[974.10s - 977.78s] | SPEAKER_22   | Et ces trois mosaïques, hommage à Georges Brassens, sont peut-être condamnés.
+[978.56s - 983.64s] | SPEAKER_22   | Pour cause d'infiltration, la RATP a décidé de rénover intégralement la station Porte des Lilas.
+[984.12s - 988.46s] | SPEAKER_22   | Et ces travaux l'obligent, selon elle, à casser ces œuvres installées il y a près de 40 ans.
+[988.98s - 994.78s] | SPEAKER_01   | Ces infiltrations ont lieu sur l'ensemble des murs et du plafond de la station,
+[994.78s - 997.76s] | SPEAKER_01   | et y compris les trois fresques dont nous parlons.
+[997.90s - 1002.38s] | SPEAKER_01   | Il y a des infiltrations derrière les fresques, l'état est déjà en partie dégradé.
+[1002.92s - 1006.70s] | SPEAKER_01   | C'est pour ça que nous avons commencé les travaux de dépose de l'ensemble des carreaux,
+[1006.80s - 1010.52s] | SPEAKER_01   | des murs de la station pour procéder à ces travaux d'étanchéification
+[1010.52s - 1014.62s] | SPEAKER_01   | et c'est aussi pour ça que nous allons devoir procéder à la dépose des trois fresques
+[1014.62s - 1016.64s] | SPEAKER_01   | pour étanchéifier à l'arrière des fresques.
+[1017.64s - 1020.74s] | SPEAKER_22   | Alors pour sauver ces mosaïques, la résistance s'est organisée.
+[1020.74s - 1024.40s] | SPEAKER_22   | Une association pour la défense du patrimoine a lancé une pétition
+[1024.40s - 1026.40s] | SPEAKER_22   | pour la sauvegarde de ces œuvres murales.
+[1027.10s - 1030.96s] | SPEAKER_22   | En quelques semaines, près de 9000 personnes ont déjà apporté leur soutien.
+[1031.56s - 1035.16s] | SPEAKER_10   | Quand je vais chez la fleuriste, je n'achète que des lilas.
+[1035.60s - 1038.96s] | SPEAKER_10   | Quand je vais chez la fleuriste, je n'achète que des lilas.
+[1039.40s - 1043.88s] | SPEAKER_10   | Si ma chanson chante triste, c'est que l'amour n'est plus là.
+[1045.04s - 1049.98s] | SPEAKER_10   | Alors ce qu'ils envisagent, c'est d'abord de faire du travail assez brutal,
+[1050.48s - 1051.54s] | SPEAKER_10   | c'est-à-dire de tout casser.
+[1051.54s - 1069.77s] | SPEAKER_10   | Et puis, à titre compensatoire, ils ont évoqué, vous voyez cet édicule qui est ici en surface, à l'intérieur, juste au niveau des escaliers, ils envisagent de mettre une belle photo pour remplacer des mosaïques qui, elles, sont une œuvre d'artiste.
+[1069.77s - 1079.87s] | SPEAKER_10   | Il est toujours possible, ça c'est en consultant des spécialistes qu'on l'a appris, il est toujours possible de créer des rigoles sous forme de saignées,
+[1079.95s - 1090.49s] | SPEAKER_10   | comme un toit au-dessus et puis des voies d'échappement sur les côtés, de telle manière que même quand bien même il y aura une infiltration, elle s'écoule.
+[1091.09s - 1095.01s] | SPEAKER_22   | La RATP ne s'attendait pas à une telle réaction populaire en faveur de ces trois mosaïques.
+[1095.01s - 1099.43s] | SPEAKER_22   | Mais le plus surpris, c'est le créateur des mosaïques lui-même, l'artiste Michel Huillier.
+[1099.77s - 1103.71s] | SPEAKER_22   | Aujourd'hui retraité à La Réunion, il refuse la destruction de ses oeuvres.
+[1103.71s - 1113.06s] | SPEAKER_24   | Il n'y a pas un carreau sur plusieurs dizaines de milliers de carreaux de la musique qui a disparu.
+[1113.40s - 1121.62s] | SPEAKER_24   | Non, on ne démunit pas M. Brassens et on ne démunit pas une oeuvre artistique patrimoniale.
+[1121.98s - 1126.92s] | SPEAKER_22   | Etats-Unis, pays arabes, France, Europe, l'oeuvre de Michel Buillet est mondialement appréciée.
+[1126.92s - 1130.28s] | SPEAKER_22   | De son côté, la RATP soutient le travail des artistes.
+[1130.68s - 1134.30s] | SPEAKER_22   | Nombre de stations de métro abritent déjà plus d'une centaine d'oeuvres diverses.
+[1134.84s - 1140.22s] | SPEAKER_22   | Mais aujourd'hui, Michel Huillier en appelle au droit moral, au respect des engagements initiaux de la RATP
+[1140.22s - 1143.34s] | SPEAKER_22   | qui se doit de protéger et d'entretenir les mosaïques.
+[1143.92s - 1149.74s] | SPEAKER_22   | Les politiques contactées apportent un soutien très prudent à l'association qui refuse cette destruction patrimoniale.
+[1150.24s - 1151.58s] | SPEAKER_22   | L'affaire semble dans l'impasse.
+[1152.18s - 1155.76s] | SPEAKER_22   | Nul doute que celle-ci aurait pu inspirer une chanson à Georges Brassens.
+[1155.76s - 1162.24s] | SPEAKER_16   | C'est un film inspiré d'une histoire vraie survenue en Tunisie il y a presque 10 ans.
+[1162.42s - 1166.32s] | SPEAKER_16   | Un adolescent assassiné dans les montagnes près de la frontière algérienne.
+[1166.86s - 1171.20s] | SPEAKER_16   | Les Enfants Rouges, c'est le deuxième long métrage du cinéaste tunisien Lofti Achour.
+[1171.70s - 1176.28s] | SPEAKER_16   | Une oeuvre cinématographique qui nous est présentée par Golnouch Barzégar et Guillaume Goué.
+[1177.75s - 1180.95s] | SPEAKER_14   | Novembre 2015, centre-ouest de la Tunisie.
+[1181.43s - 1184.33s] | SPEAKER_14   | La menace djihadiste plane sur la montagne de Mriya.
+[1188.09s - 1221.70s] | SPEAKER_14   | Les deux adolescents sont attaqués,
+[1222.00s - 1223.24s] | SPEAKER_14   | Nizar est exécuté.
+[1224.00s - 1231.88s] | SPEAKER_04   | On a appris ça par les réseaux sociaux, le 15 novembre 2015 exactement,
+[1232.50s - 1235.14s] | SPEAKER_04   | c'est-à-dire deux jours après les attentats du Bataclan à Paris.
+[1236.30s - 1241.54s] | SPEAKER_04   | Et peut-être c'est pour ça aussi que cette histoire qui a absolument bouleversé toute la Tunisie
+[1241.54s - 1246.16s] | SPEAKER_04   | n'a pas été tellement relayée à l'international.
+[1246.16s - 1252.84s] | SPEAKER_04   | J'ai été retourné par cette histoire parce qu'elle touchait à des gamins, à des adolescents, etc.
+[1252.84s - 1258.18s] | SPEAKER_04   | mais aussi parce qu'il y avait une mise en scène terrible autour du crime.
+[1271.20s - 1274.80s] | SPEAKER_04   | On ne voit pas de terroriste dans le film, il n'y a pas de terroriste, il n'y a pas de djihadiste,
+[1274.88s - 1280.08s] | SPEAKER_04   | il n'y a pas de cliché quelconque, de stéréotype du terroriste.
+[1280.08s - 1292.16s] | SPEAKER_04   | Ce n'est pas un film sur le terrorisme. C'est un film que je voulais absolument axer sur la violence et comment ces enfants allaient faire pour y faire face.
+[1292.16s - 1307.02s] | SPEAKER_19   | L'enfance face à l'ultra-violence.
+[1307.54s - 1311.80s] | SPEAKER_14   | Vu à travers les yeux d'Ashraf, le film oscille entre onirisme et réalisme.
+[1312.30s - 1317.86s] | SPEAKER_14   | Avec une plongée dans la psyché de l'enfant, confronté au choc, à la sidération, au déni et au deuil.
+[1317.86s - 1331.87s] | SPEAKER_14   | À ses côtés, le film de Lotfi Achour fait des allers-retours entre les jours qui ont
+[1331.87s - 1333.71s] | SPEAKER_14   | précédé et suivi l'exécution.
+[1333.71s - 1339.27s] | SPEAKER_14   | Pour donner à voir la barbarie terroriste, l'isolement des villageois, la faillite politique
+[1339.27s - 1340.27s] | SPEAKER_14   | et la peur permanente.
+[1340.27s - 1341.27s] | SPEAKER_14   | LUDOVIC CHAMPENOIS, réalisateur de l'opéra de Lotfi Achour.
+[1341.27s - 1342.27s] | SPEAKER_04   | LUDOVIC CHAMPENOIS, réalisateur de l'opéra de Lotfi Achour.
+[1342.27s - 1344.79s] | SPEAKER_04   | Les enfants rouges, ce qu'ils veulent dire dans la région quand on dit quelqu'un est
+[1344.79s - 1348.87s] | SPEAKER_04   | rouge, c'est quelqu'un de… littéralement, c'est des vaillants, c'est des courageux.
+[1348.87s - 1353.41s] | SPEAKER_04   | Donc, on dit pas que pour les hommes, les enfants, une femme rouge, on dit c'est
+[1353.41s - 1357.91s] | SPEAKER_04   | Une femme rouge, elle n'est pas coco, mais elle est courageuse.
+[1358.05s - 1364.03s] | SPEAKER_04   | C'est les gens qui affrontent et qui ne désespèrent pas et qui résistent.
+[1375.63s - 1378.41s] | SPEAKER_14   | Filmée dans les montagnes tunisiennes proches des lieux de l'attaque,
+[1378.81s - 1381.87s] | SPEAKER_14   | avec des acteurs amateurs choisis parmi 600 jeunes de la région,
+[1382.43s - 1386.83s] | SPEAKER_14   | Les enfants rouges rendent à sa façon hommage à tous les Tunisiens victimes de la barbarie.
+[1388.83s - 1396.45s] | SPEAKER_16   | A tout de suite.
+[1413.02s - 1416.60s] | SPEAKER_15   | Bienvenue dans Terrienne, l'actualité sur la condition des femmes dans le monde.
+[1416.72s - 1421.68s] | SPEAKER_15   | Alors que l'église catholique se choisit un nouveau pape, on peut aussi se poser cette question.
+[1421.88s - 1423.96s] | SPEAKER_15   | A quand des femmes prêtres ?
+[1423.96s - 1431.30s] | SPEAKER_15   | Aujourd'hui, malgré le veto du Vatican, on compte quelques 300 prêtres et une vingtaine d'évêques de sexe féminin dans le monde.
+[1431.30s - 1439.32s] | SPEAKER_15   | Le documentaire « Femmes prêtres, vocation interdite » a suivi quelques-unes de ces femmes qui bravent au quotidien les autorités religieuses.
+[1462.71s - 1469.94s] | SPEAKER_15   | Alors des femmes hors la loi, interdites de prêtrise, ce n'est pas seulement une histoire de vocation,
+[1470.02s - 1474.28s] | SPEAKER_15   | mais aussi de pouvoir, selon la réalisatrice de ce documentaire, Marie Mondi.
+[1474.82s - 1479.78s] | SPEAKER_25   | Dire à une femme, toi tu as une vocation religieuse, mais cette vocation n'est pas valable parce que tu es une femme,
+[1480.48s - 1482.52s] | SPEAKER_25   | je trouve ça d'une violence inouïe.
+[1482.52s - 1488.72s] | SPEAKER_25   | J'ai eu beaucoup d'admiration pour ces rebelles qui avaient transgressé la loi vaticane, on va dire,
+[1488.82s - 1489.86s] | SPEAKER_25   | et décidés de se faire ordonner.
+[1490.32s - 1494.86s] | SPEAKER_25   | De plus en plus de femmes font des messes, donc de plus en plus de fidèles sont contents, par exemple, d'aller se confesser à des femmes.
+[1495.70s - 1498.66s] | SPEAKER_25   | Et on peut imaginer que s'il y avait eu des femmes prêtres depuis longtemps,
+[1499.72s - 1505.12s] | SPEAKER_25   | toutes les personnes qui avaient subi des abus sexuels des prêtres auraient pu se confesser à des femmes prêtres et le dire.
+[1506.06s - 1512.08s] | SPEAKER_25   | Donc en fait, ordonner des femmes, c'est vraiment démanteler le sexisme dans la société civile.
+[1512.62s - 1514.34s] | SPEAKER_25   | Ce n'est pas qu'un problème religieux.
+[1515.25s - 1519.61s] | SPEAKER_15   | On l'a vu dans les images Place Saint-Pierre et dans Rome lors des funérailles du pape François,
+[1519.61s - 1522.15s] | SPEAKER_15   | il y avait autant de femmes que d'hommes parmi les fidèles.
+[1522.27s - 1524.95s] | SPEAKER_15   | En revanche, du côté des membres de l'Église, évidemment,
+[1525.17s - 1529.21s] | SPEAKER_15   | on ne voit que des hommes, une image qui peut choquer au XXIe siècle.
+[1529.85s - 1532.73s] | SPEAKER_25   | Ce qui est choquant, à mon sens, c'est de voir tous ces cardinaux,
+[1532.81s - 1537.39s] | SPEAKER_25   | tous ces évêques en procession, avec tous leurs habits rouges, pourpres, violets,
+[1538.03s - 1545.57s] | SPEAKER_25   | qui en fait décident de questions qui touchent profondément les femmes,
+[1545.57s - 1549.91s] | SPEAKER_25   | comme des questions comme l'avortement, des questions comme la contraception,
+[1550.21s - 1552.53s] | SPEAKER_25   | alors qu'ils n'ont aucune connexion avec des femmes.
+[1552.81s - 1558.61s] | SPEAKER_25   | L'Église fonctionne grâce au travail bénévole à peu près de 80% de femmes.
+[1559.31s - 1560.77s] | SPEAKER_25   | Elle fonctionne grâce au travail des femmes.
+[1561.68s - 1563.84s] | SPEAKER_25   | Et en même temps, les femmes n'y ont rien à dire.
+[1564.16s - 1567.54s] | SPEAKER_25   | En n'ordonnant pas des femmes prêtres, l'Église dit en fait les femmes sont inférieures.
+[1568.44s - 1572.58s] | SPEAKER_25   | Et donc, après les hommes peuvent les violenter, puisque l'Église dit qu'elles sont inférieures.
+[1572.58s - 1579.62s] | SPEAKER_25   | Et donc je pense qu'ordonner des femmes, ça changerait fondamentalement les rapports entre les hommes et les femmes dans la société.
+[1580.40s - 1584.58s] | SPEAKER_25   | Et ça pourrait en tout cas aider à démanteler le sexisme auquel on est confronté tous les jours.
+[1585.49s - 1589.55s] | SPEAKER_15   | Voilà un dossier complet à retrouver sur le site de Terrienne et via nos réseaux sociaux.
+[1589.83s - 1590.53s] | SPEAKER_15   | A la semaine prochaine.

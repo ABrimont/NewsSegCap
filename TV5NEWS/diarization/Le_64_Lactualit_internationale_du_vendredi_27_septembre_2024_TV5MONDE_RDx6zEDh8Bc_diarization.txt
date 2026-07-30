@@ -1,0 +1,264 @@
+INTERVALLE           | LOCUTEUR     | TEXTE
+----------------------------------------------------------------------------------------------------
+[001.22s - 006.48s] | SPEAKER_18   | Bienvenue dans votre 64 minutes et ravi de vous retrouver pour votre grand rendez-vous d'informations quotidiennes.
+[007.42s - 013.78s] | SPEAKER_18   | Un invité exceptionnel dans notre grand angle ce soir, Stephen Breyer, ancien juge à la Cour suprême des Etats-Unis.
+[014.42s - 020.66s] | SPEAKER_18   | Il nous partagera ses expériences, son vécu mais aussi son regard sur la démocratie et la justice américaine.
+[021.06s - 023.66s] | SPEAKER_18   | Un entretien à ne pas rater donc dans la deuxième partie.
+[023.66s - 030.74s] | SPEAKER_18   | Et puis juste après, dans notre page culture, direction Limoges en France avec le festival Les Ébrures d'automne.
+[031.20s - 039.20s] | SPEAKER_18   | Un festival qui nous replonge dans les nuits folles d'Abidjan avec le spectacle du chorégraphe ivoirien Massidi Adiatou.
+[039.64s - 041.36s] | SPEAKER_18   | Ambiance assurée, vous le verrez.
+[041.72s - 054.58s] | SPEAKER_18   | Mais avance la place à l'actualité, 64 minutes, c'est parti !
+[054.58s - 060.76s] | SPEAKER_18   | Et à la une de ce vendredi 27 septembre, ce discours de Benjamin Netanyahou très offensif à la tribune des Nations Unies.
+[060.76s - 067.72s] | SPEAKER_18   | L'ONU est une farce, a-t-il dit le Premier ministre israélien qui a menacé l'Iran de le frapper en cas d'attaque contre Israël.
+[068.16s - 072.58s] | SPEAKER_18   | Il promet également de continuer ses guerres contre le Hamas palestinien et le Hezbollah.
+[073.88s - 077.20s] | SPEAKER_18   | On suit également le déplacement de Volodymyr Zelensky aux Etats-Unis.
+[077.40s - 083.02s] | SPEAKER_18   | Après avoir rencontré Joe Biden et Kamala Harris, le président ukrainien s'est entretenu avec Donald Trump.
+[083.16s - 085.12s] | SPEAKER_18   | Une entrevue qui s'annonçait délicate.
+[085.62s - 090.24s] | SPEAKER_18   | Les premiers échos de cette rencontre avec Fanny Chauvin dans un instant.
+[091.16s - 095.70s] | SPEAKER_18   | Et puis le déplacement du pape François en Belgique avec une visite officielle de trois jours.
+[095.90s - 100.52s] | SPEAKER_18   | Il est notamment revenu sur le scandale des abus sexuels sur des mineurs commis au sein de l'église.
+[101.06s - 103.84s] | SPEAKER_18   | Il demande pardon et va rencontrer certaines victimes.
+[104.38s - 108.76s] | SPEAKER_18   | Nous verrons cela avec Valérie Dupont qui suit cette visite papale en Belgique.
+[112.07s - 116.63s] | SPEAKER_18   | Israël a donc de nouveau mené des frappes contre le Hezbollah au Liban ce vendredi.
+[116.63s - 122.13s] | SPEAKER_18   | Et ce, après l'échec d'un appel international au cessez-le-feu parrainé par les Etats-Unis et la France.
+[122.13s - 128.21s] | SPEAKER_18   | Des frappes qui ont eu lieu quelques minutes seulement après le discours du Premier ministre israélien Benyamin Netanyahou à l'ONU.
+[128.63s - 132.53s] | SPEAKER_18   | Un discours particulièrement offensif. On voit cela avec Mévalo.
+[137.02s - 143.88s] | SPEAKER_13   | Alors que le Premier ministre israélien s'avance vers la tribune, des diplomates quittent l'Assemblée générale de l'ONU.
+[147.32s - 149.88s] | SPEAKER_13   | Les applaudissements se mêlent au huet.
+[149.88s - 156.32s] | SPEAKER_13   | Le calme revenu, Benyamin Netanyahou prononce enfin son discours, tant attendu.
+[157.41s - 160.91s] | SPEAKER_05   | Je n'avais pas l'intention de venir ici cette année.
+[163.54s - 166.24s] | SPEAKER_05   | Mon pays est en guerre, il lutte pour sa survie.
+[167.98s - 176.12s] | SPEAKER_05   | Mais après avoir entendu les mensonges et les calomnies proférées à l'encontre de mon pays par de nombreux orateurs à cette tribune,
+[176.64s - 179.48s] | SPEAKER_05   | j'ai décidé de venir ici et de rétablir la vérité.
+[181.67s - 188.34s] | SPEAKER_13   | Le ton est donné, c'est un plaidoyer que Benyamin Netanyahou est venu délivrer.
+[188.90s - 194.38s] | SPEAKER_13   | Un plaidoyer pour la guerre contre les ennemis d'Israël et en premier lieu l'Iran.
+[194.92s - 200.65s] | SPEAKER_15   | J'ai un message pour les tyrans de Téhéran.
+[201.23s - 203.27s] | SPEAKER_05   | Si vous nous frappez, nous vous frapperons.
+[203.49s - 212.36s] | SPEAKER_05   | Il n'y a pas d'endroit, il n'y a aucun endroit en Iran que le long bras d'Israël ne peut atteindre.
+[212.92s - 215.44s] | SPEAKER_05   | Et c'est vrai pour tout le Moyen-Orient.
+[216.52s - 220.40s] | SPEAKER_13   | L'axe dit de la résistance à Israël dans la région est clairement visé.
+[220.88s - 226.46s] | SPEAKER_13   | Et la guerre à Gaza ne cessera pas tant que le Hamas, soutenu par l'Iran, contrôle l'enclave et retient les otages.
+[227.18s - 232.24s] | SPEAKER_05   | Il suffit que le Hamas se rende, dépose les armes et libère tous les otages.
+[234.38s - 240.56s] | SPEAKER_05   | Mais s'ils ne le font pas, nous nous battrons jusqu'à ce que nous obtenions la victoire, la victoire totale.
+[241.04s - 242.32s] | SPEAKER_05   | Il n'y a pas d'autre solution.
+[242.68s - 248.94s] | SPEAKER_13   | Quant à l'offensive contre le Hezbollah au Liban, elle aussi se poursuivra.
+[250.18s - 258.24s] | SPEAKER_05   | Nous avons éliminé des commandants militaires de haut rang qui ont fait couler non seulement du sang israélien, mais aussi du sang américain et français.
+[258.24s - 264.72s] | SPEAKER_05   | Nous continuerons à affaiblir le Hezbollah jusqu'à ce que tous nos objectifs soient atteints.
+[264.72s - 270.80s] | SPEAKER_13   | La trêve de 21 jours proposée par les Etats-Unis et la France est donc officiellement rejetée.
+[271.48s - 278.96s] | SPEAKER_13   | Dans la foulée du discours du Premier ministre israélien, l'armée israélienne annonçait une frappe sur le quartier général du Hezbollah dans la banlieue de Beyrouth.
+[279.96s - 285.44s] | SPEAKER_18   | Justement, on vient de l'apprendre concernant ces frappes israéliennes. Elles seraient au nombre de 10 au total.
+[285.88s - 291.98s] | SPEAKER_18   | Elles ont touché le sud de la ville de Beyrouth. 6 immeubles au total seraient totalement détruits.
+[291.98s - 298.02s] | SPEAKER_18   | On y reviendra bien entendu sur cette information dans la suite de ce 64 minutes.
+[298.71s - 306.35s] | SPEAKER_18   | Et puis le président ukrainien Volodymyr Zelensky, quant à lui, est en déplacement officiel aux Etats-Unis après un passage au Congrès ce jeudi.
+[306.89s - 311.29s] | SPEAKER_18   | Il s'est entretenu ensuite avec le président Joe Biden et la vice-présidente Kamala Harris.
+[311.89s - 318.37s] | SPEAKER_18   | La Russie ne l'emportera pas, voilà ce qu'a assuré Joe Biden lors de son entrevue avec Volodymyr Zelensky à la Maison Blanche.
+[318.37s - 323.33s] | SPEAKER_18   | Joe Biden qui annonce également une augmentation de l'aide à l'Ukraine. Écoutez.
+[349.01s - 356.09s] | SPEAKER_03   | de dollars j'ai évoqué avec le président biden le plan de victoire aujourd'hui nous nous préparons
+[356.09s - 361.55s] | SPEAKER_05   | à discuter des détails pour renforcer le plan coordonner nos positions nos points de vue et
+[361.55s - 366.39s] | SPEAKER_05   | nous approche nos équipes travailleront ensemble pour assurer la mise en oeuvre de nos futures
+[366.39s - 373.73s] | SPEAKER_18   | étapes et bonsoir fanny chauvin après joe biden et kamala harris autre rencontre au programme
+[373.73s - 380.15s] | SPEAKER_18   | pour vous pour volodymyr zelensky ce vendredi celle avec donald trump une entrevue qui s'annonçait
+[380.15s - 385.75s] | SPEAKER_18   | on peut le dire délicate et périlleuse à bien des égards alors fanny comment s'est déroulée
+[385.75s - 393.84s] | SPEAKER_18   | cet entretien ce que vous avez déjà des premières infos nous donner et bien après cette entrevue à
+[393.84s - 399.40s] | SPEAKER_11   | la trump tower à new york et bien donald trump s'est engagé à résoudre la guerre en ukraine mais
+[399.40s - 405.56s] | SPEAKER_11   | sans préciser comment en rencontrant volodymyr zelensky le milliardaire a voulu jouer sa stature
+[405.56s - 413.14s] | SPEAKER_11   | d'hommes présidentiels, alors que le président ukrainien cherchait à assurer la protection de ses hommes sur le front.
+[413.36s - 420.26s] | SPEAKER_11   | Car Volodymyr Zelensky a bien conscience que le résultat de l'élection présidentielle américaine aura un impact sur son pays.
+[420.74s - 426.32s] | SPEAKER_11   | Et il est inquiet. Donald Trump critique depuis très longtemps l'aide américaine à l'Ukraine.
+[426.44s - 434.96s] | SPEAKER_11   | Et c'était donc un entretien compliqué, délicat, mais nécessaire pour tenter de convaincre Donald Trump de continuer d'aider l'Ukraine.
+[435.60s - 443.92s] | SPEAKER_11   | Difficile de savoir si la Russie a le convaincre, car Donald Trump reste ambigu sur ce qu'il ferait s'il était élu.
+[444.36s - 450.42s] | SPEAKER_11   | A la question de savoir si l'Ukraine devrait céder une partie de son territoire pour mettre fin à la guerre,
+[450.50s - 453.04s] | SPEAKER_11   | le milliardaire répond, nous verrons ce qui se passera.
+[453.94s - 458.24s] | SPEAKER_18   | Les précisions de Fanny Chauvin depuis New York aux Etats-Unis. Merci beaucoup Fanny.
+[458.92s - 462.56s] | SPEAKER_18   | Voilà ce que l'on pouvait dire concernant ces rencontres aux Etats-Unis.
+[462.56s - 471.86s] | SPEAKER_18   | Les Etats-Unis, on y reste justement, mais pour évoquer cette fois la situation météo dans le sud-est du pays avec le passage de l'ouragan Hélène ces dernières heures.
+[472.00s - 480.68s] | SPEAKER_18   | Ouragan qui a fait au moins 4 morts. Il s'est affaibli et il a été retrogradé depuis en tempête tropicale, mais plusieurs régions restent en alerte.
+[480.82s - 481.34s] | SPEAKER_18   | Hugo Barbieu.
+[483.54s - 488.18s] | SPEAKER_04   | N'emporter que le nécessaire et fuir sur l'embarcation des sauveteurs.
+[488.98s - 493.98s] | SPEAKER_04   | Ce résident de Fort Myers en Floride laisse derrière lui sa maison inondée
+[493.98s - 497.70s] | SPEAKER_04   | et rejoint les secours en passant par des rues transformées en rivières.
+[499.38s - 506.30s] | SPEAKER_04   | Plus au sud, à Pasadena, les brigades de pompiers cherchent des survivants dans ce quartier ravagé par les flammes.
+[506.88s - 509.84s] | SPEAKER_04   | Des équipes de secours, toute la nuit sur le pied de guerre.
+[511.24s - 514.72s] | SPEAKER_13   | Nous avons répondu à plus de 200 appels médicaux et incendies.
+[514.72s - 521.12s] | SPEAKER_13   | Qu'il s'agisse de lignes électriques, de véhicules ou de maisons en feu, d'accidents de la route ou d'appels médicaux graves.
+[522.52s - 527.72s] | SPEAKER_04   | La tempête Hélène a plongé les États du sud-est des États-Unis dans un véritable cauchemar.
+[528.48s - 536.34s] | SPEAKER_04   | Vendredi matin, la Floride se réveille sous le choc et découvre des dizaines de bateaux échoués dans les rues sous la force des flots.
+[537.38s - 541.72s] | SPEAKER_04   | Hélène, qui a frappé les États-Unis en temps couragant, a été rétrogradée en tempête tropicale,
+[542.54s - 548.42s] | SPEAKER_04   | soufflant toutefois encore des rafales de catégorie 4, parfois très violentes, allant jusqu'à 200 km heure.
+[549.02s - 553.64s] | SPEAKER_04   | La tempête s'enfonce désormais dans l'intérieur des terres où elle provoque de nouveaux dégâts,
+[554.18s - 559.54s] | SPEAKER_04   | éprisant toujours des millions d'Américains d'électricité, notamment en Géorgie et en Caroline du Nord.
+[560.82s - 565.64s] | SPEAKER_18   | Allez, je vous propose d'aller au Japon à présent avec cet incroyable remondissement judiciaire.
+[566.14s - 570.98s] | SPEAKER_18   | Après 46 ans d'attente dans le couloir de la mort, un prisonnier japonais âgé de 88 ans
+[570.98s - 572.92s] | SPEAKER_18   | a finalement été acquitté.
+[573.10s - 576.18s] | SPEAKER_18   | Il avait été condamné pour des meurtres qu'il n'avait en fait jamais commis.
+[576.64s - 577.72s] | SPEAKER_18   | Le récit d'Hugo Barbieu.
+[579.21s - 583.03s] | SPEAKER_04   | Hier encore, Iwao Akamada était un mort en sursis,
+[583.79s - 587.89s] | SPEAKER_04   | risquant d'être exécuté pour un quadruple homicide commis il y a près de 60 ans.
+[588.59s - 593.65s] | SPEAKER_04   | Aujourd'hui innocenté, ce Japonais de 88 ans peut enfin marcher la conscience tranquille
+[593.65s - 594.93s] | SPEAKER_04   | dans les rues de Shizuoka.
+[595.89s - 598.73s] | SPEAKER_04   | Ses soutiens saluent la fin d'une longue bataille judiciaire.
+[598.73s - 604.14s] | SPEAKER_00   | Nous avons obtenu l'acquittement et c'est grâce à votre soutien.
+[605.10s - 608.28s] | SPEAKER_00   | Merci pour toute cette mobilisation. Merci à tous.
+[609.44s - 611.76s] | SPEAKER_04   | L'affaire débute en 1966.
+[612.36s - 619.08s] | SPEAKER_04   | Iwao Akamada, un ancien boxeur, est accusé d'avoir poignardé le patron de l'usine dans laquelle il est employé,
+[619.60s - 622.10s] | SPEAKER_04   | ainsi que ses trois filles, avant de brûler leur maison.
+[622.88s - 626.44s] | SPEAKER_04   | Deux ans plus tard, il est reconnu coupable et condamné à mort.
+[626.44s - 630.72s] | SPEAKER_04   | S'en suivent 46 ans dans le couloir de la mort pour Iwao Akamada.
+[631.32s - 636.48s] | SPEAKER_04   | Pendant toutes ces années, ses proches et les opposants à la peine capitale contestent cette décision.
+[637.06s - 643.38s] | SPEAKER_04   | Qu'en coup de théâtre en 2014, un tribunal met en cause la preuve principale présentée alors par l'accusation.
+[644.02s - 647.06s] | SPEAKER_04   | Akamada est relâché, mais toujours pas innocenté.
+[647.80s - 652.14s] | SPEAKER_04   | Hier donc, lors d'un nouveau rebondissement, un juge le lave de tout soupçon.
+[652.14s - 663.28s] | SPEAKER_14   | « Le tribunal a clairement indiqué que la preuve essentielle avait été fabriquée, de sorte que les procureurs n'ont aucun moyen de justifier la condamnation. »
+[663.28s - 669.80s] | SPEAKER_04   | Avec l'acquittement d'Akamada, c'est aussi un système judiciaire parfois jugé expéditif qui est pointé du doigt.
+[669.80s - 677.22s] | SPEAKER_08   | « Il y a des gens qui souffrent d'accusations mensongères parce que la police essaye de conclure les enquêtes à la hâte.
+[677.22s - 682.26s] | SPEAKER_08   | Je pense qu'il existe de nombreux cas dans lesquels nous ne pouvons pas vraiment faire confiance à la police
+[682.26s - 685.32s] | SPEAKER_08   | et penser qu'elle a bien mené une enquête approfondie.
+[686.54s - 691.40s] | SPEAKER_04   | L'enjeu maintenant pour les proches d'Iwawa Kamada est d'éviter l'appel des procureurs.
+[691.86s - 696.52s] | SPEAKER_04   | Selon ses avocats, ces cinq décennies derrière les barreaux ont gravement atteint sa santé.
+[698.24s - 701.12s] | SPEAKER_18   | Direction le Bénin à présent avec cette triple arrestation,
+[702.02s - 706.40s] | SPEAKER_18   | celle d'un commandant de la garde républicaine, d'un ancien ministre et d'un homme d'affaires.
+[706.40s - 711.08s] | SPEAKER_18   | Ils ont été interpellés en début de semaine, soupçonnés de préparer un coup d'État.
+[711.22s - 712.72s] | SPEAKER_18   | Les détails avec Laure Demathos.
+[713.89s - 717.39s] | SPEAKER_09   | Des photos présentées comme des preuves par la justice béninoise.
+[718.05s - 721.85s] | SPEAKER_09   | 1,5 milliard de francs CFA, soit plus de 2 millions d'euros,
+[722.27s - 727.73s] | SPEAKER_09   | saisis par la brigade criminelle dans cette voiture dans la nuit de lundi à mardi vers 1h du matin.
+[727.73s - 742.77s] | SPEAKER_02   | L'ancien ministre des Sports, M. Oswald Romecki, a été interpellé au moment où il transmettait six sacs remplis de billets de banque au commandant de la Garde républicaine.
+[743.21s - 750.86s] | SPEAKER_02   | Des premières investigations. Il apparaît que le commandant de la Garde républicaine, ayant en charge la sécurité du chef de l'État,
+[750.86s - 759.48s] | SPEAKER_02   | a été entrepris par le ministre Oswald Romecki pour son propre compte et pour le compte de M. Olivier Bocor.
+[759.84s - 770.12s] | SPEAKER_02   | à l'effet d'opérer par la force un coup d'État dans la journée du 27 septembre 2024.
+[770.98s - 775.20s] | SPEAKER_09   | Trois hommes ont donc été arrêtés cette nuit-là pour tentative de coup d'État.
+[776.06s - 780.04s] | SPEAKER_09   | Oswald Omecki, ancien proche du chef de l'État Patrice Talon,
+[780.46s - 784.64s] | SPEAKER_09   | il entre au gouvernement en 2016 après l'élection pour un premier mandat du président.
+[785.40s - 789.66s] | SPEAKER_09   | Il sera ministre des Sports, du Tourisme, avant de démissionner l'année dernière
+[789.66s - 796.10s] | SPEAKER_09   | après avoir appelé à soutenir la candidature d'Olivier Bocot à la prochaine présidentielle en 2026.
+[796.98s - 801.06s] | SPEAKER_09   | Olivier Bocot, justement, il a lui aussi été interpellé mardi matin.
+[801.78s - 804.54s] | SPEAKER_09   | Cet homme d'affaires est un ancien intime du président Talon.
+[805.12s - 808.56s] | SPEAKER_09   | Ses avocats sont sans nouvelles de lui et dénoncent un enlèvement.
+[809.46s - 814.16s] | SPEAKER_09   | Le troisième homme placé derrière les barreaux s'appelle Djimon Dioudonné Tevoedjre.
+[814.58s - 819.50s] | SPEAKER_09   | Il commandait jusqu'alors la garde républicaine chargée de la sécurité du chef de l'État.
+[819.82s - 823.96s] | SPEAKER_09   | Il aurait donc accepté de l'argent pour renverser le président Talon.
+[824.90s - 830.64s] | SPEAKER_09   | Une enquête a été ouverte par la Cour de répression des infractions économiques et du terrorisme au Bénin.
+[831.18s - 834.10s] | SPEAKER_09   | Elle vise à identifier si d'autres personnes sont impliquées.
+[835.04s - 839.84s] | SPEAKER_09   | Patrice Talon achèvera son second mandat en 2026 après 10 ans au pouvoir.
+[840.64s - 843.82s] | SPEAKER_09   | La constitution béninoise l'empêche de se représenter.
+[845.30s - 848.28s] | SPEAKER_18   | On en vient à cette annonce du gouvernement algérien.
+[848.28s - 853.32s] | SPEAKER_18   | Il faudra désormais un visa aux ressortissants marocains souhaitant se rendre en Algérie.
+[853.84s - 857.00s] | SPEAKER_18   | Une décision prise ce jeudi, mais avec effet immédiat.
+[857.48s - 858.54s] | SPEAKER_18   | Bonsoir Slimane Ziguidour.
+[858.56s - 858.82s] | SPEAKER_18   | Bonsoir.
+[858.88s - 860.62s] | SPEAKER_18   | Vous allez nous éclairer sur cette décision.
+[860.94s - 865.10s] | SPEAKER_18   | Pourquoi cette décision des autorités algériennes et dans quel but donc ?
+[865.10s - 869.36s] | SPEAKER_16   | Alors pour les autorités algériennes, c'était clair, l'argument était avancé.
+[869.48s - 875.26s] | SPEAKER_16   | Il s'agit d'arrêter, de dissuader selon les autorités algériennes,
+[875.26s - 880.14s] | SPEAKER_16   | parmi les ressortissants marocains qui se rendaient jusqu'ici sans visa en Algérie,
+[880.72s - 886.68s] | SPEAKER_16   | se cacher des trafiquants d'êtres humains, des trafiquants de migrants, des trafiquants de drogue
+[886.68s - 891.80s] | SPEAKER_16   | et, dit le texte algérien, des ressortissants sionistes.
+[892.30s - 895.16s] | SPEAKER_16   | On n'appelle pas les Israéliens israéliens, mais sionistes,
+[895.54s - 898.48s] | SPEAKER_16   | c'est-à-dire des Israéliens détenteurs de passeports marocains
+[898.48s - 904.34s] | SPEAKER_16   | qui, par ce billet, pouvaient rentrer en Algérie, se livrer à des activités mettant en cause,
+[904.34s - 908.42s] | SPEAKER_16   | dit encore le communiqué algérien, la stabilité et la sécurité du pays.
+[908.72s - 910.20s] | SPEAKER_16   | Ça, c'est l'argument officiel.
+[910.58s - 915.60s] | SPEAKER_16   | Néanmoins, ce n'est que le énième incident s'agissant de cette frontière,
+[915.92s - 919.30s] | SPEAKER_16   | qui, il faut le rappeler, est la plus vieille frontière d'Afrique
+[919.30s - 921.10s] | SPEAKER_16   | et la plus longue frontière de l'Algérie.
+[921.22s - 922.82s] | SPEAKER_16   | Elle fait presque 1800 kilomètres.
+[922.92s - 924.38s] | SPEAKER_16   | Elle remonte à l'époque ottomane.
+[924.76s - 928.62s] | SPEAKER_16   | Mais elle avait déjà été fermée, la frontière terrestre, en 1994,
+[929.10s - 931.70s] | SPEAKER_16   | suite à un attentat terroriste commis au Maroc, à Marrakech.
+[931.70s - 941.46s] | SPEAKER_16   | Les Marocains avaient accusé les services algériens et donc imposé un visa aux Algériens. Ils avaient même pensé un temps imposer un visa aux Français d'origine algérienne.
+[941.84s - 954.78s] | SPEAKER_16   | Les Algériens ont répliqué par une mesure similaire et la frontière est restée fermée jusqu'à nos jours. Elle a été réouverte à l'initiative du Maroc en 2004 et ensuite en 2005, les Algériens avaient fait de même.
+[954.78s - 963.94s] | SPEAKER_16   | Et cet été, elle avait été entrouverte pour laisser passer une soixantaine de Marocains qui étaient détenus en Algérie.
+[964.58s - 971.54s] | SPEAKER_16   | Autrement dit, ce qui est le plus dur aussi, il y a à peu près 40 000 Marocains légalement établis en Algérie.
+[971.80s - 978.04s] | SPEAKER_16   | Mais il y a surtout à la frontière des familles mixtes qui sont maintenant déchirées,
+[978.04s - 983.34s] | SPEAKER_16   | qui sont séparés depuis 30 ans et qui vont parfois à la frontière
+[983.34s - 986.96s] | SPEAKER_16   | pour se parler à distance ou à se faire des gestes de salut.
+[987.42s - 988.70s] | SPEAKER_18   | – Les précisions de Slimane Zegui.
+[988.78s - 992.22s] | SPEAKER_18   | Merci Slimane, on le rappelle, de toute façon l'Algérie n'a plus de relations diplomatiques
+[992.22s - 994.36s] | SPEAKER_18   | avec le Maroc depuis 2021.
+[994.50s - 998.10s] | SPEAKER_18   | On suivra bien entendu l'évolution de cette décision avec vous, merci Slimane.
+[998.50s - 1002.30s] | SPEAKER_18   | Et puis j'ajoute que le président français Emmanuel Macron effectuera une visite d'État
+[1002.30s - 1005.60s] | SPEAKER_18   | à la fin du mois d'octobre au Maroc, annonce de l'Élysée.
+[1005.60s - 1011.50s] | SPEAKER_18   | Le roi Mohamed VI avait adressé ce jeudi une lettre d'invitation au président français objectif,
+[1011.94s - 1016.24s] | SPEAKER_18   | relancer la relation entre les deux pays après une longue période de froid.
+[1017.48s - 1021.92s] | SPEAKER_18   | Le pape François, de son côté, est en Belgique depuis hier soir, une visite de trois jours.
+[1022.16s - 1027.70s] | SPEAKER_18   | Et parmi les thèmes de cette étape belge, le scandale des abus sexuels sur des mineurs commis au sein de l'église.
+[1028.02s - 1029.66s] | SPEAKER_18   | On en parle dans notre une francophone.
+[1034.72s - 1037.88s] | SPEAKER_18   | L'église doit avoir honte et demander pardon.
+[1038.16s - 1042.48s] | SPEAKER_18   | Voilà ce qu'a déclaré le pape François ce matin à propos de ces affaires de violences sexuelles.
+[1042.58s - 1045.10s] | SPEAKER_18   | Des mots qui n'ont pas totalement convaincu les victimes.
+[1045.22s - 1048.22s] | SPEAKER_18   | Vous allez le voir, le récit de Tidjiem Kouach.
+[1049.16s - 1055.06s] | SPEAKER_07   | C'est un discours très attendu, prononcé ce matin par le pape en visite chez le roi au château de Laken.
+[1055.62s - 1058.02s] | SPEAKER_07   | Tous les mots, tous les termes choisis ont un sens.
+[1058.02s - 1064.06s] | SPEAKER_07   | Un point important, notamment quand le pape François aborde les abus sexuels au sein de l'église.
+[1064.18s - 1086.56s] | SPEAKER_20   | Les frères et les sœurs, c'est la vergogne. La vergogne que nous devons tous prendre en main et demander pardon pour résoudre le problème. La vergogne des abus, des abus minoritaires.
+[1086.74s - 1098.36s] | SPEAKER_07   | Ces mots prononcés ne figuraient pas dans son discours initial. Le pape est donc sorti de son texte et assume l'importance de cette déclaration.
+[1098.36s - 1114.58s] | SPEAKER_20   | Dans la même église, il y a ce crime. La église doit s'engueuler et demander pardon et chercher à résoudre cette situation avec l'humilité chrétienne.
+[1115.20s - 1121.48s] | SPEAKER_07   | Aux côtés des corps constitués et des représentants ecclésiastiques, des victimes d'abus sexuels ont également été invitées.
+[1121.98s - 1128.42s] | SPEAKER_07   | Ce discours, ils l'attendaient depuis de longues années. Les mots du pape n'ont pas suffi à apaiser leurs blessures.
+[1128.42s - 1133.96s] | SPEAKER_19   | Je trouve que c'était un peu court. Même celle du roi, c'était une phrase, je pense.
+[1134.20s - 1138.84s] | SPEAKER_19   | Et puis après le premier ministre, c'est un peu plus long, concernant la pédophilie et les adoptions.
+[1139.18s - 1143.50s] | SPEAKER_19   | Mais le pape, oui, un peu. Il a dit le mot crime une fois, c'est déjà bien.
+[1144.00s - 1145.70s] | SPEAKER_19   | Donc à part toujours péché, péché.
+[1146.52s - 1152.58s] | SPEAKER_12   | Il faut aller à la justice. Il faut arrêter de dire qu'il faut foutre.
+[1152.58s - 1156.88s] | SPEAKER_12   | On n'a rien fait, on n'a rien su. Ils le savent depuis des siècles.
+[1156.88s - 1161.37s] | SPEAKER_07   | Le roi et le premier ministre ont également pris la parole ce matin.
+[1188.06s - 1191.02s] | SPEAKER_01   | Ils ne sont donc pas seuls.
+[1191.10s - 1196.36s] | SPEAKER_01   | Il faut aussi faire des étapes concrètes.
+[1196.44s - 1204.32s] | SPEAKER_07   | ...
+[1204.40s - 1218.64s] | SPEAKER_18   | ...
+[1218.64s - 1227.60s] | SPEAKER_10   | Oui, en effet, ce matin à la sortie du palais de la Cône, j'ai rencontré ces victimes et elles ne sont pas encore apaisées.
+[1228.10s - 1233.88s] | SPEAKER_10   | Clairement, les paroles du pape, à propos d'être forte parce qu'il est sorti de son discours, comme vous avez pu le comprendre,
+[1234.04s - 1238.70s] | SPEAKER_10   | il a utilisé des mots presque jamais entendus, il avait beaucoup de véhémence dans ses paroles,
+[1238.70s - 1247.60s] | SPEAKER_10   | mais cela ne suffit pas pour calmer ces victimes qui, depuis des années, attendent vraiment quelque chose qui n'arrivera peut-être ou sans doute jamais.
+[1247.60s - 1256.88s] | SPEAKER_10   | Elle demande clairement que la justice s'occupe de ces prêtres qui ont abusé d'elle lorsqu'elles étaient plus jeunes, des prêtres qui sont encore vivants.
+[1257.04s - 1261.84s] | SPEAKER_10   | Elle demande des compensations financières notamment pour pouvoir suivre des thérapies par exemple.
+[1262.30s - 1264.66s] | SPEAKER_10   | Donc clairement les paroles du pape n'ont pas suffi.
+[1265.10s - 1274.80s] | SPEAKER_10   | D'autres victimes par contre m'ont confié que tout de même cela a un peu apaisé cette sensation de ne jamais avoir été entendue par l'Église.
+[1275.62s - 1283.82s] | SPEAKER_18   | Valérie, le pape François, il a prévu de rencontrer dans les prochaines minutes certaines de ses victimes, rencontres à huis clos, je le précise.
+[1286.26s - 1290.06s] | SPEAKER_10   | En effet, je suis ici à l'université catholique de Louvain. Le pape vient de partir.
+[1290.36s - 1293.86s] | SPEAKER_10   | Il devait ici célébrer le 600e anniversaire de cette université belge.
+[1294.26s - 1300.46s] | SPEAKER_10   | Il vient de repartir vers Bruxelles où il va en effet rencontrer une quinzaine de ses victimes d'abus sexuels.
+[1300.46s - 1305.24s] | SPEAKER_10   | J'ai aussi parlé à l'un d'entre eux, une personne qui va rencontrer le pape maintenant.
+[1305.24s - 1309.32s] | SPEAKER_10   | et il m'a confié qu'il a trois questions à poser au pape.
+[1309.52s - 1311.78s] | SPEAKER_10   | Et si le pape lui répond, il n'a pas voulu me dire lesquelles,
+[1312.12s - 1316.92s] | SPEAKER_10   | mais si le pape lui répond, il m'a dit que je serais quand même un petit peu plus serein.
+[1317.32s - 1323.00s] | SPEAKER_10   | Donc ce soir, le pape va devoir encore trouver les justes paroles, j'ai envie de dire, pour aider ces personnes.
+[1324.00s - 1326.50s] | SPEAKER_18   | Valérie Dupont, envoyée spéciale à Bruxelles pour TV5.
+[1326.60s - 1329.60s] | SPEAKER_18   | Merci beaucoup Valérie Dupont pour toutes ces précisions.
+[1330.32s - 1334.00s] | SPEAKER_18   | Allez à suivre, comme chaque semaine, le Focus Entreprises présenté par Démetre Corkmas.
+[1334.00s - 1343.16s] | SPEAKER_18   | Quant à nous, on se retrouve dans un instant pour la deuxième partie de 64 minutes avec un invité exceptionnel dans notre grand angle, Stéphane Breillère, ancien juge à la Cour suprême des États-Unis.
+[1343.42s - 1344.62s] | SPEAKER_18   | Restez avec nous sur TV5.
+[1357.58s - 1362.24s] | SPEAKER_06   | Bonjour et bienvenue à tous. Cette semaine dans Focus, on s'intéresse aux économies d'énergie.
+[1362.70s - 1369.24s] | SPEAKER_06   | Un enjeu majeur pour les entreprises, particulièrement avec les épisodes de flambée des prix que l'on a connus ces deux dernières années.
+[1369.76s - 1372.90s] | SPEAKER_06   | Maîtriser l'énergie, c'est aussi fondamental pour la transition écologique.
+[1372.90s - 1379.62s] | SPEAKER_06   | En France, les bâtiments du tertiaire représentent à eux seuls 18% de la consommation à l'échelle nationale.
+[1380.02s - 1388.08s] | SPEAKER_06   | Icare Energy aide précisément les entreprises à lutter contre les gaspillages grâce à sa technologie de pilotage prédictive des installations thermiques.
+[1388.34s - 1389.94s] | SPEAKER_06   | On écoute Grégory Boutillier.
+[1392.43s - 1397.59s] | SPEAKER_17   | Bien souvent, on sort d'un bureau, on oublie que l'éclairage est resté allumé.
+[1397.75s - 1400.41s] | SPEAKER_17   | Malheureusement, ce qu'on fait au bureau, on ne le fait pas à la maison.
+[1400.41s - 1403.61s] | SPEAKER_17   | Donc on essaye de corriger les premières erreurs sur l'éclairage.
+[1403.61s - 1410.79s] | SPEAKER_17   | Et le gros sujet qui a un peu tendance depuis la fin d'année dernière, c'est le chauffage ou la climatisation.
+[1411.05s - 1415.33s] | SPEAKER_17   | Et c'est là où on fait des grosses économies, notamment des bureaux inoccupés.
+[1415.59s - 1422.69s] | SPEAKER_17   | La clim tourne toujours ou cette logique, on va laisser tourner pour avoir froid ou chaud le lendemain, elle est un peu récurrente.
+[1422.91s - 1427.71s] | SPEAKER_17   | Donc on est là justement pour corriger toutes ces dérives et stopper les surconsommations.
+[1428.03s - 1431.33s] | SPEAKER_17   | Sur les sites très vieillissants avec des vieux équipements, là, ils sont très forts.
+[1431.33s - 1434.49s] | SPEAKER_17   | On va prendre notre client historique qui est avec nous depuis 2011.
+[1434.69s - 1444.97s] | SPEAKER_17   | On avait réalisé en 2019 l'économie de 40% d'énergie en moins par rapport à une année de référence 2013 qu'on avait ciblée.
+[1445.35s - 1451.95s] | SPEAKER_17   | Souvent, quand il y a un Energy Manager à l'intérieur, on travaille en binôme avec lui, avec notre bureau d'Energy Management.
+[1452.71s - 1458.93s] | SPEAKER_17   | Sinon, s'il n'y a personne chez le client, c'est nous qui prenons le lit dessus et qui corrigeons pour le client toutes les anomalies.
+[1458.93s - 1464.05s] | SPEAKER_17   | et il y a des reportings qui sont faits quotidiennement, mensuellement et un débriefing annuel.
+[1464.53s - 1468.07s] | SPEAKER_17   | Bientôt, il y aura même une IA qui sera derrière et qui fera même du prédictif.
+[1468.67s - 1475.57s] | SPEAKER_17   | On va relever la température du lendemain et s'il prévoit, par exemple, comme la semaine dernière, un peu de redoux,
+[1476.03s - 1478.67s] | SPEAKER_17   | on ne va pas allumer les climatisations tout de suite ou le chauffage.
+[1478.77s - 1484.61s] | SPEAKER_17   | On va attendre avec l'inertie du bâtiment, qui est une température assez confortable pour les collaborateurs ou les clients,
+[1485.13s - 1486.49s] | SPEAKER_17   | et on va régler avec cette IA.
+[1486.49s - 1490.47s] | SPEAKER_17   | Pour le moment, en fait, on fait beaucoup de corrections manuelles.
+[1490.81s - 1496.07s] | SPEAKER_17   | On a aussi dernièrement sorti notre propre solution d'énergie management system,
+[1496.53s - 1500.73s] | SPEAKER_17   | parce que derrière le pilotage, il faut aussi monitorer pour montrer nos économies,
+[1501.21s - 1505.97s] | SPEAKER_17   | mais surtout montrer les dérives et suivre les consommations dans le cadre du décret tertiaire.
+[1506.31s - 1508.93s] | SPEAKER_17   | Alors lui, il est entré en vigueur après Covid.
+[1509.63s - 1513.71s] | SPEAKER_17   | C'est une atteinte d'objectifs pour toutes les entreprises de plus de 1000 m².
+[1513.71s - 1521.29s] | SPEAKER_17   | Ils doivent atteindre 40% en moins. C'est une réglementation à atteindre en 2030, 2040 et 2050.
+[1521.59s - 1528.43s] | SPEAKER_17   | En 2050, c'est 60% d'économie d'énergie par rapport à l'année de référence qui avait été décidée entre 2010 et 2020.
+[1529.89s - 1536.03s] | SPEAKER_06   | IcarEnergie a commencé son déploiement à l'étranger après la Belgique, le marché espagnol et le prochain objectif.
+[1536.61s - 1539.45s] | SPEAKER_06   | C'est la fin de ce Focus Entreprises. Merci de votre fidélité.

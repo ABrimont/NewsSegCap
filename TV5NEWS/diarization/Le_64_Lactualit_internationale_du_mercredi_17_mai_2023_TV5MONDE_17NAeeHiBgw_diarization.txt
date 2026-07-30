@@ -1,0 +1,317 @@
+INTERVALLE           | LOCUTEUR     | TEXTE
+----------------------------------------------------------------------------------------------------
+[000.00s - 003.08s] | SPEAKER_01   | Bienvenue dans 64 minutes, merci d'avoir choisi TV5MONDE.
+[003.48s - 006.96s] | SPEAKER_01   | Quel avenir pour l'Union Européenne alors que la guerre fait rage à ses portes ?
+[006.96s - 011.82s] | SPEAKER_01   | Nous poserons la question à Jean-Dominique Giuliani, président de la fondation Robert Schumann.
+[011.90s - 014.44s] | SPEAKER_01   | Il vient de publier son rapport annuel sur l'état de l'Union.
+[015.02s - 018.08s] | SPEAKER_01   | Souleiman s'y s'est récompensé pour l'ensemble de sa carrière.
+[018.22s - 022.36s] | SPEAKER_01   | Le grand réalisateur malien a reçu le carrosse d'or du 76e Festival de Cannes.
+[022.70s - 025.64s] | SPEAKER_01   | Patrick Simonin a rencontré le cinéaste sur la croisette.
+[025.64s - 029.92s] | SPEAKER_01   | Et puis un spectacle bluffant de l'Orchestre National Philharmonique aux Etats-Unis.
+[030.00s - 033.48s] | SPEAKER_01   | Une symphonie spatiale met en musique des images de la NASA.
+[033.96s - 036.74s] | SPEAKER_01   | Moment d'évasion à vivre dans notre page culture.
+[036.84s - 038.04s] | SPEAKER_01   | 64 minutes, c'est parti.
+[047.13s - 048.49s] | SPEAKER_01   | C'est du jamais vu en France.
+[048.61s - 051.17s] | SPEAKER_01   | Nicolas Sarkozy est condamné à trois ans de prison,
+[051.29s - 056.09s] | SPEAKER_01   | dont un ferme sous bracelet électronique pour corruption et trafic d'influence dans l'affaire dite des écoutes.
+[056.45s - 058.99s] | SPEAKER_01   | L'ancien président français va se pourvoir en cassation.
+[059.55s - 063.19s] | SPEAKER_01   | Nos révélations sur les circonstances de l'enlèvement d'Olivier Dubois au Mali.
+[063.19s - 069.91s] | SPEAKER_01   | Des militaires français de l'opération Barkhane ont-ils utilisé le journaliste à son insu pour tenter de localiser un chef djihadiste ?
+[069.91s - 072.37s] | SPEAKER_01   | Pouvait-il vraiment empêcher son enlèvement ?
+[072.37s - 074.99s] | SPEAKER_01   | On en parle avec Anne-Fleur Lespio, notre correspondante au Niger,
+[075.11s - 080.13s] | SPEAKER_01   | qui a participé à cette enquête conjointe menée par TV5, Monde RFI, Le Monde et Libération.
+[080.97s - 087.95s] | SPEAKER_01   | Et puis un nouvel exploit sur le plus haut sommet du monde, l'alpiniste népalais Camille Rita Sherpa a gravi l'Everest pour la 25e fois.
+[088.13s - 089.37s] | SPEAKER_01   | Il a battu son propre record.
+[089.79s - 093.87s] | SPEAKER_01   | Un exploit, nous le verrons, d'autant plus grand que des centaines d'alpinistes y ont laissé leur vie.
+[097.30s - 100.60s] | SPEAKER_01   | C'est donc une condamnation inédite sous la Vème République.
+[100.76s - 106.86s] | SPEAKER_01   | Nicolas Sarkozy écope en appel de trois ans de prison, dont un ferme pour corruption et trafic d'influence dans l'affaire des écoutes.
+[107.24s - 110.10s] | SPEAKER_01   | Une année de prison à exécuter sous bracelet électronique.
+[110.22s - 112.54s] | SPEAKER_01   | Mais Nicolas Sarkozy va donc se pourvoir en cassation.
+[113.02s - 114.52s] | SPEAKER_01   | Les précisions de Séraphine Charpentier.
+[115.93s - 119.82s] | SPEAKER_15   | Pas de déclaration à la sortie de la salle d'audience.
+[120.56s - 126.70s] | SPEAKER_15   | Nicolas Sarkozy ne s'attarde pas après sa condamnation en appel à trois ans de prison, dont un an ferme.
+[127.68s - 134.52s] | SPEAKER_15   | C'est une sanction inédite contre un ancien président, même si Nicolas Sarkozy pourra purger sa peine avec un bracelet électronique.
+[135.32s - 138.80s] | SPEAKER_15   | Mais sa défense prévient déjà, il y aura un pourvoi en cassation.
+[139.28s - 144.96s] | SPEAKER_14   | Nous allons poursuivre devant la cour de cassation. Nous irons jusqu'au bout du chemin judiciaire s'il le faut.
+[146.14s - 149.20s] | SPEAKER_14   | Cette décision-là me semble stupéfiante.
+[149.98s - 157.38s] | SPEAKER_15   | Dans cette affaire, Nicolas Sarkozy est jugé coupable de corruption et de trafic d'influence dans l'affaire dite des écoutes.
+[158.08s - 167.60s] | SPEAKER_15   | Pour la justice, l'ancien président aurait tenté d'obtenir en 2014 des informations secrètes provenant d'une autre affaire le concernant, le dossier Bétancourt.
+[168.46s - 173.34s] | SPEAKER_15   | Ces informations, le chef de l'État les aurait obtenues en promettant à un magistrat une promotion.
+[173.34s - 183.58s] | SPEAKER_15   | Le pacte de corruption, selon les termes de l'accusation, est découvert par les enquêteurs via l'écoute d'une ligne téléphonique officieuse de Nicolas Sarkozy.
+[184.46s - 188.34s] | SPEAKER_15   | Deux téléphones, prépayés, achetés sous le nom de Paul Bismuth.
+[189.00s - 194.74s] | SPEAKER_15   | Ils serviront exclusivement aux échanges entre Nicolas Sarkozy et son avocat et ami Thierry Herzog.
+[195.56s - 201.32s] | SPEAKER_15   | Celui-ci écope de la même peine que Nicolas Sarkozy. L'avocat est également interdit d'exercer pendant trois ans.
+[201.32s - 214.09s] | SPEAKER_00   | Ce qui est important aujourd'hui, c'est que Thierry Herzog fait un pourvoi en cassation, qu'il sera tout à l'heure à son cabinet pour continuer son activité, puisque les mesures accessoires sont suspensives.
+[214.77s - 218.77s] | SPEAKER_00   | Et pour nous, le droit doit l'emporter devant la Cour de cassation.
+[219.89s - 224.03s] | SPEAKER_15   | Cette condamnation est un nouvel épisode du feuilleton judiciaire de Nicolas Sarkozy.
+[224.29s - 232.11s] | SPEAKER_15   | L'ancien président sera notamment jugé en appel à l'automne dans une affaire de financement illégal de sa campagne présidentielle de 2012.
+[232.63s - 238.10s] | SPEAKER_15   | Un autre dossier le guette, celui du financement illégal de sa campagne de 2007.
+[239.12s - 244.68s] | SPEAKER_15   | Elle aurait été financée par des fonds provenant de Libye et de l'ancien dictateur Mouammar Gaddafi.
+[246.39s - 252.41s] | SPEAKER_01   | La désolation en Italie des pluies diluviennes provoque de graves inondations dans la région d'Emily-Romagne, dans le nord du pays.
+[252.95s - 255.31s] | SPEAKER_01   | Il y a au moins huit morts, bien provisoires.
+[255.41s - 260.21s] | SPEAKER_01   | Les autorités ont décidé d'annuler le grand prix de Formule 1 d'Imola prévu dimanche.
+[260.21s - 268.41s] | SPEAKER_01   | C'est une rencontre rare. Le Conseil de l'Europe est réuni en sommet pour la quatrième fois seulement depuis sa création il y a 74 ans.
+[268.51s - 276.63s] | SPEAKER_01   | Ça se passe à Reykjavik en Islande. Un an après avoir exclu la Russie, les dirigeants de 46 États membres affichent leur solidarité à l'Ukraine.
+[276.71s - 277.79s] | SPEAKER_01   | Le récit de Sophie Goldstein.
+[278.99s - 287.88s] | SPEAKER_16   | En 75 ans d'existence, c'est la quatrième fois seulement que se réunissent les chefs d'État et de gouvernement du Conseil de l'Europe.
+[287.88s - 294.70s] | SPEAKER_16   | En mars dernier, l'organisation avait exclu la Russie suite à l'invasion de l'Ukraine qui déclenchait la guerre.
+[295.20s - 304.88s] | SPEAKER_16   | Le conseil est là pour réitérer son soutien à Kiev et réaffirmer les valeurs de la démocratie, affirme la première ministre islandaise, Catherine Jacob-Dutty.
+[306.46s - 315.98s] | SPEAKER_16   | Volodymyr Zelensky, de retour d'une tournée européenne destinée à convaincre ses alliés de lui fournir des avions de combat, est présent, à distance.
+[317.88s - 325.28s] | SPEAKER_08   | Les chers dirigeants de l'Europe, l'Ukraine a été confrontée à un défi difficile, une attaque intense de missiles russes.
+[328.02s - 331.84s] | SPEAKER_16   | L'Islande veut notamment avancer sur le dossier de la justice.
+[332.50s - 340.64s] | SPEAKER_16   | Il s'agit de multiplier les moyens de rendre la Russie pénalement responsable des destructions et des crimes causés en Ukraine.
+[340.64s - 351.42s] | SPEAKER_09   | Le Conseil montre de nouveau la voie aux côtés des victimes de l'agression en créant aujourd'hui un registre international des dommages causés par l'agression de la Russie contre l'Ukraine.
+[352.94s - 358.96s] | SPEAKER_09   | J'appelle tous les États à y adhérer et à contribuer activement à son élaboration.
+[360.04s - 370.66s] | SPEAKER_16   | Paris préconise notamment que la Banque de développement du Conseil de l'Europe finance une centaine de centres de santé mentale pour venir en aide aux victimes civiles.
+[370.66s - 372.56s] | SPEAKER_16   | des traumatismes de la guerre en Ukraine.
+[373.68s - 381.34s] | SPEAKER_16   | Le projet de registre des dommages de guerre est un premier pas vers des demandes de réparation et des poursuites en justice.
+[381.88s - 388.28s] | SPEAKER_16   | En attendant un éventuel tribunal international complexe à mettre en place, tout le monde s'y accorde.
+[388.70s - 392.58s] | SPEAKER_16   | Il s'agit dans le même temps, affirme Olaf Scholz, le chancelier allemand,
+[392.58s - 400.58s] | SPEAKER_16   | de maintenir les ponts avec le représentant d'une autre Russie, quand bien même cela paraît improbable aujourd'hui, ajoute-t-il.
+[402.51s - 404.53s] | SPEAKER_01   | Regardez cette image, c'est désormais officiel.
+[404.69s - 412.49s] | SPEAKER_01   | Les 46 dirigeants de ce même Conseil de l'Europe viennent de signer un registre des dommages de guerre provoqués par l'invasion russe en Ukraine,
+[412.63s - 417.39s] | SPEAKER_01   | prélude à des demandes de réparation et à des poursuites contre Moscou.
+[417.89s - 424.13s] | SPEAKER_01   | L'Ukraine qui, sur un autre registre, poursuit sa chasse à la corruption pour augmenter ses chances d'adhérer à l'Union européenne.
+[424.51s - 425.81s] | SPEAKER_01   | Et c'est sa plus grosse prise.
+[425.97s - 428.77s] | SPEAKER_01   | Le président de la Cour suprême a été arrêté pour corruption.
+[428.89s - 431.17s] | SPEAKER_01   | Il s'appelle Vsevolod Ngoziyev.
+[431.17s - 437.19s] | SPEAKER_01   | Il a été interpellé pour une affaire portant sur la somme de 2,7 millions de dollars.
+[438.15s - 442.75s] | SPEAKER_01   | On en vient à nos révélations sur les circonstances de l'enlèvement d'Olivier Dubois au Mali.
+[442.87s - 445.49s] | SPEAKER_01   | Des révélations qui jettent le trouble et qui embarrassent la France.
+[445.97s - 453.11s] | SPEAKER_01   | TV5 Monde, RFI, Le Monde et Libération livrent une enquête conjointe sur les circonstances de l'enlèvement de notre confrère.
+[453.23s - 456.21s] | SPEAKER_01   | C'était le 8 avril 2021 à Gao, dans le nord du Mali.
+[456.65s - 460.13s] | SPEAKER_01   | Le journaliste français a été libéré le 20 mars dernier, il y a quasiment deux mois.
+[460.13s - 464.47s] | SPEAKER_01   | après tout de même deux ans de captivité aux mains d'un groupe djihadiste avec nous pour en parler.
+[464.55s - 466.11s] | SPEAKER_01   | Anne-Fleur Lespio, bonsoir.
+[466.41s - 468.83s] | SPEAKER_01   | Vous êtes la correspondante de TV5Monde au Niger.
+[469.05s - 470.51s] | SPEAKER_01   | Vous avez participé à cette enquête.
+[470.95s - 476.63s] | SPEAKER_01   | Alors le jour de son enlèvement par ce groupe djihadiste, le GSM, branche locale d'Al-Qaïda,
+[478.21s - 481.03s] | SPEAKER_01   | il va faire une interview d'un chef djihadiste.
+[481.25s - 483.31s] | SPEAKER_01   | Comment obtient-il cette entrevue ?
+[483.31s - 487.63s] | SPEAKER_13   | Cette entrevue est obtenue grâce à un de ses contacts locaux
+[487.63s - 491.61s] | SPEAKER_13   | que nous avons appelé dans l'enquête Kader pour conserver son anonymat.
+[491.77s - 496.11s] | SPEAKER_13   | C'est quelqu'un qui est installé dans la zone de Tel Attaï.
+[496.21s - 498.35s] | SPEAKER_13   | C'est une zone stratégique située dans le nord-est du Mali
+[498.35s - 500.29s] | SPEAKER_13   | où s'affrontent deux mouvances djihadistes,
+[500.73s - 503.67s] | SPEAKER_13   | Al-Qaïda au Maghreb islamique et l'État islamique au Grand Sahara.
+[503.85s - 507.25s] | SPEAKER_13   | Olivier, il décide à ce moment-là de raconter cette zone
+[507.25s - 509.63s] | SPEAKER_13   | qui est inaccessible aux journalistes.
+[510.03s - 513.57s] | SPEAKER_13   | Et donc, via l'intermédiaire de Kader,
+[513.57s - 517.57s] | SPEAKER_13   | il va rentrer en contact avec Abdallah Galbakaï,
+[517.57s - 522.87s] | SPEAKER_13   | le chef djihadiste qu'il souhaite interviewer, pour organiser une rencontre.
+[522.97s - 526.35s] | SPEAKER_01   | – Kader Kémalien, contact local de nationalité malienne.
+[526.63s - 530.75s] | SPEAKER_01   | Concrètement, comment s'est déroulé son enlèvement ?
+[530.75s - 533.23s] | SPEAKER_01   | Quand on lit votre enquête, c'était assez diffiant dans les dernières heures.
+[533.89s - 537.41s] | SPEAKER_13   | – C'est difficile de résumer deux ans d'enquête en cinq minutes,
+[537.55s - 541.03s] | SPEAKER_13   | mais Olivier, il est installé à Bamako depuis cinq ans.
+[541.53s - 545.53s] | SPEAKER_13   | Donc le jour de son enlèvement, il arrive à Gao par avion.
+[546.13s - 551.73s] | SPEAKER_13   | Il est réceptionné par Kader qui l'emmène à l'hôtel où Olivier est censé loger pendant deux jours.
+[551.85s - 559.33s] | SPEAKER_13   | Les deux hommes déjeunent ensemble puis se rendent à 15h sur le lieu du rendez-vous dans la ville de Gao.
+[559.93s - 566.21s] | SPEAKER_13   | Un pick-up avec quatre hommes en turban et sans armes apparentes se garent à côté de leur véhicule.
+[566.21s - 574.01s] | SPEAKER_13   | Olivier descend de la voiture. Il sait à ce moment-là que Kader est son dernier filet de sécurité.
+[574.01s - 579.23s] | SPEAKER_13   | il monte à bord du pick up qui l'emmène à l'extérieur de la ville et puis ensuite il
+[579.23s - 584.49s] | SPEAKER_01   | sera pris en otage ce fixeur comme on l'appelle chez les journalistes kader a-t-il joué un rôle
+[584.49s - 591.59s] | SPEAKER_13   | trouble dans cette affaire kader il a évidemment joué un rôle trouble c'est quelqu'un qui s'est
+[591.59s - 598.97s] | SPEAKER_13   | dédié lors de ses différentes auditions avec les enquêteurs malien puis français dans le cadre de
+[598.97s - 605.97s] | SPEAKER_13   | la procédure judiciaire qui a été menée par le parquet national antiterroriste c'est quelqu'un
+[605.97s - 611.81s] | SPEAKER_13   | qui à partir de 2019 2019 c'est l'année la plus meurtrière pour les civils au mali depuis 2012
+[611.81s - 618.89s] | SPEAKER_13   | commence à travailler pour les renseignements de l'opération barkhane il est recruté pour sa
+[618.89s - 625.61s] | SPEAKER_13   | localisation puisqu'il est installé à telataï et il est recruté parce que abdallah galbakaï qui
+[625.61s - 629.87s] | SPEAKER_13   | qui est le chef djihadiste avec qui Olivier a rendez-vous, est une cible.
+[630.51s - 633.43s] | SPEAKER_01   | Alors justement, les militaires français de l'opération Barkhane,
+[633.45s - 637.37s] | SPEAKER_01   | un fleur d'espio, se sont-ils servis à son insu d'un journaliste,
+[637.41s - 642.89s] | SPEAKER_01   | en l'occurrence Olivier Dubois, pour venir à ce djihadiste et l'arrêter ou le neutraliser ?
+[642.89s - 644.69s] | SPEAKER_13   | C'est toute la question aujourd'hui.
+[644.87s - 647.97s] | SPEAKER_13   | Il y a vraiment une ambiguïté autour de ce qui s'est passé ce jour-là.
+[648.75s - 652.13s] | SPEAKER_13   | Ce que l'on sait, c'est que les militaires français, via Cader,
+[652.13s - 659.69s] | SPEAKER_13   | ont été informés en temps réel depuis la fin de l'année 2020 jusqu jusqu'au 8 avril 2021 où il
+[659.69s - 665.15s] | SPEAKER_13   | sera pris en otage de toute la phase de préparation et vous écrivez qu'entre mars et avril 2021
+[665.15s - 669.41s] | SPEAKER_01   | l'entretien prévu par olivier dubois fait l'objet de 13 notes de renseignements militaires français
+[669.41s - 677.97s] | SPEAKER_13   | étonnant absolument absolument et lorsque olivier arrive sur place il ne sait pas évidemment que
+[677.97s - 681.07s] | SPEAKER_13   | que Barkhane suit en temps réel ses déplacements.
+[682.58s - 686.90s] | SPEAKER_01   | – Et à aucun moment, le cas d'Orsay, le ministère français des Affaires étrangères,
+[686.98s - 689.62s] | SPEAKER_01   | ne va informer Olivier Dubois, alors même qu'il y a ses notes,
+[690.50s - 692.00s] | SPEAKER_01   | des militaires d'opération Barkhane ?
+[692.00s - 696.54s] | SPEAKER_13   | – Il y a une enquête qui a été conduite par l'inspection des armées,
+[696.64s - 698.76s] | SPEAKER_13   | dont certains documents ont été déclassifiés
+[698.76s - 700.82s] | SPEAKER_13   | dans le cadre de l'instruction judiciaire en cours,
+[701.12s - 702.88s] | SPEAKER_13   | et du coup, auxquels nous avons eu accès.
+[703.00s - 706.80s] | SPEAKER_13   | Ce que dit l'inspecteur des armées, c'est que ce n'est pas de la responsabilité,
+[706.80s - 712.98s] | SPEAKER_13   | La responsabilité première, elle incombe aux journalistes qui prennent la décision de mener cette mission,
+[713.66s - 715.60s] | SPEAKER_13   | de mener cet entretien, de se déplacer à Gao.
+[716.30s - 717.84s] | SPEAKER_13   | C'est un entretien qui est très risqué.
+[718.00s - 720.78s] | SPEAKER_13   | Olivier le sait, il décide d'y aller quand même.
+[721.36s - 727.92s] | SPEAKER_13   | Ce n'est pas le cas, ne peut pas, d'après leur dire, contacter un ressortissant français sur zone.
+[728.02s - 733.16s] | SPEAKER_13   | Par contre, ils ont informé l'ambassade de France la veille du déplacement d'Olivier Dubois.
+[733.16s - 742.16s] | SPEAKER_13   | Le Quai d'Orsay a envoyé à Olivier, le jour de son arrivée à Gao, une lettre dans laquelle le Quai lui déconseille vivement.
+[742.16s - 743.50s] | SPEAKER_13   | Ce n'est pas un peu tard ?
+[743.50s - 747.18s] | SPEAKER_13   | C'est tard et surtout, c'est une lettre dont le contenu est on ne peut plus classique,
+[747.50s - 752.10s] | SPEAKER_13   | à laquelle la plupart des reporters qui sont habitués à couvrir des zones dangereuses...
+[752.10s - 754.68s] | SPEAKER_01   | Doivent se signaler, en tout cas, on leur dit que c'est une zone rouge et qu'il ne faut pas y aller.
+[755.26s - 761.18s] | SPEAKER_01   | Tout de même, j'insiste juste à faire le pio, l'armée française, apparemment, suivait pas à pas les préparatifs de cette entrevue.
+[761.72s - 764.46s] | SPEAKER_01   | Donc après, vous le dites, il y a la pratique, il y a la forme,
+[764.60s - 766.52s] | SPEAKER_01   | il y a aussi la réalité, la vie d'un homme en danger,
+[766.60s - 767.92s] | SPEAKER_01   | qu'il soit d'ailleurs journaliste ou pas.
+[768.34s - 771.54s] | SPEAKER_01   | Cet enlèvement aurait-il pu être empêché par l'armée française ?
+[771.54s - 775.74s] | SPEAKER_13   | – Cet enlèvement aurait pu être empêché par l'armée française.
+[776.08s - 780.20s] | SPEAKER_13   | Après, est-ce que c'était le rôle de l'armée française de l'empêcher ?
+[780.20s - 781.72s] | SPEAKER_13   | La question se pose.
+[783.20s - 787.62s] | SPEAKER_13   | On sait aussi que l'objectif de l'armée française à ce moment-là,
+[787.62s - 791.96s] | SPEAKER_13   | de l'opération Barkhane, c'était de suivre via les renseignements fournis par Kader
+[791.96s - 797.06s] | SPEAKER_13   | les déplacements d'Olivier qui devaient rencontrer Abdallah et Galbakai
+[797.06s - 802.90s] | SPEAKER_13   | et ensuite les deux hommes devaient être suivis jusqu'à la zone refuge du chef djihadiste.
+[803.34s - 808.28s] | SPEAKER_13   | Mais l'armée française est formelle et dans l'enquête qui a été conduite,
+[808.48s - 813.08s] | SPEAKER_13   | conclut que l'analyse de cet épisode a abouti à une décision de commandement
+[813.08s - 818.66s] | SPEAKER_13   | consistant à ne pas valider un projet d'opération de ciblage d'un chef djihadiste
+[818.66s - 820.70s] | SPEAKER_13   | par l'utilisation inconsciente du journaliste,
+[820.84s - 824.96s] | SPEAKER_13   | les risques pesants sur le journaliste ayant en permanence été pris en compte.
+[825.14s - 829.16s] | SPEAKER_13   | Mais dans ce cas, pourquoi avoir poursuivi la phase de renseignement
+[829.16s - 835.59s] | SPEAKER_13   | jusqu'à l'enlèvement d'Olivier et finalement avoir simplement observé la disparition du journaliste ?
+[835.59s - 836.45s] | SPEAKER_01   | – C'est là que c'est déroutant.
+[836.73s - 841.57s] | SPEAKER_01   | Donc l'armée française est cadère, pièce maîtresse dans cette affaire ?
+[841.57s - 847.40s] | SPEAKER_13   | – Pièce maîtresse, après, également dans les documents,
+[848.34s - 851.30s] | SPEAKER_13   | dans l'enquête menée par l'inspection des armées,
+[851.76s - 852.96s] | SPEAKER_13   | il y a un élément qui est important,
+[853.56s - 856.38s] | SPEAKER_13   | et donc qui fera peut-être l'objet d'une deuxième enquête,
+[856.92s - 860.92s] | SPEAKER_13   | c'est que Kader travaillait pour les renseignements de l'opération Barkhane,
+[861.42s - 865.12s] | SPEAKER_13   | travaillait aussi, il était en lien avec l'organisation djihadiste,
+[865.60s - 869.38s] | SPEAKER_13   | pour laquelle il dit qu'il a toujours travaillé sous la contrainte
+[869.38s - 872.48s] | SPEAKER_13   | pour protéger les siens, est-ce que c'est vrai, est-ce que c'est faux ?
+[872.48s - 874.98s] | SPEAKER_13   | Est-ce qu'il travaillait pour d'autres services de renseignement ?
+[874.98s - 883.54s] | SPEAKER_13   | Est-ce qu'il a travaillé pour la DGSE, dont les services de renseignement sont indépendants des services de renseignement de l'armée française ?
+[883.54s - 886.80s] | SPEAKER_13   | Est-ce qu'une opération a été prévue par les forces spéciales françaises ?
+[886.80s - 888.40s] | SPEAKER_13   | C'est tout un tas de questions auxquelles on ne peut pas répondre.
+[888.40s - 891.48s] | SPEAKER_01   | – Et là-dessus peut-être de l'enquête, mais juste en un mot, qui est devenu le chef djihadiste ?
+[891.48s - 891.92s] | SPEAKER_01   | En question.
+[893.28s - 894.56s] | SPEAKER_13   | – Aucune idée.
+[894.88s - 897.66s] | SPEAKER_01   | – Merci beaucoup Anne-Fleur Lespio d'avoir répondu à nos questions.
+[897.76s - 901.26s] | SPEAKER_01   | Je rappelle que vous êtes la correspondante de TV5MONDE au Niger.
+[901.26s - 906.04s] | SPEAKER_01   | Nos téléspectatrices et nos téléspectateurs vous suivent souvent sur nos antennes.
+[906.10s - 906.58s] | SPEAKER_01   | Merci à vous.
+[906.76s - 907.00s] | SPEAKER_01   | Merci.
+[907.78s - 911.92s] | SPEAKER_01   | Un dossier d'ailleurs que vous pouvez continuer à suivre sur notre site internet tv5monde.com,
+[911.98s - 913.70s] | SPEAKER_01   | mais aussi sur nos réseaux sociaux.
+[914.50s - 917.88s] | SPEAKER_01   | Un bateau de pêche chinois a fait naufrage dans l'océan Indien.
+[918.00s - 919.90s] | SPEAKER_01   | 39 marins sont portés disparus.
+[919.98s - 922.96s] | SPEAKER_01   | Une opération de sauvetage a été lancée pour tenter de les retrouver.
+[923.40s - 928.48s] | SPEAKER_01   | L'équipage du bateau est composé de 17 pêcheurs chinois, 17 indonésiens et 5 philippins.
+[929.26s - 937.44s] | SPEAKER_01   | Un nouvel exploit sur le toit du monde, l'alpiniste népalais Camirita Sherpa a gravi l'Everest pour la 27e fois de son histoire ou de sa carrière.
+[937.94s - 943.48s] | SPEAKER_01   | Il a battu son propre record, l'Everest le plus haut sommet de la planète culmine à 8849 mètres.
+[943.48s - 948.96s] | SPEAKER_01   | C'est un exploit d'autant plus grand que des centaines d'alpinistes y ont laissé leur vie depuis environ 80 ans.
+[949.32s - 950.60s] | SPEAKER_01   | Le récit de Grégory Fontana.
+[953.96s - 957.22s] | SPEAKER_11   | L'Everest, le graal de tout explorateur qui se respecte.
+[957.36s - 959.80s] | SPEAKER_11   | Seulement, atteindre le toit du monde ne se fait jamais seul.
+[960.42s - 963.58s] | SPEAKER_11   | Il faut impérativement être accompagné d'un guide.
+[963.78s - 968.24s] | SPEAKER_11   | La déesse du ciel, comme la surnomment les Népalais, a désormais sa légende.
+[968.62s - 974.34s] | SPEAKER_11   | Camille Rita Sherpa, à 53 ans, il vient d'atteindre son sommet pour la 27e fois.
+[974.72s - 975.90s] | SPEAKER_11   | Record absolu.
+[976.02s - 979.02s] | SPEAKER_11   | Cette fois-ci, il accompagnait un alpiniste vietnamien.
+[979.14s - 981.80s] | SPEAKER_11   | Sa première ascension de l'Everest, c'était en 1994.
+[982.76s - 985.60s] | SPEAKER_11   | Depuis, il a renouvelé l'exploit presque tous les ans.
+[986.10s - 990.72s] | SPEAKER_11   | Non pas pour battre des records, comme il le confie, mais développer le tourisme au Népal.
+[992.96s - 1002.48s] | SPEAKER_11   | Il y a 70 ans, presque jour pour jour, c'est un apiculteur néo-zélandais en mal d'aventure, Edmund Hilary et son Sherpa Tenzig Norgay, qui ont ouvert la voie royale.
+[1002.90s - 1005.32s] | SPEAKER_11   | Depuis, l'Himalaya est devenu terre de tous les records.
+[1005.44s - 1008.00s] | SPEAKER_11   | Plus de 6000 grimpeurs ont atteint son sommet.
+[1008.64s - 1012.18s] | SPEAKER_11   | Le plus jeune âgé de 13 ans, le plus vieux de 76 ans.
+[1012.18s - 1016.52s] | SPEAKER_11   | Terre également de tous les dangers avec plus de 300 morts en 100 ans.
+[1016.68s - 1021.70s] | SPEAKER_11   | Loin de décourager les plus téméraires, cette année le Népal a délivré un nombre record de permis.
+[1021.90s - 1025.56s] | SPEAKER_11   | Plus de 900 personnes tenteront cette saison d'atteindre le sommet.
+[1026.34s - 1028.96s] | SPEAKER_10   | Je suis à la fois excité et inquiet.
+[1029.16s - 1033.34s] | SPEAKER_10   | Les conditions météo sont difficiles et beaucoup de gens viennent pour gravir l'Everest.
+[1033.90s - 1035.90s] | SPEAKER_10   | Ils risquent vraiment d'y avoir des embouteillages.
+[1036.54s - 1040.58s] | SPEAKER_11   | L'expédition dure environ deux mois et coûte en moyenne entre 40 et 70 000 euros.
+[1040.90s - 1045.08s] | SPEAKER_11   | Question piège, connaissez-vous la hauteur exacte de l'Everest ?
+[1045.08s - 1049.98s] | SPEAKER_11   | Eh bien, il a fallu des décennies de discussions entre le Népal et la Chine
+[1049.98s - 1054.02s] | SPEAKER_11   | pour que les deux pays tombent d'accord, c'était il y a seulement trois ans.
+[1054.28s - 1061.36s] | SPEAKER_06   | Je suis heureux de vous annoncer la hauteur de 8848 mètres et 86 centimètres
+[1061.36s - 1063.88s] | SPEAKER_06   | comme nouvelle altitude du mont Everest.
+[1064.88s - 1069.14s] | SPEAKER_11   | Quelques centimètres de plus ou de moins qui feraient toute la différence à cette hauteur,
+[1069.82s - 1073.48s] | SPEAKER_11   | Le mieux serait encore de poser la question à Camille Rita Sherpa.
+[1075.18s - 1078.20s] | SPEAKER_01   | Vous regardez 64 minutes, place désormais à la Une francophone.
+[1083.85s - 1087.19s] | SPEAKER_01   | En France, le permis de conduire bientôt sur les téléphones portables.
+[1087.35s - 1091.85s] | SPEAKER_01   | Une version digitale sera lancée début 2024 sur l'application France Identité.
+[1092.35s - 1096.35s] | SPEAKER_01   | Qu'en pensent les Français ? Reportage David Bazier, Nabil Atabouri et Thierry Breton.
+[1097.32s - 1099.56s] | SPEAKER_03   | Il tient souvent grâce à des bouts de scotch.
+[1099.56s - 1101.78s] | SPEAKER_12   | Il y a un grand morceau là.
+[1102.44s - 1104.72s] | SPEAKER_03   | Pour la version la plus ancienne du permis de conduire.
+[1105.26s - 1110.52s] | SPEAKER_03   | Il y a aussi depuis dix ans la version carré rose et bientôt le permis de conduire numérique.
+[1111.00s - 1115.80s] | SPEAKER_03   | Le document officiel pourra être téléchargé dans une application sécurisée France Identité.
+[1118.18s - 1119.80s] | SPEAKER_08   | Quand on perd le portable, on perd tout.
+[1120.66s - 1123.24s] | SPEAKER_08   | Et donc là, c'est tellement pratique que je le mets dans ma poche comme ça.
+[1123.62s - 1126.16s] | SPEAKER_12   | Les permis papier, c'est pas hyper idéal.
+[1126.82s - 1127.84s] | SPEAKER_12   | Ils se dégradent avec le temps.
+[1127.98s - 1129.94s] | SPEAKER_12   | Donc pourquoi pas avoir un permis numérique ?
+[1129.94s - 1132.16s] | SPEAKER_12   | C'est dans l'air du temps, donc ça me semble logique en tout cas.
+[1132.16s - 1135.66s] | SPEAKER_12   | À condition bien sûr d'avoir suffisamment de batterie sur le portable.
+[1135.66s - 1138.92s] | SPEAKER_12   | Et que, non, mais oui, ça me paraît bien.
+[1139.50s - 1143.02s] | SPEAKER_03   | En revanche, pas besoin de réseau, l'application sera accessible hors ligne.
+[1143.52s - 1150.22s] | SPEAKER_03   | En cas de contrôle, les policiers et les gendarmes pourront en quelques secondes vérifier via un lecteur la validité de votre permis.
+[1150.76s - 1154.40s] | SPEAKER_03   | Il sera aussi valable auprès des loueurs de voiture ou de votre employeur.
+[1154.86s - 1157.88s] | SPEAKER_03   | Une dématérialisation qui rimerait avec simplification.
+[1158.06s - 1163.62s] | SPEAKER_07   | Ce permis de conduire aura une valeur européenne, qui sera simple, facile, dans la poche, toujours à proximité.
+[1163.62s - 1175.44s] | SPEAKER_07   | Et dans le cas où il n'y a plus de batterie sur le téléphone portable, pas de panique, vous avez toujours l'ancien permis de conduire en papier ou en plastique qui reste valide et valable.
+[1176.02s - 1183.70s] | SPEAKER_03   | Testé à la fin de l'année dans trois départements, les Hauts-de-Seine, le Rhône et l'Eure-et-Loire, ce permis électronique sera généralisé début 2024.
+[1185.41s - 1189.41s] | SPEAKER_01   | Il est prisé des plus grands chocolatiers et il se vend même avant la récolte.
+[1189.41s - 1193.11s] | SPEAKER_01   | Le cacao vénézuélien de Chuao se négocie à 10 dollars le kilo.
+[1193.61s - 1195.25s] | SPEAKER_01   | Une histoire que nous raconte Mathieu Sarfati.
+[1196.44s - 1198.20s] | SPEAKER_04   | C'est écrit à l'entrée du village.
+[1198.62s - 1201.22s] | SPEAKER_04   | Ici, on produit le meilleur cacao du monde.
+[1201.82s - 1205.80s] | SPEAKER_04   | A Chuao, 2000 habitants, dans un parc national au nord-ouest du Venezuela,
+[1206.36s - 1209.40s] | SPEAKER_04   | c'est presque toute la population qui vit de la récolte du cacao.
+[1210.24s - 1214.84s] | SPEAKER_04   | Une fierté pour Vincenta Games, qui vend du chocolat issu de la plantation locale.
+[1215.32s - 1216.60s] | SPEAKER_14   | Je vis du cacao.
+[1216.60s - 1223.60s] | SPEAKER_14   | Parce que je suis une artisane et que je travaille avec. Je ne travaille rien d'autre que le cacao de Chuao.
+[1224.54s - 1233.34s] | SPEAKER_14   | Pour moi, c'est une fierté. Je suis fière d'être de Chuao parce qu'ici, nous vivons heureux de tout ce que nous faisons. Nous sommes des artisans.
+[1235.04s - 1242.06s] | SPEAKER_04   | Récoltés deux fois par an, puis séchés dans des hangars, les fèves de cacao seront transportées en camion jusqu'au village pour y être vendues.
+[1242.78s - 1246.08s] | SPEAKER_04   | Ici, le cacao se négocie à 3000 euros la tonne environ.
+[1246.78s - 1253.30s] | SPEAKER_04   | Nidia Chavez, la quarantaine, cueilleuse de cabos à Chuao, touche elle environ 30 euros par mois pour ce travail.
+[1254.06s - 1258.78s] | SPEAKER_15   | C'est de l'or noir que nous avons ici. C'est notre travail. Nous en vivons.
+[1259.34s - 1264.36s] | SPEAKER_04   | Dans ce pays exportateur de pétrole, l'autre or noir serait donc ses fèves de cacao.
+[1264.86s - 1270.22s] | SPEAKER_04   | Et surtout celle de Chuao. Les arbres produisent ici la variété la plus rare de cacao, le criollo.
+[1270.22s - 1279.08s] | SPEAKER_04   | C'est moins de 3% de la production nationale et de cette plantation ne sortent que 20 tonnes par an, soit 2 tonnes de chocolat une fois transformées.
+[1279.68s - 1281.40s] | SPEAKER_04   | Alors les villageois en prennent le plus grand soin.
+[1283.09s - 1287.87s] | SPEAKER_05   | Nous en dépendons. Il est interdit d'arracher les cabosses de cacao, mais on peut les prendre en photo.
+[1288.99s - 1294.85s] | SPEAKER_05   | Dans le village, vous pouvez aller dans les magasins pour goûter la qualité du chocolat au cacao, mais vous ne pouvez pas arracher la cabosse.
+[1295.47s - 1298.97s] | SPEAKER_05   | C'est pourquoi nous conservons et entretenons la richesse que nous avons ici.
+[1300.47s - 1304.55s] | SPEAKER_04   | Le secteur du chocolat, une manne financière inattendue pour le Venezuela,
+[1305.09s - 1308.21s] | SPEAKER_04   | mais qui reste encore très loin derrière les principaux exportateurs,
+[1308.59s - 1309.69s] | SPEAKER_04   | comme la Côte d'Ivoire ou le Ghana.
+[1312.03s - 1314.21s] | SPEAKER_01   | Les choses sérieuses commencent au Festival de Cannes.
+[1314.27s - 1318.23s] | SPEAKER_01   | La compétition officielle débute ce soir avec deux films en lice pour la Palme d'Or.
+[1318.65s - 1322.37s] | SPEAKER_01   | C'est Hirokazu Kore-eda qui ouvre le bal avec son film Monster,
+[1322.57s - 1325.11s] | SPEAKER_01   | projeté à 19h dans environ une demi-heure.
+[1325.45s - 1329.21s] | SPEAKER_01   | Le cinéaste japonais est déjà vainqueur de la récompense suprême en 2018.
+[1329.79s - 1334.81s] | SPEAKER_01   | Et plus tard dans la soirée, à 22h30, le film Le Retour de la réalisatrice française Catherine Corsini.
+[1335.25s - 1337.93s] | SPEAKER_01   | Un film qui crée une vive polémique.
+[1338.93s - 1344.57s] | SPEAKER_01   | En Turquie, le prix de l'oignon devient un symbole de l'inflation et s'invite dans la campagne de l'entre-deux-tours de la présidentielle.
+[1344.63s - 1346.19s] | SPEAKER_01   | Vicky Bogart nous dit tout dans un instant.
+[1346.59s - 1349.47s] | SPEAKER_01   | On se retrouve juste après pour la deuxième partie de 64 minutes.
+[1349.61s - 1350.97s] | SPEAKER_01   | Restez avec nous sur TV5Monde.
+[1351.39s - 1366.70s] | SPEAKER_02   | Bonjour à tous et merci d'être avec nous.
+[1366.70s - 1372.32s] | SPEAKER_02   | À la une de l'actualité économique, Joe Biden contraint d'écourter une tournée majeure en Océanie.
+[1372.68s - 1378.52s] | SPEAKER_02   | Le président des Etats-Unis ne se rendra pas comme prévu en Australie et en Papouasie-Nouvelle-Guinée dans les prochains jours.
+[1378.86s - 1384.04s] | SPEAKER_02   | Il rentrera à Washington pour tenter de trouver un accord avec l'opposition sur la crise de la dette.
+[1384.40s - 1391.44s] | SPEAKER_02   | Car si le Congrès n'autorise pas le gouvernement fédéral à s'endetter davantage, les Etats-Unis vont se retrouver en défaut de paiement.
+[1391.84s - 1398.16s] | SPEAKER_02   | Dès le 1er juin, ils pourraient ne plus payer les fonctionnaires, verser les retraites et prestations sociales, ni rembourser les créanciers.
+[1398.64s - 1405.06s] | SPEAKER_02   | Mardi, une réunion a eu lieu entre le président américain et le patron républicain de la Chambre des représentants, Kevin McCarthy.
+[1405.70s - 1411.58s] | SPEAKER_02   | Ce dernier exige, en contrepartie d'un relèvement du plafond de la dette, des coupes dans le budget fédéral. On l'écoute.
+[1412.14s - 1417.96s] | SPEAKER_08   | Nous devons trouver un moyen de réduire nos dépenses, de relever le plafond de la dette et de croître notre économie.
+[1418.46s - 1423.56s] | SPEAKER_08   | Le président a accepté de nommer deux personnes de son administration pour négocier directement avec mon équipe.
+[1424.32s - 1428.58s] | SPEAKER_08   | Personnellement, j'ai trouvé ça productif, mais nous avons beaucoup de travail à faire en peu de temps.
+[1429.88s - 1435.16s] | SPEAKER_02   | Les oignons, pourrait-il avoir une influence sur le résultat de l'élection présidentielle en Turquie ?
+[1435.16s - 1441.02s] | SPEAKER_02   | Recep Tayyip Erdogan est arrivé en tête du premier tour du scrutin avec un peu plus de 49% des voix.
+[1441.52s - 1448.94s] | SPEAKER_02   | Un second tour devra donc le départager de son principal adversaire, Kemal Kilic Daroglu, qui obtient un peu moins de 45%.
+[1448.94s - 1455.44s] | SPEAKER_02   | Et dans sa campagne, l'opposition insiste sur l'explosion du prix d'une denrée très prisée dans le pays, l'oignon.
+[1455.90s - 1462.34s] | SPEAKER_02   | En 2022, son prix au kilo a été multiplié par 6. Il atteint 35 livres turcs, soit 1,60 euro.
+[1462.96s - 1469.62s] | SPEAKER_02   | C'est devenu le symbole de la crise économique, car les Turcs en sont de très gros consommateurs, 23 kilos par personne et par an.
+[1470.04s - 1473.70s] | SPEAKER_02   | Il entre notamment dans la confection d'un plat iconique du petit-déjeuner.
+[1473.70s - 1480.64s] | SPEAKER_02   | Sur les réseaux sociaux, de nombreux internautes, dont un célèbre critique gastronomique, dénoncent régulièrement ces tarifs exorbitants.
+[1482.03s - 1490.75s] | SPEAKER_02   | En France, les acteurs de l'industrie agroalimentaire reçus au ministère de l'économie, objectif juguler l'inflation qui atteint 15% sur les produits alimentaires.
+[1491.25s - 1500.19s] | SPEAKER_02   | Au terme de cette réunion, les 75 plus grosses entreprises du secteur ont accepté de rouvrir les négociations commerciales avec la grande distribution afin de baisser leurs marges.
+[1500.67s - 1507.47s] | SPEAKER_02   | Beaucoup de produits en rayon restent très chers, alors que les prix de certaines matières premières ou de l'énergie ont eu tendance à se stabiliser,
+[1507.57s - 1511.97s] | SPEAKER_02   | voire à baisser depuis quelques mois, comme le cours des céréales par exemple ou celui des huiles.
+[1512.98s - 1516.80s] | SPEAKER_02   | On termine avec cette bonne nouvelle sur le front de l'emploi en France.
+[1516.80s - 1524.48s] | SPEAKER_02   | Le taux de chômage est à son plus bas niveau depuis 1982. Il s'élève à 7,1% au premier trimestre 2023.
+[1525.04s - 1528.58s] | SPEAKER_02   | Le nombre de demandeurs d'emploi se stabilise à 2,2 millions.
+[1529.76s - 1531.02s] | SPEAKER_02   | Et c'est la fin de ce journal de l'économie.
+[1531.14s - 1532.90s] | SPEAKER_02   | Merci à vous pour votre fidélité et à demain.

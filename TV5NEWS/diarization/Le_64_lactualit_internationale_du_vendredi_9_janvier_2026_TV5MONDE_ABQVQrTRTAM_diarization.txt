@@ -1,0 +1,322 @@
+INTERVALLE           | LOCUTEUR     | TEXTE
+----------------------------------------------------------------------------------------------------
+[013.00s - 016.98s] | SPEAKER_16   | Bonsoir à tous, bienvenue dans 64 minutes. Voici les titres de l'actualité.
+[017.58s - 021.46s] | SPEAKER_16   | Après le drame de Crans-Montana, les hommages de la Suisse aux victimes de l'incendie
+[021.46s - 025.20s] | SPEAKER_16   | où 40 personnes sont mortes et 116 ont été blessées sur place.
+[025.28s - 029.28s] | SPEAKER_16   | L'émotion était très vive. Retour sur cette cérémonie au début de ce journal.
+[030.20s - 035.44s] | SPEAKER_16   | L'ayatollah Khamenei s'est exprimé pour la première fois depuis les manifestations qui secouent l'Iran.
+[035.86s - 040.98s] | SPEAKER_16   | Dans un discours diffusé à la télévision d'État, il a affirmé que la République islamique ne reculera pas.
+[040.98s - 043.94s] | SPEAKER_16   | Il a aussi adressé un message à Donald Trump, vous l'entendrez.
+[044.90s - 049.98s] | SPEAKER_16   | Le premier choc des quarts de finale de la Coupe d'Afrique des Nations, Mali-Sénégal, le derby de l'Afrique de l'Ouest.
+[050.20s - 055.06s] | SPEAKER_16   | C'est en ce moment même. Un peu plus tard, ce sera au tour du Pays-Haut, le Maroc, d'affronter le Cameroun.
+[055.44s - 059.18s] | SPEAKER_16   | On décrypte tous ces matchs dans notre page football Maroc 2025.
+[060.78s - 064.92s] | SPEAKER_16   | Des milliers de sites internet d'informations sont générés par l'intelligence artificielle.
+[065.30s - 067.64s] | SPEAKER_16   | Un phénomène mondial qui touche aussi la France.
+[067.64s - 075.82s] | SPEAKER_16   | Un quart des Français les consultent chaque mois. On en parle dans À vrai dire avec Mylène Girardot de notre cellule de lutte contre la désinformation.
+[077.08s - 085.20s] | SPEAKER_16   | Donald Trump continue d'afficher sa volonté de s'emparer du Groenland. Que peut faire l'Europe ? Les Européens sont-ils désarmés face à Donald Trump ?
+[085.20s - 089.72s] | SPEAKER_16   | On en parle dans Allons-y Franco avec mes invités dans la deuxième partie, juste après le journal.
+[089.72s - 107.73s] | SPEAKER_16   | Vous avez pu suivre sur TV5MONDE l'hommage poignant de la Suisse aux victimes de la tragédie de Crans-Montana où l'incendie d'un bar la nuit du Nouvel An a fait 40 morts et 116 blessés, principalement des adolescents et de jeunes adultes.
+[108.03s - 113.81s] | SPEAKER_16   | Une cérémonie particulièrement émouvante où toutes les cloches des églises suisses ont sonné en hommage aux victimes.
+[113.93s - 115.03s] | SPEAKER_16   | Philippine de Claire-Montonère.
+[118.76s - 124.10s] | SPEAKER_11   | 15h ce jeudi, Crans-Montana fait sonner ses cloches en mémoire de ses victimes.
+[124.10s - 130.11s] | SPEAKER_11   | Un carillon qui au même moment résonne aussi à Fribourg ou encore à Genève
+[130.11s - 133.39s] | SPEAKER_11   | Et pendant 5 minutes dans toutes les villes du pays
+[133.39s - 140.52s] | SPEAKER_11   | Un silence observé partout, y compris dans les gares, resté à l'arrêt pendant une minute
+[140.52s - 147.04s] | SPEAKER_11   | A Martigny, où se tient un hommage national, c'est le chagrin et la consternation
+[147.44s - 151.61s] | SPEAKER_17   | Je veux vous dire, nous sommes avec vous
+[151.61s - 163.87s] | SPEAKER_17   | Avec vous, maman, papa, frère, sœur, grands-parents, famille, amis, amoureux, camarades de classe.
+[164.19s - 174.45s] | SPEAKER_17   | Nous, comme responsables politiques, la moindre des choses que l'on puisse faire, c'est de présenter des excuses de toute la communauté.
+[174.99s - 183.58s] | SPEAKER_11   | Un millier de personnes ont fait le déplacement, dont les présidents français et italiens, deux pays particulièrement touchés par le drame.
+[183.82s - 186.96s] | SPEAKER_11   | Ces jeunes ont tenu à envoyer un message d'espoir.
+[187.54s - 195.69s] | SPEAKER_07   | Nous sommes une génération qui grandit dans un monde fragile, parfois dur, souvent injuste.
+[196.95s - 202.17s] | SPEAKER_07   | Et pourtant, malgré les doutes, malgré la peur, notre génération continue d'avancer.
+[203.05s - 205.55s] | SPEAKER_07   | Elle continue de se battre pour ce en quoi elle croit.
+[207.58s - 215.50s] | SPEAKER_07   | Oui, il reste encore tellement à faire, tellement de choses à réparer, à reconstruire,
+[215.50s - 217.18s] | SPEAKER_07   | à rêver autrement.
+[221.42s - 223.42s] | SPEAKER_11   | À Grand-Montana, de nombreuses personnes
+[223.42s - 224.86s] | SPEAKER_11   | sont venues se recueillir
+[224.86s - 226.60s] | SPEAKER_11   | devant le bar Constellation.
+[227.40s - 229.20s] | SPEAKER_11   | 40 adolescents et jeunes adultes
+[229.20s - 231.56s] | SPEAKER_11   | y sont morts la nuit du 1er janvier.
+[232.28s - 233.44s] | SPEAKER_11   | 116 ont été blessés,
+[233.94s - 235.82s] | SPEAKER_11   | la plupart grièvement brûlés.
+[239.04s - 240.62s] | SPEAKER_16   | Dans le même temps, l'enquête avance.
+[240.72s - 242.96s] | SPEAKER_16   | Nous sommes en direct du canton du Valais
+[242.96s - 244.48s] | SPEAKER_16   | avec Michel Cherouti.
+[244.88s - 246.00s] | SPEAKER_16   | Michel, on vient de l'apprendre,
+[246.10s - 248.24s] | SPEAKER_16   | le copropriétaire du bar Le Constellation
+[248.24s - 250.10s] | SPEAKER_16   | a été placé en détention préventive.
+[250.10s - 259.54s] | SPEAKER_13   | Oui, bonsoir. Effectivement, le couple a été auditionné ce matin pour la première fois en tant que prévenu. Jusqu'à présent, ce n'était pas le cas.
+[260.28s - 266.54s] | SPEAKER_13   | On a poursuivi pour homicide par négligence, incendie par négligence, lésion corporelle par négligence.
+[266.78s - 271.94s] | SPEAKER_13   | Et au terme de cette audition, vous l'avez dit, Jacques Moretti a été placé en détention préventive au risque de fuite.
+[272.02s - 277.68s] | SPEAKER_13   | On rappelle que le couple est français. Jusqu'à présent, ce risque était jugé comme inexistant par la procureure,
+[277.68s - 280.90s] | SPEAKER_13   | mais qui avait dit à évaluer cette situation au quotidien.
+[281.02s - 283.12s] | SPEAKER_13   | Au jour le jour, elle a changé d'avis,
+[283.24s - 284.68s] | SPEAKER_13   | mesure qui doit toutefois encore être avalisée,
+[285.30s - 288.54s] | SPEAKER_13   | enterrinée par le tribunal cantonal valaisan des mesures de contraintes.
+[288.66s - 293.68s] | SPEAKER_13   | Son épouse, Jessica Moretti, elle, est ressortie libre de cette audition
+[293.68s - 296.04s] | SPEAKER_13   | et entourée de ses deux avocats.
+[296.22s - 299.16s] | SPEAKER_13   | Elle s'est brillamment exprimée, pour la première fois également,
+[299.56s - 301.68s] | SPEAKER_13   | devant les très nombreux journalistes présents.
+[302.75s - 305.47s] | SPEAKER_08   | Mes pensées constantes vont vers les victimes.
+[305.47s - 310.92s] | SPEAKER_08   | Et les gens qui se battent aujourd'hui, c'est une tragédie inimaginable.
+[312.18s - 315.58s] | SPEAKER_08   | Et jamais, jamais on n'aurait pu imaginer ça.
+[317.20s - 319.42s] | SPEAKER_08   | Et ça s'est passé dans notre établissement.
+[319.96s - 322.18s] | SPEAKER_08   | Et je tiens à m'excuser.
+[324.01s - 327.59s] | SPEAKER_13   | Une journée de recueillement, de deuil national, on l'a entendu,
+[327.69s - 331.11s] | SPEAKER_13   | mais une journée aussi où tant le Conseil fédéral par Melun
+[331.11s - 333.39s] | SPEAKER_13   | que le Conseil d'État, Mathias Reynard, qu'on a vu dans le sujet tout à l'heure,
+[333.39s - 337.41s] | SPEAKER_13   | ont exprimé leurs émotions, certes, mais aussi leurs excuses,
+[337.49s - 343.27s] | SPEAKER_13   | entendues par Mathias Reynard, mais aussi et surtout leur volonté infaillible
+[343.27s - 345.71s] | SPEAKER_13   | que la justice avance et que la lumière soit faite
+[345.71s - 349.09s] | SPEAKER_13   | et que les responsabilités soient établies dans ce drame.
+[349.37s - 351.73s] | SPEAKER_13   | Et c'est durant cette journée, manifestement, on a assisté aux deux choses.
+[352.15s - 354.01s] | SPEAKER_13   | Avec cette sœur de l'Union, on a eu le recueillement,
+[354.19s - 357.17s] | SPEAKER_13   | on a eu la possibilité d'une catharsis, et puis dans le même temps.
+[357.17s - 360.83s] | SPEAKER_13   | On l'a vu ce matin, la justice va les amener à avancer.
+[361.41s - 364.81s] | SPEAKER_16   | Merci beaucoup Michel Cherouti, notre correspondant en Suisse.
+[365.27s - 367.23s] | SPEAKER_16   | En Iran, la mobilisation continue.
+[367.35s - 371.17s] | SPEAKER_16   | La nuit dernière, de nombreux manifestants se sont rassemblés dans plusieurs villes du pays,
+[371.65s - 374.63s] | SPEAKER_16   | notamment Kermanshah, ville dans l'ouest à majorité kurde.
+[374.97s - 379.21s] | SPEAKER_16   | L'ayatollah Khamenei s'est exprimé pour la première fois depuis le début de cette vague de contestation.
+[379.65s - 384.17s] | SPEAKER_16   | Il a réaffirmé sa fermeté et s'est aussi pris à Donald Trump.
+[384.23s - 384.73s] | SPEAKER_16   | Lola Kolomba.
+[386.77s - 389.75s] | SPEAKER_05   | Les flammes dévorent ce poste de police de Téhéran.
+[390.21s - 393.11s] | SPEAKER_05   | incendié par les manifestants dans la nuit de jeudi à vendredi.
+[393.95s - 397.37s] | SPEAKER_05   | Ces images vérifiées sont parmi les seules à nous parvenir d'Iran,
+[397.95s - 399.93s] | SPEAKER_05   | où Internet a été coupé dans tout le pays.
+[400.93s - 405.94s] | SPEAKER_05   | Or aux dictateurs, disent ces protestataires,
+[406.48s - 408.48s] | SPEAKER_05   | réunis sur les grandes artères de la capitale,
+[409.06s - 411.72s] | SPEAKER_05   | mais aussi à Yazd, dans le centre du pays,
+[412.32s - 417.06s] | SPEAKER_05   | ou encore à Mashhad, la ville natale du guide suprême réputée pour son conservatisme.
+[417.48s - 420.38s] | SPEAKER_05   | Le pays entre dans son 13e jour de manifestation,
+[420.38s - 423.24s] | SPEAKER_05   | initialement organisée contre le coup de la vie.
+[424.22s - 427.56s] | SPEAKER_05   | Selon des témoins, les cortèges rassemblent toutes les classes d'âge.
+[428.14s - 433.10s] | SPEAKER_05   | Mais pour le guide suprême iranien Ali Ramenei, il ne s'agit que d'une bande de vandales.
+[435.26s - 440.84s] | SPEAKER_18   | Chacun sait que la République islamique est arrivée au pouvoir grâce aux 100,
+[441.18s - 443.40s] | SPEAKER_18   | 200, 1000 personnes honorables.
+[446.72s - 450.58s] | SPEAKER_18   | Et que la République islamique ne reculera pas face aux saboteurs.
+[451.18s - 460.38s] | SPEAKER_05   | Des rassemblements pro-gouvernementaux ont été organisés dans plusieurs villes vendredi,
+[460.76s - 462.42s] | SPEAKER_05   | dans le but de dénoncer les émeutes.
+[463.16s - 466.56s] | SPEAKER_05   | Au moins 21 personnes ont été tuées depuis le début de la contestation,
+[467.02s - 468.56s] | SPEAKER_05   | dont des membres des forces de l'ordre.
+[469.36s - 474.96s] | SPEAKER_05   | L'Union européenne dénonce ce vendredi l'utilisation de la violence inacceptable contre les manifestants.
+[475.42s - 482.28s] | SPEAKER_16   | Le bilan qui s'alourdit en Iran vient d'apprendre que plus de 50 manifestants ont été tués, selon une ONG.
+[482.94s - 486.04s] | SPEAKER_16   | Après le Venezuela, Donald Trump pourrait viser le Mexique.
+[486.12s - 491.22s] | SPEAKER_16   | Le président américain annonce que les États-Unis vont commencer des frappes au sol contre les cartels.
+[491.30s - 491.68s] | SPEAKER_16   | Écoutez-le.
+[494.18s - 500.24s] | SPEAKER_04   | Nous avons éliminé 97% de la drogue qui arrivait par voie maritime et nous allons maintenant nous attaquer à la voie terrestre.
+[500.24s - 504.24s] | SPEAKER_04   | En ce qui concerne les cartels, ils contrôlent le Mexique.
+[505.10s - 508.22s] | SPEAKER_04   | C'est très, très triste de voir ce qui arrive à ce pays.
+[508.22s - 514.52s] | SPEAKER_04   | Mais les cartels sont aux commandes et ils tuent 250 000 à 300 000 personnes dans notre pays chaque année.
+[515.18s - 520.22s] | SPEAKER_16   | Donald Trump qui a accordé une longue interview au New York Times dans laquelle il donne sa vision du monde.
+[520.64s - 522.20s] | SPEAKER_16   | Slimane Zegidur, vous nous avez rejoint.
+[522.30s - 526.28s] | SPEAKER_16   | Après le succès de son coup de force contre le Venezuela en violation du droit international,
+[526.76s - 531.66s] | SPEAKER_16   | Donald Trump en rajoute une couche. Il affirme qu'il n'a de compte à rendre qu'à lui-même.
+[532.26s - 535.86s] | SPEAKER_12   | Ben oui. Il n'a pas de limite. La seule limite, c'est lui-même.
+[535.86s - 547.64s] | SPEAKER_12   | Il le dit lui-même. Bon, il y a un droit international. Très bien. Les États-Unis abritent le siège de l'ONU. Très bien. Mais je n'ai pas besoin du droit international, dit-il.
+[548.10s - 557.70s] | SPEAKER_12   | Mon pouvoir n'est limité que par ma propre moralité, mon propre esprit. Donc là, on a le résumé de tout ce qui est Trump.
+[557.70s - 570.52s] | SPEAKER_12   | Et il a saisi justement le New York Times, qui est un journal qu'il pourfend depuis toujours, qu'il traite de tous les noms et qu'il a même attaqué en justice en lui réclamant des réparations absolument faramineuses.
+[570.88s - 582.04s] | SPEAKER_12   | Donc il choisit ce journal pour asseoir son côté triomphateur. Et lorsqu'on lui demande... Mais quand même, le journaliste revient sur la question du droit international.
+[582.04s - 598.47s] | SPEAKER_12   | Qu'est-ce que vous en faites ? Là, il concède. Il dit oui, oui, il y a un droit international. On pourrait bien y jeter un coup d'œil, mais tout dépend de l'interprétation qu'on en tire. Autrement dit, dans sa bouche, le droit international, c'est une question d'opinion, d'interprétation.
+[598.47s - 612.65s] | SPEAKER_12   | Alors le journaliste va plus loin. Il lui dit quand même « Vous ne craignez pas de donner le mauvais exemple à la Chine qui pourrait le lendemain exciper de votre coup de force contre Maduro pour envoyer Taïwan ? »
+[612.65s - 623.75s] | SPEAKER_12   | Ou bien que la Russie décide d'annexer encore plus d'Ukraine. Il dit « Pas de problème. J'ai discuté avec eux. Ils ne le feront pas, et en tout cas pas pendant que je suis président.
+[623.75s - 634.89s] | SPEAKER_12   | Peut-être après mois, sous un autre président, sous-entendu qu'il sera forcément moins convaincant, ils le feront peut-être.
+[635.81s - 648.65s] | SPEAKER_12   | Ce qui a suscité quand même une opposition la plus radicale, c'est le Congrès qui a fait un projet de résolution visant à limiter son droit d'intervenir et de déclarer des guerres sans passer par l'aval préalable du Congrès.
+[648.65s - 661.55s] | SPEAKER_16   | Merci beaucoup Slimane pour cet éclairage. Aux Etats-Unis, toujours des milliers de personnes sont descendues ce jeudi dans les rues de Minneapolis, de New York et de Washington pour dénoncer des tirs mortels de la police de l'immigration sur une femme de 37 ans.
+[661.99s - 666.83s] | SPEAKER_16   | La Maison-Blanche se défend en évoquant un acte légitime. Philippine de Clermont-Tonnerre.
+[667.28s - 678.94s] | SPEAKER_11   | Minneapolis, symbole d'une colère grandissante contre la politique anti-immigration de Donald Trump. Vive indignation également à Washington ou encore Los Angeles.
+[679.10s - 689.56s] | SPEAKER_10   | « Nous subissons le fascisme, perpétré par une administration en guerre contre ses propres citoyens. »
+[689.56s - 692.82s] | SPEAKER_11   | Cette fois-ci, la scène a été filmée au grand jour.
+[693.92s - 696.68s] | SPEAKER_11   | Un agent interpelle la conductrice de ce SUV.
+[697.26s - 701.92s] | SPEAKER_11   | Alors qu'elle tente vraisemblablement de prendre la fuite, l'officier ouvre le feu.
+[708.34s - 714.00s] | SPEAKER_11   | La victime, une mère de famille de 37 ans, venait de déposer sa fille de 6 ans à l'école.
+[714.00s - 722.22s] | SPEAKER_11   | Une enquête a été ouverte par le FBI. Le gouverneur du Minnesota exige que la police locale y participe.
+[723.90s - 729.62s] | SPEAKER_18   | Le Minnesota semble désormais exclu de l'enquête. Il paraît très difficile d'obtenir un verdict équitable.
+[731.56s - 739.06s] | SPEAKER_11   | La Maison-Blanche, elle, soutient l'auteur de la fusillade, estimant que ce dernier a agi en légitime défense.
+[739.06s - 743.64s] | SPEAKER_03   | Elle essayait de percuter cet homme avec sa voiture.
+[744.12s - 749.82s] | SPEAKER_03   | Il a riposté, il s'est défendu, il a déjà été grièvement blessé lors d'opérations policières.
+[750.56s - 754.14s] | SPEAKER_11   | Quelques heures plus tard, un autre incident s'est produit à Portland.
+[754.84s - 758.98s] | SPEAKER_11   | La police des frontières a ouvert le feu sur deux personnes, un couple.
+[759.66s - 761.80s] | SPEAKER_11   | Blessés, ils ont été admis à l'hôpital.
+[762.56s - 767.94s] | SPEAKER_11   | Selon le ministère de la Sécurité intérieure, l'un des passagers est un Vénézuélien sans papier,
+[767.94s - 769.68s] | SPEAKER_11   | liés à un gang criminel.
+[771.10s - 773.76s] | SPEAKER_16   | Une nouvelle frappe massive de la Russie contre l'Ukraine
+[773.76s - 777.32s] | SPEAKER_16   | dans la nuit de jeudi à vendredi a fait au moins 4 morts et une vingtaine de blessés.
+[777.70s - 780.26s] | SPEAKER_16   | Pour la deuxième fois, les troupes de Moscou ont utilisé
+[780.26s - 783.76s] | SPEAKER_16   | leur missile hypersonique Oreshnik, une escalade inacceptable
+[783.76s - 785.58s] | SPEAKER_16   | pour Paris, Berlin et Londres.
+[785.62s - 786.24s] | SPEAKER_16   | Lola Colomba.
+[787.52s - 790.42s] | SPEAKER_05   | Sur ces images publiées par les services d'urgence ukrainiens,
+[790.92s - 793.10s] | SPEAKER_05   | les secouristes tirent une famille hors des décombres.
+[793.92s - 796.88s] | SPEAKER_05   | Au cours de la nuit, la Russie a mené des frappes massives
+[796.88s - 799.50s] | SPEAKER_05   | dans la région de Kiev et dans la région de Lviv,
+[800.02s - 803.02s] | SPEAKER_05   | elle a utilisé, pour la seconde fois depuis le début de la guerre,
+[803.42s - 806.92s] | SPEAKER_05   | son arme balistique hypersonique, le missile Oreshnik,
+[807.28s - 810.96s] | SPEAKER_05   | conçu pour porter des têtes nucléaires et qui, selon Vladimir Poutine,
+[811.36s - 815.06s] | SPEAKER_05   | peut atteindre des cibles comprises entre 3 et 5 500 kilomètres.
+[818.80s - 821.58s] | SPEAKER_02   | Le ministère de la Défense a indiqué avoir utilisé des missiles
+[821.58s - 825.74s] | SPEAKER_02   | de longue portée de haute précision, ainsi que le tout dernier système
+[825.74s - 827.50s] | SPEAKER_02   | Oreshnik et des drones de combat.
+[827.50s - 834.56s] | SPEAKER_05   | La télévision russe évoque des représailles à la suite de l'attaque présumée contre la résidence de Vladimir Poutine en décembre,
+[834.94s - 836.64s] | SPEAKER_05   | que Kiev dément avoir menée.
+[837.36s - 839.90s] | SPEAKER_05   | Moscou a aussi visé des infrastructures énergétiques.
+[840.74s - 845.10s] | SPEAKER_05   | Selon le maire de la capitale ukrainienne, qui a appelé les habitants à une évacuation temporaire,
+[845.64s - 848.70s] | SPEAKER_05   | la moitié des immeubles de Kiev sont actuellement privés de chauffage.
+[849.75s - 852.05s] | SPEAKER_05   | La diplomatie européenne condamne cette attaque.
+[852.05s - 858.25s] | SPEAKER_18   | « Ce schéma meurtrier de frappes russes majeures récurrentes se répétera jusqu'à ce que nous aidions l'Ukraine à le briser.
+[858.85s - 864.63s] | SPEAKER_18   | L'utilisation présumée par la Russie d'un missile Oreshnik constitue une escalade manifeste contre l'Ukraine
+[864.63s - 869.07s] | SPEAKER_18   | et vise à adresser un avertissement à l'Europe et aux États-Unis. »
+[869.07s - 872.33s] | SPEAKER_05   | Selon Volodymyr Zelensky, plusieurs personnes sont mortes à Kiev.
+[872.95s - 876.19s] | SPEAKER_05   | L'ambassade du Qatar a notamment été endommagée dans les frappes.
+[876.63s - 882.20s] | SPEAKER_16   | Vous ne le savez peut-être pas, mais des milliers de sites internet d'informations
+[882.20s - 884.26s] | SPEAKER_16   | sont générés par l'intelligence artificielle.
+[884.38s - 885.20s] | SPEAKER_16   | Ça se passe en France.
+[885.68s - 889.22s] | SPEAKER_16   | Mylène Girardot de notre cellule de lutte contre la désinformation,
+[889.44s - 891.14s] | SPEAKER_16   | à vrai dire, nous a rejoint pour en parler.
+[891.50s - 893.36s] | SPEAKER_16   | Bonsoir Mylène, alors de quoi s'agit-il ?
+[893.36s - 893.94s] | SPEAKER_16   | Bonsoir Amal.
+[894.12s - 896.88s] | SPEAKER_09   | Alors c'est un véritable tsunami qui déferle sur la toile.
+[897.32s - 902.42s] | SPEAKER_09   | Plus de 9500 sites d'informations générés par l'intelligence artificielle en français.
+[902.88s - 907.28s] | SPEAKER_09   | C'est le résultat très provisoire d'une enquête au long cours menée par le média Next.
+[907.28s - 914.00s] | SPEAKER_09   | car leurs journalistes mettent chaque mois en évidence toujours davantage de faux sites générés par l'IA.
+[914.42s - 917.12s] | SPEAKER_09   | En quoi c'est problématique cet usage de l'IA ?
+[917.12s - 920.06s] | SPEAKER_09   | Alors d'abord, rien n'indique qu'ils sont générés par des IA.
+[921.28s - 924.64s] | SPEAKER_09   | Et bien au contraire, les articles sont signés par des journalistes qui n'en sont pas.
+[925.08s - 929.50s] | SPEAKER_09   | L'IA leur invente une photo et une vie. Tout est fait pour tromper l'internaute.
+[929.76s - 933.24s] | SPEAKER_16   | On comprend que ce n'est pas moral, Mylène, mais en quoi c'est grave ?
+[933.24s - 935.54s] | SPEAKER_09   | Oui, c'est grave et pour plusieurs raisons.
+[936.06s - 939.90s] | SPEAKER_09   | Premièrement, les articles rédigés n'ont sans doute été vérifiés par personne.
+[940.38s - 943.18s] | SPEAKER_09   | Et vous le savez à mal, l'intelligence artificielle peut halluciner,
+[943.30s - 946.00s] | SPEAKER_09   | c'est-à-dire inventer une idée de toute pièce.
+[946.44s - 949.64s] | SPEAKER_09   | Deuxièmement, ces fausses informations sont calibrées pour faire le buzz
+[949.64s - 954.52s] | SPEAKER_09   | avec des histoires polémiques qui sèment la division et sapent la confiance dans les institutions.
+[955.00s - 957.14s] | SPEAKER_09   | C'est le cas dans les deux exemples que j'ai retenus pour vous.
+[957.52s - 961.36s] | SPEAKER_09   | Ici, un retraité qui aurait été sanctionné pour avoir réparé bénévolement
+[961.36s - 967.90s] | SPEAKER_09   | les vélos des enfants du quartier ou encore des citoyens empêchés par l'État de cultiver leur protégé bio.
+[968.26s - 970.64s] | SPEAKER_09   | Et on l'imagine, ces sites pullulent sur Internet.
+[970.88s - 972.62s] | SPEAKER_09   | Oui, ils polluent littéralement la toile.
+[973.08s - 977.28s] | SPEAKER_09   | Non seulement ils finissent par alimenter les moteurs de réponse des IA génératifs
+[977.28s - 979.72s] | SPEAKER_09   | comme ChatGPT, Gemini, Le Chat, Copilot,
+[980.22s - 985.16s] | SPEAKER_09   | mais en plus ils sont poussés par les algorithmes de recommandation de contenu de Google comme Discover.
+[985.64s - 990.52s] | SPEAKER_09   | Vous savez, c'est cette sélection d'articles personnalisés que vous propose votre téléphone Android
+[990.52s - 995.44s] | SPEAKER_09   | quand vous balayez la plage d'accueil et bien désormais près de 20% des sites d'information
+[995.44s - 1000.54s] | SPEAKER_09   | recommandés par google discover sont générés par lire donc on imagine qu'ils sont très consultés
+[1000.54s - 1006.12s] | SPEAKER_09   | oui vous avez raison et là c'est juste vertigineux une étude publiée juste avant les fêtes précise
+[1006.12s - 1011.88s] | SPEAKER_09   | qu'un quart des français consultent un de ces sites au moins une fois par mois et 3 sur 4 ont
+[1011.88s - 1016.70s] | SPEAKER_09   | plus de 50 ans et savons ils sont faits ils s'informent davantage avec ces iac avec de
+[1016.70s - 1020.84s] | SPEAKER_09   | vrais médias mais sans le savoir on parle même de pièges à boomer et c'est quoi concrètement
+[1020.84s - 1026.46s] | SPEAKER_09   | l'objectif de ces sites en a deux essentiellement d'abord capter les revenus publicitaires certains
+[1026.46s - 1030.68s] | SPEAKER_09   | se sont spécialisés dans cette entreprise d'un nouveau genre avec leurs différents sites il
+[1030.68s - 1036.66s] | SPEAKER_09   | gagnerait entre 100 et 150 mille euros par mois autant d'argent qui ne va pas vers de vrais médias
+[1036.66s - 1041.60s] | SPEAKER_09   | avec des informations collectées et vérifiées par de vrais journalistes et pour se protéger mylène
+[1041.60s - 1046.38s] | SPEAKER_09   | comment on peut les repérer alors oui d'avant avant cela je voulais vous expliquer que c'était
+[1046.38s - 1049.34s] | SPEAKER_09   | C'est aussi un outil très prisé par les puissances étrangères
+[1049.34s - 1051.62s] | SPEAKER_09   | qui s'en servent pour propager de fausses nouvelles
+[1051.62s - 1055.56s] | SPEAKER_09   | et influencer le débat public, en particulier à l'approche des élections.
+[1056.18s - 1058.94s] | SPEAKER_09   | Et donc, pour se protéger et les repérer, comment on fait ?
+[1058.94s - 1061.14s] | SPEAKER_09   | Eh bien, en fait, les équipes du Média Next, on les remercie,
+[1061.40s - 1065.50s] | SPEAKER_09   | ont mis au point une extension pour nos navigateurs Internet, Chrome et Firefox.
+[1065.84s - 1067.46s] | SPEAKER_09   | Ça s'appelle Next.ink.
+[1067.98s - 1069.38s] | SPEAKER_09   | Et c'est gratuit, vous l'installez.
+[1069.38s - 1072.66s] | SPEAKER_09   | Et quand vous allez sur un site qui a déjà été identifié, vous êtes alerté.
+[1072.88s - 1075.78s] | SPEAKER_16   | Merci beaucoup, Mylène, pour cet éclairage très précis.
+[1076.38s - 1082.06s] | SPEAKER_16   | Dans le reste de l'actualité, Ursula von der Leyen pourrait se rendre dès lundi prochain au Paraguay
+[1082.06s - 1084.90s] | SPEAKER_16   | pour signer l'accord de libre-échange avec le Mercosur.
+[1085.26s - 1087.94s] | SPEAKER_16   | Elle dit avoir hâte de signer cet accord historique.
+[1088.04s - 1093.46s] | SPEAKER_16   | Je la cite, la majorité des pays de l'Union européenne a approuvé ce traité commercial avec l'Amérique latine,
+[1093.82s - 1096.94s] | SPEAKER_16   | malgré l'opposition de la France et la colère des agriculteurs
+[1096.94s - 1102.00s] | SPEAKER_16   | qui craignent que cet accord bouscule l'agriculture européenne avec des produits moins chers
+[1102.00s - 1105.66s] | SPEAKER_16   | et qui ne respectent pas toujours les normes environnementales.
+[1107.38s - 1113.04s] | SPEAKER_16   | Allez, on ouvre notre page football. Maroc 2025, les quarts de finale de la Coupe d'Afrique des Nations.
+[1113.46s - 1115.08s] | SPEAKER_16   | C'est avec Florent Kresbeck.
+[1119.69s - 1120.49s] | SPEAKER_16   | Bonsoir Florent.
+[1120.61s - 1121.05s] | SPEAKER_15   | Bonsoir.
+[1121.11s - 1124.83s] | SPEAKER_16   | Alors c'est le grand jour, le début des quarts de finale de la Coupe d'Afrique des Nations.
+[1125.27s - 1130.05s] | SPEAKER_16   | Et cette première rencontre de ces quarts qui se jouent actuellement, c'est le Mali contre le Sénégal.
+[1130.27s - 1136.77s] | SPEAKER_15   | Exactement. Nous sommes à la 54e minute et nous avons 1-0 pour le Sénégal.
+[1136.77s - 1142.99s] | SPEAKER_15   | Ndiaye, l'ancien attaquant de l'OM actuel, l'attaquant d'Everton a ouvert la marque à la 27e minute
+[1142.99s - 1148.41s] | SPEAKER_15   | profitant d'un centre de Diata et d'une belle erreur du gardien malien, le Mali
+[1148.41s - 1153.89s] | SPEAKER_15   | qui joue désormais à 10 suite à un carton rouge en première mi-temps
+[1153.89s - 1158.93s] | SPEAKER_15   | On prend la direction de Dakar où nous on retrouve immédiatement en direct Alison Fernandez
+[1158.93s - 1163.11s] | SPEAKER_15   | notre correspondante au milieu de la foule et des supporters des Lyons de la Teranga
+[1163.11s - 1165.41s] | SPEAKER_15   | Quelle est l'ambiance autour de vous ?
+[1165.41s - 1175.45s] | SPEAKER_06   | Oui, ici à la fan zone du Monument de la Renaissance, les supporters sont plutôt confiants puisque, comme vous le disiez, leur équipe mène un but à zéro.
+[1175.89s - 1182.15s] | SPEAKER_06   | Des milliers de personnes, comme vous pouvez le voir derrière moi, sont venues voir ce derby entre voisins, ce derby entre cousins.
+[1182.29s - 1188.39s] | SPEAKER_06   | Des supporters sénégalais paraient de drapeaux, de t-shirts de l'équipe du Sénégal, de vous-vous-est-là.
+[1188.87s - 1193.29s] | SPEAKER_06   | Et ils ont bravé la pluie très inhabituelle à Dakar en ce mois de janvier.
+[1193.29s - 1201.95s] | SPEAKER_06   | Qu'importe ici, on a dansé, on a chanté au son d'une ballare à la 27e minute au moment où Elie Mandiaï a inscrit le premier but de la rencontre.
+[1202.37s - 1207.49s] | SPEAKER_06   | Le carton rouge du joueur malien Bissouma aussi a été applaudi à la fin de la première mi-temps.
+[1208.03s - 1214.05s] | SPEAKER_06   | L'enjeu de cette rencontre est de taille, une place pour la demi-finale de la Coupe d'Afrique des Nations.
+[1214.53s - 1218.03s] | SPEAKER_06   | Le Mali et le Sénégal se sont rencontrés en phase finale de la Cannes en 2004.
+[1218.03s - 1220.41s] | SPEAKER_06   | Le match s'était soldé par un nul, un but partout.
+[1221.05s - 1223.27s] | SPEAKER_06   | Mais aujourd'hui, c'est un match couperé.
+[1223.41s - 1224.75s] | SPEAKER_06   | Il ne peut en rester qu'un.
+[1225.15s - 1230.45s] | SPEAKER_06   | Et les Sénégalais espèrent renouveler l'exploit et le sacre de 2022 au Cameroun.
+[1231.11s - 1232.27s] | SPEAKER_15   | Merci beaucoup, Alison.
+[1232.47s - 1234.87s] | SPEAKER_15   | On vous retrouvera un peu plus tard dans le 64.
+[1235.75s - 1240.19s] | SPEAKER_16   | Les deuxièmes quarts de finale opposera ce soir le Cameroun au Maroc.
+[1240.29s - 1241.47s] | SPEAKER_16   | Le Pays-Haut, ce sera à Rabat.
+[1241.93s - 1243.97s] | SPEAKER_15   | Et une rencontre très particulière.
+[1243.97s - 1251.05s] | SPEAKER_15   | parce que les Camerounais ont une spécialité dans le cadre de la Cannes, éliminer le pays organisateur.
+[1251.19s - 1257.25s] | SPEAKER_15   | Ils l'ont fait cinq fois. Les Lyons indomptables ont ainsi sorti cinq pays organisateurs en phase éliminatoire,
+[1257.69s - 1261.43s] | SPEAKER_15   | dont le Maroc. C'est un souvenir cruel pour les supporters marocains.
+[1261.43s - 1267.45s] | SPEAKER_15   | En demi-finale, c'était en 1988, les Camerounais menés à l'époque par Roger Millat et Joseph-Antoine Bell
+[1267.45s - 1271.19s] | SPEAKER_15   | avaient ensuite emporté le trophée.
+[1271.63s - 1277.25s] | SPEAKER_15   | Cameroun-Maroc, la revue d'effectifs est signée Damien Dubras et Olivier Marquis.
+[1278.58s - 1283.08s] | SPEAKER_19   | Prendre la pause avec le trophée d'homme du match, Brahim Diaz commence à y être habitué.
+[1283.78s - 1288.48s] | SPEAKER_19   | Déjà honoré lors du match d'ouverture face au Comore, le joueur du Real Madrid l'a encore été dimanche.
+[1289.24s - 1294.52s] | SPEAKER_19   | Son but face à la Tanzanie, son quatrième dans la compétition, a propulsé le Maroc en quart de finale.
+[1295.04s - 1298.86s] | SPEAKER_19   | En Coupe d'Afrique des Nations, il n'y a jamais de match facile.
+[1299.50s - 1301.46s] | SPEAKER_14   | C'est ma première canne et c'est vraiment compliqué.
+[1301.70s - 1306.34s] | SPEAKER_14   | Je suis très content d'avoir marqué à chaque match, mais le plus important, c'est d'être en quart.
+[1306.92s - 1313.28s] | SPEAKER_19   | Pour sa première canne, Diaz crève l'écran et porte les espoirs de tout un peuple pour aller plus loin.
+[1317.27s - 1320.77s] | SPEAKER_14   | Je me sens comme à la maison. Je sens que les gens m'aiment vraiment.
+[1321.19s - 1323.27s] | SPEAKER_00   | Alors, je veux tout donner sur le terrain.
+[1323.91s - 1327.67s] | SPEAKER_14   | Tout est pour les supporters, pour notre peuple, le peuple marocain.
+[1328.53s - 1331.09s] | SPEAKER_14   | Le joueur avec qui je suis le plus dur dans ce groupe, c'est Brahim.
+[1331.09s - 1333.05s] | SPEAKER_14   | parce que je sais ce qu'il peut nous donner.
+[1333.67s - 1336.29s] | SPEAKER_14   | Il est dans les quotas des joueurs qui peuvent te faire gagner la canne.
+[1337.25s - 1339.25s] | SPEAKER_19   | Pour gagner une première canne depuis 50 ans,
+[1339.33s - 1342.07s] | SPEAKER_19   | le Maroc devra d'abord éliminer le Cameroun en quart de finale.
+[1342.79s - 1346.35s] | SPEAKER_19   | Les Lyons de l'Atlas sont favoris, mais attention aux briseurs de rêve.
+[1347.31s - 1351.13s] | SPEAKER_00   | Les cinq fois où le Cameroun a gagné la canne, c'est en éliminant le Pays Haut.
+[1351.65s - 1354.35s] | SPEAKER_00   | Tout ça pour dire que le Maroc béléque.
+[1355.48s - 1358.54s] | SPEAKER_19   | Les Lyons indomptables, en plein marasme avant la compétition,
+[1358.54s - 1362.00s] | SPEAKER_19   | ont rendu sa fierté à un peuple qui se prend de nouveau à rêver.
+[1362.46s - 1364.39s] | SPEAKER_01   | Pour ceux qui ont dit que le Cameroun allait flop,
+[1364.63s - 1368.25s] | SPEAKER_01   | manifestez-vous tout de suite et présentez des excuses au continent.
+[1368.69s - 1372.97s] | SPEAKER_00   | Si le Cameroun a l'occasion de niquer la fête, on n'hésitera pas à le faire.
+[1375.83s - 1379.41s] | SPEAKER_19   | Trois victoires et un match nul face aux champions d'Afrique en titre la Côte d'Ivoire,
+[1379.79s - 1381.07s] | SPEAKER_19   | le parcours est quasi parfait.
+[1381.69s - 1383.23s] | SPEAKER_19   | Sans de nombreux cadres laissés au pays,
+[1383.23s - 1385.45s] | SPEAKER_19   | certains se révèlent, comme Christian Kofané.
+[1386.01s - 1388.23s] | SPEAKER_19   | Zéro sélection avant la Cannes, mais déjà deux buts.
+[1388.89s - 1393.03s] | SPEAKER_19   | Pendant que la star Brian Bemo, toujours muet, se sacrifie pour le collectif.
+[1393.55s - 1394.63s] | SPEAKER_03   | J'ai une stat effrayante pour vous.
+[1394.75s - 1397.95s] | SPEAKER_03   | Il n'y a aucun joueur dans la Cannes qui a créé plus d'occasion que lui.
+[1398.23s - 1398.79s] | SPEAKER_03   | Zéro but.
+[1399.31s - 1401.01s] | SPEAKER_01   | Mais c'est une Cannes de patron pour moi.
+[1401.71s - 1407.79s] | SPEAKER_19   | Les statistiques parlent en faveur du Maroc qui n'a plus perdu depuis 17 ans et 37 matchs à domicile face au Cameroun.
+[1408.49s - 1410.87s] | SPEAKER_19   | Mais attention à la Cannes dans le duel des Lyons.
+[1411.41s - 1414.29s] | SPEAKER_19   | Les indomptables n'ont jamais perdu face à ceux de l'Atlas.
+[1417.66s - 1420.52s] | SPEAKER_16   | Brian Diaz, on l'a vu dans le sujet, qui va peut-être marquer un nouveau but.
+[1420.52s - 1423.48s] | SPEAKER_16   | 4 buts en 4 matchs, peut-être le cinquième ce soir, on ne sait pas.
+[1423.60s - 1424.02s] | SPEAKER_16   | On ne sait pas.
+[1424.28s - 1426.98s] | SPEAKER_16   | En tout cas, Cameroun, Maroc, c'est ce soir.
+[1427.12s - 1428.88s] | SPEAKER_16   | Arabes à 19h, temps universel.
+[1429.22s - 1433.86s] | SPEAKER_16   | Un petit rappel, Florent, du score pour le premier quart de finale qui se joue en ce moment même.
+[1433.98s - 1436.70s] | SPEAKER_15   | Le Mali a failli égaliser sur un coup franc.
+[1437.10s - 1441.26s] | SPEAKER_15   | Edouard Mendy, le gardien de but du Sénégal, a sauvé la sélection.
+[1441.54s - 1444.46s] | SPEAKER_15   | Donc toujours 1-0 pour le Sénégal.
+[1444.46s - 1452.22s] | SPEAKER_15   | On rappelle que le Mali joue à 10 suite à un carton rouge que l'arbitre a donné lors de la première mi-temps.
+[1452.34s - 1454.40s] | SPEAKER_16   | Donc il reste quelques minutes, c'est bien parti pour le Sénégal.
+[1454.62s - 1458.22s] | SPEAKER_15   | Une vingtaine de minutes, ça a l'air bien parti pour le Sénégal, mais ça reste chaud.
+[1458.32s - 1460.80s] | SPEAKER_16   | Affaire à suivre, vous repassez tout à l'heure pour nous en parler ?
+[1460.80s - 1461.42s] | SPEAKER_16   | Exactement.
+[1461.80s - 1462.98s] | SPEAKER_16   | Merci beaucoup Florent.
+[1463.28s - 1467.38s] | SPEAKER_16   | On se retrouve dans un instant pour la deuxième partie de 64 minutes.
+[1467.80s - 1471.06s] | SPEAKER_16   | Donald Trump continue d'afficher sa volonté de s'emparer du Groenland.
+[1471.40s - 1474.14s] | SPEAKER_16   | Les Européens sont-ils désarmés face à Donald Trump ?
+[1474.14s - 1478.76s] | SPEAKER_16   | On en parle dans Allons-y Franco avec mes invités dans la deuxième partie de cette émission.
+[1479.32s - 1481.42s] | SPEAKER_16   | Restez avec nous. A tout de suite sur TV5MONDE.

@@ -1,0 +1,324 @@
+INTERVALLE           | LOCUTEUR     | TEXTE
+----------------------------------------------------------------------------------------------------
+[000.00s - 007.46s] | SPEAKER_01   | ... quotidien. Une émission qui sera largement consacrée au sommet de la francophonie à Villers-Cotterêts, 19e du nom.
+[007.86s - 015.60s] | SPEAKER_01   | 33 ans que la France n'avait pas accueilli cet événement. Plusieurs dizaines de chefs d'État et de gouvernement présents jusque demain en France.
+[016.04s - 022.84s] | SPEAKER_01   | Et au cœur des discussions, les grands dossiers internationaux du moment, la place de la francophonie dans le monde ou encore la défense de la langue française.
+[023.30s - 029.42s] | SPEAKER_01   | Et puis l'une des thématiques du jour, c'est l'intelligence artificielle. Ce sera d'ailleurs le sujet de notre grand angle.
+[029.42s - 032.90s] | SPEAKER_01   | Mais avant cela, place à l'actualité. 64 minutes, c'est parti.
+[033.30s - 049.10s] | SPEAKER_01   | À une de ce vendredi 4 octobre, le Moyen-Orient qui continue de s'embraser avec de nouvelles frappes israéliennes au Liban
+[049.10s - 053.08s] | SPEAKER_01   | contre des positions du Hezbollah, mouvement soutenu par l'Iran.
+[053.50s - 059.48s] | SPEAKER_01   | Le guide suprême iranien, l'ayatollah al-Irameyi, a pris la parole, ce qui est extrêmement rare.
+[059.94s - 063.30s] | SPEAKER_01   | Il menace directement Israël de représailles. Vous l'entendrez.
+[064.64s - 069.80s] | SPEAKER_01   | J-2 avant l'élection présidentielle en Tunisie. Un scrutin sans grand suspense.
+[069.82s - 075.60s] | SPEAKER_01   | L'actuel chef de l'État, Keïs Saïed, est le grand favori dans un pays où l'opposition a de moins en moins de poids.
+[075.98s - 079.38s] | SPEAKER_01   | De quoi susciter l'inquiétude de nombreux Tunisiens, vous le verrez.
+[080.30s - 086.22s] | SPEAKER_01   | Et puis nous parlerons également de cette prise de position de Mélania Trump dans une autobiographie à apparaître.
+[086.70s - 093.60s] | SPEAKER_01   | Elle se dit ouvertement en faveur du droit à l'avortement, contrairement à son mari Donald Trump, opposé à l'IVG.
+[094.08s - 097.96s] | SPEAKER_01   | Nous verrons si cela peut avoir un poids dans la campagne présidentielle américaine.
+[101.72s - 105.32s] | SPEAKER_01   | Israël poursuit donc ses attaques contre les positions du Hezbollah.
+[105.50s - 109.60s] | SPEAKER_01   | Nouvelle frappe ce vendredi, non loin de la frontière entre le Liban et la Syrie.
+[110.04s - 114.54s] | SPEAKER_01   | Du côté de l'Iran, l'un des soutiens du Hezbollah, le ministre des Affaires étrangères iranien,
+[114.96s - 121.22s] | SPEAKER_01   | affirme soutenir les efforts pour un cessez-le-feu simultané avec Israël, au Liban et dans la bande de Gaza.
+[121.74s - 127.30s] | SPEAKER_01   | Une déclaration qui contraste avec la prise de parole du guide suprême iranien, l'ayatollah Ali Rahmani.
+[127.80s - 129.50s] | SPEAKER_01   | On voit cela avec Hugo Barbieu.
+[130.87s - 135.31s] | SPEAKER_06   | Ils ont convergé par milliers à Téhéran pour l'ayatollah Raménaï.
+[135.85s - 139.79s] | SPEAKER_06   | Un fusil à ses côtés, ils s'adressent à la nation dans un prêche rare.
+[140.31s - 141.63s] | SPEAKER_06   | Et le ton de la menace est donné.
+[142.13s - 145.81s] | SPEAKER_06   | Israël n'en a plus pour longtemps, les alliés de l'Iran ne reculeront pas.
+[146.27s - 150.73s] | SPEAKER_06   | Dans son allocution, il revient aussi sur l'attaque de missiles contre Israël mardi dernier,
+[151.13s - 153.27s] | SPEAKER_06   | la moindre des ripostes pour le guide suprême.
+[155.21s - 160.19s] | SPEAKER_05   | La brillante opération menée par nos forces armées au cours des deux et trois nuits précédentes
+[160.19s - 162.43s] | SPEAKER_05   | était tout à fait légal et légitime.
+[164.95s - 168.13s] | SPEAKER_06   | Ce discours était certainement au centre des discussions
+[168.13s - 172.29s] | SPEAKER_06   | entre le premier ministre libanais et le chef de la diplomatie iranienne,
+[172.65s - 173.93s] | SPEAKER_06   | en visite aujourd'hui à Beyrouth.
+[174.39s - 177.29s] | SPEAKER_06   | Les deux hommes ont réitéré leur appel pour un cessez-le-feu,
+[177.67s - 179.47s] | SPEAKER_06   | à la fois à Gaza et au Liban.
+[180.21s - 184.49s] | SPEAKER_06   | Pas moins de 11 frappes consécutives ont frappé la banlieue sud de la capitale libanaise,
+[184.95s - 187.45s] | SPEAKER_06   | le raid le plus violent depuis le 23 septembre.
+[188.27s - 190.65s] | SPEAKER_06   | Cet immeuble, proche de l'aéroport, a été détruit.
+[191.07s - 196.27s] | SPEAKER_06   | Hachem Safidine, potentiel successeur d'Assad Nasrallah à la tête du Hezbollah, aurait été visé.
+[196.75s - 199.91s] | SPEAKER_06   | Ces dernières 24 heures, 37 personnes auraient trouvé la mort.
+[200.25s - 204.97s] | SPEAKER_06   | Une frappe israélienne a également visé l'autoroute principale, reliant le Liban à la Syrie.
+[205.53s - 208.73s] | SPEAKER_06   | Le président américain affirme qu'une guerre totale peut être évitée.
+[208.73s - 213.73s] | SPEAKER_06   | Mais devant la presse, Joe Biden évoque des discussions avec Israël sur des représailles potentielles.
+[213.73s - 219.39s] | SPEAKER_17   | « Êtes-vous d'accord avec des frappes d'Israël sur les infrastructures pétrolières de l'Iran ? »
+[219.39s - 221.95s] | SPEAKER_06   | « Nous sommes en discussion là-dessus. »
+[221.95s - 228.71s] | SPEAKER_06   | Dans le sud du Liban, l'armée israélienne poursuit son offensive au sol et ne promet aucun répit à la milice libanaise.
+[230.26s - 237.18s] | SPEAKER_06   | Désorganisée, mais loin de sa voie vaincue, le Hezbollah dit ce vendredi avoir visé des troupes israéliennes à la frontière sud du Liban.
+[238.47s - 246.43s] | SPEAKER_01   | Et depuis le massacre du 7 octobre dernier en Israël, l'armée israélienne multiplie les raids et les opérations militaires en Cisjordanie.
+[246.59s - 252.41s] | SPEAKER_01   | Cette fois, plus de 700 personnes auraient déjà été tuées. Le récit de Philippine de Clermont-Tonnerre.
+[252.41s - 260.45s] | SPEAKER_23   | Au lendemain du 7 octobre, un nouveau cycle de violence s'empare de la Cisjordanie.
+[261.19s - 264.87s] | SPEAKER_23   | Ramallah, Naplouse, Hébron ou encore Jénine,
+[265.37s - 269.13s] | SPEAKER_23   | dans ce territoire palestinien occupé depuis 1967,
+[269.79s - 273.95s] | SPEAKER_23   | l'armée israélienne multiplie les opérations dites antiterroristes.
+[274.77s - 278.21s] | SPEAKER_23   | Les descentes dans les villages palestiniens sont quasi quotidiennes,
+[278.75s - 280.85s] | SPEAKER_23   | suivies en général de funérailles.
+[281.63s - 283.57s] | SPEAKER_23   | Des mêmes scènes qui se répètent.
+[283.87s - 287.57s] | SPEAKER_23   | Depuis un an, plus de 680 Palestiniens ont été tués
+[287.57s - 291.43s] | SPEAKER_23   | par des tirs de soldats ou de colons et au moins 24 Israéliens.
+[292.45s - 296.25s] | SPEAKER_23   | L'ONU dénonce les violences commises contre la population palestinienne,
+[296.77s - 299.97s] | SPEAKER_23   | y compris les femmes et les enfants, comme témoignait en janvier
+[299.97s - 304.45s] | SPEAKER_23   | le directeur de cet hôpital après des affrontements meurtriers à Dura.
+[305.03s - 307.97s] | SPEAKER_10   | Tout d'un coup, des soldats sont arrivés dans notre ville
+[307.97s - 311.93s] | SPEAKER_10   | et ont commencé à tirer sur les gens sans avertissement et sans raison.
+[312.63s - 316.07s] | SPEAKER_10   | Nous avons deux morts, un homme et une femme de 21 ans et 22 ans.
+[316.63s - 320.19s] | SPEAKER_10   | Quatre enfants avaient des blessures par balle dans l'artère fémorale droite.
+[320.49s - 323.87s] | SPEAKER_23   | Le 28 août, c'est le début d'une opération d'une rare ampleur.
+[324.37s - 330.57s] | SPEAKER_23   | L'armée israélienne entre à Génine, considérée comme la plaque tournante des groupes armés palestiniens en Cisjordanie.
+[331.15s - 335.49s] | SPEAKER_20   | J'ai parcouru une distance de 4 km et j'ai marché pendant près d'une heure.
+[336.21s - 339.01s] | SPEAKER_20   | L'armée israélienne comble dans notre maison depuis deux jours.
+[339.01s - 344.49s] | SPEAKER_20   | Nous serrons tous dans une seule pièce, sans eau, sans nourriture et sans électricité.
+[345.15s - 348.65s] | SPEAKER_20   | Nous n'avons pas été autorisés à les interroger sur la destruction de la maison
+[348.65s - 351.37s] | SPEAKER_20   | ou sur les mauvais traitements qu'ils nous infligeaient.
+[353.68s - 357.14s] | SPEAKER_23   | Au même moment, d'autres localités sont investies.
+[357.78s - 360.14s] | SPEAKER_23   | Les combats feront rage pendant plusieurs jours.
+[360.92s - 364.62s] | SPEAKER_23   | Après Gaza et le Liban, le même sort attend-il la Cisjordanie,
+[364.92s - 366.62s] | SPEAKER_23   | où les bombardements s'intensifient.
+[366.84s - 371.72s] | SPEAKER_23   | Ce jeudi encore, un raid aérien a ciblé le camp de réfugiés de Tul Karem,
+[372.18s - 375.44s] | SPEAKER_23   | faisant 18 morts selon le ministère palestinien de la Santé.
+[376.14s - 380.20s] | SPEAKER_23   | Cette frappe est la plus meurtrière en Cisjordanie depuis 25 ans.
+[383.50s - 386.04s] | SPEAKER_01   | Les Tunisiens appelaient aux urnes ce dimanche.
+[386.20s - 388.38s] | SPEAKER_01   | Élection présidentielle sans grand suspense.
+[388.56s - 390.92s] | SPEAKER_01   | L'actuel chef de l'État, Kaye Sayed, est le grand favori.
+[391.38s - 394.30s] | SPEAKER_01   | Kaye Sayed, pratiquement seule aux commandes du pays depuis 3 ans,
+[394.70s - 396.74s] | SPEAKER_01   | sans réel adversaire pour s'opposer à lui.
+[396.74s - 399.88s] | SPEAKER_01   | Ce qui inquiète pour l'avenir du pays de nombreux Tunisiens.
+[400.00s - 400.36s] | SPEAKER_06   | Lou Bureau.
+[400.36s - 406.33s] | SPEAKER_06   | Pour ces Tunisiens, manifester aujourd'hui est devenu un acte de résistance.
+[406.85s - 412.85s] | SPEAKER_06   | A deux jours de l'élection présidentielle, plus rien ne semble arrêter la dérive autoritaire du président Kays Saïd.
+[413.27s - 417.45s] | SPEAKER_06   | Activistes et journalistes arrêtés, opposants politiques empêchés de se présenter,
+[417.95s - 422.51s] | SPEAKER_06   | dernièrement, ce sont les associations qui se sont vues interdire d'observer le scrutin.
+[424.95s - 427.65s] | SPEAKER_09   | Nous avons demandé à être autorisés à surveiller les élections,
+[427.65s - 430.13s] | SPEAKER_09   | une procédure que nous avions l'habitude de faire.
+[430.13s - 435.03s] | SPEAKER_09   | Mais la commission a rejeté notre demande. Nous accusons de manque d'impartialité.
+[435.59s - 439.21s] | SPEAKER_09   | Nous ne comprenons pas à ce jour ce que signifie le manque d'impartialité.
+[440.97s - 446.19s] | SPEAKER_06   | Pas d'observateurs indépendants dans une élection que nombre de Tunisiens considèrent verrouillée.
+[446.75s - 452.47s] | SPEAKER_06   | Face à Kays Saïd, une quinzaine de candidats s'étaient présentés. Seuls deux pourront concourir ce dimanche.
+[453.17s - 458.05s] | SPEAKER_06   | Dans les rues de Tunis, pas de meeting ni de tract, quelques rares affiches électorales.
+[458.55s - 464.53s] | SPEAKER_06   | La campagne est quasi inexistante et la réélection du président tunisien semble pour beaucoup jouer d'avance.
+[466.31s - 468.07s] | SPEAKER_11   | Je ne considère pas du tout cela comme une élection.
+[468.45s - 470.29s] | SPEAKER_11   | Il n'y a pas d'élection, juste une approbation.
+[470.65s - 475.27s] | SPEAKER_11   | Une simple approbation pour une personne qui détient tous les pouvoirs et peut faire ce qu'elle veut dans le pays,
+[475.67s - 476.71s] | SPEAKER_11   | échanger les lois à sa guise.
+[477.69s - 481.11s] | SPEAKER_06   | Aujourd'hui, l'enjeu principal est surtout celui de la participation.
+[481.43s - 485.31s] | SPEAKER_06   | Elle n'avait atteint que 11% lors des dernières élections législatives.
+[485.31s - 488.27s] | SPEAKER_06   | les Tunisiens avaient massivement boudé les urnes.
+[489.53s - 495.45s] | SPEAKER_20   | C'est vrai qu'il y a une crainte sur la participation compte tenu du caractère peu dynamique de cette campagne électorale
+[495.45s - 499.03s] | SPEAKER_20   | et de l'indifférence à ce qui se passe sur la scène nationale.
+[499.77s - 506.23s] | SPEAKER_06   | Un désintérêt ou un rejet de la sphère politique, la révolution de Jasmin de 2010 semble désormais bien loin.
+[506.73s - 513.41s] | SPEAKER_06   | Des intellectuels et militants tunisiens appellent à un sursaut pour empêcher la Tunisie de s'enfoncer dans la dictature.
+[513.41s - 519.26s] | SPEAKER_01   | Et direction les Etats-Unis à présent avec la campagne de la présidentielle qui bat son plein.
+[519.50s - 527.06s] | SPEAKER_01   | Le scrutin c'est le 5 novembre prochain et un soutien, surprise, mais un soutien de poids pour la candidate démocrate Kamala Harris.
+[527.32s - 533.18s] | SPEAKER_01   | Celui de Liz Cheney, l'une des figures des Républicains et farouche opposante à Donald Trump.
+[533.66s - 537.00s] | SPEAKER_01   | Elles étaient en meeting côte à côte, vous le voyez, hier dans le Wisconsin.
+[537.38s - 543.24s] | SPEAKER_01   | Liz Cheney appelle les Américains à choisir le camp de la vérité plutôt que celui de Donald Trump.
+[543.76s - 547.46s] | SPEAKER_01   | Et c'est une prise de position qui ne passe pas inaperçue lors de cette campagne.
+[547.68s - 552.10s] | SPEAKER_01   | Mélania Trump, l'ancienne première dame, soutient fermement le droit à l'avortement.
+[552.28s - 554.44s] | SPEAKER_01   | C'est ce qu'elle confirme dans ses mémoires à paraître mardi.
+[554.94s - 560.52s] | SPEAKER_01   | Une position qui tranche au tout cas avec celle de son mari, Donald Trump, qui lui est opposé à l'IVG.
+[560.96s - 562.18s] | SPEAKER_01   | On voit cela avec Hugo Barbieu.
+[563.82s - 567.66s] | SPEAKER_03   | Son visage est celui d'histoires tragiques de plus en plus fréquentes aux Etats-Unis.
+[568.16s - 573.42s] | SPEAKER_03   | Amber Nicole Thurman est morte le 16 septembre dernier à l'hôpital d'Atlanta en Géorgie.
+[573.96s - 576.80s] | SPEAKER_03   | des suites de complications après avoir pris une pilule abortive.
+[577.68s - 584.22s] | SPEAKER_03   | En campagne dans cet État, la candidate démocrate Kamala Harris tient Donald Trump responsable de son agonie.
+[584.96s - 587.82s] | SPEAKER_23   | En vertu de l'interdiction de l'avortement par Trump,
+[587.82s - 593.82s] | SPEAKER_23   | ses médecins auraient pu risquer jusqu'à 10 ans de prison pour avoir fourni à Amber les soins dont elle avait besoin.
+[595.04s - 600.50s] | SPEAKER_03   | Aujourd'hui, comme la Géorgie, près de la moitié des États américains ont fortement restreint le droit à l'avortement.
+[600.50s - 606.82s] | SPEAKER_03   | En novembre, dix d'entre eux vont se prononcer sur la levée de ces restrictions en parallèle de la présidentielle.
+[607.40s - 610.00s] | SPEAKER_03   | L'enjeu est donc plus que jamais au cœur des débats aux États-Unis.
+[610.58s - 616.56s] | SPEAKER_03   | Et à un mois du scrutin, une voix inattendue se lève en faveur de l'avortement, celle de Melania Trump.
+[616.90s - 621.16s] | SPEAKER_03   | L'épouse de l'ex-président républicain s'exprime dans ses mémoires à paraître mardi.
+[621.74s - 626.20s] | SPEAKER_04   | « Les individuels sont un principe fondamental qui m'est cher.
+[627.70s - 637.22s] | SPEAKER_04   | Sans aucun doute, il n'y a pas de place pour le compromis lorsqu'il s'agit du droit essentiel que toutes les femmes possèdent dès la naissance, cette liberté individuelle.
+[638.29s - 641.91s] | SPEAKER_04   | Que signifie vraiment mon corps, mon choix ?
+[641.91s - 647.48s] | SPEAKER_03   | Le choix de Melania Trump de soutenir l'avortement peut-il nuire à la campagne de son mari ?
+[647.48s - 651.80s] | SPEAKER_03   | Dans son dernier meeting, le milliardaire, lui, n'a eu aucun mot sur ce sujet.
+[651.80s - 658.05s] | SPEAKER_01   | Un mot de la tempête, Hélène Caravage a une partie du sud-est des Etats-Unis la semaine dernière.
+[658.21s - 660.33s] | SPEAKER_01   | Le dernier bilan fait état d'au moins 200 morts.
+[660.47s - 662.15s] | SPEAKER_01   | Bilan qui pourrait encore s'alourdir.
+[662.59s - 666.39s] | SPEAKER_01   | Les secours sont toujours à la recherche de dizaines de personnes portées disparues.
+[666.87s - 673.35s] | SPEAKER_01   | Joe Biden avait annoncé mercredi l'envoi d'un millier de soldats supplémentaires pour venir en aide aux secouristes sur place.
+[674.03s - 679.09s] | SPEAKER_01   | Et puis c'est fait, l'Union européenne a donné son feu vert pour taxer davantage les voitures électriques chinoises.
+[679.09s - 686.47s] | SPEAKER_01   | accord conclu lors d'un vote ce vendredi pour imposer des droits de douane supplémentaires sur les véhicules importés de Chine.
+[686.91s - 691.25s] | SPEAKER_01   | Et ce, malgré l'opposition des Allemands qui redoutent une guerre commerciale avec Pékin,
+[691.79s - 699.75s] | SPEAKER_01   | objectif de l'UE, défendre la filière automobile européenne et rétablir des conditions de concurrence équitables avec les constructeurs chinois.
+[700.80s - 708.46s] | SPEAKER_01   | Un mot de cinéma à présent avec la disparition d'un des acteurs et réalisateurs français les plus appréciés et les plus talentueux de sa génération,
+[709.12s - 712.02s] | SPEAKER_01   | Michel Blanc est décédé cette nuit à l'âge de 72 ans.
+[712.16s - 717.52s] | SPEAKER_01   | Il reste l'acteur inoubliable de plusieurs films à succès, notamment avec La Troupe du Spandine, dont Les Bronzés.
+[717.98s - 720.88s] | SPEAKER_01   | Et certaines de ses répliques sont devenues tout simplement cultes.
+[721.02s - 722.62s] | SPEAKER_01   | Son portrait avec Thibaut Clément.
+[726.50s - 732.25s] | SPEAKER_24   | Cette chanson cultissime genre Étoile des Neiges revue dans Les Bronzés vont du ski,
+[732.25s - 737.45s] | SPEAKER_24   | c'était autant de l'allure chétive, de la moustache, du rôle d'éternel malchanceux maladroit,
+[737.45s - 740.77s] | SPEAKER_24   | du séducteur raté sans honte et convaincu.
+[743.36s - 744.52s] | SPEAKER_22   | Tu sais que tu me suis l'air, Jean-Claude.
+[745.06s - 747.00s] | SPEAKER_22   | Ça fait deux jours que tu es là, tu es déjà sur un coup.
+[747.96s - 748.42s] | SPEAKER_16   | Coup de Bernard.
+[748.92s - 750.66s] | SPEAKER_16   | Je crois que toi et moi, on a un peu le même problème.
+[751.20s - 753.80s] | SPEAKER_16   | C'est-à-dire qu'on ne peut pas vraiment tout miser sur notre physique, surtout toi.
+[754.96s - 758.74s] | SPEAKER_16   | Alors si je peux me permettre de te donner un conseil, c'est oublie que tu n'as aucune chance, vas-y, fonce.
+[759.48s - 761.46s] | SPEAKER_16   | On ne sait jamais, sur un malentendu, ça peut marcher.
+[761.86s - 765.42s] | SPEAKER_24   | Des répliques cultes, cisées, plus cyniques qu'on imagine.
+[766.48s - 772.91s] | SPEAKER_17   | Est-ce le peignoir ?
+[772.91s - 773.87s] | SPEAKER_16   | Ça tape là, d'un coup.
+[775.42s - 776.10s] | SPEAKER_16   | J'aime Vénier.
+[776.96s - 781.30s] | SPEAKER_24   | Michel Blanc est inséparable de 1978, époque bronzée Patrice Lecomte,
+[781.70s - 785.76s] | SPEAKER_24   | jusqu'à la mi-temps des années 80 de ce rôle de loser, d'hypocondriaque,
+[786.12s - 789.30s] | SPEAKER_24   | de l'âge magnifique dans Marche à l'ombre qu'il réalise.
+[790.25s - 792.45s] | SPEAKER_15   | Et con comme t'es, si je t'aimais pas, qu'est-ce que je ferais avec toi ?
+[794.96s - 798.80s] | SPEAKER_16   | Si je te reprends bien, tu voudrais que je meure pour que tu sois sympa.
+[799.34s - 802.88s] | SPEAKER_15   | Je n'ai pas suffisamment confiance dans l'acteur Michel Blanc pour lui écrire n'importe quoi.
+[803.14s - 804.98s] | SPEAKER_15   | Donc je lui écris des choses qui sont proches de lui.
+[804.98s - 808.72s] | SPEAKER_15   | Et c'est pas très, très formidable.
+[809.04s - 812.74s] | SPEAKER_15   | Je veux dire, une fois, deux fois, ça va, mais après, c'est vite répétitif.
+[812.84s - 817.18s] | SPEAKER_15   | Et je pense que c'est lassant pour moi et ça va devenir très, très vite pour les spectateurs.
+[817.36s - 819.80s] | SPEAKER_24   | Il suit sa route et quitte l'ombre de Jean-Claude Duss.
+[820.18s - 822.42s] | SPEAKER_24   | Le voilà chez Blié dans Tenue de soirée.
+[822.86s - 825.22s] | SPEAKER_16   | Plus jamais, plus jamais tu m'emmènes au restaurant, ni au cinéma.
+[825.96s - 827.06s] | SPEAKER_16   | Tu me caches, t'as honte de moi.
+[827.30s - 831.16s] | SPEAKER_07   | Est-ce que ça me fait peur d'accepter ?
+[831.16s - 832.88s] | SPEAKER_07   | Et si j'ai peur, c'est très bon signe.
+[833.34s - 834.48s] | SPEAKER_07   | Donc je dis oui en général.
+[834.48s - 836.98s] | SPEAKER_07   | Si le scénario est bon et que ça me fait peur, je dis oui.
+[837.70s - 843.40s] | SPEAKER_24   | Il est couronné du prix d'interprétation à Cannes en 1986 pour ce rôle d'Antoine dans Tenue de soirée.
+[843.72s - 848.48s] | SPEAKER_24   | Il façonne d'autres personnages comme l'inquiétant M. Hir en 1989.
+[849.30s - 856.08s] | SPEAKER_24   | Après quatre nominations au César, le voilà en 2012 remporter la précieuse statuette pour l'exercice de l'État.
+[857.52s - 863.32s] | SPEAKER_24   | Michel Blanc emporte dans la mort la jeunesse des souvenirs, les répliques répétées en soirée de plusieurs générations.
+[864.55s - 869.11s] | SPEAKER_16   | C'est quoi les petits trucs blancs ? Non, ça c'est des verres. Je suis végétarien.
+[870.93s - 878.01s] | SPEAKER_01   | Et on en vient à l'un des événements de l'année, le coup d'envoi du 19e sommet de la francophonie à Villers-Cotterêts dans le département de l'Aisne.
+[878.31s - 880.65s] | SPEAKER_01   | 33 ans que la France n'avait pas accueilli ce sommet.
+[881.19s - 883.47s] | SPEAKER_01   | Ça dure aujourd'hui et demain samedi.
+[883.71s - 887.43s] | SPEAKER_01   | Autour d'Emmanuel Macron, plusieurs dizaines de chefs d'État et de gouvernement présents.
+[888.11s - 892.61s] | SPEAKER_01   | Résumé de cette première journée avec Florent Krebschek, Luc Hortel, Camille Balland et Christophe Arnois.
+[893.92s - 897.60s] | SPEAKER_08   | Photo d'une famille francophone depuis Villers-Cotterêts.
+[898.00s - 906.84s] | SPEAKER_08   | Une trentaine de chefs d'État et de gouvernement, des dizaines de délégations pour un sommet, une fois de plus, concerné par des tensions régionales.
+[907.06s - 915.16s] | SPEAKER_11   | Nous portons en nous ces valeurs humanistes qui nous appellent aux côtés de tous nos frères dans l'espace francophone et ailleurs,
+[915.16s - 919.90s] | SPEAKER_11   | aux besoins d'assistance et demandons instamment à ce que l'espace humanitaire
+[919.90s - 924.64s] | SPEAKER_11   | et la population civile soient protégés partout et tout le temps.
+[925.28s - 928.50s] | SPEAKER_08   | L'actualité d'un conflit en République démocratique du Congo.
+[928.86s - 932.78s] | SPEAKER_08   | Le président Tshisekedi, aujourd'hui, ce soir ou demain,
+[933.97s - 937.45s] | SPEAKER_08   | va-t-il se rapprocher de l'homologue rwandais Paul Kagame ?
+[939.31s - 942.13s] | SPEAKER_00   | La francophonie c'est aussi ça, c'est de permettre aussi des rencontres.
+[942.13s - 949.39s] | SPEAKER_00   | Alors si les pays sont souverains, s'ils décident de se rencontrer, de saisir cette occasion pour en discuter, pourquoi pas ?
+[949.39s - 954.89s] | SPEAKER_08   | Autre actualité, celle qui frappe, l'un des membres historiques de la francophonie, le Liban.
+[955.47s - 963.95s] | SPEAKER_02   | On va avoir cette déclaration maintenant, un appel aussi, disant que le Liban est en peine, que le Liban est meurtri,
+[964.45s - 970.39s] | SPEAKER_02   | et que les pays francophones doivent supporter cette cause qui devient humaine et qui n'est pas politique ni militaire.
+[970.39s - 979.95s] | SPEAKER_08   | En marge du sommet et du bruit des bombes, certains ici pensent au futur du Liban et ce qu'ils demandent dès aujourd'hui à la francophonie.
+[979.95s - 988.85s] | SPEAKER_21   | D'aborder la question du passage d'une francophonie culturelle à une francophonie économique.
+[989.61s - 994.35s] | SPEAKER_21   | Donc vraiment, ça va être concret, ça va être tourné vers l'économie et vers l'emploi.
+[994.43s - 1001.19s] | SPEAKER_21   | Des mesures concrètes et non pas uniquement des discours théoriques et des objectifs très lointains.
+[1002.16s - 1004.54s] | SPEAKER_08   | Nourodom Siameni, roi du Cambodge.
+[1005.08s - 1009.22s] | SPEAKER_08   | Sa présence ne suscite aucun débat, pas la moindre tension liée à l'actualité.
+[1009.88s - 1018.12s] | SPEAKER_08   | Il se dit ici à Villers-Cotterêts que le royaume pourrait être la prochaine destination du sommet international de la francophonie.
+[1020.12s - 1024.08s] | SPEAKER_01   | Et bonsoir Karine Henry, vous êtes l'une des envoyées spéciales de TV5Monde à Villers-Cotterêts.
+[1024.08s - 1027.06s] | SPEAKER_01   | Vous avez suivi cette première journée au plus près et sur le terrain.
+[1027.62s - 1032.16s] | SPEAKER_01   | Une première journée où la situation au Liban a été au cœur des discussions.
+[1034.82s - 1038.84s] | SPEAKER_12   | Et oui, en fin d'après-midi, un chant s'élève au-dessus du château de Villers-Cotterêts,
+[1038.84s - 1045.20s] | SPEAKER_12   | « Li, Beyrouth, pour Beyrouth » de Férouz, interprété par Iba Tawaji et par la garde républicaine,
+[1045.26s - 1047.96s] | SPEAKER_12   | un chant poignant très connu dans le monde arabe.
+[1048.18s - 1052.48s] | SPEAKER_12   | Alors à ce moment-là, beaucoup d'émotions, beaucoup d'applaudissements dans l'Assemblée.
+[1052.60s - 1058.04s] | SPEAKER_12   | C'est vrai que le Liban, la guerre au Liban, est au cœur des préoccupations de ce sommet de la francophonie.
+[1058.46s - 1061.88s] | SPEAKER_12   | Un communiqué doit d'ailleurs être publié à la fin et de source libanaise.
+[1061.88s - 1065.98s] | SPEAKER_12   | On vient d'apprendre qu'un consensus a été trouvé sur la rédaction du texte.
+[1066.12s - 1068.58s] | SPEAKER_12   | Chaque mot a été choisi, chaque mot a été pesé.
+[1068.84s - 1073.02s] | SPEAKER_12   | La délégation libanaise voulait qu'Israël soit fermement condamné, franchement condamné.
+[1073.12s - 1080.50s] | SPEAKER_12   | Mais d'autres pays, d'autres États membres de la francophonie ont préféré modérer leurs propos juste avant les un an des attaques du Hamas.
+[1080.74s - 1082.62s] | SPEAKER_12   | C'était le 7 octobre 2023.
+[1083.76s - 1086.00s] | SPEAKER_12   | Alors c'est vrai que c'est un message fort envoyé.
+[1086.20s - 1090.76s] | SPEAKER_12   | Et vous savez Emmanuel Macron dans un discours a dit la francophonie ce n'est pas seulement une langue en partage.
+[1090.76s - 1093.48s] | SPEAKER_12   | C'est aussi un espace de médiation, de dialogue.
+[1093.62s - 1098.10s] | SPEAKER_12   | C'est là où on doit régler les différents politiques entre les États, entre les États membres.
+[1098.10s - 1107.10s] | SPEAKER_12   | Et c'est avec ce message et c'est aussi avec l'air de l'Iberoute que les délégations sont reparties pour Paris ce soir pour un dîner donné à l'Elysée.
+[1108.03s - 1112.81s] | SPEAKER_01   | Carine Henry depuis Villers-Cotterêts avec Guillaume Gouet à la caméra et au moyen technique.
+[1112.91s - 1114.67s] | SPEAKER_01   | Merci beaucoup à tous les deux.
+[1115.19s - 1121.57s] | SPEAKER_01   | Et ils sont nombreux, vous le savez, à travers le monde à être les ambassadeurs de cette francophonie et à défendre la langue française.
+[1121.57s - 1131.15s] | SPEAKER_01   | Et ce, même lorsque l'on est entouré d'anglophones. C'est le cas de Jordan Thibodeau, influenceur, musicien et entrepreneur en Louisiane aux États-Unis.
+[1131.65s - 1137.05s] | SPEAKER_01   | Lui qui se bat pour transmettre cette culture francophone au quotidien. Un reportage de Will Magoo.
+[1137.84s - 1148.20s] | SPEAKER_14   | Le dimanche, Jordan Thibodeau n'a qu'une préoccupation. Passer du bon temps dans le plus grand marécage des États-Unis, le bassin de Chafalaya au sud-ouest de la Louisiane.
+[1148.20s - 1153.58s] | SPEAKER_14   | Aujourd'hui, la chasse des allégatoires écoute de la musique et mange avec ses amis et sa famille.
+[1153.94s - 1157.44s] | SPEAKER_13   | C'est quelque chose qu'on a vu et qu'on a fait depuis longtemps.
+[1157.72s - 1160.04s] | SPEAKER_13   | On va écouter de la musique, on va danser un petit brin.
+[1160.14s - 1164.30s] | SPEAKER_13   | Toutes les choses cadiennes, les choses créoles, les choses qui nous rendent différents.
+[1164.52s - 1166.06s] | SPEAKER_13   | C'est quelque chose qui réchauffe mon cœur.
+[1166.44s - 1170.84s] | SPEAKER_14   | Jordan ne partage pas cette culture riche qu'avec les gens d'ici, mais depuis deux ans.
+[1170.94s - 1174.88s] | SPEAKER_14   | Il est aussi l'influenceur franco-louisianais le plus connu au monde,
+[1174.88s - 1178.66s] | SPEAKER_14   | avec plus de 300 000 abonnés sur les réseaux sociaux.
+[1178.92s - 1183.58s] | SPEAKER_14   | Ce qui a inspiré Jordan dans ses engagements était de voir le déclin de Français
+[1183.58s - 1186.68s] | SPEAKER_14   | dans sa communauté rurale du sud-ouest de la Louisiane,
+[1186.82s - 1189.32s] | SPEAKER_14   | auparavant majoritairement francophone.
+[1189.54s - 1191.26s] | SPEAKER_13   | Et quand j'étais jeune, c'était tout le temps comme ça.
+[1191.78s - 1195.98s] | SPEAKER_13   | Tout le monde, et spécialement les chasseurs, les pêcheurs, tout ça dans le bassin,
+[1196.52s - 1197.56s] | SPEAKER_13   | c'est tout le monde français.
+[1197.72s - 1198.82s] | SPEAKER_13   | Et on a grandi avec ça.
+[1199.06s - 1201.56s] | SPEAKER_13   | Et à ce temps-là, c'est proche tout ce qui reste de la jeune.
+[1201.56s - 1204.22s] | SPEAKER_13   | Si je veux parler une autre langue et tout ça avec quelqu'un,
+[1204.22s - 1208.20s] | SPEAKER_13   | Ça sera pour la plupart avec les fermiers, les pêcheurs, les chasseurs du bassin.
+[1208.38s - 1209.04s] | SPEAKER_13   | C'est notre monde.
+[1209.22s - 1214.14s] | SPEAKER_13   | Si on n'a pas les mondes qui vont nous aider avec l'économie française,
+[1214.36s - 1215.32s] | SPEAKER_13   | la langue va mourir.
+[1215.44s - 1217.20s] | SPEAKER_13   | C'est pas assez. C'est juste pas assez.
+[1217.56s - 1221.42s] | SPEAKER_14   | Ayant voyagé au Canada francophone et en France pour jouer de la musique,
+[1221.62s - 1226.90s] | SPEAKER_14   | Joran reconnaît que la francophonie mondiale peut accompagner les franco-louisianais dans les efforts.
+[1227.22s - 1229.06s] | SPEAKER_13   | Et c'est comme ça pour la plupart des jeunes ici.
+[1229.06s - 1233.46s] | SPEAKER_13   | Il a besoin d'apprendre qu'il y a un tas de francophiles et francophones
+[1233.46s - 1238.60s] | SPEAKER_13   | qui veut venir ici, qui veut partager la culture, qui veut voir que c'est pas quelque chose de mauvais d'être cadien,
+[1238.70s - 1243.66s] | SPEAKER_13   | c'est pas quelque chose de mauvais d'être créole, c'est pas quelque chose de bon, c'est seulement l'économie qui veut faire ça.
+[1243.92s - 1250.64s] | SPEAKER_14   | Jordan est fier de la rénaissance franc-holovizianaise en cours, mais également triste de tout l'héritage déjà perdu.
+[1250.88s - 1257.44s] | SPEAKER_13   | C'est plus dur que c'était des années passées. L'antan passé, si tu voulais apprendre la langue,
+[1257.44s - 1259.92s] | SPEAKER_13   | si tu voulais apprendre comment faire la chasse,
+[1260.06s - 1261.46s] | SPEAKER_13   | comment pêcher dans le bassin,
+[1261.54s - 1262.04s] | SPEAKER_13   | comment vivre.
+[1262.64s - 1264.64s] | SPEAKER_13   | Les vieux Mayas, c'était pas trop difficile
+[1264.64s - 1266.08s] | SPEAKER_13   | parce que tu avais les grands-parents.
+[1266.48s - 1267.48s] | SPEAKER_13   | Mais à ce stade, ils ont tout mort.
+[1268.64s - 1271.74s] | SPEAKER_14   | Malgré ces difficultés, Jordan a toujours de l'espoir
+[1271.74s - 1273.06s] | SPEAKER_14   | pour la prochaine génération,
+[1273.60s - 1275.94s] | SPEAKER_14   | notamment pour ses deux filles, Esme et Julie,
+[1276.36s - 1277.84s] | SPEAKER_14   | qui sont parfaitement bilingues
+[1277.84s - 1279.78s] | SPEAKER_14   | et parlent français avec leur père,
+[1280.20s - 1281.78s] | SPEAKER_14   | connus à travers le monde.
+[1283.21s - 1286.07s] | SPEAKER_01   | Voilà la francophonie et la langue française à la fête.
+[1286.07s - 1294.41s] | SPEAKER_01   | On va continuer à parler dans la deuxième partie de ce 64 minutes de ce sommet de la francophonie avec l'une des thématiques du jour qui a été abordée à Villars-Cotterêts.
+[1294.51s - 1299.25s] | SPEAKER_01   | Le numérique et l'intelligence artificielle, ce sera dans notre grand angle dans un instant.
+[1299.59s - 1303.61s] | SPEAKER_01   | Mais avant cela, je vais vous laisser avec Démetre Corquemaz et le journal de l'économie.
+[1304.07s - 1307.33s] | SPEAKER_01   | Démetre Corquemaz qui est en direct de Station F à Paris.
+[1307.81s - 1311.89s] | SPEAKER_01   | C'est l'un des autres lieux incontournables de cette semaine de sommet de la francophonie.
+[1311.89s - 1316.11s] | SPEAKER_01   | Quant à nous donc, on se retrouve dans un petit instant pour la deuxième partie de 64 minutes.
+[1328.48s - 1336.80s] | SPEAKER_18   | Bonjour et bienvenue à tous. Aujourd'hui, le journal de l'éco sera entièrement consacré aux innovations technologiques au sein de l'espace économique francophone.
+[1337.24s - 1345.86s] | SPEAKER_18   | Et les initiatives ici ne manquent pas. 200 exposants ici d'une centaine de pays sont présents ici au salon Francotech pour présenter leur savoir-faire.
+[1345.86s - 1351.68s] | SPEAKER_18   | L'insécurité alimentaire est l'un des enjeux qui est très présent ici dans ce salon.
+[1352.16s - 1356.44s] | SPEAKER_18   | C'est aussi une préoccupation pour la jeune Insaf Ayari, c'est une jeune tunisienne.
+[1356.90s - 1362.16s] | SPEAKER_18   | Elle a été sélectionnée par l'Office franco-québécois pour la jeunesse afin de présenter sa solution.
+[1362.42s - 1366.28s] | SPEAKER_18   | Elle nous explique comment elle entend lutter contre l'insécurité alimentaire.
+[1367.06s - 1371.22s] | SPEAKER_17   | Spiro, c'est une machine connectée qui permet la culture de spiruline fraîche à la maison.
+[1371.46s - 1372.82s] | SPEAKER_17   | Comment ça marche ? C'est très simple.
+[1372.82s - 1377.84s] | SPEAKER_17   | Il suffit de la remplir avec de l'eau, ajouter des minéraux nécessaires à la croissance de spiruline,
+[1378.34s - 1380.68s] | SPEAKER_17   | ajouter les premières graines de spiruline qui vont pousser,
+[1381.10s - 1384.98s] | SPEAKER_17   | et là, chaque jour, vous êtes capable de récolter une dose journalière de spiruline fraîche.
+[1385.54s - 1389.34s] | SPEAKER_17   | C'est également connecté à une application mobile pour faciliter le contrôle à distance,
+[1389.70s - 1394.80s] | SPEAKER_17   | mais c'est également un réseau social qui permet de connecter tous les utilisateurs de la spiruline.
+[1395.24s - 1399.82s] | SPEAKER_17   | La spiruline, c'est considéré par les Nations Unies comme l'aliment le plus riche en protéines,
+[1399.82s - 1401.82s] | SPEAKER_17   | fer, vitamines et antioxydants.
+[1402.20s - 1404.06s] | SPEAKER_17   | Et en plus, c'est une alternative alimentaire durable.
+[1404.14s - 1406.24s] | SPEAKER_17   | Pourquoi ? Parce que ça consomme beaucoup moins d'eau,
+[1406.58s - 1409.14s] | SPEAKER_17   | ça consomme du CO2 et ça dégage de l'oxygène.
+[1409.44s - 1412.12s] | SPEAKER_18   | Et puis, nous avons également rencontré un médecin entrepreneur
+[1412.12s - 1414.60s] | SPEAKER_18   | qui, pour lutter contre la mortalité des nouveaux-nés,
+[1414.98s - 1417.16s] | SPEAKER_18   | a conçu une couveuse intelligente.
+[1417.44s - 1422.20s] | SPEAKER_22   | Chaque jour, dans notre pays, nous enregistrons un décès de 23 bébés par jour.
+[1422.50s - 1426.14s] | SPEAKER_22   | Notre solution locale est une couveuse neonatale intelligente
+[1426.14s - 1432.28s] | SPEAKER_22   | qui fonctionne avec photothérapie quantique et un logiciel de numérisation à temps réel
+[1432.28s - 1434.84s] | SPEAKER_22   | d'intelligence artificielle de dossier médical.
+[1435.28s - 1440.20s] | SPEAKER_22   | Elle fonctionne avec panneau solaire, kit solaire pour une autonomie 24 heures sur 24.
+[1440.66s - 1445.78s] | SPEAKER_22   | Et c'est une opportunité pour nous d'échanger avec des investisseurs français, canadiens,
+[1446.20s - 1451.50s] | SPEAKER_22   | de tous les pays de la zone francophone, pour pouvoir augmenter notre unité de production
+[1451.50s - 1454.84s] | SPEAKER_22   | et améliorer la qualité de nos offres et services.
+[1454.84s - 1461.56s] | SPEAKER_18   | Les talents sont nombreux, les innovations également, mais cet espace économique francophone souffre encore de quelques freins.
+[1461.94s - 1466.20s] | SPEAKER_18   | Alexandre Plenel est le président de l'Alliance des patronats francophones.
+[1466.60s - 1472.94s] | SPEAKER_18   | Il est convaincu qu'il faut absolument déverrouiller certains obstacles qui nuisent encore aux échanges.
+[1473.48s - 1476.62s] | SPEAKER_19   | Il y a des procédures qui peuvent être coûteuses, il y a des procédures qui peuvent être très très longues aussi,
+[1477.42s - 1479.30s] | SPEAKER_19   | ne serait-ce que pour obtenir des rendez-vous.
+[1479.92s - 1481.64s] | SPEAKER_19   | On peut attendre plusieurs semaines, voire plusieurs mois.
+[1481.64s - 1487.58s] | SPEAKER_19   | Au-delà de la mobilité, on cherche une harmonisation juridique pour avoir un cadre juridique pour faciliter les affaires.
+[1487.76s - 1496.36s] | SPEAKER_18   | Voilà, et justement pour favoriser le milieu des affaires, 17 pays africains ont décidé de se doter d'un dispositif, le dispositif OADA,
+[1496.80s - 1503.82s] | SPEAKER_18   | qui permet d'harmoniser le cadre réglementaire et juridique afin de faciliter les échanges et les investissements.

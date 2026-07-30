@@ -1,0 +1,317 @@
+INTERVALLE           | LOCUTEUR     | TEXTE
+----------------------------------------------------------------------------------------------------
+[000.08s - 004.36s] | SPEAKER_15   | Bienvenue dans votre grand rendez-vous d'info, le 64 minutes sur TV5Monde.
+[004.98s - 007.34s] | SPEAKER_15   | Bientôt la fin du suspense politique en France.
+[007.48s - 010.14s] | SPEAKER_15   | Le nouveau gouvernement devrait être dévoilé cette semaine.
+[010.24s - 015.58s] | SPEAKER_15   | Les Républicains se disent prêts à y participer à condition qu'une vraie politique de droite soit menée,
+[015.70s - 017.86s] | SPEAKER_15   | mais avec seulement 47 députés à l'Assemblée.
+[018.30s - 022.30s] | SPEAKER_15   | Les Républicains ont-ils les moyens de la politique qu'ils appellent de leur vœu ?
+[022.30s - 025.04s] | SPEAKER_15   | Décryptage dans 30 minutes, ça sera notre grand angle politique.
+[025.04s - 033.70s] | SPEAKER_15   | Et puis à suivre, la 50e édition du Festival de cinéma américain de Deauville, édition particulièrement marquée cette année par les films sociétaux.
+[034.08s - 038.70s] | SPEAKER_15   | Nicolas Georges viendra nous en parler dans notre page culture, mais d'abord, les principaux titres de l'actualité.
+[039.60s - 053.85s] | SPEAKER_15   | Le rebelle outil du Yémen revendique un tir de missile contre Israël. Il s'est abattu ce matin dans le centre du pays.
+[054.11s - 061.43s] | SPEAKER_15   | Une attaque saluée par le Hamas palestinien. Le mouvement islamiste y voit une réponse naturelle à la guerre menée par Israël dans la bande de Gaza.
+[062.27s - 063.97s] | SPEAKER_15   | Un nouveau naufrage meurtrier dans la Manche.
+[064.07s - 067.63s] | SPEAKER_15   | Huit personnes ont perdu la vie la nuit dernière au large des côtes françaises.
+[067.75s - 072.49s] | SPEAKER_15   | Elles tentaient de rejoindre clandestinement la Grande-Bretagne à bord d'une embarcation surchargée.
+[072.93s - 075.07s] | SPEAKER_15   | Six autres personnes ont été hospitalisées.
+[075.93s - 078.31s] | SPEAKER_15   | Des pluies torrentielles et des inondations meurtrières.
+[078.39s - 082.67s] | SPEAKER_15   | La tempête Boris continue de semer la dévastation en Europe centrale et orientale.
+[083.11s - 084.37s] | SPEAKER_15   | Le bilan s'est encore alourdi.
+[084.37s - 086.77s] | SPEAKER_15   | Ce dimanche, au moins sept personnes ont été tuées.
+[087.25s - 090.11s] | SPEAKER_15   | Des victimes recensées en Roumanie, en Pologne et en Autriche.
+[090.87s - 094.25s] | SPEAKER_15   | Et puis nous irons en Nouvelle-Calédonie, plonger dans l'univers de Théo Deveau,
+[094.37s - 099.07s] | SPEAKER_15   | un passionné de rodéo qui rêve, aujourd'hui vous le verrez, de faire carrière à l'étranger.
+[102.58s - 105.82s] | SPEAKER_15   | Israël a donc été visé par un tir de missile balistique ce matin.
+[105.96s - 108.76s] | SPEAKER_15   | Une opération revendiquée par les rebelles Houthis du Yémen
+[108.76s - 112.34s] | SPEAKER_15   | et saluée par le Hamas palestinien au pouvoir dans la bande de Gaza.
+[112.92s - 114.56s] | SPEAKER_15   | Le tir n'a fait aucune victime.
+[114.56s - 119.54s] | SPEAKER_15   | D'après l'armée israélienne, le missile s'est abattu dans une zone dégagée du centre du pays.
+[119.66s - 120.52s] | SPEAKER_15   | Fanny Noirocabré.
+[120.52s - 126.50s] | SPEAKER_16   | À Kfar Daniel, près de Tel Aviv, pompiers et police scientifiques fouillent encore les lieux.
+[126.98s - 132.84s] | SPEAKER_16   | C'est ici, dans cette zone non habitée, que le missile est tombé, sans faire de blessés selon l'armée israélienne.
+[133.46s - 136.80s] | SPEAKER_16   | Un tir revendiqué par les rebelles houthis du Yémen.
+[137.66s - 142.26s] | SPEAKER_04   | La force de missiles des forces armées yéménites a mené une opération militaire spécifique
+[142.26s - 148.16s] | SPEAKER_04   | visant une cible militaire de l'ennemi israélien dans la région de Yaffa, en Palestine occupée.
+[148.16s - 158.94s] | SPEAKER_04   | L'opération a été menée avec un nouveau missile balistique hypersonique qui a réussi à atteindre sa cible sans que les systèmes de défense de l'ennemi ne parviennent à l'intercepter et à l'affronter.
+[160.04s - 166.26s] | SPEAKER_16   | En juillet dernier, les Houthis avaient déjà mené une attaque de drone sur Tel Aviv. Un civil israélien avait été tué.
+[166.80s - 172.78s] | SPEAKER_16   | Les rebelles affirment agir en solidarité avec les Palestiniens de la bande de Gaza et promettent de nouvelles frappes.
+[172.78s - 178.08s] | SPEAKER_16   | Le premier ministre israélien Benhamin Netanyahou a lui mis en garde contre des représailles.
+[178.16s - 184.94s] | SPEAKER_06   | Ce matin, les Houthis ont lancé un missile sol-sol depuis le Yémen sur notre territoire.
+[185.60s - 190.08s] | SPEAKER_06   | Ils devraient savoir que nous faisons payer un lourd tribut à toute tentative de nous nuire.
+[190.50s - 192.84s] | SPEAKER_06   | Quiconque nous attaque ne nous échappera pas.
+[194.44s - 203.68s] | SPEAKER_16   | Les rebelles Houthis ciblent également depuis des mois des navires qu'ils estiment liés à Israël, aux États-Unis ou au Royaume-Uni, dans le golfe d'Aden et la mer Rouge.
+[203.68s - 211.38s] | SPEAKER_16   | Ce samedi a d'ailleurs commencé le remorquage sous escorte militaire du Sougnon, pétrolier battant pavillon grec,
+[211.74s - 218.32s] | SPEAKER_16   | attaqué en août dernier et abandonné depuis au large du Yémen avec plus d'un million de barils de pétrole brut.
+[219.92s - 221.96s] | SPEAKER_15   | Un nouveau drame migratoire dans la Manche.
+[222.12s - 225.40s] | SPEAKER_15   | Huit personnes ont péri la nuit dernière au large des côtes françaises.
+[225.48s - 229.44s] | SPEAKER_15   | Elles tentaient de rejoindre la Grande-Bretagne lorsque leur embarcation a percuté des rochers.
+[230.04s - 232.86s] | SPEAKER_15   | Six rescapés, dont un nourrisson, ont été hospitalisés.
+[232.86s - 235.92s] | SPEAKER_15   | C'est le récit de notre consoeur de France Télévisions, Manon Boucaud.
+[237.01s - 240.49s] | SPEAKER_11   | Des effets personnels laissés à l'abandon sur la plage.
+[241.11s - 243.11s] | SPEAKER_11   | Le symbole d'une nuit en mer meurtrière.
+[243.95s - 248.75s] | SPEAKER_11   | Il est un peu moins d'une heure ce matin lorsqu'un groupe de migrants embarque sur un bateau pneumatique.
+[249.66s - 254.32s] | SPEAKER_11   | A bord, ils sont 59 à vouloir prendre le large pour rejoindre la Grande-Bretagne.
+[254.84s - 258.74s] | SPEAKER_11   | Très vite, leur embarcation chavire et vient s'écraser sur les rochers.
+[259.38s - 261.24s] | SPEAKER_11   | Il y a huit victimes, des hommes.
+[261.92s - 266.06s] | SPEAKER_11   | Le maire de la commune était l'un des premiers sur place à secourir les rescapés.
+[266.96s - 270.80s] | SPEAKER_19   | On a eu des vêtements, on a amené de l'eau, on a fait ce qu'il fallait pour leur venir en aide.
+[271.40s - 274.42s] | SPEAKER_19   | Ils étaient tous mouillés et puis ils sont tous repartis avec des vêtements secs.
+[275.20s - 281.24s] | SPEAKER_11   | 51 naufragés sont secourus, 6 se trouvent en urgence relative, dont un nourrisson de 10 mois.
+[281.78s - 283.58s] | SPEAKER_11   | En hypothermie, il a été hospitalisé.
+[284.46s - 290.80s] | SPEAKER_11   | Le bateau s'était lancé en pleine nuit à proximité de la commune de Vimreux, direction l'Angleterre.
+[291.46s - 295.12s] | SPEAKER_11   | Quand l'embarcation chavire, elle est encore à proximité du rivage.
+[295.94s - 302.98s] | SPEAKER_11   | Ce matin, les autorités dénoncent ces passeurs qui, par rapport à du gain, n'hésitent pas à faire prendre tous les risques aux migrants.
+[303.26s - 304.92s] | SPEAKER_07   | C'est littéralement les menées à la mort.
+[305.20s - 306.98s] | SPEAKER_07   | Les embarcations sont surchargées.
+[307.52s - 310.12s] | SPEAKER_07   | C'était presque 60 dans l'embarcation ce matin.
+[310.70s - 312.04s] | SPEAKER_07   | Elles sont de mauvaise qualité.
+[312.64s - 314.20s] | SPEAKER_07   | Elles sont sous-gonflées.
+[314.68s - 315.70s] | SPEAKER_07   | Elles n'ont pas de plancher.
+[316.10s - 317.54s] | SPEAKER_07   | C'était encore le cas ce matin.
+[318.06s - 319.28s] | SPEAKER_07   | Elles sont sous-motorisées.
+[319.28s - 324.48s] | SPEAKER_07   | et il n'y a pas de gilet de sauvetage pour tous les occupants.
+[325.30s - 329.44s] | SPEAKER_11   | Sur ce bateau, des migrants d'origine soudanaise, érythréenne ou encore égyptienne.
+[330.02s - 331.58s] | SPEAKER_11   | La liste des victimes s'allonge.
+[332.04s - 335.78s] | SPEAKER_11   | Il y a deux semaines déjà, 12 migrants perdaient la vie en mer non loin d'ici.
+[336.44s - 339.40s] | SPEAKER_11   | Depuis le début de l'année, au moins 45 personnes sont décédées
+[339.40s - 343.00s] | SPEAKER_11   | en tentant de rejoindre la Grande-Bretagne à bord d'embarcations de fortune.
+[344.07s - 347.19s] | SPEAKER_15   | Ils ont quant à eux passé 19 jours en mer, souvenez-vous.
+[347.19s - 351.79s] | SPEAKER_15   | En 2019, l'Italie avait refusé à 147 migrants d'accoster sur son sol.
+[351.89s - 355.65s] | SPEAKER_15   | Ils étaient restés bloqués à bord du navire de l'ONG Open Arms.
+[356.07s - 359.01s] | SPEAKER_15   | Et l'affaire arrive à son terme devant la justice italienne.
+[359.51s - 361.29s] | SPEAKER_15   | Valérie Dupont, vous êtes en direct de Rome.
+[361.45s - 364.61s] | SPEAKER_15   | Six ans de prison ont été requis contre Matteo Salvini.
+[365.09s - 370.33s] | SPEAKER_15   | D'abord, pourquoi une demande de condamnation si lourde ?
+[370.33s - 373.03s] | SPEAKER_14   | Eh bien écoutez, hier devant le tribunal de Palerme,
+[373.23s - 376.75s] | SPEAKER_14   | le procureur de la République a en effet motivé ce réquisitoire.
+[376.75s - 380.43s] | SPEAKER_14   | un réquisitoire qui a duré 7 heures, tenez-vous bien.
+[380.79s - 384.39s] | SPEAKER_14   | Il a motivé cela selon trois choses, je vais les résumer évidemment.
+[384.95s - 389.41s] | SPEAKER_14   | La première, c'est que Mathieu Salvini, qui était à l'époque ministre de l'Intérieur,
+[389.81s - 395.97s] | SPEAKER_14   | n'avait aucun motif de sécurité nationale, par exemple des terroristes à bord, pour bloquer ces personnes.
+[396.37s - 402.31s] | SPEAKER_14   | Et donc, selon le procureur, ce ministre a utilisé ce bateau seulement pour faire de la propagande politique.
+[402.79s - 406.47s] | SPEAKER_14   | Deuxième raison, le ministre n'aurait pas respecté le droit international.
+[406.75s - 413.41s] | SPEAKER_14   | qui veut que les droits humains soient toujours, prévalent toujours sur la souveraineté d'un État.
+[413.77s - 419.75s] | SPEAKER_14   | Et puis troisième motif, c'est qu'il ne s'était pas concerné avec le gouvernement de Giuseppe Conte à l'époque.
+[419.91s - 424.37s] | SPEAKER_14   | Il avait décidé tout seul de bloquer les ports au bateau des ONG,
+[424.71s - 429.89s] | SPEAKER_14   | sans se soucier ni de l'état de santé, ni des conditions humanitaires de ces 147 personnes
+[429.89s - 432.69s] | SPEAKER_14   | qui sont restées à bord, comme vous l'avez dit, pendant 19 jours.
+[432.69s - 437.51s] | SPEAKER_15   | Alors Matteo Salvini a réagi, en fait il utilise Valérie politiquement ce procès.
+[437.95s - 441.15s] | SPEAKER_15   | La présidente du conseil a elle aussi critiqué la justice.
+[443.69s - 446.37s] | SPEAKER_14   | Oui en effet, alors il faut rappeler que ce n'était qu'un réquisitoire.
+[446.51s - 449.71s] | SPEAKER_14   | Le jugement doit encore être donné fin de l'année sans doute,
+[450.03s - 454.45s] | SPEAKER_14   | mais déjà cette demande de 6 ans de prison a enflammé la politique italienne.
+[454.89s - 461.13s] | SPEAKER_14   | Matteo Salvini a diffusé hier un vidéo où on le voit presque déjà comme un condamné,
+[461.13s - 467.81s] | SPEAKER_14   | où il explique aux Italiens qu'en fait, il n'a fait que défendre la patrie en bloquant ce bateau.
+[468.21s - 471.63s] | SPEAKER_14   | Et Giorgia Meloni a soutenu le vice-premier ministre de son gouvernement
+[471.63s - 476.83s] | SPEAKER_14   | en expliquant que si défendre les frontières du pays devienne un crime,
+[477.23s - 482.03s] | SPEAKER_14   | eh bien cela, évidemment, est un précédent grave, a dit la présidente du Conseil des ministres.
+[482.27s - 485.47s] | SPEAKER_14   | Mais avec cette réaction, clairement, une ligne rouge a été franchie.
+[485.81s - 488.81s] | SPEAKER_14   | En démocratie, c'est le pilier de la séparation des pouvoirs.
+[488.81s - 496.85s] | SPEAKER_14   | Imaginez la pression politique qui s'est placée sur les épaules de ces juges qui doivent décider de condamner ou non Matteo Salvini.
+[497.21s - 501.53s] | SPEAKER_14   | Matteo Salvini qui a aussi appelé à manifester le 18 octobre à Palerme.
+[501.63s - 508.47s] | SPEAKER_14   | Il a rassemblé ses troupes pour déjà évidemment expliquer aux Italiens qu'ils n'acceptent pas la décision des juges.
+[508.61s - 510.93s] | SPEAKER_15   | Merci beaucoup Valérie Dupont en direct de Rome.
+[511.53s - 514.71s] | SPEAKER_15   | On en vient à ces pluies torrentielles et ces inondations meurtrières.
+[514.71s - 518.75s] | SPEAKER_15   | La tempête Boris continue de semer le chaos en Europe centrale et orientale.
+[518.81s - 522.89s] | SPEAKER_15   | Au moins 7 personnes ont déjà perdu la vie en Roumanie, en Pologne et en Autriche.
+[523.01s - 527.05s] | SPEAKER_15   | Plusieurs autres sont portées disparues, sans parler des nombreux dégâts matériels.
+[527.17s - 528.09s] | SPEAKER_15   | Fanny Noirocabré.
+[530.02s - 533.86s] | SPEAKER_16   | Dans cette famille du sud-est de la Roumanie, c'est la désolation.
+[534.62s - 539.38s] | SPEAKER_16   | L'eau a pénétré partout, inondant salons, chambres et même voitures.
+[540.10s - 542.42s] | SPEAKER_16   | L'eau a atteint par endroits 1 m de hauteur.
+[543.82s - 546.38s] | SPEAKER_16   | Cette famille des leveurs de volailles a tout perdu.
+[546.38s - 557.49s] | SPEAKER_06   | on a été inondé le 14 septembre vers 1h30 et hier soir l'eau est à nouveau arrivé donc deux
+[557.49s - 565.29s] | SPEAKER_06   | fois les dégâts sont énormes tout est parti pour les morts toutes les oies tout vraiment
+[565.29s - 574.46s] | SPEAKER_16   | depuis jeudi une partie de l'europe centrale et orientale est touchée par la tempête boris les
+[574.46s - 582.32s] | SPEAKER_16   | Les pluies diluviennes ont provoqué d'importants dégâts et inondations en Roumanie, Slovaquie, Autriche, Pologne et République tchèque.
+[582.72s - 586.62s] | SPEAKER_16   | Dans ce dernier pays, 250 000 foyers sont privés d'électricité.
+[587.20s - 591.34s] | SPEAKER_16   | Les habitants érigent des murs de sacs de sable pour tenter de se protéger.
+[591.92s - 596.66s] | SPEAKER_13   | Je regarde cela avec horreur. Si nous n'arrêtons pas la vague, elle inondera le bas du village.
+[596.66s - 608.66s] | SPEAKER_13   | Ces inondations sont différentes de celles de 1997, car notre village est protégé par ce mur et cela a aidé grandement les habitants et leur a donné suffisamment de temps pour évacuer.
+[609.94s - 616.88s] | SPEAKER_16   | Le sud de la Pologne est lui aussi sous l'eau. Des milliers de personnes ont été évacuées et les opérations se poursuivent.
+[616.88s - 621.94s] | SPEAKER_01   | « La situation est en effet encore très dramatique à plusieurs endroits.
+[622.46s - 625.80s] | SPEAKER_01   | Une fois de plus, je lance un appel pour que dans les zones menacées,
+[626.06s - 634.11s] | SPEAKER_01   | nous réagissions de manière plus disciplinée aux appels et aux recommandations des pompiers et de la police. »
+[634.11s - 638.49s] | SPEAKER_16   | La tempête Boris devrait continuer de toucher l'Europe jusqu'à lundi.
+[641.16s - 643.74s] | SPEAKER_15   | La routine se préparait à l'arrivée du typhon Bebinka.
+[643.74s - 648.58s] | SPEAKER_15   | Il devrait toucher terre et atteindre notamment Shanghai entre ce dimanche soir et lundi matin.
+[649.08s - 651.26s] | SPEAKER_15   | Les autorités s'attendent à des pluies torrentielles.
+[651.40s - 657.56s] | SPEAKER_15   | L'ensemble des vols vont être annulés dans les deux principaux aéroports de Shanghai, la capitale économique.
+[657.80s - 663.12s] | SPEAKER_15   | Et puis un mot de la Birmanie, le bilan des inondations a plus que doublé après le passage du typhon Yagi.
+[663.62s - 669.30s] | SPEAKER_15   | D'après les médias d'État, 74 personnes ont perdu la vie, 89 autres sont toujours portées disparues.
+[669.86s - 674.69s] | SPEAKER_15   | La guerre en Ukraine à présent est le soutien inébranlable des États-Unis à Kiev.
+[674.69s - 681.41s] | SPEAKER_15   | Washington se dit déterminé à mettre l'Ukraine dans la meilleure position possible afin de l'emporter face à la Russie.
+[682.05s - 684.61s] | SPEAKER_15   | Elisabeth Guedel, vous êtes notre correspondante aux Etats-Unis.
+[684.75s - 690.59s] | SPEAKER_15   | Cette déclaration, Elisabeth, elle intervient à une dizaine de jours de la rencontre entre Joe Biden et Volodymyr Zelensky.
+[691.23s - 701.40s] | SPEAKER_12   | Oui, le conseiller national américain à la sécurité, Jake Sullivan, participait hier par visioconférence à une réunion organisée à Kiev.
+[701.40s - 707.40s] | SPEAKER_12   | dans le cadre notamment, vous l'avez dit, de la préparation de cette rencontre très importante Biden-Zelensky
+[707.40s - 711.28s] | SPEAKER_12   | ici à New York en marge de l'Assemblée générale des Nations unies.
+[711.76s - 719.72s] | SPEAKER_12   | Et donc Jake Sullivan a assuré que le président américain était déterminé à utiliser les quatre derniers mois de son mandat
+[719.72s - 728.14s] | SPEAKER_12   | pour favoriser, pour placer l'Ukraine effectivement dans une position qui lui permettrait de l'emporter dans ce conflit face à la Russie.
+[728.14s - 733.14s] | SPEAKER_12   | C'est une déclaration qui a été très entendue par le président ukrainien.
+[734.12s - 742.80s] | SPEAKER_12   | Une façon évidemment pour Washington de rappeler son soutien à Kiev, mais aussi de pousser Kiev à envisager et à préparer la paix.
+[743.12s - 751.16s] | SPEAKER_12   | Alors Volodymyr Zelensky a assuré sur la chaîne de télévision CNN tout à l'heure qu'il allait présenter et discuter de son plan de paix à Joe Biden.
+[751.16s - 761.38s] | SPEAKER_12   | Un plan qui va parler de sécurité, de force militaire, a précisé Volodymyr Zelensky, mais également de la place de l'Ukraine dans le monde.
+[761.58s - 766.96s] | SPEAKER_12   | Il compte également présenter ce plan à Kamala Harris et Donald Trump, les deux candidats à la présidentielle.
+[767.50s - 776.56s] | SPEAKER_12   | Donald Trump qui a réaffirmé cette semaine qu'il entamerait tout de suite des négociations de paix dès qu'il sera élu à la Maison-Blanche au mois de novembre.
+[776.56s - 781.12s] | SPEAKER_12   | Il n'attendrait pas son investiture au mois de janvier. Alors il n'a pas détaillé comment il allait faire.
+[781.22s - 790.20s] | SPEAKER_12   | Mais son colistier Jay Devens a dit, lui, que ce plan de paix, l'Ukraine devait accepter de céder les territoires à la Russie,
+[790.34s - 793.38s] | SPEAKER_12   | à renoncer à intégrer l'Union européenne et l'OTAN.
+[793.60s - 801.68s] | SPEAKER_12   | Or, le plan de paix de Volodymyr Zelensky comprend au contraire que de garder les territoires contrôlés par la Russie.
+[801.68s - 809.68s] | SPEAKER_12   | Donc on comprend bien dans ce cadre de pré-présidentiel aux Etats-Unis que le choix du prochain président du pays, aux présidentes,
+[810.44s - 813.24s] | SPEAKER_12   | eh bien ça sera déterminant pour l'avenir de l'Ukraine.
+[813.48s - 816.00s] | SPEAKER_15   | Merci Elisabeth Guedel en direct de New York.
+[816.40s - 821.06s] | SPEAKER_15   | Les Etats-Unis et l'Espagne rejettent catégoriquement les accusations du Venezuela.
+[821.26s - 827.16s] | SPEAKER_15   | Caracas affirme que les deux pays sont impliqués dans un complot visant à renverser le président Nicolas Maduro.
+[827.16s - 832.10s] | SPEAKER_15   | Les autorités vénézuéliennes ont arrêté hier deux Espagnols, trois Américains et un Tchèque.
+[832.30s - 836.66s] | SPEAKER_15   | Une affaire présumée qui survient, vous allez l'entendre, en pleine crise diplomatique.
+[836.78s - 838.36s] | SPEAKER_15   | Explication de Christina Moleova.
+[839.58s - 846.84s] | SPEAKER_10   | Des dizaines d'armes à feu saisie et des photos d'identité judiciaire qui tournent en boucle sur la télévision nationale vénézuélienne.
+[847.50s - 852.42s] | SPEAKER_10   | Ce samedi, Caracas annonce avoir déjoué un complot visant à déstabiliser le pays.
+[852.92s - 856.62s] | SPEAKER_10   | Une vaste opération qui aurait été planifiée depuis l'étranger.
+[857.48s - 873.28s] | SPEAKER_08   | « Des menaces ont été proférées à l'encontre de notre pays. Ces fusils n'étaient pas destinés à une exposition. Ils étaient destinés à des actes terroristes qui allaient avoir lieu ici, au Venezuela. Un terrorisme encouragé par des acteurs politiques. »
+[873.28s - 877.16s] | SPEAKER_10   | Parmi les personnes arrêtées, un Tchèque, trois Américains et deux Espagnols.
+[877.82s - 885.76s] | SPEAKER_10   | Selon le ministère de l'Intérieur vénézuélien, tous auraient été envoyés par l'opposition, soutenus par les services de renseignement espagnols et américains.
+[885.76s - 897.48s] | SPEAKER_10   | Des arrestations qui interviennent dans un contexte de tensions accrues entre Caracas, Washington et Madrid après l'élection de Nicolás Maduro, également contesté par une partie de la communauté internationale.
+[898.12s - 907.06s] | SPEAKER_10   | Quelques jours plus tôt, le Premier ministre espagnol Pedro Sánchez avait reçu le candidat de l'opposition vénézuélienne Edmundo González Urrutia contraint à l'exil.
+[907.06s - 913.54s] | SPEAKER_08   | Le gouvernement espagnol a été clair. Nous avons demandé la publication des résultats de ces élections.
+[914.00s - 916.42s] | SPEAKER_08   | Nous n'avons pas reconnu la victoire de Nicolas Maduro.
+[917.02s - 921.54s] | SPEAKER_08   | Nous travaillons également à l'unité de l'Union européenne pour que nous puissions trouver une issue
+[921.54s - 926.50s] | SPEAKER_08   | qui traduise la volonté démocratique exprimée dans les urnes par le peuple vénézuélien.
+[927.14s - 930.56s] | SPEAKER_10   | Les États-Unis ont rejeté fermement les accusations de Caracas.
+[931.12s - 935.78s] | SPEAKER_10   | Depuis le scrutin contesté, Washington refuse de reconnaître la victoire de Nicolas Maduro
+[935.78s - 937.72s] | SPEAKER_10   | et a annoncé de nouvelles sanctions.
+[939.27s - 941.81s] | SPEAKER_15   | En bref, ces violences dans le nord-ouest du Mexique.
+[941.95s - 944.81s] | SPEAKER_15   | Plusieurs personnes ont été tuées hier dans de nouveaux affrontements
+[944.81s - 947.67s] | SPEAKER_15   | entre deux bandes rivales du cartel de Sinaloa.
+[948.23s - 951.69s] | SPEAKER_15   | Les autorités locales ont dû annuler les festivités de l'indépendance
+[951.69s - 954.31s] | SPEAKER_15   | traditionnellement célébrées le 15 septembre.
+[955.11s - 957.03s] | SPEAKER_15   | Le Brésil lutte toujours contre les flammes.
+[957.15s - 959.47s] | SPEAKER_15   | Des dizaines de milliers d'incendies font rage dans le pays,
+[959.63s - 964.15s] | SPEAKER_15   | conséquence d'une sécheresse historique des feux qui menacent le Pantanal,
+[964.15s - 969.37s] | SPEAKER_15   | dernier sanctuaire des jaguars, animaux indispensables pour l'équilibre de la biodiversité.
+[969.47s - 970.21s] | SPEAKER_15   | Grégory Fontana.
+[976.38s - 981.04s] | SPEAKER_04   | Voilà plus d'un mois que cette jeune femelle jaguar a été recueillie en pleine forêt.
+[981.56s - 984.74s] | SPEAKER_04   | Plus d'un mois d'attention avec des soins quasi quotidiens.
+[985.72s - 988.84s] | SPEAKER_06   | Nous avons fait le douzième bandage d'Itapira.
+[989.28s - 993.56s] | SPEAKER_06   | Elle a été victime des incendies et elle est arrivée avec ses quatre pattes gravement brûlées,
+[994.02s - 995.46s] | SPEAKER_06   | avec des os apparents.
+[996.44s - 1001.06s] | SPEAKER_04   | Bien plus qu'un simple handicap pour un animal dont le nom signifie celui qui tue d'un bond.
+[1001.54s - 1009.02s] | SPEAKER_04   | Le félin le plus puissant de tous qui n'a aucun prédateur, capable de chasser à peu près toutes les espèces sur terre et dans l'eau.
+[1009.50s - 1013.88s] | SPEAKER_04   | Il joue un rôle clé dans le maintien de l'écosystème brésilien si complexe.
+[1013.88s - 1017.88s] | SPEAKER_04   | Sans l'intervention de ses soigneurs, Itapira était tout simplement condamné.
+[1018.84s - 1023.10s] | SPEAKER_06   | Elle est désormais autorisée à partir. Ses blessures sont complètement guéries.
+[1023.10s - 1028.02s] | SPEAKER_06   | elle peut maintenant retourner au Pantanal. Nous devons maintenant contacter les personnes
+[1028.02s - 1031.68s] | SPEAKER_04   | qui vont la chercher pour savoir s'il y a un endroit où elle peut retourner.
+[1031.68s - 1037.66s] | SPEAKER_04   | Itapira est l'une des dernières représentantes d'une espèce qui ne compterait pas plus que
+[1037.66s - 1042.00s] | SPEAKER_04   | 2000 spécimens dans cette région, menacée en premier lieu par l'activité humaine,
+[1042.00s - 1047.04s] | SPEAKER_04   | le braconnage, les dérèglements climatiques. Ce centre pour félins accueille actuellement
+[1047.04s - 1053.59s] | SPEAKER_04   | 25 jaguars et puma. Arrivé il y a quatre ans dans les mêmes conditions que sa congénère,
+[1053.59s - 1056.35s] | SPEAKER_04   | Amanasi finira sa vie dans ce refuge.
+[1056.35s - 1064.93s] | SPEAKER_09   | « Le cas d'Amanasi est triste car elle ne peut pas retourner au Pantanal. En effet,
+[1064.93s - 1069.85s] | SPEAKER_09   | elle s'est tellement brûlée les pattes qu'elle a perdu les tendons qui font bouger ses griffes. »
+[1069.85s - 1076.69s] | SPEAKER_04   | Le Pantanal est l'un des rares coins au monde totalement épargné. Pas d'autoroute,
+[1076.69s - 1082.03s] | SPEAKER_04   | pas d'urbanisation, ni de lignes à haute tension, où la faune et la flore sont toujours à l'état
+[1082.03s - 1086.05s] | SPEAKER_04   | primaire. Le garde-manger idéal pour ces jaguars, mais pour combien de temps?
+[1086.05s - 1091.21s] | SPEAKER_10   | Aujourd'hui, nous voyons par exemple des jaguars qui sont au sommet de la chaîne alimentaire
+[1091.21s - 1094.81s] | SPEAKER_10   | souffrir de ces incendies, ce qui n'arrivait pas souvent autrefois.
+[1094.81s - 1099.52s] | SPEAKER_04   | Le jaguar, animal emblématique d'Amérique du Sud, vénéré comme un dieu,
+[1099.52s - 1105.16s] | SPEAKER_04   | il incarne la force et le courage nécessaires pour s'aventurer sans peur vers l'inconnu.
+[1105.16s - 1109.35s] | SPEAKER_15   | Et place à présent à notre Une francophone.
+[1114.92s - 1116.76s] | SPEAKER_15   | Il encourt la prison à perpétuité.
+[1116.90s - 1119.50s] | SPEAKER_15   | Le vétéran du djihad français Peter Scheriff
+[1119.50s - 1122.48s] | SPEAKER_15   | comparaît à partir de demain devant la cour d'assises de Paris.
+[1123.10s - 1126.42s] | SPEAKER_15   | La justice va chercher à éclaircir ses 7 ans passés au Yémen
+[1126.42s - 1128.34s] | SPEAKER_15   | et son rôle auprès de Scheriff Kouachi,
+[1128.86s - 1132.44s] | SPEAKER_15   | l'un des assaillants de l'attentat contre le journal Charlie Hebdo en 2015.
+[1132.54s - 1133.08s] | SPEAKER_15   | Éric Pelletier.
+[1134.74s - 1138.72s] | SPEAKER_05   | Un homme face à ses secrets, le français Peter Scheriff.
+[1138.88s - 1141.72s] | SPEAKER_05   | Un vétéran du djihad âgé de 42 ans.
+[1141.72s - 1146.56s] | SPEAKER_05   | C'est l'un des derniers témoins vivants de la préparation de l'attentat contre Charlie Hebdo.
+[1147.44s - 1152.56s] | SPEAKER_05   | En janvier 2015, la rédaction du journal satirique est décimée, 12 morts, 11 blessés.
+[1154.25s - 1162.61s] | SPEAKER_05   | L'attentat a été décidé loin de Paris, au Yémen, par Al-Qaïda dans la péninsule arabique, le groupe terroriste auquel appartient Peter Sherif.
+[1163.37s - 1170.13s] | SPEAKER_05   | Celui-ci est arrivé au Yémen au printemps 2011, juste avant l'enlèvement de trois humanitaires français à Séyoun.
+[1170.99s - 1175.03s] | SPEAKER_05   | En mai, ces membres du NG Lyonnaise sont capturés par des hommes armés.
+[1176.08s - 1178.62s] | SPEAKER_05   | L'un des ravisseurs va jouer un rôle clé dans leur détention.
+[1179.04s - 1180.32s] | SPEAKER_05   | Il sert d'interprète.
+[1180.84s - 1183.16s] | SPEAKER_05   | Une ancienne otage que nous avons pu joindre se souvient.
+[1184.48s - 1187.08s] | SPEAKER_11   | Le traducteur conservait toujours le visage masqué.
+[1187.08s - 1189.24s] | SPEAKER_11   | Il avait une pratique intense de la religion.
+[1189.70s - 1192.84s] | SPEAKER_11   | Il s'exprimait sans accent comme quelqu'un qui a vécu en France.
+[1193.50s - 1195.96s] | SPEAKER_05   | Les otages sont finalement libérés six mois plus tard.
+[1196.42s - 1200.64s] | SPEAKER_05   | Et pour identifier le traducteur, les enquêteurs leur font entendre des écoutes.
+[1200.68s - 1201.52s] | SPEAKER_05   | de Peter Sherif.
+[1201.80s - 1204.76s] | SPEAKER_05   | Je dirais qu'il y a environ 80% de chances que ce soit lui.
+[1206.12s - 1209.12s] | SPEAKER_05   | Peter Sherif conteste être le mystérieux interprète,
+[1209.24s - 1210.88s] | SPEAKER_05   | mais reconnaît qu'à la même époque,
+[1211.26s - 1213.46s] | SPEAKER_05   | il se trouvait bien dans les rangs d'Al-Qaïda au Yémen.
+[1214.86s - 1218.16s] | SPEAKER_05   | Cet ancien juge antiterroriste a eu l'occasion de l'interroger.
+[1218.70s - 1222.10s] | SPEAKER_05   | Selon lui, Peter Sherif occupait une place importante dans l'organisation.
+[1222.52s - 1224.68s] | SPEAKER_00   | Il est connu par Al-Qaïda, il est reconnu.
+[1225.00s - 1227.08s] | SPEAKER_00   | Si vous avez besoin de mener une opération en France,
+[1227.48s - 1229.76s] | SPEAKER_00   | il va pouvoir, lui, se porter garant d'autres personnes,
+[1229.76s - 1232.10s] | SPEAKER_00   | il va pouvoir accueillir d'autres personnes.
+[1232.92s - 1237.12s] | SPEAKER_05   | À ce moment-là, les dirigeants d'Al-Qaïda cherchent à frapper des cibles en Occident.
+[1238.30s - 1242.58s] | SPEAKER_05   | Peter Sherif leur présente deux Français entrés clandestinement au Yémen,
+[1243.36s - 1247.28s] | SPEAKER_05   | dont un ami, l'un des frères Kouachi, futur assassin de Charlie Hebdo.
+[1248.42s - 1253.10s] | SPEAKER_05   | Devant les enquêteurs, Peter Sherif affirmera ne pas avoir été mis au courant d'un projet d'attentat.
+[1253.40s - 1255.32s] | SPEAKER_17   | Je les ai revus plusieurs semaines plus tard.
+[1255.60s - 1259.16s] | SPEAKER_17   | Ils m'ont annoncé qu'ils allaient ressortir, qu'ils avaient un travail à l'extérieur.
+[1259.16s - 1264.98s] | SPEAKER_17   | ils ne m'ont pas dit exactement quoi mais le djihadiste a-t-il révélé tout ce qu'il savait
+[1264.98s - 1270.12s] | SPEAKER_05   | selon cet avocat de victimes son rôle ne s'est pas limité à une simple mise en relation il
+[1270.12s - 1275.72s] | SPEAKER_02   | pourrait en dire beaucoup plus on pourrait savoir beaucoup de choses sur l'organisation de la
+[1275.72s - 1280.52s] | SPEAKER_02   | préparation de ces attentats on pourrait apprendre exactement quels sont les fonds dont il disposait
+[1280.52s - 1286.04s] | SPEAKER_02   | on pourrait aussi savoir ce qui est resté une énigme d'où venaient les armes utilisées par
+[1286.04s - 1292.94s] | SPEAKER_05   | chérif chérif kouachi peter shérif lui est resté au yémen jusqu'en 2018 avant de quitter en famille
+[1292.94s - 1300.32s] | SPEAKER_05   | le pays grâce à deux faux papiers direction djibouti où il est finalement repéré arrêté
+[1300.32s - 1308.09s] | SPEAKER_05   | puis expulsé vers paris il en court désormais la perpétuité la mission polaris donne de space
+[1308.09s - 1312.79s] | SPEAKER_15   | x et de retour sur terre elle a réalisé cette semaine la première sortie spatiale privée de
+[1312.79s - 1318.43s] | SPEAKER_15   | l'histoire les quatre passagers des astronautes non professionnels ont améri ce matin au large
+[1318.43s - 1324.89s] | SPEAKER_15   | de la floride des images commentées par christina molehova de larges sourires et quelques pas de
+[1324.89s - 1330.15s] | SPEAKER_10   | danse pour célébrer un tournant majeur dans l'exploration spatiale ce dimanche au petit
+[1330.15s - 1336.03s] | SPEAKER_10   | matin les quatre passagers de la mission polaris down sont sortis de leur capsule après un améris
+[1336.03s - 1342.27s] | SPEAKER_10   | âge très suivi au large des côtes de floride une mission de cinq jours à plus de 1400 km de la
+[1342.27s - 1347.51s] | SPEAKER_10   | Terre. Les participants, un ancien pilote de l'armée de l'air américaine, deux ingénieurs
+[1347.51s - 1353.51s] | SPEAKER_10   | de SpaceX et le milliardaire Jared Isaacman sont ainsi devenus les premiers astronautes privés à
+[1353.51s - 1360.75s] | SPEAKER_10   | effectuer une sortie extravéhiculaire dans l'immensité spatiale. C'est une avancée majeure
+[1360.75s - 1365.67s] | SPEAKER_04   | en matière de voyages spatiaux pour les humains mais cela comporte aussi des risques incroyables
+[1365.67s - 1370.71s] | SPEAKER_04   | car une grande partie de la technologie est nouvelle et n'a pas encore été entièrement
+[1370.71s - 1375.87s] | SPEAKER_04   | testés dans l'espace et parce que ce sont des personnes ayant un parcours très différent des
+[1375.87s - 1382.23s] | SPEAKER_10   | astronautes professionnels. La mission financée à la fois par SpaceX et Jared Isaacman a également
+[1382.23s - 1387.53s] | SPEAKER_10   | plusieurs objectifs scientifiques dont celui de mettre les nouvelles combinaisons SpaceX à
+[1387.53s - 1392.49s] | SPEAKER_10   | l'épreuve du vide spatial. Celles-ci ont été conçues pour pouvoir résister aux radiations
+[1392.49s - 1396.87s] | SPEAKER_10   | ainsi qu'aux températures extrêmes et améliorer la mobilité des astronautes.
+[1396.87s - 1404.31s] | SPEAKER_17   | d'un point de vue de la sécurité des astronautes ça a bien marché on n'a pas eu de deux choses
+[1404.31s - 1409.47s] | SPEAKER_17   | rocambolesque comme quand léonov est sorti dans l'espace en 1965 où son scaphandre a gonflé
+[1409.47s - 1414.63s] | SPEAKER_17   | justement au soleil et où il n'arrivait plus à rentrer il fallait qu'il dépressurise en fait
+[1414.63s - 1420.63s] | SPEAKER_17   | c'était quand même assez dangereux et assez épique là tout a l'air d'avoir bien marché objectif
+[1420.63s - 1425.91s] | SPEAKER_10   | réussi pour spacex qui souhaite encore réaliser deux missions du même genre avant de se lancer
+[1425.91s - 1432.64s] | SPEAKER_15   | à la conquête de la lune et de mars et direction la nouvelle calédonie à présent plongé dans
+[1432.64s - 1438.08s] | SPEAKER_15   | l'univers des passionnés de rodéo rencontre avec le calédonien théo devaux qui rêve aujourd'hui
+[1438.08s - 1443.00s] | SPEAKER_15   | de poursuivre son rêve à l'étranger c'est un reportage de thomas chevaleria pour la première
+[1443.00s - 1452.72s] | SPEAKER_03   | sur l'écran de théo devaux les images de son dernier rodéo c'était il ya plus de quatre mois
+[1452.72s - 1458.02s] | SPEAKER_03   | quelques jours avant le grand départ aux états unis le rêve d'une formation prestigieuse stop
+[1458.02s - 1461.50s] | SPEAKER_03   | et net en raison des événements récents en nouvelle calédonie j'étais sur la
+[1461.50s - 1464.42s] | SPEAKER_18   | route je suis parti d'ici chez moi j'étais sur la route j'ai dû faire cinq
+[1464.42s - 1467.44s] | SPEAKER_18   | minutes en voiture j'ai reçu le sms d'un câlin comme comme on voulait été
+[1467.44s - 1472.64s] | SPEAKER_18   | annulé il ya un petit goût amer quoi mais mais ce n'est que partie remise le
+[1472.64s - 1476.12s] | SPEAKER_03   | 7 mai dernier à boulou paris au sud de la nouvelle calédonie
+[1476.12s - 1481.72s] | SPEAKER_03   | théo devaux faisait le show une journée qui confirme son statut et ses ambitions
+[1481.72s - 1485.00s] | SPEAKER_03   | mais surtout son besoin de partir loin pour s'améliorer
+[1485.00s - 1491.73s] | SPEAKER_18   | Ça va m'apporter déjà beaucoup plus de pratiques parce que ici en un an on va peut-être monter 7 ou 8 euros.
+[1492.17s - 1494.79s] | SPEAKER_18   | Là-bas c'est ce qu'on peut monter en un ou deux jours.
+[1495.57s - 1500.03s] | SPEAKER_03   | Sur ces terres de point bout, le temps est passé et son avenir s'éclaircit enfin.
+[1500.73s - 1504.63s] | SPEAKER_03   | Aujourd'hui, un nouveau départ est prévu avec toujours les mêmes objectifs.
+[1505.78s - 1509.32s] | SPEAKER_18   | Les étapes là c'est mi-septembre de partir, partir en Australie, trouver du travail
+[1509.32s - 1514.76s] | SPEAKER_18   | et ensuite après tourner sur les rodéos les week-ends et gagner de l'expérience.
+[1514.76s - 1519.08s] | SPEAKER_18   | Et d'ici un an ou deux, je l'espère, partir aux Etats-Unis.
+[1519.70s - 1522.76s] | SPEAKER_03   | Un départ lourd de conséquences, mais nécessaire.
+[1523.80s - 1525.50s] | SPEAKER_18   | Ça fait quelque chose, mais c'est bien.
+[1525.66s - 1529.54s] | SPEAKER_18   | Je pense qu'il faut partir et j'ai envie aussi de voir autre chose, d'apprendre autre chose.
+[1530.32s - 1534.12s] | SPEAKER_03   | Le rodéo calédonien devrait voir prochainement la création d'une ligue
+[1534.12s - 1536.44s] | SPEAKER_03   | lui permettant de concourir à l'international.
+[1536.96s - 1541.90s] | SPEAKER_03   | En attendant, Théo et d'autres jeunes tentent depuis quelques années leur chance à l'étranger.
+[1541.90s - 1547.57s] | SPEAKER_15   | – Et on marque une courte pause sur TV5MONDE.
+[1547.65s - 1551.33s] | SPEAKER_15   | On se retrouve dans un instant pour le grand décryptage de l'actualité politique en France.
+[1551.51s - 1551.99s] | SPEAKER_15   | A tout de suite.

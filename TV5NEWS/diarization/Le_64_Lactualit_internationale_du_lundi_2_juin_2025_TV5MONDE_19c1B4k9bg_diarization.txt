@@ -1,0 +1,295 @@
+INTERVALLE           | LOCUTEUR     | TEXTE
+----------------------------------------------------------------------------------------------------
+[000.27s - 003.97s] | SPEAKER_08   | Soyez les bienvenus dans 64 minutes, merci d'avoir choisi TV5MONDE.
+[004.41s - 007.77s] | SPEAKER_08   | C'est une figure emblématique du paysage audiovisuel francophone.
+[007.89s - 010.25s] | SPEAKER_08   | Nelson Monfort a raccroché le micro en début d'année.
+[010.69s - 014.77s] | SPEAKER_08   | Le journaliste sportif nous parlera de sa relation très particulière avec Raphaël Nadal
+[014.77s - 018.53s] | SPEAKER_08   | et il nous livre ses pronostics pour le tournoi de tennis de Roland-Garros.
+[019.05s - 023.91s] | SPEAKER_08   | Un fragment du mur de Berlin trône désormais au Trocadéro à Paris pour une grande exposition.
+[024.41s - 027.17s] | SPEAKER_08   | Ça se passe à la cité de l'architecture et du patrimoine.
+[027.17s - 032.17s] | SPEAKER_08   | Le président du musée, Julien Bargeton, sera avec nous dans la chronique culture de Pascal Bourbeau.
+[032.25s - 033.43s] | SPEAKER_08   | 64 minutes, c'est parti.
+[042.75s - 049.87s] | SPEAKER_08   | À la une de l'actualité, l'Ukraine qui a démontré hier sa force de frappe en bombardant l'aviation russe avec ses drones jusqu'en Sibérie.
+[050.47s - 054.41s] | SPEAKER_08   | C'est dans ce contexte que de nouvelles négociations ont eu lieu aujourd'hui en Turquie.
+[054.55s - 058.23s] | SPEAKER_08   | Nous serons en direct d'Ankara avec notre correspondante Anne Andlauer.
+[058.71s - 064.51s] | SPEAKER_08   | En Pologne, le candidat nationaliste Karol Nawrocki a été élu président avec près de 51% des voix.
+[064.51s - 068.51s] | SPEAKER_08   | Il a battu son rival pro-européen, le maire de Varsovie, Rafal Traskovski.
+[069.49s - 072.37s] | SPEAKER_08   | Est-ce un coup dur pour l'Union européenne et l'Ukraine ?
+[072.37s - 073.85s] | SPEAKER_08   | Éléments de réponse dans quelques instants.
+[074.41s - 080.11s] | SPEAKER_08   | Et puis, le Royaume-Uni apporte officiellement son soutien au plan d'autonomie marocain du Sahara occidental.
+[080.79s - 084.39s] | SPEAKER_08   | Londres rompt sa neutralité historique et rejoint la position de la France.
+[084.97s - 086.59s] | SPEAKER_08   | Décryptage dans cette première partie.
+[089.22s - 091.38s] | SPEAKER_08   | C'est un coup dur porté à l'armée russe.
+[091.38s - 097.94s] | SPEAKER_08   | L'Ukraine a donc mené hier une série d'attaques de drones contre des bases aériennes russes situées à des milliers de kilomètres du front.
+[098.42s - 102.26s] | SPEAKER_08   | L'opération était baptisée « Toile d'araignée ». Elle est inédite par son ampleur.
+[102.34s - 105.72s] | SPEAKER_08   | Les dégâts sont considérables, comme nous le montrent ces images commentées par Lou Bureau.
+[107.22s - 112.34s] | SPEAKER_02   | La vidéo, dévoilée par les services secrets ukrainiens, est filmée depuis un drone.
+[112.90s - 117.50s] | SPEAKER_02   | Un bombardier stratégique russe de dernière génération se trouve juste en dessous.
+[118.10s - 121.68s] | SPEAKER_02   | Le drone prend le temps d'ajuster l'objectif, le réservoir de l'appareil,
+[122.30s - 125.20s] | SPEAKER_02   | puis fonce sur sa cible, déclenchant sa charge explosive.
+[127.57s - 130.25s] | SPEAKER_02   | Scène similaire sur un autre aéronef cette fois.
+[130.87s - 134.13s] | SPEAKER_02   | Nous sommes à près de 4 300 km de l'Ukraine,
+[134.55s - 138.11s] | SPEAKER_02   | sur la base militaire de Belaya, en plein cœur du territoire russe.
+[138.67s - 143.03s] | SPEAKER_02   | Plusieurs appareils sont en feu, signe que l'attaque de drones ukrainiens est en cours.
+[143.03s - 148.45s] | SPEAKER_02   | Les dégâts sont considérables, leurs coûts estimés à plusieurs milliards de dollars.
+[148.71s - 153.05s] | SPEAKER_02   | Un coup dur pour l'aviation russe et une victoire spectaculaire pour l'Ukraine,
+[153.45s - 156.15s] | SPEAKER_02   | qui révèle le nom de son opération, Toile d'araignée.
+[156.93s - 160.65s] | SPEAKER_10   | L'opération a été préparée pendant plus d'un an et demi.
+[160.89s - 164.35s] | SPEAKER_10   | La planification, tous les détails ont été parfaitement planifiés.
+[164.85s - 168.97s] | SPEAKER_10   | Je peux affirmer avec certitude qu'il s'agit d'une opération absolument unique.
+[170.87s - 176.47s] | SPEAKER_10   | 117 drones ont été utilisés lors de l'opération et un nombre correspondant de pilotes y ont participé.
+[177.21s - 182.65s] | SPEAKER_10   | 34% des porteurs stratégiques de missiles de croisière ont été touchés sur leurs aérodromes.
+[183.99s - 189.39s] | SPEAKER_02   | Une opération inédite dont les vidéos amateurs permettent de comprendre le déroulé.
+[189.89s - 195.43s] | SPEAKER_02   | Sur celle-ci, on peut apercevoir un drone décoller du toit d'un camion en direction d'une base militaire.
+[196.53s - 202.07s] | SPEAKER_02   | Sur une autre, des citoyens russes tentent avec des pierres d'empêcher les appareils de décoller.
+[202.07s - 206.63s] | SPEAKER_02   | Et puis, il y a ces images diffusées par les services secrets ukrainiens.
+[207.19s - 211.99s] | SPEAKER_02   | Ils révèlent que les drones étaient dissimulés dans des conteneurs au toit, relevés à distance.
+[212.59s - 215.25s] | SPEAKER_02   | Les camions se déplaçaient librement sur le territoire russe.
+[215.75s - 217.99s] | SPEAKER_02   | En tout, quatre aérodromes ont été visés.
+[218.63s - 223.55s] | SPEAKER_02   | La Russie affirme avoir arrêté certains participants à ce qu'elle qualifie d'attaque terroriste,
+[223.87s - 227.61s] | SPEAKER_02   | tout en reconnaissant à demi-mot la perte de plusieurs appareils militaires.
+[228.13s - 232.83s] | SPEAKER_02   | Ces bombardiers stratégiques étaient régulièrement utilisés par le Kremlin pour bombarder l'Ukraine.
+[233.91s - 239.35s] | SPEAKER_02   | Jamais depuis la fin de la Seconde Guerre mondiale, l'armée de l'air russe n'avait subi de pertes aussi lourdes.
+[240.69s - 244.13s] | SPEAKER_08   | Le conflit russo-ukrainien au cœur d'un sommet à Vilnius.
+[244.29s - 251.33s] | SPEAKER_08   | Les pays d'Europe centrale et nordique sont réunis dans la capitale de la Lituanie pour discuter du futur sommet de l'OTAN, l'Alliance Atlantique,
+[251.91s - 259.17s] | SPEAKER_08   | Prévu fin juin à La Haye, aux Pays-Bas, affirmer aussi à cette occasion une stratégie commune de défense face à Moscou.
+[259.31s - 268.19s] | SPEAKER_08   | Parmi les participants, Volodymyr Zelensky, le président ukrainien, annonce la préparation d'un nouvel échange de prisonniers avec la Russie et appelle à de nouvelles sanctions contre Moscou.
+[268.83s - 277.53s] | SPEAKER_09   | Des sanctions contre la Russie sont nécessaires. Il est important de limiter sérieusement le commerce de pétrole de la Russie et son utilisation de pétroliers.
+[278.21s - 286.13s] | SPEAKER_09   | Les sanctions, y compris les sanctions secondaires, les droits de douane et les plafonds sur le riz, peuvent fonctionner et pousser la Russie vers la paix.
+[286.57s - 293.09s] | SPEAKER_08   | Et toujours sur le front diplomatique, un deuxième cycle de Pourparler a eu lieu aujourd'hui en Turquie entre l'Ukraine et la Russie.
+[293.09s - 299.35s] | SPEAKER_08   | Ça se passait à Istanbul. Les États-Unis planent bien entendu sur ces discussions.
+[299.53s - 302.89s] | SPEAKER_08   | Écoutez d'ailleurs à ce sujet à Canfidan, le ministre turc des Affaires étrangères.
+[302.89s - 309.61s] | SPEAKER_11   | « Nous trouvons que l'optimisme des États-Unis pour ces discussions et leur soutien sont extrêmement importants.
+[310.63s - 315.59s] | SPEAKER_11   | La détermination de M. Trump à établir la paix a ouvert une nouvelle fenêtre d'opportunité.
+[317.66s - 322.12s] | SPEAKER_11   | L'objectif principal est d'atteindre une paix durable. »
+[322.12s - 327.26s] | SPEAKER_08   | Et pour voir ce qu'ont donné ces discussions en direction de la Turquie, où l'on retrouve notre correspondance Anne Handlauer.
+[327.36s - 331.12s] | SPEAKER_08   | Bonsoir Anne, que ressort-il de ce nouveau pour parler ?
+[331.12s - 337.61s] | SPEAKER_05   | Eh bien c'est peut-être le ministère turc des Affaires étrangères qui a le mieux résumé le bilan de cette rencontre.
+[337.71s - 340.25s] | SPEAKER_05   | Elle s'est achevée sans résultat négatif, a-t-il dit.
+[340.69s - 344.33s] | SPEAKER_05   | Une façon diplomatique de dire qu'une fois de plus, c'est pour parler de chanvrons.
+[344.73s - 347.85s] | SPEAKER_05   | Rien dans l'immédiat sur le terrain de la guerre, il n'y aura pas de cessez-le-feu,
+[348.33s - 351.63s] | SPEAKER_05   | mais que les deux camps au moins continuent, continueront à se parler.
+[352.17s - 355.05s] | SPEAKER_05   | Alors une avancée concrète tout de même sur le terrain humanitaire.
+[355.31s - 358.11s] | SPEAKER_05   | La Russie et l'Ukraine se préparent à un nouvel échange de prisonniers.
+[358.11s - 365.23s] | SPEAKER_05   | Un échange important puisqu'il concerne tous les soldats, tous les prisonniers grièvement blessés et âgés de moins de 25 ans.
+[365.45s - 371.63s] | SPEAKER_05   | La Russie et l'Ukraine vont aussi échanger les corps de soldats morts, de 6000 soldats dans chaque camp mort au combat.
+[372.15s - 379.39s] | SPEAKER_05   | Et puis l'Ukraine a présenté une liste aujourd'hui à Istanbul de centaines d'enfants ukrainiens déplacés en Russie dont elle réclame le retour.
+[379.85s - 385.75s] | SPEAKER_05   | Les émissaires russes pour leur part ont remis une note qui détaille les conditions du Kremlin pour la paix.
+[385.75s - 395.27s] | SPEAKER_05   | La partie ukrainienne a demandé une semaine pour étudier ce document, mais il ressort clairement aujourd'hui que la Russie et l'Ukraine restent très divisées sur les conditions, sur la question d'un cessez-le-feu.
+[395.63s - 402.89s] | SPEAKER_05   | L'Ukraine, on le sait, veut un cessez-le-feu complet d'au moins 30 jours, inconditionnel pour préalable aux négociations de paix.
+[402.97s - 408.23s] | SPEAKER_05   | La Russie refuse. Elle veut d'abord discuter de certains sujets de fond, par exemple le sort de certains territoires.
+[408.79s - 414.67s] | SPEAKER_05   | Elle se dit prête toutefois à décesser le feu temporaire et localiser de deux ou trois jours dans certaines zones du front
+[414.67s - 417.87s] | SPEAKER_05   | pour pouvoir procéder à ces échanges de soldats morts.
+[418.25s - 423.09s] | SPEAKER_05   | L'Ukraine enfin a proposé une nouvelle rencontre d'ici la fin du mois, entre le 20 et le 30 juin.
+[423.53s - 425.33s] | SPEAKER_08   | Anne Andlauer pour TV5, Monde en Turquie.
+[425.43s - 427.59s] | SPEAKER_08   | Merci beaucoup Anne pour toutes ces précisions.
+[428.17s - 433.43s] | SPEAKER_08   | C'est une élection suivie de très près par l'Ukraine, par la Russie, mais aussi par l'Union européenne en Pologne.
+[433.43s - 440.59s] | SPEAKER_08   | Le candidat nationaliste Karol Nawroski a été élu président de la Pologne avec près de 51% des voix.
+[441.01s - 444.41s] | SPEAKER_08   | Il a battu son rival pro-européen, le maire de Varsovie, Rafal Traskowski.
+[444.91s - 446.35s] | SPEAKER_08   | Le récit de Sophie Goldstein.
+[447.31s - 452.75s] | SPEAKER_04   | Le suspense aura duré toute la nuit en Pologne pour finalement prendre fin en faveur du candidat nationaliste.
+[453.93s - 459.93s] | SPEAKER_04   | Karol Nawroski, un historien, boxeur amateur, l'emporte au second tour de la présidentielle
+[459.93s - 471.67s] | SPEAKER_04   | sur le fil du rasoir contre le maire libéral de Varsovie, avec 50,89% des voix contre un peu plus de 49% pour Raphaël Traskowski.
+[472.23s - 475.15s] | SPEAKER_04   | Résultat officiel de la Commission électorale nationale.
+[477.15s - 482.35s] | SPEAKER_07   | Nous sauvons la Pologne. Nous ne permettrons pas que Donald Tusk ait tout le monopole du pouvoir.
+[482.71s - 488.17s] | SPEAKER_07   | Un pouvoir mauvais qui se moque des finances publiques et qui nous prive de nos grands rêves et de nos aspirations.
+[488.17s - 497.07s] | SPEAKER_14   | Comme nous l'avons dit dès le début de la pré-campagne et de la campagne électorale, je vous ai dit que ce serait très serré, que chaque voix compterait.
+[497.85s - 502.39s] | SPEAKER_04   | Les résultats de ce second tour illustrent la polarisation de l'opinion polonaise.
+[502.89s - 508.07s] | SPEAKER_04   | Un pays divisé, ce matin dans les rues de Varsovie, il y a les heureux et les inquiets.
+[509.55s - 513.43s] | SPEAKER_12   | Je suis très triste et déçu que la nation polonaise ait choisi cette voie.
+[514.93s - 518.03s] | SPEAKER_03   | J'espère que le président gardera une hauteur de vue.
+[518.17s - 521.17s] | SPEAKER_03   | et qu'il nous garantira un avenir sûr ici en Pologne.
+[522.97s - 530.91s] | SPEAKER_04   | La victoire du nationaliste pro-Trump renforce le parti populiste Droit et Justice, le PIS, battu en 2023.
+[531.45s - 535.77s] | SPEAKER_04   | Une victoire en forme de revanche qui aura des conséquences au plan législatif,
+[536.23s - 541.05s] | SPEAKER_04   | compliquant les capacités de réforme progressiste du gouvernement pro-européen de centre droit,
+[541.51s - 544.87s] | SPEAKER_04   | sur des questions comme l'avortement et les droits LGBT notamment.
+[544.87s - 549.61s] | SPEAKER_04   | Une victoire qui pourrait compromettre également les liens étroits avec l'Ukraine voisine.
+[550.17s - 555.65s] | SPEAKER_04   | Karol Navrotsky est opposé à l'adhésion à l'OTAN de Kiev après trois ans de guerre de la Russie.
+[556.15s - 562.57s] | SPEAKER_04   | Parmi les réactions, le président ukrainien dit espérer une coopération fructueuse avec le président élu.
+[563.13s - 569.51s] | SPEAKER_04   | Quant aux nationalistes et aux extrêmes droites européennes, elles se réjouissent ouvertement de l'élection de Karol Navrotsky.
+[569.93s - 575.42s] | SPEAKER_08   | On poursuit cette page consacrée à la Pologne. Qui est vraiment Karol Navrotsky ?
+[575.42s - 577.48s] | SPEAKER_08   | Mevalo nous apporte des éléments de réponse.
+[579.25s - 583.61s] | SPEAKER_06   | Méconnu des Polonais, il a su s'imposer au fil des mois et inverser la tendance.
+[585.29s - 589.19s] | SPEAKER_02   | Nous gagnerons ces élections, nous sommes prêts, nous sommes déterminés
+[589.19s - 593.43s] | SPEAKER_02   | et tout cela se terminera par une victoire commune, une victoire pour la Pologne.
+[597.21s - 601.55s] | SPEAKER_06   | Choisi par le PiS, le très conservateur parti Droits et Justice pour le représenter,
+[602.11s - 605.69s] | SPEAKER_06   | Karol Nawrowski, un novice en politique, a battu campagne sous le slogan
+[605.69s - 608.35s] | SPEAKER_06   | « La Pologne d'abord, les Polonais d'abord ».
+[608.35s - 622.44s] | SPEAKER_02   | « Nous devons tout faire pour que la Pologne reste la Pologne, riche de son patrimoine culturel, de notre attachement à ce qui est inscrit dans notre communauté nationale, au symbole de la croix et aux valeurs chrétiennes. »
+[622.44s - 632.38s] | SPEAKER_06   | Dans le viseur du nationaliste de 42 ans, l'immigration illégale et l'Allemagne accusés de refouler les migrants vers la Pologne, le million de réfugiés ukrainiens et l'ingratitude de Kiev,
+[632.38s - 639.02s] | SPEAKER_06   | mais aussi l'Union Européenne et le candidat pro-UE, Rafal Traskowski, son principal rival.
+[639.98s - 645.14s] | SPEAKER_02   | Si Rafal Traskowski gagne, la Pologne que nous connaissons disparaîtra tout simplement.
+[646.74s - 648.60s] | SPEAKER_02   | Elle sera inondée d'immigrés illégaux.
+[648.90s - 653.50s] | SPEAKER_02   | Les agriculteurs et les forêts seront encore plus mis à mal par l'idéologie du pacte vert européen.
+[654.00s - 658.90s] | SPEAKER_02   | Des soldats polonais seront envoyés en Ukraine, malgré le traitement injuste qu'elle nous réserve,
+[659.38s - 661.40s] | SPEAKER_02   | alors même que nous l'avons tant aidé ces dernières années.
+[662.38s - 667.84s] | SPEAKER_06   | « Rétablissement du contrôle des frontières avec l'Allemagne, opposition à l'entrée de l'Ukraine dans l'OTAN.
+[668.24s - 675.50s] | SPEAKER_06   | Karol Nawroski, historien spécialiste du monde criminel, natif de Gdansk, dans une famille modeste, est amateur de boxe et de foot.
+[676.20s - 682.32s] | SPEAKER_06   | Il est aussi un grand admirateur de Donald Trump, qu'il a rencontré à la Maison Blanche peu avant le premier tour de la présidentielle
+[682.32s - 690.84s] | SPEAKER_06   | et avant le soutien apporté par la ministre américaine de la Sécurité intérieure, Christine Ohem, lors d'un rassemblement conservateur organisé en Pologne.
+[690.84s - 701.18s] | SPEAKER_00   | « Si vous élisez un dirigeant qui travaillera avec le président Donald Trump, le peuple polonais aura un allié puissant. »
+[701.18s - 705.70s] | SPEAKER_06   | Directeur du musée de la Deuxième Guerre mondiale de Gdansk de 2017 à 2021,
+[706.24s - 712.64s] | SPEAKER_06   | Karol Nawroski dirigeait depuis cette date l'Institut de la mémoire nationale chargé d'enquêter sur les crimes nazis et communistes.
+[713.30s - 719.46s] | SPEAKER_06   | Participation à des rixes de hooligans, soupçons de proxénétisme, acquisitions controversées d'un logement social.
+[720.00s - 724.48s] | SPEAKER_06   | Les révélations embarrassantes sur son passé ne l'auront pas empêché de l'emporter.
+[725.38s - 728.62s] | SPEAKER_08   | Et quelles conséquences potentielles pour l'Europe et pour l'Ukraine ?
+[728.62s - 732.14s] | SPEAKER_08   | Avec nous pour en parler, Lucas Matzek, en direct de Dijon, en France.
+[732.22s - 733.46s] | SPEAKER_08   | Bonsoir, merci d'être avec nous.
+[733.52s - 737.14s] | SPEAKER_08   | Vous êtes le chef du Centre Grande Europe à l'Institut Jacques Delors.
+[737.14s - 745.55s] | SPEAKER_08   | Est-ce que cette victoire de Karol Nawrocki est un échec, un revers en tout cas pour l'Union européenne ?
+[745.55s - 748.91s] | SPEAKER_13   | C'est d'abord l'échec pour le gouvernement polonais, pour Donald Tusk,
+[748.91s - 758.05s] | SPEAKER_13   | qui effectivement espérait d'une certaine manière transformer l'essai de sa victoire législative en 2023,
+[758.71s - 760.63s] | SPEAKER_13   | il n'y est pas parvenu.
+[760.63s - 766.11s] | SPEAKER_13   | Pour l'Union européenne, c'est effectivement une nouvelle potentiellement problématique
+[766.11s - 772.09s] | SPEAKER_13   | dans la mesure où effectivement on peut avoir une Pologne qui reste quelque part enfermée
+[772.09s - 777.47s] | SPEAKER_13   | dans ce match entre les pro-européens et les euro-sceptiques, pour simplifier,
+[777.47s - 781.57s] | SPEAKER_13   | qu'on croyait justement dépasser par la victoire de Natuskan en 2023.
+[782.13s - 786.41s] | SPEAKER_13   | Là, on va voir que finalement, il y aura une forme de cohabitation qui va s'installer
+[786.41s - 792.65s] | SPEAKER_13   | et qui rendra effectivement sans doute la Pologne un partenaire un peu plus compliqué sur la scène européenne.
+[793.01s - 798.92s] | SPEAKER_08   | Notamment sur le dossier ukrainien, est-ce que l'Ukraine perd un soutien de plus en Europe ?
+[798.92s - 804.48s] | SPEAKER_13   | Je ne dirais pas cela. Je crois que c'est la grosse différence par rapport à ce qui aurait pu se passer par exemple en Roumanie récemment.
+[805.30s - 813.22s] | SPEAKER_13   | Je crois que pour le coup, le soutien à l'Ukraine, en tout cas en ce qui concerne, je dirais, la vision géopolitique qui sous-tend ce soutien,
+[813.56s - 819.76s] | SPEAKER_13   | en ce qui concerne le soutien militaire, etc., je pense qu'il n'y a pas une énorme différence entre les deux camps en Pologne.
+[820.20s - 822.86s] | SPEAKER_13   | Ce qui n'empêche pas qu'il y ait effectivement des différences.
+[823.00s - 828.92s] | SPEAKER_13   | Vous l'avez déjà évoqué, l'adhésion à l'OTAN, la question du traitement des réfugiés ukrainiens en Pologne.
+[828.92s - 835.14s] | SPEAKER_13   | Donc là-dessus, sans doute, le nouveau président polonais va tenir une ligne plus dure.
+[835.52s - 839.96s] | SPEAKER_13   | Mais fondamentalement, sur la nécessité de soutenir l'Ukraine face à l'agression russe,
+[840.24s - 841.48s] | SPEAKER_13   | je ne pense pas qu'il n'y ait pas de changement.
+[841.74s - 843.20s] | SPEAKER_13   | Et surtout, ce n'est pas une alternance.
+[844.46s - 848.32s] | SPEAKER_13   | Le gouvernement, a priori, on ne sait pas quels seront les effets politiques,
+[848.66s - 852.32s] | SPEAKER_13   | mais a priori, le gouvernement d'un Tusk a toujours sa majorité au Parlement
+[852.32s - 856.38s] | SPEAKER_13   | et la Pologne n'est pas un pays avec un régime présidentiel.
+[856.38s - 860.50s] | SPEAKER_08   | – Et autre question tout de même que je vous pose, même si ce n'est pas un régime présidentiel.
+[860.96s - 863.76s] | SPEAKER_08   | 80 ans après la fin de la Seconde Guerre mondiale, il y a une querelle mémorielle
+[863.76s - 867.12s] | SPEAKER_08   | qui empoisonne toujours les relations entre la Pologne et l'Ukraine.
+[867.28s - 872.08s] | SPEAKER_08   | Il s'agit des massacres de Volhynie, survenus entre 1942 et 1944,
+[872.24s - 876.74s] | SPEAKER_08   | des dizaines de milliers de civils tués par des miliciens nationalistes ukrainiens
+[876.74s - 878.86s] | SPEAKER_08   | dans l'ouest de l'Ukraine, des civils polonais.
+[879.22s - 881.98s] | SPEAKER_08   | Il y a du mieux sur ce dossier depuis quelques mois maintenant.
+[882.34s - 885.44s] | SPEAKER_08   | Est-ce que ça va changer la donne avec l'arrivée de ce nouveau président ?
+[887.73s - 894.23s] | SPEAKER_13   | Certainement, du côté polonais, il y aura un durcissement sur ce point et il y aura une voix importante du côté polonais,
+[894.61s - 900.47s] | SPEAKER_13   | la voix du président qui va sans doute tenir un discours beaucoup plus ferme sur ce dossier par rapport à l'Ukraine.
+[900.81s - 905.33s] | SPEAKER_13   | Mais là encore, je ne pense pas que c'est susceptible de changer la question de soutien militaire à l'Ukraine.
+[905.71s - 911.91s] | SPEAKER_13   | Par contre, ça pourrait devenir un problème, par exemple en ce qui concerne les négociations d'adhésion à l'Union européenne
+[911.91s - 917.61s] | SPEAKER_13   | où je voudrais plus facilement la Pologne, pour le coup, se servir de ce levier-là
+[917.61s - 920.53s] | SPEAKER_13   | pour faire pression sur l'Ukraine, sur cette question mémorielle.
+[921.01s - 923.79s] | SPEAKER_08   | Et du côté de la Russie, comment est-ce qu'on voit,
+[923.97s - 930.51s] | SPEAKER_08   | quelle lecture fait-on selon vous de la victoire de ce nationaliste en Pologne ?
+[930.51s - 932.43s] | SPEAKER_13   | Alors, ce n'est certainement pas un pro-russe.
+[932.59s - 938.87s] | SPEAKER_13   | D'ailleurs, il est, je crois, il y a des poursuites à son égard en Russie
+[938.87s - 944.65s] | SPEAKER_13   | du fait de son travail précédent à l'Institut sur la mémoire nationale.
+[945.65s - 950.07s] | SPEAKER_13   | Mais par contre, ce qui peut sans doute réjouir un tout petit peu le Kremlin,
+[950.57s - 955.07s] | SPEAKER_13   | c'est que cette victoire risque effectivement d'une certaine manière,
+[955.23s - 961.17s] | SPEAKER_13   | comme je l'ai dit au début, d'affaiblir l'orientation européenne de la Pologne,
+[961.61s - 965.87s] | SPEAKER_13   | remettre peut-être à nouveau des tensions entre la Pologne et ses partenaires européens,
+[965.87s - 967.21s] | SPEAKER_13   | notamment l'Allemagne et la France.
+[967.21s - 977.82s] | SPEAKER_13   | C'est vrai qu'entre 2015 et 2023, quand le parti PiS était au pouvoir, il y a eu beaucoup de tensions entre ces pays.
+[978.56s - 986.02s] | SPEAKER_13   | Et donc, de ce point de vue-là, comme tout ce qui affaiblit, tout ce qui sème un peu la zizanie dans l'Union européenne est une bonne nouvelle pour Kremlin,
+[986.44s - 992.52s] | SPEAKER_13   | de ce point de vue-là, certainement, Kremlin, il préfère ce candidat-là plutôt que son rival.
+[992.52s - 999.44s] | SPEAKER_13   | Mais on est quand même très loin de la victoire d'un pro-russe qui aujourd'hui s'imposerait en Pologne.
+[999.82s - 1002.64s] | SPEAKER_08   | Merci beaucoup Lucas Masek en direct de Dijon en France.
+[1002.72s - 1006.48s] | SPEAKER_08   | Je rappelle que vous êtes le chef du Centre Grande Europe à l'Institut Jacques Delors.
+[1006.56s - 1011.48s] | SPEAKER_08   | Merci à vous pour votre éclairage ce soir en direct dans 64 minutes sur TV5Monde.
+[1011.82s - 1015.20s] | SPEAKER_08   | Autre élection, elle n'a pas encore eu lieu, ce sera demain.
+[1015.68s - 1018.32s] | SPEAKER_08   | Les Sud-Coréens élisent leur nouveau président, là aussi.
+[1018.32s - 1023.74s] | SPEAKER_08   | Un scrutin anticipé qui intervient après la destitution de l'ex-président Yoon Sung-kyol
+[1023.74s - 1027.20s] | SPEAKER_08   | qui avait plongé le pays dans une grave crise politique en déclarant la loi martiale.
+[1027.32s - 1029.64s] | SPEAKER_08   | C'était précisément le 3 décembre dernier.
+[1030.18s - 1032.80s] | SPEAKER_08   | Les dernières informations rassemblées pour nous par Loubureau.
+[1034.71s - 1038.09s] | SPEAKER_02   | Un pays sous tension, une démocratie fragilisée.
+[1038.77s - 1044.51s] | SPEAKER_02   | Après des mois de chaos politique, la Corée du Sud espère trouver dans les urnes une issue à la crise.
+[1045.03s - 1048.17s] | SPEAKER_02   | Une crise marquée par un moment de sidération nationale.
+[1049.73s - 1053.73s] | SPEAKER_02   | par l'ex-président Yun Suk-yol en décembre dernier.
+[1054.33s - 1058.13s] | SPEAKER_02   | Aujourd'hui, les électeurs veulent tourner la page et redonner un souffle au pays.
+[1058.73s - 1062.03s] | SPEAKER_02   | La journée de scrutin national est prévue ce mardi 3 juin,
+[1062.25s - 1065.23s] | SPEAKER_02   | mais un vote par anticipation a déjà eu lieu vendredi dernier.
+[1065.75s - 1067.97s] | SPEAKER_02   | La participation y a battu des records.
+[1070.31s - 1073.15s] | SPEAKER_06   | J'ai voté en avance parce que je veux que l'air change.
+[1073.67s - 1078.61s] | SPEAKER_06   | Il y a aussi eu cette rébellion en décembre et j'ai voté en espérant que quelque chose comme ça ne se reproduirait pas.
+[1079.73s - 1083.51s] | SPEAKER_02   | Deux candidats principaux vont s'affronter.
+[1083.93s - 1088.81s] | SPEAKER_02   | D'un côté le favori, Lee Jae-myung, représentant de l'opposition avec le Parti démocrate.
+[1089.09s - 1093.53s] | SPEAKER_02   | Il a juré de traduire en justice les acteurs de l'insurrection s'il était élu président.
+[1096.15s - 1101.09s] | SPEAKER_13   | J'invite tous les citoyens à voter et à prononcer un jugement sévère et décisif
+[1101.09s - 1104.65s] | SPEAKER_13   | à l'encontre des forces insurrectionnelles responsables de cette mauvaise passe.
+[1104.65s - 1111.03s] | SPEAKER_02   | Face à lui, Kim Moon-soo, représentant du parti au pouvoir.
+[1111.71s - 1117.63s] | SPEAKER_02   | Conservateur, il mise avant tout sur le mécontentement lié à la situation économique pour rallier les électeurs.
+[1119.63s - 1128.45s] | SPEAKER_07   | L'économie est en grande difficulté et l'opinion publique sait que mon élection est nécessaire pour surmonter la crise et sortir des difficultés économiques.
+[1129.83s - 1134.13s] | SPEAKER_02   | Un pays divisé politiquement et une économie qui suscite des inquiétudes.
+[1134.71s - 1140.39s] | SPEAKER_02   | La Corée du Sud est frappée par la hausse des prix, un marché de l'emploi tendu et des logements inaccessibles.
+[1140.87s - 1145.73s] | SPEAKER_02   | Le pays souffre aussi durement des conséquences des droits de douane imposés par l'administration Trump.
+[1146.29s - 1153.15s] | SPEAKER_02   | Et puis en filigrane, il y a toujours la menace du voisin nord-coréen, imprévisible et doté de l'arme nucléaire.
+[1153.47s - 1162.18s] | SPEAKER_08   | C'est une information inattendue. Le Royaume-Uni apporte officiellement son soutien au plan d'autonomie du Maroc pour le Sahara occidental.
+[1162.18s - 1167.88s] | SPEAKER_08   | londres rompe ainsi avec sa neutralité historique et rejoint la position de la france alors qu'est
+[1167.88s - 1172.58s] | SPEAKER_08   | ce que cela veut dire notre éditorialiste slimane nous a rejoint bonsoir slimane bonsoir d'abord
+[1172.58s - 1179.33s] | SPEAKER_08   | donc que veut dire quelle est la portée de cette annonce alors peut dire que pour le maroc c'est
+[1179.33s - 1185.09s] | SPEAKER_01   | un succès d'estime c'est même le cinquième puisqu'il ya eu donald trump dans son premier
+[1185.09s - 1191.33s] | SPEAKER_01   | mandat qui avait reconnu lui la marocanité du sahara occidental qui a été suivi juste après
+[1191.33s - 1198.05s] | SPEAKER_01   | par Benyamin Netanyahou, qui reconnaît la marocanité du Sahara, moyennant évidemment
+[1198.05s - 1202.31s] | SPEAKER_01   | la normalisation avec l'État d'Israël. Tout cela s'est fait dans ce cadre-là. Ensuite,
+[1202.31s - 1207.51s] | SPEAKER_01   | il y a eu l'Espagne. Mais l'Espagne ne dit pas qu'il y a une marocanité du Sahara. Elle dit
+[1207.51s - 1213.89s] | SPEAKER_01   | que parmi les deux options qui sont proposées pour régler ce problème du Sahara qui dure depuis 50
+[1213.89s - 1219.77s] | SPEAKER_01   | ans, il y a le choix de l'ONU, c'est-à-dire organiser un référendum sous contrôle international
+[1219.77s - 1227.23s] | SPEAKER_01   | pour que les populations du Sahara occidental, celles qui sont sous contrôle marocain dans les 80% du territoire,
+[1227.63s - 1233.77s] | SPEAKER_01   | et celles qui sont réfugiées en Algérie, qui sont à peu près 200 000 si les statistiques sont fiables,
+[1234.55s - 1241.71s] | SPEAKER_01   | que ces populations-là se déterminent, parce que le mot capital pour les Nations Unies, c'est l'autodétermination.
+[1242.17s - 1247.27s] | SPEAKER_01   | Et le nom du Sahara occidental à qualificatif, c'est territoire non autonome encore.
+[1247.27s - 1256.31s] | SPEAKER_01   | Donc ça c'est la première option, un référendum où la population déciderait librement soit de se rattacher au Maroc, soit de prononcer sa propre indépendance.
+[1256.31s - 1256.71s] | SPEAKER_01   | Ça c'est la position de l'Espagne ?
+[1256.71s - 1257.77s] | SPEAKER_01   | Non, ça c'est de l'ONU.
+[1257.79s - 1261.15s] | SPEAKER_01   | L'Espagne a soutenu l'autonomie du Maroc.
+[1261.25s - 1263.27s] | SPEAKER_01   | Comme la France et le Royaume-Uni.
+[1263.41s - 1263.79s] | SPEAKER_01   | C'est ça.
+[1264.35s - 1274.35s] | SPEAKER_01   | Ceux disent que la solution marocaine, c'est-à-dire que le Sahara occidental est marocain, mais que les populations qui y habitent peuvent voter un statut d'autonomie à l'intérieur du Maroc.
+[1274.35s - 1281.51s] | SPEAKER_08   | Alors, que change le soutien apporté par tous ces pays, Royaume-Uni, France, Espagne, au plan d'autonomie marocain concrètement ?
+[1281.51s - 1283.21s] | SPEAKER_08   | Qu'est-ce que ça peut changer ?
+[1283.21s - 1289.80s] | SPEAKER_01   | Alors, sur le plan purement politique, on peut dire que le Maroc peut dire que trois pays,
+[1290.54s - 1297.68s] | SPEAKER_01   | trois des cinq membres du Conseil de sécurité permanent, c'est-à-dire Angleterre, France, Etats-Unis,
+[1299.06s - 1301.92s] | SPEAKER_01   | penchent pour la solution le volet marocain de la solution.
+[1301.92s - 1307.98s] | SPEAKER_01   | Mais sur le plan juridique, le territoire ne sera considéré vraiment comme juridiquement marocain.
+[1308.50s - 1310.78s] | SPEAKER_01   | C'est par un processus qui passe par l'ONU.
+[1311.16s - 1313.00s] | SPEAKER_01   | Il y a une validation, une homologation.
+[1313.36s - 1314.54s] | SPEAKER_01   | Ce n'est pas aussi évident que cela.
+[1314.86s - 1323.04s] | SPEAKER_01   | En revanche, sur le terrain, le Maroc continue de travailler, d'administrer le territoire.
+[1323.48s - 1328.08s] | SPEAKER_01   | Des Marocains du nord descendent s'établir au Sahara.
+[1328.08s - 1331.08s] | SPEAKER_01   | Et donc, ils seront appelés à voter le jour où il faudra voter.
+[1331.08s - 1333.08s] | SPEAKER_01   | voté et on peut penser qu'ils pencheront
+[1333.08s - 1335.40s] | SPEAKER_01   | pour le Maroc. Et les pays
+[1335.40s - 1337.14s] | SPEAKER_01   | qui ont reconnu la validité
+[1337.14s - 1339.38s] | SPEAKER_01   | de la solution marocaine,
+[1339.78s - 1340.90s] | SPEAKER_01   | c'est-à-dire une autonomie,
+[1341.28s - 1342.96s] | SPEAKER_01   | eux vont investir
+[1342.96s - 1345.54s] | SPEAKER_01   | grandement et ont commencé déjà à investir
+[1345.54s - 1346.72s] | SPEAKER_08   | dans le Sahara occidental.
+[1346.74s - 1349.04s] | SPEAKER_08   | Merci beaucoup Slimane pour cet éclairage.
+[1349.42s - 1351.62s] | SPEAKER_08   | Le journal de l'économie maintenant avec Patrice Ferrus.
+[1352.14s - 1367.10s] | SPEAKER_09   | Coupe pleine d'argent,
+[1367.30s - 1369.16s] | SPEAKER_09   | un Paris dans le désert et une nomination.
+[1369.36s - 1371.30s] | SPEAKER_09   | Voici quelques points de repère de ce journal de l'économie.
+[1372.27s - 1372.97s] | SPEAKER_09   | Bonjour à tous.
+[1372.97s - 1377.25s] | SPEAKER_09   | Le Caire, Luxor en Égypte, vous connaissez sans doute, mais pas Jiriane.
+[1377.39s - 1379.25s] | SPEAKER_09   | C'est une ville nouvelle en projet.
+[1379.55s - 1382.71s] | SPEAKER_09   | Elle sera construite en plein désert sur une surface d'un million d'hectares.
+[1383.17s - 1386.89s] | SPEAKER_09   | Un partenariat public-privé entre l'État égyptien et trois géants de l'immobilier.
+[1387.27s - 1391.73s] | SPEAKER_09   | Les Égyptiens Mountain View, Nation of Sky et Palm Hills de Dubaï.
+[1392.09s - 1394.89s] | SPEAKER_09   | Une ville qui sera alimentée par un canal artificiel du Nil.
+[1395.13s - 1395.43s] | SPEAKER_09   | Écoutez.
+[1397.05s - 1400.23s] | SPEAKER_02   | Le projet repose sur une vision d'ingénierie unique.
+[1400.23s - 1406.23s] | SPEAKER_02   | avec la création d'une nouvelle branche d'une île qui s'étend de la branche de Rosette jusqu'au cœur de l'axe Sher Hazed,
+[1406.85s - 1409.49s] | SPEAKER_02   | ce qui constitue une étape sans précédent dans ce domaine.
+[1412.97s - 1418.11s] | SPEAKER_09   | Il s'agit véritablement d'une révolution urbaine et de développement à tout point de vue.
+[1418.41s - 1423.01s] | SPEAKER_09   | Une révolution urbaine qui a un coût, 45 milliards de dollars minimum selon le National Geographic,
+[1423.01s - 1432.89s] | SPEAKER_09   | Une ville nouvelle qui devrait accueillir entre 2 millions et 3 millions de familles selon les prévisions et les promoteurs tablent sur la création de 250 000 emplois.
+[1433.35s - 1440.77s] | SPEAKER_09   | Un projet jugé essentiel mais qui a toutefois fait grimper la dette extérieure de l'Egypte arrêtée à la fin de l'année dernière à 136 milliards d'euros.
+[1441.47s - 1448.65s] | SPEAKER_09   | Suez a choisi son nouveau directeur général. Il s'agit de Xavier Gir, un ex-cadre dirigeant du concurrent Veolia et qui vient de l'entreprise EDF.
+[1448.65s - 1456.91s] | SPEAKER_09   | Xavier Gir, 56 ans, a été choisi pour sa connaissance approfondie des métiers des secteurs de l'eau et des déchets, nous dit le communiqué officiel.
+[1458.06s - 1460.54s] | SPEAKER_09   | Côté sport, la Ligue des champions de football a livré son verdict.
+[1460.78s - 1464.82s] | SPEAKER_09   | Samedi soir, le Paris Saint-Germain a remporté haut la main 5-0 contre l'Inter Milan.
+[1465.34s - 1470.84s] | SPEAKER_09   | Et côté finance, on en sait un peu plus sur ce que ça rapporte de gagner cette compétition dans le tableau masculin.
+[1470.94s - 1472.30s] | SPEAKER_09   | Et c'est notre chiffre du jour.
+[1472.30s - 1481.64s] | SPEAKER_09   | Une estimation établie par le journal L'Equipe, 204,5 millions d'euros pour ce premier très grand trophée du PSG sur le continent européen.
+[1481.70s - 1490.10s] | SPEAKER_09   | Dans le détail, 144,5 millions d'euros répartis entre la prime de participation, les droits télévisés et surtout les primes de performance liées à la progression.
+[1490.46s - 1494.78s] | SPEAKER_09   | A chaque fois que l'équipe passe un tour, cela va des huitièmes jusqu'à la finale.
+[1494.94s - 1501.06s] | SPEAKER_09   | La finale, elle justement, c'est 18,5 millions d'euros garantis plus 6,5 millions pour le vainqueur.
+[1501.06s - 1509.66s] | SPEAKER_09   | À cela vont venir s'ajouter 60 millions d'euros environ de revenus de billetterie, un peu plus donc de 204 millions d'euros au total.
+[1510.06s - 1518.24s] | SPEAKER_09   | De l'argent qui serait redistribué aux joueurs qui devraient chacun toucher un million d'euros parce que cette saison ils ont gagné la Ligue 1, la Coupe de France et donc cette Ligue des champions.
+[1519.27s - 1521.29s] | SPEAKER_09   | Fin de ce journal de l'économie, merci, à demain.

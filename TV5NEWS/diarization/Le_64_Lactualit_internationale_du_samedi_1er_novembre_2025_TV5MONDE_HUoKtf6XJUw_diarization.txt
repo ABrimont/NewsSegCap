@@ -1,0 +1,327 @@
+INTERVALLE           | LOCUTEUR     | TEXTE
+----------------------------------------------------------------------------------------------------
+[000.78s - 011.36s] | SPEAKER_11   | Vous regardez 64 minutes, bienvenue sur TV5Monde.
+[011.70s - 014.34s] | SPEAKER_11   | A la une de l'actualité, c'est scène de liesse au Maroc.
+[014.48s - 019.52s] | SPEAKER_11   | C'était la nuit dernière, le pays a remporté une victoire diplomatique aux Nations Unies.
+[019.88s - 025.80s] | SPEAKER_11   | Une victoire concernant le Sahara occidental, un territoire qui cristallise les tensions entre Rabat et Alger.
+[026.26s - 029.64s] | SPEAKER_11   | Est-ce le début de la fin d'un conflit vieux d'un demi-siècle ?
+[029.64s - 030.84s] | SPEAKER_11   | Décryptage à suivre.
+[031.52s - 037.46s] | SPEAKER_11   | Un célèbre acteur iranien accusé de viol, une affaire qui a fait la une de ce journal iranien.
+[037.46s - 040.60s] | SPEAKER_11   | L'homme a été brièvement arrêté avant de quitter le pays.
+[041.04s - 045.68s] | SPEAKER_11   | Et voilà qui provoque un débat assez rare au sein de cette société très patriarcale.
+[046.87s - 049.75s] | SPEAKER_11   | Un silence recueilli et des excuses en Serbie.
+[049.87s - 057.95s] | SPEAKER_11   | Des dizaines de milliers de personnes ont rendu hommage aux victimes d'un accident mortel survenu il y a un an devant cette gare de Novi Sad.
+[058.39s - 060.49s] | SPEAKER_11   | Drame qui avait provoqué la colère des étudiants.
+[060.49s - 064.11s] | SPEAKER_11   | Le président Vucic les avait accusés de vouloir le renverser.
+[064.45s - 066.09s] | SPEAKER_11   | Il s'en est excusé aujourd'hui.
+[066.87s - 071.43s] | SPEAKER_11   | L'inauguration en grande pompe d'un musée pharaonique, celui du Caire, bien sûr.
+[071.67s - 074.39s] | SPEAKER_11   | Après 20 ans de travaux, le GM est enfin terminé.
+[074.71s - 076.77s] | SPEAKER_11   | Il est inauguré en grande pompe ce samedi.
+[076.91s - 081.03s] | SPEAKER_11   | Le lieu est grandiose, vous le voyez, il renferme des milliers de chefs-d'oeuvre,
+[081.35s - 083.93s] | SPEAKER_11   | dont ceux découverts dans la tombe de Toutankhamon.
+[084.11s - 085.45s] | SPEAKER_11   | On vous y emmène dans quelques minutes.
+[086.21s - 089.69s] | SPEAKER_11   | Et alors que Donald Trump a cesse de vouloir reprendre des essais nucléaires,
+[089.69s - 094.83s] | SPEAKER_11   | 64 minutes, s'intéresse à l'arsenal nord-coréen et surtout à son financement.
+[095.27s - 097.41s] | SPEAKER_11   | Pyongyang a une armée de cyber-pirates.
+[097.53s - 101.07s] | SPEAKER_11   | Ils engrangent des milliards, des millions au profit du bureau 39.
+[101.55s - 103.37s] | SPEAKER_11   | C'est la caisse noire de Kim Jong-un.
+[103.77s - 107.75s] | SPEAKER_11   | Est-ce qu'il est encore possible de les arrêter ? Réponse dans notre débat.
+[108.23s - 112.88s] | SPEAKER_11   | C'est une décision historique.
+[113.08s - 119.92s] | SPEAKER_11   | Le Conseil de sécurité des Nations Unies a donc pris position sur un dossier ô combien sensible, le Sahara occidental.
+[119.92s - 124.10s] | SPEAKER_11   | Un territoire qui fait l'objet d'un bras de fer, un direct entre le Maroc et l'Algérie.
+[124.62s - 126.92s] | SPEAKER_11   | Et c'est donc Rabat qui a été choisi.
+[127.38s - 131.42s] | SPEAKER_11   | Mais est-ce que cela pourra mettre fin à un conflit qui perdure depuis 50 ans ?
+[131.42s - 135.44s] | SPEAKER_11   | Le chemin reste long, comme nous l'expliquent Alexandre Malesson et Anthony Krizik.
+[137.90s - 142.84s] | SPEAKER_08   | Concert de klaxon, feux d'artifice et groupes traditionnels.
+[143.80s - 148.12s] | SPEAKER_08   | Ces Marocains fêtent le soutien de l'ONU au plan d'autonomie marocain pour le Sahara occidental.
+[149.08s - 155.62s] | SPEAKER_08   | Depuis un demi-siècle, ce territoire est disputé entre Rabat et les indépendantistes du front polisario soutenu par l'Algérie.
+[156.30s - 159.02s] | SPEAKER_08   | Le vote de l'ONU donne un immense coup de pouce au Maroc.
+[160.53s - 165.55s] | SPEAKER_15   | C'est la joie qui m'a amenée ici. Que Dieu aide notre roi et le guérisse.
+[165.55s - 171.89s] | SPEAKER_08   | Une résolution adoptée par 11 votes pour, 0 contre et 3 abstentions, dont l'Algérie.
+[172.41s - 176.87s] | SPEAKER_08   | Le pays a refusé de prendre part au vote. Une manière de marquer son opposition.
+[176.87s - 197.60s] | SPEAKER_14   | L'Algérie a tenu à illustrer sa prise de distance avec un texte qui ne reflète pas fidèlement, qui ne reflète pas suffisamment la doctrine onusienne en matière de décolonisation.
+[197.60s - 205.36s] | SPEAKER_08   | colonisation. Le Conseil de sécurité de l'ONU appelle son secrétaire général à mener des négociations sur la base du plan marocain d'autonomie.
+[205.84s - 211.90s] | SPEAKER_08   | Objectif, obtenir un accord mutuellement acceptable. Une initiative encouragée par le roi du Maroc.
+[213.12s - 220.34s] | SPEAKER_07   | J'invite mon frère, son excellence le président Abdelmajid Tebboune à un dialogue fraternel sincère entre le Maroc et l'Algérie
+[220.34s - 228.28s] | SPEAKER_07   | afin que nos différents dépassés, nous jetions les bases de relations nouvelles fondées sur la confiance, la fraternité et le bon voisinage.
+[228.70s - 233.72s] | SPEAKER_08   | La résolution adoptée vendredi prolonge d'un an la mission de maintien de la paix de l'ONU au Sahara occidental.
+[234.44s - 238.72s] | SPEAKER_08   | Le secrétaire général devra en réaliser une évaluation stratégique d'ici six mois.
+[239.86s - 243.24s] | SPEAKER_11   | Donc c'est le plan d'autonomie du Maroc qui a été choisi par l'ONU.
+[243.40s - 246.32s] | SPEAKER_11   | Un revirement historique pour mieux comprendre ce qui se joue.
+[246.40s - 249.48s] | SPEAKER_11   | Nous sommes avec Slimane Zeguidour, notre éditorialiste. Bonsoir.
+[249.80s - 250.20s] | SPEAKER_11   | Bonsoir.
+[250.20s - 252.88s] | SPEAKER_11   | Merci d'être avec nous. Et Lou Bureau, bonsoir Lou.
+[253.02s - 253.36s] | SPEAKER_09   | Bonsoir.
+[253.50s - 257.38s] | SPEAKER_11   | Alors vous avez sorti vos cartes parce que dans ce dossier, elles sont cruciales.
+[257.70s - 262.00s] | SPEAKER_09   | Et oui, Estelle, effectivement, pour comprendre ce plan, il faut d'abord revenir aux cartes.
+[262.12s - 269.70s] | SPEAKER_09   | Voici le Sahara occidental. Le Maroc revendique ce territoire depuis près de 50 ans et un conflit l'oppose au Front Polisario.
+[269.80s - 274.76s] | SPEAKER_09   | Le Front Polisario, c'est un mouvement soutenu par l'Algérie, positionné le long de la frontière,
+[274.76s - 280.08s] | SPEAKER_09   | qui réclame l'indépendance du peuple sahraoui à travers un référendum d'autodétermination.
+[280.20s - 282.52s] | SPEAKER_09   | Alors la communauté internationale est divisée.
+[282.70s - 287.28s] | SPEAKER_09   | Certains pays défendent cette autodétermination des Sahraouis en se basant sur le droit international.
+[287.50s - 292.46s] | SPEAKER_09   | D'autres estiment au contraire que les Sahraouis auraient davantage à gagner sous administration marocaine.
+[292.58s - 297.46s] | SPEAKER_09   | Quant à l'ONU, elle est impuissante et se contente depuis des années d'appeler les deux parties à négocier.
+[297.64s - 302.70s] | SPEAKER_11   | Sauf que maintenant il y a cette résolution qui a été votée hier au Conseil de sécurité des Nations Unies.
+[302.78s - 303.92s] | SPEAKER_11   | Qu'est-ce que ça va changer ?
+[303.92s - 309.62s] | SPEAKER_09   | C'est un tournant puisque c'est la première fois que le Conseil de sécurité de l'ONU affiche son soutien au Maroc.
+[309.62s - 315.74s] | SPEAKER_09   | Comment ? En appuyant son plan d'autonomie pour le Sahara occidental, présenté comme la solution la plus réaliste.
+[315.88s - 320.62s] | SPEAKER_09   | Concrètement, le territoire serait toujours sous contrôle marocain, mais géré par une administration saraoui.
+[321.30s - 327.78s] | SPEAKER_09   | Il y aurait donc un parlement saraoui, doté de plusieurs compétences, la police, la justice, le budget, la fiscalité.
+[327.88s - 332.18s] | SPEAKER_09   | Le royaume du Maroc garantirait également leurs droits à tous les saraouis.
+[332.42s - 337.70s] | SPEAKER_09   | Et il conserverait un pouvoir exclusif sur certains domaines régaliens, comme la sécurité nationale,
+[337.70s - 341.00s] | SPEAKER_09   | la défense extérieure et les attributs de sa souveraineté.
+[341.12s - 344.44s] | SPEAKER_09   | Ce qui veut dire ni drapeau, ni hymne national saraoui, par exemple.
+[344.88s - 348.04s] | SPEAKER_09   | Autre point essentiel, enfin, ce plan marocain devra être soumis
+[348.04s - 351.86s] | SPEAKER_09   | à la consultation du peuple saraoui à travers un référendum libre.
+[352.12s - 354.08s] | SPEAKER_11   | Et qu'en dit le Front Polisario ?
+[354.08s - 358.92s] | SPEAKER_09   | Pardon ? Eh bien oui, le Front Polisario a fait savoir qu'il était déjà prêt à l'accepter
+[358.92s - 362.62s] | SPEAKER_09   | si seulement le référendum était validé par la population saraoui.
+[362.68s - 366.14s] | SPEAKER_09   | Le contenu et l'intitulé exact de ce référendum restent à définir.
+[366.14s - 367.84s] | SPEAKER_09   | Mais il y a un problème de taille.
+[368.00s - 371.32s] | SPEAKER_09   | Une partie des Sahraouis, en raison du conflit, vivent aujourd'hui en exil,
+[371.38s - 373.42s] | SPEAKER_09   | notamment dans des camps en Algérie.
+[373.56s - 376.42s] | SPEAKER_09   | Le Maroc affirme que leur retour serait garanti.
+[376.54s - 379.72s] | SPEAKER_09   | Mais dans la pratique, cette étape pourrait être très compliquée à mettre en œuvre.
+[380.10s - 381.66s] | SPEAKER_11   | Merci, Lou, pour ces explications.
+[381.78s - 387.20s] | SPEAKER_11   | Alors Slimane, comment expliquer ce revirement historique au sein des Nations Unies ?
+[387.20s - 388.56s] | SPEAKER_11   | Il y a eu des pressions ?
+[388.56s - 391.36s] | SPEAKER_17   | Alors, pour faire simple, mais c'est vrai qu'on ne prête qu'aux riches,
+[391.50s - 393.26s] | SPEAKER_17   | on peut y voir la main de Donald Trump.
+[393.26s - 405.36s] | SPEAKER_17   | Pourquoi ? Parce que dès 2020, Donald Trump avait déclaré que le sort du Sahara occidental ne pouvait être que sous la couronne du roi du Maroc,
+[405.64s - 408.34s] | SPEAKER_17   | tant qu'un territoire de sous-souveraineté marocaine.
+[408.86s - 417.40s] | SPEAKER_17   | Moyennant quoi, le Maroc devait reconnaître Israël et intégrer le groupe des accords d'Abraham avec les Émirats arabes unis, Bahreïn, le Soudan et d'autres pays.
+[417.40s - 428.38s] | SPEAKER_17   | Cela dit, une fois que Donald Trump, en 2020, avait déclaré la marocanité du Sahara occidental, deux ans après, c'est l'Espagne qui s'est ralliée à cette thèse.
+[429.02s - 438.62s] | SPEAKER_17   | Et deux ans après, en 2024, c'est Emmanuel Macron qui valide et enterrine encore cette thèse, ce qui avait provoqué la rupture et la plus grave crise diplomatique
+[438.62s - 441.94s] | SPEAKER_17   | contre Alger et Paris qui se poursuit jusqu'à maintenant.
+[442.50s - 448.00s] | SPEAKER_17   | 2025, c'est-à-dire cette année, c'est le Royaume-Uni qui adhère à la même thèse.
+[448.70s - 452.72s] | SPEAKER_17   | Conclusion, sur les cinq membres permanents du Conseil de sécurité,
+[452.90s - 457.80s] | SPEAKER_17   | donc les grandes puissances 3, Londres, Washington, Paris,
+[458.06s - 459.98s] | SPEAKER_17   | avaient déjà pris cette décision.
+[460.42s - 465.04s] | SPEAKER_17   | Les deux autres puissances, Russie et Chine, qui sont réputées amies de l'Algérie,
+[465.04s - 469.70s] | SPEAKER_17   | se sont abstenus. Donc, on consentit à cette décision.
+[470.12s - 474.32s] | SPEAKER_17   | Ce qui veut dire que ces grandes puissances ont fait enteriner,
+[475.10s - 478.12s] | SPEAKER_17   | par une résolution de l'ONU qui a été parrainée par les États-Unis,
+[478.60s - 481.52s] | SPEAKER_17   | des décisions qui avaient déjà été prises bien auparavant,
+[481.98s - 485.52s] | SPEAKER_17   | sans aucune consultation des protagonistes sur place,
+[485.60s - 487.18s] | SPEAKER_17   | et notamment des populations saraouis.
+[487.24s - 490.58s] | SPEAKER_11   | Alors, justement, ces populations saraouis qui vivent dans des camps, on l'a vu,
+[490.88s - 492.94s] | SPEAKER_11   | comment elles ont réagi ?
+[492.94s - 500.24s] | SPEAKER_17   | Alors, elles ont réagi. Déjà la veille du vote, elles sont sorties dans les cinq camps de réfugiés qui se trouvent en Algérie, près de la ville de Tindouf.
+[500.74s - 508.76s] | SPEAKER_17   | Ces réfugiés totalisent à peu près 175 000 personnes, donc à peu près le tiers de la population globale du Sahara occidental.
+[508.76s - 515.40s] | SPEAKER_17   | Elles sont sorties manifester pour dire qu'elles ne renonceront jamais à la lutte pour l'autodétermination.
+[515.40s - 542.23s] | SPEAKER_17   | Néanmoins, comme on l'a dit tout à l'heure, le polisario de Guerlas s'est dit prêt à adhérer à la thèse de l'autonomie dans le cadre du royaume marocain si toutefois la totalité ou la majorité de la population des Sahraouis, y compris les exilés qui sont en Algérie, arrivaient à consentir à cette hypothèse.
+[542.23s - 546.31s] | SPEAKER_17   | simplement pour y arriver, dit la résolution, il faut négocier.
+[546.79s - 551.31s] | SPEAKER_17   | Mais avec qui ? Qui doit négocier ? Le Maroc, le Polisario, l'Algérie ?
+[551.31s - 553.63s] | SPEAKER_17   | Ça, la résolution ne dit pas grand-chose.
+[553.77s - 555.11s] | SPEAKER_11   | Beaucoup de questions restent en suspens.
+[555.27s - 558.01s] | SPEAKER_11   | Merci Slimane pour ce décryptage.
+[558.05s - 559.91s] | SPEAKER_11   | Et bien sûr, on va suivre ce qui va se passer
+[559.91s - 562.51s] | SPEAKER_11   | et on va le suivre dans notre journal Afrique, évidemment.
+[563.37s - 564.85s] | SPEAKER_11   | Le score est sans appel.
+[564.85s - 570.05s] | SPEAKER_11   | En Tanzanie, la chef de l'État a remporté la présidentielle avec près de 98% des voix.
+[570.45s - 575.37s] | SPEAKER_11   | Samia Soulu Hassana a violemment condamné les manifestations qui ont suivi le scrutin.
+[575.51s - 577.59s] | SPEAKER_11   | Depuis mercredi, le pays a sombré dans le chaos,
+[578.05s - 583.55s] | SPEAKER_11   | l'opposition ayant été écartée de ses élections présidentielles et législatives.
+[584.84s - 587.30s] | SPEAKER_11   | L'affaire a fait la une d'un journal en Iran.
+[587.48s - 590.92s] | SPEAKER_11   | Un célèbre acteur, une superstar même, a été accusé de viol.
+[591.34s - 594.18s] | SPEAKER_11   | Non seulement les faits ont été mis sur la place publique,
+[594.18s - 596.16s] | SPEAKER_11   | mais l'homme a été brièvement arrêté.
+[596.30s - 597.34s] | SPEAKER_11   | Depuis, il a quitté le pays.
+[597.34s - 602.02s] | SPEAKER_11   | Mais cela provoque un débat, ce qui est plutôt rare dans ce pays très conservateur.
+[602.30s - 604.10s] | SPEAKER_11   | Les précisions de Timothée Marozet.
+[605.42s - 609.20s] | SPEAKER_03   | Les non-dits du dossier de la superstar titrent en une ce quotidien iranien.
+[609.62s - 613.56s] | SPEAKER_03   | La superstar s'appelle Pejman Jamshidi, ex-footballeur de l'équipe nationale,
+[613.96s - 618.08s] | SPEAKER_03   | devenue un acteur ultra populaire sur le grand et le petit écran en Iran.
+[618.56s - 621.90s] | SPEAKER_03   | Dans les rues de Téhéran, les panneaux à son effigie couvrent encore les façades.
+[622.16s - 625.16s] | SPEAKER_03   | Son nom sur une affiche suffisait à remplir les salles obscures.
+[625.16s - 636.02s] | SPEAKER_03   | Mais la publication dans la presse du témoignage d'une femme de 21 ans qui l'accuse de viol a secoué tout le pays qui tente de se libérer pas à pas de la misogynie et du patriarcat.
+[636.54s - 643.82s] | SPEAKER_18   | En fait, la jeune fille a porté plainte il y a déjà quelques mois contre Pejman Jamshidi.
+[644.40s - 652.82s] | SPEAKER_18   | Mais on a appris sa mise en détention il y a 5-6 jours et donc il a passé quelques jours en prison.
+[652.82s - 664.02s] | SPEAKER_18   | Mais en fait, c'est une affaire qui date d'il y a quelques mois. Donc, à la suite de plusieurs mois d'enquête, il a été mis en détention et libéré sous caution.
+[664.74s - 676.46s] | SPEAKER_18   | Il faut savoir que le viol ou les abus sexuels sont très difficilement, peuvent être très difficilement prouvés en Iran à cause de la loi.
+[676.46s - 682.90s] | SPEAKER_18   | il y a toujours des soupçons contre les femmes qui lancent des accusations de viol ou d'abus sexuels.
+[683.52s - 687.66s] | SPEAKER_03   | Et la plupart du temps, les accusations de viol sont requalifiées par la justice iranienne
+[687.66s - 691.18s] | SPEAKER_03   | en tentative de viol ou en simple atteinte à la pudeur.
+[691.70s - 697.12s] | SPEAKER_03   | Dans son témoignage, la jeune femme qui rêve de devenir actrice affirme avoir été invitée chez lui
+[697.12s - 701.38s] | SPEAKER_03   | après lui avoir envoyé son CV. Il lui aurait promis un rôle dans un film.
+[701.88s - 706.42s] | SPEAKER_12   | Je lui faisais confiance, mais une fois dans l'appartement, il a fermé la porte à clé.
+[706.46s - 709.28s] | SPEAKER_12   | a pris de la drogue, m'a ligotée, puis m'a violée.
+[709.70s - 715.52s] | SPEAKER_03   | Dans les mois qui suivent, l'acteur et son entourage proposent 500 000 euros à la jeune femme pour qu'elle retire sa plainte.
+[715.96s - 718.02s] | SPEAKER_03   | Elle refuse de le faire à plusieurs reprises.
+[718.60s - 722.24s] | SPEAKER_03   | Dans les cercles féministes iraniens, beaucoup voient cette affaire comme un tournant,
+[722.64s - 724.62s] | SPEAKER_03   | trois ans après la mort de Macha Amini.
+[725.16s - 729.98s] | SPEAKER_03   | Un tel témoignage dans un grand quotidien national est inédit, malgré la censure et la répression.
+[730.48s - 733.24s] | SPEAKER_03   | La parole donnée aux victimes obtient de plus en plus d'échos.
+[733.92s - 736.54s] | SPEAKER_03   | En attendant, Pejman Jamshidi a été libéré,
+[736.82s - 739.22s] | SPEAKER_03   | montant de la caution 1,6 million d'euros,
+[739.40s - 742.68s] | SPEAKER_03   | et il a pu quitter le pays, direction la Turquie, puis le Canada,
+[742.94s - 745.34s] | SPEAKER_03   | où il est parti rejoindre sa famille, a-t-il dit au juge.
+[745.74s - 748.82s] | SPEAKER_03   | Il affirme toutefois rester à la disposition de la justice iranienne
+[748.82s - 752.02s] | SPEAKER_03   | et promet de revenir dans le pays dès lors qu'il y sera convoqué.
+[753.32s - 756.36s] | SPEAKER_11   | Le silence et le recueillement à Novi Sad en Serbie.
+[756.62s - 760.26s] | SPEAKER_11   | Des dizaines de milliers de personnes ont rendu hommage aux 16 personnes tuées
+[760.26s - 762.60s] | SPEAKER_11   | il y a un an devant la gare après la chute d'un haut vent.
+[762.60s - 765.60s] | SPEAKER_11   | Cet accident mortel avait déclenché un vaste mouvement de protestation.
+[766.54s - 769.60s] | SPEAKER_11   | Le président serbe avait accusé les étudiants de vouloir le renverser.
+[769.96s - 771.56s] | SPEAKER_11   | Il s'en est excusé aujourd'hui.
+[771.74s - 774.52s] | SPEAKER_11   | Les précisions d'Alexandre Malisson avec Anthony Krezik.
+[776.19s - 780.17s] | SPEAKER_08   | Une marée humaine silencieuse pendant 16 minutes.
+[782.50s - 786.22s] | SPEAKER_08   | Une pour chaque victime du drame de Novi Sad un an plus tôt,
+[786.72s - 788.50s] | SPEAKER_08   | lors de l'effondrement d'un haut-vent d'une gare.
+[789.22s - 793.00s] | SPEAKER_08   | Déjà la veille, des milliers de Serbes étaient réunis pour exprimer leur tristesse,
+[793.00s - 795.04s] | SPEAKER_08   | leur colère et leur espoir.
+[796.95s - 801.01s] | SPEAKER_07   | Je suis venu ici pour m'incliner devant la force la plus puissante du monde en ce moment,
+[801.45s - 804.53s] | SPEAKER_07   | devant nos étudiants, notre jeunesse. Je me sens invincible.
+[806.57s - 811.63s] | SPEAKER_15   | Nous sommes tous devenus un seul cœur. C'est ce que je ressens.
+[812.43s - 816.85s] | SPEAKER_15   | Et ce soir, je me sens magnifique. Nous avons attendu cela pendant très longtemps.
+[817.97s - 821.67s] | SPEAKER_08   | L'accident de la gare de Novi Sad est devenu l'emblème de la corruption d'État.
+[822.05s - 824.61s] | SPEAKER_08   | Depuis, les manifestations se sont multipliées.
+[824.99s - 827.61s] | SPEAKER_08   | La démission du Premier ministre en janvier dernier n'a rien calmé.
+[828.43s - 832.87s] | SPEAKER_08   | Majoritairement pacifiques, les protestations ont été violemment réprimées par le pouvoir cet été.
+[833.25s - 838.07s] | SPEAKER_08   | Le président, très contesté, est allé jusqu'à traiter les manifestants de terroristes.
+[838.53s - 843.15s] | SPEAKER_08   | Des propos qu'il a dit regrettés dans une allocution ce vendredi, tout en appelant à l'unité.
+[846.58s - 849.14s] | SPEAKER_10   | Se rejeter la faute ne nous mènera nulle part.
+[849.14s - 852.96s] | SPEAKER_10   | C'est seulement en travaillant ensemble que nous pourrons bâtir un avenir meilleur.
+[853.32s - 856.42s] | SPEAKER_10   | Justice doit être rendue aux victimes de cette journée tragique.
+[857.18s - 858.56s] | SPEAKER_10   | Nous sommes tous d'accord là-dessus.
+[859.10s - 863.56s] | SPEAKER_10   | Mais pas une justice improvisée dans la rue, bien une justice instaurée par les institutions.
+[867.62s - 869.34s] | SPEAKER_08   | Pas de quoi calmer les manifestations.
+[869.74s - 871.08s] | SPEAKER_08   | À leur tête, des étudiants.
+[871.44s - 874.10s] | SPEAKER_08   | Ces longues marches sont devenues leurs moyens d'action principales.
+[874.62s - 878.92s] | SPEAKER_08   | Elles leur permettent de toucher le maximum de villes et de villages pour expliquer leurs revendications.
+[878.92s - 884.56s] | SPEAKER_08   | la fin de la corruption, la transparence sur l'enquête de l'accident et des élections anticipées.
+[885.24s - 889.90s] | SPEAKER_06   | Je pense qu'objectivement, notre conscience est ce qui nous guide.
+[891.36s - 897.38s] | SPEAKER_06   | C'est ce qui nous pousse à agir de cette manière pour finalement apporter justice et un avenir meilleur à ce pays.
+[898.40s - 902.96s] | SPEAKER_08   | Face à la situation tendue en Serbie, le Parlement européen a adopté la semaine dernière une résolution
+[903.48s - 907.48s] | SPEAKER_08   | pour soutenir le droit à manifester et pour condamner la répression d'État.
+[909.84s - 914.04s] | SPEAKER_11   | En France, les débats sur le budget reprendront lundi matin à l'Assemblée nationale.
+[914.26s - 915.82s] | SPEAKER_11   | Il s'annonce toujours plus compliqué.
+[916.26s - 919.58s] | SPEAKER_11   | Certains impôts sur la fortune improductive ont été créés.
+[919.70s - 921.86s] | SPEAKER_11   | C'est le résultat d'un vote assez hétéroclite.
+[922.24s - 925.98s] | SPEAKER_11   | Mais l'emblématique taxe Zucman a été rejetée un peu plus tôt.
+[926.28s - 928.30s] | SPEAKER_11   | C'est ce que demandait pourtant le Parti socialiste.
+[928.30s - 932.58s] | SPEAKER_11   | Est-ce que l'actuel Premier ministre Sébastien Lecornu va échapper à la censure ?
+[932.58s - 933.66s] | SPEAKER_11   | Affaire à suivre.
+[933.66s - 939.68s] | SPEAKER_11   | L'inquiétude aux Etats-Unis où la paralysie budgétaire dure depuis un mois maintenant.
+[939.84s - 942.72s] | SPEAKER_11   | Elle menace les programmes d'aide alimentaire pour les plus démunis.
+[943.12s - 945.50s] | SPEAKER_11   | Des dizaines de millions de personnes sont concernées.
+[946.10s - 948.94s] | SPEAKER_11   | Les programmes de solidarité ont multiplié les appels.
+[949.18s - 952.12s] | SPEAKER_11   | Et finalement, Donald Trump s'est dit prêt à financer cette aide.
+[952.20s - 954.14s] | SPEAKER_11   | On fait le point avec Timothée Marozet.
+[956.50s - 961.56s] | SPEAKER_03   | Le long de ces immenses poids lourds remplis de nourriture, une file d'attente de plusieurs dizaines de mètres.
+[962.08s - 966.18s] | SPEAKER_03   | Dans cette banque alimentaire du nord de New York se presse une Amérique populaire
+[966.18s - 969.78s] | SPEAKER_03   | aux faibles revenus qui n'a pas d'autre choix que de venir se fournir ici.
+[972.68s - 978.04s] | SPEAKER_14   | Le programme d'aide publique alimentaire nous subventionne ici à New York à hauteur de 415 millions de dollars,
+[978.46s - 981.42s] | SPEAKER_10   | ce qui nous permet en gros de distribuer 95 millions de repas.
+[981.90s - 986.20s] | SPEAKER_10   | Mais ces derniers temps, certaines de nos banques alimentaires craignaient de manquer de nourriture sur leurs étagères
+[986.20s - 990.28s] | SPEAKER_03   | et de devoir refuser des gens, ce que bien sûr, personne ne veut jamais faire.
+[990.78s - 991.86s] | SPEAKER_03   | Tout le monde doit pouvoir manger.
+[992.48s - 997.16s] | SPEAKER_03   | Des Américains qui peuvent venir se nourrir ici grâce à l'aide alimentaire publique fournie par l'État.
+[997.54s - 1003.48s] | SPEAKER_03   | Un chèque adressé aux familles dans le besoin d'environ 700 dollars par mois, soit 6 dollars en moyenne par jour et par personne.
+[1004.00s - 1010.32s] | SPEAKER_03   | Mais l'avenir de cette aide est de plus en plus compromis à cause du shutdown, la paralysie de l'administration qui dure depuis un mois.
+[1010.82s - 1015.32s] | SPEAKER_03   | Un shutdown qui pourrait avoir de lourdes conséquences pour 42 millions de bénéficiaires.
+[1015.32s - 1021.62s] | SPEAKER_03   | Un Américain sur 8 dépend de ces aides et parmi eux, des bénéficiaires aux origines sociales de plus en plus variées.
+[1022.10s - 1026.40s] | SPEAKER_01   | On voit plein de nouveaux visages. Il y a deux employés fédéraux tout à l'heure qui nous ont remerciés.
+[1027.36s - 1032.58s] | SPEAKER_01   | Et voici, merci. Et oui, c'est triste, c'est émouvant. Ils disaient merci, nous sommes heureux d'avoir trouvé cet endroit,
+[1033.02s - 1036.04s] | SPEAKER_01   | car nous ne savons pas vraiment comment nous aurions pu trouver de quoi manger cette semaine.
+[1037.18s - 1043.48s] | SPEAKER_03   | Jusqu'à présent, Donald Trump affirmait qu'il ne comptait pas puiser dans les 5 milliards de fonds publics alloués à cette aide à cause du shutdown.
+[1044.02s - 1050.08s] | SPEAKER_03   | Mais après les menaces répétées d'un juge fédéral saisi par de nombreuses associations, le président américain fait volte-face.
+[1050.08s - 1056.00s] | SPEAKER_03   | Il s'est finalement dit prêt ces dernières heures à maintenir, grâce au fonds d'urgence, le programme d'aide alimentaire américain.
+[1057.48s - 1060.68s] | SPEAKER_11   | La vidéo a fait le tour des réseaux sociaux ces derniers jours.
+[1060.94s - 1067.62s] | SPEAKER_11   | Deux skippers belges, Caroline Dieu et Jérôme Delire, étaient en larmes sur leur voilier engagé dans la Transat Café-Lor.
+[1067.92s - 1070.22s] | SPEAKER_11   | Ils accusaient un avion d'avoir détruit leur voile.
+[1070.32s - 1075.50s] | SPEAKER_11   | Le Falcon 50 en question appartient à la Marine nationale qui dément cette version des faits.
+[1075.66s - 1077.04s] | SPEAKER_11   | Le récit de Pierre-Yves Salic.
+[1078.03s - 1084.05s] | SPEAKER_02   | Voici le monocoque de l'équipage belge au cœur d'une polémique, filmée ici au départ de la Transat.
+[1084.59s - 1090.27s] | SPEAKER_02   | Alors qu'ils naviguent dans le golfe de Gascogne, leur voile est arrachée après le passage d'un avion.
+[1091.56s - 1092.98s] | SPEAKER_13   | Notre spi est en l'air.
+[1093.04s - 1097.78s] | SPEAKER_13   | C'est parce que quelqu'un dans un avion privé a voulu faire une belle photo de notre bateau.
+[1098.46s - 1101.54s] | SPEAKER_02   | La vidéo du couple en larmes fait le tour des réseaux sociaux.
+[1102.00s - 1104.78s] | SPEAKER_02   | Mais qui est responsable de cet incident ?
+[1104.78s - 1109.44s] | SPEAKER_02   | L'avion mis en cause est en fait un Falcon 50 de la marine, comme celui-ci.
+[1110.00s - 1114.78s] | SPEAKER_02   | Dans le cadre des missions de surveillance, il survole régulièrement les courses de bateaux.
+[1115.42s - 1121.60s] | SPEAKER_02   | Lors de cette transat, l'avion s'est approché à 200 mètres pour identifier le bateau qui semblait en difficulté.
+[1122.04s - 1128.08s] | SPEAKER_04   | Il a constaté en même temps qu'il était en fâcheuse posture, couché sur le flanc avec une voile à l'eau.
+[1128.08s - 1135.00s] | SPEAKER_04   | Raison pour laquelle il s'est représenté pour vérifier que les skippers n'avaient pas besoin d'assistance,
+[1135.14s - 1138.22s] | SPEAKER_04   | qu'ils n'étaient pas dans une situation de détresse, qu'il n'y avait pas d'hommes à la mer.
+[1138.80s - 1141.40s] | SPEAKER_02   | La marine affirme avoir suivi la procédure normale.
+[1141.76s - 1147.60s] | SPEAKER_02   | Malgré l'avari, les Belges ont poursuivi la navigation et posté cette nouvelle vidéo où ils ont retrouvé le sourire.
+[1147.70s - 1154.68s] | SPEAKER_17   | Le vrai enjeu maintenant, c'est de réparer les casses qu'on a eues.
+[1155.24s - 1156.90s] | SPEAKER_02   | On était bien avec les dauphins au calme ce matin.
+[1158.50s - 1163.36s] | SPEAKER_02   | Les skippers belges ont retrouvé le moral et sont actuellement en escale dans le port de la Corogne.
+[1163.72s - 1167.52s] | SPEAKER_02   | Ils poursuivent les réparations en espérant reprendre la course au plus vite.
+[1169.34s - 1171.10s] | SPEAKER_11   | Voilà un sujet de Dorothée Olyeric.
+[1171.76s - 1176.18s] | SPEAKER_11   | 20 ans, 20 ans de travaux titanesques, plus d'un milliard de dollars investis.
+[1176.38s - 1177.24s] | SPEAKER_11   | Quelques reports aussi.
+[1177.66s - 1180.38s] | SPEAKER_11   | Le voici enfin prêt à accueillir le public dans toute sa splendeur.
+[1180.38s - 1183.48s] | SPEAKER_11   | Le grand musée égyptien est inauguré ce samedi.
+[1183.48s - 1188.78s] | SPEAKER_11   | Un événement ultra médiatisé dans un pays qui sait, comme personne, communiquer sur sa culture et son histoire.
+[1189.18s - 1190.42s] | SPEAKER_11   | Visite guidée avec Luc Hortel.
+[1192.42s - 1198.34s] | SPEAKER_10   | C'est une plongée fascinante au cœur de l'Égypte antique, juchée sur un site exceptionnel.
+[1199.00s - 1203.20s] | SPEAKER_10   | À seulement quelques pas des pyramides, le nouveau grand musée égyptien.
+[1203.92s - 1207.80s] | SPEAKER_10   | Son ouverture au public ce samedi marque l'achèvement d'un projet pharaonique.
+[1208.34s - 1212.02s] | SPEAKER_10   | Un sanctuaire de 500 000 m2 où l'histoire prend vie.
+[1212.02s - 1219.74s] | SPEAKER_10   | Des statues imposantes de pharaons au sceptre sacré, ici chaque recoin dévoile la grandeur de la civilisation égyptienne.
+[1220.38s - 1226.80s] | SPEAKER_10   | Après des années de crise dans le secteur touristique égyptien, son ouverture représente un véritable tournant économique.
+[1228.32s - 1234.28s] | SPEAKER_12   | L'ouverture du grand musée égyptien a permis la création de 500 emplois permanents au sein même du musée,
+[1234.68s - 1238.12s] | SPEAKER_12   | auxquels s'ajoutent 1500 emplois dans les entreprises qui le soutiennent.
+[1238.12s - 1244.88s] | SPEAKER_12   | Le musée a été partiellement ouvert il y a quelques temps et génère déjà des revenus touristiques grâce à la vente de billets.
+[1247.88s - 1254.66s] | SPEAKER_10   | Dans ce musée, les visiteurs pourront revenir sur les traces de 30 dynasties de pharaons étalées sur 5000 ans d'histoire.
+[1255.30s - 1262.52s] | SPEAKER_10   | Une institution hors normes, à l'investissement tout aussi conséquent, plus d'un milliard de dollars et 20 ans de travaux titanesques.
+[1263.16s - 1268.52s] | SPEAKER_10   | Pour l'Egypte, ce musée fait partie intégrante d'une stratégie de diversification des touristes,
+[1269.02s - 1271.90s] | SPEAKER_10   | notamment ceux qui restent plus longtemps et dépensent davantage.
+[1273.01s - 1276.37s] | SPEAKER_05   | Le nombre de jours passés en Egypte par les touristes devrait augmenter.
+[1276.63s - 1279.87s] | SPEAKER_05   | La moyenne de 2,4 nuitées passerait à près de 4 nuitées.
+[1280.25s - 1283.19s] | SPEAKER_05   | Ce sera un taux élevé pour les visites du musée ou de la région de Gizeh.
+[1283.19s - 1286.09s] | SPEAKER_05   | Ceux qui viennent en Egypte ne rentrent pas seulement pour cette période,
+[1286.29s - 1288.79s] | SPEAKER_05   | mais ont un programme plus long allant jusqu'à deux semaines sur place.
+[1288.79s - 1297.71s] | SPEAKER_10   | Pour l'État égyptien, la clé du succès résidera dans l'équilibre entre culture, infrastructure et gestion durable de l'afflux touristique.
+[1298.27s - 1302.97s] | SPEAKER_10   | Le grand musée égyptien prévoit d'attirer jusqu'à 7 millions de visiteurs supplémentaires chaque année,
+[1303.33s - 1307.41s] | SPEAKER_10   | contribuant ainsi à l'objectif fixé de 30 millions de touristes d'ici 2030.
+[1308.17s - 1314.12s] | SPEAKER_11   | Vous avez peut-être choisi un déguisement de momie en cette nuit d'Halloween ou de zombie.
+[1314.32s - 1318.82s] | SPEAKER_11   | Et comme le veut la tradition, une parade s'est tenue à New York sur une musique que vous allez reconnaître.
+[1320.56s - 1334.22s] | SPEAKER_11   | Et on reste dans la thématique avec Isabelle Mourger qui revient sur la figure de la sorcière.
+[1334.32s - 1337.22s] | SPEAKER_11   | Je vous laisse avec Thérienne, on se retrouve juste après pour notre débat.
+[1355.89s - 1360.99s] | SPEAKER_16   | Bienvenue dans Thérienne, votre rendez-vous d'information sur la condition des femmes dans le monde.
+[1361.11s - 1366.89s] | SPEAKER_16   | Alors que les sorcières d'Halloween s'emparent des rues, retour sur une tragédie du passé.
+[1367.11s - 1374.65s] | SPEAKER_16   | Entre le 15e et 17e siècle, entre 40 et 60 000 personnes sont condamnées pour sorcellerie à travers toute l'Europe.
+[1374.65s - 1380.77s] | SPEAKER_16   | Ce qui donne lieu à un massacre d'une grande ampleur. 80% des victimes sont des femmes.
+[1380.85s - 1387.93s] | SPEAKER_16   | Un documentaire revient sur ce qui peut être considéré aujourd'hui comme le premier féminicide de masse de l'histoire.
+[1389.28s - 1395.50s] | SPEAKER_00   | En l'an 1609, au Pays Basque, un conflit local tourne aux accusations de sorcellerie.
+[1396.89s - 1401.69s] | SPEAKER_00   | Henri IV, roi de France, décide de rétablir l'ordre aux confins du royaume.
+[1401.69s - 1407.57s] | SPEAKER_00   | Il envoie sur place une commission pour juger les sorciers et sorcières.
+[1408.63s - 1410.09s] | SPEAKER_00   | Le procès dure quatre mois.
+[1411.76s - 1419.04s] | SPEAKER_00   | Pierre Delancre, magistrat au Parlement de Bordeaux, arrête, juge et condamne 80 personnes au bûcher.
+[1421.36s - 1428.18s] | SPEAKER_16   | Oui, et dans ce documentaire, historien et historienne tentent de décrypter l'origine de ce féminicide de masse.
+[1428.18s - 1432.38s] | SPEAKER_16   | Une origine basée sur un courant de pensée profondément misogyne.
+[1432.38s - 1435.32s] | SPEAKER_16   | comme nous l'explique Marie-Thierry, la réalisatrice.
+[1435.94s - 1441.02s] | SPEAKER_13   | Cette doctrine démonologique est née en Suisse, dans les couvents dominicains,
+[1441.66s - 1448.28s] | SPEAKER_13   | et s'est fondée sur l'idée que les femmes étaient une menace pour les hommes,
+[1448.36s - 1453.32s] | SPEAKER_13   | qu'elles pouvaient par exemple les priver de leur virilité, les priver de leur capacité à se reproduire.
+[1453.58s - 1456.14s] | SPEAKER_13   | Donc il y avait toutes sortes de textes qui circulaient,
+[1456.60s - 1460.98s] | SPEAKER_13   | et qui véhiculaient une idée très dangereuse des femmes,
+[1460.98s - 1466.26s] | SPEAKER_13   | et notamment des femmes âgées et des femmes ménopausées qui étaient considérées comme les plus dangereuses.
+[1466.62s - 1475.28s] | SPEAKER_13   | Ça part de théories de l'Église qui développent une idée qu'une secte de femmes se rassemble la nuit pour vénérer le diable
+[1475.28s - 1481.18s] | SPEAKER_13   | et que cette secte menace le pouvoir des rois et des États.
+[1481.68s - 1485.52s] | SPEAKER_13   | Et cette idée, en fait, l'Église va réussir à la transmettre au pouvoir politique,
+[1485.96s - 1489.76s] | SPEAKER_13   | ce qui fait que finalement, ce n'est pas tant l'Église qui a fait le plus de victimes concrètement,
+[1489.76s - 1492.76s] | SPEAKER_13   | mais c'est beaucoup de juges laïcs qui vont mener ces procès,
+[1492.86s - 1495.38s] | SPEAKER_13   | mais en s'appuyant sur ces textes de l'Église.
+[1496.16s - 1498.72s] | SPEAKER_16   | Et au-delà du massacre de ces milliers de femmes,
+[1499.08s - 1502.92s] | SPEAKER_16   | le mythe de la sorcière vieille l'aide au pouvoir maléfique,
+[1503.30s - 1506.80s] | SPEAKER_16   | un mythe basé sur la peur, a perduré au cours des siècles.
+[1507.24s - 1513.26s] | SPEAKER_13   | Les bûchers ont marqué la population et la figure de la vieille femme
+[1513.26s - 1516.74s] | SPEAKER_13   | est restée une figure qui fait peur encore aujourd'hui
+[1516.74s - 1519.80s] | SPEAKER_13   | et qui a été reprise dans les contes pour enfants.
+[1520.32s - 1523.28s] | SPEAKER_13   | Et finalement, cette image négative de la vieille femme,
+[1523.36s - 1525.36s] | SPEAKER_13   | elle date vraiment de cette période de la Renaissance
+[1525.36s - 1526.88s] | SPEAKER_13   | où elle a été créée de toutes pièces.
+[1527.02s - 1529.86s] | SPEAKER_13   | Il faut se dire qu'au Moyen-Âge, la vieille femme était plutôt associée
+[1529.86s - 1532.02s] | SPEAKER_13   | à la sagesse, au savoir.
+[1533.08s - 1536.42s] | SPEAKER_13   | Mais en fait, comme les femmes vivaient plus âgées que les hommes,
+[1536.64s - 1538.68s] | SPEAKER_13   | il se trouvait régulièrement que des vieilles femmes
+[1538.68s - 1540.44s] | SPEAKER_13   | se trouvaient sans hommes pour les contrôler.
+[1540.90s - 1545.20s] | SPEAKER_13   | Et cette idée de femmes sans contrôle faisait très peur
+[1545.20s - 1546.36s] | SPEAKER_13   | à partir de la Renaissance.
+[1547.54s - 1553.40s] | SPEAKER_16   | Toutes les informations sur ce documentaire sont à retrouver sur le site de TV5MONDE, à la rubrique terrienne.
+[1553.80s - 1554.54s] | SPEAKER_16   | A la semaine prochaine.

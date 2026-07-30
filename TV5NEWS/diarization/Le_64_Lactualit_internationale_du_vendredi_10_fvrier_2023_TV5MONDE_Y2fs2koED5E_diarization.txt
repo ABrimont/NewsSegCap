@@ -1,0 +1,300 @@
+INTERVALLE           | LOCUTEUR     | TEXTE
+----------------------------------------------------------------------------------------------------
+[000.00s - 006.10s] | SPEAKER_16   | 5 mondes, bienvenue, c'est votre grand journal, 64 minutes, toute l'actualité francophone et internationale.
+[006.28s - 013.88s] | SPEAKER_16   | Le médecin de demain sera-t-il un robot ? L'intelligence artificielle va-t-elle détecter nos futurs cancers ou autres maladies ?
+[013.88s - 019.06s] | SPEAKER_16   | Jean-Emmanuel Bibaud nous projette dans 2041 l'odyssée de la médecine, c'est notre grand angle.
+[019.68s - 023.18s] | SPEAKER_16   | Nous serons aussi en direct de la scène musicale avec Pascal Bourgault.
+[023.34s - 028.50s] | SPEAKER_16   | Pascal qui suit pour nous les victoires de la musique, c'est la 38e édition ce soir.
+[028.50s - 033.78s] | SPEAKER_16   | Alors Pascal, vous avez rencontré Pierre Demar, jeune espoir belge. Reportage à suivre.
+[034.38s - 037.20s] | SPEAKER_16   | Enfin, il a été Premier ministre, président de l'Assemblée nationale.
+[037.36s - 040.50s] | SPEAKER_16   | Aujourd'hui, il est à la tête du Conseil constitutionnel français.
+[040.98s - 043.14s] | SPEAKER_16   | Laurent Fabius est aussi un passionné d'art.
+[043.48s - 048.12s] | SPEAKER_16   | Il le prouve dans un livre inattendu, tableau pluriel. 64 minutes, c'est parti.
+[048.68s - 062.74s] | SPEAKER_16   | Cette attaque massive russe cible visée des sites énergétiques ukrainiens.
+[063.10s - 066.34s] | SPEAKER_16   | Kiev assure que des tirs ont traversé la Roumanie, pays de l'OTAN.
+[066.34s - 072.42s] | SPEAKER_16   | Bucarest dément, cette nouvelle salve survient au lendemain de la tournée européenne de Volodymyr Zelensky
+[072.42s - 075.22s] | SPEAKER_16   | Qu'a-t-il obtenu ? On fait le bilan dans un instant
+[075.22s - 079.10s] | SPEAKER_16   | Un attentat, la voiture bélier a fait deux morts à Jérusalem-Est
+[079.10s - 083.52s] | SPEAKER_16   | dont un enfant de 8 ans, le conducteur du véhicule a foncé sur un arrêt de bus
+[083.52s - 087.88s] | SPEAKER_16   | Notre correspondante Claire Duhamel est à Ramoth, là où a eu lieu l'attaque
+[087.88s - 091.04s] | SPEAKER_16   | Des Cambodgiens prient de quitter leur maison
+[091.04s - 094.50s] | SPEAKER_16   | Ils vivent près, trop près des temples d'Angkor selon les autorités
+[094.96s - 096.40s] | SPEAKER_16   | 10 000 familles sont concernées.
+[096.74s - 099.72s] | SPEAKER_16   | Officiellement, il s'agit de préserver l'intégrité du site.
+[102.81s - 109.13s] | SPEAKER_16   | Une pluie de missiles russes, plus de 60 selon Kiev, se sont donc abattues sur l'Ukraine ce vendredi matin.
+[109.13s - 117.97s] | SPEAKER_16   | Et parmi les villes visées, Kiev, Kharkiv, Zaporizhia, ces frappes ont touché en majorité des sites stratégiques avec des coupures d'électricité notamment.
+[118.29s - 120.13s] | SPEAKER_16   | On fait le point sur la situation avec le bureau.
+[122.68s - 128.76s] | SPEAKER_06   | Dans le ciel de Kiev, le soleil vient à peine de se lever quand plusieurs explosions retentissent.
+[128.88s - 132.86s] | SPEAKER_06   | Comme ils en ont l'habitude, les habitants prennent refuge dans le métro.
+[133.70s - 136.66s] | SPEAKER_06   | Certains continuent leurs activités comme si de rien n'était.
+[137.59s - 140.35s] | SPEAKER_02   | On travaille dans le métro à cause des alertes aériennes.
+[140.77s - 144.05s] | SPEAKER_02   | On ne peut pas s'arrêter. On ne peut pas juste abandonner notre travail.
+[144.85s - 150.61s] | SPEAKER_06   | Dans la nuit, des drones Shahid ont été lancés sur le pays, suivis au petit matin par une vague de missiles.
+[151.09s - 155.87s] | SPEAKER_06   | D'après le gouvernement ukrainien, 61 d'entre eux auraient été abattus par la défense antiaérienne.
+[155.87s - 160.41s] | SPEAKER_06   | Mais plusieurs villes et infrastructures énergétiques ont tout de même été touchées.
+[161.30s - 165.82s] | SPEAKER_06   | Aux alentours de Zaporizhia, des explosions ont eu lieu dans ce quartier résidentiel.
+[166.44s - 172.22s] | SPEAKER_06   | La violence des impacts a même projeté cette voiture sur le toit de la maison de Gênes, encore abasourdie.
+[173.12s - 179.20s] | SPEAKER_08   | C'est un comportement inhumain. Je ne sais pas à quoi les Russes pensent quand ils font ça,
+[179.68s - 182.30s] | SPEAKER_08   | quand ils appuient sur le bouton et bombardent les civils.
+[183.12s - 187.12s] | SPEAKER_08   | Ils savent très bien qu'ils tirent sur des civils. Ils le savent. C'est horrible.
+[189.07s - 191.89s] | SPEAKER_06   | Miraculeusement, Eugène et sa famille n'ont pas été blessés.
+[192.59s - 195.63s] | SPEAKER_06   | Dans le quartier, plusieurs autres maisons ont aussi été détruites.
+[196.93s - 199.43s] | SPEAKER_07   | Il est évident que l'ennemi a intensifié ses attaques.
+[199.71s - 202.85s] | SPEAKER_10   | En 15 à 20 minutes, il y a eu 5 à 6 impacts puissants.
+[203.51s - 205.41s] | SPEAKER_10   | Nous n'avons rien vécu de tel depuis un certain temps.
+[205.41s - 208.41s] | SPEAKER_10   | La dernière fois, c'était à la fin du printemps, début de l'été.
+[209.64s - 215.02s] | SPEAKER_06   | Fait rare, d'après le gouvernement moldave, un missile russe aurait aussi traversé son territoire
+[215.02s - 218.40s] | SPEAKER_06   | avant d'atteindre sa cible finale dans l'ouest de l'Ukraine.
+[219.63s - 223.75s] | SPEAKER_16   | Cette attaque massive survient au lendemain de la tournée européenne de Volodymyr Zelensky.
+[224.13s - 228.37s] | SPEAKER_16   | Londres, Paris, Bruxelles, le président ukrainien était ovationné un peu partout.
+[228.83s - 231.77s] | SPEAKER_16   | Mais lui qui voulait des avions n'a pas eu de réponse précise.
+[231.77s - 234.09s] | SPEAKER_16   | Alors quel bilan tirer de ce voyage ?
+[234.09s - 235.79s] | SPEAKER_16   | Élément de réponse avec Guillaume Villadier.
+[235.79s - 241.41s] | SPEAKER_11   | Ce n'était que la deuxième fois qu'il quittait l'Ukraine depuis le début de la guerre.
+[241.99s - 244.21s] | SPEAKER_11   | Volodymyr Zelensky avait prévenu.
+[245.03s - 250.55s] | SPEAKER_17   | Je n'ai tout simplement pas le droit de rentrer chez moi sans résultat.
+[252.59s - 255.43s] | SPEAKER_11   | Difficile de se méprendre sur les résultats escomptés.
+[256.78s - 260.64s] | SPEAKER_17   | Nous avons la liberté, donnez-nous des ailes pour la protéger.
+[262.18s - 264.72s] | SPEAKER_17   | Plutôt nos pilotes auront des avions modernes,
+[264.72s - 267.40s] | SPEAKER_17   | plutôt l'agression russe prendra fin.
+[267.90s - 273.00s] | SPEAKER_17   | Nous avons besoin d'avions de chasse moderne.
+[275.64s - 278.84s] | SPEAKER_17   | Merci par avance pour vos super avions britanniques.
+[281.52s - 285.82s] | SPEAKER_11   | 48 heures plus tard, que retenir de cette tournée en Europe ?
+[285.82s - 290.94s] | SPEAKER_11   | Des images qualifiées d'historiques, un chef de guerre acclamé en héros,
+[291.54s - 297.45s] | SPEAKER_11   | à Westminster, à Bruxelles, de belles images et des promesses.
+[297.45s - 328.26s] | SPEAKER_13   | « Nous allons former les pilotes ukrainiens sur des avions de combat avancés. Maintenant, les États doivent fournir les avions à réaction dont vous avez besoin. Bienvenue dans l'UE, bienvenue chez vous. L'Ukraine est l'Europe et l'avenir de votre nation est dans l'Union européenne. »
+[328.26s - 332.44s] | SPEAKER_10   | avions que demande l'ukraine dans aucun cas des avions de chasse ne peuvent être livrés dans les
+[332.44s - 338.10s] | SPEAKER_10   | semaines qui viennent parce qu'il ya des délais de formation de livraison et formation incompressible
+[338.10s - 344.38s] | SPEAKER_10   | pour des avions qui ne sont pas connus des pilotes ukrainiens et donc je ne l'exclu absolument pas
+[344.38s - 349.68s] | SPEAKER_10   | mais ça ne correspond pas aujourd'hui aux besoins pas d'avion du moins pas tout de suite volodymyr
+[349.68s - 356.02s] | SPEAKER_11   | zelen' qui rentre donc à kiev sans annonce concrète avec pour seul et mince résultat cette photo de
+[356.02s - 362.78s] | SPEAKER_11   | famille dont il ne fait pas partie du moins pas encore quant à vladimir poutine il fera un
+[362.78s - 367.70s] | SPEAKER_16   | discours à la nation le 21 février soit trois jours avant la date anniversaire de l'invasion
+[367.70s - 374.72s] | SPEAKER_16   | russe c'était le 24 février 2022 dans l'actualité aussi cette miraculée cette femme est restée plus
+[374.72s - 379.32s] | SPEAKER_16   | de 100 heures sous les décombres elle a été sauvée par une équipe de secouristes allemands à kiri
+[379.32s - 384.50s] | SPEAKER_16   | khan soit cinq jours après le séisme qui a tué plus de 22 mille personnes en turquie en syrie
+[384.50s - 386.52s] | SPEAKER_16   | C'est le dernier bilan de la catastrophe.
+[387.10s - 392.14s] | SPEAKER_16   | Et pour la première fois, le président turc a reconnu que les secours n'allaient pas aussi vite qu'espéré.
+[392.52s - 393.96s] | SPEAKER_16   | C'est d'autant plus vrai en Syrie.
+[394.16s - 397.56s] | SPEAKER_16   | L'aide humanitaire a bien du mal à atteindre les zones rebelles du Nord-Ouest.
+[397.94s - 399.84s] | SPEAKER_16   | L'ONU demande un cessez-le-feu immédiat.
+[400.26s - 402.74s] | SPEAKER_16   | Et Damas vient d'autoriser l'acheminement de cette aide.
+[403.08s - 405.64s] | SPEAKER_16   | Un deuxième convoi vient seulement d'arriver dans cette région
+[405.64s - 407.22s] | SPEAKER_16   | où les rescapés manquent de tout.
+[407.52s - 408.94s] | SPEAKER_16   | Les précisions d'Anaïs Surtad.
+[412.40s - 414.28s] | SPEAKER_18   | Biazid est en état de choc.
+[414.86s - 421.90s] | SPEAKER_18   | Ce père de famille a perdu sa femme dans le séisme. Il vient tout juste de retrouver l'un de ses fils, Ibrahim.
+[423.72s - 430.40s] | SPEAKER_18   | Le jeune garçon d'un an et demi a pu être localisé grâce à une vidéo postée sur les réseaux sociaux par cet homme.
+[432.02s - 436.68s] | SPEAKER_16   | Nous avons trouvé cet enfant à l'hôpital d'Afrin. Il n'avait ni père ni mère. Il était seul.
+[437.22s - 441.64s] | SPEAKER_09   | Nous lui avons donné une banane. Vous ne pouvez pas imaginer à quel point il avait faim et soif.
+[441.64s - 448.06s] | SPEAKER_09   | Nous l'avons filmé et avons publié la vidéo sur les réseaux sociaux et avons demandé si quelqu'un le connaissait.
+[450.08s - 452.68s] | SPEAKER_18   | La recherche de survivants se poursuit en Syrie.
+[453.52s - 455.82s] | SPEAKER_18   | Les secours sont à pied d'oeuvre dans la région d'Alep.
+[456.30s - 460.76s] | SPEAKER_18   | Ils ont reçu la visite du président syrien Bachar al-Assad en présence des caméras.
+[462.38s - 468.54s] | SPEAKER_18   | À Jablé, sur la côte, des hommes issus de la défense civile libanaise se sont joints aux secouristes syriens.
+[468.54s - 477.14s] | SPEAKER_07   | « Nous sommes venus du Liban avec un groupe de 70 personnes de la protection civile, de la Croix-Rouge, des pompiers et de l'armée libanaise.
+[477.56s - 482.24s] | SPEAKER_07   | Ce séisme est l'une des tâches les plus difficiles qui m'étaient confiées. »
+[482.24s - 487.26s] | SPEAKER_18   | Le séisme a frappé lundi le nord syrien, une zone isolée dans ce pays toujours en guerre.
+[487.96s - 496.64s] | SPEAKER_18   | Un premier convoi d'aide de l'ONU a pu être acheminé au poste frontière de Bab al-Awa, le seul point de passage dans une zone aux mains des forces rebelles.
+[496.64s - 507.24s] | SPEAKER_07   | « Nous devons faire tout ce qui est en notre pouvoir pour nous assurer qu'il n'y a aucun obstacle qui pourrait retarder le soutien vital nécessaire en Syrie. »
+[507.24s - 517.86s] | SPEAKER_18   | Les pays voisins se mobilisent aussi. De l'aide humanitaire a été acheminée depuis la Jordanie, l'Iran, l'Arménie, la Tunisie, Oman ou encore les Émirats arabes unis.
+[518.42s - 524.70s] | SPEAKER_18   | De son côté, le directeur général de l'Organisation mondiale de la santé a annoncé être en route pour la Syrie.
+[527.16s - 531.16s] | SPEAKER_16   | La police confirme un attentat à la voiture bélier à Jérusalem-Est.
+[531.32s - 533.18s] | SPEAKER_16   | Le véhicule a foncé sur un arrêt de bus.
+[533.64s - 534.90s] | SPEAKER_16   | Il y a deux morts, dont un enfant.
+[535.30s - 538.18s] | SPEAKER_16   | Une attaque qui survient dans un contexte très tendu au Proche-Orient.
+[538.30s - 542.32s] | SPEAKER_16   | L'armée israélienne a lancé un arrêt dans le début de semaine sur Jéricho notamment.
+[542.76s - 545.70s] | SPEAKER_16   | Claire Duhamel, bonsoir. Vous êtes notre correspondante sur place.
+[545.78s - 548.62s] | SPEAKER_16   | Vous vous trouvez sur le lieu de l'attaque, le quartier de Ramoth.
+[548.90s - 550.68s] | SPEAKER_16   | Est-ce qu'on n'en sait plus sur les victimes ?
+[552.40s - 552.94s] | SPEAKER_16   | Bonsoir.
+[552.94s - 557.58s] | SPEAKER_19   | Oui, on sait que l'assaillant a foncé à la voiture sur cet arrêt de Bussus.
+[557.70s - 561.36s] | SPEAKER_19   | Derrière moi, il y avait de nombreux civils israéliens qui attendaient leur transport.
+[561.98s - 566.64s] | SPEAKER_19   | Deux personnes ont été tuées, un enfant de 6 ans et un homme d'une vingtaine d'années.
+[567.16s - 569.34s] | SPEAKER_19   | Cinq autres personnes ont été blessées.
+[569.80s - 571.12s] | SPEAKER_19   | Nous sommes donc dans le quartier de Ramot.
+[571.22s - 574.64s] | SPEAKER_19   | C'est une colonie israélienne à Jérusalem-Est.
+[575.08s - 577.24s] | SPEAKER_19   | On a aussi des informations sur l'assaillant.
+[577.40s - 581.96s] | SPEAKER_19   | C'est un palestinien d'une trentaine d'années, résident de Jérusalem-Est.
+[581.96s - 590.46s] | SPEAKER_19   | Il a été neutralisé par un policier qui n'était pas en service mais se trouvait dans le quartier, nous disait tout à l'heure le porte-parole de la police.
+[590.92s - 598.50s] | SPEAKER_19   | Et puis les forces de l'ordre israéliennes se sont rendues dans le quartier d'Issaouia dont est originaire l'assaillant.
+[598.88s - 603.02s] | SPEAKER_19   | Sa maison a été mise sous scellé et elle devrait être détruite dans les prochains jours.
+[603.16s - 606.78s] | SPEAKER_19   | C'est ce que fait systématiquement Israël lorsqu'un attentat touche des civils.
+[606.78s - 613.00s] | SPEAKER_19   | Tout à l'heure, le ministre de la Sécurité nationale, Itamar Benvir, s'est rendu sur place.
+[613.34s - 618.10s] | SPEAKER_19   | Il a une nouvelle fois encore appelé les civils israéliens à s'armer plus massivement.
+[618.44s - 622.10s] | SPEAKER_19   | Il souhaite que les permis de port d'armes soient plus faciles d'accès.
+[622.54s - 628.08s] | SPEAKER_19   | Il faut aussi rappeler que cette attaque survient deux semaines après une autre attaque survenue ici à Jérusalem-Est,
+[628.20s - 629.38s] | SPEAKER_19   | qui, elle, avait tué cette personne.
+[629.80s - 632.48s] | SPEAKER_16   | Merci Claire pour toutes ces précisions.
+[633.50s - 636.92s] | SPEAKER_16   | Ils ont retrouvé la liberté mais perdu leur nationalité.
+[637.08s - 641.30s] | SPEAKER_16   | Plus de 200 prisonniers politiques ont été expulsés du Nicaragua la nuit dernière.
+[641.72s - 642.80s] | SPEAKER_16   | Les profils sont variés.
+[643.24s - 647.16s] | SPEAKER_16   | Cette vaste opération d'expulsion et non de libération, les autorités insistent,
+[647.40s - 650.40s] | SPEAKER_16   | s'est faite dans le plus grand secret, les précisions de Louisa Abrit.
+[651.96s - 653.26s] | SPEAKER_02   | Rien n'avait filtré.
+[653.80s - 656.46s] | SPEAKER_02   | Pourtant, les négociations étaient en cours depuis des mois.
+[657.24s - 661.08s] | SPEAKER_02   | Ces 222 prisonniers politiques nicaragouéens viennent d'être libérés.
+[661.80s - 664.12s] | SPEAKER_02   | Certains d'entre eux ont passé cinq ans derrière les barreaux.
+[664.66s - 669.94s] | SPEAKER_02   | Ils avaient été enfermés à la suite des manifestations réclamant le départ de Daniel Ortega, l'actuel président.
+[670.80s - 675.68s] | SPEAKER_02   | Et ce jeudi, dès leur sortie de prison, le gouvernement les a expulsés vers les Etats-Unis.
+[676.48s - 679.38s] | SPEAKER_02   | Alejandra a maintenant 9 ans.
+[680.90s - 685.40s] | SPEAKER_11   | La dernière fois que j'ai pu voir ma fille chérie, elle avait 6 ans.
+[686.64s - 690.44s] | SPEAKER_03   | Alejandra disait, tu vois maman, maintenant notre papa va être avec nous.
+[690.44s - 692.22s] | SPEAKER_03   | C'est vraiment incroyable.
+[693.60s - 697.06s] | SPEAKER_02   | Félix Maradiaga a été le chef de l'opposition nicaragüeyenne.
+[697.46s - 702.74s] | SPEAKER_02   | Arrêté pour incitation à l'ingérence étrangère juste avant de présenter sa candidature contre Daniel Ortega,
+[703.30s - 705.28s] | SPEAKER_02   | il aura passé près de deux ans en cellule.
+[707.04s - 709.34s] | SPEAKER_15   | Parfois, les gens pouvaient interagir avec les autres.
+[709.78s - 713.36s] | SPEAKER_11   | Mais dans le cas des personnes qui étaient avec moi, nous étions dans un isolement extrême.
+[713.94s - 718.82s] | SPEAKER_11   | Nous n'avons eu aucune communication pendant plus de 20 mois, à l'exception de très brèves conversations.
+[718.82s - 726.12s] | SPEAKER_11   | Nous avons eu droit à un appel téléphonique en décembre, mais pendant la majeure partie du temps, nous n'avons jamais pu communiquer avec l'extérieur.
+[729.22s - 735.34s] | SPEAKER_02   | À leur libération, ils ont été déchus de la nationalité nicaragouienne et privés de leurs droits civiques et politiques.
+[735.78s - 740.92s] | SPEAKER_02   | Parmi ceux qui ont atterri à Washington, deux Françaises, accusées, elles, de complotisme.
+[740.92s - 749.38s] | SPEAKER_02   | La communauté internationale salue leur libération et appelle à un retour de l'état de droit au Nicaragua sous sanctions économiques depuis 4 ans.
+[749.78s - 756.06s] | SPEAKER_02   | Mais pour le chef de l'état, cette décision n'est pas le fruit des négociations engagées depuis quelques mois avec les Etats-Unis.
+[756.70s - 765.44s] | SPEAKER_06   | Non, nous ne demandons pas la levée des sanctions. Nous ne demandons rien en retour. C'est une question d'honneur, de dignité, de patriotisme.
+[766.34s - 771.00s] | SPEAKER_02   | Sur les 222 prisonniers libérés, un seul n'a pas posé le pied sur le sol américain.
+[771.62s - 775.36s] | SPEAKER_02   | L'évêque Rolando Alvarez a refusé de quitter son pays d'origine.
+[776.72s - 781.58s] | SPEAKER_16   | Et sachez que Madrid offre la nationalité espagnole aux expulsés qui en feront la demande.
+[782.22s - 787.40s] | SPEAKER_16   | Le Qatar guette à présent. L'eurodéputé belge Marc Tarabella a été interpellé par la police.
+[787.40s - 792.80s] | SPEAKER_16   | Il est en garde à vue. La justice belge enquête sur des soupçons de corruption au sein du Parlement européen
+[792.80s - 794.98s] | SPEAKER_16   | impliquant le Qatar et le Maroc.
+[795.44s - 798.56s] | SPEAKER_16   | L'immunité de cet élu socialiste avait été levée il y a 8 jours.
+[798.78s - 801.34s] | SPEAKER_16   | Accusé d'avoir touché des pots de vin, il nie tout.
+[802.42s - 804.38s] | SPEAKER_16   | Ce dimanche, Chypre élit son président.
+[804.58s - 806.84s] | SPEAKER_16   | Un second tour qui s'annonce très disputé.
+[806.92s - 807.66s] | SPEAKER_16   | Bonsoir Slimane.
+[808.30s - 810.22s] | SPEAKER_16   | Les deux candidats en lice sont deux diplomates,
+[810.38s - 814.30s] | SPEAKER_16   | Nikos Christodoulides et Andreas Mavroianis.
+[814.42s - 817.94s] | SPEAKER_16   | 32% des voix pour l'un, plus de 29% pour l'autre.
+[817.94s - 819.20s] | SPEAKER_16   | C'était pour le premier tour.
+[819.26s - 820.92s] | SPEAKER_16   | Ça s'annonce très serré.
+[820.92s - 831.22s] | SPEAKER_01   | – Oui, très serré, mais en même temps, les enjeux, disons, de choix de société sont quasiment inexistants. Ils ont mené une campagne assez terne.
+[831.84s - 839.76s] | SPEAKER_01   | Et du point de vue du profil politique, ils étaient tous les deux des collaborateurs du président sortant qui était là depuis 10 ans.
+[840.40s - 849.04s] | SPEAKER_01   | Maintenant, ce qui pourrait les différencier, c'est qu'ils héritent d'un pays qui était prospère il y a 20 ans quand il est entré dans l'Union européenne
+[849.04s - 853.70s] | SPEAKER_01   | et qui a commencé à connaître une très sévère récession depuis à peu près 10 ans.
+[854.10s - 860.84s] | SPEAKER_01   | Donc une inflation galopante et surtout comme c'est un pays, le pays est devenu un paradis fiscal.
+[862.21s - 866.41s] | SPEAKER_01   | Et quand on est à Chypre, on peut parler d'économie, on peut parler de tout ce qu'on veut,
+[866.53s - 870.81s] | SPEAKER_01   | mais il y a une question qui est inévitable quand on est dans la capitale Nikosi,
+[870.81s - 876.71s] | SPEAKER_01   | c'est le mur qui traverse la ville comme jadis un mur traversé Berlin.
+[876.71s - 879.15s] | SPEAKER_16   | Parce que l'île est toujours divisée, et ce depuis 50 ans.
+[879.35s - 882.29s] | SPEAKER_01   | Oui, et ça en fait un pays dysfonctionnel. Pourquoi ?
+[882.29s - 885.91s] | SPEAKER_01   | Et je vais dire pourquoi ça a un rapport avec cette élection aussi.
+[886.45s - 893.19s] | SPEAKER_01   | Parce que Chypre a été intégrée à l'Europe il y a 20 ans comme un territoire uni,
+[893.35s - 895.93s] | SPEAKER_01   | c'est-à-dire les 10 000 km² ont été intégrés.
+[896.45s - 901.77s] | SPEAKER_01   | Mais le gouvernement chypriote ne contrôle que 60% de ce territoire.
+[902.73s - 909.07s] | SPEAKER_01   | Ce qui fait qu'il règne sur un territoire intégralement réuni, mais en fait, en réalité, c'est un pays divisé.
+[909.59s - 920.37s] | SPEAKER_01   | Alors, sur la question de la division ou la réunification du pays, Nikos Christodoulides, lui, est pour une séparation, c'est-à-dire une rupture définitive.
+[920.97s - 929.99s] | SPEAKER_01   | Chacun vit chez soi la République turque de Chypre Nord, que personne ne reconnaît à part la Gambie, la Turquie et le Pakistan,
+[929.99s - 937.96s] | SPEAKER_01   | et celle du sud qui est évidemment la chypre grecque mais andreas même ma vie aux rames
+[937.96s - 945.98s] | SPEAKER_01   | et ma ma vie aux mavroianis je vais y arriver lui a participé sous l'égide des européens et
+[945.98s - 950.18s] | SPEAKER_01   | sous l'égide de l'onu à une réunification de lille donc ils ont quand même deux visions
+[950.18s - 954.06s] | SPEAKER_01   | différentes de vision des restes la question vous parlez tout à l'heure on n'a plus le temps mais
+[954.06s - 959.96s] | SPEAKER_16   | on n'y reviendra dimanche qu'elles alliances effectivement avec les communistes qui sont
+[959.96s - 965.78s] | SPEAKER_16   | pour la réunification merci slimane pour ce décryptage autre présidentiel à venir au
+[965.78s - 969.86s] | SPEAKER_16   | nigéria cette fois au moins à moins de trois semaines du scrutin la colère monte au sein
+[969.86s - 974.52s] | SPEAKER_16   | de la population les causes sont multiples il ya des pénuries d'essence l'inflation mais aussi une
+[974.52s - 981.86s] | SPEAKER_16   | réforme monétaire qui tourne au chaos on voit tout cela avec anaïs sur tad les esprits s'échauffent
+[981.86s - 987.11s] | SPEAKER_18   | devant cette banque du nord du nigéria les distributeurs de billets sont assiégés depuis
+[987.11s - 990.31s] | SPEAKER_18   | depuis l'annonce par les autorités de l'arrivée de nouveaux billets de banque.
+[990.97s - 994.23s] | SPEAKER_18   | Les anciens nerfs ne sont plus valables depuis ce vendredi.
+[995.41s - 1000.49s] | SPEAKER_18   | Dans la ville de Kano, les listes d'attente pour obtenir de la liquidité sont interminables.
+[1001.37s - 1005.59s] | SPEAKER_07   | Regardez la liste. La dernière personne est le 738, dans plusieurs heures.
+[1006.59s - 1009.83s] | SPEAKER_07   | Nous sommes tous en colère. Nous sommes tous contrariés. Nous avons faim.
+[1010.29s - 1014.59s] | SPEAKER_07   | Depuis ce matin, 4 heures, je suis ici. Je n'ai pas pris mon petit déjeuner.
+[1014.59s - 1017.65s] | SPEAKER_07   | Pourquoi ? Je fais la queue pour seulement 4000 Neyras.
+[1018.31s - 1021.09s] | SPEAKER_18   | Même scénario aux abords des stations-service de la ville.
+[1021.65s - 1023.19s] | SPEAKER_18   | Il n'y a plus assez de carburant.
+[1023.81s - 1026.05s] | SPEAKER_18   | Les pleins d'essence se font au compte-gouttes.
+[1026.89s - 1028.71s] | SPEAKER_14   | Cela m'affecte économiquement.
+[1029.09s - 1031.17s] | SPEAKER_14   | Je ne peux pas subvenir aux besoins de mes enfants.
+[1031.77s - 1034.13s] | SPEAKER_14   | Je ne peux pas subvenir aux besoins de ma famille.
+[1034.19s - 1036.91s] | SPEAKER_14   | Parce que si le carburant est rare, je ne peux pas travailler.
+[1039.12s - 1041.54s] | SPEAKER_18   | Une double pénurie qui exaspère les Nigérians.
+[1041.70s - 1044.92s] | SPEAKER_18   | À deux semaines de l'élection présidentielle du 25 février,
+[1045.50s - 1048.82s] | SPEAKER_18   | Le scrutin doit désigner un remplaçant à Mouamadou Bouhari.
+[1049.62s - 1055.58s] | SPEAKER_18   | Dans cet État qui a pesé dans sa réélection en 2019, ses habitants pourraient choisir de s'abstenir.
+[1056.76s - 1061.06s] | SPEAKER_09   | Comment pourrais-je voter à nouveau ? Je ne veux pas voter pour qui que ce soit.
+[1061.06s - 1064.38s] | SPEAKER_09   | J'ai ma carte d'électeur, mais je ne voterai plus pour personne.
+[1065.32s - 1070.62s] | SPEAKER_18   | À l'approche du scrutin, les deux principaux partis se renvoient à la responsabilité de cette crise.
+[1071.38s - 1078.90s] | SPEAKER_18   | L'APC, le parti présidentiel, accuse le PDP d'Attikou Aboubakar d'aggraver les pénuries pour le discréditer.
+[1079.60s - 1087.74s] | SPEAKER_18   | De son côté, le principal parti d'opposition l'accuse de précipiter le changement de monnaie pour assécher les finances de ses rivaux avant l'élection.
+[1089.45s - 1092.29s] | SPEAKER_16   | Place à notre une francophone, elle est un peu timbrée aujourd'hui.
+[1092.69s - 1101.66s] | SPEAKER_16   | Des timbres à l'effigie de Roger Federer ou de célèbres sportifs suisses.
+[1101.86s - 1103.22s] | SPEAKER_16   | Jusque là, vous allez me dire pourquoi pas.
+[1103.38s - 1106.24s] | SPEAKER_16   | Seulement voilà, ces timbres sont produits et vendus dans les pays africains.
+[1106.60s - 1109.00s] | SPEAKER_16   | Et les principaux intéressés ne sont pas au courant.
+[1109.38s - 1112.30s] | SPEAKER_16   | Une tendance décryptée par notre partenaire, la RTS.
+[1112.68s - 1114.22s] | SPEAKER_16   | Un sujet signé Thierry Clémence.
+[1117.20s - 1123.22s] | SPEAKER_05   | On a tous un jour pensé qu'ils étaient un peu timbrés pour descendre ces pistes, tutoyer la peur et la gloire.
+[1123.32s - 1127.74s] | SPEAKER_05   | Eh bien, ces sportifs, vous les retrouvez aujourd'hui sous de vrais timbres, des timbres africains.
+[1127.86s - 1129.18s] | SPEAKER_05   | Oui, c'est plutôt surprenant.
+[1129.90s - 1135.64s] | SPEAKER_05   | Des fagots oblitérés au Mozambique, guisines à Sao Tome et Principes, et colonia en Sierra Leone.
+[1135.82s - 1137.82s] | SPEAKER_05   | Et tout ça à l'insu de leur plein gré.
+[1138.36s - 1142.12s] | SPEAKER_05   | Le premier surpris, c'est le hockeyeur Maxime Norou qui joue à Rapperswil.
+[1143.59s - 1148.49s] | SPEAKER_05   | Pour moi, rien de grave. Ça ne change rien à ma vie. C'est plutôt drôle.
+[1149.29s - 1153.07s] | SPEAKER_11   | Mais je suis sûr que cela pourrait poser un problème pour certains athlètes avec leurs sponsors.
+[1154.09s - 1156.71s] | SPEAKER_17   | Pour moi, c'est juste un joli chapitre que je peux ajouter à mon histoire.
+[1161.19s - 1166.53s] | SPEAKER_05   | Pourquoi ces athlètes du froid sont-ils donc pareillement recherchés dans les pays chauds d'Afrique ?
+[1166.53s - 1175.11s] | SPEAKER_05   | posée un philatéliste zurichois reconnu et bien les pays qui le font ils sont conseillés par des
+[1175.11s - 1181.41s] | SPEAKER_06   | agences vous prenez des personnalités reconnues qui se vendent bien à travers le monde les
+[1181.41s - 1189.81s] | SPEAKER_06   | collectionneurs recherche cela un marché un peu obscur dans ces pays où le droit à l'image n'est
+[1189.81s - 1194.55s] | SPEAKER_05   | pas strictement réglementé le phénomène n'est d'ailleurs pas nouveau les pètres muller valiser
+[1194.55s - 1199.95s] | SPEAKER_05   | ou encore sur brigand ont déjà été collés à l'époque le top aujourd'hui pour les collectionneurs
+[1199.95s - 1205.79s] | SPEAKER_05   | africains c'est bien sûr federer le timbre est peut-être aujourd'hui aux sportifs ce que le
+[1205.79s - 1211.77s] | SPEAKER_05   | bronze était autrefois aux grands hommes un statut de reconnaissance il est vrai un poil plus fragile
+[1211.77s - 1217.88s] | SPEAKER_16   | et qui dit carte postale dit touriste le cambodge attend avec impatience leur retour ils vont se
+[1217.88s - 1224.12s] | SPEAKER_16   | précipiter au temple d'ancor un joyau archéologique dix mille familles vivent aux abords du site elles
+[1224.12s - 1229.66s] | SPEAKER_16   | Elles vont devoir quitter les lieux. Ainsi, on a décidé le gouvernement. Antoine Delpierre.
+[1230.00s - 1236.78s] | SPEAKER_15   | Depuis qu'il travaille sous le regard inquisiteur des autorités, le troisième œil de cet artiste peintre s'est refermé.
+[1237.16s - 1241.64s] | SPEAKER_15   | Bientôt, Chan devra quitter ce bout de terrain qu'il occupe depuis maintenant sept ans.
+[1242.44s - 1247.30s] | SPEAKER_04   | Depuis que j'ai appris l'existence du plan de relocalisation, je me sens désemparé.
+[1247.84s - 1252.98s] | SPEAKER_04   | Maintenant, je dois me forcer pour travailler, car il faut bien de l'argent pour faire vivre notre famille.
+[1252.98s - 1255.46s] | SPEAKER_04   | mais je n'arrive plus à me concentrer comme avant.
+[1256.22s - 1259.78s] | SPEAKER_15   | L'atelier de Chan est à 500 mètres des célèbres ruines d'Angkor,
+[1260.04s - 1264.88s] | SPEAKER_15   | les vestiges d'un fastueux passé que les autorités cambodgiennes disent vouloir préserver.
+[1265.50s - 1268.70s] | SPEAKER_15   | En deux décennies, parallèlement au développement du tourisme de masse,
+[1269.06s - 1271.96s] | SPEAKER_15   | la population locale a été multipliée ici par six,
+[1272.42s - 1275.24s] | SPEAKER_15   | de quoi générer, d'après le gouvernement, plus de déchets,
+[1275.56s - 1281.24s] | SPEAKER_15   | une consommation excessive de l'eau ou encore l'urbanisation anarchique aux abords du site archéologique.
+[1281.24s - 1290.16s] | SPEAKER_15   | Des maisons de fortune, sans eau courante, ni tout à l'égout, parfois sans électricité, occupées par quelques 10 000 familles qui seront bientôt expulsées.
+[1291.32s - 1299.28s] | SPEAKER_04   | Nous perdons tout à cause du déménagement. Nous avons emprunté de l'argent à une banque pour faire fonctionner notre entreprise ici. Nous n'avons plus rien à espérer.
+[1300.62s - 1306.00s] | SPEAKER_15   | Les autorités cambodgiennes qui refusent le terme d'expulsion ont promis de reloger les habitants.
+[1306.00s - 1312.12s] | SPEAKER_15   | Mais la méthode, manu militari, et l'endroit choisi à 25 kilomètres d'ici, suscitent la méfiance.
+[1313.28s - 1321.12s] | SPEAKER_15   | Sur ces terres auparavant dédiées à la culture du riz, les nouveaux résidents reçoivent un droit de propriété sur une parcelle de 20 mètres sur 30.
+[1321.38s - 1325.38s] | SPEAKER_15   | Et de la tôle pour le toit de leur future maison qu'ils doivent eux-mêmes bâtir.
+[1326.98s - 1330.22s] | SPEAKER_04   | Quand on entrait dans notre ancienne maison, nous nous sentions plus heureux.
+[1330.60s - 1333.78s] | SPEAKER_04   | En arrivant ici, nous voyons du vide et nous nous sentons seuls.
+[1333.78s - 1334.78s] | SPEAKER_15   | Il n'y a rien qu'en.
+[1335.32s - 1338.76s] | SPEAKER_15   | Déjà diminuée par les conséquences de la pandémie sur le tourisme,
+[1339.12s - 1343.58s] | SPEAKER_15   | les familles relogées s'inquiètent d'être éloignées des parcours empruntés par les visiteurs.
+[1343.88s - 1348.92s] | SPEAKER_15   | Des inquiétudes balayées par les autorités locales qui rappellent les perspectives d'emploi
+[1348.92s - 1354.42s] | SPEAKER_15   | permises par l'ouverture prochaine à 50 km d'ici d'un nouvel aéroport international.
+[1355.88s - 1359.78s] | SPEAKER_16   | On a appris la mort de Carlos Sora, figure du cinéma européen.
+[1359.78s - 1364.78s] | SPEAKER_16   | Le réalisateur espagnol devait recevoir un Goya d'honneur demain à Séville pour l'ensemble de son oeuvre.
+[1365.16s - 1370.72s] | SPEAKER_16   | Son dernier film, La Sparades Ablan, est sorti aujourd'hui. Carlos Sora avait 91 ans.
+[1371.16s - 1373.92s] | SPEAKER_16   | Le Focus Entreprise, c'est maintenant et c'est avec Déméde Cormaz.
+[1389.00s - 1395.64s] | SPEAKER_12   | Bonjour et bienvenue à tous. Cette semaine dans Focus, on va parler d'un procédé qui permettrait d'éradiquer les bouteilles en plastique.
+[1396.24s - 1399.02s] | SPEAKER_12   | Elles sont de loin les déchets qui polluent le plus l'environnement.
+[1399.02s - 1405.84s] | SPEAKER_12   | En France, la société Solable propose de purifier complètement l'eau du robinet pour pouvoir la consommer sans appréhension.
+[1406.36s - 1410.04s] | SPEAKER_12   | Son procédé de purification repose sur les rayons UVA de l'aide.
+[1410.32s - 1415.46s] | SPEAKER_12   | En 15 minutes, sa lumière détruit le chlore, les bactéries, les traces de pesticides et de médicaments.
+[1415.78s - 1419.86s] | SPEAKER_12   | Une solution naturelle, plus saine que les filtres à eau et qui ne produit aucun déchet.
+[1420.18s - 1425.80s] | SPEAKER_12   | Ces bouteilles, appelées La Vie, ont obtenu des certifications aux Etats-Unis et dans une quinzaine de pays dans le monde.
+[1429.74s - 1439.50s] | SPEAKER_00   | C'est donc un purificateur d'eau qu'on a créé, où en fait on vient éclairer par l'extérieur, avec de la lumière UVA, de l'eau, si possible chlorée.
+[1439.56s - 1443.42s] | SPEAKER_00   | Mais là on vient de démontrer aussi que sans chlore, ça fonctionnait parfaitement pour les bactéries.
+[1444.42s - 1448.94s] | SPEAKER_00   | Et donc c'est vraiment une innovation dans le sens où il n'y a aucun contact avec l'eau, aucun danger.
+[1449.46s - 1456.32s] | SPEAKER_00   | Il y a un niveau de filtration bien plus élevé que ce qu'on peut faire avec des carafiltrantes, des charbons actifs, des tas de solutions.
+[1456.32s - 1460.08s] | SPEAKER_00   | Quand on travaille au niveau moléculaire, c'est plus facile d'être précis et puissant.
+[1460.56s - 1466.34s] | SPEAKER_00   | Et donc on crée une eau qui a vraiment une qualité qui est comparable à l'eau en bouteille, mais à 100%.
+[1466.34s - 1474.30s] | SPEAKER_00   | C'est-à-dire qu'au goût, à l'odeur, à tous ces paramètres organoleptiques, on ne peut pas la différencier d'une eau en bouteille.
+[1474.42s - 1481.10s] | SPEAKER_00   | Si on vous fait un test AB entre l'eau de votre robinet à Paris et une eau de grande marque en bouteille, vous ne verrez pas la différence.
+[1481.10s - 1485.52s] | SPEAKER_00   | On a testé deux bactéries chérichia coli différentes.
+[1486.32s - 1506.20s] | SPEAKER_00   | Non seulement il n'y a plus rien en sortie, c'est-à-dire qu'on n'arrive pas à en trouver ni 0,01, il n'y en a plus. Il n'y a plus aucune bactérie vivante. Mais après ces fameuses 24 heures de regrowing, où s'il y avait une bactérie à moitié morte, elle pourrait se ressusciter, entre guillemets, il y en a toujours zéro.
+[1506.20s - 1516.94s] | SPEAKER_00   | Donc ça veut dire qu'on a un procédé qu'on va pouvoir faire entrer dans des milieux critiques, comme par exemple les collectivités, la santé, les EHPAD,
+[1517.20s - 1524.52s] | SPEAKER_00   | enfin tous ces milieux-là où c'est très difficile de rentrer s'il y a le moindre doute. On va pouvoir y aller. On va pouvoir aller dans les hôtels,
+[1524.64s - 1534.02s] | SPEAKER_00   | sous réserve qui nous écoutent un peu, qui ont depuis le 1er janvier l'obligation de ne plus fournir de bouteilles en plastique dans les chambres par défaut.
+[1534.02s - 1545.42s] | SPEAKER_00   | On a interdit les produits comme par exemple les emballages en plastique pour les fast-foods, que pour la consommation locale, pas pour la livraison à domicile.
+[1546.64s - 1553.50s] | SPEAKER_00   | Et pourquoi on n'interdit pas la bouteille en plastique ? C'est vraiment typiquement un produit à usage unique et c'est vraiment typiquement pas un produit indispensable.
+[1554.77s - 1559.29s] | SPEAKER_12   | Et sachez qu'un Français consomme en moyenne 96 bouteilles de plastique par an.
+[1559.73s - 1562.75s] | SPEAKER_12   | C'est la fin de ce Focus Entreprises. Merci de votre fidélité.

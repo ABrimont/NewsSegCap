@@ -1,0 +1,340 @@
+INTERVALLE           | LOCUTEUR     | TEXTE
+----------------------------------------------------------------------------------------------------
+[000.00s - 004.08s] | SPEAKER_16   | Vous avez bien raison, je vous souhaite une très belle année 2023.
+[004.48s - 007.52s] | SPEAKER_16   | Une année qui s'annonce quand même compliquée pour le gouvernement français,
+[007.92s - 013.56s] | SPEAKER_16   | avec un mois de janvier explosif, réforme des retraites, inflation, transition climatique.
+[013.98s - 015.82s] | SPEAKER_16   | Emmanuel Macron appelle à l'unité.
+[016.18s - 019.02s] | SPEAKER_16   | Le président français a-t-il convaincu lors de ses voeux ?
+[019.02s - 020.58s] | SPEAKER_16   | Réponse dans notre grand angle.
+[021.18s - 024.36s] | SPEAKER_16   | De la musique classique dans 64 minutes, vous me direz, c'est la tradition.
+[024.64s - 026.82s] | SPEAKER_16   | Avec le concert du Nouvel An à Vienne,
+[026.82s - 031.66s] | SPEAKER_16   | Nous, nous recevons Maxime Zekini, un pianiste plus à droite de la main gauche.
+[032.10s - 034.54s] | SPEAKER_16   | Et enfin, quelques notes de violon avec Renaud Capuçon.
+[034.66s - 037.98s] | SPEAKER_16   | Le musicien rend un hommage vibrant à Verdi dans son nouvel album
+[037.98s - 042.06s] | SPEAKER_16   | et aussi au chevalier de Saint-Georges surnommé le Mozart africain.
+[043.26s - 054.87s] | SPEAKER_16   | En marqué par de nouvelles frappes l'année dernière en Ukraine,
+[054.99s - 056.71s] | SPEAKER_16   | au moins quatre personnes ont perdu la vie.
+[057.09s - 062.05s] | SPEAKER_16   | Le cœur n'était pas à la fête, même si certains Ukrainiens ont tenu à marquer le passage en 2023.
+[062.05s - 066.47s] | SPEAKER_16   | Dans ses voeux, Volodymyr Zelensky a rendu hommage à son peuple et à son courage.
+[067.36s - 071.14s] | SPEAKER_16   | Une nouvelle monnaie, l'euro, est la libre circulation dans l'Union européenne.
+[071.22s - 073.28s] | SPEAKER_16   | La Croatie fait son entrée dans la zone euro.
+[073.66s - 075.78s] | SPEAKER_16   | Cela faisait des années que Zagreb l'attendait.
+[075.88s - 079.80s] | SPEAKER_16   | Alors quelles retombées économiques, quelles conséquences sur le plan migratoire ?
+[079.80s - 083.50s] | SPEAKER_16   | À suivre le décryptage de Loïc Trégores, spécialiste des Balkans.
+[084.55s - 087.31s] | SPEAKER_16   | Dans une heure, Lula sera investi président au Brésil.
+[087.31s - 092.07s] | SPEAKER_16   | Une marée rouge, celle de ses partisans, a déjà envahi Brasilia pour assister à ce sacre.
+[092.31s - 094.37s] | SPEAKER_16   | De nombreuses personnalités ont fait le déplacement.
+[094.85s - 098.65s] | SPEAKER_16   | Un grand absent toutefois, Jair Bolsonaro est loin, très loin, en Floride.
+[098.95s - 101.11s] | SPEAKER_16   | Une cérémonie sous haute sécurité.
+[104.45s - 107.65s] | SPEAKER_16   | Une année 2022 tourmentée, marquée par la guerre en Ukraine.
+[107.93s - 111.13s] | SPEAKER_16   | Même Vladimir Poutine l'a reconnu, rien n'est normal.
+[111.51s - 114.47s] | SPEAKER_16   | Alors forcément à Kiev, l'heure n'était pas aux célébrations,
+[114.59s - 118.77s] | SPEAKER_16   | d'autant plus que le passage en 2023 a été marqué par de nouvelles frappes russes.
+[119.01s - 120.51s] | SPEAKER_16   | On voit tout cela avec Lola Kolomba.
+[121.82s - 129.32s] | SPEAKER_07   | Dans Kiev, sobrement décorée, les Ukrainiens ont célébré la Saint-Sylvestre, vaille que vaille, sans artifice.
+[131.98s - 137.28s] | SPEAKER_07   | Question de principe, ils étaient peu nombreux mais déterminés à s'amuser et à célébrer le réveillon.
+[138.46s - 140.82s] | SPEAKER_06   | Chaque année, nous avons l'habitude de venir à l'arbre de Noël.
+[141.20s - 144.02s] | SPEAKER_06   | Pour nous remonter le moral, nous sommes venus, après toutes ces angoisses.
+[144.58s - 147.08s] | SPEAKER_06   | Nous avons acheté des jouets pour les enfants, pour leur faire oublier la peur.
+[147.60s - 155.43s] | SPEAKER_07   | Ici, pas de trêve, une nouvelle série d'explosions a retenti juste après le passage à l'année 2023.
+[157.49s - 163.02s] | SPEAKER_07   | Après plusieurs frappes déjà dans la journée de samedi, bilan, un mort et une trentaine de blessés.
+[164.79s - 167.71s] | SPEAKER_07   | Les habitants se sont réfugiés dans les stations de métro.
+[169.13s - 175.59s] | SPEAKER_07   | Nous savions que les Russes allaient essayer de gâcher le Nouvel An, donc nous nous attendions à ça. Nous ne sommes pas contrariés.
+[175.59s - 182.00s] | SPEAKER_07   | A l'est, sur le front, dans Bakhmout martyrisé, les pompiers ont décoré leur
+[182.00s - 188.09s] | SPEAKER_07   | caserne pour un court instant de normalité, dans un quotidien rythmé par
+[188.09s - 191.04s] | SPEAKER_07   | les déminages et les évacuations.
+[191.04s - 196.92s] | SPEAKER_02   | Prenez soin de vous, rappelez-vous que vos familles vous attendent. Bonne année,
+[196.92s - 203.14s] | SPEAKER_01   | cette année nous apportera la victoire, ensemble pour la victoire.
+[203.14s - 207.62s] | SPEAKER_01   | Ce n'est pas seulement ce jour qui est spécial, c'est l'année entière.
+[208.50s - 211.90s] | SPEAKER_02   | C'est la douleur, la mort, une tragédie pour tout le pays.
+[213.64s - 220.26s] | SPEAKER_07   | Dans ses voeux, Volodymyr Zelensky a salué la résistance ukrainienne et promis de se battre jusqu'au bout.
+[221.06s - 223.68s] | SPEAKER_01   | Je veux souhaiter une chose à chacun d'entre nous, la victoire.
+[224.30s - 227.60s] | SPEAKER_01   | Et c'est l'essentiel, le seul souhait pour tous les Ukrainiens.
+[228.02s - 233.50s] | SPEAKER_07   | Côté russe, Vladimir Poutine a lui aussi présenté ses voeux et appelé à poursuivre le combat.
+[240.26s - 244.76s] | SPEAKER_02   | Défendre notre patrie et notre devoir sacré devant nos ancêtres et nos successeurs,
+[244.98s - 248.04s] | SPEAKER_02   | la justesse morale et historique est de notre côté.
+[250.18s - 254.72s] | SPEAKER_07   | Ce samedi, les deux gouvernements ont publié des images d'un nouvel échange de prisonniers.
+[255.00s - 260.38s] | SPEAKER_07   | Il aurait permis le retour de 82 militaires russes contre 140 ukrainiens.
+[262.36s - 265.18s] | SPEAKER_16   | Certaines résolutions sont pour le moins inquiétantes.
+[265.46s - 270.58s] | SPEAKER_16   | Ainsi, Kim Jong-un appelle à une augmentation exponentielle de l'arsenal nucléaire nord-coréen.
+[271.02s - 273.64s] | SPEAKER_16   | Et si les feux d'artifice étaient de sortie ce week-end,
+[273.88s - 276.86s] | SPEAKER_16   | a été marqué par de nouveaux tirs de missiles nord-coréens.
+[277.22s - 279.92s] | SPEAKER_16   | Pas de quoi calmer donc les tensions dans cette partie du monde.
+[280.02s - 281.32s] | SPEAKER_16   | On fait le point avec Alexandre Malesson.
+[282.62s - 286.76s] | SPEAKER_13   | La joie et la fête à Pyongyang au moment de passer à 2023.
+[287.74s - 290.82s] | SPEAKER_13   | Ces Nord-Coréens s'amusent et pourtant au même moment,
+[291.60s - 292.74s] | SPEAKER_13   | Le gouvernement menace.
+[293.68s - 295.10s] | SPEAKER_04   | Une mission a été décidée.
+[295.58s - 299.90s] | SPEAKER_04   | Elle permettra de développer un autre système de missiles balistiques intercontinentaux
+[299.90s - 303.34s] | SPEAKER_04   | dont la mission principale est une contre-attaque nucléaire rapide.
+[303.88s - 307.28s] | SPEAKER_04   | La situation actuelle met en évidence l'importance et la nécessité
+[307.28s - 309.94s] | SPEAKER_04   | de la production de masses d'armes nucléaires tactiques
+[309.94s - 314.02s] | SPEAKER_04   | et appelle à une augmentation exponentielle de l'arsenal nucléaire du pays.
+[314.90s - 318.02s] | SPEAKER_13   | Une annonce dans un contexte très tendu dans la péninsule coréenne.
+[318.02s - 323.14s] | SPEAKER_13   | En quelques heures ce week-end, la Corée du Nord a tiré 4 missiles balistiques à courte portée.
+[323.60s - 330.72s] | SPEAKER_13   | Via son agence de presse, Kim Jong-un affirme même que la Corée du Sud est désormais entièrement à la portée de frappes nucléaires nord-coréennes.
+[331.26s - 333.66s] | SPEAKER_13   | Des menaces prises très au sérieux par le pays voisin.
+[334.68s - 338.84s] | SPEAKER_09   | Le lancement de missiles balistiques par la Corée du Nord est une grave provocation
+[338.84s - 345.00s] | SPEAKER_09   | qui sape la paix et la stabilité dans la péninsule coréenne et au sein de la communauté internationale.
+[345.00s - 349.80s] | SPEAKER_09   | C'est aussi une violation flagrante de la résolution du Conseil de sécurité de l'ONU.
+[350.58s - 353.22s] | SPEAKER_09   | Nous les exhortons à arrêter immédiatement.
+[354.29s - 357.89s] | SPEAKER_13   | Une situation préoccupante et ce depuis plusieurs semaines maintenant.
+[358.69s - 363.17s] | SPEAKER_13   | Déjà le 26 décembre, 5 drones nord-coréens ont pénétré dans l'espace aérien du Sud,
+[363.73s - 365.27s] | SPEAKER_13   | survolant même le nord de la capitale.
+[365.75s - 370.22s] | SPEAKER_16   | 2023, une année de changement pour la Croatie.
+[370.36s - 375.40s] | SPEAKER_16   | Ce pays des Balkans abandonne la Kuna pour l'euro et entre dans l'espace Schengen
+[375.40s - 379.26s] | SPEAKER_16   | avec donc la libre circulation des personnes et des biens dans l'Union européenne.
+[379.96s - 384.62s] | SPEAKER_16   | La Croatie devient le 20e pays de la zone euro, 10 ans après avoir été annulée au sein de l'Union européenne.
+[384.90s - 389.46s] | SPEAKER_16   | Et vous le voyez, la chef de la Commission européenne, Ursula von der Leyen, a fait le déplacement
+[389.46s - 392.42s] | SPEAKER_16   | et elle se félicite de ce nouveau chapitre. On l'écoute.
+[395.66s - 399.56s] | SPEAKER_15   | Aujourd'hui, la Croatie rejoint l'espace Schengen et la zone euro.
+[400.30s - 405.02s] | SPEAKER_15   | Deux réalisations immenses pour le plus jeune membre de l'État de l'Union européenne.
+[405.02s - 410.54s] | SPEAKER_15   | Et ce, le même jour. Il s'agit donc d'un jour à inscrire dans les livres d'histoire.
+[411.70s - 416.18s] | SPEAKER_15   | Mais c'est avant tout un jour de joie et de fierté pour le peuple croate.
+[417.42s - 422.54s] | SPEAKER_15   | C'est le témoignage de votre incroyable parcours, de votre travail acharné et de votre détermination.
+[426.92s - 431.52s] | SPEAKER_16   | L'aboutissement d'un long parcours pour la Croatie. Nous sommes en direct avec Loïc Trégores.
+[431.52s - 436.70s] | SPEAKER_16   | Vous êtes spécialiste des Balkans, responsable pédagogique au sein de l'IHEDN.
+[436.98s - 444.17s] | SPEAKER_16   | Alors sur le plan économique, déjà intégrer la zone euro, est-ce que ça va vraiment changer les choses pour les Croates ?
+[444.17s - 449.57s] | SPEAKER_14   | Non, pas énormément parce que l'économie croate était déjà euroisée largement.
+[449.75s - 453.95s] | SPEAKER_14   | On pouvait payer en euros, le taux de change vis-à-vis de l'euro de la CUNA était lui-même fixe.
+[454.09s - 459.43s] | SPEAKER_14   | Donc ça fait quand même longtemps que la Croatie est dans cette perspective.
+[459.43s - 464.93s] | SPEAKER_14   | L'immense majorité de ces échanges se font avec les pays de la zone euro également.
+[465.37s - 467.65s] | SPEAKER_14   | La majorité des touristes sont des touristes européens.
+[467.87s - 470.97s] | SPEAKER_14   | Donc si vous voulez, on a beaucoup l'habitude de cela.
+[471.59s - 474.73s] | SPEAKER_14   | Ça ne changera pas de ce point de vue-là énormément de choses.
+[475.23s - 476.63s] | SPEAKER_16   | En revanche, c'est un aboutissement.
+[476.87s - 480.17s] | SPEAKER_16   | C'est vrai que la Croatie œuvrait pour intégrer cette zone euro.
+[481.56s - 483.98s] | SPEAKER_14   | Oui, alors la zone euro et l'espace Schengen.
+[483.98s - 500.86s] | SPEAKER_14   | Il faut voir que depuis le retour de la démocratie en Croatie en 2000, la grande stratégie de la Croatie, indépendamment des alternances politiques, c'était l'intégration euro-atlantique.
+[501.16s - 511.54s] | SPEAKER_14   | D'être un pays qu'on ne considérerait plus comme un pays post-conflit, comme un pays balkanique, mais comme un pays occidental qui irait vers cette intégration euro-atlantique.
+[511.54s - 518.08s] | SPEAKER_14   | Et donc là, vous avez l'intégration européenne, c'est fait. L'OTAN, c'est fait. L'espace Schengen, c'est fait. Et l'euro, c'est fait.
+[518.66s - 528.04s] | SPEAKER_14   | Et donc voilà, la Croatie fait partie de ce club relativement fermé, finalement, de pays qui sont dans chacun de ces espaces, groupes, alliances.
+[528.68s - 534.20s] | SPEAKER_14   | Et de ce point de vue-là, il y a eu des efforts économiques faits, bien entendu, pour intégrer la zone euro.
+[534.20s - 540.94s] | SPEAKER_14   | Mais l'intégration à l'espace Schengen est peut-être plus encore sur le court terme.
+[540.94s - 543.40s] | SPEAKER_14   | ce qui a demandé le plus d'efforts.
+[543.56s - 546.32s] | SPEAKER_16   | Oui, le plus d'efforts, parce qu'on rappelle que la Croatie est sur la route des Balkans,
+[546.40s - 548.74s] | SPEAKER_16   | qui est empruntée par les migrants, je rappelle ce chiffre,
+[549.02s - 553.28s] | SPEAKER_16   | une voie qui s'impose avec une augmentation de 152% par rapport à l'année précédente,
+[553.66s - 555.04s] | SPEAKER_16   | selon Frontex.
+[555.32s - 558.93s] | SPEAKER_16   | Donc ces gages, ils ont dû être importants.
+[558.93s - 562.31s] | SPEAKER_14   | Oui, et de ce point de vue-là, c'est important de rappeler que,
+[562.85s - 566.23s] | SPEAKER_14   | pour rentrer dans Schengen, vous devez montrer patte blanche
+[566.23s - 570.17s] | SPEAKER_14   | dans votre capacité à tenir votre frontière,
+[570.17s - 573.47s] | SPEAKER_14   | dès lors qu'elle devient une frontière Schengen, ce qui est le cas désormais de la Croatie,
+[573.89s - 577.13s] | SPEAKER_14   | qui est la frontière Schengen avec la Bosnie-Herzégovine.
+[577.81s - 582.27s] | SPEAKER_14   | Et donc, sur la route des Balkans aujourd'hui, vous avez des gens qui arrivent en Bosnie
+[582.27s - 586.91s] | SPEAKER_14   | qui essaient de passer par la Croatie. Pourquoi ? Parce qu'après, ils essaient de passer en Slovénie.
+[587.59s - 595.35s] | SPEAKER_14   | Et ça veut dire que pour rentrer dans l'espace Schengen, la Croatie a dû faire preuve de beaucoup de zèle.
+[595.35s - 623.91s] | SPEAKER_14   | Et quand je dis beaucoup de zèle, de nombreux médias ont documenté le fait que la police croate, parfois des milices, des gens, allaient sur la frontière, donc là où il y a la région Abihach, au nord de la Bosnie, et maltraitaient de façon absolument certaine et documentée les gens qui passaient, c'est-à-dire ça passait par des vols de téléphones, des vols de vêtements, des gens qui étaient tabassés.
+[623.91s - 627.39s] | SPEAKER_14   | Je m'empresse de dire que la France n'a pas spécialement de leçons à donner là-dessus,
+[627.79s - 632.13s] | SPEAKER_14   | mais il faut bien se rendre compte que ce dont on félicite la Croatie aujourd'hui,
+[632.89s - 636.85s] | SPEAKER_14   | parce que c'est ce qui intéresse les Européens, c'est ce qui intéresse Frontex, etc.,
+[636.85s - 640.29s] | SPEAKER_14   | c'est-à-dire le fait qu'on tienne la frontière, tenir la frontière,
+[641.95s - 648.13s] | SPEAKER_14   | c'est passer aussi par tous ces actes-là qui sont largement documentés par Amnesty, par la presse, etc.
+[648.53s - 649.83s] | SPEAKER_14   | Donc, il ne faut pas perdre ça de vue.
+[649.83s - 653.59s] | SPEAKER_16   | – Merci Loïc Trigouresse, on a bien compris qu'effectivement,
+[654.23s - 659.15s] | SPEAKER_16   | ils ont durci encore un peu plus leurs mesures pour donner des gages à l'Union européenne.
+[659.23s - 662.77s] | SPEAKER_16   | Merci d'avoir été avec nous en ce 1er janvier 2023.
+[663.70s - 667.26s] | SPEAKER_16   | Une messe en cette journée de la paix, un hommage appuyé à son prédécesseur.
+[667.34s - 669.30s] | SPEAKER_16   | François a été accueilli par de nombreux fidèles.
+[669.68s - 672.20s] | SPEAKER_16   | Le souverain pontife a célébré la prière de l'Angélus
+[672.20s - 676.54s] | SPEAKER_16   | et salué la mémoire de Benoît XVI, disparu ce samedi à l'âge de 95 ans.
+[676.54s - 680.44s] | SPEAKER_16   | Le Vatican qui a publié les premières photographies du corps du défunt.
+[680.94s - 686.18s] | SPEAKER_16   | Benoît XVI repose au centre de la petite chapelle privée du monastère où il vivait depuis son renoncement.
+[686.54s - 688.78s] | SPEAKER_16   | Les funérailles auront lieu le 5 janvier.
+[690.13s - 692.61s] | SPEAKER_16   | Lula bientôt investi, ce sera dans moins d'une heure.
+[692.71s - 696.35s] | SPEAKER_16   | Le président élu du Brésil reprend les commandes d'un pays très polarisé.
+[696.87s - 700.07s] | SPEAKER_16   | Ses partisans sont venus par milliers à Brasilia pour l'acclamer.
+[700.49s - 702.25s] | SPEAKER_16   | Mais les autorités restent sur le qui-vive.
+[702.59s - 705.09s] | SPEAKER_16   | Cette cérémonie est sous très haute sécurité.
+[705.09s - 706.37s] | SPEAKER_16   | Christina Moleova.
+[707.22s - 711.98s] | SPEAKER_04   | Ambiance de fête ce dimanche dans les rues de Brasilia pour le troisième mandat du président Lula.
+[712.52s - 717.64s] | SPEAKER_04   | A cette occasion, la capitale entière séparée de Bandrol à son effigie à côté du drapeau brésilien.
+[718.46s - 723.48s] | SPEAKER_04   | Dans les parkings du stade Mané Garincha, les sacs de couchage et les tentes s'étendent à perte de vue.
+[723.96s - 728.40s] | SPEAKER_04   | De nombreux supporters et mouvements sociaux ont fait plusieurs heures de bus pour assister à l'événement.
+[728.98s - 733.26s] | SPEAKER_13   | C'est un moment historique. L'espoir renaît après quatre ans de lutte.
+[733.26s - 736.84s] | SPEAKER_13   | Nous avons traversé une période très triste dans notre histoire récente.
+[737.22s - 740.42s] | SPEAKER_13   | Et maintenant, tout change, avec des jours meilleurs pour tout le monde.
+[741.04s - 743.70s] | SPEAKER_13   | C'est ce que nous souhaitons à tous pour cette nouvelle année.
+[745.60s - 747.22s] | SPEAKER_11   | Je suis très heureux d'être ici.
+[747.98s - 751.20s] | SPEAKER_11   | Cette victoire de Lula est bien plus grande que la victoire d'un parti ou d'un candidat.
+[751.96s - 756.54s] | SPEAKER_11   | C'est la victoire d'un pays, d'un peuple qui peut renouveler nos espoirs et réparer tout ce qui a été fait.
+[757.10s - 759.28s] | SPEAKER_11   | C'est la victoire de la démocratie contre le fascisme.
+[761.12s - 763.06s] | SPEAKER_04   | Une joie sous haute surveillance.
+[763.56s - 770.68s] | SPEAKER_04   | La gauche a certes gagné l'élection, mais ses partisans n'oublient pas la menace que représentent pour eux les idées du président sortant et ses supporters.
+[771.44s - 777.52s] | SPEAKER_04   | L'un d'entre eux avait même voulu faire exploser un véhicule piégé près de l'aéroport de Brasilia la semaine dernière.
+[778.18s - 782.18s] | SPEAKER_04   | Toutes les forces de police du district ont été mobilisées ainsi que l'armée de l'air.
+[782.50s - 784.40s] | SPEAKER_04   | Les autorités restent sur le qui-vive.
+[786.10s - 790.20s] | SPEAKER_09   | Aujourd'hui, nous avons mené une opération conjointe avec la police fédérale.
+[790.20s - 793.56s] | SPEAKER_09   | Nous avons procédé à des arrestations, des perquisitions.
+[794.06s - 799.86s] | SPEAKER_09   | Nous avons émis des mandats d'arrêt et nous continuerons toute la journée afin de mener à bien cette opération.
+[801.26s - 807.24s] | SPEAKER_04   | Selon le gouvernement fédéral, près de 300 000 personnes ont assisté à la cérémonie d'investiture du président Lula.
+[807.78s - 814.58s] | SPEAKER_04   | Au cours de ce troisième mandat, le septuagénaire devra relever d'importants défis, à commencer par l'insécurité alimentaire.
+[815.04s - 819.04s] | SPEAKER_04   | En 2022, 33 millions de personnes souffraient de la faim au Brésil.
+[820.88s - 824.60s] | SPEAKER_16   | Petiture, saut de sécurité, avec un président que vous connaissez bien, Slimane Zeguido.
+[824.70s - 825.54s] | SPEAKER_16   | Bonjour, bonne année.
+[826.02s - 828.06s] | SPEAKER_16   | Alors, vous l'avez rencontré à plusieurs reprises, Lula.
+[828.40s - 830.64s] | SPEAKER_16   | Aujourd'hui, c'est l'heure de la revanche pour lui, finalement.
+[831.40s - 834.76s] | SPEAKER_00   | Oui, je l'ai connu en 1980 à San Paolo.
+[835.38s - 840.74s] | SPEAKER_00   | Il était un syndicaliste du syndicat des métallurgistes de la grande banlieue ouvrière de San Paolo.
+[841.30s - 845.30s] | SPEAKER_00   | Et je l'avais rencontré, c'est un des patrons de la théologie de la libération,
+[845.72s - 848.58s] | SPEAKER_00   | le père Frey Beto, qui deviendra plus tard son confident.
+[848.58s - 858.98s] | SPEAKER_00   | Et donc je l'ai vu évoluer et quand il est devenu président de la République, j'ai été avec le confrère de Paris Match et de RFI, les premiers journalistes étrangers à l'interviewer.
+[859.32s - 864.74s] | SPEAKER_00   | Pour ma part, c'était pour TV5. Et depuis, je garde des nouvelles. On a des amis communs.
+[864.84s - 874.44s] | SPEAKER_00   | Et effectivement, c'est plus qu'une revanche, car il a été en prison, il a été délégitimé, il a eu un grave cancer, il a perdu sa femme.
+[874.44s - 883.66s] | SPEAKER_00   | Bref, il a eu tous les malheurs du monde, mais il a su se ressaisir en comptant sur quelques amis, quelques réseaux pour revenir à la charge.
+[884.32s - 887.80s] | SPEAKER_00   | Et j'imagine dans quelle émotion il doit être ce soir.
+[888.00s - 892.50s] | SPEAKER_00   | Parce qu'en plus, il va recevoir un diplôme de président. Au Brésil, c'est une tradition.
+[893.00s - 895.54s] | SPEAKER_00   | Quand on devient président, on reçoit un diplôme de président.
+[895.90s - 901.10s] | SPEAKER_00   | Et la première fois quand il a été élu, lorsqu'il a touché son diplôme, il a fondu en larmes.
+[901.10s - 903.76s] | SPEAKER_00   | Il a dit je n'ai même pas eu le certificat d'études.
+[903.76s - 908.80s] | SPEAKER_00   | Je n'ai jamais eu le moindre diplôme et voilà qu'une fois que j'ai un diplôme, c'est celui de président.
+[908.94s - 912.78s] | SPEAKER_16   | Oui, effectivement, il a fondu en larmes quand il a appris sa victoire, quand elle a été validée aussi.
+[913.00s - 914.46s] | SPEAKER_16   | Donc, grosse émotion évidemment.
+[914.86s - 919.18s] | SPEAKER_16   | Beaucoup de personnalités sont attendues dans moins d'une heure pour assister à ce sacre.
+[919.40s - 924.68s] | SPEAKER_16   | Il y aura un grand absent, c'est Jair Bolsonaro qui est parti en Floride et qui a eu cette sorte d'introspection.
+[925.52s - 930.76s] | SPEAKER_16   | C'est vrai qu'on pensait qu'il allait peut-être faire à la Trump, convoquer ses partisans et finalement il part.
+[931.08s - 932.86s] | SPEAKER_16   | Comment vous l'expliquez ?
+[932.86s - 936.18s] | SPEAKER_00   | Écoutez, d'abord, dans la tradition brésilienne, il y a eu un seul cas.
+[936.64s - 940.66s] | SPEAKER_00   | C'est en 1985, lorsque le général au pouvoir, Figueiredo,
+[940.74s - 944.40s] | SPEAKER_00   | qui était le dernier représentant, le dernier spasme de la dictature,
+[944.98s - 947.32s] | SPEAKER_00   | devait céder le pouvoir à un président civil.
+[947.86s - 954.40s] | SPEAKER_00   | Il avait refusé d'aller s'humilier devant un civil et lui remettre l'écharpe présidentielle.
+[954.40s - 958.36s] | SPEAKER_00   | C'est le seul cas précédent, le seul précédent dans l'histoire du Brésil.
+[958.80s - 961.97s] | SPEAKER_00   | Alors, Bolsonaro est un militaire.
+[961.97s - 966.67s] | SPEAKER_00   | Il a toujours regretté la dictature militaire de 64 à 85.
+[966.97s - 969.15s] | SPEAKER_00   | Pour lui, c'était la plus belle période du Brésil.
+[969.67s - 971.21s] | SPEAKER_00   | Mais aussi, c'est un évangélique.
+[971.41s - 975.07s] | SPEAKER_00   | C'est un catholique qui est devenu un évangélique et qui est complètement illuminé.
+[975.33s - 977.13s] | SPEAKER_16   | Mais là, on le voit, regardez, on voit ces dernières images.
+[977.27s - 978.83s] | SPEAKER_16   | C'est le dernier interview qu'il a accordé ce week-end.
+[979.31s - 980.97s] | SPEAKER_16   | Il est vraiment, il a l'air totalement abattu.
+[981.81s - 987.07s] | SPEAKER_00   | Oui, il se demande quelle erreur il a pu faire un peu.
+[987.77s - 989.75s] | SPEAKER_00   | Mais c'est à lui de répondre.
+[989.75s - 993.05s] | SPEAKER_00   | Ce que l'on sait, c'est qu'aujourd'hui, c'est le grand absent.
+[993.45s - 996.93s] | SPEAKER_00   | C'est un des services cardinaux de l'État.
+[997.59s - 1001.85s] | SPEAKER_00   | La continuité de l'État est un service essentiel, symboliquement.
+[1002.57s - 1005.09s] | SPEAKER_00   | Eh bien, il a raté cette sortie.
+[1005.33s - 1011.03s] | SPEAKER_16   | Il a raté la sortie, mais est-ce que Lula va remettre le Brésil sur le devant de la scène diplomatique ?
+[1011.03s - 1012.41s] | SPEAKER_00   | C'est ce que tout le monde attend.
+[1012.55s - 1015.65s] | SPEAKER_00   | Il y a 19 chefs d'État qui sont allés sur place, 3 Européens,
+[1015.77s - 1019.15s] | SPEAKER_00   | le prince Philippe d'Espagne, le président du Portugal et celui de l'Allemagne,
+[1019.15s - 1026.87s] | SPEAKER_00   | 165 délégations du monde entier et effectivement lula avait réussi à sortir le géant brésilien de
+[1026.87s - 1032.11s] | SPEAKER_00   | son splendide isolement latino américain pour le placer au coeur de l'échiquier avec les russes
+[1032.11s - 1037.63s] | SPEAKER_00   | les chinois sur le dossier israélo palestinien entre les iraniens et les états unis bref en
+[1037.63s - 1044.23s] | SPEAKER_00   | afrique lula a fait en tout 157 voyages à l'étranger en deux mandats donc il pourrait
+[1044.23s - 1048.39s] | SPEAKER_16   | et là on voit les images voilà ça se prépare vous avez vu donc ces images en direct qui nous arrive
+[1048.39s - 1053.31s] | SPEAKER_16   | de brasilia où il ya une marée rouge et toutes ces personnalités dont vous venez de nous parler donc
+[1053.31s - 1059.79s] | SPEAKER_16   | voilà tous ces partisans de lula qui sont déterminés donc à supporter leur valeur leur
+[1059.79s - 1064.53s] | SPEAKER_00   | président le président des sondages qui vient de paraître au brésil il ya une heure 51% des
+[1064.53s - 1070.05s] | SPEAKER_00   | brésiliens estiment qu'il fera mieux que bolsonaro c'est pas beaucoup mais ce n'est pas rien non plus
+[1070.05s - 1075.75s] | SPEAKER_16   | merci à slimane pour ce décryptage et bien sûr on suivra cette investiture dans nos prochaines
+[1075.75s - 1081.31s] | SPEAKER_16   | éditions une nouvelle année qui s'ouvre sur une note d'espoir en colombie l'espoir d'une paix
+[1081.31s - 1086.11s] | SPEAKER_16   | durable avec les cinq principaux groupes armés et gangs de narcotrafiquants du pays annonce faite
+[1086.11s - 1091.71s] | SPEAKER_16   | par le président le président gustavo petro ancien guerrier au lui-même ce cessez le feu de six mois
+[1091.71s - 1098.42s] | SPEAKER_16   | sera prolongée en fonction des progrès réalisés dans les négociations des températures trop douces
+[1098.42s - 1104.60s] | SPEAKER_16   | pour la saison et des pluies importantes emportées par une rivière atmosphérique ou plutôt apporté ce
+[1104.60s - 1107.74s] | SPEAKER_16   | Ce nouveau mot imagé renvoie à des masses d'air chargées en humidité.
+[1108.14s - 1110.96s] | SPEAKER_16   | Les conséquences, elles sont connues en revanche de fortes inondations.
+[1111.30s - 1113.40s] | SPEAKER_16   | Et c'est ce qui se passe en ce moment en Californie.
+[1113.46s - 1114.88s] | SPEAKER_16   | On fait le point avec Louisa Abret.
+[1115.72s - 1119.22s] | SPEAKER_05   | Des torrents d'eau se déversent sur la ville de San Francisco.
+[1120.22s - 1124.46s] | SPEAKER_05   | Depuis vendredi, dans la région de la baie, la pluie est tombée sans interruption.
+[1125.28s - 1127.10s] | SPEAKER_05   | Certaines zones ont dû être évacuées en urgence.
+[1127.54s - 1128.98s] | SPEAKER_05   | Les autorités sont débordées.
+[1129.40s - 1134.08s] | SPEAKER_17   | Nous n'avons pas fini de coordonner les efforts pour répondre aux accidents causés par les inondations.
+[1134.08s - 1135.64s] | SPEAKER_17   | mais la journée n'est pas terminée.
+[1136.14s - 1138.02s] | SPEAKER_17   | Nous commençons à répondre aux appels du Nouvel An.
+[1138.54s - 1142.12s] | SPEAKER_17   | Demain, nous nous réunirons pour préparer la prochaine tempête qui arrivera très bientôt.
+[1143.28s - 1147.00s] | SPEAKER_05   | Dans le centre, le niveau de l'eau atteint presque les 14 centimètres.
+[1147.62s - 1149.28s] | SPEAKER_05   | Deux de moins que le record actuel.
+[1150.24s - 1153.40s] | SPEAKER_05   | Dans une boucherie de l'est de la ville, les frigos ont grillé.
+[1153.88s - 1155.50s] | SPEAKER_05   | Impossible de conserver la viande.
+[1156.18s - 1157.36s] | SPEAKER_13   | Tout est arrivé très vite.
+[1157.64s - 1159.80s] | SPEAKER_13   | Ce matin, tout allait bien et quelques heures plus tard,
+[1160.22s - 1162.80s] | SPEAKER_13   | un énorme torrent d'eau s'est déversé sur la propriété.
+[1163.46s - 1165.50s] | SPEAKER_13   | Nous ne connaissons pas encore l'étendue des dégâts.
+[1166.10s - 1168.04s] | SPEAKER_13   | Il n'est pas certain que nous puissions ouvrir cette semaine.
+[1168.66s - 1171.18s] | SPEAKER_05   | Mais le malheur des uns fait aussi le bonheur des autres.
+[1172.32s - 1174.38s] | SPEAKER_09   | C'est dommage, il nous manque juste un jet ski.
+[1174.90s - 1179.38s] | SPEAKER_05   | Alors que la police ferme les autoroutes, les habitants bloqués chez eux trouvent des distractions.
+[1180.34s - 1184.48s] | SPEAKER_05   | Des pratiques qui peuvent sembler amusantes, mais fortement déconseillées par les autorités.
+[1184.48s - 1188.02s] | SPEAKER_05   | L'eau des inondations pourrait transmettre de nombreuses maladies.
+[1190.50s - 1195.02s] | SPEAKER_16   | Et maintenant, ces images de la Ronaldomania en Arabie Saoudite.
+[1195.02s - 1198.54s] | SPEAKER_16   | La star portugaise a rejoint le club Al Nasser depuis à peine 24 heures.
+[1198.64s - 1201.80s] | SPEAKER_16   | Et déjà, le maillot à son nom s'arrache dans les boutiques de Riyad.
+[1202.06s - 1205.94s] | SPEAKER_16   | C'est bien sûr le numéro 7, son numéro emblématique pour les supporters.
+[1206.16s - 1209.26s] | SPEAKER_16   | Ce transfert est incroyable, indescriptible.
+[1209.66s - 1210.92s] | SPEAKER_16   | C'est justement la folie.
+[1211.06s - 1213.72s] | SPEAKER_16   | L'Arabie saoudite s'est offert l'un des meilleurs joueurs au monde
+[1213.72s - 1216.26s] | SPEAKER_16   | pour 200 millions d'euros sur deux ans et demi.
+[1216.58s - 1219.84s] | SPEAKER_16   | Un joli coup médiatique et l'occasion de redorer son blason,
+[1220.18s - 1221.34s] | SPEAKER_16   | comme nous l'explique Laurence Nau.
+[1222.03s - 1225.19s] | SPEAKER_03   | Tout sourire, Cristiano Ronaldo exhibe son nouveau maillot.
+[1225.99s - 1228.41s] | SPEAKER_03   | Pour le numéro, pas de changement, toujours frappé du 7,
+[1228.49s - 1230.63s] | SPEAKER_03   | qui l'a suivi lors de sa carrière et fait sa gloire.
+[1231.31s - 1234.89s] | SPEAKER_03   | Mais pour la première fois, c'est hors du championnat européen en Arabie Saoudite
+[1234.89s - 1237.13s] | SPEAKER_03   | que le joueur signe au club d'El Nasser.
+[1237.93s - 1241.91s] | SPEAKER_12   | Je suis impatient de découvrir un nouveau championnat de football dans un pays différent.
+[1242.37s - 1244.89s] | SPEAKER_12   | La vision d'El Nasser pour le football est très inspirante.
+[1244.99s - 1248.19s] | SPEAKER_12   | L'Arabie Saoudite est un pays avec beaucoup d'ambition et de potentiel.
+[1248.63s - 1251.59s] | SPEAKER_03   | Les mots du quintuple ballon d'or sont pesés, choisis,
+[1251.93s - 1254.45s] | SPEAKER_03   | comme déjà empruntés à la communication de son nouveau club.
+[1254.95s - 1258.15s] | SPEAKER_03   | Car il le sait, en signant pour 200 millions d'euros sur deux ans et demi,
+[1258.59s - 1262.71s] | SPEAKER_03   | il sera le porte-drapeau d'un État saoudien en quête de respectabilité.
+[1263.51s - 1266.99s] | SPEAKER_03   | Pendant plusieurs années, le prince Mohamed Ben Salman était au banc des nations,
+[1267.55s - 1271.11s] | SPEAKER_03   | accusé d'être impliqué dans l'assassinat du journaliste Jamal Rashoghi.
+[1271.61s - 1273.63s] | SPEAKER_03   | Il cherche à être à nouveau fréquentable.
+[1274.19s - 1276.11s] | SPEAKER_03   | Il était présent à la Coupe du monde du Qatar.
+[1277.31s - 1281.13s] | SPEAKER_03   | Accueillir Ronaldo, une façon supplémentaire de redorer son blason.
+[1281.13s - 1285.28s] | SPEAKER_08   | On peut dire que l'Arabie saoudite passe à la vitesse supérieure.
+[1285.42s - 1288.76s] | SPEAKER_08   | Elle est partie un peu plus tard que le Qatar, mais elle met les bouchées doubles
+[1288.76s - 1291.88s] | SPEAKER_08   | parce qu'elle a beaucoup plus de moyens que le Qatar tout simplement
+[1291.88s - 1296.62s] | SPEAKER_08   | et peut-être aussi beaucoup plus besoin de laver son image que le Qatar.
+[1297.12s - 1302.10s] | SPEAKER_08   | Et donc là, l'arrivée de Ronaldo va quand même être une sorte de tremblement de terre médiatique
+[1302.10s - 1307.74s] | SPEAKER_08   | par rapport au monde du football et c'est médiatiquement un très joli coup pour l'Arabie saoudite.
+[1308.18s - 1313.46s] | SPEAKER_03   | Le sport comme vitrine. Pour la quatrième année consécutive, le Dakar s'élance d'Arabie Saoudite.
+[1314.96s - 1319.94s] | SPEAKER_03   | Le pays s'est aussi vu attribuer l'impensable, les JO asiatiques d'hiver en plein désert.
+[1320.52s - 1327.50s] | SPEAKER_03   | Et Ronaldo, après sa retraite, pourrait devenir le meilleur ambassadeur pour la candidature saoudienne à l'organisation de la Coupe du monde de football en 2030.
+[1328.90s - 1335.20s] | SPEAKER_16   | Notre une francophone à présent, c'est une photographie officielle, une photographie conçue comme un tableau.
+[1340.62s - 1343.56s] | SPEAKER_16   | Chaque gouvernement se doit d'avoir sa photographie officielle.
+[1343.68s - 1346.88s] | SPEAKER_16   | La composition ne doit rien au hasard, tout est pensé, millimétré.
+[1347.24s - 1349.56s] | SPEAKER_16   | Alors voici celle du nouveau Conseil fédéral suisse.
+[1349.90s - 1352.08s] | SPEAKER_16   | Elle s'inspire des tableaux du XVIIe siècle.
+[1352.50s - 1354.38s] | SPEAKER_16   | Explication Pierre Nebel pour la RTS.
+[1357.13s - 1360.89s] | SPEAKER_10   | Malgré les différences, voici la légende officielle de la photo.
+[1361.53s - 1365.43s] | SPEAKER_10   | Mais on pourrait tout aussi bien dire qu'il s'agit d'une bonne résolution pour l'année,
+[1365.89s - 1369.51s] | SPEAKER_10   | car 2022 a été marqué par des dissensions au gouvernement.
+[1369.51s - 1374.83s] | SPEAKER_10   | Alors, pour montrer qu'ils s'entendent bien, regardez, les regards se croisent.
+[1374.83s - 1380.55s] | SPEAKER_10   | Tous les membres du gouvernement semblent engagés dans une sorte de dialogue silencieux.
+[1380.55s - 1384.81s] | SPEAKER_10   | Mais remarquez un détail, celui qui est au carrefour de tous les regards,
+[1384.81s - 1388.71s] | SPEAKER_10   | c'est Alain Berset, le président, mis en majesté.
+[1388.71s - 1394.45s] | SPEAKER_10   | Également à une table, la photo de 2015 était nettement moins formelle.
+[1394.45s - 1398.77s] | SPEAKER_10   | Les conseillers fédéraux bavardent en petits groupes autour d'un café.
+[1400.44s - 1407.78s] | SPEAKER_10   | Cette année, le photographe, le vaudois Mathieu Gafsou, dit s'être inspiré de la peinture de genre du XVIIe siècle.
+[1409.26s - 1411.78s] | SPEAKER_10   | En particulier de ce tableau de Louis Lenin.
+[1412.74s - 1416.08s] | SPEAKER_10   | Un peu le même regard, pas les mêmes cheveux.
+[1416.60s - 1424.42s] | SPEAKER_10   | Autre inspiration, cette œuvre de Janstin, avec cette feuille qui virevolte et que l'on retrouve dans la photo.
+[1425.38s - 1430.14s] | SPEAKER_10   | Feuille papillonnante, symbole des temps tourmentés qui soufflent aux frontières.
+[1431.04s - 1437.16s] | SPEAKER_10   | Bref, le Conseil fédéral se met en scène avec une photo, presque comme un tableau.
+[1438.88s - 1441.80s] | SPEAKER_16   | Alors eux, ils voulaient simplement immortaliser le moment.
+[1442.02s - 1445.84s] | SPEAKER_16   | Téléphone brandi, évidemment, sur les Champs-Elysées pour passer en 2023.
+[1446.02s - 1450.00s] | SPEAKER_16   | Ils étaient un million, selon les autorités, sur la plus belle avenue du monde
+[1450.00s - 1454.56s] | SPEAKER_16   | pour assister à ce feu d'artifice, le premier depuis deux ans, depuis la pandémie.
+[1455.34s - 1458.74s] | SPEAKER_16   | D'autres ont célébré 2023 les pieds dans l'eau, en maillot de bain.
+[1458.92s - 1461.26s] | SPEAKER_16   | Certains ont dû braver la pluie et le froid.
+[1461.26s - 1464.48s] | SPEAKER_16   | Petit tour d'horizon avec notre partenaire François.
+[1496.64s - 1498.00s] | SPEAKER_17   | Et faire attention aux autres.
+[1498.48s - 1503.80s] | SPEAKER_09   | On va trouver le moyen de communiquer au-delà des frontières et de se trouver des points communs.
+[1505.10s - 1509.54s] | SPEAKER_03   | À Londres, Big Ben scintille et la nuit s'embrase.
+[1513.50s - 1518.66s] | SPEAKER_03   | Dans le ciel, le visage de la reine s'efface pour laisser place à celui du roi Charles.
+[1520.08s - 1524.67s] | SPEAKER_03   | En Grèce, feu d'artifice au-dessus de l'acropole.
+[1525.95s - 1532.46s] | SPEAKER_03   | Aux Émirats arabes unis, prouesse pyrotechnique.
+[1532.98s - 1540.48s] | SPEAKER_03   | Ciel et mer, baignée de couleurs et la plus haute tour du monde qui s'illumine.
+[1543.41s - 1546.43s] | SPEAKER_03   | A Rio, des milliers de personnes sur la plage de Copacabana.
+[1547.15s - 1550.09s] | SPEAKER_03   | Et quoi de mieux que de commencer l'année dans l'océan.
+[1552.58s - 1557.66s] | SPEAKER_03   | Beaucoup d'amour, beaucoup de prospérité, que nous puissions être heureux.
+[1558.66s - 1562.68s] | SPEAKER_03   | Au Japon, certains ont prolongé la fête pour voir le premier lever du jour de 2023.
+[1563.32s - 1564.82s] | SPEAKER_03   | Le soleil était bien au rendez-vous.
+[1565.34s - 1568.46s] | SPEAKER_03   | Tous veulent croire que la lumière brillera tout au long de l'année.
+[1568.74s - 1571.79s] | SPEAKER_03   | 64 minutes continue, à tout de suite.

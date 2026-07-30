@@ -1,0 +1,278 @@
+INTERVALLE           | LOCUTEUR     | TEXTE
+----------------------------------------------------------------------------------------------------
+[006.92s - 009.94s] | SPEAKER_03   | Bienvenue sur TV5MONDE, vous regardez 64 minutes.
+[010.24s - 016.46s] | SPEAKER_03   | A la une de l'actualité, c'est confirmé, Donald Trump et Vladimir Poutine se rencontreront vendredi prochain en Alaska.
+[017.08s - 021.02s] | SPEAKER_03   | Vont-ils réussir à se mettre d'accord sur une trêve en Ukraine ? Rien n'est moins sûr.
+[021.42s - 027.92s] | SPEAKER_03   | Le président américain qui se démène sur la scène diplomatique avec un objectif, le prix Nobel de la paix.
+[028.87s - 034.57s] | SPEAKER_03   | Temps suspendu à Nagasaki en ce jour anniversaire, le 9 août 1945 à 11h02,
+[034.57s - 038.63s] | SPEAKER_03   | Cette ville japonaise subissait l'horreur atomique.
+[038.97s - 040.41s] | SPEAKER_03   | 74 000 morts.
+[040.75s - 043.35s] | SPEAKER_03   | Aujourd'hui, l'arme nucléaire ne cesse d'être brandie.
+[043.65s - 044.93s] | SPEAKER_03   | Faut-il s'en inquiéter ?
+[044.93s - 048.73s] | SPEAKER_03   | Décryptage avec Emmanuel Galliché, chercheur en physique nucléaire.
+[049.37s - 053.47s] | SPEAKER_03   | Les négociations sur un traité plastique patinent à Genève.
+[053.65s - 057.83s] | SPEAKER_03   | Eh bien lui se jette à l'eau pour dénoncer cette pollution qui ravage la Méditerranée.
+[058.29s - 062.39s] | SPEAKER_03   | Noam Yaron va tenter de rallier Monaco depuis Calvi en Corse à la nage.
+[062.39s - 068.69s] | SPEAKER_03   | 180 km en 5 jours et 5 nuits. Le nageur suisse sera en direct dans ce journal.
+[068.85s - 069.25s] | SPEAKER_03   | A tout à l'heure.
+[071.07s - 075.01s] | SPEAKER_03   | Centenaire et président, Paul Biya brigue un 8e mandat.
+[075.17s - 079.59s] | SPEAKER_03   | Le président du Cameroun a 92 ans, 43 ans de règne.
+[079.95s - 083.01s] | SPEAKER_03   | Son principal opposant étant écarté, il devrait être réélu.
+[083.35s - 087.27s] | SPEAKER_03   | Est-ce qu'il est toujours alerte ? Quel avenir pour son pays ? C'est notre grand angle.
+[091.13s - 094.99s] | SPEAKER_03   | Ils vont donc se retrouver en Alaska le 15 août prochain.
+[094.99s - 097.49s] | SPEAKER_03   | Donald Trump et Vladimir Poutine en tête à tête.
+[097.63s - 099.27s] | SPEAKER_03   | Volodymyr Zelensky n'est pas invité.
+[099.67s - 102.05s] | SPEAKER_03   | Le président ukrainien en appelle aux Européens.
+[102.25s - 105.39s] | SPEAKER_03   | Pas question pour lui d'abandonner les terres ukrainiennes.
+[105.73s - 108.53s] | SPEAKER_03   | Mais aura-t-il le choix ? On fait le point avec Christina Molyova.
+[109.69s - 113.57s] | SPEAKER_12   | Le tête à tête se précise entre les présidents américains et russes.
+[114.05s - 117.71s] | SPEAKER_12   | Pour sa réunion tant attendue avec Vladimir Poutine prévue le 15 août,
+[118.07s - 122.15s] | SPEAKER_12   | la première depuis 2019, Donald Trump choisit finalement l'Alaska,
+[122.15s - 126.73s] | SPEAKER_12   | une ancienne colonie russe achetée par les Etats-Unis à la fin du 19e siècle.
+[127.33s - 130.01s] | SPEAKER_12   | Un lieu hautement symbolique pour les relations des deux pays
+[130.01s - 134.53s] | SPEAKER_12   | et où le locataire de la Maison-Blanche prévoit d'ores et déjà une discussion à bâton rompu,
+[135.11s - 138.03s] | SPEAKER_12   | notamment sur des sujets sensibles comme les territoires occupés.
+[139.01s - 142.15s] | SPEAKER_08   | Beaucoup de Russes sont morts, beaucoup d'Ukrainiens sont morts.
+[142.61s - 147.19s] | SPEAKER_08   | Nous examinons donc la situation, mais nous cherchons également à récupérer une partie
+[147.19s - 148.59s] | SPEAKER_08   | et à procéder à des échanges.
+[148.59s - 155.42s] | SPEAKER_08   | Il y aura des échanges de territoires au bénéfice de chacun, mais nous parlerons de ça plus tard.
+[158.26s - 164.38s] | SPEAKER_12   | Moscou réclame que l'Ukraine lui cède quatre régions partiellement occupées, en plus de la Crimée annexée en 2014.
+[165.12s - 168.84s] | SPEAKER_12   | Qu'elle renonce aux livraisons d'armes occidentales et à toute adhésion à l'OTAN.
+[169.44s - 175.72s] | SPEAKER_12   | Des exigences inacceptables pour Kiev, qui veut le retrait des troupes russes de son territoire et des garanties de sécurité occidentales,
+[175.72s - 180.64s] | SPEAKER_12   | dont la poursuite des livraisons d'armes et le déploiement d'un comptage en européen.
+[181.26s - 185.94s] | SPEAKER_12   | Mis à l'écart de cette réunion, le président ukrainien Volodymyr Zelensky met en garde.
+[186.86s - 189.54s] | SPEAKER_09   | Les Ukrainiens n'aborderont pas leurs terres aux occupants.
+[190.40s - 193.48s] | SPEAKER_09   | L'Ukraine est prête à prendre les véritables décisions susceptibles d'apporter la paix.
+[195.62s - 199.44s] | SPEAKER_09   | Toute décision qui sera sans l'Ukraine sera une décision contre la paix.
+[199.98s - 201.06s] | SPEAKER_09   | Elle n'aboutira à rien.
+[201.06s - 207.20s] | SPEAKER_12   | La Russie est accusée de bloquer les pourparlers malgré les ultimatums,
+[207.54s - 211.60s] | SPEAKER_12   | à un moment où ses forces ont l'avantage sur le front et continuent de gagner du terrain.
+[212.12s - 215.94s] | SPEAKER_12   | Mais jusqu'à présent, aucune nouvelle mesure concrète n'a été prise par Washington
+[215.94s - 218.94s] | SPEAKER_12   | pour obliger Moscou à s'asseoir à la table des négociations.
+[219.68s - 222.88s] | SPEAKER_12   | Dans l'est de l'Ukraine, face au bombardement qui s'intensifie,
+[223.42s - 228.70s] | SPEAKER_12   | Kiev a ordonné l'évacuation forcée des familles avec enfants d'une vingtaine de localités dans l'oblast de Donetsk.
+[229.12s - 230.94s] | SPEAKER_12   | Plusieurs centaines de personnes sont concernées.
+[232.40s - 234.78s] | SPEAKER_03   | Donald Trump qui rêve du prix Nobel de la paix.
+[235.14s - 238.08s] | SPEAKER_03   | Le président américain se démène pour obtenir des cessez-le-feu.
+[238.18s - 240.96s] | SPEAKER_03   | On l'a vu avec la guerre des 12 jours entre Israël et l'Iran,
+[241.10s - 243.92s] | SPEAKER_03   | ou encore entre l'Inde et le Pakistan, la Thaïlande et le Cambodge.
+[244.38s - 247.88s] | SPEAKER_03   | Les signatures d'accords de paix se multiplient dans le bureau Oval.
+[248.32s - 251.26s] | SPEAKER_03   | Dernière en date, celui entre l'Azerbaïdjan et l'Arménie.
+[251.46s - 251.90s] | SPEAKER_03   | Luc Hortel.
+[253.25s - 255.89s] | SPEAKER_07   | C'est une scène historique à la Maison-Blanche.
+[256.49s - 260.43s] | SPEAKER_07   | Arménie et Azerbaïdjan, en guerre depuis plus de 30 ans, signent la paix.
+[260.43s - 264.63s] | SPEAKER_07   | Et en retour, leur hôte reçoit bien plus qu'un simple merci.
+[265.55s - 272.49s] | SPEAKER_10   | Alors peut-être que nous sommes d'accord avec le Premier ministre Pachinian pour envoyer un appel commun au comité Nobel
+[272.49s - 276.63s] | SPEAKER_10   | afin qu'il décerne le prix Nobel de la paix au président Trump.
+[277.78s - 282.80s] | SPEAKER_10   | Le fait d'avoir cette signature historique ici, cela signifie vraiment beaucoup.
+[283.54s - 290.48s] | SPEAKER_07   | Donald Trump, artisan de la paix, le locataire de la Maison Blanche, multiplie les négociations tous azimuts ces derniers mois.
+[290.96s - 297.08s] | SPEAKER_07   | Exemple avec cette rencontre début juillet à Washington avec des dirigeants africains réunis après la signature,
+[297.28s - 301.16s] | SPEAKER_07   | quelques jours plus tôt, d'un accord entre le Rwanda et la République démocratique du Congo.
+[302.08s - 306.42s] | SPEAKER_05   | Il a ramené la paix dans la région où la RDC et le Rwanda ont signé un accord.
+[307.12s - 311.14s] | SPEAKER_05   | Et maintenant, il ramène la paix dans votre région où cela n'avait jamais été possible.
+[311.88s - 313.78s] | SPEAKER_05   | Je pense donc qu'il mérite le prix Nobel de la paix.
+[314.12s - 320.16s] | SPEAKER_07   | Donald Trump, de son côté, se félicite et cherche activement à faire reconnaître ses avancées diplomatiques.
+[320.16s - 333.14s] | SPEAKER_01   | C'est une avancée considérable. En quelques mois seulement, nous avons réussi à instaurer la paix entre l'Inde et le Pakistan, Israël et l'Iran, la RDC et le Rwanda, ainsi que dans quelques autres pays.
+[335.22s - 345.16s] | SPEAKER_07   | Des avancées diplomatiques pour le moins fragile. En dépit de l'accord obtenu dans l'est de la RDC, les combats continuent et 319 civils ont été tués en juillet seulement.
+[345.92s - 349.54s] | SPEAKER_07   | En avril encore, le Cambodge aussi avait salué l'intervention de Donald Trump
+[349.54s - 352.66s] | SPEAKER_07   | pour une trêve dans son conflit frontalier avec la Thaïlande.
+[353.02s - 356.56s] | SPEAKER_07   | Malgré l'accalmie, de nouveaux affrontements avaient repris trois mois plus tard.
+[357.28s - 361.84s] | SPEAKER_07   | Autre soutien, celui d'Israël, pourtant engagé dans une guerre à Gaza depuis près de deux ans.
+[362.44s - 366.88s] | SPEAKER_07   | Récemment, le Premier ministre israélien a remercié publiquement les efforts de Donald Trump,
+[367.12s - 369.54s] | SPEAKER_07   | notamment pour son rôle dans la désescalade avec l'Iran.
+[369.54s - 374.40s] | SPEAKER_06   | À l'heure où nous parlons, il rétablit la paix dans un pays après l'autre, dans une région après l'autre.
+[375.16s - 380.58s] | SPEAKER_06   | Alors je voudrais vous présenter, Monsieur le Président, la lettre que j'ai envoyée au comité du prix Nobel.
+[381.16s - 386.04s] | SPEAKER_07   | En juin, le Pakistan aussi félicitait Donald Trump pour l'obtention du cessez-le-feu avec l'Inde.
+[386.44s - 392.94s] | SPEAKER_07   | Mais ce soutien n'aura pas duré longtemps, retiré par Islamabad après les frappes américaines contre des sites nucléaires iraniens.
+[392.94s - 398.86s] | SPEAKER_07   | En Ukraine, l'ultimatum donné à Vladimir Poutine pour entamer des négociations est resté sans réponse.
+[399.34s - 403.52s] | SPEAKER_07   | Alors cela suffira-t-il pour que Donald Trump remporte le prix Nobel de la paix ?
+[403.52s - 406.46s] | SPEAKER_07   | Le comité norvégien se prononcera le 10 octobre prochain.
+[407.67s - 412.49s] | SPEAKER_03   | Au moins 18 Palestiniens tués par des tirs et des frappes israéliens à Gaza.
+[412.91s - 415.59s] | SPEAKER_03   | Un bilan donné par la défense civile gazaouie.
+[415.81s - 419.39s] | SPEAKER_03   | Frappe qui a visé Rannounes alors que les autres victimes sont mortes
+[419.39s - 423.65s] | SPEAKER_03   | lors d'une distribution d'aide humanitaire près de Rafah, au sud de l'enclave.
+[424.39s - 427.65s] | SPEAKER_03   | Quant au plan israélien censé prendre le contrôle de Gaza Ville,
+[427.65s - 430.95s] | SPEAKER_03   | il est condamné par une vingtaine de pays arabes et musulmans.
+[430.95s - 434.83s] | SPEAKER_03   | Un plan qui entraînerait encore une fois un déplacement de population.
+[435.39s - 437.05s] | SPEAKER_03   | Les Gazaouis sont épuisés.
+[438.68s - 443.80s] | SPEAKER_07   | À Nuserat, dans le centre de la bande de Gaza, les tentes s'étendent à perte de vue.
+[444.48s - 446.70s] | SPEAKER_07   | Un camp de fortune pour des milliers de déplacés,
+[447.04s - 450.46s] | SPEAKER_07   | balottés depuis près de deux ans par les ordres d'évacuation successifs.
+[451.16s - 453.64s] | SPEAKER_07   | Le marché reste ouvert, mais l'épuisement est partout.
+[454.36s - 460.10s] | SPEAKER_07   | Devant sa tente, Siyam Abou Al-Hass prépare un repas pour ses enfants dans un quotidien fait d'angoisse.
+[460.10s - 471.36s] | SPEAKER_15   | « Bien sûr, cela nous rend encore plus déprimés. Lorsque nous entendons parler d'une trêve, nous ressentons un soulagement. Nous espérons retrouver une vie normale et non repartir de zéro. »
+[471.36s - 479.22s] | SPEAKER_07   | Sous les critiques internationales, l'armée israélienne a annoncé se préparer à prendre le contrôle de la ville de Gaza, une décision rejetée par les Gazaouis.
+[480.25s - 487.87s] | SPEAKER_14   | « Hier, nous avons été surpris par la décision du gouvernement de déplacer les populations du nord vers le sud. Ça suffit. »
+[487.87s - 492.75s] | SPEAKER_07   | Le coût d'un nouveau déplacement est exorbitant, jusqu'à 300 dollars pour rejoindre Anne-Léonès.
+[494.31s - 498.77s] | SPEAKER_05   | Nous espérons que les négociateurs à l'étranger mettront fin à cette occupation et à cette guerre.
+[499.17s - 500.41s] | SPEAKER_05   | Nous ne pouvons plus supporter cela.
+[501.13s - 504.31s] | SPEAKER_07   | À Noserat, certains refusent catégoriquement de partir.
+[504.83s - 510.51s] | SPEAKER_07   | Alors que les combats s'intensifient au nord, l'avenir de ces familles reste suspendu aux négociations internationales
+[511.07s - 513.83s] | SPEAKER_07   | et à une trêve qui, pour l'instant, se fait toujours attendre.
+[515.52s - 520.84s] | SPEAKER_03   | Cette cloche n'avait pas retenti depuis 80 ans, depuis le 9 août 1945.
+[521.54s - 533.53s] | SPEAKER_03   | La cathédrale de Nagasaki avait été soufflée par la bombe atomique.
+[533.71s - 537.95s] | SPEAKER_03   | Trois jours après Hiroshima, cette ville japonaise subissait l'horreur.
+[538.37s - 540.79s] | SPEAKER_03   | Quelques 74 000 personnes avaient été tuées.
+[540.79s - 548.89s] | SPEAKER_03   | Le maire Shiro Suzuki a interpellé le parterre de personnalités présentes à cette cérémonie qui venait de plus de 100 pays.
+[548.89s - 569.59s] | SPEAKER_11   | « 80 ans plus tard, qui aurait pu imaginer un tel monde ? Il faut immédiatement mettre fin au conflit armé. Les confrontations et les divisions alimentent une spirale dangereuse.
+[573.62s - 585.75s] | SPEAKER_05   | Une crise menaçant la survie de l'humanité, telle qu'une guerre nucléaire, plane au-dessus de nos têtes. »
+[585.75s - 590.47s] | SPEAKER_03   | Bonsoir Emmanuelle Galliché, vous êtes enseignante-chercheure en sciences et technologies nucléaires au CNAM.
+[591.11s - 595.65s] | SPEAKER_03   | Hiroshima, Nagasaki, 80 ans après, le monde n'a pas retenu la leçon.
+[598.93s - 606.27s] | SPEAKER_13   | C'est effectivement, on a effectivement un chaos géopolitique un peu partout à travers la planète.
+[607.67s - 615.31s] | SPEAKER_13   | Par contre, on n'a pas eu quand même de troisième guerre mondiale, c'est-à-dire comme nous avions eu la première et la deuxième.
+[615.31s - 629.33s] | SPEAKER_13   | Donc c'est un peu mitigé, je dirais oui et non. On a des conflits qui sont extrêmement meurtriers effectivement à travers le monde, mais nous n'en avons pas eu de haute intensité et avec l'ensemble des pays engagés.
+[629.83s - 639.17s] | SPEAKER_03   | Pas de troisième guerre mondiale, mais certains experts pensent que nous sommes entrés dans un troisième âge nucléaire. Est-ce que vous êtes d'accord ?
+[639.17s - 644.37s] | SPEAKER_13   | Alors, moi, j'ai envie de montrer une autre manière de regarder les choses par la technique.
+[645.37s - 651.31s] | SPEAKER_13   | L'arme nucléaire est soutenue par une industrie de haute technologie,
+[651.47s - 652.53s] | SPEAKER_13   | qui est l'industrie nucléaire.
+[652.53s - 660.89s] | SPEAKER_13   | Elle est duale et en fait, cette arme va évoluer, va progresser en fonction des progrès de l'industrie
+[660.89s - 662.69s] | SPEAKER_13   | et des innovations qu'elle engendre.
+[663.07s - 668.09s] | SPEAKER_13   | Si vous regardez cela, vous n'avez pas plusieurs aires, comme certains experts le disent,
+[668.09s - 675.17s] | SPEAKER_13   | mais une évolution de l'arme qui est passée par des grosses bombes portées par des avions,
+[675.35s - 680.21s] | SPEAKER_13   | puis ensuite grâce ou malgré, je n'ai pas d'avis à avoir là-dessus,
+[680.59s - 685.51s] | SPEAKER_13   | mais il y a eu beaucoup de progrès technologiques sur les vecteurs, sur les missiles, les porteurs.
+[686.05s - 692.17s] | SPEAKER_13   | Et donc cette arme également a beaucoup évolué, elle est devenue beaucoup plus précise,
+[692.25s - 694.93s] | SPEAKER_13   | elle est devenue beaucoup plus puissante aussi à un moment donné.
+[694.93s - 703.07s] | SPEAKER_13   | Puis on s'est rendu compte que la puissance ne servait à rien parce que les effets n'étaient pas multipliés avec le même facteur par rapport à une puissance.
+[703.27s - 711.23s] | SPEAKER_13   | Si vous faites une bombe 100 fois plus puissante que celle, par exemple, d'Hiroshima, les effets, finalement, ne seront que deux fois plus importants.
+[711.33s - 719.69s] | SPEAKER_13   | Donc, vous voyez qu'en fait, l'arme et l'ensemble de la technologie de défense a suivi le progrès technologique.
+[719.69s - 725.23s] | SPEAKER_03   | Mais effectivement, l'arme nucléaire, elle fonctionne aussi avec la dissuasion nucléaire.
+[725.37s - 728.97s] | SPEAKER_03   | Et aujourd'hui, on a l'impression que cette rhétorique, elle est totalement démonétisée.
+[729.13s - 734.83s] | SPEAKER_03   | On la brandit. Est-ce que ce n'est pas un risque accru ?
+[734.83s - 739.63s] | SPEAKER_13   | Oui, ça, vous avez raison. En fait, effectivement, quand on parle d'une défense nucléaire,
+[740.05s - 744.93s] | SPEAKER_13   | où l'arme nucléaire est utilisée, vous avez le mode d'emploi qui est la dissuasion nucléaire
+[744.93s - 747.81s] | SPEAKER_13   | et qui repose sur trois piliers, en fait.
+[747.81s - 764.39s] | SPEAKER_13   | Elle repose sur la technologie, je viens d'en parler, elle repose sur quelque chose d'opérationnel, où là, c'est les militaires qui sont responsables, ils vont montrer, ils vont faire des parades, ils vont former leurs armées à cette arme un peu qui est complètement différente des autres, évidemment.
+[764.39s - 774.39s] | SPEAKER_13   | Et puis, effectivement, il y a la rhétorique. La rhétorique, elle est politique. Et aujourd'hui, on le voit dans notre univers, qui a beaucoup changé avec l'avènement des réseaux sociaux,
+[774.85s - 782.03s] | SPEAKER_13   | il y a certains hommes politiques, effectivement, qui sont peut-être pas désinhibés, mais qui ont une parole un peu plus libérée.
+[782.83s - 793.39s] | SPEAKER_13   | Et on voit ici, effectivement, je dirais, c'est l'évolution de notre société, parce que quand vous allez sur les réseaux sociaux, il n'y a pas que dans la dissuasion nucléaire que la parole est libérée.
+[793.39s - 794.83s] | SPEAKER_13   | Elle est libérée un peu partout.
+[794.89s - 797.15s] | SPEAKER_03   | Oui, mais est-ce qu'il faut s'en inquiéter, Emmanuelle Galliché,
+[797.21s - 801.37s] | SPEAKER_03   | parce que vous nous dites effectivement que la technologie est de plus en plus performante,
+[801.65s - 804.41s] | SPEAKER_03   | la dissuasion nucléaire, finalement, tout le monde s'en empare.
+[804.75s - 807.38s] | SPEAKER_03   | C'est inquiétant ou pas ?
+[807.38s - 810.16s] | SPEAKER_13   | Alors, c'est inquiétant si les hommes politiques,
+[810.42s - 814.22s] | SPEAKER_13   | si vraiment les responsables politiques qui ont cette responsabilité
+[814.22s - 817.48s] | SPEAKER_13   | d'appuyer, soi-disant, sur ce fameux bout d'orange ou pas,
+[818.00s - 822.58s] | SPEAKER_13   | sont bien formés à l'arme nucléaire et à la dissuasion,
+[822.58s - 828.98s] | SPEAKER_13   | donc au mode d'emploi qui a été mis en place par l'armée de chaque pays, par les responsables militaires.
+[829.34s - 833.38s] | SPEAKER_13   | Donc là, il faut s'inquiéter qu'effectivement, certains hommes politiques,
+[834.24s - 839.40s] | SPEAKER_13   | il leur manque un petit peu de, je dirais, quelque chose au niveau de la rhétorique et du vocabulaire,
+[839.50s - 841.78s] | SPEAKER_13   | donc un petit peu de formation, même un petit peu beaucoup.
+[842.10s - 843.24s] | SPEAKER_03   | Un petit peu beaucoup de formation.
+[843.48s - 847.74s] | SPEAKER_03   | Merci Emmanuelle Gallichet d'avoir accepté l'invitation de 64 minutes.
+[848.44s - 854.70s] | SPEAKER_03   | L'opposition a le droit de manifester en Côte d'Ivoire et plusieurs milliers de militants sont donc descendus dans les rues d'Abidjan
+[854.70s - 858.80s] | SPEAKER_03   | pour réclamer des élections inclusives avant la présidentielle du 25 octobre.
+[859.16s - 863.30s] | SPEAKER_03   | Des figures de l'opposition, à commencer par l'ex-président Laurent Gbagbo, sont exclues
+[863.30s - 868.20s] | SPEAKER_03   | et l'actuel président, Alassane Ouattara, lui, a annoncé son intention de briguer un quatrième mandat.
+[868.98s - 873.04s] | SPEAKER_03   | En Indonésie, la contestation s'organise aussi. Elle est plus discrète.
+[873.04s - 882.02s] | SPEAKER_03   | Les contestataires ont trouvé un signe de ralliement étonnant, celui du plus célèbre drapeau pirate des mangas japonais, One Piece.
+[882.12s - 883.50s] | SPEAKER_03   | On voit tout cela avec Marie Poupinel.
+[885.06s - 890.14s] | SPEAKER_16   | Les fans de manga le reconnaîtront, le célèbre drapeau pirate de Jolly Roger.
+[890.74s - 896.46s] | SPEAKER_16   | Depuis un mois, il essaime un peu partout, dans les rues, sur les voitures et sur les murs.
+[897.32s - 903.14s] | SPEAKER_16   | À quelques jours de la fête de l'indépendance du pays, bombe en main, cet artiste tente de faire passer un message.
+[903.48s - 909.16s] | SPEAKER_07   | « C'est un symbole d'avertissement pour le gouvernement. Il doit nous prêter attention.
+[909.76s - 916.24s] | SPEAKER_07   | De nombreux Indonésiens hissent le drapeau One Piece parce qu'ils veulent que le gouvernement les écoute. »
+[916.24s - 918.88s] | SPEAKER_16   | Un sentiment partagé par ce vendeur ambulant.
+[919.57s - 925.25s] | SPEAKER_05   | « En accrochant ce drapeau, l'espoir est que chacun puisse librement exprimer ses opinions. »
+[925.25s - 930.85s] | SPEAKER_16   | Corruption, népotisme, de nombreux Indonésiens revendiquent leur indignation face au pouvoir actuel.
+[930.85s - 934.25s] | SPEAKER_16   | en troquant le drapeau officiel contre la bannière pirate.
+[934.93s - 937.65s] | SPEAKER_16   | Un geste vu comme une provocation par le chef de l'État.
+[938.07s - 944.83s] | SPEAKER_16   | Jakarta a menacé d'interdire son affichage lors de la fête commémorant la capitulation du Japon lors de la Seconde Guerre mondiale.
+[946.53s - 953.09s] | SPEAKER_10   | Une personne qui hisse le drapeau One Piece incite-t-elle à la haine fondée sur la religion, l'ethnie, la race,
+[953.43s - 957.85s] | SPEAKER_10   | les relations intergroupes, la nationalité ou l'orientation sexuelle ?
+[957.85s - 965.15s] | SPEAKER_10   | Incite-t-elle à la discrimination ? Propage-t-elle une guerre ?
+[965.15s - 968.27s] | SPEAKER_10   | Si la réponse est non, alors cela ne peut être interdit.
+[969.83s - 974.24s] | SPEAKER_16   | Ce drapeau, très populaire, est une aubaine pour les fabricants de vêtements.
+[975.02s - 979.05s] | SPEAKER_16   | Les commandes affluent. Un profit qui vient avec son lot de risques.
+[979.61s - 985.13s] | SPEAKER_16   | Le responsable d'une usine produisant des drapeaux One Piece a été perquisitionné par des policiers en civil.
+[985.79s - 988.07s] | SPEAKER_16   | Alors certains préfèrent être prudents.
+[988.33s - 995.47s] | SPEAKER_08   | Avant de recevoir un avertissement du gouvernement, j'ai cessé de prendre des commandes, car cela pouvait nuire à ma réputation.
+[995.79s - 999.83s] | SPEAKER_08   | Je dois faire preuve de prudence. Je veux éviter une descente des forces de l'ordre chez nous.
+[1001.65s - 1005.17s] | SPEAKER_16   | La pop culture fait souvent partie des mouvements de révolte indonésien.
+[1005.61s - 1013.77s] | SPEAKER_16   | En février, le logo d'un oiseau mythique local, publié sur les réseaux sociaux, est devenu le symbole des manifestations contre les coupes budgétaires.
+[1013.77s - 1021.31s] | SPEAKER_03   | les négociations pour un traité sur le plastique patine à genève un nageur suisse lui se jette à
+[1021.31s - 1031.35s] | SPEAKER_03   | l'eau c'est notre une francophone et nous sommes avec noah miaron vous êtes lancé dans un défi un
+[1031.35s - 1036.49s] | SPEAKER_03   | peu fou rallier monaco depuis quelle vie en corse à la nage sans sortir de l'eau alors une traversée
+[1036.49s - 1042.57s] | SPEAKER_03   | de 180 km cinq jours cinq nuits si vous y arrivez ce sera un record et votre objectif c'est d'alerter
+[1042.57s - 1047.19s] | SPEAKER_03   | sur la pollution de la mer méditerranée notamment la pollution plastique alors est ce que vous allez
+[1047.19s - 1053.36s] | SPEAKER_03   | Vous allez plonger, alors vous allez plonger évidemment, mais est-ce que vous savez à quelle heure ?
+[1053.36s - 1056.68s] | SPEAKER_04   | Alors pour l'instant, on vient de recevoir les premières prévisions météo.
+[1057.10s - 1060.88s] | SPEAKER_04   | Il semblerait qu'il y a une fenêtre qui s'ouvre en début de semaine, potentiellement lundi,
+[1061.00s - 1065.76s] | SPEAKER_04   | donc un départ à 8h du matin, ce qui m'emmènerait, j'espère, à arriver avant jeudi à Monaco
+[1065.76s - 1068.92s] | SPEAKER_04   | pour réussir ses 180 km sans jamais sortir de l'eau.
+[1069.32s - 1072.60s] | SPEAKER_04   | Donc potentiellement beaucoup plus rapide que ce qu'on pensait, la nature est avec nous,
+[1072.60s - 1075.14s] | SPEAKER_04   | donc on espère que ça va se confirmer dans les prochaines heures
+[1075.14s - 1078.04s] | SPEAKER_04   | et qu'on va pouvoir valider ce départ le plus vite possible.
+[1078.04s - 1080.86s] | SPEAKER_03   | Donc quand vous dites la nature, j'imagine que ce sont les courants.
+[1081.24s - 1088.32s] | SPEAKER_03   | Alors une question peut-être un peu triviale, mais comment vous faites pour dormir vu que vous devez rester dans l'eau ?
+[1088.32s - 1093.06s] | SPEAKER_04   | Effectivement, interdiction de monter sur le bateau ou d'être tracté évidemment par le bateau.
+[1093.56s - 1096.22s] | SPEAKER_04   | Donc je dois manger, boire et dormir dans l'eau.
+[1096.76s - 1103.02s] | SPEAKER_04   | Pour ce qui est de manger, il y a une petite installation flottante qui vise à l'eau toutes les 60 minutes
+[1103.02s - 1105.30s] | SPEAKER_04   | pour une pause de 5 à 10 minutes où je peux manger et boire.
+[1105.30s - 1110.48s] | SPEAKER_04   | et pour tout ce qui est sommeil, je peux du coup me mettre sur le dos comme une otarie finalement
+[1110.48s - 1117.24s] | SPEAKER_04   | et dormir des petites siestes de 7 minutes, 3 à 6 fois par tranche de 24 heures.
+[1117.70s - 1121.70s] | SPEAKER_04   | Et puis l'année dernière, lors de ma première tentative de 103 km en 48 heures,
+[1122.16s - 1125.38s] | SPEAKER_04   | j'ai découvert que je pouvais dormir en nageant à l'aide d'une méthode d'hypnose
+[1125.38s - 1127.98s] | SPEAKER_04   | qui me permet avec la lumière lumineuse que j'ai à côté de moi la nuit
+[1127.98s - 1132.20s] | SPEAKER_04   | de pouvoir avoir une partie de mon cerveau finalement qui est endormie
+[1132.20s - 1137.42s] | SPEAKER_04   | pendant que l'autre reste éveillé et, on va dire, moniteur par rapport à la luminosité dans ma paupière fermée
+[1137.42s - 1140.12s] | SPEAKER_04   | si je suis plus ou moins proche de cette fameuse ligne qu'on voit maintenant à l'écran.
+[1140.66s - 1145.42s] | SPEAKER_04   | Et donc, ça me permet d'éviter les hallucinations qui sont les effets du manque de sommeil.
+[1145.78s - 1149.14s] | SPEAKER_04   | Donc, la preuve que l'être humain est capable de faire ce que le dauphin, par exemple, fait très bien.
+[1149.72s - 1153.28s] | SPEAKER_04   | Et c'est en se poussant dans ses franchements qu'on arrive à découvrir ça.
+[1153.38s - 1155.34s] | SPEAKER_03   | Donc, ça, c'est pour la performance, Noam.
+[1155.38s - 1158.08s] | SPEAKER_03   | Et pour le côté écologique, qu'est-ce que vous allez faire ?
+[1158.08s - 1159.38s] | SPEAKER_03   | C'est votre équipe qui travaille pour vous.
+[1161.46s - 1163.56s] | SPEAKER_04   | Alors non, il y a plusieurs points quand même.
+[1163.68s - 1169.84s] | SPEAKER_04   | Le premier, c'est de sensibiliser un maximum de personnes, que ce soit comme avec une interview comme on fait aujourd'hui,
+[1169.96s - 1172.56s] | SPEAKER_04   | sur l'état de la Méditerranée, qui est l'une des mers les plus polluées du monde.
+[1172.98s - 1177.54s] | SPEAKER_04   | Vous l'avez dit, à Genève en ce moment, il y a le Global Plastics Treaty qui est en train d'être discuté.
+[1178.02s - 1183.64s] | SPEAKER_04   | Beaucoup de pays essayent de réguler cette production de plastique.
+[1184.16s - 1188.74s] | SPEAKER_04   | Et on espère réussir à avoir un accord et un traité contraignant sur ces sujets-là.
+[1189.22s - 1193.12s] | SPEAKER_04   | Pour tout ce qui est du plastique en Méditerranée, il y a à peu près 600 tonnes
+[1193.12s - 1197.04s] | SPEAKER_04   | qui terminent leur course finalement dans la Méditerranée chaque jour, c'est énorme.
+[1197.46s - 1201.24s] | SPEAKER_04   | Et il y a évidemment une autre problématique qui est celle des navires,
+[1201.34s - 1204.80s] | SPEAKER_04   | plus précisément des paquebots, le fret maritime qui navigue sur la zone,
+[1205.20s - 1209.08s] | SPEAKER_04   | qui est d'ailleurs une aire marine protégée, qui est gouvernée par la France, l'Italie et la Principauté de Monaco.
+[1209.66s - 1211.54s] | SPEAKER_04   | Et la problématique, c'est que ces bateaux vont beaucoup trop vite,
+[1211.68s - 1214.36s] | SPEAKER_04   | elles rentrent en collision avec des grands cétacés comme le Roerkel commun,
+[1214.36s - 1217.84s] | SPEAKER_04   | qui est la deuxième plus grande baleine au monde que j'ai eu la chance de croiser pendant ma première tentative.
+[1218.32s - 1221.92s] | SPEAKER_04   | Malheureusement, c'est la première cause de mortalité non naturelle de ces animaux sur la zone.
+[1222.32s - 1225.76s] | SPEAKER_04   | Plus d'une baleine sur cinq y est monitorée à des traces de collision.
+[1226.12s - 1227.74s] | SPEAKER_03   | Merci infiniment Noam.
+[1227.94s - 1229.86s] | SPEAKER_03   | On voit bien qu'en tout cas, vous voulez alerter.
+[1230.30s - 1234.24s] | SPEAKER_03   | Merci et on vous souhaite bonne chance et bon courage dans cette aventure.
+[1235.38s - 1237.80s] | SPEAKER_03   | Jim Lovell, ce nom ne vous dit peut-être rien,
+[1238.00s - 1240.70s] | SPEAKER_03   | mais si je vous dis Houston, nous avons un problème.
+[1240.96s - 1242.76s] | SPEAKER_03   | Cette petite phrase est entrée dans la légende.
+[1242.76s - 1247.52s] | SPEAKER_03   | Cet astronaute américain était le commandant de la célèbre mission lunaire Apollo 13
+[1247.52s - 1251.04s] | SPEAKER_03   | Il est mort à l'âge de 97 ans. Anne-Sophie Pierry.
+[1254.37s - 1265.21s] | SPEAKER_02   | Cette phrase a fait le tour du monde. Nous sommes le 11 avril 1970 à bord de la fusée Apollo 13, censée réaliser le troisième alunissage de l'histoire de l'humanité.
+[1265.67s - 1272.57s] | SPEAKER_02   | Mais l'explosion d'un réservoir à oxygène à bord du vaisseau spatial met la mission en péril, ainsi que la vie des trois astronautes à bord.
+[1273.05s - 1274.53s] | SPEAKER_02   | Parmi eux, Jim Lovell.
+[1275.39s - 1278.57s] | SPEAKER_02   | Alors qu'ils sont à plus de 320 000 km de la Terre,
+[1279.03s - 1283.65s] | SPEAKER_02   | les trois hommes arrivent finalement et miraculeusement à rentrer sains et saufs.
+[1286.99s - 1289.71s] | SPEAKER_07   | La mission 13, qui n'a pas atteint son but initial,
+[1291.43s - 1295.81s] | SPEAKER_07   | a réussi à rassembler à nouveau le peuple américain, le monde entier et le programme spatial
+[1295.81s - 1301.77s] | SPEAKER_07   | en montrant comment les gens peuvent transformer un désastre presque complet en quelque chose de très réussi.
+[1305.07s - 1312.83s] | SPEAKER_02   | Cette épopée romanesque, retransmise en direct et suivie par les télévisions de toute la planète,
+[1313.31s - 1318.73s] | SPEAKER_02   | a été adaptée à l'écran en 1995 dans la super-production hollywoodienne Apollo 13,
+[1319.15s - 1321.65s] | SPEAKER_02   | avec Tom Hanks en vedette pour incarner Jim Lovell.
+[1328.65s - 1333.59s] | SPEAKER_02   | Né à Cleveland en 1928, Jim Lovell se passionne pour l'espace dès son adolescence.
+[1334.17s - 1337.23s] | SPEAKER_02   | Pilote d'essai avant d'intégrer la NASA en tant qu'astronaute en 1962,
+[1337.23s - 1340.39s] | SPEAKER_02   | En 1962, il embarque sur des missions comme Gemini 7.
+[1348.86s - 1354.94s] | SPEAKER_02   | Il réalise pour la première fois dans l'histoire en 1968 une mission en orbite autour de la Lune avec Apollo 8.
+[1355.78s - 1360.14s] | SPEAKER_07   | Le vol avec Apollo 8 a sans doute été le plus dangereux parce que c'était nouveau.
+[1361.00s - 1365.26s] | SPEAKER_02   | Une mission durant laquelle est prise cette image restée célèbre du lever de Terre.
+[1366.08s - 1367.82s] | SPEAKER_06   | Tu as de la pellicule couleur, Jim ?
+[1368.74s - 1369.70s] | SPEAKER_06   | Donne-moi en une vite.
+[1370.10s - 1370.96s] | SPEAKER_06   | Oh, c'est incroyable.
+[1371.50s - 1372.32s] | SPEAKER_06   | Allez, dépêche-toi.
+[1372.32s - 1380.98s] | SPEAKER_02   | Figure emblématique de la conquête spatiale, Jim Lovell s'est éteint à l'âge de 97 ans dans l'état de l'Illinois, aux Etats-Unis.
+[1381.44s - 1383.08s] | SPEAKER_02   | La NASA lui a rendu un dernier hommage.
+[1383.82s - 1387.04s] | SPEAKER_10   | La vie et l'oeuvre de Lovell ont inspiré des millions de personnes.
+[1387.46s - 1392.16s] | SPEAKER_10   | Son courage face à la pression a contribué à tracer notre chemin vers la Lune et au-delà.
+[1392.42s - 1394.78s] | SPEAKER_10   | Un voyage qui se poursuit encore aujourd'hui.
+[1395.16s - 1402.24s] | SPEAKER_02   | Jim Lovell n'aura jamais eu l'occasion de marcher sur la Lune après Apollo 13, qui était son quatrième et dernier voyage dans l'espace.
+[1402.32s - 1404.86s] | SPEAKER_02   | On se retrouve dans quelques minutes.

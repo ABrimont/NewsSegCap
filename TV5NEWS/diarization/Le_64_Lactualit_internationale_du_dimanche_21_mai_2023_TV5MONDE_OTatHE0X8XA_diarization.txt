@@ -1,0 +1,337 @@
+INTERVALLE           | LOCUTEUR     | TEXTE
+----------------------------------------------------------------------------------------------------
+[000.00s - 004.10s] | SPEAKER_09   | Les bienvenus sur TV5MONDE, nous sommes ensemble pour 64 minutes.
+[004.50s - 007.80s] | SPEAKER_09   | De la prison ferme pour un ancien président, une première en France,
+[008.14s - 010.58s] | SPEAKER_09   | Nicolas Sarkozy se pourvoit en cassation,
+[011.02s - 014.82s] | SPEAKER_09   | les syndicats qui ne lâchent rien ou l'agression du petit-neveu de Brigitte Macron.
+[015.32s - 017.26s] | SPEAKER_09   | Un dimanche en politique, c'est notre grand angle.
+[017.82s - 021.34s] | SPEAKER_09   | Les étoiles du classique, deuxième édition, Thomas Lefort récidive.
+[021.70s - 025.14s] | SPEAKER_09   | Ce violoniste nous fait découvrir toute une génération de musiciens,
+[025.54s - 027.00s] | SPEAKER_09   | 12 concerts en 4 jours.
+[027.00s - 030.20s] | SPEAKER_09   | Il nous dévoile sa programmation dans la page Culture.
+[030.62s - 034.12s] | SPEAKER_09   | Banel et Adama, un film sénégalais en lice pour la Palme d'Or,
+[034.22s - 038.94s] | SPEAKER_09   | un film soutenu par TV5Monde et par le ministre sénégalais de la Culture.
+[039.38s - 042.44s] | SPEAKER_09   | Al Jousseau salue le dynamisme du cinéma dans son pays.
+[042.68s - 043.36s] | SPEAKER_09   | Il est notre invité.
+[043.72s - 054.40s] | SPEAKER_09   | Moute est-elle tombée ?
+[054.40s - 057.30s] | SPEAKER_09   | Evgeny Prigozhin puis Vladimir Poutine l'affirment.
+[057.36s - 059.82s] | SPEAKER_09   | Le président ukrainien s'est montré hésitant,
+[059.92s - 061.62s] | SPEAKER_09   | mais son armée assure qu'elle résiste.
+[062.06s - 063.60s] | SPEAKER_09   | Difficile de savoir ce qui se passe.
+[063.60s - 066.14s] | SPEAKER_09   | A suivre le décryptage du général Chonancy.
+[066.54s - 082.83s] | SPEAKER_09   | Le nord de l'Italie en alerte, les autorités redoutent des inondations, les cours d'eau dans le Piémont sont sous haute surveillance et si la pluie a cessé en Émilie-Romagne, les habitants sont sous choc, tout n'est que désolation, Valérie Dupont est sur place, à tout à l'heure Valérie.
+[083.27s - 096.25s] | SPEAKER_09   | Le sacre des jaunes et noirs acclamé en héros, les rugbymen du stade Rochelet conservent leur titre de champion d'Europe, une finale homérique, la victoire s'est jouée à un point face au Leinster et la fête se poursuit à la Rochelle.
+[096.79s - 106.30s] | SPEAKER_09   | Qui dit vrai ? Les Russes qui affirment avoir pris le contrôle total de Barmout ou les Ukrainiens qui assurent qu'ils résistent encore ?
+[106.30s - 111.16s] | SPEAKER_09   | Cette ville de l'Est de l'Ukraine est quasiment détruite. Elle est devenue un symbole pour les deux camps.
+[111.48s - 114.70s] | SPEAKER_09   | On fait le point avec Philippine de Clermont-Tonnerre.
+[114.80s - 121.20s] | SPEAKER_10   | Sur un toit qui surplombe une ville anéantie, le drapeau russe est celui de Wagner, brandi côte à côte par ses soldats.
+[122.04s - 126.24s] | SPEAKER_10   | Le chef du groupe paramilitaire l'assure, Barmout est définitivement tombé.
+[126.24s - 132.58s] | SPEAKER_16   | L'opération pour la prise de barmoutes, le hache-viande de barmoutes, a duré 224 jours.
+[136.43s - 139.55s] | SPEAKER_16   | Pendant 224 jours, nos hommes ont pris d'assaut cette ville.
+[140.05s - 142.45s] | SPEAKER_16   | Les seuls combattants ici étaient les mercenaires de Wagner.
+[144.63s - 147.51s] | SPEAKER_16   | D'ici le 25 mai, nous examinerons complètement barmoutes.
+[147.87s - 151.19s] | SPEAKER_16   | Nous créerons les lignes de défense nécessaires et nous les remettrons aux militaires.
+[151.73s - 153.47s] | SPEAKER_16   | Nous irons nous-mêmes dans les camps de campagne.
+[154.72s - 158.60s] | SPEAKER_10   | Quelques heures plus tard, Moscou a confirmé la prise totale de Bakhmout.
+[158.98s - 163.28s] | SPEAKER_10   | Mais pour Kiev, le sort de la cité industrielle n'est pas encore totalement scellé.
+[164.23s - 169.97s] | SPEAKER_10   | L'avancée de nos troupes qui se poursuivent sur les flancs rend très difficile la présence de l'ennemi à Bakhmout.
+[170.37s - 172.59s] | SPEAKER_10   | Nos troupes ont encerclé partiellement la ville.
+[173.45s - 179.39s] | SPEAKER_10   | L'armée ukrainienne affirme encore contrôler quelques blocs à l'ouest d'un centre-ville entièrement occupé par les forces russes.
+[179.81s - 182.71s] | SPEAKER_10   | Samedi, Kiev avait toutefois reconnu une situation critique.
+[183.07s - 188.39s] | SPEAKER_10   | Depuis Hiroshima, où il est invité au sommet du G7, le président ukrainien a démenti les annonces de Wagner.
+[190.27s - 193.51s] | SPEAKER_05   | Nos combattants accomplissent en ce moment une mission très importante.
+[193.97s - 195.57s] | SPEAKER_05   | Ils se trouvent actuellement à Barhmout.
+[196.15s - 200.81s] | SPEAKER_05   | Je ne dirai pas où exactement, mais aujourd'hui, Barhmout n'est pas occupé par la Fédération de Russie.
+[201.23s - 203.37s] | SPEAKER_05   | Il n'y a pas d'autres interprétations à avoir.
+[205.52s - 210.44s] | SPEAKER_10   | Il ne resterait aujourd'hui à Barhmout que quelques milliers d'habitants, contre 70 000 avant l'assaut.
+[210.98s - 214.44s] | SPEAKER_10   | De toutes les batailles livrées depuis le début de l'offensive russe il y a plus d'un an,
+[214.86s - 218.44s] | SPEAKER_10   | celle de Barmout aura été jusqu'à présent la plus longue et la plus sanglante.
+[218.92s - 223.48s] | SPEAKER_10   | Un bourbier pour la Russie, dénoncé à plusieurs reprises haut et fort par le patron de Wagner.
+[224.16s - 227.66s] | SPEAKER_10   | Des sources américaines estiment que Moscou y aurait perdu près de 20 000 hommes.
+[228.34s - 232.42s] | SPEAKER_10   | Si elle se confirme, la prise de cette ville serait le premier succès affiché par Moscou
+[232.42s - 234.96s] | SPEAKER_10   | après une série de revers depuis septembre dernier.
+[235.48s - 238.32s] | SPEAKER_10   | Une victoire peut-être plus symbolique que stratégique.
+[239.48s - 243.16s] | SPEAKER_09   | Justement, nous allons voir cela avec le général Chauvency.
+[243.38s - 245.66s] | SPEAKER_09   | François Chauvency, merci d'être avec nous, vous êtes en direct.
+[245.96s - 248.98s] | SPEAKER_09   | Alors déjà, est-ce qu'on peut avoir plus d'informations sur ce qui se passe ?
+[248.98s - 250.42s] | SPEAKER_09   | On a l'impression que c'est quand même parole contre parole.
+[251.38s - 254.44s] | SPEAKER_17   | Oui, tout à fait. Nous sommes dans la propagande de guerre de part et d'autre.
+[255.00s - 260.42s] | SPEAKER_17   | D'un côté, les Russes profitent de cette opportunité d'avoir bien progressé dans la ville de Bakhmout
+[260.42s - 264.68s] | SPEAKER_17   | pour dire qu'ils l'ont enfin prise, même si ce n'est sans doute pas à la date qui était prévue.
+[265.04s - 268.24s] | SPEAKER_17   | Du côté ukrainien, on ne peut pas admettre d'avoir perdu la ville.
+[268.60s - 272.44s] | SPEAKER_17   | Et d'un autre côté, il faut préparer un petit peu les esprits au fait qu'on l'a peut-être perdu.
+[272.80s - 276.54s] | SPEAKER_17   | Voilà, donc maintenant, savoir ce qui s'y passe réellement, ça dépend de plusieurs facteurs.
+[276.96s - 280.56s] | SPEAKER_17   | Le premier facteur, est-ce qu'il reste encore des troupes résilientes ukrainiennes ?
+[280.56s - 285.30s] | SPEAKER_17   | D'abord, Prégogine l'a bien dit, il allait en gros, si je prends un terme militaire, nettoyer la ville,
+[285.66s - 287.10s] | SPEAKER_17   | des derniers îlots de résistance.
+[287.36s - 289.86s] | SPEAKER_17   | Donc ça, c'est une déclaration de Prégogine.
+[290.28s - 292.94s] | SPEAKER_17   | Ensuite, vous avez cette offensive au nord et au sud des Ukrainiens,
+[293.28s - 296.42s] | SPEAKER_17   | dont il n'est pas sûr qu'ils n'avancent aussi bien que ce qui a été dit,
+[296.42s - 299.16s] | SPEAKER_17   | sachant que ce sont des terrains assez découverts
+[299.16s - 303.32s] | SPEAKER_17   | et que quand on regarde un peu les réseaux sociaux, sources d'informations qui valent ce qu'elles valent,
+[303.62s - 306.96s] | SPEAKER_17   | on voit quand même que les tirs d'artillerie sont importants sur la progression ukrainienne.
+[307.44s - 311.04s] | SPEAKER_17   | Donc parler d'encerclement de Bakhmout aujourd'hui, je n'y crois pas trop.
+[311.48s - 314.98s] | SPEAKER_17   | C'est peut-être un objectif mais qui peut être très coûteux, y compris pour les Ukrainiens.
+[315.32s - 318.20s] | SPEAKER_17   | Et la question qu'on peut se poser, est-ce que ça vaut encore la peine aujourd'hui
+[318.20s - 320.16s] | SPEAKER_17   | de continuer à se battre autour de Bakhmout ?
+[320.16s - 322.82s] | SPEAKER_09   | Oui, c'est symbolique. Effectivement, vous posez cette question.
+[322.82s - 329.68s] | SPEAKER_09   | On se demande pourquoi Kiev veut absolument dire qu'il garde Barmout.
+[329.72s - 335.21s] | SPEAKER_09   | Est-ce que ça changerait le cours de la guerre si Barmout était effectivement aux mains des Russes ?
+[335.21s - 338.29s] | SPEAKER_17   | Non, je ne pense pas, mais nous sommes quand même effectivement dans le symbole.
+[338.57s - 340.51s] | SPEAKER_17   | Et dans une guerre, tout symbole est important.
+[341.47s - 348.71s] | SPEAKER_17   | Et là, le symbole d'avoir perdu une ville pour laquelle manifestement les Ukrainiens ont perdu aussi beaucoup d'hommes comme les Russes,
+[348.71s - 355.15s] | SPEAKER_17   | C'est bien dire, oui, on ne lâche pas, on se bat jusqu'au bout, on ne lâche pas une partie de la terre ukrainienne.
+[355.59s - 359.71s] | SPEAKER_17   | Bon, maintenant, quand on voit l'état de la ville, on voit que les combats ont été quand même très importants.
+[360.39s - 365.89s] | SPEAKER_17   | Et la seule question, et je reviens peut-être sur ce qu'a dit le président Zelensky il y a quelques instants sur votre reportage,
+[366.39s - 373.13s] | SPEAKER_17   | une mission très importante. Alors, est-ce que la mission des troupes ukrainiennes a été remplie ou pas ?
+[373.13s - 377.55s] | SPEAKER_17   | Quelle était cette mission ? Était-ce de fixer les troupes russes ? Était-ce de les user ? On n'en sait rien.
+[377.55s - 379.49s] | SPEAKER_17   | Donc la question, il n'y a que lui qui pourrait répondre.
+[379.71s - 382.93s] | SPEAKER_17   | Est-ce que la mission des troupes ukrainiennes à Bakhout a été remplie ?
+[382.93s - 385.75s] | SPEAKER_17   | Et si elle n'a pas été remplie, là, ça justifierait des contre-attaques.
+[386.05s - 390.57s] | SPEAKER_17   | Si elle a été remplie, ça ne justifie pas la poursuite de la présence ukrainienne à proximité.
+[390.91s - 394.15s] | SPEAKER_09   | Merci Général Chauvency d'avoir été en direct dans 64 minutes.
+[394.53s - 396.81s] | SPEAKER_09   | Merci pour ce décryptage.
+[397.35s - 399.37s] | SPEAKER_09   | Et tout cela s'est déroulé en plein G7.
+[399.47s - 402.83s] | SPEAKER_09   | Le sommet a été marqué par la présente surprise de Volodymyr Zelensky.
+[403.19s - 406.01s] | SPEAKER_09   | Les Russes ont dénoncé un show de propagande.
+[406.01s - 411.15s] | SPEAKER_09   | Le président ukrainien lui repart avec une nouvelle aide militaire et l'assurance d'avoir des F-16.
+[411.53s - 414.41s] | SPEAKER_09   | Retour sur ce G7 avec Alexandre Malessa.
+[415.41s - 420.11s] | SPEAKER_05   | Devant la presse du monde entier, Volodymyr Zelensky a profité de sa présence à Hiroshima
+[420.11s - 424.39s] | SPEAKER_05   | pour comparer la situation de son pays avec l'histoire de la ville japonaise.
+[425.55s - 431.33s] | SPEAKER_06   | Je peux dire honnêtement que les photos d'Hiroshima détruites me rappellent Barmout et d'autres villes de ce genre.
+[431.95s - 435.31s] | SPEAKER_06   | Il n'y a absolument plus rien de vivant, tous les bâtiments sont détruits.
+[435.31s - 438.69s] | SPEAKER_06   | On ne sait même plus où se trouve la rue et où se trouve le bâtiment.
+[439.03s - 441.89s] | SPEAKER_06   | C'est la destruction totale. Il n'y a rien, ni personne.
+[443.49s - 449.21s] | SPEAKER_05   | Volodymyr Zelensky repart du G7 avec de nouvelles promesses de matériel militaire, notamment de la part des États-Unis.
+[449.71s - 455.01s] | SPEAKER_18   | Aujourd'hui, j'annonce la prochaine phase de l'aide américaine à la sécurité de l'Ukraine,
+[455.17s - 459.03s] | SPEAKER_18   | qui comprend davantage de munitions, d'artillerie et de véhicules blindés,
+[459.15s - 461.87s] | SPEAKER_18   | afin de renforcer les capacités de l'Ukraine sur le champ de bataille.
+[461.87s - 467.21s] | SPEAKER_18   | Les États-Unis continuent d'aider l'Ukraine à réagir, à se relever et à se reconstruire.
+[467.63s - 472.69s] | SPEAKER_05   | Le président ukrainien et les pays membres du G7 étaient également en quête de nouveaux soutiens diplomatiques
+[472.69s - 476.49s] | SPEAKER_05   | auprès de pays qui ne se sont pas clairement positionnés en faveur de l'Ukraine.
+[477.31s - 483.63s] | SPEAKER_05   | Volodymyr Zelensky a pu rencontrer le président indonésien Joko Widodo et le premier ministre indien Narendra Modi.
+[484.45s - 486.65s] | SPEAKER_05   | Des entrevues saluées par Emmanuel Macron.
+[486.97s - 491.75s] | SPEAKER_05   | C'est toutes les discussions que nous avons nous-mêmes eues avec l'Inde, le Brésil et plusieurs autres en disant
+[491.75s - 500.05s] | SPEAKER_02   | La paix ne peut être qu'une paix durable, qui part du principe que l'Ukraine doit être respectée et que le droit international doit en être le fondement.
+[500.31s - 506.59s] | SPEAKER_05   | Des déclarations qui n'ont pas plu à Moscou. Samedi, le chef de la diplomatie russe s'est empressé de critiquer les annonces du G7.
+[508.47s - 516.33s] | SPEAKER_07   | Les décisions discutées et prises aujourd'hui au sommet du G7 à Hiroshima visent à contenir doublement la Russie et la Chine.
+[516.33s - 528.07s] | SPEAKER_05   | Une prise de position renforcée ce dimanche, la Russie a dénoncé la présence de Volodymyr Zelensky en qualifiant le G7, selon ses termes, de « show de propagande ».
+[528.07s - 533.41s] | SPEAKER_09   | Et si certains prennent leur distance avec Moscou, d'autres font le chemin inverse.
+[533.83s - 539.01s] | SPEAKER_09   | Les liaisons aériennes sont rétablies entre la Géorgie et la Russie, et ce après quatre ans d'interruption.
+[539.47s - 544.03s] | SPEAKER_09   | Voilà qui ne plaît pas à tout le monde, surtout aux pro-européens. Ils ont donné de la voix, Loubureau.
+[544.03s - 549.53s] | SPEAKER_06   | Devant le parlement de Tbilisi, l'atmosphère est très tendue.
+[550.23s - 554.55s] | SPEAKER_06   | Ce jeune homme est embarqué par la police sous les sifflets des manifestants.
+[556.23s - 561.33s] | SPEAKER_06   | Le lendemain, ils sont des centaines à se rassembler devant l'aéroport de la capitale géorgienne.
+[561.97s - 565.39s] | SPEAKER_06   | Tous sont consternés par l'arrivée de cet avion.
+[566.30s - 571.58s] | SPEAKER_06   | Un avion russe sur le territoire géorgien, une première depuis 2019.
+[571.58s - 580.82s] | SPEAKER_12   | « Nous protestons contre la décision de notre gouvernement pro-russe que nous avons malheureusement maintenant, mais qui est minoritaire.
+[581.54s - 588.30s] | SPEAKER_12   | La majorité des géorgiens ont déjà fait leur choix et nous voulons qu'ils entendent que nous sommes contre ces avions russes. »
+[588.30s - 596.12s] | SPEAKER_06   | Les liaisons aériennes entre Moscou et Tbilissi avaient été suspendues en 2019 après de grandes manifestations anti-russies dans le pays.
+[597.00s - 600.54s] | SPEAKER_06   | Quatre ans plus tard, le Kremlin a décidé de revenir sur sa décision.
+[601.22s - 609.16s] | SPEAKER_06   | Alors que la guerre en Ukraine fait rage, la Géorgie est l'une des rares ex-républiques soviétiques à opérer un rapprochement avec Moscou.
+[610.80s - 618.10s] | SPEAKER_06   | Une aberration pour ces géorgiens qui ont encore en mémoire la guerre de 2008, lorsque la Russie a également envahi leur pays.
+[620.52s - 623.88s] | SPEAKER_05   | Nous n'avons pas besoin d'un gouvernement qui veut devenir ami avec les Russes,
+[623.88s - 627.94s] | SPEAKER_05   | qui passe son temps à rechercher des soi-disant agents américains sur notre territoire
+[627.94s - 630.22s] | SPEAKER_05   | et qui remet en question les valeurs européennes.
+[630.52s - 632.12s] | SPEAKER_05   | Nous n'avons pas besoin de ce genre de gouvernement.
+[634.86s - 637.28s] | SPEAKER_06   | De l'amertume et beaucoup de colère,
+[637.40s - 639.90s] | SPEAKER_06   | ils craignent que le dégel des relations avec la Russie
+[639.90s - 644.02s] | SPEAKER_06   | n'éloigne encore un peu plus la perspective de l'intégration européenne.
+[644.96s - 649.34s] | SPEAKER_06   | D'après un sondage récent, les géorgiens y sont à plus de 80% favorables.
+[652.06s - 655.64s] | SPEAKER_09   | Erdogan ou Klojdaroglu répondent dans une semaine en Turquie.
+[655.64s - 663.56s] | SPEAKER_09   | Le second tour de cette présidentielle a commencé pour les Turcs de l'étranger, que ce soit à Nicosie, la capitale de la République turque de Chypre Nord,
+[663.66s - 667.72s] | SPEAKER_09   | reconnue seulement par Ankara, ou à Berlin en Allemagne et dans le monde entier.
+[668.08s - 677.08s] | SPEAKER_09   | Avec 49,52% des suffrages, le président sortant part avec 2,5 millions de voix d'avance sur son opposant social-démocrate.
+[677.87s - 682.99s] | SPEAKER_09   | Les législatives en Grèce, les analystes redoutent une forte abstention comme en 2019.
+[682.99s - 688.01s] | SPEAKER_09   | A la mi-journée, 31,5% des électeurs avaient glissé leur bulletin dans l'urne.
+[688.43s - 693.25s] | SPEAKER_09   | Les Grecs semblent désabusés, mais le Premier ministre sortant espère être reconduit.
+[693.71s - 697.81s] | SPEAKER_09   | Et selon les sondages sortis des urnes, son parti conservateur est en tête.
+[698.07s - 700.15s] | SPEAKER_09   | Les enjeux du scrutin avec Alexandre Malice.
+[700.63s - 705.36s] | SPEAKER_05   | Deux hommes et deux programmes opposés pour la Grèce.
+[706.12s - 711.64s] | SPEAKER_05   | Kyriakos Misotakis, Premier ministre sortant, et Alexis Tsipras, son principal adversaire.
+[712.32s - 716.72s] | SPEAKER_05   | Le dirigeant de droite part favori, mais les sondages ne lui garantissent pas de pouvoir gouverner seul.
+[717.24s - 724.08s] | SPEAKER_05   | L'extrême droite pourrait lui être nécessaire pour bâtir une alliance, une coalition, inenvisageable pour le Premier ministre sortant.
+[725.38s - 729.58s] | SPEAKER_18   | Je préférerais un gouvernement fort avec un seul parti.
+[729.58s - 735.44s] | SPEAKER_18   | L'expérience nous a appris qu'en Grèce, un parti de gouvernement est beaucoup plus stable qu'une coalition.
+[736.47s - 740.55s] | SPEAKER_05   | Kyriakos Mitsotakis met en avant son bilan économique, qu'il juge positif.
+[740.55s - 743.25s] | SPEAKER_05   | Mais malgré une baisse du chômage, l'inflation reste élevée.
+[743.75s - 746.27s] | SPEAKER_05   | Les services publics ont subi des coupes budgétaires drastiques.
+[747.44s - 753.24s] | SPEAKER_05   | Un angle d'attaque privilégié par Alexis Tsipras, Premier ministre jusqu'en 2019, qui espère reprendre sa place.
+[755.70s - 761.32s] | SPEAKER_18   | Nous laissons derrière nous quatre années dures et difficiles d'injustice et d'inégalité,
+[762.00s - 768.12s] | SPEAKER_15   | d'insécurité pour les travailleurs, de spéculation et de personnes qui recherchent leurs propres profits.
+[768.12s - 772.70s] | SPEAKER_05   | L'actualité des derniers mois pourrait aussi peser dans l'élection.
+[773.20s - 777.78s] | SPEAKER_05   | La catastrophe ferroviaire qui a fait 57 morts a réveillé la colère qui ronge la Grèce depuis des années.
+[778.26s - 780.44s] | SPEAKER_05   | La politique migratoire du pays, souvent contestée.
+[780.98s - 783.78s] | SPEAKER_05   | Des scandales d'écoute téléphonique illégale reprochés au gouvernement.
+[784.58s - 786.14s] | SPEAKER_05   | Les revendications des Grecs sont nombreuses.
+[788.06s - 793.62s] | SPEAKER_18   | J'espère que la situation des institutions s'améliorera et qu'elles deviendront plus démocratiques.
+[794.54s - 797.76s] | SPEAKER_05   | Sur cette île grecque, c'est un sentiment d'abandon qui prédomine.
+[798.18s - 805.69s] | SPEAKER_00   | Il n'y a pas d'espoir. Il y a beaucoup de problèmes, beaucoup de pénuries.
+[809.09s - 813.37s] | SPEAKER_07   | L'État nous a laissé tomber. Il n'y a pas de guichet automatique pour retirer de l'argent.
+[813.93s - 817.73s] | SPEAKER_07   | Il n'y a pas de boulangerie, pas de pharmacie et les médecins sont rares.
+[820.21s - 823.91s] | SPEAKER_05   | Autre enjeu de cette élection, celui de l'abstention qui pourrait être très élevé.
+[824.39s - 827.29s] | SPEAKER_05   | En 2019, elle avait culminé à 42%.
+[828.96s - 832.00s] | SPEAKER_09   | Un peu de répit sur le front des incendies en Espagne.
+[832.12s - 835.50s] | SPEAKER_09   | Le feu qui ravageait l'ouest du pays depuis jeudi a été stabilisé.
+[835.90s - 838.86s] | SPEAKER_09   | Une partie des 700 riverains évacués va pouvoir rentrer.
+[839.26s - 840.90s] | SPEAKER_09   | Mais les dégâts ont été sous-estimés.
+[841.06s - 845.10s] | SPEAKER_09   | Ce ne sont pas 8000 hectares qui ont été dévastés par les flammes, mais 12 000.
+[845.77s - 847.83s] | SPEAKER_09   | En Italie, c'est la pluie qui inquiète.
+[847.91s - 849.43s] | SPEAKER_09   | Le nord du pays est en alerte rouge.
+[849.51s - 853.49s] | SPEAKER_09   | Les cours d'eau sont sous surveillance dans le Piémont, à commencer par le fleuve du Pau.
+[853.49s - 859.79s] | SPEAKER_09   | L'Émilie-Romagne vient de subir de violentes intempéries avec 14 morts et 76 000 personnes déplacées.
+[860.23s - 863.39s] | SPEAKER_09   | Et nous retrouvons en direct de Ravenne Valérie Dupont, notre correspondante.
+[863.77s - 867.95s] | SPEAKER_09   | Valérie, Ravenne, c'est la capitale des mosaïques et elle n'est pas sortie d'affaire.
+[870.47s - 877.15s] | SPEAKER_13   | Non, en effet, vous voyez derrière moi, Ravenne est là derrière moi et tout est sous eau ici dans la première périphérie.
+[877.15s - 883.87s] | SPEAKER_13   | parce que les personnes ici ont construit en un jour et demi une digue pour vraiment protéger le
+[883.87s - 888.61s] | SPEAKER_13   | centre historique de raven et ses mosaïques qui sont patrimoine de l'humanité alors toute la
+[888.61s - 894.19s] | SPEAKER_13   | zone ici et sous eau le centre commercial il y à 80 cm dans les magasins mais voilà ils ont
+[894.19s - 900.31s] | SPEAKER_13   | préféré inonder les champs autour de raven plutôt que de ravager cette ville extraordinaire donc en
+[900.31s - 904.87s] | SPEAKER_13   | effet raven n'est pas sorti d'affaires car on a très peur maintenant que le pot pose un problème
+[904.87s - 911.13s] | SPEAKER_13   | puisqu'il pleut en piémont vous savez le pot part de là mais arrive ici au sud de ravel le delta du
+[911.13s - 917.05s] | SPEAKER_13   | pot est ici à quelques kilomètres et si jamais demain le fleuve pot sort de ses rives et bien
+[917.05s - 921.67s] | SPEAKER_13   | cela risque de provoquer une seconde inondation ici dans cette région déjà durement touché
+[921.67s - 927.15s] | SPEAKER_09   | effectivement région dévastée même c'est le verger d'italie comment faire face aux milliards d'euros
+[927.15s - 933.06s] | SPEAKER_13   | de dégâts alors c'est encore un peu tôt pour chiffrer il faudra attendre que l'eau se retire
+[933.06s - 938.30s] | SPEAKER_13   | Mais on parle déjà de 5 milliards d'euros, dont 1,5 rien que pour l'agriculture.
+[938.74s - 941.04s] | SPEAKER_13   | Car en effet, ici, c'est le verger, vous l'avez dit.
+[941.16s - 943.82s] | SPEAKER_13   | Il y a les fruits, les kiwis, les cerises, les abricots.
+[944.18s - 945.50s] | SPEAKER_13   | Tout pousse ici dans cette région.
+[945.94s - 950.30s] | SPEAKER_13   | Et juste pour vous donner un petit exemple, on a retrouvé des kilos et des kilos d'abricots sur les plages,
+[950.66s - 952.96s] | SPEAKER_13   | arrachés des arbres par la pluie et par le vent.
+[953.36s - 955.34s] | SPEAKER_13   | Donc en effet, ce sera un très gros problème.
+[955.96s - 959.48s] | SPEAKER_13   | Aujourd'hui, Giorgia Meloni, qui est revenue un jour à l'avance du G7,
+[959.48s - 963.54s] | SPEAKER_13   | est venue faire une visite des lieux.
+[963.96s - 967.84s] | SPEAKER_13   | Elle a dit qu'il fallait chercher des fonds, notamment dans les fonds européens,
+[967.96s - 971.48s] | SPEAKER_13   | mais sans doute pas les fonds du plan de relance de l'Europe.
+[971.82s - 976.68s] | SPEAKER_13   | Mais c'est évident que l'Italie va devoir aller chercher des fonds un peu partout pour payer ces dégâts,
+[977.02s - 982.22s] | SPEAKER_13   | notamment les routes qui sont dévastées et bien sûr les dégâts aussi dans les industries et dans les maisons.
+[982.52s - 986.54s] | SPEAKER_13   | Donc on verra dans les prochains jours comment l'Italie va se retourner sur cette situation.
+[987.36s - 990.76s] | SPEAKER_09   | Valérie Dupont en direct de Ravenne en Italie, merci à vous.
+[991.38s - 994.40s] | SPEAKER_09   | Et comment anticiper les catastrophes naturelles ?
+[994.40s - 999.12s] | SPEAKER_09   | Le ministre français de la Transition écologique va présenter des mesures ce mardi.
+[999.56s - 1004.64s] | SPEAKER_09   | C'est le scénario le plus pessimiste qui a été retenu, soit plus 4 degrés en 2100.
+[1005.00s - 1006.90s] | SPEAKER_09   | Les explications de Florence Boukia.
+[1008.11s - 1016.11s] | SPEAKER_11   | Des nuits tropicales à plus de 20 degrés, 3 mois de canicule par an en Méditerranée, 2 mois dans le nord de la France.
+[1016.75s - 1019.93s] | SPEAKER_11   | Ce serait l'une des conséquences du réchauffement climatique en 2100,
+[1020.43s - 1023.69s] | SPEAKER_11   | selon le gouvernement qui retient le scénario le plus pessimiste.
+[1024.27s - 1029.05s] | SPEAKER_11   | Les experts prévoient en effet plus 3 degrés dans le monde, mais plus 4 degrés en France,
+[1029.43s - 1034.29s] | SPEAKER_11   | car depuis 30 ans, le réchauffement en Europe est plus de deux fois supérieur à la moyenne de la planète.
+[1035.78s - 1040.40s] | SPEAKER_11   | Submersion, feux de forêt, cyclones, aucune région ne sera totalement épargnée,
+[1041.04s - 1045.30s] | SPEAKER_11   | mais certaines, comme le littoral de la Manche, seront plus vivables que d'autres.
+[1045.30s - 1054.46s] | SPEAKER_11   | Le gouvernement travaille donc sur des mesures précises, entre autres un plan eau pour mieux gérer et utiliser cette ressource qui se raréfie,
+[1055.28s - 1065.06s] | SPEAKER_11   | un plan vague de chaleur pour les anticiper et s'en protéger, et des mesures contre les risques émergents en montagne, en particulier la déstabilisation des glaciers.
+[1065.82s - 1073.66s] | SPEAKER_11   | Selon l'association Greenpeace, le gouvernement pose un constat réaliste mais doit absolument agir en réduisant les émissions de gaz à effet de serre.
+[1073.66s - 1082.78s] | SPEAKER_03   | Ça veut dire s'attaquer à des chantiers aussi profonds que la transformation de notre modèle agricole, la rénovation thermique des bâtiments,
+[1083.28s - 1089.44s] | SPEAKER_03   | la transformation de la manière avec laquelle on se déplace et un questionnement sur la place de la voiture individuelle aujourd'hui en France
+[1089.44s - 1092.92s] | SPEAKER_03   | qui est au cœur des émissions pour le secteur des transports.
+[1093.20s - 1097.70s] | SPEAKER_11   | La France souffrira-t-elle déjà de la canicule cet été comme l'été dernier ?
+[1097.70s - 1105.20s] | SPEAKER_11   | Le gouvernement s'y prépare et compte prendre des mesures concernant les crèches, écoles, lycées et pour les travailleurs sur les chantiers.
+[1106.36s - 1110.80s] | SPEAKER_09   | Il y a encore quelques années, les Saoudiennes n'avaient pas le droit de conduire ou même de faire du vélo.
+[1111.22s - 1116.50s] | SPEAKER_09   | Aujourd'hui, une femme astronaute va embarquer dans une fusée direction la Station Spatiale Internationale.
+[1116.50s - 1122.04s] | SPEAKER_09   | Le royaume ultra conservateur multiplie les actions pour améliorer son image, comme nous l'explique Loubureau.
+[1122.04s - 1129.64s] | SPEAKER_06   | – Des effets spéciaux et une production spectaculaire.
+[1129.76s - 1134.46s] | SPEAKER_06   | Ceci n'est pas un spot publicitaire, mais la dernière campagne de l'Arabie saoudite
+[1134.46s - 1136.66s] | SPEAKER_06   | pour promouvoir son programme spatial.
+[1137.28s - 1141.18s] | SPEAKER_06   | Le Royaume s'apprête à envoyer dans la Station spatiale internationale
+[1141.18s - 1144.00s] | SPEAKER_06   | deux astronautes saoudiens, dont une femme.
+[1144.70s - 1148.38s] | SPEAKER_06   | Rayana Barwani est la première Saoudienne à voyager dans l'espace.
+[1149.02s - 1151.92s] | SPEAKER_06   | Une petite révolution quand on pense qu'il y a encore 5 ans,
+[1151.92s - 1154.98s] | SPEAKER_06   | Les femmes saoudiennes n'avaient pas le droit de conduire.
+[1156.81s - 1160.79s] | SPEAKER_06   | Rayana est une très bonne scientifique.
+[1161.89s - 1164.87s] | SPEAKER_07   | Elle a réussi tous les tests dans son domaine et donc,
+[1165.33s - 1172.45s] | SPEAKER_07   | elle a été sélectionnée comme l'un des astronautes qui seront en mesure de réaliser les expériences sur la Station spatiale internationale.
+[1173.53s - 1178.65s] | SPEAKER_06   | Les deux astronautes rejoindront l'ISS à bord d'une fusée de la société américaine SpaceX
+[1178.65s - 1181.79s] | SPEAKER_06   | depuis le centre spatial Kennedy aux États-Unis.
+[1182.55s - 1185.91s] | SPEAKER_06   | Leur mission est double, réaliser une série d'expériences scientifiques,
+[1186.47s - 1190.97s] | SPEAKER_06   | mais surtout, le plus important, redorer l'image de l'Arabie saoudite.
+[1191.47s - 1194.79s] | SPEAKER_08   | Je suis ici pour représenter le royaume de l'Arabie saoudite
+[1194.79s - 1197.95s] | SPEAKER_08   | dans cette mission scientifique à bord du vol spatial AX2.
+[1198.51s - 1201.21s] | SPEAKER_08   | C'est l'un des points importants de notre projet Vision 2030,
+[1201.75s - 1204.11s] | SPEAKER_08   | afin que l'ambition de notre pays atteigne le ciel.
+[1205.47s - 1208.69s] | SPEAKER_06   | Le royaume qui, sous l'impulsion de Mohamed Ben Salman,
+[1208.69s - 1212.13s] | SPEAKER_06   | cherche depuis plusieurs années à moderniser son image.
+[1212.65s - 1216.11s] | SPEAKER_06   | Projet de ville futuriste, concert de stars internationales,
+[1216.19s - 1218.97s] | SPEAKER_06   | rallye Dakar, jeux asiatiques d'hiver en 2029.
+[1219.57s - 1224.93s] | SPEAKER_06   | L'Arabie saoudite joue de son soft power avec une stratégie de communication bien rodée.
+[1226.41s - 1230.69s] | SPEAKER_06   | Le but, attirer les investisseurs et masquer l'importante répression
+[1230.69s - 1232.95s] | SPEAKER_06   | et les violations des droits humains dans le pays.
+[1234.34s - 1236.56s] | SPEAKER_06   | L'année dernière, d'après Amnesty International,
+[1237.14s - 1240.22s] | SPEAKER_06   | 196 personnes ont été exécutées en Arabie Saoudite.
+[1240.82s - 1245.36s] | SPEAKER_06   | Des exécutions qui ne font plus la une des grands médias depuis un certain temps.
+[1247.07s - 1249.41s] | SPEAKER_09   | Un match d'anthologie et une nuit de fête.
+[1249.51s - 1251.67s] | SPEAKER_09   | La fête y continue, c'est notre Une francophone.
+[1252.15s - 1258.44s] | SPEAKER_09   | Ils sont une nouvelle fois sur le toit de l'Europe.
+[1258.58s - 1260.58s] | SPEAKER_09   | Les Rochelais ont réussi l'exploit.
+[1260.70s - 1265.26s] | SPEAKER_09   | Ils ont conservé le titre de la Coupe d'Europe en s'offrant le Leinster 27-26 à Dublin.
+[1265.26s - 1269.06s] | SPEAKER_09   | Et lui voilà donc de retour à la maison, célébré comme des héros à la Rochelle.
+[1269.46s - 1272.56s] | SPEAKER_09   | Des dizaines de milliers de personnes sont venues les acclamer sur le port.
+[1273.51s - 1275.17s] | SPEAKER_09   | Ils sont sur ce bus à Impérial.
+[1275.43s - 1277.29s] | SPEAKER_09   | Une marée jaune et noire, les couleurs du club.
+[1277.59s - 1279.69s] | SPEAKER_09   | Une finale incroyable fêtée jusqu'au bout de la nuit.
+[1279.85s - 1282.39s] | SPEAKER_09   | Retour sur cette victoire avec Christophe Carnineau.
+[1282.95s - 1287.23s] | SPEAKER_04   | L'étendard jaune et noir des Rochelais flotte fièrement dans le ciel de Dublin.
+[1287.95s - 1292.01s] | SPEAKER_04   | La forteresse irlandaise vient de tomber sous les assauts répétés des Français.
+[1292.81s - 1297.91s] | SPEAKER_04   | Une heure et demie plus tôt, tout commence pourtant de la plus mauvaise des manières pour cette finale de Coupe d'Europe.
+[1298.41s - 1302.17s] | SPEAKER_04   | Moins d'une minute de jeu et le 15 du Leinster inscrit déjà un essai.
+[1303.24s - 1306.36s] | SPEAKER_04   | L'entame de match catastrophique se poursuit pour la Rochelle.
+[1306.72s - 1310.18s] | SPEAKER_04   | 11 minutes de jeu à peine et déjà 17-0 pour le Leinster.
+[1310.58s - 1311.74s] | SPEAKER_04   | Un cauchemar irlandais.
+[1312.50s - 1314.02s] | SPEAKER_04   | Les maritimes sont dans les cordes.
+[1314.34s - 1315.88s] | SPEAKER_04   | La révolte peut enfin commencer.
+[1315.88s - 1318.68s] | SPEAKER_03   | Du Lund qui peut lancer l'attaque à Stoy pour Danty.
+[1319.38s - 1322.84s] | SPEAKER_03   | Il a fui la révolte et l'essai de Jonathan Danty.
+[1322.86s - 1326.46s] | SPEAKER_04   | Jonathan Danty puis Ouloupanos se tenir réduisent l'écart.
+[1327.46s - 1331.40s] | SPEAKER_04   | A la mi-temps, les deux équipes rejoignent les vestiaires sur le score de 23 à 14.
+[1331.70s - 1333.94s] | SPEAKER_04   | Le couteau entre les dents pour le 15 Rochelais.
+[1334.02s - 1336.34s] | SPEAKER_01   | Je ne vais pas dire que c'était prévu, mais on savait qu'ils allaient attaquer très fort.
+[1336.98s - 1338.42s] | SPEAKER_01   | L'année dernière, c'était pareil. Chaque année, c'est pareil.
+[1338.68s - 1342.12s] | SPEAKER_01   | Donc voilà, il y a 23 à 14. Le score est quand même petit.
+[1342.66s - 1344.88s] | SPEAKER_01   | Donc à nous de rester dans le match 80 minutes et ça va le faire.
+[1345.26s - 1348.22s] | SPEAKER_04   | A quelques centaines de kilomètres, dans le vieux port de la Rochelle,
+[1348.48s - 1351.18s] | SPEAKER_04   | plusieurs milliers de supporters suivent la féroce bataille.
+[1351.52s - 1354.90s] | SPEAKER_15   | Ici, ici, c'est l'homme !
+[1354.90s - 1357.50s] | SPEAKER_04   | et veulent croire coûte que coûte à un retournement de situation.
+[1357.84s - 1359.38s] | SPEAKER_15   | « Ça peut le faire, ça peut le faire. »
+[1359.38s - 1361.30s] | SPEAKER_15   | « Tout le monde est là pour soutenir l'équipe.
+[1361.48s - 1364.74s] | SPEAKER_15   | On espère que ça va bien se passer, mais ça commence difficilement quand même. »
+[1364.74s - 1367.22s] | SPEAKER_04   | Lors du deuxième acte, l'écart se réduit encore.
+[1367.74s - 1370.10s] | SPEAKER_04   | Les Français ne sont plus qu'à 6 points des Irlandais.
+[1370.56s - 1373.14s] | SPEAKER_04   | Georges-Henri Colomb fait à nouveau plier le Leinster.
+[1377.52s - 1378.86s] | SPEAKER_04   | Antoine Astois transforme.
+[1378.92s - 1381.58s] | SPEAKER_04   | La Rochelle prend les commandes à moins de 10 minutes du terme.
+[1382.04s - 1384.02s] | SPEAKER_04   | Les Jaunes et Noirs viennent de renverser la vapeur
+[1384.02s - 1385.82s] | SPEAKER_04   | dans un match qui leur échappait pourtant.
+[1386.54s - 1389.38s] | SPEAKER_14   | Je joue avec des monstres. On a une équipe de dingue.
+[1389.76s - 1395.24s] | SPEAKER_14   | C'est fabuleux pour ce peuple jaunier noir qui s'en va être encore à la folie.
+[1395.48s - 1399.48s] | SPEAKER_04   | Une seconde couronne européenne consécutive pour cette équipe pleine de caractère
+[1399.48s - 1403.34s] | SPEAKER_04   | qui célébrera ce nouveau sacre avec ses supporters dans les rues de la Rochelle.
+[1404.17s - 1408.31s] | SPEAKER_09   | Et nous partons à présent sur la croisette pour le 76e Festival de Cannes.
+[1408.31s - 1411.93s] | SPEAKER_09   | Les réalisatrices africaines en liste pour la Palme d'Or ovationnée
+[1411.93s - 1414.29s] | SPEAKER_09   | ou le retour en force du cinéma hollywoodien.
+[1414.67s - 1417.53s] | SPEAKER_09   | Petit point d'étape avec notre envoyé spécial Patrick Simoana.
+[1418.15s - 1422.81s] | SPEAKER_02   | C'est sûr, Hollywood est de retour pour le 76e Festival de Cannes après la grande crise du Covid.
+[1422.97s - 1428.85s] | SPEAKER_02   | Flower of the Killer Moon, c'est le grand film de Martin Scorsese revenu avec De Niro, avec DiCaprio.
+[1428.99s - 1432.07s] | SPEAKER_02   | C'est une des plus belles montées de marche de l'histoire évidemment du festival.
+[1432.41s - 1441.05s] | SPEAKER_02   | Ajoutons à ça Harrison Ford avec un très très beau retour d'Indiana Jones et une palme d'honneur bien méritée pour l'acteur.
+[1441.05s - 1446.17s] | SPEAKER_02   | Enfin, il faut ajouter Wes Anderson qui arrive ici en compétition, Tom Hawks.
+[1446.31s - 1450.39s] | SPEAKER_02   | Et puis enfin, on pourrait dire Nathalie Portman qui a illuminé le tapis rouge.
+[1450.43s - 1455.15s] | SPEAKER_02   | On l'a même croisé, Arnold Schwarzenegger, ici dans un hôtel de la Croisette.
+[1455.27s - 1459.41s] | SPEAKER_02   | Donc les films américains sont là, mais ça ne doit pas faire oublier la francophonie.
+[1459.59s - 1468.53s] | SPEAKER_02   | Il faut quand même signaler Monia Chokri en sélection officielle, la formidable Québécoise avec son film simple comme Sylvain qui a enchanté les festivaliers.
+[1468.53s - 1474.25s] | SPEAKER_02   | Et puis enfin, 15 films africains, dont deux emblématiques en compétition officielle.
+[1474.61s - 1479.39s] | SPEAKER_02   | Le premier, c'est le film Banel et Adama, soutenu par TV5Monde,
+[1479.71s - 1482.93s] | SPEAKER_02   | par une jeune réalisatrice sénégalaise, Ramata Tulaissi.
+[1483.31s - 1488.79s] | SPEAKER_02   | Un film qui nous amène au nord du Sénégal et qui parle avec des images magnifiques du réchauffement climatique.
+[1489.23s - 1492.01s] | SPEAKER_02   | Et puis aussi, les filles d'Olpha, film tunisien.
+[1492.13s - 1496.47s] | SPEAKER_02   | C'est la première fois qu'une réalisatrice tunisienne est en compétition officielle.
+[1496.47s - 1505.33s] | SPEAKER_02   | C'est un film magnifique entre documentaire et fiction qui nous parle de la radicalisation des jeunes femmes et qui est basé sur un fait divers réel.
+[1505.65s - 1508.27s] | SPEAKER_02   | C'est une possible palme d'or à mon avis.
+[1508.49s - 1519.13s] | SPEAKER_02   | Donc je voudrais également citer Omar Lafraise qui est un film absolument hilarant et désopilant avec un rédac à thèbes et Benoît Nagymel absolument impériaux.
+[1519.25s - 1524.57s] | SPEAKER_02   | Ils ont monté les marges dans ce film entièrement tourné en Algérie, une sorte de Tarantino algérien.
+[1524.57s - 1530.85s] | SPEAKER_02   | Vous savez ici, il y a eu un buzz parce que Thierry Frémaux, le délégué général du festival, a eu une petite altercation avec un policier municipal.
+[1531.01s - 1533.75s] | SPEAKER_02   | Ça montre que les esprits s'échauffent, un peu comme le temps d'ailleurs.
+[1533.91s - 1538.27s] | SPEAKER_02   | Ça faisait 7 jours qu'il pleuvait. Là, il fait beau, le festival est bien lancé.
+[1538.69s - 1546.01s] | SPEAKER_02   | Il ne nous reste plus qu'à attendre samedi la possible palme d'or pour savoir qui va succéder à Ruben Osloud, qui cette année est le président du jury.
+[1546.41s - 1550.39s] | SPEAKER_02   | On le saura donc. La dernière ligne droite, on vous la fera vivre sur TV5 Monde.
+[1553.10s - 1554.48s] | SPEAKER_09   | Et 64 minutes se poursuit.

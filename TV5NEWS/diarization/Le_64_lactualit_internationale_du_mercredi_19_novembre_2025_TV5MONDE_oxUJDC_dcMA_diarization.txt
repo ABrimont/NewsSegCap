@@ -1,0 +1,335 @@
+INTERVALLE           | LOCUTEUR     | TEXTE
+----------------------------------------------------------------------------------------------------
+[011.54s - 016.12s] | SPEAKER_03   | Soyez les bienvenus dans 64 minutes. Merci d'avoir choisi TV5 Monde à la une de l'actualité.
+[016.22s - 021.14s] | SPEAKER_03   | Un document exceptionnel TV5 Monde sur l'afflux de réfugiés soudanais au Tchad voisin.
+[021.56s - 024.82s] | SPEAKER_03   | Des civils exténués qui ont fui la guerre et les massacres d'Arfour.
+[025.30s - 030.06s] | SPEAKER_03   | Certains de ces civils racontent les atrocités commises à El Fasher par les paramilitaires FSR.
+[030.46s - 034.20s] | SPEAKER_03   | Notre envoyé spécial à Tineh, Nadia Madouin-Foud, a pu les rencontrer.
+[034.36s - 037.58s] | SPEAKER_03   | Un reportage et des témoignages rares à découvrir dans un instant.
+[038.18s - 040.84s] | SPEAKER_03   | Israël multiplie les bombardements dans le sud du Liban.
+[040.84s - 045.62s] | SPEAKER_03   | Hier soir, 13 personnes ont été tuées dans le camp de réfugiés palestiniens d'Aïnel Heloué.
+[046.00s - 048.86s] | SPEAKER_03   | Israël dit avoir visé un camp d'entraînement du Hamas
+[048.86s - 052.46s] | SPEAKER_03   | et annonce mener en ce moment des raids aériens contre le Hezbollah.
+[053.02s - 057.16s] | SPEAKER_03   | Le courage d'Amin Kessassi, dont le petit frère a été assassiné jeudi dernier à Marseille.
+[057.52s - 061.76s] | SPEAKER_03   | Le militant écologiste français, connu pour son combat contre les ravages du trafic de drogue,
+[062.22s - 064.94s] | SPEAKER_03   | réagit pour la première fois dans les colonnes du journal Le Monde.
+[065.28s - 068.64s] | SPEAKER_03   | « Non, je ne me tairai pas, je dirais la violence du narcotrafic »,
+[068.64s - 072.30s] | SPEAKER_03   | déclare le jeune homme de 22 ans qui vit sous protection policière.
+[072.78s - 076.56s] | SPEAKER_03   | Au sommaire également, les fascinantes créatures du sculpteur David Altmej.
+[076.62s - 081.42s] | SPEAKER_03   | Elles sont exposées à la Galerie de l'Université du Québec jusqu'au 17 janvier.
+[081.48s - 085.42s] | SPEAKER_03   | Une rétrospective qui court sur 30 ans de création.
+[085.56s - 088.94s] | SPEAKER_03   | Ça s'appelle Agora, visite guidée dans la page culture de ce journal.
+[089.62s - 091.42s] | SPEAKER_03   | 64 débats avec une question.
+[091.66s - 095.56s] | SPEAKER_03   | Un monde sans tabac est-il possible d'ici 2040 ?
+[095.56s - 096.46s] | SPEAKER_03   | L'Europe ouvre la voie.
+[096.46s - 102.44s] | SPEAKER_03   | Les Maldives viennent carrément d'interdire de fumer aux personnes nées en 2017, mais aussi, nous le verrons, aux touristes.
+[102.50s - 108.00s] | SPEAKER_03   | En attendant, les chiffres sont alarmants. Le tabac serait responsable de 10% de la totalité des décès en Europe.
+[108.42s - 109.84s] | SPEAKER_03   | 64 minutes, c'est parti.
+[111.08s - 119.52s] | SPEAKER_03   | Les civils soudanais continuent de fuir la guerre et les massacres.
+[119.82s - 123.04s] | SPEAKER_03   | 2000 personnes ont encore franchi la frontière ces derniers jours.
+[123.52s - 128.48s] | SPEAKER_03   | Certains ont accepté de raconter ce qu'ils ont vu à El Facher, théâtre d'atrocité depuis plusieurs semaines.
+[128.48s - 132.48s] | SPEAKER_03   | Des témoignages rares qu'a pu recueillir notre envoyée spéciale Nadia Benmanouf.
+[133.30s - 135.82s] | SPEAKER_03   | Benmafoud a tiné au Tchad. Voici son reportage.
+[137.65s - 140.73s] | SPEAKER_19   | De l'autre côté de l'abri militaire se trouve le Soudan.
+[140.95s - 147.73s] | SPEAKER_19   | Ceux qui ont réussi à fuir le Darfour viennent en petite camionnette ou à pied après plusieurs jours de marche entre El Facher et Tiné.
+[149.45s - 154.61s] | SPEAKER_19   | Cette famille vient tout juste d'arriver. Elle a fui El Facher quelques jours avant l'assaut ultime sur la ville.
+[154.61s - 163.35s] | SPEAKER_05   | Tu n'as pas d'autre choix que de partir la nuit, à partir de 21h environ.
+[164.31s - 165.81s] | SPEAKER_05   | Soit tu passes, soit tu meurs.
+[166.19s - 168.03s] | SPEAKER_05   | Et tu dois passer par la tranchée.
+[169.17s - 170.93s] | SPEAKER_03   | Ils l'ont creusée tout autour d'El Facher.
+[172.25s - 174.79s] | SPEAKER_05   | Il y a une quantité de cadavres dans cette tranchée.
+[175.65s - 179.71s] | SPEAKER_05   | C'est dans un tel état de putréfaction que tu as du mal à marcher.
+[180.99s - 183.71s] | SPEAKER_05   | Tu es obligé de te frayer un chemin et de marcher dessus.
+[183.71s - 190.85s] | SPEAKER_05   | Et si tu entends un bruit où les paramilitaires arrivaient, tu te mets au milieu des cadavres et tu fais le mort.
+[193.25s - 201.03s] | SPEAKER_19   | Cette tranchée qui entoure El Facher est que les Soudanais appellent le trottoir et mentionné par de nombreux réfugiés qui ont quitté la ville ces derniers mois.
+[201.47s - 205.75s] | SPEAKER_19   | Samia et ses enfants ont fui le lendemain de la chute d'El Facher au petit matin.
+[205.75s - 216.23s] | SPEAKER_15   | On se cachait dans des trous sous terre. On y restait deux, trois jours et quand il y avait une accalmie, on prenait le risque de sortir pour chercher à manger.
+[216.63s - 221.61s] | SPEAKER_15   | On trouvait des céréales que je mélangeais à l'eau pour mes enfants et qu'on mangeait cachées dans les trous.
+[222.81s - 226.47s] | SPEAKER_19   | Ces réfugiés n'ont pas de nouvelles de ceux qui n'ont pas réussi à fuir El Fasher.
+[226.67s - 233.33s] | SPEAKER_19   | Selon les estimations, entre 170 000 et 225 000 personnes étaient encore bloquées dans la ville au moment de sa chute.
+[233.33s - 239.87s] | SPEAKER_03   | Un reportage TV5MONDE de Nadia Benmafoud qui est avec nous en direct de Tineh au Tchad.
+[240.01s - 240.81s] | SPEAKER_03   | Bonsoir Nadia.
+[241.01s - 245.23s] | SPEAKER_03   | Un responsable des Nations Unies vient d'alerter sur les atrocités commises au Soudan.
+[245.37s - 247.05s] | SPEAKER_03   | Il dénonce une impunité totale.
+[247.49s - 249.99s] | SPEAKER_03   | Est-ce que vous, lorsque vous avez rencontré ces civils,
+[250.45s - 258.20s] | SPEAKER_03   | cette phrase est revenue, ce mot est revenu, celui d'impunité ?
+[258.20s - 263.04s] | SPEAKER_18   | Comme vous le disiez, les Nations Unies parlent notamment des meurtres à caractère ethnique.
+[263.04s - 267.24s] | SPEAKER_18   | qui les évoquent des actes de torture, des exécutions sommaires,
+[267.32s - 270.12s] | SPEAKER_18   | mais aussi l'utilisation du viol comme arme de guerre.
+[270.94s - 275.10s] | SPEAKER_18   | Et ces témoignages de violence ne remontent pas à la chute d'El Fasher,
+[275.20s - 276.50s] | SPEAKER_18   | c'est-à-dire le 26 octobre dernier.
+[277.12s - 281.36s] | SPEAKER_18   | Ces témoignages, j'ai pu les recueillir depuis avril 2023,
+[281.52s - 282.80s] | SPEAKER_18   | c'est-à-dire le début de ce conflit.
+[283.36s - 285.36s] | SPEAKER_18   | Ces témoignages, j'ai pu les entendre aussi bien cette fois-ci,
+[285.44s - 286.84s] | SPEAKER_18   | à Thinay, après la chute d'El Fasher,
+[287.14s - 288.94s] | SPEAKER_18   | mais j'ai pu aussi les recueillir il y a plusieurs mois,
+[289.06s - 291.02s] | SPEAKER_18   | à Hadré ou dans d'autres camps de l'Est.
+[291.02s - 295.68s] | SPEAKER_18   | Et ces réfugiés soudanais qui ont réussi à atteindre le Tchad voisin,
+[296.04s - 299.92s] | SPEAKER_18   | ils nous parlent de violences qu'ils ont subies aussi bien dans leur ville au Soudan
+[299.92s - 301.68s] | SPEAKER_18   | que sur les routes qu'ils ont empruntées.
+[302.16s - 305.84s] | SPEAKER_18   | Sur ces routes, il y a des checkpoints qui sont entre les mains des paramilitaires.
+[306.40s - 311.38s] | SPEAKER_18   | Ils disent avoir subi des humiliations, des humiliations systématiques, des pillages.
+[312.12s - 316.66s] | SPEAKER_18   | Ils sont volés de tous leurs biens quand ils passent cette route et quand ils sont au Soudan aussi.
+[316.66s - 320.92s] | SPEAKER_18   | Et puis il y a aussi des viols que subissent hommes et femmes.
+[321.02s - 321.82s] | SPEAKER_18   | il faut quand même le dire.
+[322.78s - 327.66s] | SPEAKER_18   | Puis finalement, souvent ce sont les hommes qui sont pris pour cible sur la route
+[327.66s - 331.12s] | SPEAKER_18   | et souvent c'est eux qui finissent par être exécutés par ces paramilitaires.
+[331.52s - 334.32s] | SPEAKER_18   | De l'autre côté, les femmes et les filles, les très jeunes filles,
+[334.32s - 338.90s] | SPEAKER_18   | elles vont plutôt subir des agressions à caractère sexuel qui vont aller jusqu'au viol.
+[339.38s - 344.20s] | SPEAKER_03   | Merci beaucoup Nadia Benmafou d'envoyer spécial de TV5MONDE à Thiné.
+[344.30s - 350.66s] | SPEAKER_03   | Au Tchad, on suit évidemment cette crise humanitaire inquiétante avec vous dans nos prochaines éditions.
+[351.66s - 355.56s] | SPEAKER_03   | Un dernier mot pour vous dire que le Conseil des droits de l'homme souhaite qu'une enquête soit menée
+[355.56s - 359.44s] | SPEAKER_03   | justement sur les violations du droit international humanitaire qui auraient été commises,
+[359.86s - 363.22s] | SPEAKER_03   | en particulier dans cette ville d'El Fasher que l'on évoquait à l'instant.
+[364.12s - 368.90s] | SPEAKER_03   | Dans l'actualité également, un raid israélien qui a fait un mort ce matin dans le district de Binchbail,
+[368.90s - 373.16s] | SPEAKER_03   | dans le sud du pays. Hier soir, 13 personnes ont été tuées par l'armée israélienne
+[373.16s - 376.20s] | SPEAKER_03   | qui a bombardé le camp de réfugiés palestiniens d'Ayn el-Heloué.
+[376.62s - 379.90s] | SPEAKER_03   | Israël dit avoir visé un camp d'entraînement du Hamas palestinien.
+[379.90s - 381.90s] | SPEAKER_03   | Le récit de Florent Krebseg.
+[383.40s - 387.74s] | SPEAKER_17   | Une frappe israélienne cet après-midi touche le village de Shaour dans le sud du Liban.
+[388.46s - 393.28s] | SPEAKER_17   | La même où selon l'armée israélienne, le Hezbollah serait en train de rétablir ses positions.
+[394.16s - 397.08s] | SPEAKER_17   | Plus au nord, quelques heures après les raids de la nuit dernière,
+[397.24s - 403.58s] | SPEAKER_17   | les habitants du camp de réfugiés palestiniens d'Ain al-Iloé constatent hébété l'ampleur des dégâts.
+[405.90s - 409.40s] | SPEAKER_14   | Le moment de l'attaque a été terrifiant, indescriptible.
+[409.40s - 413.24s] | SPEAKER_14   | Un moment bouleversant. Toutes les maisons ont été endommagées.
+[413.36s - 418.96s] | SPEAKER_14   | Nous étions tous assis là quand ça a frappé. De la poussière, du verre, des pierres, tout ça nous est tombé dessus.
+[420.10s - 424.48s] | SPEAKER_17   | À quelques mètres de là, des secouristes sont en quête de restes humains.
+[425.62s - 430.34s] | SPEAKER_17   | Ici, on parle d'un garage, d'une zone d'habitation de civils ou d'un terrain de football.
+[431.08s - 435.76s] | SPEAKER_17   | Israël dit avoir frappé un camp d'entraînement du Hamas palestinien.
+[435.76s - 443.13s] | SPEAKER_17   | L'armée israélienne qui diffuse ces images, dite avoir visé des terroristes qui fomentaient des attentats.
+[443.87s - 450.35s] | SPEAKER_17   | Des bâtiments ont été touchés, des voitures également, qui étaient comme ici, en train de circuler.
+[451.45s - 455.87s] | SPEAKER_17   | Des attaques répétées, malgré un cessez-le-feu, toujours en vigueur.
+[457.53s - 460.53s] | SPEAKER_03   | Notre éditorialiste Slimane Zegidour nous a rejoint. Bonsoir Slimane.
+[460.59s - 460.89s] | SPEAKER_03   | Bonsoir.
+[460.99s - 466.69s] | SPEAKER_03   | Parallèlement à ces bombardements, Israël est accusé de construire un mur dans le sud du Liban. Qu'en est-il au juste ?
+[466.69s - 471.41s] | SPEAKER_16   | Et accusée par les observateurs de la FINUL, la force d'interposition des Nations Unies,
+[471.81s - 477.73s] | SPEAKER_16   | qui déploie à peu près 11 000 soldats observateurs, en moitié européens, dont beaucoup de Français.
+[477.73s - 483.89s] | SPEAKER_16   | C'est elle qui a dénoncé la construction de ce mur le long de la frontière israélo-libanaise.
+[484.43s - 487.63s] | SPEAKER_16   | Du coup, le gouvernement libanais a déposé plainte, envoie le mur,
+[487.95s - 493.75s] | SPEAKER_16   | et envoie les dips des forces de la FINUL, déposer une plainte auprès du Conseil de sécurité de l'ONU
+[493.75s - 498.73s] | SPEAKER_16   | pour violation du cessez-le-feu et de l'intégrité territoriale libanaise.
+[498.79s - 502.09s] | SPEAKER_03   | L'armée israélienne devait évacuer le territoire libanais le 18 février dernier.
+[502.25s - 505.45s] | SPEAKER_03   | Quelle est la situation aujourd'hui en dehors de cette histoire de mur ?
+[505.45s - 510.41s] | SPEAKER_16   | Effectivement Mohamed, le cessez-le-feu est entré en vigueur en novembre 2024
+[510.41s - 516.93s] | SPEAKER_16   | et en 2017, donc en février, l'État d'Israël devait évacuer.
+[517.57s - 520.17s] | SPEAKER_16   | Israël a gardé cinq postes fortifiés.
+[520.17s - 524.35s] | SPEAKER_16   | On les voit s'échelonner sur le long des 80 km de frontières entre les deux pays.
+[524.87s - 528.33s] | SPEAKER_16   | Regarde, ce sont des points rouges, ce sont des postes fortifiés sur des collines
+[528.33s - 531.77s] | SPEAKER_16   | qui sont donc en surplomb sur les vallées libanaises et les villages.
+[532.21s - 536.65s] | SPEAKER_16   | Et les points jaunes, ce sont les agglomérations libanaises où l'armée libanaise ne peut pas revenir.
+[537.11s - 542.13s] | SPEAKER_16   | Alors le motif officiel d'Israël, c'est que nous restons tant que le Hezbollah n'est pas désarmé.
+[542.35s - 545.95s] | SPEAKER_16   | Ce à quoi le Hezbollah répond, nous ne désarmons pas tant que le pays est occupé.
+[546.07s - 548.07s] | SPEAKER_03   | Et quand dit le comité de suivi du cessez-le-feu ?
+[548.07s - 554.07s] | SPEAKER_16   | Alors le comité de suivi qui est constitué d'observateurs américains et français qui sont les parrains principaux du cessez-le-feu,
+[554.07s - 565.59s] | SPEAKER_16   | mais il y a aussi des Israéliens, des gens de la Finule et des Libanais, n'ont pas interdit, n'ont pas dissuadi Israël d'ouvrir ces points de fortification
+[565.59s - 571.21s] | SPEAKER_16   | qui mobilisent à peu près un millier de soldats qui sont donc en permanence présents au Liban.
+[571.21s - 578.27s] | SPEAKER_16   | Et ce comité de suivi n'a pas pu néanmoins aussi imposer à Israël un respect complet de ces celles-ci,
+[578.33s - 583.17s] | SPEAKER_16   | puisqu'il y a eu 5000 violations depuis qui ont coûté la vie à une centaine de Libanais.
+[583.59s - 590.55s] | SPEAKER_16   | Et l'aviation israélienne, vous venez de l'indiquer, a encore bombardé cet après-midi les agglomérations libanaises du Sud.
+[590.67s - 592.67s] | SPEAKER_03   | Merci Slimane pour ces précisions.
+[593.41s - 598.85s] | SPEAKER_03   | Dans la région, toujours la Syrie avec l'ouverture hier du premier procès consacré au massacre contre la minorité halawite.
+[598.85s - 604.21s] | SPEAKER_03   | C'était il y a près de huit mois. 1500 personnes avaient été tuées dans la région russe de Swahida.
+[604.39s - 608.49s] | SPEAKER_03   | Sur le banc des accusés, il y a des anciens militaires du régime de Bachar al-Assad,
+[608.55s - 612.11s] | SPEAKER_03   | mais aussi des membres des factions armées proches du nouveau pouvoir syrien.
+[612.59s - 615.15s] | SPEAKER_03   | Eloïse Blondel est notre envoyée spéciale sur place à Alep.
+[615.92s - 621.94s] | SPEAKER_00   | Eh bien, ce procès est historique. Il concentre en réalité plusieurs enjeux majeurs pour la série d'aujourd'hui.
+[622.44s - 627.36s] | SPEAKER_00   | D'abord, il y a un enjeu de transparence. C'est la première fois qu'un procès est ouvert au public.
+[627.36s - 632.56s] | SPEAKER_00   | Les autorités ont d'ailleurs débuté l'audience en marquant une rupture avec les pratiques du régime Assad,
+[632.96s - 636.70s] | SPEAKER_00   | où les forces de sécurité échappaient systématiquement à toute responsabilité.
+[637.44s - 640.58s] | SPEAKER_00   | Ensuite, c'est un enjeu de crédibilité judiciaire.
+[640.68s - 643.76s] | SPEAKER_00   | Dans le box, on retrouve non seulement des partisans de l'ancien régime,
+[644.14s - 648.18s] | SPEAKER_00   | mais aussi des agents du ministère de la Défense, du gouvernement actuel.
+[648.58s - 653.36s] | SPEAKER_00   | Et ça, c'est hors du commun pour les Syriens, car cela montre que tout le monde est égal devant la loi.
+[653.92s - 656.62s] | SPEAKER_00   | Et puis, l'enjeu de stabilité est central.
+[656.62s - 661.36s] | SPEAKER_00   | Les autorités veulent gagner la confiance d'une population traumatisée par des années de violence,
+[661.80s - 664.72s] | SPEAKER_00   | mais aussi donner des gages à la communauté internationale,
+[665.14s - 669.22s] | SPEAKER_00   | car ce procès est présenté comme une étape vers une justice transitionnelle.
+[669.64s - 675.48s] | SPEAKER_00   | Et pourtant, beaucoup de Syriens ont été très critiques concernant la présence de juges issus de l'ancien régime,
+[675.86s - 677.10s] | SPEAKER_00   | réhabilités pour l'occasion.
+[677.64s - 682.16s] | SPEAKER_00   | D'autres dénoncent des procédures expéditives avec 14 personnes jugées en 4 heures
+[682.16s - 684.12s] | SPEAKER_00   | et des aveux arrachés sous la contrainte.
+[684.56s - 687.74s] | SPEAKER_00   | Il y a cette mère d'un des prévenus qui a pu parler à son fils quelques secondes
+[687.74s - 692.20s] | SPEAKER_00   | et qui m'a confié qu'il avait le dos cassé et qu'il avait perdu la vue depuis son séjour en prison.
+[692.80s - 695.80s] | SPEAKER_00   | Autant d'éléments qui interrogent sur les raisons réelles de ce procès.
+[697.74s - 702.10s] | SPEAKER_03   | La réhabilitation spectaculaire de Mohamed Ben Salman, le prince héritier d'Arabie saoudite,
+[702.18s - 705.70s] | SPEAKER_03   | a été reçue en grande pompe à la Maison-Blanche et avec les honneurs de Donald Trump
+[705.70s - 709.06s] | SPEAKER_03   | qui a promis notamment la livraison d'avions de combat à Riyad.
+[709.44s - 713.04s] | SPEAKER_03   | Un président américain qui a aussi défendu son hôte à propos de l'assassinat.
+[713.04s - 716.68s] | SPEAKER_03   | Le journaliste Jamal Khashoggi s'était en Turquie.
+[717.24s - 720.98s] | SPEAKER_03   | Un président américain qui était plutôt tendu sur cette visite.
+[721.10s - 722.52s] | SPEAKER_03   | Il s'en est pris violemment à une journaliste.
+[722.64s - 726.30s] | SPEAKER_03   | Ce n'est pas une première, mais cette fois, la remarque visait une reporter d'ABC.
+[726.82s - 728.56s] | SPEAKER_03   | Et cette remarque a tourné à la menace.
+[729.00s - 732.78s] | SPEAKER_03   | C'est la deuxième fois en l'espace de quelques jours que Donald Trump fait preuve d'une telle agressivité
+[732.78s - 734.58s] | SPEAKER_03   | face à des journalistes femmes.
+[734.84s - 736.02s] | SPEAKER_03   | Le récit de Luc Hortel.
+[738.00s - 742.34s] | SPEAKER_09   | Mardi, dans le bureau Oval, en pleine visite d'état du prince héritier saoudien
+[742.34s - 748.18s] | SPEAKER_09   | Mohamed Ben Salman, les questions d'une journaliste de la chaîne ABC mettent le feu au poudre.
+[748.18s - 755.06s] | SPEAKER_06   | Monsieur le Président, est-il approprié que votre famille fasse des affaires en Arabie Saoudite pendant que vous êtes président ?
+[755.06s - 756.12s] | SPEAKER_06   | N'est-ce pas un conflit d'intérêts ?
+[756.12s - 761.76s] | SPEAKER_06   | Et votre Altesse Royale et les services de renseignement américains ont conclu que vous avez orchestré le meurtre brutal d'un journaliste.
+[762.06s - 764.54s] | SPEAKER_06   | Pourquoi les Américains devraient-ils vous faire confiance ?
+[764.54s - 768.02s] | SPEAKER_12   | Vous êtes avec qui ?
+[768.02s - 769.54s] | SPEAKER_06   | Je suis avec ABC News, monsieur.
+[770.04s - 772.88s] | SPEAKER_11   | ABC Fake News, parmi les pires.
+[773.08s - 774.44s] | SPEAKER_11   | parmi les pires dans le métier.
+[775.00s - 776.18s] | SPEAKER_11   | Mais je vais répondre à votre question.
+[776.56s - 779.12s] | SPEAKER_11   | Je n'ai rien à voir avec les affaires familiales.
+[780.12s - 783.08s] | SPEAKER_09   | Le président américain accuse la journaliste d'ABC
+[783.08s - 787.22s] | SPEAKER_09   | de chercher à embarrasser son invité, le prince héritier saoudien,
+[787.74s - 790.22s] | SPEAKER_09   | pourtant impliqué selon les renseignements américains
+[790.22s - 794.14s] | SPEAKER_09   | dans l'assassinat du journaliste Jamal Khashoggi en 2018.
+[795.24s - 796.98s] | SPEAKER_09   | Autre dossier embarrassant évoqué,
+[797.28s - 800.26s] | SPEAKER_09   | les fils du président et son gendre Jared Kushner
+[800.26s - 802.58s] | SPEAKER_09   | sont en affaires avec l'Arabie saoudite,
+[802.58s - 809.38s] | SPEAKER_09   | Mais Donald Trump nie tout conflit d'intérêt. Une dernière question va finir d'enflammer le président américain.
+[809.74s - 816.68s] | SPEAKER_06   | Monsieur le Président, pourquoi attendre que le Congrès publie les dossiers Epstein ? Pourquoi ne pas simplement le faire maintenant ?
+[816.68s - 822.96s] | SPEAKER_11   | Vous savez, ce n'est pas la question qui me dérange. C'est votre attitude. Je pense que vous êtes une journaliste épouvantable.
+[823.50s - 829.40s] | SPEAKER_11   | Et je pense que la licence devrait être retirée à IBC parce que vos informations sont tellement fausses et tellement mauvaises.
+[830.35s - 834.69s] | SPEAKER_09   | Déjà quatre jours plus tôt, à bord d'Air Force One, une autre altercation avait eu lieu.
+[835.39s - 837.73s] | SPEAKER_09   | Là aussi, le dossier Epstein est abordé.
+[838.43s - 841.47s] | SPEAKER_09   | Cité à plusieurs reprises dans les mails du criminel sexuel,
+[841.77s - 845.41s] | SPEAKER_09   | Donald Trump est interrogé par une journaliste de Bloomberg sur le sujet.
+[846.41s - 849.47s] | SPEAKER_18   | Monsieur, s'il n'y a rien d'incriminant dans les fichiers, monsieur, pourquoi ne pas...
+[849.47s - 851.89s] | SPEAKER_09   | Tais-toi, la truie, tais-toi !
+[851.89s - 855.03s] | SPEAKER_09   | Ces échanges surviennent à un moment délicat pour Donald Trump.
+[855.03s - 857.51s] | SPEAKER_09   | poussé à faire volte-face sur l'affaire Epstein
+[857.51s - 860.41s] | SPEAKER_09   | et confronté à des divisions au sein de son propre camp.
+[862.91s - 865.89s] | SPEAKER_03   | En France, le courage et la dignité d'Amin Kessassi,
+[865.93s - 868.63s] | SPEAKER_03   | dont le petit frère a été assassiné à Marseille il y a six jours.
+[868.99s - 872.85s] | SPEAKER_03   | Le militant écologiste engagé contre le narcotrafic dans la cité phocéenne
+[872.85s - 875.95s] | SPEAKER_03   | a réagi pour la première fois dans les colonnes du journal Le Monde.
+[876.35s - 878.67s] | SPEAKER_03   | « Non, je ne me tairai pas », déclare le jeune homme de 22 ans
+[878.67s - 880.35s] | SPEAKER_03   | qui vit sous protection policière.
+[880.73s - 884.01s] | SPEAKER_03   | Voyez ce reportage de notre partenaire France 2, il est signé Théo Souman.
+[884.73s - 890.05s] | SPEAKER_08   | Six jours après l'assassinat de son petit frère Mehdi, Amine Kessassi s'exprime pour la première fois.
+[890.81s - 899.71s] | SPEAKER_08   | À ce crime d'intimidation, selon le ministre de l'Intérieur, le militant écologiste de 22 ans répond sans détour dans les colonnes du journal Le Monde.
+[900.50s - 907.56s] | SPEAKER_08   | Non, je ne me tairai pas. Je dirai et répéterai que mon frère Mehdi est mort pour rien. Je dirai la violence du narcotrafic.
+[908.22s - 916.28s] | SPEAKER_08   | Dans cette tribune, empreinte d'émotion et de détermination, Amine Kessassi réaffirme son engagement contre le trafic de drogue et ses ravages.
+[917.50s - 926.26s] | SPEAKER_08   | Voici ce que font les trafiquants. Ils tentent d'annuler toute résistance, de briser toute volonté, de tuer dans l'oeuf tout embryon de révolte pour étendre leur pouvoir sur nos vies.
+[926.68s - 931.82s] | SPEAKER_08   | Ce matin, dans le quartier où Mehdi Kessassi a été tué, les habitants saluent le courage de son grand frère.
+[931.82s - 938.54s] | SPEAKER_09   | Il a un caractère impressionnant. Au lieu de s'appuyer sur son sort, il montre qu'il n'a pas peur face aux assassins de son frère.
+[938.84s - 944.76s] | SPEAKER_01   | Ça fait plusieurs morts à Marseille, tout le temps, tout le temps, tout le temps, et ça serait bien que ça s'arrête, même si ça ne va pas s'arrêter de suite.
+[944.98s - 948.66s] | SPEAKER_01   | Mais c'est honorable de vouloir continuer et de ne pas céder face à la pression.
+[949.04s - 960.80s] | SPEAKER_12   | Courage à lui de mener ce combat. Est-ce qu'en continuant comme ça, ça ne va pas causer encore des dégâts avec des personnes innocentes ? Honnêtement, je ne sais pas.
+[960.80s - 966.54s] | SPEAKER_08   | De son côté, le maire de Marseille, Benoît Payan, réclame plus de moyens pour lutter contre le narcotrafic.
+[967.16s - 971.78s] | SPEAKER_07   | Ce qui s'est passé là, à mon avis, est un défi à l'État.
+[972.30s - 976.32s] | SPEAKER_07   | Et que l'État doit répondre. Et que quand on prend un coup de la mafia, on doit en rendre dix.
+[976.56s - 984.36s] | SPEAKER_07   | Et je demande à ce que le parquet, le PNACO, le parquet national anti-narcotrafic, vienne s'installer à Marseille.
+[984.84s - 987.14s] | SPEAKER_08   | Sur le rond-point où Mehdi Kessassi a perdu la vie.
+[987.30s - 990.78s] | SPEAKER_08   | Sa famille est venue ce matin se recueillir longuement et déposer des fleurs.
+[991.08s - 992.44s] | SPEAKER_08   | Sous protection de la police.
+[993.16s - 998.28s] | SPEAKER_08   | C'est d'ici qu'une marche blanche s'élancera samedi à 15h à l'appel des proches de la victime.
+[1000.48s - 1007.10s] | SPEAKER_03   | Et à propos de narcotrafic, sachez que Gérald Darmanin réclame aux Émirats arabes unis l'extradition d'une quinzaine de personnes.
+[1007.26s - 1011.08s] | SPEAKER_03   | Des narcotrafiquants présumés particulièrement signalés, recherchés par Paris.
+[1011.58s - 1016.40s] | SPEAKER_03   | Le ministre français de la Justice était hier en visite sur place aux Émirats arabes unis.
+[1016.96s - 1020.86s] | SPEAKER_03   | La France gangrénée par le narcotrafic, le marché de la drogue explose.
+[1020.86s - 1024.16s] | SPEAKER_03   | Décryptage chiffre à la pluie avec Démeth Korkmaz.
+[1030.13s - 1033.93s] | SPEAKER_03   | Bonsoir Démeth. Pour commencer, la France, on l'aurait presque oubliée,
+[1034.01s - 1035.95s] | SPEAKER_03   | mais était relativement épargnée jusqu'en 2020
+[1035.95s - 1039.09s] | SPEAKER_03   | et elle est subitement devenue un des pays européens les plus touchés.
+[1039.47s - 1043.77s] | SPEAKER_02   | Absolument. Il suffit de regarder ce tableau des saisies en France.
+[1044.47s - 1050.01s] | SPEAKER_02   | 53 tonnes de cocaïne l'année dernière, c'est une augmentation de 130%.
+[1050.01s - 1055.03s] | SPEAKER_02   | Explosion également pour l'ecstasy, 9 millions de comprimés saisis.
+[1055.63s - 1057.73s] | SPEAKER_02   | La hausse est quasi similaire.
+[1057.97s - 1061.67s] | SPEAKER_02   | Alors, vous savez, les cartels n'exportent pas seulement leurs drogues,
+[1061.73s - 1063.53s] | SPEAKER_02   | ils exportent également leurs pratiques.
+[1063.99s - 1065.91s] | SPEAKER_02   | Torture et homicide en font partie.
+[1066.07s - 1069.73s] | SPEAKER_02   | D'ailleurs, les images que vous voyez sont celles du ministère de l'Intérieur
+[1069.73s - 1073.43s] | SPEAKER_02   | qui a commandé un clip pour sensibiliser les consommateurs français
+[1073.43s - 1078.51s] | SPEAKER_02   | qui peuvent trouver cool encore de prendre de la drogue durant les soirées festives.
+[1078.51s - 1081.87s] | SPEAKER_02   | Mais en réalité, c'est presque cautionner ces pratiques criminelles.
+[1082.01s - 1084.83s] | SPEAKER_02   | 2023 a d'ailleurs été une année record en termes d'homicides.
+[1085.03s - 1093.17s] | SPEAKER_02   | 315 meurtres liés au narco-trafique, 176 personnes arrêtées, un quart avait moins de 20 ans.
+[1093.35s - 1096.07s] | SPEAKER_03   | Et en France, on parle même désormais d'émettre de narcomicides.
+[1096.21s - 1100.15s] | SPEAKER_03   | Et c'est le marché de la cocaïne qui serait le plus florissant de ces activités illicites.
+[1100.65s - 1105.97s] | SPEAKER_02   | Oui, alors de manière cynique, le marché est en plein boom, même si les chiffres sont difficiles à quantifier.
+[1105.97s - 1111.45s] | SPEAKER_02   | On estime qu'en France, cette activité génère 7 milliards d'euros de chiffre d'affaires.
+[1111.45s - 1119.13s] | SPEAKER_02   | C'est 21 000 emplois à temps plein, 240 000 personnes qui en vivent de manière directe ou indirecte.
+[1119.31s - 1120.43s] | SPEAKER_02   | Je vais être encore plus concrète.
+[1120.55s - 1122.95s] | SPEAKER_02   | Récemment, à Nancy, un point de deal a été démantelé.
+[1123.35s - 1127.25s] | SPEAKER_02   | Eh bien, figurez-vous que ce site générait 8 000 euros par jour.
+[1127.61s - 1129.51s] | SPEAKER_02   | Mais c'est un problème européen.
+[1129.71s - 1131.05s] | SPEAKER_02   | Tous les pays sont concernés.
+[1131.41s - 1137.35s] | SPEAKER_02   | À l'échelle européenne, d'ailleurs, ce marché est estimé à 31 milliards d'euros, comme vous le voyez sur ce tableau.
+[1137.35s - 1141.63s] | SPEAKER_03   | Tous les pays européens concernés démettent, mais la Belgique et les Pays-Bas occupent une position,
+[1141.75s - 1146.23s] | SPEAKER_03   | une place cruciale dans ce qu'on pourrait appeler la géographie européenne du trafic de drogue.
+[1146.31s - 1148.01s] | SPEAKER_02   | Oui, mais ce n'a pas toujours été le cas.
+[1148.15s - 1154.21s] | SPEAKER_02   | C'est arrivé progressivement, puisque jusque dans les années 90, c'est l'Espagne qui en était l'épicentre.
+[1154.53s - 1159.47s] | SPEAKER_02   | Les ports d'Anvers et de Rotterdam sont aujourd'hui les principales portes d'entrée.
+[1159.79s - 1161.99s] | SPEAKER_02   | Pourquoi ? Parce que ce sont les deux plus gros,
+[1161.99s - 1167.03s] | SPEAKER_02   | et aussi parce que ces ports charrient des quantités astronomiques de marchandises.
+[1167.35s - 1173.05s] | SPEAKER_02   | Rotterdam traite l'équivalent de 435 millions de tonnes de marchandises,
+[1173.05s - 1179.35s] | SPEAKER_02   | 277 millions de tonnes pour Anvers et en comparaison, le Havre, c'est 82 millions.
+[1179.35s - 1184.35s] | SPEAKER_02   | Alors, la difficulté est liée à cette masse considérable, il y a littéralement embouteillage,
+[1184.35s - 1188.85s] | SPEAKER_02   | il faut aller vite, il n'y a pas suffisamment de personnel et les contrôles sont insuffisants.
+[1188.85s - 1193.95s] | SPEAKER_02   | Vous savez, seuls 10% des conteneurs en provenance d'Amérique latine sont contrôlés.
+[1193.95s - 1197.79s] | SPEAKER_02   | C'est un défi majeur pour les pays européens car, d'après les projections,
+[1197.79s - 1200.61s] | SPEAKER_02   | les volumes de marchandises qui transitent par les ports
+[1200.61s - 1205.25s] | SPEAKER_02   | devraient connaître une hausse de 50% d'ici 2030.
+[1205.25s - 1207.49s] | SPEAKER_03   | Et c'est un vrai défi pour les services de sécurité.
+[1207.49s - 1214.09s] | SPEAKER_03   | Merci beaucoup, Demet, pour ce point complet sur la France empêtrée dans ce narcotrafic.
+[1214.09s - 1220.35s] | SPEAKER_03   | La capitale rwandaise Kigali accueille la 46e session de la Conférence ministérielle de la francophonie,
+[1220.35s - 1225.49s] | SPEAKER_03   | Un événement qui a lieu chaque année pour annoncer les grands axes de l'action multilatérale de l'OIF,
+[1225.61s - 1227.55s] | SPEAKER_03   | l'Organisation internationale de la francophonie.
+[1227.87s - 1232.55s] | SPEAKER_03   | Il s'agit aussi d'approuver le budget ou encore de débattre de sujets spécifiques
+[1232.55s - 1237.03s] | SPEAKER_03   | comme la participation des États francophones dans les missions de maintien de la paix dans le monde.
+[1237.09s - 1242.43s] | SPEAKER_03   | Et cette année, cette conférence est consacrée au rôle déterminant des femmes au sein de l'espace francophone.
+[1242.43s - 1246.45s] | SPEAKER_03   | On retrouve notre envoyée spéciale, Nidia Pagliacara, en direct de Kigali.
+[1246.45s - 1255.40s] | SPEAKER_03   | Bonsoir Nidia, quels sont au juste les enjeux de cette conférence ministérielle de la francophonie ?
+[1255.40s - 1263.44s] | SPEAKER_13   | Alors Mohamed, c'est la première fois en 55 ans que le Rwanda organise une conférence ministérielle de la francophonie.
+[1263.60s - 1268.68s] | SPEAKER_13   | Le Rwanda qui est membre fondateur de l'OIF depuis 1970.
+[1268.96s - 1272.70s] | SPEAKER_13   | Autant dire que l'enjeu est de taille pour le pays.
+[1273.34s - 1277.56s] | SPEAKER_13   | Mais tout cela dans une ambiance chaleureuse mais studieuse,
+[1277.56s - 1286.08s] | SPEAKER_13   | avec une question centrale. Où en est-on 30 ans après la conférence mondiale de Beijing en matière d'égalité femmes-hommes ?
+[1286.08s - 1294.60s] | SPEAKER_13   | L'Oranda, vous le savez, qui est régulièrement citée comme modèle dans le domaine, les femmes, a rappelé Louise Mouchiki-Wabo,
+[1294.94s - 1303.10s] | SPEAKER_13   | secrétaire générale de l'OIF, qui ont été au cœur des transformations pour se relever au lendemain du génocide des Tutsis.
+[1303.10s - 1312.42s] | SPEAKER_13   | Près de 64% des députés sont des femmes au Rwanda, soit la plus grande représentation politique féminine au monde.
+[1312.86s - 1316.50s] | SPEAKER_13   | 5 femmes sur 7 dirigent les principales banques du pays.
+[1317.08s - 1325.10s] | SPEAKER_13   | Les femmes qui jouent également un rôle majeur dans les zones de conflit, comme nous le rappelle le ministre rwandais des Affaires étrangères.
+[1325.10s - 1337.50s] | SPEAKER_04   | Le Rwanda est effectivement l'un des premiers pays au monde. Je pense qu'on est dans le top 3 ou top 5 des pays contributeurs de troupes aux Nations Unies pour les opérations de maintien de la paix.
+[1337.50s - 1346.78s] | SPEAKER_04   | Et parmi ces troupes, on a même des unités de l'armée, des unités de police qui sont entièrement ou majoritairement féminines,
+[1346.78s - 1356.84s] | SPEAKER_04   | justement pour s'occuper de cette question de la violence dans les conflits, des violences qui touchent principalement les femmes
+[1356.84s - 1360.54s] | SPEAKER_04   | dans beaucoup de théâtres de conflits dans ce monde.
+[1363.94s - 1373.38s] | SPEAKER_13   | Et justement, dans un contexte de tension entre le Rwanda et la RDC, une délégation congolaise aurait été invitée,
+[1373.38s - 1380.72s] | SPEAKER_13   | Mais la chaise est restée vide. C'est donc dans ce cadre que l'appel de Kigali sera signé demain.
+[1380.90s - 1385.26s] | SPEAKER_13   | Un texte commun qui doit réaffirmer les engagements de la francophonie.
+[1385.96s - 1393.78s] | SPEAKER_03   | Merci beaucoup, Nidia Palekara, en direct du Rwanda et de Kigali, avec Virgile Tronc qui vous accompagne à la caméra.
+[1394.46s - 1397.36s] | SPEAKER_03   | C'est la deuxième œuvre la plus chère jamais adjugée aux enchères.
+[1397.36s - 1403.24s] | SPEAKER_03   | Ça s'est passé à New York. Le tableau de Gustave Klimt a été adjugé à 236 millions de dollars.
+[1403.24s - 1405.08s] | SPEAKER_03   | Il s'agit du portrait d'Elisabeth Lederer.
+[1405.18s - 1406.46s] | SPEAKER_03   | Florent Krebseg nous en dit plus.
+[1408.47s - 1412.79s] | SPEAKER_17   | Cette vente était attendue comme l'événement de l'année chez Sotheby's à New York.
+[1413.07s - 1414.91s] | SPEAKER_17   | Et un moment en particulier.
+[1415.27s - 1420.07s] | SPEAKER_11   | Mesdames et messieurs, nous arrivons maintenant à un chef-d'oeuvre incontestable de l'âge d'or de Vienne.
+[1420.43s - 1424.57s] | SPEAKER_11   | Le magnifique portrait d'Elisabeth Lederer réalisé par Gustave Klimt.
+[1424.97s - 1426.77s] | SPEAKER_11   | Je vais maintenant ouvrir les enchères.
+[1427.49s - 1429.07s] | SPEAKER_11   | À 130 millions de dollars.
+[1430.25s - 1433.91s] | SPEAKER_17   | Les grands portraits réalisés par Klimt sont extrêmement rares.
+[1433.91s - 1441.05s] | SPEAKER_17   | La plupart font partie des collections des grands musées. Ce portrait représente la fille du principal mécène de Gustave Klimt.
+[1441.91s - 1456.02s] | SPEAKER_10   | « 145 millions, merci madame. 147. 171 millions de dollars. New Bidder. 181 millions de dollars. 200 millions de dollars. Merci beaucoup. C'est 205 millions de dollars. »
+[1456.02s - 1457.50s] | SPEAKER_17   | Le client est pour vous.
+[1457.50s - 1464.78s] | SPEAKER_17   | On ne connaît pas l'identité de l'acheteur qui s'est ainsi délesté de 205 millions de dollars plus les frais en tout.
+[1465.52s - 1472.82s] | SPEAKER_17   | 236 millions 400 mille dollars pour ce tableau qui devient la deuxième toile la plus chère jamais vendue derrière.
+[1473.28s - 1481.18s] | SPEAKER_17   | Le mystérieux Salvatore Mundi attribué à Léonard de Vinci adjugé en 2017 chez Christie's à 450 millions.
+[1482.08s - 1486.00s] | SPEAKER_17   | Cette enchère pour le tableau de Klimt s'inscrit dans la vente d'automne de Sotheby's
+[1486.00s - 1488.48s] | SPEAKER_17   | qui comprend un autre événement potentiel.
+[1488.92s - 1492.64s] | SPEAKER_17   | Cette œuvre, intitulée Le rêve de la célèbre Frida Kahlo,
+[1493.06s - 1495.70s] | SPEAKER_17   | pourrait dépasser les 48 millions de dollars
+[1495.70s - 1499.68s] | SPEAKER_17   | et donc pourrait dans quelques heures devenir la toile d'une artiste féminine
+[1499.68s - 1502.12s] | SPEAKER_17   | la plus chère sur le marché de l'art.
+[1503.30s - 1505.98s] | SPEAKER_17   | Autre record dans le cadre de cette vente d'automne,
+[1506.18s - 1508.76s] | SPEAKER_17   | c'est Toilette en or massif, 18 carats.
+[1509.18s - 1514.50s] | SPEAKER_17   | Cette œuvre de Mauricio Cattelan a été adjugée il y a quelques heures à 12 millions de dollars.
+[1514.50s - 1521.86s] | SPEAKER_17   | Sachez que ce modèle est totalement fonctionnel et le fait de vous asseoir dessus peut vous amener à réfléchir sur les notions de richesse et de valeur.
+[1522.24s - 1527.76s] | SPEAKER_17   | La satire peut même vous faire sourire si l'achat ne vous a pas laissé financièrement au bout du rouleau.
+[1528.42s - 1536.17s] | SPEAKER_03   | L'alias à Port-au-Prince après l'exploit d'Haïti qui décroche sa qualification pour la Coupe du Monde prochaine.
+[1536.87s - 1538.83s] | SPEAKER_03   | Les Haïtiens ont battu le Nicaragua 2-0.
+[1538.83s - 1542.07s] | SPEAKER_03   | C'est la dernière fois que les Haïtiens ont participé à un mondial.
+[1542.17s - 1545.43s] | SPEAKER_03   | C'était en 1974, un exploit qui prend une dimension encore plus forte
+[1545.43s - 1549.13s] | SPEAKER_03   | quand on connaît la crise sécuritaire et la pauvreté qui frappe Haïti.
+[1549.69s - 1553.75s] | SPEAKER_03   | Explosion de joie aussi, regardez, à Curaçao, minuscule île des Caraïbes
+[1553.75s - 1558.49s] | SPEAKER_03   | qui devient, avec moins de 160 000 habitants, le plus petit pays jamais qualifié
+[1558.49s - 1560.07s] | SPEAKER_03   | pour une phase finale de Coupe du monde.
+[1560.17s - 1563.79s] | SPEAKER_03   | Un confetti, en fait, comme l'écrit le journal sportif français L'Équipe.
+[1564.37s - 1567.19s] | SPEAKER_03   | On se retrouve après une courte pause pour la suite de 64 minutes.

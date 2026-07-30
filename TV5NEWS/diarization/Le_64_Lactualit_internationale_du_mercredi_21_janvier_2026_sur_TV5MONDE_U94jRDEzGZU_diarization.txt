@@ -1,0 +1,301 @@
+INTERVALLE           | LOCUTEUR     | TEXTE
+----------------------------------------------------------------------------------------------------
+[012.27s - 016.67s] | SPEAKER_13   | Soyez les bienvenus dans 64 minutes. Merci d'avoir choisi TV5 Monde à la une de l'actualité.
+[016.77s - 021.15s] | SPEAKER_13   | Le discours très offensif de Donald Trump au forum de Davos en Suisse.
+[021.57s - 025.19s] | SPEAKER_13   | Les États-Unis sont de retour plus forts que jamais, déclare le président américain.
+[025.19s - 029.69s] | SPEAKER_13   | C'était il y a quelques minutes et il demande un bout de glace en échange de la paix mondiale.
+[029.83s - 036.91s] | SPEAKER_13   | Ce bout de glace, c'est le Groenland. Le chef de la Maison-Blanche exige des négociations immédiates pour s'emparer de ce territoire autonome danois.
+[037.53s - 040.95s] | SPEAKER_13   | Marc Carnel, lui, a été ovationné à ce même forum de Davos.
+[040.95s - 044.95s] | SPEAKER_13   | Le premier ministre canadien a marqué les esprits avec un discours très combattif,
+[045.09s - 050.67s] | SPEAKER_13   | sans jamais citer ni Donald Trump ni les États-Unis, qui, on le rappelle, menacent d'annexer son pays.
+[050.79s - 054.03s] | SPEAKER_13   | Nous serons en direct de Montréal avec notre correspondante Catherine François.
+[054.57s - 058.95s] | SPEAKER_13   | En Iran, malgré la coupure d'Internet, les témoignages et les preuves de meurtres à grande échelle se multiplient.
+[059.77s - 064.27s] | SPEAKER_13   | Selon Amnesty International, les forces de l'ordre iranienne ont utilisé des fusils d'assaut
+[064.27s - 067.33s] | SPEAKER_13   | et des mitrailleuses semi-automatiques contre les manifestants.
+[067.33s - 072.17s] | SPEAKER_13   | Vous entendrez le témoignage de Marie-Laure Geoffray, chargée de plaidoyer de l'ONG.
+[072.91s - 077.43s] | SPEAKER_13   | La page culture avec la 12e édition des Bises de Nantes, bien à l'international du spectacle.
+[077.63s - 080.65s] | SPEAKER_13   | Nous retrouverons en direct notre envoyée spéciale, Pascale Achard,
+[081.05s - 083.67s] | SPEAKER_13   | aux côtés tout à l'heure de l'artiste québécois Pierre Lapointe
+[083.67s - 087.71s] | SPEAKER_13   | pour une soirée consacrée aux jeunes talents de la scène musicale canadienne.
+[088.49s - 092.51s] | SPEAKER_13   | 64 débats, les États-Unis et l'Europe sont-ils au bord de la rupture ?
+[092.51s - 096.91s] | SPEAKER_13   | Donald Trump multiplie non seulement les actes hostiles, mais aussi, nous le verrons, les gestes humiliants.
+[096.91s - 098.17s] | SPEAKER_13   | 64 minutes, c'est parti.
+[103.36s - 108.42s] | SPEAKER_13   | On commence donc avec le forum de Davos en Suisse et le discours très attendu de Donald Trump,
+[108.68s - 110.18s] | SPEAKER_13   | tout juste arrivé des États-Unis.
+[110.56s - 114.14s] | SPEAKER_13   | Le chef de la Maison-Blanche continue de cibler le continent européen.
+[114.34s - 115.48s] | SPEAKER_13   | Le récit de Florent Krebseg.
+[115.98s - 118.48s] | SPEAKER_03   | Que va-t-il dire ?
+[119.26s - 123.72s] | SPEAKER_03   | Que va-t-il dire sur le Groenland et l'état des relations avec les pays européens ?
+[123.72s - 126.98s] | SPEAKER_03   | De nombreuses délégations à Davos retiennent leur souffle.
+[128.92s - 133.32s] | SPEAKER_03   | Quelques heures avant, son ministre des Finances avait tenté, avec ses mots, de rassurer.
+[133.60s - 139.64s] | SPEAKER_03   | « Je vais le dire à tout le monde, inspirez profondément, je pense que vous allez être convaincus. »
+[139.64s - 144.86s] | SPEAKER_03   | En attendant de convaincre, dès ses premiers mots, le président américain plante le décor.
+[145.40s - 151.54s] | SPEAKER_02   | « Je suis venu au Forum économique avec de fabuleuses nouvelles des États-Unis. »
+[151.54s - 153.32s] | SPEAKER_02   | Des nouvelles économiques.
+[153.50s - 161.30s] | SPEAKER_02   | « Plus d'inflation et une croissance comme personne n'en a jamais vu. »
+[161.30s - 166.80s] | SPEAKER_04   | C'est un miracle économique. Les États-Unis sont le moteur économique de la planète.
+[167.42s - 172.10s] | SPEAKER_03   | Alternant la lecture de son prompteur et des digressions décousues, 20 minutes plus tard,
+[172.28s - 175.96s] | SPEAKER_03   | le président américain aborde la thématique que tout le monde attend.
+[176.62s - 180.80s] | SPEAKER_04   | Voulez-vous quelques mots sur le Groenland ?
+[180.80s - 185.48s] | SPEAKER_04   | Nous en avons besoin pour notre sécurité nationale et stratégique.
+[185.48s - 193.26s] | SPEAKER_02   | Seuls les États-Unis peuvent protéger cette terre, ce morceau colossal de glace.
+[194.00s - 197.22s] | SPEAKER_04   | C'est pourquoi je demande l'ouverture de négociations immédiates.
+[199.80s - 203.98s] | SPEAKER_04   | Aujourd'hui, ce que je demande, c'est un morceau de glace, froid et mal situé.
+[205.36s - 209.84s] | SPEAKER_04   | Ils ont un choix. Vous pouvez dire oui et nous vous en serions très reconnaissants.
+[210.46s - 213.10s] | SPEAKER_04   | Ou vous pouvez dire non et nous nous en souviendrons.
+[213.10s - 227.96s] | SPEAKER_03   | « Donald Trump assure qu'il ne menace plus de recourir à la force et invite à la négociation sur le Groenland, après avoir ironisé sur les dirigeants suisses, canadiens et français. »
+[227.96s - 236.52s] | SPEAKER_04   | « J'ai regardé Emmanuel Macron hier avec ses belles lunettes de soleil. Je l'ai vu jouer le dur à cuire. »
+[236.52s - 242.60s] | SPEAKER_03   | Donald Trump a annoncé qu'il rencontrera demain, ici à Davos, Volodymyr Zelensky.
+[242.60s - 250.51s] | SPEAKER_13   | Et on retrouve en direct de Davos en Suisse Laurent Burkhalter, envoyé spécial de la RTS, notre partenaire helvétique.
+[250.63s - 259.78s] | SPEAKER_13   | Bonsoir Laurent. Comment ce discours très offensif de Donald Trump est-il accueilli sur place ce soir ?
+[259.78s - 264.34s] | SPEAKER_12   | Eh bien vraiment par tous les membres du public, c'est décrit comme du Trump classique.
+[264.64s - 271.14s] | SPEAKER_12   | Très long, digressif, plus d'une heure dans la durée, truffé d'incohérences et d'erreurs.
+[271.14s - 279.40s] | SPEAKER_12   | Vous savez, j'étais dans une des salles qui a servi pour accueillir tous les membres du public qui ne pouvaient pas aller dans la salle principale où ils se trouvaient en personne.
+[280.10s - 293.26s] | SPEAKER_12   | Et ces membres du public secouaient la tête, soupiraient, essayaient de réprimer des rires nerveux et finissaient aussi ces phrases parce que voilà, ce sont les thèmes habituels et on sait quand il va lâcher tel ou tel mot.
+[293.26s - 301.62s] | SPEAKER_12   | Et l'audience ici, ce n'est pas l'audience habituelle qui le suit aux États-Unis, c'est l'élite mondiale ici réunie à Davos.
+[302.04s - 311.40s] | SPEAKER_12   | Et donc, ils étaient quand même beaucoup sur leur garde au moment où ils progressaient vers les intérêts nationaux, vers ses relations avec l'Europe, vers la géopolitique.
+[311.48s - 318.30s] | SPEAKER_12   | Et quand il a lâché le mot Groenland, évidemment, on a senti vraiment toute la salle très crispée et si lente sur ce qu'il allait dire.
+[318.30s - 326.80s] | SPEAKER_12   | Et s'il y a une chose à retenir et que retiennent tous les participants ici, c'est qu'en fait, son discours aurait pu être encore plus agressif.
+[326.90s - 329.34s] | SPEAKER_12   | C'est un peu ce qu'on attendait dans le contexte actuel très tendu.
+[329.68s - 334.16s] | SPEAKER_12   | Le fait qu'il ait dit qu'il n'utiliserait pas la force, c'est une forme de soulagement.
+[334.32s - 338.40s] | SPEAKER_12   | C'est ce que nous a dit, par exemple, l'ancien vice-président des États-Unis, Al Gore.
+[338.78s - 347.80s] | SPEAKER_12   | Mais immédiatement après, comme vous l'avez dit dans le sujet récapitulatif juste avant, il a fini en disant « si nous ne l'obtenons pas, nous nous en souviendrons ».
+[347.80s - 350.16s] | SPEAKER_12   | Et ça, c'est une menace à peine voilée.
+[351.16s - 353.72s] | SPEAKER_12   | Aucun membre du public ici ne l'oubliera.
+[354.00s - 357.64s] | SPEAKER_12   | Un public aussi qui a été très irrité, en tout cas en partie,
+[358.10s - 362.80s] | SPEAKER_12   | très irrité par ces pics lancés contre l'ancienne présidente de la Suisse
+[362.80s - 367.78s] | SPEAKER_12   | ou encore contre ces salves, contre l'énergie renouvelable.
+[368.08s - 373.94s] | SPEAKER_13   | Merci beaucoup Laurent, Laurent Bouckelter, en direct de Davos pour la RTS et TV5Monde.
+[374.00s - 374.58s] | SPEAKER_13   | Merci à vous.
+[375.26s - 381.88s] | SPEAKER_13   | Lui a eu droit à des acclamations lors de sa prise de parole à ce forum de Davos, une standing ovation comme on dit en anglais.
+[381.98s - 383.68s] | SPEAKER_13   | Et elle est plutôt rare pour un tel événement.
+[384.12s - 389.00s] | SPEAKER_13   | Alors que son pays est menacé d'une annexion américaine, Mark Carney a tenu un discours percutant.
+[389.16s - 393.10s] | SPEAKER_13   | Le Premier ministre canadien a évoqué la fracture de l'ordre mondial sans jamais citer.
+[393.60s - 394.38s] | SPEAKER_13   | Donald Trump, écoutez.
+[395.32s - 399.90s] | SPEAKER_11   | Je vais être franc. Nous sommes en pleine rupture, pas en pleine transition.
+[399.90s - 409.00s] | SPEAKER_11   | Au cours des deux dernières décennies, une série de crises financières, sanitaires, énergétiques et géopolitiques ont mis à nu les risques d'une mondialisation extrême.
+[409.56s - 418.42s] | SPEAKER_11   | Mais plus récemment, les grandes puissances ont commencé à utiliser la mondialisation comme une arme, les droits de douane comme moyen de pression, les infrastructures financières comme moyen de coercition.
+[418.82s - 424.02s] | SPEAKER_11   | Les puissances moyennes doivent agir ensemble. Si nous ne sommes pas à la table des discussions, nous sommes au menu.
+[425.18s - 430.30s] | SPEAKER_13   | Et on retrouve en direct de Montréal notre correspondante au Canada, Catherine François. Bonjour Catherine.
+[430.30s - 434.88s] | SPEAKER_13   | Beaucoup de réactions, on imagine, au Canada après ce discours du Premier ministre Marc Carnet.
+[438.93s - 442.07s] | SPEAKER_00   | Un discours, je précise, Mohamed, qu'il a écrit lui-même.
+[442.41s - 444.97s] | SPEAKER_00   | Alors oui, beaucoup de réactions ici. En fait, c'est assez unanime.
+[445.07s - 448.05s] | SPEAKER_00   | On parle d'un discours très marquant, un discours historique.
+[448.63s - 456.07s] | SPEAKER_00   | Une chroniqueuse politique qui a une carrière de plus de 40 ans dans ce domaine parle d'un discours magistral
+[456.07s - 462.65s] | SPEAKER_00   | et qu'elle dit que c'est même un des meilleurs discours prononcés par un Premier ministre canadien
+[462.65s - 465.21s] | SPEAKER_00   | qu'elle a entendue dans sa carrière. Donc c'est vous dire.
+[465.33s - 470.93s] | SPEAKER_00   | Et donc ce message de Mark Carney qui dit finalement c'est l'Union qui va faire la force actuellement.
+[471.17s - 477.19s] | SPEAKER_00   | Il faut que le Canada, les pays européens s'unissent pour affronter Donald Trump.
+[477.19s - 483.05s] | SPEAKER_00   | Et cette phrase choque également quand il dit si vous n'êtes pas à la table, vous êtes au menu.
+[483.47s - 489.49s] | SPEAKER_00   | Alors c'est aussi un discours qui soulève beaucoup de fierté ici au sein de la population canadienne.
+[489.49s - 496.69s] | SPEAKER_00   | Les Canadiens sont très inquiets actuellement avec les visées expansionnistes de Donald Trump, notamment avec le Groenland.
+[496.81s - 505.07s] | SPEAKER_00   | On se demande finalement ici est-ce qu'on n'est pas les prochains sur la liste, notamment en ce qui concerne le territoire arctique qui est dans le Grand Nord du Canada.
+[505.51s - 509.09s] | SPEAKER_13   | Et d'ailleurs Catherine, il semble que l'armée canadienne se prépare au pire.
+[513.67s - 515.43s] | SPEAKER_00   | Effectivement, c'est ce qu'on a appris hier.
+[515.43s - 525.91s] | SPEAKER_00   | Le quotidien canadien The Globe and Mail rapportait que l'armée canadienne a planché finalement sur un scénario catastrophe où l'armée américaine envahirait le Canada.
+[526.19s - 537.39s] | SPEAKER_00   | Et selon ce scénario, cette modélisation, les Américains prendraient le contrôle stratégiquement du pays en deux jours, voire une semaine maximum.
+[537.39s - 549.15s] | SPEAKER_00   | Et finalement, la seule résistance possible de la part de l'armée canadienne, ça serait de mener une forme de guérilla, des embuscades, ce genre de choses.
+[549.29s - 554.27s] | SPEAKER_00   | Alors, on se veut rassurant quand même. On dit qu'évidemment, ce scénario est hautement improbable.
+[554.47s - 563.31s] | SPEAKER_00   | Mais il reste que c'est quand même la première fois que l'armée canadienne planche sur une possible invasion des Américains au Canada.
+[563.31s - 570.07s] | SPEAKER_00   | Alors c'est vous dire, ça vous montre un peu le niveau d'inquiétude que l'on ressent ici au Canada par rapport à Donald Trump.
+[570.65s - 574.31s] | SPEAKER_13   | Merci beaucoup Catherine, Catherine François en direct de Montréal pour TV5Monde.
+[575.11s - 576.93s] | SPEAKER_13   | Voilà pour cette page consacrée au Forum de Davos.
+[577.05s - 582.09s] | SPEAKER_13   | On reviendra longuement dans 64 débats sur le bras de fer entre Donald Trump et l'Europe.
+[582.27s - 585.27s] | SPEAKER_13   | Peut-on parler de rupture ? Vous entendrez nos invités.
+[586.01s - 589.41s] | SPEAKER_13   | Et alors que tous les regards se tournent vers la Suisse et Davos,
+[589.41s - 593.67s] | SPEAKER_13   | Ces tensions entre Donald Trump et l'Europe, l'Ukraine semble de plus en plus éclipsée.
+[593.99s - 598.41s] | SPEAKER_13   | Même si ces dernières heures, l'Allemagne a qualifié de crime de guerre les bombardements russes contre des cibles civiles,
+[599.15s - 601.83s] | SPEAKER_13   | notamment les sites énergétiques qui sont particulièrement visés.
+[602.25s - 605.43s] | SPEAKER_13   | La plupart des grandes villes du pays sont privées de chauffage, d'électricité.
+[605.65s - 608.97s] | SPEAKER_13   | En plein hiver, moins 14 degrés, aujourd'hui relevés à Kiev.
+[609.39s - 610.67s] | SPEAKER_13   | Les précisions de Sophie Goldstein.
+[612.89s - 619.91s] | SPEAKER_08   | Alors que tous les regards sont braqués sur le Groenland et la crise transatlantique sont précédents entre alliés européens et américains,
+[620.65s - 622.93s] | SPEAKER_08   | La Russie poursuit sa guerre d'usure en Ukraine.
+[623.53s - 628.31s] | SPEAKER_08   | Nouvelle courte nuit à Kiev, dans le métro, pour les habitants venus se mettre à l'abri.
+[629.95s - 632.75s] | SPEAKER_08   | Maintenant, il faut aller au travail. On n'a pas dormi.
+[633.29s - 637.05s] | SPEAKER_08   | Bien sûr, notre fils n'ira pas au collège. On est fatigués, très fatigués.
+[637.57s - 641.67s] | SPEAKER_08   | Des Ukrainiens épuisés qui tentent de faire bonne figure dans l'hiver glacial.
+[642.47s - 644.93s] | SPEAKER_08   | Nouveau tir, nouvelle panne électrique.
+[644.93s - 652.69s] | SPEAKER_08   | Les tentes chauffées par générateur, mises à disposition par la municipalité de Kiev, sont devenues un point de chute habituel.
+[654.45s - 659.25s] | SPEAKER_01   | Aujourd'hui, on est venu après les tirs. Il n'y a ni chauffage, ni électricité, ni eau.
+[659.87s - 664.31s] | SPEAKER_01   | Et vous êtes comme ça, dans votre petit appartement. Que faire ?
+[664.31s - 668.21s] | SPEAKER_08   | Tous ici disent tenir bon, dans l'espoir que les choses aillent mieux bientôt.
+[669.01s - 674.73s] | SPEAKER_08   | Le dernier facteur qui m'obligera à partir, c'est de ne pas pouvoir gagner ma vie, ici, en Ukraine.
+[674.93s - 677.99s] | SPEAKER_08   | Mais sans ça, je ferais tout pour rester.
+[678.49s - 683.67s] | SPEAKER_08   | 600 000 personnes sur quelques 3 millions d'habitants ont quitté la capitale depuis le 9 janvier,
+[683.81s - 687.21s] | SPEAKER_08   | affirme le maire, qui a encouragé les départs provisoires.
+[688.49s - 693.87s] | SPEAKER_05   | Imaginez un peu, pas d'électricité, pas d'eau courante, impossible de prendre une douche,
+[694.01s - 699.21s] | SPEAKER_05   | vos radiateurs sont froids, la température de votre appartement est d'environ 10 degrés, voire moins.
+[699.67s - 703.41s] | SPEAKER_08   | La solidarité est clé, insiste l'ancien boxeur professionnel.
+[703.41s - 709.03s] | SPEAKER_08   | Le président Zelensky ne pourrait dire mieux. Qui en appelle à ses alliés ?
+[709.03s - 716.07s] | SPEAKER_10   | Nous avons besoin quotidiennement de missiles pour la défense antiaérienne, d'armements, de matériel de récupération et de réserve.
+[716.69s - 724.43s] | SPEAKER_08   | Les Ukrainiens espèrent qu'on ne les oubliera pas sous les bombes russes qui visent sciemment les infrastructures électriques et donc les civils.
+[726.57s - 731.83s] | SPEAKER_13   | En Iran maintenant, malgré la coupure d'Internet, les témoignages et les preuves de meurtres à grande échelle se multiplient.
+[732.27s - 736.29s] | SPEAKER_13   | Selon Amnesty International, les forces de l'ordre iraniennes ont utilisé des fusils d'assaut,
+[736.41s - 739.29s] | SPEAKER_13   | mais aussi des mitrailleuses semi-automatiques contre les manifestants.
+[739.73s - 742.15s] | SPEAKER_13   | Le récit d'Antoine Delpierre.
+[742.31s - 745.77s] | SPEAKER_05   | Depuis le début de la contestation le 28 décembre dernier,
+[746.27s - 750.67s] | SPEAKER_05   | jusqu'au rétablissement partiel et momentané de l'accès au réseau Internet ce dimanche,
+[750.67s - 753.85s] | SPEAKER_05   | elles parviennent à sortir du pays au compte-gouttes.
+[754.81s - 760.73s] | SPEAKER_05   | Les images de la sanglante répression à huis clos montrent des villes où ont eu lieu les manifestations.
+[760.73s - 767.37s] | SPEAKER_05   | Une fois recueillies par plusieurs ONG comme Human Rights Watch, Amnesty International, Iran Human Rights,
+[767.73s - 771.17s] | SPEAKER_05   | ces vidéos sont authentifiées grâce à leur géolocalisation.
+[771.93s - 776.57s] | SPEAKER_05   | Elles s'accompagnent aussi de témoignages, comme celui de Kiaraash, 44 ans.
+[776.99s - 783.67s] | SPEAKER_05   | Avant de s'exiler en Allemagne la semaine dernière, il a participé à des rassemblements à Téhéran entre le 8 et le 10 janvier,
+[784.17s - 789.69s] | SPEAKER_05   | ces jours où, d'après les témoins, le régime a lâché sur les manifestants ses milices paramilitaires.
+[790.73s - 798.21s] | SPEAKER_11   | J'ai vu cette personne, un homme ou une femme avec un chador.
+[798.99s - 802.29s] | SPEAKER_11   | J'ai entendu ce tatat, bang bang, pop pop.
+[804.76s - 808.54s] | SPEAKER_11   | Et j'ai vu de mes propres yeux trois personnes s'effondrer en même temps.
+[809.76s - 814.08s] | SPEAKER_11   | J'ai crié, il est en train de nous tuer, attrapez-le.
+[814.08s - 821.08s] | SPEAKER_11   | J'ai entendu d'autres pop pop et j'ai compris qu'il ou elle nous tirait dessus avec une arme munie d'un silencieux.
+[821.82s - 833.13s] | SPEAKER_05   | Une violence extrême perpétrée contre des Iraniens dont on ignore encore exactement combien ont été tués.
+[833.59s - 838.07s] | SPEAKER_05   | Kiarash dit avoir vu des milliers de corps près de l'hôpital où il est allé donner son sang.
+[838.07s - 844.96s] | SPEAKER_11   | J'ai vu des camions qui se sont garés là et ils ont déchargé les corps.
+[845.50s - 850.36s] | SPEAKER_11   | Et j'ai vu de petits sacs qu'ils jetaient. Il y en avait beaucoup. C'était des enfants.
+[850.36s - 860.34s] | SPEAKER_11   | J'ai vu de mes propres yeux des entrepôts qui ne sont pas très loin et il y avait environ 4 000 ou 5 000 morts là-bas.
+[862.62s - 866.78s] | SPEAKER_05   | Des comptes issus des rapports médicaux et les données recueillies auprès de témoins directs,
+[867.62s - 872.52s] | SPEAKER_05   | les chiffres des ONG et de plusieurs médias aussi entre 4 000 et jusqu'à 20 000 morts.
+[872.80s - 876.06s] | SPEAKER_05   | Des chiffres non démentis par le régime, Ali Khamenei lui-même,
+[876.06s - 879.36s] | SPEAKER_05   | lors d'un réquisitoire télévisé contre Israël et les Etats-Unis,
+[879.78s - 881.90s] | SPEAKER_05   | a évoqué plusieurs milliers de personnes tuées.
+[883.40s - 886.22s] | SPEAKER_13   | Et l'Organisation de défense des droits humains Amnesty International
+[886.22s - 889.04s] | SPEAKER_13   | a donc livré lors d'une conférence de presse les dernières conclusions
+[889.04s - 892.96s] | SPEAKER_13   | d'un travail de vérification qui a été fait à partir de photos et de vidéos
+[892.96s - 894.10s] | SPEAKER_13   | authentifiées en Iran.
+[894.40s - 896.02s] | SPEAKER_13   | Marie-Laure Geoffray, bonsoir.
+[896.42s - 898.30s] | SPEAKER_13   | Merci d'être avec nous en direct sur TV5.
+[898.30s - 901.74s] | SPEAKER_13   | Vous êtes chargée d'analyse et de plaidoyer au sein d'Amnesty International.
+[902.10s - 906.78s] | SPEAKER_13   | Qu'est-ce qui ressort précisément de ce travail ?
+[906.78s - 910.98s] | SPEAKER_06   | Alors aujourd'hui, ce qu'on peut dire, c'est que le maintien de l'ordre est entièrement militarisé en Iran.
+[911.84s - 918.58s] | SPEAKER_06   | Vous avez des patrouilles dans les rues qui contrôlent les allées et venues de la population,
+[919.26s - 925.78s] | SPEAKER_06   | des patrouilles de police qui sont pourvues de fusils d'assaut, des AK-47,
+[926.18s - 930.50s] | SPEAKER_06   | également de mitrailleuses semi-automatiques et aussi de fusils de chasse,
+[930.50s - 938.28s] | SPEAKER_06   | parce que c'est ça, les armes qui ont servi à canarder, à proprement parler, les manifestants pendant les manifestations.
+[938.82s - 946.00s] | SPEAKER_06   | Ce sont des armes qui produisent des blessures extrêmement mutilantes, en fait,
+[946.04s - 949.48s] | SPEAKER_06   | et qui ont été tirées à hauteur de visage, notamment en visant les yeux.
+[950.24s - 952.56s] | SPEAKER_06   | Ces patrouilles de police sont donc partout.
+[952.80s - 957.28s] | SPEAKER_06   | Et vous avez également des voitures qui sont positionnées devant les commissariats,
+[957.28s - 961.26s] | SPEAKER_06   | devant les bâtiments du gouvernement pour contrôler tout ce qui se passe.
+[961.40s - 963.28s] | SPEAKER_06   | Le message est clair, ne sortez pas de chez vous.
+[963.50s - 972.28s] | SPEAKER_13   | Pour infliger le maximum de souffrance, il y a des policiers notamment postés sur des bâtiments ou alors sur des toits ?
+[974.24s - 977.14s] | SPEAKER_06   | Alors ça, c'est ce que nous avons documenté au moment des manifestations.
+[977.54s - 981.66s] | SPEAKER_06   | C'est-à-dire que vous avez des snipers qui étaient positionnés sur des bâtiments résidentiels,
+[981.66s - 988.30s] | SPEAKER_06   | sur des mosquées et sur des commissariats et qui tiraient depuis le haut avec une bonne vision de la rue
+[988.30s - 990.78s] | SPEAKER_06   | sur les manifestants qui tiraient proprement dans le tas.
+[991.48s - 995.66s] | SPEAKER_13   | Vous avez l'expérience à Amnesty International de ces répressions.
+[995.98s - 1000.40s] | SPEAKER_13   | Et là, si l'on peut dire, sur les bilans humains, combien de victimes selon vous,
+[1000.82s - 1005.36s] | SPEAKER_13   | Antoine Delpierre le disait, les bilans oscillent de 4000 à 20 000 et sans doute plus.
+[1005.48s - 1007.30s] | SPEAKER_13   | Le régime ne dément pas. Qu'en est-il ?
+[1009.15s - 1013.07s] | SPEAKER_06   | Il est impossible aujourd'hui de documenter précisément le nombre de morts en Iran.
+[1013.99s - 1017.97s] | SPEAKER_06   | Nous nous appelons à ce qu'il y ait des enquêtes impartiales qui soient conduites
+[1017.97s - 1025.95s] | SPEAKER_06   | avec des mécanismes de droit international parce que c'est une véritable crise d'impunité à laquelle nous venons face aujourd'hui.
+[1026.39s - 1035.51s] | SPEAKER_06   | Le fait que l'Internet ait été entièrement coupé a permis aux autorités iraniennes de conduire ces massacres à distance des caméras,
+[1035.97s - 1037.85s] | SPEAKER_06   | à distance de la communauté internationale.
+[1037.85s - 1045.31s] | SPEAKER_06   | Et donc il est aujourd'hui impossible d'effectuer un bilan, mais le plus crédible, c'est que ce bilan se monte effectivement à des milliers et des milliers de morts.
+[1045.31s - 1056.43s] | SPEAKER_06   | N'oublions pas aussi les dizaines de milliers de personnes arrêtées qui courent de risques, un risque accru de torture dans les prisons iraniennes, étant donné l'historique des autorités en la matière.
+[1056.67s - 1061.01s] | SPEAKER_06   | N'oublions pas non plus les exécutions qui pourraient avoir lieu dans les prochains jours et les prochaines semaines.
+[1061.25s - 1067.13s] | SPEAKER_13   | Merci beaucoup Marie-Laure Geoffray, chargée d'analyse et de plaidoyer à Amnesty International. Merci pour ce témoignage.
+[1067.79s - 1074.09s] | SPEAKER_13   | La situation en Syrie à présent, elle est loin d'être apaisée malgré le cessez-le-feu conclu entre les forces kurdes et l'armée syrienne.
+[1074.59s - 1078.47s] | SPEAKER_13   | Sept soldats ont été tués dans l'explosion d'un dépôt de munitions cet après-midi,
+[1078.63s - 1082.03s] | SPEAKER_13   | dépôt visé par les forces kurdes, selon le ministère de la Défense.
+[1082.31s - 1086.65s] | SPEAKER_13   | Et les deux camps s'accusent mutuellement concernant le sort des prisonniers liés à Daesh,
+[1086.77s - 1088.49s] | SPEAKER_13   | jusqu'ici contrôlés par les forces kurdes.
+[1088.87s - 1090.13s] | SPEAKER_13   | Le récit de Grégory Fontana.
+[1092.19s - 1094.61s] | SPEAKER_04   | Sur la route de l'armée syrienne, ces camps de prisonniers,
+[1094.61s - 1096.55s] | SPEAKER_04   | dont le plus emblématique, celui d'Al-Hol,
+[1096.63s - 1099.91s] | SPEAKER_04   | laissait 24 000 proches de combattants islamistes,
+[1100.09s - 1102.63s] | SPEAKER_04   | arrêtés et emprisonnés par les forces kurdes.
+[1102.73s - 1104.65s] | SPEAKER_04   | Depuis le départ précipité des Kurdes,
+[1104.65s - 1114.77s] | SPEAKER_04   | Les forces syriennes reprennent au rythme de leurs avancées le contrôle de ces prisons, 7 au total, et se déploient aux alentours comme ici, dans la région de Raqqa.
+[1116.59s - 1124.27s] | SPEAKER_01   | Cela fait 4 ou 5 mois que nos enfants sont enfermés. Ils ne nous ont même pas laissé les voir. Peut-être qu'ils vont les libérer ?
+[1124.27s - 1131.76s] | SPEAKER_04   | Ces camps de prisonniers, le symbole de la victoire des Kurdes sur le groupe Etat islamique, aux côtés des forces de la coalition.
+[1131.76s - 1147.18s] | SPEAKER_04   | Poussée au départ par l'armée syrienne, une partie des forces kurdes se redéploient dans leur bastion d'Assaké et exhortent la coalition internationale à assurer la protection de ces sites face à la menace toujours d'actualité de ces groupes islamistes.
+[1149.14s - 1158.30s] | SPEAKER_11   | Des cellules dormantes de l'état islamique sont actives. Elles ressortent comme avant et parfois nous les combattons et nous nous coordonnons avec les forces gouvernementales pour les repousser.
+[1158.30s - 1168.50s] | SPEAKER_04   | Depuis le départ des Kurdes, profitant de la confusion, entre 200 et 1500 combattants islamistes, selon les sources, seraient parvenus à s'évader
+[1168.50s - 1170.70s] | SPEAKER_04   | L'armée syrienne affirme les pourchassés
+[1170.70s - 1181.56s] | SPEAKER_04   | Ces prisons font aussi partie du plan de reprise en main par Damas de l'intégralité de son territoire en vertu de l'accord de cesser le feu conclu avec les Kurdes
+[1181.56s - 1187.20s] | SPEAKER_05   | Les institutions syriennes pénètreront sur l'ensemble du territoire syrien dans la région
+[1187.20s - 1190.44s] | SPEAKER_05   | mais certaines zones présentent des caractéristiques sensibles.
+[1191.02s - 1195.18s] | SPEAKER_05   | Des forces de sécurité seront déployées dans ces zones afin de prévenir tout affrontement.
+[1195.64s - 1199.68s] | SPEAKER_04   | L'accord prévoit que la Syrie soit responsable des prisonniers du groupe État islamique.
+[1199.78s - 1205.38s] | SPEAKER_04   | En échange, l'administration kurde en charge du dossier doit être intégrée aux institutions étatiques.
+[1206.59s - 1212.49s] | SPEAKER_13   | Et justement, intégrer les Kurdes à l'État syrien, on en parle avec notre éditorialiste Liman Zeghidour.
+[1212.57s - 1213.15s] | SPEAKER_13   | Bonsoir Liman.
+[1213.29s - 1213.75s] | SPEAKER_13   | Bonsoir.
+[1213.75s - 1219.47s] | SPEAKER_13   | Est-ce qu'on peut parler de la fin de l'expérience autonome kurde dans le Rojava, cette région du nord-est de la Syrie ?
+[1219.47s - 1224.41s] | SPEAKER_07   | Oui Mohamed, c'est bel et bien la fin d'une édifiante expérience d'autonomie régionale,
+[1224.57s - 1232.23s] | SPEAKER_07   | loin de la dictature de Bachar et loin de la férule de la Turquie voisine et sous protectorat implicite franco-américain.
+[1232.55s - 1238.69s] | SPEAKER_07   | Donc ce temps a vécu. Ainsi en ont décidé le para-américain et ses alliés arabes du Golfe,
+[1238.69s - 1243.27s] | SPEAKER_07   | ainsi que son allié turc, sans lequel la chute de Barak...
+[1243.27s - 1245.93s] | SPEAKER_13   | Message sorti par Tom Barak, l'envoyé spécial américain.
+[1246.27s - 1249.99s] | SPEAKER_07   | Exactement. C'est ce qu'a martelé Tom Barak ce dimanche.
+[1250.11s - 1254.07s] | SPEAKER_07   | Il était à Damas au palais présidentiel, s'est concerté avec le président Ahmadinejad
+[1254.07s - 1259.03s] | SPEAKER_07   | et avec Mazloum Abdi, le chef politique des Kurdes syriens.
+[1259.55s - 1264.05s] | SPEAKER_07   | Et les deux hommes, l'ancien djihadiste et le kurde qui le combattait,
+[1264.05s - 1270.77s] | SPEAKER_07   | ont décidé d'enterrer la hache de guerre pour l'unité du peuple syrien dans toute sa diversité.
+[1271.31s - 1279.65s] | SPEAKER_07   | Et c'est ainsi que l'armée syrienne a désormais toute liberté pour aller conquérir la zone jaune qu'on voit sur la carte,
+[1280.09s - 1284.13s] | SPEAKER_07   | pour prolonger la zone orange qui est celle du pouvoir central syrien,
+[1284.67s - 1290.23s] | SPEAKER_07   | pour aller reconquérir donc, rétablir son autorité dans ce Rojava, le nom kurde de cette partie.
+[1290.23s - 1306.87s] | SPEAKER_07   | Cette partie Mohamed totalait 50 000 km² à peu près, soit 5 fois le Liban, mais 6 millions d'habitants, dont un bon tiers de Kurdes, c'est-à-dire un quart de la population syrienne, mais surtout l'essentiel des ressources hydrauliques et des puits de pétrole.
+[1306.89s - 1320.21s] | SPEAKER_07   | Et en contrepartie, les Kurdes ?
+[1320.23s - 1321.95s] | SPEAKER_07   | légitime dans sa langue.
+[1322.37s - 1324.07s] | SPEAKER_07   | Et la fête du Nourouz,
+[1324.15s - 1326.27s] | SPEAKER_07   | qui veut dire le nouveau jour, la fête du printemps
+[1326.27s - 1327.49s] | SPEAKER_07   | héritée de la Perse antique,
+[1327.93s - 1329.87s] | SPEAKER_07   | que les Kurdes fêtent,
+[1329.87s - 1331.37s] | SPEAKER_07   | cette année, à partir de cette année,
+[1331.73s - 1332.81s] | SPEAKER_07   | et ce sera le 21 mars,
+[1333.33s - 1335.89s] | SPEAKER_07   | sera la fête du printemps, donc sera une fête
+[1335.89s - 1337.97s] | SPEAKER_07   | chômée et fériée.
+[1338.65s - 1340.23s] | SPEAKER_07   | Ce sera peut-être un nouveau printemps.
+[1340.53s - 1341.79s] | SPEAKER_13   | Merci beaucoup, Slimane,
+[1341.87s - 1342.97s] | SPEAKER_13   | pour cet éclairage.
+[1343.99s - 1345.71s] | SPEAKER_13   | En Espagne, un hommage national
+[1345.71s - 1347.57s] | SPEAKER_13   | sera rendu aux victimes de la tragédie
+[1347.57s - 1349.45s] | SPEAKER_13   | ferroviaire survenue en Andalousie.
+[1349.45s - 1351.49s] | SPEAKER_13   | Elle aura lieu cette journée le 31 janvier.
+[1352.11s - 1354.93s] | SPEAKER_13   | Sachez aussi qu'un 43e corps a été retrouvé.
+[1355.17s - 1358.99s] | SPEAKER_13   | 41 dépouilles ont déjà été identifiées trois jours après la catastrophe.
+[1359.15s - 1364.59s] | SPEAKER_13   | Et alors que le pays est en deuil, un autre accident a eu lieu hier soir à Guélida, en Catalogne.
+[1364.71s - 1369.65s] | SPEAKER_13   | Un train est entré en collision avec un mur de soutènement effondré en raison des fortes pluies.
+[1369.81s - 1370.85s] | SPEAKER_13   | Au moins une personne a été tuée.
+[1370.93s - 1374.55s] | SPEAKER_13   | Il s'agirait du conducteur. 15 autres ont été blessés.
+[1375.96s - 1380.86s] | SPEAKER_13   | Des cris de joie ont retenti sur les coups de midi à Strasbourg aux abords du Parlement européen.
+[1381.06s - 1385.12s] | SPEAKER_13   | Les eurodéputés mettent le Mercosur au frigo, si l'on peut dire.
+[1385.24s - 1390.16s] | SPEAKER_13   | Ils ont en tout cas freiné le traité de libre-échange entre les 27 et 4 pays latino-américains
+[1390.16s - 1393.72s] | SPEAKER_13   | en votant pour la saisine de la Cour de justice de l'Union européenne,
+[1394.16s - 1398.38s] | SPEAKER_13   | qui sera chargée de donner son avis juridique sur cet accord commercial controversé.
+[1398.38s - 1403.98s] | SPEAKER_13   | La Commission européenne a réagi. Elle regrette ce vote au Parlement de Strasbourg.
+[1405.14s - 1409.60s] | SPEAKER_13   | Les États-Unis suspendent à partir d'aujourd'hui une partie des procédures de visa d'immigration,
+[1409.96s - 1413.94s] | SPEAKER_13   | une décision annoncée le 14 janvier dernier par l'administration Trump.
+[1414.08s - 1416.40s] | SPEAKER_13   | On en parle avec Pascale Wesset. Bonsoir Pascale.
+[1416.72s - 1417.06s] | SPEAKER_09   | Bonsoir Mme Hennin.
+[1417.06s - 1419.60s] | SPEAKER_13   | Alors d'abord, pour commencer, de quoi parle-t-on exactement ?
+[1419.60s - 1422.56s] | SPEAKER_13   | Quels types de visas sont concernés par cette suspension ?
+[1422.56s - 1424.82s] | SPEAKER_09   | Cette mesure ne concerne pas tous les visas.
+[1425.02s - 1427.06s] | SPEAKER_09   | Elle vise uniquement les visas dits « longs »,
+[1427.06s - 1430.12s] | SPEAKER_09   | c'est-à-dire ceux qui permettent de s'installer durablement aux États-Unis,
+[1430.30s - 1432.84s] | SPEAKER_09   | regroupements familiales ou résidences permanentes.
+[1432.84s - 1437.18s] | SPEAKER_09   | En revanche, les visas de court séjour, tourisme, affaires ne sont pas concernés.
+[1437.60s - 1444.92s] | SPEAKER_09   | La mesure ne devrait donc pas affecter par exemple les supporters étrangers souhaitant se rendre cet été aux Etats-Unis pour la Coupe du monde de football.
+[1445.20s - 1449.66s] | SPEAKER_13   | Alors quels sont les pays visés par ces nouvelles règles migratoires voulues par Donald Trump ?
+[1449.66s - 1456.24s] | SPEAKER_09   | Plus de la moitié de la planète est concernée. Au total, 75 pays sont touchés par ce gel des visas.
+[1456.24s - 1460.66s] | SPEAKER_09   | On y trouve la Russie, le Brésil, le Cambodge ou encore la Thaïlande.
+[1460.90s - 1468.02s] | SPEAKER_09   | Mais avec une cible très nette, vous le voyez sur cette carte, l'Afrique, près de la moitié des États africains sont concernés.
+[1468.06s - 1476.14s] | SPEAKER_09   | Au total, 26 pays du continent, parmi lesquels la Côte d'Ivoire, le Cameroun, la Somalie, l'Égypte, le Nigeria ou encore le Sénégal.
+[1476.40s - 1480.24s] | SPEAKER_13   | Et quelle est la justification, Pascal, avancée par Washington pour expliquer une telle décision ?
+[1480.24s - 1494.56s] | SPEAKER_09   | La réponse est directe. Selon le porte-parole du département d'État américain Tommy Pigott, l'administration Trump met fin aux abus du système d'immigration américain par ceux qui cherchent à s'enrichir aux dépens du peuple américain.
+[1494.92s - 1503.70s] | SPEAKER_09   | Et Donald Trump, lui, va encore plus loin. Il affirme que les immigrants doivent désormais être financièrement autonomes et ne pas constituer une charge pour les Américains.
+[1503.70s - 1509.18s] | SPEAKER_09   | Il a notamment qualifié les Somaliens, je le cite, de déchets qui devraient retourner d'où ils viennent.
+[1509.28s - 1512.94s] | SPEAKER_09   | Il s'est dit en revanche ouvert à l'installation de Scandinave aux Etats-Unis.
+[1513.36s - 1518.06s] | SPEAKER_13   | Ce gel des visas est présenté comme temporaire, disons-le, mais est-ce qu'on a une idée de sa durée réelle ?
+[1518.06s - 1523.96s] | SPEAKER_09   | Pour l'instant, non. Mohamed, la suspension de ces visas qui débutent ce 21 janvier pourrait s'inscrire dans la durée.
+[1524.34s - 1530.22s] | SPEAKER_09   | Le département d'Etat précise que le gel restera en vigueur tant que les Etats-Unis ne seront pas en mesure de garantir
+[1530.22s - 1535.18s] | SPEAKER_09   | que les nouveaux migrants, je cite, ne puissent pas dans les richesses du peuple américain.
+[1535.46s - 1539.58s] | SPEAKER_13   | Merci beaucoup, Pascal Wessé, pour ce point complet sur ce dossier.
+[1540.10s - 1544.54s] | SPEAKER_13   | Vous regardez 64 minutes, on se retrouve après une courte pause pour 64 débats.
+[1544.94s - 1547.76s] | SPEAKER_13   | Les États-Unis et l'Europe sont-ils au bord de la rupture ?
+[1547.76s - 1550.66s] | SPEAKER_13   | Donald Trump multiplie les actes hostiles et les gestes humiliants.
+[1550.74s - 1553.34s] | SPEAKER_13   | Il l'a encore prouvé aujourd'hui au forum de Davos en Suisse.
+[1553.44s - 1554.72s] | SPEAKER_13   | Nos invités s'apprêtent à nous rejoindre.
+[1554.82s - 1556.66s] | SPEAKER_13   | Restez avec nous sur TV5Monde.

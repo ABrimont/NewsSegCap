@@ -1,0 +1,336 @@
+INTERVALLE           | LOCUTEUR     | TEXTE
+----------------------------------------------------------------------------------------------------
+[000.00s - 002.10s] | SPEAKER_10   | Le monde, bienvenue dans 64 minutes.
+[002.60s - 007.84s] | SPEAKER_10   | Notre rendez-vous politique du dimanche avec l'affaire Caténins qui n'en finit plus de diviser la nupe.
+[008.20s - 012.34s] | SPEAKER_10   | Un nouveau duo, Edouard Philippe et François Bayrou et surtout l'extrême droite française
+[012.34s - 016.42s] | SPEAKER_10   | qui se réjouit par avance du résultat des législatives en Italie.
+[016.94s - 022.80s] | SPEAKER_10   | Un dimanche de cinéma aussi avec The Woman King, une super production hollywoodienne sur les Amazones du Bénin.
+[023.16s - 027.86s] | SPEAKER_10   | Nous avons assisté à la première à Cotonou, c'est la chronique culture de Pascal Bourgault.
+[027.86s - 033.22s] | SPEAKER_10   | L'hommage de Sandrine Bonner et de sa fille Jeanne à William Hurt, immense artiste disparu trop tôt.
+[033.54s - 037.42s] | SPEAKER_10   | Une émission inédite enregistrée au festival du film francophone d'Angoulême.
+[047.60s - 051.78s] | SPEAKER_10   | La coalition des droites est donnée favorite de ces législatives anticipées.
+[051.92s - 056.18s] | SPEAKER_10   | Giorgia Meloni, la candidate d'extrême droite, pourrait devenir la présidente du conseil.
+[056.54s - 062.20s] | SPEAKER_10   | Nous serons en direct de Rome avec Valérie Dupont, la correspondante de la RTS et de la RTBF.
+[062.28s - 062.90s] | SPEAKER_10   | A tout à l'heure Valérie.
+[063.60s - 068.52s] | SPEAKER_10   | Il y a ceux qui manifestent leur désaccord, ceux qui fuient la Russie par la route ou par les airs.
+[068.78s - 073.04s] | SPEAKER_10   | La mobilisation militaire voulue par Vladimir Poutine inquiète de plus en plus.
+[073.36s - 076.86s] | SPEAKER_10   | Le président russe veut durcir les peines contre les déserteurs.
+[077.68s - 080.60s] | SPEAKER_10   | Et si un astéroïde menaçait notre planète ?
+[080.60s - 082.10s] | SPEAKER_10   | Hollywood en a déjà eu l'idée.
+[082.56s - 085.32s] | SPEAKER_10   | La NASA s'y prépare avec un test grandeur nature.
+[085.76s - 089.54s] | SPEAKER_10   | Rassurez-vous, ça va se faire à 11 millions de kilomètres de la Terre.
+[093.04s - 096.42s] | SPEAKER_10   | Sera-t-elle la première femme présidente du Conseil en Italie ?
+[096.42s - 102.62s] | SPEAKER_10   | Giorgia Meloni, qui est à la tête d'un parti d'extrême droite, est donnée favorite des législatives anticipées en Italie.
+[102.96s - 106.94s] | SPEAKER_10   | Le scrutin se poursuit, les bureaux de vote se ferment à 23h.
+[107.12s - 109.06s] | SPEAKER_10   | Parole des lecteurs avec Kevin Berg.
+[110.26s - 112.04s] | SPEAKER_06   | L'élection s'annonce historique.
+[112.64s - 117.02s] | SPEAKER_06   | Pour la première fois dans un pays fondateur de l'Europe, l'extrême droite pourrait l'emporter.
+[117.76s - 121.58s] | SPEAKER_06   | Alors à l'ouverture des bureaux de vote ce matin, la situation inquiète.
+[121.58s - 128.46s] | SPEAKER_13   | J'ai vraiment peur des situations extrêmes qui pourraient être créées si certains partis arrivaient au pouvoir,
+[129.08s - 134.56s] | SPEAKER_13   | surtout au vu de la situation en Europe et de la progression de l'extrême droite dans d'autres pays de l'Union.
+[135.34s - 144.14s] | SPEAKER_06   | Dans la course à l'élection, c'est Giorgia Meloni, la chef du parti post-fasciste Fratelli d'Italia qui tient la corde, crédité d'un quart des voix dans les sondages.
+[144.96s - 152.16s] | SPEAKER_06   | A 45 ans, cette ex-femme de Mussolini, dont la devise est Dieu, Patrie, Famille, a réussi à dédiaboliser son parti.
+[154.24s - 158.42s] | SPEAKER_12   | Je suis une électrice de droite et donc heureuse de voir Giorgia Meloni au gouvernement.
+[158.94s - 164.96s] | SPEAKER_12   | Les attaques contre elle sont dues à la jalousie parce que c'est une femme intelligente, forte, libre et honnête. Nous verrons bien.
+[165.28s - 170.26s] | SPEAKER_06   | Dans son sillage, Giorgia Meloni emmène Silvio Berlusconi, leader du parti Forza Italia.
+[170.26s - 173.44s] | SPEAKER_06   | L'ancien Premier ministre a choisi de s'allier à Mélanie.
+[173.96s - 176.98s] | SPEAKER_06   | En échange, il aurait négocié la présidence du Sénat.
+[177.66s - 180.48s] | SPEAKER_06   | Un poste qui lui assurerait une quasi-immunité judiciaire
+[180.48s - 183.02s] | SPEAKER_06   | et en ferait le deuxième personnage de l'État.
+[184.04s - 188.78s] | SPEAKER_06   | Alliance aussi avec Matteo Salvini et son parti anti-immigration, la Liga.
+[190.10s - 193.80s] | SPEAKER_06   | Plus à gauche et deuxième dans les sondages, Enrico Letta du Parti démocrate.
+[194.91s - 198.91s] | SPEAKER_06   | Écologiste convaincu, très populaire chez les jeunes, sa victoire reste hypothétique.
+[198.91s - 203.49s] | SPEAKER_06   | C'est d'ailleurs chez ces sympathisants que l'abstention s'annonce la plus forte.
+[204.37s - 208.21s] | SPEAKER_06   | José Péconté, Premier ministre éphémère, avant de laisser sa place à Mario Draghi,
+[208.27s - 213.47s] | SPEAKER_06   | n'est lui crédité que de 10% dans les sondages, contre 32% il y a 4 ans.
+[214.11s - 216.37s] | SPEAKER_06   | Les bureaux de vote ferment ce soir à 23h.
+[216.59s - 218.55s] | SPEAKER_06   | Les premières tendances seront alors connues.
+[218.95s - 222.47s] | SPEAKER_06   | Le nouveau gouvernement prendra ses fonctions à la fin du mois d'octobre.
+[223.45s - 224.73s] | SPEAKER_10   | Valérie Dupont, bonsoir.
+[224.81s - 228.47s] | SPEAKER_10   | Vous êtes la correspondante de la RTS et de la RTBF à Rome.
+[228.89s - 235.78s] | SPEAKER_10   | Il est un peu plus de 18h chez vous. Est-ce que ce scrutin a mobilisé les Italiens ?
+[235.78s - 238.30s] | SPEAKER_01   | Alors écoutez, pour cela, il est encore un petit peu tôt pour le savoir,
+[238.52s - 241.94s] | SPEAKER_01   | parce qu'on n'a pas les deuxièmes chiffres du ministère de l'Intérieur sur l'affluence.
+[242.14s - 249.54s] | SPEAKER_01   | À midi, un électeur sur cinq, plus ou moins, avait voté sur les 51 millions d'Italiens qui sont appelés aux urnes.
+[249.68s - 252.32s] | SPEAKER_01   | On en saura sans doute plus d'ici une petite heure.
+[252.32s - 257.42s] | SPEAKER_01   | Ce qui est sûr, c'est qu'il n'y avait que ce matin des codes devant les bureaux de vote,
+[257.42s - 262.00s] | SPEAKER_01   | puisqu'il y avait beaucoup de retard à cause d'un nouveau système.
+[262.36s - 268.30s] | SPEAKER_01   | Le ministère de l'Intérieur a ajouté un coupon à ses bulletins de vote pour éviter les fraudes.
+[268.72s - 273.14s] | SPEAKER_01   | Cela a un petit peu laissé des Italiens perplexes et cela a allongé les temps d'élection.
+[273.32s - 278.88s] | SPEAKER_01   | Voilà pourquoi le ministère n'excluait pas que certains bureaux pouvaient peut-être fermer plus tard que 23h
+[278.88s - 281.72s] | SPEAKER_01   | si jamais il y avait encore des Italiens qui voulaient voter.
+[282.06s - 285.28s] | SPEAKER_01   | Une chose est sûre, c'est que les Italiens qui se sont rendus aux urnes ce matin
+[285.28s - 291.58s] | SPEAKER_01   | sont conscients de l'importance de l'enjeu de ces élections, que ce soit ceux de droite ou ceux de gauche.
+[292.00s - 297.76s] | SPEAKER_01   | Ceux de droite savent que c'est l'occasion d'avoir finalement un gouvernement stable de droite, d'extrême droite.
+[298.14s - 304.18s] | SPEAKER_01   | Ceux de gauche par contre essayent de faire changer les choses et de faire passer peut-être des partis
+[304.18s - 308.72s] | SPEAKER_01   | avec un poids plus important au Parlement pour faire au moins une opposition forte.
+[309.32s - 315.30s] | SPEAKER_01   | Une chose est sûre, c'est que ce qu'il sortira des urnes demain pourra changer les équilibres en Europe.
+[315.66s - 318.28s] | SPEAKER_10   | Valérie Dupont, en direct de Rome, merci à vous.
+[319.06s - 323.02s] | SPEAKER_10   | La guerre ou la prison, Vladimir Poutine durcit les peines contre les déserteurs.
+[323.12s - 325.14s] | SPEAKER_10   | Il risque jusqu'à 10 ans de détention.
+[325.56s - 328.52s] | SPEAKER_10   | De nombreux Russes tentent d'échapper à cette mobilisation.
+[328.52s - 333.48s] | SPEAKER_10   | Et ceux qui osent la dénoncer en manifestant sont arrêtés manu militari.
+[333.68s - 334.72s] | SPEAKER_10   | Le point avec Loubureau.
+[334.72s - 339.50s] | SPEAKER_05   | A peine arrivés, les voilà déjà interpellés.
+[339.98s - 345.48s] | SPEAKER_05   | Des manifestations contre la mobilisation militaire, rapidement réprimées dans 32 villes du pays.
+[346.10s - 349.08s] | SPEAKER_05   | 700 personnes interpellées, dont la moitié à Moscou.
+[349.50s - 354.10s] | SPEAKER_05   | Le pouvoir russe verrouille, comme à son habitude, toute contestation publique.
+[354.24s - 360.58s] | SPEAKER_05   | Alors que les premières images de civils enrôlés et envoyés dans les camps d'entraînement font leur apparition dans les médias d'Etat.
+[361.24s - 366.84s] | SPEAKER_05   | Le président ukrainien a lancé un appel aux potentiels déserteurs en s'adressant à eux en russe.
+[367.20s - 372.04s] | SPEAKER_05   | L'Ukraine garantit trois choses à chaque soldat russe qui se rend.
+[372.66s - 376.76s] | SPEAKER_04   | Premièrement, vous serez traité de manière civilisée, conformément à toutes les conventions.
+[377.54s - 380.72s] | SPEAKER_07   | Deuxièmement, personne ne connaîtra les circonstances de votre hérédition.
+[381.26s - 383.80s] | SPEAKER_07   | Personne en Russie ne saura que votre hérédition était volontaire.
+[383.80s - 390.12s] | SPEAKER_05   | Et troisièmement, si vous avez peur de retourner en Russie et ne voulez pas être échangé, nous trouverons un moyen d'y parvenir.
+[390.58s - 397.24s] | SPEAKER_05   | Volodymyr Zelensky tente de retourner à son avantage cette mobilisation impopulaire en Russie.
+[397.36s - 401.22s] | SPEAKER_05   | Les autorités russes sont bien conscientes qu'elles envoient leurs citoyens à la mort.
+[401.68s - 402.54s] | SPEAKER_05   | Il n'y a pas d'autre option.
+[404.18s - 407.26s] | SPEAKER_05   | Vladimir Poutine, lui, alourdit les peines pour rédition.
+[407.76s - 411.82s] | SPEAKER_05   | Jusqu'à 10 ans de prison désormais pour les soldats qui refusent de se battre.
+[412.42s - 414.90s] | SPEAKER_05   | Des milliers de Russes continuent de fuir le pays.
+[414.90s - 419.98s] | SPEAKER_05   | Ici, à l'aéroport d'Istanbul en Turquie, un des seuls pays à les accepter sans visa.
+[420.58s - 425.26s] | SPEAKER_07   | Je suis parti à cause de la mobilisation, mais aussi à cause de la guerre.
+[426.00s - 428.16s] | SPEAKER_07   | Nous avions personnellement prévu de partir depuis longtemps.
+[428.64s - 430.38s] | SPEAKER_05   | Je l'ai fait aujourd'hui grâce à un permis de travail.
+[430.82s - 433.44s] | SPEAKER_05   | Les Russes fuient, mais ne sont pas les bienvenus partout.
+[434.04s - 437.62s] | SPEAKER_05   | Les gouvernements des trois pays baltes ont décidé de ne plus leur délivrer de visa.
+[438.18s - 440.44s] | SPEAKER_05   | La Finlande a annoncé qu'elle allait faire de même.
+[440.94s - 443.56s] | SPEAKER_05   | Au contraire, l'Allemagne veut garder la porte ouverte.
+[443.56s - 447.94s] | SPEAKER_05   | Le pays se dit prêt à accueillir tous ceux qui s'opposeraient au régime de Poutine.
+[449.16s - 450.74s] | SPEAKER_10   | Cyril Amourski, bonsoir.
+[450.88s - 451.18s] | SPEAKER_05   | Bonsoir.
+[451.36s - 455.64s] | SPEAKER_10   | Vous êtes franco-russe, mais dans cette guerre, vous avez choisi votre camp, c'est l'Ukraine.
+[456.00s - 458.12s] | SPEAKER_10   | Il y a un mois à peine, vous étiez dans la région de Kharkiv.
+[458.44s - 461.90s] | SPEAKER_10   | On va déjà voir ce que vous pensez de cet appel qui a été lancé.
+[461.96s - 463.10s] | SPEAKER_08   | Mykolaïf et Donbass, surtout.
+[463.14s - 464.48s] | SPEAKER_10   | Aussi, d'accord.
+[464.76s - 466.58s] | SPEAKER_10   | Vous êtes membre de l'association Russie Liberté.
+[466.92s - 471.92s] | SPEAKER_10   | Est-ce que vous êtes pour l'accueil des Russes déserteurs en France et au sein de l'Union européenne ?
+[471.92s - 475.64s] | SPEAKER_08   | Oui, je pense que c'est tout de même important d'accueillir une grande partie de ces gens-là
+[475.64s - 478.92s] | SPEAKER_08   | parce que cela signifie surtout, d'un point de vue ukrainien,
+[478.92s - 484.96s] | SPEAKER_08   | qu'il y aura moins de personnes mobilisables, un potentiel militaire moins important pour l'armée de Poutine.
+[485.40s - 490.06s] | SPEAKER_08   | Donc je pense que c'est le point de vue le plus important lorsqu'on observe cette mobilisation.
+[490.52s - 496.54s] | SPEAKER_08   | Et puis il faut comprendre que parmi ces personnes-là, il y a des jeunes qui voulaient partir encore au mois de février, au mois de mars,
+[496.94s - 502.14s] | SPEAKER_08   | mais ces jeunes-là n'ont pas eu cette occasion, faute de moyens, faute de contacts, faute de documents.
+[502.60s - 504.64s] | SPEAKER_08   | Et aujourd'hui, ils essaient de le faire coûte que coûte.
+[504.64s - 514.98s] | SPEAKER_08   | Donc, en tout cas, il faut dans un premier temps les accueillir et ensuite on verra si certaines personnes devraient effectivement être les bienvenues pour un terme plus long ou pas.
+[515.18s - 523.16s] | SPEAKER_08   | C'est-à-dire que s'il y a des personnes qui soutiennent activement le régime sur les réseaux ou partout ailleurs, dans ce cas-là, il faudra prendre des mesures différentes.
+[523.40s - 529.88s] | SPEAKER_10   | Une partie de votre famille est toujours en Russie. On voit qu'il y a des manifestations, elles sont de plus en plus importantes, avec beaucoup d'arrestations.
+[529.88s - 536.28s] | SPEAKER_10   | On l'a dit, plus de 700 personnes arrêtées. Est-ce que vous pensez que la pression populaire peut fonctionner sur Vladimir Poutine ?
+[536.28s - 541.44s] | SPEAKER_08   | Pour l'instant, je n'en suis pas certain. Je pense que les manifestations que l'on observe aujourd'hui ne sont pas assez intenses,
+[541.60s - 547.40s] | SPEAKER_08   | bien qu'on a observé que dans certaines républiques du Caucase, telles que l'Aghestan, il y a un peu de mouvement, il faut l'admettre.
+[547.86s - 555.82s] | SPEAKER_08   | Mais c'est surtout au niveau des capitales que ça doit bouger, surtout au niveau des grandes villes, Saint-Pétersbourg, Yekaterinbourg et Moscou, évidemment.
+[556.56s - 559.14s] | SPEAKER_08   | Et pour l'instant, on voit que très peu de personnes se mobilisent.
+[559.22s - 561.70s] | SPEAKER_08   | Il y en a quelques-unes et je salue en partie leur courage,
+[561.80s - 564.34s] | SPEAKER_08   | mais je pense que ce courage doit atteindre un pic.
+[564.70s - 567.26s] | SPEAKER_08   | Il va falloir à un moment passer une frontière
+[567.26s - 570.82s] | SPEAKER_08   | et il va falloir agir de façon déterminée et sérieuse
+[570.82s - 574.96s] | SPEAKER_08   | face à un régime de plus en plus usurpateur et évidemment autoritaire.
+[574.96s - 577.86s] | SPEAKER_10   | Alors vous le savez, un référendum sur l'annexion des territoires occupés
+[577.86s - 579.22s] | SPEAKER_10   | se déroule en ce moment en Ukraine.
+[579.68s - 582.86s] | SPEAKER_10   | Les Ukrainiens présents en Russie et même en Crimée peuvent voter.
+[583.26s - 585.08s] | SPEAKER_10   | Voyez ce reportage de notre envoyé spécial.
+[585.08s - 591.08s] | SPEAKER_10   | Il suit une délégation d'observateurs étrangers invités par la Russie, un tournage encadré par les forces russes.
+[592.94s - 602.47s] | SPEAKER_04   | Les autorités russes font aussi voter en Crimée, 8 ans après le référendum qui a rattaché la péninsule à la Fédération de Russie.
+[603.09s - 611.11s] | SPEAKER_04   | Ici, on peut voter avec son passeport ukrainien car le scrutin doit rattacher de nouveaux territoires conquis par l'armée russe depuis le début de son offensive.
+[611.11s - 617.83s] | SPEAKER_04   | Comme cette dame, originaire de Donetsk, tous ceux qui se déplacent en sont convaincus, il faut rejoindre la Russie.
+[618.95s - 624.47s] | SPEAKER_13   | Je me suis réfugiée en Crimée en 2014, mais j'ai encore des proches qui vivent sous le régime ukrainien.
+[624.97s - 628.63s] | SPEAKER_13   | Nous voulons être russes et simplement pouvoir mener une vie normale.
+[629.69s - 632.33s] | SPEAKER_04   | Autre bureau de vote est toujours le même engouement.
+[633.53s - 635.81s] | SPEAKER_09   | Mes enfants sont à Lugansk et votent aussi.
+[635.81s - 640.83s] | SPEAKER_09   | Nous sommes pour ce référendum car la Russie nous défend contre les nazis qui bombardent tous les jours.
+[641.37s - 646.75s] | SPEAKER_04   | Pas d'enveloppe pour les bulletins. Une fois mis dans l'urne, ils sont visibles de tous.
+[647.43s - 651.93s] | SPEAKER_04   | Mais les organisateurs veulent rassurer. La procédure du vote se ferait en bonne et due forme.
+[652.85s - 655.07s] | SPEAKER_14   | Nous ne donnons pas de consignes de vote aux gens.
+[655.55s - 659.83s] | SPEAKER_14   | Notre rôle est seulement de vérifier l'identité des personnes qui viennent exprimer leur suffrage.
+[660.65s - 665.43s] | SPEAKER_04   | Quant au nombre de votants attendus, les responsables des bureaux semblent très optimistes.
+[666.83s - 668.93s] | SPEAKER_09   | Nous pensons que tout le monde va venir voter.
+[668.93s - 673.31s] | SPEAKER_09   | Nous nous attendons donc à un taux de participation de 100% du corps électoral.
+[674.71s - 679.63s] | SPEAKER_04   | Invitée par la Russie, une délégation étrangère enchaîne les visites à Sébastopol.
+[680.15s - 685.19s] | SPEAKER_04   | Même rituel dans chaque bureau, les invités se prêtent au jeu des questions avec les autorités.
+[686.19s - 688.47s] | SPEAKER_03   | À quel point cet endroit est sécurisé ?
+[688.47s - 691.93s] | SPEAKER_04   | À la fin de chaque observation, les rôles s'inversent.
+[692.21s - 697.65s] | SPEAKER_04   | Les observateurs répondent aux interviews des médias russes et délivrent leurs impressions toutes positives.
+[698.93s - 703.15s] | SPEAKER_03   | C'est très plaisant et impressionnant de voir les gens venir exercer leurs droits démocratiques.
+[703.75s - 709.33s] | SPEAKER_03   | Le processus que nous avons pu observer est libre, juste et transparent et j'aime ça.
+[712.24s - 715.42s] | SPEAKER_04   | Le dépouillement des votes se tiendra le 27 septembre.
+[716.04s - 723.08s] | SPEAKER_04   | Selon les sondages des autorités, les territoires concernés prononceront une majorité de votes en faveur d'un rattachement à la Russie.
+[724.45s - 729.39s] | SPEAKER_10   | Cyril Amourski, vous avez décidé de prendre le parti de l'Ukraine après 2014,
+[729.73s - 733.29s] | SPEAKER_10   | après l'annexion de la Crimée. C'est ça qui a été déterminant ?
+[733.29s - 736.91s] | SPEAKER_08   | Oui, c'est-à-dire que j'ai 20 ans. Au moment de l'annexion, j'avais 12 ans.
+[737.17s - 739.13s] | SPEAKER_08   | Lorsque le Maïdan a eu lieu, j'avais 11 ans.
+[739.29s - 742.21s] | SPEAKER_08   | Et même à partir de mes 11 ans, j'étais déjà sur place à Kiev, au Maïdan.
+[742.71s - 745.15s] | SPEAKER_08   | Et la position, que ce soit la mienne ou de ma famille proche,
+[745.23s - 746.97s] | SPEAKER_08   | c'est-à-dire mes parents et mes deux frères,
+[747.43s - 750.85s] | SPEAKER_08   | on a toujours été pro-ukrainien et cela n'a pas changé en ces 8 ans.
+[750.85s - 757.43s] | SPEAKER_10   | Mais une question personnelle, est-ce que c'est compliqué de parler avec la famille qui reste en Russie, avec vos amis, comment ça se passe ?
+[757.43s - 761.65s] | SPEAKER_08   | C'est très compliqué lorsqu'il s'agit de la famille, c'est-à-dire par exemple mes grands-parents qui vivent en Russie.
+[761.79s - 768.47s] | SPEAKER_08   | J'ai pris la décision assez simple, radicale peut-être, mais simple, de ne pas discuter, converser avec eux.
+[768.55s - 770.47s] | SPEAKER_08   | Parce que je sais que ce n'est pas possible.
+[771.75s - 774.29s] | SPEAKER_10   | Parce qu'ils soutiennent Vladimir Poutine ?
+[774.29s - 777.25s] | SPEAKER_08   | Ils ne soutiennent pas Vladimir Poutine. Ils sont contre Vladimir Poutine.
+[777.25s - 782.25s] | SPEAKER_08   | ils sont plutôt de tendance communiste, mais ils considèrent que c'est une tragédie,
+[782.45s - 784.75s] | SPEAKER_08   | la guerre ce n'est pas bien, mais il n'y avait pas d'autre choix.
+[785.21s - 789.89s] | SPEAKER_08   | C'est leur position et par contre, ce qui est certain, c'est qu'ils étaient pour leur attachement de la Crimée,
+[789.97s - 794.21s] | SPEAKER_08   | enfin l'annexion plutôt, de la Crimée à la Russie et je pense qu'il en est de même aujourd'hui
+[794.21s - 797.75s] | SPEAKER_08   | pour les régions soi-disant séparatistes telles que les régions du Donbass.
+[798.15s - 801.57s] | SPEAKER_08   | Donc à partir de ce moment-là, moi j'ai compris très clairement que le dialogue était compliqué.
+[801.57s - 807.25s] | SPEAKER_08   | Il était déjà compliqué entre 2014 et 2022, jusqu'au mois de février.
+[807.59s - 813.67s] | SPEAKER_08   | Mais à partir du mois de février, j'ai juste compris que le dialogue, les débats n'étaient pas possibles.
+[814.13s - 817.59s] | SPEAKER_10   | Est-ce qu'à un moment, vous vous êtes dit « je vais m'engager militairement » ?
+[817.59s - 819.23s] | SPEAKER_08   | Tout à fait. Je me suis posé cette question.
+[819.55s - 825.03s] | SPEAKER_08   | Mais j'ai pris la décision de plutôt participer au front informatique de par ma nationalité,
+[825.27s - 827.79s] | SPEAKER_08   | puisque je suis franco-russe, non pas ukrainien.
+[828.05s - 831.31s] | SPEAKER_08   | Et pour prendre un volontaire étranger, il faut avoir une expérience militaire.
+[831.31s - 835.47s] | SPEAKER_08   | ce que je n'ai pas, et en plus de cela, je considère que je parle plusieurs langues,
+[835.91s - 838.21s] | SPEAKER_08   | je peux m'exprimer sur des plateaux en France, comme ce soir,
+[838.93s - 841.81s] | SPEAKER_08   | donc je préfère travailler en tant que correspondant de guerre, en tant que journaliste,
+[842.13s - 844.03s] | SPEAKER_08   | et dire ce qui se passe réellement en Ukraine.
+[844.21s - 847.67s] | SPEAKER_10   | Vous êtes toujours en contact avec les personnes que vous connaissez en Ukraine,
+[847.83s - 849.19s] | SPEAKER_10   | notamment avec les personnes qui sont sur le front.
+[849.61s - 853.51s] | SPEAKER_10   | Est-ce qu'ils sont confiants après cette contre-offensive ? Qu'est-ce qu'ils demandent ?
+[853.51s - 857.81s] | SPEAKER_08   | Oui, après, il faut être tout à fait honnête, il ne faut pas être beaucoup trop optimiste.
+[857.81s - 865.61s] | SPEAKER_08   | Lorsqu'on parle par exemple de la contre-offensive à Kherson, enfin dans la région de Kherson, elle est tout de même assez lente, il faut l'admettre, mais elle a lieu.
+[866.13s - 871.29s] | SPEAKER_08   | Et il ne faut pas se mentir, il y a aussi pas mal de pertes ukrainiennes. Donc ça, c'est une vérité.
+[871.85s - 880.53s] | SPEAKER_08   | Cependant, dans des régions comme par exemple Zaporizhia, la contre-offensive est menée de façon plus ou moins proportionnelle en termes de pertes et elle est bien menée.
+[880.53s - 888.17s] | SPEAKER_08   | Et nous avons vu que dans la région de Kharkiv, 90% du territoire occupé de cette région a été récupéré par les troupes ukrainiennes.
+[888.53s - 893.15s] | SPEAKER_08   | Donc c'est sans aucun doute un très bon résultat militaire pour l'Ukraine.
+[893.51s - 897.37s] | SPEAKER_08   | Et je suis convaincu que dans les prochaines semaines à venir, nous allons voir encore plus de résultats.
+[897.55s - 898.85s] | SPEAKER_10   | Et vous êtes prêt à repartir ?
+[898.85s - 906.27s] | SPEAKER_08   | Tout à fait. Alors j'ai les deux options. Je peux théoriquement revenir au mois d'octobre, mais j'ai très peu de temps puisque je suis étudiant et j'ai des vacances assez courtes.
+[906.27s - 912.21s] | SPEAKER_08   | Donc c'est pour cela que je pense que je vais revenir sans aucun doute, même au mois de décembre, pendant à peu près un mois.
+[912.71s - 915.81s] | SPEAKER_10   | Merci pour votre témoignage. Merci Cyril Amourski.
+[917.00s - 921.00s] | SPEAKER_10   | Jour de votation en Suisse. Parmi les questions posées, celle de l'âge de la retraite des femmes.
+[921.30s - 924.72s] | SPEAKER_10   | Alors c'est fait, elles devront travailler jusqu'à 65 ans, comme les hommes.
+[925.14s - 928.00s] | SPEAKER_10   | Notre correspondant Michel Tchérouti est en direct de Genève.
+[928.34s - 935.60s] | SPEAKER_10   | Bonjour Michel. Alors le résultat est très serré, 50,6% de oui. Pourquoi un score si étriqué ?
+[938.46s - 943.32s] | SPEAKER_00   | Bonsoir Estelle. Manifestement, les deux camps avaient des partisans et se sont fait entendre.
+[943.38s - 946.92s] | SPEAKER_00   | C'est vrai que dans les projections, le oui était donné gagnant,
+[947.14s - 951.12s] | SPEAKER_00   | mais avec une marge un tout petit peu plus confortable que celle qu'on a découverte aujourd'hui.
+[951.68s - 955.68s] | SPEAKER_00   | Alors ce texte a été combattu par la gauche, par les syndicats, par les milieux féministes,
+[955.74s - 962.00s] | SPEAKER_00   | qui estimaient que cette révision de l'âge de la retraite et cette révision du financement,
+[962.12s - 965.30s] | SPEAKER_00   | simplement des assurances sociales pour la retraite en Suisse, se faisait sur le dos des femmes.
+[965.30s - 974.22s] | SPEAKER_00   | Il faut savoir que les autorités ont dit que d'ici 2028-2029, puisque l'espérance de vie augmente, puisque la population suisse vieillit, le financement ne serait plus assuré.
+[974.28s - 983.12s] | SPEAKER_00   | Il fallait trouver un nouveau financement, donc en relevant d'une part l'âge de la retraite des femmes de 64 à 65, comme les hommes, et puis également en augmentant de 0,4 points le taux de la TVA.
+[983.24s - 986.32s] | SPEAKER_00   | Ça a été accepté un petit peu plus largement aussi.
+[986.78s - 988.90s] | SPEAKER_00   | Alors c'est un peu effectivement une surprise.
+[989.16s - 991.32s] | SPEAKER_00   | On voit que le pays est vraiment divisé en deux à nouveau.
+[991.52s - 993.02s] | SPEAKER_00   | C'est une première depuis très longtemps.
+[993.86s - 1003.82s] | SPEAKER_00   | Tous les cantons romands, francophones et italophones ont clairement voté en défaveur de cette loi, tandis que les cantons germanophones, elles, ont accepté la loi.
+[1003.82s - 1008.90s] | SPEAKER_00   | Il y a vraiment un grand clivage manifeste. Il y a un clivage aussi plutôt entre la ville et la campagne qui a lieu.
+[1009.04s - 1020.02s] | SPEAKER_00   | Bref, la population est passablement divisée ce soir. On ne sait pas trop ce que ça va augurer en termes de stabilité sociale dans le pays.
+[1020.02s - 1024.88s] | SPEAKER_00   | La gauche a déjà dit qu'elle ferait très attention à ce que les promesses de la droite et du gouvernement seraient tenues
+[1024.88s - 1029.94s] | SPEAKER_00   | quant aux mesures d'accompagnement qui allaient être mises en place pour faciliter ce passage de 64 à 65 ans.
+[1030.54s - 1035.22s] | SPEAKER_00   | Bref, si aujourd'hui cette loi est acceptée, si les femmes vont devoir travailler pendant jusqu'à 65 ans,
+[1035.92s - 1042.06s] | SPEAKER_00   | eh bien, il n'est pas du tout certain, en revanche, que le climat général social en Suisse, lui, soit apaisé.
+[1042.46s - 1044.62s] | SPEAKER_10   | Merci Michel pour cet éclairage.
+[1044.62s - 1050.61s] | SPEAKER_10   | 94 morts, c'est le dernier bilan du naufrage survenu jeudi au large des côtes syriennes
+[1050.61s - 1052.69s] | SPEAKER_10   | L'embarcation était partie du Liban
+[1052.69s - 1056.17s] | SPEAKER_10   | A son bord, de nombreux Libanais voulant échapper à la crise économique
+[1056.17s - 1060.87s] | SPEAKER_10   | Nous sommes allés à la rencontre de ces candidats au départ à Tripoli, dans le sud du pays
+[1060.87s - 1064.17s] | SPEAKER_10   | Certains s'y préparent, d'autres ont failli mourir en mer
+[1064.17s - 1066.97s] | SPEAKER_10   | C'est notre grand format, il est signé Wissam Charaf
+[1066.97s - 1070.19s] | SPEAKER_02   | Tripoli, au nord du Liban
+[1070.19s - 1074.11s] | SPEAKER_02   | Face à la mer, un maire attend de pouvoir partir
+[1074.61s - 1077.27s] | SPEAKER_02   | Cet horizon lointain, c'est désormais son seul espoir.
+[1079.22s - 1081.56s] | SPEAKER_07   | N'importe où et n'importe quoi, ça serait mieux qu'ici.
+[1082.48s - 1085.04s] | SPEAKER_07   | Mon seul souci, c'est de sortir de ce pays.
+[1087.74s - 1090.72s] | SPEAKER_07   | Le Liban est un très beau pays, mais la situation est trop mauvaise.
+[1092.84s - 1095.24s] | SPEAKER_02   | Amer a 33 ans. Il est célibataire.
+[1095.76s - 1100.46s] | SPEAKER_02   | Il est l'un des innombrables Libanais à avoir tout perdu depuis le début de la crise en 2019.
+[1101.38s - 1104.90s] | SPEAKER_02   | Ici, dans la ville la plus pauvre de la Méditerranée, on vit toujours le jour.
+[1105.58s - 1109.74s] | SPEAKER_02   | Dans un café près du port, Amr, qui ne souhaite pas qu'on le reconnaisse,
+[1110.00s - 1112.92s] | SPEAKER_02   | prépare son départ, malgré les risques qui l'encourent.
+[1114.56s - 1118.66s] | SPEAKER_07   | Ici, tu as beau travailler, ton salaire ne suffit plus au-delà de deux jours, c'est la réalité.
+[1119.16s - 1122.78s] | SPEAKER_07   | Tu gagnes ton salaire en livres libanaises, mais tu dois tout payer en dollars américains.
+[1123.22s - 1126.04s] | SPEAKER_07   | On est jeune, on en a marre, on n'a encore rien vu de la vie.
+[1126.58s - 1129.60s] | SPEAKER_07   | Ailleurs, on se construira peut-être un avenir, une belle vie.
+[1129.94s - 1131.16s] | SPEAKER_07   | On pourra peut-être aider nos parents.
+[1131.16s - 1134.60s] | SPEAKER_07   | Les gens se noient et meurent, je sais bien, mais tout le monde veut y aller.
+[1134.90s - 1138.82s] | SPEAKER_07   | On partira de là, la traversée prendra 7 à 8 jours.
+[1139.14s - 1142.86s] | SPEAKER_07   | On arrive vers les îles grecques, il faut s'en éloigner, on peut se faire attraper.
+[1143.40s - 1148.18s] | SPEAKER_07   | Et ici aussi c'est dangereux, la mer est agitée, ça s'appelle le cimetière des bateaux.
+[1148.88s - 1150.92s] | SPEAKER_07   | Une fois qu'on aura franchi cette zone, on sera en sécurité.
+[1151.38s - 1153.80s] | SPEAKER_07   | Et ici, c'est l'Italie, le rêve de tout le monde.
+[1154.62s - 1157.28s] | SPEAKER_02   | Amer étudie les propositions de plusieurs passeurs.
+[1157.96s - 1160.54s] | SPEAKER_02   | Un tel voyage lui coûterait autour de 7000 euros.
+[1160.54s - 1167.56s] | SPEAKER_02   | De l'autre côté de la Méditerranée, ceux qui ont pu survivre à la traversée lui vantent le luxe de la vie en Europe.
+[1168.14s - 1174.06s] | SPEAKER_02   | Comme cet homme, arrivé récemment en Italie avec ses 10 enfants et hébergé temporairement par l'État italien.
+[1175.72s - 1180.52s] | SPEAKER_06   | Je vais te montrer chez moi. Regarde, une armoire, un lit confortable, l'air conditionné.
+[1181.86s - 1182.82s] | SPEAKER_06   | Je vais voir ta piscine.
+[1184.58s - 1185.42s] | SPEAKER_06   | Comme elle est belle.
+[1186.70s - 1187.58s] | SPEAKER_06   | Et lui, c'est mon fils.
+[1187.58s - 1191.08s] | SPEAKER_06   | Avant, je n'avais pas de quoi lui acheter du pain.
+[1191.62s - 1193.82s] | SPEAKER_06   | Là, j'envoie tous mes enfants à l'école gratuitement.
+[1197.50s - 1200.78s] | SPEAKER_02   | Malgré les risques, Amer est bel et bien décidé à partir.
+[1201.70s - 1204.12s] | SPEAKER_02   | Pour d'autres, le destin en a décidé autrement.
+[1205.02s - 1207.44s] | SPEAKER_02   | Dans le quartier d'Al-Kobe, à la périphérie de la ville,
+[1207.78s - 1212.22s] | SPEAKER_02   | Hussein Ayyash a tenté la traversée il y a un mois avec sa femme et ses trois enfants.
+[1214.88s - 1216.70s] | SPEAKER_02   | L'objectif était de rallier l'Italie,
+[1216.70s - 1221.06s] | SPEAKER_02   | mais aujourd'hui, il est de retour à la case départ après une grosse frayeur.
+[1221.90s - 1226.60s] | SPEAKER_03   | Le passeur nous a dit qu'on serait 80 personnes.
+[1226.74s - 1229.22s] | SPEAKER_03   | On s'est retrouvés à 120, les uns sur les autres.
+[1233.90s - 1236.26s] | SPEAKER_03   | Il n'y avait pas de place, même pour étendre ses jambes.
+[1236.68s - 1239.26s] | SPEAKER_03   | Au bout d'une heure, le bateau s'est arrêté au beau milieu de la mer.
+[1239.38s - 1240.38s] | SPEAKER_03   | Il ne voulait plus avancer.
+[1242.32s - 1244.80s] | SPEAKER_03   | On a dû faire demi-tour pour se rapprocher de la côte.
+[1245.28s - 1246.80s] | SPEAKER_03   | Ensuite, tout le monde a dû se jeter à l'eau.
+[1248.26s - 1251.83s] | SPEAKER_02   | Pour payer les 18 000 euros que lui demandait le passeur,
+[1252.21s - 1255.99s] | SPEAKER_02   | Hussein a dû hypothéquer sa maison, sa voiture et tout ce qu'il possédait.
+[1256.65s - 1261.43s] | SPEAKER_02   | S'il a pu récupérer une partie de l'argent, cette aventure lui reste en travers de la gorge.
+[1264.21s - 1268.09s] | SPEAKER_03   | Les passeurs te font croire que tu vas bientôt être installé à Berlin ou en Belgique
+[1268.09s - 1271.49s] | SPEAKER_03   | et que tu auras la nationalité et que tu seras heureux.
+[1271.79s - 1272.89s] | SPEAKER_03   | Alors que tout ça, c'est faux.
+[1273.01s - 1274.91s] | SPEAKER_03   | Tout ce qu'ils veulent, c'est se faire de l'argent.
+[1274.91s - 1283.91s] | SPEAKER_02   | Son épouse Sarah, elle, n'en revient pas de s'être faite entraîner dans une aventure aussi périlleuse.
+[1284.51s - 1292.45s] | SPEAKER_02   | Parquée comme du bétail avec des dizaines d'autres femmes, forcée de nager avec ses trois enfants dans l'eau glacée en pleine nuit, elle s'est désormais faite une raison.
+[1295.64s - 1300.12s] | SPEAKER_15   | Il ne faut pas croire que c'est sans danger. C'est ce que je croyais, mais je m'en suis beaucoup voulue.
+[1300.12s - 1307.88s] | SPEAKER_15   | Quand je suis rentrée, j'ai demandé pardon aux enfants. J'étais en train de les conduire à la mort.
+[1309.10s - 1315.48s] | SPEAKER_02   | Pour s'en convaincre, elle regarde en boucle le témoignage de l'unique survivant d'une famille qui a fait naufrage au large de la Grèce.
+[1316.24s - 1320.42s] | SPEAKER_02   | Un à un, les membres de sa famille ont péri sous ses yeux, engloutis par les vagues.
+[1321.08s - 1324.54s] | SPEAKER_02   | Sarah, elle, ne remettra jamais ses enfants aux mains du hasard.
+[1324.54s - 1328.22s] | SPEAKER_15   | A chaque fois que je le regarde, je pleure pour lui.
+[1328.46s - 1330.86s] | SPEAKER_15   | Et en même temps, je suis heureuse car je suis saine et sauve.
+[1332.36s - 1335.88s] | SPEAKER_15   | J'ai beaucoup perdu, soit, mais aucun de mes enfants n'a perdu la vie.
+[1338.82s - 1342.60s] | SPEAKER_02   | Au Liban, la situation économique ne cesse de se détériorer.
+[1343.34s - 1346.72s] | SPEAKER_02   | Dans le quartier de Hussein, la famine guette pour ses habitants.
+[1347.40s - 1351.20s] | SPEAKER_02   | Combien de temps tiendront-ils encore avant de prendre le large ?
+[1353.28s - 1355.20s] | SPEAKER_10   | Siona poursuit sa route et s'affaiblit.
+[1355.20s - 1358.68s] | SPEAKER_10   | L'ouragan est devenu tempête en remontant vers le nord du Canada.
+[1359.16s - 1361.54s] | SPEAKER_10   | Son passage sur la côte atlantique a semé le chaos.
+[1361.74s - 1364.10s] | SPEAKER_10   | Au moins 20 maisons ont été détruites à Terre-Neuve.
+[1364.46s - 1366.36s] | SPEAKER_10   | Un des élus parle même de zone de guerre.
+[1366.70s - 1371.80s] | SPEAKER_10   | Une femme est portée disparue et près de 375 000 foyers sont privés d'électricité.
+[1372.40s - 1373.52s] | SPEAKER_10   | Inquiétude aussi aux Philippines.
+[1373.82s - 1376.06s] | SPEAKER_10   | Le super typhon Norou a frappé l'île de Lusson.
+[1376.46s - 1378.32s] | SPEAKER_10   | Des milliers de personnes ont dû évacuer leurs maisons.
+[1378.52s - 1381.86s] | SPEAKER_10   | Tous redoutent des inondations et la destruction des récoltes.
+[1381.86s - 1385.98s] | SPEAKER_10   | Les vents qui accompagnent nos roues atteignent les 195 km heure.
+[1386.30s - 1390.30s] | SPEAKER_10   | C'est bien simple, c'est le plus puissant typhon enregistré cette année dans le pays.
+[1391.62s - 1394.16s] | SPEAKER_10   | Il y a aussi d'autres menaces qui pourraient venir du ciel.
+[1394.34s - 1398.82s] | SPEAKER_10   | Un astéroïde par exemple, Hollywood, s'est déjà emparé de ce type de catastrophe.
+[1399.30s - 1401.06s] | SPEAKER_10   | Mais rassurez-vous, la NASA s'y prépare.
+[1401.16s - 1403.64s] | SPEAKER_10   | La suite nous est racontée par Antoine Delpierre.
+[1405.35s - 1406.91s] | SPEAKER_04   | Tout d'abord, pas de panique.
+[1407.37s - 1413.67s] | SPEAKER_04   | Dimorphos, c'est le nom de l'astéroïde visé, doit passer au plus proche à environ 11 millions de kilomètres de la Terre.
+[1413.85s - 1421.31s] | SPEAKER_04   | Assez loin pour éviter à l'humanité une orgie d'antidépresseurs, mais assez près pour donner à la NASA une idée déjà exploitée par Hollywood,
+[1421.83s - 1427.25s] | SPEAKER_04   | projeter sur ce corps céleste à la dérive une sonde spatiale dans le but de dévier sa trajectoire.
+[1429.21s - 1432.01s] | SPEAKER_03   | Il s'agit d'un test effectué en toute sécurité.
+[1433.51s - 1439.25s] | SPEAKER_03   | Il n'y a aucune chance, quoi que fasse le vaisseau spatial, que cet astéroïde se dirige vers la Terre.
+[1439.25s - 1446.91s] | SPEAKER_04   | Pas plus grande qu'une voiture, la sonde Kamikaze de la NASA doit entrer en collision avec Dimorphos,
+[1447.07s - 1451.85s] | SPEAKER_04   | 160 mètres de diamètre, entre lundi et mardi, à plus de 20 000 km heure.
+[1452.25s - 1457.65s] | SPEAKER_04   | Pas de quoi faire exploser ce gros caillou, mais juste assez pour créer un léger choc, l'espace-temps faisant le reste.
+[1457.73s - 1461.79s] | SPEAKER_11   | Vous donnez un petit choc à quelque chose qui ne change que légèrement sa position,
+[1462.15s - 1465.13s] | SPEAKER_11   | mais qui devient un important changement de position au fil du temps.
+[1465.13s - 1471.99s] | SPEAKER_11   | Donc si vous deviez faire ça pour défendre la Terre, vous le feriez 5, 10, 15, 20 ans à l'avance pour que cette technique fonctionne.
+[1473.35s - 1482.31s] | SPEAKER_04   | Première tentative de déviation d'un corps céleste dans l'histoire de l'humanité, la mission DART, fléchette en français, fait partie du très sérieux programme de défense planétaire.
+[1482.75s - 1488.73s] | SPEAKER_04   | Si la collision dans les décennies à venir avec un énorme astéroïde comme celui qui a fait disparaître les dinosaures est peu probable,
+[1489.27s - 1493.09s] | SPEAKER_04   | il n'en est pas de même avec ces petits corps célestes comparables à Dimorphos.
+[1493.09s - 1498.87s] | SPEAKER_11   | « Selon les estimations, actuellement, nous en avons repéré moins de la moitié.
+[1499.19s - 1504.63s] | SPEAKER_11   | Un objet de quelques kilomètres ne détruirait pas le monde, mais pourrait anéantir une ville ou un petit pays.
+[1505.03s - 1508.37s] | SPEAKER_11   | C'est donc une menace très dangereuse. »
+[1508.37s - 1511.23s] | SPEAKER_04   | Reste que les scénarios d'Hollywood sont encore de la fiction.
+[1511.65s - 1516.31s] | SPEAKER_04   | Bennu, un astéroïde de 500 mètres de diamètre étudié depuis deux ans grâce à cette sonde,
+[1516.67s - 1519.49s] | SPEAKER_04   | est pour l'heure le seul qui pourrait potentiellement toucher la Terre.
+[1519.49s - 1526.49s] | SPEAKER_04   | Si la probabilité de 1 sur 2700 se réalise, la collision est prévue pour le 24 septembre 2182.
+[1528.88s - 1532.04s] | SPEAKER_10   | Nous voilà rassurés. On se retrouve dans un instant pour la deuxième partie.

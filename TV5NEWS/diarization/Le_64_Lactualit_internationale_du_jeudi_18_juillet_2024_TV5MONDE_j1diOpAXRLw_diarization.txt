@@ -1,0 +1,346 @@
+INTERVALLE           | LOCUTEUR     | TEXTE
+----------------------------------------------------------------------------------------------------
+[000.08s - 003.84s] | SPEAKER_17   | Soyez les bienvenus dans 64 minutes. Merci d'avoir choisi TV5 Monde.
+[004.34s - 008.14s] | SPEAKER_17   | Nadia Comaneci aurait-elle atteint la perfection sans Nelly Kim ?
+[008.14s - 013.80s] | SPEAKER_17   | Emile Zatopek serait-il entré dans la légende sans son incroyable rivalité avec Alain Mimoune ?
+[013.80s - 015.46s] | SPEAKER_17   | La réponse est clairement non.
+[015.62s - 019.80s] | SPEAKER_17   | Vous allez comprendre, on ne gagne jamais seul à 8 jours de l'ouverture des JO de Paris.
+[019.80s - 024.70s] | SPEAKER_17   | Coup de projecteur dans le grand angle sur les plus beaux duels de l'histoire des Jeux Olympiques.
+[025.22s - 026.88s] | SPEAKER_17   | Il s'est baigné hier dans la Seine.
+[026.96s - 029.80s] | SPEAKER_17   | Tony Estanguet nous dit pourquoi il s'attend à des Jeux grandioses.
+[030.08s - 035.18s] | SPEAKER_17   | Patrick Simonin, a rencontré il y a deux mois à Cannes le président du comité d'organisation des JO.
+[035.60s - 038.82s] | SPEAKER_17   | Et puis il souhaite faire perdurer à travers sa musique les traditions des Touaregs,
+[038.90s - 044.14s] | SPEAKER_17   | bombinos, guitaristes virtuoses, nigériens et l'une des têtes d'affiche du Festival Nuit d'Afrique à Montréal.
+[044.40s - 047.08s] | SPEAKER_17   | Reportage dans la page Culture. 64 minutes, c'est parti.
+[056.53s - 059.55s] | SPEAKER_17   | À la ligne de l'actualité, le Sunspence en ce moment même en France.
+[059.73s - 063.99s] | SPEAKER_17   | Qui deviendra président de l'Assemblée nationale ? Le vote se poursuit dans l'hémicycle.
+[063.99s - 071.51s] | SPEAKER_17   | Nous verrons dans quelques instants quels sont les enjeux de cette élection qui a lieu 11 jours après le second tour des législatives anticipées.
+[072.07s - 078.63s] | SPEAKER_17   | Pour Ursula von der Leyen, c'est déjà fait. Elle a été réélue pour un second mandat de 5 ans à la présidence de la Commission européenne.
+[079.03s - 083.29s] | SPEAKER_17   | Les députés européens ont voté après des débats houleux au Parlement de Strasbourg.
+[083.89s - 087.17s] | SPEAKER_17   | Et puis le Cambodge veut construire une grande voie d'eau artificielle.
+[087.29s - 093.15s] | SPEAKER_17   | L'objectif, c'est de relier les usines de la capitale Phnom Penh au port cambodgien du golfe de Thaïlande.
+[093.15s - 099.81s] | SPEAKER_17   | Le chantier gigantesque inquiète le Vietnam voisin, mais aussi les associations de protection de l'environnement.
+[101.77s - 104.41s] | SPEAKER_17   | Et on commence donc avec l'actualité politique en France.
+[104.65s - 110.81s] | SPEAKER_17   | Un peu plus d'un mois après la dissolution de l'Assemblée nationale, les députés élisent le président de la Chambre basse du Parlement.
+[111.49s - 116.13s] | SPEAKER_17   | On rappelle les candidats. André Chassagne pour le Nouveau Front populaire à gauche.
+[116.21s - 119.49s] | SPEAKER_17   | La présidente sortante, Yael Braun, pivait pour Ensemble.
+[119.49s - 124.43s] | SPEAKER_17   | On a appris que Philippe Juvin des Républicains s'était retiré, tout comme Naïma Mouchou pour Horizon.
+[124.77s - 127.31s] | SPEAKER_17   | C'est le parti de l'ancien Premier ministre Edouard Philippe.
+[127.63s - 129.37s] | SPEAKER_17   | Voilà pour ces quelques candidats encore en lice.
+[129.63s - 135.17s] | SPEAKER_17   | Et c'est important de le dire, Sébastien Chenu également pour le Rassemblement national concourt toujours avec nous pour en parler comme premier.
+[135.25s - 136.05s] | SPEAKER_17   | Richard Verli, bonsoir.
+[136.19s - 136.53s] | SPEAKER_12   | – Bonsoir.
+[136.65s - 140.11s] | SPEAKER_17   | – Vous êtes correspondant en France, en Europe, du site d'information suisse Blic.
+[140.53s - 142.23s] | SPEAKER_17   | La France n'a toujours pas de Premier ministre.
+[142.35s - 147.59s] | SPEAKER_17   | Elle s'apprête à avoir, sauf coup de théâtre, ce soir un président de l'Assemblée nationale.
+[147.69s - 148.43s] | SPEAKER_12   | C'est déjà ça ?
+[148.43s - 150.99s] | SPEAKER_12   | – Oui, c'est la nouvelle logique, c'est la nouvelle logique d'un pouvoir
+[150.99s - 152.67s] | SPEAKER_12   | qui est maintenant beaucoup plus au Parlement,
+[153.19s - 154.99s] | SPEAKER_12   | puisque c'est là que doit se former une coalition
+[154.99s - 159.33s] | SPEAKER_12   | et cette coalition a arrivé à proposer un nom de Premier ministre au Président,
+[159.49s - 161.95s] | SPEAKER_12   | même si je le rappelle, en France, la Constitution donne au Président
+[161.95s - 164.35s] | SPEAKER_12   | le droit de nommer qui il veut Premier ministre,
+[164.63s - 167.19s] | SPEAKER_12   | mais il est évident que dans ces conditions de Parlement fragmentées,
+[167.53s - 169.09s] | SPEAKER_12   | il cherchera quand même à nommer un Premier ministre
+[169.09s - 170.33s] | SPEAKER_12   | qui pourrait trouver une majorité.
+[170.51s - 172.37s] | SPEAKER_17   | – Dans un instant, je vais vous demander c'est quoi l'enjeu
+[172.37s - 175.39s] | SPEAKER_17   | et pourquoi c'est important, mine de rien, l'étiquette politique
+[175.39s - 178.57s] | SPEAKER_17   | de la femme ou de l'homme qui sera, comme on le dit, au perchoir.
+[178.89s - 180.23s] | SPEAKER_17   | Mais d'abord, techniquement, comment ça se passe ?
+[180.23s - 183.89s] | SPEAKER_17   | Il y a eu un premier tour, est-ce qu'il faut la majorité absolue pour être élu ?
+[183.89s - 187.07s] | SPEAKER_12   | – Alors les deux premiers tours, le deuxième tour a lieu en ce moment même.
+[187.23s - 189.39s] | SPEAKER_12   | Vous avez vu, les députés se présentent un par un.
+[190.03s - 193.01s] | SPEAKER_12   | On vote manuellement, on ne vote pas avec un boîtier électronique.
+[193.29s - 195.89s] | SPEAKER_12   | Donc les deux premiers tours sont à la majorité absolue.
+[196.05s - 200.41s] | SPEAKER_12   | C'est-à-dire que le candidat pour être élu doit réunir 289 voix ou plus.
+[200.83s - 204.93s] | SPEAKER_12   | En revanche, à partir du troisième tour, c'est le premier arrivé en tête.
+[204.93s - 210.87s] | SPEAKER_12   | Donc on peut estimer que si les deux tours ne sont pas conclusifs, le troisième tour ce sera la véritable bataille.
+[211.19s - 216.67s] | SPEAKER_12   | Ça ne veut pas dire que le candidat arrivé en tête devra réunir la majorité absolue, il devra simplement avoir le plus grand nombre de voix.
+[216.85s - 221.87s] | SPEAKER_17   | Alors les images que l'on voit et que l'on va revoir sont des images qui nous parviennent en direct.
+[221.97s - 223.53s] | SPEAKER_17   | Vous le disiez Richard, deuxième tour.
+[224.09s - 230.23s] | SPEAKER_17   | L'enjeu c'est quoi ? C'est que finalement cette élection peut montrer le centre de gravité de cette Assemblée nationale
+[230.23s - 232.49s] | SPEAKER_17   | qui on le rappelle est divisée grosso modo en trois blocs.
+[232.49s - 239.17s] | SPEAKER_17   | La gauche est arrivée en tête, le Rassemblement national a fait des gros scores, et puis la coalition présidentielle.
+[239.45s - 243.99s] | SPEAKER_12   | – Effectivement, l'enjeu c'est de voir quel camp peut aligner le plus de députés,
+[244.13s - 246.21s] | SPEAKER_12   | au fond, quelle coalition peut prendre forme.
+[246.55s - 251.91s] | SPEAKER_12   | Vous avez trois possibilités, une première qui est déjà exclue, c'est un succès du Rassemblement national,
+[252.09s - 257.63s] | SPEAKER_12   | parce que personne, à part les députés du RN, ne voteront pour le candidat Sébastien Chenu,
+[257.93s - 260.21s] | SPEAKER_12   | donc il faut s'attendre à ce que lui, il perde.
+[260.53s - 263.37s] | SPEAKER_12   | Ensuite, il y aura le centre, ce grand bloc central.
+[263.79s - 266.57s] | SPEAKER_12   | On peut estimer qu'aujourd'hui, c'est maintenant Yael Brown-Pivet,
+[266.65s - 269.05s] | SPEAKER_12   | l'ancienne présidente de l'Assemblée, à nouveau candidate,
+[269.41s - 270.41s] | SPEAKER_12   | qui représente ce camp.
+[271.07s - 272.41s] | SPEAKER_12   | Mais va-t-il tenir ?
+[272.41s - 274.33s] | SPEAKER_12   | Est-ce que la droite va voter avec les macronistes ?
+[274.33s - 276.07s] | SPEAKER_12   | Est-ce qu'il va rester cohérent ?
+[276.07s - 278.71s] | SPEAKER_12   | Et puis, vous avez le troisième camp, qui est celui de la gauche,
+[279.01s - 281.19s] | SPEAKER_12   | avec un candidat, André Chassaigne, qui est un communiste,
+[281.21s - 283.15s] | SPEAKER_12   | mais un communiste vétéran du Parlement,
+[283.53s - 286.61s] | SPEAKER_12   | capable de nouer des liens et des contacts bien au-delà de son camp.
+[286.99s - 289.97s] | SPEAKER_12   | Le problème, à l'issue du premier tour, c'est qu'il n'a pas de réserve de voix.
+[290.21s - 295.29s] | SPEAKER_12   | puisqu'il a fait le plein dans son camp, c'est-à-dire socialiste, communiste, écologiste et la France insoumise.
+[295.83s - 300.61s] | SPEAKER_12   | Et il y a un autre candidat, Charles de Courson, qui réunit les indépendants, une vingtaine de voix.
+[300.89s - 301.67s] | SPEAKER_12   | Ça ne fait pas beaucoup.
+[302.03s - 304.45s] | SPEAKER_12   | Donc je dirais que pour l'instant, au vu de ce qui vient de se passer,
+[304.85s - 307.87s] | SPEAKER_12   | la balance penche plutôt en faveur de la candidate macroniste.
+[308.03s - 308.53s] | SPEAKER_12   | Mais attendons.
+[308.53s - 312.95s] | SPEAKER_17   | – Yael Braun-Pivet donc, pourquoi ? Parce que Philippe Juvin, encore une fois, qui est LR,
+[313.41s - 316.65s] | SPEAKER_17   | également la candidate du parti Horizon Naïma Mouchou,
+[316.65s - 320.75s] | SPEAKER_17   | Tous deux sont plus Macron-compatibles ?
+[320.75s - 323.73s] | SPEAKER_12   | Alors, tous deux, à titre personnel, sont plus Macron-compatibles.
+[323.91s - 326.47s] | SPEAKER_12   | Mais maintenant qu'ils se sont retirés, ça va être le décompte des voix.
+[326.65s - 331.27s] | SPEAKER_12   | Au fond, la question pour Yael Brunpivé, qui, je le rappelle, était la présidente sortante de l'Assemblée nationale,
+[331.65s - 335.63s] | SPEAKER_12   | qui se représente, c'est va-t-elle faire le plein des voix à droite ?
+[335.63s - 337.59s] | SPEAKER_12   | À droite, c'est-à-dire les Républicains.
+[337.87s - 339.51s] | SPEAKER_12   | Le groupe est dirigé par Laurent Wauquiez.
+[339.83s - 343.17s] | SPEAKER_12   | On sait que dans le passé, ils ont toujours refusé une coalition avec Emmanuel Macron.
+[343.65s - 346.67s] | SPEAKER_12   | Vont-ils sous le sceau du secret, parce que c'est important de le dire,
+[347.03s - 350.81s] | SPEAKER_12   | c'est un vote secret, et bien vont-ils se rallier à cette candidate ?
+[350.81s - 352.33s] | SPEAKER_12   | C'est ce que voudrait le président de la République,
+[352.69s - 354.73s] | SPEAKER_12   | parce que ça lui indiquerait un chemin à suivre,
+[355.05s - 358.97s] | SPEAKER_12   | une coalition, disons, de centre-droit plutôt orienté de ce côté-là.
+[359.35s - 361.55s] | SPEAKER_12   | S'il n'y arrive pas, si c'est André Chassaigne qui est élu,
+[361.89s - 365.11s] | SPEAKER_12   | ça veut dire que la gauche est capable de réunir une coalition,
+[365.57s - 369.11s] | SPEAKER_12   | certes minoritaire en termes absolus, mais qui est quand même devant tous les autres.
+[369.11s - 372.43s] | SPEAKER_17   | Vous le disiez, c'est un vote anonyme, mais bon, le Rassemblement national,
+[372.43s - 375.81s] | SPEAKER_17   | qui, on peut dire, a essuyé un barrage républicain,
+[375.87s - 379.35s] | SPEAKER_17   | va lui faire un barrage contre le candidat du Parti communiste français ?
+[379.35s - 382.03s] | SPEAKER_12   | – Alors c'est ce que tout le monde attend, c'est qu'à partir du deuxième tour
+[382.03s - 386.11s] | SPEAKER_12   | qui se joue en ce moment, le Rassemblement national va en quelque sorte s'exclure du jeu,
+[386.39s - 391.33s] | SPEAKER_12   | il va retirer donc ses 143 députés, et le total des voix obtenues
+[391.33s - 395.15s] | SPEAKER_12   | devra se faire sur le reste, c'est-à-dire 577 moins 143,
+[395.45s - 399.43s] | SPEAKER_12   | et il faudra que ce soit André Chassaigne, soit Mme Brune-Pivet,
+[399.77s - 402.05s] | SPEAKER_12   | soit M. De Courson, mais là c'est très peu probable,
+[402.05s - 403.73s] | SPEAKER_12   | arrivent en tête au troisième tour.
+[403.91s - 406.67s] | SPEAKER_17   | Le vote est clos à l'instant du deuxième tour,
+[406.81s - 409.65s] | SPEAKER_17   | donc le dépouillement va commencer, vous le disiez, pas de vote électronique.
+[410.01s - 413.25s] | SPEAKER_17   | Quel est le rôle, pour celles et ceux qui ne connaissent pas forcément la vie politique française,
+[413.37s - 416.59s] | SPEAKER_17   | quel est le rôle du président, de la présidente de l'Assemblée nationale,
+[416.59s - 422.17s] | SPEAKER_17   | si ce n'est de tenir cette Assemblée qui, on le sait, les derniers mois, a été plutôt chahutée, on va dire ?
+[422.17s - 425.83s] | SPEAKER_12   | Alors, dans la Ve République, c'est-à-dire dans le régime qu'on connaissait jusque-là,
+[425.99s - 428.95s] | SPEAKER_12   | c'était un rôle, on peut dire, assez largement protocolaire.
+[429.69s - 433.55s] | SPEAKER_12   | Effectivement, sa mission essentielle, c'était de tenir l'ordre de l'Assemblée,
+[433.67s - 436.95s] | SPEAKER_12   | sachant que c'est le Premier ministre qui est, lui, le chef de la majorité.
+[437.33s - 438.97s] | SPEAKER_12   | Donc, au fond, le rôle du président de l'Assemblée nationale,
+[439.15s - 440.85s] | SPEAKER_12   | c'était de faire respecter les droits de l'opposition,
+[441.41s - 444.31s] | SPEAKER_12   | de s'assurer qu'il y a des commissions d'enquête qui fonctionnent, etc.
+[444.81s - 447.79s] | SPEAKER_12   | Voire de rappeler à l'ordre certains députés un peu tonitruants.
+[448.11s - 449.05s] | SPEAKER_12   | Là, ça va être très différent.
+[449.35s - 452.03s] | SPEAKER_12   | Parce que maintenant, le centre de gravité du pouvoir, il est à l'Assemblée.
+[452.17s - 454.53s] | SPEAKER_12   | Et on peut estimer que le président de l'Assemblée nationale
+[454.53s - 458.11s] | SPEAKER_12   | sera un peu un chef d'orchestre d'une potentielle coalition.
+[458.11s - 461.91s] | SPEAKER_12   | C'est ce qu'espère Emmanuel Macron si Yael Brown-Pivet est élu.
+[462.29s - 464.67s] | SPEAKER_12   | Et ce n'est pas hasard si la gauche a choisi André Chassaigne.
+[464.91s - 468.13s] | SPEAKER_12   | André Chassaigne, c'est un instrumentaliste du Parlement très doué.
+[468.45s - 471.99s] | SPEAKER_12   | Il connaît bien la musique et il pourrait à ce moment-là prendre un peu de l'aplomb
+[471.99s - 476.21s] | SPEAKER_12   | pour enfin faire en sorte que la gauche sorte avec un candidat Premier ministre.
+[476.33s - 481.71s] | SPEAKER_12   | Toute la question va être de savoir s'il est battu et si le signal politique est donc plutôt négatif pour la gauche.
+[482.05s - 485.65s] | SPEAKER_12   | Est-ce que ce camp, la gauche, arrivée en tête à l'issue des élections législatives,
+[485.65s - 488.99s] | SPEAKER_12   | va continuer de revendiquer le poste de Premier ministre.
+[489.11s - 493.85s] | SPEAKER_12   | A priori, la réponse est oui, mais Emmanuel Macron aura à ce moment-là une bonne raison de dire
+[493.85s - 497.33s] | SPEAKER_12   | « Attention, regardez ce qui vient de se passer à l'Assemblée nationale ».
+[497.33s - 500.77s] | SPEAKER_17   | – Merci beaucoup Richard, Richard Verli pour votre éclairage.
+[500.83s - 505.93s] | SPEAKER_17   | On attend donc le nom du ou de la future présidente ou présidente de cette Assemblée nationale française.
+[506.05s - 507.43s] | SPEAKER_17   | Ça ne nous a pas échappé en revanche.
+[507.87s - 512.05s] | SPEAKER_17   | Richard, Ursula von der Leyen a été réélu pour un second mandat de 5 ans
+[512.05s - 514.07s] | SPEAKER_17   | à la présidence de la Commission européenne.
+[514.07s - 519.99s] | SPEAKER_17   | Les députés européens réunis au Parlement de Strasbourg ont voté cet après-midi après des échanges parfois très tendus,
+[520.37s - 523.07s] | SPEAKER_17   | comme nous le montrent ces images commentées par Philippine de Clermont-Tonnerre.
+[524.67s - 532.63s] | SPEAKER_11   | Un score confortable, bien au-delà de la majorité, pour Ursula von der Leyen, reconduite pour cinq ans à la tête de la Commission européenne.
+[533.23s - 537.67s] | SPEAKER_11   | Les résultats s'annonçaient pourtant serrés au sein d'un Parlement fortement polarisé.
+[540.30s - 544.04s] | SPEAKER_11   | En témoignent les échanges houleux au cours des débats ayant précédé le vote.
+[544.04s - 551.10s] | SPEAKER_11   | En plein discours, la dirigeante allemande est d'abord interrompue par une députée d'extrême droite.
+[560.82s - 568.00s] | SPEAKER_13   | L'élu sera finalement évacué un peu plus tard de la salle.
+[568.76s - 572.90s] | SPEAKER_11   | Imperturbable, Ursula von der Leyen a détaillé point par point sa feuille de route.
+[573.48s - 579.88s] | SPEAKER_11   | Soutien à l'Ukraine, promotion de la défense, logement ou encore priorité accordée à la compétitivité.
+[580.46s - 586.38s] | SPEAKER_11   | Autant de thèmes développés par la présidente sortante qui s'est également posée en défenseuse de la démocratie.
+[586.88s - 592.46s] | SPEAKER_09   | Je n'accepterai jamais la polarisation extrême de nos sociétés.
+[592.46s - 598.08s] | SPEAKER_09   | Je n'accepterai jamais que les démagogues et les extrémistes détruisent notre mode de vie européen.
+[598.08s - 603.42s] | SPEAKER_09   | Et je suis ici, aujourd'hui, prête à mener le combat avec toutes les forces démocratiques en présence.
+[606.02s - 614.60s] | SPEAKER_11   | Pour la candidate du Parti populaire européen de droite, il s'agissait aussi de convaincre en dehors de son propre camp, vers les écologistes notamment.
+[615.12s - 622.12s] | SPEAKER_11   | La responsable s'engage ainsi à réduire de 90% les émissions de gaz à effet de serre d'ici 2040.
+[622.12s - 626.50s] | SPEAKER_11   | Si le vote a lieu à bulletin secret, la stratégie semble avoir fonctionné.
+[626.80s - 630.56s] | SPEAKER_11   | Et ce, en dépit des critiques virulentes essuyées de ses adversaires.
+[630.86s - 633.02s] | SPEAKER_06   | Vous gagnez plus de 30 000 euros par mois.
+[633.60s - 638.76s] | SPEAKER_06   | Mais savez-vous qu'un Européen sur trois doit souhaiter des repas ?
+[638.76s - 642.54s] | SPEAKER_06   | Madame von der Leyen, sortez de votre tour d'ivoire.
+[644.18s - 648.60s] | SPEAKER_08   | Vous êtes responsable de chaque viol, de chaque attaque violente, chaque tragédie,
+[648.60s - 650.70s] | SPEAKER_08   | parce que vous les invitez à venir en Europe
+[650.70s - 653.84s] | SPEAKER_08   | et pour ce que vous faites, vous devriez aller en prison
+[653.84s - 655.58s] | SPEAKER_08   | et pas à la Commission européenne.
+[658.65s - 660.63s] | SPEAKER_06   | Et que dire du pacte vert ?
+[661.55s - 664.75s] | SPEAKER_08   | Voici ce que nous pensons du pacte sur la migration.
+[667.09s - 670.61s] | SPEAKER_11   | Après l'adoption en mi-mai de mesures contre l'immigration illégale,
+[670.85s - 673.87s] | SPEAKER_11   | Ursula von der Leyen a également fait part de son intention
+[673.87s - 677.49s] | SPEAKER_11   | de tripler le nombre de gardes frontières et gardes-côtes européens.
+[677.49s - 683.19s] | SPEAKER_17   | – Beaucoup plus apaisé maintenant, le quatrième sommet de la communauté politique européenne
+[683.19s - 688.89s] | SPEAKER_17   | qui se tient en Angleterre, à Blenheim, le manoir où est né l'ex-premier ministre britannique Winston Churchill.
+[689.49s - 692.19s] | SPEAKER_17   | Le nouveau premier ministre britannique, Keir Starmer,
+[692.35s - 695.99s] | SPEAKER_17   | veut quant à lui renouveler les liens de confiance et d'amitié, dit-il, avec les Européens
+[695.99s - 698.15s] | SPEAKER_17   | sur les questions de défense mais aussi sur l'immigration.
+[698.33s - 701.87s] | SPEAKER_17   | Il a rencontré à la mi-journée la dirigeante italienne Giorgia Meloni
+[701.87s - 704.71s] | SPEAKER_17   | et ce soir, il devrait dîner avec Emmanuel Macron.
+[704.71s - 707.75s] | SPEAKER_17   | On retrouve en direct de Londres notre correspondante Marie Billon.
+[708.23s - 716.84s] | SPEAKER_17   | Bonsoir Marie, qu'est-ce que le Premier ministre britannique mais aussi la communauté européenne attendait de ce sommet ?
+[716.84s - 722.42s] | SPEAKER_03   | Alors Kirsten Moore en particulier voulait réinitialiser les relations entre...
+[722.42s - 726.22s] | SPEAKER_17   | Petite coupure avec Marie à l'instant au début de ce direct.
+[726.64s - 729.28s] | SPEAKER_17   | On va essayer de retrouver Marie peut-être dans quelques instants.
+[729.40s - 734.96s] | SPEAKER_17   | Donc pour ce sommet, vous le savez, le Royaume-Uni ne fait plus partie de l'Union européenne depuis le Brexit
+[734.96s - 743.66s] | SPEAKER_17   | mais veut renouer des liens avec les partenaires européens, notamment la France, avec Keir Starmer qui dîne ce soir en principe avec Emmanuel Macron.
+[744.24s - 749.76s] | SPEAKER_17   | Les États-Unis maintenant avec la convention du parti républicain qui touche à sa fin à Milwaukee, c'est dans le Wisconsin.
+[750.28s - 754.82s] | SPEAKER_17   | Le colistier de Donald Trump, James David Vance, s'est exprimé à la tribune environ une demi-heure.
+[755.26s - 758.90s] | SPEAKER_17   | Le sénateur de l'Ohio s'est montré plutôt offensif. Écoutez.
+[758.90s - 790.52s] | SPEAKER_19   | « La vision du président Trump est si simple et pourtant si puissante. Nous en avons fini, mesdames et messieurs, avec Wall Street. Nous allons nous engager en faveur des travailleurs. Nous en avons fini avec l'importation de main-d'œuvre étrangère. Nous allons nous battre pour les citoyens américains et pour leur bon emploi et leur bon salaire. Nous n'achèterons plus d'énergie à des pays qui nous haïssent, mais aux travailleurs américains de Pennsylvanie, de l'Ohio et de tout le pays. »
+[790.54s - 795.42s] | SPEAKER_17   | Et dans quelques heures maintenant, c'est Donald Trump qui tiendra un discours très attendu,
+[795.52s - 797.66s] | SPEAKER_17   | cinq jours après l'attentat qui l'a blessé à l'oreille.
+[798.10s - 802.88s] | SPEAKER_17   | Un grand oral capital censé le placer, le propulser sur la voie qui mène à la Maison-Blanche.
+[802.98s - 805.94s] | SPEAKER_17   | On retrouve en direct de Milwaukee notre correspondante Elisabeth Guedel.
+[806.10s - 808.92s] | SPEAKER_17   | Bonjour Elisabeth, on est à la mi-journée chez vous.
+[809.04s - 810.98s] | SPEAKER_17   | C'est donc le grand jour pour Donald Trump.
+[813.16s - 817.36s] | SPEAKER_10   | Oui, l'Amérique va assister au sacre de Donald Trump, à son couronnement.
+[817.48s - 819.58s] | SPEAKER_10   | C'est en tout cas les mots de la presse américaine.
+[819.58s - 825.86s] | SPEAKER_10   | L'ancien président américain va donc officiellement accepter sa nomination par le parti républicain.
+[826.00s - 829.86s] | SPEAKER_10   | Il va venir sur scène, que vous voyez derrière moi sur les images de Fanny Chauvin,
+[830.30s - 835.76s] | SPEAKER_10   | prononcer un discours d'environ une heure dans lequel il va se présenter comme rassembleur.
+[835.86s - 840.74s] | SPEAKER_10   | Il va appeler à l'unité du pays dans ce discours évidemment très attendu.
+[841.12s - 844.40s] | SPEAKER_10   | Depuis la tentative d'assassinat il y a cinq jours, vous le disiez,
+[844.40s - 849.76s] | SPEAKER_10   | Et bien Donald Trump se façonne l'image d'un homme serein au-dessus de la mêlée.
+[850.42s - 854.84s] | SPEAKER_10   | Il va donc se présenter tout à fait en rassembleur.
+[855.00s - 863.82s] | SPEAKER_10   | Hier déjà, sa petite fille est venue sur scène pour parler d'un grand-père bienveillant, intentionné, un Donald Trump président qui va veiller sur tous les Américains.
+[864.28s - 871.50s] | SPEAKER_10   | L'idée évidemment avec cette image, c'est de collecter les votes des derniers indécis pour le scrutin du mois de novembre.
+[871.50s - 880.84s] | SPEAKER_10   | Parce que dans le fond, dans le programme, évidemment, Donald Trump n'a pas changé. C'est toujours un programme assez radical, très conservateur, pour preuve la nomination de son colissier,
+[880.96s - 887.66s] | SPEAKER_10   | J.D. Vance, qui prône donc la vision la plus radicale du trumpisme et qui prône l'América first, l'Amérique d'abord.
+[887.84s - 894.98s] | SPEAKER_10   | On devrait l'entendre dans le discours de Donald Trump, qui donc va clore cette troisième convention républicaine, certainement la meilleure pour lui,
+[894.98s - 903.02s] | SPEAKER_10   | puisqu'il a un parti totalement unifié derrière lui, contrairement à ce qui se passe du côté démocrate où la candidature de Joe Biden est de plus en plus contestée.
+[903.32s - 906.90s] | SPEAKER_17   | Elisabeth Guedel en direct du centre de convention des Républicains à Milwaukee.
+[907.08s - 915.02s] | SPEAKER_17   | Merci Elisabeth, on suivra dans nos prochaines éditions évidemment ce qu'a dit Donald Trump lors de ce discours qui va clôturer cette convention.
+[915.90s - 920.82s] | SPEAKER_17   | Et si Donald Trump est sur un nuage, les nuages s'amoncèlent au-dessus de Joe Biden.
+[920.82s - 923.52s] | SPEAKER_17   | Le président américain a été testé positif au Covid.
+[924.20s - 927.82s] | SPEAKER_17   | Nouvelle contrariété pour le candidat démocrate, même s'il affirme qu'il se sent bien.
+[928.24s - 931.72s] | SPEAKER_17   | Joe Biden, qui était en campagne dans le Nevada, a pris l'avion pour le Delaware,
+[932.04s - 934.96s] | SPEAKER_17   | où il va observer une période de quarantaine selon la Maison-Blanche,
+[935.08s - 939.51s] | SPEAKER_17   | qui fait, je cite, « état de symptômes légers ».
+[939.51s - 942.33s] | SPEAKER_17   | L'actualité nous emmène aussi au Bangladesh, où la situation dégénère.
+[943.01s - 948.17s] | SPEAKER_17   | Le siège de la télévision publique est en feu, avec beaucoup de personnes coincées à l'intérieur.
+[948.17s - 952.31s] | SPEAKER_17   | C'est ce que déclare la télévision publique. La colère des étudiants s'amplifie.
+[952.49s - 955.91s] | SPEAKER_17   | Ils protestent depuis plusieurs jours contre les quotas dans l'accès à la fonction publique.
+[956.01s - 959.51s] | SPEAKER_17   | De violents affrontements ont eu lieu dans les principales villes du pays.
+[959.61s - 965.05s] | SPEAKER_17   | Le bilan qui était de 6 morts et désormais de 16 personnes tuées ont fait le point avec Antoine Delpierre.
+[965.11s - 967.17s] | SPEAKER_17   | 32 morts, pardon, désormais, Antoine Delpierre.
+[968.56s - 975.00s] | SPEAKER_16   | Après la mort de 6 personnes la veille, ce devait être un hommage, apaisé par les prières et le recueillement.
+[976.20s - 978.96s] | SPEAKER_16   | Mais à nouveau, le rassemblement a dégénéré.
+[979.38s - 983.38s] | SPEAKER_16   | La police faisant usage de la force pour disperser les protestataires.
+[983.92s - 988.02s] | SPEAKER_16   | Des étudiants qui accusent le pouvoir de lancer contre eux les forces de l'ordre,
+[988.36s - 992.46s] | SPEAKER_16   | mais aussi ces militants, présentés comme des étudiants de la Chattra League,
+[992.80s - 995.12s] | SPEAKER_16   | une organisation étudiante pro-gouvernement,
+[995.50s - 998.90s] | SPEAKER_16   | une branche de la Ligue Awami, le parti de la Première Ministre.
+[999.90s - 1002.70s] | SPEAKER_01   | Ils ont engagé des étrangers et des ouvriers pour nous frapper.
+[1002.70s - 1007.96s] | SPEAKER_01   | Et aujourd'hui, pendant les funérailles, la police et l'armée tirent des grenades assourdissantes sur nous.
+[1008.20s - 1011.48s] | SPEAKER_01   | Les autorités devraient résoudre notre problème et non l'intensifier.
+[1013.12s - 1020.10s] | SPEAKER_16   | Des accusations réfutées par les manifestants pro-gouvernement qui dénoncent de leur côté la violence des étudiants
+[1020.10s - 1026.48s] | SPEAKER_16   | liés selon les autorités au principal parti d'opposition, le parti nationaliste du Bangladesh, le BNP.
+[1027.52s - 1031.96s] | SPEAKER_16   | Quand nous nous sommes endormis un peu à l'aube, ils sont entrés dans nos chambres avec des bâtons
+[1031.96s - 1033.24s] | SPEAKER_16   | et ont tout vandalisé.
+[1034.26s - 1037.14s] | SPEAKER_16   | Ces étudiants qui manifestent depuis le début du mois
+[1037.14s - 1040.14s] | SPEAKER_16   | s'opposent au quota d'emploi dans la fonction publique.
+[1040.58s - 1043.16s] | SPEAKER_16   | Destinés à favoriser les femmes, les minorités ethniques
+[1043.16s - 1044.82s] | SPEAKER_16   | ou encore les personnes handicapées,
+[1045.28s - 1048.54s] | SPEAKER_16   | ces critères réservent aussi 30% des postes
+[1048.54s - 1050.96s] | SPEAKER_16   | aux descendants des combattants de la libération,
+[1051.38s - 1054.20s] | SPEAKER_16   | les héros de l'indépendance du pays en 1971.
+[1055.00s - 1058.58s] | SPEAKER_16   | Une discrimination positive utilisée de manière abusive
+[1058.58s - 1061.00s] | SPEAKER_16   | selon les opposants à cette dernière mesure.
+[1061.00s - 1067.86s] | SPEAKER_16   | Elle permet, selon eux, à des partisans du parti au pouvoir, la Ligue Awami, d'accaparer les postes de fonctionnaires.
+[1068.28s - 1074.50s] | SPEAKER_16   | Pour l'heure, la première ministre, Sheikh Hassina, refuse de céder, tout en dénonçant les violences lors des manifestations.
+[1075.96s - 1083.94s] | SPEAKER_08   | Je déclare fermement que ceux qui ont commis des meurtres, des pillages et des violences, quels qu'ils soient, je veillerai à ceux qui reçoivent le châtiment approprié.
+[1083.94s - 1093.70s] | SPEAKER_16   | Sur décision du gouvernement, toutes les écoles, universités et séminaires d'études islamiques ont dû fermer leurs portes jusqu'à nouvel ordre.
+[1094.10s - 1097.76s] | SPEAKER_16   | Des forces paramilitaires ont été déployées dans cinq grandes villes du pays.
+[1097.76s - 1107.10s] | SPEAKER_16   | Et le réseau d'Internet mobile a été coupé sur tout le territoire afin d'assurer, selon le ministre délégué aux télécommunications, la sécurité des citoyens.
+[1108.72s - 1113.38s] | SPEAKER_17   | En Israël, la Knesset, le Parlement a voté contre la création d'un État palestinien.
+[1113.38s - 1122.02s] | SPEAKER_17   | L'autorité palestinienne a aussitôt réagi en disant qu'il n'y aura ni paix ni sécurité sans un État de Palestine déjà reconnu par 149 États membres de l'ONU.
+[1122.56s - 1125.56s] | SPEAKER_17   | Sur le terrain, la colonisation continue en Cisjordanie occupée.
+[1125.68s - 1128.68s] | SPEAKER_17   | C'est le cas autour du village de Batyr qui est classé à l'UNESCO.
+[1129.16s - 1130.48s] | SPEAKER_17   | Le récit d'Alexandre Malesson.
+[1132.20s - 1137.94s] | SPEAKER_02   | Du haut de leur colline, les habitants de Batyr ne peuvent qu'observer l'expansion de cette colonie israélienne.
+[1138.82s - 1144.00s] | SPEAKER_02   | Depuis le mois de décembre, les colons investissent les environs de ce village palestinien et de cette vallée agricole,
+[1144.18s - 1148.30s] | SPEAKER_02   | pourtant classée au patrimoine mondial de l'UNESCO et donc protégée.
+[1151.32s - 1155.48s] | SPEAKER_15   | Les colons sont arrivés, ils ont voulu dévorer la terre et nous l'enlever.
+[1158.55s - 1162.41s] | SPEAKER_15   | Je ne veux pas arrêter d'aller sur mes terres, à moins que les colons ne me tuent.
+[1163.35s - 1165.79s] | SPEAKER_15   | Savez-vous ce que cela signifie d'être tué ?
+[1165.79s - 1169.33s] | SPEAKER_15   | Pour moi, la terre est mon sang, mon âme et tout ce qui fait ma vie.
+[1171.27s - 1176.53s] | SPEAKER_02   | Si toutes les colonies israéliennes en Cisjordanie sont jugées illégales au regard du droit international par l'ONU,
+[1176.99s - 1178.57s] | SPEAKER_02   | elles continuent tout de même de prospérer.
+[1179.13s - 1181.03s] | SPEAKER_02   | Pas étonnant pour les habitants de Batyr.
+[1183.83s - 1186.19s] | SPEAKER_04   | Ils sont protégés par l'armée israélienne.
+[1186.33s - 1189.99s] | SPEAKER_04   | Et comme ils sont armés, ils ne permettent à personne de s'immiscer ici.
+[1189.99s - 1192.05s] | SPEAKER_14   | Ils n'écoutent pas la loi.
+[1194.27s - 1200.27s] | SPEAKER_04   | Il s'agit d'une terre purement palestinienne et ils n'écoutent pas le droit international, ni même leur propre tribunal.
+[1203.41s - 1205.83s] | SPEAKER_02   | Selon les habitants, le message d'Israël est clair.
+[1206.07s - 1214.61s] | SPEAKER_02   | Empêcher un État palestinien de coexister avec Israël et ainsi compromettre la solution à deux États prônés par l'essentiel de la communauté internationale.
+[1215.79s - 1219.83s] | SPEAKER_03   | Nous parlons d'une colonie qui sera très proche du village palestinien d'aujourd'hui.
+[1220.09s - 1226.23s] | SPEAKER_03   | Il s'agit donc d'une colonie qui va bloquer, bâtir et à bien des égards, créer des tensions entre les voisins,
+[1226.65s - 1229.21s] | SPEAKER_03   | comme les colons juifs voisins de Eletz et de Bâtir.
+[1229.67s - 1231.95s] | SPEAKER_03   | Sous différents angles, c'est donc très problématique.
+[1233.51s - 1236.51s] | SPEAKER_02   | Israël occupe la Cisjordanie depuis 1967.
+[1237.35s - 1243.19s] | SPEAKER_02   | Environ 490 000 Israéliens vivent dans ces colonies, au milieu de 3 millions de Palestiniens.
+[1245.81s - 1248.21s] | SPEAKER_17   | Vous regardez 64 minutes, place à la une francophone.
+[1253.46s - 1260.68s] | SPEAKER_17   | 17 ans après sa mort, l'abbé Pierre est accusé d'agression sexuelle sur 7 femmes, dont une qui était mineure au moment des faits présumés.
+[1261.14s - 1264.78s] | SPEAKER_17   | Les accusations formulées dans un rapport commandé par Emmaüs International.
+[1265.00s - 1266.26s] | SPEAKER_17   | Les précisions de Laurence Nahon.
+[1266.84s - 1272.90s] | SPEAKER_07   | Son visage est partout. L'école porte son nom. L'abbé Pierre a vécu ici une partie de sa vie.
+[1273.42s - 1279.92s] | SPEAKER_07   | Les accusations d'agression sexuelle contre lui portées par au moins 7 femmes sont un séisme dans la ville normande.
+[1279.92s - 1282.58s] | SPEAKER_00   | On l'avait pris un peu pour un dieu, on tombe un peu de haut quand même.
+[1283.20s - 1284.54s] | SPEAKER_00   | Il était placé haut quand même.
+[1285.32s - 1286.24s] | SPEAKER_00   | Mais ouais, ça surprend.
+[1287.24s - 1291.30s] | SPEAKER_07   | Ludovic vivait dans la rue, avant d'être hébergé dans la pension de famille Emmaüs d'Estville.
+[1291.84s - 1294.00s] | SPEAKER_07   | Ses accusations sont douloureuses pour lui.
+[1294.38s - 1297.32s] | SPEAKER_01   | Je n'ai pas bien dormi à cause de ça, parce que pour moi c'est un deuxième papa.
+[1298.06s - 1301.80s] | SPEAKER_01   | C'est un deuxième papa, il a sorti plein de personnes, comme on dit, de la merde.
+[1302.63s - 1303.97s] | SPEAKER_01   | C'est votre cas ?
+[1303.97s - 1307.09s] | SPEAKER_01   | Moi oui, j'ai galéré plein de fois.
+[1307.81s - 1311.21s] | SPEAKER_07   | Cette habitante vient souvent fleurir la tombe de l'abbé Pierre enterré ici.
+[1311.75s - 1313.47s] | SPEAKER_07   | Elle peine à croire ses accusations.
+[1314.95s - 1317.29s] | SPEAKER_05   | On ne sait pas, il n'est plus là pour se défendre de toute manière.
+[1317.69s - 1322.47s] | SPEAKER_05   | Je ne peux pas dire que ça ne fait rien, parce que c'est quelqu'un qu'on a idolâtré.
+[1322.81s - 1325.31s] | SPEAKER_05   | Et s'il y a vraiment eu ça, c'est moche.
+[1325.93s - 1330.07s] | SPEAKER_07   | Pour les 125 communautés Emmaüs à travers la France, l'onde de choc est grande.
+[1330.53s - 1333.93s] | SPEAKER_07   | Le responsable de Gironde a connu, côtoyé l'abbé Pierre.
+[1334.23s - 1336.43s] | SPEAKER_07   | Il n'a jamais été témoin de gestes déplacés.
+[1336.43s - 1353.47s] | SPEAKER_14   | « La première chose que j'ai envie de dire, c'est aux femmes. Mesdames, on vous croit. Le temps où votre parole était systématiquement remise en cause, voire jamais prise en cause, il est révolu. »
+[1353.47s - 1363.15s] | SPEAKER_07   | Salariés, bénévoles mais aussi bénéficiaires d'Emmaüs, tous espèrent que les accusations ne terniront pas l'œuvre de la fondation Abbé Pierre, essentielle à la survie des plus pauvres.
+[1364.14s - 1369.54s] | SPEAKER_17   | Partons à présent en Asie, où le Cambodge veut construire une immense voie d'eau artificielle.
+[1370.28s - 1376.36s] | SPEAKER_17   | L'objectif affiché, c'est de relier les usines de la capitale, Phnom Penh, au port cambodgien qui se trouve sur le golfe de Thaïlande.
+[1376.68s - 1382.92s] | SPEAKER_17   | Le chantier titanesque inquiète le Vietnam voisin, mais aussi et surtout les associations qui protègent l'environnement.
+[1383.00s - 1384.44s] | SPEAKER_17   | Les précisions de Jules-Alain Larieux.
+[1385.32s - 1389.50s] | SPEAKER_03   | C'est un projet censé fédérer tout un pays, tout un peuple.
+[1390.08s - 1392.44s] | SPEAKER_03   | Un canal pour respirer, selon Phnom Penh.
+[1392.44s - 1400.82s] | SPEAKER_03   | Le Funan Teko, 180 km de long et 100 m de large pour relier le Mekong au port cambodgien du golfe de Thaïlande.
+[1401.08s - 1404.54s] | SPEAKER_03   | Un projet titanesque afin de sortir de la dépendance du Vietnam.
+[1405.14s - 1408.50s] | SPEAKER_03   | Passage obligé pour toutes les exportations cambodgiennes.
+[1408.58s - 1412.24s] | SPEAKER_03   | Un chantier, projet phare du nouveau premier ministre, une manette.
+[1412.24s - 1422.91s] | SPEAKER_19   | « Puisqu'il s'agit du grand projet national, je suis sûr que le gouvernement le réalisera et l'achèvera par tous les moyens et à tout prix.
+[1424.65s - 1432.70s] | SPEAKER_19   | Parce que leur légitimité repose sur ça. En particulier pour la nouvelle génération de dirigeants, ils doivent prouver quelque chose. »
+[1432.70s - 1437.76s] | SPEAKER_03   | Financé par la Chine, qui en échange récupérera les bénéfices des cinq premières années d'exploitation,
+[1438.36s - 1441.66s] | SPEAKER_03   | le canal doit à terme permettre au Cambodge de se relever économiquement.
+[1442.30s - 1444.56s] | SPEAKER_03   | Seulement, les autorités ont omis un détail.
+[1445.06s - 1447.66s] | SPEAKER_03   | Des milliers de Cambodgiens vivent sur le tracé du canal.
+[1448.24s - 1451.38s] | SPEAKER_03   | Tous vont devoir quitter leur terre, leur maison, leurs souvenirs.
+[1451.92s - 1456.22s] | SPEAKER_03   | Si les travaux ont bel et bien commencé, le sort des habitants reste lui un mystère.
+[1456.88s - 1458.78s] | SPEAKER_03   | Une situation qui inquiète Lim Tong.
+[1459.16s - 1463.06s] | SPEAKER_03   | A 74 ans, il a toujours vécu ici et s'inquiète pour son futur.
+[1467.08s - 1470.08s] | SPEAKER_18   | Si l'Etat a besoin de ma maison, je ne le contesterai pas.
+[1470.08s - 1473.70s] | SPEAKER_18   | mais je voudrais leur demander de m'aider et d'aider toutes les personnes concernées
+[1473.70s - 1475.88s] | SPEAKER_18   | en leur accordant une indemnisation appropriée.
+[1476.78s - 1479.46s] | SPEAKER_03   | Phan Minh Chin, le premier ministre vietnamien,
+[1479.80s - 1483.16s] | SPEAKER_03   | avait lors d'une visite officielle en décembre dernier pointé du doigt
+[1483.16s - 1485.66s] | SPEAKER_03   | l'influence grandissante de la Chine sur son voisin,
+[1486.00s - 1488.74s] | SPEAKER_03   | mais surtout sur les risques environnementaux du projet.
+[1489.38s - 1491.14s] | SPEAKER_03   | Réponse du premier ministre cambodgien.
+[1491.92s - 1495.18s] | SPEAKER_03   | Les seuls désagréments possibles seront liés à la poussière et au bruit des machines.
+[1496.34s - 1499.88s] | SPEAKER_03   | Des associations locales de défense de l'environnement contestent ces propos.
+[1500.91s - 1507.69s] | SPEAKER_03   | Selon elle, plus de 2000 km2 de zones humides abritant rizières et autres cultures risquent de disparaître,
+[1508.11s - 1512.01s] | SPEAKER_03   | alors que d'autres territoires seront eux exposés à des inondations.
+[1513.84s - 1515.20s] | SPEAKER_17   | Et voilà pour cette première partie.
+[1515.30s - 1518.86s] | SPEAKER_17   | On se retrouve après une courte pause pour la suite de votre grande édition.
+[1518.86s - 1524.48s] | SPEAKER_17   | On va notamment parler des Jeux Olympiques et des légendes, des champions, des champions, des champions même.
+[1524.68s - 1526.12s] | SPEAKER_17   | Restez avec nous sur TV5MONDE.

@@ -1,0 +1,348 @@
+INTERVALLE           | LOCUTEUR     | TEXTE
+----------------------------------------------------------------------------------------------------
+[000.00s - 008.66s] | SPEAKER_11   | Il faut de vous retrouver pour votre grand rendez-vous d'information à 64 minutes qui sera festif en deuxième partie d'émission avec tous nos invités
+[008.66s - 013.58s] | SPEAKER_11   | et notamment ceux que l'on surnomme les sales gosses de la magie, Zach et Stan.
+[013.82s - 019.98s] | SPEAKER_11   | Ils nous l'ont promis, ils vont transformer le plateau en scène de spectacle et on risque d'en prendre plein les yeux.
+[020.66s - 027.96s] | SPEAKER_11   | Un artiste étonnant également avec nous ce soir, le danseur de claquettes Aurélien Leman, présenté comme le Fred Astaire français.
+[027.96s - 035.10s] | SPEAKER_11   | Et puis face à Patrick Simonin, le chef étoilé Guy Savoie, il nous dévoilera ses idées de recettes pour les fêtes de fin d'année.
+[035.64s - 038.06s] | SPEAKER_11   | 64 minutes, c'est parti !
+[038.06s - 052.52s] | SPEAKER_11   | La lune de l'actualité de ce samedi 24 décembre, la colère et l'émotion de la communauté kurde en France.
+[052.64s - 057.78s] | SPEAKER_11   | A Paris, rassemblement en hommage aux victimes de la fusillade meurtrière dans la capitale.
+[057.98s - 061.86s] | SPEAKER_11   | Hier, des heurts ont éclaté entre manifestants et forces de l'ordre.
+[061.86s - 064.00s] | SPEAKER_11   | Et puis nous verrons où en est l'enquête.
+[064.68s - 070.00s] | SPEAKER_11   | Dans un instant, avec nous, notre invité, Kendall Nezan, président de l'Institut kurde de Paris.
+[071.42s - 073.30s] | SPEAKER_11   | En Ukraine, pas de trêve dans les combats.
+[073.40s - 077.94s] | SPEAKER_11   | Un bombardement russe sur la ville de Kherson a fait au moins 7 morts et une soixantaine de blessés.
+[078.48s - 085.84s] | SPEAKER_11   | C'est dans ce contexte qu'exceptionnellement l'église orthodoxe ukrainienne autorise à célébrer Noël ce 25 décembre
+[085.84s - 090.24s] | SPEAKER_11   | à la place du 7 janvier, comme l'impose le calendrier russe.
+[090.24s - 105.69s] | SPEAKER_11   | L'OMS très préoccupée par la situation sanitaire en Chine. Les cas de Covid explosent. Nouvelle vague sans précédent avec des millions de contaminations chaque jour. Alors la situation est-elle devenue incontrôlable dans le pays ?
+[105.69s - 106.97s] | SPEAKER_11   | Éléments de réponse dans ce journal.
+[111.01s - 117.49s] | SPEAKER_11   | Ils étaient donc des centaines de Kurdes à se recueillir à Paris au lendemain de la fusillade qui a coûté la vie à trois d'entre eux.
+[117.99s - 122.21s] | SPEAKER_11   | Un hommage et un rassemblement qui a été terni par des violences et des affrontements avec la police.
+[122.63s - 126.05s] | SPEAKER_11   | Du côté de l'enquête, la garde à vue du suspect de 69 ans a été prolongée.
+[126.55s - 130.67s] | SPEAKER_11   | Et puis la motivation raciste derrière son acte a été retenue par les enquêteurs.
+[130.99s - 132.47s] | SPEAKER_11   | On fait le point avec Mathieu Carvada.
+[134.69s - 138.35s] | SPEAKER_06   | Ils se sont donné rendez-vous rue d'Anguien, la même où 24 heures plus tôt,
+[138.35s - 139.63s] | SPEAKER_06   | la tuerie s'est produite.
+[139.93s - 141.77s] | SPEAKER_06   | Des fleurs, des bougies, des drapeaux
+[141.77s - 144.23s] | SPEAKER_06   | et des questions, beaucoup de questions.
+[144.97s - 146.03s] | SPEAKER_13   | On veut savoir
+[146.03s - 147.79s] | SPEAKER_13   | qui sont les commanditaires.
+[148.09s - 149.53s] | SPEAKER_13   | Comment cette personne peut être
+[149.53s - 151.39s] | SPEAKER_13   | armée
+[151.39s - 153.61s] | SPEAKER_13   | avec autant de munitions,
+[154.27s - 156.23s] | SPEAKER_13   | se balader dans Paris et bizarrement
+[156.23s - 157.45s] | SPEAKER_13   | attaquer seulement les Kurdes.
+[157.83s - 160.01s] | SPEAKER_06   | De la rue d'Anguère à la place de la République,
+[160.39s - 162.73s] | SPEAKER_06   | début de la manifestation, celle d'une communauté
+[162.73s - 163.57s] | SPEAKER_06   | en deuil.
+[164.13s - 165.77s] | SPEAKER_08   | On voulait montrer notre colère,
+[165.77s - 167.39s] | SPEAKER_08   | notre tristesse.
+[167.39s - 171.79s] | SPEAKER_00   | C'est une peuple qui souffre depuis 100 ans.
+[172.53s - 174.33s] | SPEAKER_08   | Ce n'est pas nouvelle, c'est partout.
+[174.97s - 177.53s] | SPEAKER_06   | Mais les questions demeurent et la colère prend le dessus.
+[177.73s - 183.12s] | SPEAKER_06   | Comme la veille, des affrontements éclatent avec la police et la manifestation dégénère.
+[184.72s - 189.36s] | SPEAKER_06   | Une colère plus contenue, mais partagée par le porte-parole du Conseil démocratique kurde.
+[189.46s - 191.36s] | SPEAKER_06   | Pour lui, l'enquête fait fausse route.
+[191.62s - 195.24s] | SPEAKER_06   | Dix ans après l'assassinat de trois Kurdes déjà dans le 10e arrondissement de Paris,
+[195.84s - 197.94s] | SPEAKER_06   | l'histoire ne se répéterait pas par hasard.
+[197.94s - 200.64s] | SPEAKER_06   | Il s'agirait non pas d'un fait divers, mais de terrorisme.
+[201.12s - 203.62s] | SPEAKER_06   | Et le tueur présumé ne serait qu'un bras armé.
+[203.68s - 209.16s] | SPEAKER_09   | Nous sommes évidemment pris par la Turquie, par Erdogan, par le régime d'Erdogan.
+[209.40s - 214.40s] | SPEAKER_09   | Trois personnes, encore une fois, ont été tuées à la veille du 10e anniversaire.
+[215.36s - 225.50s] | SPEAKER_09   | Et donc, on réitère de nouveau que pour nous, il n'y a aucun doute que ce sont des assassinats politiques orchestrés par la Turquie.
+[226.46s - 229.20s] | SPEAKER_06   | Mais ce n'est pas la direction que semble prendre l'enquête.
+[229.46s - 232.04s] | SPEAKER_06   | Le suspect est un Français retraité de 69 ans.
+[232.66s - 237.14s] | SPEAKER_06   | Peu après son interpellation, il a expliqué être passé à l'acte parce qu'il était raciste.
+[237.60s - 241.82s] | SPEAKER_06   | Il était sorti de prison il y a deux semaines après un an de détention provisoire.
+[242.42s - 245.94s] | SPEAKER_06   | Il est notamment soupçonné d'avoir attaqué un camp de migrants avec une arme blanche.
+[246.24s - 248.22s] | SPEAKER_06   | Deux personnes au moins avaient été blessées.
+[249.60s - 250.64s] | SPEAKER_11   | Bonsoir, Kendall Nezan.
+[250.74s - 254.66s] | SPEAKER_11   | Vous êtes cofondateur et président de l'Institut kurde de Paris.
+[255.34s - 261.94s] | SPEAKER_11   | Une réaction tout d'abord après le drame, j'imagine, une très grande émotion chez vous et au sein de tous vos proches.
+[262.76s - 271.30s] | SPEAKER_01   | Oui, toute la communauté kurde, au-delà de tout le peuple kurde, est endeuillée parce qu'encore une fois, au cœur de Paris, on assassine des Kurdes.
+[271.88s - 275.00s] | SPEAKER_01   | Il y a dix ans, on avait assassiné trois jeunes femmes kurdes.
+[276.04s - 284.12s] | SPEAKER_01   | L'enquête a été malmenée et il y a eu un déni de justice et les gens sont en colère que cela se répète dix ans plus tard.
+[284.12s - 288.16s] | SPEAKER_01   | toujours en plein cœur de Paris et qu'on veuille caractériser ça
+[288.16s - 292.24s] | SPEAKER_01   | comme simplement un acte d'un déséquilibré raciste.
+[292.90s - 296.02s] | SPEAKER_11   | – C'est-à-dire que vous réclamez que ce soit reconsidéré
+[296.02s - 299.84s] | SPEAKER_11   | comme un attentat terroriste, comme certains réclament ?
+[299.84s - 304.10s] | SPEAKER_01   | – Exactement, parce que ce personnage est arrivé à bord d'une voiture,
+[304.26s - 308.10s] | SPEAKER_01   | quelqu'un l'a déposée, il avait dans son sac plusieurs chargeurs.
+[308.16s - 309.64s] | SPEAKER_01   | – On a la confirmation de cet élément ?
+[309.64s - 313.12s] | SPEAKER_01   | – Oui, j'ai eu des témoins qui étaient dans la rue, ça a été filmé,
+[313.12s - 318.84s] | SPEAKER_01   | On a des témoignages. Il avait plusieurs chargeurs de quoi massacrer une quarantaine de personnes.
+[319.04s - 324.34s] | SPEAKER_01   | Il s'est attaqué dans une rue. Il y a des commerces, des gens d'une dizaine de nationalités.
+[324.44s - 330.34s] | SPEAKER_01   | Il s'est attaqué à une association kurde, à un restaurant kurde et à un salon de coiffure kurde.
+[330.42s - 331.30s] | SPEAKER_01   | On l'a maîtrisé enfin.
+[331.60s - 336.92s] | SPEAKER_11   | Il devait y avoir justement aussi une réunion très importante à ce moment-là, là où ça s'est passé.
+[337.06s - 338.50s] | SPEAKER_11   | Ça, c'est un élément important de l'enquête.
+[338.50s - 347.34s] | SPEAKER_01   | Voilà, exactement. À la même heure, il devait y avoir une réunion des femmes kurdes de France. Donc une trentaine, une quarantaine de femmes devaient se réunir.
+[347.44s - 360.38s] | SPEAKER_01   | D'ailleurs, la présidente de cette association est parmi les victimes. Et pour des raisons de grève et des difficultés de circulation, la réunion a été reportée à l'après-midi.
+[360.38s - 367.18s] | SPEAKER_01   | Alors tout ça, ça fait beaucoup de coïncidences et ça pose beaucoup de questions qui doivent être élucidées.
+[367.74s - 370.48s] | SPEAKER_01   | On ne peut pas bâcler en disant simplement que c'est un raciste.
+[371.26s - 379.70s] | SPEAKER_01   | Si c'est un raciste, ce qui est très probablement le cas, la communauté kurde n'est pas la plus visible ni la plus nombreuse en France.
+[380.12s - 384.84s] | SPEAKER_01   | Il y a 300 000 Kurdes en France. Ils sont bien intégrés. Ils sont bien vus par les Français.
+[385.40s - 387.94s] | SPEAKER_01   | Ils sont dans tous les domaines. Ils sont de tradition laïque.
+[387.94s - 394.46s] | SPEAKER_01   | Les racistes s'empruntent généralement à des mosquées et dans sa propre banlieue, il y avait quand même beaucoup d'étrangers.
+[394.60s - 398.54s] | SPEAKER_01   | Ils n'avaient pas besoin de faire tout ce chemin et venir spécialement dans cette rue.
+[399.02s - 404.90s] | SPEAKER_11   | Est-ce que, comme certains le pensent, il y aurait la main de la Turquie et du gouvernement d'Erdogan derrière cette attaque ?
+[405.48s - 412.44s] | SPEAKER_01   | Alors les victimes soupçonnent la Turquie. Ils pensent que ce personnage a été récupéré, soit en prison,
+[412.44s - 418.98s] | SPEAKER_01   | il a été radicalisé par qui, comment, c'est l'enquête qui va le dire, et qu'il a été manipulé par la Turquie.
+[419.22s - 421.98s] | SPEAKER_01   | Bon, c'est à l'enquête de le dire. Moi, je ne peux pas spéculer là-dessus.
+[422.64s - 430.00s] | SPEAKER_01   | Mais ce dont on est sûr, c'est que ce n'est pas un loup solitaire qui, par hasard, a dit « je vais aller tuer quelques étrangers ».
+[430.00s - 438.44s] | SPEAKER_01   | D'ailleurs, dès que la police est venue, ce sont les Kurdes qui l'avaient maîtrisé, sa première question était « combien j'en ai tué ? ».
+[439.12s - 440.94s] | SPEAKER_01   | C'est pour vous dire sa détermination.
+[440.94s - 445.28s] | SPEAKER_11   | – Le ministre de la Justice, Éric Dupond-Moretti, a dit que le pays était en deuil.
+[445.34s - 448.86s] | SPEAKER_11   | Vous avez reçu des soutiens de la part de beaucoup de personnalités, de beaucoup de politiques.
+[448.96s - 452.10s] | SPEAKER_11   | Je voulais qu'on écoute le président des SOS Racisme, Dominique Sopo,
+[452.58s - 454.78s] | SPEAKER_11   | qui était justement au rassemblement cet après-midi.
+[454.78s - 455.82s] | SPEAKER_11   | – Oui, je l'ai vu tout à l'heure.
+[456.14s - 461.60s] | SPEAKER_04   | – La question du terrorisme d'extrême droite est quelque chose qui crée une très grande inquiétude,
+[461.66s - 464.70s] | SPEAKER_04   | y compris dans les services de sécurité européens ces derniers mois.
+[464.80s - 467.08s] | SPEAKER_04   | Il n'y a qu'à voir le dernier rapport d'Interpol.
+[467.08s - 471.86s] | SPEAKER_04   | Alors après, est-ce que cet individu a eu sa main guidée par les services turcs ?
+[471.86s - 476.60s] | SPEAKER_04   | Rien n'était exclu, parce qu'on voit bien que le triple assassinat d'il y a dix ans
+[476.60s - 482.78s] | SPEAKER_04   | était manifestement commandité par ses services, ou en tout cas des éléments de ses services,
+[483.16s - 485.68s] | SPEAKER_04   | même si toute la lumière malheureusement n'a pas été faite.
+[486.22s - 489.36s] | SPEAKER_04   | Mais on voit bien que cet individu a déclaré qu'il était raciste,
+[489.44s - 492.24s] | SPEAKER_04   | a déclaré vouloir s'en prendre à la communauté kurde,
+[492.24s - 502.44s] | SPEAKER_04   | et qu'on ne peut pas impunément avoir une ambiance de racisme, de propos, comment dire, contre les Noirs, les Arabes, les Indes, les Immigrés, les étrangers,
+[502.84s - 504.72s] | SPEAKER_04   | et penser que cela n'aura pas de conséquences.
+[505.26s - 507.16s] | SPEAKER_11   | – Kandal Nezan, vous êtes d'accord avec Dominique Sopo ?
+[507.16s - 513.92s] | SPEAKER_11   | Et puis, question subsidiaire, est-ce que la communauté kurde se sentait particulièrement menacée ces derniers temps en France et à Paris notamment ?
+[513.92s - 516.24s] | SPEAKER_01   | – Écoutez, je suis tout à fait d'accord avec ce qu'il a dit.
+[516.24s - 523.24s] | SPEAKER_01   | Et en ce qui concerne les menaces sur la communauté kurde, nous-mêmes, nous en recevons régulièrement par téléphone, etc.
+[523.94s - 529.48s] | SPEAKER_01   | Mais ce sont en général des militants turcs d'extrême droite, les loups gris.
+[529.84s - 537.94s] | SPEAKER_01   | Nous, jusqu'à maintenant, on n'a reçu aucune menace émanant, ni des individus français, ni d'organisation.
+[537.94s - 544.86s] | SPEAKER_01   | Et il n'y a pas eu d'actes racistes vis-à-vis des Kurdes au cours de ces dernières années.
+[544.86s - 550.14s] | SPEAKER_01   | il y a un consensus national de soutien, de solidarité avec le peuple kurde.
+[550.30s - 554.86s] | SPEAKER_11   | Qu'est-ce que vous attendez concrètement maintenant des autorités françaises dans les jours, dans les semaines à venir ?
+[555.58s - 560.88s] | SPEAKER_01   | Écoutez, qu'on mette les moyens sur cette enquête pour élucider toutes ces questions-là.
+[561.56s - 568.68s] | SPEAKER_01   | Je dis aux autorités françaises, imaginez que le service russe assassine trois dissidents à Paris.
+[568.94s - 573.02s] | SPEAKER_01   | Quelle aurait été votre réaction ? Et celle des Européens, et celle des Occidentaux ?
+[573.02s - 576.26s] | SPEAKER_01   | On a vu ce qui s'est passé à Londres quand un dissident a été empoisonné.
+[576.84s - 581.26s] | SPEAKER_01   | La Russie a été menacée de sanctions et ça a créé un tollé général.
+[581.42s - 585.72s] | SPEAKER_01   | Donc il faut qu'il y ait des réponses à ces questions que nous nous posons légitimement.
+[586.30s - 590.38s] | SPEAKER_01   | Il faut aussi lever un certain nombre de secrets sur l'enquête précédente
+[590.38s - 594.40s] | SPEAKER_01   | ou sur la mort de ces trois jeunes femmes
+[594.40s - 599.76s] | SPEAKER_01   | pour que les Kurdes aient le sentiment que la justice leur a été rendue.
+[599.76s - 608.84s] | SPEAKER_01   | Ils sont dans un pays où le peuple français est solidaire et au niveau des autorités, le message du président de la République était très bien.
+[609.50s - 615.08s] | SPEAKER_01   | Beaucoup de responsables politiques ont fait des déclarations. Mais là, on attend des actes et on attend surtout la justice.
+[615.60s - 618.66s] | SPEAKER_11   | La justice et des actes. On a bien compris votre message, Kendall.
+[619.20s - 623.70s] | SPEAKER_11   | Nézan Kofodateur et président de l'Institut kurde de Paris, merci d'être venu sur le plateau de 64 minutes.
+[624.66s - 631.02s] | SPEAKER_11   | Dans le reste de l'actualité, la guerre en Ukraine, cela fait aujourd'hui 10 mois, jour pour jour, qu'a débuté l'invasion russe.
+[631.46s - 637.94s] | SPEAKER_11   | Un conflit qui s'enlise et un Noël s'entrêve dans les combats, à l'image de cette frappe meurtrière dans le centre de Kherson.
+[638.56s - 642.70s] | SPEAKER_11   | Selon les autorités ukrainiennes, le bilan est d'au moins 7 morts et une soixantaine de blessés.
+[642.70s - 648.78s] | SPEAKER_11   | Le président Zelensky dénonce un acte de terreur russe destiné à intimider les Ukrainiens.
+[648.78s - 656.08s] | SPEAKER_11   | Et puis cette année, l'église orthodoxe ukrainienne autorise exceptionnellement les fidèles à fêter Noël le 25 décembre.
+[656.54s - 660.32s] | SPEAKER_11   | Noël, normalement, est célébré le 7 janvier, comme l'impose le calendrier russe.
+[660.72s - 661.98s] | SPEAKER_11   | Les explications d'Anaïs Sanquet.
+[662.46s - 666.78s] | SPEAKER_12   | Un sapin aux couleurs de l'Ukraine pour décorer la capitale.
+[667.50s - 673.24s] | SPEAKER_12   | Un autre dans les couloirs du métro de Kharkiv, ville devenue le symbole de la résistance ukrainienne.
+[674.06s - 677.82s] | SPEAKER_12   | Noël 2022 sera forcément ici, différent des autres.
+[678.68s - 685.28s] | SPEAKER_12   | Habituellement en Ukraine, la plupart des orthodoxes suivent le calendrier russe et fêtent Noël le 7 janvier.
+[685.86s - 690.04s] | SPEAKER_12   | Mais cette famille de Dnipro a choisi de le célébrer le 25 décembre.
+[690.76s - 692.38s] | SPEAKER_12   | C'est l'heure des derniers préparatifs.
+[693.66s - 697.84s] | SPEAKER_12   | Leur motivation, changer de calendrier pour se rapprocher de l'Europe.
+[699.60s - 703.98s] | SPEAKER_12   | Maintenant, le principal, c'est de fêter Noël avec l'Europe.
+[703.98s - 713.30s] | SPEAKER_12   | De supprimer et effacer tout ce qui nous ramène, tout ce qui nous relie à la Russie.
+[716.00s - 719.38s] | SPEAKER_12   | Leur souhait, couper les ponts avec le voisin russe.
+[719.66s - 723.76s] | SPEAKER_12   | Car chaque jour dans cette ville, des familles sont frappées de plein fouet par les réalités de la guerre.
+[729.16s - 733.96s] | SPEAKER_12   | Presque tous les jours, des femmes enterrent leur fils, leur mari ou encore leur frère.
+[734.62s - 737.98s] | SPEAKER_12   | Aujourd'hui, cette grand-mère doit dire adieu à son petit-fils.
+[738.80s - 740.02s] | SPEAKER_12   | Il n'avait que 23 ans.
+[743.70s - 749.08s] | SPEAKER_12   | Des drames qui ont aussi convaincu ce prêtre de militer auprès de ses fidèles pour changer la date de Noël,
+[749.70s - 753.18s] | SPEAKER_12   | afin de célébrer cette fête le même jour que les chrétiens d'Europe.
+[755.85s - 759.11s] | SPEAKER_07   | Changer de calendrier doit nous permettre de montrer que nous sommes civilisés.
+[759.93s - 764.09s] | SPEAKER_07   | Car c'est un combat entre un monde civilisé et un autre qui l'est beaucoup moins.
+[764.09s - 769.27s] | SPEAKER_12   | Une position partagée par de plus en plus d'Ukrainiens.
+[770.05s - 775.17s] | SPEAKER_12   | Selon un récent sondage, le nombre d'habitants souhaitant changer la date de Noël a doublé en un an.
+[775.59s - 780.41s] | SPEAKER_12   | Sur ce panneau, on peut lire « Nous célébrons Noël avec l'ensemble du monde chrétien ».
+[780.41s - 784.82s] | SPEAKER_11   | En Belgique, le traditionnel discours de Noël du roi Philippe.
+[784.82s - 787.58s] | SPEAKER_11   | Les crises actuelles étaient au cœur de son intervention.
+[787.88s - 791.80s] | SPEAKER_11   | Le conflit en Ukraine, la précarité énergétique ou encore le climat.
+[791.80s - 796.80s] | SPEAKER_11   | Le roi Philippe a lancé un message d'espoir et appelle à l'unité pour les surmonter.
+[797.10s - 799.94s] | SPEAKER_11   | Il y a de bonnes raisons de croire en l'avenir, a-t-il dit.
+[801.18s - 804.90s] | SPEAKER_11   | En Chine, les nouveaux cas de Covid-19 repartent à un niveau inédit.
+[805.76s - 808.82s] | SPEAKER_11   | Une vague de contamination sans précédent, trois semaines seulement,
+[809.38s - 812.50s] | SPEAKER_11   | après la fin des mesures sanitaires strictes de la politique zéro Covid.
+[813.08s - 817.00s] | SPEAKER_11   | Les cas se comptent par millions, les hôpitaux et les crématoriums sont saturés.
+[817.52s - 820.72s] | SPEAKER_11   | Et l'OMS se dit très préoccupée par la situation.
+[820.72s - 822.22s] | SPEAKER_11   | les précisions du Médialou.
+[823.11s - 825.15s] | SPEAKER_16   | Face à l'augmentation des cas de Covid,
+[825.59s - 828.81s] | SPEAKER_16   | le premier hôpital universitaire de la capitale s'organise.
+[831.15s - 834.27s] | SPEAKER_06   | Nous avons temporairement fusionné certains services de maladies chroniques
+[834.27s - 837.65s] | SPEAKER_06   | comme la gastro-entérologie, l'endocrinologie et la rhumatologie.
+[838.35s - 841.31s] | SPEAKER_06   | Le but, c'est de faire de la place aux unités de soins intensifs.
+[843.63s - 846.97s] | SPEAKER_16   | D'ordinaire, l'établissement reçoit 200 patients par jour,
+[847.33s - 848.73s] | SPEAKER_16   | mais depuis la levée des restrictions,
+[848.73s - 853.27s] | SPEAKER_16   | 500 personnes arrivent quotidiennement, dont un cinquième dans un état critique.
+[854.41s - 856.75s] | SPEAKER_06   | Le service fonctionne pratiquement à plein régime.
+[857.51s - 864.15s] | SPEAKER_16   | En soins intensifs, les plus vulnérables, des personnes âgées en majorité et des patients souffrant de troubles pulmonaires.
+[864.79s - 869.29s] | SPEAKER_16   | Alors quand des décès surviennent, le lien avec le Covid reste difficile à établir.
+[869.77s - 872.29s] | SPEAKER_16   | En cause aussi, une nouvelle méthode de calcul.
+[872.57s - 878.79s] | SPEAKER_16   | Depuis début décembre, seuls six décès ont été officiellement imputés au Covid par les autorités chinoises.
+[878.95s - 885.55s] | SPEAKER_16   | Désormais, seules les personnes décédées directement d'une insuffisance respiratoire liée au virus sont comptabilisées.
+[886.11s - 889.27s] | SPEAKER_16   | Controversée pour certains experts, fiable pour Pékin.
+[890.23s - 895.23s] | SPEAKER_15   | La Chine a toujours partagé de manière responsable les informations pertinentes avec l'OMS.
+[895.59s - 900.81s] | SPEAKER_15   | Et elle est prête à continuer de collaborer avec la communauté internationale pour mieux relever les défis de l'épidémie.
+[901.97s - 906.15s] | SPEAKER_16   | Une épidémie que le pouvoir chinois qualifie de prévisible et contrôlable.
+[906.15s - 910.77s] | SPEAKER_16   | Pour désengorger les hôpitaux, les autorités ont mis en place ces cliniques de fièvre.
+[911.17s - 916.71s] | SPEAKER_16   | Hiver oblige, un grand nombre de personnes présentent des symptômes grippaux sans qu'il s'agisse forcément du Covid.
+[917.37s - 922.31s] | SPEAKER_07   | Le nombre de patients atteints du Covid est passé de 300 à 240 avant-hier.
+[922.83s - 928.15s] | SPEAKER_07   | Aujourd'hui, il est estimé à environ 100. La diminution du nombre de patients est très nette.
+[928.99s - 931.67s] | SPEAKER_16   | Dans ce pays de près d'un milliard et demi d'habitants,
+[931.67s - 938.29s] | SPEAKER_16   | la fin du dépistage obligatoire rend impossible l'estimation du nombre de personnes positives au Covid-19.
+[938.75s - 941.35s] | SPEAKER_16   | Mais à l'est du pays, dans la ville de Qingdao,
+[941.69s - 947.27s] | SPEAKER_16   | le responsable municipal de la santé a enregistré jusqu'à 530 000 nouveaux cas par jour.
+[947.99s - 950.35s] | SPEAKER_16   | Selon certaines études censurées par Pékin,
+[950.75s - 955.15s] | SPEAKER_16   | le gouvernement chercherait à minimiser la gravité de la vague de contamination.
+[956.66s - 957.82s] | SPEAKER_11   | Direction les Etats-Unis.
+[957.82s - 961.82s] | SPEAKER_11   | A présent, les Etats-Unis frappés par une tempête et une vague de froid sans précédent.
+[962.50s - 970.60s] | SPEAKER_11   | Regardez, chute de neige, rafales glacées et températures qui sont descendues jusqu'à moins 48 degrés Celsius par endroit.
+[970.80s - 973.94s] | SPEAKER_11   | Selon un dernier bilan, au moins 17 personnes sont mortes.
+[974.38s - 978.68s] | SPEAKER_11   | Autre conséquence, près d'un million cinq cent mille foyers sont privés d'électricité.
+[978.78s - 984.74s] | SPEAKER_11   | Des milliers de vols sont annulés dans les aéroports et puis plusieurs autoroutes ont dû être fermées dans le pays.
+[985.36s - 990.75s] | SPEAKER_11   | Cette question à présent, faut-il craindre une nouvelle guerre au Kosovo ?
+[990.75s - 995.15s] | SPEAKER_11   | La première ministre serbe tire la sonnette d'alarme contre le risque d'un conflit armé.
+[995.67s - 999.63s] | SPEAKER_11   | Il faut dire que depuis plusieurs semaines, la situation est particulièrement tendue dans le nord du pays.
+[1000.13s - 1005.35s] | SPEAKER_11   | Exemple avec ces barricades dressées sur les axes routiers par la minorité serbe du Kosovo.
+[1005.35s - 1007.93s] | SPEAKER_11   | On voit cela avec Théa Bazarévic.
+[1007.93s - 1017.77s] | SPEAKER_14   | Du rouge, du bleu, du blanc, les couleurs du drapeau serbe déployé dans les rues de Roudare, dans le nord du Kosovo à majorité serbe.
+[1018.37s - 1027.15s] | SPEAKER_14   | Un acte de protestation, de résistance aussi pour ces manifestants d'origine ethnique serbe qui s'estiment lésés par le gouvernement de Pristina.
+[1028.48s - 1037.28s] | SPEAKER_06   | Il n'y aura pas de rédition, quelle que soit l'ampleur de la menace. Nos vies et celles de nos enfants sont plus importantes. Nous nous mobiliserons jusqu'à ce que nos demandes soient satisfaites.
+[1038.06s - 1047.93s] | SPEAKER_14   | Un épisode de tension. Le dernier en date d'une longue série, alors que Pristina cherche à étendre son influence sur l'ensemble du territoire,
+[1048.27s - 1052.61s] | SPEAKER_14   | en remplaçant notamment toutes les plaques d'immatriculation serbe par des plaques kosovars.
+[1052.91s - 1060.25s] | SPEAKER_14   | Une décision qui a entraîné la démission de près de 600 policiers et fonctionnaires serbes du nord du Kosovo en signe de protestation,
+[1060.81s - 1063.21s] | SPEAKER_14   | ainsi que l'arrestation d'un ancien policier serbe.
+[1063.21s - 1070.37s] | SPEAKER_03   | Nous sommes prêts à faire la guerre pour le Kosovo. Ce que vous voyez, c'est le début du soulèvement serbe.
+[1072.65s - 1079.97s] | SPEAKER_14   | Autre décision contestée par Belgrade, celle d'organiser des élections locales dans plusieurs municipalités serbes du nord du Kosovo
+[1079.97s - 1084.33s] | SPEAKER_14   | et de remplacer les élus démissionnaires serbes par des Albanais du Kosovo.
+[1085.38s - 1092.20s] | SPEAKER_14   | Symbole des tensions, ces barricades érigées par la minorité serbe qui bloquent les deux principaux postes frontières.
+[1092.90s - 1095.10s] | SPEAKER_14   | La première ministre serbe met en garde.
+[1095.80s - 1099.38s] | SPEAKER_14   | Nous devons faire de notre mieux, tous ensemble, pour essayer de préserver la paix.
+[1099.88s - 1103.52s] | SPEAKER_14   | Nous sommes vraiment au bord du conflit armé à cause des mesures unilatérales de Pristina.
+[1104.30s - 1111.98s] | SPEAKER_14   | Face au spectre d'une nouvelle guerre, le président serbe Aleksandar Vucic affirme faire tout son possible pour maintenir le dialogue,
+[1112.38s - 1115.26s] | SPEAKER_14   | tout en précisant que son armée se tient prête à intervenir.
+[1115.52s - 1119.50s] | SPEAKER_14   | La Serbie a même fait une demande d'autorisation d'envoi de troupes à l'OTAN.
+[1119.50s - 1125.20s] | SPEAKER_14   | La force de maintien de la paix au Kosovo a de son côté renforcé sa présence sur place.
+[1126.44s - 1133.08s] | SPEAKER_11   | Bonsoir Jean-Arnaud Derens, vous êtes historien et rédacteur en chef du Courrier des Balkans.
+[1133.18s - 1138.56s] | SPEAKER_11   | On vient de le voir, situation extrêmement tendue au Kosovo avec la première ministre serbe qui déclare
+[1138.56s - 1141.14s] | SPEAKER_11   | nous sommes au bord du conflit armé.
+[1142.00s - 1146.20s] | SPEAKER_11   | Question simple, est-ce que selon vous la menace est sérieuse ?
+[1146.20s - 1150.36s] | SPEAKER_05   | Non, pas du tout, pas un seul instant. Pas un seul instant, tout le monde le sait très bien.
+[1151.54s - 1156.86s] | SPEAKER_05   | Anna Barnabic, cette déclaration pour jeter un petit peu d'huile sur le feu, je dirais que ce n'est pas très sérieux.
+[1157.36s - 1160.56s] | SPEAKER_05   | Malheureusement, il y a des problèmes bien réels dans le nord du Kosovo,
+[1160.98s - 1167.66s] | SPEAKER_05   | mais cette petite région où vivent à peine 30 000 Serbes sur la centaine de milliers qui vivent toujours au Kosovo.
+[1167.66s - 1173.42s] | SPEAKER_05   | Il faut rappeler qu'il y a plus de Serbes qui vivent dans le sud du Kosovo que dans ce petit secteur nord,
+[1173.42s - 1181.18s] | SPEAKER_05   | contiguée à la Serbie, mais ce secteur nord est effectivement, depuis 20 ans, depuis 1999, depuis la fin de la guerre,
+[1181.54s - 1188.38s] | SPEAKER_05   | est en permanence le théâtre d'affrontements ritualisés, théâtralisés entre Belgrade et Pristina.
+[1188.88s - 1193.16s] | SPEAKER_05   | Et cette fois-ci, comme déjà de très nombreuses reprises dans le passé,
+[1193.66s - 1198.64s] | SPEAKER_05   | et le gouvernement de Belgrade et le gouvernement de Pristina ont besoin,
+[1198.64s - 1202.26s] | SPEAKER_05   | ressentent le besoin, l'envie de jeter de l'huile sur le feu
+[1202.26s - 1205.78s] | SPEAKER_05   | pour alimenter la vieille machine du nationalisme
+[1205.78s - 1208.24s] | SPEAKER_05   | qui leur permet d'occuper leurs opinions publiques.
+[1208.48s - 1210.02s] | SPEAKER_05   | Et ceux qui font les frais de tout cela,
+[1210.36s - 1212.94s] | SPEAKER_05   | ce sont bien évidemment les citoyens normaux,
+[1213.16s - 1214.64s] | SPEAKER_05   | qu'ils soient serbes ou albanais,
+[1214.98s - 1217.76s] | SPEAKER_05   | qui vivent à Mitrovica, au nord comme au sud,
+[1218.04s - 1219.46s] | SPEAKER_05   | et qui ont envie de vivre normalement,
+[1219.78s - 1222.76s] | SPEAKER_05   | de commercer, d'avoir des relations normales avec leurs voisins.
+[1222.98s - 1226.02s] | SPEAKER_05   | Les images que vous montrez sont bien réelles,
+[1226.02s - 1228.96s] | SPEAKER_05   | Mais attention, il faut les prendre avec un tout petit peu de prudence.
+[1229.48s - 1233.68s] | SPEAKER_05   | Sur les barricades, au plus fort des manifestations, c'était je crois jeudi midi,
+[1234.00s - 1236.16s] | SPEAKER_05   | il y avait au maximum 2000 personnes.
+[1236.62s - 1240.04s] | SPEAKER_05   | 2000 personnes sur 30 000, en sachant que beaucoup d'entre elles sont des gens,
+[1240.48s - 1243.80s] | SPEAKER_05   | des militants d'extrême droite, nationalistes, venus de Serbie,
+[1243.88s - 1247.94s] | SPEAKER_05   | qui ne vivent pas au Kosovo, et qu'au Kosovo même, dans le secteur nord,
+[1248.04s - 1250.32s] | SPEAKER_05   | je veux dire bien sûr, tous les gens qui travaillent,
+[1250.72s - 1254.98s] | SPEAKER_05   | qui dépendent des institutions publiques serbes, sont obligés d'aller manifester.
+[1254.98s - 1261.47s] | SPEAKER_11   | – Jean-René Rince, c'est de la communication, c'est un peu ce que vous dites ?
+[1261.47s - 1264.09s] | SPEAKER_05   | – Oui, c'est du cinéma, bien sûr, c'est du cinéma, du théâtre,
+[1264.37s - 1268.67s] | SPEAKER_05   | comme ça l'a toujours été depuis 20 ans, sauf que ce théâtre est un théâtre
+[1268.67s - 1274.31s] | SPEAKER_05   | qui d'une part bloque le Kosovo, qui pousse, qui maintient cette communauté serbe
+[1274.31s - 1278.01s] | SPEAKER_05   | du nord du Kosovo dans une situation qui n'est pas une situation normale.
+[1278.21s - 1282.11s] | SPEAKER_05   | Enfin, imaginez, il y a quand même des gamins qui ont vécu 25 ans
+[1282.11s - 1287.39s] | SPEAKER_05   | dans ce nord du Kosovo avec des barricades une fois tous les six mois ou tous les deux ans.
+[1287.75s - 1289.25s] | SPEAKER_05   | Vous imaginez ce que cela veut dire ?
+[1289.25s - 1292.19s] | SPEAKER_05   | Quel horizon ont ces jeunes qui grandissent dans le nord du Kosovo ?
+[1292.19s - 1293.25s] | SPEAKER_05   | C'est tout à fait terrifiant.
+[1293.51s - 1294.73s] | SPEAKER_05   | Donc ce problème-là, il est bien réel.
+[1294.93s - 1297.19s] | SPEAKER_05   | Je ne suis pas du tout en train de dire que tout va bien, qu'il n'y a pas de problème dans le nord.
+[1297.55s - 1303.43s] | SPEAKER_05   | Ce que je dis, c'est que c'est manipulé, exagéré, exacerbé par la démagogie nationaliste
+[1303.43s - 1307.11s] | SPEAKER_05   | des deux côtés, et du côté de Belgrade et du côté de Pristina.
+[1307.11s - 1313.40s] | SPEAKER_11   | – Merci beaucoup Jean-Arnaud Dérins, historien rédacteur en chef du Courrier des Balkans,
+[1313.54s - 1320.84s] | SPEAKER_11   | pour cette analyse sur la situation au Kosovo qui a été effectivement très tranchée dans ce que vous venez de nous dire.
+[1320.94s - 1321.50s] | SPEAKER_11   | Merci beaucoup.
+[1322.80s - 1327.36s] | SPEAKER_11   | Allez, direction le Canada à présent pour notre Une francophone.
+[1333.55s - 1337.75s] | SPEAKER_11   | Avec la cuisine québécoise consacrée par le célèbre Guy de Michelin,
+[1337.89s - 1341.55s] | SPEAKER_11   | le Guide a publié cet automne sa dernière édition pour le Canada.
+[1341.55s - 1349.79s] | SPEAKER_11   | Et il a récompensé d'une étoile 21 restaurants, parmi eux le Saint-Laurence de Jean-Christophe Poirier.
+[1350.11s - 1353.25s] | SPEAKER_11   | Il devient ainsi le deuxième chef québécois étoilé.
+[1353.43s - 1357.83s] | SPEAKER_11   | Mais surtout, c'est la première fois qu'un restaurant de cuisine québécoise est étoilé au Michelin.
+[1358.29s - 1363.05s] | SPEAKER_11   | Notre correspondante Catherine François est allée à sa rencontre à Vancouver et elle a bien de la chance.
+[1364.31s - 1365.75s] | SPEAKER_10   | Ici, c'est des beaux poissons.
+[1366.11s - 1369.31s] | SPEAKER_02   | C'est l'heure du marché pour le chef Jean-Christophe Poirier.
+[1369.31s - 1371.75s] | SPEAKER_02   | Poissons, charcuterie, fromage qui se retrouveront dans les
+[1371.81s - 1374.39s] | SPEAKER_02   | assiettes de son restaurant, le St. Lawrence, qui vient
+[1374.45s - 1375.99s] | SPEAKER_02   | de recevoir une étoile Michelin.
+[1376.05s - 1378.05s] | SPEAKER_02   | FRANÇOIS MAURIN, chef, Saint-Laurent Michelin
+[1378.11s - 1379.19s] | SPEAKER_10   | Saint-Laurent Michelin
+[1379.25s - 1381.49s] | SPEAKER_10   | Ça m'a pris quelques jours avant de réaliser ce qui
+[1381.55s - 1383.63s] | SPEAKER_10   | est arrivé. Donc, c'est bien pour l'équipe, c'est bien
+[1383.69s - 1385.83s] | SPEAKER_10   | pour le restaurant, c'est bien pour Vancouver aussi.
+[1385.89s - 1387.99s] | SPEAKER_10   | Sous-titrage Société Radio-Canada
+[1388.07s - 1390.57s] | SPEAKER_02   | Et pour le chef, qui réalise ainsi un rêve. Cette étoile
+[1390.63s - 1393.13s] | SPEAKER_02   | est la consécration d'une carrière commencée il y a 25 ans
+[1393.21s - 1396.01s] | SPEAKER_02   | à Montréal, avec notamment deux ans au prestigieux Toké.
+[1396.01s - 1398.51s] | SPEAKER_02   | avec notamment deux ans au prestigieux Toquet, avant
+[1398.57s - 1400.05s] | SPEAKER_02   | le départ pour Vancouver en 2004.
+[1400.11s - 1402.51s] | SPEAKER_02   | Là, la carrière de Jean-Christophe Poirier décolle,
+[1402.59s - 1405.09s] | SPEAKER_02   | grâce à son travail acharné dans plusieurs restaurants
+[1405.15s - 1407.49s] | SPEAKER_02   | et l'ouverture du St. Lawrence en 2017. Un restaurant
+[1407.55s - 1409.73s] | SPEAKER_02   | à l'image de ce Québécois originaire des Laurentides.
+[1409.79s - 1410.95s] | SPEAKER_02   | Simple, authentique, chaleureux.
+[1411.03s - 1414.28s] | SPEAKER_02   | JEAN-CHRISTOPHE POIRIER, chef, L'Orientité de Saint-Laurent
+[1414.28s - 1417.18s] | SPEAKER_02   | des Laurentides. Simple, authentique, chaleureux.
+[1417.24s - 1419.78s] | SPEAKER_02   | FRANÇOIS, cuisinier québécois, cuisinier québécois
+[1419.86s - 1421.22s] | SPEAKER_10   | du Québec
+[1421.28s - 1423.96s] | SPEAKER_10   | On rentre dans le restaurant et puis on est transporté
+[1424.02s - 1425.26s] | SPEAKER_10   | soit au Québec ou en France.
+[1425.32s - 1428.02s] | SPEAKER_10   | Et puis je vais mettre ma touche personnelle, donc les
+[1428.10s - 1431.00s] | SPEAKER_10   | antiquités, les photos de ma famille, de moi ou de mes
+[1431.06s - 1432.24s] | SPEAKER_10   | enfants sont un peu partout.
+[1432.30s - 1433.70s] | SPEAKER_10   | Comme ça, je me sens chez moi.
+[1433.76s - 1436.70s] | SPEAKER_10   | 45 couverts, une équipe de 10 personnes et un menu qui
+[1436.76s - 1439.70s] | SPEAKER_02   | réinvente des classiques de la cuisine française à la sauce
+[1439.78s - 1440.78s] | SPEAKER_02   | québécoise.
+[1440.78s - 1443.62s] | SPEAKER_02   | de la cuisine française à la sauce québécoise, avec
+[1443.68s - 1445.08s] | SPEAKER_02   | un ingrédient roi.
+[1445.16s - 1447.06s] | SPEAKER_02   | JEAN-CHRISTOPH BOUCHER, chef, Céros d'érable
+[1447.12s - 1448.02s] | SPEAKER_10   | au Québec
+[1448.08s - 1450.46s] | SPEAKER_10   | Le sirop d'érable est beaucoup utilisé. C'est un peu aussi
+[1450.52s - 1453.10s] | SPEAKER_10   | ma touche québécoise sur la cuisine française. Par exemple,
+[1453.16s - 1455.70s] | SPEAKER_10   | je peux faire une crème caramel au foie gras, mais au lieu
+[1455.76s - 1458.36s] | SPEAKER_10   | du sucre, je remplace par le sirop d'érable. Et aussi,
+[1458.44s - 1461.10s] | SPEAKER_10   | en janvier, février et mars, on fait un menu sirop d'érable.
+[1461.16s - 1464.24s] | SPEAKER_10   | Des recettes que Jean-Christophe vient de publier dans un livre.
+[1464.24s - 1470.09s] | SPEAKER_02   | Des recettes que Jean-Christophe vient de publier dans un livre.
+[1470.15s - 1473.19s] | SPEAKER_02   | Depuis son ouverture, le St. Lawrence collectionne les prix,
+[1473.25s - 1475.99s] | SPEAKER_02   | dont celui d'être sur la liste des cinq meilleurs restaurants
+[1476.05s - 1479.15s] | SPEAKER_02   | du Canada. Sa clientèle est fidèle.
+[1479.23s - 1482.23s] | SPEAKER_02   | C'est une star, un talent remarquable. C'est un chef
+[1482.29s - 1485.23s] | SPEAKER_00   | génial et une personne formidable.
+[1485.29s - 1488.23s] | SPEAKER_00   | Cette étoile Michelin, c'est la cerise sur le gâteau.
+[1488.31s - 1491.31s] | SPEAKER_02   | JEAN-CHRISTOPHE, chef, Saint-Laurent-de-France
+[1491.31s - 1494.05s] | SPEAKER_10   | pour le type de restaurant qu'on a ici, c'est parfait.
+[1494.11s - 1496.95s] | SPEAKER_10   | Je veux pas chasser la deuxième, mais si elle vient,
+[1497.01s - 1499.99s] | SPEAKER_10   | c'est parce qu'on fait un travail formidable.
+[1500.05s - 1503.05s] | SPEAKER_10   | Un travail formidable que Jean-Christophe Poirier
+[1503.13s - 1506.09s] | SPEAKER_02   | veut poursuivre, se concentrer sur son restaurant,
+[1506.15s - 1509.09s] | SPEAKER_02   | améliorer la qualité du menu et continuer à offrir du bonheur
+[1509.17s - 1512.09s] | SPEAKER_02   | à tous ceux et celles qui poussent la porte
+[1512.17s - 1515.13s] | SPEAKER_02   | du Saint-Laurent.
+[1515.21s - 1519.89s] | SPEAKER_11   | On se retrouve dans un instant pour la deuxième partie
+[1519.89s - 1523.79s] | SPEAKER_11   | Un instant pour la deuxième partie de 64 minutes avec plein de surprises.
+[1523.93s - 1524.35s] | SPEAKER_11   | Vous le verrez.
+[1525.07s - 1526.71s] | SPEAKER_11   | Restez avec nous sur TV5.

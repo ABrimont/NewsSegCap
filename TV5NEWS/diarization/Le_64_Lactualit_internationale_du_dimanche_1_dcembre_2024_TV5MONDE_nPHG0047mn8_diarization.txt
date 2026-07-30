@@ -1,0 +1,260 @@
+INTERVALLE           | LOCUTEUR     | TEXTE
+----------------------------------------------------------------------------------------------------
+[001.58s - 005.82s] | SPEAKER_05   | Bienvenue dans votre grand rendez-vous d'info, le 64 minutes sur TV5Monde.
+[006.50s - 010.88s] | SPEAKER_05   | Dernière tractation politique en France avant une possible censure du gouvernement à l'Assemblée.
+[011.14s - 015.06s] | SPEAKER_05   | Le Premier ministre Michel Barnier et son équipe vont-ils tomber cette semaine ?
+[015.06s - 019.08s] | SPEAKER_05   | Et si cette censure se concrétise, quelle carte pourrait jouer Emmanuel Macron ?
+[019.08s - 021.94s] | SPEAKER_05   | Des cryptages dans 30 minutes, ça sera notre grand angle politique.
+[022.48s - 027.08s] | SPEAKER_05   | On reviendra également sur cette immunité concédée par la France au Premier ministre israélien,
+[027.08s - 033.66s] | SPEAKER_05   | Benjamin Netanyahou, une sorte de protection diplomatique, malgré le mandat d'arrêt émis par la Cour pénale internationale.
+[034.10s - 038.36s] | SPEAKER_05   | Et puis nous irons dans les coulisses de l'Opéra Garnier à Paris, rencontre dans notre page culture,
+[038.54s - 042.00s] | SPEAKER_05   | avec le jeune et prometteur ténor franco-suisse Benjamin Bernheim.
+[042.22s - 044.30s] | SPEAKER_05   | Mais d'abord, les principaux titres de l'actualité.
+[046.18s - 059.82s] | SPEAKER_05   | Le Sénégal commémore les 80 ans du massacre de Thiaroy, l'un des pires crimes de l'histoire coloniale.
+[059.82s - 066.66s] | SPEAKER_05   | Il remonte au 1er décembre 1944. Ce jour-là, l'armée française ouvre le feu sur ses propres soldats,
+[067.08s - 070.66s] | SPEAKER_05   | des dizaines de tirailleurs africains qui réclament le paiement de leurs soldes
+[070.66s - 075.30s] | SPEAKER_05   | après avoir combattu aux côtés des troupes françaises lors de la Seconde Guerre mondiale.
+[076.16s - 081.36s] | SPEAKER_05   | Le Hamas diffuse la vidéo d'un otage retenu dans la bande de Gaza depuis le 7 octobre 2023.
+[081.62s - 085.00s] | SPEAKER_05   | Il s'agit d'Edan Alexander, un Israélo-américain de 20 ans.
+[085.44s - 089.00s] | SPEAKER_05   | Le président israélien Isaac Herzog a rencontré aujourd'hui ses proches.
+[089.00s - 091.86s] | SPEAKER_05   | Il assure que des négociations sont en cours en coulisses.
+[093.07s - 096.37s] | SPEAKER_05   | Et puis cette question, comment venir à bout de la pollution plastique ?
+[096.37s - 100.35s] | SPEAKER_05   | Plus de 170 pays sont réunis depuis une semaine à Busan en Corée du Sud.
+[100.87s - 105.79s] | SPEAKER_05   | Cette rencontre devait déboucher sur la signature du tout premier traité mondial sur la pollution plastique.
+[106.11s - 109.35s] | SPEAKER_05   | Mais les négociateurs n'ont pas encore réussi à se mettre d'accord.
+[111.86s - 117.70s] | SPEAKER_05   | Le Sénégal commémore donc les 80 ans du massacre de Thiaroy le 1er décembre 1944,
+[117.70s - 120.84s] | SPEAKER_05   | date qui restera à jamais gravée dans les mémoires.
+[121.38s - 125.02s] | SPEAKER_05   | C'est l'un des épisodes les plus sombres de l'histoire de la colonisation française.
+[125.54s - 130.02s] | SPEAKER_05   | Un massacre que les nouvelles autorités sénégalaises souhaitent inscrire dans la mémoire collective.
+[130.60s - 134.18s] | SPEAKER_05   | Retour sur cette journée d'hommage et de commémoration avec Golnouch Barzékar.
+[135.07s - 140.53s] | SPEAKER_06   | Le président sénégalais souhaitait conférer à ses commémorations une dimension qu'elle n'avait jamais eue.
+[141.01s - 143.59s] | SPEAKER_06   | Pour Bassiro Diomayfaye, élu en mars dernier,
+[143.59s - 150.81s] | SPEAKER_06   | le massacre de Tiaroy avait été occulté par 80 années d'omerta sous les présidences sénégalaises précédentes.
+[151.59s - 154.87s] | SPEAKER_06   | C'est avec ces homologues des Comores, du Gabon, de la Gambie et de la Guinée-Bissau,
+[155.37s - 159.37s] | SPEAKER_06   | accompagnés du président de l'Union africaine, Mohamed Oulchek El Ghazouani,
+[159.77s - 165.59s] | SPEAKER_06   | qu'il a voulu rendre hommage ce dimanche au tirailleur abattu le 1er décembre 1944 par la France coloniale.
+[167.35s - 170.95s] | SPEAKER_06   | Dépôt de gerbes et moment de recueillement au cimetière de Tiaroy.
+[170.95s - 177.91s] | SPEAKER_06   | D'abord seul, puis avec les chefs d'État présents, avant de se rendre au camp militaire de Tiaroy pour prendre la parole.
+[178.85s - 184.35s] | SPEAKER_18   | Rendre hommage à ces tirailleurs, ne pas seulement pleurer nos martyrs,
+[184.61s - 190.03s] | SPEAKER_18   | c'est porter leur combat et en faire un levier pour réinventer nos rapports avec nous-mêmes,
+[190.71s - 196.31s] | SPEAKER_18   | avec notre histoire et avec les héritiers de ceux qui ont été les auteurs de la tragédie.
+[196.65s - 201.17s] | SPEAKER_06   | Le président sénégalais a salué le courage moral de son homologue français.
+[201.53s - 210.47s] | SPEAKER_06   | Dans une lettre adressée trois jours avant ces commémorations, Emmanuel Macron a reconnu pour la première fois un enchaînement de faits ayant abouti à un massacre.
+[211.43s - 218.95s] | SPEAKER_15   | Rien ne peut justifier que des soldats de la France aient ainsi retourné leur canon contre leurs frères d'armes.
+[218.95s - 234.05s] | SPEAKER_15   | C'est la raison pour laquelle le président de la République vous a écrit, monsieur le président, pour vous dire que la France se doit de reconnaître que ce jour-là s'est déclenché un enchaînement de faits ayant abouti à un massacre.
+[235.33s - 244.65s] | SPEAKER_15   | Et si la France reconnaît ce massacre, elle le fait aussi pour elle-même, car elle n'accepte pas qu'une telle injustice puisse entacher son histoire.
+[244.65s - 251.89s] | SPEAKER_06   | Des ondes d'ombre subsistent sur les circonstances du massacre, sur le nombre de tirailleurs tués et sur le lieu de leur inhumation.
+[252.57s - 256.45s] | SPEAKER_06   | Les autorités françaises de l'époque avaient admis la mort d'au moins 35 hommes.
+[257.11s - 262.07s] | SPEAKER_06   | Plusieurs historiens avancent un nombre de victimes bien plus élevé, jusqu'à 400 personnes.
+[263.16s - 265.62s] | SPEAKER_05   | Des commémorations qui revêtent une dimension nouvelle.
+[265.80s - 268.62s] | SPEAKER_05   | C'est la première fois que des chefs d'État africains y participent.
+[269.12s - 272.18s] | SPEAKER_05   | Une impulsion voulue par les nouvelles autorités du Sénégal.
+[272.18s - 278.54s] | SPEAKER_05   | Et vous allez le voir, c'est aussi la première fois que la société civile se mobilise autant, comme nous le raconte Alison Fernandez.
+[279.46s - 285.32s] | SPEAKER_04   | Ici au camp militaire, le lieutenant Amadou Linderphal, c'est une célébration en grande pompe qui s'est tenue avec de nombreux invités.
+[285.80s - 292.20s] | SPEAKER_04   | Des anciens tirailleurs notamment, des élus locaux, des membres d'associations travaillant autour du devoir de mémoire sur le massacre de Tiaroy.
+[292.58s - 300.42s] | SPEAKER_04   | Mais aussi de nombreux jeunes, une centaine d'élèves issus de quatre établissements de Tiaroy ont été conviés à participer aux cérémonies.
+[300.42s - 303.92s] | SPEAKER_04   | des établissements qui se trouvent au niveau même de l'ancien camp militaire.
+[304.60s - 308.40s] | SPEAKER_04   | Pour ces élèves et leurs professeurs d'histoire, cette journée marque un tournant.
+[308.86s - 314.36s] | SPEAKER_04   | Ils espèrent que le massacre de Tiaroy fera désormais partie des programmes scolaires
+[314.36s - 318.36s] | SPEAKER_04   | et que la vérité sera rétablie sur ce tragique événement. Écoutez plutôt.
+[318.76s - 321.80s] | SPEAKER_17   | On entend souvent le mot « massacré », « massacré ».
+[321.80s - 326.90s] | SPEAKER_17   | Mais nous, en tant que Sénégalais et des élèves, on voudrait savoir réellement ce qui s'est passé.
+[326.90s - 336.66s] | SPEAKER_17   | C'est pour cela qu'on voudrait cet programme, qu'on l'intègre sur l'enseignement pour que les enfants, moi, y compris tous les citoyens qu'ils connaissent le soir.
+[336.98s - 340.92s] | SPEAKER_19   | Pour faire le deuil de ces tirailleurs sénégalais, il faut réellement savoir ce qui s'est passé.
+[341.92s - 350.38s] | SPEAKER_19   | Et donc cette journée d'aujourd'hui va marquer un coup d'envoi pour bien évidemment démarrer des fouilles qui permettront bien évidemment de restaurer la vérité historique.
+[350.64s - 356.26s] | SPEAKER_04   | Dans son discours, le président Bassi-Rodio Maïfaye a déclaré que le massacre de Tiaroy serait désormais enseigné à l'école.
+[356.26s - 368.76s] | SPEAKER_04   | Les commémorations vont se poursuivre ce lundi et ce mardi avec la tenue d'un colloque international à l'université Charenta Diop qui réunira historiens, écrivains et artistes pour revisiter cet épisode tragique de l'histoire.
+[369.98s - 379.20s] | SPEAKER_05   | Et nous sommes à présent en direct de Dakar avec le docteur Ganafal, enseignant en chercheur au département d'histoire de l'université de Dakar, spécialiste de l'histoire militaire.
+[379.20s - 381.14s] | SPEAKER_05   | Bonsoir et merci beaucoup d'être avec nous.
+[381.66s - 387.74s] | SPEAKER_05   | Docteur Ganafal, on a le sentiment que cette quête de vérité est vitale aujourd'hui pour les Sénégalais et pour les descendants de ces tirailleurs.
+[388.16s - 397.74s] | SPEAKER_05   | Le sentiment finalement que la plaie laissée par ce massacre ne pourra pas commencer à cicatriser tant que toute la lumière n'aura pas été faite sur ces événements.
+[399.28s - 405.84s] | SPEAKER_11   | Voilà, donc je remercie TV 105 Monde de l'invitation.
+[405.84s - 415.41s] | SPEAKER_11   | c'est de parler sur un sujet aussi important que le massacre de Chiarei et comme vous l'avez dit,
+[415.41s - 424.96s] | SPEAKER_11   | ça fait 80 ans pratiquement, on peut dire que c'est l'omerta sur cette question avec tous les
+[424.96s - 437.74s] | SPEAKER_11   | chefs d'État qui ont eu à gérer ce pays et c'était cette année donc la fête s'est passée autrement.
+[438.48s - 444.24s] | SPEAKER_05   | Docteur Ganafal, la France a jusque-là imposé son propre récit des événements.
+[444.38s - 448.66s] | SPEAKER_05   | L'enjeu aujourd'hui pour les Sénégalais, c'est de se réapproprier leur propre histoire.
+[450.77s - 455.87s] | SPEAKER_11   | Oui, donc nous voulons que la lumière soit faite vraiment sur cet événement.
+[456.87s - 462.39s] | SPEAKER_11   | Parce qu'au niveau des sources d'archives, vraiment, c'est le flou total.
+[462.39s - 470.99s] | SPEAKER_11   | C'est le flou total sur le nombre de blessés, sur le nombre de tués.
+[472.09s - 481.82s] | SPEAKER_11   | Et je dis que la seule question où il y a consensus, ce sont les anciens combattants arrêtés.
+[482.10s - 487.04s] | SPEAKER_11   | Et ça, c'est normal parce qu'ils ont été traînés dans les rues de Dakar.
+[487.04s - 506.15s] | SPEAKER_11   | Ensuite, il y a eu un procès retentissant et c'est ainsi que en 1947, avec l'arrivée, la visite du président Oriol, c'est ainsi que le président français a gracié ce que l'on appelait des meneurs.
+[506.27s - 510.75s] | SPEAKER_11   | Et d'ailleurs, parmi ces meneurs, il y a eu certains qui ont perdu la vie.
+[510.75s - 514.31s] | SPEAKER_11   | Donc les Sénégalais vraiment veulent savoir ce qui s'est passé.
+[514.89s - 517.75s] | SPEAKER_11   | C'est ainsi qu'au niveau des sources officielles...
+[518.59s - 520.47s] | SPEAKER_05   | Et on va en parler justement des archives.
+[520.85s - 524.45s] | SPEAKER_05   | 80 ans après les faits, vous le dites, Dr Ganafal,
+[524.51s - 526.77s] | SPEAKER_05   | beaucoup de zones d'ombre restent à éclaircir.
+[527.23s - 530.19s] | SPEAKER_05   | C'est ce que vous disiez par rapport aux circonstances de ce massacre,
+[530.29s - 532.27s] | SPEAKER_05   | au nombre précis de victimes.
+[532.37s - 535.69s] | SPEAKER_05   | C'est une quête de vérité longue et difficile dans laquelle, vous allez le voir,
+[535.79s - 539.03s] | SPEAKER_05   | se sont engagés historiens et descendants de tirailleurs.
+[539.03s - 543.29s] | SPEAKER_05   | Je vous propose de regarder ce reportage de notre correspondant à Dakar, Clément Bonnero.
+[544.26s - 550.46s] | SPEAKER_10   | À 86 ans, Birame Sangor habite toujours la maison familiale de Diahao, dans le centre du Sénégal.
+[551.14s - 555.32s] | SPEAKER_10   | C'est ici qu'il a vécu avec son père, Mbappe Sangor, jusqu'à l'âge de 2 ans.
+[556.12s - 562.26s] | SPEAKER_10   | Comme des dizaines de milliers de tirailleurs africains, celui-ci est mobilisé en 1940 pour combattre l'armée nazie.
+[562.94s - 567.52s] | SPEAKER_10   | Fait prisonnier, il est libéré en 1944, puis renvoyé au Sénégal.
+[568.18s - 570.10s] | SPEAKER_10   | Il ne reverra jamais ses proches.
+[570.64s - 574.81s] | SPEAKER_02   | En 1944, j'avais à peine 5 à 6 ans.
+[576.04s - 579.26s] | SPEAKER_02   | Quand on est venu un matin, les gens se sont voulus pleurer dans la maison,
+[579.26s - 581.14s] | SPEAKER_02   | alors ils ont crié et tout.
+[581.84s - 584.50s] | SPEAKER_02   | J'ai dit à ma grand-mère, c'est-à-dire la maman de mon père,
+[585.28s - 587.52s] | SPEAKER_02   | « Mais grand-mère, qu'est-ce qui s'est passé ? »
+[587.52s - 590.74s] | SPEAKER_02   | Elle m'a dit « Non, c'est ton papa qui est décédé ».
+[590.74s - 594.34s] | SPEAKER_10   | Ce n'est que plusieurs années après que Birame Sangor finit par comprendre
+[594.34s - 596.72s] | SPEAKER_10   | les circonstances de la mort de son père.
+[597.38s - 604.28s] | SPEAKER_10   | Au camp de Tiaroy, lui et ses compagnons d'armes avaient demandé le paiement de leurs soldes, ainsi que de diverses primes et indemnités de combat.
+[605.16s - 610.62s] | SPEAKER_10   | Refusant de partir, ils ont été abattus par les troupes coloniales, qui évoquent alors une mutinerie.
+[610.62s - 619.34s] | SPEAKER_02   | Ils ont écrit un petit mot très lâche sur le dossier, en mettant sur le dossier qu'ils ne sont pas morts pour la France.
+[620.04s - 624.86s] | SPEAKER_02   | Et ils ont véhiculé le fait que ces guerrières-là étaient des révolutionnaires.
+[624.86s - 629.68s] | SPEAKER_10   | Autant de questions que Birame Senghor continue de se poser 80 ans après.
+[630.28s - 636.00s] | SPEAKER_10   | Au fil de ses démarches, il écrit au président sénégalais de l'époque, Léopold Sédar Senghor, sans succès.
+[636.48s - 639.96s] | SPEAKER_10   | Puis quelques années plus tard, au président français François Mitterrand.
+[639.96s - 665.81s] | SPEAKER_02   | Aujourd'hui, Birame Sangor et sa famille attendent toujours des excuses de la France et le versement
+[665.81s - 668.45s] | SPEAKER_10   | des arriérés de solde de Mbappe Sangor.
+[668.45s - 672.17s] | SPEAKER_10   | Ils espèrent aussi, comme de nombreux Sénégalais, des réponses.
+[672.71s - 679.25s] | SPEAKER_10   | A 200 kilomètres de là, à Dakar, le cimetière militaire de Tiaroy est l'un des rares lieux de mémoire rendant hommage au tirailleur.
+[679.73s - 684.67s] | SPEAKER_10   | Mais pour cet historien, la vérité sur ce massacre est encore loin d'être connue.
+[685.39s - 690.09s] | SPEAKER_13   | Officiellement, on dit que ceux qui ont été massacrés à Tiaroy ont été enterrés ici.
+[691.45s - 692.11s] | SPEAKER_13   | C'est le lien.
+[692.11s - 699.27s] | SPEAKER_13   | Donc on suppose jusqu'à preuve du contraire, en attendant de procéder à des sondages, des fouilles.
+[699.45s - 703.93s] | SPEAKER_13   | Ce qui est sûr et certain, c'est que le nombre de tués a été sous-estimé.
+[704.11s - 706.17s] | SPEAKER_13   | Ils avaient dit 35 morts, 35 blessés.
+[706.87s - 712.51s] | SPEAKER_13   | Ils ont fini par reconnaître que c'est 70 morts, mais ça aussi, c'est au minimum.
+[713.41s - 718.11s] | SPEAKER_10   | En 2014, la France a remis au Sénégal des archives relatives au massacre de Tiaroy.
+[718.71s - 723.23s] | SPEAKER_10   | Mais dix ans après, les historiens continuent de dénoncer un manque de transparence.
+[724.49s - 729.33s] | SPEAKER_05   | Et nous sommes toujours en direct de Dakar avec le docteur Ganafal, historien.
+[729.75s - 733.33s] | SPEAKER_05   | Docteur Ganafal, vous pensez que la France possède encore dans ses archives
+[733.33s - 738.11s] | SPEAKER_05   | tous les documents qui peuvent aujourd'hui retracer les circonstances exactes de ce massacre
+[738.11s - 742.33s] | SPEAKER_05   | ou il est possible que la France ait détruit ou manipulé certaines de ses archives ?
+[742.33s - 749.74s] | SPEAKER_11   | – En tout cas, ce qui est connu, c'est que les Français écrivent toujours leurs histoires.
+[750.20s - 751.74s] | SPEAKER_11   | Donc, ce sont des documents qui existent.
+[752.08s - 759.30s] | SPEAKER_11   | Maintenant, la question est de savoir si ces documents sont conservés ou si ces documents ont été détruits.
+[760.54s - 767.68s] | SPEAKER_11   | Mais en tout cas, l'essentiel est que la France livre ses archives aux chercheurs
+[767.68s - 777.02s] | SPEAKER_11   | pour qu'on puisse remonter véritablement la vérité sur l'histoire de cet événement douloureux.
+[777.74s - 781.78s] | SPEAKER_11   | Et c'est ainsi que j'ai vu mon ami et frère Momodokone,
+[782.02s - 787.88s] | SPEAKER_11   | comme vous voyez, au niveau du cimetière.
+[788.38s - 793.12s] | SPEAKER_11   | On peut le senser, au moins, il y a plus de 200 tombeaux.
+[793.12s - 802.96s] | SPEAKER_11   | Donc vous voyez ce qu'il y a au niveau du cimetière et par rapport aux écrits ou bien aux sources officielles.
+[803.52s - 809.06s] | SPEAKER_05   | Des archives qui peuvent effectivement nous permettre de retracer, de faire éclater cette vérité.
+[809.20s - 815.22s] | SPEAKER_05   | Alors cette semaine, le président français a reconnu pour la première fois un massacre concernant ces événements de Tiaroui.
+[815.30s - 820.00s] | SPEAKER_05   | Comment est-ce que vous, vous avez accueilli cette reconnaissance ? Est-ce que c'est suffisant selon vous ?
+[820.00s - 833.50s] | SPEAKER_11   | Oui, mais c'est une évolution du dossier. Parce que pendant longtemps, on ne parlait que d'événements. On parlait aussi de mutinerie.
+[833.50s - 843.08s] | SPEAKER_11   | Et c'est ainsi que le chef d'État François Hollande, pour la première fois, a parlé de répression sanglante.
+[843.84s - 850.00s] | SPEAKER_11   | Et quand on dit répression sanglante, on pense à une révolte, à une militénerie.
+[850.42s - 853.14s] | SPEAKER_11   | Et c'est ainsi que lui-même, il a évolué sur ce dossier.
+[853.14s - 865.14s] | SPEAKER_05   | – Mais docteur Ganasal, pardon de vous couper, mais vous pensez que la France devra, dans un second temps, offrir réparation aux descendants de ces tirailleurs ?
+[866.46s - 869.48s] | SPEAKER_11   | – Oui, c'est ça qui est logique.
+[870.24s - 875.36s] | SPEAKER_11   | Donc il y a ce qu'on appelle un devoir de mémoire, d'abord, et il y a aussi un devoir de reconnaissance,
+[875.86s - 882.29s] | SPEAKER_11   | que l'on attend véritablement de la part des autorités françaises.
+[883.03s - 886.95s] | SPEAKER_05   | Eh bien, ça sera le mot de la fin. Merci beaucoup, docteur Ganafal, historien.
+[887.05s - 888.97s] | SPEAKER_05   | Merci d'avoir répondu à nos questions.
+[889.90s - 895.74s] | SPEAKER_05   | Ça n'était pas arrivé depuis 2011. Dans le nord de la Syrie, le régime de Bachar al-Assad ne contrôle plus Alep.
+[895.74s - 900.24s] | SPEAKER_05   | La deuxième ville du pays est tombée aujourd'hui aux mains des djihadistes et de leurs alliés.
+[900.44s - 903.56s] | SPEAKER_05   | Seuls quelques quartiers sont toujours contrôlés par les forces kurdes.
+[903.76s - 906.64s] | SPEAKER_05   | Information de l'Observatoire syrien des droits de l'homme.
+[907.06s - 912.12s] | SPEAKER_05   | Alors justement, qui sont les djihadistes du groupe HTS à l'origine de cette offensive sur Alep ?
+[912.12s - 915.96s] | SPEAKER_05   | Et quelles sont leurs intentions ? Écoutons les explications de Luc Hortel.
+[918.06s - 928.82s] | SPEAKER_09   | Le drapeau du régime syrien brûlé devant la citadelle d'Alep, tout un symbole pour les combattants de la coalition rebelle menée par HTS pour Hayat Tahrir al-Sham.
+[929.50s - 937.92s] | SPEAKER_09   | En reprenant Alep aux forces du régime de Bachar al-Assad après une offensive éclair, HTS et ses alliés viennent de mettre fin à un long exil.
+[937.92s - 952.66s] | SPEAKER_03   | « Cela fait 13 ans que j'ai dû quitter Alep, 13 ans. Que ton âme soit maudite, Bachar. Quant aux civils, il ne leur arrivera rien. Si Dieu le veut, personne ne doit quitter Alep. »
+[952.66s - 963.92s] | SPEAKER_09   | Né en 2017 de la fusion de groupes rebelles djihadistes, dont la branche syrienne d'Al-Qaïda, HTS contrôle depuis 2020 la majorité de la province d'Idlib, frontalière de la Turquie.
+[964.72s - 971.12s] | SPEAKER_09   | Devenu le dernier bastion rebelle du pays, le territoire accueille près de 2 millions de réfugiés déplacés par la guerre civile.
+[971.76s - 978.62s] | SPEAKER_09   | La loi islamique y est appliquée par le groupe, responsable d'arrestations arbitraires et de tortures selon Human Rights Watch.
+[978.96s - 985.74s] | SPEAKER_09   | Mais dès le début de son offensive mercredi, HTS a renouvelé les appels à la retenue adressés à ses combattants
+[985.74s - 990.34s] | SPEAKER_09   | et multiplie les libérations de prisonniers et la destruction des symboles du régime.
+[990.34s - 997.61s] | SPEAKER_00   | Il y a une stratégie de communication de la part d'HTS qui justement ne veut pas être taxée d'extrémisme.
+[998.11s - 1007.59s] | SPEAKER_00   | Et pour l'instant, il n'y a pas de manifestation excessive de la part d'HTS qui ne veut pas s'aliéner, évidemment, soit la population sur place,
+[1008.01s - 1018.13s] | SPEAKER_00   | qui n'est pas toute favorable aux insurgés, et puis ne pas être indexée sur la mouvance d'Aïkaïda telle qu'elle a pu apparaître ces dernières années.
+[1018.87s - 1023.65s] | SPEAKER_09   | HTS entretient des liens étroits avec des groupes armés affiliés au service secret turc.
+[1024.29s - 1030.15s] | SPEAKER_09   | Les alliés du régime syrien, russe, iranien et Hezbollah libanais sont concentrés sur d'autres théâtres d'opération.
+[1030.95s - 1035.95s] | SPEAKER_09   | La coalition menée par HTS a su saisir l'occasion pour mettre en déroute l'armée syrienne.
+[1037.19s - 1043.25s] | SPEAKER_00   | HTS a vu qu'il y avait une fenêtre d'opportunité, à savoir effectivement que les deux soutiens du régime de Bachar el-Assad,
+[1043.25s - 1048.65s] | SPEAKER_00   | qui sont l'Iran au sol, avec justement les gardiens de la révolution et les forces du Hezbollah.
+[1048.91s - 1051.51s] | SPEAKER_00   | Et puis par ailleurs, dans les airs, la force aérienne russe,
+[1051.59s - 1055.33s] | SPEAKER_00   | elles sont aujourd'hui largement limitées.
+[1055.67s - 1059.95s] | SPEAKER_00   | Et manifestement, les forces propres du régime de Bachar el-Assad
+[1059.95s - 1064.21s] | SPEAKER_00   | ne sont pas en situation seule de faire face à une offensive d'envergure.
+[1064.65s - 1069.03s] | SPEAKER_09   | Ankara ne verrait pas d'objection à ce que HTS gagne du terrain sur le régime de Damas.
+[1069.91s - 1073.63s] | SPEAKER_09   | Frontalement opposée à Bachar Al-Assad depuis le début de la guerre civile en Syrie,
+[1074.21s - 1078.55s] | SPEAKER_09   | la Turquie accueille plus de 3 millions de réfugiés qu'elle souhaiterait voir repartir.
+[1080.18s - 1082.56s] | SPEAKER_05   | Et d'après l'Observatoire syrien des droits de l'homme,
+[1082.64s - 1088.94s] | SPEAKER_05   | l'offensive des djihadistes et leurs alliés sur Alep a fait plus de 370 morts depuis mercredi en Syrie.
+[1089.76s - 1095.96s] | SPEAKER_05   | La branche armée du Hamas diffuse la vidéo d'un otage retenu dans la bande de Gaza depuis le 7 octobre 2023.
+[1095.96s - 1100.32s] | SPEAKER_05   | Il s'agit d'Edan Alexander, un israélo-américain de 20 ans.
+[1100.74s - 1104.04s] | SPEAKER_05   | La date d'enregistrement de la vidéo n'a pas pu être vérifiée,
+[1104.10s - 1108.96s] | SPEAKER_05   | mais la famille du jeune homme a autorisé sa publication dans les médias philippines de Clermont-Tonnerre.
+[1110.20s - 1115.46s] | SPEAKER_08   | Le désespoir d'un otage, exhibé dans une nouvelle vidéo du Hamas.
+[1117.95s - 1123.59s] | SPEAKER_08   | Accompagné d'effets sonores angoissants, le visage du jeune homme apparaît sur un fond noir.
+[1123.59s - 1130.89s] | SPEAKER_08   | Il s'agit d'Edan Alexander, un Israélo-Américain de 20 ans, capturé le 7 octobre.
+[1147.84s - 1153.56s] | SPEAKER_08   | Eden demande également de faire pression sur le gouvernement israélien pour sa libération.
+[1153.56s - 1160.98s] | SPEAKER_08   | Si la date d'enregistrement ne peut être vérifiée, elle constitue pour sa mère la preuve que son fils est toujours en vie.
+[1164.02s - 1170.44s] | SPEAKER_07   | Écoutez, j'en tremble encore. Je ne sais pas si les gens peuvent me voir, mais je tremble. Je n'arrive pas à y croire.
+[1171.10s - 1179.82s] | SPEAKER_07   | Je n'ai pas vu Edan pendant 421 jours et soudain le voir vivant et parler. Et quand il pleurait, je voulais juste le serrer dans mes bras.
+[1179.82s - 1191.76s] | SPEAKER_08   | Cette vidéo redonne espoir aux familles de la centaine d'otages toujours retenus à Gaza, dont 34 ont été déclarés morts par l'armée.
+[1192.40s - 1197.00s] | SPEAKER_08   | Depuis des mois, leurs proches demandent que soit conclu un accord avec le Hamas.
+[1197.40s - 1200.54s] | SPEAKER_08   | Yael Alexander a pris la parole samedi soir.
+[1203.98s - 1208.12s] | SPEAKER_07   | Il y a environ une heure, le Premier ministre Benjamin Netanyahou m'a appelée.
+[1208.12s - 1216.70s] | SPEAKER_07   | Il m'a rassurée et m'a promis que maintenant, après avoir conclu un accord au Liban, les conditions sont réunies pour vous libérer tous et vous ramener chez vous.
+[1219.58s - 1228.56s] | SPEAKER_08   | Après l'entrée en vigueur d'une trêve au Liban il y a quatre jours, Washington a annoncé que les efforts de médiation allaient reprendre à Gaza.
+[1231.40s - 1236.82s] | SPEAKER_05   | Et aux Etats-Unis, la Maison-Blanche affirme ce soir au sujet d'un éventuel cessez-le-feu dans la bande de Gaza.
+[1237.28s - 1238.56s] | SPEAKER_05   | Nous n'y sommes pas encore.
+[1238.56s - 1268.54s] | SPEAKER_05   | Fin de citation.
+[1268.56s - 1271.20s] | SPEAKER_05   | Il a manifesté hier soir pour la troisième fois à Tbilissi.
+[1271.70s - 1278.36s] | SPEAKER_05   | Il dénonce la décision du gouvernement pro-russe de suspendre pendant près de 4 ans les discussions d'adhésion à l'Union européenne.
+[1278.42s - 1280.06s] | SPEAKER_05   | Luc Hortel et Guillaume Villatier.
+[1281.96s - 1285.00s] | SPEAKER_12   | Laser et feu d'artifice contre canon à eau.
+[1285.38s - 1288.62s] | SPEAKER_12   | Troisième nuit d'affrontement aux abords du Parlement à Tbilissi.
+[1289.14s - 1293.54s] | SPEAKER_12   | Face au rêve géorgien, le parti au pouvoir, les manifestants pro-européens ne lâchent rien.
+[1294.08s - 1296.72s] | SPEAKER_12   | A la tête de la fronde, la présidente en personne.
+[1296.72s - 1303.10s] | SPEAKER_12   | Pour Salomé Zourabijvili, pas question de céder aux députés qu'elle accuse d'être à la solde de Moscou.
+[1303.50s - 1308.10s] | SPEAKER_12   | Pas question non plus, même si son mandat s'achève à la fin du mois, de quitter son poste.
+[1308.64s - 1310.58s] | SPEAKER_14   | Il n'y a pas de parlement légitime.
+[1310.94s - 1314.92s] | SPEAKER_14   | Et par conséquent, un parlement illégitime ne peut pas élire un nouveau président.
+[1315.54s - 1318.08s] | SPEAKER_14   | Donc, aucune investiture ne peut avoir lieu.
+[1318.64s - 1322.92s] | SPEAKER_14   | Et mon mandat se poursuit jusqu'à ce qu'un nouveau parlement légitimement élu soit formé,
+[1322.92s - 1326.18s] | SPEAKER_14   | qui pourra alors légitimement choisir mon successeur.
+[1326.72s - 1329.14s] | SPEAKER_14   | Mais je suis avec vous et je resterai avec vous.
+[1330.44s - 1337.42s] | SPEAKER_12   | Ce que refuse la présidente géorgienne en premier lieu, c'est la victoire de Rêve géorgien aux dernières législatives il y a un mois.
+[1337.90s - 1342.70s] | SPEAKER_12   | Selon de nombreux observateurs internationaux, le scrutin a été entaché d'irrégularité.
+[1343.24s - 1351.32s] | SPEAKER_12   | Alors, quand le gouvernement contesté décide de suspendre les discussions sur l'adhésion à l'Union européenne, l'opposition explose de colère.
+[1351.32s - 1355.80s] | SPEAKER_01   | Un jour, notre gouvernement russe a déclaré qu'il avait décidé de tout abandonner.
+[1355.80s - 1358.64s] | SPEAKER_01   | Mais non, pas question, nous ne deviendrons jamais la Russie.
+[1359.12s - 1364.16s] | SPEAKER_01   | Notre avenir est en Europe et nous nous battrons jusqu'au bout pour en faire partie, au lieu d'être l'arrière-cour de la Russie.
+[1365.62s - 1373.44s] | SPEAKER_12   | Face à la décision du rêve géorgien de ralentir le rapprochement avec l'Europe, partout dans le pays, des écoles, des universités ont suspendu leurs activités.
+[1373.98s - 1378.20s] | SPEAKER_12   | Des centaines de fonctionnaires ministériels ont aussi publié des communiqués de protestation.
+[1378.72s - 1383.98s] | SPEAKER_12   | Et 160 diplomates géorgiens ont qualifié la décision de contraire à la constitution du pays.
+[1387.03s - 1389.01s] | SPEAKER_05   | Il devait être annoncé aujourd'hui.
+[1389.19s - 1393.37s] | SPEAKER_05   | Le tout premier traité mondial sur la pollution plastique n'a finalement pas pu voir le jour.
+[1393.57s - 1399.53s] | SPEAKER_05   | Cela faisait une semaine que les négociateurs de plus de 170 pays étaient réunis à Busan, en Corée du Sud.
+[1399.61s - 1401.45s] | SPEAKER_05   | Mais ils n'ont pas réussi à se mettre d'accord.
+[1401.93s - 1406.91s] | SPEAKER_05   | Les pourparlers devraient donc reprendre à une date ultérieure au grand dam de la société civile.
+[1406.97s - 1407.61s] | SPEAKER_05   | Louisa Abrit.
+[1408.97s - 1410.31s] | SPEAKER_07   | Le plastique tue.
+[1410.69s - 1415.03s] | SPEAKER_07   | Ces militants de Greenpeace abordent un navire de transport pétrochimique.
+[1415.81s - 1419.59s] | SPEAKER_07   | Ils sont restés 12 heures suspendus à son mât avant d'être arrêtés.
+[1420.39s - 1426.93s] | SPEAKER_07   | L'objectif ? Attirer l'attention des négociateurs internationaux réunis de l'autre côté de la péninsule coréenne.
+[1427.73s - 1433.93s] | SPEAKER_07   | Après deux ans de pourparlers et cinq réunions, les 170 pays représentés doivent se mettre d'accord
+[1433.93s - 1437.05s] | SPEAKER_07   | sur la manière de réguler la production du plastique dans le monde.
+[1437.63s - 1440.75s] | SPEAKER_07   | Mais il n'y aura pas de traité international sur le plastique.
+[1441.29s - 1442.87s] | SPEAKER_07   | En tout cas, pas tout de suite.
+[1443.81s - 1447.57s] | SPEAKER_12   | Quelques questions cruciales nous empêchent encore de parvenir à un accord global.
+[1448.09s - 1453.17s] | SPEAKER_12   | Ces questions non résolues restent difficiles et il faudra plus de temps pour les traiter efficacement.
+[1454.22s - 1459.24s] | SPEAKER_07   | Certains participants dénoncent l'obstruction continue d'une minorité de pays producteurs de pétrole.
+[1459.58s - 1463.28s] | SPEAKER_07   | Avec en tête de liste la Russie, l'Arabie Saoudite et l'Iran.
+[1464.08s - 1468.28s] | SPEAKER_07   | Face à la mort programmée des véhicules thermiques, ces pays doivent trouver d'autres débouchés.
+[1469.08s - 1471.16s] | SPEAKER_07   | Le plastique pourrait sauver leurs économies.
+[1472.38s - 1477.72s] | SPEAKER_07   | Pourtant, comme le rappelle le Panama, le plastique est une arme de destruction massive.
+[1479.33s - 1482.31s] | SPEAKER_12   | Les plastiques mettent 100 à 1000 ans à se décomposer.
+[1482.77s - 1486.21s] | SPEAKER_12   | Des microplastiques ont été détectés dans divers organes humains,
+[1486.47s - 1489.79s] | SPEAKER_12   | ce qui suscite des inquiétudes quant aux risques potentiels pour la santé,
+[1490.17s - 1492.35s] | SPEAKER_12   | notamment en matière de cancer et de reproduction.
+[1492.99s - 1496.39s] | SPEAKER_12   | Cette conférence est bien plus que la rédaction d'un traité international.
+[1496.39s - 1500.35s] | SPEAKER_12   | C'est l'humanité qui se mobilise face à une menace existentielle.
+[1500.35s - 1506.59s] | SPEAKER_07   | Aujourd'hui, un tiers de la production de pétrole mondiale serait consacrée à fabriquer du plastique.
+[1507.19s - 1511.71s] | SPEAKER_07   | Si rien n'est fait, la pollution plastique dans le monde pourrait tripler d'ici 2060.
+[1514.08s - 1519.02s] | SPEAKER_05   | Et enfin un mot de l'Afrique du Sud qui prend officiellement ce dimanche et pour un an la tête du G20,
+[1519.14s - 1521.52s] | SPEAKER_05   | un regroupement des économies les plus développées au monde.
+[1521.52s - 1525.40s] | SPEAKER_05   | C'est la première fois qu'un État africain prend les rênes de ce forum.
+[1525.60s - 1529.52s] | SPEAKER_05   | On marque une courte pause et on se retrouve dans un instant pour le décryptage de l'actualité.

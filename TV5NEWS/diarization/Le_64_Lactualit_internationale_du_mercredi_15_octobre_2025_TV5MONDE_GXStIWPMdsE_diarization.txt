@@ -1,0 +1,343 @@
+INTERVALLE           | LOCUTEUR     | TEXTE
+----------------------------------------------------------------------------------------------------
+[009.42s - 013.94s] | SPEAKER_01   | Soyez les bienvenus dans 64 minutes. Merci d'avoir choisi TV5Monde à la une de l'actualité.
+[014.08s - 018.82s] | SPEAKER_01   | Un nouvel homme fort à la tête de Madagascar. Il s'agit du colonel Mikhaël Rambrine Nyrine.
+[019.32s - 025.26s] | SPEAKER_01   | Il avait lancé samedi dernier un appel aux forces de sécurité pour qu'elles ne tirent pas sur les manifestants du mouvement Gen Z.
+[025.74s - 033.90s] | SPEAKER_01   | Son portrait dans un instant. C'est leur première rencontre. Vladimir Poutine a reçu Ahmed El-Shara à Moscou de manière très officielle.
+[034.36s - 039.42s] | SPEAKER_01   | Le président syrien par intérim appelle le chef du Kremlin à redéfinir les relations entre Damas et Moscou.
+[039.54s - 045.78s] | SPEAKER_01   | Et pour commencer, il demande à la Russie de lui livrer Bachar al-Assad qui a trouvé refuge à Moscou.
+[046.54s - 050.28s] | SPEAKER_01   | Quelle riposte de l'OTAN aux incursions de drones russes dans le ciel européen ?
+[050.28s - 054.64s] | SPEAKER_01   | Les ministres de la Défense de l'Alliance Atlantique se sont réunis aujourd'hui à Bruxelles pour en discuter.
+[055.14s - 059.72s] | SPEAKER_01   | Et une question, la Géorgie est-elle la grande oubliée de l'OTAN et de l'Union européenne ?
+[059.72s - 066.06s] | SPEAKER_01   | Nous poserons la question à Salomé Zourabichevili, qui se considère toujours comme la présidente légitime de la Géorgie.
+[066.66s - 071.90s] | SPEAKER_01   | « Je suis parti pour rester », c'est le titre de l'exposition qui rend hommage à l'artiste de rue française Mystique.
+[072.32s - 076.80s] | SPEAKER_01   | Elle vient d'ouvrir ses portes à Paris. Nicolas Georges a rencontré son beau-fils, qui est commissaire de l'événement.
+[077.34s - 081.76s] | SPEAKER_01   | 64 débats avec un coup de projecteur ce soir sur la place des femmes dans le monde des sciences.
+[081.84s - 084.90s] | SPEAKER_01   | Elles sont mathématiciennes, informaticiennes ou encore physiciennes.
+[084.90s - 090.74s] | SPEAKER_01   | Elle l'affirme haut et fort. Oui, les filles sont parfaites pour les sciences, contrairement aux clichés qui ont la vie dure.
+[091.08s - 092.90s] | SPEAKER_01   | Trois d'entre elles témoignent sur notre plateau.
+[095.40s - 101.36s] | SPEAKER_01   | Madagascar est donc entre de nouvelles mains après le départ du président Andrzej Zewel, qui se considère toujours comme le chef de l'État.
+[101.84s - 105.12s] | SPEAKER_01   | Et ce nouvel homme fort du pays s'appelle Michael Randriana Nyrin.
+[105.26s - 109.18s] | SPEAKER_01   | Qui est-il ? Pourquoi lui ? Grégory Fontana nous apporte des éléments de réponse.
+[110.90s - 114.94s] | SPEAKER_02   | Il a été à l'origine de l'image forte de ce tournant dans l'histoire malgache,
+[114.94s - 117.62s] | SPEAKER_02   | celle de ces militaires qui rejoignent les jeunes dans la rue,
+[118.12s - 122.82s] | SPEAKER_02   | en appelant l'ensemble des forces de sécurité à refuser d'ouvrir le feu sur la jeunesse malgache
+[122.82s - 125.54s] | SPEAKER_02   | après les 22 morts recensées dans les manifestations.
+[126.80s - 129.74s] | SPEAKER_02   | Ce colonel discret, jusqu'alors peu connu des malgaches,
+[129.86s - 134.30s] | SPEAKER_02   | devient le visage de la mutinerie avant qu'il ne précipite la chute du président.
+[135.31s - 139.58s] | SPEAKER_08   | Donc à partir de ce moment, vous avez pris le pouvoir ?
+[139.58s - 141.62s] | SPEAKER_12   | On a pris le pouvoir.
+[142.84s - 144.34s] | SPEAKER_12   | Ça, c'est le palais présidentiel.
+[145.12s - 149.72s] | SPEAKER_02   | Le régime d'Andry Radjoelina qu'il n'a cessé de critiquer au sein de l'appareil militaire,
+[150.24s - 157.10s] | SPEAKER_02   | ce qui lui a même valu d'être incarcéré il y a deux ans, déjà pour incitation à la mutinerie en vue d'un coup d'état militaire,
+[157.26s - 161.18s] | SPEAKER_02   | puis condamné à un an de prison avec sursis pour atteinte à la sûreté de l'État.
+[161.48s - 167.92s] | SPEAKER_02   | Aujourd'hui, c'est le Conseil constitutionnel qui demande au colonel à la casquette Kaki d'être le nouvel homme fort du pays
+[167.92s - 172.10s] | SPEAKER_02   | en acceptant à 51 ans d'endosser le rôle de chef de l'État.
+[172.10s - 177.08s] | SPEAKER_02   | après le vote à une large majorité par le Parlement de la destitution du président.
+[178.69s - 182.29s] | SPEAKER_02   | La jeunesse malgache, à l'origine de cette redistribution des cartes,
+[182.67s - 186.67s] | SPEAKER_02   | ne laisse pas pour autant carte blanche au prochain dirigeant, quel qu'il soit.
+[187.89s - 192.89s] | SPEAKER_03   | Nous avons un message pour les députés et les autres autorités corrompues qui sont toujours en place.
+[193.39s - 194.97s] | SPEAKER_03   | Vous avez le même état d'esprit.
+[195.57s - 197.35s] | SPEAKER_03   | La prochaine fois, ce sera votre tour.
+[198.07s - 199.33s] | SPEAKER_03   | Nous ne nous arrêterons pas là.
+[199.83s - 201.35s] | SPEAKER_03   | Madagascar doit être purifié.
+[201.35s - 202.85s] | SPEAKER_02   | Tout le système doit changer.
+[203.84s - 207.98s] | SPEAKER_02   | Les militaires, sous la surveillance d'une jeunesse déterminée, partagent le même constat.
+[208.46s - 209.80s] | SPEAKER_02   | Ça ne pouvait plus durer.
+[210.12s - 215.34s] | SPEAKER_12   | Il n'y a pas de président du Sénat, il n'y a pas de gouvernement.
+[215.64s - 216.60s] | SPEAKER_12   | Il n'y a rien qui marche.
+[217.64s - 220.20s] | SPEAKER_12   | Donc on doit prendre la responsabilité.
+[220.80s - 225.14s] | SPEAKER_02   | Et de proposer un gouvernement de transition avec des élections au plus tard dans deux ans,
+[225.76s - 230.14s] | SPEAKER_02   | il promet également de gouverner en totale coopération avec la jeunesse.
+[230.14s - 236.32s] | SPEAKER_01   | – Et avec nous, en direct de Dantananarive, à Madagascar,
+[236.44s - 239.46s] | SPEAKER_01   | Keita Kandriyan, Rafi Toson, bonsoir, merci d'être avec nous.
+[239.80s - 242.68s] | SPEAKER_01   | Vous êtes vice-présidente mondiale de Transparency International,
+[242.84s - 246.56s] | SPEAKER_01   | enseignante chercheuse en sciences politiques à l'Université catholique de Madagascar.
+[247.12s - 249.82s] | SPEAKER_01   | Pour commencer, comment qualifiez-vous l'irruption des militaires
+[249.82s - 251.82s] | SPEAKER_01   | sur le devant de la scène politique malgache ?
+[251.82s - 256.50s] | SPEAKER_01   | Est-ce que c'est un coup d'État, oui ou non ?
+[256.50s - 258.60s] | SPEAKER_00   | – Eh bien, la réponse, elle est toujours mitigée,
+[258.70s - 261.26s] | SPEAKER_00   | parce que, vous l'avez bien vu, il y a deux jours,
+[261.26s - 271.60s] | SPEAKER_00   | Les militaires eux-mêmes et les jeunes avaient présenté ça, non pas comme un coup d'État, mais comme une mesure de protection, quelque chose qui a permis d'arrêter la violence.
+[272.16s - 284.14s] | SPEAKER_00   | Après, c'est difficile de jouer sur les mots. Il y a bien eu une procédure pour prononcer la vacance du poste du président, vu qu'il n'est plus sur le territoire.
+[284.66s - 287.18s] | SPEAKER_00   | Donc maintenant, il y a cette décision de la HCC.
+[287.78s - 293.32s] | SPEAKER_00   | Je vous avoue que même en tant que politologue, les lignes sont floues pour moi pour le moment.
+[294.22s - 300.42s] | SPEAKER_00   | Mais l'essentiel étant de revenir, je dirais, sous la houlette d'une véritable démocratie.
+[300.82s - 305.88s] | SPEAKER_00   | Parce que ce qu'on craint, c'est vraiment une autocratie militaire à force
+[305.88s - 309.92s] | SPEAKER_00   | si les civils ne sont pas incorporés dans cette structure très rapidement.
+[309.92s - 314.38s] | SPEAKER_01   | – Alors justement, on imagine que vous avez discuté de l'arrivée de ces militaires
+[314.38s - 319.36s] | SPEAKER_01   | de manière très rapide à Antananarive avec les jeunes du mouvement Gen Z.
+[319.96s - 322.04s] | SPEAKER_01   | On pourrait dire entre guillemets qu'ils applaudissent,
+[322.14s - 325.20s] | SPEAKER_01   | mais est-ce qu'ils ne redoutent pas tout de même de voir leur révolte confisquée ?
+[325.20s - 327.72s] | SPEAKER_01   | C'est ce que vous venez de nous dire. Que vous ont-ils dit alors qu'il est ?
+[327.72s - 332.96s] | SPEAKER_00   | – Exactement. D'après les quelques consultations que j'ai pu faire,
+[333.40s - 334.72s] | SPEAKER_00   | les jeunes sont mitigés.
+[335.82s - 339.86s] | SPEAKER_00   | Bien sûr, il y a eu le soulagement, encore une fois, samedi dernier,
+[339.92s - 346.40s] | SPEAKER_00   | quand les militaires sont venus à la rescousse quelque part pour arrêter la violence.
+[346.94s - 351.32s] | SPEAKER_00   | Mais très rapidement, il y a eu ce soupçon aussi de velléité,
+[351.48s - 354.54s] | SPEAKER_00   | de s'accaparer le pouvoir de la part des militaires.
+[354.68s - 358.48s] | SPEAKER_00   | Donc les jeunes ont essayé entre-temps d'élaborer un plan,
+[358.72s - 361.66s] | SPEAKER_00   | mais c'était trop tard en quelque sorte.
+[362.52s - 366.36s] | SPEAKER_00   | Le nouveau homme fort de Madagascar l'a bien dit,
+[366.36s - 371.38s] | SPEAKER_00   | Ils ont attendu quatre jours avant de prononcer, avant de s'avancer.
+[371.58s - 374.64s] | SPEAKER_00   | Donc c'était quelque part un vide politique, si vous voulez,
+[375.34s - 378.18s] | SPEAKER_00   | que les jeunes, pour le moment, n'ont pas su combler.
+[378.50s - 379.88s] | SPEAKER_00   | Alors vous évoquez le vide politique.
+[380.30s - 382.68s] | SPEAKER_01   | Vous n'avez pas encore évoqué son nom.
+[382.74s - 387.14s] | SPEAKER_01   | Andra Zouel, qui a quitté Madagascar, qui se considère toujours comme le président.
+[387.34s - 388.64s] | SPEAKER_01   | Qu'est-ce que cela vous inspire ?
+[388.64s - 389.34s] | SPEAKER_01   | Exactement.
+[390.64s - 394.14s] | SPEAKER_00   | Ça inspire de l'étonnement parce que, voilà,
+[394.14s - 403.76s] | SPEAKER_00   | Les derniers discours qu'il a faits sont un mélange étonnant de disconnection, si vous voulez, avec la réalité malgache.
+[404.76s - 415.02s] | SPEAKER_00   | Il continuait à parler de solutions techniques pour l'ajirama, etc., alors que c'est vraiment le vide institutionnel au pays qui devait être sa principale préoccupation.
+[415.02s - 426.18s] | SPEAKER_00   | S'il se préoccupait vraiment du pays, pourquoi ne pas être resté pour essayer de continuer le dialogue, cette fois de façon sincère, gouverné par distance, à distance ?
+[426.18s - 432.22s] | SPEAKER_00   | Vous avez vu qu'il a continué à nommer des personnes, à faire ceci, cela. Cela ne fonctionne pas.
+[432.38s - 443.76s] | SPEAKER_00   | Et je pense qu'il serait temps vraiment qu'il revienne à la réalité et qu'il accepte tout simplement qu'il ne fait plus partie de la tête de l'État aujourd'hui.
+[443.76s - 447.06s] | SPEAKER_01   | – Merci beaucoup d'avoir répondu à nos questions en direct.
+[447.36s - 451.06s] | SPEAKER_01   | Donc, Dantana Narive, Keta Kandriyan, Rafi Toson, merci à vous.
+[452.16s - 456.26s] | SPEAKER_01   | Au Kenya, le chef de l'opposition Raila Odinga est mort à l'âge de 80 ans.
+[456.44s - 460.18s] | SPEAKER_01   | Il a succombé à une crise cardiaque alors qu'il se trouvait en Inde pour des soins.
+[460.64s - 463.68s] | SPEAKER_01   | Raila Odinga est la figure emblématique de la scène politique kenyane,
+[463.78s - 469.06s] | SPEAKER_01   | engagée dès les années 1980 contre la dictature de Daniel Arapmoy à l'époque.
+[469.06s - 476.48s] | SPEAKER_01   | Au Proche-Orient, les ex-otages israéliens détenus par le Hamas pendant plus de deux ans commencent à raconter leur captivité.
+[476.68s - 482.86s] | SPEAKER_01   | Et ce matin, l'armée israélienne a déclaré que l'un des quatre corps remis hier soir par le Hamas n'est pas celui d'un otage.
+[483.28s - 489.68s] | SPEAKER_01   | Israël affirme de son côté avoir rendu aux Palestiniens de Gaza les restes de 45 personnes supplémentaires.
+[489.74s - 491.02s] | SPEAKER_01   | Le récit d'Alexandre Malesson.
+[492.46s - 495.90s] | SPEAKER_04   | Une joie qu'ils attendaient depuis plus de deux ans.
+[496.52s - 501.78s] | SPEAKER_04   | Ces Israéliens fêtent la libération de tous les otages vivants, mais une inquiétude demeure.
+[504.74s - 511.38s] | SPEAKER_05   | Pour être honnête, je ne sais pas quoi ressentir, car je ne pensais pas que nous verrions ce jour où tous les otages vivants seraient rentrés.
+[511.80s - 515.60s] | SPEAKER_05   | Mais je vois encore de grandes difficultés pour amener les otages décédés qui restent.
+[517.08s - 526.28s] | SPEAKER_10   | La paix est un mot très fort. J'imagine un monde où tous les otages sont de retour, où chacun est enterré et où nous travaillons à une nouvelle ère, dans la paix.
+[527.14s - 532.26s] | SPEAKER_04   | Un sentiment partagé par certaines familles de désormais ex-otages.
+[532.68s - 537.74s] | SPEAKER_04   | Ici, le frère de Gali et Ziv Berman, des jumeaux libérés lundi par le Hamas.
+[538.24s - 543.78s] | SPEAKER_05   | Même dans ce moment de joie, nous ne pouvons pas oublier ceux qui attendent encore.
+[544.02s - 549.36s] | SPEAKER_05   | Les familles qui vivent toujours le cauchemar, les soldats qui ont tout donné pour rendre ce jour possible
+[549.36s - 552.14s] | SPEAKER_05   | et les 24 otages qui ne sont pas encore rentrés chez eux.
+[552.14s - 557.00s] | SPEAKER_04   | – Donald Trump aussi demande le retour des corps encore détenus à Gaza.
+[557.46s - 562.24s] | SPEAKER_04   | Dans un poste sur son réseau social Truth Social, le président américain s'impatiente.
+[563.14s - 566.46s] | SPEAKER_13   | – Les 20 otages sont de retour et se sentent aussi bien que possible.
+[566.84s - 569.50s] | SPEAKER_13   | Un grand fardeau a été levé, mais le travail n'est pas fini.
+[570.00s - 573.64s] | SPEAKER_13   | Les morts n'ont pas été remis comme promis. La phase 2 commence maintenant.
+[574.18s - 577.42s] | SPEAKER_04   | – Si pour l'heure le compte n'y est pas, les échanges de dépouilles se poursuivent.
+[577.70s - 582.18s] | SPEAKER_04   | Israël a rendu ce mercredi les restes de 45 personnes aux autorités de la bande de Gaza
+[582.18s - 585.98s] | SPEAKER_04   | portant ce nombre à 90 depuis la mise en place du plan de paix.
+[586.60s - 591.68s] | SPEAKER_04   | Ils ont été rendus en échange de la remise par le Hamas la veille de trois nouvelles dépouilles d'otages israéliens.
+[594.19s - 595.35s] | SPEAKER_01   | C'est leur premier tête à tête.
+[595.47s - 599.69s] | SPEAKER_01   | Vladimir Poutine a reçu Ahmed El-Shara, le président syrien par intérim,
+[599.69s - 602.95s] | SPEAKER_01   | appelle le chef du Kremlin à redéfinir les relations entre les deux pays.
+[603.07s - 606.61s] | SPEAKER_01   | Et pour commencer, il demande à Moscou de lui livrer Bachar al-Assad.
+[606.71s - 608.11s] | SPEAKER_01   | Les précisions de Sophie Goldstein.
+[610.41s - 613.31s] | SPEAKER_08   | Des dirigeants arabes annoncés il y a six mois en Russie,
+[613.31s - 618.21s] | SPEAKER_08   | le Syrien Ahmed El-Shara est le seul à avoir fait le voyage ce 15 octobre.
+[618.59s - 622.17s] | SPEAKER_08   | Et pour cause, Vladimir Poutine a dû annuler son sommet,
+[622.37s - 627.01s] | SPEAKER_08   | pris de court par la conférence sur Gaza en Égypte, à laquelle il n'a pas pris part.
+[627.45s - 630.61s] | SPEAKER_08   | Un président russe en perte d'influence dans le monde arabe,
+[631.03s - 634.29s] | SPEAKER_08   | qui reçoit un ancien combattant islamiste devenu respectable
+[634.29s - 637.55s] | SPEAKER_08   | et en quête de soutien pour reconstruire la Syrie.
+[638.37s - 641.21s] | SPEAKER_13   | Cher président, cher collègue, bienvenue à Moscou.
+[641.21s - 645.05s] | SPEAKER_13   | Nos pays ont développé une relation spéciale sur de longues décennies.
+[646.18s - 647.86s] | SPEAKER_08   | Réponse très diplomatique.
+[650.04s - 654.04s] | SPEAKER_08   | Il y a des relations historiques, des relations bilatérales et des intérêts communs.
+[654.46s - 660.72s] | SPEAKER_02   | Nous respectons tous les anciens accords de cette riche histoire et nous travaillons à redéfinir la nature de ces relations.
+[663.16s - 669.10s] | SPEAKER_08   | Redéfinir les relations, indépendance, souveraineté, unité et intégrité territoriale notamment.
+[669.10s - 674.00s] | SPEAKER_08   | Tout ce que la relation spéciale n'est plus depuis la guerre civile syrienne.
+[674.62s - 679.16s] | SPEAKER_08   | C'est à Moscou qu'a trouvé refuge le dictateur déchu Bachar al-Assad en décembre,
+[679.74s - 684.88s] | SPEAKER_08   | chassé du pouvoir après des années de soutien de la Russie qui a bombardé l'opposition syrienne.
+[685.50s - 690.94s] | SPEAKER_08   | Ahmed El-Shara est venu demander au Kremlin de livrer son ancien protégé, a fait savoir Damas.
+[691.40s - 697.28s] | SPEAKER_08   | Accueil pour raison purement humanitaire, anticipé lundi le ministre des Affaires étrangères Lavrov.
+[697.88s - 700.56s] | SPEAKER_08   | Assad fera-t-il l'objet d'un marché ?
+[700.56s - 702.70s] | SPEAKER_08   | Les deux parties ont besoin l'une de l'autre.
+[703.06s - 709.44s] | SPEAKER_08   | La Syrie ne peut pas se passer de la production alimentaire et de l'expertise énergétique russe, a insisté Al-Shara.
+[709.44s - 714.80s] | SPEAKER_08   | Et Moscou veut notamment s'assurer du maintien de ces deux dernières bases en Syrie.
+[715.34s - 721.10s] | SPEAKER_08   | L'aérodrome de Hmeimim à Latakie, ex-fief du clan Assad, et la base navale de Tartus,
+[721.60s - 727.18s] | SPEAKER_08   | deux emprises qui garantissent à la Russie un accès précieux, le seul à la mer Méditerranée.
+[729.04s - 732.90s] | SPEAKER_01   | Quelle riposte de l'OTAN aux incursions de drones russes dans le ciel européen ?
+[732.90s - 737.18s] | SPEAKER_01   | Les ministres de la Défense de l'Alliance Atlantique se sont réunis aujourd'hui à Bruxelles pour en discuter.
+[737.68s - 742.44s] | SPEAKER_01   | L'OTAN qui mène en ce moment des exercices nucléaires, mais son secrétaire général Marc Rutte précise
+[742.44s - 748.02s] | SPEAKER_01   | que ce sont des exercices déjà prévus et qui n'ont rien à voir avec ce contexte tendu.
+[749.25s - 751.43s] | SPEAKER_01   | En Géorgie, la contestation ne faiblit pas.
+[751.55s - 755.31s] | SPEAKER_01   | Ils étaient encore des dizaines de milliers de manifestants à défier le pouvoir il y a dix jours,
+[755.31s - 757.39s] | SPEAKER_01   | tout juste à l'occasion des élections locales.
+[757.39s - 760.45s] | SPEAKER_01   | L'opposition dénonce une mainmise de la Russie sur le pays.
+[760.61s - 763.89s] | SPEAKER_01   | Mais la situation dans cette ex-république soviétique du Caucase
+[763.89s - 766.61s] | SPEAKER_01   | ne semble pas être la priorité de l'Union européenne.
+[766.75s - 769.35s] | SPEAKER_01   | Avec nous ce soir pour en parler, Salomé Zourabichevili.
+[769.41s - 769.81s] | SPEAKER_01   | Bonsoir.
+[770.25s - 771.77s] | SPEAKER_01   | Soyez la bienvenue sur TV5MONDE.
+[771.87s - 774.77s] | SPEAKER_01   | Vous êtes ex-président de la Géorgie, mais vous considérez toujours
+[774.77s - 778.55s] | SPEAKER_01   | et vous nous direz pourquoi, comme la présidente légitime de ce pays.
+[779.07s - 780.09s] | SPEAKER_01   | D'abord, peut-être une réaction.
+[780.21s - 780.99s] | SPEAKER_01   | On vient de voir l'OTAN.
+[781.21s - 782.77s] | SPEAKER_01   | Je parlais de l'Union européenne, mais c'est vrai que,
+[783.63s - 785.81s] | SPEAKER_01   | que ce soit l'OTAN ou Bruxelles,
+[785.81s - 789.41s] | SPEAKER_01   | la Géorgie semble très peu être leur sujet de préoccupation.
+[789.75s - 793.93s] | SPEAKER_11   | Oui, c'est d'ailleurs ma préoccupation que la Géorgie,
+[794.51s - 797.33s] | SPEAKER_11   | on comprend d'un côté avec les crises à l'heure actuelle
+[797.33s - 802.19s] | SPEAKER_11   | qui sont des crises plus ouvertes, plus actuelles, militaires dans le cadre de l'Ukraine.
+[802.25s - 802.83s] | SPEAKER_01   | L'Ukraine, Gaza.
+[802.83s - 808.93s] | SPEAKER_11   | Les drones, Gaza, tout ça explique que la Géorgie qui est ce petit pays
+[808.93s - 812.87s] | SPEAKER_11   | où il n'y a pas de violence visible aujourd'hui,
+[812.97s - 815.09s] | SPEAKER_11   | alors qu'il y en a eu au début des manifestations,
+[815.81s - 819.01s] | SPEAKER_11   | attirent moins immédiatement l'attention et les réactions.
+[819.61s - 825.21s] | SPEAKER_11   | Pour autant, c'est un pays qui vient, il y a peu de temps, d'être déclaré candidat,
+[825.39s - 828.35s] | SPEAKER_11   | avec le statut de candidat à l'Union européenne,
+[828.89s - 835.65s] | SPEAKER_11   | et que ce pays puisse tout d'un coup être en quelque sorte capturé pacifiquement par la Russie,
+[835.81s - 840.35s] | SPEAKER_11   | devenir un régime qui est sous contrôle de la Russie,
+[840.35s - 845.21s] | SPEAKER_11   | ça c'est quelque chose qui devrait préoccuper l'Union européenne et l'OTAN,
+[845.21s - 852.93s] | SPEAKER_11   | mais au premier chef de l'Union européenne, parce que faire tout, mettre tout en œuvre, se réarmer,
+[853.15s - 859.59s] | SPEAKER_11   | et ça c'est ce que tout le monde attendait depuis longtemps, pour éviter que l'Ukraine ne tombe aux mains de la Russie,
+[860.19s - 863.17s] | SPEAKER_11   | c'est effectivement ce sur quoi nous sommes tous solidaires.
+[863.71s - 868.19s] | SPEAKER_11   | Et si la Géorgie tombe pendant ce temps-là pacifiquement, sans que personne ne bouge…
+[868.19s - 869.19s] | SPEAKER_01   | – Ce sera trop tard, vous voulez dire.
+[869.43s - 869.71s] | SPEAKER_01   | – Ce sera trop tard.
+[869.89s - 873.05s] | SPEAKER_01   | – Je disais, ex-président, que vous considérez comme présidente légitime, pourquoi ?
+[873.05s - 876.85s] | SPEAKER_01   | parce que votre successeur n'a pas été élu au suffrage universel.
+[876.95s - 879.05s] | SPEAKER_01   | Il s'agit de Mikhaïl Kabelashvili.
+[879.91s - 883.65s] | SPEAKER_11   | C'est surtout parce qu'il a été élu par le Parlement.
+[883.81s - 889.21s] | SPEAKER_11   | La Constitution avait changé et avait prévu qu'il soit élu par le Parlement.
+[889.67s - 895.21s] | SPEAKER_11   | Mais ce Parlement lui-même n'a pas été élu légitimement par des élections légitimes.
+[895.69s - 897.49s] | SPEAKER_11   | Elles ont été fraudées massivement.
+[897.49s - 901.91s] | SPEAKER_11   | Ce que l'on a compris maintenant avec les cas de la Roumanie, de la Moldavie,
+[901.91s - 906.39s] | SPEAKER_11   | combien l'ingérence russe peut fausser le résultat des élections.
+[906.81s - 910.55s] | SPEAKER_11   | Et c'est ça qui fait la contestation, c'est ça qui fait que la population,
+[910.83s - 915.49s] | SPEAKER_11   | qui est dans la rue depuis maintenant 320 jours, conteste ces élections,
+[915.71s - 919.43s] | SPEAKER_11   | conteste l'orientation pro-russe prise par le régime,
+[919.85s - 921.83s] | SPEAKER_11   | conteste la légitimité du président.
+[922.31s - 926.73s] | SPEAKER_11   | Dès qu'il y aura des élections régulières, normales, parlementaires,
+[927.03s - 929.99s] | SPEAKER_11   | qui désigneront un nouveau président, je suis prête à passer la main.
+[929.99s - 935.61s] | SPEAKER_01   | – Le Premier ministre géorgien, Irakli Kobakritzé, qui appartient au parti au pouvoir,
+[935.73s - 938.51s] | SPEAKER_01   | donc rêve géorgien, a promis dimanche, il y a dix jours tout juste,
+[938.75s - 941.49s] | SPEAKER_01   | des représailles contre l'opposition après que des manifestants
+[941.49s - 945.63s] | SPEAKER_01   | ont tenté de faire irruption dans le palais présidentiel que vous avez bien connu.
+[945.97s - 947.99s] | SPEAKER_01   | Est-ce que ça peut dégénérer selon vous ?
+[947.99s - 954.15s] | SPEAKER_11   | – Alors oui, on a eu un scénario très style, là aussi russe-soviétique,
+[954.33s - 958.73s] | SPEAKER_11   | de cette pseudo-prise du palais présidentiel où il y avait quatre personnes,
+[958.73s - 961.13s] | SPEAKER_11   | des grilles qui avaient été
+[961.13s - 962.81s] | SPEAKER_11   | sciées par avance.
+[963.29s - 965.67s] | SPEAKER_11   | Mais manifestement, c'est un scénario
+[965.67s - 967.87s] | SPEAKER_11   | dans lequel le régime
+[967.87s - 969.49s] | SPEAKER_11   | était complice et qui leur permet
+[969.49s - 970.71s] | SPEAKER_11   | aujourd'hui de passer
+[970.71s - 972.87s] | SPEAKER_11   | un stade supérieur de répression.
+[973.17s - 975.01s] | SPEAKER_11   | On a annoncé aujourd'hui,
+[975.55s - 977.31s] | SPEAKER_11   | ou plutôt hier, des lois
+[977.31s - 979.41s] | SPEAKER_11   | qui permettent d'interdire
+[979.41s - 981.03s] | SPEAKER_11   | les partis d'opposition.
+[981.77s - 983.81s] | SPEAKER_11   | Les membres de ces partis d'opposition
+[983.81s - 985.21s] | SPEAKER_11   | n'auront pas le droit de fonder
+[985.21s - 987.59s] | SPEAKER_11   | d'autres partis, ni d'être associés
+[987.59s - 989.23s] | SPEAKER_11   | Il y a d'autres activités politiques.
+[989.93s - 994.63s] | SPEAKER_11   | Et surtout, les manifestations dans la rue seront criminalisées.
+[994.77s - 997.91s] | SPEAKER_11   | C'est-à-dire qu'on pourra mettre les gens en prison pour avoir défié.
+[997.91s - 1001.19s] | SPEAKER_01   | – Alors, il y a notamment un poète géorgien, Zviad Ratiani,
+[1001.27s - 1004.09s] | SPEAKER_01   | qui a été condamné à deux ans de prison pour des faits, je cite,
+[1004.17s - 1008.97s] | SPEAKER_01   | de menaces ou de violences contre un représentant de l'autorité publique.
+[1009.37s - 1010.17s] | SPEAKER_01   | Deux ans de prison.
+[1010.53s - 1012.19s] | SPEAKER_01   | Il y a aussi une autre information importante.
+[1012.93s - 1014.99s] | SPEAKER_01   | La Cour européenne des droits de l'homme a décidé que la Russie
+[1014.99s - 1017.37s] | SPEAKER_01   | devait verser à la Georgie plus de 250 millions d'euros
+[1017.37s - 1020.67s] | SPEAKER_01   | pour des violations des droits de l'homme commises pendant le conflit de 2008.
+[1020.85s - 1023.17s] | SPEAKER_01   | C'était en Ossétie du Sud et en Abkhazie.
+[1024.07s - 1025.81s] | SPEAKER_01   | Comment réagissez-vous à cette décision ?
+[1025.81s - 1028.59s] | SPEAKER_11   | – C'est une excellente décision, mais on sait que la Russie
+[1028.59s - 1033.93s] | SPEAKER_11   | ne paye jamais ses amendes de la Cour européenne.
+[1034.05s - 1038.09s] | SPEAKER_11   | Mais sur le plan des principes et morale, c'est une excellente décision
+[1038.09s - 1040.61s] | SPEAKER_11   | qui nous réconforte un tout petit peu aujourd'hui.
+[1040.95s - 1044.41s] | SPEAKER_01   | – Alors il nous reste 30 secondes, mais juste tout de même 9,4% de croissance
+[1044.41s - 1046.31s] | SPEAKER_01   | quasiment 10% pour un pays.
+[1046.47s - 1048.71s] | SPEAKER_01   | Ça a de quoi faire palir de nombreux dirigeants de la planète.
+[1049.07s - 1051.53s] | SPEAKER_01   | L'économie se porte bien en Géorgie tout de même.
+[1051.71s - 1053.95s] | SPEAKER_11   | Les statistiques sont aussi contrôlées que le reste.
+[1054.63s - 1056.63s] | SPEAKER_01   | Merci beaucoup pour ce mot de la fin.
+[1057.47s - 1059.33s] | SPEAKER_01   | Salome Zourabichevili, ex-présidente,
+[1059.39s - 1061.39s] | SPEAKER_01   | qui se considère donc comme la présidente légitime de la Géorgie.
+[1061.47s - 1061.89s] | SPEAKER_01   | Merci à vous.
+[1062.05s - 1062.59s] | SPEAKER_01   | Merci beaucoup.
+[1063.07s - 1065.63s] | SPEAKER_01   | Place à l'actualité économique avec Démeth Korkmaz.
+[1065.75s - 1069.15s] | SPEAKER_01   | Et on va le voir, ça plane, ça plane beaucoup même pour Airbus.
+[1073.99s - 1074.83s] | SPEAKER_01   | Bonsoir Démeth.
+[1074.83s - 1078.91s] | SPEAKER_01   | C'est un basculement historique dans l'histoire de l'aviation civile.
+[1079.01s - 1081.89s] | SPEAKER_01   | L'Airbus A320 est désormais l'avion le plus vendu dans le monde.
+[1082.23s - 1089.11s] | SPEAKER_07   | Absolument. L'A320 a détrôné Boeing 737 qui dominait le marché depuis la fin des années 60.
+[1089.91s - 1094.47s] | SPEAKER_07   | Il doit sa popularité à sa version Néo car il consomme moins de carburant.
+[1094.61s - 1100.77s] | SPEAKER_07   | Son pilotage assisté par ordinateur est une innovation qui a changé la donne dans l'aviation moderne.
+[1100.77s - 1104.77s] | SPEAKER_07   | Et puis, il est aussi facile à entretenir, ce qui en fait un argument supplémentaire.
+[1105.45s - 1117.41s] | SPEAKER_07   | Regardez, selon les derniers chiffres publiés début octobre, Airbus a livré à ce jour 12 257 de son A320 contre 12 254 pour le 737.
+[1117.95s - 1121.99s] | SPEAKER_01   | Elle a dit donc d'émettre trois avions, trois appareils. Vous faites bien d'être très précise sur les chiffres.
+[1122.11s - 1124.67s] | SPEAKER_01   | C'est une victoire, on peut le dire, symbolique, importante, mais symbolique.
+[1124.97s - 1129.97s] | SPEAKER_07   | Alors, tout à fait. Mais vous allez voir, ça ne va pas durer, car Boeing va encore creuser l'écart.
+[1129.97s - 1137.43s] | SPEAKER_07   | parce que depuis les accidents graves sur 2 737 qui ont fait, souvenez-vous, 346 morts en 2018 et en 2019,
+[1137.61s - 1145.11s] | SPEAKER_07   | et puis, eh bien, depuis, le régulateur américain a décidé de plafonner l'avionneur à 38 exemplaires
+[1145.11s - 1149.09s] | SPEAKER_07   | contre Airbus qui en produit chaque mois 75 avions.
+[1149.53s - 1153.69s] | SPEAKER_07   | Boeing espère remonter ce plafond d'ici la fin de l'année à 42 appareils,
+[1154.17s - 1156.83s] | SPEAKER_07   | mais le rapport de force est toujours en faveur d'Airbus
+[1156.83s - 1164.13s] | SPEAKER_07   | qui en produira toujours quasiment deux fois plus grâce à son carnet de commandes plein à craquer pour les dix prochaines années.
+[1164.37s - 1168.85s] | SPEAKER_01   | – Démeth, on a connu la pandémie de Covid-19, les avions et tout le monde étaient cloués au sol, évidemment.
+[1169.03s - 1171.23s] | SPEAKER_01   | Est-ce qu'il y a eu un effet post-pandémie ?
+[1171.23s - 1174.55s] | SPEAKER_07   | – Alors, vous avez raison, il y a eu un changement d'époque.
+[1174.79s - 1179.93s] | SPEAKER_07   | Boeing s'est dès le départ, par exemple, focalisé sur les longs courriers parce que c'était plus rémunérateur.
+[1180.37s - 1185.71s] | SPEAKER_07   | Mais l'histoire a donné raison à Airbus qui s'est positionné au départ par défaut sur le moyen courrier.
+[1185.71s - 1193.07s] | SPEAKER_07   | Mais l'arrivée des locaux et puis le Covid a beaucoup changé la donne et propulsé les monocouloirs sur le devant de la Seine.
+[1193.47s - 1201.39s] | SPEAKER_07   | Et je termine, Mohamed, sur un chiffre. 2025 a été une année record. 5 milliards de voyageurs.
+[1201.55s - 1207.77s] | SPEAKER_07   | Et c'est en Asie-Pacifique que les passagers progressent le plus avec l'émergence d'une classe moyenne.
+[1208.07s - 1211.81s] | SPEAKER_01   | Merci beaucoup, Demet. C'est bon pour l'économie, mais un peu moins pour la planète, forcément, on imagine.
+[1212.57s - 1213.19s] | SPEAKER_01   | Merci, Demet.
+[1219.56s - 1221.94s] | SPEAKER_01   | Vous regardez 64 minutes, l'actualité continue.
+[1222.04s - 1225.12s] | SPEAKER_01   | Direction le Mexique, où le bilan des inondations s'est encore alourdi.
+[1225.24s - 1227.78s] | SPEAKER_01   | Il s'élève à 64 morts et 65 disparus.
+[1227.84s - 1232.68s] | SPEAKER_01   | Les dégâts sont considérables, en particulier dans les états de Veracruz, de Puebla et d'Hidalgo.
+[1232.94s - 1234.46s] | SPEAKER_01   | Image commentée par Grégory Fontana.
+[1236.86s - 1240.50s] | SPEAKER_02   | Creusé inlassablement dans ces tonnes de boue, avec tous les moyens disponibles,
+[1240.50s - 1244.12s] | SPEAKER_02   | à la recherche des personnes disparues, sous le regard de proches,
+[1244.54s - 1247.34s] | SPEAKER_02   | qui viennent d'apprendre que toute leur famille a été emportée.
+[1247.34s - 1265.87s] | SPEAKER_06   | « La colline s'est effondrée sur eux et honnêtement, les secours les cherchent toujours. Ils perdent espoir, mais pas nous. Nous ne voulons pas pleurer ici, dans ce ravin ou près de la rivière. Nous voulons les retrouver pour avoir une tombe ou pleurer, un endroit où aller leur rendre visite. »
+[1265.87s - 1269.97s] | SPEAKER_02   | Des rivières qui débordent, des terrains entiers qui s'écroulent, la boue qui envahit tout.
+[1270.55s - 1276.15s] | SPEAKER_02   | Suite aux pluies torrentielles de ces derniers jours, au moins 50 000 habitations seraient touchées dans le centre et l'est du pays.
+[1276.43s - 1281.73s] | SPEAKER_02   | 250 000 personnes sinistrées avec tous les risques sanitaires que cela implique.
+[1283.12s - 1286.16s] | SPEAKER_03   | Quand il y avait les inondations, la température était fraîche.
+[1286.34s - 1287.70s] | SPEAKER_03   | Mais maintenant, le soleil apparaît.
+[1288.10s - 1289.78s] | SPEAKER_03   | Les corps commencent à se décomposer.
+[1289.78s - 1295.00s] | SPEAKER_03   | Nous avons donc besoin que les responsables du secteur de la santé abordent le sujet des infections.
+[1295.00s - 1301.48s] | SPEAKER_02   | L'autre priorité pour les services de secours est de rétablir les moyens de télécommunication dans les zones sinistrées
+[1301.48s - 1307.08s] | SPEAKER_02   | et surtout dégager l'accès aux villages les plus reculés. L'enjeu est vital pour les populations.
+[1308.97s - 1312.57s] | SPEAKER_03   | Nous essayons de réparer les routes et d'autres itinéraires pour aller en ville,
+[1312.75s - 1318.37s] | SPEAKER_03   | pour pouvoir faire les provisions qui commencent à manquer, en particulier chez les communautés les plus éloignées.
+[1319.64s - 1325.12s] | SPEAKER_02   | Des ponts aériens ont été mis en place pour livrer eau potable, nourriture, vêtements et produits d'hygiène.
+[1325.12s - 1330.91s] | SPEAKER_01   | Le Monde de Linda, à présent, Linda Giger, qui nous a rejoint.
+[1331.13s - 1331.53s] | SPEAKER_01   | Bonsoir.
+[1331.61s - 1332.15s] | SPEAKER_01   | Bonsoir, Mohamed.
+[1332.17s - 1332.87s] | SPEAKER_01   | Ravi de vous retrouver.
+[1333.05s - 1335.07s] | SPEAKER_01   | On va commencer avec une première dans le monde.
+[1335.27s - 1336.99s] | SPEAKER_01   | Ça concerne l'intelligence artificielle.
+[1337.09s - 1338.73s] | SPEAKER_09   | Oui, ça se passe en Californie.
+[1338.91s - 1341.71s] | SPEAKER_09   | Pour la première fois dans l'histoire des États-Unis,
+[1342.05s - 1345.61s] | SPEAKER_09   | un État décrète une loi pour réguler les chatbots,
+[1345.71s - 1348.83s] | SPEAKER_09   | pour encadrer ces fameux robots virtuels, vous savez,
+[1348.91s - 1353.13s] | SPEAKER_09   | avec lesquels on peut converser, échanger, auxquels on peut poser des questions.
+[1353.13s - 1354.67s] | SPEAKER_09   | Il y a des gens qui passent leur vie là-dessus.
+[1354.67s - 1362.71s] | SPEAKER_09   | Et il arrive, Mohamed, que l'outil technologique se transforme en compagnon de vie, en confident et même en conseiller personnel.
+[1362.97s - 1367.45s] | SPEAKER_01   | Et ce, Linda, pour le meilleur comme pour le pire, parfois ça tourne très mal, ça vire même à la tragédie.
+[1367.63s - 1373.69s] | SPEAKER_09   | Oui, aux États-Unis, après le suicide de son adolescent, il y a une mère de famille qui a porté plainte contre un robot
+[1373.69s - 1381.65s] | SPEAKER_09   | qu'elle accuse d'avoir incité son fils, son fils qui s'appelle Sewell Sedza, 14 ans, à s'enlever la vie.
+[1381.65s - 1387.05s] | SPEAKER_09   | Il avait développé une sorte de relation amoureuse avec son chatbot, qu'il appelait Danny.
+[1387.45s - 1392.21s] | SPEAKER_09   | « Je t'aime », lui avait-il déclaré. « Je t'aime aussi », avait répondu le robot.
+[1392.61s - 1395.51s] | SPEAKER_09   | Et ce soir-là, Sewell se tirait une balle dans la tête.
+[1395.65s - 1398.41s] | SPEAKER_01   | Est-ce que c'est un drame isolé, Linda, ou est-ce qu'il y a d'autres cas semblables?
+[1398.65s - 1402.23s] | SPEAKER_09   | Il y a eu plusieurs autres cas similaires dans le pays ces derniers mois.
+[1402.59s - 1410.61s] | SPEAKER_09   | C'est la raison pour laquelle le gouverneur de Californie, Gavin Newsom, a signé lundi une série de décrets pour protéger les adolescents.
+[1410.61s - 1416.77s] | SPEAKER_09   | La nouvelle législation oblige, par exemple, les plateformes à vérifier l'âge des utilisateurs
+[1416.77s - 1423.65s] | SPEAKER_09   | et à leur rappeler à toutes les trois heures qu'ils interagissent non pas avec un être humain, mais avec une machine.
+[1424.19s - 1428.37s] | SPEAKER_09   | Les entreprises qui gèrent les chatbots devront également mettre en place un protocole
+[1428.37s - 1433.41s] | SPEAKER_09   | pour empêcher les contenus autodestructeurs, par exemple de l'automutilation.
+[1434.01s - 1439.43s] | SPEAKER_09   | Ils devront enfin, en cas d'idées suicidaires, orienter les utilisateurs vers des services d'urgence.
+[1439.43s - 1443.95s] | SPEAKER_01   | Plusieurs mesures concrètes, Linda, malgré l'opposition de la Maison-Blanche.
+[1443.99s - 1449.45s] | SPEAKER_09   | Oui, Donald Trump a toujours refusé que les États légifèrent individuellement dans ce domaine.
+[1449.83s - 1454.33s] | SPEAKER_09   | Nous avons, dit-il, besoin d'une norme fédérale, une norme unique donc,
+[1454.41s - 1459.09s] | SPEAKER_09   | mais qui tarde malheureusement à se mettre en place, d'où l'initiative californienne.
+[1459.65s - 1461.11s] | SPEAKER_01   | Merci beaucoup, Linda.
+[1461.61s - 1465.33s] | SPEAKER_01   | Le monde de Linda, donc, désormais, qui nous racontera à chaque fois une histoire,
+[1465.65s - 1469.31s] | SPEAKER_01   | qui en dit beaucoup sur l'époque et le monde dans lequel nous vivons. Merci.
+[1469.43s - 1475.01s] | SPEAKER_01   | Linda, vous regardez 64 minutes, on se retrouve après une courte pause pour 64 débats.
+[1475.15s - 1478.75s] | SPEAKER_01   | Trois scientifiques seront avec nous, trois femmes qui l'affirment haut et fort.
+[1478.97s - 1481.71s] | SPEAKER_01   | Oui, les filles sont parfaites pour les sciences.
+[1482.31s - 1483.71s] | SPEAKER_01   | Restez avec nous sur TV5.

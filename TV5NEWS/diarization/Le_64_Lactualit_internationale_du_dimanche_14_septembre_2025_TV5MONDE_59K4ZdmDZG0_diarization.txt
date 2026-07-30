@@ -1,0 +1,300 @@
+INTERVALLE           | LOCUTEUR     | TEXTE
+----------------------------------------------------------------------------------------------------
+[007.06s - 011.62s] | SPEAKER_02   | Vous regardez TV5MONDE, bienvenue, nous sommes ensemble pour 64 minutes.
+[012.18s - 016.14s] | SPEAKER_02   | A la une de l'actualité, la Russie veut-elle tester les limites de l'OTAN ?
+[016.14s - 020.90s] | SPEAKER_02   | Un drone russe a violé l'espace aérien de la Roumanie, pays qui fait partie de l'Alliance Atlantique.
+[021.20s - 024.90s] | SPEAKER_02   | C'était hier soir, quelques jours avant, c'était la Pologne qui était en alerte.
+[024.96s - 029.44s] | SPEAKER_02   | A suivre l'analyse de Xavier Tittelman, consultant défense, il est en direct.
+[030.36s - 034.12s] | SPEAKER_02   | La Tunisie fait de l'ance de la cause palestinienne, son président l'assume.
+[034.12s - 038.02s] | SPEAKER_02   | De nombreux bateaux partent des ports tunisiens pour rejoindre la flottille pour Gaza.
+[038.50s - 042.00s] | SPEAKER_02   | Notre équipe a rencontré des activistes tunisiens sur le départ.
+[042.38s - 043.44s] | SPEAKER_02   | Reportage à suivre.
+[044.50s - 047.44s] | SPEAKER_02   | Un concours de beauté pour changer le regard sur les albinos.
+[047.82s - 049.52s] | SPEAKER_02   | Leur vie tourne parfois au calvaire.
+[049.66s - 055.08s] | SPEAKER_02   | Alors de nombreux pays africains ont décidé de mettre en lumière des miss souffrant de cette maladie génétique.
+[055.44s - 056.92s] | SPEAKER_02   | Dernière en date, le Nigéria.
+[058.50s - 062.14s] | SPEAKER_02   | Et dans la deuxième partie de 64 minutes, la France a un nouveau Premier ministre.
+[062.14s - 068.18s] | SPEAKER_02   | Vous le savez, encore un Sébastien Lecornu va-t-il convaincre et calmer les mouvements sociaux qui s'annoncent ?
+[068.18s - 070.40s] | SPEAKER_02   | Même le patronat menace de manifester.
+[070.82s - 073.40s] | SPEAKER_02   | Regards croisés francophones dans notre grand angle.
+[074.50s - 079.30s] | SPEAKER_02   | Et comme tous les dimanches, le rendez-vous sport de 64 minutes avec la chronique de Lise Lauretia.
+[079.68s - 082.30s] | SPEAKER_02   | Elle revient sur la rentrée médiatique de Kylian Mbappé.
+[082.74s - 085.56s] | SPEAKER_02   | Le champion français s'explique et règle des comptes.
+[085.68s - 087.28s] | SPEAKER_02   | Il rend aussi hommage à sa famille.
+[087.48s - 088.54s] | SPEAKER_02   | 64 minutes, c'est parti.
+[092.30s - 094.08s] | SPEAKER_02   | Jusqu'où ira Vladimir Poutine ?
+[094.08s - 096.00s] | SPEAKER_02   | Hier la Pologne, aujourd'hui la Roumanie.
+[096.24s - 100.14s] | SPEAKER_02   | L'intrusion de drones russes dans l'espace aérien de deux pays de l'OTAN
+[100.14s - 101.80s] | SPEAKER_02   | ravive la tension en Europe.
+[102.34s - 105.92s] | SPEAKER_02   | Des incidents qui surviennent alors que la Russie et la Biélorussie
+[105.92s - 109.24s] | SPEAKER_02   | mènent des exercices militaires conjoints, opération Zapad.
+[109.64s - 111.32s] | SPEAKER_02   | Zapad qui signifie Ouest.
+[111.48s - 112.60s] | SPEAKER_02   | Les explications de Loubiron.
+[114.73s - 117.97s] | SPEAKER_06   | Quelques minutes d'intrusion et une riposte immédiate.
+[118.43s - 121.07s] | SPEAKER_06   | Dans le ciel de Roumanie, à la frontière ukrainienne,
+[121.41s - 124.83s] | SPEAKER_06   | un F-16 de l'armée de l'air roumaine prend en chasse un drone russe.
+[124.83s - 131.39s] | SPEAKER_06   | L'appareil Kamikaze vient de pénétrer sur plusieurs kilomètres dans l'espace aérien de ce pays membre de l'OTAN.
+[131.89s - 137.53s] | SPEAKER_06   | Le drone est escorté hors des frontières sans faire de dégâts, mais l'incident établit un dangereux précédent.
+[138.05s - 141.95s] | SPEAKER_06   | Jamais un appareil russe n'était entré aussi loin sur le territoire roumain.
+[142.57s - 147.61s] | SPEAKER_10   | À 18h23, les F-16 ont détecté et suivi un drone sans pilote dans l'espace aérien national.
+[148.21s - 154.11s] | SPEAKER_10   | Le drone a été surveillé jusqu'à environ 20 kilomètres au sud-ouest de Chiliavèche où le contact radar a été perdu.
+[155.34s - 160.40s] | SPEAKER_06   | Au même moment en Pologne, une alerte est aussi déclenchée ce samedi, en fin d'après-midi.
+[161.04s - 165.06s] | SPEAKER_06   | Là encore, la menace est aérienne. Plusieurs drones russes sont détectés.
+[165.72s - 173.04s] | SPEAKER_06   | Un nouvel épisode de tension, quelques jours seulement après l'irruption inédite d'une dizaine de drones russes sur le territoire de Varsovie.
+[173.60s - 179.46s] | SPEAKER_06   | Les forces armées polonaises sont en alerte maximum et les Etats-Unis contraints de réagir officiellement.
+[180.24s - 184.98s] | SPEAKER_01   | Cela n'aurait jamais dû se produire. Je pense que personne n'est satisfait de ce qui s'est passé.
+[184.98s - 189.96s] | SPEAKER_01   | Vous avez vu que l'OTAN a réagi de manière appropriée. Nous ne voulons pas que cela se reproduise.
+[190.18s - 195.36s] | SPEAKER_01   | Nous pensons qu'il s'agit d'un événement inacceptable, regrettable et dangereux à cet égard.
+[196.00s - 202.36s] | SPEAKER_06   | Pour de nombreux experts, les récentes incursions de drones russes en territoire polonais et roumain ne sont pas anodines.
+[202.80s - 205.32s] | SPEAKER_06   | Le Kremlin testerait les défenses européennes.
+[205.86s - 214.06s] | SPEAKER_06   | Dans le même temps, en Biélorussie, de vastes manœuvres militaires conjointes avec les forces russes se déroulent dans le cadre de l'opération Zapad 2025.
+[214.84s - 220.92s] | SPEAKER_06   | Officiellement présentés comme des exercices annuels, ces démonstrations de force inquiètent de plus en plus l'OTAN
+[220.92s - 226.74s] | SPEAKER_06   | et particulièrement la Pologne qui a décidé de fermer complètement sa frontière avec la Biélorussie.
+[228.19s - 231.95s] | SPEAKER_02   | L'Europe est-elle suffisamment armée en cas d'attaque de drones russes ?
+[231.95s - 238.99s] | SPEAKER_02   | Un collectif d'experts militaires et de représentants de la société civile appelle à protéger l'espace aérien ukrainien pour mieux protéger l'Europe.
+[239.59s - 245.07s] | SPEAKER_02   | Bonsoir Xavier Tittelman, vous faites partie des signataires de cette tribune parue aujourd'hui dans Le Monde,
+[245.15s - 246.17s] | SPEAKER_02   | vous êtes consultant en défense.
+[246.51s - 250.19s] | SPEAKER_02   | Alors déjà une réaction à cette nouvelle incursion de drones russes en Roumanie,
+[250.59s - 254.31s] | SPEAKER_02   | est-ce que la Russie veut tester les Européens ?
+[254.31s - 257.13s] | SPEAKER_08   | Elle fait plus que ça, c'est qu'elle constate qu'on est incapable de répondre.
+[257.49s - 261.73s] | SPEAKER_08   | Je rappelle ce qui s'était passé en 2015 quand la Turquie avait eu une violation de son espace aérien,
+[262.05s - 265.23s] | SPEAKER_08   | 8 secondes plus tard il y avait un avion russe qui était abattu,
+[265.65s - 267.87s] | SPEAKER_08   | résultat il n'y a plus aucune incursion dans le ciel russe.
+[267.87s - 274.75s] | SPEAKER_08   | En Europe, on fait le contraire. Par exemple, en 2013, quand les Russes ont envoyé deux bombardiers stratégiques encadrés par quatre chasseurs,
+[275.11s - 281.79s] | SPEAKER_08   | ils sont arrivés dans l'espace aérien suédois en faisant une passe de tir simulée sur une base aérienne. On les a regardés passer.
+[282.19s - 293.41s] | SPEAKER_08   | Depuis le début de la guerre, la base de données Alkmed, qui référencie, qui suit les conflits armés, a identifié plus de 50 violations des espaces aériens des pays de l'OTAN et de l'Europe sans qu'on réagisse.
+[293.41s - 301.85s] | SPEAKER_02   | Il y a eu quand même une réaction de l'OTAN. Marc Routte, le secrétaire général de l'OTAN, parle d'une opération sentinelle orientale.
+[302.47s - 304.41s] | SPEAKER_02   | Vous, vous pensez qu'on est encore très en dessous ?
+[305.75s - 307.11s] | SPEAKER_08   | On est très en dessous de ce qu'il faudrait faire.
+[307.47s - 313.93s] | SPEAKER_08   | Déjà, on se rend compte que sur les 27 drones, les carcasses qu'on a retrouvées en Pologne, on n'en a détecté que 19.
+[314.47s - 317.19s] | SPEAKER_08   | Sur les 19, on a été capable d'en intercepter seulement 4.
+[317.19s - 320.85s] | SPEAKER_08   | en faisant décoller des avions qui coûtent entre 20 et 40 000 euros de l'heure de vol
+[320.85s - 324.79s] | SPEAKER_08   | et en tirant des missiles qui coûtent 1,2 million d'euros pour chacun.
+[325.23s - 328.59s] | SPEAKER_08   | Donc déjà, on a une disproportion de force pour intercepter des drones à 10 000 euros.
+[328.93s - 331.61s] | SPEAKER_08   | Les Ukrainiens, de leur côté, ils ont massifié le low cost
+[331.61s - 334.55s] | SPEAKER_08   | parce qu'ils sont face à une armée qui produit 500 drones par jour.
+[334.71s - 335.93s] | SPEAKER_08   | Les Russes, c'est 500 drones Shahed.
+[336.37s - 338.69s] | SPEAKER_08   | Donc face à ça, ils ont des gros canaux.
+[339.29s - 342.37s] | SPEAKER_08   | Ils ont des drones, intercepteurs de drones qui coûtent 3 000 euros,
+[342.37s - 344.69s] | SPEAKER_08   | je répète, contre 1,2 million pour nos missiles.
+[344.69s - 350.15s] | SPEAKER_08   | et ils ont du coup une capacité d'intercepter à peu près 90% des drones kamikazes qui sont renvoyés par la Russie.
+[350.57s - 354.63s] | SPEAKER_08   | Nous, quand on a eu 19, on n'a pas été capable de les suivre, on n'en a intercepté que 4.
+[354.75s - 358.91s] | SPEAKER_08   | Donc il faut aujourd'hui massivement aider l'Ukraine à monter en compétence.
+[359.35s - 363.27s] | SPEAKER_08   | Les industriels ukrainiens nous disent qu'on a des usines, mais on n'a pas assez d'argent pour produire davantage.
+[363.27s - 368.95s] | SPEAKER_08   | Demain, ils pourraient produire 50% de drones, intercepteurs de drones en plus, si on leur achetait.
+[369.47s - 372.45s] | SPEAKER_08   | Et si les Ukrainiens en avaient plus, logiquement, ils servent de filtre pour nous.
+[372.45s - 381.73s] | SPEAKER_02   | Alors ce que vous proposez dans ce projet européen Sky Shield, c'est ça, c'est d'aider les Ukrainiens à avoir de plus en plus de drones et une sorte de partenariat, c'est ça ? Expliquez-nous.
+[383.23s - 389.11s] | SPEAKER_08   | Bien sûr, il y a plusieurs dimensions. D'abord, évidemment, il y a le soutien militaire à l'Ukraine pour qu'elle puisse produire davantage.
+[389.23s - 397.35s] | SPEAKER_08   | Et ça, ce sera la première protection pour nous. Ensuite, il y a le déploiement direct opérationnel sur le sol ukrainien de systèmes de défense aérien
+[397.35s - 404.73s] | SPEAKER_08   | sous le modèle de ce qu'on faisait par exemple quand on se déployait au Mali, en Jordanie, on a les opérations extérieures.
+[404.95s - 410.37s] | SPEAKER_08   | Et nos militaires sont prêts à le faire. Là, très clairement, on a l'ancien chef d'état-major de l'armée de l'air,
+[410.45s - 415.89s] | SPEAKER_08   | on a l'ancien numéro 2 de l'armée de l'air. Ils sont vraiment motivés pour le faire, mais ceux qui sont d'actifs aujourd'hui,
+[415.95s - 422.05s] | SPEAKER_08   | évidemment, ils ne peuvent pas prendre la parole. Et on se mettrait 100, 150 kilomètres dans la profondeur ukrainienne,
+[422.05s - 426.15s] | SPEAKER_08   | d'abord pour légitimement protéger les civils ukrainiens,
+[426.39s - 430.81s] | SPEAKER_08   | qui sont quand même 93% des missiles russes, sont pour taper sur des civils.
+[431.15s - 433.67s] | SPEAKER_08   | Donc un, on protège les civils légitimement.
+[434.15s - 437.47s] | SPEAKER_08   | Deux, on est à la hauteur de notre engagement diplomatique.
+[437.57s - 442.21s] | SPEAKER_08   | Je rappelle qu'en 1995, la France a signé une garantie de sécurité avec l'Ukraine.
+[442.49s - 444.77s] | SPEAKER_08   | François Mitterrand a signé, c'est dans le cadre du même rang de l'OMS.
+[445.25s - 449.65s] | SPEAKER_02   | Je me permets de vous interrompre, mais ça, ça pourrait être extrêmement mal perçu par Vladimir Poutine.
+[449.65s - 456.24s] | SPEAKER_02   | Il pourrait dire qu'on prend vraiment la fait et cause et ça pourrait provoquer une escalade, non ?
+[456.24s - 457.30s] | SPEAKER_08   | C'est ce qu'ils prétendent à chaque fois.
+[457.60s - 460.08s] | SPEAKER_08   | Je vous rappelle, donner des chars, guerre nucléaire.
+[460.22s - 461.94s] | SPEAKER_08   | Donner des pièces d'artillerie, guerre nucléaire.
+[462.28s - 464.32s] | SPEAKER_08   | Avions de chasse, c'était la Troisième Guerre mondiale.
+[464.62s - 466.18s] | SPEAKER_08   | Missiles longue portée, guerre mondiale.
+[466.60s - 468.10s] | SPEAKER_08   | Oui, à chaque fois, ils le prétendent.
+[468.42s - 470.88s] | SPEAKER_08   | La réalité, c'est que là, on n'est pas sur une escalade.
+[471.00s - 474.82s] | SPEAKER_08   | On est sur un rétablissement et pour une fois, on ne va tuer aucun Russe.
+[475.28s - 478.54s] | SPEAKER_08   | Ce qu'on a fait jusqu'à maintenant, on permettait à l'Ukraine de taper davantage.
+[479.04s - 483.04s] | SPEAKER_08   | Là, on se contente d'intercepter des missiles et des drones non habités.
+[483.46s - 486.80s] | SPEAKER_08   | On reste à 150 km des frontières polonaises et ukrainiennes.
+[487.06s - 488.86s] | SPEAKER_08   | On intercepte juste des missiles qui passent.
+[489.14s - 490.60s] | SPEAKER_08   | On ne tue jamais aucun Russe.
+[490.96s - 493.36s] | SPEAKER_08   | Et nos avions de chasse, basés par exemple en Pologne,
+[493.46s - 496.02s] | SPEAKER_08   | s'ils allaient de l'autre côté de la frontière pour intercepter des missiles,
+[496.70s - 500.54s] | SPEAKER_08   | eux, ils resteraient très loin de la défense aérienne russe qui pourrait les intercepter.
+[500.54s - 501.72s] | SPEAKER_08   | Donc il n'y a pas de confrontation.
+[502.18s - 503.10s] | SPEAKER_02   | Pour vous, il n'y a pas de confrontation.
+[503.34s - 505.00s] | SPEAKER_02   | Voilà pour ce projet européen SkyShield.
+[505.06s - 508.08s] | SPEAKER_02   | Je renvoie à la tribune dont vous êtes l'un des signataires.
+[508.08s - 509.60s] | SPEAKER_02   | tribune parue dans Le Monde.
+[509.80s - 512.08s] | SPEAKER_02   | Merci d'avoir été avec nous dans 64 minutes.
+[513.08s - 517.06s] | SPEAKER_02   | Des drones ukrainiens, cette fois-ci, ont frappé la raffinerie de pétrole de Kiritschi.
+[517.20s - 520.48s] | SPEAKER_02   | C'est l'une des plus importantes de Russie, ce qui a provoqué un incendie.
+[520.74s - 524.82s] | SPEAKER_02   | C'est la deuxième infrastructure pétrolière russe visée en moins de 48 heures.
+[525.30s - 529.90s] | SPEAKER_02   | Kiev qui revendique aussi deux attaques sur le réseau ferroviaire russe.
+[531.37s - 533.65s] | SPEAKER_02   | Le secrétaire d'État américain est en Israël.
+[533.75s - 536.65s] | SPEAKER_02   | Marco Rubio s'est rendu au mur des lamentations à Jérusalem
+[536.65s - 539.29s] | SPEAKER_02   | en compagnie du Premier ministre israélien.
+[539.69s - 542.17s] | SPEAKER_02   | Des entretiens entre les deux hommes sont prévus ce lundi.
+[542.65s - 546.03s] | SPEAKER_02   | Benjamin Netanyahou s'est félicité de cette visite.
+[548.87s - 555.05s] | SPEAKER_09   | Je pense que sa visite ici témoigne de la durabilité et de la force de l'alliance israélo-américaine.
+[555.59s - 560.33s] | SPEAKER_09   | Elle est aussi forte, aussi durable que les pierres du mur des lamentations que nous venons de toucher.
+[560.93s - 565.15s] | SPEAKER_09   | Sous la présidence de Donald Trump, avec le secrétaire Rubio et toute leur équipe,
+[565.15s - 567.41s] | SPEAKER_09   | Cette alliance n'a jamais été aussi forte.
+[569.89s - 573.62s] | SPEAKER_02   | Et nous sommes avec Slimane Zegidour, notre éditorialiste.
+[573.70s - 574.22s] | SPEAKER_02   | Bonsoir Slimane.
+[574.24s - 574.60s] | SPEAKER_02   | Bonsoir.
+[574.88s - 578.94s] | SPEAKER_02   | Alors cette visite, elle survient quelques jours après une frappe israélienne sur le Qatar.
+[579.42s - 581.28s] | SPEAKER_02   | Entre ces deux alliés, Washington a choisi.
+[582.00s - 588.06s] | SPEAKER_11   | Oui, parce que jusqu'ici, Washington a essayé de rapprocher ses alliés arabes du Golfe et Israël,
+[588.16s - 592.92s] | SPEAKER_11   | notamment à travers les fameux accords d'Abraham qui ont fait que le royaume du Bahreïn,
+[592.92s - 599.08s] | SPEAKER_11   | Les Émirats arabes ont intégré ce groupe avec le Maroc et que l'Arabie saoudite et le Qatar étaient sur les rangs.
+[599.86s - 608.70s] | SPEAKER_11   | Or, l'attaque contre le Qatar mardi dernier sur la capitale du Qatar a d'une certaine manière rompu le charme.
+[609.04s - 617.26s] | SPEAKER_11   | C'est-à-dire qu'aujourd'hui, tous les Arabes du Golfe se sentent un peu ébranlés dans leur relation avec les États-Unis.
+[617.26s - 623.10s] | SPEAKER_11   | Et qu'est-ce qui se passe ? On envoie le secrétaire d'État américain pour rassurer qui ?
+[623.10s - 627.80s] | SPEAKER_11   | Pas l'émir du Qatar, dont la capitale a été bombardée, l'espace aérien violé.
+[627.92s - 635.60s] | SPEAKER_11   | Non, on va rassurer Benjamin Netanyahou, qui non seulement bombarde le Qatar,
+[636.06s - 640.76s] | SPEAKER_11   | mais avertit que si les dirigeants du Hamas sur place ne sont pas expulsés ou emprisonnés,
+[641.08s - 643.40s] | SPEAKER_11   | qu'il s'en chargerait lui-même, c'est-à-dire au Qatar même.
+[643.40s - 651.28s] | SPEAKER_02   | Oui, et cette visite survient à quelques jours maintenant d'une reconnaissance importante à l'Assemblée générale des Nations unies.
+[651.58s - 659.36s] | SPEAKER_11   | Oui, mais justement, cette montée de la surenchère intervient, vous le disiez, après le bombardement du Qatar mardi,
+[659.66s - 665.86s] | SPEAKER_11   | mais aussi vendredi dernier, l'Assemblée générale des Nations unies a voté à la quasi-unanimité une résolution
+[665.86s - 671.54s] | SPEAKER_11   | qui revient sur la notion des deux États comme unique solution rationnelle et jouable,
+[671.54s - 682.16s] | SPEAKER_11   | Ce que, évidemment, Benyamin Netanyahou refuse puisqu'il menace que le jour où cette reconnaissance interviendrait, il annexerait la Cisjordanie.
+[682.50s - 688.50s] | SPEAKER_11   | Et du coup, les alliés arabes se réunissent demain avec tous les pays de la Ligue arabe et les pays musulmans.
+[689.14s - 692.80s] | SPEAKER_11   | Je rappelle que sept ont été bombardés par Israël depuis deux ans.
+[692.92s - 696.86s] | SPEAKER_11   | Donc, pour demander, eux, des sanctions contre Benyamin Netanyahou.
+[696.86s - 699.70s] | SPEAKER_02   | Bien sûr, on va suivre tout cela avec vous, Slimane Zeguido.
+[699.70s - 703.80s] | SPEAKER_02   | Je rappelle que le Qatar dénonce aujourd'hui un deux poids, deux mesures.
+[704.44s - 706.82s] | SPEAKER_02   | La Tunisie, fer de lance de la cause palestinienne.
+[706.92s - 709.48s] | SPEAKER_02   | De nombreuses actions sont lancées depuis ce pays.
+[709.72s - 711.78s] | SPEAKER_02   | Il y a eu la marche sur Gaza qui a avorté cet été.
+[712.14s - 715.62s] | SPEAKER_02   | Ou la participation à cette flottille qui fait route vers l'enclave palestinienne.
+[716.12s - 719.10s] | SPEAKER_02   | Nous avons rencontré des activistes tunisiens sur le départ.
+[719.50s - 724.60s] | SPEAKER_02   | C'est un reportage TV5MONDE de Mabrouka Kedir avec Philippe Pines de Clermont-Tonnerre.
+[726.39s - 729.31s] | SPEAKER_03   | Un modeste bagage pour une grande mission.
+[730.21s - 733.99s] | SPEAKER_03   | Dans sa chambre à Tunis, Oussama boucle les derniers préparatifs.
+[734.79s - 740.03s] | SPEAKER_03   | Dans quelques heures, il espère monter à bord du bateau qui doit l'emmener vers l'enclave palestinienne.
+[740.03s - 743.05s] | SPEAKER_10   | Nous sommes prêts et conscients des conséquences.
+[743.43s - 746.37s] | SPEAKER_10   | Et nous sommes certains, même si finalement nous n'atteignons pas Gaza,
+[746.83s - 752.05s] | SPEAKER_10   | et si cette aide n'arrive pas, que notre voyage aura une résonance plus grande peut-être que notre arrivée à Gaza.
+[752.95s - 757.75s] | SPEAKER_03   | En juillet déjà, une précédente flottille avait tenté de rejoindre Gaza.
+[758.47s - 761.73s] | SPEAKER_03   | Le bateau avait été intercepté par les forces israéliennes.
+[762.67s - 765.61s] | SPEAKER_03   | Oussama et ses coéquipiers renvoyés dans leur pays.
+[766.64s - 772.38s] | SPEAKER_03   | Alors que cette seconde tentative s'annonce elle aussi incertaine, sa mère ne cache pas son inquiétude.
+[774.32s - 779.78s] | SPEAKER_04   | Je ne suis pas contre son départ, mais j'ai des craintes et des scénarios possibles en tête de ce qui pourrait arriver.
+[780.78s - 784.60s] | SPEAKER_04   | Je souhaite qu'il triomphe, revienne sain et sauf et nous rende heureux.
+[784.60s - 787.98s] | SPEAKER_04   | J'espère que nos enfants feront ce que notre génération n'a pas fait.
+[790.62s - 795.60s] | SPEAKER_03   | En Tunisie, la population est historiquement solidaire de la cause palestinienne.
+[796.28s - 801.74s] | SPEAKER_03   | Dans la capitale, ils sont nombreux à venir afficher leur soutien aux activistes en partance pour Gaza.
+[803.56s - 809.28s] | SPEAKER_03   | Au total, une dizaine de bateaux, avec à leur bord une centaine de personnes, participent au voyage.
+[809.84s - 811.92s] | SPEAKER_03   | Mais le déroulé de l'opération est incertain.
+[811.92s - 819.56s] | SPEAKER_03   | Révu initialement le 4 septembre, le départ a plusieurs fois été reporté, officiellement en raison du mauvais temps.
+[820.12s - 825.36s] | SPEAKER_03   | Puis, dans la nuit du 8 au 9 septembre, deux bateaux auraient été visés par des attaques de drones.
+[826.64s - 829.50s] | SPEAKER_03   | Malgré tout, les militants restent déterminés.
+[830.62s - 836.52s] | SPEAKER_00   | On a fait des formations tout au long de la semaine pour justement étudier les hypothèses qu'on peut trouver.
+[836.52s - 840.92s] | SPEAKER_00   | dans l'un des hypothèses le meilleur des cas, c'est vraiment d'arriver à Gaza
+[840.92s - 845.68s] | SPEAKER_00   | et d'essayer de faire descendre les aides humanitaires.
+[845.96s - 848.12s] | SPEAKER_00   | Mais après, on a 4-5 hypothèses.
+[848.92s - 851.52s] | SPEAKER_00   | On espère y arriver, mais ce n'est pas sûr.
+[851.62s - 856.18s] | SPEAKER_00   | On compte sur vous pour soutenir ce mouvement et justement pour avoir de la visibilité.
+[856.80s - 859.60s] | SPEAKER_03   | Trois bateaux ont quitté le port de Bizerte samedi.
+[860.06s - 863.00s] | SPEAKER_03   | Les autres navires seraient quant à eux toujours bloqués à quai.
+[865.46s - 867.70s] | SPEAKER_02   | Revenons à présent sur cette annonce de Donald Trump.
+[867.70s - 873.88s] | SPEAKER_02   | Le président américain veut envoyer la garde nationale à Memphis dans le Tennessee pour lutter contre la criminalité,
+[874.12s - 879.54s] | SPEAKER_02   | comme il l'a fait à Washington et comme il veut le faire à Chicago, que des grandes villes dirigées par des démocrates.
+[879.72s - 880.96s] | SPEAKER_02   | Le récit de Grégory Fontana.
+[882.53s - 887.43s] | SPEAKER_13   | Après Washington, où certains ne décolèrent toujours pas de voir les militaires patrouiller dans les rues,
+[887.95s - 891.61s] | SPEAKER_13   | c'est au tour de la ville de Memphis de bientôt accueillir la garde nationale,
+[891.83s - 896.25s] | SPEAKER_13   | toujours au nom de la lutte contre l'insécurité, si chère à l'administration Trump.
+[896.25s - 898.47s] | SPEAKER_13   | depuis notre ville, entre les mains des démocrates,
+[898.91s - 901.29s] | SPEAKER_13   | pointés du doigt pour leur laxisme en la matière.
+[901.97s - 906.45s] | SPEAKER_09   | Nous allons à Memphis. Memphis est profondément en difficulté.
+[907.03s - 910.77s] | SPEAKER_09   | Et le maire est content. C'est un maire démocrate. Le maire est content.
+[911.67s - 915.23s] | SPEAKER_13   | Accusé, comme les autres démocrates, de complaisance face aux criminels,
+[915.31s - 918.19s] | SPEAKER_13   | la réponse du maire de Memphis a été immédiate.
+[918.95s - 921.39s] | SPEAKER_06   | Soyons clairs, je n'ai pas demandé la garde nationale
+[921.39s - 924.39s] | SPEAKER_13   | et je ne pense pas que ce soit la solution pour réduire la criminalité.
+[925.15s - 927.87s] | SPEAKER_13   | Et pour Donald Trump, les motifs sont les mêmes qu'à Washington.
+[928.19s - 932.95s] | SPEAKER_13   | La ville est gangrénée par les gangs, même si les chiffres sur la criminalité le contredisent.
+[933.37s - 939.01s] | SPEAKER_13   | En affichant un être cul, il se réserve le droit de mobiliser l'armée d'actifs si nécessaire.
+[939.85s - 943.53s] | SPEAKER_13   | Comme partout, il y a les pour et les contre et de nombreuses interrogations.
+[944.15s - 949.81s] | SPEAKER_14   | Il est ignorant. Je ne pense pas qu'il ait vraiment mis les pieds à Memphis, ni compris ce qui se passe vraiment ici.
+[950.07s - 951.59s] | SPEAKER_14   | Les gens vivent ici, c'est tout.
+[952.25s - 957.73s] | SPEAKER_13   | L'armée américaine précise toutefois que ses soldats ne sont autorisés à faire usage de la force qu'en dernier recours.
+[957.87s - 963.63s] | SPEAKER_13   | La prochaine ville dans le viseur de Trump devrait être Chicago, autre municipalité démocrate.
+[964.13s - 969.65s] | SPEAKER_13   | Les associations de lutte contre les violences y voient un relan de racisme au nom de la suprématie blanche.
+[970.31s - 973.01s] | SPEAKER_07   | Ils ne ciblent que les villes dont les maires sont afro-américains.
+[973.05s - 978.89s] | SPEAKER_07   | Ils ne ciblent que les villes des États démocrates, même si les États républicains ont des taux de meurtre plus élevés que les États démocrates.
+[979.81s - 983.35s] | SPEAKER_13   | Cherché à banaliser le recours à la garde nationale pour le maintien de l'ordre,
+[983.55s - 988.73s] | SPEAKER_13   | la formule a été inaugurée en juin dernier à Los Angeles en proie de violentes manifestations
+[988.73s - 991.97s] | SPEAKER_13   | contre la politique migratoire de Donald Trump.
+[992.53s - 997.39s] | SPEAKER_13   | Prochaine étape annoncée, la création d'une unité spéciale dans 50 États.
+[998.41s - 1002.15s] | SPEAKER_02   | La grogne sociale en France, Sébastien Lecornu, le nouveau Premier ministre,
+[1002.27s - 1004.19s] | SPEAKER_02   | tente de calmer le jeu, c'est notre une francophone.
+[1009.61s - 1012.73s] | SPEAKER_02   | Sébastien Lecornu va-t-il réussir à calmer le jeu en France ?
+[1012.73s - 1015.15s] | SPEAKER_02   | Le Premier ministre a fait des annonces dans ce sens.
+[1015.33s - 1020.41s] | SPEAKER_02   | La mobilisation se poursuit avec un appel à la grève nationale ce jeudi 18 septembre.
+[1020.75s - 1023.99s] | SPEAKER_02   | Reportage de Gaspard de Florival avec les bureaux de France Télévisions.
+[1025.01s - 1029.97s] | SPEAKER_05   | Sébastien Lecornu s'affiche sur les unes de tous les journaux ce matin avec une annonce.
+[1031.38s - 1034.26s] | SPEAKER_05   | J'ai décidé de retirer la suppression de deux jours fériés.
+[1035.35s - 1039.73s] | SPEAKER_05   | Cette décision est-elle de nature à calmer la grogne ?
+[1039.73s - 1042.81s] | SPEAKER_05   | À Brue, près de Rennes ce matin, ces bretons ne sont pas convaincus.
+[1044.11s - 1048.01s] | SPEAKER_12   | Ce n'est pas ces petites annonces entre mille mètres qui vont arranger les choses.
+[1049.07s - 1051.07s] | SPEAKER_12   | Il y a un truc pour voter qui a explosé en France.
+[1051.55s - 1052.63s] | SPEAKER_12   | Il y a des difficultés partout.
+[1053.57s - 1057.37s] | SPEAKER_18   | Il y a une misère, un désespoir qui est réel, je pense.
+[1057.37s - 1067.86s] | SPEAKER_18   | Et qui a été apaisé dans un cadre classique politique qu'on a jusqu'à aujourd'hui.
+[1068.20s - 1071.20s] | SPEAKER_05   | Parmi les autres annonces, Sébastien Lecornu tend la main vers la gauche,
+[1071.34s - 1072.94s] | SPEAKER_05   | promet plus de justice fiscale
+[1072.94s - 1075.46s] | SPEAKER_05   | et d'en finir avec les privilèges des anciens ministres.
+[1076.00s - 1077.60s] | SPEAKER_05   | Cela sera-t-il suffisant ?
+[1077.60s - 1079.00s] | SPEAKER_05   | Premier rendez-vous jeudi prochain,
+[1079.40s - 1081.98s] | SPEAKER_05   | avec l'appel à une grève nationale lancée par les syndicats.
+[1082.72s - 1087.20s] | SPEAKER_05   | Parmi les secteurs mobilisés, les transports, la SNCF et la RATP notamment,
+[1087.30s - 1088.88s] | SPEAKER_05   | mais aussi l'aérien avec Air France.
+[1089.44s - 1091.76s] | SPEAKER_05   | Les électriciens et gaziers sont aussi appelés à débrayer,
+[1092.34s - 1094.94s] | SPEAKER_05   | tout comme les pharmaciens et les kinés et l'éducation nationale.
+[1096.65s - 1100.39s] | SPEAKER_05   | Côté CGT, les concessions du Premier ministre remotivent les troupes.
+[1100.39s - 1107.65s] | SPEAKER_17   | C'est une première victoire, ça montre à quel point nous sommes en situation de force et à quel point la mobilisation paye.
+[1107.93s - 1113.79s] | SPEAKER_17   | Et donc ça doit nous donner confiance pour nous mobiliser encore plus nombreux et nombreux le 18 parce qu'il reste beaucoup de choses à gagner.
+[1114.07s - 1117.89s] | SPEAKER_05   | A Antibes ce matin, ses salariés, eux, aimeraient au contraire voir les tensions s'apaiser.
+[1118.84s - 1129.86s] | SPEAKER_16   | J'espère que c'est pas juste de la facette pour calmer tout le monde. J'espère que vraiment les actions du 10 septembre ont fait qu'ils ont compris que maintenant on stoppe.
+[1129.86s - 1137.28s] | SPEAKER_10   | Je ne peux pas dire que ça peut calmer, mais il faut espérer. Ce serait bien que ça se calme et c'est un bon message, c'est un bon début on va dire.
+[1137.84s - 1145.78s] | SPEAKER_05   | Un Premier ministre déjà sous pression, la FNSEA, premier syndicat agricole, appelle aussi à une grande journée de mobilisation le 25 septembre prochain.
+[1147.10s - 1152.84s] | SPEAKER_02   | Instabilité politique et mécontentement social, c'est notre grand angle dans la deuxième partie de 64 minutes.
+[1154.32s - 1159.52s] | SPEAKER_02   | Changer le regard sur les albinos, ces personnes atteintes d'albinisme, une maladie génétique,
+[1159.64s - 1163.64s] | SPEAKER_02   | sont parfois discriminées, agressées, voire tuées dans certaines régions d'Afrique
+[1163.64s - 1167.42s] | SPEAKER_02   | pour faire évoluer les mentalités des pays comme le Kenya, le Zimbabwe.
+[1167.76s - 1170.22s] | SPEAKER_02   | Et maintenant, le Nigeria organise des concours de beauté.
+[1170.66s - 1175.08s] | SPEAKER_02   | Retour sur cette première édition nigériane avec Philippine Leclerc-Montonier.
+[1178.16s - 1182.90s] | SPEAKER_03   | Elle n'y croyait pas, mais pourtant ce soir, la reine de beauté s'éteint.
+[1187.06s - 1194.06s] | SPEAKER_04   | Je ne peux pas exprimer ce que je ressens en ce moment car c'est une première et je suis tellement heureuse d'avoir participé, d'avoir été choisie.
+[1194.90s - 1196.44s] | SPEAKER_04   | Je suis tellement heureuse et enthousiaste.
+[1199.08s - 1202.26s] | SPEAKER_03   | Ce concours est une première dans le pays.
+[1202.84s - 1204.10s] | SPEAKER_03   | Les mannequins ont un point commun.
+[1204.64s - 1210.24s] | SPEAKER_03   | Elles sont toutes atteintes d'albinisme, une maladie génétique encore très mal comprise par la société.
+[1210.24s - 1219.30s] | SPEAKER_04   | Ma priorité absolue est de créer un contenu engageant qui montrera la force et l'impact
+[1219.30s - 1227.40s] | SPEAKER_04   | positif des personnes atteintes d'albinisme dans notre société. Quand on pense concours,
+[1227.40s - 1232.98s] | SPEAKER_15   | on pense à des personnes qui ont une certaine apparence mais nous, nous inversons le scénario
+[1232.98s - 1238.08s] | SPEAKER_15   | et utilisons les concours pour mettre en valeur le talent des personnes atteintes d'albinisme et les
+[1238.08s - 1245.40s] | SPEAKER_03   | défendre des paillettes et des projecteurs pour sensibiliser à une réalité plus sombre dans
+[1245.40s - 1251.46s] | SPEAKER_03   | plusieurs régions d'afrique les albinos sont régulièrement persécutés victimes de
+[1251.46s - 1258.46s] | SPEAKER_03   | discrimination de meurtre ou encore de mutilation dans le cadre de trafic d'organes ou de rituels de
+[1258.46s - 1265.18s] | SPEAKER_10   | sorcellerie un événement comme celui ci est extrêmement important pour sensibiliser le
+[1265.18s - 1268.44s] | SPEAKER_10   | Le public a la situation des personnes atteintes d'albinisme au Nigeria.
+[1268.66s - 1272.38s] | SPEAKER_13   | Les personnes atteintes d'albinisme sont confrontées à divers défis,
+[1272.54s - 1276.62s] | SPEAKER_10   | du soleil à la malvoyance, et beaucoup d'entre elles ne savent même pas comment s'y prendre.
+[1277.60s - 1281.96s] | SPEAKER_10   | Et même pour la société en général, il y a les mythes, le harcèlement, les stéréotypes.
+[1284.40s - 1288.30s] | SPEAKER_03   | Au Nigeria, environ 2 millions de personnes sont atteintes d'albinisme.
+[1288.30s - 1291.88s] | SPEAKER_03   | Le gouvernement s'est engagé à lutter pour défendre leurs droits.
+[1292.38s - 1294.48s] | SPEAKER_03   | Mais le changement peut être lent à venir.
+[1295.18s - 1300.92s] | SPEAKER_02   | L'actualité sportive du week-end, c'est bien sûr la Coupe du monde féminine de rugby.
+[1301.14s - 1303.20s] | SPEAKER_02   | Les Françaises se sont fait peur, mais c'est fait.
+[1303.34s - 1307.34s] | SPEAKER_02   | Elles se sont qualifiées pour les demi-finales en battant les Irlandaises 18-13.
+[1307.74s - 1310.50s] | SPEAKER_02   | Les Bleus pourraient se retrouver face aux Anglaises.
+[1310.96s - 1314.32s] | SPEAKER_02   | L'autre demi-finale opposera les Canadiennes aux Néo-Zélandaises.
+[1314.40s - 1317.32s] | SPEAKER_02   | Double championne du monde en titre, ce sera vendredi prochain.
+[1318.34s - 1322.06s] | SPEAKER_02   | Un Français champion du monde du 10 000 mètres, c'est historique.
+[1322.06s - 1325.02s] | SPEAKER_02   | Jimmy Gressier l'a fait au Mondiaux d'athlétisme de Tokyo.
+[1325.02s - 1330.30s] | SPEAKER_02   | Une victoire surprise, cette distance est traditionnellement dominée par les athlètes africains.
+[1330.74s - 1334.36s] | SPEAKER_02   | Autre surprise, la victoire d'obliquer Séville sur 100 mètres.
+[1334.46s - 1338.10s] | SPEAKER_02   | Le Jamaïcain s'est imposé en 9 secondes et 77 centièmes.
+[1338.50s - 1341.46s] | SPEAKER_02   | Usain Bolt a peut-être trouvé son successeur.
+[1342.72s - 1346.80s] | SPEAKER_02   | Et ce 14 septembre, Léon XIV a 70 ans.
+[1347.00s - 1351.66s] | SPEAKER_02   | De nombreux fidèles sont venus célébrer l'anniversaire du pape, place Saint-Pierre aujourd'hui.
+[1351.66s - 1364.48s] | SPEAKER_02   | Et hier soir, un concert géant a été organisé au Vatican, un concert de la paix, un spectacle gratuit avec des artistes comme Angélique Kidjo, Pharrell Williams, Andrea Bocelli, de la musique et des tableaux visuels saisissants.
+[1364.62s - 1369.22s] | SPEAKER_02   | 3 500 drones, notamment pour une image du pape François.
+[1374.93s - 1376.23s] | SPEAKER_02   | On se retrouve dans quelques minutes.

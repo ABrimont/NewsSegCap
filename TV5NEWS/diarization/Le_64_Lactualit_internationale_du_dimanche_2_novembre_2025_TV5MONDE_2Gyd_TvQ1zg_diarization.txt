@@ -1,0 +1,350 @@
+INTERVALLE           | LOCUTEUR     | TEXTE
+----------------------------------------------------------------------------------------------------
+[000.58s - 013.16s] | SPEAKER_14   | Regardez 64 minutes, bienvenue sur TV5 Monde.
+[013.34s - 016.64s] | SPEAKER_14   | A la une, est-ce l'opération de la dernière chance ?
+[016.64s - 020.50s] | SPEAKER_14   | Kiev tente le tout pour le tout et envoie des forces spéciales à Pokrovsk.
+[020.84s - 023.66s] | SPEAKER_14   | Cette ville ukrainienne est un bastion de la région de Donetsk.
+[024.06s - 025.76s] | SPEAKER_14   | Image ici de leur déploiement.
+[026.12s - 030.06s] | SPEAKER_14   | L'armée ukrainienne affirme, je cite, mener une opération complexe.
+[030.64s - 033.08s] | SPEAKER_14   | Un cessez-le-feu fragile au sud du Liban.
+[033.18s - 035.82s] | SPEAKER_14   | L'armée israélienne a mené plusieurs raids ces derniers jours.
+[036.24s - 039.18s] | SPEAKER_14   | Israël menace d'intensifier encore ses attaques.
+[039.18s - 042.16s] | SPEAKER_14   | Le ministre de la Défense fait pression sur le gouvernement libanais.
+[042.58s - 046.36s] | SPEAKER_14   | Décryptage à suivre avec notre invité Arthur Saradin, journaliste.
+[047.30s - 048.38s] | SPEAKER_14   | L'horreur au Royaume-Uni.
+[048.50s - 052.18s] | SPEAKER_14   | Une attaque au couteau a fait 11 blessés, dont deux en urgence absolue.
+[053.12s - 054.34s] | SPEAKER_14   | Deux suspects ont été arrêtés.
+[054.78s - 057.76s] | SPEAKER_14   | Les autorités écartent tout motif terroriste pour l'heure.
+[058.12s - 060.78s] | SPEAKER_14   | Les faits ont eu lieu hier dans un train en direction de Londres.
+[061.08s - 064.68s] | SPEAKER_14   | Londres où nous retrouverons notre correspondante Marie Billon.
+[065.32s - 069.72s] | SPEAKER_14   | Notre chronique rebond avec une athlète qui porte haut les couleurs de l'Algérie.
+[070.00s - 074.38s] | SPEAKER_14   | A 18 ans, Kélia Nemour est devenue championne du monde des barres asymétriques.
+[074.74s - 077.80s] | SPEAKER_14   | Il y a un an, elle décrochait son premier titre olympique à Paris.
+[078.24s - 080.72s] | SPEAKER_14   | Lise Loretia revient sur ce parcours en or.
+[081.52s - 086.38s] | SPEAKER_14   | En ce week-end mortel, Halloween vendredi, la Toussaint hier, jour des morts aujourd'hui,
+[086.38s - 089.28s] | SPEAKER_14   | on vous propose un débat presque philosophique.
+[089.50s - 091.28s] | SPEAKER_14   | Quel est notre rapport à la mort ?
+[091.28s - 092.92s] | SPEAKER_14   | Elle nous fascine, elle nous effraie.
+[092.92s - 096.26s] | SPEAKER_14   | à l'heure où l'IA nous permet de ressusciter virtuellement.
+[096.78s - 099.88s] | SPEAKER_14   | Quels sont nos petits arrangements avec la grande faucheuse ?
+[099.88s - 101.90s] | SPEAKER_14   | Rendez-vous dans la deuxième partie de votre émission.
+[105.36s - 107.54s] | SPEAKER_14   | Pokrovsk va-t-elle tomber aux mains des Russes ?
+[107.54s - 112.34s] | SPEAKER_14   | Depuis des mois, cette ville ukrainienne est au cœur des combats entre Moscou et Kiev.
+[112.80s - 116.08s] | SPEAKER_14   | L'armée ukrainienne a donc envoyé ses forces spéciales.
+[116.36s - 117.66s] | SPEAKER_14   | On fait le point avec le curtail.
+[119.91s - 123.81s] | SPEAKER_06   | Des forces spéciales ukrainiennes déployées par hélicoptère en zone ennemie.
+[123.81s - 129.11s] | SPEAKER_06   | Est-ce l'opération de la dernière chance pour sauver Pokrovsk de l'avancée russe ?
+[129.11s - 133.25s] | SPEAKER_06   | Kiev a annoncé avoir lancé une contre-offensive près de la ville de 60 000 habitants
+[133.25s - 136.57s] | SPEAKER_06   | afin de reprendre le contrôle de ses lignes d'approvisionnement.
+[137.41s - 139.85s] | SPEAKER_06   | La Russie prétend avoir neutralisé l'opération.
+[140.35s - 145.31s] | SPEAKER_06   | Plusieurs vidéos de drones FPV suggéreraient la destruction des forces spéciales ukrainiennes
+[145.31s - 147.71s] | SPEAKER_06   | immédiatement après leur arrivée à Pokrovsk.
+[148.25s - 151.81s] | SPEAKER_06   | Sur place, les défenseurs de la ville décrivent une situation critique.
+[153.81s - 156.55s] | SPEAKER_11   | Que puis-je dire ? La situation n'est pas simple.
+[157.45s - 160.23s] | SPEAKER_11   | Les combats sont intenses, des combats urbains.
+[161.77s - 164.59s] | SPEAKER_08   | En ce moment, les conditions météo sont mauvaises.
+[165.19s - 166.63s] | SPEAKER_06   | L'ennemi tente de contre-attaquer.
+[167.17s - 169.67s] | SPEAKER_06   | Nos unités savent ce qu'elles doivent faire et avancent.
+[170.27s - 173.23s] | SPEAKER_06   | À la manœuvre pour prendre la ville depuis juillet 2024,
+[173.71s - 177.67s] | SPEAKER_06   | Moscou a affirmé ce samedi encercler les troupes ukrainiennes dans Pokrovsk,
+[179.01s - 182.05s] | SPEAKER_06   | indiquant que celles-ci commençaient à se rendre à l'armée russe.
+[182.47s - 185.21s] | SPEAKER_06   | Kiev, de son côté, affirme que les Ukrainiens tiennent bon.
+[189.44s - 191.38s] | SPEAKER_05   | La situation à Pokrovsk est difficile.
+[191.84s - 193.46s] | SPEAKER_05   | L'ensemble de leurs troupes sont sur place.
+[193.90s - 197.42s] | SPEAKER_05   | Environ 170 000 soldats ennemis concentrés sur cette zone.
+[197.66s - 198.44s] | SPEAKER_05   | Ça fait vraiment beaucoup.
+[199.48s - 201.06s] | SPEAKER_05   | J'ai parlé avec le commandant sur place.
+[201.46s - 202.98s] | SPEAKER_05   | Il n'y a pas de changement à Pokrovsk.
+[202.98s - 206.80s] | SPEAKER_05   | Il y a des Russes à Pokrovsk et nos troupes les détruisent graduellement.
+[208.70s - 211.02s] | SPEAKER_06   | Il y a près d'un an, en novembre 2024,
+[211.02s - 216.16s] | SPEAKER_06   | Le président ukrainien s'était même rendu sur place pour remettre des récompenses à ses soldats.
+[216.84s - 221.96s] | SPEAKER_06   | A l'époque, Volodymyr Zelensky était même allé jusqu'à se prendre en selfie devant le panneau de la ville.
+[222.52s - 226.32s] | SPEAKER_06   | Mais l'opération de communication serait impossible à reproduire aujourd'hui.
+[226.96s - 231.02s] | SPEAKER_06   | Ce même panneau a récemment été filmé par un drone décoré d'un drapeau russe.
+[232.85s - 234.71s] | SPEAKER_14   | Et nouvelle alerte au drone en Belgique.
+[234.87s - 238.83s] | SPEAKER_14   | Cette fois, ils ont survolé la base militaire de Kleinbruegel deux soirs de suite.
+[238.83s - 243.33s] | SPEAKER_14   | C'est ici que seront positionnés les F-35 que l'armée belge doit recevoir.
+[243.79s - 247.07s] | SPEAKER_14   | Le ministre de la Défense, Théo Francken, dénonce une guerre hybride.
+[247.43s - 251.19s] | SPEAKER_14   | Il compte annoncer un plan anti-drone dès la semaine prochaine.
+[251.33s - 251.55s] | SPEAKER_14   | Écoutez.
+[252.69s - 263.65s] | SPEAKER_01   | C'est un espionnage. Ils vont vraiment espionner et voir où l'FC se trouve, où l'ammunition se trouve et les autres choses très stratégiques.
+[264.23s - 267.27s] | SPEAKER_01   | Ça, c'est clair. Et ça, c'est ce que les drones font.
+[267.27s - 275.71s] | SPEAKER_01   | Alors ce n'est pas vraiment pour attaquer la base, mais c'est pour vraiment inspecter, pour spionner la base militaire à Kleinebrugel.
+[275.89s - 284.35s] | SPEAKER_01   | Même chose à Marj-en-Flamin, une guerre hybride, ça veut dire qu'on doit déstabiliser le pays, avoir du panique, de la panique.
+[284.65s - 290.19s] | SPEAKER_01   | Et ça c'est clair que oui, ils essayent, les Russes essayent de faire ça dans tous les pays européens.
+[290.35s - 295.19s] | SPEAKER_01   | Est-ce que maintenant ce sont des Russes ? Je ne peux pas dire ça, mais les motifs sont clairs.
+[296.02s - 299.44s] | SPEAKER_14   | Des propos recueillis par nos confrères de la RTBF.
+[300.38s - 305.44s] | SPEAKER_14   | Scène d'horreur au Royaume-Uni, une attaque au couteau a fait 11 blessés, dont 2 en urgence absolue.
+[305.84s - 308.56s] | SPEAKER_14   | Ce drame s'est passé dans un train qui se dirigeait vers Londres.
+[308.74s - 313.06s] | SPEAKER_14   | Deux suspects ont été arrêtés. Pour l'heure, les autorités écartent le motif terroriste.
+[313.20s - 315.14s] | SPEAKER_14   | Les précisions d'Alexandre Malesson.
+[315.14s - 322.10s] | SPEAKER_04   | Au lendemain de l'attaque au couteau, les autorités bouclent encore la scène de crime après une soirée d'horreur.
+[322.60s - 327.72s] | SPEAKER_04   | Ce samedi à 19h40 heure locale, le système d'alarme se déclenche dans cette gare anglaise.
+[328.26s - 330.00s] | SPEAKER_04   | Une attaque est en cours dans un train.
+[330.54s - 333.54s] | SPEAKER_04   | Des témoins racontent avoir vu un homme armé d'un grand couteau
+[333.54s - 336.84s] | SPEAKER_04   | et des passagers se cacher dans les toilettes du véhicule pour se protéger.
+[337.60s - 341.04s] | SPEAKER_04   | D'autres décrivent une scène violente et une panique générale.
+[341.86s - 345.76s] | SPEAKER_15   | J'ai entendu quelqu'un dire « ils ont un couteau, j'ai été poignardé ».
+[345.76s - 350.56s] | SPEAKER_15   | Puis en levant les yeux, j'ai compris que la personne se frayait un chemin à travers les wagons pour s'éloigner des suspects.
+[350.56s - 354.44s] | SPEAKER_15   | Il était couvert de sang. Quand nous sommes arrivés, il était pratiquement à terre.
+[354.96s - 358.68s] | SPEAKER_15   | Ce député conservateur est arrivé vers 21h. Il raconte.
+[359.96s - 363.94s] | SPEAKER_02   | À mon arrivée, les services d'urgence étaient très nombreux.
+[364.46s - 368.44s] | SPEAKER_02   | Vous les voyez derrière moi. Même s'ils étaient beaucoup plus nombreux il y a une heure et demie.
+[369.42s - 375.98s] | SPEAKER_02   | Il y avait une dizaine d'ambulances, autant de camions de pompiers et plus de 20 voitures de police, dont des policiers armés.
+[377.38s - 379.86s] | SPEAKER_04   | Deux suspects ont été arrêtés peu après le drame.
+[379.86s - 384.98s] | SPEAKER_04   | La police affirme écarter un motif terroriste. Les autorités se veulent rassurantes.
+[385.36s - 388.82s] | SPEAKER_15   | Pour l'instant, les premiers rapports suggèrent qu'il s'agit d'un incident isolé.
+[389.08s - 394.82s] | SPEAKER_15   | Du point de vue du public, il n'y a donc aucune raison de ne pas vaquer à nos occupations habituelles et de ne pas continuer à voyager.
+[395.32s - 399.54s] | SPEAKER_15   | J'y reprendrai d'ailleurs la ligne LNER pour retourner à Doncaster plus tard cette semaine.
+[400.12s - 406.22s] | SPEAKER_04   | C'est dans cette volonté d'appel au calme qu'un important dispositif sécuritaire a été mis en place ce dimanche.
+[406.22s - 414.33s] | SPEAKER_02   | « Les voyageurs constateront une forte présence policière dans les gares et les trains tout au long de la journée sur l'ensemble du réseau de transport.
+[415.01s - 419.41s] | SPEAKER_02   | Nos agents sont là pour rassurer le public et répondre à toutes ces questions. »
+[419.41s - 424.73s] | SPEAKER_04   | Des perturbations majeures restent encore prévues aujourd'hui sur la ligne concernée par l'attaque.
+[425.92s - 435.94s] | SPEAKER_14   | Et on retrouve en direct de Londres notre correspondante Marie Billon. Est-ce qu'on en sait plus sur ces deux suspects et sur leur motivation ?
+[435.94s - 443.48s] | SPEAKER_12   | Écoutez, la police a confirmé que deux hommes avaient été arrêtés, qu'ils ont l'un 32 et l'autre 35 ans.
+[443.58s - 449.18s] | SPEAKER_12   | Ils sont tous les deux britanniques et la piste terroriste a été complètement écartée.
+[449.30s - 452.36s] | SPEAKER_12   | On sait que la police antiterroriste avait collaboré à l'enquête au début.
+[452.50s - 453.58s] | SPEAKER_12   | Eh bien, ce n'est plus le cas.
+[453.96s - 460.50s] | SPEAKER_12   | En revanche, la police n'a donné aucune information sur les motivations de ces deux individus.
+[460.50s - 466.48s] | SPEAKER_12   | L'enquête est encore en cours et les deux hommes étaient ce dimanche interrogés dans deux commissariats différents,
+[466.86s - 469.12s] | SPEAKER_12   | près de là où le train s'était arrêté.
+[469.44s - 474.70s] | SPEAKER_12   | Le Premier ministre n'a pas fait de commentaire non plus et les autorités appellent à ne pas spéculer.
+[474.78s - 478.48s] | SPEAKER_12   | Mais on sait que les attaques au couteau se sont multipliées ces dernières années.
+[479.00s - 480.72s] | SPEAKER_12   | Les statistiques sont assez alarmantes.
+[480.88s - 487.54s] | SPEAKER_12   | Plus 64% entre 2015 et 2025, même si une baisse a été initiée, moins 5% l'année dernière.
+[488.12s - 498.06s] | SPEAKER_12   | Le Premier ministre a parlé d'un problème national et la chef de l'opposition, elle, a appelé à une conversation nationale urgente sur les crimes à l'arme blanche.
+[498.42s - 500.88s] | SPEAKER_14   | Marie Billon, en direct de Londres, merci.
+[502.22s - 505.38s] | SPEAKER_14   | Israël menace d'intensifier ses attaques dans le sud du Liban.
+[505.58s - 508.08s] | SPEAKER_14   | Hier, une frappe a fait quatre morts dans cette région.
+[508.08s - 513.80s] | SPEAKER_14   | Jeudi déjà, un raid meurtrier avait été mené, mettant encore une fois à mal le cessez-le-feu en vigueur.
+[513.80s - 518.72s] | SPEAKER_14   | Le ministre israélien de la Défense, Yisrael Katz, exige le désarmement du Hezbollah.
+[519.00s - 521.08s] | SPEAKER_14   | On fait le point avec Timothée Marouzé.
+[523.04s - 526.42s] | SPEAKER_11   | Ces images ont été diffusées par l'armée israélienne en fin de semaine.
+[526.94s - 530.12s] | SPEAKER_11   | La frappe visait un officier de maintenance du Hezbollah au sud du Liban.
+[531.81s - 537.49s] | SPEAKER_11   | A quelques kilomètres de là, à Es Jarmak, cette haute incursion terrestre a tué un employé municipal libanais.
+[541.44s - 547.06s] | SPEAKER_11   | Depuis quelques jours, Israël intensifie ses frappes, malgré un accord de cesser le feu signé entre les deux pays il y a un an.
+[547.06s - 555.70s] | SPEAKER_11   | Des frappes qui pourraient devenir de plus en plus violentes, avertit Benyamin Netanyahou, si Beyrouth ne tenait pas ses engagements sur le désarmement du Hezbollah.
+[556.78s - 567.64s] | SPEAKER_05   | Il est clair que nous exercerons notre droit à l'autodéfense. Comme convenu dans les termes du cessez-le-feu, nous ne permettrons pas au Liban de redevenir un nouveau front contre nous et nous agirons si nécessaire.
+[568.68s - 574.96s] | SPEAKER_11   | Une situation inadmissible selon Joseph Aoun, le président libanais qui avait appelé mi-octobre à des négociations avec Israël.
+[574.96s - 578.88s] | SPEAKER_11   | Il accuse Tel Aviv désormais de répondre à son offre de dialogue par la force.
+[579.34s - 581.76s] | SPEAKER_11   | Les Américains tentent de jouer les médiateurs.
+[581.96s - 585.72s] | SPEAKER_11   | Ils exhortent Beyrouth à engager rapidement des pourparlers directs avec Israël.
+[586.18s - 588.96s] | SPEAKER_11   | Dans le même temps, ils se disent prêts à faire pression sur Israël
+[588.96s - 591.82s] | SPEAKER_11   | pour qu'il se montre raisonnable avec son voisin libanais.
+[593.07s - 594.27s] | SPEAKER_14   | Bonsoir Arthur Saradin.
+[594.55s - 594.95s] | SPEAKER_11   | Bonsoir.
+[595.01s - 597.39s] | SPEAKER_14   | Vous êtes journaliste indépendant basé à Beyrouth.
+[597.51s - 600.73s] | SPEAKER_14   | Vous couvrez l'actualité au Liban évidemment et dans la région.
+[601.31s - 603.31s] | SPEAKER_14   | Ce cessez-le-feu est plus ou moins observé.
+[603.31s - 608.15s] | SPEAKER_14   | Est-ce que ça inquiète les populations, les Libanais qui vivent sur place ?
+[608.15s - 610.41s] | SPEAKER_16   | Bien sûr, parce qu'en fait, ce cessez-le-feu, en réalité,
+[610.71s - 614.57s] | SPEAKER_16   | il a été violé plus de 5000 fois depuis sa mise en place en novembre dernier.
+[615.01s - 617.87s] | SPEAKER_16   | Et donc les populations civiles, notamment celles qui habitent au sud du Liban,
+[618.23s - 621.57s] | SPEAKER_16   | elles en ont une expérience quotidienne de ces violations israéliennes du cessez-le-feu.
+[621.67s - 623.29s] | SPEAKER_16   | Elles côtoient tous les jours les bombardements.
+[623.67s - 627.59s] | SPEAKER_16   | Et pour 80 000 personnes, c'est toujours un retour qui est impossible
+[627.59s - 630.89s] | SPEAKER_16   | dans des villages qui ont été rasés, qui ne peuvent pas être reconstruits
+[630.89s - 634.97s] | SPEAKER_16   | et qui font pour certains partie de zones aujourd'hui occupées par l'armée israélienne au sud du pays.
+[635.21s - 638.63s] | SPEAKER_14   | Est-ce qu'on peut redouter une guerre, une reprise de la guerre à plus grande échelle ?
+[638.63s - 641.85s] | SPEAKER_16   | C'est ce que, en tout cas, beaucoup de personnes s'inquiètent de cette éventualité
+[641.85s - 646.17s] | SPEAKER_16   | parce que d'un côté, l'armée israélienne demande le désarmement du Hezbollah,
+[646.47s - 650.13s] | SPEAKER_16   | le Hezbollah le refuse, les talibanais essaient de pousser en ce sens,
+[650.25s - 653.03s] | SPEAKER_16   | mais l'organisation n'a absolument pas envie de rendre les armes.
+[653.37s - 657.03s] | SPEAKER_16   | Et donc, à terme, on s'inquiète évidemment, dans quelques mois, dans quelques années,
+[657.03s - 661.47s] | SPEAKER_16   | ou peut-être plutôt, on ne sait pas, un possible, en tout cas une rémergence de ce conflit.
+[661.91s - 665.57s] | SPEAKER_14   | Alors il existe un mécanisme de surveillance du cessez-le-feu, vous nous l'avez dit,
+[665.63s - 668.11s] | SPEAKER_14   | il a été violé plusieurs fois et on l'a encore vu en fin de semaine.
+[668.53s - 673.13s] | SPEAKER_14   | Quel est son rôle à ce mécanisme qui le dirige ? Comment il fonctionne ?
+[673.13s - 677.07s] | SPEAKER_16   | En théorie, parce qu'on est toujours en théorie, il y a des États qui sont observateurs,
+[677.17s - 679.41s] | SPEAKER_16   | la France en fait partie, c'est aussi le cas des États-Unis,
+[679.55s - 684.43s] | SPEAKER_16   | évidemment il y a des représentants d'Israël et du Liban qui sont censés observer ce cessez-le-feu,
+[684.43s - 688.21s] | SPEAKER_16   | avec l'aide notamment et en appui sur le terrain de la finule des casques bleus.
+[688.61s - 692.77s] | SPEAKER_16   | Mais on se rappelle aussi que le mandat des casques bleus va prendre fin l'année prochaine
+[692.77s - 696.65s] | SPEAKER_16   | et ça fait partie de ce risque global qui inquiète les populations civiles.
+[696.85s - 700.79s] | SPEAKER_16   | C'est qu'il n'y ait plus aucun garde-fou qui puisse empêcher un embrasement à la frontière,
+[700.95s - 703.55s] | SPEAKER_16   | notamment si ces casques bleus étaient amenés l'année prochaine à partir.
+[703.83s - 709.53s] | SPEAKER_14   | Alors Israël voulait absolument qu'il y ait des civils qui soient nommés dans ce mécanisme.
+[709.75s - 711.05s] | SPEAKER_14   | Le Liban a accepté.
+[711.05s - 716.47s] | SPEAKER_14   | Est-ce qu'on sait qui sont ces civils ? Comment ils vont être choisis ? Quel sera leur rôle ?
+[716.47s - 720.41s] | SPEAKER_16   | On ne sait pas. Pour l'instant, on ne sait ni ce que sera leur rôle, ni comment ils vont être choisis.
+[720.77s - 723.87s] | SPEAKER_16   | On sait que du côté israélien, il y avait la demande que ce soit des diplomates,
+[723.91s - 728.71s] | SPEAKER_16   | parce qu'en toile de fond, il y a cette envie côté israélien d'avoir une normalisation,
+[729.11s - 730.71s] | SPEAKER_16   | comme ce fut le cas avec les accords Abraham.
+[731.27s - 735.21s] | SPEAKER_16   | Côté libanais, un peu plus de réticence, mais c'était en tout cas une concession
+[735.21s - 740.27s] | SPEAKER_16   | qui a été faite à la partie américaine pour espérer que Washington fasse pression sur Tel Aviv
+[740.27s - 745.49s] | SPEAKER_16   | pour cesser des bombardements qui, ces derniers jours, étaient vraiment en train de s'intensifier au sud du pays.
+[745.71s - 749.27s] | SPEAKER_14   | Mais certains observateurs disent que c'est aussi une concession du gouvernement libanais
+[749.27s - 753.81s] | SPEAKER_14   | et que ça pourrait entraîner des discussions d'ordre politique sur le tracé des frontières,
+[753.93s - 760.63s] | SPEAKER_14   | la nature des relations avec Israël. C'est ça qui est le plus inquiétant pour les Libanais ?
+[760.63s - 765.77s] | SPEAKER_16   | Alors pas forcément, parce que pour mettre fin à cette guerre, il faut évidemment que le tracé de la frontière soit établi.
+[765.77s - 770.29s] | SPEAKER_16   | Mais pour mettre fin à cette guerre, il faut aussi que les points d'occupation israéliens soient évacués.
+[770.67s - 777.77s] | SPEAKER_16   | C'était notamment une des clauses du premier cessez-le-feu qui avait été mis en place en novembre dernier,
+[777.87s - 781.59s] | SPEAKER_16   | que dans les mois qui suivent cette mise en place, l'armée israélienne se retire.
+[781.71s - 782.51s] | SPEAKER_16   | Ça n'a pas été le cas.
+[782.89s - 786.11s] | SPEAKER_16   | Et en plus des bombardements, on a pu voir aussi récemment des incursions,
+[786.47s - 792.55s] | SPEAKER_16   | avec notamment dans un village libanais, un agent municipal libanais qui a été tué par des troupes israéliennes au sol.
+[792.55s - 798.61s] | SPEAKER_16   | Et ça alimente vraiment cette inquiétude parce qu'on n'a pas encore de négociations qui ont permis un tracé fiable de la frontière
+[798.61s - 804.57s] | SPEAKER_16   | ni des garanties que le Hezbollah ne sera plus présent de son côté de la frontière et que l'armée israélienne s'en retire.
+[804.91s - 808.53s] | SPEAKER_16   | Le problème étant que l'un alimente l'autre dans cette relation d'animosité.
+[808.73s - 814.81s] | SPEAKER_14   | Donc c'est une zone de repli pour le Hezbollah, le sud du Liban. C'est aussi ce qui pose problème ?
+[814.81s - 822.75s] | SPEAKER_16   | Ça l'a été historiquement, mais aujourd'hui, les autorités libanaises considèrent avoir démantelé 95% de l'arsenal du Hezbollah au sud du Liban.
+[822.87s - 827.87s] | SPEAKER_16   | Le Hezbollah s'est retranché plus au nord, conserve encore un arsenal qui est conséquent.
+[828.29s - 831.45s] | SPEAKER_16   | Toute la question est de savoir si on va pouvoir le désarmer à l'échelle nationale.
+[831.85s - 834.47s] | SPEAKER_16   | C'est l'objectif que s'est fixé le gouvernement libanais.
+[834.75s - 836.33s] | SPEAKER_14   | Mais est-ce qu'il en a les moyens, Arthur Saradin ?
+[836.33s - 837.65s] | SPEAKER_16   | Il n'en a absolument pas les moyens.
+[837.83s - 840.95s] | SPEAKER_16   | Et d'ailleurs, c'est pour ça que le Hezbollah continue de survivre.
+[840.95s - 843.93s] | SPEAKER_16   | Le Hezbollah est né dans les années 80 de l'occupation israélienne.
+[843.93s - 851.81s] | SPEAKER_16   | Il continue à survivre parce que l'occupation israélienne est encore là et parce que le Hezbollah s'est construit sur une marge qui était celle du sud Liban,
+[852.13s - 859.37s] | SPEAKER_16   | là où l'État était complètement absent. Et tant que l'État n'aura pas les moyens financiers, militaires d'assurer la sécurité et la défense des Libanais,
+[859.67s - 865.63s] | SPEAKER_16   | le Hezbollah ne pourra que perdurer et progresser dans son implantation locale. C'est aussi un parti politique, le Hezbollah.
+[865.63s - 873.71s] | SPEAKER_16   | Il fait environ 30% avec ses alliés des voix aux élections législatives. Il va sans doute faire le même score aux prochaines.
+[873.93s - 879.65s] | SPEAKER_16   | C'est pour Israël un grand problème qui aimerait voir le Hezbollah disparaître complètement, même politiquement.
+[880.13s - 881.01s] | SPEAKER_16   | Ce n'est pas possible au Liban.
+[881.07s - 886.97s] | SPEAKER_14   | Alors pas politiquement, justement, il est toujours soutenu le Hezbollah par la population, par une majorité des Libanais ou pas ?
+[886.97s - 889.97s] | SPEAKER_16   | En tout cas, par les siens, par sa base militante, il l'est toujours.
+[890.09s - 892.41s] | SPEAKER_16   | Il a pu le montrer notamment à l'enterrement de son chef.
+[892.51s - 898.35s] | SPEAKER_16   | On avait pu voir ces grandes funérailles qui avaient été organisées à l'occasion des un an de la mort de Nasrallah
+[898.35s - 902.19s] | SPEAKER_16   | et toutes ces commémorations qui avaient ameuté des centaines de milliers de Libanais,
+[902.19s - 907.11s] | SPEAKER_16   | en tout cas de Libanais, notamment du Sud-Liban, et à défaut d'avoir un État fonctionnel,
+[907.31s - 910.11s] | SPEAKER_16   | les Libanais qui vivent encore avec le traumatisme de l'occupation
+[910.11s - 913.69s] | SPEAKER_16   | et la peur de cette guerre qui se perpétue avec les bombardements quotidiens,
+[914.01s - 918.21s] | SPEAKER_16   | certains continuent à placer leur confiance dans le Hezbollah à défaut d'avoir une armée libanaise présente.
+[918.61s - 921.47s] | SPEAKER_14   | Merci Arthur Saradin d'avoir accepté notre invitation.
+[921.61s - 923.75s] | SPEAKER_14   | Je rappelle le titre de votre livre qui vient tout juste de sortir,
+[924.07s - 927.39s] | SPEAKER_14   | il est question de la Syrie, c'est le nom des ombres parues au seuil.
+[927.49s - 929.11s] | SPEAKER_14   | Merci encore d'avoir accepté notre invitation.
+[929.25s - 930.05s] | SPEAKER_16   | Merci à vous.
+[930.05s - 936.84s] | SPEAKER_14   | Et maintenant, c'était il y a 30 ans, Isaac Rabin était assassiné à bout portant à Tel Aviv.
+[937.06s - 941.44s] | SPEAKER_14   | Lui, l'homme de dialogue avec les Palestiniens, l'homme qui avait signé les accords d'Oslo.
+[941.82s - 944.98s] | SPEAKER_14   | Sa mort continue de hanter les partisans de la paix en Israël.
+[945.38s - 948.02s] | SPEAKER_14   | Ils étaient très nombreux à honorer sa mémoire à travers tout le pays.
+[948.40s - 950.42s] | SPEAKER_14   | Hommage commenté par Timothée Marouset.
+[952.88s - 957.98s] | SPEAKER_11   | Des dizaines de milliers d'Israéliens réunis à Tel Aviv sur les traces de leur ancien Premier ministre.
+[958.58s - 960.98s] | SPEAKER_11   | À l'endroit même où il a perdu la vie 30 ans plus tôt.
+[961.50s - 965.78s] | SPEAKER_11   | Une mobilisation inédite, cinq ans que le pays n'avait pas rendu hommage à Isaac Rabin.
+[966.34s - 968.34s] | SPEAKER_11   | Sur de nombreux visages, l'émotion.
+[971.02s - 974.80s] | SPEAKER_11   | Et un message clair envoyé à l'actuel Premier ministre, écrit en lettres capitales.
+[975.26s - 977.66s] | SPEAKER_11   | Un Rabin vaut plus que 1000 Netanyahou.
+[978.44s - 981.22s] | SPEAKER_11   | Militaire, devenu artisan du dialogue avec les Palestiniens,
+[981.40s - 984.18s] | SPEAKER_11   | Isaac Rabin a marqué plusieurs générations d'Israéliens,
+[984.70s - 988.56s] | SPEAKER_11   | même ceux qui ne l'ont pas connu, à l'image d'Adam Lévy, un étudiant de 24 ans.
+[988.56s - 1005.94s] | SPEAKER_08   | « Je viens soutenir l'héritage de Rabin, car je crois sincèrement qu'après son assassinat, ce qui nous est resté à nous, la jeune génération, c'est la foi en la paix, la foi en un avenir meilleur pour notre pays et pour l'État d'Israël. »
+[1005.94s - 1013.24s] | SPEAKER_11   | La violence ronge les fondements de la démocratie en Israël. Ce sont les derniers mots prononcés par Isaac Rabin le 4 novembre 1995.
+[1014.12s - 1016.88s] | SPEAKER_11   | Ces images sont les dernières où on l'aperçoit en vie.
+[1018.13s - 1023.71s] | SPEAKER_11   | Quelques minutes plus tard, son assassin, Iga Lamir, un jeune militant d'extrême droite de 27 ans, ouvre le feu.
+[1024.35s - 1026.29s] | SPEAKER_11   | Il le touche à la poitrine et à l'abdomen.
+[1026.81s - 1029.91s] | SPEAKER_11   | Itzhak Rabin succombe à ses blessures quelques heures plus tard à l'hôpital.
+[1030.57s - 1033.73s] | SPEAKER_11   | Le tireur était opposé aux accords d'Oslo, signés deux ans plus tôt.
+[1034.21s - 1035.61s] | SPEAKER_11   | Le choc est national.
+[1035.99s - 1038.77s] | SPEAKER_11   | Très vite, Itzhak Rabin est érigé par beaucoup en héros.
+[1038.77s - 1045.37s] | SPEAKER_11   | Mais si son nom orne encore aujourd'hui certaines écoles, parcs ou hôpitaux, son message de paix, lui, semble s'être effacé.
+[1047.23s - 1052.09s] | SPEAKER_10   | Je me souviens très bien de l'assassinat de Rabin. J'avais 21 ans.
+[1052.85s - 1059.33s] | SPEAKER_10   | Et c'était une époque où je pensais qu'il y avait beaucoup d'espoir pour un avenir différent avec les Palestiniens et pour la paix dans la région.
+[1060.21s - 1065.15s] | SPEAKER_10   | Malheureusement, les choses ont pris une tournure très différente. Nous le constatons encore aujourd'hui.
+[1067.91s - 1072.05s] | SPEAKER_11   | Les hommages ont eu lieu à travers tout le pays. Les organisateurs l'ont rappelé.
+[1072.05s - 1075.91s] | SPEAKER_11   | l'incitation à la haine et à la division refont surface en Israël.
+[1076.39s - 1080.29s] | SPEAKER_11   | Et pourtant, 30 ans après, le discours de paix porté par Isaac Rabin conserve,
+[1080.75s - 1083.97s] | SPEAKER_11   | dans l'esprit de ces Israéliens, une résonance toute particulière.
+[1085.41s - 1088.27s] | SPEAKER_14   | – La guerre au Soudan, ce sont des images satellites
+[1088.27s - 1090.87s] | SPEAKER_14   | qui ont révélé les massacres commis au Darfour.
+[1091.23s - 1094.69s] | SPEAKER_14   | Une autre image partagée des millions de fois sur les réseaux sociaux
+[1094.69s - 1096.83s] | SPEAKER_14   | a suscité beaucoup d'émotions.
+[1096.99s - 1100.31s] | SPEAKER_14   | Ce cliché voulait montrer les atrocités commises par les milices au Soudan.
+[1100.67s - 1101.47s] | SPEAKER_14   | Bonsoir Loubureau.
+[1101.47s - 1102.09s] | SPEAKER_05   | – Bonsoir Estelle.
+[1102.49s - 1105.45s] | SPEAKER_14   | Mais d'ailleurs, ce cliché se cache une autre réalité.
+[1105.65s - 1106.39s] | SPEAKER_14   | Racontez-nous, Lou.
+[1106.53s - 1109.47s] | SPEAKER_05   | Et oui, Estelle, c'est une histoire qui a fait le tour du monde,
+[1109.59s - 1111.87s] | SPEAKER_05   | relayée des milliers de fois sur les réseaux sociaux.
+[1112.23s - 1116.39s] | SPEAKER_05   | Elle a été publiée il y a quelques jours pendant la prise de la ville d'Alfacher au Soudan
+[1116.39s - 1121.53s] | SPEAKER_05   | par les combattants des FSR, une milice paramilitaire responsable de massacres de masse.
+[1121.89s - 1124.63s] | SPEAKER_05   | On peut y voir une femme tenant dans ses bras un enfant.
+[1124.63s - 1127.75s] | SPEAKER_05   | En face d'elle, l'ombre de soldats, armes à la main.
+[1127.85s - 1130.23s] | SPEAKER_05   | Beaucoup d'internautes ont partagé cette image,
+[1130.23s - 1132.43s] | SPEAKER_05   | la présentant comme une exaction de cette milice.
+[1132.55s - 1135.19s] | SPEAKER_05   | Mais si les atrocités sont bien réelles et documentées,
+[1135.27s - 1136.77s] | SPEAKER_05   | cette image, elle, ne l'est pas.
+[1136.91s - 1139.57s] | SPEAKER_05   | Elle a été générée par intelligence artificielle.
+[1139.69s - 1143.25s] | SPEAKER_05   | Et ce qui est troublant, c'est que la composition, le cadrage et le niveau de détail
+[1143.25s - 1146.35s] | SPEAKER_05   | rendent de plus en plus difficile de discerner le faux du vrai.
+[1146.65s - 1150.59s] | SPEAKER_14   | – Lou, est-ce qu'on sait qui a fait, a fabriqué cette photo et pourquoi ?
+[1150.59s - 1153.03s] | SPEAKER_05   | – On sait qui l'a fabriquée, il ne s'en cache pas d'ailleurs,
+[1153.15s - 1155.79s] | SPEAKER_05   | puisqu'il l'a précisé directement sur son Instagram.
+[1155.93s - 1157.55s] | SPEAKER_05   | Il s'appelle Khoubaib Benzio.
+[1157.55s - 1161.39s] | SPEAKER_05   | Il se présente comme un spécialiste en intelligence artificielle créative.
+[1161.69s - 1164.59s] | SPEAKER_05   | Sur son compte, on peut d'ailleurs apercevoir d'autres créations.
+[1164.71s - 1166.69s] | SPEAKER_05   | Alors pourquoi avoir réalisé cette image ?
+[1166.69s - 1170.37s] | SPEAKER_05   | Eh bien l'auteur ne donne pas d'explication, mais il peut y avoir plusieurs raisons,
+[1170.49s - 1173.75s] | SPEAKER_05   | comme celle de mobiliser les opinions pour défendre une cause.
+[1173.81s - 1177.61s] | SPEAKER_05   | On se souvient par exemple de cette fausse image, « All eyes on Rafa ».
+[1177.61s - 1180.85s] | SPEAKER_05   | Là, l'utilisation de l'intelligence artificielle était manifeste.
+[1180.97s - 1184.17s] | SPEAKER_05   | L'image partagée 47 millions de fois en 4 jours seulement,
+[1184.17s - 1187.39s] | SPEAKER_05   | avait pour but de protester contre les bombardements israéliens.
+[1187.55s - 1193.19s] | SPEAKER_05   | Et puis, tout simplement, il peut s'agir d'une volonté de faire le buzz ou de monétiser un contenu qui devient viral.
+[1193.39s - 1195.33s] | SPEAKER_14   | Et voilà qui pose beaucoup de questions.
+[1195.73s - 1197.67s] | SPEAKER_05   | De nombreuses questions, éthiques surtout.
+[1197.81s - 1201.53s] | SPEAKER_05   | Je vous montre ici d'autres exemples d'images créées par intelligence artificielle.
+[1201.97s - 1205.85s] | SPEAKER_05   | Même si l'intention est louable, ces images peuvent fausser la couverture médiatique,
+[1206.01s - 1211.25s] | SPEAKER_05   | marginaliser certaines voix sur le terrain et même rompre la crédibilité des journalistes avec le public.
+[1211.25s - 1217.03s] | SPEAKER_05   | Et le problème, c'est qu'il n'existe actuellement aucun outil fiable permettant de déterminer avec certitude
+[1217.03s - 1220.01s] | SPEAKER_05   | si une image provient de l'intelligence artificielle ou non.
+[1220.53s - 1221.53s] | SPEAKER_14   | Merci Lou Bureau.
+[1221.67s - 1225.53s] | SPEAKER_14   | Et on voit qu'il faut faire très attention à toutes ces images qui circulent sur les réseaux sociaux.
+[1225.73s - 1226.97s] | SPEAKER_14   | Merci à vous.
+[1227.96s - 1230.22s] | SPEAKER_14   | Chine au cœur d'une nouvelle polémique.
+[1230.40s - 1236.18s] | SPEAKER_14   | Le géant chinois du commerce en ligne se voit épinglé pour vendre de poupées sexuelles en forme de fillettes.
+[1236.66s - 1239.16s] | SPEAKER_14   | La marque affirme les avoir retirées de sa plateforme.
+[1239.50s - 1241.14s] | SPEAKER_14   | La justice française est saisie.
+[1241.14s - 1247.48s] | SPEAKER_14   | Cette affaire survient à quelques jours de l'ouverture controversée de sa première boutique dans un grand magasin parisien.
+[1247.98s - 1250.42s] | SPEAKER_14   | Reportage Sigrid de Misoire, Claire Bondiot.
+[1251.66s - 1256.56s] | SPEAKER_13   | Son ours en peluche, bien serré dans les bras, elle a tout d'une vraie petite fille.
+[1257.71s - 1261.95s] | SPEAKER_13   | Les traits et le corps, avec tous les attributs physiques.
+[1262.89s - 1270.57s] | SPEAKER_13   | Cette poupée était présentée comme un jouet sexuel en vente à près de 187 euros sur le site d'e-commerce Chine.
+[1270.57s - 1274.09s] | SPEAKER_13   | C'est la répression des fraudes qui a lancé l'alerte.
+[1275.31s - 1281.57s] | SPEAKER_00   | Leur description et leur catégorisation sur le site permettent difficilement de douter du caractère pédopornographique des contenus.
+[1282.39s - 1286.49s] | SPEAKER_13   | Dans les rues de Paris ce matin, stupéfaction des Français rencontrés.
+[1287.90s - 1291.93s] | SPEAKER_12   | Qu'est-ce que vous en pensez quand vous le regardez comme ça ?
+[1291.93s - 1295.57s] | SPEAKER_07   | Oui, il n'y a pas vraiment de mots en fait.
+[1296.23s - 1300.15s] | SPEAKER_07   | On sait ce que ça évoque, mais surtout pour les gens qui consomment ce genre de produits.
+[1300.15s - 1302.55s] | SPEAKER_07   | Donc c'est horrible.
+[1303.33s - 1308.93s] | SPEAKER_13   | Le géant chinois a retiré de la vente cette poupée de son site et parle d'une défaillance majeure.
+[1309.63s - 1316.55s] | SPEAKER_03   | Nous prenons des mesures correctives immédiates et renforçons nos dispositifs internes afin d'éviter qu'une telle situation ne se reproduise.
+[1317.43s - 1322.73s] | SPEAKER_13   | Un scandale qui tombe mal à trois jours de l'ouverture d'un magasin chine à l'intérieur du BHV.
+[1323.25s - 1325.53s] | SPEAKER_13   | Il y a des affiches partout pour en faire la promotion.
+[1326.39s - 1330.19s] | SPEAKER_13   | Le géant chinois sera aussi accueilli dans 5 galeries Lafayette en province.
+[1330.79s - 1335.11s] | SPEAKER_13   | Une manière pour lui de redorer son image, ratée selon cette parisienne.
+[1336.34s - 1342.98s] | SPEAKER_13   | Une chose pareille soit autorisée sur leur site et qu'en plus on accueille un site comme ça au BHV, je pense que c'est vraiment une admission.
+[1343.74s - 1349.20s] | SPEAKER_13   | Convoité pour leur petit prix, un français sur trois a déjà acheté un vêtement chine ces 6 derniers mois.
+[1349.56s - 1355.10s] | SPEAKER_13   | Après avoir été épinglé pour ses mauvaises conditions de travail et son impact environnemental,
+[1355.10s - 1361.71s] | SPEAKER_13   | la quête de légitimité du géant chinois est à nouveau dans la tourmente des hommes et des
+[1361.71s - 1366.81s] | SPEAKER_14   | femmes déguisés en squelette non ce n'est pas pour halloween mais pour la fête des morts au
+[1366.81s - 1371.43s] | SPEAKER_14   | mexique c'est l'une des fêtes les plus importantes dans le pays c'est le jour où on rend hommage à
+[1371.43s - 1377.79s] | SPEAKER_14   | tous les défunts le tout dans une explosion de couleurs et de joie de vivre et c'est aussi le
+[1377.79s - 1382.29s] | SPEAKER_14   | jour des morts en france france vaillant nous propose une visite guidée au musée des dernières
+[1382.29s - 1390.08s] | SPEAKER_14   | paroles ou comment mourir sur un bon mot celui la fin bienvenue au musée des dernières paroles
+[1390.08s - 1395.06s] | SPEAKER_09   | entrée gratuite sortie définitive après avoir occupé le devant de la scène il serait dommage
+[1395.06s - 1400.88s] | SPEAKER_09   | de rater sa sortie prenez voltaire par exemple il est à l'agonie un prêtre vient le voir le
+[1400.88s - 1406.06s] | SPEAKER_09   | philosophe lui dit je vous en prie monsieur ne me tentez pas on lui proposait le salut il a
+[1406.06s - 1411.50s] | SPEAKER_09   | choisi la formule chez voltaire même la mort devait être bien écrite question politesse
+[1411.50s - 1418.12s] | SPEAKER_09   | Marie-Antoinette est la reine. Elle monte à l'échafaud le 16 octobre 1793. Dans son ascension,
+[1418.12s - 1422.70s] | SPEAKER_09   | elle écrase par inadvertance le pied d'un de ses bourreaux. Elle lui dit « Monsieur,
+[1422.70s - 1427.68s] | SPEAKER_09   | je vous demande pardon, je ne l'ai pas fait exprès ». La Révolution lui a pris la tête mais pas les
+[1427.68s - 1432.44s] | SPEAKER_09   | bonnes manières. Il y en a d'autres pour qui la mort est presque un soulagement. Hector Berlioz
+[1432.44s - 1437.84s] | SPEAKER_09   | dit dans son dernier souffle « Enfin, on va donc me laisser tranquille ». Après la Symphonie
+[1437.84s - 1443.27s] | SPEAKER_09   | fantastique, il ne restait plus qu'un silence fantastique. Vincent Van Gogh meurt dans une
+[1443.27s - 1448.75s] | SPEAKER_09   | chambre minuscule à Ouverse-Roise, non loin de Paris. Il dit à son frère Théo « La tristesse
+[1448.75s - 1453.99s] | SPEAKER_09   | durera toujours ». Van Gogh n'a jamais vendu qu'un tableau. Aujourd'hui, on s'arrache sa
+[1453.99s - 1461.27s] | SPEAKER_09   | mélancolie au prix du soleil. Frida Kahlo, elle, s'éteint au Mexique le 13 juillet 1954 à 47 ans.
+[1461.27s - 1466.91s] | SPEAKER_09   | Avant de mourir, elle écrit dans son carnet « J'espère que la sortie sera joyeuse et j'espère
+[1466.91s - 1473.09s] | SPEAKER_09   | ne jamais revenir. Frida Kahlo n'a pas quitté la vie, elle l'a repeinte en rouge, en bleu,
+[1473.09s - 1479.00s] | SPEAKER_09   | en douleur. Il semblerait que l'élégance soit d'abord une affaire de femme. Coco Chanel meurt
+[1479.00s - 1485.42s] | SPEAKER_09   | le 10 janvier 1971 à 87 ans. Elle s'adresse à sa femme de chambre. Vous voyez, c'est comme ça qu'on
+[1485.42s - 1492.14s] | SPEAKER_09   | meurt. Une phrase droite, ajustée, sans couture. Chez Chanel, même le trépas devait tomber juste.
+[1492.52s - 1495.28s] | SPEAKER_09   | Alors, quel sens donner à tous ces mots fameux ?
+[1495.28s - 1498.14s] | SPEAKER_09   | Peut-on avoir le dernier mot avec la mort ?
+[1498.14s - 1500.86s] | SPEAKER_09   | Mais après tout, c'est peut-être ça la vraie immortalité.
+[1501.30s - 1504.52s] | SPEAKER_09   | Une phrase qui survit à tout, même à celui qui l'a dite.
+[1506.14s - 1508.68s] | SPEAKER_14   | Et justement, quel est notre rapport avec la mort ?
+[1508.68s - 1511.14s] | SPEAKER_14   | Débat presque philosophique dans quelques minutes.
+[1511.32s - 1511.86s] | SPEAKER_14   | Restez avec nous.

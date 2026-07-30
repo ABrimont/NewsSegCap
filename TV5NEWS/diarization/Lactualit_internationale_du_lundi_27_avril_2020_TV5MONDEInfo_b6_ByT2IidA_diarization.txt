@@ -1,0 +1,149 @@
+INTERVALLE           | LOCUTEUR     | TEXTE
+----------------------------------------------------------------------------------------------------
+[009.20s - 013.40s] | SPEAKER_16   | Bonjour, nous sommes le 27 avril, voici le 12 minutes de TV5 Monde.
+[014.10s - 018.68s] | SPEAKER_16   | Relancer l'économie tout en protégeant les populations, c'est la problématique en Europe.
+[018.96s - 022.42s] | SPEAKER_16   | Après deux semaines de convalescence, Boris Johnson est de retour aux affaires,
+[022.52s - 025.64s] | SPEAKER_16   | alors que le bilan des décès quotidiens au Royaume-Uni est en baisse.
+[026.20s - 029.94s] | SPEAKER_16   | Il y a quelques heures, son discours était grave, mais plutôt optimiste.
+[031.28s - 035.16s] | SPEAKER_07   | Il est vrai que nous faisons des progrès avec moins d'admissions à l'hôpital,
+[035.76s - 039.76s] | SPEAKER_07   | Moins de patients atteints du Covid dans les services de soins intensifs.
+[040.78s - 041.70s] | SPEAKER_07   | Nous passons le pic.
+[042.70s - 047.66s] | SPEAKER_16   | L'entourage du Premier ministre songerait aux premières mesures de déconfinement.
+[048.32s - 054.76s] | SPEAKER_16   | La Sérénissime et l'Italie, aujourd'hui désertées, pourraient-elles elles aussi profiter d'un début de déconfinement ?
+[054.76s - 058.50s] | SPEAKER_16   | C'est le sens de la nouvelle étape lancée par le président du Conseil italien.
+[058.50s - 063.56s] | SPEAKER_16   | L'annonce de la reprise progressive de l'activité met dans la prudence.
+[065.29s - 072.29s] | SPEAKER_08   | Nous rouvrons à partir du 4 mai tout le secteur manufacturier de la construction ainsi que le commerce de gros.
+[072.79s - 074.19s] | SPEAKER_08   | C'est une étape très importante.
+[076.29s - 081.47s] | SPEAKER_16   | Durant sa conférence de presse confinée, Giuseppe Conte a appelé à la poursuite des règles sanitaires,
+[081.61s - 085.59s] | SPEAKER_16   | prévenant que la courbe des contaminations risquait de remonter.
+[086.93s - 091.65s] | SPEAKER_16   | Même défi pour la France. Actuellement, l'exécutif effectue les derniers arbitrages.
+[091.95s - 098.73s] | SPEAKER_16   | Demain, ici, à l'Assemblée nationale, le Premier ministre Edouard Philippe détaillera le plan de déconfinement pour le 11 mai.
+[099.19s - 102.93s] | SPEAKER_16   | Le retour à l'école et dans les entreprises, les transports publics, les masques, les tests.
+[103.43s - 107.37s] | SPEAKER_16   | A l'issue de la présentation, un débat, puis un vote ont été annoncés.
+[107.97s - 113.57s] | SPEAKER_16   | Des délais jugés bien trop courts par une partie de l'opposition et même selon certains membres de la majorité.
+[117.26s - 120.94s] | SPEAKER_03   | La Suisse a débuté ce matin la première étape de sa sortie de confinement.
+[120.94s - 124.34s] | SPEAKER_03   | plusieurs activités ont ainsi pu reprendre après six semaines d'arrêt,
+[124.48s - 126.50s] | SPEAKER_03   | comme les magasins de bricolage et les jardineries.
+[127.00s - 131.88s] | SPEAKER_03   | Des commerces dans lesquels un espace minimum garantissant la distanciation sociale de sécurité est assuré.
+[132.81s - 139.13s] | SPEAKER_02   | On a rebriefé notre personnel de façon à ce qu'il respecte les règles de sécurité et d'hygiène.
+[139.59s - 147.41s] | SPEAKER_02   | Et puis le restant, on a créé un circuit de flux des personnes pour éviter que les gens se rapprochent trop.
+[147.95s - 153.13s] | SPEAKER_03   | Les autres professions autorisées à nouveau à exercer sont celles qui ne sont en contact qu'avec un client à la fois,
+[153.29s - 158.45s] | SPEAKER_03   | comme les coiffeurs, les esthéticiennes ou les physiothérapeutes, les professions toutefois strictement encadrées.
+[158.63s - 161.23s] | SPEAKER_10   | On ne peut pas prendre autant de patients que ce qu'on avait l'habitude d'avoir.
+[161.59s - 165.75s] | SPEAKER_10   | Et puis le fait de devoir tout le temps penser à cette désinfection, à la distance sociale,
+[166.21s - 171.07s] | SPEAKER_10   | c'est une contrainte que tout le monde connaît ces jours, mais oui, dans l'activité professionnelle, c'est contraignant.
+[171.55s - 176.23s] | SPEAKER_03   | Même chose pour cette esthéticienne, les conséquences de chaque geste doivent être anticipées,
+[176.23s - 178.47s] | SPEAKER_03   | car la responsabilité est très grande.
+[179.21s - 181.79s] | SPEAKER_15   | On n'est pas tellement à l'aise parce qu'il faut vraiment réfléchir
+[181.79s - 184.03s] | SPEAKER_15   | à tout ce qu'on fait, tout ce qu'on prend.
+[184.55s - 188.37s] | SPEAKER_15   | Si je vais prendre un tube de crème, je m'en sers,
+[188.47s - 190.97s] | SPEAKER_15   | je la mets sur la cliente, je la mets dans la cuvette
+[190.97s - 193.35s] | SPEAKER_15   | et je désinfecte tout ce que j'ai touché.
+[193.63s - 197.35s] | SPEAKER_15   | Si je donne le virus, par exemple, à une personne
+[197.35s - 201.29s] | SPEAKER_15   | et qu'elle doit être intubée ou qu'elle décède,
+[202.01s - 203.85s] | SPEAKER_15   | je pense que je ne m'en remettrai pas.
+[204.85s - 209.07s] | SPEAKER_03   | Masques, gants et désinfections systématiques sont donc de rigueur dans ces professions.
+[210.06s - 215.26s] | SPEAKER_03   | Enfin, les garderies d'enfants ont aussi rouvert pour le plus grand bonheur des éducateurs et de certains parents sans doute,
+[215.86s - 217.36s] | SPEAKER_03   | mais pas toujours pour les enfants.
+[222.69s - 228.23s] | SPEAKER_08   | Un seul mot d'ordre en ce jour de rentrée scolaire à Pékin, le respect de normes d'hygiène particulièrement strictes.
+[228.23s - 235.67s] | SPEAKER_08   | Dans la capitale chinoise, seuls les lycéens de dernière année sont autorisés à reprendre les cours après plus de trois mois de vacances forcées.
+[235.67s - 239.75s] | SPEAKER_08   | Dans ce lycée, les arrivées doivent se faire par petits groupes et sans accolades,
+[240.31s - 245.87s] | SPEAKER_08   | avec dans tous les esprits éviter à tout prix une deuxième vague tant redoutée de Covid-19.
+[247.07s - 252.53s] | SPEAKER_07   | J'ai pris des masques, de l'éthanol pour la désinfection, des baguettes, des cuillères et des gants.
+[253.78s - 258.18s] | SPEAKER_07   | Quand je prends les transports en commun pour aller à l'école, le port des gants peut réduire les risques.
+[259.74s - 262.20s] | SPEAKER_08   | A Shanghai, la rentrée est étendue au collège.
+[262.20s - 263.98s] | SPEAKER_08   | Là aussi, toutes les mesures sont prises.
+[264.08s - 267.72s] | SPEAKER_08   | Marquage au sol pour respecter un mètre de distance entre chaque élève.
+[268.02s - 271.32s] | SPEAKER_08   | Port du masque, prise de température trois fois par jour.
+[271.88s - 274.58s] | SPEAKER_08   | De quoi rassurer les parents, en partie seulement.
+[277.34s - 280.70s] | SPEAKER_09   | Je m'inquiète de l'évolution de l'épidémie avec la réouverture des écoles.
+[281.26s - 284.92s] | SPEAKER_09   | Après tout, les enfants sont encore très jeunes et ils ne connaissent rien à l'hygiène.
+[285.46s - 287.28s] | SPEAKER_09   | Ils ont besoin des conseils des enseignants.
+[288.54s - 290.58s] | SPEAKER_08   | Les salles de classe ont dû être réaménagées.
+[290.58s - 294.52s] | SPEAKER_08   | les bureaux éloignés les uns des autres, séparés par des films plastiques.
+[295.14s - 298.90s] | SPEAKER_08   | A Wuhan, foyer de l'épidémie, ce sont les classes que l'on désinfecte
+[298.90s - 301.68s] | SPEAKER_08   | avant la reprise des cours prévues le 6 mai prochain.
+[307.02s - 311.24s] | SPEAKER_13   | La quarantaine pour ces patients, c'est ici que les soignants effectuent le prélèvement,
+[311.64s - 313.86s] | SPEAKER_13   | le test de dépistage du Covid-19.
+[314.50s - 317.42s] | SPEAKER_13   | Dans cette pièce isolée, les malades attendent et se reposent.
+[317.66s - 319.54s] | SPEAKER_13   | A l'extérieur, l'équipe se désinfecte.
+[320.26s - 322.68s] | SPEAKER_13   | A l'hôpital de Pekin, dans la banlieue dakaroise,
+[322.68s - 324.42s] | SPEAKER_13   | tout est en place pour l'accueil des malades.
+[324.42s - 331.02s] | SPEAKER_13   | Les mesures de distanciation et d'hygiène sont respectées, mais le matériel de protection tente à manquer.
+[331.66s - 333.00s] | SPEAKER_13   | Pour le moment, les équipes gèrent.
+[334.55s - 338.13s] | SPEAKER_12   | Donc tout patient qui vient à l'hôpital devra systématiquement passer par la salle de tri
+[338.13s - 345.47s] | SPEAKER_12   | où il sera des consignes qui seront prises, un petit interrogatoire,
+[346.25s - 351.25s] | SPEAKER_12   | pour décider qu'il aille voir son médecin traitant, qu'il aille au niveau des urgences,
+[351.43s - 354.03s] | SPEAKER_12   | ou bien qu'on l'isole tout simplement si c'est un cas suspect.
+[354.75s - 358.56s] | SPEAKER_13   | Le ministère de la Santé a demandé que le nombre de tests augmente.
+[358.94s - 362.84s] | SPEAKER_13   | Les derniers chiffres officiels montrent une accélération du rythme des contaminations.
+[363.38s - 365.58s] | SPEAKER_13   | Plus de 300 nouveaux cas en une semaine.
+[366.32s - 372.40s] | SPEAKER_13   | À ce jour, plus de 730 malades confirmés, 440 patients sous traitement à travers le pays.
+[372.96s - 375.56s] | SPEAKER_13   | De quoi redouter une intensification de l'épidémie.
+[376.04s - 379.76s] | SPEAKER_01   | En Afrique, on pense que peut-être que c'est le climat qui nous protège un peu.
+[379.76s - 384.16s] | SPEAKER_01   | Il y a une certaine humilité et tout ce que se dit, la vaccination contre le BCG.
+[384.70s - 388.00s] | SPEAKER_01   | Mais moi, personnellement, comme on voit que le nombre de cas augmente progressivement,
+[388.10s - 391.74s] | SPEAKER_01   | mais lentement, j'ai peur que ça s'étende, mais plus lentement qu'ailleurs.
+[392.58s - 394.76s] | SPEAKER_13   | Depuis plus d'une semaine, le port du masque est obligatoire,
+[395.52s - 398.48s] | SPEAKER_13   | dont les services publics, les transports, les commerces.
+[398.88s - 403.62s] | SPEAKER_13   | En cette période de ramadan, le couvre-feu s'installe sur le pays chaque soir à partir de 20h.
+[403.96s - 406.76s] | SPEAKER_13   | Et interdiction est faite de circuler entre des régions.
+[406.76s - 412.10s] | SPEAKER_13   | Des mesures pas toujours rigoureusement respectées, le virus continue de se propager.
+[416.88s - 419.64s] | SPEAKER_06   | Cela ressemble presque à une chambre d'hôpital.
+[420.06s - 426.42s] | SPEAKER_06   | Mais Albert, rescapé du Covid-19, est soigné depuis quelques jours dans un hôtel de la banlieue parisienne.
+[427.02s - 433.06s] | SPEAKER_06   | A 71 ans, elle a vaincu le virus, mais pas question pour l'instant de retrouver son mari à la maison.
+[433.42s - 434.72s] | SPEAKER_17   | Ici, mon mari me manque.
+[435.44s - 439.04s] | SPEAKER_17   | Ainsi que lui, il me manque, moi je le manque aussi.
+[439.68s - 443.02s] | SPEAKER_06   | Albert est encore trop faible et peut-être même contagieuse.
+[443.54s - 445.56s] | SPEAKER_06   | Alors il faut se contenter du téléphone.
+[446.72s - 449.38s] | SPEAKER_17   | Je te fais un gros bisou et je te souhaite bonne journée.
+[449.88s - 450.98s] | SPEAKER_17   | Gros, gros bisou.
+[451.70s - 456.18s] | SPEAKER_06   | Albert, comme des milliers de personnes qui ont survécu au Covid-19 en France,
+[456.56s - 458.12s] | SPEAKER_06   | est dans une situation complexe.
+[458.46s - 463.14s] | SPEAKER_06   | Elle a encore besoin de soins, mais elle n'est plus assez malade pour rester à l'hôpital.
+[463.52s - 466.66s] | SPEAKER_06   | Alors une association locale en banlieue parisienne a eu une idée.
+[467.20s - 474.14s] | SPEAKER_06   | Louer des hôtels et créer une sorte de sas, un pont entre l'hôpital et le retour à la vie normale.
+[474.72s - 477.58s] | SPEAKER_06   | Avantage, ça coûte aussi beaucoup moins cher.
+[478.14s - 484.62s] | SPEAKER_00   | Si quelqu'un n'a pas besoin de soins techniques, il n'a aucune raison de rester à l'hôpital pour 1100 euros.
+[484.62s - 492.22s] | SPEAKER_00   | Vous imaginez une personne qui a resté une semaine de plus à l'hôpital, ça fait 7700 euros.
+[492.86s - 497.44s] | SPEAKER_06   | Ici, une chambre coûte seulement 54 euros par jour et par personne.
+[497.88s - 502.26s] | SPEAKER_06   | Les soignants, médecins et infirmiers des villes aux alentours se relaient au chevet des malades.
+[502.76s - 507.78s] | SPEAKER_06   | Un projet pour l'instant testé en Ile-de-France à l'initiative de l'Agence régionale de santé
+[507.78s - 511.42s] | SPEAKER_06   | et qui pourrait être décliné sur tout le territoire.
+[515.81s - 518.71s] | SPEAKER_13   | Des gestes de précaution d'hygiène sans cesse répétés.
+[518.71s - 524.49s] | SPEAKER_13   | A l'entrée de la chambre d'un malade du Covid-19, les soignants ont filmasque, gants, blouses.
+[524.49s - 528.93s] | SPEAKER_13   | A la sortie, ces déchets à risque infectieux sont jetés dans une poubelle dédiée.
+[529.41s - 533.39s] | SPEAKER_13   | Des règles pour protéger le personnel et éviter que les germes ne se dispersent.
+[537.23s - 542.47s] | SPEAKER_13   | Ces déchets hautement sensibles doivent être stockés le minimum de temps possible et traités avec rigueur.
+[542.87s - 546.45s] | SPEAKER_13   | Étiquetage, provenance, date, la traçabilité est essentielle.
+[547.05s - 550.65s] | SPEAKER_13   | Depuis le début de l'épidémie, le volume des déchets hospitaliers a explosé.
+[551.11s - 553.75s] | SPEAKER_13   | Les soignants et le personnel se changent très régulièrement.
+[553.75s - 559.45s] | SPEAKER_11   | On étend un petit peu la définition des déchets à risque infectieux aux équipements de protection individuelle,
+[559.65s - 566.17s] | SPEAKER_11   | même s'ils n'ont pas été souillés, parce qu'on travaille dans un contexte avec une charge virale qui peut être importante.
+[567.63s - 574.81s] | SPEAKER_13   | Direction ensuite les usines d'incinération. Les bains y sont scannés. Objectif zéro contact entre les employés et les déchets.
+[575.25s - 580.63s] | SPEAKER_13   | Le traitement doit se faire rapidement. Dans les fours, la température moyenne affiche plus de 1000 degrés Celsius.
+[580.63s - 584.13s] | SPEAKER_13   | De quoi tuer le virus ? L'usine fonctionne à plein régime.
+[584.33s - 589.75s] | SPEAKER_14   | On a dû quasiment doubler notre capacité mécanique de traitement,
+[590.29s - 594.67s] | SPEAKER_14   | doubler nos équipements en place afin d'assurer tout le traitement,
+[596.04s - 599.88s] | SPEAKER_14   | et puis aussi travailler 7 jours sur 7, 24 heures sur 24.
+[600.66s - 603.66s] | SPEAKER_13   | Ces mesures sanitaires ne s'arrêtent pas aux portes des hôpitaux.
+[604.10s - 609.30s] | SPEAKER_13   | Pour limiter la propagation du virus, les particuliers sont encouragés à gérer prudemment leurs déchets.
+[609.80s - 615.00s] | SPEAKER_13   | Mouchoirs, masques et gants doivent se jeter dans des sacs fermés et non dans la nature.
+[615.10s - 620.52s] | SPEAKER_04   | Bonjour, c'est Olivier Desvaux-Lot.
+[620.64s - 623.40s] | SPEAKER_04   | Alors, Volo, normalement, c'est deux frangins, mais confinement oblige.
+[624.87s - 627.01s] | SPEAKER_04   | Voilà, c'est moi sans mon frère.
+[627.27s - 630.61s] | SPEAKER_04   | Moi, mes enfants me structurent bien mes journées, puisqu'il y a des devoirs à faire.
+[631.03s - 638.63s] | SPEAKER_04   | On réalise à quel point le boulot d'un site ou de prof est un boulot difficile, si jamais on l'avait oublié.
+[638.91s - 642.17s] | SPEAKER_04   | Voilà, moi, je vais essayer de profiter de ce confinement pour lire un peu,
+[642.33s - 644.61s] | SPEAKER_04   | parce que je ne lis plus beaucoup ces temps-ci.
+[644.61s - 648.69s] | SPEAKER_04   | alors ça tombe bien parce que ma soeur, notre soeur, en tout cas ma soeur m'avait
+[648.69s - 651.93s] | SPEAKER_04   | offert des bouquins à Noël donc j'ai deux bouquins à lire que j'ai très hâte
+[651.93s - 656.43s] | SPEAKER_04   | de lire, faut que j'en finisse un autre avant que j'ai pas là d'ailleurs.
+[656.43s - 659.91s] | SPEAKER_04   | Donc c'est la biographie de Magellan par Steven Zweig, moi j'aime beaucoup Steven Zweig
+[659.91s - 663.65s] | SPEAKER_04   | et en l'occurrence les bios qu'il fait. Et puis après ma soeur m'a dit que ce
+[663.65s - 668.07s] | SPEAKER_04   | bouquin là ça allait beaucoup me plaire et elle me connaît un peu. Juste pour
+[668.07s - 674.29s] | SPEAKER_04   | rigoler, voilà mon père m'avait prêté un bouquin qui date des années, la fin des
+[674.29s - 682.33s] | SPEAKER_04   | années 70 pourquoi sont-ils si pauvres c'est sur voilà des bouquins de stats et d'analysé du
+[682.33s - 687.89s] | SPEAKER_04   | sous-développement j'ai commencé à lire c'est assez effrayant parce que ça ça a presque 50
+[687.89s - 695.57s] | SPEAKER_04   | ans et les choses qui sont pointés dedans sont d'une actualité impressionnante bon confinement à
+[695.57s - 721.27s] | SPEAKER_05   | tous à ce qu'on dit à ce qu'on dit

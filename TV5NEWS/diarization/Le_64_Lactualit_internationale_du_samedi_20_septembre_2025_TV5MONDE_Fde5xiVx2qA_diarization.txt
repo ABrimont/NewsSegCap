@@ -1,0 +1,296 @@
+INTERVALLE           | LOCUTEUR     | TEXTE
+----------------------------------------------------------------------------------------------------
+[006.45s - 011.27s] | SPEAKER_14   | Vous regardez TV5MONDE, bienvenue. Nous sommes ensemble pour 64 minutes.
+[011.49s - 017.13s] | SPEAKER_14   | A la une de l'actualité, Moscou dément toute incursion dans l'espace aérien de l'Estonie.
+[017.47s - 021.77s] | SPEAKER_14   | Voilà qui accroît encore les tensions dans la région, prévient la chef de la diplomatie européenne.
+[022.21s - 028.29s] | SPEAKER_14   | Tallinn en appelle à l'OTAN avec l'article 4. Une réunion est prévue en début de semaine.
+[029.35s - 033.99s] | SPEAKER_14   | Des visas à 100 000 dollars, une carte de séjour à 1 million.
+[033.99s - 040.03s] | SPEAKER_14   | Donald Trump a signé le décret qui permet aux étrangers les plus qualifiés ou les plus riches de venir aux Etats-Unis.
+[040.59s - 043.71s] | SPEAKER_14   | L'Inde s'inquiète du coût de ces sésames. On vous explique pourquoi.
+[044.77s - 050.99s] | SPEAKER_14   | Opération planète propre. Ce week-end, vous êtes nombreux, nombreuses à participer au World Cleanup Day.
+[051.33s - 056.63s] | SPEAKER_14   | De Pointe-Noire au Congo à Argenteuil en France, une mobilisation citoyenne pour un monde sans déchets.
+[056.99s - 060.15s] | SPEAKER_14   | Est-ce efficace ? Je poserai la question à notre invitée.
+[060.15s - 063.71s] | SPEAKER_14   | Et les femmes, elles sont en première ligne dans les conflits
+[063.71s - 065.75s] | SPEAKER_14   | On le voit à Gaza, au Soudan, en Ukraine
+[065.75s - 069.39s] | SPEAKER_14   | Mais elles ne sont que 10% à participer aux négociations de paix
+[069.39s - 072.97s] | SPEAKER_14   | Faut-il mettre en place une diplomatie féministe ?
+[072.97s - 075.85s] | SPEAKER_14   | Nos invités plaident pour, c'est notre grand angle
+[075.85s - 080.57s] | SPEAKER_14   | Et dans notre rendez-vous culture, rencontre avec Feu Chatterton
+[080.57s - 084.13s] | SPEAKER_14   | Ce groupe français signe un quatrième album encensé par la critique
+[084.13s - 088.29s] | SPEAKER_14   | Notre chroniqueur Nicolas Georges nous emmène dans leur labyrinthe
+[088.29s - 089.83s] | SPEAKER_14   | 64 minutes, c'est parti
+[089.83s - 100.72s] | SPEAKER_14   | Des perturbations, des annulations. Si vous prenez l'avion à Londres, Berlin ou Bruxelles, vous allez devoir prendre votre mal en patience.
+[101.14s - 106.58s] | SPEAKER_14   | Le trafic aérien européen est perturbé par une cyberattaque. Les précisions de l'Oubluron.
+[109.06s - 114.72s] | SPEAKER_16   | Des aéroports sont complètement paralysés à Londres, Berlin ou encore à Bruxelles.
+[114.72s - 120.16s] | SPEAKER_16   | Ce matin, des milliers de voyageurs ont découvert que leur vol était annulé ou retardé.
+[120.16s - 124.88s] | SPEAKER_16   | En cause, une cyberattaque qui a causé d'importantes perturbations techniques.
+[126.10s - 129.50s] | SPEAKER_14   | Oui, c'est triste, mais nous ne sommes pas les seuls apparemment.
+[129.88s - 132.36s] | SPEAKER_14   | C'est comme ça partout, enfin, presque partout.
+[133.38s - 138.22s] | SPEAKER_16   | Presque partout, car l'entreprise Collins Aerospace, touchée par la cyberattaque,
+[138.58s - 143.18s] | SPEAKER_16   | opérait simultanément dans plusieurs de ses aéroports européens comme prestataire.
+[144.56s - 149.78s] | SPEAKER_12   | La cyberattaque a visé une entreprise externe qui gère l'enregistrement et l'embarquement des passagers.
+[149.78s - 154.22s] | SPEAKER_12   | Ce système est actuellement inutilisable. Nous devons rentrer les données manuellement.
+[154.68s - 158.62s] | SPEAKER_12   | Cela prend du temps aux passagers avec des retards, des annulations et des files d'attente.
+[160.42s - 164.20s] | SPEAKER_16   | L'origine de la cyberattaque reste pour le moment inconnue.
+[164.58s - 170.36s] | SPEAKER_16   | Des enquêtes ont été ouvertes. Pour ce spécialiste aéronautique, cet incident est particulièrement grave.
+[170.78s - 177.00s] | SPEAKER_16   | Collins Aerospace, la société visée, est pourtant reconnue pour la robustesse de ses défenses informatiques.
+[177.00s - 181.90s] | SPEAKER_16   | Elle appartient à RTX, le plus grand groupe de défense et d'aviation au monde.
+[182.26s - 189.04s] | SPEAKER_03   | Collins fournit le gouvernement britannique et d'autres gouvernements à travers le monde, dont le gouvernement australien.
+[189.52s - 193.92s] | SPEAKER_03   | Je pense qu'il faut que l'on s'inquiète vraiment que leur système ait été altéré de cette manière.
+[194.42s - 198.80s] | SPEAKER_03   | Nous ignorons la cause exacte de cette cyberattaque, mais elle est extrêmement inquiétante.
+[200.20s - 205.96s] | SPEAKER_16   | La Russie est régulièrement accusée d'avoir recours à des cyberattaques contre les infrastructures européennes.
+[205.96s - 210.82s] | SPEAKER_16   | Mais le Kremlin n'est pas le seul pays à être en mesure d'organiser ce genre d'opérations.
+[211.34s - 215.90s] | SPEAKER_16   | La Corée du Nord a elle aussi fréquemment recours à des attaques et piratage informatique.
+[216.48s - 227.58s] | SPEAKER_16   | Selon un rapport de l'entreprise Thales, 27 cyberattaques ont visé le secteur aérien entre janvier 2024 et avril 2025, soit une hausse de près de 600% en seulement un an.
+[229.44s - 234.88s] | SPEAKER_14   | Moscou dément toute incursion dans l'espace aérien de l'Estonie, une version contredite par Tallinn.
+[234.88s - 240.04s] | SPEAKER_14   | L'OTAN a réagi en dépêchant des avions de combat. C'était hier. L'Europe est-elle menacée ?
+[240.04s - 243.84s] | SPEAKER_14   | L'Alliance Atlantique se réunit en début de semaine. On fait le point avec Anaïs Sanquet.
+[245.56s - 249.30s] | SPEAKER_11   | Ce sont les avions russes qui auraient violé l'espace aérien européen.
+[249.70s - 255.32s] | SPEAKER_11   | Ces clichés ont été capturés par l'armée suédoise, envoyés en renfort dans le golfe de Fallande.
+[256.26s - 263.10s] | SPEAKER_11   | Selon l'OTAN, trois avions de chasse russes, des MiG-31, sont repérés alors qu'ils pénètrent dans l'espace aérien estonien.
+[263.10s - 273.10s] | SPEAKER_11   | Une intrusion contrée par la force atlantique qui très vite fait décoller des appareils d'Italie, de Finlande et de Suède pour faire fuir les avions russes.
+[274.06s - 276.88s] | SPEAKER_11   | Au total, l'incursion aura duré 12 minutes.
+[277.72s - 282.66s] | SPEAKER_11   | Pour le gouvernement estonien, il s'agit d'une provocation d'une audace sans précédent.
+[283.58s - 289.92s] | SPEAKER_07   | Le fait de rester si longtemps dans l'espace aérien estonien révèle au minimum une intention malveillante, voire une opération planifiée.
+[289.92s - 294.10s] | SPEAKER_11   | Des accusations contestées par le Kremlin.
+[295.12s - 300.60s] | SPEAKER_16   | Pendant le vol, les avions russes ne se sont pas écartés de la route aérienne convenue et n'ont pas violé l'espace aérien estonien.
+[301.14s - 306.88s] | SPEAKER_11   | Selon l'Estonie, c'est la quatrième fois cette année que la Russie pénètre illégalement dans son espace aérien.
+[306.88s - 310.78s] | SPEAKER_11   | Mais c'est la première fois que des avions russes s'y attardent aussi longtemps.
+[310.78s - 320.00s] | SPEAKER_11   | Pour l'Europe, il s'agit d'une nouvelle provocation alors que le 10 septembre dernier, 19 drones russes avaient déjà survolé la Pologne.
+[320.58s - 328.34s] | SPEAKER_00   | Nous ne devons montrer aucune faiblesse car la faiblesse incite la Russie à aller plus loin. Les Russes deviennent de plus en plus dangereux.
+[330.98s - 338.46s] | SPEAKER_11   | Plusieurs pays européens, dont la France, ont déployé cette semaine des avions de chasse afin de protéger le ciel polonais
+[338.46s - 342.22s] | SPEAKER_11   | et garantir la sécurité des frontières européennes.
+[343.19s - 345.91s] | SPEAKER_14   | Que penser de ces incursions qui s'enchaînent ?
+[345.91s - 349.61s] | SPEAKER_14   | Bonsoir Ulrich Bouna, vous êtes chercheur associé chez Eurocréative,
+[349.73s - 353.01s] | SPEAKER_14   | un groupe de réflexion français sur l'Europe centrale et orientale.
+[353.35s - 356.71s] | SPEAKER_14   | Déjà un mot de cette cyberattaque, rien ne dit que ce soit les Russes,
+[356.71s - 362.51s] | SPEAKER_14   | mais est-ce que c'est plausible, vous qui avez écrit un livre sur la guerre hybride en Ukraine ?
+[362.51s - 364.11s] | SPEAKER_07   | C'est tout à fait possible, effectivement.
+[365.05s - 368.99s] | SPEAKER_07   | Ce n'est pas comme le disait le reportage, il y a d'autres pays qui en sont tout à fait capables,
+[368.99s - 374.33s] | SPEAKER_07   | la Corée du Nord, l'Iran, la Chine sont aussi des pays qui ont cette capacité à, on va dire,
+[374.33s - 380.99s] | SPEAKER_07   | perturber numériquement l'espace global. Mais effectivement, l'un des suspects principaux,
+[380.99s - 385.13s] | SPEAKER_07   | étant donné que ça s'est passé en Europe, il est possible que ce soit effectivement la Russie qui
+[385.13s - 390.09s] | SPEAKER_07   | a tout à fait cette capacité justement à nous perturber. Et finalement, l'un des objectifs de
+[390.09s - 393.87s] | SPEAKER_07   | ces opérations, c'est de montrer justement que finalement, plus la guerre dure et plus la Russie
+[393.87s - 398.05s] | SPEAKER_07   | est capable de nous perturber, que ce soit en rentrant dans nos espaces aériens ou en perturbant
+[398.05s - 401.89s] | SPEAKER_14   | notre vie quotidienne oui alors justement incursions en pologne en estonie même si
+[401.89s - 407.43s] | SPEAKER_14   | la moscou dément deux pays de l'otan ils ont demandé que l'article 4 soit activée qu'est
+[407.43s - 412.49s] | SPEAKER_07   | ce que cela implique donc ça alors si vous voulez l'article 4 c'est simplement un pays
+[412.49s - 417.29s] | SPEAKER_07   | qui demande grosso modo une réunion d'urgence pour simplifier les choses où tout le monde se réunit
+[417.29s - 421.13s] | SPEAKER_07   | pour décider un petit peu ce que l'on va faire ça enclenche pas c'est pas la première fois que
+[421.13s - 424.41s] | SPEAKER_07   | la banque là c'est la deuxième fois en deux semaines mais c'est pas la première fois que
+[424.41s - 430.07s] | SPEAKER_07   | L'article 4 est déclenché depuis le début de la guerre entière en Ukraine en 2022.
+[430.65s - 435.43s] | SPEAKER_07   | Mais ce qui pose véritablement problème, je dirais qu'au-delà de chaque opération, c'est la fréquence.
+[435.81s - 438.53s] | SPEAKER_07   | On se retrouve quand même dans une situation où effectivement, en deux semaines,
+[438.87s - 441.57s] | SPEAKER_07   | il y a eu la Pologne, l'Estonie, mais il y a eu aussi la Roumanie,
+[441.67s - 445.35s] | SPEAKER_07   | trois espaces aériens violés par des aéronefs russes, on va dire.
+[445.71s - 451.33s] | SPEAKER_07   | Et donc, c'est cette fréquence et cette volonté clairement délibérée de tester la réaction de l'OTAN
+[451.33s - 452.65s] | SPEAKER_07   | qui pose véritablement problème.
+[452.65s - 459.03s] | SPEAKER_14   | Oui, il y a eu des attaques nocturnes encore la nuit dernière sur l'Ukraine et près de la frontière avec la Pologne.
+[459.39s - 466.05s] | SPEAKER_14   | Est-ce qu'il faut y voir justement une volonté de monter en puissance, une sorte de harcèlement presque,
+[466.41s - 470.33s] | SPEAKER_14   | alors pas pour les Ukrainiens psychologiques mais pour le reste de l'Europe ?
+[470.33s - 474.81s] | SPEAKER_07   | Je pense qu'il y a vraiment deux choses, c'est-à-dire que les frappes qu'on a vues cette nuit effectivement sont des frappes sur l'Ukraine
+[474.81s - 479.97s] | SPEAKER_07   | qui concernaient essentiellement l'Ukraine, mais ce que l'on voyait jusqu'à peut-être il y a quelques mois
+[479.97s - 485.63s] | SPEAKER_07   | où effectivement on avait des fois des drones russes qui rentraient dans l'espace aérien polonais ou roumain pour repartir derrière.
+[485.79s - 488.09s] | SPEAKER_07   | C'était des choses malheureusement auxquelles on s'était habitués.
+[488.47s - 491.31s] | SPEAKER_07   | Là, ce que l'on constate véritablement, c'est 19 drones sur la Pologne,
+[491.47s - 494.75s] | SPEAKER_07   | c'est trois avions de chasse qui sont restés 12 minutes dans l'espace aérien estonien.
+[495.11s - 498.05s] | SPEAKER_07   | C'est une volonté délibérée de nous provoquer et de tester notre réaction,
+[498.13s - 501.09s] | SPEAKER_07   | de voir comment on réagit, sous quel délai, quels moyens on met en œuvre
+[501.09s - 504.15s] | SPEAKER_07   | et surtout quelle est la réponse politique qu'on apporte derrière.
+[504.63s - 508.67s] | SPEAKER_07   | Donc, si vous voulez, il y a effectivement des bombardements sur l'Ukraine quasiment au quotidien,
+[508.67s - 511.59s] | SPEAKER_07   | désormais toutes les nuits, et c'est dramatique pour les Ukrainiens.
+[511.93s - 514.63s] | SPEAKER_07   | Mais là, je trouve que sur ce qui s'est passé en Pologne et en Estonie,
+[514.69s - 515.77s] | SPEAKER_07   | on est vraiment sur deux choses différentes,
+[515.85s - 519.21s] | SPEAKER_07   | où là, c'est la Russie qui s'adresse directement aux Européens et à l'OTAN.
+[519.35s - 521.21s] | SPEAKER_14   | – Alors, vous dites qu'ils attendent la réponse.
+[521.49s - 524.51s] | SPEAKER_14   | Quelle réponse faut-il donner pour être ferme ?
+[524.51s - 526.44s] | SPEAKER_07   | – C'est la vraie question.
+[527.18s - 529.62s] | SPEAKER_07   | Mais en tous les cas, on voit bien que la réponse actuelle ne suffit pas.
+[529.74s - 532.96s] | SPEAKER_07   | La réponse actuelle ne suffit pas à dissuader les Russes de tester le système.
+[533.70s - 536.94s] | SPEAKER_07   | Donc la réponse, c'est qu'il va falloir probablement déjà renforcer la présence,
+[536.94s - 539.44s] | SPEAKER_07   | c'est déjà un peu le cas, on voit effectivement des pilotes de Rafale
+[539.44s - 541.82s] | SPEAKER_07   | qui sont installés désormais en Pologne, trois rafales.
+[542.24s - 543.32s] | SPEAKER_07   | C'est un signalement stratégique.
+[543.80s - 545.52s] | SPEAKER_07   | Donc il va y avoir ce genre de signalement stratégique,
+[545.64s - 547.18s] | SPEAKER_07   | probablement des discours politiques.
+[547.36s - 549.42s] | SPEAKER_07   | Mais j'ai envie de dire qu'un peu sur le modèle de la bâtie,
+[549.88s - 553.48s] | SPEAKER_07   | de ce qui s'est fait en Baltique, il va falloir muscler, entre guillemets, notre jeu.
+[553.88s - 557.08s] | SPEAKER_07   | C'est-à-dire qu'en Baltique, on avait de plus en plus de câbles
+[557.08s - 560.04s] | SPEAKER_07   | qui étaient coupés par des navires téléguidés par les Russes.
+[560.04s - 562.74s] | SPEAKER_07   | Et donc effectivement, on a renforcé la sécurité et la surveillance
+[562.74s - 564.42s] | SPEAKER_07   | et on a commencé à raisonner des navires.
+[564.94s - 568.70s] | SPEAKER_07   | Donc si je transpose, et ça a fonctionné, on n'en a même plus d'ailleurs
+[568.70s - 570.02s] | SPEAKER_07   | depuis des mois, des coupures de cap.
+[570.16s - 573.16s] | SPEAKER_07   | Donc, si je transpose un peu les choses, je ne peux pas anticiper,
+[573.34s - 575.38s] | SPEAKER_07   | je ne suis pas en position de décisionnaire, mais effectivement,
+[575.52s - 578.30s] | SPEAKER_07   | on pourrait déjà partir du principe que, par exemple,
+[578.36s - 580.16s] | SPEAKER_07   | tous les drones qui survolent l'espace aérien de l'OTAN
+[580.16s - 581.44s] | SPEAKER_07   | doivent être abattus, premier point.
+[581.94s - 584.08s] | SPEAKER_07   | Et deuxième point, on peut imaginer qu'effectivement,
+[584.12s - 587.90s] | SPEAKER_07   | les avions de chasse qui décideraient de rentrer de façon délibérée
+[587.90s - 591.30s] | SPEAKER_07   | et prolongée dans l'espace aérien, ils pourraient probablement
+[591.30s - 594.00s] | SPEAKER_07   | être interceptés de façon un peu plus virulente.
+[594.08s - 595.28s] | SPEAKER_07   | Je ne parle pas d'abattre les avions.
+[595.28s - 602.58s] | SPEAKER_07   | On rentrerait véritablement dans une escalade, mais c'est probablement l'un des aspects qui doit être sur la table,
+[602.66s - 605.24s] | SPEAKER_07   | c'est-à-dire au bout d'un moment, au moins des tirs de secondes, ce genre de choses,
+[605.56s - 611.56s] | SPEAKER_07   | pour faire comprendre aux Russes qu'effectivement, on ne plaisante pas avec l'intégrité territoriale et aérienne de l'Union européenne.
+[611.78s - 612.74s] | SPEAKER_07   | Je rajouterais juste un point.
+[613.12s - 617.82s] | SPEAKER_07   | Si on renverse la situation, lorsqu'on a des avions de chasse, par exemple, européens,
+[618.14s - 621.68s] | SPEAKER_07   | qui ne s'approchent pas très très loin des frontières de la Russie,
+[621.68s - 627.30s] | SPEAKER_07   | et ils sont immédiatement identifiés et ce qu'on appelle illuminés par des radars de la DCA russe,
+[627.40s - 630.14s] | SPEAKER_07   | c'est-à-dire grosso modo leur faire comprendre que les Russes sont capables de les abattre.
+[630.28s - 632.98s] | SPEAKER_07   | Donc on voit bien qu'effectivement la Russie ne tolérerait pas ce genre de choses.
+[633.60s - 637.84s] | SPEAKER_14   | Merci Ulrich Bouna, en direct dans 64 minutes. Merci à vous.
+[638.32s - 641.92s] | SPEAKER_14   | L'Inde se dit inquiète du coup des visas H1B américains.
+[642.04s - 645.52s] | SPEAKER_14   | C'est le sésame pour les travailleurs ultra qualifiés, notamment ceux de la tech.
+[645.62s - 649.88s] | SPEAKER_14   | Il faudra compter au moins 100 000 dollars, mais pour obtenir une gold card,
+[649.88s - 653.48s] | SPEAKER_14   | d'une carte de séjour dorée, il faudra payer beaucoup plus cher.
+[653.60s - 654.10s] | SPEAKER_14   | Carole Vallade.
+[655.44s - 659.04s] | SPEAKER_13   | C'est une carte de séjour non plus verte, mais en or.
+[659.36s - 663.54s] | SPEAKER_13   | A 1 million de dollars, 2 millions si elle est prise en charge par une entreprise.
+[664.66s - 667.64s] | SPEAKER_07   | Nous avons besoin de travailleurs, nous avons besoin de travailleurs,
+[667.84s - 669.44s] | SPEAKER_07   | nous avons besoin d'excellents travailleurs.
+[669.78s - 672.34s] | SPEAKER_07   | Cela garantit en grande partie que c'est ce qui va se passer.
+[673.22s - 677.94s] | SPEAKER_13   | Cette carte est destinée à des citoyens étrangers aux qualités dites exceptionnelles
+[677.94s - 681.60s] | SPEAKER_13   | qui bénéficieront d'un traitement accéléré de leur procédure de visa.
+[682.06s - 685.16s] | SPEAKER_13   | Dans la foulée, Donald Trump annonce une deuxième réforme,
+[685.54s - 692.02s] | SPEAKER_13   | une taxe annuelle de 100 000 dollars pour certains visas de travail très utilisés dans le secteur de la technologie.
+[692.58s - 701.24s] | SPEAKER_04   | Cette proclamation aura pour effet d'augmenter à 100 000 dollars les frais que les entreprises doivent payer pour parrainer les candidats au visa H1B.
+[701.70s - 705.60s] | SPEAKER_04   | Cela permettra de s'assurer que les personnes qu'elles font venir sont réellement très qualifiées
+[705.60s - 708.24s] | SPEAKER_04   | et qu'elles ne peuvent pas être remplacées par les travailleurs américains.
+[708.66s - 712.50s] | SPEAKER_04   | Cela protégera donc les travailleurs américains tout en garantissant aux entreprises
+[712.50s - 717.04s] | SPEAKER_04   | la possibilité d'embaucher des personnes vraiment exceptionnelles et de les faire venir aux Etats-Unis.
+[717.80s - 722.36s] | SPEAKER_13   | L'an dernier, les Etats-Unis ont approuvé près de 400 000 visas H1B
+[722.36s - 728.66s] | SPEAKER_13   | pour des travailleurs étrangers ultra qualifiés, scientifiques, ingénieurs et programmateurs informatiques.
+[729.22s - 734.56s] | SPEAKER_13   | Cette annonce s'ajoute à un arsenal de mesures anti-immigration prises par le gouvernement américain
+[734.56s - 738.88s] | SPEAKER_13   | qui procèdent à des expulsions massives de personnes en situation irrégulière.
+[739.50s - 741.14s] | SPEAKER_13   | Une politique controversée.
+[741.72s - 744.90s] | SPEAKER_13   | Hier, des affrontements ont éclaté à Chicago, dans l'Illinois,
+[745.38s - 749.12s] | SPEAKER_13   | lors d'une nouvelle manifestation devant le siège de la police de l'immigration.
+[750.70s - 755.58s] | SPEAKER_14   | Nafisa Toutiam, la star de l'athlétisme belge, abandonne au Mondiaux de Tokyo.
+[755.76s - 757.02s] | SPEAKER_14   | C'est notre Une francophone.
+[757.54s - 766.33s] | SPEAKER_14   | La triple championne olympique belge a donc abandonné la nuit dernière.
+[766.33s - 772.85s] | SPEAKER_14   | Comment expliquer ce forfait ? Les explications de l'envoyé spécial de la RTBF, notre partenaire belge, David Bertrand.
+[774.46s - 780.44s] | SPEAKER_06   | Tout démarre de la signature d'un code de conduite qui a été proposé aux athlètes belges avant ces championnats du monde.
+[780.78s - 787.86s] | SPEAKER_06   | Un code de conduite qui contient un paragraphe qui parle de droit à l'image, qu'il faut céder à la fédération et à ses partenaires.
+[788.32s - 794.24s] | SPEAKER_06   | Problème, les partenaires de la fédération sont des marques concurrentes aux sponsors privés de la triple championne olympique.
+[794.24s - 797.80s] | SPEAKER_06   | en l'occurrence un équipementier sportif et une banque d'assurance.
+[798.22s - 805.64s] | SPEAKER_06   | Nafi a donc refusé de signer ce code de conduite qu'elle considère plutôt comme un contrat commercial déguisé et illégal.
+[805.72s - 810.80s] | SPEAKER_06   | Elle a toutefois été autorisée à participer à ces championnats du monde mais elle a été privée de pré-camp.
+[810.94s - 814.90s] | SPEAKER_06   | Elle n'a donc pas pu participer au stage d'acclimatation de la délégation.
+[815.04s - 816.86s] | SPEAKER_06   | Elle a donc dû faire bande à part.
+[816.98s - 820.70s] | SPEAKER_06   | Cela a beaucoup affecté d'autant que la fédération l'a accusée de mensonge.
+[820.70s - 827.94s] | SPEAKER_06   | Elle a tellement été affectée qu'elle a finalement dû abandonner après la cinquième épreuve de l'heptathlon, après plusieurs contre-performances.
+[828.48s - 834.22s] | SPEAKER_01   | Je n'étais pas heureuse en commençant. C'est comme s'il y avait un petit nuage noir qui m'avait suivi toute cette compétition.
+[834.96s - 837.60s] | SPEAKER_01   | Et je n'ai pas su m'en débarrasser. Donc c'est dur.
+[838.26s - 843.22s] | SPEAKER_06   | L'entraîneur de Thiam accuse clairement la fédération d'être responsable de l'échec de son athlète.
+[843.34s - 846.80s] | SPEAKER_06   | Des mots durs. Il parle de non-respect et d'amateurisme.
+[846.80s - 851.90s] | SPEAKER_06   | Il remet en cause la suite de la carrière de la triple championne olympique et double championne du monde
+[851.90s - 854.94s] | SPEAKER_06   | qui était une des favorites à l'héptathlon ici à Tokyo.
+[855.04s - 859.74s] | SPEAKER_06   | Du côté de la fédération, on évoque un conflit interne entre les deux ailes linguistiques.
+[859.82s - 864.22s] | SPEAKER_06   | Je vous propose d'écouter Jessica Maillon, c'est la présidente de la Ligue belge francophone d'athlétisme
+[864.22s - 870.50s] | SPEAKER_06   | et par la même occasion coprésidente de Belgian Athletics, la coupole fédérale qui chapeaute les deux ailes linguistiques
+[870.50s - 872.90s] | SPEAKER_06   | et donc ici les championnats du monde pour la délégation belge.
+[873.58s - 879.84s] | SPEAKER_05   | Est-ce qu'on comprend entre les lignes que c'était une guéguerre interne entre francophones et flamands ?
+[879.84s - 884.80s] | SPEAKER_05   | Oui, malgré tout, il y a vraiment des gens au nord du pays qui ne voulaient pas que Nafi soit là-haut.
+[886.12s - 888.38s] | SPEAKER_14   | Avez-vous pris vos gants pour nettoyer la planète ?
+[888.38s - 893.18s] | SPEAKER_14   | C'est la journée mondiale du nettoyage, le World Cleanup Day, auquel participe notre invité.
+[893.34s - 894.62s] | SPEAKER_14   | On va vous retrouver dans quelques minutes.
+[894.78s - 899.08s] | SPEAKER_14   | Mais d'abord, allons voir ce qui se fait à Pointe-Noire, en République du Congo.
+[899.32s - 903.12s] | SPEAKER_14   | Reportage Berdy Pambou avec Antoine Delpierre.
+[903.12s - 909.74s] | SPEAKER_09   | Dans le quartier Siafoumou, cinquième arrondissement de Pointe-Noire, ces jeunes Congolais n'ont pas choisi ce site au hasard.
+[910.16s - 918.74s] | SPEAKER_09   | Déjà aguerris dans le recyclage des biodéchets, ils s'attaquent ce jour-là à ces monceaux de plastique que la rivière en contrebas charrie vers l'océan.
+[919.51s - 928.49s] | SPEAKER_17   | Pour nous, c'est maintenant une culture parce que nous sommes des militants écologistes et nous ne souhaiterons pas avoir un environnement sale et un environnement pollué.
+[928.49s - 931.27s] | SPEAKER_17   | Pour cela, on est très sensibles dans ce domaine.
+[931.71s - 934.63s] | SPEAKER_17   | Dès qu'on constate qu'il y a un environnement qui est sale,
+[935.25s - 938.03s] | SPEAKER_17   | avec les déchets que nous avons le savoir faire, tout de suite on agit.
+[938.77s - 943.49s] | SPEAKER_09   | Après le nettoyage, direction Congoplast, une entreprise de recyclage
+[943.49s - 947.43s] | SPEAKER_09   | qui collecte et transforme ses déchets plastiques en matériaux de construction,
+[947.91s - 950.29s] | SPEAKER_09   | comme des briques, des tuiles ou encore ses pavés.
+[951.18s - 954.38s] | SPEAKER_15   | J'ai vu un problème et j'ai vu une opportunité derrière.
+[954.38s - 964.08s] | SPEAKER_15   | Je me suis dit, s'il y a un problème sur cette pollution-là, il y a également un défi et des opportunités de business à faire derrière ça.
+[964.72s - 970.44s] | SPEAKER_15   | Après, j'ai commencé à faire quelques recherches, comment on fait pour recycler la bouteille en plastique.
+[970.54s - 973.16s] | SPEAKER_15   | Je suis tombé sur un monsieur qui faisait des pavés avec.
+[974.46s - 976.94s] | SPEAKER_15   | Je lui fais le déplacement, c'était au Cameroun. Je suis allé au Cameroun.
+[977.16s - 979.36s] | SPEAKER_15   | Il m'a formé pendant une semaine, deux semaines. Après, je suis revenu.
+[979.92s - 981.10s] | SPEAKER_15   | J'ai commencé à monter ma petite usine.
+[981.84s - 985.40s] | SPEAKER_09   | Depuis sa création en 2021 et quelques subventions plus tard,
+[985.70s - 989.46s] | SPEAKER_09   | Congoplast s'est développé et dispose aujourd'hui de plusieurs broyeurs
+[989.46s - 992.02s] | SPEAKER_09   | et des moyens de collecte nécessaires à son activité.
+[992.56s - 995.88s] | SPEAKER_09   | Une activité qui doit être accompagnée selon ce chercheur.
+[997.06s - 999.68s] | SPEAKER_08   | Les jeunes, c'est un domaine très ouvert pour eux.
+[999.68s - 1004.04s] | SPEAKER_08   | C'est même un créneau qui pourra aider beaucoup de jeunes
+[1004.04s - 1010.80s] | SPEAKER_08   | à devenir des gros opérateurs dans ce domaine.
+[1011.32s - 1014.52s] | SPEAKER_08   | Ailleurs, c'est très évolué, mais chez nous, c'est très latent.
+[1014.96s - 1019.12s] | SPEAKER_08   | Si des jeunes déjà sont motivés pour le faire, nous ne pouvons que les encourager.
+[1019.76s - 1023.94s] | SPEAKER_09   | Congo Plast transforme actuellement 200 à 300 kg de plastique par jour,
+[1024.30s - 1030.28s] | SPEAKER_09   | mais vise la tonne d'ici quelques semaines, grâce à l'ajout dans l'usine d'une nouvelle ligne de recyclage.
+[1031.54s - 1033.24s] | SPEAKER_14   | Bonsoir, Kwasi Pascal Akoussa.
+[1033.52s - 1034.04s] | SPEAKER_02   | Bonsoir.
+[1034.04s - 1036.96s] | SPEAKER_14   | Vous êtes membre du World Cleanup Day France.
+[1037.14s - 1041.04s] | SPEAKER_14   | Quel est l'objectif principal pour vous ? C'est de sensibiliser ?
+[1041.04s - 1048.80s] | SPEAKER_02   | Alors l'objectif de l'association Rocklinup Day, c'est de mobiliser la population autour d'un sujet qui rassemble.
+[1049.30s - 1051.32s] | SPEAKER_02   | Rassemble pourquoi ? Parce que ça nous concerne tous.
+[1051.32s - 1052.76s] | SPEAKER_02   | La pollution de la nature.
+[1053.38s - 1060.70s] | SPEAKER_02   | Et donc mobiliser, conscientiser et faire en sorte que tout le monde apporte son petit plus pour que la planète soit plus vivable.
+[1060.98s - 1066.46s] | SPEAKER_14   | Et qu'est-ce qui fait la force de l'action ? C'est sa mondialisation, on l'a vu là ce reportage à Pointe-Noire.
+[1066.72s - 1069.56s] | SPEAKER_14   | C'est aussi l'ONU qui vous soutient ?
+[1069.56s - 1074.34s] | SPEAKER_02   | Vous avez compris, l'activité ou bien le mouvement a commencé en Estonie
+[1074.34s - 1078.68s] | SPEAKER_02   | et aujourd'hui c'est dans plus de 192 territoires.
+[1079.26s - 1083.92s] | SPEAKER_02   | Cela veut dire qu'il y a un effet mondial qui est autour du mouvement.
+[1084.60s - 1089.82s] | SPEAKER_02   | Et cet effet avec aussi que ce sont des citoyens qui sont derrière le mouvement.
+[1090.18s - 1091.70s] | SPEAKER_02   | Ce ne sont pas des États forcément.
+[1092.42s - 1095.94s] | SPEAKER_14   | Mais alors qu'est-ce que vous répondez à ceux qui disent qu'il faut vraiment que ça soit politique,
+[1095.94s - 1098.72s] | SPEAKER_14   | qu'il faut une impulsion politique, des grandes actions
+[1098.72s - 1101.82s] | SPEAKER_14   | et que finalement, ce qu'on fait, nous, citoyens, ça ne change pas grand-chose.
+[1101.90s - 1107.60s] | SPEAKER_02   | Si les citoyens arrivent à organiser depuis 2018 jusqu'à aujourd'hui,
+[1108.12s - 1110.82s] | SPEAKER_02   | ce mouvement jusqu'à ce qu'on a des tonnes.
+[1111.40s - 1115.70s] | SPEAKER_14   | Plus de 6803 tonnes en France.
+[1116.38s - 1117.14s] | SPEAKER_02   | En France seulement.
+[1117.60s - 1123.08s] | SPEAKER_02   | Et l'année dernière, en 2024, on a eu plus de 23 millions de personnes
+[1123.08s - 1125.60s] | SPEAKER_02   | qui sont mobilisées pour ramasser des déchets.
+[1126.02s - 1127.56s] | SPEAKER_02   | Et ça, c'est un mouvement citoyen.
+[1127.56s - 1131.22s] | SPEAKER_02   | L'objectif, ce n'est pas de prendre la place de l'État ou bien des collectivités.
+[1131.32s - 1135.76s] | SPEAKER_02   | L'objectif, c'est de dire aux États et aux collectivités, voilà ce que les citoyens sont capables de faire.
+[1136.34s - 1139.94s] | SPEAKER_02   | Et donc, vous, si vous y mettez, ça fera encore plus que cela.
+[1140.18s - 1146.38s] | SPEAKER_14   | Et après, est-ce que vous faites, comme on a vu dans le reportage, vous inciter à ce que ça soit recyclé, à ce que ça soit trié ?
+[1146.38s - 1148.90s] | SPEAKER_14   | Qu'est-ce que vous en faites de toutes ces tonnes de déchets ?
+[1148.90s - 1152.84s] | SPEAKER_02   | Alors, c'est vrai, vous voyez des images, nous prenons des images, des vidéos, etc.
+[1153.56s - 1154.92s] | SPEAKER_02   | Mais on ne les garde pas pour nous.
+[1154.92s - 1163.48s] | SPEAKER_02   | On confie ces déchets aux collectivités territoriales, aux EPCI et aussi aux partenaires privés qui vont trier ces déchets.
+[1164.04s - 1166.02s] | SPEAKER_02   | Et il y a le recyclage qui est derrière.
+[1166.32s - 1167.98s] | SPEAKER_14   | Donc le recyclage qui suit, évidemment.
+[1168.46s - 1175.66s] | SPEAKER_14   | Vous n'êtes pas démotivé de voir qu'il y a toujours autant de déchets dans la nature, sur les plages et ailleurs ?
+[1175.66s - 1178.10s] | SPEAKER_02   | Jamais, madame Esther Lemartin.
+[1178.42s - 1182.88s] | SPEAKER_02   | Alors on ne peut pas être démotivé dans la mesure où c'est un sujet qui est très important.
+[1183.56s - 1192.27s] | SPEAKER_02   | Si on est démotivé, ça veut dire qu'il y aura beaucoup de déchets ambulants dans le monde, un peu partout, et ce n'est pas bien pour la santé.
+[1192.63s - 1199.05s] | SPEAKER_14   | Et si vous aviez un appel à lancer, puisque ça continue le World Cleanup Day, quel serait-il cet appel ?
+[1199.05s - 1204.57s] | SPEAKER_02   | Alors aujourd'hui, c'est le D-Day, c'est-à-dire le jour retenu par l'ONU pour la journée mondiale.
+[1205.07s - 1209.55s] | SPEAKER_02   | Mais demain, moi par exemple, j'organise ma journée demain. Et ça continue.
+[1209.55s - 1220.69s] | SPEAKER_02   | Mon appel ou bien notre appel, ça consiste simplement à dire, eh bien tous les jours on peut organiser des clean-up dans nos familles, dans nos villages, dans nos quartiers, etc.
+[1221.19s - 1225.73s] | SPEAKER_02   | Et retenez, l'année prochaine, c'est le 20 septembre, ça continue et ça continuera.
+[1225.93s - 1231.69s] | SPEAKER_14   | Et puis ce qui serait bien, c'est que ça soit tous les jours ce clean-up day un peu partout pour qu'il y ait de moins en moins de déchets.
+[1231.85s - 1232.27s] | SPEAKER_14   | Exactement.
+[1232.43s - 1235.55s] | SPEAKER_14   | Merci d'être venu sur le plateau de 64 minutes.
+[1236.35s - 1238.09s] | SPEAKER_14   | Merci beaucoup madame. Au revoir.
+[1238.09s - 1247.25s] | SPEAKER_14   | Vous connaissiez l'Eurovision, la Russie réactive l'Intervision, un concours de chant qui se déroule ce soir à l'affiche de grandes stars malgaches.
+[1247.57s - 1249.09s] | SPEAKER_14   | La correspondance de Gaëlle Borgia.
+[1250.56s - 1253.64s] | SPEAKER_10   | Difficile de passer à côté de cette information à Madagascar.
+[1254.04s - 1262.52s] | SPEAKER_10   | D-Line et D-Nice, deux stars de la chanson sur la Grande-Île, ont endossé le rôle de véritables ambassadeurs de la Russie depuis quelques jours.
+[1262.88s - 1266.78s] | SPEAKER_10   | Publication de photos sur la Place Rouge ou encore vidéos de réactions.
+[1266.78s - 1272.48s] | SPEAKER_10   | après avoir vu le ballet Le Lac des Signes à Moscou, avec le commentaire Quelle chance nous avons,
+[1272.86s - 1279.80s] | SPEAKER_10   | les deux stars se sont transformés en touristes, influenceurs, depuis qu'ils sont invités en Russie pendant 10 jours.
+[1280.08s - 1287.10s] | SPEAKER_10   | 10 jours qui ne passent pas inaperçus, puisqu'à eux deux, ils sont suivis par près de 2 millions d'internautes sur Facebook.
+[1287.54s - 1289.72s] | SPEAKER_10   | C'est plus que le président de la République.
+[1289.72s - 1297.82s] | SPEAKER_10   | Pour eux, c'est une occasion unique puisque c'est la première fois qu'ils participent à une compétition de chansons internationales hors Afrique.
+[1298.44s - 1301.48s] | SPEAKER_10   | C'est l'occasion pour eux de représenter Madagascar.
+[1301.58s - 1306.00s] | SPEAKER_10   | D'ailleurs, ils l'ont dit, ils veulent montrer une image moins misérabiliste de Madagascar.
+[1306.28s - 1311.48s] | SPEAKER_10   | Ils disent que Madagascar, ce n'est pas seulement les ordures, la pauvreté, mais c'est aussi des talents.
+[1311.82s - 1319.18s] | SPEAKER_10   | Il faut rappeler aussi que rares sont les artistes malgaches qui parviennent à se faire une place sur la scène internationale.
+[1319.18s - 1326.76s] | SPEAKER_10   | La cérémonie de l'intervision sera diffusée dans une vingtaine de pays, dont Madagascar, via la chaîne privée Real TV.
+[1326.98s - 1329.78s] | SPEAKER_10   | Ce sera aussi en direct sur Facebook et sur Youtube.
+[1330.28s - 1339.68s] | SPEAKER_10   | Concernant les milliers de commentaires sur les pages des deux artistes, pas de mention de la guerre en Ukraine ou encore de la présence russe en Afrique.
+[1340.04s - 1343.50s] | SPEAKER_10   | Des sujets politiques qui semblent peu intéresser les internautes.
+[1344.63s - 1348.55s] | SPEAKER_14   | Et pour aller plus loin, je vous invite à lire ce papier signé Séraphine Charpentier.
+[1348.65s - 1350.27s] | SPEAKER_14   | C'est sur notre site, évidemment.

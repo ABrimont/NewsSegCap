@@ -1,0 +1,17 @@
+{
+    "TITRES": "1-20",
+    "SUJET_MALI": "21-25",
+    "SUJET_INDE": "26-30",
+    "SUJET_PAKISTAN": "31-35",
+    "SUJET_SYRIE": "36-41",
+    "SUJET_PALESTINE": "42-44",
+    "INTERVIEW_PALESTINE": "45-49",
+    "SUJET_IRAK": "50-54",
+    "SUJET_UKRAINE": "55-56",
+    "INTERVIEW_UKRAINE": "57-64",
+    "SUJET_COP30": "65-67",
+    "SUJET_CANADA": "68-70",
+    "SUJET_BURUNDI": "71-74",
+    "SUJET_ARMISTICE": "75-77",
+    "PLATEAU_DE_FIN": "78-80"
+}

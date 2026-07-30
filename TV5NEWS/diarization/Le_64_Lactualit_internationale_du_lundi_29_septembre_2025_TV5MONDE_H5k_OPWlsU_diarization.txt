@@ -1,0 +1,291 @@
+INTERVALLE           | LOCUTEUR     | TEXTE
+----------------------------------------------------------------------------------------------------
+[007.06s - 010.62s] | SPEAKER_06   | Soyez les bienvenus dans 64 minutes. Merci d'avoir choisi TV5Monde.
+[010.68s - 016.22s] | SPEAKER_06   | À la une de l'actualité, Donald Trump qui veut arracher à Benjamin Netanyahou un accord sur Gaza.
+[016.48s - 021.02s] | SPEAKER_06   | Le président américain reçoit en ce moment le premier ministre israélien à la Maison-Blanche.
+[021.88s - 026.66s] | SPEAKER_06   | La Moldavie maintient son cap à l'ouest. Le parti pro-européen a remporté les législatives.
+[026.80s - 034.58s] | SPEAKER_06   | Le parti Action et Solidarité de la présidente Maya Sandou obtient plus de 50% des voix et décroche la majorité absolue au Parlement.
+[034.58s - 040.08s] | SPEAKER_06   | Au Maroc, les manifestations spontanées du collectif Gen Z212 se poursuivent.
+[040.22s - 044.68s] | SPEAKER_06   | Hier, des dizaines de personnes ont été arrêtées à travers le pays avant d'être relâchées.
+[044.80s - 051.48s] | SPEAKER_06   | Vous entendrez Tahani Brahma, secrétaire général de l'Association marocaine des droits humains.
+[052.12s - 059.40s] | SPEAKER_06   | À suivre dans la deuxième partie, le Canada qui célèbre demain mardi la journée nationale de la vérité et de la réconciliation avec les peuples autochtones.
+[059.40s - 063.86s] | SPEAKER_06   | Nous vous emmenons à cette occasion à la découverte du réseau de télévision des peuples autochtones.
+[063.86s - 068.74s] | SPEAKER_06   | une chaîne nationale qui a prévu une programmation spéciale pour cette journée de commémoration,
+[068.98s - 070.32s] | SPEAKER_06   | reportage dans le grand angle.
+[070.92s - 074.38s] | SPEAKER_06   | Et puis nous recevrons Clémence Cotarachem, directrice artistique du BEMA,
+[074.46s - 077.86s] | SPEAKER_06   | le musée d'art de Beyrouth, qui sauve des œuvres menacées de disparition,
+[078.60s - 082.28s] | SPEAKER_06   | faute d'argent, notamment les collections d'art du ministère libanais de la culture,
+[082.84s - 085.54s] | SPEAKER_06   | entretien et reportage dans la page culture.
+[088.07s - 092.29s] | SPEAKER_06   | Donald Trump reçoit donc en ce moment son allié Benyamin Netanyahou à la Maison Blanche.
+[092.29s - 095.71s] | SPEAKER_06   | Une conférence de presse est prévue dans un peu plus d'une heure maintenant.
+[096.39s - 100.79s] | SPEAKER_06   | Le président américain a promis quelque chose de spécial pour le Proche-Orient, sans en dire plus.
+[100.91s - 106.71s] | SPEAKER_06   | Va-t-il proposer l'instauration d'un cessez-le-feu à Gaza avec libération des otages israéliens ?
+[106.71s - 112.21s] | SPEAKER_06   | Le chef du Likoud et le Hamas accepteront-ils ce plan qui comporterait 21 points ?
+[112.21s - 114.83s] | SPEAKER_06   | En attendant, voyons quels sont les enjeux de cette rencontre.
+[115.21s - 117.35s] | SPEAKER_06   | Sophie Goldstein nous apporte des éléments de réponse.
+[118.72s - 120.96s] | SPEAKER_08   | On dirait que nous avons un accord sur Gaza.
+[122.36s - 123.40s] | SPEAKER_08   | On vous informera.
+[125.44s - 129.60s] | SPEAKER_08   | Je pense que l'accord permettra le retour des otages et la fin de la guerre.
+[132.49s - 136.03s] | SPEAKER_09   | Ainsi parlait le président américain à la presse vendredi dernier.
+[136.57s - 143.25s] | SPEAKER_09   | Le même jour, à l'ONU, Benjamin Netanyahou donnait un discours offensif, boycotté par des dizaines de diplomates.
+[143.71s - 147.87s] | SPEAKER_09   | Israël insistait-il, allait finir le travail contre le Hamas à Gaza.
+[147.87s - 155.92s] | SPEAKER_09   | Fin de guerre en vue ou poursuite des hostilités après deux années meurtrières pour les civils ?
+[155.92s - 160.92s] | SPEAKER_09   | Trump, qui rencontre Netanyahou pour la quatrième fois, est un allié déclaré d'Israël.
+[161.20s - 167.68s] | SPEAKER_09   | Mais ses idées pour mettre fin au conflit ont beaucoup fluctué depuis l'assaut du Hamas le 7 octobre 2023.
+[168.08s - 172.64s] | SPEAKER_08   | Les États-Unis vont prendre le contrôle de la bande de Gaza. Elle sera à nous.
+[172.64s - 180.38s] | SPEAKER_08   | Nous allons créer un projet économique qui fournira des emplois en nombre illimité et des logements pour les gens.
+[181.96s - 183.36s] | SPEAKER_09   | C'était le 4 février.
+[183.92s - 190.84s] | SPEAKER_09   | Quelques semaines plus tard, le président américain reprenait sur son réseau une vidéo générée par intelligence artificielle
+[190.84s - 197.66s] | SPEAKER_09   | qui montrait un Gaza fantasmé en riviera du Proche-Orient avec gratte-ciel et sans Palestiniens.
+[197.66s - 207.08s] | SPEAKER_09   | Washington soutient alors l'idée d'un départ des Gazaouis voulu par les ultra-nationalistes d'extrême droite du gouvernement israélien.
+[207.44s - 210.54s] | SPEAKER_09   | Le plan fuite dans la presse américaine fin août.
+[211.04s - 215.72s] | SPEAKER_09   | Mais aujourd'hui, alors que Trump met en avant des discussions productives avec les pays arabes,
+[215.72s - 219.94s] | SPEAKER_09   | il ne serait plus question de vider Gaza de sa population palestinienne
+[219.94s - 223.88s] | SPEAKER_09   | et Israël n'aurait plus carte blanche sur les territoires palestiniens,
+[224.38s - 228.14s] | SPEAKER_09   | notamment sur la Cisjordanie occupée depuis 1967.
+[229.12s - 232.76s] | SPEAKER_08   | Je n'autoriserai pas Israël à annexer la Cisjordanie, ça suffit.
+[233.20s - 235.28s] | SPEAKER_08   | Le moment est venu d'arrêter maintenant, ok ?
+[235.28s - 239.20s] | SPEAKER_09   | Entre-temps, plusieurs pays occidentaux se sont ajoutés
+[239.20s - 241.94s] | SPEAKER_09   | à ceux qui reconnaissent officiellement l'état de Palestine.
+[242.64s - 245.52s] | SPEAKER_04   | Je ne décide rien pour le président Trump.
+[245.74s - 248.22s] | SPEAKER_04   | C'est le dirigeant le plus incroyable que j'ai jamais connu.
+[249.20s - 254.94s] | SPEAKER_09   | Benyamin Netanyahou le dit volontiers, Trump est le seul à pouvoir le contraindre à terminer la guerre à Gaza.
+[256.48s - 259.74s] | SPEAKER_06   | Et justement à ce propos, notre éditorialiste Slimane Zeguido nous a rejoint.
+[259.88s - 260.64s] | SPEAKER_06   | Bonsoir Slimane.
+[260.76s - 261.02s] | SPEAKER_06   | Bonsoir.
+[261.26s - 264.48s] | SPEAKER_06   | Benyamin Netanyahou est-il face à un dilemme ?
+[264.48s - 269.24s] | SPEAKER_14   | Complètement. C'est vraiment un moment de vérité dans les relations entre ces deux hommes.
+[269.24s - 275.96s] | SPEAKER_14   | Parce que jusqu'ici, on pensait que Trump faisait du suivisme derrière Netanyahou.
+[275.96s - 281.74s] | SPEAKER_14   | Or là, les deux hommes vont se retrouver avec des positions diamétralement opposées.
+[282.08s - 288.74s] | SPEAKER_14   | C'est-à-dire que Benyamin Netanyahou jure ses grands dieux qu'il veut, comme il dit, terminer le boulot à Gaza,
+[289.30s - 295.16s] | SPEAKER_14   | c'est-à-dire anéantir la ville pour récupérer les otages et démanteler le Hamas.
+[295.60s - 302.32s] | SPEAKER_14   | Et nous avons en face un président des États-Unis qui a quand même donné 22 milliards de dollars pour ces deux années de guerre,
+[302.32s - 306.24s] | SPEAKER_14   | qui arme Israël, qui dit « Je veux la paix à Gaza ».
+[306.24s - 309.86s] | SPEAKER_14   | Un, je veux qu'on n'expulse pas les Palestiniens de Gaza.
+[310.54s - 314.20s] | SPEAKER_14   | Trois, je suis contre l'annexion de la Cisjordanie,
+[315.20s - 319.62s] | SPEAKER_14   | comme le menace de le faire Benjamin Netanyahou et son cartel des extrêmes droites.
+[320.18s - 324.42s] | SPEAKER_14   | Donc là, on va voir, c'est un moment de vérité et c'est un moment de test
+[324.42s - 328.82s] | SPEAKER_14   | pour voir vraiment qui a l'ascendance sur l'autre,
+[328.82s - 334.34s] | SPEAKER_14   | qui va céder sur ses positions pour se rallier à l'option de l'autre.
+[335.06s - 340.56s] | SPEAKER_14   | C'est-à-dire si c'est Trump qui va dire c'est fini, la partie est finie, on fait la paix,
+[341.12s - 348.18s] | SPEAKER_14   | mais ce sera cela dit une paix qui sera particulière parce que ça va se traduire par une dépalestinisation de Gaza
+[348.18s - 355.18s] | SPEAKER_14   | qui sera soumise à un organisme international de transition au lieu d'être reconnecté à la Cisjordanie,
+[355.18s - 366.54s] | SPEAKER_14   | ce qui était l'idée du plan saoudien et français, de reconstituer la Palestine dans son unité pour la rendre plus apte à négocier avec Israël un traité de paix définitif.
+[366.74s - 368.68s] | SPEAKER_06   | Merci Isliman pour cet éclairage.
+[369.44s - 373.64s] | SPEAKER_06   | En Moldavie maintenant, le parti pro-européen a remporté les élections législatives.
+[373.74s - 382.26s] | SPEAKER_06   | Le parti Action et Solidarité de la présidente Maya Sandou a décroché plus de 50% des voix et s'offre ainsi la majorité absolue au Parlement de Kicinau.
+[382.26s - 384.74s] | SPEAKER_06   | Le récit d'Antoine Delpierre avec Grégory Fontana.
+[385.18s - 393.00s] | SPEAKER_12   | Le principal enseignement est bien que le parti au pouvoir pro-européen devrait garder la majorité absolue au Parlement,
+[393.28s - 396.60s] | SPEAKER_12   | même s'il perdrait, selon les projections, huit sièges.
+[396.78s - 403.58s] | SPEAKER_12   | De quoi garder les coudées franches pour continuer le rapprochement avec l'Union européenne en vue d'une éventuelle adhésion.
+[403.70s - 405.54s] | SPEAKER_12   | Et c'était bien tout l'enjeu de ce scrutin.
+[408.86s - 412.70s] | SPEAKER_09   | Je pense que beaucoup de jeunes, moi y compris, sont allés voter pour la première fois.
+[412.70s - 415.02s] | SPEAKER_09   | Et je pense que nous avons un bel avenir devant nous.
+[415.94s - 423.10s] | SPEAKER_09   | Parce que c'est comme ça dans les autres pays d'Europe. J'ai voyagé, j'ai vu comment c'était et je pense que ce sera pareil pour nous aussi.
+[425.58s - 436.72s] | SPEAKER_12   | Dans un contexte particulièrement tendu, le bloc patriotique pro-russe perd trois points par rapport aux dernières législatives et doit se contenter de 24,26% des voix.
+[436.72s - 447.58s] | SPEAKER_12   | Un recul en dépit d'une intense campagne d'ingérence orchestrée par Moscou qui a mobilisé oligarques et technocrates à coup de tentatives d'achat de voies, de cyberattaques,
+[448.10s - 460.32s] | SPEAKER_12   | avec également la participation active du clergé orthodoxe, la Moldavie, ancien satellite de l'Union soviétique où la Russie de Vladimir Poutine aimerait rétablir toute son influence.
+[460.32s - 468.12s] | SPEAKER_12   | Bien décidée à tourner le dos à Moscou, la présidente de Moldave salue ce qu'elle interprète comme un nouveau pas franchi en direction de Bruxelles.
+[469.00s - 475.00s] | SPEAKER_09   | Le vote d'hier constitue un mandat fort en faveur du processus d'adhésion de la Moldavie à l'Union européenne.
+[475.52s - 480.36s] | SPEAKER_09   | Tout au long de cette période, le Kremlin a tenté de nous diviser et de saper notre confiance.
+[481.18s - 483.64s] | SPEAKER_09   | Je pense que la Russie n'a pas atteint ses objectifs.
+[484.12s - 488.46s] | SPEAKER_09   | Elle a dépensé beaucoup d'argent dans ses élections, mais les résultats montrent qu'elle a échoué.
+[488.46s - 494.86s] | SPEAKER_12   | Comme lors des dernières législatives, un peu plus d'un électeur sur deux s'est rendu aux urnes.
+[496.91s - 500.63s] | SPEAKER_06   | Et Volodymyr Zelensky a réagi aux résultats de ces élections en Moldavie.
+[500.71s - 504.25s] | SPEAKER_06   | Le président ukrainien affirme que la Russie a, je cite,
+[504.33s - 509.91s] | SPEAKER_06   | « échoué à déstabiliser la Moldavie, pays frontalier de l'Ukraine ».
+[509.91s - 516.09s] | SPEAKER_06   | L'actualité en Amérique du Sud avec des nouveaux affrontements entre manifestants et policiers à Lima, la capitale du Pérou.
+[516.09s - 521.77s] | SPEAKER_06   | où depuis plusieurs semaines, le collectif de jeunes baptisés Génération Z crie sa colère,
+[521.89s - 525.43s] | SPEAKER_06   | notamment contre la corruption, son ras-le-bol aussi contre la classe dirigeante.
+[525.79s - 527.29s] | SPEAKER_06   | L'image commentée par Grégory Fontana.
+[527.77s - 532.57s] | SPEAKER_12   | Un nouveau week-end de tensions et d'affrontements dans les rues de Lima,
+[532.75s - 537.73s] | SPEAKER_12   | avec en ligne de mire toujours le Congrès, symbole d'un pouvoir que rejette toute une génération.
+[538.53s - 542.91s] | SPEAKER_12   | Et à chaque nouveau rassemblement, le face-à-face avec les forces de l'ordre est de plus en plus tendu.
+[542.91s - 547.81s] | SPEAKER_12   | La police, l'autre autorité qui est contestée, car jugée beaucoup trop laxiste
+[547.81s - 551.01s] | SPEAKER_12   | pour lutter contre l'insécurité qui gangrène le pays.
+[552.75s - 554.31s] | SPEAKER_05   | Les policiers ne font que surveiller.
+[554.81s - 557.95s] | SPEAKER_05   | J'imagine qu'ils ont été augmentés pour qu'ils puissent rester là sans rien faire.
+[558.59s - 560.37s] | SPEAKER_05   | Aujourd'hui, ils sont tous rassemblés face à nous,
+[560.63s - 563.77s] | SPEAKER_05   | mais face à la criminalité dans la rue, non, ils ne sont jamais là.
+[564.13s - 566.91s] | SPEAKER_05   | Et ils arrivent toujours en retard, ce qui est exaspérant.
+[570.56s - 573.96s] | SPEAKER_12   | Voilà plusieurs semaines que la génération Z péruvienne est dans la rue.
+[573.96s - 577.86s] | SPEAKER_12   | Cette jeunesse âgée de 18 à 30 ans, celle d'Internet,
+[577.88s - 584.84s] | SPEAKER_12   | des smartphones et de la mondialisation pour dire stop à la corruption, aux extorsions et aux violences.
+[587.92s - 592.90s] | SPEAKER_12   | Un mouvement qui a pris une toute nouvelle tournure au début du mois lorsque le gouvernement a décidé d'obliger ces jeunes
+[592.90s - 602.12s] | SPEAKER_12   | à cotiser à des fonds de pension privés en vue de leur retraite dans un pays où plus de 70% des Pérouviens travaillent dans le secteur informel.
+[602.12s - 611.60s] | SPEAKER_07   | Nous voulons faire bouger les choses pour que dans 5 ans, les jeunes de 10 ou 13 ans n'aient plus à descendre dans la rue.
+[612.16s - 617.44s] | SPEAKER_07   | Nous voulons qu'ils grandissent dans un pays meilleur, qu'ils s'épanouissent professionnellement, qu'ils soient avec leur famille.
+[618.18s - 621.70s] | SPEAKER_07   | On pourrait aller au cinéma, sortir, manger avec des amis, mais c'est impossible.
+[622.32s - 624.22s] | SPEAKER_07   | Cette situation ne peut pas perdurer.
+[625.52s - 631.12s] | SPEAKER_12   | Symbole de toute une génération, ils se réunissent autour de ce drapeau devenu synonyme de rébellion,
+[631.12s - 635.86s] | SPEAKER_12   | celui du manga japonais One Piece avec la ferme intention de faire bouger les lignes.
+[637.93s - 642.33s] | SPEAKER_06   | Une génération Z qui donne de la voix également au Maroc de Casablanca.
+[642.45s - 645.25s] | SPEAKER_06   | Rabat en passant par Marrakech, Agadir ou encore Sursept.
+[645.65s - 649.47s] | SPEAKER_06   | On va rejoindre sans plus attendre Tahani Brahma en direct de Casablanca.
+[649.55s - 650.85s] | SPEAKER_06   | Bonsoir et merci d'être avec nous.
+[650.95s - 654.67s] | SPEAKER_06   | Vous êtes la secrétaire générale de l'AMDH, l'Association marocaine des droits humains.
+[654.73s - 659.23s] | SPEAKER_06   | Je précise que votre association est membre de la Fédération internationale des droits de l'homme.
+[659.23s - 668.23s] | SPEAKER_06   | Alors hier, des dizaines de jeunes ont été arrêtés à travers toutes ces villes. Est-ce que vous confirmez qu'ils ont été relâchés dans leur totalité ou pour la plupart ?
+[670.31s - 679.39s] | SPEAKER_02   | Alors effectivement, il y a eu des manifestations avant-hier et hier. Les manifestations qui ont été arrêtées avant-hier ont tous été relâchées.
+[679.39s - 685.47s] | SPEAKER_02   | En revanche, ceux qui ont été arrêtés hier sont encore en détention provisoire.
+[685.91s - 690.45s] | SPEAKER_02   | Ils vont passer devant le procureur du roi demain matin, donc mardi, effectivement.
+[690.59s - 698.19s] | SPEAKER_02   | Donc je confirme qu'il y a bien encore des manifestants arrêtés, dont des mineurs et des jeunes femmes.
+[698.81s - 703.36s] | SPEAKER_06   | Est-ce que c'est une situation qui vous inquiète ?
+[703.36s - 725.64s] | SPEAKER_02   | Effectivement, c'est une situation qui est d'autant plus inquiétante que la jeunesse marocaine s'exprime de façon pacifique, de façon organisée pour faire valoir leurs droits, des droits aussi basiques que l'éducation, la santé, la fin de la corruption et qui se voient réprimés, opprimés avant même de pouvoir se rassembler.
+[725.64s - 731.64s] | SPEAKER_02   | Donc c'est quelque chose qui effectivement est troublant et tout à fait condamnable.
+[732.56s - 740.50s] | SPEAKER_02   | Et d'ailleurs, en tant qu'Association des droits humains, effectivement, nous dénonçons avec force cette répression
+[740.50s - 750.14s] | SPEAKER_02   | et appelons à la libération immédiate et sans condition de tous les détenus dans ce cadre de manifestation
+[750.14s - 752.94s] | SPEAKER_02   | et bien sûr de tous les détenus politiques et d'opinion au Maroc.
+[752.94s - 760.94s] | SPEAKER_06   | Et vous l'avez rappelé, manifestation pacifique et vous avez dit les revendications notamment réforme du système éducatif mais également des services de santé publique.
+[761.82s - 773.28s] | SPEAKER_06   | Est-ce que vous diriez que ça ressemble à ce qu'on a vu avec le Hirak il y a quelques années au Maroc ou est-ce qu'on est plus dans un mouvement qui s'inspire directement ou indirectement de ce qu'on voit notamment au Népal ou dans des pays asiatiques
+[773.28s - 781.00s] | SPEAKER_06   | ou comme on vient de le voir au Pérou avec ce slogan Génération Z et précisément concernant le Maroc Gen Z 212 ?
+[781.00s - 784.90s] | SPEAKER_02   | Exactement. Donc Gen Z et 212, l'indicatif du Maroc, effectivement.
+[785.44s - 787.26s] | SPEAKER_02   | Donc moi, je pense qu'il y a les deux.
+[787.68s - 797.66s] | SPEAKER_02   | C'est-à-dire qu'au Maroc, il y a une histoire de mouvance, de mouvement populaire pour la revendication des droits.
+[797.84s - 802.44s] | SPEAKER_02   | On a eu notre printemps des peuples en 2011, donc le mouvement 20 février,
+[802.94s - 810.56s] | SPEAKER_02   | qui effectivement a pris les rues pour demander la liberté, la dignité, la justice sociale, la légalité.
+[810.56s - 823.06s] | SPEAKER_02   | Et ce sont des slogans qu'on a retrouvés aujourd'hui. Donc moi, qui fais partie de ce mouvement du 20 février, je retrouve les slogans aujourd'hui parce qu'effectivement, la situation n'a pas changé.
+[823.08s - 829.28s] | SPEAKER_06   | Est-ce que vous avez entendu le mot « karama », « dignité » qu'on avait beaucoup entendu justement en 2011 dans les pays arabes ?
+[829.28s - 839.94s] | SPEAKER_02   | Tout à fait. Exactement. Donc les slogans hier, avant-hier, c'est « hurria », « karama », « adalatimaya », donc liberté, dignité et justice sociale.
+[839.94s - 853.96s] | SPEAKER_02   | Donc pour répondre à la question, effectivement, ça ressemble beaucoup à ce qui s'est passé au mouvement du 20 février et les autres mouvements populaires qui ont suivi.
+[855.12s - 865.30s] | SPEAKER_02   | D'autant plus que les jeunes, quand ils se sont organisés sur la plateforme Discord, donc c'est une plateforme qui est très plébiscitée par les jeunes, par la génération Gen Z,
+[865.30s - 872.06s] | SPEAKER_02   | effectivement ils se sont inspirés de des revendications de la gnz partout dans le
+[872.06s - 879.34s] | SPEAKER_02   | monde notamment au népal mais en faisant bien de préciser que au maroc que nous voulons des
+[879.34s - 888.54s] | SPEAKER_02   | manifestations pacifiques etc et effectivement il ya eu des des échanges des débats pour justement
+[888.54s - 895.20s] | SPEAKER_02   | à prendre des erreurs et des réussites et des faiblesses et des échecs d'autres mouvements
+[895.20s - 900.84s] | SPEAKER_06   | précédents voilà donc à prendre de ce qui s'est fait précédemment merci beaucoup tani brahman
+[900.84s - 904.66s] | SPEAKER_06   | d'avoir été avec nous je rappelle que le directeur général de l'association marocaine des droits
+[904.66s - 910.56s] | SPEAKER_06   | humains en direct de casablanca dix ans après leur levée en 2015 les sanctions internationales
+[910.56s - 915.98s] | SPEAKER_06   | contre l'iran viennent d'être rétablies après l'échec des négociations dans le dossier du
+[915.98s - 919.68s] | SPEAKER_06   | du nucléaire, elle frappe durement une économie déjà très affaiblie.
+[920.10s - 923.38s] | SPEAKER_06   | Des sanctions accueillies, vous allez le voir, avec inquiétude par de nombreux Iraniens.
+[923.74s - 925.30s] | SPEAKER_06   | Le récit d'Antoine Delpierre.
+[927.00s - 931.82s] | SPEAKER_08   | À Téhéran, comme dans le reste du pays, les Iraniens n'ont pas vraiment eu besoin de lire les journaux
+[931.82s - 933.72s] | SPEAKER_08   | pour apprendre le retour des sanctions.
+[934.08s - 937.40s] | SPEAKER_08   | 24 heures à peine après la décision du Conseil de sécurité de l'ONU,
+[937.86s - 941.00s] | SPEAKER_08   | dans les magasins, au marché ou encore devant leur compte bancaire,
+[941.00s - 944.32s] | SPEAKER_08   | ils étaient nombreux ce lundi déjà à en ressentir les effets.
+[945.32s - 950.26s] | SPEAKER_15   | Je ne pense pas que les autorités s'en soucient. J'ai l'impression que ces difficultés ne les affectent pas.
+[950.72s - 955.82s] | SPEAKER_15   | Mais la population, oui. En ce moment, la viande en Iran coûte 1 million de rial le kilo.
+[956.32s - 960.90s] | SPEAKER_15   | Avec des salaires de 12 à 15 millions de rial, comment une famille peut-elle survivre ?
+[960.90s - 966.80s] | SPEAKER_16   | Lorsque le prix de tout augmente, les salaires versés par le gouvernement ne suffisent plus aux salariés pour subvenir à leurs besoins.
+[967.16s - 971.34s] | SPEAKER_16   | Il sera plus difficile d'aller à l'université, il y aura davantage d'enfants qui travailleront,
+[971.34s - 974.56s] | SPEAKER_16   | Beaucoup abandonneront l'école. Voilà le type de problèmes qui vont surgir.
+[975.68s - 980.34s] | SPEAKER_08   | A Téhéran, on juge avec sévérité la stratégie adoptée par la diplomatie iranienne.
+[981.20s - 987.12s] | SPEAKER_08   | Après le retrait en 2018 des Etats-Unis de l'accord de Vienne, l'Iran s'était affranchi de certains engagements,
+[987.54s - 992.98s] | SPEAKER_08   | provoquant la discorde avec plusieurs autres pays signataires, comme la France, le Royaume-Uni et l'Allemagne.
+[993.44s - 999.02s] | SPEAKER_08   | Un dialogue de sourds qui a peu à peu isolé Téhéran et provoqué le retour des mesures onusiennes
+[999.02s - 1002.22s] | SPEAKER_08   | contre les personnes ou entités iraniennes liées au programme nucléaire,
+[1002.48s - 1006.42s] | SPEAKER_08   | mais aussi les sanctions commerciales et économiques décidées par les Européens.
+[1008.04s - 1011.30s] | SPEAKER_15   | Pourquoi négocierions-nous avec les Européens ou d'autres pays ?
+[1011.30s - 1016.38s] | SPEAKER_15   | La Chine et la Russie ont prouvé qu'elles n'étaient pas les amies de notre peuple.
+[1018.82s - 1021.42s] | SPEAKER_15   | Si j'avais été au pouvoir, j'aurais sans doute choisi l'Amérique
+[1021.42s - 1023.18s] | SPEAKER_15   | et j'aurais parlé directement à Trump.
+[1024.70s - 1027.50s] | SPEAKER_08   | D'après l'Agence internationale de l'énergie atomique,
+[1027.50s - 1032.94s] | SPEAKER_08   | L'Iran est le seul pays non doté de l'arme nucléaire à enrichir l'uranium à un niveau élevé,
+[1033.28s - 1036.76s] | SPEAKER_08   | proche du seuil technique nécessaire à la fabrication de la bombe atomique.
+[1037.14s - 1041.54s] | SPEAKER_08   | Un niveau d'enrichissement que l'AIEA estime aujourd'hui à 60%.
+[1041.54s - 1047.92s] | SPEAKER_08   | Autrement dit, bien au-delà des quelques 3,5% autorisés par l'accord de Vienne il y a 10 ans.
+[1048.86s - 1053.06s] | SPEAKER_06   | En Syrie, l'heure est à la rentrée des classes et cette année, elle a un parfum tout particulier.
+[1053.06s - 1057.62s] | SPEAKER_06   | Après plus d'une décennie de crises, de guerres civiles et d'interruptions de leur scolarité,
+[1057.62s - 1065.86s] | SPEAKER_06   | Les enfants reviennent de plus en plus nombreux sur les bancs de l'école, grâce notamment aux ONG, aux organisations non gouvernementales, comme nous le précise Florent Krebseg.
+[1067.16s - 1074.12s] | SPEAKER_15   | Le retour des mangues, des kiwis, des ananas, des fruits exotiques longtemps défendus sur les étals des souks de Damas.
+[1075.34s - 1083.46s] | SPEAKER_15   | La réouverture de la bourse, la reprise des activités dans les bureaux de change et de transfert après les récentes levées des sanctions occidentales.
+[1084.26s - 1090.02s] | SPEAKER_15   | La capitale syrienne retrouve ces jours-ci quelques fondamentaux et une énergie qui l'avait quitté pendant la guerre.
+[1090.16s - 1094.12s] | SPEAKER_15   | Mais 90% des Syriens vivent dans la pauvreté.
+[1094.46s - 1100.90s] | SPEAKER_15   | Le chômage est généralisé et la flambée des prix place plus de 9 millions de personnes en situation d'insécurité alimentaire.
+[1101.30s - 1107.64s] | SPEAKER_15   | Dans cette économie dévastée, comment assurer un avenir aux pays et aux enfants comme Sarah ?
+[1107.92s - 1112.54s] | SPEAKER_10   | Avant d'entrer à l'école, j'étais très triste et je me posais des questions sur les autres enfants.
+[1113.14s - 1117.06s] | SPEAKER_10   | Depuis que je suis ici, je suis très heureuse et ma vie a complètement changé.
+[1117.70s - 1123.18s] | SPEAKER_15   | Calcul, lecture, Sarah fait partie des rares enfants syriens à bénéficier d'une rentrée scolaire.
+[1123.54s - 1128.76s] | SPEAKER_15   | Cette salle de classe n'est pas vraiment dans une école, elle fait partie d'une initiative venue de l'étranger.
+[1129.22s - 1137.60s] | SPEAKER_15   | Le partenariat mondial pour l'éducation, en collaboration avec l'UNICEF et Save the Children, soutient les enfants non scolarisés.
+[1137.60s - 1140.02s] | SPEAKER_15   | Et ceux qui risquent d'abandonner l'école.
+[1140.02s - 1146.34s] | SPEAKER_16   | J'ai rencontré une jeune fille appelée Hayat. Elle avait quitté l'école parce que sa famille avait été déplacée.
+[1146.68s - 1149.26s] | SPEAKER_16   | Quand elle est revenue à l'école, elle ne savait pas si elle avait sa place.
+[1150.70s - 1152.42s] | SPEAKER_16   | Sa confiance en elle avait été affectée.
+[1154.44s - 1160.60s] | SPEAKER_16   | Mais elle a retrouvé confiance et ses résultats scolaires se sont améliorés grâce à ces merveilleux enseignants qui l'ont encouragée.
+[1162.26s - 1168.02s] | SPEAKER_15   | Les enseignants syriens ont été formés par ces ONG pour apporter ce soutien scolaire et émotionnel,
+[1168.02s - 1171.30s] | SPEAKER_15   | essentielles pour envisager le retour sur le banc de l'école.
+[1171.82s - 1174.10s] | SPEAKER_15   | Sur l'un de ces bancs, on retrouve justement Ayat.
+[1174.52s - 1178.34s] | SPEAKER_15   | Aujourd'hui, elle a rattrapé le retard scolaire qu'elle avait accumulé.
+[1178.46s - 1182.68s] | SPEAKER_15   | Ce n'est pas tout, elle a repris le chemin de l'école et entre maintenant en troisième.
+[1184.22s - 1188.98s] | SPEAKER_00   | Mon rêve est de devenir médecin, pédiatre, parce que j'aime beaucoup les enfants.
+[1189.90s - 1195.38s] | SPEAKER_15   | Près de 180 000 enfants sont inscrits dans des parcours d'éducation mis en place par ce programme.
+[1195.38s - 1198.58s] | SPEAKER_15   | Une goutte d'eau dans l'océan, des besoins du pays.
+[1199.14s - 1201.02s] | SPEAKER_15   | Bâtiments détruits, manque d'enseignants.
+[1201.36s - 1206.14s] | SPEAKER_15   | À ce jour, moins d'un enfant syrien sur deux bénéficie d'une bonne éducation.
+[1207.44s - 1211.18s] | SPEAKER_06   | Des violences orages et des pluies torrentielles en Espagne,
+[1211.30s - 1213.36s] | SPEAKER_06   | près d'un an après les inondations meurtrières.
+[1213.52s - 1216.46s] | SPEAKER_06   | C'est la région de Valence à nouveau qui est placée en alerte rouge.
+[1216.64s - 1221.06s] | SPEAKER_06   | Le Premier ministre Pedro Sanchez appelle la population à la plus grande vigilance.
+[1221.06s - 1224.34s] | SPEAKER_06   | les invitant à suivre les conseils des secours.
+[1224.84s - 1230.48s] | SPEAKER_06   | Fin octobre 2024, il y a 11 mois, les inondations avaient causé la mort de 235 personnes.
+[1230.60s - 1231.98s] | SPEAKER_06   | Les images avaient fait le tour du monde.
+[1232.64s - 1235.10s] | SPEAKER_06   | Vous regardez 64 minutes, place à la une francophone.
+[1240.92s - 1245.32s] | SPEAKER_06   | Le procès en appel de la catastrophe du vol Rio-Paris s'est ouvert aujourd'hui dans la capitale française.
+[1245.62s - 1250.98s] | SPEAKER_06   | Les familles espèrent faire reconnaître la responsabilité à leurs yeux d'Air France et du constructeur Airbus,
+[1251.10s - 1254.52s] | SPEAKER_06   | 16 ans après le drame qui avait coûté la vie à 228 personnes.
+[1254.52s - 1255.72s] | SPEAKER_06   | On est toujours au cœur des débats.
+[1256.08s - 1261.00s] | SPEAKER_06   | Les fameuses sondes, Pitot, reportage de notre partenaire France 2, il est signé Nathalie Pérez.
+[1261.59s - 1264.19s] | SPEAKER_13   | C'est la pire catastrophe de l'histoire d'Air France.
+[1264.63s - 1267.93s] | SPEAKER_13   | 16 ans après, le crash du vol Rio-Paris à nouveau devant la justice.
+[1268.65s - 1272.89s] | SPEAKER_13   | La compagnie aérienne, mais aussi Airbus, le constructeur, relaxé en première instance,
+[1273.43s - 1276.11s] | SPEAKER_13   | comparaissent devant la cour d'appel pour homicide involontaire.
+[1276.53s - 1278.83s] | SPEAKER_13   | La catastrophe avait fait 228 morts.
+[1279.35s - 1283.15s] | SPEAKER_13   | Aujourd'hui, les familles de victimes sont toujours aussi combatives et déterminées
+[1283.15s - 1286.07s] | SPEAKER_13   | à faire condamner les deux géants de l'aéronautique.
+[1287.29s - 1289.43s] | SPEAKER_11   | J'ai commencé un processus, je vais aller jusqu'au bout.
+[1289.43s - 1294.35s] | SPEAKER_11   | C'est une manière à moi de rendre hommage à ces 228 victimes et plus particulièrement à ma fille.
+[1295.09s - 1297.45s] | SPEAKER_13   | Lui aussi a perdu sa fille dans le crash.
+[1297.83s - 1300.91s] | SPEAKER_13   | Il n'a jamais accepté la relax prononcée par le tribunal.
+[1301.27s - 1302.49s] | SPEAKER_01   | Je l'ai vécu très très mal.
+[1302.65s - 1304.67s] | SPEAKER_01   | Vous imaginez, vous avez perdu votre fille.
+[1305.35s - 1307.49s] | SPEAKER_01   | Ces gens-là sont responsables, mais ils ne sont pas coupables.
+[1309.10s - 1310.58s] | SPEAKER_01   | Donc il y a quand même des responsabilités.
+[1311.24s - 1315.68s] | SPEAKER_13   | En première instance, la justice avait pointé des fautes et des manquements de la part d'Air France.
+[1316.16s - 1321.84s] | SPEAKER_13   | Des pilotes pas suffisamment formés, des techniciens qui avaient sous-estimé les défaillances des sondes pitot,
+[1322.30s - 1325.06s] | SPEAKER_13   | ces pièces métalliques situées à l'extérieur de l'appareil.
+[1325.06s - 1331.06s] | SPEAKER_13   | Le givre sur les sondes avait entraîné la perte totale des données de vitesse et de pilotage automatique.
+[1332.18s - 1335.68s] | SPEAKER_13   | La compagnie Air France affirme qu'aujourd'hui encore, elle espère une relax.
+[1338.06s - 1344.36s] | SPEAKER_03   | La compagnie continuera à démontrer qu'Air France n'a commis aucune faute pénale à l'origine de cet accident.
+[1346.36s - 1351.68s] | SPEAKER_13   | L'enquête a prouvé que les sondes pitot défectueuses étaient bien à l'origine du crash.
+[1352.22s - 1357.70s] | SPEAKER_13   | Le 17 avril 2023, Air France et Airbus sont relaxés des poursuites pour homicide involontaire.
+[1358.28s - 1364.72s] | SPEAKER_13   | Le tribunal correctionnel avait considéré qu'aucun lien entre les fautes et la catastrophe n'avait pu être démontré.
+[1365.04s - 1367.62s] | SPEAKER_13   | Ce second procès devrait durer deux mois.
+[1367.62s - 1370.02s] | SPEAKER_06   | L'économie avec Démet Korkmaz.
+[1383.23s - 1388.35s] | SPEAKER_10   | Aujourd'hui, on parle du bras de fer qui oppose le Niger à la France dans l'exploitation de l'uranium.
+[1388.85s - 1396.01s] | SPEAKER_10   | Il y a deux jours, à l'ONU, le Premier ministre nigérien n'a pas eu de mots assez durs pour accuser Paris de l'empêcher d'exploiter son minerai.
+[1396.27s - 1402.73s] | SPEAKER_10   | La colère de Niamey est ravivée par une décision d'un tribunal d'arbitrage rattaché à la Banque mondiale
+[1402.73s - 1408.55s] | SPEAKER_10   | qui, dans une ordonnance provisoire, interdit au Niger la commercialisation de son stock d'uranium
+[1408.55s - 1411.67s] | SPEAKER_10   | tant qu'une décision sur le fond n'a pas été tranchée.
+[1412.33s - 1418.21s] | SPEAKER_10   | Ce qui est en jeu, ce sont les 1300 tonnes de concentré d'uranium bloquées sur le site d'Arlit,
+[1418.33s - 1420.89s] | SPEAKER_10   | ce qui représente 250 millions d'euros.
+[1421.41s - 1425.11s] | SPEAKER_10   | A l'origine de ce bras de fer, la nationalisation de la Somaïa,
+[1425.45s - 1427.73s] | SPEAKER_10   | la société qui exploite la mine d'Arlit.
+[1427.85s - 1430.69s] | SPEAKER_10   | Elle est détenue à plus de 63% par Orano.
+[1430.95s - 1436.63s] | SPEAKER_10   | Orano qui n'est autre que l'ex-Areva, elle-même détenue à 90% par l'État français.
+[1437.21s - 1442.17s] | SPEAKER_10   | Pour la France, l'uranium nigérien ne représente plus que 15% de ses importations.
+[1442.61s - 1450.17s] | SPEAKER_10   | La stratégie de diversification ne place le Niger qu'au troisième rang de ses fournisseurs, derrière le Kazakhstan et l'Australie.
+[1450.81s - 1454.11s] | SPEAKER_10   | Voyons maintenant la place du Niger dans la production mondiale.
+[1454.11s - 1460.89s] | SPEAKER_10   | Sa part ne représente plus que 4%. Le Niger occupe aujourd'hui le septième rang, bien loin derrière le Kazakhstan,
+[1460.89s - 1468.15s] | SPEAKER_10   | qui est à ce jour le premier producteur mondial avec plus de 43% suivi du canada 15% puis de la
+[1468.15s - 1474.39s] | SPEAKER_10   | namibie et de l'australie pour ne citer que ces pays dans le reste de l'actualité la louvre
+[1474.39s - 1479.89s] | SPEAKER_10   | tanza annonce la suppression de 4000 postes d'ici 2030 c'est la plus grande restructuration depuis
+[1479.89s - 1485.27s] | SPEAKER_10   | la pandémie ces suppressions vont principalement concerné l'allemagne l'accent sera mis sur les
+[1485.27s - 1490.43s] | SPEAKER_10   | postes administratifs la compagnie qui est pourtant le premier groupe aérien en europe
+[1490.43s - 1495.95s] | SPEAKER_10   | n'est plus assez rentable la direction espère ainsi dégagé une trésor est disponible supérieur
+[1495.95s - 1500.83s] | SPEAKER_10   | à 2 milliards et demi d'euros par an ces économies seront réalisés en même temps qu'une vaste
+[1500.83s - 1508.01s] | SPEAKER_10   | modernisation engagée avec l'acquisition de plus de 230 nouveaux avions dont sont sans long courrier
+[1508.01s - 1514.04s] | SPEAKER_10   | les jo de paris auront coûté 6,6 milliards d'euros une facture sans dérapage budgétaire
+[1514.04s - 1517.26s] | SPEAKER_10   | et sans réelle retombée pour la capitale.
+[1517.50s - 1520.82s] | SPEAKER_10   | C'est la conclusion du bilan révélé par la Cour des comptes.
+[1521.00s - 1524.60s] | SPEAKER_10   | À ce stade, les installations et les infrastructures n'ont généré aucune recette
+[1524.60s - 1528.04s] | SPEAKER_10   | et les effets sur l'économie sont encore à démontrer.
+[1529.41s - 1532.97s] | SPEAKER_10   | Dix ans après la première implantation de son cœur artificiel,
+[1533.41s - 1536.49s] | SPEAKER_10   | la société française Karma risque la liquidation judiciaire.
+[1537.49s - 1541.95s] | SPEAKER_10   | À ce jour, son unique repreneur n'a pas été en mesure de confirmer son offre
+[1541.95s - 1543.95s] | SPEAKER_10   | faute d'avoir sécurisé les financements nécessaires.
+[1544.49s - 1550.37s] | SPEAKER_10   | à la reprise son cours à euronext est suspendu depuis le mois d'août en tout état de cause sa
+[1550.37s - 1555.49s] | SPEAKER_10   | liquidation devrait être prononcée ce mardi 30 septembre par le tribunal du commerce à
+[1555.49s - 1560.03s] | SPEAKER_10   | paris et c'est la fin de ce journal de l'écho très bonne suite de programmes à vous tous

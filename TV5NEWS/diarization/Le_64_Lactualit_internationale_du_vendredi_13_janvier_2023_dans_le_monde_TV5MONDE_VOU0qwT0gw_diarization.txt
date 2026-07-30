@@ -1,0 +1,293 @@
+INTERVALLE           | LOCUTEUR     | TEXTE
+----------------------------------------------------------------------------------------------------
+[000.00s - 002.86s] | SPEAKER_19   | Bienvenue sur TV5MONDE, ravie de vous retrouver.
+[003.08s - 006.76s] | SPEAKER_19   | 64 minutes, c'est toute l'actualité francophone et internationale.
+[007.26s - 011.52s] | SPEAKER_19   | Washington, dernière étape de la tournée du Premier ministre japonais, Fumio Kishida,
+[011.92s - 015.12s] | SPEAKER_19   | prépare le prochain sommet du G7 qui aura lieu au Japon.
+[015.56s - 018.68s] | SPEAKER_19   | Il a aussi présenté la nouvelle doctrine de défense de son pays.
+[019.22s - 023.42s] | SPEAKER_19   | Tokyo va-t-elle, peut-elle s'affranchir du bouclier américain ? C'est notre grand angle.
+[024.08s - 028.38s] | SPEAKER_19   | La mort de Lisa Marie Presley, la fille unique du King, le roi du rock'n'roll,
+[028.38s - 033.92s] | SPEAKER_19   | Elle avait 54 ans, elle aura marqué les esprits par ses mariages avec Michael Jackson et Nicolas Cage.
+[034.32s - 035.76s] | SPEAKER_19   | Les hommages se multiplient.
+[036.28s - 040.38s] | SPEAKER_19   | Enfin du cinéma avec l'envol, magnifique portrait de femme libre signé Pietro Marcello.
+[041.44s - 045.44s] | SPEAKER_19   | Patrick Simonet avait rencontré l'équipe du film lors du dernier festival de Cannes.
+[045.68s - 046.88s] | SPEAKER_19   | 64 minutes, c'est parti.
+[048.24s - 062.45s] | SPEAKER_19   | Prêt à coopérer avec la justice, le président américain avait rapporté des documents confidentiels chez lui
+[062.45s - 065.57s] | SPEAKER_19   | lorsqu'il était vice-président, ce qui est interdit.
+[065.57s - 070.35s] | SPEAKER_19   | Il plaide l'erreur, une attitude coopérative qui tranche avec celle de Donald Trump.
+[071.09s - 075.37s] | SPEAKER_19   | L'inflation, les Argentins connaissent, mais 2022 a été un record.
+[075.53s - 079.57s] | SPEAKER_19   | Elle a atteint près de 95% du jamais vu depuis 32 ans.
+[079.67s - 080.83s] | SPEAKER_19   | Les prix se sont envolés.
+[081.21s - 082.87s] | SPEAKER_19   | Alors comment expliquer de tels chiffres ?
+[082.87s - 084.19s] | SPEAKER_19   | Élément de réponse, on vous en inscrit.
+[084.87s - 087.59s] | SPEAKER_19   | Enfin, le Pentagone enquête sur les ovnis.
+[087.79s - 093.41s] | SPEAKER_19   | C'est très sérieux, au moins 500 cas signalés, pardon, parfois par des pilotes d'avions de chasse.
+[093.41s - 097.85s] | SPEAKER_19   | Les amateurs de petits hommes verts risquent d'être déçus. La vérité est plus prosaïque.
+[100.21s - 102.69s] | SPEAKER_19   | L'affaire est embarrassante et elle réjouit les Républicains.
+[103.33s - 107.95s] | SPEAKER_19   | Joe Biden va devoir s'expliquer sur ces documents classés retrouvés dans son garage.
+[108.29s - 110.89s] | SPEAKER_19   | Documents qui datent du mandat de Barack Obama.
+[111.33s - 114.63s] | SPEAKER_19   | Le président américain plaide l'erreur. Une enquête est en cours.
+[114.95s - 116.89s] | SPEAKER_19   | Christina Molyova nous en dit plus.
+[117.93s - 121.17s] | SPEAKER_02   | C'est une affaire dont Joe Biden se serait bien passé.
+[121.17s - 128.29s] | SPEAKER_02   | Un petit nombre de documents classés confidentiels ont été retrouvés dans le garage de sa résidence privée à Wilmington, dans le Delaware.
+[128.93s - 133.87s] | SPEAKER_02   | De retour de son déplacement au Mexique, le président américain, embarrassé, tente de se justifier.
+[137.65s - 140.63s] | SPEAKER_06   | Les gens savent que je prends au sérieux les documents classifiés.
+[141.35s - 144.67s] | SPEAKER_06   | J'ai également dit que nous collaborons pleinement avec le ministère de la Justice.
+[144.67s - 154.85s] | SPEAKER_06   | Dans le cadre de ce processus, mes avocats ont examiné d'autres endroits où des documents de mon mandat de vice-président étaient stockés, et ils ont terminé l'examen hier soir.
+[155.63s - 162.63s] | SPEAKER_06   | Le ministère de la Justice a été immédiatement avisé et les avocats se sont arrangés pour que le ministère de la Justice prenne possession du document.
+[166.69s - 171.93s] | SPEAKER_02   | Une dizaine de documents de ce type avaient déjà été retrouvés dans un ancien bureau du président à Washington.
+[171.93s - 175.91s] | SPEAKER_02   | Tous datent de l'époque où Joe Biden était vice-président de Barack Obama.
+[176.47s - 182.67s] | SPEAKER_02   | Pourtant, la loi oblige les chefs d'État et leurs collaborateurs à transmettre l'ensemble des documents de travail aux archives nationales.
+[183.21s - 187.57s] | SPEAKER_02   | Le camp républicain s'empare immédiatement de l'affaire et appelle le Congrès à enquêter.
+[187.79s - 194.71s] | SPEAKER_06   | Un autre faux pas de l'administration Biden. Ils interprètent la loi différemment en fonction des convictions politiques.
+[195.13s - 200.25s] | SPEAKER_06   | On traite l'ex-président Trump d'une certaine manière, mais on traite le président Biden d'une autre.
+[200.25s - 208.03s] | SPEAKER_06   | C'est pourquoi notre comité doit s'occuper de la façon dont cet événement a été géré, pour être sûr que chaque Américain soit traité de la même manière.
+[210.27s - 215.89s] | SPEAKER_02   | Le ministre américain de la Justice, Merrick Garland, a nommé un procureur indépendant pour investiguer.
+[216.35s - 227.59s] | SPEAKER_02   | Des révélations embarrassantes pour le camp démocrate, alors que les autorités enquêtent depuis des mois sur les documents confidentiels saisis chez son prédécesseur Donald Trump dans son club privé de Mar-a-Lago, en Floride.
+[228.44s - 234.38s] | SPEAKER_19   | La bataille de Soledad en Ukraine, des informations contradictoires nous parviennent encore une fois.
+[234.82s - 237.98s] | SPEAKER_19   | Selon Kiev, les combats se poursuivent dans cette petite ville de l'Est.
+[238.36s - 245.40s] | SPEAKER_19   | Alors que Moscou affirme avoir pris le dessus, la vice-ministre ukrainienne de la Défense reconnaît que c'est une phase difficile de la guerre.
+[245.78s - 251.26s] | SPEAKER_19   | L'OTAN annonce le déploiement d'avions de surveillance AWACS en Roumanie à partir de mardi.
+[252.20s - 256.12s] | SPEAKER_19   | La contestation au Pérou. Depuis un mois, le pays s'enfonce dans la crise politique.
+[256.12s - 259.40s] | SPEAKER_19   | La nouvelle présidente et son gouvernement cristallisent la colère.
+[259.82s - 262.32s] | SPEAKER_19   | Le bilan humain est lourd, au moins 42 morts.
+[262.66s - 266.08s] | SPEAKER_19   | Pour la première fois, les manifestations ont gagné Lima, la capitale.
+[266.42s - 268.24s] | SPEAKER_19   | Le récit de Cristina Molleova.
+[270.53s - 272.33s] | SPEAKER_02   | Scène de chaos dans les rues de Lima.
+[273.05s - 275.19s] | SPEAKER_02   | Jets de pierre et tirs de gaz lacrymogènes.
+[275.63s - 280.81s] | SPEAKER_02   | La capitale péruvienne, jusque-là épargnée par la contestation antigouvernementale, s'embrase.
+[281.37s - 285.33s] | SPEAKER_02   | Les affrontements entre forces de l'ordre et manifestants virent à la bataille rangée.
+[285.33s - 291.83s] | SPEAKER_06   | « Le peuple va continuer à se battre jusqu'à ce que nous atteignons notre objectif.
+[292.53s - 298.47s] | SPEAKER_06   | Dina Boloarte est une meurtrière et nous n'allons pas tolérer que la droite corrompue continue à réprimer le peuple.
+[299.05s - 303.54s] | SPEAKER_16   | Nous allons devenir plus forts. »
+[303.54s - 309.30s] | SPEAKER_02   | En tête de cortège, les manifestants portent des cercueils en hommage aux victimes tombées sous les balles de la police.
+[309.92s - 318.38s] | SPEAKER_02   | Tout s'exige de nouvelles élections et la démission immédiate de la présidente par intérim, Dina Boloarte, principale responsable selon eux de la répression.
+[319.02s - 322.48s] | SPEAKER_02   | 42 morts depuis qu'elle a pris le pouvoir, il y a seulement cinq semaines.
+[323.38s - 328.12s] | SPEAKER_20   | Il y a tant de morts. Pour l'amour de Dieu, arrêtez ce massacre. Ce n'est pas juste.
+[328.66s - 332.96s] | SPEAKER_20   | Je connais ces gens qui descendent dans la rue pour protester et ils sont indignés comme moi.
+[333.46s - 336.80s] | SPEAKER_02   | On nous accuse d'être des terroristes, mais nous ne sommes pas des terroristes.
+[336.80s - 345.82s] | SPEAKER_02   | La présidente est particulièrement détestée dans le sud rural du pays, peuplée en majorité des communautés aymara qui l'accusent désormais de génocide.
+[346.48s - 355.98s] | SPEAKER_02   | Une critique sur laquelle le parquet péruvien a décidé de se pencher avec l'aide d'une mission de la Commission interaméricaine des droits de l'homme, arrivée sur place ce mercredi.
+[357.77s - 364.75s] | SPEAKER_19   | L'Argentine championne du monde de l'inflation, enfin presque, un titre dont la population se passerait bien.
+[364.75s - 367.79s] | SPEAKER_19   | Les prix du lait, de l'huile, du sucre se sont envolés.
+[368.23s - 372.15s] | SPEAKER_19   | Cette inflation a atteint près de 95% en 2022.
+[372.57s - 374.47s] | SPEAKER_19   | Le pays est coutumier de ces hausses.
+[374.57s - 375.93s] | SPEAKER_19   | Alors comment l'expliquer ?
+[375.93s - 377.47s] | SPEAKER_19   | Élément de réponse avec Mathieu Cavada.
+[379.15s - 383.39s] | SPEAKER_08   | Arpenter les rayons d'un supermarché argentin, c'est un peu torturer son portefeuille.
+[383.63s - 386.11s] | SPEAKER_08   | Ici, l'inflation est tristement concrète.
+[386.47s - 390.21s] | SPEAKER_08   | Depuis trois ans, le prix du litre de lait a augmenté de 320%.
+[390.21s - 392.99s] | SPEAKER_08   | Celui d'huile a bondi de 456%.
+[392.99s - 397.73s] | SPEAKER_08   | Pire, le kilo de sucre a explosé, plus 490%.
+[397.73s - 401.13s] | SPEAKER_08   | Avec ce genre de chiffres, plus de place pour le superflu.
+[401.73s - 404.93s] | SPEAKER_06   | Avant, on avait l'habitude d'acheter des vêtements et de la nourriture.
+[405.57s - 409.47s] | SPEAKER_06   | Maintenant, on donne plus de priorité à l'alimentation et on achète moins d'habits.
+[409.89s - 413.21s] | SPEAKER_08   | Dans la rue, le constat est le même, les prix n'en finissent plus d'augmenter.
+[413.59s - 417.11s] | SPEAKER_08   | En 2022, l'inflation a atteint près de 95%.
+[417.11s - 419.49s] | SPEAKER_08   | C'est du jamais vu depuis 32 ans.
+[419.49s - 430.91s] | SPEAKER_08   | En cause depuis des années, les politiques expansionnistes et les déficits budgétaires du pays, l'engorgement de la demande et plus récemment, bien sûr, la guerre en Ukraine qui a particulièrement impacté les prix de l'énergie et de l'alimentation.
+[431.43s - 435.89s] | SPEAKER_08   | Pas de quoi se réjouir. Pour beaucoup, l'euphorie de la Coupe du Monde n'a duré qu'un temps.
+[437.55s - 445.63s] | SPEAKER_16   | C'est quelque chose qui nous a anesthésiés. C'est quelque chose dont nous avions tous besoin pour nous donner un répit dans la tristesse du quotidien.
+[445.63s - 449.07s] | SPEAKER_16   | Ça nous a aidé à nous aérer un petit peu l'esprit pendant quelques jours.
+[449.51s - 451.87s] | SPEAKER_16   | Mais on revient à la réalité et c'est l'inflation.
+[453.87s - 458.63s] | SPEAKER_08   | L'inflation qui a quand même tendance à ralentir ces derniers mois, une maigre consolation.
+[459.35s - 463.85s] | SPEAKER_08   | Selon les derniers chiffres disponibles, plus d'un tiers des Argentins sont en situation de pauvreté.
+[464.72s - 471.34s] | SPEAKER_19   | En bref, l'homme soupçonné du meurtre de Shinzo Abe, l'ancien Premier ministre japonais, sera jugé des procureurs.
+[471.34s - 474.52s] | SPEAKER_19   | l'ont déclaré apte après une longue expertise psychiatrique.
+[475.00s - 479.82s] | SPEAKER_19   | Tetsuya Yamagami a été inculpé pour meurtre et violation de la loi sur le contrôle des armes.
+[480.24s - 481.44s] | SPEAKER_19   | Il risque la peine de mort.
+[482.58s - 486.88s] | SPEAKER_19   | La course aux satellites est lancée en Europe, du Portugal à la Norvège, en passant par l'Allemagne.
+[487.12s - 490.60s] | SPEAKER_19   | Tout le monde s'y met et les Suédois espèrent bien arriver premiers.
+[490.94s - 496.42s] | SPEAKER_19   | Ils viennent d'inaugurer leur centre de lancement en partenariat avec l'ESA, l'agence spatiale européenne.
+[496.50s - 497.76s] | SPEAKER_19   | Les précisions d'Anaïs Furtad.
+[501.32s - 506.72s] | SPEAKER_20   | Envoyée des satellites depuis le sol européen, la Suède touche le rêve du bout des doigts.
+[507.52s - 510.62s] | SPEAKER_20   | Son nouveau site de lancement vient d'être inauguré en grande pompe,
+[510.96s - 516.18s] | SPEAKER_20   | en présence du roi, du premier ministre suédois et de la présidente de la Commission européenne.
+[518.48s - 524.16s] | SPEAKER_04   | C'est un grand moment pour l'Europe, c'est un grand moment pour l'industrie spatiale européenne.
+[524.42s - 527.94s] | SPEAKER_04   | Le premier site de lancement orbital sur le continent européen.
+[527.94s - 532.36s] | SPEAKER_04   | Ce port spatial offre une porte européenne indépendante vers l'espace.
+[535.16s - 548.18s] | SPEAKER_08   | La situation géographique actuelle et bien sûr l'invasion russe de l'Ukraine ont démontré à quel point il est important que l'Union européenne ait accès à l'espace.
+[548.66s - 552.30s] | SPEAKER_20   | La course au premier tir européen est bel et bien lancée.
+[552.30s - 559.50s] | SPEAKER_20   | Le port Estrange compte devenir un complément du site historique de Kourou en Guyane,
+[559.98s - 563.66s] | SPEAKER_20   | en envoyant des petits satellites et le dixième lanceur au monde.
+[564.38s - 570.06s] | SPEAKER_20   | Une base au nord de la planète, située à 200 km au-dessus du cercle polaire, en Laponie.
+[570.60s - 573.22s] | SPEAKER_20   | Une zone éloignée de l'équateur qui a d'autres avantages,
+[573.80s - 578.90s] | SPEAKER_20   | une position géographique propice à l'envoi de satellites en orbite polaire, en toute sécurité.
+[578.90s - 588.56s] | SPEAKER_09   | Nous avons 5200 km2 où personne ne vit. Nous pouvons donc facilement lancer une fusée qui survole cette région et qui tombe sans que personne ne soit blessé.
+[589.42s - 591.94s] | SPEAKER_09   | C'est la raison initiale pour laquelle nous sommes installés ici.
+[593.28s - 598.42s] | SPEAKER_20   | Il aura fallu pas moins de 15 millions d'euros pour développer cette base inaugurée en 1966.
+[599.52s - 603.84s] | SPEAKER_20   | Des essais auront lieu cette année pour un lancement prévu au premier trimestre 2024.
+[603.84s - 610.60s] | SPEAKER_19   | et ces satellites vont-ils nous permettre de répondre à cette question existentielle sommes
+[610.60s - 616.16s] | SPEAKER_19   | nous seuls dans l'univers des ovnis sont bien signalé signalé mais qu'en est il le renseignement
+[616.16s - 627.45s] | SPEAKER_09   | américain enquête c'est très sérieux louise abrit regarde ce truc c'est en rotation mon dieu il
+[627.45s - 633.35s] | SPEAKER_10   | avance contre le vent qui souffre à 200 km heure regarde ça un rapport des services de
+[633.35s - 639.35s] | SPEAKER_05   | renseignements américains révèlent que 510 phénomènes aériens non identifiés ont été
+[639.35s - 646.19s] | SPEAKER_05   | enregistrés depuis août 2021. La plupart signalés par des pilotes de la marine ou de l'US Air Force.
+[646.19s - 652.11s] | SPEAKER_05   | Plus de la moitié d'entre eux ne seraient pas particulièrement remarquables, mais 171
+[652.11s - 657.89s] | SPEAKER_05   | soulèvent des interrogations. Leur manière de voler ou leur puissance sont inhabituelles.
+[657.89s - 668.41s] | SPEAKER_03   | « Votre esprit tente de trouver un sens à cela, de catégoriser. Vous vous dites, c'est un hélicoptère, un drone, mais non. »
+[668.41s - 677.17s] | SPEAKER_05   | Ces phénomènes, le Congrès américain a décidé de les prendre au sérieux. C'est face à la pression des députés que le rapport a été publié.
+[677.71s - 683.89s] | SPEAKER_14   | Pendant trop longtemps, les pilotes évitaient de signaler ces phénomènes ou étaient moqués quand ils le faisaient.
+[684.19s - 690.37s] | SPEAKER_14   | Nous avons relégué ce problème quand nous ne l'avons pas carrément glissé sous le tapis par peur de réactions sceptiques.
+[691.89s - 697.48s] | SPEAKER_05   | Alors, ces phénomènes aériens non identifiés sont-ils des ovnis venus de l'espace ?
+[697.48s - 701.22s] | SPEAKER_05   | Pour l'instant, il n'y a aucune preuve de l'origine extraterrestre des objets.
+[702.08s - 705.34s] | SPEAKER_05   | Et si les experts affirment rester ouverts à toute éventualité,
+[706.08s - 713.46s] | SPEAKER_05   | Washington s'inquiète notamment des capacités d'espionnage de pays considérés comme ennemis et le rappelait encore ce jeudi.
+[714.89s - 721.37s] | SPEAKER_09   | Nous prenons les signalements d'intrusion dans notre espace terrestre, maritime ou aérien très sérieusement et nous analysons chacun d'eux.
+[721.91s - 724.95s] | SPEAKER_05   | Au pays du complotisme, le sujet passionne les foules.
+[725.51s - 728.87s] | SPEAKER_05   | Près d'un tiers des Américains croient à l'existence des extraterrestres.
+[729.65s - 734.13s] | SPEAKER_05   | Alors qu'en octobre 2022, la NASA annonce constituer une équipe
+[734.13s - 737.73s] | SPEAKER_05   | afin de se focaliser sur les ovnis, la nouvelle fait grand bruit.
+[738.62s - 743.48s] | SPEAKER_05   | Pourtant en Europe, le bureau des ovnis existe depuis 1977.
+[744.48s - 749.98s] | SPEAKER_05   | Et depuis sa création, le GEPAN a recensé près de 3000 phénomènes aériens non identifiés,
+[750.56s - 752.88s] | SPEAKER_05   | dont seuls 3% restent inexpliqués.
+[755.63s - 758.49s] | SPEAKER_19   | Des pluies déluviennes et maintenant des tornades.
+[758.49s - 761.21s] | SPEAKER_19   | Le sud des Etats-Unis est durement touché par les intempéries.
+[761.69s - 766.45s] | SPEAKER_19   | Le centre-ville de Selma dans l'Alabama atteste de la violence des vents qui se sont abattus.
+[766.87s - 769.65s] | SPEAKER_19   | Les dégâts sont importants, au moins 7 personnes ont perdu la vie.
+[770.05s - 772.13s] | SPEAKER_19   | L'état d'urgence a été déclaré.
+[773.01s - 776.47s] | SPEAKER_19   | Suite et fin de la visite de la chef de la diplomatie française en Éthiopie,
+[776.61s - 781.69s] | SPEAKER_19   | Catherine Colonna a signé deux conventions de subvention de l'Agence française de développement
+[781.69s - 784.45s] | SPEAKER_19   | pour des projets de reconstruction dans le nord du pays.
+[784.45s - 797.31s] | SPEAKER_19   | L'accord d'une valeur totale de 28 millions d'euros vise à soutenir 12 millions de personnes affectées par la guerre et comprend la réhabilitation du réseau électrique dans le nord de l'Amara, de la Phare et du Tigré. On l'écoute.
+[798.37s - 808.49s] | SPEAKER_18   | Apporter l'électricité aux populations, aider l'agriculture à repartir dans des régions qui en ont besoin, ça va changer la vie des gens.
+[808.49s - 816.27s] | SPEAKER_18   | Et c'est une façon de faire sentir, et nous voudrions vraiment que l'aide puisse être apportée rapidement maintenant,
+[816.69s - 820.93s] | SPEAKER_18   | faire sentir tout simplement que les dividendes de la paix sont là.
+[821.90s - 824.02s] | SPEAKER_19   | Le couche, c'est une nouvelle drogue.
+[824.14s - 827.72s] | SPEAKER_19   | Ce mélange de cannabis et de produits chimiques est vendu quelques centimes d'euros.
+[828.16s - 832.04s] | SPEAKER_19   | Et il fait des ravages dans de nombreux pays africains, dont la Sierra Leone.
+[832.42s - 834.58s] | SPEAKER_19   | Les consommateurs deviennent rapidement accros.
+[834.76s - 836.92s] | SPEAKER_19   | Ces jeunes vivent en marge de la société.
+[837.44s - 841.34s] | SPEAKER_19   | Reportage de nos envoyés spéciaux à Freetown, Paul Boyer et Rémi Carton.
+[842.32s - 846.14s] | SPEAKER_07   | Dans le centre-ville de Freetown, la drogue couche circule de main en main.
+[846.94s - 850.76s] | SPEAKER_07   | Depuis plusieurs mois, les consommateurs viennent ici acheter leur dose.
+[851.48s - 854.60s] | SPEAKER_07   | Une dose de couche de 28 grammes, je l'achète 300 euros.
+[855.24s - 857.00s] | SPEAKER_07   | Je la revends le plus souvent pendant la nuit.
+[858.40s - 860.18s] | SPEAKER_07   | Abdoulaye fume le couche depuis deux ans.
+[861.00s - 864.02s] | SPEAKER_07   | Sans emploi ni diplôme, il ne peut plus se passer de cette drogue.
+[864.64s - 868.54s] | SPEAKER_07   | Cette consommation de couche s'explique par son prix bon marché, accessible à tous.
+[869.02s - 870.88s] | SPEAKER_07   | Chaque jour, c'est le même rituel.
+[871.62s - 875.24s] | SPEAKER_07   | Il faut mélanger le couche au tabac, comme ça, puis le mettre sur la feuille.
+[876.69s - 880.01s] | SPEAKER_07   | Mélangé à de l'acétone et du formol, le couche est si puissant
+[880.01s - 883.79s] | SPEAKER_07   | que les consommateurs ne ressentent plus la douleur pendant de longues minutes.
+[885.23s - 888.49s] | SPEAKER_09   | Quand tu le fumes, même si quelqu'un te poignarde, tu ne sens rien,
+[888.49s - 892.39s] | SPEAKER_09   | car des produits chimiques ont été mélangés aux couches.
+[892.39s - 898.92s] | SPEAKER_07   | A l'autre bout de Freetown, dans ce bidonville, tous ces hommes fument du couche.
+[899.60s - 901.02s] | SPEAKER_07   | L'air est presque irrespirable.
+[901.78s - 905.84s] | SPEAKER_07   | La plupart perdent la raison et commencent à délirer sous l'effet des produits chimiques.
+[906.94s - 912.66s] | SPEAKER_11   | Chaque policier qui arrête un consommateur travaille pour les intérêts du shaitan.
+[913.84s - 915.54s] | SPEAKER_11   | Je veux dire les intérêts de Satan.
+[916.77s - 918.67s] | SPEAKER_11   | Ils veulent stigmatiser cette chose.
+[919.37s - 921.51s] | SPEAKER_07   | Tous craignent les descentes régulières de la police.
+[921.51s - 926.35s] | SPEAKER_07   | Dans la capitale, la simple consommation du couche peut vous envoyer tout droit en prison.
+[926.81s - 930.99s] | SPEAKER_07   | Parmi les victimes de cette drogue, Bassé était un danseur reconnu à Freetown.
+[931.77s - 933.57s] | SPEAKER_07   | Une carrière gâchée par l'addiction.
+[934.81s - 938.03s] | SPEAKER_00   | Depuis que je fume, j'ai arrêté de danser.
+[939.01s - 943.03s] | SPEAKER_08   | J'avais l'habitude de me produire dans des spectacles, d'être invité à des cérémonies.
+[944.17s - 948.17s] | SPEAKER_00   | Aujourd'hui, je suis accro. Je reste assis là toute la journée à fumer du couche.
+[948.17s - 953.74s] | SPEAKER_07   | Difficile d'estimer le nombre exact de consommateurs du couche en Sierra Leone,
+[953.74s - 959.40s] | SPEAKER_07   | mais dans l'unique hôpital psychiatrique de Freetown, plus de 50% des admissions concernent
+[959.40s - 965.46s] | SPEAKER_07   | des consommateurs. Ici, 150 patients sont soignés et sevrés par l'équipe psychiatrique dirigée par
+[965.46s - 970.98s] | SPEAKER_10   | le docteur Brema. Comme vous pouvez voir, tous les patients se reposent tranquillement,
+[970.98s - 978.12s] | SPEAKER_10   | la pièce est aérée, ils sont au calme, pas de perturbations. Et voilà, c'est comme ça qu'on
+[978.12s - 978.80s] | SPEAKER_10   | qu'on gère la chose.
+[980.46s - 982.20s] | SPEAKER_07   | Le sevrage dure de 6 à 12 mois.
+[982.94s - 984.54s] | SPEAKER_07   | Les premières semaines sont les plus rudes.
+[985.52s - 987.80s] | SPEAKER_07   | Certains patients tentent même de mettre fin à leur jour.
+[988.60s - 992.70s] | SPEAKER_10   | Vous pouvez devenir agressif, perturbé, multiplier les symptômes,
+[992.96s - 994.52s] | SPEAKER_10   | vomir, ne plus dormir la nuit.
+[995.08s - 997.64s] | SPEAKER_10   | Mais quand vous l'apprenez, vous retrouvez l'équilibre.
+[997.78s - 1001.32s] | SPEAKER_10   | C'est pour ça que nous considérons l'addiction comme une maladie mentale.
+[1001.46s - 1004.62s] | SPEAKER_07   | Tout le personnel de l'hôpital est employé par le gouvernement.
+[1005.40s - 1008.32s] | SPEAKER_07   | Ces patients viennent pour la plupart des quartiers très pauvres de la capitale.
+[1009.08s - 1011.04s] | SPEAKER_07   | Aucun d'entre eux n'a les moyens de se soigner seul.
+[1011.70s - 1016.34s] | SPEAKER_10   | Nous leur donnons des médicaments antipsychotiques nouvelle génération.
+[1016.74s - 1019.60s] | SPEAKER_10   | Mais ils coûtent très cher. Nous leur donnons gratuitement.
+[1020.78s - 1025.28s] | SPEAKER_07   | Apparu il y a deux ans, le fléau du couche a déjà franchi les frontières de la Sierra Leone.
+[1025.70s - 1028.70s] | SPEAKER_07   | Cette nouvelle drogue se consomme désormais en Guinée et au Libéria.
+[1031.05s - 1035.37s] | SPEAKER_19   | Brahim Khali, 73 ans, sera-t-il réélu à la tête du Front Polisario ?
+[1035.37s - 1040.09s] | SPEAKER_19   | Les indépendantistes du Sahara occidental se réunissent en congrès ce vendredi.
+[1040.19s - 1044.01s] | SPEAKER_19   | Ce pour 5 jours dans le camp de réfugiés de Darla, au sud de l'Algérie.
+[1044.57s - 1046.03s] | SPEAKER_19   | Slimane Zeguido est avec nous.
+[1046.03s - 1047.05s] | SPEAKER_19   | Un peu d'histoire déjà.
+[1047.47s - 1051.03s] | SPEAKER_19   | Le Sahara occidental, un territoire au cœur d'un conflit vieux de 50 ans
+[1051.03s - 1055.13s] | SPEAKER_19   | avec d'un côté les indépendantistes du Front Polisario soutenus par l'Algérie
+[1055.13s - 1055.97s] | SPEAKER_19   | et de l'autre le Maroc.
+[1055.97s - 1065.87s] | SPEAKER_00   | – Oui, c'est un conflit qui exacerbe les rapports entre l'Algérie et le Maroc, au point que dans chacun des deux pays, on en a fait une cause nationale.
+[1066.53s - 1074.59s] | SPEAKER_00   | C'est un conflit aussi qui empêche la constitution de l'Union du Maghreb arabe, qui devait avoir le jour comme organisation régionale.
+[1075.19s - 1082.59s] | SPEAKER_00   | Et c'est un conflit qui a poussé l'Algérie et le Maroc à se livrer à une guerre diplomatique à travers les cinq continents
+[1082.59s - 1087.27s] | SPEAKER_00   | pour obtenir des reconnaissances du polisario ou des non-reconnaissances.
+[1087.87s - 1094.07s] | SPEAKER_00   | Mais le polisario et la République arabe saraoui qui a été lancée en 1976
+[1094.07s - 1099.19s] | SPEAKER_00   | n'a pas été reconnue par les pays arabes, ne fait pas partie de la Ligue arabe.
+[1099.95s - 1104.55s] | SPEAKER_00   | Seule la Libye l'a reconnue après, mais elle a dénoncé cette reconnaissance.
+[1104.55s - 1110.55s] | SPEAKER_00   | En revanche, la République arabe démocratique saraoui fait partie de l'Union africaine
+[1110.55s - 1121.53s] | SPEAKER_00   | Et c'est ce qui a conduit le Maroc, en signe de protestation, de quitter l'Union africaine de 1984 jusqu'à 2017, c'est-à-dire 33 ans avant d'y revenir.
+[1122.07s - 1134.11s] | SPEAKER_00   | Donc ça reste un abcès de fixation sur ce problème où, vous le disiez, c'est un territoire qui était colonisé par l'Espagne et qui est revendiqué par le Maroc et par le Polisario.
+[1134.11s - 1137.21s] | SPEAKER_00   | Le Maroc met en avant des raisons historiques.
+[1137.67s - 1141.33s] | SPEAKER_00   | En rappelant l'allégeance des tribus sahraouis au sultan du Maroc,
+[1141.63s - 1147.17s] | SPEAKER_00   | l'appartenance de la région aux différentes dynasties qui ont régné sur le Maroc depuis mille ans,
+[1147.83s - 1150.71s] | SPEAKER_00   | le Polisario, lui, met en avant le droit international.
+[1151.17s - 1159.71s] | SPEAKER_00   | À savoir que depuis 1963, l'ONU classe le Sahara occidental dans les territoires dits non autonomes,
+[1159.71s - 1163.99s] | SPEAKER_00   | c'est-à-dire dont les populations n'ont pas la capacité de se gouverner à elles-mêmes,
+[1164.11s - 1170.19s] | SPEAKER_00   | et donc qui est appelé soit à être décolonisé, soit à avoir un référendum pour décider de son avenir.
+[1170.29s - 1174.27s] | SPEAKER_19   | Donc voilà pour les solutions qui sont possibles, envisageables.
+[1174.35s - 1175.91s] | SPEAKER_19   | On va revenir sur ce congrès qui se tient aujourd'hui.
+[1176.01s - 1180.01s] | SPEAKER_19   | Brahim Rali, soutenu par Alger, semble assuré d'être réélu.
+[1180.29s - 1184.67s] | SPEAKER_19   | Mais aujourd'hui, que représente le Front Polisario ? Est-ce qu'il y a un avenir politique ?
+[1184.67s - 1190.33s] | SPEAKER_00   | Alors, il représente le fait que d'abord, il a une population de 100 000 réfugiés à peu près,
+[1190.33s - 1197.61s] | SPEAKER_00   | mais qui est établie dans des camps de réfugiés au sud de Tindouf, au sud-ouest de l'Algérie où a lieu le congrès.
+[1198.07s - 1204.65s] | SPEAKER_00   | Donc c'est une organisation complètement originaire du Sahara occidental, mais qui est totalement à l'extérieur du Sahara occidental.
+[1205.31s - 1214.67s] | SPEAKER_00   | Néanmoins, depuis qu'elle a rompu le cessez-le-feu en 2020, elle a vocation aujourd'hui à intervenir dans la zone que ne contrôle pas le Maroc,
+[1214.67s - 1231.31s] | SPEAKER_00   | Car le Maroc contrôle 80% seulement, il a construit un mur de 2700 km et c'est à l'ouest, à l'est de ce mur, que le Polisario, l'armée du Polisario, se propose aujourd'hui de reconduire la lutte armée qu'elle avait arrêtée en 1991.
+[1231.71s - 1238.05s] | SPEAKER_00   | Néanmoins, pour les Marocains, il ne s'agit pas d'un mouvement de libération nationale, mais d'une milice séparatiste.
+[1238.05s - 1245.13s] | SPEAKER_00   | Mais beaucoup de pays comme Cuba, l'Afrique du Sud et d'autres pays pensent que c'est un mouvement de libération nationale.
+[1245.27s - 1251.35s] | SPEAKER_19   | Donc on voit qu'il y a vraiment, c'est très clivant comme sujet le Sahara occidental et nous suivrons cette réélection.
+[1251.49s - 1255.15s] | SPEAKER_19   | Merci Slimane pour ce décryplage. Et maintenant place à notre une francophone.
+[1256.97s - 1261.95s] | SPEAKER_13   | Les porteurs du projet d'école panafricaine de Guadeloupe sont venus accompagner de nombreux sympathisants
+[1261.95s - 1265.09s] | SPEAKER_13   | à s'y serrer à l'audience du tribunal administratif de Guadeloupe.
+[1265.09s - 1273.33s] | SPEAKER_13   | Au centre de l'affaire, la demande en annulation du refus préfectoral d'ouverture de cette école privée dénommée École panafricaine.
+[1273.99s - 1278.29s] | SPEAKER_13   | Un dossier défendu par leurs avocats argument l'appui près d'une heure.
+[1278.29s - 1296.77s] | SPEAKER_01   | Ce que reprochait particulièrement le préfet, c'est-à-dire le fait d'être séparatiste à la présidente de l'association qui a décidé d'ouvrir l'école, n'était pas fondé et qu'on ne pouvait absolument pas considérer que c'était quelqu'un de raciste.
+[1296.77s - 1314.39s] | SPEAKER_01   | On a dû rappeler que c'était la belle-sœur de Guy Tirolien, l'un des plus grands poètes guadeloupéens, que c'était une école qui avait pour mission essentielle de recentrer, de recadrer, de reconstruire en quelque sorte le jeune Guadeloupéen.
+[1314.73s - 1323.09s] | SPEAKER_13   | Cette affaire revêt, selon les avocats de l'association École panafricaine de Guadeloupe, un intérêt particulier en ce qui concerne la question identitaire.
+[1323.09s - 1329.13s] | SPEAKER_15   | pan-africain, pan veut dire en grec le tout. Donc pan-africain,
+[1329.19s - 1330.47s] | SPEAKER_15   | c'est l'unité, c'est le tout.
+[1330.53s - 1333.27s] | SPEAKER_15   | Et l'Afrique, on sait qu'elle est à l'origine du monde.
+[1333.33s - 1336.27s] | SPEAKER_15   | Donc on dit, mais sincèrement, comment peut-on créer
+[1336.33s - 1339.27s] | SPEAKER_15   | de la division alors que justement, c'est quoi,
+[1339.33s - 1342.27s] | SPEAKER_15   | le panafricanisme? C'est le retour vers l'essence.
+[1342.35s - 1345.35s] | SPEAKER_15   | Donc c'est une chose plus que positive. C'est pour cela
+[1345.41s - 1348.35s] | SPEAKER_15   | que ce procès était d'importance.
+[1348.35s - 1360.47s] | SPEAKER_13   | Le rapporteur public a pour sa part demandé l'annulation de la requête contre la décision préfectorale de fermeture déposée par les porteurs du projet École panafricaine.
+[1361.23s - 1362.99s] | SPEAKER_13   | Le jugement a été mis en délibéré.
+[1363.49s - 1368.28s] | SPEAKER_19   | Et maintenant, le Focus Entreprises avec Déméde Cormaz.
+[1382.82s - 1387.44s] | SPEAKER_17   | Bonjour et bienvenue à tous. Cette semaine dans Focus Entreprises, nous recevons un invité exceptionnel.
+[1387.44s - 1390.38s] | SPEAKER_17   | Loïc Fauchon est le président du Conseil mondial de l'eau.
+[1390.38s - 1398.26s] | SPEAKER_17   | Cet organisme créé il y a 27 ans lorsque l'ONU ne disposait pas d'agence regroupe 180 délégués issus de plus de 50 pays.
+[1398.60s - 1409.16s] | SPEAKER_17   | ONG, entreprises, représentants de gouvernements ou d'institutions telles que la Banque mondiale décident ensemble des actions à mener pour protéger et partager équitablement la plus précieuse des ressources.
+[1409.60s - 1418.12s] | SPEAKER_17   | Loïc Fauchon nous rappelle qu'aujourd'hui encore, des milliards d'êtres humains n'ont pas un accès satisfaisant à l'eau et ce n'est pas faute de moyens technologiques. On l'écoute.
+[1422.40s - 1426.80s] | SPEAKER_12   | L'eau, c'est un sujet politique, car les solutions techniques, technologiques, nous les avons.
+[1427.42s - 1432.18s] | SPEAKER_12   | Nous avons besoin que les leaders politiques prennent en compte cette nécessité de l'eau,
+[1432.68s - 1436.40s] | SPEAKER_12   | comme on l'a vu cet été, où des millions de gens ont été assoiffés,
+[1437.06s - 1442.50s] | SPEAKER_12   | et fassent en sorte que, à la fois la connaissance, la finance, la gouvernance,
+[1443.60s - 1446.14s] | SPEAKER_12   | fassent une part plus importante, une place plus importante à l'eau.
+[1446.62s - 1448.76s] | SPEAKER_12   | Il y a une urgence géographique et une urgence technique.
+[1448.76s - 1454.64s] | SPEAKER_12   | L'urgence géographique, c'est l'Afrique. 1 milliard d'habitants aujourd'hui, 4 milliards avant la fin du siècle.
+[1455.38s - 1459.96s] | SPEAKER_12   | Il faut produire, avec des guillemets, de l'eau pour tous ces habitants.
+[1460.86s - 1466.98s] | SPEAKER_12   | Et puis, il y a une urgence technique. Développer au moins deux technologies de ce siècle.
+[1467.84s - 1474.40s] | SPEAKER_12   | Le dessalement, qui est devenu petit à petit beaucoup moins coûteux et donc qui est accessible à plus de pays.
+[1474.40s - 1481.16s] | SPEAKER_12   | et surtout le recyclage des eaux usées, qui va être la révolution de ce siècle dans le domaine de l'eau,
+[1481.64s - 1487.20s] | SPEAKER_12   | parce que nous allons petit à petit pouvoir recycler les eaux usées dès la sortie des stations d'épuration.
+[1487.76s - 1494.86s] | SPEAKER_12   | Ce sera un cycle court de l'eau qui sera extrêmement profitable, bénéfique pour les pays les plus pauvres, parce que ça n'est pas coûteux.
+[1495.66s - 1502.72s] | SPEAKER_12   | Nous avons proposé une première chose qui est l'annulation de la dette de l'eau des pays les plus pauvres.
+[1503.46s - 1505.94s] | SPEAKER_12   | Nous commençons à être entendus, mais soyons prudents.
+[1506.70s - 1513.64s] | SPEAKER_12   | La deuxième chose, c'est de remettre en place des systèmes à la fois de négociation et de médiation
+[1513.64s - 1516.68s] | SPEAKER_12   | pour les conflits liés à l'eau dans les bassins transfrontaliers.
+[1517.36s - 1525.32s] | SPEAKER_12   | Le meilleur exemple que vous suivez de près, c'est celui du Nil entre l'Éthiopie et l'Égypte et le Soudan.
+[1525.56s - 1531.10s] | SPEAKER_12   | Et donc là, nous faisons des intercessions dans la plus totale discrétion.
+[1531.10s - 1542.30s] | SPEAKER_12   | On a cité le Nil, mais on peut citer le Tigre et l'Euphrate, l'Indus, Colorado, qui sont des partages d'eau entre pays transfrontaliers.
+[1542.80s - 1550.58s] | SPEAKER_12   | Sur ce point, il y a encore d'énormes progrès à faire, à la fois dans les eaux de surface, celles que nous voyons, et à la fois dans les eaux souterraines.
+[1551.00s - 1559.90s] | SPEAKER_12   | 99% de l'eau douce dans le monde, et c'est ce que nous a dit l'UNESCO au mois de décembre, c'est rendre visible l'invisible.
+[1559.90s - 1567.26s] | SPEAKER_12   | Et quelque part, c'est vrai pour l'eau en général. Le sujet de l'eau n'est pas assez visible et il faut lui donner plus de visibilité.
+[1568.66s - 1573.72s] | SPEAKER_17   | Autre objectif de Loïc Fauchon est de convaincre l'Inde de siéger au sein du Conseil mondial de l'eau.
+[1574.12s - 1576.70s] | SPEAKER_17   | Fin de ce Focus Entreprises. Merci de votre fidélité.

@@ -1,0 +1,355 @@
+INTERVALLE           | LOCUTEUR     | TEXTE
+----------------------------------------------------------------------------------------------------
+[003.41s - 007.19s] | SPEAKER_14   | Soyez les bienvenus dans 64 minutes. Merci d'avoir choisi TV5 Monde.
+[007.35s - 011.41s] | SPEAKER_14   | A la une de l'actualité, les premières déclarations d'Ali Khamenei depuis le cessez-le-feu.
+[011.83s - 014.69s] | SPEAKER_14   | Le guide suprême iranien parle de victoire face à Israël.
+[014.75s - 018.23s] | SPEAKER_14   | Il affirme aussi que les États-Unis ont reçu, je cite, une gifle cinglante
+[018.23s - 022.09s] | SPEAKER_14   | et que Donald Trump a exagéré l'impact des bombardements américains.
+[022.59s - 028.35s] | SPEAKER_14   | Parallèlement, Téhéran prend ses distances avec l'AIEA, l'Agence internationale de l'énergie atomique.
+[029.01s - 035.09s] | SPEAKER_14   | À Gaza, c'est devenu quotidien. L'armée israélienne a ouvert le feu sur des Palestiniens près d'un centre de distribution d'aide humanitaire.
+[035.51s - 038.51s] | SPEAKER_14   | 35 personnes ont été tuées selon la défense civile de l'enclave.
+[038.63s - 043.75s] | SPEAKER_14   | Sur le front diplomatique, Donald Trump évoque de grands progrès en vue d'un cessez-le-feu entre Israël et le Hamas.
+[043.75s - 049.85s] | SPEAKER_14   | À Tel Aviv, l'espoir renaît, mais les familles des otages exhortent le président américain à passer à la vitesse supérieure.
+[050.69s - 054.83s] | SPEAKER_14   | Un tribunal spécial va être créé pour juger les responsables de l'invasion de l'Ukraine.
+[054.83s - 060.17s] | SPEAKER_14   | Une juridiction placée sous l'égide du Conseil de l'Europe qui a reçu Volodymyr Zelensky à Strasbourg.
+[060.57s - 064.07s] | SPEAKER_14   | Le président ukrainien espère voir un jour Vladimir Poutine jugé.
+[064.89s - 068.35s] | SPEAKER_14   | À suivre dans la deuxième partie, SOS Festival en détresse.
+[068.57s - 073.57s] | SPEAKER_14   | Depuis la reprise post-Covid, les grands rassemblements de musique font face à une crise historique.
+[073.71s - 076.03s] | SPEAKER_14   | Nous verrons pourquoi dans Le Grand Angle avec nos invités.
+[076.47s - 081.77s] | SPEAKER_14   | Et parmi les grands événements musicaux, il y a le Nice Jazz Festival qui a invité Joey Starr cette année.
+[081.77s - 084.55s] | SPEAKER_14   | L'artiste animera un lieu musical et gastronomique.
+[084.55s - 090.79s] | SPEAKER_14   | Florent Krebseg a emmené le rappeur et comédien dans un magasin de disques pour parler jazz, cuisine et rhum.
+[094.19s - 097.89s] | SPEAKER_14   | Téhéran envisage de suspendre sa coopération avec l'AIEA.
+[098.01s - 102.45s] | SPEAKER_14   | Le Parlement iranien a voté en ce sens, reprochant à l'Agence internationale de l'énergie atomique
+[102.45s - 106.05s] | SPEAKER_14   | de ne pas avoir condamné les bombardements israéliens et américains.
+[106.49s - 111.45s] | SPEAKER_14   | Raphaël Grossi, le chef de l'instance, déclare qu'il s'agit pourtant d'une obligation juridique.
+[111.57s - 112.91s] | SPEAKER_14   | Le récit de Grégory Fontana.
+[114.49s - 117.63s] | SPEAKER_02   | Totalement détruit pour Donald Trump et Benjamin Netanyahou.
+[117.63s - 120.99s] | SPEAKER_02   | où tout cela est très exagéré pour Ali Ramanaï.
+[121.47s - 122.55s] | SPEAKER_02   | A chacun sa vérité.
+[122.67s - 125.13s] | SPEAKER_02   | La seule façon de savoir dans quel état se trouve réellement
+[125.13s - 129.17s] | SPEAKER_02   | le programme nucléaire iranien est d'autoriser l'accès au site
+[129.17s - 132.79s] | SPEAKER_02   | aux inspecteurs de l'AIEA, ce qu'écarte pour le moment
+[132.79s - 134.17s] | SPEAKER_02   | Téhéran et pourtant.
+[134.63s - 138.65s] | SPEAKER_13   | La coopération de l'Iran avec nous, ce n'est pas une faveur
+[138.65s - 139.75s] | SPEAKER_13   | qu'ils nous font.
+[139.75s - 142.93s] | SPEAKER_13   | C'est une obligation juridique.
+[142.93s - 151.51s] | SPEAKER_13   | Pour autant que l'Iran restera un pays signataire ou membre du traité de non-prolifération.
+[151.97s - 157.07s] | SPEAKER_02   | Un rappel à l'ordre avec toute la diplomatie nécessaire qu'impose le nucléaire.
+[157.17s - 160.63s] | SPEAKER_02   | Si pour le moment, Téhéran n'a pas remis en cause le traité de non-prolifération
+[160.63s - 167.41s] | SPEAKER_02   | qui lui garantit l'usage pacifique du nucléaire à condition qu'il soit contrôlé par l'AIEA,
+[167.41s - 173.81s] | SPEAKER_02   | Le premier coup d'épée dans cette collaboration a été donné par le Parlement iranien.
+[177.30s - 180.48s] | SPEAKER_06   | Malgré les récentes attaques contre les installations nucléaires iraniennes,
+[180.76s - 185.32s] | SPEAKER_06   | l'Agence internationale de l'énergie atomique ne les a pas condamnées, même superficiellement.
+[185.62s - 188.26s] | SPEAKER_06   | Cela a porté atteinte à sa crédibilité internationale
+[188.26s - 193.66s] | SPEAKER_06   | et c'est pourquoi l'Organisation iranienne de l'énergie atomique suspend sa coopération avec l'Agence.
+[194.39s - 198.95s] | SPEAKER_02   | Le Parlement qui se prononce également en faveur d'une accélération du programme nucléaire.
+[199.03s - 200.51s] | SPEAKER_02   | Un vote qui n'a pas d'effet immédiat.
+[201.01s - 205.29s] | SPEAKER_02   | Il doit être validé ensuite par deux instances contrôlées par les gardiens de la Révolution
+[205.29s - 210.19s] | SPEAKER_02   | avant que le guide suprême, l'ayatollah Ramenei, n'ordonne son application.
+[210.85s - 214.31s] | SPEAKER_02   | Il est le seul et unique à pouvoir prendre une telle décision.
+[215.21s - 219.83s] | SPEAKER_07   | Il s'agit de suspendre la coopération et non d'y mettre fin à deux conditions.
+[220.31s - 223.69s] | SPEAKER_07   | Premièrement, le droit inaliénable de l'Iran doit être reconnu.
+[223.85s - 232.39s] | SPEAKER_07   | Deuxièmement, la sécurité et la sûreté de nos installations nucléaires, de nos scientifiques et de notre population doivent être préservées.
+[232.99s - 241.07s] | SPEAKER_02   | Le programme nucléaire iranien, qui n'en est plus à un mystère près après l'annonce par Téhéran de l'existence d'un nouveau site présenté comme invulnérable,
+[241.73s - 249.59s] | SPEAKER_02   | situé sous une montagne de 1600 mètres de haut, son accès n'a jamais été autorisé aux inspecteurs de l'AIEA.
+[249.99s - 253.90s] | SPEAKER_14   | Et avec nous sur ce plateau pour le décryptage, Maëlys Mangin, bonsoir.
+[254.04s - 254.36s] | SPEAKER_14   | Bonsoir.
+[254.38s - 255.76s] | SPEAKER_14   | Soyez la bienvenue sur TV5MONDE.
+[255.84s - 259.44s] | SPEAKER_14   | Vous êtes chercheuse associée au Centre interdisciplinaire sur les enjeux stratégiques,
+[259.54s - 264.10s] | SPEAKER_14   | maîtresse de conférences en sciences politiques à l'Université de Toulouse-Capitole dans le sud de la France.
+[264.60s - 269.34s] | SPEAKER_14   | Comment analysez-vous les déclarations d'Ali Khamenei quelques jours après le cessez-le-feu ?
+[269.34s - 274.90s] | SPEAKER_08   | Alors la première chose qu'il faut avoir en tête, c'est déjà qu'il parle quand même principalement à une audience domestique,
+[274.96s - 276.26s] | SPEAKER_08   | à une audience iranienne.
+[277.02s - 281.34s] | SPEAKER_08   | Donc c'est un discours où il a fait l'état des dégâts sur le programme iranien,
+[281.34s - 289.02s] | SPEAKER_08   | mais aussi il a clamé une victoire, que c'était des frappes décisives iraniennes qui avaient permis le cessez-le-feu.
+[289.36s - 294.22s] | SPEAKER_08   | Donc on est sur des éléments de communication politique interne à destination de...
+[294.22s - 297.80s] | SPEAKER_14   | Un message tout de même à l'international et à Donald Trump en disant nous n'allons pas plier.
+[297.94s - 298.68s] | SPEAKER_08   | Nous n'allons pas plier.
+[299.38s - 302.64s] | SPEAKER_14   | Les États-Unis affirment que le programme nucléaire iranien a été sévèrement endommagé.
+[302.72s - 308.42s] | SPEAKER_14   | L'Iran dit que Washington exagère sur l'impact des bombardements sur les trois sites que sont Ispahan, Nathans et Fort-Douze.
+[308.62s - 310.54s] | SPEAKER_14   | Qu'en est-il selon vous ?
+[310.54s - 315.60s] | SPEAKER_08   | Alors, il y a effectivement une bataille d'évaluation des dégâts tels qu'ils ont été produits.
+[316.74s - 319.86s] | SPEAKER_08   | On a vu des discours très contradictoires sur le sujet.
+[320.26s - 324.42s] | SPEAKER_08   | On peut quand même considérer qu'il y a sans doute des dégâts considérables qui ont été infligés.
+[325.10s - 333.18s] | SPEAKER_08   | Pour autant, on n'aura pas d'évaluation fiable et précise tant que l'AIOA n'aura pas été autorisée à retourner sur les différents sites
+[333.18s - 336.36s] | SPEAKER_08   | pour en évaluer ce qu'il en est exactement.
+[336.36s - 343.44s] | SPEAKER_08   | et tant qu'on n'aura pas aussi un accord plus développé avec l'AIEA
+[343.44s - 345.36s] | SPEAKER_08   | pour des inspections plus poussées sur le territoire.
+[345.44s - 347.28s] | SPEAKER_14   | Alors j'ose la question, vous n'êtes peut-être pas une spécialiste,
+[347.34s - 348.74s] | SPEAKER_14   | mais tout de même personne ne parle des risques.
+[348.80s - 350.68s] | SPEAKER_14   | Est-ce qu'il y a des risques pour la santé ?
+[350.68s - 354.58s] | SPEAKER_14   | On parle quand même de bombardements sur des sites nucléaires enfouis, certes.
+[354.64s - 355.80s] | SPEAKER_14   | Qu'en est-il ?
+[355.80s - 358.76s] | SPEAKER_08   | Alors ce sont des sites nucléaires, certes, et c'est illégal.
+[359.06s - 364.30s] | SPEAKER_08   | Raphaël Grossi, le directeur de l'AIEA, l'a rappelé à plusieurs reprises.
+[364.80s - 366.88s] | SPEAKER_08   | Pour autant, il ne s'agit pas d'une centrale nucléaire,
+[366.98s - 370.40s] | SPEAKER_08   | donc ce n'est pas un cœur de réacteur, comme ça peut être le cas dans d'autres endroits dans le monde,
+[370.48s - 373.40s] | SPEAKER_08   | comme c'était le cas à Zaporizhia en Ukraine.
+[373.78s - 379.64s] | SPEAKER_08   | Les risques ne sont pas inexistants, mais ils ne sont pas du tout de la même ampleur que sur les centrales.
+[379.70s - 384.14s] | SPEAKER_08   | Il y a la centrale de Boucher qui représenterait un risque majeur, qui n'a pas été ciblée.
+[386.00s - 388.10s] | SPEAKER_14   | Autre incertitude, Donald Trump dit que finalement,
+[388.62s - 391.54s] | SPEAKER_14   | rien n'a été évacué des sites nucléaires iraniens avant les frappes américaines,
+[391.92s - 394.26s] | SPEAKER_14   | mais le chef du Pentagone, dans l'après-midi en conférence de presse,
+[394.30s - 395.82s] | SPEAKER_14   | Il ne répondait pas vraiment à la question.
+[395.96s - 399.18s] | SPEAKER_14   | Là encore, on a vu des camions avant les bombardements américains,
+[399.26s - 400.94s] | SPEAKER_14   | semble-t-il, à Fordow.
+[401.62s - 402.88s] | SPEAKER_14   | C'est difficile de le savoir là aussi.
+[402.96s - 406.26s] | SPEAKER_14   | Mais est-ce qu'on peut transporter dans des camions des matières fissiles ?
+[406.26s - 410.26s] | SPEAKER_08   | Alors, ce serait une logistique assez complexe à mettre en place.
+[410.44s - 412.06s] | SPEAKER_08   | Donc là, le doute existe vraiment.
+[412.70s - 416.88s] | SPEAKER_08   | Mais on ne pourra pas, encore une fois, le clarifier de manière définitive
+[416.88s - 422.06s] | SPEAKER_08   | sans des inspections et une capacité à attester ce qu'il en est véritablement.
+[422.06s - 423.92s] | SPEAKER_08   | Alors, rappelons que ce sont vraiment des spéculations.
+[423.92s - 426.94s] | SPEAKER_14   | Il faudra effectivement des études plus poussées dans le monde.
+[426.94s - 430.30s] | SPEAKER_08   | Il s'agit quand même d'uranium hautement enrichi à 60%,
+[430.30s - 435.92s] | SPEAKER_08   | donc il s'agit d'être précis et on ne peut pas se contenter de spéculations ou de probabilités.
+[436.78s - 438.76s] | SPEAKER_14   | Alors justement, puisque vous parlez de taux d'enrichissement,
+[439.78s - 445.02s] | SPEAKER_14   | il y avait des négociations juste avant les premiers bombardements israéliens sur l'Iran,
+[445.20s - 448.76s] | SPEAKER_14   | entre les États-Unis et l'Iran notamment, mais avec l'AIEA aussi.
+[448.86s - 451.92s] | SPEAKER_14   | Quelles conséquences si l'Iran venait à quitter cette agence ?
+[451.92s - 459.13s] | SPEAKER_08   | – Alors, comme Raphaël Brossy l'a rappelé, on ne peut pas quitter ces accords sans quitter le TNP.
+[459.23s - 461.35s] | SPEAKER_08   | C'est une obligation au titre du TNP.
+[461.61s - 463.09s] | SPEAKER_14   | – Le traité de non-prolifération du PR.
+[463.11s - 464.91s] | SPEAKER_08   | – Le traité de non-prolifération dont l'Iran est membre.
+[465.61s - 470.41s] | SPEAKER_08   | Donc ces accords de garantie, en tout cas, doivent être respectés par l'Iran.
+[470.89s - 473.99s] | SPEAKER_08   | Pour autant, ils ont été interrompus par les frappes israéliennes du 13 juin.
+[474.27s - 476.21s] | SPEAKER_14   | – Et je rends dit, il n'y a pas eu de condamnation de la IEA.
+[476.43s - 481.17s] | SPEAKER_08   | – Et voilà, il y a le grief qu'adresse l'Iran aujourd'hui à plusieurs égards,
+[481.17s - 489.03s] | SPEAKER_08   | d'ailleurs, sur le manque de condamnation de ce qui s'est passé, sur aussi le danger pour certains de ces scientifiques,
+[489.19s - 494.01s] | SPEAKER_08   | puisque l'Iran accuse directement l'AIEA d'avoir, pas forcément volontairement,
+[494.09s - 498.39s] | SPEAKER_08   | mais qu'il y ait eu un problème de sécurité dans les informations qui ont été transmises,
+[498.53s - 507.91s] | SPEAKER_08   | qui ont causé un problème de sécurité majeur et qui ont participé à l'assassinat des scientifiques.
+[507.91s - 509.63s] | SPEAKER_14   | Alors, dernière question, elle est très importante.
+[509.99s - 514.73s] | SPEAKER_14   | Vous rappelez-vous une ligne rouge que l'on ne connaît pas forcément de la part de l'Iran dans ses négociations ?
+[514.73s - 516.95s] | SPEAKER_14   | Quelle est cette ligne rouge de la part de l'Iran ?
+[516.95s - 526.07s] | SPEAKER_08   | Alors, l'Iran a accepté, avant les frappes, et depuis le début des processus négociations,
+[526.07s - 535.53s] | SPEAKER_08   | l'Iran a eu une ligne rouge principale, c'est celle de conserver des capacités d'enrichissement civils, mais indigènes.
+[535.53s - 540.31s] | SPEAKER_08   | C'est-à-dire 3,67% comme c'était accordé dans le cadre du 10 juillet.
+[540.31s - 542.59s] | SPEAKER_14   | Indigènes, c'est quoi ? C'est ça, c'est ce petit taux ?
+[542.59s - 546.61s] | SPEAKER_08   | Indigènes, non, ça veut dire qu'ils veulent conserver la capacité de le produire eux-mêmes.
+[546.69s - 549.13s] | SPEAKER_08   | Ils ne veulent pas qu'on leur livre de l'uranium à 3,67%.
+[549.13s - 551.11s] | SPEAKER_14   | Donc des capacités minimales d'enrichissement.
+[551.37s - 553.25s] | SPEAKER_14   | Mais les États-Unis et Israël refusent.
+[553.45s - 555.07s] | SPEAKER_08   | Alors, Israël refuse.
+[555.27s - 559.25s] | SPEAKER_08   | Les États-Unis ont longtemps eu cette position de zéro enrichissement comme politique.
+[559.39s - 562.09s] | SPEAKER_08   | Ils y avaient renoncé dans le cadre de l'accord nucléaire de 2015.
+[562.09s - 568.17s] | SPEAKER_08   | Ils étaient revenus dessus et ça avait débouché sur le JCPOA.
+[568.95s - 571.23s] | SPEAKER_08   | Et là, il y avait eu une première tentative de discussion
+[571.23s - 575.07s] | SPEAKER_08   | où l'envoyé spécial américain Whitcough avait fait une première proposition
+[575.07s - 575.93s] | SPEAKER_08   | où c'était accepté.
+[576.07s - 581.95s] | SPEAKER_08   | On revenait sur cette possibilité à l'Iran d'enrichir à 3,67.
+[582.35s - 584.15s] | SPEAKER_08   | Et puis, au cours des discussions, ça a changé.
+[585.31s - 588.05s] | SPEAKER_08   | Et les États-Unis sont effectivement revenus sur une position
+[588.05s - 589.29s] | SPEAKER_08   | de zéro enrichissement pour l'Iran.
+[589.29s - 592.57s] | SPEAKER_14   | Et Donald Trump annonçait la semaine prochaine des négociations avec l'Iran.
+[592.67s - 596.51s] | SPEAKER_14   | Merci beaucoup, Maïlis Mangin, pour votre éclairage ce soir sur ce dossier.
+[597.15s - 599.81s] | SPEAKER_14   | À Gaza, la mort au bout de la file d'attente.
+[599.91s - 602.81s] | SPEAKER_14   | L'armée israélienne a de nouveau ouvert le feu sur des palestiniens
+[602.81s - 605.15s] | SPEAKER_14   | près d'un centre de distribution d'aides humanitaires.
+[605.51s - 608.41s] | SPEAKER_14   | 35 personnes ont été tuées selon la défense civile de l'enclave.
+[608.47s - 611.75s] | SPEAKER_14   | Et sur le front des négociations, Donald Trump évoque de grands progrès
+[611.75s - 614.07s] | SPEAKER_14   | en vue d'un cessez-le-feu entre le Hamas et Israël.
+[614.45s - 617.15s] | SPEAKER_14   | À Tel Aviv, l'espoir renaît, mais les familles, vous allez le voir,
+[617.15s - 619.19s] | SPEAKER_14   | des otages, exhorte le président américain
+[619.19s - 621.23s] | SPEAKER_14   | à accélérer sur ce sujet.
+[621.31s - 622.27s] | SPEAKER_14   | Le récit de Mevalo.
+[627.03s - 628.35s] | SPEAKER_09   | Ils ne sont pas nombreux,
+[628.83s - 630.91s] | SPEAKER_09   | mais bien décidés à se faire entendre.
+[632.36s - 633.60s] | SPEAKER_16   | Il est temps pour vous,
+[633.70s - 634.88s] | SPEAKER_16   | président Donald Trump,
+[635.08s - 636.72s] | SPEAKER_16   | de nous aider à libérer mon fils
+[636.72s - 637.88s] | SPEAKER_16   | et tous les otages.
+[638.76s - 639.84s] | SPEAKER_16   | Vous l'avez fait en janvier.
+[640.40s - 642.36s] | SPEAKER_16   | S'il vous plaît, terminez le travail
+[642.36s - 644.18s] | SPEAKER_16   | et faites libérer tous les otages.
+[644.82s - 646.22s] | SPEAKER_16   | Mettez fin à la guerre à Gaza
+[646.22s - 648.54s] | SPEAKER_16   | et faites libérer tous les otages.
+[648.54s - 661.08s] | SPEAKER_09   | Réunis ce jeudi à Tel Aviv, ces proches d'otages exigent du président américain qu'il fasse pression sur Benyamin Netanyahou pour que les armes se taisent aussi dans la bande de Gaza.
+[661.66s - 670.24s] | SPEAKER_01   | Maintenant que l'Iran et tous ses mandataires ont été vaincus, il n'y a aucune raison pour que nous ne mettions pas fin à la guerre en échange de tous les otages.
+[670.62s - 674.12s] | SPEAKER_09   | Le Forum des familles, la plus grande association de proches d'otages en Israël,
+[674.22s - 679.96s] | SPEAKER_09   | comme le chef de l'opposition israélienne, réclame l'extension du cessez-le-feu avec l'Iran à Gaza.
+[680.42s - 685.06s] | SPEAKER_09   | Et le président américain leur a donné quelques espoirs mercredi en marge du sommet de l'OTAN.
+[685.72s - 688.78s] | SPEAKER_02   | Je pense que de grands progrès sont en train d'être faits à Gaza.
+[688.78s - 693.64s] | SPEAKER_02   | Je pense qu'en raison de cette attaque que nous avons menée, je pense que nous allons avoir de très bonnes nouvelles.
+[694.48s - 699.94s] | SPEAKER_09   | Selon Donald Trump, son envoyé spécial au Moyen-Orient lui a assuré qu'une solution était très proche.
+[700.24s - 701.28s] | SPEAKER_09   | sans plus de détails.
+[701.98s - 704.88s] | SPEAKER_09   | Le Qatar, médiateur clé dans le conflit entre Israël et le Hamas,
+[705.14s - 708.40s] | SPEAKER_09   | a annoncé mardi qu'il lancerait une nouvelle initiative pour une trêve.
+[709.04s - 711.90s] | SPEAKER_09   | Le mouvement islamiste palestinien se dit prêt à libérer les otages
+[711.90s - 713.20s] | SPEAKER_09   | en échange de la fin de la guerre,
+[713.52s - 717.44s] | SPEAKER_09   | mais Israël exige le désarmement du Hamas et son départ de l'enclave.
+[718.04s - 720.12s] | SPEAKER_09   | Une enclave qui ne connaît aucun répit.
+[720.88s - 722.54s] | SPEAKER_09   | Les frappes israéliennes se poursuivent.
+[723.22s - 725.72s] | SPEAKER_09   | L'aide humanitaire continue d'arriver au compte-gouttes.
+[726.56s - 729.14s] | SPEAKER_09   | Reléguée au second plan pendant la guerre entre Israël et l'Iran,
+[729.14s - 734.22s] | SPEAKER_09   | La situation dans la bande de Gaza refait surface et les pressions internationales aussi.
+[735.46s - 742.40s] | SPEAKER_17   | Je voudrais me concentrer sur un point qui est le rapport présenté au ministre des Affaires étrangères par le rapporteur des droits de l'homme
+[742.40s - 748.92s] | SPEAKER_17   | concernant la situation catastrophique de génocide qui se vit à Gaza.
+[749.40s - 756.40s] | SPEAKER_17   | Ce que je défendrai aujourd'hui au Conseil européen, c'est que l'Europe doit suspendre l'accord d'association avec Israël.
+[756.40s - 765.42s] | SPEAKER_09   | La défense civile de Gaza accuse une nouvelle fois l'armée israélienne d'avoir tué des civils ce jeudi, venus chercher de l'aide humanitaire.
+[768.08s - 773.30s] | SPEAKER_14   | Un tribunal spécial va être créé pour juger les responsables de l'invasion de l'Ukraine,
+[773.30s - 776.18s] | SPEAKER_14   | une juridiction qui sera placée sous l'égide du Conseil de l'Europe,
+[776.26s - 781.08s] | SPEAKER_14   | qui a reçu Volodymyr Zelensky à Strasbourg, dans l'est de la France, les précisions de Karin Horry.
+[782.36s - 786.94s] | SPEAKER_12   | Et si un coup de crayon pouvait enrayer la machine de guerre russe ?
+[788.14s - 790.72s] | SPEAKER_12   | Volodymyr Zelensky y pense tout le temps d'ailleurs.
+[791.16s - 794.28s] | SPEAKER_12   | À Strasbourg, le président ukrainien est venu signer un accord.
+[794.66s - 800.72s] | SPEAKER_12   | Il vient d'obtenir du Conseil de l'Europe la création d'un tribunal spécial pour le crime d'agression contre son pays.
+[801.12s - 806.42s] | SPEAKER_12   | Autrement dit, une institution destinée à poursuivre les dirigeants russes pour l'invasion de l'Ukraine.
+[806.88s - 813.04s] | SPEAKER_12   | Kiev espère voir toujours plus de sanctions infligées au Kremlin et plus particulièrement à celui qui le dirige.
+[813.04s - 822.00s] | SPEAKER_01   | « L'accord conclu aujourd'hui pour créer ce tribunal n'est qu'un début et nous devons désormais prendre des mesures concrètes pour qu'il fonctionne.
+[823.23s - 835.11s] | SPEAKER_04   | Il va falloir du courage politique et une coopération judiciaire pour s'assurer que tous les criminels de guerre russes soient jugés, y compris Poutine. »
+[835.11s - 841.77s] | SPEAKER_12   | Pour l'occasion, le président ukrainien porte un costume de ville dont la veste rappelle malgré tout le style militaire.
+[841.77s - 844.53s] | SPEAKER_12   | C'est que quelques heures plus tôt, il était à La Haye.
+[844.53s - 849.27s] | SPEAKER_12   | Il y rencontrait quelques dirigeants de l'OTAN et plus particulièrement Donald Trump, le
+[849.27s - 852.81s] | SPEAKER_12   | président américain qui lui avait posé un lapin lors du G7 il y a une semaine.
+[852.81s - 855.39s] | SPEAKER_12   | Un tête-à-tête de 40 minutes.
+[855.39s - 859.77s] | SPEAKER_12   | Car si l'Ukraine a besoin de sanctions supplémentaires contre Moscou, elle vient aussi chercher des
+[859.77s - 862.27s] | SPEAKER_12   | systèmes de défense aérienne et des armes.
+[862.27s - 866.43s] | SPEAKER_12   | Kiev, qui ne voulait pas repartir les mains vides, a au moins décroché une déclaration
+[866.43s - 869.61s] | SPEAKER_12   | commune dans laquelle les Alliés réaffirment leur soutien.
+[869.61s - 875.99s] | SPEAKER_06   | « Je pense que le message qui ressort de ce sommet est clair. L'engagement de l'OTAN vers l'Ukraine perdure.
+[876.49s - 881.89s] | SPEAKER_06   | Il est important pour les cinq à dix prochaines années, non pas que nous nous attendions à ce que le combat prenne autant de temps,
+[882.23s - 886.31s] | SPEAKER_06   | mais nous vous maintiendrons dans la lutte, quels que soient les moyens nécessaires. »
+[886.31s - 891.17s] | SPEAKER_12   | Ce jeudi, l'Ukraine est au sommet de l'Union européenne. Dernier grand rendez-vous avant l'été.
+[891.61s - 896.63s] | SPEAKER_12   | Bruxelles a déjà fourni 150 milliards d'euros à l'Ukraine, dont un tiers en aide militaire.
+[898.30s - 900.82s] | SPEAKER_14   | Et au sujet du tribunal spécial, la Russie a réagi.
+[900.94s - 905.96s] | SPEAKER_14   | Moscou considéra les décisions de cette future juridiction sur l'Ukraine nulle et non avenue.
+[906.72s - 910.98s] | SPEAKER_14   | Aux États-Unis, l'ascension fulgurante d'un homme, il s'appelle Zoran Mamdani,
+[911.36s - 916.94s] | SPEAKER_14   | le représentant du camp progressiste, fait figure de favori pour l'élection au poste de maire de New York le 4 novembre prochain.
+[917.52s - 921.62s] | SPEAKER_14   | Il a pour l'heure largement remporté la primaire du Parti démocrate à seulement 33 ans.
+[921.62s - 925.88s] | SPEAKER_14   | Une sensation politique qui dépasse New York, qui secoue la direction du parti,
+[925.88s - 927.82s] | SPEAKER_14   | mais qui interpelle aussi les médias.
+[928.20s - 933.88s] | SPEAKER_14   | Et du côté des partisans de Donald Trump, les moqueries se mêlent à l'appréhension.
+[934.76s - 936.46s] | SPEAKER_14   | Notre éditorialiste Slimane Zeguido nous a rejoint.
+[936.54s - 937.22s] | SPEAKER_14   | Bonsoir Slimane.
+[937.30s - 937.64s] | SPEAKER_14   | Bonsoir.
+[937.72s - 941.88s] | SPEAKER_14   | Qui est cet homme au juste qui fait cette éruption spectaculaire dans la vie politique américaine ?
+[942.60s - 946.02s] | SPEAKER_00   | Je suis tenté de vous répondre que c'est un Américain ordinaire.
+[946.16s - 952.28s] | SPEAKER_00   | Dans ce sens que ce destin qui fait que cet immigré qui est aux États-Unis seulement depuis 1999,
+[952.28s - 959.84s] | SPEAKER_00   | naturalisé seulement il y a sept ans, risque à des chances très fortes de devenir le maire de la plus grande ville des États-Unis,
+[960.20s - 965.90s] | SPEAKER_00   | la porte royale par où sont entrées des millions d'Américains, d'immigrants arrivés du monde entier.
+[966.40s - 973.32s] | SPEAKER_00   | Eh bien, c'est un destin particulier parce qu'il est à la fois indien, ses parents sont des Indiens, installés en Ouganda.
+[973.58s - 979.54s] | SPEAKER_00   | Il est né en Ouganda en 1991. Cinq ans après, ils immigrent en Afrique du Sud, dans la ville du Cap.
+[979.54s - 998.26s] | SPEAKER_00   | Et quand il a 7 ans, il émigre aux États-Unis. Son père est professeur de sciences politiques. Sa mère est productrice de cinéma à succès. Et il s'est présenté dans une ville qui est quand même le creuset des États-Unis avec au milieu de 11 autres candidats.
+[998.76s - 1001.72s] | SPEAKER_00   | Simplement, il arrive dans un moment où le parti démocrate,
+[1002.10s - 1005.52s] | SPEAKER_00   | traditionnellement maître de New York, est complètement en miettes,
+[1005.94s - 1008.78s] | SPEAKER_00   | où Trump lance la chasse aux migrants.
+[1009.22s - 1012.34s] | SPEAKER_00   | Eh bien, lui, il arrive. Il est asiatique. Il est hindou.
+[1012.72s - 1015.78s] | SPEAKER_00   | Il est doublement africain et ses parents lui ont donné un deuxième prénom,
+[1015.78s - 1021.10s] | SPEAKER_00   | Kwame, qui est celui du leader africaniste et révolutionnaire ghanéen Nkrumah.
+[1021.10s - 1030.52s] | SPEAKER_00   | Eh bien, il se présente et il est supporté par le sénateur juif Bernie Sanders.
+[1031.34s - 1034.20s] | SPEAKER_00   | Et son directeur de campagne est un juif new-yorkais à Ashkenaz.
+[1034.56s - 1037.10s] | SPEAKER_00   | C'est pour ça que je vous disais que c'est une histoire américaine.
+[1037.80s - 1038.22s] | SPEAKER_00   | Le rêve américain.
+[1038.24s - 1041.84s] | SPEAKER_00   | Simplement, c'est que New York, depuis le 11 septembre, les attaques terroristes du 11 septembre,
+[1042.18s - 1044.50s] | SPEAKER_00   | fait une politique d'acclimatation de l'islam.
+[1044.62s - 1050.46s] | SPEAKER_00   | Par exemple, l'Empire State Building s'éclaire en vert chaque fois qu'il y a une fête musulmane.
+[1050.46s - 1059.10s] | SPEAKER_00   | Et la police elle-même, système judiciaire des universités, accueille des musulmans, y compris des femmes policières en foulard.
+[1059.32s - 1064.36s] | SPEAKER_14   | Merci beaucoup Slimane de nous avoir donné des clés pour comprendre le parcours de Zohra Al-Mamdani.
+[1064.88s - 1069.48s] | SPEAKER_14   | Direction l'Amérique du Sud à présent, fin de cavale pour le trafiquant de drogue équatorien Fito.
+[1069.88s - 1074.52s] | SPEAKER_14   | Le chef du gang des Chorénos s'était évadé il y a un an et demi de la prison de Guayaquil.
+[1074.96s - 1078.90s] | SPEAKER_14   | Il a été arrêté par les forces spéciales équatoriennes à Manta, au sud-ouest de Quito.
+[1078.90s - 1080.66s] | SPEAKER_14   | La suite nous est racontée par Karine Henry.
+[1081.90s - 1084.46s] | SPEAKER_12   | Sa cavale aura duré un an et demi.
+[1084.88s - 1087.82s] | SPEAKER_12   | L'un des plus dangereux criminels d'Équateur vient d'être débusqué.
+[1088.32s - 1091.82s] | SPEAKER_12   | Les forces de sécurité l'ont localisé à Manta, sa ville natale.
+[1092.24s - 1094.74s] | SPEAKER_12   | Son arrestation, musclée, est filmée.
+[1095.20s - 1097.82s] | SPEAKER_12   | Une arme sur la tête, l'homme doit s'identifier.
+[1098.74s - 1099.74s] | SPEAKER_12   | Donne-nous ton nom complet.
+[1100.92s - 1101.82s] | SPEAKER_06   | Parle plus fort.
+[1102.00s - 1103.18s] | SPEAKER_06   | Rossé Adolfo Macias Villamar.
+[1103.20s - 1103.92s] | SPEAKER_06   | Comment ?
+[1103.92s - 1105.54s] | SPEAKER_06   | Rossé Adolfo Macias Villamar.
+[1106.28s - 1109.40s] | SPEAKER_12   | Rosset Adolfo Macias Villamar, alias Fito.
+[1112.38s - 1114.82s] | SPEAKER_03   | Nous avons localisé le surnommé Fito.
+[1115.32s - 1119.76s] | SPEAKER_03   | Il se trouvait dans une maison souterraine qu'il possédait, dans un bunker qu'il avait construit.
+[1120.82s - 1123.84s] | SPEAKER_03   | Grâce à cette opération réussie, nous avons pu l'arrêter.
+[1124.78s - 1130.16s] | SPEAKER_03   | Il est aujourd'hui entre les mains de la justice et sera transféré à la prison d'où il n'aurait jamais dû sortir.
+[1132.00s - 1135.50s] | SPEAKER_12   | À 45 ans, il reste le chef du puissant gang des Tchénéros.
+[1135.54s - 1145.16s] | SPEAKER_12   | Il régnait en maître sur le pénitencier de Guayaquil, où il purgeait depuis 2011 une peine de 34 ans de prison pour crimes organisés, trafic de drogue et meurtre.
+[1146.97s - 1155.35s] | SPEAKER_12   | Ce baron du narcotrafic est notamment associé à l'assassinat de l'ancien journaliste et parlementaire Fernando Villa Vicencio, abattu par un tueur à gage.
+[1156.83s - 1159.83s] | SPEAKER_12   | En janvier 2024, son évasion est spectaculaire.
+[1161.25s - 1164.94s] | SPEAKER_12   | S'en suivent des mutineries et des émeutes un peu partout dans le pays.
+[1165.48s - 1171.04s] | SPEAKER_12   | Une récompense d'un million de dollars était offerte par le gouvernement pour toute information permettant sa capture.
+[1171.74s - 1176.52s] | SPEAKER_12   | Fito vient de tomber. Le président équatorien promet qu'il ne sera pas le seul.
+[1176.92s - 1180.40s] | SPEAKER_03   | D'autres tomberont, nous reprendrons le pays, pas de trêve.
+[1181.16s - 1186.00s] | SPEAKER_12   | Fito a été transféré sous haute sécurité. Il pourrait être extradit vers les Etats-Unis.
+[1186.54s - 1190.50s] | SPEAKER_12   | Le bureau du procureur de New York l'accuse de trafic d'armes et de cocaïne.
+[1192.45s - 1196.51s] | SPEAKER_14   | Direction l'Inde où malgré leur interdiction, les mariages d'enfants se perpétuent.
+[1196.67s - 1202.09s] | SPEAKER_14   | Ils sont de moins en moins nombreux certes, mais dans les régions pauvres du pays, des filles sont encore victimes de cette pratique.
+[1203.72s - 1208.82s] | SPEAKER_12   | Son téléphone sonne régulièrement. Sur l'écran, des invitations à des mariages d'enfants.
+[1209.36s - 1211.14s] | SPEAKER_12   | Ce sont des informateurs qui l'alertent.
+[1211.72s - 1216.94s] | SPEAKER_12   | Tout commence en 2012, quand Tadou Achille voit une adolescente mourir lors de son accouchement.
+[1216.94s - 1224.90s] | SPEAKER_04   | « C'est alors que je me suis dit, il y a tant de jeunes filles qui se marient sans qu'après leur mort, on reconnaisse que c'était un mariage d'enfant.
+[1225.18s - 1230.40s] | SPEAKER_04   | On dit simplement, la mère est morte et on oublie qu'elle était une enfant. »
+[1230.40s - 1236.66s] | SPEAKER_12   | Le mariage d'enfant, une pratique illégale en Inde, mais qui se perpétue, parfois même dès l'âge de 8 ans.
+[1237.14s - 1243.84s] | SPEAKER_12   | Alors, Taj Fashil va rencontrer des policiers, des chefs de village et monter un réseau de militants, de travailleurs sociaux.
+[1244.58s - 1246.22s] | SPEAKER_12   | Humineur est sur le point d'être marié.
+[1246.70s - 1249.60s] | SPEAKER_12   | Son groupe effectue des descentes et stoppe la cérémonie.
+[1251.01s - 1256.67s] | SPEAKER_04   | Les anciens du village pensent souvent, mais comment aussi le venir ici empêcher un mariage ?
+[1256.67s - 1260.83s] | SPEAKER_04   | Ils pensent qu'ils sont le chef et le protecteur de la terre.
+[1261.33s - 1263.43s] | SPEAKER_04   | Cela a souvent conduit à des altercations physiques.
+[1265.43s - 1268.21s] | SPEAKER_12   | Son activisme n'est pas souvent le bienvenu.
+[1268.65s - 1273.27s] | SPEAKER_12   | Mais ce défenseur des droits des enfants affirme avoir empêché des milliers de mariages illégaux.
+[1273.91s - 1277.77s] | SPEAKER_12   | Jyoti avait 16 ans quand ses parents l'ont promis à un homme plus âgé.
+[1278.27s - 1280.67s] | SPEAKER_12   | Elle rêvait d'études et d'une carrière dans la police.
+[1281.33s - 1284.93s] | SPEAKER_12   | Dix ans plus tard, elle a deux garçons et des espoirs envolés.
+[1286.78s - 1289.52s] | SPEAKER_11   | Les filles n'ont pas envie d'aller immédiatement travailler.
+[1289.92s - 1291.12s] | SPEAKER_11   | Elles rêvent de devenir quelqu'un.
+[1292.44s - 1295.00s] | SPEAKER_11   | Malheureusement, ce n'est vraiment pas possible ici à Bide.
+[1295.62s - 1299.74s] | SPEAKER_11   | Parce que lorsqu'un couple se marie, il n'y a qu'une chose qui les attend, une machette.
+[1299.74s - 1303.46s] | SPEAKER_11   | Car ils doivent commencer à travailler comme ouvriers de la canne à sucre l'année même de leur mariage.
+[1304.52s - 1310.90s] | SPEAKER_12   | Dans cette région, les vastes champs de cannes à sucre sont durement touchés par des années de sécheresse.
+[1311.50s - 1314.66s] | SPEAKER_12   | Dès qu'elles atteignent la puberté, les jeunes filles sont très vite mariées.
+[1315.26s - 1318.54s] | SPEAKER_12   | Lui est le chef du comité local de protection de l'enfance.
+[1319.02s - 1323.96s] | SPEAKER_12   | Ces cinq derniers mois, son équipe a reçu 321 appels provenant de tout le district.
+[1324.54s - 1327.68s] | SPEAKER_07   | Des personnes pensent que le mariage d'enfants n'est pas une bonne chose.
+[1328.22s - 1330.78s] | SPEAKER_07   | Ces personnes nous appellent depuis la plateforme de mariage.
+[1331.84s - 1336.28s] | SPEAKER_12   | Cet activiste sait qu'il est impossible d'espérer un changement du jour au lendemain,
+[1336.70s - 1338.82s] | SPEAKER_12   | que faire bouger les mentalités prend du temps.
+[1339.50s - 1342.50s] | SPEAKER_12   | L'Inde compte un tiers des mariages d'enfants dans le monde.
+[1342.92s - 1346.18s] | SPEAKER_12   | Au moins un million et demi de filles sont mariées chaque année.
+[1348.27s - 1353.95s] | SPEAKER_14   | Un mot de cinéma, Denis Villeneuve réalisera le prochain James Bond sous pavillon Amazon.
+[1353.95s - 1360.41s] | SPEAKER_14   | Le cinéaste canadien a été choisi par la plateforme, propriétaire depuis peu des droits sur l'espion de sa majesté.
+[1360.41s - 1363.97s] | SPEAKER_14   | Et on ignore encore qui incarnera le personnage culte du cinéma.
+[1364.73s - 1366.69s] | SPEAKER_14   | L'économie à présent avec Démet Korkmaz.
+[1367.21s - 1382.50s] | SPEAKER_10   | Les Européens entendent de plus en plus fort le tic-tac.
+[1382.80s - 1389.38s] | SPEAKER_10   | Car sans accord, la trêve commerciale entre Washington et ses alliés prendra fin dans moins de deux semaines.
+[1389.90s - 1393.66s] | SPEAKER_10   | Le sommet de l'OTAN n'a offert qu'un faux répit à l'escalade tarifaire.
+[1393.76s - 1395.82s] | SPEAKER_10   | Emmanuel Macron a d'ailleurs mis les pieds dans le plat.
+[1395.82s - 1404.86s] | SPEAKER_10   | Le président français ne conçoit pas de guerre commerciale à l'heure où les Européens s'engagent à investir 5% de leur PIB à la défense.
+[1405.28s - 1411.88s] | SPEAKER_05   | On ne peut pas entre alliés dire il faut dépenser plus, nous dire on va dépenser plus et au sein de l'OTAN se faire la guerre commerciale.
+[1411.94s - 1412.64s] | SPEAKER_05   | C'est une aberration.
+[1413.38s - 1419.84s] | SPEAKER_05   | Et donc c'est pourquoi il est très important qu'on puisse revenir à ce qui devrait être la règle au sein de l'ensemble des alliés,
+[1419.84s - 1427.28s] | SPEAKER_05   | c'est-à-dire une véritable paix du commerce et donc d'abaisser toutes les barrières tarifaires qui existent ou qui ont été renforcées.
+[1428.41s - 1433.05s] | SPEAKER_10   | Pour la France, cette guerre commerciale intervient au moment où la dette publique du pays explose.
+[1433.21s - 1439.39s] | SPEAKER_10   | Elle s'est encore creusée de plus de 40 milliards d'euros depuis le début de l'année, ce qui fait 3 346 milliards d'euros,
+[1439.61s - 1442.47s] | SPEAKER_10   | ce qui en pourcentage représente 114 % du PIB.
+[1442.95s - 1449.71s] | SPEAKER_10   | La France fait partie des pays les plus endettés de la zone euro, derrière la Grèce et l'Italie, respectivement 153.
+[1449.71s - 1455.53s] | SPEAKER_10   | et 135%. Cela fait trois décennies que la dette publique s'est alourdie de manière spectaculaire.
+[1455.53s - 1461.23s] | SPEAKER_10   | La barre des 1000 milliards d'euros est franchie pour la première fois en 2003. Elle représente
+[1461.23s - 1467.53s] | SPEAKER_10   | alors 64% du PIB. À ce moment-là, elle reste encore acceptable selon les règles de Maastricht
+[1467.53s - 1473.39s] | SPEAKER_10   | qui impose un endettement à 60% du PIB. Depuis, cette règle a volé en éclats car dix ans plus
+[1473.39s - 1480.47s] | SPEAKER_10   | tard en 2013 elle atteint 2000 milliards soit 95% du pib et le seuil des 3000 milliards est atteint
+[1480.47s - 1486.11s] | SPEAKER_10   | une décennie plus tard si bien que la charge de la dette c'est à dire le montant des intérêts pèse
+[1486.11s - 1491.57s] | SPEAKER_10   | de plus en plus lourd déjà 59 milliards elle pourrait atteindre 67 milliards d'euros cette
+[1491.57s - 1497.77s] | SPEAKER_10   | année sous l'effet de son propre poids l'équivalent de 5% du pib c'est plus que le budget de la
+[1497.77s - 1503.27s] | SPEAKER_10   | défense ou encore celui de l'éducation nationale qui reste le premier poste de dépenses en france
+[1503.27s - 1509.46s] | SPEAKER_10   | heureusement qu'il quitte son poste assez rapidement car je le trouve terrible cette
+[1509.46s - 1513.50s] | SPEAKER_10   | critique de donald trump contre le patron de la fed a encore fait reculer le dollar qui est à
+[1513.50s - 1519.96s] | SPEAKER_10   | son plus bas niveau face à la livre britannique depuis 2021 donald trump ne supporte pas que
+[1519.96s - 1525.98s] | SPEAKER_10   | jérôme powell refuse de baisser les taux alors que le pays est en situation de quasi plein emploi et
+[1525.98s - 1530.76s] | SPEAKER_10   | une inflation en recul mais pour jérôme powell les effets de la guerre commerciale sont encore
+[1530.76s - 1536.60s] | SPEAKER_15   | trop incertain depuis la seconde guerre mondiale le processus était à la réduction des droits de
+[1536.60s - 1540.92s] | SPEAKER_15   | douane à l'échelle mondiale il n'y a donc pas beaucoup d'exemples modernes sur le sujet en
+[1540.92s - 1545.06s] | SPEAKER_15   | général les observations sont faites à partir des droits de douane durant le premier mandat
+[1545.06s - 1549.92s] | SPEAKER_15   | du président mais ne représentait qu'environ 1 6e de ce que l'on estime aujourd'hui l'une des
+[1549.92s - 1554.08s] | SPEAKER_15   | raisons pour lesquelles c'est si difficile à évaluer c'est qu'il n'existe pas vraiment de
+[1554.08s - 1558.98s] | SPEAKER_15   | précédents modernes et je pense que nous devons faire preuve d'humilité quant à nos estimations
+[1558.98s - 1562.84s] | SPEAKER_10   | Voilà, Jérôme Poel a été entendu dans le cadre d'une commission parlementaire.
+[1563.20s - 1566.52s] | SPEAKER_10   | Les élus américains s'inquiètent eux aussi du niveau de la dette américaine
+[1566.52s - 1570.22s] | SPEAKER_10   | qui atteint la somme astronomique de 36 000 milliards de dollars.
+[1570.44s - 1574.32s] | SPEAKER_10   | Son volume s'accroît au rythme de 60 000 dollars chaque seconde.
+[1574.56s - 1578.90s] | SPEAKER_10   | Et tenez-vous bien, les intérêts de la dette dépassent les 1 000 milliards de dollars.
+[1579.44s - 1580.82s] | SPEAKER_10   | Et c'est la fin de ce journal de l'écho.

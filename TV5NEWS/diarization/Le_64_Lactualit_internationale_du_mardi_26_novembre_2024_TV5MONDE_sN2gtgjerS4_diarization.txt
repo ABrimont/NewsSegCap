@@ -1,0 +1,312 @@
+INTERVALLE           | LOCUTEUR     | TEXTE
+----------------------------------------------------------------------------------------------------
+[000.00s - 003.36s] | SPEAKER_16   | Et bienvenue dans 64 minutes, merci d'avoir choisi TV5MONDE.
+[003.80s - 008.28s] | SPEAKER_16   | C'est un chiffre, une somme stratosphérique, 348 milliards de dollars.
+[008.46s - 012.38s] | SPEAKER_16   | C'est la fortune record d'Elon Musk, dopé par l'élection de Donald Trump.
+[012.48s - 017.18s] | SPEAKER_16   | Le patron de Tesla, SpaceX ou encore X voit son patrimoine grimper en flèche.
+[017.32s - 019.22s] | SPEAKER_16   | Richard Verli est parti sur ses traces.
+[019.68s - 022.66s] | SPEAKER_16   | Il sera avec nous en direct d'Austin au Texas, dans le Grand Angle.
+[023.08s - 026.14s] | SPEAKER_16   | Du cinéma avec la sortie demain en France du film Rabia.
+[026.30s - 029.72s] | SPEAKER_16   | C'est l'histoire d'une jeune de 19 ans qui pense qu'elle n'a plus aucun avenir en France
+[029.72s - 032.30s] | SPEAKER_16   | et qui part en Syrie. On est au milieu des années 2010.
+[032.82s - 036.62s] | SPEAKER_16   | La réalisatrice maraîque Engelhardt nous emmène sur les traces de ces femmes
+[036.62s - 038.30s] | SPEAKER_16   | prises dans les griffes de Daesh.
+[038.96s - 041.60s] | SPEAKER_16   | Reportage dans la page Culture, 64 minutes, c'est parti.
+[051.14s - 053.90s] | SPEAKER_16   | À la une de l'actualité, l'espoir d'une trêve au Liban.
+[054.04s - 057.88s] | SPEAKER_16   | Un accord de cessez-le-feu semble se dessiner entre le Hezbollah et Israël.
+[057.96s - 061.04s] | SPEAKER_16   | Mais pour l'heure, nous le verrons, l'armée israélienne poursuit ses bombardements,
+[061.20s - 063.36s] | SPEAKER_16   | notamment sur Beyrouth et dans le sud du pays.
+[063.94s - 066.94s] | SPEAKER_16   | La guerre commerciale de Donald Trump, le président élu,
+[066.94s - 071.24s] | SPEAKER_16   | Il lance les hostilités contre le Canada et le Mexique à moins de deux mois de son investiture.
+[071.72s - 076.96s] | SPEAKER_16   | Son projet, c'est d'imposer 25% de taxes sur les produits canadiens et mexicains entrant aux Etats-Unis.
+[077.44s - 080.88s] | SPEAKER_16   | Nous serons en direct de Montréal avec notre correspondante Catherine François.
+[081.36s - 086.96s] | SPEAKER_16   | Et puis en Afrique du Sud, l'eau est de plus en plus polluée à cause des mines, des déchets plastiques ou encore des rejets d'égout.
+[086.96s - 093.20s] | SPEAKER_16   | Un an après une épidémie de choléra qui avait fait 30 morts, de nombreux habitants n'ont toujours pas accès à une eau propre.
+[093.72s - 095.32s] | SPEAKER_16   | Reportage de notre équipe sur place.
+[095.96s - 105.22s] | SPEAKER_16   | Le ministère libanais de la Santé vient d'annoncer un premier bilan provisoire des bombardements israéliens dans le centre de Beyrouth ce mardi.
+[105.68s - 107.30s] | SPEAKER_16   | Au moins sept personnes ont été tuées.
+[107.72s - 113.56s] | SPEAKER_16   | L'armée israélienne affirme avoir visé des cibles du Hezbollah également au sud de Beyrouth et dans le sud du Liban.
+[114.02s - 119.00s] | SPEAKER_16   | Les pays du G7 se disent confiants quant à un cessez-le-feu entre Israël et le Hezbollah.
+[119.00s - 128.04s] | SPEAKER_16   | Les discussions se poursuivent ce soir, mais pour l'heure, vous le voyez donc, toujours pas de fin des hostilités entre le mouvement libanais et l'armée israélienne.
+[128.12s - 129.74s] | SPEAKER_16   | Les précisions de Karine Henry.
+[130.80s - 138.20s] | SPEAKER_06   | Le Liban, suspendu à l'espoir d'un cessez-le-feu, alors même que le pays est touché au cœur.
+[138.72s - 143.28s] | SPEAKER_06   | Ce matin, Israël a bombardé une nouvelle fois la banlieue sud de Beyrouth.
+[144.18s - 147.14s] | SPEAKER_06   | Depuis plusieurs heures maintenant, les informations fusent.
+[147.56s - 149.50s] | SPEAKER_06   | Un accord serait à portée de main.
+[150.28s - 155.42s] | SPEAKER_06   | La France et les États-Unis, aux manettes des négociations, se montrent assez confiants,
+[156.02s - 159.00s] | SPEAKER_06   | même si, l'histoire l'a montré, rien n'est acquis.
+[159.00s - 165.68s] | SPEAKER_19   | Nous pensons que nous sommes proches du but, mais je le redis, rien n'est définitif tant que tout n'est pas définitif.
+[166.02s - 168.00s] | SPEAKER_06   | Alors, quelles sont les conditions ?
+[168.68s - 174.20s] | SPEAKER_06   | Selon le site d'information américain Axios, le projet comprend une trêve de 60 jours.
+[174.82s - 181.06s] | SPEAKER_06   | Les soldats israéliens doivent évacuer le sud du pays et le Hezbollah se replier au nord du fleuve Litani,
+[181.64s - 184.16s] | SPEAKER_06   | laissant ainsi l'armée libanaise se déployer à la frontière.
+[184.76s - 187.58s] | SPEAKER_06   | Au moins 5 000 soldats pourraient être mobilisés.
+[188.40s - 191.82s] | SPEAKER_06   | Un comité serait aussi chargé de surveiller l'application de ce cessez-le-feu.
+[191.82s - 197.06s] | SPEAKER_06   | Un comité médiateur, avec la France notamment, est dirigé par les États-Unis.
+[197.06s - 202.21s] | SPEAKER_06   | Et en cas de toute violation, l'entourage de Benyamin Netanyahou a prévenu.
+[202.55s - 205.69s] | SPEAKER_06   | Israël n'hésiterait pas à agir avec force.
+[206.25s - 210.85s] | SPEAKER_06   | Oui, non, la réponse du cabinet de sécurité israélien est attendue.
+[211.33s - 213.43s] | SPEAKER_06   | Ses membres devraient procéder à un vote.
+[214.25s - 221.43s] | SPEAKER_06   | Si cesser le feu il y a, il arrivera après plus de deux mois de guerre, entre un Hezbollah affaibli et un Israël fatigué.
+[223.05s - 228.33s] | SPEAKER_16   | Oxfam accuse Israël d'intensifier, je cite, son nettoyage ethnique dans le nord de la bande de Gaza.
+[228.55s - 235.77s] | SPEAKER_16   | L'organisation humanitaire affirme que les autorités israéliennes empêchent en fait la livraison de l'aide à des civils en proie à la faim.
+[236.13s - 239.49s] | SPEAKER_16   | Des accusations rejetées par le gouvernement de Benyamin Netanyahou.
+[239.49s - 246.81s] | SPEAKER_16   | Et vous allez voir, certaines familles palestiniennes de Jabalia et des environs en sont réduites à fouiller les poubelles, comme nous le précise Florent Krebseg.
+[248.79s - 250.21s] | SPEAKER_19   | Début du mois de novembre.
+[251.15s - 255.51s] | SPEAKER_19   | Louise Wateridge, employée de l'agence de l'ONU pour les réfugiés palestiniens,
+[256.01s - 260.19s] | SPEAKER_19   | obtient de la part de l'armée israélienne l'autorisation d'entrer dans la ville de Gaza.
+[261.61s - 267.07s] | SPEAKER_19   | À bord de la voiture qui l'y conduit, elle filme ce qui l'entoure, c'est-à-dire pas grand-chose.
+[267.89s - 271.91s] | SPEAKER_19   | Sur Twitter, elle explique que c'est toute une société qui est en ruine.
+[272.77s - 274.89s] | SPEAKER_19   | Cette vidéo est devenue virale.
+[276.29s - 278.37s] | SPEAKER_19   | Louise Wateridge n'a pas bougé de Gaza.
+[278.37s - 282.25s] | SPEAKER_19   | où elle aide à la distribution des produits de première nécessité
+[282.25s - 285.67s] | SPEAKER_19   | comme ici dans cette école transformée en centre d'accueil pour les réfugiés.
+[286.57s - 290.69s] | SPEAKER_19   | Ces dernières semaines, ils viennent essentiellement du nord de la bande de Gaza
+[290.69s - 293.51s] | SPEAKER_19   | où les bombardements israéliens se sont intensifiés.
+[294.05s - 297.59s] | SPEAKER_19   | Un véritable siège a été mis en place il y a 50 jours.
+[297.59s - 301.87s] | SPEAKER_11   | Nous continuons à recevoir des nouvelles de nos collègues
+[301.87s - 304.11s] | SPEAKER_11   | qui restent dans les zones assiégées dans le nord.
+[304.57s - 307.85s] | SPEAKER_11   | Ils nous disent que la situation empire d'heure en heure et de jour en jour.
+[307.85s - 310.89s] | SPEAKER_11   | Il n'y a pas d'accès à la nourriture, pas d'accès à l'eau potable.
+[313.07s - 320.51s] | SPEAKER_19   | Tous les jours, des déplacés du nord de l'enclave affluent avec le strict minimum et des témoignages glaçants.
+[321.33s - 325.17s] | SPEAKER_11   | Ici, dans la ville de Gaza, je rencontre des gens qui ont fui pour ne pas mourir.
+[326.37s - 329.33s] | SPEAKER_11   | Il reste encore 65 000 personnes dans ces zones assiégées.
+[329.83s - 335.39s] | SPEAKER_11   | Nous entendons dire qu'elles fouillent les poubelles des immeubles, les décombres, qu'elles essaient de trouver de vieilles boîtes de conserve.
+[335.39s - 341.73s] | SPEAKER_11   | Ce n'est pas la première fois que cette population survit grâce à des aliments pour animaux.
+[342.49s - 344.87s] | SPEAKER_11   | 50 jours de siège, c'est inimaginable.
+[345.39s - 348.75s] | SPEAKER_11   | La destruction, la mort, la douleur, la souffrance que ça va causer.
+[349.09s - 350.71s] | SPEAKER_11   | Ça ne peut plus durer, c'est impossible.
+[351.39s - 353.51s] | SPEAKER_11   | Les gens sont affamés, les gens sont tués.
+[353.97s - 355.65s] | SPEAKER_11   | Il n'y a pas d'autre façon de le décrire.
+[356.07s - 359.39s] | SPEAKER_11   | Ils ont été privés de tout, de toutes les ressources, de tous les droits fondamentaux,
+[360.01s - 363.53s] | SPEAKER_11   | de l'eau à boire, de la nourriture à manger, des abris et de la sécurité.
+[363.53s - 371.03s] | SPEAKER_11   | ça ne peut plus durer c'est impossible washington a exigé qu'israël autorise l'entrée dans la bande
+[371.03s - 379.37s] | SPEAKER_19   | de gaza de 350 camions d'aide et de marchandises par jour en octobre des humanitaires en ont compté
+[379.37s - 387.26s] | SPEAKER_19   | par jour et en moyenne 37 voilà pour le proche orient autre conflit la guerre entre la russie
+[387.26s - 392.78s] | SPEAKER_16   | et l'ukraine l'europe dénonce à nouveau l'utilisation de troupes nord-coréennes par
+[392.78s - 397.40s] | SPEAKER_16   | la russie en vue d'une intervention au sol en ukraine parallèlement l'envoi de militaires
+[397.40s - 402.54s] | SPEAKER_16   | européens en ukraine est en discussion la france et la grande bretagne notamment n'exclut pas de
+[402.54s - 407.94s] | SPEAKER_16   | prendre la tête d'une coalition selon des modalités qui reste à préciser notre éditorialiste slimane
+[407.94s - 412.70s] | SPEAKER_16   | zagidour est avec nous bonsoir slimane bonsoir pourquoi maintenant pourquoi la france la grande
+[412.70s - 418.89s] | SPEAKER_16   | bretagne commence à discuter d'envoi d'hommes au sol en ukraine parce que dans quelques semaines
+[418.89s - 423.81s] | SPEAKER_01   | semaine, un certain Donald Trump va revenir pour la deuxième fois à la Maison-Blanche.
+[424.23s - 429.17s] | SPEAKER_01   | Et nous le savons tous, il n'a jamais raté une occasion de décocher des flèches très
+[429.17s - 432.37s] | SPEAKER_01   | sévères contre le président ukrainien Zelensky.
+[432.61s - 438.43s] | SPEAKER_01   | Il a toujours critiqué la façon dont l'Amérique fournissait des armes et de l'argent à l'Ukraine.
+[438.79s - 443.97s] | SPEAKER_01   | Et surtout, sa formule célèbre, il a dit qu'il réglerait le problème ukrainien en
+[443.97s - 447.81s] | SPEAKER_01   | 24 heures avec un simple coup de fil à Vladimir Poutine.
+[447.81s - 468.03s] | SPEAKER_01   | Donc, les Européens, nous le voyons tous les jours, les Européens sont un peu sonnés d'une certaine manière et tout le monde se demande comment et quand l'Amérique va se désengager et comment les Européens devraient se ramener à faire face tout seuls au gros problème ukrainien qui est à leur porte.
+[468.03s - 475.66s] | SPEAKER_01   | Et donc, une des hypothèses de travail, c'est que si les Américains vont s'occuper de ce dossier, il se passerait comme ça.
+[475.76s - 479.48s] | SPEAKER_01   | C'est une hypothèse de travail sur laquelle réfléchissent beaucoup d'États-majors.
+[480.00s - 487.16s] | SPEAKER_01   | C'est qu'il y aurait un deal, comme on dit en anglais, entre Américains et Russes pour geler le conflit.
+[487.96s - 495.44s] | SPEAKER_01   | Et dans ce cas-là, les Européens, dans cette hypothèse, se préparent à être dans la table de négociation.
+[495.44s - 499.98s] | SPEAKER_01   | C'est le minimum stratégique qu'ils sont en train de négocier.
+[500.20s - 508.94s] | SPEAKER_01   | Être présent dans la négociation qui gèlera temporairement ou sur le long terme le conflit ukrainien.
+[508.96s - 512.38s] | SPEAKER_16   | Alors selon quelle modalité, Slimane, toute la question est là ?
+[512.38s - 519.86s] | SPEAKER_01   | Alors la modalité, c'est que vous avez vu que les pays qui se sont mis le plus en avant, ce sont les Britanniques et les Français.
+[519.86s - 527.92s] | SPEAKER_01   | Les Français sont la seule puissance nucléaire, le seul membre présent au Conseil de sécurité des 27 de l'Union européenne.
+[528.32s - 536.02s] | SPEAKER_01   | Donc c'est une occasion pour la France de s'affirmer, d'affirmer un leadership militaire, politico-militaire sur l'Europe.
+[536.34s - 539.72s] | SPEAKER_01   | D'autant plus que l'Allemagne a dit qu'elle n'enverrait jamais de soldats.
+[540.14s - 545.38s] | SPEAKER_01   | Simplement, les Britanniques, eux, ont dit qu'ils n'enverraient jamais d'unité de combat britannique.
+[545.38s - 564.20s] | SPEAKER_01   | Reste donc l'idée que si on envoie des soldats sur place, ce sera soit des soldats de sociétés privées, soit des soldats qui vont maintenir et garantir le statu quo qui en sortirait de cette négociation dont j'évoquais tout à l'heure la possibilité.
+[564.20s - 573.32s] | SPEAKER_16   | Merci beaucoup Slimane pour ce décryptage. En Égypte, deux Belges ont été retrouvés vivants au lendemain du terrible naufrage d'un bateau touristique.
+[573.74s - 583.54s] | SPEAKER_16   | 12 des 44 personnes à bord sont toujours portées disparues. Le bateau aurait chaviré en quelques minutes à cause d'une immense vague sur la mer Rouge.
+[584.54s - 591.82s] | SPEAKER_16   | Des agriculteurs à nouveau rassemblés à Bruxelles en Belgique, mais aussi à Perpignan dans le sud de la France, devant la maison de l'agriculture,
+[591.82s - 601.24s] | SPEAKER_16   | alors que les actions s'intensifient un peu partout pour dénoncer notamment le traité de libre-échange entre l'Union européenne et 5 pays d'Amérique du Sud.
+[601.36s - 608.36s] | SPEAKER_16   | C'est ce qu'on appelle le Mercosur, projet notamment qui est contesté par la France officiellement.
+[609.18s - 613.52s] | SPEAKER_16   | La justice américaine abandonne définitivement les poursuites fédérales contre Donald Trump.
+[613.68s - 617.62s] | SPEAKER_16   | Le procureur spécial a souligné la gravité des crimes au cœur des inculpations.
+[617.62s - 623.02s] | SPEAKER_16   | mais il a dû renoncer face à l'immunité dont va bénéficier le futur président Donald Trump.
+[623.44s - 627.82s] | SPEAKER_16   | Rappelons qu'il était poursuivi pour tentative d'inverser le résultat de la présidentielle de 2022,
+[627.96s - 630.52s] | SPEAKER_16   | mais aussi pour rétention de documents classifiés.
+[630.90s - 633.40s] | SPEAKER_16   | On retrouve aux Etats-Unis notre correspondante Fanny Chauvin.
+[633.48s - 642.41s] | SPEAKER_16   | Bonjour Fanny. Qu'est-ce que cela veut dire ? Qu'est-ce que ça signifie concrètement l'abandon des poursuites ?
+[642.41s - 645.69s] | SPEAKER_10   | Cela veut dire tout simplement que Donald Trump a atteint son but.
+[645.69s - 650.85s] | SPEAKER_10   | Il est à l'abri de poursuites judiciaires fédérales pendant tout son mandat, voire plus.
+[651.05s - 655.25s] | SPEAKER_10   | Il faut dire que c'était inéluctable en devenant de nouveau président.
+[655.45s - 663.99s] | SPEAKER_10   | Et bien Donald Trump est devenu inattaquable et cela en vertu d'une règle qu'il y a plus de 50 ans suite à l'affaire du Watergate.
+[664.57s - 669.41s] | SPEAKER_10   | Cette coutume qui vise à ne pas poursuivre un président en exercice.
+[669.41s - 671.99s] | SPEAKER_10   | Alors ces affaires, elles s'évaporent.
+[672.19s - 677.83s] | SPEAKER_10   | Donc ce sont presque des affaires classées, presque, car les procédures sont suspendues.
+[677.83s - 683.91s] | SPEAKER_10   | Elle pourrait reprendre à la fin du mandat de Donald Trump, mais cela paraît presque improbable.
+[684.09s - 689.79s] | SPEAKER_10   | En effet, une fois revenu à la Maison-Blanche, Donald Trump pourrait liquider ces deux procédures,
+[689.97s - 695.45s] | SPEAKER_10   | voire les intériner définitivement à titre préventif en se grâchant lui-même.
+[696.09s - 697.81s] | SPEAKER_16   | Et Fanny, ça ne concerne pas toutes les affaires.
+[697.89s - 700.53s] | SPEAKER_16   | On pense par exemple à la fable Stormy Daniels.
+[700.57s - 707.24s] | SPEAKER_16   | Qu'en est-il ? Donald Trump est désormais intouchable ?
+[707.24s - 711.06s] | SPEAKER_10   | Eh bien, cette affaire, c'est peut-être le dernier obstacle judiciaire de Donald Trump.
+[711.06s - 715.32s] | SPEAKER_10   | Le 47e président des Etats-Unis qui a déjà été reconnu coupable.
+[715.70s - 722.92s] | SPEAKER_10   | Le juge pourrait prononcer sa peine avant 2025, mais il pourrait aussi la reporter comme il l'a déjà fait.
+[723.06s - 732.54s] | SPEAKER_10   | Reste une affaire, celle de l'état de la Géorgie où Donald Trump est accusé d'ingérence dans le processus électoral de l'élection de 2020.
+[732.88s - 737.64s] | SPEAKER_10   | Mais cette affaire est embourbée dans des procédures, dans le choix de la procureure.
+[737.64s - 742.50s] | SPEAKER_10   | Le procès ne commencera pas avant l'investiture du nouveau président.
+[742.94s - 749.88s] | SPEAKER_10   | On le voit donc, Donald Trump a réussi à jouer la montre pendant 4 ans avec une armée d'avocats.
+[749.96s - 756.02s] | SPEAKER_10   | Il a multiplié les recours jusqu'à la date de l'élection, une stratégie qui a fonctionné.
+[756.18s - 758.90s] | SPEAKER_10   | Les Américains, en l'élisant, l'ont sauvé.
+[759.02s - 762.50s] | SPEAKER_10   | Donald Trump devrait échapper bel et bien à la justice.
+[762.50s - 768.80s] | SPEAKER_10   | C'est sûrement la plus grande victoire politico-judiciaire de Donald Trump.
+[768.90s - 774.06s] | SPEAKER_10   | Jamais un Américain condamné n'a réussi à devenir président des États-Unis.
+[774.40s - 777.12s] | SPEAKER_16   | Fanny Chauvin, en direct des États-Unis pour TV5.
+[777.18s - 778.74s] | SPEAKER_16   | Merci Fanny pour toutes ces précisions.
+[779.22s - 782.80s] | SPEAKER_16   | Donald Trump qui sera donc officiellement investi président le 20 janvier prochain.
+[783.28s - 788.06s] | SPEAKER_16   | Mais il n'a pas attendu cette date pour jeter les bases d'une nouvelle guerre commerciale avec la Chine.
+[788.06s - 792.08s] | SPEAKER_16   | Mais surtout avec ses voisins les plus proches, le Canada et le Mexique.
+[792.50s - 794.10s] | SPEAKER_16   | Les précisions d'Antoine Delpierre.
+[794.80s - 800.74s] | SPEAKER_15   | L'expérience de son premier mandat a montré que Donald Trump fait généralement ce qu'il dit qu'il va faire.
+[800.92s - 803.28s] | SPEAKER_15   | Et pour son deuxième, il prend même les devants.
+[803.52s - 812.14s] | SPEAKER_15   | En quelques lignes sur son réseau social, le président élu a annoncé qu'il augmenterait les droits de douane sur les produits du Canada et du Mexique.
+[812.56s - 821.50s] | SPEAKER_03   | Le 20 janvier, pour l'un de mes nombreux premiers décrets, je signerai tous les documents nécessaires pour imposer au Mexique et au Canada des droits de douane de 25%
+[821.50s - 824.50s] | SPEAKER_03   | sur tous les produits entrant aux États-Unis.
+[824.70s - 827.50s] | SPEAKER_03   | Cette taxe restera en vigueur jusqu'à ce que les drogues,
+[827.80s - 831.66s] | SPEAKER_03   | en particulier le fentanyl, et tous les immigrants illégaux
+[831.66s - 833.80s] | SPEAKER_03   | arrêtent cette invasion de notre pays.
+[834.50s - 839.02s] | SPEAKER_15   | Du côté d'Ottawa, dont 75% des exportations partent pour les États-Unis,
+[839.48s - 843.46s] | SPEAKER_15   | le gouvernement a estimé la relation équilibrée et mutuellement bénéfique
+[843.46s - 846.30s] | SPEAKER_15   | pour les deux pays et a rappelé opportunément
+[846.30s - 850.46s] | SPEAKER_15   | que le Canada était essentiel pour l'approvisionnement énergétique américain.
+[850.46s - 856.36s] | SPEAKER_15   | Comme pour ne pas surenchérir, Mexico, de son côté, n'a noté aucun motif de préoccupation.
+[856.90s - 863.08s] | SPEAKER_15   | Dans cette guerre commerciale dont il semble lancer l'offensive, le président élu a aussi expliqué dans un autre message
+[863.08s - 870.72s] | SPEAKER_15   | avoir souvent évoqué le problème de l'afflux de drogue avec des responsables chinois qui, selon lui, ne sont jamais allés au bout des choses.
+[871.20s - 878.16s] | SPEAKER_15   | Aux produits provenant de Chine, Donald Trump entend donc appliquer aux taxes existantes une hausse des tarifs douaniers de 10%.
+[878.70s - 885.14s] | SPEAKER_15   | Si Pékin a prévenu que personne ne gagnera une guerre commerciale, devant les journalistes, la réponse est restée très diplomatique.
+[885.32s - 892.52s] | SPEAKER_00   | En ce qui concerne votre question, je n'ai pas d'informations à vous fournir pour le moment, mais nous sommes par principe ouverts au maintien du dialogue et de la communication.
+[892.78s - 901.04s] | SPEAKER_15   | Restent les Européens, épargnés pour l'heure par les messages du prochain locataire de la Maison-Blanche, même si ses promesses pendant sa campagne ne rassurent personne.
+[901.04s - 909.14s] | SPEAKER_02   | « Premièrement, l'Union européenne doit réagir de manière unie et non pas se diviser en deux ou trois blocs de pays.
+[910.02s - 918.69s] | SPEAKER_02   | Deuxièmement, nous devons montrer clairement qu'en fin de compte, tout le monde y perd, les États-Unis, leur espace économique et l'Europe. »
+[918.69s - 924.87s] | SPEAKER_15   | Comme un écho à ces déclarations, après les indices asiatiques, les bourses européennes ont à leur tour ouvert en recul ce mardi,
+[925.51s - 930.91s] | SPEAKER_15   | les secteurs comme l'automobile ou le luxe, dépendant du commerce international, étant particulièrement touchés.
+[931.31s - 935.90s] | SPEAKER_16   | Et on retrouve en direct de Montréal, au Québec, notre correspondante Catherine François.
+[935.98s - 942.20s] | SPEAKER_16   | Bonjour Catherine. Quelles sont les réactions au Canada à cette menace de Donald Trump d'imposer des droits de douane de 25%?
+[946.54s - 952.18s] | SPEAKER_07   | Eh bien c'est tout un branle-bas de combat qui s'est enclenché depuis hier soir ici.
+[952.90s - 960.20s] | SPEAKER_07   | Le premier ministre Trudeau a eu un appel avec Donald Trump pour parler de cette menace.
+[960.20s - 968.54s] | SPEAKER_07   | Et puis, il y aura une réunion d'urgence demain entre le premier ministre Trudeau et les premiers ministres des provinces canadiennes.
+[968.64s - 972.70s] | SPEAKER_07   | Il faut comprendre que les économies des deux pays sont étroitement liées.
+[973.08s - 979.56s] | SPEAKER_07   | Je vous donne deux exemples. 60 % du pétrole qui circule aux États-Unis, il provient du Canada.
+[980.14s - 986.86s] | SPEAKER_07   | 90 % de l'aluminium qui est exporté vers les États-Unis, il est produit par le Québec.
+[986.86s - 993.74s] | SPEAKER_07   | Donc, le Canada fait des affaires avec 34 États américains.
+[993.94s - 995.38s] | SPEAKER_07   | Donc, c'est vraiment colossal.
+[995.46s - 1001.78s] | SPEAKER_07   | Donc, le Canada peut répliquer, lui aussi, et imposer à son tour des tarifs douaniers aux importations américaines.
+[1002.14s - 1006.62s] | SPEAKER_07   | Mais actuellement, la stratégie canadienne, c'est bien plus de dire, écoutez,
+[1007.48s - 1013.66s] | SPEAKER_07   | d'essayer de convaincre Donald Trump et tout son entourage que personne n'a de l'intérêt
+[1013.66s - 1017.22s] | SPEAKER_07   | à faire une guerre commerciale qui sera perdante pour tout le monde,
+[1017.56s - 1020.64s] | SPEAKER_07   | notamment pour les consommateurs autant canadiens qu'américains.
+[1020.74s - 1022.90s] | SPEAKER_07   | Et la question qu'on se pose ici, finalement,
+[1023.08s - 1027.76s] | SPEAKER_07   | est-ce que c'est du bluff de Donald Trump pour se positionner en force
+[1027.76s - 1032.58s] | SPEAKER_07   | quand il va falloir réviser, renégocier l'accord de libre-échange
+[1032.58s - 1036.26s] | SPEAKER_07   | qui unit les économies américaines, canadiennes et mexicaines?
+[1036.64s - 1038.74s] | SPEAKER_07   | C'est peut-être le cas. On ne le sait pas.
+[1038.74s - 1041.50s] | SPEAKER_07   | C'est une menace qui est prise très au sérieux ici.
+[1041.50s - 1044.38s] | SPEAKER_07   | et, somme toute, le Canada se prépare au pire.
+[1044.98s - 1046.48s] | SPEAKER_16   | Catherine François, en direct de Montréal.
+[1046.60s - 1049.14s] | SPEAKER_16   | Merci beaucoup, Catherine, pour toutes ces précisions.
+[1049.44s - 1052.26s] | SPEAKER_16   | On poursuit avec l'actualité au Pakistan.
+[1052.44s - 1055.84s] | SPEAKER_16   | C'est un climat insurrectionnel qui règne notamment près d'Islamabad.
+[1056.32s - 1060.06s] | SPEAKER_16   | Des violents affrontements ont éclaté entre les forces de l'ordre et les partisans d'Imran Khan,
+[1060.16s - 1063.22s] | SPEAKER_16   | qui ont d'ailleurs réussi à pénétrer dans Islamabad.
+[1063.44s - 1065.52s] | SPEAKER_16   | Ils réclament la libération de l'ex-premier ministre.
+[1065.98s - 1070.20s] | SPEAKER_16   | Quatre paramilitaires ont été tués, selon les autorités, les forces de sécurité,
+[1070.20s - 1073.64s] | SPEAKER_16   | qui bloquent la totalité des grands quartiers de la capitale depuis dimanche.
+[1073.78s - 1074.98s] | SPEAKER_16   | On tirait des balles en caoutchouc.
+[1075.44s - 1079.44s] | SPEAKER_16   | Les images de la répression laissent craindre un bilan humain beaucoup plus lourd.
+[1080.08s - 1082.64s] | SPEAKER_16   | Vous regardez 64 minutes, place Alain Francophone.
+[1088.49s - 1092.39s] | SPEAKER_16   | Le pape François sera en visite officielle en Corse le 15 décembre prochain.
+[1092.61s - 1097.53s] | SPEAKER_16   | C'est du jamais vu dans l'histoire, un événement inédit qui suscite forcément beaucoup de ferveur sur l'île.
+[1097.97s - 1101.55s] | SPEAKER_16   | La ville d'Ajaccio se prépare activement à recevoir le chef de l'église catholique
+[1101.55s - 1103.77s] | SPEAKER_16   | et elle doit surmonter plusieurs défis.
+[1103.89s - 1105.69s] | SPEAKER_16   | Reportage de notre partenaire France 2.
+[1106.13s - 1107.17s] | SPEAKER_16   | Il est signé Didier Brigand.
+[1107.99s - 1111.35s] | SPEAKER_05   | Sur les hauteurs d'Ajaccio, le jardin du Casonne.
+[1111.57s - 1114.59s] | SPEAKER_05   | Voilà où sera célébrée la messe par le pape François.
+[1115.11s - 1117.67s] | SPEAKER_05   | Un événement qui devrait réunir près de 8000 personnes.
+[1118.25s - 1121.21s] | SPEAKER_05   | Pour ses habitants et voisins du parc, il va falloir s'organiser.
+[1121.31s - 1122.69s] | SPEAKER_14   | Toute la ville sera bloquée.
+[1122.69s - 1127.31s] | SPEAKER_14   | Donc effectivement, ça sera compliqué pour se déplacer cette journée-là.
+[1127.37s - 1129.59s] | SPEAKER_14   | Mais bon, on est fiers qu'ils viennent nous voir.
+[1129.75s - 1133.33s] | SPEAKER_17   | Pour moi, ça va bien se passer parce que tout le monde attend ça avec impatience.
+[1133.33s - 1137.39s] | SPEAKER_17   | Il n'y a aucune raison qu'il y ait des difficultés d'organisation ou que ça ne se passe pas.
+[1137.47s - 1139.27s] | SPEAKER_17   | Pour moi, ça va être un sacré événement d'ailleurs.
+[1139.99s - 1142.85s] | SPEAKER_05   | Un défi en termes d'organisation pour le maire de la ville.
+[1143.27s - 1147.93s] | SPEAKER_05   | Depuis des semaines, il travaille avec les services de l'État pour que ce 15 décembre soit une fête.
+[1148.55s - 1153.07s] | SPEAKER_13   | Il faut conjuguer cette équation un petit peu délicate de la sécurité
+[1153.07s - 1156.45s] | SPEAKER_13   | et en même temps de l'expression d'un enthousiasme populaire très attendu.
+[1157.09s - 1158.97s] | SPEAKER_13   | Donc c'est effectivement cette prouesse qu'il faudra réaliser.
+[1158.97s - 1163.15s] | SPEAKER_13   | Mais évidemment, d'abord la sécurité, puisque c'est le déplacement d'un chef d'État.
+[1163.33s - 1170.21s] | SPEAKER_05   | La journée risque d'être longue pour le pape. Il arrivera à 9h à l'aéroport d'Ajaccio.
+[1170.89s - 1176.07s] | SPEAKER_05   | Plusieurs haltes sont ensuite prévues dans le centre-ville, notamment un arrêt devant la Madone.
+[1176.89s - 1181.97s] | SPEAKER_05   | Puis, direction la cathédrale Santa Maria, une émotion particulière pour l'évêque d'Ajaccio,
+[1182.45s - 1187.37s] | SPEAKER_05   | créée cardinale par François il y a seulement un an. Mais cette visite a aussi un coût pour l'église corse.
+[1187.37s - 1192.52s] | SPEAKER_04   | On a besoin de soutien financier. Donc on a sollicité les Corses.
+[1192.52s - 1200.86s] | SPEAKER_04   | On leur dit si vous pouvez, si vous voulez contribuer à l'événement, vous pouvez donner 5 euros, 50 euros, d'autres pourront donner 100 000 euros.
+[1201.36s - 1205.34s] | SPEAKER_04   | En plein mois de décembre, la venue du pape est une aubaine pour les hôtels.
+[1205.72s - 1211.50s] | SPEAKER_12   | On a vraiment un niveau de demande qui est exceptionnel. Je pense qu'on n'a jamais eu un niveau de demande comme ça en hiver.
+[1211.70s - 1214.44s] | SPEAKER_12   | On a l'impression d'être en plein mois d'août. C'est assez faux.
+[1214.98s - 1219.78s] | SPEAKER_05   | Entre 80 et 100 000 personnes sont attendues à Ajaccio pour cette journée historique.
+[1219.78s - 1227.37s] | SPEAKER_16   | C'est un fléau sanitaire. En Afrique du Sud, l'eau est de plus en plus polluée à cause des mines, des déchets plastiques ou encore des rejets d'égout.
+[1227.79s - 1232.59s] | SPEAKER_16   | Un an après une épidémie meurtrière, de nombreux habitants n'ont toujours pas accès à une eau propre.
+[1232.95s - 1237.25s] | SPEAKER_16   | Notre correspondante Joséphine Klöckner s'est rendue dans la province du Goteng. Reportage.
+[1239.26s - 1241.22s] | SPEAKER_11   | Voici l'eau du robinet qu'on utilise.
+[1241.80s - 1247.76s] | SPEAKER_09   | Tous les matins, Annie remplit quelques seaux. Pas question pour autant de boire cette eau du robinet d'une couleur douteuse.
+[1247.76s - 1257.67s] | SPEAKER_11   | L'eau ressemble à ça, donc on ne peut pas la consommer. On l'utilise seulement pour se laver et pour le ménage.
+[1259.39s - 1267.77s] | SPEAKER_09   | Eni est particulièrement inquiète depuis un an. En 2023, sa localité de 123 000 habitants a été frappée par une épidémie de choléra
+[1267.77s - 1274.29s] | SPEAKER_09   | qui a fait 30 morts et mis un coup de projecteur sur la dégradation de la qualité de l'eau du système de distribution publique.
+[1274.29s - 1286.81s] | SPEAKER_11   | « Moi, ça fait 10 ans que j'ai arrêté de consommer l'eau, car j'ai vu qu'elle était sale. Parfois, elle sent le caca. On ne peut pas laver ses habits ou prendre un bain dans une eau qui sent le caca. »
+[1286.81s - 1295.95s] | SPEAKER_09   | Voici la rivière qui traverse Hamanskral. Recouverte de mousse, une odeur insoutenable, la conséquence d'une station d'épuration défaillante.
+[1296.47s - 1301.51s] | SPEAKER_09   | Après l'épidémie, les autorités ont lancé la construction d'unités temporaires de traitement des eaux usées.
+[1301.51s - 1305.79s] | SPEAKER_16   | « C'est un projet à un million de randes.
+[1306.35s - 1313.59s] | SPEAKER_16   | À partir de la fin novembre, la première phase va permettre à une partie des quartiers d'avoir accès à une eau propre. »
+[1313.59s - 1317.41s] | SPEAKER_09   | Une solution de court terme en attendant la réfection de la station d'épuration.
+[1318.15s - 1321.95s] | SPEAKER_09   | Pour le moment, les habitants doivent encore utiliser les citernes fournies par la ville
+[1321.95s - 1326.41s] | SPEAKER_09   | ou s'appuyer sur la générosité des quelques habitants qui possèdent un forage.
+[1327.25s - 1330.47s] | SPEAKER_09   | Mais les plus défavorisés continuent de boire l'eau du robinet,
+[1330.47s - 1335.47s] | SPEAKER_09   | comme cette maman de cinq enfants, qui a pourtant perdu sa mère pendant l'épidémie.
+[1336.23s - 1339.73s] | SPEAKER_09   | Qu'est-ce qu'on peut faire ? Nous n'avons pas les moyens d'acheter de l'eau propre.
+[1340.41s - 1341.65s] | SPEAKER_09   | On n'a pas le choix, on boit ça.
+[1343.63s - 1345.09s] | SPEAKER_09   | Hamanskral n'est pas un cas unique.
+[1345.53s - 1349.09s] | SPEAKER_09   | Plus des deux tiers des stations d'épuration du pays sont dans un état critique,
+[1349.21s - 1351.29s] | SPEAKER_09   | selon le ministère de l'Eau et de l'Assainissement.
+[1351.93s - 1354.83s] | SPEAKER_09   | Pour faire pression sur les autorités et sensibiliser les habitants,
+[1355.35s - 1358.65s] | SPEAKER_09   | cette ONG encourage les Sud-Africains à tester eux-mêmes la qualité de l'eau.
+[1359.76s - 1363.52s] | SPEAKER_08   | Si l'eau est claire et qu'il n'y a pas de bactéries, elle devrait rester jaune.
+[1363.84s - 1366.32s] | SPEAKER_08   | Mais s'il y a des bactéries, elle ressemblera à ça.
+[1366.58s - 1370.40s] | SPEAKER_08   | Cette pollution a un impact direct sur la biodiversité.
+[1370.66s - 1373.42s] | SPEAKER_09   | Cela affecte la vie végétale, la vie animale.
+[1373.86s - 1377.24s] | SPEAKER_09   | 60% de l'écologie de nos rivières est menacée à cause de la pollution.
+[1379.60s - 1381.90s] | SPEAKER_09   | Menace pour la santé publique et l'environnement.
+[1382.46s - 1384.62s] | SPEAKER_09   | Des scientifiques affirment que si rien n'est fait rapidement,
+[1384.92s - 1387.20s] | SPEAKER_09   | certaines rivières ne pourront plus jamais être sauvées.
+[1388.05s - 1389.41s] | SPEAKER_16   | Le journal de l'économie à présent.
+[1410.18s - 1413.52s] | SPEAKER_08   | Bonjour à tous et merci d'être avec nous à la une de l'actualité économique.
+[1413.98s - 1415.94s] | SPEAKER_08   | Donald Trump déjà à l'offensive.
+[1416.22s - 1420.80s] | SPEAKER_08   | Il compte imposer dès son premier jour à la Maison-Blanche des droits de douane de 25%
+[1420.80s - 1424.66s] | SPEAKER_08   | sur toutes les importations en provenance du Canada et du Mexique.
+[1424.74s - 1428.58s] | SPEAKER_08   | À cela s'ajoutent des taxes supplémentaires de 10% sur les produits chinois,
+[1429.22s - 1433.42s] | SPEAKER_08   | des décisions qu'il justifie par les crises liées aux opiacés et à l'immigration.
+[1433.68s - 1436.82s] | SPEAKER_08   | L'Europe, elle, redoute d'être la prochaine cible.
+[1436.82s - 1443.22s] | SPEAKER_08   | Ces annonces ont d'ailleurs créé un coup de froid sur la Bourse de Paris et les principales places de marché européennes.
+[1444.40s - 1446.60s] | SPEAKER_08   | C'est un nouveau coup dur pour l'industrie allemande.
+[1446.78s - 1454.10s] | SPEAKER_08   | Après Volkswagen, Ford ou Bosch, c'est au tour du fleuron de l'acier, ThyssenKrupp, d'annoncer des suppressions massives de postes.
+[1454.56s - 1459.84s] | SPEAKER_08   | 11 000 emplois doivent disparaître d'ici 2030, soit près d'un sur deux dans sa branche acier.
+[1460.36s - 1463.56s] | SPEAKER_08   | Les syndicats dénoncent une catastrophe pour les salariés et l'industrie.
+[1464.22s - 1469.30s] | SPEAKER_08   | Ces mesures visent à restaurer la compétitivité du groupe qui accumule les pertes depuis plusieurs années.
+[1469.88s - 1472.94s] | SPEAKER_08   | Il doit notamment faire face aux importations asiatiques à bas coût,
+[1473.44s - 1477.66s] | SPEAKER_08   | une concurrence chinoise qui affecte tout le secteur de la sidérurgie en Europe.
+[1478.28s - 1483.08s] | SPEAKER_08   | D'ailleurs, en France, ArcelorMittal a confirmé la fermeture des sites de Reims et de Nain.
+[1483.08s - 1488.46s] | SPEAKER_08   | L'arrêt de la production est prévu en juin. Au total, 136 personnes vont donc perdre leur emploi.
+[1489.02s - 1495.00s] | SPEAKER_08   | Selon la direction, en plus de la concurrence asiatique, la crise dans le secteur automobile fait baisser la demande d'acier.
+[1495.58s - 1499.20s] | SPEAKER_08   | Les syndicats appellent les 15 000 employés du groupe en France à faire grève.
+[1499.66s - 1503.68s] | SPEAKER_18   | C'est inadmissible. On a les carnets, on a les outils.
+[1504.14s - 1509.72s] | SPEAKER_18   | Et pour une question de rentabilité, le groupe décide de les fermer et les envoyer sur d'autres sociétés du groupe,
+[1509.72s - 1517.12s] | SPEAKER_18   | de garder les marges pour lui et de faire travailler des salariés avec des niveaux de prestations sociales différents.
+[1517.12s - 1520.66s] | SPEAKER_15   | On est débité, on est triste, on est malheureux à l'approche des fêtes.
+[1521.68s - 1523.32s] | SPEAKER_15   | Et puis voilà, on ne sait pas ce qu'on va devenir.
+[1524.25s - 1527.09s] | SPEAKER_08   | Selon les syndicats, d'autres sites pourraient être menacés.
+[1527.63s - 1531.93s] | SPEAKER_08   | ArcelorMittal a également reporté son projet de haut fourneau décarboné à Dunkerque.
+[1532.80s - 1536.42s] | SPEAKER_08   | C'était l'un des symboles de l'ambition européenne dans les batteries électriques.
+[1536.60s - 1539.64s] | SPEAKER_08   | La société suédoise Nordvolt est en quasi-faillite.
+[1540.20s - 1543.42s] | SPEAKER_08   | Ce géant, soutenu par des capitaux privés, des subventions publiques
+[1543.42s - 1545.46s] | SPEAKER_08   | et des partenaires industriels comme Volkswagen,
+[1545.46s - 1549.32s] | SPEAKER_08   | s'était imposé comme un acteur clé de la transition énergétique.
+[1549.86s - 1553.38s] | SPEAKER_08   | Cette entreprise avait réussi à lever 13 milliards d'euros de financement.
+[1553.90s - 1559.42s] | SPEAKER_08   | Mais les problèmes de qualité à répétition et les délais de livraison à rallonge ont précipité sa chute.
+[1559.94s - 1565.86s] | SPEAKER_08   | Pendant ce temps, les Chinois continuent de perfectionner leur technologie grâce à l'aide de financements publics.
+[1566.06s - 1569.80s] | SPEAKER_08   | Et c'est la fin de ce journal de l'économie. Merci à vous pour votre fidélité et à demain.

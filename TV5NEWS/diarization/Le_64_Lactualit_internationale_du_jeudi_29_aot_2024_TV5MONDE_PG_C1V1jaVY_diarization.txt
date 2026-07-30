@@ -1,0 +1,323 @@
+INTERVALLE           | LOCUTEUR     | TEXTE
+----------------------------------------------------------------------------------------------------
+[000.00s - 004.28s] | SPEAKER_14   | 64 minutes, ravi de vous retrouver pour votre grand rendez-vous d'information quotidien.
+[005.10s - 008.30s] | SPEAKER_14   | Le 64 minutes fait son cinéma ce soir.
+[008.48s - 011.86s] | SPEAKER_14   | Nous irons à la Mostra de Venise qui s'est ouverte hier.
+[012.36s - 015.92s] | SPEAKER_14   | Entretien exceptionnel avec Alberto Barbera, son directeur.
+[016.32s - 020.70s] | SPEAKER_14   | Il nous parlera des stars attendus, des coulisses et des petits secrets du festival.
+[021.22s - 023.20s] | SPEAKER_14   | Ce sera dans la deuxième partie de l'émission.
+[023.88s - 028.84s] | SPEAKER_14   | Et puis juste après, nous retrouverons Patrick Simonin au festival du film francophone d'Angoulême.
+[028.84s - 033.22s] | SPEAKER_14   | A ses côtés, les membres du jury de cette 17e édition.
+[033.38s - 043.98s] | SPEAKER_14   | 64 minutes, c'est parti !
+[043.98s - 050.36s] | SPEAKER_14   | Et à la une de l'actualité de ce jeudi 29 août, deuxième jour d'une vaste opération militaire israélienne en Cisjordanie.
+[050.58s - 053.18s] | SPEAKER_14   | Israël qui parle d'opérations antiterroristes.
+[053.58s - 056.10s] | SPEAKER_14   | Au moins 5 personnes ont été tuées ce jeudi.
+[056.32s - 059.94s] | SPEAKER_14   | 14 depuis le début des hostilités ont fait le point dans un instant.
+[061.44s - 064.92s] | SPEAKER_14   | En Ukraine, la ville de Kiev attaquée par des drones russes la nuit dernière.
+[064.92s - 074.32s] | SPEAKER_14   | Vous le verrez, l'armée russe qui continue de progresser dans les régions de Donetsk et de Lugansk, dans l'est du pays, avec la prise de deux nouvelles localités dans cette zone.
+[076.46s - 081.18s] | SPEAKER_14   | Les Jeux paralympiques, jour 1, et déjà des médailles pour la France et le Canada.
+[081.80s - 084.32s] | SPEAKER_14   | Nous irons également voir ce qu'il se passe au Club France.
+[084.44s - 087.78s] | SPEAKER_14   | Vous savez, c'est le QG à Paris des supporters tricolores.
+[088.36s - 093.56s] | SPEAKER_14   | Nous retrouverons Lola, Colomba et Camille Balland pour nous faire vivre l'ambiance sur place.
+[096.72s - 100.40s] | SPEAKER_14   | Israël poursuit donc son offensive militaire en Cisjordanie.
+[100.58s - 103.60s] | SPEAKER_14   | Elle la présente comme une vaste opération antiterroriste.
+[104.20s - 107.78s] | SPEAKER_14   | On dénombre déjà au moins 14 morts, dont des enfants.
+[108.06s - 111.76s] | SPEAKER_14   | Israël soutient avoir éliminé 5 combattants palestiniens ce jeudi.
+[112.30s - 118.90s] | SPEAKER_14   | Des attaques en Cisjordanie qui, selon les Nations Unies, risquent d'aggraver une situation déjà catastrophique.
+[118.94s - 120.44s] | SPEAKER_14   | Sur place, Antoine Delpierre.
+[121.65s - 129.23s] | SPEAKER_02   | Dans les camps de réfugiés de Jenin, Toul Karem et Toubass, l'opération antiterroriste, comme l'appelle l'armée israélienne,
+[129.61s - 133.87s] | SPEAKER_02   | se double d'une entreprise de destruction systématique des infrastructures.
+[134.39s - 140.67s] | SPEAKER_02   | À coups de bulldozers, les routes et les canalisations sont éventrées, tandis que les arrestations se poursuivent.
+[142.24s - 146.24s] | SPEAKER_12   | Ils sont entrés alors que je dormais. Ils m'ont dit arrête-toi et ne bouge pas.
+[146.66s - 150.46s] | SPEAKER_12   | Ils m'ont attaché les mains avec des menottes en plastique et m'ont dit de m'allonger sur le sol.
+[151.34s - 155.40s] | SPEAKER_20   | Le soldat israélien m'a dit « Vous êtes un saboteur ». Je lui ai dit non.
+[155.92s - 159.66s] | SPEAKER_20   | Il m'a dit « Vous n'êtes pas un saboteur ». Je lui ai dit non, jamais.
+[160.36s - 164.48s] | SPEAKER_02   | D'après Israël, ces camps comme ici, celui de Nourchams, à Toul Karem,
+[164.92s - 168.18s] | SPEAKER_02   | abritent les combattants de groupes armés particulièrement actifs.
+[168.58s - 172.42s] | SPEAKER_02   | C'est dans ce camp que cinq terroristes, selon l'armée, ont été tués,
+[172.80s - 178.94s] | SPEAKER_02   | tandis que peu après, le djihad islamique annonçait de son côté la mort de l'un de ses responsables, à Nourchams.
+[179.90s - 188.04s] | SPEAKER_02   | Dans ces camps ravagés, même les secouristes circulent avec difficulté à cause des routes détruites et des barrages de soldats israéliens.
+[188.54s - 196.00s] | SPEAKER_02   | Selon le directeur du Croissant Rouge palestinien en Cisjordanie, les militaires prennent aussi pour cible les équipes médicales et les ambulances.
+[196.58s - 203.94s] | SPEAKER_20   | Aujourd'hui, dans le camp de réfugiés de Nour Shams, il y a quelques heures à peine, des ambulances ont également été empêchées d'évacuer un certain nombre de malades.
+[203.94s - 211.00s] | SPEAKER_20   | Nous ne parlons pas seulement des blessés, nous parlons aussi des malades, des femmes qui doivent accoucher ou subir une intervention chirurgicale.
+[211.54s - 214.30s] | SPEAKER_02   | L'armée israélienne nous empêche de les atteindre.
+[215.74s - 219.24s] | SPEAKER_02   | Une situation qui fait réagir du côté des Nations Unies.
+[219.52s - 230.98s] | SPEAKER_10   | L'opération de grande envergure menée par les forces de sécurité israéliennes en Cisjordanie occupée risque d'aggraver sérieusement la situation déjà catastrophique dans le territoire palestinien.
+[232.15s - 235.83s] | SPEAKER_02   | Depuis le 7 octobre, les violences en Cisjordanie ont flambé.
+[236.17s - 242.09s] | SPEAKER_02   | Au moins 637 Palestiniens y ont été tués par l'armée israélienne ou des colons, selon l'ONU.
+[242.51s - 253.19s] | SPEAKER_02   | Et selon les données officielles israéliennes, au moins 19 Israéliens, dont des soldats, sont morts dans des attaques palestiniennes ou lors d'opérations de l'armée en zone autonome palestinienne.
+[253.92s - 255.30s] | SPEAKER_14   | Et bonsoir Slimane Zeghidour.
+[255.62s - 259.88s] | SPEAKER_14   | Cette opération est la plus massive depuis la deuxième intifada il y a 24 ans.
+[259.88s - 268.04s] | SPEAKER_14   | Le ministre israélien des Affaires étrangères annonce qu'Israël va procéder à d'importantes évacuations de la population en Cisjordanie.
+[268.48s - 270.74s] | SPEAKER_14   | En quoi cela consiste exactement, Slimane ?
+[270.74s - 273.88s] | SPEAKER_01   | C'est la question que se posent tous les Palestiniens de la Cisjordanie.
+[274.74s - 281.04s] | SPEAKER_01   | C'est la transposition dans la Cisjordanie des techniques déjà éprouvées par l'armée israélienne à Gaza.
+[281.04s - 291.96s] | SPEAKER_01   | Et d'abord, l'évacuation forcée de dizaines de milliers de familles, de vieillards, de malades, d'une région à l'autre pour les baloter du nord au sud et du sud au nord.
+[292.68s - 302.52s] | SPEAKER_01   | Or, ce que l'armée israélienne propose d'appliquer désormais et pour la première fois en Cisjordanie, c'est d'évacuer des populations des camps de réfugiés.
+[302.60s - 309.32s] | SPEAKER_01   | Car il faut rappeler qu'en Cisjordanie, il y a huit villes principales, mais il y a surtout 19 camps de réfugiés.
+[309.32s - 317.32s] | SPEAKER_01   | Donc ce sont déjà des gens qui ont été déplacés et qui risquent encore une fois d'être déplacés dans leur lieu d'exil.
+[317.76s - 324.12s] | SPEAKER_01   | Ça réveille ce vieux traumatisme palestinien de 1948, c'est-à-dire de l'expulsion définitive.
+[324.58s - 330.56s] | SPEAKER_01   | D'autant plus que, qui dit évacuation, on l'a vu à Gaza, quand Israël fait évacuer un faubourg,
+[331.04s - 335.70s] | SPEAKER_01   | ce faubourg est ensuite totalement pulvérisé et rendu inhabitable pour des années.
+[335.70s - 347.18s] | SPEAKER_01   | Donc la hantise aujourd'hui en Cisjordanie pour les 2,5 millions de Palestiniens, et c'est ce que dit l'ONU, c'est que cela se traduit par une destruction progressive de l'habitat palestinien en Cisjordanie.
+[347.58s - 357.06s] | SPEAKER_01   | Et c'est d'ailleurs l'Union européenne, par la bouche de son chef de la diplomatie, Joseph Borrell, a indiqué aujourd'hui où les ministres des Affaires étrangères des 27 se réunissent,
+[357.46s - 364.94s] | SPEAKER_01   | demandent à ce qu'on sanctionne une partie des ministres israéliens qui demandent l'expulsion des Palestiniens de Cisjordanie.
+[365.54s - 367.88s] | SPEAKER_01   | Les précisions de Slimane Zeghido. Merci beaucoup Slimane.
+[369.11s - 375.25s] | SPEAKER_14   | Moscou revendique la prise de deux localités dans l'est de l'Ukraine, dans les régions de Donetsk et de Lugansk,
+[375.67s - 377.95s] | SPEAKER_14   | des régions où l'armée russe continue de progresser.
+[378.41s - 382.45s] | SPEAKER_14   | La nuit dernière, c'est la capitale ukrainienne, Kiev, qui était visée par les attaques russes.
+[382.85s - 384.75s] | SPEAKER_14   | On fait le point avec Jules-Ladan Larieux.
+[387.16s - 388.92s] | SPEAKER_06   | Des sirènes et une alarme.
+[389.38s - 392.72s] | SPEAKER_06   | Dans la nuit de mercredi à jeudi, Moscou a lourdement frappé Kiev.
+[392.94s - 395.54s] | SPEAKER_06   | 15 drones ont été abattus par la défense aérienne.
+[397.52s - 401.00s] | SPEAKER_06   | Ces attaques font suite à la grande offensive lancée depuis 4 jours par Moscou.
+[401.44s - 403.48s] | SPEAKER_06   | Près de 15 régions ukrainiennes ont été ciblées.
+[404.98s - 408.80s] | SPEAKER_06   | A Myernograd, dans l'oblaste de Donetsk, les habitants sont contraints de fuir.
+[409.26s - 414.46s] | SPEAKER_06   | Les troupes russes se rapprochent dangereusement en réponse à l'avancée des hommes de Zelensky dans la région de Kursk.
+[416.42s - 418.66s] | SPEAKER_05   | La situation est très difficile dans la ville.
+[419.04s - 422.00s] | SPEAKER_05   | Il y a souvent des frappes, ces drones qui volent, des tirs de mortier.
+[422.50s - 424.44s] | SPEAKER_05   | Les gens partent, nous les aidons à évacuer.
+[424.92s - 425.92s] | SPEAKER_05   | Il reste très peu de gens.
+[425.92s - 431.46s] | SPEAKER_05   | Je pense que tous les enfants ont été évacués. Il reste les personnes âgées qui ont finalement décidé de partir aussi.
+[434.20s - 438.62s] | SPEAKER_06   | Apokrovsk, surnommée la porte d'entrée du Donbass, la situation est là aussi critique.
+[439.10s - 443.92s] | SPEAKER_06   | Véritable carrefour des réseaux autoroutiers et ferroviaires ukrainiens, la ville est encerclée par l'armée russe.
+[445.38s - 448.00s] | SPEAKER_19   | Un rapport a été rédigé par le commandant en chef.
+[448.54s - 453.30s] | SPEAKER_19   | La situation à Apokrovsk et dans d'autres zones de la région de Donetsk est extrêmement difficile.
+[453.30s - 457.22s] | SPEAKER_19   | Les principaux efforts russes et un grand nombre de forces y sont concentrés.
+[457.82s - 463.68s] | SPEAKER_19   | La stabilité de chacune de nos divisions est très très importante aujourd'hui, notre capacité à détruire l'occupant.
+[464.08s - 470.18s] | SPEAKER_06   | Pour faire face à cette avancée, le président Zelensky a demandé à ce que les restrictions sur les tirs à longue distance soient levées.
+[470.94s - 478.08s] | SPEAKER_19   | Nous continuons d'assister sur le fait que l'esprit de décision, c'est-à-dire la levée des restrictions imposées par l'Ukraine sur les frappes à longue portée,
+[478.08s - 483.70s] | SPEAKER_19   | nous aidera à mettre fin à la guerre dès que possible, d'une manière équitable pour l'Ukraine et le monde entier.
+[485.18s - 490.84s] | SPEAKER_06   | Signe de l'importance de ces frappes longue distance, Dmitro Kouleba, ministre ukrainien des Affaires étrangères,
+[491.22s - 495.62s] | SPEAKER_06   | était aujourd'hui à Bruxelles pour convaincre les dirigeants européens de lever ces restrictions.
+[496.98s - 501.66s] | SPEAKER_14   | Et depuis le début de la guerre, plusieurs dizaines de milliers d'Ukrainiens ont trouvé refuge en Pologne.
+[501.98s - 504.24s] | SPEAKER_14   | Pour les plus jeunes, la période est synonyme de rentrée des classes.
+[504.30s - 508.12s] | SPEAKER_14   | Mais vous allez le voir, l'intégration dans le pays n'est pas évidente pour tous.
+[508.52s - 512.94s] | SPEAKER_14   | Certains sont même victimes de harcèlement à l'école. Le récit de Lola Kolomba.
+[514.54s - 518.60s] | SPEAKER_07   | C'est la fin de l'été et bientôt la rentrée des classes pour Yvan.
+[519.36s - 522.42s] | SPEAKER_07   | Comme plusieurs dizaines de milliers d'enfants ukrainiens installés en Pologne,
+[523.08s - 528.70s] | SPEAKER_07   | il est concerné par une nouvelle loi rendant obligatoire la scolarisation des enfants de réfugiés.
+[529.70s - 533.88s] | SPEAKER_15   | Depuis que nous avons déménagé à Varsovie, nous l'avons inscrit dans une école en ligne.
+[533.88s - 541.90s] | SPEAKER_15   | C'est une mauvaise chose, car nous n'avons pas d'amis ici, personne avec qui communiquer.
+[542.88s - 546.48s] | SPEAKER_15   | Il nous a été très difficile de s'adapter à ce nouvel environnement.
+[547.62s - 550.42s] | SPEAKER_07   | Ivan fera sa rentrée dans une école ukrainienne privée.
+[551.14s - 554.82s] | SPEAKER_07   | Un compromis pour Natalia, qui craint pour l'intégration de son fils.
+[555.54s - 560.84s] | SPEAKER_07   | Selon plusieurs observateurs, les enfants de réfugiés sont régulièrement confrontés au harcèlement scolaire.
+[561.44s - 562.92s] | SPEAKER_07   | C'est le cas par exemple de Nadia.
+[563.56s - 566.30s] | SPEAKER_07   | Lorsqu'elle se remémore son année passée dans une école polonaise,
+[566.44s - 568.74s] | SPEAKER_07   | les larmes lui montent aux yeux à nouveau.
+[570.82s - 573.64s] | SPEAKER_08   | Il fallait écrire des mots et j'ai mis le mauvais.
+[575.70s - 577.16s] | SPEAKER_08   | Toute la classe s'est mise à rire.
+[577.80s - 579.66s] | SPEAKER_08   | La professeure a pris ma défense.
+[581.18s - 584.54s] | SPEAKER_08   | Elle a dit aux autres élèves que s'ils étaient dans ma situation,
+[584.54s - 588.50s] | SPEAKER_08   | eux non plus ne seraient pas capables de parler comme les Ukrainiens.
+[588.50s - 595.98s] | SPEAKER_07   | Pour apporter un soutien supplémentaire aux enfants ukrainiens, certaines associations proposent des cours de langue adaptés,
+[596.44s - 601.78s] | SPEAKER_07   | comme ici à Lublin, dans le sud-est du pays, où des élèves s'entraînent à tracer la lettre C.
+[604.51s - 607.69s] | SPEAKER_18   | Souvent, les enfants ne veulent pas vraiment apprendre le polonais.
+[608.21s - 611.63s] | SPEAKER_18   | Ils sont très attachés à l'Ukraine et n'ont pas envie d'apprendre une autre langue.
+[612.69s - 617.25s] | SPEAKER_18   | Alors ce que je fais, c'est que j'essaie moi aussi d'apprendre un peu d'ukrainien avec eux.
+[617.25s - 619.89s] | SPEAKER_18   | Cela les amuse et ça les motive beaucoup.
+[621.13s - 626.71s] | SPEAKER_07   | Depuis le début de l'invasion russe, la Pologne a déjà accueilli près d'un million de réfugiés ukrainiens.
+[628.18s - 633.16s] | SPEAKER_14   | Dans le reste de l'actualité, Pavel Durov, mis en examen et placé sous contrôle judiciaire.
+[633.24s - 640.12s] | SPEAKER_14   | Le grand patron de la messagerie Telegram a été arrêté en France samedi pour plusieurs infractions relevant de la criminalité organisée.
+[640.56s - 645.44s] | SPEAKER_14   | Pavel Durov reste libre. Il a payé une caution de 5 millions d'euros pour ne pas aller en prison.
+[645.44s - 647.68s] | SPEAKER_14   | mais interdiction de quitter la France.
+[648.22s - 650.06s] | SPEAKER_14   | Le Kremlin exprime son inquiétude.
+[650.20s - 653.48s] | SPEAKER_14   | Il ne faut pas tomber dans la persécution politique, dit-il.
+[654.94s - 657.28s] | SPEAKER_14   | Un mot de la visite d'Emmanuel Macron en Serbie.
+[657.38s - 660.40s] | SPEAKER_14   | Le président français est sur place pour une visite de deux jours.
+[660.56s - 663.32s] | SPEAKER_14   | La Serbie candidate à l'adhésion à l'Union européenne.
+[663.82s - 668.40s] | SPEAKER_14   | Emmanuel Macron doit notamment y conclure la vente de 12 avions de combat français Rafale.
+[668.68s - 670.50s] | SPEAKER_14   | Un énorme contrat de 3 milliards d'euros.
+[670.84s - 673.72s] | SPEAKER_14   | En bonne voie selon le président serbe Aleksandar Vukic.
+[676.21s - 679.19s] | SPEAKER_03   | Il y a des milliers de choses dont nous devrons discuter demain.
+[680.35s - 683.89s] | SPEAKER_03   | Nous signerons demain de nombreux protocoles d'accord et de nombreux contrats.
+[684.61s - 689.71s] | SPEAKER_03   | Je veux croire que tout sera terminé avec succès dans le domaine de la coopération technique militaire.
+[691.02s - 696.10s] | SPEAKER_14   | Le Japon toujours en alerte maximale avec le passage du puissant typhon Shanshan.
+[696.46s - 699.14s] | SPEAKER_14   | Plus d'illuviennes, vents soufflants à 200 km heure.
+[699.60s - 702.86s] | SPEAKER_14   | C'est Kyushu, l'île principale du sud du pays qui a été la plus touchée.
+[702.86s - 705.70s] | SPEAKER_14   | Au moins trois morts et plus d'une vingtaine de blessés.
+[706.22s - 710.84s] | SPEAKER_14   | Beaucoup de dégâts également, selon les autorités, cela pourrait empirer dans l'ouest du pays.
+[711.28s - 713.18s] | SPEAKER_14   | Demain, on voit cela avec Antoine Delpierre.
+[714.19s - 723.37s] | SPEAKER_02   | Shan Shan a tenu sa redoutable promesse, ne laissant aucun répit aux habitants et secouristes de la région de Miyazaki, à Kyushu,
+[723.69s - 726.37s] | SPEAKER_02   | la plus au sud-ouest des îles principales du Japon.
+[727.15s - 732.83s] | SPEAKER_02   | A peine le typhon le plus puissant de l'année dans le pays avait-il touché terre, qu'il provoquait d'importants dégâts.
+[732.83s - 738.25s] | SPEAKER_02   | blessant au passage plusieurs personnes à cause des bris de vitres ou des chutes d'objets.
+[738.93s - 745.79s] | SPEAKER_02   | Dans la préfecture voisine de Kagoshima, ces habitants ont choisi de suivre les conseils des autorités d'évacuer leur logement.
+[746.15s - 750.45s] | SPEAKER_09   | Ils disent que la vitesse du vent pourrait atteindre les 200 km heure. J'ai eu peur.
+[751.23s - 757.65s] | SPEAKER_02   | Dès mercredi, l'agence météorologique japonaise avait émis son niveau d'alerte le plus élevé pour le sud de l'île,
+[757.99s - 761.01s] | SPEAKER_02   | conseillant à des centaines de milliers de personnes d'évacuer.
+[761.01s - 771.09s] | SPEAKER_02   | Selon l'agence, les deux départements les plus exposés devaient recevoir en 48 heures près de la moitié de la quantité de pluie qu'ils tombent sur une année entière.
+[771.57s - 778.37s] | SPEAKER_20   | Des vents sans précédent, des vagues élevées et des ondes de tempête sont attendues. La plus grande prudence est requise.
+[779.45s - 786.37s] | SPEAKER_02   | Les ondes de tempête, ce phénomène de submersion côtière qui provoque des montées des eaux de plusieurs mètres dans certaines zones,
+[786.37s - 791.17s] | SPEAKER_02   | engendre des inondations désastreuses et des glissements de terrain meurtriers.
+[791.65s - 794.17s] | SPEAKER_02   | Comme ici, plus au nord, dans la préfecture d'Aichi,
+[794.75s - 799.35s] | SPEAKER_02   | cette maison de Gamagori a été ensevelie avec les trois membres d'une même famille.
+[799.83s - 804.27s] | SPEAKER_02   | En prévision de l'arrivée de Shanshan, des centaines de vols intérieurs ont été annulés,
+[804.27s - 809.53s] | SPEAKER_02   | les lignes ferroviaires suspendues et les shinkansen, comme les avions, rangés à l'abri.
+[809.99s - 814.03s] | SPEAKER_02   | Les météorologistes prévoient sans certitude absolue un déplacement progressif
+[814.03s - 818.53s] | SPEAKER_02   | faire l'île principale du Japon, Honshu, et les villes d'Osaka et de Nagoya.
+[820.26s - 824.18s] | SPEAKER_14   | Il pourrait être l'aliment clé pour lutter contre la faim dans le monde,
+[824.36s - 825.74s] | SPEAKER_14   | selon un rapport de l'ONU.
+[825.92s - 828.96s] | SPEAKER_14   | Le manioc, cette racine tuberculeuse riche en nutriments,
+[829.40s - 833.00s] | SPEAKER_14   | est très connu en Afrique, mais il est en fait originaire d'Amérique du Sud.
+[833.54s - 835.80s] | SPEAKER_14   | Le Brésil est le deuxième producteur mondial,
+[836.00s - 838.02s] | SPEAKER_14   | mais sa culture y est aujourd'hui en danger.
+[838.52s - 839.80s] | SPEAKER_14   | Il faut donc la sauver.
+[840.10s - 842.82s] | SPEAKER_14   | Manioc, une racine contre la faim au Brésil,
+[842.82s - 847.38s] | SPEAKER_14   | C'est un grand format TV5Monde signé Fanny Leutert, Louise Rollet et Marine Ress.
+[848.92s - 856.58s] | SPEAKER_13   | À Rio, tous les dimanches, au marché populaire de Gloria, dans le centre-ville, c'est un des aliments phares, le manioc.
+[857.79s - 859.45s] | SPEAKER_13   | Trois sacs de manioc pour 10 réaux.
+[860.58s - 864.80s] | SPEAKER_13   | En tubercule, en farine ou en crêpe, il est consommé sous toutes ses formes.
+[866.04s - 867.88s] | SPEAKER_04   | Chacun utilise sa créativité dans la cuisine.
+[868.14s - 869.68s] | SPEAKER_04   | Ça, c'est du manioc grillé, c'est très bon.
+[869.90s - 871.50s] | SPEAKER_04   | Ça ne fait pas grossir et c'est bon pour la santé.
+[871.50s - 876.52s] | SPEAKER_13   | Sans gluten, nutritif et bon marché, le manioc passionne la chef Teresa Corazón.
+[877.18s - 880.22s] | SPEAKER_13   | Elle a créé Maniva, un institut dédié à la tubercule.
+[880.50s - 883.16s] | SPEAKER_13   | Quand vous préparez la crêpe sur la passoire, elle est plus épaisse.
+[883.54s - 888.30s] | SPEAKER_13   | Longtemps snobée par les cuisines gastronomiques, la chef a voulu offrir au manioc une place de choix.
+[888.42s - 891.68s] | SPEAKER_10   | J'ai commencé à m'intéresser à la gastronomie écologique en 2001.
+[891.90s - 894.46s] | SPEAKER_10   | Et même là, les gens ne voulaient pas entendre parler du manioc.
+[894.84s - 899.58s] | SPEAKER_13   | Je me suis rendu compte que c'était une racine plus fascinante que ce que je pensais et beaucoup plus complexe.
+[899.58s - 904.60s] | SPEAKER_13   | Originaire d'Amérique du Sud, le manioc est cultivé depuis des millénaires par les peuples amérindiens.
+[905.54s - 907.98s] | SPEAKER_13   | Ce jour-là, en pleine Amazonie, à la frontière guyanaise,
+[908.70s - 911.70s] | SPEAKER_13   | l'organisme de recherche et de développement de l'agriculture brésilienne
+[911.70s - 915.28s] | SPEAKER_13   | vient conseiller ce village de cultivateurs de l'ethnie caripouna.
+[917.66s - 921.48s] | SPEAKER_13   | S'ils sont accueillis aujourd'hui en sauveur, c'est parce que depuis quelques mois,
+[921.94s - 927.64s] | SPEAKER_13   | une maladie encore inconnue décime leur plantation de manioc jaune, leur principale alimentation.
+[929.58s - 933.86s] | SPEAKER_03   | Ça, c'est un manioc jaune. Regarde comme il est en train de mourir.
+[936.13s - 940.69s] | SPEAKER_13   | Adilson Lima collecte ici des échantillons de tiges malades pour les envoyer en laboratoire.
+[941.75s - 944.35s] | SPEAKER_03   | Je peux couper ce morceau ?
+[944.35s - 947.77s] | SPEAKER_03   | Vous voyez comme il y a une écrose sur les nerfs ?
+[947.77s - 951.19s] | SPEAKER_03   | De la pointe jusqu'à la racine, la plante va s'atrophier et mourir.
+[951.43s - 955.25s] | SPEAKER_13   | Résultat, des racines trop petites qui inquiètent cette chef indigène.
+[955.25s - 964.03s] | SPEAKER_07   | auparavant nos racines de manioc était beaucoup plus grande c'est tellement triste pour nous
+[964.03s - 969.87s] | SPEAKER_13   | parce que ça ne touche pas seulement mon champ mais ceux de tous les voisins la maladie s'est
+[969.87s - 974.93s] | SPEAKER_13   | propagée dans plus de 60 villages indigènes de la région pour survivre à l'épidémie la seule
+[974.93s - 980.97s] | SPEAKER_13   | solution trouvée pour l'instant c'est cette autre variété de manioc blanc moins utilisée planté il
+[980.97s - 984.67s] | SPEAKER_13   | il y a quelques mois à peine et qui semble être la seule à résister génétiquement.
+[985.53s - 987.57s] | SPEAKER_03   | La réponse au problème est déjà sur place.
+[988.05s - 992.01s] | SPEAKER_03   | Je vous le redis, l'important, c'est la variété génétique des maniocs.
+[993.07s - 996.33s] | SPEAKER_13   | La communauté a produit l'an dernier plus d'une tonne de ces fécules,
+[996.77s - 998.79s] | SPEAKER_13   | contre seulement 300 kilos cette année.
+[999.71s - 1001.75s] | SPEAKER_13   | Face à la pénurie, les prix ont augmenté,
+[1001.85s - 1004.91s] | SPEAKER_13   | mais cela ne suffit pas à assurer la sécurité alimentaire des caripounas.
+[1006.85s - 1010.92s] | SPEAKER_07   | C'est pour ça que je pleure quand je finis la récolte
+[1010.92s - 1013.42s] | SPEAKER_07   | et que je vois que la maladie menace de tout emporter.
+[1013.82s - 1016.54s] | SPEAKER_07   | Je dis non parce que nos champs, c'est notre supermarché.
+[1016.90s - 1018.42s] | SPEAKER_07   | C'est de là qu'on puise toutes nos ressources.
+[1018.62s - 1021.06s] | SPEAKER_07   | On en fait de la farine, notre boisson ancestrale.
+[1021.36s - 1022.10s] | SPEAKER_07   | C'est notre survie.
+[1023.39s - 1027.21s] | SPEAKER_13   | Pour les anciens caripouna, le manioc n'est pas seulement une question de survie,
+[1027.73s - 1031.41s] | SPEAKER_13   | mais une tradition ancestrale qu'il faut transmettre aux générations futures.
+[1031.67s - 1032.49s] | SPEAKER_10   | C'est très bon.
+[1033.97s - 1037.77s] | SPEAKER_14   | Allez, on passe à notre page consacrée aux Jeux paralympiques de Paris.
+[1037.85s - 1038.59s] | SPEAKER_14   | Et c'est la tradition.
+[1038.59s - 1040.29s] | SPEAKER_14   | On démarre avec le tableau des médailles.
+[1040.29s - 1045.09s] | SPEAKER_14   | Regardez, pour le moment, la Chine est en tête devant les Pays-Bas.
+[1045.33s - 1048.75s] | SPEAKER_14   | La France complète le podium de ce tableau des médailles.
+[1048.89s - 1054.07s] | SPEAKER_14   | Sachez que du côté de la France, médaille d'or pour Hugo Didier dans le 400 mètres nage libre.
+[1054.65s - 1059.69s] | SPEAKER_14   | Médaille d'argent pour la française Marie Patouillet dans l'épreuve du 500 mètres en cyclisme sur piste.
+[1059.81s - 1063.83s] | SPEAKER_14   | Et chez les hommes, dans cette même épreuve, médaille de bronze pour le Canadien Kate O'Brien.
+[1064.31s - 1066.31s] | SPEAKER_14   | Le Canadien qui a une médaille de bronze pour l'instant.
+[1066.45s - 1070.21s] | SPEAKER_14   | Et ce jeudi, c'est donc le premier jour de compétition officielle.
+[1070.29s - 1077.47s] | SPEAKER_14   | Avec plusieurs épreuves de natation, Luganda a une chance dans cette discipline avec Usna Kukundakwe.
+[1077.75s - 1080.81s] | SPEAKER_14   | Elle a 17 ans, un sacré potentiel et beaucoup d'envie.
+[1081.27s - 1086.21s] | SPEAKER_14   | Elle s'en lancera demain dans l'épreuve du 100 mètres Brasse, son portrait avec l'ordre de Matos.
+[1087.48s - 1093.74s] | SPEAKER_10   | Usna Kukundakwe est née en 2007 sans avant-bras droit et avec une malformation à la main gauche.
+[1094.42s - 1099.06s] | SPEAKER_10   | C'est lorsqu'elle découvre la natation enfant qu'elle comprend qu'elle n'est pas tout à fait comme les autres.
+[1099.06s - 1106.70s] | SPEAKER_09   | « Bien sûr, je n'ai pas réalisé que j'étais différente avant l'âge de 5 ans.
+[1107.22s - 1113.72s] | SPEAKER_09   | Car lorsque j'étais à la maison, mes frères et sœurs, mes cousins et toute ma famille me traitaient comme si je n'étais pas différente d'eux.
+[1114.16s - 1118.72s] | SPEAKER_09   | Je devais faire les tâches ménagères, je devais aller à l'école comme n'importe quel enfant. »
+[1118.72s - 1126.94s] | SPEAKER_10   | C'est lorsqu'à 9 ans, elle remporte sa première course face à des enfants valides que sa mère accepte de la soutenir pleinement dans sa nouvelle passion.
+[1127.66s - 1133.12s] | SPEAKER_10   | Et le sport l'aide à assumer son handicap en développant sa force physique et son estime d'elle-même.
+[1133.80s - 1138.54s] | SPEAKER_09   | Au fur et à mesure que je progressais dans le sport, j'ai commencé à avoir plus confiance en moi.
+[1138.54s - 1143.20s] | SPEAKER_09   | Parce que la natation est un sport où vous devez vous déshabiller complètement et vous exposer au monde.
+[1143.38s - 1148.10s] | SPEAKER_09   | Alors j'ai fini par m'habituer à ce que les gens me montrent du doigt, me regardent différemment, rigolent.
+[1148.52s - 1155.92s] | SPEAKER_10   | En 2021, elle représente l'Ouganda aux Jeux paralympiques de Tokyo et améliore son record personnel en 100 mètres brasse.
+[1156.48s - 1159.88s] | SPEAKER_10   | Pour ses Olympiades parisiennes, elle s'est qualifiée pour 6 épreuves,
+[1160.22s - 1165.98s] | SPEAKER_10   | mais n'a décidé de se maintenir que sur 3 d'entre elles pour se donner toutes les chances de glaner une ou des médailles.
+[1166.66s - 1170.06s] | SPEAKER_10   | Reste la difficulté de s'entraîner correctement à Kampala.
+[1173.74s - 1180.30s] | SPEAKER_09   | Ici, on s'entraîne dans une piscine de 25 mètres pour ensuite participer à une compétition dans une piscine de 50 mètres.
+[1180.58s - 1182.32s] | SPEAKER_09   | Et les autres s'entraînent tous les jours de leur vie.
+[1183.14s - 1187.36s] | SPEAKER_09   | Moi, le seul entraînement long que j'ai, c'est dans cette piscine ici en Ouganda.
+[1187.86s - 1192.80s] | SPEAKER_09   | Et c'est une fois par semaine le samedi, ce qui n'est rien comparé à quelqu'un qui s'entraîne tous les jours
+[1192.80s - 1195.58s] | SPEAKER_09   | jusqu'à neuf fois par semaine et pendant trois mois.
+[1196.46s - 1199.84s] | SPEAKER_10   | Mais l'enjeu de ces jeux parisiens est de taille pour la jeune femme
+[1199.84s - 1202.86s] | SPEAKER_10   | et pour les personnes en situation de handicap en Ouganda,
+[1202.98s - 1208.74s] | SPEAKER_10   | où les enfants nés comme elles, avec une différence, sont fréquemment considérés comme des fardeaux
+[1208.74s - 1210.40s] | SPEAKER_10   | et abandonnés par leur famille.
+[1212.86s - 1218.60s] | SPEAKER_14   | Et comme lors des JO, le Club France donne rendez-vous à Paris à tous les fans de sport lors de ces Paralympiques.
+[1218.88s - 1222.28s] | SPEAKER_14   | On se souvient de l'ambiance exceptionnelle qu'il y avait durant toute la quinzaine des Jeux.
+[1223.08s - 1226.72s] | SPEAKER_14   | Bonsoir Lola Colombat, vous êtes sur place pour TV5MONDE.
+[1227.22s - 1231.86s] | SPEAKER_14   | On a suivi les premières épreuves sur place dès cet après-midi.
+[1234.52s - 1238.56s] | SPEAKER_07   | Oui Nicolas, on les a suivies pour vous en fait ici à la Grande Halle de la Villette.
+[1238.56s - 1241.28s] | SPEAKER_07   | Là vous le voyez derrière moi, c'est un peu plus clairsemé.
+[1241.28s - 1245.16s] | SPEAKER_07   | Il y a un peu moins de monde parce qu'on regarde les phases de poules du goalball.
+[1245.30s - 1249.76s] | SPEAKER_07   | Mais en fait, il y a quelques dizaines de minutes, la grande halle de la Villette s'est véritablement enflammée.
+[1249.84s - 1254.32s] | SPEAKER_07   | La foule a scandé un nom, vous l'avez entendu probablement, c'est celui d'Hugo Didier.
+[1254.48s - 1259.72s] | SPEAKER_07   | C'est la première médaille d'or tricolore qui a remporté le 400 mètres nage libre.
+[1260.28s - 1268.06s] | SPEAKER_07   | Alors que seulement trois heures auparavant, la paracycliste Marie Patouillet, elle, remportait l'épreuve du 500 mètres contre la montre.
+[1268.62s - 1272.72s] | SPEAKER_07   | Et pour vous résumer un petit peu à cette première journée qui commence fort, Nicolas,
+[1273.24s - 1276.30s] | SPEAKER_07   | aujourd'hui on a pu regarder les phases de poule du goalball.
+[1276.44s - 1278.90s] | SPEAKER_07   | Donc comme je vous le disais, c'est ce qu'on est en train de regarder là maintenant.
+[1279.02s - 1280.70s] | SPEAKER_07   | On a pu regarder aussi de la boccia.
+[1280.86s - 1284.54s] | SPEAKER_07   | Et en fait, ce sont deux sports qui n'ont pas d'équivalent aux Jeux Olympiques.
+[1284.78s - 1287.68s] | SPEAKER_07   | La boccia, c'est une discipline qui ressemble à de la pétanque
+[1287.68s - 1290.30s] | SPEAKER_07   | et qui est réservée aux personnes en fauteuil roulant.
+[1290.70s - 1293.76s] | SPEAKER_07   | Le goalball, quant à lui, c'est un jeu de balle qui est réservé aux personnes,
+[1293.76s - 1296.72s] | SPEAKER_07   | aux sportifs malvoyants ou non voyants.
+[1296.72s - 1302.50s] | SPEAKER_07   | Il a été inventé à l'origine pour les vétérans de la Seconde Guerre mondiale qui avaient perdu la vue pour ce sport.
+[1302.66s - 1304.46s] | SPEAKER_07   | Donc les phases de poules, elles se poursuivront demain.
+[1304.86s - 1307.16s] | SPEAKER_07   | Et demain, on pourra également regarder le para-athlétisme.
+[1308.22s - 1312.06s] | SPEAKER_14   | Voilà, le Club France a de nouveau le QG incontournable lors de ces Paralympiques.
+[1312.14s - 1316.48s] | SPEAKER_14   | On l'a bien compris. Merci beaucoup Lola Colombat avec Camille Balland à la caméra.
+[1316.94s - 1321.58s] | SPEAKER_14   | Et puis, à vous signaler, dossier spécial sur ces Jeux Paralympiques et séries de portraits des athlètes
+[1321.58s - 1325.44s] | SPEAKER_14   | à retrouver sur notre site internet tv5monde.com.
+[1326.52s - 1328.70s] | SPEAKER_14   | C'est un musée du parfum exceptionnel.
+[1328.92s - 1334.68s] | SPEAKER_14   | Il rassemble plus de 6000 fragrances, dont certaines recettes très anciennes.
+[1334.76s - 1337.10s] | SPEAKER_14   | Un musée qui se situe à Versailles, près de Paris.
+[1337.58s - 1339.44s] | SPEAKER_14   | Et on vous y emmène dans notre Une francophone.
+[1344.40s - 1346.30s] | SPEAKER_14   | Je le disais, c'est un lieu unique au monde.
+[1346.40s - 1348.38s] | SPEAKER_14   | Le premier conservatoire de parfum de l'histoire.
+[1348.92s - 1353.86s] | SPEAKER_14   | L'Osmotech à Versailles sublime l'Empire des Sens avec sa collection unique au monde.
+[1353.86s - 1359.58s] | SPEAKER_14   | Elle permet aux visiteurs de remonter le temps et de reconstituer des parfums aux senteurs parfois oubliés.
+[1359.58s - 1361.96s] | SPEAKER_14   | Visite guidée avec Cécile Laronce.
+[1363.17s - 1367.15s] | SPEAKER_11   | Versailles, plus qu'un royaume, un empire d'essence.
+[1367.85s - 1369.83s] | SPEAKER_11   | Et il en est un particulièrement sublimé,
+[1371.09s - 1374.93s] | SPEAKER_11   | grâce au musée du parfum, situé non loin du célèbre château.
+[1377.26s - 1380.06s] | SPEAKER_11   | Qu'importe le flacon, pourvu qu'on ait l'ivresse.
+[1381.89s - 1384.31s] | SPEAKER_11   | Des effluves qui font tourner les têtes.
+[1384.75s - 1387.91s] | SPEAKER_11   | Nous sommes ici à l'Osmotech, le conservatoire des parfums.
+[1389.88s - 1391.36s] | SPEAKER_11   | Cette collection unique au monde
+[1391.36s - 1396.52s] | SPEAKER_11   | permettent aux visiteurs reçus sur rendez-vous de remonter le temps, le nez au vent.
+[1397.04s - 1398.52s] | SPEAKER_17   | Alors qu'est-ce que vous sentez ?
+[1398.52s - 1402.46s] | SPEAKER_11   | Ils sont mis au parfum d'anciennes recettes rééditées à l'identique.
+[1402.98s - 1406.46s] | SPEAKER_17   | L'eau de Lubin, c'était le parfum de Pauline Bonaparte.
+[1406.46s - 1410.18s] | SPEAKER_17   | On reconnaît toute la bergamote, l'orange douce.
+[1411.14s - 1413.54s] | SPEAKER_17   | Et puis c'est très très épicé.
+[1414.04s - 1416.18s] | SPEAKER_17   | Ça vous rappelle pas une boisson gazeuse ?
+[1416.18s - 1421.12s] | SPEAKER_11   | L'osmotec conserve 6000 formules pour certaines exhumées de l'oubli.
+[1421.36s - 1423.10s] | SPEAKER_11   | assortie de secrets de fabrication.
+[1424.10s - 1428.10s] | SPEAKER_00   | Il y a un parfum qui m'a marqué, c'est Diorissimo de Dior, créé en 1956.
+[1429.32s - 1433.44s] | SPEAKER_00   | Il sent le muguet, mais pour le faire, on n'a pas utilisé de muguet.
+[1433.74s - 1435.20s] | SPEAKER_00   | C'est ça, toute la magie de la parfumerie.
+[1435.62s - 1440.20s] | SPEAKER_00   | On a utilisé un accord de rose et de lilas qui donne l'impression d'être un 1er mai.
+[1440.88s - 1445.98s] | SPEAKER_11   | Ce parfumeur créateur a reconstitué un parfum grâce aux écrits de Pline l'Ancien.
+[1445.98s - 1451.54s] | SPEAKER_11   | Une myriade de fleurs, de plantes aromatiques portées jadis par les empereurs d'Asie mineure.
+[1452.98s - 1456.18s] | SPEAKER_17   | Là, on est en pleine Perse, il y a 2000 ans.
+[1456.36s - 1462.36s] | SPEAKER_17   | Ça sent les épices, la cannelle, la girofle, des baumes, du vin, du miel.
+[1463.28s - 1469.22s] | SPEAKER_11   | Plus proche de nous, on plonge le nez dans l'intimité des cours impériales de Russie et de France.
+[1470.10s - 1474.83s] | SPEAKER_16   | L'autre colonne de Napoléon à Sainte-Hélène, quand il était en exil.
+[1474.83s - 1483.17s] | SPEAKER_16   | Plantes aromatiques, agrumes, fleurs d'oranger, donc l'accord type de la Cologne que l'empereur adorait et qu'il portait en quantité très abondante.
+[1484.30s - 1492.16s] | SPEAKER_16   | Ici, j'ai un des parfums portés par les filles du tsar Nicolas II, qui était très friand, des parfums de François Coty.
+[1492.64s - 1498.14s] | SPEAKER_16   | Donc là, on est autour de 1900, 1904, 1905. Donc magnifique jasmin de Corse.
+[1498.56s - 1503.96s] | SPEAKER_11   | Les flacons sont conservés dans la pénombre à 12 degrés pour les protéger de l'oxydation.
+[1504.54s - 1509.04s] | SPEAKER_11   | L'osmothèque, créée en 1989, possède un patrimoine unique au monde.
+[1510.62s - 1516.20s] | SPEAKER_16   | L'osmothèque a été créée par des parfumeurs qui ont voulu faire de l'archéologie de la parfumerie,
+[1516.30s - 1520.46s] | SPEAKER_16   | aller retrouver les formules de parfums disparus qui avaient fait les grandes heures,
+[1520.84s - 1523.06s] | SPEAKER_16   | les premiers accords des grandes familles olfactives.
+[1523.06s - 1527.06s] | SPEAKER_16   | Donc ils sont allés récupérer les formules auprès des ayants droit, auprès des maisons,
+[1527.18s - 1529.70s] | SPEAKER_16   | pour refaire ces parfums comme ils étaient à l'époque.
+[1529.70s - 1542.88s] | SPEAKER_11   | Les chercheurs sont d'ores et déjà sur la piste d'autres parfums disparus, comme celui de Cléopâtre, célèbre aussi pour son nez, dont on dit, s'il eût été plus court, toute la face de la Terre aurait changé.
+[1543.98s - 1550.80s] | SPEAKER_14   | Allez, on se retrouve dans un instant pour la deuxième partie de ce 64 minutes. On sera avec Alberto Barbera, le directeur de la Mostrade Venise.

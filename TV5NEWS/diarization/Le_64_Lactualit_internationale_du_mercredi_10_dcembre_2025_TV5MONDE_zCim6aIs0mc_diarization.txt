@@ -1,0 +1,312 @@
+INTERVALLE           | LOCUTEUR     | TEXTE
+----------------------------------------------------------------------------------------------------
+[000.00s - 001.70s] | SPEAKER_12   | Vous retrouvez un nouveau plateau.
+[013.48s - 015.26s] | SPEAKER_09   | Soyez les bienvenus dans 64 minutes.
+[015.38s - 017.78s] | SPEAKER_09   | Merci d'avoir choisi TV5MONDE à la une de l'actualité.
+[017.88s - 022.42s] | SPEAKER_09   | L'Australie, premier pays du monde à interdire les réseaux sociaux au moins de 16 ans,
+[022.72s - 026.88s] | SPEAKER_09   | sont notamment concernés Facebook, Instagram, Youtube, TikTok ou encore Snapchat.
+[027.30s - 032.70s] | SPEAKER_09   | En République démocratique du Congo, l'escalade militaire, malgré l'accord de paix signé il y a quelques jours à Washington,
+[033.22s - 036.08s] | SPEAKER_09   | le groupe armé M23 est entré dans Ouvira.
+[036.48s - 040.30s] | SPEAKER_09   | Des milliers de réfugiés ont fui le sud Kivu en direction du Burundi voisin.
+[040.30s - 051.90s] | SPEAKER_09   | En Suisse, le conseiller fédéral UDC Guy Parmelin, ministre de l'économie jusque-là, a été élu à la présidence de la Confédération suisse pour l'année prochaine avec 203 voix sur 228 bulletins délivrés.
+[052.26s - 056.34s] | SPEAKER_09   | Un record depuis 25 ans, Guy Parmelin sera avec nous en direct de Berne.
+[056.96s - 061.48s] | SPEAKER_09   | La Suisse y lancera aussi question dans la page culture de ce journal avec une année musicale très riche.
+[061.58s - 066.28s] | SPEAKER_09   | Tour d'horizon de la scène helvétique 2025 dans la chronique culture de Nicolas Georges.
+[066.74s - 070.30s] | SPEAKER_09   | 64 débats, faut-il donc interdire les réseaux sociaux ?
+[070.30s - 073.44s] | SPEAKER_09   | Au moins de 16 ans, l'Australie vient de franchir le pas.
+[073.56s - 078.52s] | SPEAKER_09   | Ce mercredi, cette décision radicale vise à améliorer la santé physique et mentale des jeunes.
+[078.58s - 085.92s] | SPEAKER_09   | On en parle avec nos invités. 64 minutes, c'est parti !
+[085.92s - 087.96s] | SPEAKER_09   | Et on commence donc avec cette information.
+[088.22s - 093.68s] | SPEAKER_09   | L'Australie, officiellement premier pays de la planète à interdire les réseaux sociaux aux adolescents.
+[094.14s - 095.46s] | SPEAKER_09   | Le récit de Pascal Wesset.
+[096.66s - 098.94s] | SPEAKER_05   | Cela fait plus d'un an qu'il attendait ce moment.
+[099.12s - 103.16s] | SPEAKER_05   | Pour le Premier ministre australien, ce 10 décembre est le début d'une nouvelle ère.
+[104.36s - 108.58s] | SPEAKER_02   | C'est l'un des plus grands bouleversements sociaux et culturels qu'ait connu notre pays.
+[109.36s - 116.04s] | SPEAKER_02   | C'est une réforme profonde dont les répercussions se feront sentir dans le monde entier au cours des prochains mois,
+[117.44s - 121.60s] | SPEAKER_02   | bénéficiant non seulement à cette génération, mais aussi aux générations futures.
+[121.60s - 125.02s] | SPEAKER_02   | Il s'agit de redonner le contrôle à nos familles.
+[126.40s - 134.68s] | SPEAKER_05   | Concrètement, depuis mercredi, les Australiens de moins de 16 ans ont l'interdiction de posséder des comptes sur Facebook, Instagram, Snapchat, TikTok,
+[134.92s - 138.06s] | SPEAKER_05   | mais aussi sur des sites de streaming comme YouTube et Twitch.
+[138.50s - 144.12s] | SPEAKER_05   | Et en pratique, ce sont les plateformes elles-mêmes qui seront chargées de vérifier l'âge de leurs utilisateurs.
+[144.72s - 152.88s] | SPEAKER_05   | Plateformes qui s'exposent à des amendes records pouvant atteindre 28 millions d'euros si elles ne prennent pas les mesures raisonnables pour supprimer les comptes.
+[152.88s - 155.78s] | SPEAKER_05   | Mais cette première mondiale divise les générations.
+[156.00s - 162.02s] | SPEAKER_14   | Le monde est assez effrayant. Je pense donc que 16 ans est l'âge idéal pour découvrir les réseaux sociaux.
+[162.52s - 168.64s] | SPEAKER_03   | Mais à condition qu'avant cet âge, les enfants reçoivent une éducation sur les réseaux sociaux et les dangers qui y sont liés.
+[168.94s - 176.70s] | SPEAKER_03   | Tout cela est un peu inutile. Nous allons juste créer de nouvelles façons d'accéder à ces plateformes. Alors à quoi bon ?
+[176.70s - 181.42s] | SPEAKER_05   | Si les géants de la tech ont dit respecter cette interdiction des réseaux sociaux aux moins de 16 ans,
+[181.42s - 186.54s] | SPEAKER_05   | Meta, propriétaire de Facebook, Instagram et Fred's, se dit néanmoins inquiète.
+[186.92s - 192.64s] | SPEAKER_05   | Selon la multinationale américaine, cette loi pourrait avoir des conséquences contre-productives
+[192.64s - 196.20s] | SPEAKER_05   | en poussant les adolescents vers des plateformes moins réglementées.
+[197.82s - 205.46s] | SPEAKER_09   | En République démocratique du Congo, l'escalade militaire se poursuit malgré l'accord de paix signé à Washington il y a cinq jours sous l'égide de Donald Trump.
+[205.84s - 209.38s] | SPEAKER_09   | Des milliers de réfugiés ont fui le Sud Kivu en direction du Burundi voisin.
+[209.38s - 214.46s] | SPEAKER_09   | L'objectif pour ces civils, c'est de se mettre à l'abri des violents affrontements qui sont en cours.
+[214.68s - 218.26s] | SPEAKER_09   | Des combattants du M23 sont entrés dans la ville d'Ouvira.
+[218.36s - 221.38s] | SPEAKER_09   | Les précisions de notre correspondant Joseph Amani-Alimassi.
+[222.34s - 228.50s] | SPEAKER_01   | Deux colonnes de militaires du mouvement AFC M23 sont entrées au milieu de la journée dans Ouvira.
+[229.02s - 233.50s] | SPEAKER_01   | D'après des habitants que j'ai contactés, les colonnes se sont divisées en deux parties.
+[234.00s - 238.90s] | SPEAKER_01   | La première s'est dirigée à la frontière de Kavinvira qui sépare la RDC et le Burundi.
+[238.90s - 268.88s] | SPEAKER_09   | et il entre vers la...
+[268.90s - 275.84s] | SPEAKER_09   | Sous l'égide des États-Unis, entre Paul Kagame, le président du Rwanda, et le président congolais, Tshisekedi.
+[276.32s - 277.08s] | SPEAKER_09   | Bonsoir Slimane.
+[277.26s - 277.82s] | SPEAKER_09   | Bonsoir Mohamed.
+[277.90s - 280.02s] | SPEAKER_09   | Notre éditorialiste Slimane Zeguidour nous a rejoints.
+[280.88s - 285.04s] | SPEAKER_09   | On va parler de la RDC et de ce pays, le Rwanda, mais pas seulement.
+[285.14s - 286.30s] | SPEAKER_09   | Il suffit de regarder cette carte.
+[286.78s - 290.62s] | SPEAKER_09   | Donald Trump se vante ce targ d'avoir réglé pas moins de neuf conflits à travers la planète.
+[290.84s - 291.20s] | SPEAKER_09   | Dernier rond d'avance.
+[291.22s - 292.04s] | SPEAKER_09   | Impliquant 20 pays.
+[292.24s - 294.50s] | SPEAKER_09   | Dans 20 pays, dont celui-ci.
+[294.88s - 295.60s] | SPEAKER_09   | Ça ne dure pas.
+[296.50s - 300.80s] | SPEAKER_00   | Oui, ça ne dure pas parce qu'il y a un vice de forme dans ce qui est appelé un accord de paix.
+[301.12s - 304.34s] | SPEAKER_00   | En fait, c'est une hyperbole. Ce n'est pas un véritable accord de paix.
+[304.74s - 306.26s] | SPEAKER_00   | Rappelez-vous, Mohamed, comment ça se passe.
+[306.50s - 311.42s] | SPEAKER_00   | Normalement, un accord de paix, ça mobilise des diplomates des deux pays,
+[311.94s - 318.00s] | SPEAKER_00   | ça mobilise des agents de l'ONU, ça mobilise des experts juridiques, des cartographes, des militaires.
+[318.50s - 323.28s] | SPEAKER_00   | Bref, c'est un long processus pour sortir du conflit qui dure parfois depuis plusieurs générations.
+[323.78s - 325.68s] | SPEAKER_00   | Comment procède Donald Trump ?
+[325.68s - 333.74s] | SPEAKER_00   | Il n'envoie même pas des diplomates, il envoie des amis ou son gendre qui sont des manias de l'immobilier, qui sont des affairistes.
+[333.98s - 345.36s] | SPEAKER_00   | Pour qui un conflit entre deux pays, c'est comme une querelle de voisinage qu'un bon ami avisé vient tapoter sur l'épaule de chaque protagoniste en disant on n'en parle plus.
+[345.82s - 352.32s] | SPEAKER_00   | Voilà pourquoi tous ces pays où il a mis la main pour établir la paix sont aujourd'hui en guerre,
+[352.32s - 358.48s] | SPEAKER_00   | parce qu'on a l'impression que ce qui importe pour lui, c'est de prendre une photo en disant « Voilà, la paix est signée. »
+[358.48s - 360.68s] | SPEAKER_00   | Et après, ce qui se passe après, ce n'est plus son affaire.
+[361.30s - 367.88s] | SPEAKER_00   | En fait, pour résumer, un traité de paix chez Donald Trump, c'est une transaction.
+[368.50s - 371.08s] | SPEAKER_00   | Il ne dit pas « Ne faites pas la guerre, faites la paix. »
+[371.08s - 373.64s] | SPEAKER_00   | Il dit « Ne faites plus la guerre, faites des affaires. »
+[373.64s - 378.76s] | SPEAKER_00   | C'est pour ça, par exemple, qu'au Congo, avec la RDC et le Rwanda,
+[379.30s - 385.58s] | SPEAKER_00   | les sociétés américaines ont obtenu le droit d'avoir un accès privilégié aux ressources minières du pays.
+[385.58s - 387.80s] | SPEAKER_09   | – Donc ce n'est pas faire des affaires, c'est on va faire des affaires.
+[387.88s - 392.50s] | SPEAKER_00   | – Et on va faire des affaires, évidemment, parce que pour lui, la guerre, c'est le contraire des affaires.
+[392.88s - 395.24s] | SPEAKER_00   | Le contraire de la guerre, ce n'est pas la paix, c'est les affaires.
+[395.64s - 397.36s] | SPEAKER_09   | – Alors j'aimerais qu'on revoie peut-être cette carte.
+[397.66s - 400.80s] | SPEAKER_09   | On parle aussi beaucoup dans l'actualité de la Thaïlande, on en dira un mot dans quelques instants.
+[400.90s - 404.30s] | SPEAKER_09   | Thaïlande, Cambodge, pareil, les affrontements reprennent de plus belles.
+[404.30s - 407.74s] | SPEAKER_09   | Alors bien entendu, le président Trump ne se targue pas d'avoir signé d'humains sur le papier
+[407.74s - 410.02s] | SPEAKER_09   | des accords sur toutes ces questions, mais tout de même,
+[410.34s - 412.56s] | SPEAKER_09   | on le voit notamment sur Israël et la bande de Gaza.
+[412.66s - 415.08s] | SPEAKER_09   | Pourquoi ? Parce qu'en fait, le cœur des conflits, le nœud des conflits
+[415.08s - 418.14s] | SPEAKER_09   | n'est pas résolu, que ce soit entre le Rwanda et l'ère des Congos,
+[418.26s - 419.70s] | SPEAKER_09   | entre les Israéliens et les Palestiniens.
+[420.38s - 421.96s] | SPEAKER_00   | – Pas du tout, non seulement il n'est pas résolu,
+[422.04s - 424.76s] | SPEAKER_00   | mais on ne veut surtout pas aller au fond du problème.
+[425.36s - 429.54s] | SPEAKER_00   | Il s'agit pour lui de mettre fin aux hostilités et on s'arrête là.
+[430.16s - 433.38s] | SPEAKER_00   | Il n'a pas cette notion de profondeur, je veux dire.
+[433.66s - 436.96s] | SPEAKER_00   | Un conflit qui dure, c'est un conflit qui bouleverse des gens.
+[436.96s - 448.16s] | SPEAKER_00   | Par exemple, en Thaïlande, qu'est-ce qui vient de se passer ? Il y a 500 000 personnes, un demi-million de personnes qui habitent dans la ligne de front et à la frontière qui ont perdu leur maison et qui sont réfugiés dans leur propre pays.
+[448.86s - 460.96s] | SPEAKER_00   | Donc, il veut en plus faire des traités de paix en dehors des Nations unies, en dehors du droit international, en dehors des puissances et des experts des traités multilatéraux.
+[460.96s - 471.52s] | SPEAKER_00   | Donc en fait, à part faire une belle photo en disant avec des hyperboles comme pour Gaza et Israël, on va faire une paix éternelle, s'il vous plaît.
+[471.96s - 475.96s] | SPEAKER_00   | À part cela, il n'y a absolument rien et aucun problème n'est réglé.
+[476.28s - 483.88s] | SPEAKER_09   | Merci beaucoup Slimane pour cet éclairage sur des accords de paix qui n'en ont donc, on le comprend, que le nom.
+[484.68s - 490.10s] | SPEAKER_09   | Volodymyr Zelensky se dit prêt à organiser une élection présidentielle après les accusations de Donald Trump.
+[490.20s - 496.72s] | SPEAKER_09   | Le chef de la Maison-Blanche affirme que le président ukrainien utilise la guerre pour se maintenir au pouvoir.
+[496.86s - 499.92s] | SPEAKER_09   | Alors qu'en pensent les Ukrainiens ? Les précisions de Grégory Fontana.
+[501.15s - 507.43s] | SPEAKER_08   | À la question « Êtes-vous prêt à aller voter sous les bombes dans un pays toujours en guerre ? », la réponse est sans équivoque.
+[507.43s - 511.95s] | SPEAKER_14   | Quand le pays est en guerre, quand tant de nos hommes et femmes combattent,
+[512.05s - 516.45s] | SPEAKER_14   | quand tant de gens ont quitté le pays et qu'une partie du territoire ukrainien est temporairement occupée,
+[516.99s - 519.39s] | SPEAKER_14   | les élections ne peuvent pas se dérouler comme elles le devraient.
+[522.01s - 528.27s] | SPEAKER_08   | Comment en effet organiser une élection équitable quand des milliers de personnes sont mobilisées sur le front ?
+[528.27s - 533.09s] | SPEAKER_08   | Comment faire voter les près de 6 millions d'Ukrainiens réfugiés à l'étranger ?
+[533.09s - 536.05s] | SPEAKER_07   | Mon opinion personnelle n'est pas ce qui compte maintenant.
+[536.05s - 539.67s] | SPEAKER_07   | Les gens dans les tranchées devront bien voter d'une manière ou d'une autre.
+[540.81s - 543.05s] | SPEAKER_07   | Leur apportera-t-on des urnes dans les tranchées ?
+[543.05s - 547.31s] | SPEAKER_07   | Il me semble que nous devons d'abord terminer la guerre et seulement ensuite organiser les élections.
+[550.67s - 555.77s] | SPEAKER_08   | Et c'est justement l'une des conséquences de la loi martiale décrétée au lendemain de l'invasion russe en Ukraine,
+[556.13s - 559.29s] | SPEAKER_08   | empêcher la tenue de toute élection en temps de guerre.
+[559.39s - 563.35s] | SPEAKER_08   | Volodymyr Zelensky aurait dû remettre son mandat en jeu en mars 2024
+[563.35s - 570.95s] | SPEAKER_08   | et aujourd'hui sous la pression américaine, il en évoque la possibilité, mais sous condition, il faut d'abord modifier la loi.
+[572.09s - 577.25s] | SPEAKER_11   | Je demande que les députés de notre faction, nos parlementaires, préparent des propositions législatives
+[577.25s - 582.53s] | SPEAKER_11   | concernant la possibilité de modifier la loi sur les élections pendant la loi martiale.
+[582.65s - 584.81s] | SPEAKER_11   | Préparez-moi cela, je serai en Ukraine demain.
+[586.95s - 591.43s] | SPEAKER_08   | Message audio adressé depuis l'Italie aux parlementaires ukrainiens.
+[591.43s - 599.65s] | SPEAKER_08   | Mais pour le président de la Commission des affaires étrangères du Parlement ukrainien, il n'y a, je cite, absolument aucune chance que des élections aient lieu.
+[600.09s - 610.37s] | SPEAKER_08   | Même les opposants les plus farouches à Volodymyr Zelensky, qui souhaite sa destitution, sont contre ces élections au vu du danger qu'elles représentent face notamment à l'ingérence russe.
+[611.85s - 621.15s] | SPEAKER_09   | Et revenons maintenant sur la situation dans l'est de la République démocratique du Congo, où, je vous le disais, des hommes du groupe armé M23 sont entrés dans la ville d'Ouvira,
+[621.15s - 622.49s] | SPEAKER_09   | dans la province du Sud-Kivu.
+[622.81s - 625.73s] | SPEAKER_09   | Les précisions de notre correspondant Joseph Amani à l'IMACI.
+[626.49s - 632.73s] | SPEAKER_01   | Deux colonnes de militaires du mouvement AFC 1-23 sont entrées au milieu de la journée dans Ouvira.
+[633.19s - 637.73s] | SPEAKER_01   | D'après des habitants que j'ai contactés, ces colonnes se sont divisées en deux parties.
+[638.23s - 643.15s] | SPEAKER_01   | La première s'est dirigée à la frontière de Kavinvira qui sépare la RDC et le Burundi
+[643.15s - 646.75s] | SPEAKER_01   | et une autre vers la mairie de la ville d'Ouvira dans la partie sud.
+[646.75s - 661.09s] | SPEAKER_01   | L'entrée dans cette ville semble s'être faite sans la moindre résistance car des jours avant, des militaires congolais présents dans cette zone opérationnelle du site Kivu et leurs alliés, les Oasalendo, s'étaient repliés selon des sources sécuritaires.
+[661.51s - 669.83s] | SPEAKER_01   | Comme lors de la prise de Goma ou encore Bukavu, des militaires du mouvement AFC 123 ont lancé des opérations de ratissage.
+[669.83s - 674.45s] | SPEAKER_01   | Il s'agit ici de cibler des éventuels combattants des groupes armés locaux.
+[674.45s - 678.55s] | SPEAKER_01   | Des habitants, mais confus, restaient barricadés chez eux à la maison.
+[679.03s - 688.81s] | SPEAKER_01   | Le porteur de parole du mouvement AFC 1-23, Lawrence Kanyuka, a revendiqué sur son compte X la prise de la ville d'Ouvira et invité des Congolais qui ont fui à revenir.
+[689.43s - 692.91s] | SPEAKER_01   | Pour le moment, aucun communiqué des autorités congolaises.
+[693.37s - 702.81s] | SPEAKER_01   | Et donc, la prise de la ville d'Ouvira met une fois de plus à mal l'accord de paix signé entre Kigali et Kinshasa il y a moins d'une semaine à Washington.
+[702.81s - 715.69s] | SPEAKER_09   | Dans l'actualité également, le prix Nobel de la paix remis à la fille de la lauréate Maria Corina Machado, l'opposante vénézuélienne qui vivrait cachée dans son pays, ne s'est pas rendue en Norvège pour recevoir sa récompense.
+[715.85s - 716.99s] | SPEAKER_09   | Le récit de Sophie Goldstein.
+[718.73s - 724.99s] | SPEAKER_06   | Des applaudissements lorsqu'elle prend la parole au nom de sa mère qui vit cachée au Venezuela depuis près de deux ans.
+[724.99s - 742.10s] | SPEAKER_03   | « Je suis là pour représenter ma mère, Maria Corina Machado, qui a uni des millions de Vénézuéliens dans un effort extraordinaire que vous avez honoré d'un prix Nobel de la paix. »
+[742.10s - 749.06s] | SPEAKER_06   | Rarement, prix Nobel de la paix aura été si percuté par l'actualité, la désinformation et l'instrumentalisation.
+[749.66s - 753.14s] | SPEAKER_06   | Pression d'une part de l'administration Trump sur le régime Maduro.
+[753.66s - 758.16s] | SPEAKER_06   | Washington donne tous les signes de vouloir le renverser au nom de la guerre anti-drogue.
+[758.60s - 763.38s] | SPEAKER_06   | Soutien de l'autre de l'opposante historique vénézuélienne à Trump contre Maduro.
+[763.88s - 765.26s] | SPEAKER_06   | De quoi brouiller les esprits.
+[767.80s - 769.97s] | SPEAKER_15   | Ce n'est pas une personne de paix.
+[772.33s - 776.89s] | SPEAKER_15   | Elle soutient l'administration Trump et ses actions contre des civils à l'extérieur du Venezuela
+[776.89s - 779.69s] | SPEAKER_15   | et également l'intervention américaine dans son propre pays.
+[781.51s - 786.81s] | SPEAKER_06   | À Caracas, le dirigeant vénézuéla, en cours de troisième mandat après des élections frauduleuses,
+[787.33s - 792.51s] | SPEAKER_06   | n'en rate pas une miette, remerciant ceux qui refusent la guerre pour le pétrole, dit-il.
+[792.93s - 796.79s] | SPEAKER_06   | De quoi générer le trouble, le comité Nobel en est pleinement conscient.
+[798.05s - 803.09s] | SPEAKER_02   | Bien sûr que des critiques ont été émises concernant ce prix décerné à Maria Corina Machado.
+[803.59s - 805.63s] | SPEAKER_02   | Nous pensons que c'est un prix qui se justifie.
+[805.63s - 811.75s] | SPEAKER_06   | « Ce 10 décembre, à Oslo, le comité Nobel a donc remis les pendules à l'heure.
+[812.93s - 819.83s] | SPEAKER_16   | Quand les gens refusent de renoncer à la démocratie, ils refusent de renoncer à la paix.
+[820.88s - 828.78s] | SPEAKER_06   | Une femme qui se bat depuis plus de 20 ans pour des élections libres, pas pour l'invasion de son pays, ajoute le président du comité Nobel.
+[828.78s - 836.34s] | SPEAKER_02   | « Monsieur Maduro, acceptez le résultat des élections et démissionnez. »
+[836.34s - 841.68s] | SPEAKER_06   | Maria Corina Machado n'abandonnera jamais, ajoute sa fille, qui délivre ensuite ses mots.
+[841.84s - 847.52s] | SPEAKER_03   | « Pour avoir la démocratie, nous devons être prêts à lutter pour la liberté.
+[848.00s - 853.94s] | SPEAKER_03   | Et la liberté est un choix qui doit être renouvelé chaque jour. »
+[853.94s - 857.36s] | SPEAKER_06   | L'opposante est annoncée à Oslo dans les heures qui viennent.
+[857.36s - 866.24s] | SPEAKER_09   | Le Maroc, endeuillé par une terrible catastrophe, l'effondrement de deux immeubles a fait 22 morts et 16 blessés à fesses.
+[866.42s - 870.74s] | SPEAKER_09   | Bilan provisoire, les recherches se poursuivent pour tenter de retrouver d'éventuels survivants.
+[870.82s - 872.14s] | SPEAKER_09   | Les précisions de Pascal Achard.
+[874.04s - 877.34s] | SPEAKER_04   | La panique mêlée à un sentiment d'urgence.
+[877.86s - 886.02s] | SPEAKER_04   | Les habitants du quartier s'affairent auprès des secouristes pour déblayer, parfois à main nue, les décombres dans l'espoir de retrouver des survivants.
+[886.02s - 891.48s] | SPEAKER_04   | Un vaste champ de gravats après l'effondrement cette nuit de deux immeubles contigus à Fès.
+[891.96s - 897.44s] | SPEAKER_04   | Le drame s'est produit dans le quartier Al Moustakbal, deux immeubles qui abritaient huit familles.
+[898.30s - 900.98s] | SPEAKER_04   | Pour l'heure, le nombre de morts demeure provisoire.
+[901.52s - 907.28s] | SPEAKER_04   | Les survivants ont eux été immédiatement évacués vers le centre hospitalier universitaire de Fès.
+[908.34s - 913.14s] | SPEAKER_14   | La nuit a été très difficile en raison du nombre de blessés et de l'urgence des interventions.
+[913.14s - 921.66s] | SPEAKER_14   | Mais nous avons poursuivi notre travail sans interruption afin d'assurer des soins optimaux aux blessés et de fournir tous les services médicaux nécessaires.
+[922.48s - 928.82s] | SPEAKER_04   | Les opérations de recherche se poursuivent. Les habitations voisines ont été évacuées par mesure de sécurité.
+[929.58s - 933.76s] | SPEAKER_04   | Des riverains ont pointé la construction anarchique des bâtiments qui se sont effondrés.
+[934.26s - 939.70s] | SPEAKER_04   | Une enquête a été ouverte pour déterminer les causes de ce drame dans la troisième plus grande ville du Maroc,
+[939.70s - 942.16s] | SPEAKER_04   | hôte ce mois-ci de la Coupe d'Afrique des Nations.
+[942.96s - 946.40s] | SPEAKER_04   | Seule certitude, le même scénario s'est produit à Fès quelques mois plus tôt.
+[946.88s - 950.84s] | SPEAKER_04   | En mai dernier, 9 personnes avaient péri dans l'effondrement de leur immeuble,
+[951.26s - 954.86s] | SPEAKER_04   | un édifice qui figurait sur la liste des bâtiments menaçants de s'effondrer
+[954.86s - 957.90s] | SPEAKER_04   | dont les habitants avaient reçu l'ordre d'évacuer.
+[958.36s - 963.65s] | SPEAKER_09   | L'intelligence artificielle va-t-elle remplacer le pétrole dans les pays du Golfe ?
+[963.65s - 967.19s] | SPEAKER_09   | Les Émirats arabes unis misent en tout cas sur cette révolution technologique
+[967.19s - 973.05s] | SPEAKER_09   | pour réduire leur dépendance à l'heure noire et pour diversifier aussi leur économie d'écryptage avec Demet Korkmaz.
+[977.53s - 984.07s] | SPEAKER_09   | Bonsoir Demet. Pour commencer, quand il s'agit d'investissement, les Émirats pensent forcément en version XXL ?
+[984.07s - 989.81s] | SPEAKER_12   | C'est le moins qu'on puisse dire. Alors il y a en ce moment un campus immense qui est en train de sortir de terre.
+[989.91s - 999.61s] | SPEAKER_12   | Il s'étend sur 26 km² en plein désert. C'est véritablement le symbole des ambitions émiraties en matière d'intelligence artificielle.
+[999.61s - 1008.53s] | SPEAKER_12   | Alors il faut le savoir, les Émirats ont engagé et ont été le premier pays au monde à nommer un ministre de l'IA en 2017.
+[1008.81s - 1011.41s] | SPEAKER_12   | C'était avant Tchad-GPT. Ils ont eu du flair.
+[1011.85s - 1018.43s] | SPEAKER_12   | Deux ans plus tard, en 2019, ils ont été aussi les premiers à ouvrir la première université dédiée spécialement à l'IA,
+[1018.81s - 1021.21s] | SPEAKER_12   | en partenariat d'ailleurs avec l'école polytechnique.
+[1021.41s - 1026.97s] | SPEAKER_12   | Et puis enfin, il y a quelques mois seulement, l'IA est devenue un enseignement obligatoire dès la maternelle.
+[1026.97s - 1031.31s] | SPEAKER_12   | Alors, on parle ici pour ce campus de l'un des plus grands centres de données au monde.
+[1031.47s - 1037.19s] | SPEAKER_12   | Ce campus s'appelle Stargate. Il est piloté par le groupe Emirati G42.
+[1037.83s - 1043.61s] | SPEAKER_12   | Sa puissance sera à terme de 5 gigawatts. C'est l'équivalent de 5 réacteurs nucléaires.
+[1043.91s - 1049.33s] | SPEAKER_12   | Et il pourra couvrir jusqu'à 4 milliards de personnes dans un rayon de 3000 kilomètres.
+[1049.79s - 1053.35s] | SPEAKER_12   | Ce centre devrait coûter aux alentours de 200 milliards de dollars.
+[1053.35s - 1057.45s] | SPEAKER_12   | Et actuellement, dans le monde, il n'y a que deux projets similaires à celui-ci.
+[1057.51s - 1060.75s] | SPEAKER_12   | Mais celui-ci a l'air un peu plus abouti que les deux autres.
+[1060.99s - 1062.89s] | SPEAKER_09   | C'est bien d'avoir des infrastructures, évidemment.
+[1063.11s - 1066.35s] | SPEAKER_09   | Mais est-ce que les Émirats arabes unis ont vraiment les moyens de leurs ambitions ?
+[1067.37s - 1072.31s] | SPEAKER_12   | C'est vrai. Ils sont encore loin dans la course, derrière les géants américains ou même les Chinois.
+[1072.51s - 1077.29s] | SPEAKER_12   | Mais la monarchie du Golfe a deux atouts majeurs, l'argent et l'énergie.
+[1077.83s - 1082.09s] | SPEAKER_12   | Avec le pétrole, le gaz et le solaire, le pays a toutes les capacités énergétiques
+[1082.09s - 1084.41s] | SPEAKER_12   | pour alimenter rapidement ces centres donnés.
+[1084.83s - 1089.01s] | SPEAKER_12   | L'argent et l'énergie sont souvent, vous savez, les deux contraintes majeures
+[1089.01s - 1092.35s] | SPEAKER_12   | qui manquent aux autres nations et notamment aux pays européens.
+[1092.47s - 1095.69s] | SPEAKER_09   | Alors, qu'en est-il en termes de talent et de savoir-faire ?
+[1095.69s - 1103.73s] | SPEAKER_12   | Alors, écoutez, sur une population de 11 millions d'habitants, 90% sont des expatriés.
+[1104.23s - 1107.91s] | SPEAKER_12   | Le pays, on peut le dire, a les moyens d'attirer les talents nécessaires,
+[1107.91s - 1114.41s] | SPEAKER_12   | ce qui lui donne une longueur d'avance sur son voisin saoudien qui nourrit les mêmes ambitions.
+[1114.91s - 1118.41s] | SPEAKER_12   | Mais vous avez raison, l'infrastructure, ce n'est rien sans la technologie.
+[1118.63s - 1122.45s] | SPEAKER_12   | C'est pourquoi les Émirats courtisent activement en ce moment les États-Unis.
+[1122.55s - 1125.45s] | SPEAKER_12   | D'ailleurs, le mois dernier, ils ont obtenu le feu vert de Washington
+[1125.45s - 1130.45s] | SPEAKER_12   | pour importer des puces avancées de Nvidia, qui est le leader américain du secteur.
+[1130.91s - 1135.93s] | SPEAKER_12   | Microsoft va également injecter 17 milliards de dollars d'investissement d'ici 2029.
+[1135.93s - 1141.73s] | SPEAKER_12   | Et puis, il y a également d'autres acteurs comme OpenAI, Oracle, Cisco ou SoftBank qui font partie de ce projet.
+[1141.99s - 1148.39s] | SPEAKER_12   | Et puis, pour se donner véritablement les moyens, sachez que les Émirats ont mis en place deux fonds dotés de 1 500 milliards de dollars
+[1148.39s - 1152.05s] | SPEAKER_12   | pour se placer en quelque sorte sur l'échiquier international de l'IA.
+[1152.33s - 1157.57s] | SPEAKER_09   | Merci beaucoup, Démeth, pour ce point complet sur l'intelligence artificielle aux Émirats arabes unis.
+[1158.03s - 1160.35s] | SPEAKER_09   | L'actualité économique nous emmène aussi en France.
+[1160.45s - 1164.11s] | SPEAKER_09   | Le Premier ministre Sébastien Lecornu et son gouvernement respirent un peu.
+[1164.11s - 1166.83s] | SPEAKER_09   | Les députés ont adopté le budget de la Sécurité sociale.
+[1167.25s - 1171.63s] | SPEAKER_09   | Après de longues semaines de discussions et de négociations, cela s'est joué à seulement 13 voix.
+[1171.79s - 1175.31s] | SPEAKER_09   | Reportage de notre partenaire France Télévisions. Il est signé Marjorie Le Meur.
+[1176.43s - 1178.43s] | SPEAKER_03   | Pour 247, contre 234.
+[1179.13s - 1184.43s] | SPEAKER_03   | À 13 voix près, l'Assemblée nationale a adopté hier soir le budget de la Sécurité sociale.
+[1185.45s - 1188.39s] | SPEAKER_03   | Les députés du Rassemblement national ont voté contre.
+[1188.67s - 1191.95s] | SPEAKER_13   | Ce budget de la Sécurité sociale, alors que nous ne sommes pas en crise économique,
+[1191.95s - 1195.77s] | SPEAKER_13   | C'est 20 milliards de déficit, on n'a jamais vu ça sous la Vème République.
+[1195.91s - 1197.61s] | SPEAKER_03   | Tout comme les députés insoumis.
+[1197.93s - 1201.21s] | SPEAKER_13   | C'est évidemment une très mauvaise nouvelle pour le pays.
+[1201.33s - 1203.95s] | SPEAKER_03   | Après avoir dénoncé le manque de moyens prévus par le texte.
+[1204.67s - 1208.67s] | SPEAKER_12   | Je ne supporte pas ce que vous avez fait de l'hôpital depuis tant d'années.
+[1208.99s - 1215.11s] | SPEAKER_03   | Les écologistes se sont finalement abstenus, rassurés par une rallonge sur le budget des hôpitaux adoptés un peu plus tôt.
+[1215.75s - 1219.29s] | SPEAKER_03   | Les républicains aussi ont majoritairement préféré s'abstenir.
+[1220.25s - 1225.81s] | SPEAKER_03   | Seuls les socialistes et les macronistes ont suivi Sébastien Lecornu qui sauve le budget de la sécurité sociale.
+[1226.67s - 1231.15s] | SPEAKER_03   | Prochaine étape avec l'adoption du budget de l'État, prévu juste avant Noël.
+[1232.75s - 1237.67s] | SPEAKER_09   | En Suisse, le conseiller fédéral UDC Guy Parmelin, en charge jusque-là de l'économie,
+[1237.67s - 1242.45s] | SPEAKER_09   | a été officiellement élu à la présidence de la Confédération suisse pour l'année prochaine, année 2026,
+[1242.57s - 1246.15s] | SPEAKER_09   | avec 203 voix sur 228 bulletins délivrés.
+[1246.15s - 1254.53s] | SPEAKER_09   | C'est un record depuis 25 ans. Bonsoir, M. le Président. Merci beaucoup d'être avec nous en direct de Berne sur TV5MONDE.
+[1254.97s - 1259.07s] | SPEAKER_09   | Vous avez déjà été, je le rappelle, à la tête de la Confédération helvétique. C'était en 2021.
+[1259.55s - 1265.79s] | SPEAKER_09   | Quelle sera la grande priorité de votre mandat dans une Europe fragilisée et dans un monde, on le sait, secoué par les conflits ?
+[1265.79s - 1269.69s] | SPEAKER_09   | Rappelons d'ailleurs que la Suisse est une terre de négociations dans le conflit russo-ukrainien.
+[1269.69s - 1277.96s] | SPEAKER_10   | – Oui, alors bonsoir. Tout d'abord, je suis très heureux de cette marque de confiance du Parlement.
+[1278.48s - 1283.18s] | SPEAKER_10   | Nous sommes un collège de sept personnes et naturellement, les grands enjeux,
+[1283.36s - 1288.06s] | SPEAKER_10   | ce sera d'essayer de stabiliser la situation économique ces prochaines années.
+[1288.40s - 1293.44s] | SPEAKER_10   | Vu les turbulences internationales, la situation géopolitique, le retour de la politique des blocs,
+[1293.90s - 1300.18s] | SPEAKER_10   | finalement la panne du multilatéralisme, les défis ne vont pas manquer tant à l'intérieur qu'à l'extérieur.
+[1300.18s - 1306.96s] | SPEAKER_10   | et vous avez parlé de la suisse des bons offices c'est toujours quelque chose que nous avons à
+[1306.96s - 1313.02s] | SPEAKER_10   | disposition mais pour cela il faut naturellement que les parties soient toutes d'accord de d'utiliser
+[1313.02s - 1319.80s] | SPEAKER_10   | ces bons offices et pour cela genève est vraiment la place idéale une russie ukraine israël
+[1319.80s - 1327.79s] | SPEAKER_09   | palestine thaïlande cambodge la suisse peut-elle vraiment toujours rester neutre alors je crois que
+[1327.79s - 1335.17s] | SPEAKER_10   | Donc, l'un n'empêche pas l'autre. La Suisse a toujours respecté sa politique de neutralité, le droit de la neutralité.
+[1335.59s - 1340.93s] | SPEAKER_10   | C'est ce qui en a fait aussi un acteur apprécié lorsqu'il y a différents conflits.
+[1340.93s - 1349.65s] | SPEAKER_10   | Vous avez parlé de Russie-Ukraine. Je rappelle qu'à l'époque, avant le déclenchement de la guerre, et c'était en 2021, j'étais président de la Confédération,
+[1350.09s - 1355.09s] | SPEAKER_10   | j'avais eu l'honneur d'accueillir à l'époque le président Poutine et le président Biden.
+[1355.09s - 1363.15s] | SPEAKER_10   | Et c'était une époque où il y avait déjà des tensions, puisque les ambassadeurs des États-Unis et de Russie avaient été rappelés chez eux.
+[1363.27s - 1368.69s] | SPEAKER_10   | Après le sommet, il y a eu le renvoi des ambassadeurs dans leur pays d'origine.
+[1369.15s - 1371.71s] | SPEAKER_10   | Pour faire des bons offices, il faut de la discrétion.
+[1371.99s - 1379.65s] | SPEAKER_10   | Et c'est pour cela que la Suisse met à disposition toutes ses compétences en matière de politique étrangère, son réseau international.
+[1379.83s - 1382.35s] | SPEAKER_10   | Et les pays qui le souhaitent le savent parfaitement.
+[1382.35s - 1389.95s] | SPEAKER_09   | Guy Parmelin, vous étiez en charge jusque-là du très sensible dossier des taxes douanières supplémentaires massives imposées au monde entier par Donald Trump.
+[1390.31s - 1395.13s] | SPEAKER_09   | Le président américain a revu sa copie en passant de 39 à 15 % concernant votre pays.
+[1395.79s - 1403.97s] | SPEAKER_09   | Il a revu ses tarifs après avoir reçu de la part de grands patrons suisses un lingot d'or d'un kilo, d'une valeur estimée à plus de 130 000 $, une montre aussi, une Rolex.
+[1404.47s - 1412.01s] | SPEAKER_09   | Deux conseillers nationaux verts ont déposé une dénonciation pénale pour corruption. Quelle est votre position ?
+[1412.01s - 1417.83s] | SPEAKER_10   | – Écoutez, puisqu'il y a une demande devant la justice, je crois que c'est la justice qui va trancher.
+[1417.95s - 1423.29s] | SPEAKER_10   | J'ai cru comprendre qu'aux États-Unis comme en Suisse, quand des cadeaux dépassent une certaine valeur,
+[1424.13s - 1429.53s] | SPEAKER_10   | ils sont attribués aux États-Unis, je crois que c'est la bibliothèque du Congrès qui les collectionne,
+[1429.57s - 1431.83s] | SPEAKER_10   | donc ils n'appartiennent pas aux récipiendaires.
+[1432.01s - 1435.27s] | SPEAKER_10   | Et ensuite, en Suisse, c'est la même chose, ils doivent être mis à la Confédération.
+[1435.41s - 1439.11s] | SPEAKER_10   | Mais ici, il y a une dénonciation pénale, ce n'est pas une plainte pénale, c'est une dénonciation pénale.
+[1439.11s - 1442.43s] | SPEAKER_10   | et ça sera au procureur de la Confédération de tranchées.
+[1442.61s - 1445.15s] | SPEAKER_10   | Donc dès qu'il y a la justice, le troisième pouvoir qui intervient,
+[1445.23s - 1446.91s] | SPEAKER_10   | je crois que c'est mieux de ne pas faire de commentaires.
+[1447.33s - 1451.13s] | SPEAKER_09   | Guy Parmelin, l'accord douanier dont on parle est signé avec les États-Unis,
+[1451.21s - 1454.51s] | SPEAKER_09   | prévoit des contingents de viande, de bœuf, de bison et de volaille,
+[1454.59s - 1456.95s] | SPEAKER_09   | exonérés de droits de douane pour entrer en Suisse,
+[1457.05s - 1459.11s] | SPEAKER_09   | des milliers de tonnes de viande exemptées de taxes.
+[1459.21s - 1462.83s] | SPEAKER_09   | Donc alors, disons-le, les filières suisses de la viande ne sont pas franchement inquiètes,
+[1462.83s - 1466.05s] | SPEAKER_09   | elles se disent sereines, elles estiment que l'impact sur la production locale
+[1466.05s - 1467.33s] | SPEAKER_09   | et sur les prix restera limité.
+[1467.33s - 1473.33s] | SPEAKER_09   | Mais j'aimerais vous entendre sur le plan sanitaire. Pourquoi importer du bœuf aux hormones et du poulet au chlore ?
+[1475.91s - 1482.17s] | SPEAKER_10   | Écoutez, premièrement, il faut remettre l'église au mieux du village. Nous produisons en Suisse 450 000 tonnes de viande.
+[1482.55s - 1488.71s] | SPEAKER_10   | Nous en importons déjà 100 000. Et nous avons accordé des contingents de 1500 tonnes de viande de volaille.
+[1489.21s - 1494.97s] | SPEAKER_10   | Et c'est de la volaille. C'est des contingents de viande de volaille. Le poulet au chlore, jusqu'à nouvel avis, n'est pas autorisé.
+[1494.97s - 1503.33s] | SPEAKER_10   | Il est interdit en Suisse, comme dans l'Union européenne. Nous avons accordé 500 tonnes de viande de bœuf de quota et 1000 tonnes de viande de bison.
+[1503.63s - 1511.97s] | SPEAKER_10   | En Suisse, la viande traitée avec des stimulateurs de croissance ou des hormones est autorisée pour autant qu'elle soit étiquetée distinctement,
+[1512.71s - 1520.07s] | SPEAKER_10   | de façon à ce que le consommateur puisse faire son libre choix. Et je crois que c'est pour ça que dans les milieux agricoles, on est serein.
+[1520.07s - 1524.47s] | SPEAKER_10   | En plus, ces contingents sont à l'intérieur des contingents de l'Organisation mondiale du commerce.
+[1524.81s - 1526.59s] | SPEAKER_10   | Donc il n'y a pas de risque.
+[1526.71s - 1528.65s] | SPEAKER_10   | Alors le taux va être mis à zéro.
+[1528.95s - 1530.99s] | SPEAKER_10   | Et puis nous verrons bien ce qui va se passer.
+[1531.27s - 1537.53s] | SPEAKER_10   | Mais les chiffres que je vous montre prouvent que ce n'est même pas 1% de la consommation annuelle de la Suisse.
+[1537.69s - 1540.89s] | SPEAKER_10   | Donc le danger qui est brandi par certains est largement exagéré.
+[1540.99s - 1542.53s] | SPEAKER_09   | Monsieur le Président, il nous reste vraiment moins d'une minute.
+[1542.61s - 1544.29s] | SPEAKER_09   | Mais j'aimerais vous entendre parce que c'est d'actualité.
+[1544.29s - 1548.05s] | SPEAKER_09   | Les binationaux franco-suisses ne devraient plus échapper aux services militaires en Suisse.
+[1548.41s - 1551.49s] | SPEAKER_09   | Le Conseil national a adopté ce mercredi une motion en ce sens.
+[1551.61s - 1552.21s] | SPEAKER_09   | Ce n'est pas fait.
+[1552.83s - 1554.43s] | SPEAKER_09   | Est-ce que vous avez un avis sur cette question ?
+[1554.43s - 1562.07s] | SPEAKER_10   | imagine que oui alors quand il ya une motion c'est un mandat contraignant au conseil fédéral qui doit
+[1562.07s - 1568.43s] | SPEAKER_10   | préparer la modification de loi et après la modification de loi il ya encore une décision
+[1568.43s - 1574.01s] | SPEAKER_10   | du parlement on a vu des motions suivi des faits avec des modifications de loi qui entre en vigueur
+[1574.01s - 1579.23s] | SPEAKER_10   | et puis on a vu des motions qui une fois que le projet de loi du conseil fédéral est arrivé sur
+[1579.23s - 1583.67s] | SPEAKER_10   | la table du parlement tout à coup il y avait un revirement de situation donc le conseil fédéral
+[1583.67s - 1588.91s] | SPEAKER_10   | va s'exécuter va exécuter la volonté du parlement et ensuite c'est le parlement qui aura le dernier
+[1588.91s - 1594.05s] | SPEAKER_10   | mois voir si c'est une modification de loi éventuellement le peuple s'il ya un référendum
+[1594.05s - 1599.09s] | SPEAKER_09   | qui parme l'un tout juste élu donc président de la confédération suisse merci beaucoup d'avoir pris
+[1599.09s - 1604.01s] | SPEAKER_09   | le temps de répondre à nos questions en direct dans 64 minutes sur tv 5 monde on se retrouve
+[1604.01s - 1608.63s] | SPEAKER_09   | après une courte pause faut-il interdire les réseaux sociaux moins de 16 ans l'australie
+[1608.63s - 1612.29s] | SPEAKER_09   | devient le premier pays au monde à franchir le pas nos invités s'apprêtent à nous rejoindre
+[1612.29s - 1614.27s] | SPEAKER_09   | Restez avec nous sur TV5MONDE.

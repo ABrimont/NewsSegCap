@@ -1,0 +1,366 @@
+INTERVALLE           | LOCUTEUR     | TEXTE
+----------------------------------------------------------------------------------------------------
+[000.00s - 003.10s] | SPEAKER_17   | Bienvenue dans 64 minutes, merci d'avoir choisi TV5MONDE.
+[003.48s - 007.24s] | SPEAKER_17   | Cette fois c'est fait, c'est officiel, la France a un nouveau Premier ministre.
+[007.42s - 014.36s] | SPEAKER_17   | Michel Barnier, 73 ans, issu de la droite, a été nommé par Emmanuel Macron 51 jours après la démission du gouvernement Attal.
+[014.78s - 018.42s] | SPEAKER_17   | Son portrait d'un instant est dans le grand angle analyse et décryptage.
+[018.90s - 021.50s] | SPEAKER_17   | La politique française qui s'invite à la Mostra de Venise.
+[021.64s - 025.12s] | SPEAKER_17   | Pascale Bourgois a assisté à la première mondiale du film français Jouer avec le feu.
+[025.12s - 031.36s] | SPEAKER_17   | En compétition officielle, elle a rencontré les réalisatrices, les sœurs Delphine et Muriel Coulin et l'acteur Vincent Lindon.
+[031.56s - 035.88s] | SPEAKER_17   | Nous serons en direct de la cité des Doges dans la page culture. 64 minutes, c'est parti.
+[045.68s - 052.06s] | SPEAKER_17   | Et à la une de l'actualité, donc un vétéran de la politique française à Matignon, Michel Barnier devient le premier ministre d'Emmanuel Macron.
+[052.18s - 059.14s] | SPEAKER_17   | Après deux mois de crise politique, pas de censure immédiate du Rassemblement national qui affirme qu'il jugera sur pièce son discours de politique générale.
+[059.14s - 063.94s] | SPEAKER_17   | L'élection a été volée aux Français, accuse Jean-Luc Mélenchon chez la France Insoumise.
+[064.34s - 067.80s] | SPEAKER_17   | Nous entrons dans une crise de régime, déclare le socialiste Olivier Faure.
+[068.30s - 071.86s] | SPEAKER_17   | Les États-Unis haussent le ton après des tentatives présumées d'ingérence russe.
+[072.04s - 074.36s] | SPEAKER_17   | Deux employés de la chaîne RT ont été inculpés.
+[074.82s - 077.32s] | SPEAKER_17   | Le média est désormais classé comme une mission étrangère.
+[077.36s - 082.62s] | SPEAKER_17   | Et l'administration Biden annonce des mesures pour contrer la désinformation à deux mois de la présidentielle.
+[082.82s - 086.46s] | SPEAKER_17   | Nous serons en direct de New York avec notre correspondante Elisabeth Guedel.
+[087.26s - 091.94s] | SPEAKER_17   | Devenir reine à seulement 27 ans, c'est l'histoire de Ngawai Ono Itepo.
+[092.16s - 095.96s] | SPEAKER_17   | Ça se passe en Nouvelle-Zélande. Vous saurez tout à la fin de cette première partie.
+[098.68s - 100.40s] | SPEAKER_17   | Et direction Matignon sans plus attendre.
+[100.46s - 104.08s] | SPEAKER_17   | La passation de pouvoir débute à l'instant, vous le voyez, poignée de menthe.
+[104.08s - 108.78s] | SPEAKER_17   | Entre Michel Barnier et Gabriel Attal, 51 jours, je vous le disais, après la démission du gouvernement
+[108.78s - 112.04s] | SPEAKER_17   | et deux mois après le second tour des législatives anticipées,
+[112.58s - 115.62s] | SPEAKER_17   | après la dissolution de l'Assemblée nationale voulue par Emmanuel Macron.
+[115.72s - 116.42s] | SPEAKER_17   | Vous voyez les deux hommes.
+[116.42s - 123.57s] | SPEAKER_17   | Voilà pour cette image donc Michel Barnier à Matignon, 60 jours après le second tour des élections.
+[123.67s - 130.31s] | SPEAKER_17   | L'ex-commissaire européen et membre du parti Les Républicains, arrivé quatrième à ses législatives avec 5% des voix.
+[130.77s - 134.31s] | SPEAKER_17   | Il aura la délicate mission de composer avec une assemblée nationale morcelée.
+[134.43s - 137.35s] | SPEAKER_17   | Qui est-il ? Voici son portrait, il est signé Caroline Mott.
+[138.26s - 141.66s] | SPEAKER_13   | C'est donc un homme de droite hostile, très policé qui arrive à Matignon.
+[142.06s - 145.50s] | SPEAKER_13   | Michel Barnier, un homme d'expérience à la longue carrière politique.
+[146.22s - 147.58s] | SPEAKER_12   | Monsieur Michel Barnier.
+[148.32s - 152.94s] | SPEAKER_13   | Plus jeune conseiller général en Savoie à 22 ans, puis plus jeune député à 27 ans,
+[153.40s - 156.70s] | SPEAKER_13   | sa mère concède qu'il est tombé très vite dans le chaudron de la politique.
+[157.94s - 162.14s] | SPEAKER_13   | J'ai toujours vu à la politique, même gamin, parce qu'il a commencé à 14 ans.
+[162.36s - 163.14s] | SPEAKER_13   | Alors, vous voyez que ça.
+[164.44s - 168.24s] | SPEAKER_13   | Député, puis ministre plusieurs fois, à l'environnement sous baladure,
+[168.24s - 173.28s] | SPEAKER_13   | aux affaires européennes dans le gouvernement Juppé, puis sous la présidence de Nicolas Sarkozy.
+[173.72s - 177.18s] | SPEAKER_13   | Ministre, c'est son truc, confie son vieil ami Jean-Pierre Raffarin.
+[177.70s - 181.54s] | SPEAKER_12   | Lui, il était programmé déjà, le logiciel, c'était étudiant ministre.
+[181.68s - 182.74s] | SPEAKER_12   | On savait qu'il serait ministre.
+[183.50s - 185.96s] | SPEAKER_13   | Un profil autant politique que technique.
+[186.38s - 188.90s] | SPEAKER_13   | En 2010, il devient commissaire européen.
+[189.36s - 191.20s] | SPEAKER_13   | L'Europe s'impose comme sa spécialité.
+[191.20s - 194.42s] | SPEAKER_13   | C'est lui qui est en charge des négociations liées au Brexit.
+[195.70s - 198.50s] | SPEAKER_13   | Candidat malheureux à la primaire de la droite en 2021,
+[198.94s - 201.46s] | SPEAKER_13   | il n'aurait aujourd'hui plus d'ambition présidentielle,
+[201.46s - 204.54s] | SPEAKER_13   | élément important dans le choix d'Emmanuel Macron.
+[205.52s - 208.56s] | SPEAKER_17   | Et nous verrons quelle est la suite désormais dans le grand angle de ce journal.
+[209.30s - 213.26s] | SPEAKER_17   | À Munich, en Allemagne, un homme a ouvert le feu près du consulat général d'Israël
+[213.26s - 215.16s] | SPEAKER_17   | avant d'être tué par les forces de sécurité.
+[215.74s - 218.50s] | SPEAKER_17   | Il s'agit d'un Autrichien de 18 ans, d'après la police allemande,
+[218.56s - 220.74s] | SPEAKER_17   | qui parle d'un attentat terroriste.
+[221.66s - 225.14s] | SPEAKER_17   | Aux États-Unis, c'est une nouvelle fusillade qui a eu lieu dans un lycée à Winder,
+[225.14s - 227.06s] | SPEAKER_17   | près d'Atlanta, dans l'état de Géorgie.
+[227.18s - 228.82s] | SPEAKER_17   | Le bilan est de 4 morts et 9 blessés.
+[228.82s - 231.94s] | SPEAKER_17   | Le suspect âgé de seulement 14 ans a été arrêté.
+[232.04s - 233.56s] | SPEAKER_17   | Images commentées par Sophie Goldstein.
+[234.82s - 237.98s] | SPEAKER_10   | Il est 10h20 mercredi matin quand l'alerte est donnée.
+[238.50s - 243.88s] | SPEAKER_10   | Les secours se précipitent vers le lycée Appalachie de Winder près d'Atlanta en Géorgie.
+[244.24s - 247.92s] | SPEAKER_10   | Une fusillade comme les Etats-Unis en connaissent plusieurs fois par an.
+[248.46s - 250.12s] | SPEAKER_10   | Le tireur a 14 ans.
+[250.24s - 256.28s] | SPEAKER_10   | Il a fait 4 morts dont 2 profs et a blessé 9 autres personnes au moins dont des lycéens du même âge.
+[256.28s - 263.78s] | SPEAKER_10   | Les élèves paniqués, qui ont d'abord cru à un exercice en cette rentrée scolaire, ont couru jusque sur le stade pour se mettre à l'abri.
+[264.24s - 268.98s] | SPEAKER_10   | C'est un policier détaché à la sécurité de l'établissement qui parvient à mettre fin au drame.
+[271.06s - 279.32s] | SPEAKER_02   | C'est notre agent qui l'a interpellé et le tireur a vite pris conscience que s'il ne renonçait pas, il ferait usage de son arme.
+[280.79s - 284.73s] | SPEAKER_02   | Il a donc renoncé, il s'est mis au sol et le policier l'a arrêté.
+[287.53s - 292.63s] | SPEAKER_10   | Le jeune était connu pour des menaces en ligne postées il y a plus d'un an sur un site de jeu.
+[293.09s - 295.61s] | SPEAKER_10   | Il avait d'ailleurs été interrogé par les forces de l'ordre.
+[296.19s - 301.41s] | SPEAKER_10   | Face à la presse, le FBI confirme qu'il a utilisé une arme automatique de type fusil d'assaut.
+[302.17s - 305.59s] | SPEAKER_10   | Comment s'est-il procuré cette arme ? L'enquête est en cours.
+[305.97s - 311.17s] | SPEAKER_10   | Le jeune sera poursuivi pour meurtre et jugé en tant qu'adulte, précise le responsable du FBI.
+[313.85s - 316.43s] | SPEAKER_13   | Jamais je n'aurais pensé que cela se produirait ici.
+[316.73s - 320.17s] | SPEAKER_13   | Mais malheureusement, c'est l'époque dans laquelle nous vivons. C'est irréel.
+[324.57s - 331.61s] | SPEAKER_10   | En pleine campagne présidentielle, derrière une vitre pare-balles, la candidate démocrate n'a pas manqué de réagir.
+[334.53s - 339.93s] | SPEAKER_07   | Il est tout simplement scandaleux que chaque jour dans notre pays, aux Etats-Unis d'Amérique,
+[340.07s - 344.95s] | SPEAKER_07   | des parents doivent envoyer leurs enfants à l'école en se demandant s'ils en reviendront vivants.
+[344.95s - 353.09s] | SPEAKER_07   | C'est insensé. Nous devons y mettre un terme et nous devons mettre fin à cette épidémie de violences armées dans notre pays, une fois pour toutes.
+[357.57s - 365.61s] | SPEAKER_10   | Pas une fatalité, dit-elle, mais ni Kamala Harris ni Donald Trump, qui qualifie le jeune tireur de « monstre malade et détraqué »,
+[365.61s - 373.57s] | SPEAKER_10   | n'appellent à mettre fin au port d'armes, risqué et même impossible, car trop impopulaire aux États-Unis, la Géorgie,
+[373.57s - 377.07s] | SPEAKER_10   | et qui plus est, un état-clé de la présidentielle de novembre.
+[378.45s - 381.11s] | SPEAKER_17   | Et justement, la présidentielle a deux mois du scrutin.
+[381.23s - 385.13s] | SPEAKER_17   | Les États-Unis annoncent une série de mesures pour lutter contre les ingérences russes,
+[385.19s - 386.59s] | SPEAKER_17   | cas toujours démenti Moscou.
+[386.97s - 390.13s] | SPEAKER_17   | On va retrouver en direct de New York Elisabeth Guedel, notre correspondante.
+[390.17s - 390.89s] | SPEAKER_17   | Bonjour Elisabeth.
+[391.23s - 398.95s] | SPEAKER_17   | Pour commencer, quelles sont les grandes lignes de ce plan annoncé par l'administration Biden ?
+[398.95s - 401.39s] | SPEAKER_08   | Alors Washington va agir sur deux fronts.
+[401.39s - 406.97s] | SPEAKER_08   | Tout d'abord, des poursuites pénales à l'encontre de deux responsables du Média Russe RT.
+[407.53s - 414.07s] | SPEAKER_08   | Et puis, la saisie d'une trentaine de noms de domaines utilisés par le Kremlin, selon Washington,
+[414.67s - 421.67s] | SPEAKER_08   | pour influencer les élections via des campagnes dans les médias, campagnes de propagande dans les médias et sur Internet.
+[421.97s - 428.63s] | SPEAKER_08   | Donc, Washington estime que derrière ces noms de domaines, une trentaine encore une fois, se cache le Kremlin.
+[428.63s - 441.99s] | SPEAKER_08   | Et puis pour le gouvernement américain qui met les moyens, puisqu'il offre jusqu'à 10 millions de dollars, une récompense à toute personne qui aurait des informations sur cette ingérence russe.
+[442.11s - 451.25s] | SPEAKER_08   | Donc on sent que l'administration Biden met tous les moyens, essaye en tout cas de limiter cette influence russe d'après les agences du renseignement.
+[451.61s - 455.63s] | SPEAKER_17   | Et pourquoi, Elisabeth, cette administration Biden hausse le ton à ce point ?
+[455.63s - 466.60s] | SPEAKER_08   | Vous savez, ça fait huit ans que les agences du renseignement américain soupçonnent la Russie d'être derrière une ingérence,
+[466.74s - 471.38s] | SPEAKER_08   | donc de vouloir influencer les résultats de l'élection présidentielle américaine.
+[471.74s - 474.62s] | SPEAKER_08   | À l'époque, on s'en souvient, c'était Donald Trump contre Hillary Clinton.
+[475.18s - 480.48s] | SPEAKER_08   | Le renseignement américain n'avait pas clairement précisé que Donald Trump, le candidat républicain,
+[480.84s - 486.64s] | SPEAKER_08   | était préféré à Hillary Clinton, la candidate démocrate, mais l'avait laissé entendre.
+[486.64s - 488.94s] | SPEAKER_08   | Huit ans après, qui est candidat républicain ?
+[488.94s - 490.00s] | SPEAKER_08   | C'est encore Donald Trump.
+[490.18s - 493.00s] | SPEAKER_08   | Donc l'administration Biden, une administration démocrate,
+[493.08s - 497.24s] | SPEAKER_08   | veut tout faire pour tenter de limiter cette influence russe
+[497.24s - 499.58s] | SPEAKER_08   | lors du scrutin présidentiel du 5 novembre.
+[500.02s - 501.54s] | SPEAKER_17   | Elisabeth Guedel en direct de New York.
+[501.60s - 504.10s] | SPEAKER_17   | Merci beaucoup Elisabeth pour toutes ces précisions.
+[504.56s - 507.04s] | SPEAKER_17   | C'est d'ailleurs dans ce contexte que Vladimir Poutine annonce qu'il soutient,
+[507.04s - 508.40s] | SPEAKER_17   | on l'apprend, Kamala Harris.
+[508.62s - 510.72s] | SPEAKER_17   | Réponse du tac au tac de la Maison-Blanche,
+[511.16s - 515.02s] | SPEAKER_17   | Vladimir Poutine devrait arrêter de se mêler de l'élection américaine.
+[515.10s - 515.96s] | SPEAKER_17   | Fin de citation.
+[516.64s - 522.20s] | SPEAKER_17   | Pendant ce temps, Antony Blinken, lui, vient tout juste d'arriver et d'atterrir à Port-au-Prince, en Haïti.
+[522.66s - 528.52s] | SPEAKER_17   | Le chef de la diplomatie américaine est venu apporter son soutien à la force multinationale déployée sur place
+[528.52s - 532.40s] | SPEAKER_17   | pour ramener la sécurité dans un pays ravagé par la violence des gangs.
+[532.54s - 539.04s] | SPEAKER_17   | Une violence qui a atteint un tel niveau que les Haïtiens font tout, vous allez le voir, pour éviter la capitale Port-au-Prince,
+[539.46s - 541.82s] | SPEAKER_17   | comme nous le montrent ces images commentées par Sophie Goldstein.
+[542.77s - 546.87s] | SPEAKER_10   | C'est la nouvelle route des candidats au départ ou à l'entrée dans Port-au-Prince.
+[547.09s - 550.95s] | SPEAKER_10   | Depuis que les gangs ont pris contrôle de l'entrée sud de la capitale haïtienne.
+[551.57s - 559.03s] | SPEAKER_10   | Un chemin de montagne escarpé où l'on croise tout ce qui avance, sauf des voitures, motos, chevaux et bien sûr piétons.
+[560.69s - 567.15s] | SPEAKER_05   | C'est inacceptable de partir de Port-au-Prince à 6h du matin et d'arriver au Caïs à 4h ou 5h de l'après-midi.
+[568.53s - 573.09s] | SPEAKER_10   | Prévoir 12h, dit-il, pour allier Caïs 200 km plus loin dans l'ouest.
+[573.83s - 575.97s] | SPEAKER_10   | Impraticable pour qui n'a pas de solides jambes.
+[576.63s - 581.85s] | SPEAKER_10   | Des blessés, il en circule aussi, justement, ainsi que des médecins, essoufflés.
+[582.69s - 586.71s] | SPEAKER_04   | Une pause pour monter les pentes, puis on reprend la moto et ainsi de suite.
+[590.29s - 594.69s] | SPEAKER_10   | Se déplacer dans ces conditions, une épreuve supplémentaire pour les Haïtiens
+[594.69s - 597.17s] | SPEAKER_10   | exaspérés par la situation sécuritaire,
+[597.71s - 601.03s] | SPEAKER_10   | alors que l'état d'urgence vient d'être étendu à l'ensemble du pays.
+[602.61s - 604.43s] | SPEAKER_11   | La route est vraiment périlleuse.
+[604.43s - 606.39s] | SPEAKER_11   | On dirait que l'État n'est pas au courant.
+[608.07s - 612.01s] | SPEAKER_11   | À pied, à moto ou à cheval, la route reste dangereuse.
+[613.47s - 615.50s] | SPEAKER_10   | Je n'attends rien des Kényans.
+[616.42s - 620.36s] | SPEAKER_10   | Deux mois en effet que 400 policiers kényans ont été déployés
+[620.36s - 625.18s] | SPEAKER_10   | dans le cadre de la mission multinationale d'appui à la sécurité soutenue par l'ONU.
+[625.60s - 628.72s] | SPEAKER_10   | En principe, elle doit en compter 2500 à terme.
+[629.16s - 630.36s] | SPEAKER_10   | Le financement n'est pas acquis.
+[630.74s - 632.32s] | SPEAKER_10   | Et les résultats se font attendre.
+[632.84s - 634.20s] | SPEAKER_10   | Pas un jour sans violence.
+[634.20s - 637.60s] | SPEAKER_10   | Le Premier ministre du gouvernement intérimaire ne s'en cache pas.
+[637.96s - 644.44s] | SPEAKER_10   | Jeudi dernier, il rendait visite à plusieurs policiers et civils blessés au cours d'une fusillade dans le quartier de Balaire.
+[645.56s - 648.20s] | SPEAKER_15   | J'en ai assez de voir des policiers se faire tirer dessus.
+[648.68s - 650.88s] | SPEAKER_15   | J'en ai assez d'aller à des enterrements de policiers.
+[651.32s - 653.16s] | SPEAKER_15   | Nous devons régler ce problème d'insécurité.
+[654.62s - 659.88s] | SPEAKER_10   | Évasion de détenus, plusieurs milliers en un an, trafic de tous ordres, armes, drogues.
+[659.88s - 666.42s] | SPEAKER_10   | C'est dans ce contexte que le secrétaire d'État américain Anthony Blinken est attendu à Port-au-Prince ce jeudi.
+[666.94s - 674.56s] | SPEAKER_10   | Washington, plus important contributeur à la force de police internationale, n'exclut pas une modification du mandat de cette force.
+[676.18s - 678.58s] | SPEAKER_17   | Vous regardez 64 minutes, place à la une francophone.
+[683.69s - 689.07s] | SPEAKER_17   | Justin Trudeau dans la tourmente. Le Premier ministre canadien vient de subir un revers politique majeur.
+[689.07s - 691.97s] | SPEAKER_17   | de gauche, le NPD quitte la coalition au pouvoir.
+[692.03s - 694.97s] | SPEAKER_17   | Justin Trudeau et les libéraux vont donc devoir maintenant
+[695.05s - 698.01s] | SPEAKER_17   | trouver de nouveaux soutiens au Parlement d'Ottawa.
+[698.07s - 701.05s] | SPEAKER_17   | Reportage Christian Noël, Marie Chabot, Johnson et Martin Blais.
+[701.11s - 704.05s] | SPEAKER_17   | MARIE CHABAUD, journaliste, Journaliste, Journaliste
+[704.11s - 706.05s] | SPEAKER_19   | de l'Ontario
+[706.11s - 709.05s] | SPEAKER_19   | Aujourd'hui, j'ai informé le premier ministre que j'ai
+[709.13s - 711.05s] | SPEAKER_20   | mes fins à notre entente.
+[711.13s - 714.07s] | SPEAKER_20   | Une vidéo de deux minutes qui révoque presque 900 jours
+[714.13s - 715.17s] | SPEAKER_20   | de collaboration.
+[715.23s - 717.17s] | SPEAKER_20   | Jagmeet Singh réaffirme son indépendance et prend ses
+[717.17s - 719.67s] | SPEAKER_19   | Les libéraux sont trop faibles, trop égoïstes et trop proches
+[719.73s - 721.95s] | SPEAKER_19   | des autorités riches pour se battre pour les gens.
+[722.01s - 724.45s] | SPEAKER_19   | Ils ne peuvent plus le changement. Ils ne peuvent
+[724.51s - 727.49s] | SPEAKER_19   | pas redonner l'espoir.
+[727.55s - 730.35s] | SPEAKER_19   | Pourtant, les deux hommes s'étaient trouvés des atomes
+[730.41s - 733.45s] | SPEAKER_20   | crochus et ont signé une entente sans précédent.
+[733.51s - 736.33s] | SPEAKER_19   | Le NPD s'engageait par écrit à ne pas défaire le gouvernement
+[736.39s - 738.05s] | SPEAKER_20   | jusqu'en juin 2025.
+[738.13s - 741.27s] | SPEAKER_20   | En échange, les libéraux acceptaient d'adopter des
+[741.33s - 743.67s] | SPEAKER_20   | projets de loi chers au NPD.
+[743.67s - 746.67s] | SPEAKER_20   | d'adopter des projets de loi chers au NPD.
+[746.73s - 749.67s] | SPEAKER_20   | Soins dentaires, assurances médicaments, lois
+[749.75s - 751.05s] | SPEAKER_20   | anti-briseurs de grêpes.
+[751.11s - 754.05s] | SPEAKER_20   | Mais malgré cette coopération, des tensions persistaient,
+[754.11s - 757.05s] | SPEAKER_20   | comme quand les libéraux ont forcé le retour au travail
+[757.11s - 758.49s] | SPEAKER_20   | des employés ferroviaires.
+[758.55s - 761.49s] | SPEAKER_20   | La pression sur John Meating venait aussi de l'interne.
+[761.55s - 764.49s] | SPEAKER_20   | Son caucus se plaignait que l'entente libérale était
+[764.55s - 767.49s] | SPEAKER_20   | un boulet sur le terrain et que les conservateurs,
+[767.57s - 770.49s] | SPEAKER_20   | leur avis cédé, votent dans les régions européennes.
+[770.49s - 772.83s] | SPEAKER_20   | et que les conservateurs, leur avis cédé, votent dans
+[772.89s - 774.03s] | SPEAKER_20   | les régions ouvrières.
+[774.09s - 776.63s] | SPEAKER_20   | L'entente maintenant déchirée, Justin Trudeau cache mal
+[776.69s - 777.87s] | SPEAKER_20   | sa frustration.
+[777.93s - 780.17s] | SPEAKER_20   | JUSTIN TRUDEAU, chef conservateur, Québec
+[780.23s - 781.43s] | SPEAKER_20   | du Canada
+[781.51s - 784.01s] | SPEAKER_20   | Moi, ma priorité, c'est d'être là pour les gens dans ces
+[784.07s - 785.31s] | SPEAKER_20   | moments difficiles.
+[785.37s - 787.57s] | SPEAKER_20   | Le chef conservateur prévoit déposer une motion de
+[787.65s - 789.97s] | SPEAKER_20   | non-confiance en Chambre pour faire tomber le gouvernement.
+[790.05s - 792.05s] | SPEAKER_01   | JUSTIN TRUDEAU, chef conservateur, Québec
+[792.11s - 794.30s] | SPEAKER_01   | du Canada
+[794.36s - 796.50s] | SPEAKER_01   | Vote avec les conservateurs de gros bon sens pour déclencher
+[796.58s - 797.78s] | SPEAKER_01   | des élections.
+[797.84s - 799.70s] | SPEAKER_14   | JUSTIN TRUDEAU, chef conservateur, Québec
+[799.78s - 800.68s] | SPEAKER_14   | du Canada
+[800.68s - 803.68s] | SPEAKER_14   | que les gens veulent voir, c'est de parler d'élection maintenant.
+[803.74s - 806.68s] | SPEAKER_14   | Le Bloc québécois, lui, n'est pas pressé et pourrait même
+[806.76s - 809.76s] | SPEAKER_20   | collaborer avec les libéraux minoritaires.
+[809.82s - 812.70s] | SPEAKER_00   | JOSEPH JAUGMIT-SINGH, directeur, Bloc québécois
+[812.76s - 814.70s] | SPEAKER_00   | du Québec
+[814.76s - 817.70s] | SPEAKER_00   | Nous, c'est une fenêtre d'opportunité pour le Bloc
+[817.76s - 820.70s] | SPEAKER_20   | québécois qui s'ouvre, qui fait en sorte qu'on pourra
+[820.76s - 823.70s] | SPEAKER_20   | davantage défendre les intérêts des Québécois.
+[823.76s - 826.70s] | SPEAKER_20   | JAUGMIT-SINGH veut se donner les coups des franches en se
+[826.78s - 829.70s] | SPEAKER_20   | dissociant des libéraux qui le tirent vers le bas afin de mieux
+[829.70s - 832.14s] | SPEAKER_20   | de la reprise des travaux vient de rendre la dynamique
+[832.20s - 834.70s] | SPEAKER_20   | parlementaire beaucoup plus précaire.
+[834.78s - 837.71s] | SPEAKER_17   | On en vient au sommet Chine-Afrique. Pékin s'engage
+[837.79s - 840.29s] | SPEAKER_17   | à louer au continent africain 50 milliards de dollars
+[840.35s - 842.79s] | SPEAKER_17   | de financement ces trois prochaines années. C'est ce
+[842.85s - 845.19s] | SPEAKER_17   | qu'a déclaré le président chinois Xi Jinping en ouverture
+[845.25s - 848.23s] | SPEAKER_17   | de ce forum. Les précisions de Grégory Fontana.
+[848.29s - 852.44s] | SPEAKER_05   | GRIGORY FONTANA, président du Chine-Afrique
+[852.52s - 854.58s] | SPEAKER_05   | Quand le premier partenaire commercial du continent sort
+[854.64s - 856.76s] | SPEAKER_05   | une nouvelle fois le chéquier, c'est la promesse d'un soutien
+[856.82s - 858.76s] | SPEAKER_05   | financier de 50 milliards de dollars sur trois ans
+[858.82s - 860.82s] | SPEAKER_05   | sous forme de prêts, avec à la clé la création
+[860.82s - 866.22s] | SPEAKER_05   | la création d'un million d'emplois et la chine se dit prête à approfondir sa coopération avec
+[866.22s - 872.75s] | SPEAKER_02   | l'afrique à tous les niveaux la chine a décidé de retirer les taxes d'importation sur les produits
+[872.75s - 877.97s] | SPEAKER_02   | venant de tous les pays les moins avancés qui ont établi des relations diplomatiques avec nous
+[877.97s - 883.17s] | SPEAKER_05   | l'ouverture du marché chinois c'était déjà une promesse il ya trois ans lors du forum de dakar
+[883.17s - 888.51s] | SPEAKER_05   | sur la coopération sino africaine et qu'un promettait de porter ses importations provenance
+[888.51s - 893.19s] | SPEAKER_05   | de l'Afrique à hauteur de 300 milliards de dollars, elles ont timidement dépassé les 100
+[893.19s - 898.27s] | SPEAKER_05   | milliards l'an passé en raison notamment de la chute des cours des matières premières. Les
+[898.27s - 903.27s] | SPEAKER_05   | attentes africaines sont nombreuses face aux géants chinois et pas uniquement dans le domaine économique.
+[903.27s - 910.91s] | SPEAKER_04   | Le changement climatique provoque des ravages généralisés. Le monde prend du retard dans ses
+[910.91s - 915.81s] | SPEAKER_04   | efforts pour atteindre les objectifs de développement durable. La concurrence mondiale
+[915.81s - 922.11s] | SPEAKER_04   | pour les minerais essentiels alimente les rivalités géopolitiques les ressources naturelles africaines
+[922.11s - 926.77s] | SPEAKER_05   | dont la chine met tout en oeuvre pour en garder un accès privilégié notamment au niveau du cuivre de
+[926.77s - 931.53s] | SPEAKER_05   | l'or et du lithium ces vingt dernières années ce sont des centaines de milliers d'ouvriers
+[931.53s - 936.63s] | SPEAKER_05   | et d'ingénieurs chinois qui ont été envoyés sur le continent pour mener à bien les grands projets
+[936.63s - 942.21s] | SPEAKER_05   | la chine qui ne cesse de consolider sa position de leader mondial dans les énergies renouvelables
+[942.21s - 948.35s] | SPEAKER_18   | renouvelables. Le partenariat Chine-Afrique peut mener la révolution des énergies renouvelables.
+[948.97s - 953.95s] | SPEAKER_18   | Il peut être le catalyseur de transitions clés dans les domaines des systèmes alimentaires et
+[953.95s - 959.29s] | SPEAKER_05   | de la connectivité numérique. Au-delà des investissements en tout genre, pour les pays
+[959.29s - 963.47s] | SPEAKER_05   | africains, le principal enjeu est de convaincre la Chine de la nécessité de rééquilibrer leurs
+[963.47s - 968.41s] | SPEAKER_05   | échanges. De nombreux pays sont lourdement endettés en raison justement des prêts chinois,
+[968.41s - 971.49s] | SPEAKER_05   | dont les investissements profitent avant tout à Pékin.
+[972.92s - 975.92s] | SPEAKER_17   | Elle avait couru le récent marathon des Jeux Olympiques de Paris.
+[976.08s - 977.84s] | SPEAKER_17   | Rebecca Cheptegei est morte.
+[978.06s - 983.14s] | SPEAKER_17   | L'athlète ougandaise avait été aspergée d'essence et brûlée par son ex-compagnon devant ses enfants.
+[983.30s - 984.70s] | SPEAKER_17   | C'était dimanche dernier au Kenya.
+[985.26s - 988.50s] | SPEAKER_17   | Brûlée à plus de 80%, elle n'a donc pas pu être sauvée par les médecins.
+[988.50s - 991.44s] | SPEAKER_17   | Son ex-compagnon hospitalisé est brûlé à 30%.
+[991.44s - 994.22s] | SPEAKER_17   | Rebecca Cheptegei avait 33 ans.
+[995.53s - 998.81s] | SPEAKER_17   | La suite à présent du voyage du pape François à Jakarta en Indonésie.
+[998.81s - 1002.13s] | SPEAKER_17   | Le chef de l'église catholique a prié dans l'immense mosquée d'Istiklal,
+[1002.29s - 1004.55s] | SPEAKER_17   | capable d'accueillir jusqu'à 200 000 fidèles.
+[1004.67s - 1006.35s] | SPEAKER_17   | C'est la plus grande mosquée d'Asie du Sud-Est.
+[1006.83s - 1010.53s] | SPEAKER_17   | Une rencontre interreligieuse au cours de laquelle le souverain pontife a pris la parole.
+[1012.44s - 1015.16s] | SPEAKER_03   | Je vous encourage à poursuivre sur cette voie,
+[1015.46s - 1019.26s] | SPEAKER_03   | afin que tous ensemble, chacun cultivant sa propre spiritualité
+[1019.26s - 1023.96s] | SPEAKER_03   | et pratiquant sa propre religion, nous puissions marcher à la recherche de Dieu
+[1023.96s - 1026.86s] | SPEAKER_03   | et contribuer à construire des sociétés ouvertes,
+[1026.86s - 1037.12s] | SPEAKER_03   | Fondée sur le respect réciproque et l'amour mutuel, capable de se prémunir contre la rigidité, le fondamentalisme et l'extrémisme, qui sont toujours dangereux et jamais justifiables.
+[1038.18s - 1047.44s] | SPEAKER_17   | Et c'est un sujet que connaît bien le pape François, à fait des sujets environnementaux, le fléau du plastique, la pollution plastique qui ne cesse de s'aggraver.
+[1047.88s - 1053.48s] | SPEAKER_17   | La dernière étude de la revue Nature dresse même un constat accablant, comme nous le précise Florent Krebseg.
+[1054.59s - 1059.57s] | SPEAKER_02   | Cette étude n'est pas la première sur la pollution du plastique, mais celle-ci est mondiale.
+[1060.23s - 1067.63s] | SPEAKER_02   | Les auteurs des chercheurs de l'université de Leeds se sont appuyés sur les données de plus de 50 000 villes dans le monde.
+[1068.05s - 1073.75s] | SPEAKER_02   | Il s'agit d'une observation sur les mécanismes par lesquels les objets en plastique deviennent une pollution.
+[1074.69s - 1079.09s] | SPEAKER_02   | En 2020, 400 millions de tonnes de plastique ont été produites sur Terre.
+[1079.09s - 1084.77s] | SPEAKER_02   | La même année, 52 millions de tonnes de plastique ont été retrouvées dans la nature.
+[1085.37s - 1089.93s] | SPEAKER_18   | Nous sommes confrontés à un défi majeur dans l'ensemble de l'hémisphère sud.
+[1090.89s - 1098.33s] | SPEAKER_18   | Selon nos estimations, 1,2 milliard de personnes vivent sans aucun service de collecte des déchets.
+[1099.19s - 1105.03s] | SPEAKER_18   | Ces personnes n'ont donc pas d'autre choix que de jeter ou de brûler ces déchets, ce qui entraîne cette pollution plastique.
+[1105.03s - 1110.09s] | SPEAKER_02   | Les pays les plus touchés sont ceux de l'Afrique subsaharienne et de l'Asie du Sud-Est.
+[1110.65s - 1117.61s] | SPEAKER_02   | Le plastique à l'abandon se fragmente en micro-particules qui peuvent mettre des milliers d'années à se dégrader.
+[1118.07s - 1121.31s] | SPEAKER_02   | Plus de la moitié de ces plastiques à l'abandon finissent brûlés.
+[1121.61s - 1130.59s] | SPEAKER_02   | Mais ce brûlage à ciel ouvert entraîne des dommages considérables pour la santé humaine et une dispersion beaucoup plus large de la pollution.
+[1131.13s - 1134.27s] | SPEAKER_02   | Cette étude confirme ce que d'autres recherches avaient révélé.
+[1134.27s - 1144.47s] | SPEAKER_02   | Le plastique est aujourd'hui partout, aussi bien sur le sommet de l'Everest que dans l'endroit le plus profond de la planète, la fosse des Mariannes dans le Pacifique.
+[1145.99s - 1148.51s] | SPEAKER_18   | Nous ne pouvons pas dire que c'est le problème des autres.
+[1149.05s - 1156.09s] | SPEAKER_18   | Ce plastique qui est libéré quelque part, très loin de nous, nous concernera où que nous soyons dans le monde au cours des prochaines décennies.
+[1156.73s - 1158.95s] | SPEAKER_18   | Cela va toucher nos enfants et notre environnement.
+[1158.95s - 1163.69s] | SPEAKER_18   | Donc l'endroit où se trouve la source de la pollution plastique n'a pas d'importance.
+[1163.69s - 1168.01s] | SPEAKER_18   | C'est quelque chose qui a des implications à terme pour l'ensemble de la planète.
+[1172.17s - 1176.41s] | SPEAKER_02   | À la question, y a-t-il une prise de conscience sur le sujet ?
+[1176.41s - 1178.05s] | SPEAKER_02   | L'OCDE a une réponse.
+[1178.47s - 1185.63s] | SPEAKER_02   | L'Organisation internationale affirme que l'usage du plastique dans le monde devrait tripler d'ici à 2060.
+[1187.40s - 1191.88s] | SPEAKER_17   | Devenir reine à seulement 27 ans, c'est l'histoire de Ngawai Ono Itepo.
+[1191.88s - 1194.58s] | SPEAKER_17   | Ça se passe en Nouvelle-Zélande, le récit de Mèvalo.
+[1196.93s - 1199.27s] | SPEAKER_09   | Le roi est mort, vive la reine.
+[1200.43s - 1205.57s] | SPEAKER_09   | Accueilli par des danses et des chants, Ngawayono Itepo fait son entrée dans le Marae,
+[1206.11s - 1209.89s] | SPEAKER_09   | lieu sacré, dédié aux rituels et aux cérémonies dans la culture maori.
+[1210.61s - 1215.31s] | SPEAKER_09   | A la surprise générale, c'est elle que les chefs de cette population autochtone de Nouvelle-Zélande
+[1215.31s - 1219.05s] | SPEAKER_09   | ont désigné plutôt que son frère aîné pour succéder à son père,
+[1219.63s - 1221.25s] | SPEAKER_09   | dont la dépouille repose à ses côtés.
+[1221.93s - 1224.35s] | SPEAKER_09   | Une entorse à la tradition qui ne déplait pas.
+[1226.21s - 1230.69s] | SPEAKER_13   | Nous sommes extrêmement heureux que Ngawai Onoite Po soit notre nouvelle reine.
+[1230.87s - 1236.19s] | SPEAKER_13   | C'est la meilleure personne pour ce poste et vous verrez sur les visages de tout le monde ici que nous sommes tous d'accord.
+[1237.87s - 1243.89s] | SPEAKER_09   | La plus jeune et unique fille du roi Tuetia parle couramment la langue de son peuple et connaît parfaitement sa culture.
+[1244.45s - 1245.33s] | SPEAKER_09   | De précieux atouts.
+[1246.09s - 1249.95s] | SPEAKER_09   | Âgée de 27 ans, elle est le 8e monarque maori et la deuxième reine.
+[1250.55s - 1255.17s] | SPEAKER_09   | Avant elle, sa grand-mère a occupé le trône pendant 40 ans, jusqu'en août 2006.
+[1255.93s - 1258.29s] | SPEAKER_09   | Date à laquelle son fils lui a succédé.
+[1258.91s - 1261.43s] | SPEAKER_09   | Il s'est éteint vendredi dernier à l'âge de 69 ans.
+[1262.05s - 1265.03s] | SPEAKER_09   | Il venait de célébrer le 18e anniversaire de son couronnement.
+[1265.85s - 1270.21s] | SPEAKER_09   | La foule est venue aussi pour assister à ses funérailles, non sans émotion.
+[1270.73s - 1275.21s] | SPEAKER_09   | Oui, je suis dévastée, dévastée de le perdre à un si jeune âge.
+[1275.73s - 1279.37s] | SPEAKER_13   | Mais vous savez, c'est l'espérance de vie d'un homme maori, 69 ans.
+[1281.07s - 1283.23s] | SPEAKER_09   | Les guerriers maoris se préparent à ramer.
+[1284.05s - 1288.87s] | SPEAKER_09   | C'est eux qui sont chargés de transporter le cercueil du défunt souverain le long du fleuve Waikato,
+[1289.41s - 1291.75s] | SPEAKER_09   | à bord d'une waka, une pirogue de guerre.
+[1292.27s - 1296.53s] | SPEAKER_09   | Un dernier voyage pour un roi aimé, fervent défenseur des droits des maoris,
+[1296.95s - 1299.95s] | SPEAKER_09   | qui représente 17% de la population néo-zélandaise.
+[1300.53s - 1304.21s] | SPEAKER_09   | Des droits menacés par le gouvernement conservateur au pouvoir depuis presque un an,
+[1304.73s - 1309.95s] | SPEAKER_09   | et qui remet en question le traité qui les garantit, signé en 1840 par les Britanniques et les chefs maoris
+[1309.95s - 1315.53s] | SPEAKER_09   | de l'île nord de la Nouvelle-Zélande, leur terre ancestrale, appelée Aotearoa.
+[1316.45s - 1321.87s] | SPEAKER_16   | Ce qu'il a fait à travers Aotearoa pour unir autant de personnes qui ne sont pas souvent d'accord,
+[1322.09s - 1325.67s] | SPEAKER_16   | c'est probablement un très bon indicateur de l'héritage qu'il a laissé ici.
+[1326.23s - 1329.53s] | SPEAKER_16   | Tout ce qu'il a fait grâce au respect, grâce à la différence, grâce à l'amour.
+[1330.53s - 1334.27s] | SPEAKER_09   | A Dodome, la dépouille est ensuite accompagnée vers sa dernière demeure.
+[1334.27s - 1338.99s] | SPEAKER_09   | Au sommet de la montagne Topiri où reposent les autres membres d'une monarchie
+[1338.99s - 1342.65s] | SPEAKER_09   | fondée il y a plus de 160 ans pour unir le peuple maori.
+[1343.47s - 1346.05s] | SPEAKER_09   | Le roi Charles III est le chef de l'État de la Nouvelle-Zélande.
+[1346.59s - 1349.51s] | SPEAKER_09   | Comme ses prédécesseurs, la Nouvelle-Reine n'a pas de statut juridique.
+[1350.57s - 1353.63s] | SPEAKER_09   | Ses sujets voient néanmoins en elle une nouvelle aube.
+[1354.59s - 1357.39s] | SPEAKER_17   | La fusée a décollé sans encombre de Kourou en Guyane.
+[1357.63s - 1360.27s] | SPEAKER_17   | Le dernier lanceur européen, Vega, a réussi à mettre en orbite
+[1360.27s - 1364.51s] | SPEAKER_17   | le satellite d'observation Sentinel-2C du programme de l'Union européenne Copernicus.
+[1364.51s - 1368.55s] | SPEAKER_17   | Voilà qui signe le retour de l'Europe dans l'espace avant de refermer cette première partie.
+[1368.55s - 1378.47s] | SPEAKER_17   | Regardez cette image, Michel Barnier, nouveau Premier ministre français, s'entretient en ce moment même à Matignon avec Gabriel Attal, son prédécesseur.
+[1378.87s - 1385.25s] | SPEAKER_17   | Emmanuel Macron a choisi donc Michel Barnier. On y revient dans le grand angle, mais tout de suite l'économie avec Démetre Korkmaz.
+[1385.77s - 1401.30s] | SPEAKER_06   | Le journal de l'éco, c'est sur TV5, monde bienvenu à tous.
+[1401.70s - 1404.96s] | SPEAKER_06   | Aujourd'hui, on s'intéresse aux matières premières, à l'acier plus précisément.
+[1404.96s - 1414.16s] | SPEAKER_06   | Aux Etats-Unis, le dossier s'est invité au cœur de la campagne présidentielle depuis la proposition de Nippon Steel de racheter US Steel pour 14 milliards de dollars.
+[1414.66s - 1423.08s] | SPEAKER_06   | L'affaire n'aurait sans doute pas fait grand bruit si l'entreprise américaine n'avait pas été implantée en Pennsylvanie, un état-clé susceptible de faire basculer le vote.
+[1423.48s - 1434.00s] | SPEAKER_06   | Selon le Washington Post, Joe Biden s'apprêterait à bloquer la vente afin de donner toutes les chances à Kamala Harris de s'imposer auprès de l'électorat ouvrier au risque d'ouvrir un autre front.
+[1434.40s - 1437.34s] | SPEAKER_06   | cette fois avec le conseil d'administration et les actionnaires du Estil,
+[1437.42s - 1441.36s] | SPEAKER_06   | qui, favorables à la fusion, menacent de mettre en place un plan de licenciement
+[1441.36s - 1444.78s] | SPEAKER_06   | en cas d'échec de l'opération avec l'acieriste japonais.
+[1445.28s - 1449.62s] | SPEAKER_06   | L'éventualité d'un blocage a fait chuter de presque 17% l'action du Estil,
+[1449.72s - 1451.22s] | SPEAKER_06   | qui est au plus bas depuis un an.
+[1451.88s - 1454.74s] | SPEAKER_06   | Cette affaire survient dans un climat tendu pour le secteur,
+[1454.74s - 1458.52s] | SPEAKER_06   | qui tente de faire tant bien que mal face à la surabondance de l'acier chinois,
+[1458.92s - 1461.24s] | SPEAKER_06   | vendu à des prix défiant toute concurrence.
+[1461.24s - 1467.08s] | SPEAKER_06   | Baostil produit à lui seul la moitié de la production mondiale, soit plus d'un milliard de tonnes.
+[1467.40s - 1473.66s] | SPEAKER_06   | Ses exportations pourraient dépasser 100 millions de tonnes cette année, soit son plus haut niveau depuis 2016.
+[1475.06s - 1479.42s] | SPEAKER_06   | Au Royaume-Uni, le gouvernement approuve un nombre record de projets d'énergie renouvelable.
+[1479.90s - 1487.34s] | SPEAKER_06   | 131 projets ont été retenus à l'issue d'un appel d'offres entre éoliens, terrestres, maritimes, énergie solaire ou marées motrices.
+[1487.34s - 1493.24s] | SPEAKER_06   | Ces projets devraient alimenter l'équivalent de 11 millions de foyers pour un peu moins de 10 gigawatts annoncés.
+[1493.82s - 1497.36s] | SPEAKER_06   | Le gouvernement travailliste a l'ambition de faire du Royaume-Uni un leader mondial
+[1497.36s - 1503.04s] | SPEAKER_06   | grâce notamment à une nouvelle entreprise publique, la Great British Energy, dotée de 10 milliards d'euros.
+[1504.32s - 1508.16s] | SPEAKER_06   | Taïwan accueille le Semicon, la foire annuelle des semi-conducteurs.
+[1508.38s - 1512.36s] | SPEAKER_06   | 50 pays exposent cette année leurs dernières innovations en la matière.
+[1512.84s - 1515.24s] | SPEAKER_06   | Cette édition a été inaugurée par le Premier ministre
+[1515.24s - 1519.66s] | SPEAKER_06   | qui a fait de cette industrie l'alpha et l'oméga de sa souveraineté économique et politique.
+[1520.12s - 1524.16s] | SPEAKER_06   | Le secteur en pleine croissance pourrait générer des revenus plus importants encore cette année.
+[1525.94s - 1530.92s] | SPEAKER_02   | En termes de revenus, nous espérons croître de plus de 30% par rapport aux années précédentes,
+[1531.10s - 1533.20s] | SPEAKER_02   | ce qui est notre principal objectif économique.
+[1533.62s - 1537.82s] | SPEAKER_02   | Mais surtout, nous espérons faire connaître la valeur de Taïwan au reste du monde.
+[1540.04s - 1543.22s] | SPEAKER_06   | En Allemagne, les syndicats promettent une résistance acharnée
+[1543.22s - 1545.26s] | SPEAKER_06   | ou fermeture d'usines prévues par Volkswagen.
+[1545.84s - 1550.00s] | SPEAKER_06   | Le plan d'économie sans précédent fait trembler le berceau du constructeur allemand.
+[1550.34s - 1555.30s] | SPEAKER_06   | Le plus grand groupe européen tente d'économiser 10 milliards d'euros face à la baisse drastique des ventes.
+[1555.68s - 1561.70s] | SPEAKER_06   | Pour Volkswagen, la baisse représente l'équivalent de 500 000 voitures par an, soit deux usines à fermer.
+[1562.96s - 1564.46s] | SPEAKER_06   | Et pour finir, direction le Brésil.
+[1564.68s - 1566.84s] | SPEAKER_06   | L'interdiction de X profite à Blue Sky.
+[1567.10s - 1570.54s] | SPEAKER_06   | Le jeune réseau social a gagné 2 millions d'utilisateurs en une semaine.
+[1570.54s - 1573.96s] | SPEAKER_06   | lancé en 2023 par Jack Dorsey, l'ex-patron de Twitter.
+[1574.14s - 1576.94s] | SPEAKER_06   | Blue Sky est présenté comme une alternative à X.
+[1577.38s - 1580.56s] | SPEAKER_06   | La plateforme cumule à ce jour plus de 8,5 millions d'abonnés.
+[1580.70s - 1586.20s] | SPEAKER_06   | C'est encore bien loin derrière X et ses 174 millions d'utilisateurs mensuels.
+[1586.82s - 1589.62s] | SPEAKER_06   | Voilà, c'est la fin de ce journal de l'écho. Merci de votre fidélité.

@@ -1,0 +1,307 @@
+INTERVALLE           | LOCUTEUR     | TEXTE
+----------------------------------------------------------------------------------------------------
+[010.01s - 013.45s] | SPEAKER_02   | Soyez les bienvenus dans 64 minutes. Merci d'avoir choisi TV5MONDE.
+[013.55s - 017.25s] | SPEAKER_02   | À la une de l'actualité, le procès en appel de Christophe Gless.
+[017.47s - 020.33s] | SPEAKER_02   | Ça se passe en ce moment même devant le tribunal de Tizi Ouzou.
+[020.39s - 024.57s] | SPEAKER_02   | Le parquet a requis 10 ans de prison. Le verdict est attendu d'une minute à l'autre.
+[024.95s - 027.77s] | SPEAKER_02   | Le journaliste français, on le rappelle, est incarcéré depuis près de 6 mois,
+[027.91s - 029.67s] | SPEAKER_02   | notamment pour apologie du terrorisme.
+[030.11s - 034.49s] | SPEAKER_02   | Avec nous en direct dans quelques instants, Thibault Brutin, directeur général de Reporters sans frontières.
+[035.01s - 039.85s] | SPEAKER_02   | Donald Trump s'en prend violemment aux immigrés somaliens en les qualifiant de déchets.
+[040.11s - 042.09s] | SPEAKER_02   | Il y a les paroles et il y a aussi les actes.
+[042.41s - 046.07s] | SPEAKER_02   | Le président américain suspend les demandes de visa en provenance de 19 pays,
+[046.37s - 048.35s] | SPEAKER_02   | notamment la Somalie, mais aussi l'Afghanistan.
+[048.53s - 051.31s] | SPEAKER_02   | Et ce, après la fusillade perpétrée par un Afghan,
+[051.81s - 055.31s] | SPEAKER_02   | une attaque qui a coûté la vie à une militaire de la garde nationale américaine.
+[055.75s - 059.35s] | SPEAKER_02   | Emmanuel Macron est arrivé en Chine pour une visite d'État de trois jours.
+[059.35s - 063.91s] | SPEAKER_02   | Le président français va tenter de rééquilibrer les relations commerciales entre les deux pays.
+[063.91s - 069.59s] | SPEAKER_02   | Le constat est sans appel. La France accuse un déficit commercial de 47 milliards d'euros avec Pékin.
+[070.03s - 071.91s] | SPEAKER_02   | C'est le double d'il y a 10 ans.
+[072.53s - 076.43s] | SPEAKER_02   | La page culture avec le film La petite cuisine de Mehdi.
+[076.63s - 079.01s] | SPEAKER_02   | Une exploration identitaire qui ne manque pas de piquant.
+[079.13s - 083.47s] | SPEAKER_02   | Nous le verrons. Pascal Bourgo a rencontré le réalisateur Amine Adjina.
+[084.25s - 090.35s] | SPEAKER_02   | 64 débats. Comment lutter contre la désinformation sur les questions liées au climat ?
+[090.35s - 091.85s] | SPEAKER_02   | Quelles solutions sont-elles possibles ?
+[091.85s - 094.57s] | SPEAKER_02   | Vous entendrez plusieurs spécialistes sur notre antenne.
+[094.63s - 095.71s] | SPEAKER_02   | 64 minutes, c'est parti.
+[101.17s - 104.11s] | SPEAKER_02   | Christophe Gleize attend donc toujours d'être fixé sur son sort.
+[104.23s - 107.09s] | SPEAKER_02   | Son procès en appel a débuté ce matin à Tiziouzou.
+[107.15s - 108.39s] | SPEAKER_02   | Il se poursuit à l'heure qu'il est.
+[108.87s - 110.81s] | SPEAKER_02   | Le journaliste français a pris la parole.
+[111.01s - 113.15s] | SPEAKER_02   | Il demande la clémence de la justice algérienne.
+[113.25s - 115.99s] | SPEAKER_02   | Il affirme avoir commis, dit-il, beaucoup d'erreurs,
+[116.29s - 119.29s] | SPEAKER_02   | mais aussi avec une bonne foi et de la bonne intention
+[119.29s - 121.69s] | SPEAKER_02   | lors de son reportage, le récit de Sophie Goldstein.
+[123.40s - 126.50s] | SPEAKER_01   | Christophe Gleize, 36 ans, journaliste sportif,
+[126.50s - 134.08s] | SPEAKER_01   | né en terre de rugby. Sa passion à lui, c'est le foot, l'Afrique où il a vécu enfant, la littérature et l'écriture
+[134.08s - 141.56s] | SPEAKER_01   | qu'il aide à tenir en prison, selon sa famille. 19 mois de privation de liberté depuis l'arrestation de ce reporter français
+[141.56s - 148.18s] | SPEAKER_01   | en Kabylie pour des contacts pris à partir de 2015 avec des dirigeants de la jeunesse sportive de Kabylie,
+[148.60s - 154.50s] | SPEAKER_01   | un grand club algérien. Parmi eux, un responsable du mouvement pour l'autodétermination de la Kabylie,
+[154.50s - 157.82s] | SPEAKER_01   | classé terroriste par Alger depuis 2021.
+[158.64s - 161.56s] | SPEAKER_01   | En juin, au plus fort de la crise entre Paris et Alger,
+[162.06s - 163.98s] | SPEAKER_01   | première condamnation le concernant.
+[164.40s - 167.06s] | SPEAKER_01   | Sept ans de prison pour apologie du terrorisme
+[167.06s - 169.96s] | SPEAKER_01   | et possession de publications à but de propagande
+[169.96s - 171.58s] | SPEAKER_01   | nuisante à l'intérêt national.
+[172.20s - 176.78s] | SPEAKER_01   | Ce 3 décembre, c'est son procès en appel à Tizi Ouzou, en Kabylie.
+[177.56s - 178.42s] | SPEAKER_09   | Beaucoup d'espoir.
+[178.42s - 181.64s] | SPEAKER_09   | Après, encore une fois, ce n'est pas entre nos mains.
+[181.64s - 186.78s] | SPEAKER_09   | Donc nous, on a juste une envie, c'est qu'il rentre dès demain, mais ce n'est pas entre nos mains.
+[187.76s - 193.52s] | SPEAKER_01   | Reporters sans frontières qui a médiatisé son cas met en avant une incompréhension en première instance.
+[193.96s - 195.64s] | SPEAKER_01   | Christophe n'a fait que son métier.
+[196.41s - 200.15s] | SPEAKER_08   | Si on commençait à embastiller tous les journalistes pour les contacts qu'ils ont eus,
+[200.19s - 202.23s] | SPEAKER_08   | je crois qu'on n'arrêterait pas de mettre en prison des reporters.
+[202.67s - 206.69s] | SPEAKER_08   | Donc je crois qu'il y a vraiment besoin aujourd'hui de rappeler que le journalisme, ce n'est pas un crime.
+[207.53s - 214.43s] | SPEAKER_01   | Prendre des contacts en tant que journaliste n'est pas adhérer aux opinions politiques de ses contacts, devait plaider ses avocats.
+[215.07s - 223.69s] | SPEAKER_01   | Christophe Glaise, que nous avions reçu sur le plateau de TV5 Monde, a réclamé la clémence du tribunal ce mercredi, reconnaissant des erreurs journalistiques.
+[223.69s - 233.25s] | SPEAKER_01   | Il est entré sans visa de presse en Kabylie en 2024. Mais le parquet, lui, a requis 10 ans de prison, alourdissant la peine prononcée en première instance.
+[233.25s - 239.19s] | SPEAKER_01   | Le réchauffement récent des relations franco-algériennes peut-il intercéder en sa faveur ?
+[239.19s - 244.93s] | SPEAKER_01   | Mi-novembre, l'écrivain franco-algérien Boilem Sansel avait été libéré après un an de détention.
+[246.77s - 251.47s] | SPEAKER_02   | Et parmi les principaux soutiens de Christophe Glaze, il y a donc notamment Thibault Brutin que vous venez d'entendre
+[251.47s - 253.85s] | SPEAKER_02   | et qui est avec nous en direct ce soir sur TV50.
+[253.97s - 257.95s] | SPEAKER_02   | Bonsoir Thibault Brutin, vous êtes directeur général de RSF, reporter sans frontières.
+[258.29s - 262.25s] | SPEAKER_02   | Vous suivez ce procès minute par minute, pour ne pas dire seconde par seconde.
+[262.25s - 267.84s] | SPEAKER_02   | Vous êtes à Paris. Où en est-on à l'heure qu'il est, au moment où l'on se parle ?
+[267.84s - 272.00s] | SPEAKER_08   | Écoutez, je crois que la majorité du procès est désormais derrière nous.
+[272.56s - 274.42s] | SPEAKER_08   | L'audience a commencé à 9h ce matin.
+[275.08s - 278.56s] | SPEAKER_08   | Il y a eu la lecture de l'acte d'accusation, un interrogatoire de Christophe,
+[279.14s - 284.76s] | SPEAKER_08   | le réquisitoire du procureur et puis la plaidoirie longue de ces deux avocats,
+[284.90s - 286.20s] | SPEAKER_08   | maître Bakouri et maître Daoud.
+[286.78s - 290.74s] | SPEAKER_08   | Au moment où je vous parle, à Reporters Frontières, il y a ses proches, ses amis, sa rédaction,
+[290.74s - 296.40s] | SPEAKER_08   | une partie de sa famille qui attend fébrilement le résultat de la décision des juges.
+[296.78s - 302.74s] | SPEAKER_02   | Alors une attente fébrile, vous le dites, en effet le parquet de Tiziouzou a requis 10 ans de prison.
+[302.84s - 307.00s] | SPEAKER_02   | Rappelons que Christophe Gleize, on vient de l'entendre, a été condamné en première instance à 5 ans de prison ferme.
+[307.00s - 309.32s] | SPEAKER_02   | Il est en prison depuis près de 6 mois maintenant.
+[310.30s - 314.00s] | SPEAKER_02   | Comment accueillez-vous ce réquisitoire avant donc maintenant le verdict ?
+[315.81s - 319.89s] | SPEAKER_08   | Il faut dire que le procureur avait souhaité aussi se porter en appel au même titre que Christophe.
+[319.89s - 325.83s] | SPEAKER_08   | et la première condamnation qui est de 7 ans de prison aurait pu être plus lourde, elle aurait pu être de 10 ans
+[325.83s - 332.07s] | SPEAKER_08   | et c'est ces 10 ans qu'a requis le procureur aujourd'hui, on ne s'attendait pas véritablement à autre chose
+[332.07s - 336.31s] | SPEAKER_08   | mais ça aurait été un bon signe que le procureur renonce à demander une peine aussi lourde
+[336.31s - 340.73s] | SPEAKER_08   | donc je crois que malheureusement là, la décision est entre les mains des juges
+[340.73s - 346.35s] | SPEAKER_08   | et c'est précisément pour cela que nous sommes inquiets, nous sommes confiants mais très prudents
+[346.35s - 351.83s] | SPEAKER_08   | parce que la décision peut tomber d'un instant à l'autre et il les reste à savoir ce que les juges décideront.
+[352.15s - 358.49s] | SPEAKER_02   | Et vous l'avez dit, vous avez rectifié effectivement, non pas cinq, mais sept ans de prison pour Christophe Glaise en première instance.
+[359.13s - 363.97s] | SPEAKER_02   | Ses parents sont en Algérie, les avocats nous le disaient hier sur notre antenne.
+[364.41s - 372.26s] | SPEAKER_02   | Est-ce que vous savez comment ça se passe pour eux ? Est-ce qu'ils assistent vraiment au sein même de l'audience à ce qui est en train de se passer ?
+[372.26s - 377.26s] | SPEAKER_08   | Absolument. Ils sont au plus près de ce qui se produit dans le tribunal.
+[377.50s - 383.86s] | SPEAKER_08   | Ils sont d'ailleurs aux côtés de Christophe, Christophe qu'ils ont pu voir à plusieurs reprises en prison au cours des derniers mois.
+[384.38s - 389.42s] | SPEAKER_08   | Et je crois que c'est important de souligner la dignité incroyable et la force de cette famille, de Christophe bien sûr,
+[389.80s - 392.36s] | SPEAKER_08   | mais aussi de sa mère, de son beau-père et de tous ceux qui les entourent.
+[392.58s - 397.27s] | SPEAKER_02   | Il a donc pris la parole, on le disait, comment va-t-il ?
+[397.27s - 401.75s] | SPEAKER_08   | Selon les témoignages qu'on a pu avoir par ses avocats et par ses proches qui ont pu lui rendre visite,
+[402.13s - 407.33s] | SPEAKER_08   | il est clair que Christophe a le moral, il est en bonne forme physique, il souffrait,
+[407.33s - 409.69s] | SPEAKER_08   | et je crois que c'est tout à son honneur de journaliste
+[409.69s - 411.23s] | SPEAKER_08   | d'être tenu à l'écart du mouvement du monde,
+[411.33s - 412.43s] | SPEAKER_08   | de ne pas être au courant des informations
+[412.43s - 416.35s] | SPEAKER_08   | et j'espère qu'il pourra très bientôt avoir le plaisir de lire un journal.
+[416.81s - 418.79s] | SPEAKER_08   | C'est en tout cas ce qu'on lui souhaite le plus rapidement possible.
+[418.97s - 422.59s] | SPEAKER_02   | Une dernière question, c'est donc un journaliste qui est jugé aujourd'hui en Algérie.
+[423.47s - 428.39s] | SPEAKER_02   | Vous, en tant que RSF, quel est votre message ce soir à quelques minutes maintenant du verdict ?
+[428.39s - 432.21s] | SPEAKER_02   | On l'a entendu, Christophe Glaise regrette certaines erreurs
+[432.21s - 435.85s] | SPEAKER_02   | mais il plaide la bonne foi lors de ce reportage,
+[435.85s - 441.85s] | SPEAKER_02   | de sa tentative de reportage. Que dites-vous ce soir, vous en tant qu'organisation qui défend les droits des journalistes à travers le monde ?
+[443.92s - 451.70s] | SPEAKER_08   | Je dis qu'il est important d'entendre la demande de clémence de Christophe Gleize, d'entendre aussi que c'est un amoureux du football africain, du football algérien.
+[452.24s - 461.68s] | SPEAKER_08   | Et je crois que jamais le journalisme n'est un crime. Et c'est pour cela qu'il est urgent que le tribunal acquitte ou en tout cas propose une peine clémente à Christophe Gleize.
+[461.68s - 464.82s] | SPEAKER_02   | – Merci beaucoup Thibault Brutin d'avoir été avec nous,
+[464.90s - 466.74s] | SPEAKER_02   | directeur général de Reporters sans frontières.
+[466.90s - 471.54s] | SPEAKER_02   | Et évidemment, nous vous tenons au courant dans ce journal du verdict
+[471.54s - 475.14s] | SPEAKER_02   | qui s'apprête à être délivré par les juges algériens,
+[475.30s - 477.24s] | SPEAKER_02   | les juges du tribunal de Tizi Ouzou.
+[477.68s - 480.40s] | SPEAKER_02   | Toujours à propos de l'Algérie, mais sur un tout autre sujet,
+[480.64s - 484.72s] | SPEAKER_02   | le pape Léon XIV souhaite se rendre en Algérie pour son prochain voyage,
+[484.96s - 487.70s] | SPEAKER_02   | déclaration du chef de l'Église catholique à son retour de Beyrouth,
+[488.14s - 491.66s] | SPEAKER_02   | capitale libanaise, dans l'avion qui le transportait face à des journalistes
+[491.66s - 492.82s] | SPEAKER_02   | On écoute Léon XIV.
+[497.56s - 499.50s] | SPEAKER_03   | J'espère faire un voyage en Afrique.
+[499.84s - 501.10s] | SPEAKER_03   | Ce sera peut-être le prochain.
+[503.20s - 504.34s] | SPEAKER_03   | A confirmer l'Afrique.
+[510.47s - 515.01s] | SPEAKER_10   | Personnellement, j'espère aller en Algérie pour visiter les lieux qui ont marqué la vie de Saint-Augustin.
+[515.01s - 525.95s] | SPEAKER_10   | Mais aussi pour poursuivre le dialogue et créer des ponts entre le monde chrétien et le monde musulman.
+[527.13s - 530.47s] | SPEAKER_02   | Steve Witkoff est reparti bredouille de Moscou hier.
+[530.59s - 534.35s] | SPEAKER_02   | L'émissaire américain n'a pas obtenu d'avancées concrètes face à Vladimir Poutine.
+[534.87s - 537.45s] | SPEAKER_02   | Et au lendemain de cette rencontre, la Russie communique.
+[537.55s - 543.07s] | SPEAKER_02   | Elle affirme que la question clé de la participation de l'Ukraine à l'OTAN a été discutée lors de ce tête-à-tête.
+[543.07s - 550.45s] | SPEAKER_02   | C'est dans ce contexte que plusieurs pays de cette même alliance atlantique annoncent plus d'un milliard d'aides militaires supplémentaires à l'armée ukrainienne,
+[550.55s - 557.99s] | SPEAKER_02   | qui est toujours en grande difficulté, notamment du côté de Pokrovsk, une ville stratégique que la Russie revendique avoir prise sous son contrôle.
+[558.79s - 563.37s] | SPEAKER_02   | L'Union européenne veut définitivement couper les ponts avec la Russie en matière énergétique.
+[563.49s - 565.63s] | SPEAKER_02   | C'est bien entendu lié à l'invasion de l'Ukraine.
+[566.07s - 571.71s] | SPEAKER_02   | Un accord est intervenu durant la nuit pour interdire progressivement les importations de gaz en provenance de Russie.
+[571.71s - 574.31s] | SPEAKER_02   | Un accord court sous la vente d'Air Lyon a salué.
+[574.97s - 580.45s] | SPEAKER_05   | Aujourd'hui, en effet, est un jour historique pour notre Union.
+[580.97s - 585.01s] | SPEAKER_05   | Hier soir, nous sommes parvenus à un accord provisoire sur la proposition de la Commission
+[585.01s - 588.71s] | SPEAKER_05   | visant à supprimer progressivement les combustibles fossiles russes.
+[589.71s - 592.03s] | SPEAKER_05   | Nous tournons la page et nous la tournons pour de bon.
+[592.09s - 598.33s] | SPEAKER_05   | C'est l'aube d'une nouvelle ère, celle de l'indépendance énergétique totale de l'Europe vis-à-vis de la Russie.
+[598.33s - 604.89s] | SPEAKER_02   | Et pour aller plus loin, direction Bruxelles, en Belgique, où nous attend notre correspondant Paul Germain.
+[605.27s - 610.22s] | SPEAKER_02   | Bonsoir Paul, peut-on parler ce soir du Nouvel Air ?
+[610.22s - 614.70s] | SPEAKER_04   | Eh bien Mohamed, il faut dire que cet accord était déjà dans les tuyaux, sans jeu de mots.
+[615.14s - 618.32s] | SPEAKER_04   | La décision avait été prise lors du dernier sommet des 27 mai.
+[618.72s - 622.00s] | SPEAKER_04   | L'accord a maintenant été enterriné par le Parlement européen.
+[622.00s - 627.82s] | SPEAKER_04   | Pratiquement, les Européens ne pourront plus acheter de gaz liquéfié à partir de l'année 2026
+[627.82s - 632.56s] | SPEAKER_04   | et plus de gaz livré par Gazoduc à partir de l'automne 2027.
+[632.98s - 637.76s] | SPEAKER_04   | Cela dit, la part du gaz russe en Europe a déjà fortement baissé.
+[637.90s - 639.60s] | SPEAKER_04   | Elle était de 45% avant la guerre.
+[639.94s - 642.28s] | SPEAKER_04   | Elle n'est plus que de 13% aujourd'hui.
+[642.42s - 645.52s] | SPEAKER_04   | Mais certains pays sont plus dépendants, comme la Hongrie.
+[645.88s - 649.76s] | SPEAKER_04   | Et vous savez que Viktor Orban a d'ailleurs menacé de ne pas respecter
+[649.76s - 652.52s] | SPEAKER_04   | les interdictions qui émanent de Bruxelles.
+[652.62s - 654.48s] | SPEAKER_04   | Bref, Orban, pareil à lui-même.
+[655.14s - 658.32s] | SPEAKER_02   | Et les Européens, Paul, qui sont donc fiers de cet accord sur le gaz russe.
+[658.38s - 664.84s] | SPEAKER_02   | Il y a en revanche un autre dossier qui fâche, c'est celui des avoirs russes bloqués en Europe et précisément et principalement en Belgique.
+[667.58s - 672.36s] | SPEAKER_04   | Effectivement, Mohamed, vous savez que beaucoup de pays européens ont leurs caisses qui sont vides.
+[672.48s - 678.42s] | SPEAKER_04   | Alors pour continuer à aider l'Ukraine, Ursula von der Leyen a proposé ce midi deux solutions.
+[678.42s - 682.16s] | SPEAKER_04   | La première, c'est de faire un nouvel emprunt européen commun.
+[682.16s - 690.26s] | SPEAKER_04   | Mais on voit bien que c'est la deuxième solution qui est favorisée, à savoir utiliser les avoirs russes bloqués en Europe et en particulier en Belgique.
+[690.38s - 693.16s] | SPEAKER_04   | Il y en a quand même pour 210 milliards d'euros.
+[693.36s - 698.70s] | SPEAKER_04   | Mais il faut rassurer le Premier ministre belge, Bart De Boeuvre, qui veut des garanties juridiques.
+[698.82s - 706.66s] | SPEAKER_04   | Parce que si la Russie introduisait un recours devant des instances internationales et qu'il fallait rembourser ces 210 milliards à Moscou,
+[707.04s - 710.42s] | SPEAKER_04   | la Belgique ne veut pas être la seule à payer les pots cassés.
+[710.42s - 724.22s] | SPEAKER_04   | Alors Ursula von der Leyen s'est montrée rassurante, elle a dit qu'il y avait des garanties, mais Barth de Wever a déclaré de son côté que les Russes avaient fait savoir qu'en cas de saisie, la Belgique allait le sentir passer pour l'éternité.
+[724.38s - 730.92s] | SPEAKER_04   | Et l'éternité, c'est quand même une longue période, a dit Barth de Wever, ce qui prouve qu'il garde le sens de l'humour.
+[730.92s - 740.88s] | SPEAKER_04   | En revanche, Maxime Prévost, le ministre belge des Affaires étrangères, ne semblait pas rire ce matin lors d'une réunion de l'OTAN. Écoutez-le.
+[741.54s - 747.48s] | SPEAKER_03   | Nous avons le sentiment frustrant de ne pas avoir été entendus.
+[750.32s - 757.02s] | SPEAKER_03   | Nos préoccupations sont minimisées. Les textes que la Commission présente aujourd'hui ne répondent pas de manière satisfaisante à nos inquiétudes.
+[761.27s - 765.23s] | SPEAKER_03   | Il n'est pas acceptable d'utiliser l'argent et de nous laisser seuls face aux risques.
+[767.60s - 768.66s] | SPEAKER_02   | Voilà pour cette réaction.
+[768.76s - 769.62s] | SPEAKER_02   | Merci beaucoup Paul.
+[769.66s - 772.84s] | SPEAKER_02   | Paul Germain en direct de Bruxelles, en Belgique pour TV5MONDE.
+[773.52s - 780.02s] | SPEAKER_02   | On poursuit ce journal avec Donald Trump qui est déjà connu pour ses propos insultants envers plusieurs pays africains.
+[780.02s - 782.46s] | SPEAKER_02   | Le chef de la Maison-Blanche a récidivé.
+[782.56s - 787.48s] | SPEAKER_02   | Le président américain qualifie les Somaliens de déchets et d'ajouter qu'ils retournent d'où ils viennent écouter.
+[789.22s - 790.92s] | SPEAKER_03   | Je vais être honnête avec vous, d'accord ?
+[790.92s - 795.64s] | SPEAKER_03   | Quelqu'un dit « Oh, ce n'est pas politiquement correct. Je m'en fiche. Je ne veux pas d'eux dans notre pays.
+[795.82s - 800.98s] | SPEAKER_03   | Leur pays n'est pas bon pour une raison. Leur pays est pourri. Et nous ne voulons pas d'eux dans notre pays.
+[801.18s - 804.72s] | SPEAKER_03   | Je pourrais dire la même chose d'autres pays. Je peux le dire d'autres pays aussi.
+[805.10s - 809.36s] | SPEAKER_03   | Nous ne voulons pas d'eux, bon sang. Nous devons reconstruire notre pays. »
+[809.36s - 811.32s] | SPEAKER_02   | Et Nicolas Georges nous a donc rejoint. Bonsoir Nicolas.
+[811.66s - 816.38s] | SPEAKER_02   | Une violente diatribe contre la Somalie. On vient de l'entendre. Pourquoi cette attaque ciblée ?
+[816.38s - 821.60s] | SPEAKER_06   | Eh bien, Mohamed, Donald Trump réagissait en fait à un scandale qui fait grand bruit dans l'état du Minnesota,
+[821.82s - 824.56s] | SPEAKER_06   | un état tenu par les démocrates, c'est important de le préciser.
+[825.06s - 831.86s] | SPEAKER_06   | Selon la justice locale, plus d'un milliard de dollars ont été versés à des services sociaux inexistants.
+[832.20s - 834.80s] | SPEAKER_06   | Comment ? Eh bien, notamment par le biais de fausses factures.
+[834.88s - 838.44s] | SPEAKER_06   | Des fausses factures émises par des Américains d'origine somalienne.
+[838.78s - 842.16s] | SPEAKER_06   | D'où cette sortie très virulente de Donald Trump, Mohamed.
+[842.16s - 847.00s] | SPEAKER_02   | Et Nicolas, les personnes originaires de Somalie qui bénéficient d'un statut particulier dans l'État du Minnesota.
+[847.46s - 853.38s] | SPEAKER_06   | Absolument, elles bénéficient d'une protection juridique qui les protège d'une expulsion vers leur pays d'origine.
+[853.84s - 858.54s] | SPEAKER_06   | Un statut temporaire datant de plus de 30 ans, un statut qui devrait être revu.
+[858.64s - 863.86s] | SPEAKER_06   | C'est en tout cas ce qu'annonçait il y a une semaine la secrétaire d'État à la Sécurité intérieure, Christine Noem.
+[864.02s - 868.38s] | SPEAKER_02   | Et Christine Noem justement qui fait parler d'elle également pour ses mots très durs.
+[868.62s - 871.34s] | SPEAKER_02   | Ce n'était pas plus tard qu'avant-hier à l'encontre des immigrés dans le pays.
+[871.34s - 878.00s] | SPEAKER_06   | – Regardez son tweet posté, son message posté sur X, le réseau social.
+[878.18s - 878.68s] | SPEAKER_06   | C'était ce lundi.
+[878.76s - 881.52s] | SPEAKER_06   | Et cette recommandation adressée à Donald Trump,
+[881.70s - 887.56s] | SPEAKER_06   | une interdiction totale de voyager pour tous les pays qui inondent notre nation
+[887.56s - 891.70s] | SPEAKER_06   | de meurtriers, de parasites et de profiteurs, ce sont ses mots.
+[892.12s - 895.08s] | SPEAKER_06   | Un peu plus loin, elle parle d'envahisseurs étrangers.
+[895.62s - 897.92s] | SPEAKER_06   | Nous n'en voulons pas, pas un seul.
+[898.36s - 899.96s] | SPEAKER_06   | Voilà ce que dit Christine Noem.
+[899.96s - 908.60s] | SPEAKER_06   | Il faut dire que depuis l'attaque à Washington contre deux soldats de la guerre nationale, les autorités américaines multiplient les déclarations contre les migrants.
+[909.66s - 918.96s] | SPEAKER_02   | Et une attaque qui a coûté la vie à une militaire américaine, Nicolas. De la parole, Donald Trump passe facilement aux actes avec un nouveau tour de vis concernant la politique migratoire.
+[919.06s - 927.30s] | SPEAKER_06   | Oui Mohamed, avec cette décision de l'administration américaine, elle décide de suspendre toutes les demandes de naturalisation et de résidence permanente.
+[927.30s - 932.94s] | SPEAKER_06   | Vous savez, la fameuse carte verte américaine et ce, pour les ressortissants de 19 pays.
+[933.10s - 936.22s] | SPEAKER_06   | Objectif, freiner les entrées sur le sol américain.
+[936.32s - 942.00s] | SPEAKER_06   | Alors, souvenez-vous, en juin dernier, vous le voyez, 12 pays étaient d'ores et déjà concernés.
+[942.54s - 947.88s] | SPEAKER_06   | On peut citer l'Afghanistan, la Somalie, la République du Congo, Haïti ou encore l'Iran.
+[948.38s - 951.28s] | SPEAKER_06   | Et s'ajoutent désormais 7 nouveaux pays.
+[951.28s - 957.78s] | SPEAKER_06   | Mohamed, le Burundi, Cuba, le Laos, la Sierra Leone, le Togo, le Turpinistan et le Venezuela.
+[957.94s - 961.82s] | SPEAKER_06   | Le président Donald Trump, vous le savez, qui avait souhaité, je cite,
+[962.00s - 967.06s] | SPEAKER_06   | « suspendre définitivement l'immigration en provenance de tous les pays du tiers-monde ».
+[967.06s - 971.98s] | SPEAKER_06   | Lui qui a aussi érigé la lutte contre l'immigration clandestine en priorité absolue dans le pays.
+[972.32s - 977.98s] | SPEAKER_02   | Merci beaucoup Nicolas pour ce point complet après ces déclarations et cette décision de Donald Trump.
+[978.70s - 984.04s] | SPEAKER_02   | Partons à présent à Gaza, où les réfugiés palestiniens tentent de survivre comme ils peuvent au milieu des ruines.
+[984.58s - 989.00s] | SPEAKER_02   | Et pour certaines familles, de déplacer à proximité de 400 tonnes de déchets dangereux.
+[989.44s - 995.74s] | SPEAKER_02   | C'est la santé qui est en jeu, notamment à Khan Younes, dans le sud de l'enclave, comme nous le précise Florent Krebseg.
+[996.18s - 1000.34s] | SPEAKER_07   | À Khan Younes, les déplacés sont massés ici.
+[1001.92s - 1004.36s] | SPEAKER_07   | Les tentes sont collées les unes contre les autres.
+[1005.82s - 1007.24s] | SPEAKER_07   | Des tentes à perte de vue.
+[1007.24s - 1014.18s] | SPEAKER_07   | Pour trouver de la place à Khan Younes, il faut à présent s'installer devant la bibliothèque municipale.
+[1014.82s - 1017.70s] | SPEAKER_07   | Dans ce quartier, de nouveaux abris sont apparus ces dernières semaines.
+[1018.24s - 1020.52s] | SPEAKER_07   | Mais non loin d'eux se trouve ce site.
+[1021.89s - 1023.59s] | SPEAKER_07   | Une décharge à ciel ouvert.
+[1024.03s - 1028.33s] | SPEAKER_07   | 400 tonnes de déchets dans ce lieu de vie pour des dizaines de familles.
+[1030.87s - 1032.87s] | SPEAKER_11   | Vous voyez où la tente a été installée.
+[1033.45s - 1034.35s] | SPEAKER_11   | Elle est sur les ordures.
+[1035.21s - 1038.73s] | SPEAKER_11   | Je suis un être humain, pas une vache ou un animal qui vit dans les poubelles.
+[1040.33s - 1042.47s] | SPEAKER_11   | Regardez les jeunes hommes debout ici sur les déchets.
+[1043.05s - 1048.53s] | SPEAKER_11   | Ils ramassent tous des choses pour pouvoir préparer un repas, pour pouvoir manger ou trouver un morceau de nylon.
+[1048.81s - 1052.97s] | SPEAKER_11   | Tout ce qui peut les aider à continuer à vivre et à survivre dans cette situation misérable.
+[1055.63s - 1059.09s] | SPEAKER_07   | Les autorités locales ou ce qu'il en reste sont dépassées.
+[1059.09s - 1066.09s] | SPEAKER_07   | Aux problématiques d'ordre sanitaire s'ajoutent à plus long terme des conséquences environnementales préoccupantes.
+[1068.85s - 1076.15s] | SPEAKER_06   | On craint que les liquides toxiques s'infiltrent dans le sol et atteignent la nappe phréatique, ce qui pourrait entraîner une contamination de l'eau potable.
+[1077.45s - 1085.27s] | SPEAKER_06   | On espère que la communauté internationale et les parrains de l'accord de Gaza feront pression sur la partie israélienne pour ouvrir tous les points de passage,
+[1085.27s - 1091.89s] | SPEAKER_06   | mais aussi pour permettre l'entrée des équipements nécessaires, en particulier les outils pour l'élimination des déchets.
+[1093.05s - 1098.69s] | SPEAKER_07   | Les assos israéliens ont notamment détruit à Khan Younes 25 camions poubelles.
+[1100.52s - 1106.54s] | SPEAKER_02   | Emmanuel Macron est arrivé en Chine pour une visite d'état de trois jours au menu des discussions, la politique, un volet diplomatique,
+[1107.00s - 1113.18s] | SPEAKER_02   | avec le soutien de Pékin à la Russie. Mais le président français va aussi tenter de rééquilibrer les relations commerciales avec la Chine.
+[1113.18s - 1116.60s] | SPEAKER_02   | C'est ce que nous allons décrypter dans 64 Échos avec Hugo Barbieu.
+[1121.69s - 1128.25s] | SPEAKER_02   | Bonsoir Hugo. Le point clé de cette visite, qu'on se le dit, c'est donc le déficit commercial abyssal entre la France et la Chine.
+[1128.59s - 1132.77s] | SPEAKER_03   | Oui Mohamed. Et Emmanuel Macron résume l'enjeu d'une phrase.
+[1133.29s - 1137.95s] | SPEAKER_03   | Nous ne pouvons pas simplement être des consommateurs de produits chinois.
+[1138.17s - 1141.91s] | SPEAKER_03   | Pour autant, la balance commerciale est extrêmement favorable à Pékin.
+[1141.91s - 1147.49s] | SPEAKER_03   | le déficit s'élève à près de 47 milliards d'euros, un chiffre qui a doublé en 10 ans.
+[1147.63s - 1154.13s] | SPEAKER_03   | Et on le voit sur ce graphique, les exportations de la France vers la Chine sont quasi stables sur une dizaine d'années,
+[1154.25s - 1158.73s] | SPEAKER_03   | tandis que les importations depuis la Chine vers la France, elles ont explosé.
+[1158.85s - 1161.57s] | SPEAKER_02   | Et quoi qu'en dise Emmanuel Macron, nous sommes bien la France.
+[1161.65s - 1164.87s] | SPEAKER_02   | Les Français sont bien des consommateurs de produits chinois, mais lesquels au juste ?
+[1164.87s - 1168.87s] | SPEAKER_03   | Premier poste d'importation, des téléphones, des ordinateurs portables,
+[1168.87s - 1172.63s] | SPEAKER_03   | suivent des équipements d'électroménagers, les cuisinières, frigos, lave-vaisselle,
+[1173.09s - 1176.35s] | SPEAKER_03   | suivi des vêtements évidemment, et puis tout un tas de pièces détachées en métal,
+[1176.83s - 1180.17s] | SPEAKER_03   | des vis, des carters de voitures, des châssis pour les fenêtres.
+[1180.29s - 1184.45s] | SPEAKER_03   | En fait, tout ou presque dans une maison peut potentiellement venir de Chine.
+[1184.93s - 1188.31s] | SPEAKER_03   | Et n'oublions pas les voitures électriques et les batteries
+[1188.31s - 1191.85s] | SPEAKER_02   | pour près de 3 milliards d'euros rien que l'année dernière.
+[1191.93s - 1194.17s] | SPEAKER_02   | Ça fait beaucoup d'objets et de biens du quotidien en effet, Hugo.
+[1194.21s - 1197.41s] | SPEAKER_02   | Et dans l'autre sens, est-ce que la Chine achète des choses à la France ?
+[1197.41s - 1202.71s] | SPEAKER_03   | Oui, des produits à plus haute valeur ajoutée, notamment de l'aéronautique et du spatial.
+[1202.93s - 1206.63s] | SPEAKER_03   | Airbus y a par exemple ouvert une deuxième ligne d'assemblage d'A320.
+[1207.11s - 1210.65s] | SPEAKER_03   | Et des moteurs Safran se trouvent même sur des avions chinois.
+[1211.11s - 1213.49s] | SPEAKER_03   | Le luxe français s'achète aussi beaucoup en Chine.
+[1214.03s - 1219.87s] | SPEAKER_03   | Autre poste d'exportation, les produits laitiers et la viande de porc française qui a beaucoup de succès en Chine.
+[1220.01s - 1221.83s] | SPEAKER_02   | Alors on pourrait dire bonne nouvelle pour la France, Hugo.
+[1221.99s - 1225.41s] | SPEAKER_02   | Le problème, c'est que ces secteurs sont aujourd'hui menacés dans le contexte de tensions commerciales.
+[1225.41s - 1230.87s] | SPEAKER_03   | commercial. Effectivement Mohamed, la France et la Chine s'accusent mutuellement de subventionner
+[1230.87s - 1235.47s] | SPEAKER_03   | leurs produits. En clair, la Chine est accusée de surproduire, ce qui entraîne naturellement une
+[1235.47s - 1241.07s] | SPEAKER_03   | baisse des coûts. Paris parle même de concurrence déloyale et l'Europe a donc décidé de taxer les
+[1241.07s - 1246.19s] | SPEAKER_03   | véhicules électriques chinois. Pékin a donc réagi directement en imposant des surtaxes sur
+[1246.19s - 1251.13s] | SPEAKER_03   | l'agroalimentaire français. Et puis enfin, la France a demandé la fermeture du site de vente
+[1251.13s - 1256.63s] | SPEAKER_03   | ligne chine en raison notamment de la présence de poupées pédo pédopornographique sur son site on
+[1256.63s - 1261.75s] | SPEAKER_03   | vous en a beaucoup parlé mais signe d'une détente possible on apprend justement aujourd'hui qu'une
+[1261.75s - 1267.87s] | SPEAKER_03   | usine chinoise soupçonné de fabriquer ses poupées et sous le coup d'une enquête de la part de la
+[1267.87s - 1272.91s] | SPEAKER_02   | justice chinoise on verra hugo si emmanuel macron obtient d'autres compromis ou d'autres concessions
+[1272.91s - 1279.21s] | SPEAKER_02   | merci pour ce point complet 64 minutes continue direction le sri lanka avec d'abord cette image
+[1279.21s - 1284.45s] | SPEAKER_02   | Les secours et la reconstruction s'annoncent difficiles après le passage dévastateur du cyclone Ditois.
+[1284.79s - 1286.61s] | SPEAKER_02   | L'heure est au nettoyage, notamment à Colombo.
+[1287.11s - 1294.39s] | SPEAKER_02   | Le gouvernement Sri Lanka a ouvert plus de 1 400 camps pour accueillir les 230 000 sinistrés qui ont dû fuir précipitamment leur maison.
+[1294.91s - 1299.41s] | SPEAKER_02   | Le bilan s'est encore alourdi. Il s'élève à 465 morts et 300 disparus.
+[1299.85s - 1302.39s] | SPEAKER_02   | L'Indonésie est également endeuillée par cette catastrophe.
+[1302.57s - 1305.03s] | SPEAKER_02   | 804 morts et 650 disparus.
+[1305.03s - 1310.57s] | SPEAKER_02   | Oui, les dégâts sont considérables et la colère des sinistrés monte alors que les aides d'urgence tardent à arriver.
+[1311.01s - 1312.37s] | SPEAKER_02   | Image commentée par Florent Krebseg.
+[1314.09s - 1318.77s] | SPEAKER_07   | Voici l'état de l'axe principal du village de Touka, tout près de Sumatra.
+[1319.87s - 1321.67s] | SPEAKER_07   | La route est devenue un cours d'eau.
+[1322.71s - 1329.01s] | SPEAKER_07   | Une semaine après les trompes d'eau, voici comment les secours accèdent, non loin de là, à la commune de Palenbaïane.
+[1329.77s - 1334.29s] | SPEAKER_07   | Des heures de marche dans une boue épaisse avant d'atteindre les habitants.
+[1335.28s - 1340.00s] | SPEAKER_07   | Certains d'entre eux, comme Rina, se remettent à peine des déluges qui se sont abattues sur eux.
+[1341.86s - 1345.86s] | SPEAKER_00   | Lorsque mon fils et moi, on a quitté la maison, on a couru environ 10 mètres.
+[1346.46s - 1347.40s] | SPEAKER_00   | Puis tout est devenu noir.
+[1348.84s - 1355.46s] | SPEAKER_00   | Je suis montée dans un arbre et mon enfant, qui me tenait la main comme ça, s'est soudainement blottie contre moi.
+[1356.66s - 1359.38s] | SPEAKER_00   | J'ai réussi à tenir sa main, mais je ne sais pas quel objet est passé.
+[1360.42s - 1361.16s] | SPEAKER_00   | Ça nous a heurtés.
+[1361.16s - 1367.96s] | SPEAKER_00   | Je n'avais plus aucune force, mais mon enfant me serrait toujours très fort dans ses bras, vraiment très fort.
+[1370.35s - 1373.05s] | SPEAKER_00   | J'ai réussi à me relever, je l'ai serré dans mes bras.
+[1373.91s - 1377.79s] | SPEAKER_00   | Il m'a dit, je t'ai sauvé maman, je t'ai sauvé maman.
+[1381.22s - 1382.96s] | SPEAKER_00   | Je l'ai embrassé, merci mon fils.
+[1382.96s - 1391.34s] | SPEAKER_00   | Sans vraiment comprendre comment, Rina et son fils s'en sont sortis.
+[1391.48s - 1395.96s] | SPEAKER_07   | Malheureusement, d'autres habitants de Palembaian n'ont pas eu autant de chance.
+[1396.72s - 1398.66s] | SPEAKER_07   | Difficile aujourd'hui encore d'établir un bilan.
+[1399.46s - 1406.68s] | SPEAKER_07   | Ici, comme pour les 280 millions d'Indonésiens, les destructions liées au climat ou au séisme sont des épreuves connues.
+[1407.28s - 1410.22s] | SPEAKER_07   | Mais leurs conséquences sont loin d'être maîtrisées.
+[1411.52s - 1415.32s] | SPEAKER_07   | Ces dernières heures, la colère a commencé à monter dans les zones les plus touchées.
+[1416.22s - 1421.12s] | SPEAKER_07   | Un ressentiment lié à la lenteur des secours, mais aussi à la déforestation massive,
+[1421.76s - 1424.30s] | SPEAKER_07   | favorisant les écoulements et les torrents d'eau.
+[1426.66s - 1431.26s] | SPEAKER_02   | Vous regardez 64 minutes, on se retrouve après une courte pause pour 64 débats.
+[1431.26s - 1434.06s] | SPEAKER_02   | On évoquait à l'instant le climat dans ce reportage.
+[1434.16s - 1439.18s] | SPEAKER_02   | On va s'intéresser ce soir précisément à la lutte contre la désinformation climatique,
+[1439.18s - 1443.48s] | SPEAKER_02   | aux infox, aux fake news, pourquoi et comment se propage la désinformation.
+[1444.12s - 1445.96s] | SPEAKER_02   | Nos invités s'apprêtent à nous rejoindre.
+[1446.14s - 1447.66s] | SPEAKER_02   | Restez avec nous sur TV5Monde.
