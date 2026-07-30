@@ -1,5 +1,7 @@
 # NewsSegCap: Efficient Dense Video Captioning for TV News
 
+![NewsSegCap Architecture](assets/architecture.png)
+
 This repository contains the code and resources for the paper **"NewsSegCap: Efficient Dense Video Captioning for TV News"**[cite: 1].
 
 ## 📝 Overview
