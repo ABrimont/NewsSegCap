@@ -24,3 +24,17 @@ A refined dataset of 140 French TV news videos with dense human annotations.
 
 - Access: This corpus is the property of the Institut National de l'Audiovisuel (INA).
 - Link: You must register on the INA dataset project page to obtain FTP access to the corpus: https://www.ina.fr/institut-national-audiovisuel/equipe-recherche/projet-dataset
+
+
+If this work helps you please consider citngus :
+ @inproceedings{brimont2026newssegcap,
+  author    = {Brimont, Antoine and Zaharia, Titus and Tapu, Ruxandra},
+  title     = {NewsSegCap: Efficient Dense Video Captioning for TV News},
+  booktitle = {INTERNATIONAL CONFERENCE ON MULTIMODAL INTERACTION (ICMI '26)},
+  year      = {2026},
+  month     = {October},
+  publisher = {ACM},
+  address   = {New York, NY, USA},
+  doi       = {10.1145/3776574.3831140},
+  url       = {https://doi.org/10.1145/3776574.3831140}
+}
