@@ -32,16 +32,20 @@ To come.
 ## 📚 Citation
 If this work helps you, please consider citing us:
 
-@inproceedings{brimont2026newssegcap,
-  author    = {Brimont, Antoine and Zaharia, Titus and Tapu, Ruxandra},
-  title     = {NewsSegCap: Efficient Dense Video Captioning for TV News},
-  booktitle = {INTERNATIONAL CONFERENCE ON MULTIMODAL INTERACTION (ICMI '26)},
-  year      = {2026},
-  month     = {October},
-  publisher = {ACM},
-  address   = {New York, NY, USA},
-  doi       = {10.1145/3776574.3831140},
-  url       = {https://doi.org/10.1145/3776574.3831140}
+@inproceedings{10.1145/3776574.3831140,
+author = {Brimont, Antoine and Zaharia, Titus and Tapu, Ruxandra},
+title = {NewsSegCap: Efficient Dense Video Captioning for TV News},
+year = {2026},
+isbn = {9798400723186},
+publisher = {Association for Computing Machinery},
+address = {New York, NY, USA},
+url = {https://doi.org/10.1145/3776574.3831140},
+doi = {10.1145/3776574.3831140},
+pages = {299–309},
+numpages = {11},
+keywords = {video captioning, dense video captioning, speaker diarization, multimodal large language models, TV news, broadcast archiving},
+location = {Napoli, Italy},
+series = {ICMI '26}
 }
 
 ## Acknowledgements
